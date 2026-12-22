@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "158212",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=158212",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c9752c2339381bb480fce31b38b0e1c1dfa3221e97994bc339ff7f9ae7317401",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/11/2022",
+    "Ngày hiệu lực": "01/01/2023",
+    "Người ký": "Cao Anh Tuấn",
+    "Số, ký hiệu": "69/2022/TT-BTC",
+    "Trích yếu": "Quy định chi tiết về chứng chỉ bảo hiểm, chứng chỉ đại lý bảo hiểm, chứng chỉ môi giới bảo hiểm, chứng chỉ về phụ trợ bảo hiểm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/158212/noi-dung.html",
+      "sha256": "c9752c2339381bb480fce31b38b0e1c1dfa3221e97994bc339ff7f9ae7317401",
+      "bytes": 174133,
+      "content_type": "text/html"
+    }
+  ]
+}

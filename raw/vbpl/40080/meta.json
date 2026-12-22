@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "40080",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=40080",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e9aebbf8f57ea32e3a986b931f8b9445f28d646aa9f70f6bf08ef388031534e1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/08/2004",
+    "Ngày hiệu lực": "20/08/2004",
+    "Người ký": "Huỳnh Thị Nhân, Bùi Mạnh Hải",
+    "Số, ký hiệu": "85/2004/TTLT-BTC-BKHCN",
+    "Trích yếu": "Hướng dẫn quản lý tài chính đối với các dự án khoa học và công nghệ được ngân sách nhà nước hỗ trợ và có thu hồi kinh phí"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/40080/noi-dung.html",
+      "sha256": "e9aebbf8f57ea32e3a986b931f8b9445f28d646aa9f70f6bf08ef388031534e1",
+      "bytes": 19249,
+      "content_type": "text/html"
+    }
+  ]
+}

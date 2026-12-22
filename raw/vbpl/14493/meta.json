@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14493",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14493",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c864b7e62b5a7597f4e8f670e4d9da7f85e9925464a4485cfcf2e73e9e854e6a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công nghiệp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/01/2007",
+    "Ngày hiệu lực": "12/02/2007",
+    "Người ký": "Bùi Xuân Khu",
+    "Số, ký hiệu": "01/2007/TT-BCN",
+    "Trích yếu": "Hướng dẫn tiêu chuẩn, quy trình, thủ tục và hồ sơ xét tặng danh hiệu Nghệ nhân nhân dân, Nghệ nhân ưu tú"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14493/noi-dung.html",
+      "sha256": "c864b7e62b5a7597f4e8f670e4d9da7f85e9925464a4485cfcf2e73e9e854e6a",
+      "bytes": 54132,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79803",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79803",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "07e2502618248dbb887cfae986a7c5d794c1e71c39048e12bbe60f6c636706df",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư, Uỷ ban Dân tộc và Miền núi, Bộ Thương mại, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/07/1998",
+    "Ngày hiệu lực": "15/04/1998",
+    "Người ký": "Lại Quang Thực, Nguyễn Thạc Giáp, Hồ Huấn Nghiêm, Trần Văn Tá",
+    "Số, ký hiệu": "11/1998/TTLT/BTM-UBDTMN-BTC-BKHĐT",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định 20/1998/NĐ-CP"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79803/noi-dung.html",
+      "sha256": "07e2502618248dbb887cfae986a7c5d794c1e71c39048e12bbe60f6c636706df",
+      "bytes": 70582,
+      "content_type": "text/html"
+    }
+  ]
+}

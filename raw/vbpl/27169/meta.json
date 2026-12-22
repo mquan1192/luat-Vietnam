@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "27169",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=27169",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e4b2d3bdecd3f6a8933c687366ad6e4108b1808bd20f2d188f4521f3b7a043b8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Ngoại giao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/11/2011",
+    "Ngày hiệu lực": "13/01/2012",
+    "Người ký": "Phạm Bình Minh",
+    "Số, ký hiệu": "04/2011/TT-BNG",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ phụ cấp trách nhiệm công việc đối với chuyên gia Bộ Ngoại giao"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/27169/noi-dung.html",
+      "sha256": "e4b2d3bdecd3f6a8933c687366ad6e4108b1808bd20f2d188f4521f3b7a043b8",
+      "bytes": 10889,
+      "content_type": "text/html"
+    }
+  ]
+}

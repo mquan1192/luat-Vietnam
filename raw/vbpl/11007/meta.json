@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11007",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11007",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e11e46a8e3034f75ab1d825afb1c3b9677805db1538fbbaed3621901b64607fb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng, Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/12/1992",
+    "Ngày hiệu lực": "04/12/1992",
+    "Người ký": "Nguyễn Trọng Xuyên, Nguyễn Thị Hằng",
+    "Số, ký hiệu": "1329/TT-LB",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ bệnh nghề nghiệp đối với quân nhân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11007/noi-dung.html",
+      "sha256": "e11e46a8e3034f75ab1d825afb1c3b9677805db1538fbbaed3621901b64607fb",
+      "bytes": 9905,
+      "content_type": "text/html"
+    }
+  ]
+}

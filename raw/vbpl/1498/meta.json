@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1498",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1498",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fed013da162f3dfaf1a87c83a930c39f0735929e2e35ef59aff289fe96bb90fd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thương binh và xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/04/1980",
+    "Ngày hiệu lực": "03/04/1980",
+    "Người ký": "Nguyễn Kiện",
+    "Số, ký hiệu": "33/TBXH",
+    "Trích yếu": "Hướng dẫn cách tính mức bình quân thu nhập để thi hành chế độ tiền tuất"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1498/noi-dung.html",
+      "sha256": "fed013da162f3dfaf1a87c83a930c39f0735929e2e35ef59aff289fe96bb90fd",
+      "bytes": 6242,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21798",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21798",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "351a7ff26d8336a0369539475b53fe82411dcf31e1480b83c9d4691af8dadc78",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/12/2002",
+    "Ngày hiệu lực": "02/11/2001",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "115/2002/TT-BTC",
+    "Trích yếu": "Hướng dẫn các chính sách ưu đãi theo Quyết định số 1420/QÐ-TTg ngày 02/11/2001 của Thủ tướng Chính phủ đối với Tổng công ty Công nghiệp tàu thuỷ Việt Nam ."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21798/noi-dung.html",
+      "sha256": "351a7ff26d8336a0369539475b53fe82411dcf31e1480b83c9d4691af8dadc78",
+      "bytes": 13268,
+      "content_type": "text/html"
+    }
+  ]
+}

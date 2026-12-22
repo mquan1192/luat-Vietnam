@@ -1,0 +1,83 @@
+{
+  "id": "vbpl-6115",
+  "so_ky_hieu": "27/2000/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2000-08-04",
+  "ngay_hieu_luc": "2000-08-04",
+  "trich_yeu": "Về việc thành lập huyện Vũ Quang thuộc tỉnh Hà Tĩnh",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6115",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "61d1daf0cc1dd381583e9bff69e276f63f53d52d2e6c79cf514015042006f9b0",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/6115/noi-dung.html",
+        "sha256": "61d1daf0cc1dd381583e9bff69e276f63f53d52d2e6c79cf514015042006f9b0",
+        "bytes": 7881,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/27-2000-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 27/2000/NĐ-CP",
+        "Hà Nội, ngày 04 tháng 8 năm 2000",
+        "NGHỊ ĐỊNH CỦA CHÍNH PHỦ",
+        "CỦA CHÍNH PHỦ SỐ 27/2000/NĐ-CP NGÀY 04 THÁNG 8 NĂM 2000 VỀ VIỆC THÀNH LẬP HUYỆN VŨ QUANG THUỘC TỈNH HÀ TĨNH",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Ủy ban nhân dân tỉnh Hà Tĩnh và Bộ trưởng, Trưởng ban Ban Tổ chức Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay điều chỉnh địa giới hành chính các huyện Đức Thọ, Hương Khê và Hương Sơn để thành lập huyện Vũ Quang thuộc tỉnh Hà Tĩnh như sau :",
+        "Thành lập huyện Vũ Quang trên cơ sở các xã: Đức Liên, Đức Hương, Đức Bồng, Đức Lĩnh, Đức Giang, Ân Phú (thuộc huyện Đức Thọ), Hương Thọ, Hương Minh, Hương Đại, Hương Điền, Vũ Quang (thuộc huyện Hương Khê) và xã Sơn Thọ (thuộc huyện Hương Sơn).",
+        "Huyện Vũ Quang có 62.284 ha diện tích tự nhiên và 35.877 nhân khẩu, gồm 12 đơn vị hành chính trực thuộc là các xã: Đức Liên, Đức Hương, Đức Bồng, Đức Lĩnh, Đức Giang, Ân Phú, Hương Thọ, Hương Minh, Hương Đại, Hương Điền, Vũ Quang và Sơn Thọ.",
+        "Địa giới hành chính huyện Vũ Quang: Đông giáp huyện Đức Thọ; Tây giáp nước Cộng hoà Dân chủ nhân dân Lào; Nam giáp huyện Hương Khê; Bắc giáp huyện Hương Sơn.",
+        "Sau khi điều chỉnh địa giới hành chính để thành lập huyện Vũ Quang :",
+        "Huyện Đức Thọ có 20.904 ha diện tích tự nhiên và 125.260 nhân khẩu, gồm 27 xã và 1 thị trấn;",
+        "Huyện Hương Khê có 124.178 ha diện tích tự nhiên và 102.721 nhân khẩu, gồm 20 xã và 2 thị trấn.",
+        "Huyện Hương Sơn có 95.020 ha diện tích tự nhiên và 119.240 nhân khẩu, gồm 28 xã và 2 thị trấn."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành kể từ ngày ký. Mọi quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Ủy ban nhân dân tỉnh Hà Tĩnh, Bộ trưởng, Trưởng ban Ban Tổ chức Cán bộ Chính phủ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "Phan Văn Khải",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "6115"
+  }
+}

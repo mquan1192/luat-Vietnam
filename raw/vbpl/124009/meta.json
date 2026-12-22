@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "124009",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=124009",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9629ecaf8284805e3e1c9ec38e2e70a96705f794374a14706dfd34ac83005a96",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/03/1999",
+    "Ngày hiệu lực": "20/03/1999",
+    "Người ký": "Thượng tướng Phạm Văn Trà",
+    "Số, ký hiệu": "524/1999/TT-BQP",
+    "Trích yếu": "Hướng dẫn thực hiện việc thông báo Quyết định huy động và lệnh huy động, tập trung, vận chuyển, giao nhận lực lượng Dự bị động viên"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/124009/noi-dung.html",
+      "sha256": "9629ecaf8284805e3e1c9ec38e2e70a96705f794374a14706dfd34ac83005a96",
+      "bytes": 42744,
+      "content_type": "text/html"
+    }
+  ]
+}

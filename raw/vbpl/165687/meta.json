@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "165687",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=165687",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "cef61d53f0d5446ea6b9f87345757d7615e1b7a6b6b5e76e08272a31bd0055d4",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/12/2022",
+    "Ngày hiệu lực": "01/02/2023",
+    "Người ký": "Vương Đình Huệ",
+    "Số, ký hiệu": "29/2023/UBTVQH13",
+    "Trích yếu": "ban hành Quy chế làm việc của Ủy ban Thường vụ Quốc hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/165687/noi-dung.html",
+      "sha256": "cef61d53f0d5446ea6b9f87345757d7615e1b7a6b6b5e76e08272a31bd0055d4",
+      "bytes": 330826,
+      "content_type": "text/html"
+    }
+  ]
+}

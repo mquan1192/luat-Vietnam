@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "85789",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=85789",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3f66ec9651e5d7269da5e134673c372986e813ea52ce6636de808519ee7504f2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an, Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/07/2010",
+    "Ngày hiệu lực": "29/08/2010",
+    "Người ký": "Nguyễn Duy Thăng, Nguyễn Công Nghiệp, Đàm Hữu Đắc, Thượng tướng Nguyễn Khánh Toàn",
+    "Số, ký hiệu": "03/2010/TTLT-BCA-BLĐTBXH-BTC-BNV",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định số 59/2010/NĐ-CP ngày 02 tháng 6 năm 2010 của Chính phủ sửa đổi, bổ sung một số điều về chế độ, chính sách đối với sĩ quan, hạ sĩ quan Công an nhân dân nghỉ hưu, hy sinh, từ trần quy định tại Nghị định số 43/2007/NĐ-CP ngày 26 tháng 3 năm 2007 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Công an nhân dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/85789/noi-dung.html",
+      "sha256": "3f66ec9651e5d7269da5e134673c372986e813ea52ce6636de808519ee7504f2",
+      "bytes": 58438,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "60295",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=60295",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "593c871da09565589031b6385707e7617382bcc8c26409ef513bc9acc0c70b43",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/02/2015",
+    "Ngày hiệu lực": "20/03/2015",
+    "Người ký": "Doãn Mậu Diệp",
+    "Số, ký hiệu": "04/2015/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ bồi thường, trợ cấp và chi phí y tế của người sử dụng lao động đối với người lao động bị tai nạn lao động, bệnh nghề nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/60295/noi-dung.html",
+      "sha256": "593c871da09565589031b6385707e7617382bcc8c26409ef513bc9acc0c70b43",
+      "bytes": 50251,
+      "content_type": "text/html"
+    }
+  ]
+}

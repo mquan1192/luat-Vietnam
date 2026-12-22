@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2042",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2042",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "28a8107b4bc8740f9505db21e1905e0d70628938aaa18566d9188d2df948219f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/01/1990",
+    "Ngày hiệu lực": "01/01/1990",
+    "Người ký": "Trần Hiếu",
+    "Số, ký hiệu": "3-LĐTBXH/TT",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 8-HĐBT ngày 05-01-1990 về việc điều chỉnh mức trợ cấp của một số đối tượng hưởng chính sách xã hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2042/noi-dung.html",
+      "sha256": "28a8107b4bc8740f9505db21e1905e0d70628938aaa18566d9188d2df948219f",
+      "bytes": 6229,
+      "content_type": "text/html"
+    }
+  ]
+}

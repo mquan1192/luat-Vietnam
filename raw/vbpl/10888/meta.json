@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10888",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10888",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8953a68abf3011ea6af56d02b6456a556f33f9360ae5662322678f6cf7b7f05e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/11/1992",
+    "Ngày hiệu lực": "02/11/1992",
+    "Người ký": "Phan Văn Dĩnh",
+    "Số, ký hiệu": "69-BTC/TCT",
+    "Trích yếu": "Hướng dẫn bổ sung thi hành Chỉ thị số 01-TTg ngày 6/10/92 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10888/noi-dung.html",
+      "sha256": "8953a68abf3011ea6af56d02b6456a556f33f9360ae5662322678f6cf7b7f05e",
+      "bytes": 9704,
+      "content_type": "text/html"
+    }
+  ]
+}

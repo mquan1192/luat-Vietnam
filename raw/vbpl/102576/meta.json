@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "102576",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=102576",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "05c549d9aa4821c4c659ac471f876c368987bf68ab35491d5de28f59d5e7b95c",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/08/2009",
+    "Ngày hiệu lực": "25/09/2009",
+    "Người ký": "Đặng Thanh Bình",
+    "Số, ký hiệu": "17/2009/TT-NHNN",
+    "Trích yếu": "Về việc huỷ bỏ Quyết định số 49/2006/QĐ-NHNN ngày 29/9/2006 và QĐ số 19/2007/QĐ-NHNN ngày 11/5/2007 về Quy chế quản lý tài chính của Ngân hàng Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/102576/noi-dung.html",
+      "sha256": "05c549d9aa4821c4c659ac471f876c368987bf68ab35491d5de28f59d5e7b95c",
+      "bytes": 5071,
+      "content_type": "text/html"
+    }
+  ]
+}

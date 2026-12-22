@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7728",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7728",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "cd24d10cd9e14da3333dc1a1522d24e3b4ca764be2e2527a43ba2660bdda95cf",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/05/1998",
+    "Ngày hiệu lực": "30/05/1998",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "65/1998/TT-BTC",
+    "Trích yếu": "Hướng dẫn sửa đổi TT 93-TT/LB ngày 7/11/1994 về lệ phí hạn ngạch kinh doanh XNK hàng dệt may vào thị trường EC và TT 100-TC/TCT ngày 3/12/1993 về lệ phí đặt và hoạt động của Văn phòng thường trú các tổ chức kinh tế nước ngoài tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7728/noi-dung.html",
+      "sha256": "cd24d10cd9e14da3333dc1a1522d24e3b4ca764be2e2527a43ba2660bdda95cf",
+      "bytes": 54291,
+      "content_type": "text/html"
+    }
+  ]
+}

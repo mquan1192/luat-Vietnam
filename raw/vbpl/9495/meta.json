@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9495",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9495",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5ac99dca4529d804521286bbbce6d587879ec0e101bb610acde333d2931d55e6",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/10/1995",
+    "Ngày hiệu lực": "07/10/1995",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "61/CP",
+    "Trích yếu": "Về việc chia xã và thành lập huyện mới thuộc tỉnh Đắk Lắk"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9495/noi-dung.html",
+      "sha256": "5ac99dca4529d804521286bbbce6d587879ec0e101bb610acde333d2931d55e6",
+      "bytes": 8094,
+      "content_type": "text/html"
+    }
+  ]
+}

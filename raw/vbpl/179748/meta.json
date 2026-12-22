@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "179748",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=179748",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3499f4e4e7f9800959639ab95e84f1f45a100ecef3c2c43c8a3ba37e364909f4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/07/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "31/2025/TT-BYT",
+    "Trích yếu": "hướng dẫn Luật Dược và Nghị định 163/2025/NĐ-CP hướng dẫn và biện pháp để tổ chức, thi hành Luật Dược do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/179748/noi-dung.html",
+      "sha256": "3499f4e4e7f9800959639ab95e84f1f45a100ecef3c2c43c8a3ba37e364909f4",
+      "bytes": 124766,
+      "content_type": "text/html"
+    }
+  ]
+}

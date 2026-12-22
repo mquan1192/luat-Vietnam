@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "178824",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=178824",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d448603475f5f814a1d31340993963400bc0d388e9e43a078235051cec1bfc75",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Hồ Sỹ Hùng",
+    "Số, ký hiệu": "46/2025/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung, bãi bỏ các Thông tư của Bộ trưởng Bộ Tài chính trong lĩnh vực kế toán, kiểm toán để đẩy mạnh phân cấp, phân quyền và sắp xếp tổ chức chính quyền địa phương 02 cấp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/178824/noi-dung.html",
+      "sha256": "d448603475f5f814a1d31340993963400bc0d388e9e43a078235051cec1bfc75",
+      "bytes": 92665,
+      "content_type": "text/html"
+    }
+  ]
+}

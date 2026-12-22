@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "109199",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109199",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7f51592ee538373f04a82080df2b8797596fcee54043043dc70adf3e7c2e6884",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/11/1982",
+    "Ngày hiệu lực": "01/09/1982",
+    "Người ký": "Mai Văn Muôn",
+    "Số, ký hiệu": "30 /TT-LB",
+    "Trích yếu": "bộ tài chính và tổng cục thể dục thể thao quy định chế độ phụ cấp và chi tiêu trong hoạt động thể dục thể thao."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109199/noi-dung.html",
+      "sha256": "7f51592ee538373f04a82080df2b8797596fcee54043043dc70adf3e7c2e6884",
+      "bytes": 46991,
+      "content_type": "text/html"
+    }
+  ]
+}

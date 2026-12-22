@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16975",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16975",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "beb1b7b76b0b720ca1d79d81cdb7c7f66c02daf78a3b3607095af228ca46c237",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/12/2005",
+    "Ngày hiệu lực": "31/12/2005",
+    "Người ký": "Huỳnh Thị Nhân",
+    "Số, ký hiệu": "108/2005/TT-BTC",
+    "Trích yếu": "Hướng dẫn cơ chế tài chính về dự trữ lưu thông thuốc quốc gia theo Quyết định số 110/2005/QĐ-TTg ngày 16/5/2005 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16975/noi-dung.html",
+      "sha256": "beb1b7b76b0b720ca1d79d81cdb7c7f66c02daf78a3b3607095af228ca46c237",
+      "bytes": 16602,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -160,7 +160,8 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "78/2000/NĐ-CP"
+      "so_ky_hieu": "78/2000/NĐ-CP",
+      "id": "vbpl-5798"
     },
     {
       "loai": "huong_dan",
@@ -179,5 +180,10 @@
       "id": "congbao-1091"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "26702"
+  }
 }

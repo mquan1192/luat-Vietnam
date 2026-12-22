@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7380",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7380",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0bba5af63c4acea6edd4e427b5ab27cc27dce2f059618f3dda7e8521bd97cd88",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/10/1998",
+    "Ngày hiệu lực": "28/10/1998",
+    "Người ký": "Phạm Văn Trọng, Đào Đình Bình",
+    "Số, ký hiệu": "133/1998/TTLT/BTC-BGTVT",
+    "Trích yếu": "Hướng dẫn chế độ quản lý tài chính đối với doanh nghiệp Nhà nước hoạt động công ích trong ngành đường bộ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7380/noi-dung.html",
+      "sha256": "0bba5af63c4acea6edd4e427b5ab27cc27dce2f059618f3dda7e8521bd97cd88",
+      "bytes": 39916,
+      "content_type": "text/html"
+    }
+  ]
+}

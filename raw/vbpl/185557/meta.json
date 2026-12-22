@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "185557",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=185557",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "00ee44ef9ab8f4cbe34e9c2eb85a2f8a01ecdf9c598a6368e6f0650c90d85079",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/12/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Nguyễn Mạnh Khương",
+    "Số, ký hiệu": "26/2025/TT-BNV",
+    "Trích yếu": "Ban hành Danh mục vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn để làm căn cứ xác định các trường hợp có thể nghỉ hưu ở tuổi thấp hơn tuổi nghỉ hưu trong điều kiện lao động bình thường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/185557/noi-dung.html",
+      "sha256": "00ee44ef9ab8f4cbe34e9c2eb85a2f8a01ecdf9c598a6368e6f0650c90d85079",
+      "bytes": 16956,
+      "content_type": "text/html"
+    }
+  ]
+}

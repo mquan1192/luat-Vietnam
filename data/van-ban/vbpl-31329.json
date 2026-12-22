@@ -1,0 +1,112 @@
+{
+  "id": "vbpl-31329",
+  "so_ky_hieu": "70/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2012-11-01",
+  "ngay_hieu_luc": "2012-11-01",
+  "trich_yeu": "Phê chuẩn số đơn vị bầu cử, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Đắk Nông nhiệm kỳ 2011 – 2016",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=31329",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "d9f51cd22a24a9d59ac23ba8d9edc2874d5cea4816d8dd797a227f884a8acb5d",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/31329/noi-dung.html",
+        "sha256": "d9f51cd22a24a9d59ac23ba8d9edc2874d5cea4816d8dd797a227f884a8acb5d",
+        "bytes": 31145,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/70-nq-cp-2012.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 70/NQ-CP",
+        "Hà Nội, ngày 01 tháng 04 năm 2011",
+        "NGHỊ QUYẾT",
+        "Phê chuẩn số đơn vị bầu cử, danh sách các đơn vị bầu cử và số đại biểu",
+        "được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Đắk Nông",
+        "nhiệm kỳ 2011 – 2016",
+        "__________________________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Bầu cử đại biểu Hội đồng nhân dân năm 2003 và Luật sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân năm 2010;",
+        "Căn cứ Nghị quyết số 1018 NQ/UBTVQH12 ngày 21 tháng 01 năm 2011 của Ủy ban Thường vụ Quốc hội công bố ngày bầu cử và thành lập Hội đồng bầu cử đại biểu Quốc hội khóa XIII và đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2011 - 2016;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Phê chuẩn số đơn vị bầu cử, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Đắk Nông nhiệm kỳ 2011 - 2016, như sau:",
+        "1. Số đơn vị bầu cử là 13 (mười ba), danh sách các đơn vị và số đại biểu được bầu ở mỗi đơn vị bầu cử (có danh sách kèm theo).",
+        "2. Số lượng đại biểu được bầu là 50 (năm mươi) đại biểu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Hội đồng nhân dân, Chủ tịch Ủy ban nhân dân tỉnh Đắk Nông, Bộ trưởng Bộ Nội vụ và Bộ trưởng, Chủ nhiệm Văn phòng Chính phủ chịu trách nhiệm thi hành Nghị quyết ngày./ ."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "( Đã ký )",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH SÁCH",
+      "noi_dung": [
+        "ĐƠN VỊ BẦU CỬ VÀ SỐ ĐẠI BIỂU ĐƯỢC BẦU Ở MỖI ĐƠN VỊ BẦU CỬ ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN TỈNH ĐẮK NÔNG NHIỆM KỲ 2011 - 2016",
+        "(Ban hành kèm theo Nghị quyết số 70/NQ-CP ngày 01 tháng 4 năm 2011 của Chính phủ)",
+        "| TT | ĐƠN VỊ BẦU CỬ | ĐƠN VỊ HÀNH CHÍNH | SỐ ĐẠI BIỂU ĐƯỢC BẦU Ở MỖI ĐƠN VỊ BẦU CỬ |",
+        "| 1 | Số 1 | Thị xã Gia Nghĩa | 4 |",
+        "| 2 | Số 2 | Huyện Tuy Đức | 4 |",
+        "| 3 | Số 3 | Huyện Đắk Glong | 4 |",
+        "| 4 | Số 4 | Huyện Đắk R’Lấp (gồm các xã: Đắk Wer, Kiến Thành, Quảng Tín, Đắk Ru và thị trấn Kiến Đức) | 4 |",
+        "| 5 | Số 5 | Huyện Đắk R’Lấp (gồm các xã: Nhân Cơ, Nhân Đạo, Đạo Nghĩa, Nghĩa Thắng, Đắk Sin, Hưng Bình) | 4 |",
+        "| 6 | Số 6 | Huyện Đắk Song (gồm các xã: Đắk Mol, Đắk Hòa, Nam Bình, Thuận Hạnh và thị trấn Đức An) | 3 |",
+        "| 7 | Số 7 | Huyện Đắk Song (gồm các xã: Thuận Hà, Đắk N’Drung, Nâm N’Jang, Trường, Xuân) | 3 |",
+        "| 8 | Số 8 | Huyện Đắk Mil (gồm các xã: Đắk Lao, Đức Minh, Thuận An và thị trấn Đắk Mil) | 4 |",
+        "| 9 | Số 9 | Huyện Đắk Mil (gồm các xã: Long Sơn, Đắk Sắk, Đức Mạnh, Đắk N’Drot, Đắk R’La, Đắk Gằn) | 5 |",
+        "| 10 | Số 10 | Huyện Cư Jút (gồm các xã: Tâm Thắng, Trúc Sơn, Cư K’nia và thị trấn EaTling) | 4 |",
+        "| 11 | Số 11 | Huyện Cư Jút (gồm các xã: Đắk Drông, Nam Dong, Ea Pô, Đắk Wil) | 5 |",
+        "| 12 | Số 12 | Huyện Krông Nô (gồm các xã: Tân Thành, Đắk Sôr, Nam Đà, Nam Xuân, Buôn Choah và thị trấn Đắk Mâm) | 3 |",
+        "| 13 | Số 13 | Huyện Krông Nô (gồm các xã: Đắk Drô, Nam Nung, Nâm N’Đir, Đức Xuyên, Quảng Phú, Đắk Nang) | 3 |"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "31329"
+  }
+}

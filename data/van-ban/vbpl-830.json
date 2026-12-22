@@ -1,0 +1,159 @@
+{
+  "id": "vbpl-830",
+  "so_ky_hieu": "327/NĐ",
+  "loai": "Nghị định",
+  "co_quan": "Bộ Giáo dục",
+  "ngay_ban_hanh": "1952-10-13",
+  "ngay_hieu_luc": "1952-09-01",
+  "trich_yeu": "Ấn định các thứ phụ cấp cho giáo viên và Hiệu trưởng các trường chuyên nghiệp các cấp",
+  "nguoi_ky": "Nguyễn Khánh Toàn",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=830",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "fce088fafee61ae963e8a6e295416de70f698730a320b1171cea1b09359be805",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/830/noi-dung.html",
+        "sha256": "fce088fafee61ae963e8a6e295416de70f698730a320b1171cea1b09359be805",
+        "bytes": 10608,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/327-nd-1952.md",
+  "so_dieu": 10,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "BỘ GIÁO DỤC",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 327/NĐ",
+        "Hà Nội, ngày 13 tháng 10 năm 1952",
+        "NGHỊ ĐỊNH",
+        "Ấn định các thứ phụ cấp cho giáo viên và Hiệu trưởng",
+        "các trường chuyên nghiệp các cấp",
+        "BỘ TRƯỞNG BỘ GIÁO DỤC",
+        "Chiểu sắc lệnh số 119/SL ngày 09/07/1946 tổ chức Bộ Giáo dục;",
+        "Chiểu nghị định số 201/NĐ ngày 19/06/1952 quy định tổ chức và chế độ chung cho các trường chuyên nghiệp;",
+        "Chiểu biên bản của Hội nghị Giáo dục chuyên nghiệp tháng 5/1952 và đã được sự thoả thuận của Bộ Tài chính trong công văn số 1657/TC-NS ngày 17/09/1952;",
+        "Xét nhu cầu công vụ,",
+        "Ra nghị định:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Nay ấn định các thứ phụ cấp cho giáo viên và Hiệu trưởng các trường chuyên nghiệp các cấp như sau:",
+        "Phụ cấp dạy giờ"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "- Nay quy định bằng gạo phụ cấp dạy giờ tại các trường chuyên nghiệp như sau:",
+      "noi_dung": [
+        "- Tại các trường chuyên nghiệp sơ cấp mỗi giờ 0kg400 gạo.",
+        "- Tại các trường chuyên nghiệp trung cấp mỗi giờ 0kg600 gạo.",
+        "- Tại các trường chuyên nghiệp cao cấp và Đại học mỗi giờ 1kg gạo."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "- Các phụ giảng viên ở các trường chuyên nghiệp cũng được hưởng phụ cấp dạy giờ của các giáo viên dạy chính."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "- Đối với các giáo viên của trường, các phụ giảng của trường và các công chức đã giữ một chức vụ được cử đến dạy hay phụ giảng ở trường, số giờ dạy phụ không được quá 8 tiếng trong một tuần lễ.",
+        "Đối với Hiệu trưởng các trường sơ cấp và trung cấp số giờ dạy phụ không được quá 6 tiếng trong một tuần.",
+        "Đối với Hiệu trưởng trường cao cấp số giờ dạy phụ không được quá 4 tiếng trong một tuần.",
+        "Riêng đối với tư nhân được cử đến dạy ở các trường chuyên nghiệp sẽ được hưởng phụ cấp dạy giờ tuỳ theo số giờ mình đã dạy không hạn định.",
+        "Phụ cấp dạy môn học"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "noi_dung": [
+        "- Phụ cấp dạy môn học tại các trường chuyên nghiệp trung cấp và cao cấp ấn định như sau:",
+        "- Phụ cấp dạy môn học tại các trường cao cấp: mỗi môn học cả năm 60kg gạo, mỗi môn học nửa năm 40kg gạo.",
+        "- Phụ cấp dạy môn học tại các trường chuyên nghiệp trung cấp được tính bằng 2/3 phụ cấp dạy môn học tại các trường chuyên nghiệp cao cấp."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "noi_dung": [
+        "- Phụ cấp dạy môn học chỉ áp dụng cho công chức hoặc tư nhân được cử tới dạy từng môn cả năm hoặc nửa năm tại các trường chuyên nghiệp trung cấp và cao cấp.",
+        "Đối với các giáo sư của trường nếu có dạy thêm môn học cũng tính phụ cấp theo thể lệ phụ cấp dạy giờ nói ở điều 2.",
+        "Phụ cấp Hiệu trưởng"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "noi_dung": [
+        "- Ngoài số lương hàng tháng của mình được hưởng theo ngạch bậc lương trong thang lương chung các giáo sư hoặc cán bộ chuyên môn được cử giữ chức vụ Hiệu trưởng các trường chuyên nghiệp các cấp được hưởng một khoản phụ cấp chức vụ ấn định như sau:",
+        "Hiệu trưởng trường chuyên nghiệp sơ cấp: 4 kg gạo một tháng.",
+        "Hiệu trưởng trường chuyên nghiệp trung cấp: 6kg gạo một tháng.",
+        "Hiệu trưởng trường chuyên nghiệp cao cấp: 8 kg gạo một tháng.",
+        "Điều khoản chung"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "noi_dung": [
+        "- Nghị định này có hiệu lực kể từ ngày 1 tháng 9 năm 1952 và áp dụng chung cho tất cả các trường chuyên nghiệp của các ngành."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "noi_dung": [
+        "- Những thể lệ quy định từ trước tới nay về các thứ phụ cấp nói trên của các trường chuyên nghiệp trái với tinh thần nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "noi_dung": [
+        "- Các ông Chánh văn phòng Bộ Giáo dục và Giám đốc Vụ Giáo dục chuyên nghiệp chiểu nghị định thi hành./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "KT. BỘ TRƯỞNG",
+        "THỨ TRƯỞNG",
+        "(Đã ký)",
+        "Nguyễn Khánh Toàn",
+        "KT. BỘ TRƯỞNG",
+        "THỨ TRƯỞNG",
+        "(Đã ký)",
+        "Nguyễn Khánh Toàn"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "830"
+  }
+}

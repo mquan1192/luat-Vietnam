@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND373129",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND373129",
+  "fetched_at": "2026-12-22T01:09:44.557066263Z",
+  "page_sha256": "48de36909822e32aac25697b97b9f45fcda5fd9584444494ed4e07625b835ef1",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Kinh doanh thương mại",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "24/12/2025",
+    "Ngày công bố": "25/12/2025",
+    "Ngày hiệu lực": "01/02/2026",
+    "Số, ký hiệu": "78/2025/AL",
+    "Trích yếu": "Về xác định mục đích góp vốn vào công ty",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "78-2025-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND373129",
+      "path": "raw/anle/TAND373129/78-2025-AL.pdf",
+      "sha256": "48de36909822e32aac25697b97b9f45fcda5fd9584444494ed4e07625b835ef1",
+      "bytes": 462823,
+      "content_type": "application/pdf"
+    }
+  ]
+}

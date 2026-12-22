@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "5805",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5805",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d9e9ae18bf61ce3568a905ee02ac89c7df800ab7191d6a0ff5cb7e3d59a7ca17",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/10/2000",
+    "Ngày hiệu lực": "27/09/2000",
+    "Người ký": "Nguyễn Thị Hằng",
+    "Số, ký hiệu": "25/2000/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn việc chi trả trợ cấp một lần đối với người hoạt động kháng chiến giải phóng dân tộc"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/5805/noi-dung.html",
+      "sha256": "d9e9ae18bf61ce3568a905ee02ac89c7df800ab7191d6a0ff5cb7e3d59a7ca17",
+      "bytes": 26677,
+      "content_type": "text/html"
+    }
+  ]
+}

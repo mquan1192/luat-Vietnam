@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110866",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110866",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e735c1d10317dfe771600b236bec5e8aee703633421d59ef8e5f2d2ef354b42f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Công an",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/02/2012",
+    "Ngày hiệu lực": "01/04/2012",
+    "Người ký": "Phạm Quý Ngọ, Nguyễn Công Nghiệp",
+    "Số, ký hiệu": "22/2012/TTLT/BTC-BCA",
+    "Trích yếu": "Hướng dẫn chế độ quản lý và sử dụng kinh phí thực hiện Chương trình hành động phòng, chống tội phạm mua, bán người."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110866/noi-dung.html",
+      "sha256": "e735c1d10317dfe771600b236bec5e8aee703633421d59ef8e5f2d2ef354b42f",
+      "bytes": 36469,
+      "content_type": "text/html"
+    }
+  ]
+}

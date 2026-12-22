@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "42289",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=42289",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9a98b34c4b4dc94c54cf78edb6d4c525fb5b08e94b82f3f5f328498fa81f5457",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/04/2007",
+    "Ngày hiệu lực": "11/04/2007",
+    "Người ký": "Hà Công Tuấn",
+    "Số, ký hiệu": "1284/CT-BNN-KL",
+    "Trích yếu": "Về việc tăng cường công tác Quản lý các trại nuôi sinh sản, sinh trưởng và cơ sở trồng cấy nhân tạo động, thực vật hoang dã"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/42289/noi-dung.html",
+      "sha256": "9a98b34c4b4dc94c54cf78edb6d4c525fb5b08e94b82f3f5f328498fa81f5457",
+      "bytes": 12423,
+      "content_type": "text/html"
+    }
+  ]
+}

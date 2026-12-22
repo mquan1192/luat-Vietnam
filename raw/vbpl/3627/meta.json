@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "3627",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3627",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b34071dfcc93905ad58cc15f638be159c65a359e8ffebe181a83676e01b5e5ec",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Uỷ ban Khoa học và Kỹ thuật Nhà nước",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/11/1983",
+    "Ngày hiệu lực": "19/11/1983",
+    "Người ký": "Chu Tam Thức, Đặng Hữu",
+    "Số, ký hiệu": "1438/KHKT-TC",
+    "Trích yếu": "Hướng dẫn thi hành Quyết định số 175-CP ngày 29/4/81 của Hội đồng Chính phủ về việc ký kết và thực hiện hợp đồng kinh tế trong nghiên cứu khoa học và triển khai kỹ thuật"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/3627/noi-dung.html",
+      "sha256": "b34071dfcc93905ad58cc15f638be159c65a359e8ffebe181a83676e01b5e5ec",
+      "bytes": 62238,
+      "content_type": "text/html"
+    }
+  ]
+}

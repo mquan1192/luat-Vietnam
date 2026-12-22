@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24426",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24426",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "757982f6a759c1bc55cc1bb9fceabee775f594a5db7e26154e9bebe89d1db678",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/10/2007",
+    "Ngày hiệu lực": "18/11/2007",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "122/2007/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số nội dung của Thông tư số 43 TC/QLCS ngày 31/7/1996 của Bộ Tài chính hướng dẫn việc tiếp nhận và bàn giao tài sản giữa các cơ quan hành chính sự nghiệp, tổ chức kinh tế theo quyết định của cơ quan có thẩm quyền"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24426/noi-dung.html",
+      "sha256": "757982f6a759c1bc55cc1bb9fceabee775f594a5db7e26154e9bebe89d1db678",
+      "bytes": 11616,
+      "content_type": "text/html"
+    }
+  ]
+}

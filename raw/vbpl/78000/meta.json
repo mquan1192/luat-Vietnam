@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78000",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78000",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b02e392877a758c7a3822b0fee858401941c865b9145f94df23f10b0286ef8d9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Giáo dục",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/11/1975",
+    "Ngày hiệu lực": "12/11/1975",
+    "Người ký": "Hồ Trúc, Trịnh Văn Bính",
+    "Số, ký hiệu": "37-TT/LB",
+    "Trích yếu": "Hướng dẫn thi hành việc bãi bỏ thu học phí ở các lớp vỡ lòng và phổ thông các cấp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78000/noi-dung.html",
+      "sha256": "b02e392877a758c7a3822b0fee858401941c865b9145f94df23f10b0286ef8d9",
+      "bytes": 7038,
+      "content_type": "text/html"
+    }
+  ]
+}

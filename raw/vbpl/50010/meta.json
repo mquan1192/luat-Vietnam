@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "50010",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=50010",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2a2ef9dcb6c891c769cf1d1f38564909dd5fcae1b197f90aef75c74db6fa77b7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Ngoại giao",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/07/2011",
+    "Ngày hiệu lực": "06/07/2011",
+    "Người ký": "Trương Tấn Sang",
+    "Số, ký hiệu": "04-CT/TW",
+    "Trích yếu": "Về tiếp tục đổi mới và nâng cao hiệu quả công tác đối ngoại nhân dân trong tình hình mới"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/50010/noi-dung.html",
+      "sha256": "2a2ef9dcb6c891c769cf1d1f38564909dd5fcae1b197f90aef75c74db6fa77b7",
+      "bytes": 15992,
+      "content_type": "text/html"
+    }
+  ]
+}

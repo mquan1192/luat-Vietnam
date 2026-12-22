@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25262",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25262",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6e23001a987d4ff62f4bea89446e38b67fb7c3ea972c9c8e4372c68eea968c88",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/05/2010",
+    "Ngày hiệu lực": "12/07/2010",
+    "Người ký": "Võ Hồng Phúc, Vũ Văn Ninh",
+    "Số, ký hiệu": "12/2010/TTLT-BKHĐT-BTC",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thực hiện Quy chế Chuyên gia nước ngoài thực hiện các chương trình, dự án ODA ban hành kèm theo Quyết định số 119/2009/QĐ-TTg ngày 01 tháng 10 năm 2009 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25262/noi-dung.html",
+      "sha256": "6e23001a987d4ff62f4bea89446e38b67fb7c3ea972c9c8e4372c68eea968c88",
+      "bytes": 17594,
+      "content_type": "text/html"
+    }
+  ]
+}

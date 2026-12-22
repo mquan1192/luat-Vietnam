@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1459",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1459",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e3a4a56522e200291ec95a877871511072044e2e47e329515288ade62d08239c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/10/1980",
+    "Ngày hiệu lực": "29/10/1980",
+    "Người ký": "Đào Thiện Thi, Dương Bạch Liên",
+    "Số, ký hiệu": "17/TT-LB",
+    "Trích yếu": "Hướng dẫn thi hành việc tính giá cước vận tải hành khách đối với công nhân, viên chức, học sinh, thương binh và công nhân viên chức đã nghỉ hưu trí đi lại về việc riêng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1459/noi-dung.html",
+      "sha256": "e3a4a56522e200291ec95a877871511072044e2e47e329515288ade62d08239c",
+      "bytes": 10719,
+      "content_type": "text/html"
+    }
+  ]
+}

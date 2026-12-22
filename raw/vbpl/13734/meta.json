@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "13734",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13734",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f44021e078a0afc2f106415cbfdf90d5a635359e998a6596280a122d5acefa83",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/08/2007",
+    "Ngày hiệu lực": "22/08/2007",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "18/2007/CT-TTg",
+    "Trích yếu": "Về một số biện pháp cấp bách kiềm chế tốc độ tăng giá thị trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/13734/noi-dung.html",
+      "sha256": "f44021e078a0afc2f106415cbfdf90d5a635359e998a6596280a122d5acefa83",
+      "bytes": 25826,
+      "content_type": "text/html"
+    }
+  ]
+}

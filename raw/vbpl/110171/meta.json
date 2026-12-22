@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110171",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110171",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4dbda230fa46bdd312af74a3bc35f012bfa98f3191c9a98f16f3a52cb96d8f47",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/06/1993",
+    "Ngày hiệu lực": "21/06/1993",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "45 - TC/KBNN",
+    "Trích yếu": "QUY ÐịNH TạM THờI Về VIệC QUảN Lý, CấP PHáT quỹ TIềN LƯƠNG CủA CáC ÐƠN Vị HàNH CHíNH Sự NGHIệP, LựC LƯợNG Vũ TRANG, CáC Tổ CHứC ÐảNG, ÐOàN THể, LƯƠNG HƯU, TRợ CấP Xã HộI QUA KHO BạC NHàNƯớC."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110171/noi-dung.html",
+      "sha256": "4dbda230fa46bdd312af74a3bc35f012bfa98f3191c9a98f16f3a52cb96d8f47",
+      "bytes": 36318,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23736",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23736",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "dc8d9e845c356a02aa04da28a6de99b51cf9ef8458c5a0a1f0082276ea415d84",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/10/2009",
+    "Ngày hiệu lực": "13/04/2010",
+    "Người ký": "Bùi Bá Bổng",
+    "Số, ký hiệu": "66/2009/TT-BNNPTNT",
+    "Trích yếu": "Ban hành Quy chuẩn kỹ thuật quốc gia lĩnh vực Thú y"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23736/noi-dung.html",
+      "sha256": "dc8d9e845c356a02aa04da28a6de99b51cf9ef8458c5a0a1f0082276ea415d84",
+      "bytes": 5303,
+      "content_type": "text/html"
+    }
+  ]
+}

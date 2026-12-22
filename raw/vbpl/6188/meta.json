@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6188",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6188",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "576e147b9bd668f42ddada692462de829245613bebc5099fc0f3785e68fa89df",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/06/2000",
+    "Ngày hiệu lực": "14/07/2000",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "63/2000/TT-BTC",
+    "Trích yếu": "hướng dẫn về cấp phát kinh phí thực hiện quyết định số 20/2000/QÐ-TTg ngày 3/2/2000 của thủ tướng chính phủ về việc hỗ trợ người hoạt động cách mạng từ trước cách mạng tháng 8/1945 cải thiện nhà ở"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6188/noi-dung.html",
+      "sha256": "576e147b9bd668f42ddada692462de829245613bebc5099fc0f3785e68fa89df",
+      "bytes": 9825,
+      "content_type": "text/html"
+    }
+  ]
+}

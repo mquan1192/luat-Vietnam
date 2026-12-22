@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "110683",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110683",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b07f5cdce456ef349572d4f75b2dc8cde49629d814da59f953ac838fb0369e9d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/1998",
+    "Người ký": "Lê Duy Ðồng, Trần Văn Tá",
+    "Số, ký hiệu": "17/1998/TTLT-BLĐTBXH-BTC",
+    "Trích yếu": "Thông tư hướng dẫn xếp hạng doanh nghiệp nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110683/noi-dung.html",
+      "sha256": "b07f5cdce456ef349572d4f75b2dc8cde49629d814da59f953ac838fb0369e9d",
+      "bytes": 60932,
+      "content_type": "text/html"
+    }
+  ]
+}

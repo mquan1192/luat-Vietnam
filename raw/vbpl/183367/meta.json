@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "183367",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=183367",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "33a90397de5d2b943a483a400647f2c30ec592a35b4b53ce8026919ebfd7180e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/09/2025",
+    "Ngày hiệu lực": "20/09/2025",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "39/2025/TT-BYT",
+    "Trích yếu": "quy định việc phân cấp thực hiện nhiệm vụ và giải quyết thủ tục hành chính trong lĩnh vực dược thuộc thẩm quyền của Bộ Y tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/183367/noi-dung.html",
+      "sha256": "33a90397de5d2b943a483a400647f2c30ec592a35b4b53ce8026919ebfd7180e",
+      "bytes": 60777,
+      "content_type": "text/html"
+    }
+  ]
+}

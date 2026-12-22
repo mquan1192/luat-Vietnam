@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "18017",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=18017",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9406b12ebfe56ef832735e9f33ec9facb882d7555630b26aa83d811531914fe0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thương mại, Bộ Tài nguyên và Môi trường, Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/07/2005",
+    "Ngày hiệu lực": "10/08/2005",
+    "Người ký": "Phan Thế Ruệ, Phạm Khôi Nguyên, Phạm Thế Minh",
+    "Số, ký hiệu": "12/2005/TTLT/BTM-BTNMT-BGTVT",
+    "Trích yếu": "Hướng dẫn điều kiện an toàn môi trường biển đối với hoạt động cung ứng dầu cho tầu biển"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/18017/noi-dung.html",
+      "sha256": "9406b12ebfe56ef832735e9f33ec9facb882d7555630b26aa83d811531914fe0",
+      "bytes": 7728,
+      "content_type": "text/html"
+    }
+  ]
+}

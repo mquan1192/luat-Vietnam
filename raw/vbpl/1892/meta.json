@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1892",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1892",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0be93154951b1dc49c59bd4282f08e70128b6eb8893dc6f0de2cffe2e53f00c6",
+  "attrs": {
+    "Cơ quan ban hành": "Tổng cục Quản lý ruộng đất, Tòa án nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/05/1990",
+    "Ngày hiệu lực": "03/05/1990",
+    "Người ký": "Phạm Hưng, Đang cập nhật",
+    "Số, ký hiệu": "04/TTLN",
+    "Trích yếu": "Hướng dẫn giải quyết các tranh chấp về tài sản gắn liền với quyền sử dụng đất đai"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1892/noi-dung.html",
+      "sha256": "0be93154951b1dc49c59bd4282f08e70128b6eb8893dc6f0de2cffe2e53f00c6",
+      "bytes": 17002,
+      "content_type": "text/html"
+    }
+  ]
+}

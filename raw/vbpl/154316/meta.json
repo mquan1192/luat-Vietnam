@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "154316",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=154316",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d61bc54769d343fef9c564c98beb0ca627a2553413c52d2ce2f9384ce113571a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/04/2022",
+    "Ngày hiệu lực": "15/06/2022",
+    "Người ký": "Đại tướng Tô Lâm",
+    "Số, ký hiệu": "13/2022/TT-BCA",
+    "Trích yếu": "Quy định biểu mẫu và chế độ báo cáo thống kê về phòng, chống ma túy"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/154316/noi-dung.html",
+      "sha256": "d61bc54769d343fef9c564c98beb0ca627a2553413c52d2ce2f9384ce113571a",
+      "bytes": 29460,
+      "content_type": "text/html"
+    }
+  ]
+}

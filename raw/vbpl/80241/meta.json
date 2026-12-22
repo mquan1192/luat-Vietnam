@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80241",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80241",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "76e187206f793b79e34455908c1a148d7c1eed5a69295363cc2a47946a7e809a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/10/1989",
+    "Ngày hiệu lực": "20/10/1989",
+    "Người ký": "Chu Tam Thức",
+    "Số, ký hiệu": "44-TC/CTN",
+    "Trích yếu": "Hướng dẫn quản lý thu thuế đối với xí nghiệp liên doanh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80241/noi-dung.html",
+      "sha256": "76e187206f793b79e34455908c1a148d7c1eed5a69295363cc2a47946a7e809a",
+      "bytes": 11952,
+      "content_type": "text/html"
+    }
+  ]
+}

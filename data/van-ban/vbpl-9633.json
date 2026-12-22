@@ -1,0 +1,85 @@
+{
+  "id": "vbpl-9633",
+  "so_ky_hieu": "78/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1995-11-10",
+  "ngay_hieu_luc": "1995-11-10",
+  "trich_yeu": "Về tổ chức Uỷ ban Thanh niên Việt Nam",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9633",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "ba377852bde3f2d55eaac15ea7cfa5c37fc4d32579afecc4b9bbf3018004a896",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/9633/noi-dung.html",
+        "sha256": "ba377852bde3f2d55eaac15ea7cfa5c37fc4d32579afecc4b9bbf3018004a896",
+        "bytes": 6409,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/78-cp-1995.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 78-CP",
+        "Hà Nội, ngày 10 tháng 11 năm 1995",
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 78-CP NGÀY 10 THÁNG 11 NĂM 1995 VỀ TỔ CHỨC UỶ BAN THANH NIÊN VIỆT NAM",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Để thực hiện kết luận của Bộ Chính trị: Uỷ ban Thanh niên do đồng chí Bí thư thứ nhất Trung ương Đoàn thanh niên Cộng sản Hồ Chí Minh phụ trách, Uỷ ban sử dụng bộ máy, biên chế và trụ sở của Trung ương Đoàn thanh niên Cộng sản Hồ Chí Minh, không có hệ thống tổ chức,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Giải thể Uỷ ban Thanh niên Việt Nam và các Uỷ ban Thanh niên địa phương đã được thành lập theo Nghị định 41/CP ngày 12 tháng 6 năm 1993 của Chính phủ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Giao Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ cùng Bộ trưởng Hà Quang Dự, Bộ trưởng Bộ Tài chính thực hiện việc giải thể và giải quyết các vấn đề nhân sự, tài sản, tài chính, hồ sơ tài liệu của Uỷ ban Thanh niên Việt Nam theo đúng quy định của Nhà nước.",
+        "Giao Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương chỉ đạo thực hiện việc giải thể Uỷ ban Thanh niên ở địa phương theo đúng quy định của Nhà nước."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "- Nghị định này có hiệu lực thi hành từ ngày ban hành. Các quy định trước đây trái với Nghị định này đều bãi bỏ.",
+        "Bộ trưởng Hà Quang Dự, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Võ Văn Kiệt"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "9633"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25661",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25661",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "74213ebdf414963e3a0d4f34a6a7e04f4a9a469bd82c8dc2736ba0adb90ce75d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nội vụ, Bộ Lao động - Thương binh và Xã hội, Bộ Ngoại giao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/11/2006",
+    "Ngày hiệu lực": "10/12/2006",
+    "Người ký": "Trần Văn Tuấn, Trần Xuân Hà, Huỳnh Thị Nhân, Nguyễn Phú Bình",
+    "Số, ký hiệu": "29/2006/TTLT-BNG-BNV-BTC-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định số 157/2005/NĐ-CP ngày 23/12/2005 của Chính phủ quy định một số chế độ đối với cán bộ, công chức công tác nhiệm kỳ tại Cơ quan Việt Nam ở nước ngoài"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25661/noi-dung.html",
+      "sha256": "74213ebdf414963e3a0d4f34a6a7e04f4a9a469bd82c8dc2736ba0adb90ce75d",
+      "bytes": 27874,
+      "content_type": "text/html"
+    }
+  ]
+}

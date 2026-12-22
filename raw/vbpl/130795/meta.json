@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "130795",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=130795",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5cc851669c686e9687dcb1590b2087ba60a51ecabcfa96f7c2c4fb50c6693c3c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/06/2000",
+    "Ngày hiệu lực": "06/06/2000",
+    "Người ký": "Lê Huy Ngọ",
+    "Số, ký hiệu": "61/2000/TT-BNN-KH",
+    "Trích yếu": "Hướng dẫn lập quy hoạch phát triển kinh tế trang trại"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/130795/noi-dung.html",
+      "sha256": "5cc851669c686e9687dcb1590b2087ba60a51ecabcfa96f7c2c4fb50c6693c3c",
+      "bytes": 9470,
+      "content_type": "text/html"
+    }
+  ]
+}

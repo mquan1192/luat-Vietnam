@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80491",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80491",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "548aee37d01a247190e8d194351f8e29549b33dda784f9297d8ba7b4b5ea8f1e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hoá và Thông tin",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/03/2002",
+    "Ngày hiệu lực": "27/03/2002",
+    "Người ký": "Phạm Quang Nghị",
+    "Số, ký hiệu": "34/2002/CT-BVHTT",
+    "Trích yếu": "Về việc đẩy mạnh phong trào Thi đua yêu nước góp phần thực hiện"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80491/noi-dung.html",
+      "sha256": "548aee37d01a247190e8d194351f8e29549b33dda784f9297d8ba7b4b5ea8f1e",
+      "bytes": 16745,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "172703",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=172703",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3627ddf10447a773d2b7183b665ba627437cc224ad2bd190b8be4c7ea20f654b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/12/2024",
+    "Ngày hiệu lực": "01/02/2025",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "13/2024/TT-BNV",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 18/2014/TT-BNV ngày 25/11/2014 quy định việc xác nhận phiên hiệu đơn vị thanh niên xung phong đã được thành lập và hoạt động trong các thời kỳ đối với đơn vị thanh niên xung phong chưa được xác định phiên hiệu."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/172703/noi-dung.html",
+      "sha256": "3627ddf10447a773d2b7183b665ba627437cc224ad2bd190b8be4c7ea20f654b",
+      "bytes": 20547,
+      "content_type": "text/html"
+    }
+  ]
+}

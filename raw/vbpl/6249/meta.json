@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6249",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6249",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5766ff9d436ad001faf27b73dbe6618446e6d6ebe767e930d6ed61d72c4c39be",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/07/2000",
+    "Ngày hiệu lực": "01/01/2000",
+    "Người ký": "Lê Duy Đồng, Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "15/2000/TTLT/BLĐTBXH-BTC",
+    "Trích yếu": "Hướng dẫn chế độ bồi dưỡng khi đi biển đối với công nhân, viên chức các đơn vị sự nghiệp của ngành Địa chất"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6249/noi-dung.html",
+      "sha256": "5766ff9d436ad001faf27b73dbe6618446e6d6ebe767e930d6ed61d72c4c39be",
+      "bytes": 10396,
+      "content_type": "text/html"
+    }
+  ]
+}

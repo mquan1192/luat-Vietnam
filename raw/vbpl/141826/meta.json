@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "141826",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=141826",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0211c0ae4fd68821e880b0ffbe123edf99ba0d681acb7435c1cd3e85d3e4b0e4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/03/2020",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "Đại tướng Tô Lâm",
+    "Số, ký hiệu": "24/2020/TT-BCA",
+    "Trích yếu": "Ban hành biểu mẫu sử dụng trong công tác bảo vệ bí mật nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/141826/noi-dung.html",
+      "sha256": "0211c0ae4fd68821e880b0ffbe123edf99ba0d681acb7435c1cd3e85d3e4b0e4",
+      "bytes": 11683,
+      "content_type": "text/html"
+    }
+  ]
+}

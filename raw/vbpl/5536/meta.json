@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "5536",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5536",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e1db547641b83b3b1c3a0bd8259ed90dfe0f8bf087d76e05bf4a6b88db0d1b60",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thuỷ sản",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/04/2000",
+    "Ngày hiệu lực": "13/05/2000",
+    "Người ký": "Nguyễn Ngọc Hồng",
+    "Số, ký hiệu": "01/2000/TT-BTS",
+    "Trích yếu": "sửa đổi, bổ sung một số điểm trong thông tư 04 - TS/ TT ngày 30/8/1990 của bộ thuỷ sản hướng dẫn thực hiện pháp lệnh ngày 25/4/1989 của hđnn và nghị định số 195-HĐBT ngày 2/6/1990 của hđbt về bảo vệ và phát triển nguồn lợi thuỷ sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/5536/noi-dung.html",
+      "sha256": "e1db547641b83b3b1c3a0bd8259ed90dfe0f8bf087d76e05bf4a6b88db0d1b60",
+      "bytes": 5480,
+      "content_type": "text/html"
+    }
+  ]
+}

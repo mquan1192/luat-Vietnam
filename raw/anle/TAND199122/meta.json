@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND199122",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND199122",
+  "fetched_at": "2026-12-22T01:10:36.096371523Z",
+  "page_sha256": "1d1916904972aed3ac8482fc628839db37bfd4daf11a10a0a24743fa81417923",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "25/11/2021",
+    "Ngày công bố": "31/12/2021",
+    "Ngày hiệu lực": "31/12/2021",
+    "Số, ký hiệu": "52/2021/AL",
+    "Trích yếu": "Về hiệu lực của hợp đồng tặng cho quyền sử dụng đất khi chưa đăng ký quyền sử dụng đất",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "52-2021-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND199122",
+      "path": "raw/anle/TAND199122/52-2021-AL.pdf",
+      "sha256": "1d1916904972aed3ac8482fc628839db37bfd4daf11a10a0a24743fa81417923",
+      "bytes": 380680,
+      "content_type": "application/pdf"
+    }
+  ]
+}

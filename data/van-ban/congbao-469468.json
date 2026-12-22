@@ -463,5 +463,11 @@
     "Doanh nghiệp, đầu tư, thương mại",
     "Y tế, dược, thực phẩm"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "het_tu": "2028-01-02",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "10e9ebf0-5108-11f1-bd77-79d6d3728b07"
+  }
 }

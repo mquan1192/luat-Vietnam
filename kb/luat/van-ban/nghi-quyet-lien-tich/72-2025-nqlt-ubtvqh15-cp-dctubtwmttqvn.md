@@ -24,6 +24,7 @@ tinh_trang: con_hieu_luc
 | Trích yếu | quy định chi tiết việc tổ chức tiếp xúc cử tri của đại biểu Quốc hội và đại biểu Hội đồng nhân dân các cấp. |
 | Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+| Tình trạng trên vbpl.vn (bản chụp 08/08/2026) | Còn hiệu lực |
 
 ## Văn bản liên quan
 
@@ -31,6 +32,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 
 - Làm hết hiệu lực: 525/2012/NQLT/UBTVQH13 (kho chưa có)
 - Làm hết hiệu lực: 753/2005/UBTVQH11 (kho chưa có)
+- Được sửa đổi, bổ sung bởi: 100/2025/NQLT/UBTVQH15-CP- ĐCTUBTWMTTQVN
 
 ## Nguồn
 

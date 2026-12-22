@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "117495",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=117495",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3684408ebbd99988e1f2cc43de1eef2b46f1d5abdbd7237cc6dc5b049e07f241",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/09/2007",
+    "Ngày hiệu lực": "19/09/2007",
+    "Người ký": "Nguyễn Thanh Hoà, Phùng Khắc Kế",
+    "Số, ký hiệu": "17/2007/TTLT-BLĐTBXH-NHNNVN",
+    "Trích yếu": "Quy định về việc quản lý và sử dụng tiền ký quỹ của doanh nghiệp và tiền ký quỹ của người lao động đi làm việc ở nước ngoài theo hợp đồng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/117495/noi-dung.html",
+      "sha256": "3684408ebbd99988e1f2cc43de1eef2b46f1d5abdbd7237cc6dc5b049e07f241",
+      "bytes": 31402,
+      "content_type": "text/html"
+    }
+  ]
+}

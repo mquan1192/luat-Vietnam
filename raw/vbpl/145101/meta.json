@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "145101",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=145101",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fa55d3fd03bcf89317a817b6584ee420f2bfac2cafbcd148fb8f0fc5741cd470",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/11/2020",
+    "Ngày hiệu lực": "11/01/2020",
+    "Người ký": "Trần Quý Kiên",
+    "Số, ký hiệu": "14/2020/TT-BTNMT",
+    "Trích yếu": "Ban hành Quy trình và Định mức kinh tế - kỹ thuật xây dựng, duy trì, vận hành hệ thống thông tin ngành tài nguyên và môi trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/145101/noi-dung.html",
+      "sha256": "fa55d3fd03bcf89317a817b6584ee420f2bfac2cafbcd148fb8f0fc5741cd470",
+      "bytes": 10652,
+      "content_type": "text/html"
+    }
+  ]
+}

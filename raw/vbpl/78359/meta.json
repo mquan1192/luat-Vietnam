@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78359",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78359",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "10fa66069ee948362f1c098e4c6d7c1b3330c4158485d96afd9ced44ae0c7d39",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp, Bộ Kế hoạch và Đầu tư, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/06/2008",
+    "Ngày hiệu lực": "08/07/2008",
+    "Người ký": "Nguyễn Công Nghiệp, Hứa Đức Nhị, Cao Viết Sinh",
+    "Số, ký hiệu": "02/2008/TTLT-BKH-BNN-TC",
+    "Trích yếu": "Hướng dẫn Quyết định 147/2007/QĐ-TTg ngày 10/9/2007 của Thủ tướng chính phủ về một số chính sách phát triển rừng sản xuất do Bộ Kế hoạch và Đầu tư - Bộ Nông nghiệp và Phát triển nông thôn - Bộ Tài chính ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78359/noi-dung.html",
+      "sha256": "10fa66069ee948362f1c098e4c6d7c1b3330c4158485d96afd9ced44ae0c7d39",
+      "bytes": 145678,
+      "content_type": "text/html"
+    }
+  ]
+}

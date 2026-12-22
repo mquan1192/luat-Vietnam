@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8990",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8990",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b5cae0d03cef303c4b4dff4a7eb80f397c698274ff0034c6431e99a2b5fd0a24",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/10/1996",
+    "Ngày hiệu lực": "25/10/1996",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "748-TTg",
+    "Trích yếu": "Về việc triển khai thực hiện Quy chế quản lý tài chính và hạch toán kinh doanh đối với doanh nghiệp Nhà nước ban hành kèm theo Nghị định sô 59/CP ngày 03/10/1996 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8990/noi-dung.html",
+      "sha256": "b5cae0d03cef303c4b4dff4a7eb80f397c698274ff0034c6431e99a2b5fd0a24",
+      "bytes": 10526,
+      "content_type": "text/html"
+    }
+  ]
+}

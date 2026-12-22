@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "02b0d130-49fa-11f1-9453-2fbe77f51542",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "94c1ab7e75ed380f9b84b91bc39ec437f2f371056233223773508305f8d37e62",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/04/2026",
+    "Ngày hiệu lực": "03/04/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "124/2026/UBTVQH15",
+    "Trích yếu": "Ban hành Quy chế hoạt động đối ngoại của Quốc hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/02b0d130-49fa-11f1-9453-2fbe77f51542/noi-dung.html",
+      "sha256": "94c1ab7e75ed380f9b84b91bc39ec437f2f371056233223773508305f8d37e62",
+      "bytes": 7571,
+      "content_type": "text/html"
+    }
+  ]
+}

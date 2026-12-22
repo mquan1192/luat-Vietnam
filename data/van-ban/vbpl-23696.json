@@ -1,0 +1,194 @@
+{
+  "id": "vbpl-23696",
+  "so_ky_hieu": "95/2009/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2009-10-30",
+  "ngay_hieu_luc": "2009-12-20",
+  "trich_yeu": "Quy định niên hạn sử dụng đối với xe ôtô chở hàng và xe ôtô chở người",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23696",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "0c0e908986d50560deca8071ac25b30f8551dcfae4568e82bbf2b234f998548a",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/23696/noi-dung.html",
+        "sha256": "0c0e908986d50560deca8071ac25b30f8551dcfae4568e82bbf2b234f998548a",
+        "bytes": 16235,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/95-2009-nd-cp.md",
+  "so_dieu": 9,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 95/2009/NĐ-CP",
+        "Ngày 30 tháng 10 năm 2009",
+        "NGHỊ ĐỊNH",
+        "Quy định niên hạn sử dụng đối với xe ôtô chở hàng và xe ôtô chở người",
+        "________________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Căn cứ Luật Giao thông đường bộ ngày 13 tháng 11 năm 2008;",
+        "Xét đề nghị của Bộ trưởng Bộ Giao thông vận tải,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "I",
+      "tieu_de": "QUY ĐỊNH CHUNG"
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Phạm vi điều chỉnh",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Nghị định này quy định về niên hạn sử dụng đối với các loại xe ô tô chở hàng và xe ô tô chở người (sau đây gọi là xe ô tô) tham gia giao thông trên hệ thống đường bộ nước Cộng hòa xã hội chủ nghĩa Việt Nam."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Đối tượng áp dụng",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Nghị định này áp dụng đối với mọi tổ chức, cá nhân sử dụng xe ô tô tham gia giao thông trên đường bộ, trừ:",
+        "a) Xe ô tô của quân đội, công an phục vụ mục đích quốc phòng, an ninh;",
+        "b) Xe ô tô chở người đến 09 chỗ ngồi (kể cả chỗ người lái);",
+        "c) Xe ô tô chuyên dùng (xe ô tô có kết cấu và trang bị để thực hiện một chức năng, công dụng đặc biệt), rơ moóc, sơ mi rơ moóc.",
+        "2. Trong trường hợp Điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên có quy định khác với Nghị định này thì áp dụng theo quy định của Điều ước quốc tế đó."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Giải thích từ ngữ",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau:",
+        "1. Niên hạn sử dụng của xe ô tô là thời gian cho phép sử dụng của xe ô tô.",
+        "2. Xe ô tô chở hàng là xe ô tô có kết cấu và trang bị chủ yếu dùng để chuyên chở hàng hóa (xe ô tô tải).",
+        "3. Xe ô tô chở người là xe ô tô có kết cấu và trang bị dùng để chở người và hành lý mang theo."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "II",
+      "noi_dung": [
+        "NIẤN HẠN SỬ DỤNG CỦA XE ễ Tễ"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "Quy định về niên hạn sử dụng",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Không quá 25 năm đối với xe ô tô chở hàng.",
+        "2. Không quá 20 năm đối với xe ô tô chở người.",
+        "3. Không quá 17 năm đối với xe ô tô chuyển đổi công năng từ các loại xe khác thành xe ô tô chở người trước ngày 01 tháng 01 năm 2002."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "Thời điểm tính niên hạn sử dụng",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Niên hạn sử dụng của xe ô tô được tính bắt đầu từ năm sản xuất xe.",
+        "2. Một số trường hợp đặc biệt khi được"
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "III",
+      "tieu_de": "TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN CÓ LIÊN QUAN"
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "tieu_de": "Trách nhiệm của tổ chức, cá nhân sử dụng xe ô tô tham gia giao thông",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Thực hiện niên hạn sử dụng được quy định tại Điều 4 của Nghị định này.",
+        "2. Có kế hoạch đổi mới phương tiện."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "tieu_de": "Trách nhiệm của cơ quan quản lý nhà nước",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "1. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh căn cứ chức năng, nhiệm vụ và quyền hạn có trách nhiệm tổ chức chỉ đạo hướng dẫn thực hiện, kiểm tra, thanh tra và xử lý các vi phạm.",
+        "2. Việc tiến hành kiểm tra, thanh tra tổ chức, cá nhân sử dụng xe ô tô tham gia giao thông phải tuân theo các quy định của pháp luật hiện hành."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "IV",
+      "tieu_de": "ĐIỀU KHOẢN THI HÀNH"
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "tieu_de": "Hiệu lực thi hành",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành kể từ ngày 20 tháng 12 năm 2009 và thay thế Nghị định số 23/2004/NĐ-CP ngày 13 tháng 01 năm 2004 của Chính phủ về quy định niên hạn sử dụng ô tô tải và ô tô chở người."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "tieu_de": "Trách nhiệm thi hành",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1. Bộ trưởng Bộ Giao thông vận tải hướng dẫn thi hành Nghị định này.",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "23/2004/NĐ-CP",
+      "id": "vanban-12507"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "166/2024/NĐ-CP",
+      "id": "congbao-43743"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2025-01-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "23696"
+  }
+}

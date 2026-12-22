@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9799",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9799",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "87a8ba492b804e1be7f5e55d7acde8e6d4bff4631b7a0e8f0e8e89ca5c265ecb",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/02/1995",
+    "Ngày hiệu lực": "08/02/1995",
+    "Người ký": "Đậu Ngọc Xuân",
+    "Số, ký hiệu": "215/UB-LXT",
+    "Trích yếu": "Hướng dẫn hoạt động đầu tư trực tiếp nước ngoài tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9799/noi-dung.html",
+      "sha256": "87a8ba492b804e1be7f5e55d7acde8e6d4bff4631b7a0e8f0e8e89ca5c265ecb",
+      "bytes": 77513,
+      "content_type": "text/html"
+    }
+  ]
+}

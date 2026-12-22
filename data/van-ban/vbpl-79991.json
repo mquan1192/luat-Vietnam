@@ -1,0 +1,116 @@
+{
+  "id": "vbpl-79991",
+  "so_ky_hieu": "25/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2011-03-28",
+  "ngay_hieu_luc": "2011-03-28",
+  "trich_yeu": "Phê chuẩn số đơn vị bầu cử, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Lâm Đồng nhiệm kỳ 2011-2016",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79991",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "ad848314c32f23278b40913fa472686af68261fe84ae96569b040fe75b420e63",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/79991/noi-dung.html",
+        "sha256": "ad848314c32f23278b40913fa472686af68261fe84ae96569b040fe75b420e63",
+        "bytes": 37643,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/25-nq-cp-2011.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 25/NQ-CP",
+        "Hà Nội, ngày 28 tháng 03 năm 2011",
+        "NGHỊ QUYẾT",
+        "Phê chuẩn số đơn vị bầu cử, danh sách các đơn vị bầu cử và số đại biểu",
+        "được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Lâm Đồng",
+        "nhiệm kỳ 2011-2016",
+        "____________________________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Bầu cử đại biểu Hội đồng nhân dân năm 2003 và Luật sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân năm 2010;",
+        "Căn cứ Nghị quyết số 1018 NQ/UBTVQH12 ngày 21 tháng 01 năm 2011 của Ủy ban Thường vụ Quốc hội công bố ngày bầu cử và thành lập Hội đồng bầu cử đại biểu Quốc hội khóa XIII và đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2011-2016;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Phê chuẩn số đơn vị bầu cử, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Lâm Đồng nhiệm kỳ 2011-2016, như sau:",
+        "1. Số đơn vị bầu cử là 17 (mười bảy), danh sách các đơn vị và số đại biểu được bầu ở mỗi đơn vị bầu cử (có danh sách kèm theo).",
+        "2. Số lượng đại biểu được bầu là 73 (bảy mươi ba) đại biểu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Hội đồng nhân dân, Chủ tịch Ủy ban nhân dân tỉnh Lâm Đồng, Bộ trưởng Bộ Nội vụ và Bộ trưởng, Chủ nhiệm Văn phòng Chính phủ chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Nguyễn Tấn Dũng"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH SÁCH",
+      "noi_dung": [
+        "ĐƠN VỊ BẦU CỬ VÀ SỐ ĐẠI BIỂU ĐƯỢC BẦU Ở MỖI ĐƠN VỊ BẦU CỬ ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN TỈNH LÂM ĐỒNG NHIỆM KỲ 2011-2016",
+        "(Ban hành kèm theo Nghị quyết số 25/NQ-CP ngày 28 tháng 3 năm 2011 của Chính phủ)",
+        "| TT | ĐƠN VỊ BẦU CỬ | ĐƠN VỊ HÀNH CHÍNH | SỐ ĐẠI BIỂU ĐƯỢC BẦU Ở MỖI ĐƠN VỊ BẦU CỬ |",
+        "| 1 | Số 1 | Thành phố Đà Lạt (gồm các phường: 1, 2, 3, 4, 5, 6, 7 và xã Tà Nung, Công an tỉnh Lâm Đồng, Bộ Chỉ huy quân sự tỉnh Lâm Đồng) | 5 |",
+        "| 2 | Số 2 | Thành phố Đà Lạt (gồm các phường: 8, 9, 10, 11, 12, và các xã: Xuân Thọ, Xuân Trường, Trạm Hành, Trường Đại học Đà Lạt, Trường Cao đẳng sư phạm Lâm Đồng, Học viện Lục quân, Trường Đại học Yersin) | 5 |",
+        "| 3 | Số 3 | Huyện Lạc Dương | 4 |",
+        "| 4 | Số 4 | Huyện Đơn Dương | 5 |",
+        "| 5 | Số 5 | Huyện Đức Trọng (gồm các xã: Hiệp Thạnh, Hiệp An, Liên Hiệp, N’Thol Hạ, Bình Thạnh và thị trấn Liên Nghĩa) | 5 |",
+        "| 6 | Số 6 | Huyện Đức Trọng (gồm các xã: Tân Hội, Tân Thành, Phú Hội, Ninh Gia, Ninh Loan, Đà Loan, Tà Năng, Đa Quyn, Tà Hine) | 4 |",
+        "| 7 | Số 7 | Huyện Lâm Hà (gồm các xã: Đạ Đờn, Tân Văn, Gia Lâm, Đông Thanh, Mê Linh, Nam Hà và các thị trấn: Đinh Văn, Nam Ban) | 4 |",
+        "| 8 | Số 8 | Huyện Lâm Hà (gồm các xã: Phú Sơn, Phi Tô, Tân Hà, Phúc Thọ, Hoài Đức, Tân Thanh, Đan Phượng, Liên Hà) | 4 |",
+        "| 9 | Số 9 | Huyện Đam Rông | 4 |",
+        "| 10 | Số 10 | Huyện Di Linh (gồm các xã: Đinh Lạc, Tân Nghĩa, Gia Hiệp, Tam Bố, Liên Đầm, Tân Châu, Tân Thượng, Tân Lâm, Đinh Trang Thượng và thị trấn Di Linh) | 4 |",
+        "| 11 | Số 11 | Huyện Di Linh (gồm các xã: Gung Ré, Bảo Thuận, Gia Bắc, Sơn Điền, Đinh Trang Hòa, Hòa Trung, Hòa Nam, Hòa Bắc, Hòa Ninh) | 4 |",
+        "| 12 | Số 12 | Thành phố Bảo Lộc (gồm các phường: 1, B’Lao, Lộc Sơn, Lộc Phát và các xã: Lộc Thanh, Lộc Nga) | 4 |",
+        "| 13 | Số 13 | Thành phố Bảo Lộc (gồm các phường: 2, Lộc Tiến và các xã: Lộc Châu, Đại Lào, Đam B’Ri) | 4 |",
+        "| 14 | Số 14 | Huyện Bảo Lâm | 5 |",
+        "| 15 | Số 15 | Huyện Đạ Huoai | 4 |",
+        "| 16 | Số 16 | Huyện Đạ Tẻh | 4 |",
+        "| 17 | Số 17 | Huyện Cát Tiên | 4 |"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "79991"
+  }
+}

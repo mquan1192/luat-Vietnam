@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108357",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108357",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "432310d4707656c1aa6cbec96545b0fe775c8e07332cdf1685c3a31dfddd5636",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính, Bộ Y tế",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/01/1999",
+    "Ngày hiệu lực": "31/01/1999",
+    "Người ký": "Lê Ngọc Trọng, Nguyễn Thị Kim Ngân, Nguyễn Ðình Liêu",
+    "Số, ký hiệu": "05/1999/TTLT/BLÐTBXH-BYT-BTC",
+    "Trích yếu": "Thông tư hướng dẫn việc thực hiện khám chữa bệnh được miễn nộp một phần viện phí đối với người thuộc diện quá nghèo quy định tại Nghị định 95/CP ngày 27/8/1994 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108357/noi-dung.html",
+      "sha256": "432310d4707656c1aa6cbec96545b0fe775c8e07332cdf1685c3a31dfddd5636",
+      "bytes": 12246,
+      "content_type": "text/html"
+    }
+  ]
+}

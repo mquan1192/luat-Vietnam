@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78151",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78151",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "cb548d524e3a3f4f5abd9568057df76d0279ebb44067faf36640524d33999fd9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/02/1977",
+    "Ngày hiệu lực": "01/02/1977",
+    "Người ký": "Võ Trí Cao",
+    "Số, ký hiệu": "01/TT-LB",
+    "Trích yếu": "Hướng dẫn việc giải quyết vốn để tiếp nhận hàng nhập khẩu và xây dựng các công trình viện trợ của tổ chức UNICEF và các tổ chức quốc tế khác"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78151/noi-dung.html",
+      "sha256": "cb548d524e3a3f4f5abd9568057df76d0279ebb44067faf36640524d33999fd9",
+      "bytes": 21110,
+      "content_type": "text/html"
+    }
+  ]
+}

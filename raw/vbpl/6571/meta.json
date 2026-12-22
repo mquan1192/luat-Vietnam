@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6571",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6571",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "685d0870607a3450b076cdbf619013a75ddf64ff307f47cce126074cebe8f2a2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Công nghiệp, Bộ Thương mại",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/11/1999",
+    "Ngày hiệu lực": "01/12/1999",
+    "Người ký": "Hồ Huấn Nghiêm, Phạm Văn Trọng, Lê Huy Côn",
+    "Số, ký hiệu": "133/1999/TTLT/BTC-BTM-BCN",
+    "Trích yếu": "Về việc dán tem thuốc lá sản xuất trong nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6571/noi-dung.html",
+      "sha256": "685d0870607a3450b076cdbf619013a75ddf64ff307f47cce126074cebe8f2a2",
+      "bytes": 18999,
+      "content_type": "text/html"
+    }
+  ]
+}

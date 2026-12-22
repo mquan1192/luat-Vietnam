@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108416",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108416",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e493ad69b6ff81144c5d30778b4ddbfa91f0c305034642962d5f4976049d023e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/06/1988",
+    "Ngày hiệu lực": "21/06/1988",
+    "Người ký": "Nguyễn Chí Dũng",
+    "Số, ký hiệu": "26 /LB/TC/CNn",
+    "Trích yếu": "Hướng dẫn chế độ quản lý tài chính đối với các đơn vị thực hiện Hợp đồng gia công hàng công nghiệp nhẹ với Liên Xô theo Quyết định số 220-CT ngày 6/7/1987 của Chủ tịch Hội đồng Bộ trưởng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108416/noi-dung.html",
+      "sha256": "e493ad69b6ff81144c5d30778b4ddbfa91f0c305034642962d5f4976049d023e",
+      "bytes": 22982,
+      "content_type": "text/html"
+    }
+  ]
+}

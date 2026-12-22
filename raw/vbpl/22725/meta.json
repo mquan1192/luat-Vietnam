@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22725",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22725",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f1bd72296df7124931b2bfaa88734c5f6b23c94160b77f348d78773a82a26c8c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/10/2001",
+    "Ngày hiệu lực": "01/01/2002",
+    "Người ký": "Nguyễn Văn Đẳng",
+    "Số, ký hiệu": "102/2001/TT-BNN",
+    "Trích yếu": "Về việc hướng dẫn thực hiện Quyết định số 178/1999/QĐ-TTg ngày 30 tháng 8 năm 1999 của Thủ tướng Chính phủ về quy chế ghi nhãn hàng hoá lưu thông trong nước và hàng hoá xuất khẩu, nhập khẩu đối với hàng hoá lâm sản, hàng hoá chế biến từ lâm sản, hạt ngũ cốc và hạt nông sản các loại có bao gói."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22725/noi-dung.html",
+      "sha256": "f1bd72296df7124931b2bfaa88734c5f6b23c94160b77f348d78773a82a26c8c",
+      "bytes": 13933,
+      "content_type": "text/html"
+    }
+  ]
+}

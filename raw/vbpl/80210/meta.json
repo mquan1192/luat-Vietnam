@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80210",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80210",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6501c429ae869197440dc4e729493faa89629c5d8eaf12f4628c50b37ec4ca03",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/05/1989",
+    "Ngày hiệu lực": "23/05/1989",
+    "Người ký": "Ngô Thiết Thạch",
+    "Số, ký hiệu": "17-TC/TCĐN",
+    "Trích yếu": "Hướng dẫn việc thu nộp lệ phí xét đơn và lệ phí kinh doanh của các trường hợp có vốn nước ngoài đầu tư"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80210/noi-dung.html",
+      "sha256": "6501c429ae869197440dc4e729493faa89629c5d8eaf12f4628c50b37ec4ca03",
+      "bytes": 9767,
+      "content_type": "text/html"
+    }
+  ]
+}

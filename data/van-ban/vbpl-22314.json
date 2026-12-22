@@ -1,0 +1,63 @@
+{
+  "id": "vbpl-22314",
+  "so_ky_hieu": "287/2002/NQ-UBTVQH10",
+  "loai": "Nghị quyết",
+  "co_quan": "Uỷ ban Thường vụ Quốc hội",
+  "ngay_ban_hanh": "2002-01-29",
+  "ngay_hieu_luc": "2002-01-29",
+  "trich_yeu": "Quy định việc thi hành một số điểm của Nghị Quyết về việc sửa đổi, bổ sung một số điều của Hiến pháp năm 1992",
+  "nguoi_ky": "Nguyễn Văn An",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22314",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "793941d8fcd7c3cc24bf46ea465b4140a567e0a742558b3a9674bd06cd6b6b8a",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/22314/noi-dung.html",
+        "sha256": "793941d8fcd7c3cc24bf46ea465b4140a567e0a742558b3a9674bd06cd6b6b8a",
+        "bytes": 10987,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/287-2002-nq-ubtvqh10.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| UỶ BAN THƯỜNG VỤ QUỐC HỘI ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 287/2002/NQ-UBTVQH10 | Hà Nội, ngày 29 tháng 01 năm 2002 |",
+        "NGHỊ QUYẾT",
+        "Quy định việc thi hành một số điểm của Nghị Quyết về việc sửa đổi, bổ sung một số điều của Hiến pháp năm 1992",
+        "UỶ BAN THƯỜNG VỤ QUỐC HỘI",
+        "Căn cứ vào Hiến pháp nước Cộng hoà xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung theo Nghị quyết số 51/2001/QH10 ngày 25 tháng 12 năm 2001 của Quốc hội khoá X, kỳ họp thứ 10;",
+        "Căn cứ vào Luật tổ chức Quốc hội;",
+        "Căn cứ vào Nghị quyết của Quốc hội khoá X, kỳ họp thứ 10 về Chương trình xây dựng luật, pháp lệnh năm 2002.",
+        "QUYẾT NGHỊ:",
+        "1. Kể từ ngày Nghị quyết về việc sửa đổi, bổ sung một số điều của Hiến pháp năm 1992 có hiệu lực, các cơ quan thuộc Chính phủ đang thực hiện chức năng quản lý nhà nước đối với ngành, lĩnh vực không được ban hành văn bản quy phạm pháp luật, nhưng vẫn tiếp tục thực hiện nhiệm vụ, quyền hạn của mình theo quy định của pháp luật. Trong trường hợp cần thiết, Thủ tướng Chính phủ giao cho thành viên Chính phủ ban hành văn bản quy phạm pháp luật để thực hiện việc quản lý nhà nước đối với ngành, lĩnh vực do các cơ quan thuộc Chính phủ đang quản lý.",
+        "Các văn bản quy phạm pháp luật do các cơ quan thuộc Chính phủ ban hành trước ngày Nghị quyết về việc sửa đổi, bổ sung một số điều của Hiến pháp năm 1992 có hiệu lực vẫn có giá trị thi hành cho đến khi văn bản đó được cơ quan nhà nước có thẩm quyền huỷ bỏ hoặc thay thế bằng văn bản khác.",
+        "2. Kể từ ngày Nghị quyết về việc sửa đổi, bổ sung một số điều của Hiến pháp năm 1992 có hiệu lực, Viện kiểm sát nhân dân tối cao, các Viện kiểm sát nhân dân địa phương, các Viện kiểm sát quân sự không thực hiện chức năng kiểm sát việc tuân theo pháp luật của các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, cơ quan chính quyền địa phương, tổ chức kinh tế, tổ chức xã hội, đơn vị vũ trang nhân dân và công dân. Viện trưởng Viện kiểm sát nhân dân tối cao có trách nhiệm chỉ đạo việc tổ chức lại bộ máy, sắp xếp, bố trí cán bộ, bảo đảm thực hiện tốt quyền công tố và kiểm sát các hoạt động tư pháp.",
+        "Các hoạt động kiểm sát việc tuân theo pháp luật đối với các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, cơ quan chính quyền địa phương, tổ chức kinh tế, tổ chức xã hội, đơn vị vũ trang nhân dân và công dân đã được tiến hành từ trước ngày Nghị quyết về việc sửa đổi, bổ sung một số điều của Hiến pháp năm 1992 có hiệu lực mà vẫn chưa kết thúc thì Viện kiểm sát nhân dân tối cao, các Viện kiểm sát nhân dân địa phương, các Viện kiểm sát quân sự tiếp tục thực hiện, nhưng phải kết thúc chậm nhất vào ngày 15 tháng 04 năm 2002. Sau ngày 15 tháng 04 năm 2002, nếu còn các kháng nghị, kiến nghị của Viện kiểm sát nhân dân tối cao, các Viện kiểm sát nhân dân địa phương, các Viện kiểm sát quân sự chưa được thực hiện hoặc đang được thực hiện thì tuỳ theo tính chất, nội dung của từng vụ việc và căn cứ vào pháp luật, các cơ quan này có trách nhiệm chuyển giao các kháng nghị, kiến nghị đó cùng với hồ sơ, tài liệu liên quan cho các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, Hội đồng nhân dân, Uỷ ban nhân dân, đơn vị vũ trang nhân dân để các cơ quan, đơn vị này tiếp tục theo dõi, đôn đốc việc thực hiện.",
+        "Viện kiểm sát nhân dân tối cao, các Viện kiểm sát nhân dân địa phương, các Viện kiểm sát quân sự trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm sắp xếp, lưu trữ hồ sơ kiểm sát việc tuân theo pháp luật theo đúng quy định của pháp luật về lưu trữ.",
+        "3. Hội đồng dân tộc, các Uỷ ban của Quốc hội, Hội đồng nhân dân, các ban của Hội đồng nhân dân trong phạm vi nhiệm vụ, quyền hạn của mình có biện pháp tăng cường hoạt động giám sát việc thi hành pháp luật theo quy định của Hiến pháp, luật và các văn bản quy phạm pháp luật khác; Chính phủ, các bộ, cơ quan ngang bộ, Uỷ ban nhân dân các cấp trong phạm vi nhiệm vụ, quyền hạn của mình có biện pháp tăng cường hoạt động kiểm tra, thanh tra, bảo đảm để Hiến pháp và pháp luật được chấp hành nghiêm chỉnh và thống nhất, bảo vệ lợi ích của Nhà nước, quyền và lợi ích hợp pháp của tổ chức, cá nhân.",
+        "4. Chính phủ, Viện kiểm sát nhân dân tối cao, các cơ quan hữu quan của Nhà nước trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm thi hành Nghị quyết này.",
+        "Chính phủ, Viện kiểm sát nhân dân tối cao hướng dẫn thi hành Nghị quyết này.",
+        "TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "CHỦ TỊCH",
+        "(Đã ký)",
+        "Nguyễn Văn An"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "22314"
+  }
+}

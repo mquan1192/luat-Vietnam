@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10906",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10906",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d27279bdd2d3d1e526a9a2eb999f9b6a6c1307926670d4b1b3d6ff65aa62ac2c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Y tế",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/09/1992",
+    "Ngày hiệu lực": "01/11/1992",
+    "Người ký": "Bùi Ngọc Thanh, Lê Văn Truyền",
+    "Số, ký hiệu": "20-LB/TT",
+    "Trích yếu": "Quy định chế độ bồi dưỡng bằng hiện vật cho những người lao động làm việc trong điều kiện có yếu tố độc hại"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10906/noi-dung.html",
+      "sha256": "d27279bdd2d3d1e526a9a2eb999f9b6a6c1307926670d4b1b3d6ff65aa62ac2c",
+      "bytes": 24210,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "vbpl-22867",
+  "so_ky_hieu": "29/2001/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2001-06-13",
+  "ngay_hieu_luc": "2001-06-28",
+  "trich_yeu": "Phê chuẩn đơn vị bầu cử và số lượng đại biểu Hội đồng nhân dân tỉnh bầu cử bổ sung của tỉnh Cà Mau nhiệm kỳ 1999-2004.",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22867",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "becbbdd99caa91f43f9c92617b5630964b2a892daa57ee2a863439f8b9891215",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/22867/noi-dung.html",
+        "sha256": "becbbdd99caa91f43f9c92617b5630964b2a892daa57ee2a863439f8b9891215",
+        "bytes": 7892,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/29-2001-nd-cp.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 29/2001/NĐ-CP | Hà Nội, ngày 13 tháng 6 năm 2001 |",
+        "NGHỊ ĐỊNH",
+        "Phê chuẩn đơn vị bầu cử và số lượng đại biểu Hội đồng nhân dân tỉnh",
+        "bầu cử bổ sung của tỉnh Cà Mau nhiệm kỳ 1999-2004",
+        "CHÍNH PHỦ",
+        "Căn cứ Điều 9, Điều 10, Điều 11 và Điều 59 của Luật Bầu cử đại biểu Hội đồng nhân dân (sửa đổi) ngày 21 tháng 6 năm 1994;",
+        "Theo đề nghị của Chủ tịch Uỷ ban nhân dân tỉnh Cà Mau tại Văn bản số 11/TTr-UB ngày 05/6/2001 và Bộ trưởng - Trưởng ban Ban Tổ chức - Cán bộ Chính phủ tại Tờ trình số 193/TTr-BTCCBCP ngày 11/6/2001,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Phê chuẩn bầu cử bổ sung 3 (ba) đại biểu Hội đồng nhân dân tỉnh được bầu tại đơn vị bầu cử số 1 và số 2 thuộc thành phố Cà Mau và đơn vị bầu cử số 18 thuộc huyện Ngọc Hiển, tỉnh Cà Mau."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Chủ tịch Hội đồng nhân dân, Chủ tịch Uỷ ban nhân dân tỉnh Cà Mau; Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ và Bộ trưởng, Chủ nhiệm Văn phòng Chính phủ chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "22867"
+  }
+}

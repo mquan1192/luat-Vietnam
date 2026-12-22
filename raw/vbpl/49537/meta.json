@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "49537",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=49537",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e5d79bdfc1cc7a9ea27d218f0830b7f42cf21e3af5b316ce382e8d4828f4ac1f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thông tin và Truyền thông",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/07/2009",
+    "Ngày hiệu lực": "01/10/2009",
+    "Người ký": "Trần Đức Lai",
+    "Số, ký hiệu": "25/2009/TT-BTTTT",
+    "Trích yếu": "Ban hành chế độ thống kê tổng hợp về hoạt động thông tin và truyền thông"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/49537/noi-dung.html",
+      "sha256": "e5d79bdfc1cc7a9ea27d218f0830b7f42cf21e3af5b316ce382e8d4828f4ac1f",
+      "bytes": 6694,
+      "content_type": "text/html"
+    }
+  ]
+}

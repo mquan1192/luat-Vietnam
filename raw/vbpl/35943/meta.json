@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "35943",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=35943",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "24427136919f56355564974b1be02a543464ad08a79812b4ab9d4af09a67a4c8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/04/2009",
+    "Ngày hiệu lực": "06/06/2009",
+    "Người ký": "Vũ Văn Ninh, Trần Văn Tuấn",
+    "Số, ký hiệu": "03/2009/TTLT-BNV-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện mức lương tối thiểu chung từ ngày 01 tháng 5 năm 2009 đối với cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội và đơn vị sự nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/35943/noi-dung.html",
+      "sha256": "24427136919f56355564974b1be02a543464ad08a79812b4ab9d4af09a67a4c8",
+      "bytes": 24633,
+      "content_type": "text/html"
+    }
+  ]
+}

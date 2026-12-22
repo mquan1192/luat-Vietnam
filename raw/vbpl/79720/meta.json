@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79720",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79720",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a6c379d98b2cfd6bcb7a9f76c9d9acb2deec76c7c813cc246ce9f8f2be577b59",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/11/1986",
+    "Ngày hiệu lực": "01/11/1986",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "36-TC/CĐKT",
+    "Trích yếu": "Hướng dẫn hạch toán số tiền bù giá vào giá thành sản phẩm và phí lưu thông"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79720/noi-dung.html",
+      "sha256": "a6c379d98b2cfd6bcb7a9f76c9d9acb2deec76c7c813cc246ce9f8f2be577b59",
+      "bytes": 29930,
+      "content_type": "text/html"
+    }
+  ]
+}

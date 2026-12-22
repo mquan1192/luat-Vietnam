@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12108",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12108",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "23007b9454661ad01f0b80d330e7c69c65b7ec1dd30d7be00284178c2085ec7c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/04/2009",
+    "Ngày hiệu lực": "12/06/2009",
+    "Người ký": "Phạm Minh Huân",
+    "Số, ký hiệu": "12/2009/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn thực hiện chuyển Bảo hiểm xã hội nông dân Nghệ An sang bảo hiểm xã hội tự nguyện theo Quyết định số 41/2009/QĐ-TTG ngày 16 tháng 3 năm 2009 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12108/noi-dung.html",
+      "sha256": "23007b9454661ad01f0b80d330e7c69c65b7ec1dd30d7be00284178c2085ec7c",
+      "bytes": 66230,
+      "content_type": "text/html"
+    }
+  ]
+}

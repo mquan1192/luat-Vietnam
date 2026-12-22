@@ -372,6 +372,11 @@
   ],
   "bi_tac_dong": [
     {
+      "loai": "sua_doi",
+      "so_ky_hieu": "260/2025/QH15",
+      "id": "vbpl-186299"
+    },
+    {
       "loai": "thay_the",
       "so_ky_hieu": "11/2024/NĐ-CP",
       "id": "congbao-41268"
@@ -382,5 +387,10 @@
       "id": "congbao-470429"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het_mot_phan",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "179317"
+  }
 }

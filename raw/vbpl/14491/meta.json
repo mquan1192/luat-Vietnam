@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14491",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14491",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "25256a17122f7b4e6d9d60ad7017ae003faaf61ed4e0001b05f6894a6241bd38",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/01/2007",
+    "Ngày hiệu lực": "12/02/2007",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "04/2007/TT-BTC",
+    "Trích yếu": "Hướng dẫn việc lập dự toán, quản lý và sử dụng kinh phí ngân sách nhà nước bảo đảm cho công tác thống kê hình sự, thống kê tội phạm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14491/noi-dung.html",
+      "sha256": "25256a17122f7b4e6d9d60ad7017ae003faaf61ed4e0001b05f6894a6241bd38",
+      "bytes": 20762,
+      "content_type": "text/html"
+    }
+  ]
+}

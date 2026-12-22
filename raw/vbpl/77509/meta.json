@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77509",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77509",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7f12f6567a33c54b6a3776447a5a7a3ecb14f86270908680e7b580e99b38dfe8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/05/1970",
+    "Ngày hiệu lực": "01/01/1970",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "133-TC/VTG",
+    "Trích yếu": "Về việc thi hành Quyết định số 133-TTg ngày 05-12-1969 của Thủ tướng Chính phủ về giá bán xăng, dầu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77509/noi-dung.html",
+      "sha256": "7f12f6567a33c54b6a3776447a5a7a3ecb14f86270908680e7b580e99b38dfe8",
+      "bytes": 7755,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80153",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80153",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "81411f1abdcbe40319c98d3964146ed5c3fb4e90429b463b8ef7825bf1193d36",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/06/1988",
+    "Ngày hiệu lực": "09/06/1988",
+    "Người ký": "Hoàng Quy",
+    "Số, ký hiệu": "21 TC/TNN",
+    "Trích yếu": "Hướng dẫn thực hiện quyết định số 161-CT ngày 24/5/1988 của Chủ tịch Hội đồng Bộ trưởng về giá thanh toán thóc và mầu lương thực thu từ thuế nông nghiệp."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80153/noi-dung.html",
+      "sha256": "81411f1abdcbe40319c98d3964146ed5c3fb4e90429b463b8ef7825bf1193d36",
+      "bytes": 19934,
+      "content_type": "text/html"
+    }
+  ]
+}

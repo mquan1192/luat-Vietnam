@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND377357",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND377357",
+  "fetched_at": "2026-12-22T01:09:09.342495895Z",
+  "page_sha256": "35b47fa6dbe4b3c1dcde17465b2fad07c96242c19f013cbe181c993bd7701faa",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "21/05/2026",
+    "Ngày công bố": "29/05/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Số, ký hiệu": "85/2026/AL",
+    "Trích yếu": "Về việc tham gia tố tụng của doanh nghiệp bảo hiểm thành viên theo hợp đồng nguyên tắc đồng bảo hiểm",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "85-2026-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND377357",
+      "path": "raw/anle/TAND377357/85-2026-AL.pdf",
+      "sha256": "35b47fa6dbe4b3c1dcde17465b2fad07c96242c19f013cbe181c993bd7701faa",
+      "bytes": 7137663,
+      "content_type": "application/pdf"
+    }
+  ]
+}

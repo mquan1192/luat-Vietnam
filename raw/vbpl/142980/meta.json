@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "142980",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=142980",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "664017fae6794c38f30cb3dcf2dc5efd6849f59a633d91422fb9c156f3f585b6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/06/2020",
+    "Ngày hiệu lực": "01/09/2020",
+    "Số, ký hiệu": "63/2020/TT-BTC",
+    "Trích yếu": "Hướng dẫn lập dự toán, quản lý, sử dụng và quyết toán kinh phí thực hiện các nhiệm vụ, hoạt động của Đề án tiếp tục đổi mới và nâng cao hiệu quả hoạt động giám định tư pháp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/142980/noi-dung.html",
+      "sha256": "664017fae6794c38f30cb3dcf2dc5efd6849f59a633d91422fb9c156f3f585b6",
+      "bytes": 22514,
+      "content_type": "text/html"
+    }
+  ]
+}

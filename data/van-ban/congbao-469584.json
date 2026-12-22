@@ -268,5 +268,10 @@
     "Hình sự, an ninh, quốc phòng",
     "Tài chính, thuế, ngân hàng"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "8ca81120-7d01-11f1-9c2d-87298cdf83ca"
+  }
 }

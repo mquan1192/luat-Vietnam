@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10769",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10769",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "250e7d42248e6df97a008f51cc7634b971b15146b87001f7e5b274f28c8adfef",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/02/1993",
+    "Ngày hiệu lực": "22/02/1993",
+    "Người ký": "Bùi Văn Sướng, Phạm Tâm Long",
+    "Số, ký hiệu": "69-TTLB",
+    "Trích yếu": "Hướng dẫn việc phòng ngừa và giải quyết tai nạn về người trong giao thông đường sắt"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10769/noi-dung.html",
+      "sha256": "250e7d42248e6df97a008f51cc7634b971b15146b87001f7e5b274f28c8adfef",
+      "bytes": 20121,
+      "content_type": "text/html"
+    }
+  ]
+}

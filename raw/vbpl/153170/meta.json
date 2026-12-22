@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "153170",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=153170",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "208139945c1878f12f92f4f912aff26de3129f7774013821e55be755a2ea1883",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/01/2022",
+    "Ngày hiệu lực": "01/03/2022",
+    "Người ký": "Nguyễn Văn Phúc",
+    "Số, ký hiệu": "01/2022/TT-BGDĐT",
+    "Trích yếu": "Ban hành Chương trình đào tạo nghiệp vụ tư vấn du học"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/153170/noi-dung.html",
+      "sha256": "208139945c1878f12f92f4f912aff26de3129f7774013821e55be755a2ea1883",
+      "bytes": 6541,
+      "content_type": "text/html"
+    }
+  ]
+}

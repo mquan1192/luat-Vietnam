@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16598",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16598",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f72074295b11a7b312420e7413892dbd58679ad093506e66c14febe443d92d56",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Giáo dục và Đào tạo, Bộ Y tế",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/01/2006",
+    "Ngày hiệu lực": "20/02/2006",
+    "Người ký": "Đàm Hữu Đắc, Nguyễn Văn Vọng, Nguyễn Thị Xuyên",
+    "Số, ký hiệu": "01/2006/TTLT-BLĐTBXH-BGD-BYT",
+    "Trích yếu": "Hướng dẫn công tác dạy văn hoá, giáo dục phục hồi hành vi, nhân cách cho người nghiện ma tuý, người bán dâm và người sau cai nghiện ma tuý"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16598/noi-dung.html",
+      "sha256": "f72074295b11a7b312420e7413892dbd58679ad093506e66c14febe443d92d56",
+      "bytes": 54701,
+      "content_type": "text/html"
+    }
+  ]
+}

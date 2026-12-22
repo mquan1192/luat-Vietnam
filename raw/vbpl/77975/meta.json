@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77975",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77975",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1211e56e6cbf859d30d145bcfe119b3806a043a1c6c11119c8f92aeb75b9fb99",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/06/1975",
+    "Ngày hiệu lực": "15/06/1975",
+    "Người ký": "Tạ Hoàng Cơ, Đào Thiện Thi",
+    "Số, ký hiệu": "04-LB/NH/TC",
+    "Trích yếu": "hướng dẫn thi hành chỉ thị của thủ tướng chính phủ số 219-TTg ngày 14-6-1975 về việc thanh toán công nợ dây dưa trong các tổ chức kinh tế quốc doanh, cơ quan nhà nước, đơn vị bộ đội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77975/noi-dung.html",
+      "sha256": "1211e56e6cbf859d30d145bcfe119b3806a043a1c6c11119c8f92aeb75b9fb99",
+      "bytes": 45160,
+      "content_type": "text/html"
+    }
+  ]
+}

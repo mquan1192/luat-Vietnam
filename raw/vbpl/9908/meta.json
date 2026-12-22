@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9908",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9908",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ed428393cf188154f8302e05e4bd72ea7e3b466df010cd0793027519bb5d7cd4",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/05/1995",
+    "Ngày hiệu lực": "24/05/1995",
+    "Người ký": "Trần Đức Lương",
+    "Số, ký hiệu": "305/TTg",
+    "Trích yếu": "Về việc tổng kết tình hình hoạt động của các loại hình doanh nghiệp thuộc mọi thành phần kinh tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9908/noi-dung.html",
+      "sha256": "ed428393cf188154f8302e05e4bd72ea7e3b466df010cd0793027519bb5d7cd4",
+      "bytes": 16574,
+      "content_type": "text/html"
+    }
+  ]
+}

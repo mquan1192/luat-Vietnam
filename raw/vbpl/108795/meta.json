@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108795",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108795",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "792266363e3223da9f703c4b61f32b862f360fc657178d7aa43b26796b45d78d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/12/1980",
+    "Ngày hiệu lực": "19/12/1980",
+    "Người ký": "Ðào Thiện Thi",
+    "Số, ký hiệu": "25- TC/NT",
+    "Trích yếu": "hướng dẫn việc thu về quản lý sử dụng về khoản thu chi phí phục vụ khách nước ngoài"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108795/noi-dung.html",
+      "sha256": "792266363e3223da9f703c4b61f32b862f360fc657178d7aa43b26796b45d78d",
+      "bytes": 36041,
+      "content_type": "text/html"
+    }
+  ]
+}

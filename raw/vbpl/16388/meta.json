@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16388",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16388",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5542c413a91f52857905582484d736bcd00f8b86d62295c60d63349f24e594f8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/04/2006",
+    "Ngày hiệu lực": "30/04/2006",
+    "Người ký": "Bùi Mạnh Hải",
+    "Số, ký hiệu": "08/2006/TT-BKHCN",
+    "Trích yếu": "Hướng dẫn về dịch vụ sở hữu trí tuệ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16388/noi-dung.html",
+      "sha256": "5542c413a91f52857905582484d736bcd00f8b86d62295c60d63349f24e594f8",
+      "bytes": 13950,
+      "content_type": "text/html"
+    }
+  ]
+}

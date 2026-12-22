@@ -446,5 +446,12 @@
       "so_ky_hieu": "02/2007/NQ-CP",
       "id": "vanban-19915"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2007-02-05",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "5796"
+  }
 }

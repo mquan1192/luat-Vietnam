@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "170081",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=170081",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "35ca6dd7727546ad3f3bcf08967458536a863f1cc5ecdae81231190076716ff8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/11/2021",
+    "Ngày hiệu lực": "16/12/2021",
+    "Người ký": "Đại tướng Tô Lâm",
+    "Số, ký hiệu": "103/2021/TT-BCA",
+    "Trích yếu": "Quy định xếp loại chấp hành án phạt tù cho phạm nhân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/170081/noi-dung.html",
+      "sha256": "35ca6dd7727546ad3f3bcf08967458536a863f1cc5ecdae81231190076716ff8",
+      "bytes": 106787,
+      "content_type": "text/html"
+    }
+  ]
+}

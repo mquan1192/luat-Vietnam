@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7269",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7269",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1fd9f707f6135a3bfffcf7e32567f504307f98e537fdfe7f63e2cbc14e692c93",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/01/1999",
+    "Ngày hiệu lực": "04/01/1999",
+    "Người ký": "Nguyễn Mạnh Cầm",
+    "Số, ký hiệu": "01/1999/CT-TTg",
+    "Trích yếu": "Về việc thực hiện lịch trình giảm thuế nhập khẩu của Việt Nam theo Hiệp định về Chương trình ưu đãi thuế quan có hiệu lực chung CEPT"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7269/noi-dung.html",
+      "sha256": "1fd9f707f6135a3bfffcf7e32567f504307f98e537fdfe7f63e2cbc14e692c93",
+      "bytes": 11140,
+      "content_type": "text/html"
+    }
+  ]
+}

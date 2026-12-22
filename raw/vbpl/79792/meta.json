@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79792",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79792",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ae2c4f8ab761ec376199de83b6357822c8d87fd1f8122db5443ed14272378ffd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/01/1987",
+    "Ngày hiệu lực": "01/01/1986",
+    "Người ký": "Chu Tam Thức",
+    "Số, ký hiệu": "06 TC/CN",
+    "Trích yếu": "Hướng dẫn chế độ lập và sử dụng quỹ Bộ trưởng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79792/noi-dung.html",
+      "sha256": "ae2c4f8ab761ec376199de83b6357822c8d87fd1f8122db5443ed14272378ffd",
+      "bytes": 27324,
+      "content_type": "text/html"
+    }
+  ]
+}

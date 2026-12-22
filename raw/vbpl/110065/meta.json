@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110065",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110065",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "229555649a3b2fc54ddd1b8c4d42e90276f49a78884a443ded8c97d48012c908",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/01/1993",
+    "Ngày hiệu lực": "09/01/1993",
+    "Người ký": "Lê Văn Thiết",
+    "Số, ký hiệu": "04 /LB-TC.TM",
+    "Trích yếu": "Về KếT QUả THANH TRA TàI CHíNH ở TổNG CÔNG TY MáY Và PHụ TùNG"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110065/noi-dung.html",
+      "sha256": "229555649a3b2fc54ddd1b8c4d42e90276f49a78884a443ded8c97d48012c908",
+      "bytes": 13820,
+      "content_type": "text/html"
+    }
+  ]
+}

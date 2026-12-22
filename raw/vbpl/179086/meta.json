@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "179086",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=179086",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "73bfec15b6675b29cdabd8512def01fc595605ed59caeb21fa0795d7912f3768",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Cao Anh Tuấn",
+    "Số, ký hiệu": "65/2025/TT-BTС",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 265/2016/TT-BTC ngày 14 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính quy định mức thu, chế độ thu, nộp, quản lý và sử dụng lệ phí cấp giấy phép sử dụng tần số vô tuyến điện và phí sử dụng tần số vô tuyến điện đã được sửa đổi, bỗ sung một số điều tại Thông tư số 11/2022/TT-BTC ngày 21 tháng 02 năm 2022"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/179086/noi-dung.html",
+      "sha256": "73bfec15b6675b29cdabd8512def01fc595605ed59caeb21fa0795d7912f3768",
+      "bytes": 28748,
+      "content_type": "text/html"
+    }
+  ]
+}

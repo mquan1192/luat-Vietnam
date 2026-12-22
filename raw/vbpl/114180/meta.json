@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "114180",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=114180",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8f84d9284b2252488e651a87a0bec6e6d73c490ce8270d9ec22b36e26588f1c6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/12/2009",
+    "Ngày hiệu lực": "13/02/2010",
+    "Người ký": "Đại tướng Phùng Quang Thanh",
+    "Số, ký hiệu": "117/2009/TT-BQP",
+    "Trích yếu": "Quy định về đào tạo trung cấp chuyên nghiệp ngành quân sự cơ sở"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/114180/noi-dung.html",
+      "sha256": "8f84d9284b2252488e651a87a0bec6e6d73c490ce8270d9ec22b36e26588f1c6",
+      "bytes": 99819,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79878",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79878",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d248253cac8c6ee2beca6ef00dfd1c9fa1a028ef44743980318b05bd2f5bede9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/11/1987",
+    "Ngày hiệu lực": "03/11/1987",
+    "Người ký": "Lý Tài Luận",
+    "Số, ký hiệu": "56 TC/VP",
+    "Trích yếu": "hướng dẫn nguồn kinh phí bảo đảm thực hiện một số chính sách, chế độ đối với cán bộ chuyên trách công tác đảng, đoàn thể ở trường học, bệnh viện, viện nghiên cứu khoa học."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79878/noi-dung.html",
+      "sha256": "d248253cac8c6ee2beca6ef00dfd1c9fa1a028ef44743980318b05bd2f5bede9",
+      "bytes": 19135,
+      "content_type": "text/html"
+    }
+  ]
+}

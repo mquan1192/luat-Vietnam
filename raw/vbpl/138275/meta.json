@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "138275",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=138275",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "18d34b9d5ad40e88492ba08b9f58ce099f6d4f4b508a6030009a2e51b31504a8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/02/2019",
+    "Ngày hiệu lực": "15/04/2019",
+    "Người ký": "Lê Hải An",
+    "Số, ký hiệu": "02/2019/tt-bgdđt",
+    "Trích yếu": "Sửa đổi, bổ sung một số Điều của Quy chế tuyển sinh đại học hệ chính quy; tuyển sinh cao đẳng nhóm ngành đào tạo giáo viên hệ chính quy ban hành kèm theo Thông tư số 05/2017/TT-BGDĐT ngày 25 tháng 01 năm 2017; đã được sửa đổi bổ sung tại Thông tư số 07/2018/TT-BGDĐT ngày 01 tháng 3 năm 2018 của Bộ trưởng Bộ Giáo dục và Đào tạo"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/138275/noi-dung.html",
+      "sha256": "18d34b9d5ad40e88492ba08b9f58ce099f6d4f4b508a6030009a2e51b31504a8",
+      "bytes": 158729,
+      "content_type": "text/html"
+    }
+  ]
+}

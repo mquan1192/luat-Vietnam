@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "60080",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=60080",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7e6a986ea1dbe532cd23eef0839354bad2109ae68472358471be7adf17fc8b4a",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/10/2012",
+    "Ngày hiệu lực": "30/10/2012",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "539/NQ-UBTVQH13",
+    "Trích yếu": "Về kết quả giám sát việc thực hiện chính sách, pháp luật về đất ở, đất sản xuất cho đồng bào dân tộc thiểu số"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/60080/noi-dung.html",
+      "sha256": "7e6a986ea1dbe532cd23eef0839354bad2109ae68472358471be7adf17fc8b4a",
+      "bytes": 11431,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "143551",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=143551",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bdc1136998043bbf4a56b0571eec90a158bef628977ee8714f80a4a05af34f93",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an, Bộ Quốc phòng, Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/04/2016",
+    "Ngày hiệu lực": "01/06/2016",
+    "Người ký": "Đại tướng Đỗ Bá Tỵ, Thượng tướng Tô Lâm, Nguyễn Hồng Trường",
+    "Số, ký hiệu": "07/2016/TTLT-BGTVT-BCA-BQP",
+    "Trích yếu": "Về phối hợp trao đổi, xử lý thông tin trong công tác đảm bảo an ninh, an toàn hàng không dân dụng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/143551/noi-dung.html",
+      "sha256": "bdc1136998043bbf4a56b0571eec90a158bef628977ee8714f80a4a05af34f93",
+      "bytes": 61976,
+      "content_type": "text/html"
+    }
+  ]
+}

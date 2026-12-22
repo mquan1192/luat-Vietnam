@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "185609",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=185609",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "20dc2f9d7d5fe63a79ee98506547efc67aa5b64ab082189fe737fa93232bd49f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2025",
+    "Ngày hiệu lực": "01/03/2026",
+    "Người ký": "Vũ Mạnh Hà",
+    "Số, ký hiệu": "55/2025/TT-BYT",
+    "Trích yếu": "quy định về kê đơn thuốc cổ truyền, thuốc dược liệu và kê đơn kết hợp thuốc cổ truyền, thuốc dược liệu với thuốc hóa dược trong cơ sở khám bệnh, chữa bệnh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/185609/noi-dung.html",
+      "sha256": "20dc2f9d7d5fe63a79ee98506547efc67aa5b64ab082189fe737fa93232bd49f",
+      "bytes": 91264,
+      "content_type": "text/html"
+    }
+  ]
+}

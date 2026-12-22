@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9564",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9564",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9ecf4d7693ed8b32cb5986a972f2067e3e39d435cf5cb7707f7547b90405899b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/07/1995",
+    "Ngày hiệu lực": "28/07/1995",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "61/TC-TCDN",
+    "Trích yếu": "Hướng dẫn việc chuyển giao nhiệm vụ quản lý vốn và tài sản thuộc sở hữu Nhà nước tại doanh nghiệp theo Quyết định số 397/TTg ngày 7/7/1995 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9564/noi-dung.html",
+      "sha256": "9ecf4d7693ed8b32cb5986a972f2067e3e39d435cf5cb7707f7547b90405899b",
+      "bytes": 14763,
+      "content_type": "text/html"
+    }
+  ]
+}

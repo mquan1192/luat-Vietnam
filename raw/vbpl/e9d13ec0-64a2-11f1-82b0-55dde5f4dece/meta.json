@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "e9d13ec0-64a2-11f1-82b0-55dde5f4dece",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "edfb1f349d24db560e0c5ff2f7d589197240abd325ffb05f6affb55f0b48d042",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/10/2025",
+    "Ngày hiệu lực": "05/12/2025",
+    "Người ký": "Đại tướng Nguyễn Tân Cương",
+    "Số, ký hiệu": "112/2025/TT-BQP",
+    "Trích yếu": "THÔNG TƯ SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CÁC THÔNG TƯ CỦA BỘ TRƯỞNG BỘ QUỐC PHÒNG VỀ BIÊN PHÒNG, BIÊN GIỚI QUỐC GIA"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/e9d13ec0-64a2-11f1-82b0-55dde5f4dece/noi-dung.html",
+      "sha256": "edfb1f349d24db560e0c5ff2f7d589197240abd325ffb05f6affb55f0b48d042",
+      "bytes": 2590828,
+      "content_type": "text/html"
+    }
+  ]
+}

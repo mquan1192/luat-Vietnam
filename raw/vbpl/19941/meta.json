@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19941",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19941",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fda48b5ddefd345924da6b848d738c9e6c8e94c14596fda088dbf79789a9de01",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/04/2004",
+    "Ngày hiệu lực": "16/05/2004",
+    "Người ký": "Trương Chí Trung",
+    "Số, ký hiệu": "34/2004/TT-BTC",
+    "Trích yếu": "Hướng dẫn truy thu thuế, xử phạt và thu phụ thu đối với xe ô tô nhập khẩu trái quy định"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19941/noi-dung.html",
+      "sha256": "fda48b5ddefd345924da6b848d738c9e6c8e94c14596fda088dbf79789a9de01",
+      "bytes": 19656,
+      "content_type": "text/html"
+    }
+  ]
+}

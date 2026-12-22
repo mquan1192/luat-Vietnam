@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6813",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6813",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "979f7ff74a84cd01b0cb4832333140197108048c56dfd4fb0ed6295530fe8c6c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải, Tổng cục Hải quan",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/06/1999",
+    "Ngày hiệu lực": "23/06/1999",
+    "Người ký": "Đào Đình Bình, Nguyễn Văn Cầm",
+    "Số, ký hiệu": "02/1999/TTLT/BGTVT-TCHQ",
+    "Trích yếu": "Quy định công tác phối hợp kiểm tra, giám sát đối với hàng hoá xuất nhập khẩu, hành lý của hành khách xuất nhập cảnh bằng phương tiện vận tải trên tuyến đường sắt liên vận quốc tế."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6813/noi-dung.html",
+      "sha256": "979f7ff74a84cd01b0cb4832333140197108048c56dfd4fb0ed6295530fe8c6c",
+      "bytes": 30209,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10726",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10726",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "624b8139079ecd18291016b14638f83a79e43705894c3c413f2ff2e0f4013386",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/05/1993",
+    "Ngày hiệu lực": "04/05/1993",
+    "Người ký": "Phan Văn Dĩnh",
+    "Số, ký hiệu": "35-TC/TCT",
+    "Trích yếu": "Hướng dẫn xử lý nợ Thuế Nông nghiệp 2 năm 1989-1990"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10726/noi-dung.html",
+      "sha256": "624b8139079ecd18291016b14638f83a79e43705894c3c413f2ff2e0f4013386",
+      "bytes": 15187,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6828",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6828",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bde27e9966ed437bc07fdad2d6481f8dc1cd1a32d8aa5e6c0fec603956bbf852",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/11/1999",
+    "Ngày hiệu lực": "03/11/1999",
+    "Người ký": "Nguyễn Đình Liêu",
+    "Số, ký hiệu": "27/1999/TT-BLĐTB",
+    "Trích yếu": "Hướng dẫn về hồ sơ công nhận người hưởng chính sách như thương binh bị thương từ ngày 31/12/1994 trở về trước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6828/noi-dung.html",
+      "sha256": "bde27e9966ed437bc07fdad2d6481f8dc1cd1a32d8aa5e6c0fec603956bbf852",
+      "bytes": 9107,
+      "content_type": "text/html"
+    }
+  ]
+}

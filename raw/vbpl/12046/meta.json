@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12046",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12046",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0cf262bc70de335fcce8883211f3bae84c91fadd9a9c8caaa99e5b4339f0fe6d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/05/2009",
+    "Ngày hiệu lực": "03/07/2009",
+    "Người ký": "Trần Xuân Hà",
+    "Số, ký hiệu": "94/2009/TT-BTC",
+    "Trích yếu": "Hướng dẫn việc giải ngân và thu hồi nợ vay theo Hiệp định Tín dụng ký ngày 05/02/2009 giữa Chính phủ nước Cộng hòa Xã hội Chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Dân chủ Nhân dân Lào"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12046/noi-dung.html",
+      "sha256": "0cf262bc70de335fcce8883211f3bae84c91fadd9a9c8caaa99e5b4339f0fe6d",
+      "bytes": 27617,
+      "content_type": "text/html"
+    }
+  ]
+}

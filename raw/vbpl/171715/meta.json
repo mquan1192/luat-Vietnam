@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "171715",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=171715",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8e51a0599014c9acea29e8643393a64a6e3ad4149c3bb98185e87c3fa0c2061b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/08/2024",
+    "Ngày hiệu lực": "10/10/2024",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "13/2024/TT-BYT",
+    "Trích yếu": "về Danh mục dược liệu độc làm thuốc do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/171715/noi-dung.html",
+      "sha256": "8e51a0599014c9acea29e8643393a64a6e3ad4149c3bb98185e87c3fa0c2061b",
+      "bytes": 27999,
+      "content_type": "text/html"
+    }
+  ]
+}

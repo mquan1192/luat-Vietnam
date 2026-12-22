@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "158390",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=158390",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ca2769ccaa9a817fdd1ddb5209d86959082495a1c42af31ef1bb7e371a6f7fae",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/09/2022",
+    "Ngày hiệu lực": "22/09/2022",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "10/2022/TT-BYT",
+    "Trích yếu": "hướng dẫn triển khai nội dung Đầu tư, hỗ trợ phát triển vùng trồng dược liệu quý thuộc Chương trình mục tiêu quốc gia phát triển kinh tế - xã hội vùng đồng bào dân tộc thiểu số và miền núi giai đoạn 2021 - 2030, giai đoạn I: từ năm 2021 đến năm 2025"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/158390/noi-dung.html",
+      "sha256": "ca2769ccaa9a817fdd1ddb5209d86959082495a1c42af31ef1bb7e371a6f7fae",
+      "bytes": 54304,
+      "content_type": "text/html"
+    }
+  ]
+}

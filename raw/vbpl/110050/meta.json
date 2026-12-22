@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "110050",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110050",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7c77d6b5169b50c1266bbf528618a1d83fe924665af325b15bb899a87a91ec0e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/03/2003",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "04/2003/CT-BTC",
+    "Trích yếu": "về việc tăng cường xây dựng đội ngũ cán bộ tài chính là người dân tộc Khơ-me, Chăm lo cho các xã, phường, thị trấn các tỉnh miền Tây Nam bộ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110050/noi-dung.html",
+      "sha256": "7c77d6b5169b50c1266bbf528618a1d83fe924665af325b15bb899a87a91ec0e",
+      "bytes": 10163,
+      "content_type": "text/html"
+    }
+  ]
+}

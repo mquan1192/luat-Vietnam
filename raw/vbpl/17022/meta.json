@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17022",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17022",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0fdf5cc3eb7a8a6021152ae9ef52ae61cf09ae517059ec906063b9babdc735c0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Nội vụ, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/12/2005",
+    "Ngày hiệu lực": "28/12/2005",
+    "Người ký": "Lê Bạch Hồng, Nguyễn Trọng Điều, Trần Văn Tá",
+    "Số, ký hiệu": "128/2005/TTLT/BNV-BTC-BLĐTBXH",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện một số điều tại NĐ 211/2004/NĐ-CP quy định chi tiết thi hành một số điều của Pháp lệnh Cơ yếu về tiêu chuẩn trang phục, chế độ nghỉ và thực hiện nghĩa vụ lao động công ích hàng năm đối với người đang làm công tác cơ yếu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17022/noi-dung.html",
+      "sha256": "0fdf5cc3eb7a8a6021152ae9ef52ae61cf09ae517059ec906063b9babdc735c0",
+      "bytes": 10653,
+      "content_type": "text/html"
+    }
+  ]
+}

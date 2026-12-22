@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107406",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107406",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1ef1275f5877bd3ed51447f732c9ae56d9676f64629d2332d7c9020baecfbed9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Y tế",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/10/2006",
+    "Ngày hiệu lực": "10/12/2006",
+    "Người ký": "Nguyễn Thị Xuyên, Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "11/2006/TTLT-BYT-BTC",
+    "Trích yếu": "Hướng dẫn việc khám sức khỏe định kỳ hàng quý cho người lao động tại các cơ sở kinh doanh dịch vụ dễ bị lợi dụng để hoạt động mại dâm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107406/noi-dung.html",
+      "sha256": "1ef1275f5877bd3ed51447f732c9ae56d9676f64629d2332d7c9020baecfbed9",
+      "bytes": 21972,
+      "content_type": "text/html"
+    }
+  ]
+}

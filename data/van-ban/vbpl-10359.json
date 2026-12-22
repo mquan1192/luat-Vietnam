@@ -1,0 +1,134 @@
+{
+  "id": "vbpl-10359",
+  "so_ky_hieu": "31/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1994-04-04",
+  "ngay_hieu_luc": "1994-04-04",
+  "trich_yeu": "Về việc thành lập Đại học Thái Nguyên",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10359",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "d608b40a840b652f19f9922d24ebbe08d38b7117573b80d0cf822d2ed3756e85",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/10359/noi-dung.html",
+        "sha256": "d608b40a840b652f19f9922d24ebbe08d38b7117573b80d0cf822d2ed3756e85",
+        "bytes": 11551,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/31-cp-1994.md",
+  "so_dieu": 8,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 31/CP",
+        "Hà Nội, ngày 04 tháng 04 năm 1994",
+        "NGHỊ ĐỊNH",
+        "Về việc thành lập đại học Thái Nguyên",
+        "CHÍNH PHỦ",
+        "Căn cứ vào Luật Tổ chức Chính phủ ngày 30 - 9 -1992;",
+        "Căn cứ Nghị định số 15-CP ngày 2-3- 1993 về nhiệm vụ, quyền hạn và trách nhiệm quản lý Nhà nước của Bộ, cơ quan ngang Bộ;",
+        "Theo đề nghị của Bộ trưởng Bộ Giáo dục và Đào tạo (tờ trình số 6395/TCCB ngày 3 - 10 - 1993) và Bộ trưởng, Trưởng ban Tổ chức - Cán bộ Chính phủ;",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Thành lập Đại học Thái Nguyên trực thuộc Bộ Giáo dục và Đào tạo trên cơ sở sắp xếp và tổ chức lại các Trường Đại học Sư phạm Việt Bắc, Trường Đại học Nông nghiệp 3 Bắc Thái, Trường Đại học Công nghiệp Thái Nguyên, Trường Đại học Y Bắc Thái và Trường Công nhân Cơ Điện Việt Bắc."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Đại học Thái nguyên là một trung tâm đào tạo và nghiên cứu khoa học khu vực và đa ngành. Đại học Thái Nguyên có tư cách pháp nhân, có con dấu và tài khoản riêng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "- Đại học Thái ngyên có các nhiệm vụ chính sau:",
+      "noi_dung": [
+        "1. Đào tạo cán bộ các ngành khoa học và Công nghệ với các trình độ Đại học, sau đại học và các cấp học thấp hơn.",
+        "2. Nghiên cứu khoa học và công nghệ gắn với giảng dạy, đào tạo, thông tin khoa học và triển khai các kết quả nghiên cứu vào sản xuất và đời sống."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "- Cơ cấu tổ chức của Đại học Thái Nguyên gồm có:",
+      "noi_dung": [
+        "A. Các tổ chức đào tạo và nghiên cứu khoa học:",
+        "1. Trường Đại học đại cương.",
+        "2. Trường Đại học Sư phạm.",
+        "3. Trường Đại học kỹ thuật Công nghiệp.",
+        "4. Trường Đại học Nông Lâm.",
+        "5. Trường Đại học Y khoa.",
+        "6. Các trung tâm nghiên cứu khoa học (do Giám đốc Đại học Thái Nguyên đề nghị, Bộ trưởng Bộ giáo dục và Đào tạo quyết định thành lập).",
+        "B. Các đơn vị phục vụ cho đào tạo và nghiên cứu khoa học:",
+        "1. Thư viện.",
+        "2. Trung tâm máy tính.",
+        "C. Các phòng chức năng giúp việc Giám đốc (do Giám đốc quyết địnhsau khi được sự chấp thuận của Bộ Giáo dục và Đào tạo )."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "- Lãnh đạo Đại học Thái Nguyên gồm:",
+      "noi_dung": [
+        "Giám đốc, các Phó Giám đốc do Bộ trưởng Bộ giáo dục và Đào tạo bổ nhiệm. Hiệu trưởng các trường Đại học, Giám đốc các trung tâm nghiên cứu thuộc Đại học Thái nguyên do Giám đốc Đại học Thái nguyên đề nghị, Bộ trưởng Bộ Giáo dục và Đào tạo bổ nhiệm. Đại học Thái Nguyên có Hội đồng khoa học và Đào tạo làm chức năng tư vấn cho giám đốc. Bộ trưởng Bộ Giáo dục và Đào tạo quyết định công nhận Chủ tịch và các thành viên của Hội đồng này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "noi_dung": [
+        "- Bộ trưởng Bộ Giáo dục và Đào tạo chủ trì phối hợp với Chủ nhiệm Uỷ ban kế hoạch Nhà nước, Bộ trưởng các Bộ Xây dựng, Tài chính và Chủ tịch Uỷ ban nhân dân tỉnh Bắc Thái lập luận chứng Kinh tế kỹ thuật cải tạo các cơ sở cũ và xây dựng cơ sở mới cho Đại học Thái nguyên, trình Thủ tướng Chính Phủ phê duyệt."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "noi_dung": [
+        "- Nghị định này có hiệu lực kể từ ngày ban hành. Các quyết định trước đây trái với nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "noi_dung": [
+        "- Bộ trưởng Bộ Giáo dục và Đào tạo, các Bộ trưởng và các Thủ trưởng các cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch Uỷ ban nhân dân tỉnh Bắc Thái chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "(Đã ký)",
+        "Võ Văn Kiệt"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "10359"
+  }
+}

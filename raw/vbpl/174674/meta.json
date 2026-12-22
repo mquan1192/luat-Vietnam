@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "174674",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=174674",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b64ca66bb80a5832b9e99312f5fe82505c33cf84c0d13a7c56f70a6c69d890b6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/01/2025",
+    "Ngày hiệu lực": "25/02/2025",
+    "Người ký": "Phạm Ngọc Thưởng",
+    "Số, ký hiệu": "01/2025/TT-BGDĐT",
+    "Trích yếu": "ban hành Danh mục thiết bị dạy học tối thiểu tiếng dân tộc thiểu số trong các cơ sở giáo dục phổ thông và trung tâm giáo dục thường xuyên. trung tâm giáo dục nghề nghiệp - giáo dục thường xuyên"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/174674/noi-dung.html",
+      "sha256": "b64ca66bb80a5832b9e99312f5fe82505c33cf84c0d13a7c56f70a6c69d890b6",
+      "bytes": 10958,
+      "content_type": "text/html"
+    }
+  ]
+}

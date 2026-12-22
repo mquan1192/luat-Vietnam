@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "132309",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=132309",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0dc0b014121e4ce02fb9776a9f5faaccd7dee6d57e411edb6ca62aa567cf7e41",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/11/2018",
+    "Ngày hiệu lực": "15/01/2019",
+    "Người ký": "Đào Ngọc Dung",
+    "Số, ký hiệu": "21/2018/TT-BLĐTBXH",
+    "Trích yếu": "Quy định tiêu chí xác định chương trình chất lượng cao trình độ trung cấp, trình độ cao đẳng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/132309/noi-dung.html",
+      "sha256": "0dc0b014121e4ce02fb9776a9f5faaccd7dee6d57e411edb6ca62aa567cf7e41",
+      "bytes": 31949,
+      "content_type": "text/html"
+    }
+  ]
+}

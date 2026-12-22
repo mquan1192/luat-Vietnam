@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10980",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10980",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5f8ab118f0226441f6465fcb852e42f89c8b5b5c4aa188e55d4049981d8dd8e8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thương mại",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/12/1992",
+    "Ngày hiệu lực": "04/12/1992",
+    "Người ký": "Lê Hữu Duyên",
+    "Số, ký hiệu": "11-TM/TT",
+    "Trích yếu": "Hướng dẫn thi hành Nghị định 115-HĐBT và 327-HĐBT của Hội đồng Bộ trưởng (nay là Chính phủ) trong lĩnh vực mua bán hàng hoá và kinh doanh dịch vụ trên thị trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10980/noi-dung.html",
+      "sha256": "5f8ab118f0226441f6465fcb852e42f89c8b5b5c4aa188e55d4049981d8dd8e8",
+      "bytes": 16054,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "167391",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=167391",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "cd3616bd930a9ec32a3ae3b9d3da1b5118d40b238aa07b3742cef53af1f01d12",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/12/2021",
+    "Ngày hiệu lực": "01/02/2022",
+    "Người ký": "Nguyễn Văn Hùng",
+    "Số, ký hiệu": "14/2021/TT-BVHTTDL",
+    "Trích yếu": "quy định tiêu chí phân loại, điều kiện thành lập, sáp nhập, hợp nhất, giải thể đơn vị sự nghiệp công lập thuộc lĩnh vực văn hóa, gia đình, thể thao và du lịch"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/167391/noi-dung.html",
+      "sha256": "cd3616bd930a9ec32a3ae3b9d3da1b5118d40b238aa07b3742cef53af1f01d12",
+      "bytes": 35735,
+      "content_type": "text/html"
+    }
+  ]
+}

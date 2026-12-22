@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "167682",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=167682",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d0caf81b418a74f8a3806ccf8539ce68351417d437ef9f36f120e231f1920ddd",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/03/2023",
+    "Ngày hiệu lực": "25/04/2023",
+    "Người ký": "Nguyễn Hòa Bình",
+    "Số, ký hiệu": "Số: 01/2023/TT-TANDTC",
+    "Trích yếu": "quy định chi tiết về điều kiện bổ nhiệm Hòa giải viên của Luật Hòa giải, đối thoại tại Tòa án."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/167682/noi-dung.html",
+      "sha256": "d0caf81b418a74f8a3806ccf8539ce68351417d437ef9f36f120e231f1920ddd",
+      "bytes": 9744,
+      "content_type": "text/html"
+    }
+  ]
+}

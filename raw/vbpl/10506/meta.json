@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10506",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10506",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a4386c77600b5006b0f99cf0a341ead5247eee92779ae287ecb18c9ede86df37",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ, Bộ Quốc phòng, Bộ Tài chính, Bộ Giáo dục và Đào tạo, Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/12/1993",
+    "Ngày hiệu lực": "20/12/1993",
+    "Người ký": "Phạm Tâm Long, Nguyễn Trọng Xuyên, Nguyễn Sinh Hùng, Trần Chí Đáo, Nguyễn Thị Hằng",
+    "Số, ký hiệu": "11/TTLB",
+    "Trích yếu": "Hướng dẫn việc gíáo dục pháp luật, giáo dục công dân, dạy văn hoá, dạy nghề; chế độ sinh hoạt giải trí cho phạm nhân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10506/noi-dung.html",
+      "sha256": "a4386c77600b5006b0f99cf0a341ead5247eee92779ae287ecb18c9ede86df37",
+      "bytes": 17192,
+      "content_type": "text/html"
+    }
+  ]
+}

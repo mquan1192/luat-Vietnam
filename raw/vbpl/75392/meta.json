@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75392",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75392",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "677d8c621e77ca5ec4efebe7ce344ee5d035f668f9d00ed940deae579308daa0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/04/1958",
+    "Ngày hiệu lực": "01/05/1958",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "43-TC/TDT/P2",
+    "Trích yếu": "Về việc thu phí tổn sửa đường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75392/noi-dung.html",
+      "sha256": "677d8c621e77ca5ec4efebe7ce344ee5d035f668f9d00ed940deae579308daa0",
+      "bytes": 17304,
+      "content_type": "text/html"
+    }
+  ]
+}

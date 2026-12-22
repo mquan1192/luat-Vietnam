@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14915",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14915",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "115e73d03fd7ceec8d8252aea98ff041e830669dea4e00d871c5c13b6244aeae",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Thương mại, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/10/2006",
+    "Ngày hiệu lực": "13/12/2006",
+    "Người ký": "Nguyễn Trọng Điều, Trần Văn Tá, Đỗ Như Đính",
+    "Số, ký hiệu": "12/2006/TTLT-BTM-BNV-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ phụ cấp ưu đãi theo nghề đối với công chức quản lý thị trường vµ chế độ phụ cấp trách nhiệm công việc đối với công chức lái tầu, lái xe, lái ca nô trực tiếp phục vụ công tác tại các đội quản lý thị trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14915/noi-dung.html",
+      "sha256": "115e73d03fd7ceec8d8252aea98ff041e830669dea4e00d871c5c13b6244aeae",
+      "bytes": 34070,
+      "content_type": "text/html"
+    }
+  ]
+}

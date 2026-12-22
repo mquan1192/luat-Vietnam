@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "109465",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109465",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "57001109dd914a7c6fb85bc393ad721b5fd5b2f3ed9e561efffbeedd82146042",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/09/2001",
+    "Ngày hiệu lực": "20/09/2001",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "74/2001/TT-BTC",
+    "Trích yếu": "bổ sung, sửa đổi Thông tư số 18/2001/TT-BTC ngày 23/3/2001 của Bộ Tài chính hướng dẫn về việc không thu, hoàn lại khoản thu chênh lệch giá đối với vật tư, nguyên luyện nhập khẩu dùng để sản xuất, gia công hàng xuất khẩu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109465/noi-dung.html",
+      "sha256": "57001109dd914a7c6fb85bc393ad721b5fd5b2f3ed9e561efffbeedd82146042",
+      "bytes": 5144,
+      "content_type": "text/html"
+    }
+  ]
+}

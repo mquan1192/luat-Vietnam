@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12421",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12421",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b11d70fa29d65faf546542b618380aa75179133f40ee1c792ecccdfc96277fee",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/01/2009",
+    "Ngày hiệu lực": "28/02/2009",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "01/2009/TT-BLĐTBXH",
+    "Trích yếu": "Quy định mức điều chỉnh tiền lương, tiền công đã đóng bảo hiểm xã hội đối với người lao động thực hiện chế độ tiền lương do người sử dụng lao động quyết định theo khoản 2 Điều 5 Nghị định số 83/2008/NĐ-CP ngày 31 tháng 7 năm 2008 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12421/noi-dung.html",
+      "sha256": "b11d70fa29d65faf546542b618380aa75179133f40ee1c792ecccdfc96277fee",
+      "bytes": 17014,
+      "content_type": "text/html"
+    }
+  ]
+}

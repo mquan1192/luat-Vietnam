@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17967",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17967",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e24b2e133b69cbb6c80851c000d492b3ab89a87601e0a276177aae6943e2ef5e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/07/2005",
+    "Ngày hiệu lực": "17/08/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "97/2005/NĐ-CP",
+    "Trích yếu": "Về việc thành lập thành phố Rạch Giá thuộc tỉnh Kiên Giang; điều chỉnh địa giới hành chính, thành lập xã thuộc các huyện Gò Quao, An Minh, Châu Thành, Kiên Hải và Giồng Riềng, tỉnh Kiên Giang"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17967/noi-dung.html",
+      "sha256": "e24b2e133b69cbb6c80851c000d492b3ab89a87601e0a276177aae6943e2ef5e",
+      "bytes": 11088,
+      "content_type": "text/html"
+    }
+  ]
+}

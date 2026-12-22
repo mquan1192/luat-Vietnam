@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "130530",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=130530",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "52a6e039cfd295c2fc26e56c0e1e356bf6e180e20115e4d2216d72fef55e6fd1",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/08/2012",
+    "Ngày hiệu lực": "16/08/2012",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "522b/NQ-UBTVQH13",
+    "Trích yếu": "Về trang phục đối với cán bộ, công chức, viên chức ngành Kiểm sát và giấy chứng minh Kiểm sát viên"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/130530/noi-dung.html",
+      "sha256": "52a6e039cfd295c2fc26e56c0e1e356bf6e180e20115e4d2216d72fef55e6fd1",
+      "bytes": 19461,
+      "content_type": "text/html"
+    }
+  ]
+}

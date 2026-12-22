@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "180255",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=180255",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6ee9854e63b34e19ee259cfd33fad9e5ed5f3b514775df87c23d014b5c8b72e1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/11/2023",
+    "Ngày hiệu lực": "01/01/2024",
+    "Người ký": "Đại tướng Tô Lâm",
+    "Số, ký hiệu": "65/2023/TT-BCA",
+    "Trích yếu": "Quy định về trưởng phòng nghiệp vụ của Công an nhân dân có thẩm quyền xử phạt vi phạm hành chính trong lĩnh vực an ninh, trật tự, an toàn xã hội; phòng, chống tệ nạn xã hội; phòng cháy, chữa cháy; cứu nạn, cứu hộ; phòng, chống bạo lực gia đình"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/180255/noi-dung.html",
+      "sha256": "6ee9854e63b34e19ee259cfd33fad9e5ed5f3b514775df87c23d014b5c8b72e1",
+      "bytes": 13068,
+      "content_type": "text/html"
+    }
+  ]
+}

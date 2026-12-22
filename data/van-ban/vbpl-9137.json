@@ -1,0 +1,95 @@
+{
+  "id": "vbpl-9137",
+  "so_ky_hieu": "45-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1996-08-03",
+  "ngay_hieu_luc": "1996-08-03",
+  "trich_yeu": "Về việc bổ sung Điều 10 của Nghị định số 60/CP ngày 5/7/1994 của Chính phủ về quyền sở hữu nhà ở và quyền sử dụng đất ở tại đô thị",
+  "nguoi_ky": "Trần Đức Lương",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9137",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "51f13f9f14c71f10002707e0f69c43c19d72df0c886abc3935ac73ccbd6ecce2",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/9137/noi-dung.html",
+        "sha256": "51f13f9f14c71f10002707e0f69c43c19d72df0c886abc3935ac73ccbd6ecce2",
+        "bytes": 9195,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/45-cp-1996.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 45-CP",
+        "Hà Nội, ngày 03 tháng 8 năm 1996",
+        "NGHỊ ĐỊNH",
+        "Về việc bổ sung điều 10 của Nghị định số 60/CP ngày 5/7/1994 của Chính phủ",
+        "về quyền sở hữu nhà ở và quyền sử dụng đất ở tại đô thị",
+        "____________________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Căn cứ Bộ Luật dân sự ngày 28 tháng 10 năm 1995;",
+        "Căn cứ Luật đất đai ngày 14 tháng 7 năm 1993;",
+        "Theo đề nghị của Bộ trưởng Bộ Tài chính, Bộ trưởng Bộ Xây dựng, Tổng cục trưởng Tổng cục Địa chính,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Khoản 3 Điều 10 của Nghị định số 60/CP ngày 5 tháng 7 năm 1994 của Chính phủ về quyền sở hữu nhà ở và quyền sử dụng đất ở tại đô thị được bổ sung thêm mục đ như sau:",
+        "đ. Về việc thu tiền sử dụng đất khi xét hợp thức hoá để cấp giấy chứng nhận quyền sở hữu nhà ở và quyền sử dụng đất ở tại đô thị:",
+        "Trường hợp đất đã được sử dụng làm đất ở ổn định trước ngày 18 tháng 12 năm 1980 (ngày ban hành Hiến pháp năm 1980), không có đủ giấy tờ hợp lệ, nay xét phù hợp với quy hoạch, không có tranh chấp và được Uỷ ban nhân dân phường chứng nhận thì được xét cấp giấy chứng nhận quyền sở hữu nhà ở, quyền sử dụng đất ở và không phải nộp tiền sử dụng đất.",
+        "Trường hợp đất đã được sử dụng làm đất ở ổn định từ ngày 18 tháng 12 năm 1980 đến ngày 15 tháng 10 năm 1993 (ngày Luật Đất đai có hiệu lực) nhưng không có đủ giấy tờ hợp lệ, nay xét phù hợp với quy hoạch, không có tranh chấp thì được xét cấp giấy chứng nhận quyền sở hữu nhà ở, quyền sử dụng đất ở và phải nộp 20% tiền sử dụng đất.",
+        "Trường hợp sử dụng làm đất ở sau ngày 15 tháng 10 năm 1993, không có đủ giấy tờ hợp lệ, nay xét phù hợp với quy hoạch, không có tranh chấp thì được xét cấp giấy chứng nhận quyền sở hữu nhà ở và quyền sử dụng đất ở và phải nộp 100% tiền sử dụng đất.",
+        "Không truy thu, truy hoàn đối với các trường hợp đã được cấp giấy chứng nhận quyền sở hữu nhà ở và quyền sử dụng đất ở."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị định này có hiệu lực từ ngày ban hành."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "KT. THỦ TƯỚNG CHÍNH PHỦ",
+        "PHÓ THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Trần Đức Lương"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "9137"
+  }
+}

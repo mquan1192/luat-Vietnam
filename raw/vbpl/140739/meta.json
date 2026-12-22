@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "140739",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=140739",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9e9de67dbc1a2f244660e06f292b2784334deb814a2ace8b752dee12f5e68f10",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/10/2019",
+    "Ngày hiệu lực": "10/12/2019",
+    "Người ký": "Nguyễn Trường Sơn",
+    "Số, ký hiệu": "28/2019/TT-BYT",
+    "Trích yếu": "hướng dẫn việc thông tin, báo cáo hoạt động kiểm dịch y tế biên giới"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/140739/noi-dung.html",
+      "sha256": "9e9de67dbc1a2f244660e06f292b2784334deb814a2ace8b752dee12f5e68f10",
+      "bytes": 21571,
+      "content_type": "text/html"
+    }
+  ]
+}

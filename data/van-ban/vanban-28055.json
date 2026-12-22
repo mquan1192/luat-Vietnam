@@ -406,5 +406,19 @@
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp",
     "Giáo dục, khoa học, thông tin"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "102/2008/NĐ-CP",
+      "id": "vbpl-12676"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2008-10-16",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "14049"
+  }
 }

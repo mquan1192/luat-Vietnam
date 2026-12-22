@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7954",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7954",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f124217014798677bb2f9ec3a53bc0cb7542e1044493d06e1e3369d7b0c4a9eb",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/02/1998",
+    "Ngày hiệu lực": "20/02/1998",
+    "Người ký": "Ngô Xuân Lộc",
+    "Số, ký hiệu": "07/1998/CT-TTg",
+    "Trích yếu": "Về việc xây dựng kế hoạch tìm kiếm - cứu nạn từ Trung ương đến các địa phương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7954/noi-dung.html",
+      "sha256": "f124217014798677bb2f9ec3a53bc0cb7542e1044493d06e1e3369d7b0c4a9eb",
+      "bytes": 9377,
+      "content_type": "text/html"
+    }
+  ]
+}

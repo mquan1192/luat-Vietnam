@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "c0d77ed0-62ef-11f1-9a9a-f1c60172dcd6",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c3cbaa7b64ecfb3527dc7cbe43cb5b61678dc32c3ffaae7c8befe6974c3b4ee9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/05/2026",
+    "Ngày hiệu lực": "05/07/2026",
+    "Người ký": "Lâm Thị Phương Thanh",
+    "Số, ký hiệu": "12/2026/TT-BVHTTDL",
+    "Trích yếu": "Quy định chi tiết một số điều của Luật Quảng cáo và Nghị định quy định chi tiết một số điều của Luật Quảng cáo"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/c0d77ed0-62ef-11f1-9a9a-f1c60172dcd6/noi-dung.html",
+      "sha256": "c3cbaa7b64ecfb3527dc7cbe43cb5b61678dc32c3ffaae7c8befe6974c3b4ee9",
+      "bytes": 36990,
+      "content_type": "text/html"
+    }
+  ]
+}

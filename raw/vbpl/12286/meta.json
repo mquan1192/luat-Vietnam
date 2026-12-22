@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12286",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12286",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "eda9fe7bd073323ffedcc1d39a84e93e476ea0b639ab188bdab184189fbadefd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/03/2009",
+    "Ngày hiệu lực": "26/04/2009",
+    "Người ký": "Phạm Sỹ Danh, Đào Xuân Học",
+    "Số, ký hiệu": "48/2009/TTLT/BTC-BNN",
+    "Trích yếu": "Hướng dẫn chế độ quản lý, sử dụng và thanh quyết toán kinh phí sự nghiệp kinh tế duy tu, bảo dưỡng đê điều"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12286/noi-dung.html",
+      "sha256": "eda9fe7bd073323ffedcc1d39a84e93e476ea0b639ab188bdab184189fbadefd",
+      "bytes": 28863,
+      "content_type": "text/html"
+    }
+  ]
+}

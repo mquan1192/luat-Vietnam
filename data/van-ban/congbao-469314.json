@@ -815,5 +815,10 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "00aed7c0-5d63-11f1-8f07-fd66ec1fa693"
+  }
 }

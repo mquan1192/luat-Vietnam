@@ -80,7 +80,8 @@
     },
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "59/2006/NĐ-CP"
+      "so_ky_hieu": "59/2006/NĐ-CP",
+      "id": "vbpl-16019"
     }
   ],
   "bi_tac_dong": [
@@ -89,5 +90,12 @@
       "so_ky_hieu": "173/2024/NĐ-CP",
       "id": "congbao-43637"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2025-02-15",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "12111"
+  }
 }

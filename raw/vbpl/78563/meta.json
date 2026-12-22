@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78563",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78563",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f20e9dd0b67e2dbf1d68bb739ed9a793c05425630599857ac6942179fd0d3b93",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Tổng cục Bưu điện",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/12/1982",
+    "Ngày hiệu lực": "15/12/1982",
+    "Người ký": "Ngô Thiết Thạch, Phạm Niên",
+    "Số, ký hiệu": "34-TC-GTBĐ",
+    "Trích yếu": "Hướng dẫn thi hành chế độ phân phối lợi nhuận đối với hoạt động sản xuất kinh doanh nghiệp vụ bưu điện theo Quyết định số 146-HĐBT ngày 25/8/1982 của Hội đồng Bộ trưởng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78563/noi-dung.html",
+      "sha256": "f20e9dd0b67e2dbf1d68bb739ed9a793c05425630599857ac6942179fd0d3b93",
+      "bytes": 31448,
+      "content_type": "text/html"
+    }
+  ]
+}

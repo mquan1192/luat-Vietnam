@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10784",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10784",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "efd01369d9701cea1a6f47eae135566c92cbafa42a59381a04c03bba1b9f12ca",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/01/1993",
+    "Ngày hiệu lực": "30/01/1993",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "7-CP",
+    "Trích yếu": "Về việc thành lập Cục đường bộ Việt nam trực thuộc Bộ giao thông vận tải"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10784/noi-dung.html",
+      "sha256": "efd01369d9701cea1a6f47eae135566c92cbafa42a59381a04c03bba1b9f12ca",
+      "bytes": 16706,
+      "content_type": "text/html"
+    }
+  ]
+}

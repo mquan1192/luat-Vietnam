@@ -1,0 +1,28 @@
+{
+  "source": "anle",
+  "id": "TAND057546",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND057546",
+  "fetched_at": "2026-12-22T01:11:40.621293511Z",
+  "page_sha256": "1655a0f6f516034214498dc57a9d427a6e00830308ee01d084b8cf37013141c9",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "17/10/2018",
+    "Ngày hiệu lực": "03/12/2018",
+    "Số, ký hiệu": "25/2018/AL",
+    "Trích yếu": "Án lệ số 25/2018/AL về không phải chịu phạt cọc vì lý do khách quan",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "25-2018-AL.docx",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND057546",
+      "path": "raw/anle/TAND057546/25-2018-AL.docx",
+      "sha256": "1655a0f6f516034214498dc57a9d427a6e00830308ee01d084b8cf37013141c9",
+      "bytes": 15118,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    }
+  ]
+}

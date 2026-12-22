@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "28083",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=28083",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ca204169d937f1d4208c899a9c04a8c9e776aa965a1b4a744777e395261bc6dd",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/12/2012",
+    "Ngày hiệu lực": "01/03/2013",
+    "Người ký": "Nguyễn Thiện Nhân",
+    "Số, ký hiệu": "01/2012/NQLT-CP-BCHTWĐTN",
+    "Trích yếu": "Ban hành Quy chế phối hợp công tác của Chính phủ và Ban Chấp hành Trung ương Đoàn Thanh niên Cộng sản Hồ Chí Minh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/28083/noi-dung.html",
+      "sha256": "ca204169d937f1d4208c899a9c04a8c9e776aa965a1b4a744777e395261bc6dd",
+      "bytes": 11245,
+      "content_type": "text/html"
+    }
+  ]
+}

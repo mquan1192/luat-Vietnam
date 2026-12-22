@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10555",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10555",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9c4b0914a07d4921072b27e4a56e0d5e36e3944b4bafa68da911ff36333135ea",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/11/1993",
+    "Ngày hiệu lực": "15/11/1993",
+    "Người ký": "Phan Văn Dĩnh",
+    "Số, ký hiệu": "88/TC-TCT",
+    "Trích yếu": "Hướng dẫn bổ sung về việc xử lý đối với hàng hoá lưu thông trên thị trường không có đủ hồ sơ chứng minh đã được cơ quan thuế quản lý"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10555/noi-dung.html",
+      "sha256": "9c4b0914a07d4921072b27e4a56e0d5e36e3944b4bafa68da911ff36333135ea",
+      "bytes": 7736,
+      "content_type": "text/html"
+    }
+  ]
+}

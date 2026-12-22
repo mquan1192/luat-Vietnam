@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11928",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11928",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f897db77da01cb5665c1344d5649135803014eaafc0af9227ca40fc7fd373371",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/06/2009",
+    "Ngày hiệu lực": "18/07/2009",
+    "Người ký": "Hồ Nghĩa Dũng",
+    "Số, ký hiệu": "05/2009/TT-BGTVT",
+    "Trích yếu": "Bãi bỏ văn bản quy phạm pháp luật"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11928/noi-dung.html",
+      "sha256": "f897db77da01cb5665c1344d5649135803014eaafc0af9227ca40fc7fd373371",
+      "bytes": 7287,
+      "content_type": "text/html"
+    }
+  ]
+}

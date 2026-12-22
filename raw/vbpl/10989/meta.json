@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10989",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10989",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "931d2dfe9b9bd4a4bbc499e266d399062d6b679b84d64101d5815fa2201efd89",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lâm nghiệp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/04/1992",
+    "Ngày hiệu lực": "25/04/1992",
+    "Người ký": "Phan Xuân Đợt",
+    "Số, ký hiệu": "8-LN/KL",
+    "Trích yếu": "Hướng dẫn kiểm tra khai thác và vận chuyển lâm sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10989/noi-dung.html",
+      "sha256": "931d2dfe9b9bd4a4bbc499e266d399062d6b679b84d64101d5815fa2201efd89",
+      "bytes": 16436,
+      "content_type": "text/html"
+    }
+  ]
+}

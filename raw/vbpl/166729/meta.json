@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "166729",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=166729",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "80ca2b1e7bbedcd1bc9aed3372e28708ab65d231a620607c49f67d0c1e2d7813",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/12/2021",
+    "Ngày hiệu lực": "14/02/2022",
+    "Người ký": "Nguyễn Đức Chi",
+    "Số, ký hiệu": "124/2021/TT-BTC",
+    "Trích yếu": "Hướng dẫn cơ chế tài chính, quản lý, sử dụng kinh phí Chương trình hỗ trợ phát triển kinh tế tập thể, hợp tác xã giai đoạn 2021 - 2025 ban hành kèm theo Quyết định số 1804/QĐ-TTg ngày 13 tháng 11 năm 2020 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/166729/noi-dung.html",
+      "sha256": "80ca2b1e7bbedcd1bc9aed3372e28708ab65d231a620607c49f67d0c1e2d7813",
+      "bytes": 41751,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23212",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23212",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c65c8274614b8bb742c834c04762d88992cb7fef29ab29a64f1d52069f1ea5ca",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/04/2001",
+    "Ngày hiệu lực": "01/01/2001",
+    "Người ký": "Nguyễn Văn Đẳng",
+    "Số, ký hiệu": "47/2001/TT-BNN/CS",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 141/2000/QĐ-TTg, ngày 11/12/2000 và Quyết định số 28/2001/QĐ-TTg, ngày 9/3/2001 của Thủ tướng Chính phủ \"về chính sách đầu tư và hưởng lợi đối với hộ gia đình, cá nhân và các xã tham gia dự án khu vực lâm nghiệp và quản lý rừng phòng hộ đầu nguồn tại các tỉnh Thanh Hoá, Quảng Trị, Phú Yên, Gia Lai theo Hiệp định tín dụng số 1515-VIE (SF)\""
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23212/noi-dung.html",
+      "sha256": "c65c8274614b8bb742c834c04762d88992cb7fef29ab29a64f1d52069f1ea5ca",
+      "bytes": 14122,
+      "content_type": "text/html"
+    }
+  ]
+}

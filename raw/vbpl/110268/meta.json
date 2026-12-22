@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "110268",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110268",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5da9c922f76a9ce5e8547b1c1dbfaeaf64268d56d681cc4c8181a2a18c20dd6b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/04/2004",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "31/ 2004/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định số 118/2003/NĐ-CP ngày 13/10/2003 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực kinh doanh bảo hiểm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110268/noi-dung.html",
+      "sha256": "5da9c922f76a9ce5e8547b1c1dbfaeaf64268d56d681cc4c8181a2a18c20dd6b",
+      "bytes": 61229,
+      "content_type": "text/html"
+    }
+  ]
+}

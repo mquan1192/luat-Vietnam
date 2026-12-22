@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "181918",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=181918",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "412c7f0693e267b3e1cb3043f52ef1bbcf34135d9e19d67fe5c4d23a6431b5a5",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Trung ương Mặt trận Tổ quốc Việt Nam, Chính phủ",
+    "Loại văn bản": "Nghị quyết liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/04/2008",
+    "Ngày hiệu lực": "10/05/2008",
+    "Người ký": "Nguyễn Tấn Dũng, Huỳnh Đảm",
+    "Số, ký hiệu": "09/2008/NQLT-CP UBTWMTTQVN",
+    "Trích yếu": "Về hướng dẫn thi hành các điều 11, điều 14, điều 16, điều 22 và điều 26 của Pháp lệnh thực hiện dân chủ ở xã, phường, thị trấn do Chính phủ - Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/181918/noi-dung.html",
+      "sha256": "412c7f0693e267b3e1cb3043f52ef1bbcf34135d9e19d67fe5c4d23a6431b5a5",
+      "bytes": 8153,
+      "content_type": "text/html"
+    }
+  ]
+}

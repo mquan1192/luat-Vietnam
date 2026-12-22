@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "186885",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=186885",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c86fd13858319e87358d4aa24f9a57fcb1f9baeeea31473cf2f8d6a1b35b26d3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/01/2026",
+    "Ngày hiệu lực": "30/01/2026",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "05/2025/TT-BCT",
+    "Trích yếu": "hướng dẫn thực hiện một số nội dung tại Nghị định số 289/2025/NĐ-CP ngày 06 tháng 11 năm 2025 của Chính phủ hướng dẫn thi hành Nghị quyết số 197/2025/QH15 ngày 17 tháng 5 năm 2025 của Quốc hội về một số cơ chế, chính sách đặc biệt tạo đột phá trong xây dựng và tổ chức thi hành pháp luật thuộc thẩm quyền của Bộ Công Thương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/186885/noi-dung.html",
+      "sha256": "c86fd13858319e87358d4aa24f9a57fcb1f9baeeea31473cf2f8d6a1b35b26d3",
+      "bytes": 37185,
+      "content_type": "text/html"
+    }
+  ]
+}

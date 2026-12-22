@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "147119",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=147119",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2c34236aa7d16a59cc991c844b14698a18756ad3060a1ca232064d41e048463e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/09/2020",
+    "Ngày hiệu lực": "29/03/2021",
+    "Người ký": "Nguyễn Xuân Phúc",
+    "Số, ký hiệu": "33/2021/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết và biện pháp thi hành Nghị quyết số 131/2020/QH14 ngày 16 tháng 11 năm 2020 của Quốc hội về tổ chức chính quyền đô thị tại Thành phố Hồ Chí Minh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/147119/noi-dung.html",
+      "sha256": "2c34236aa7d16a59cc991c844b14698a18756ad3060a1ca232064d41e048463e",
+      "bytes": 105214,
+      "content_type": "text/html"
+    }
+  ]
+}

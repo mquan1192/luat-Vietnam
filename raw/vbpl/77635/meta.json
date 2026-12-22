@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77635",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77635",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fdb2ad4c40320337a8c520187e263864459aa4bd670734a9f2d1537168809d17",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/10/1971",
+    "Ngày hiệu lực": "23/10/1971",
+    "Người ký": "Trịnh Văn Bính, Dương Bạch Liên",
+    "Số, ký hiệu": "36-TT/LB",
+    "Trích yếu": "Hướng dẫn thi hành chỉ thị số 138-TTg ngày 15-8-1970 của Thủ tướng Chính phủ về việc nghiêm cấm dùng xe ô tô vận tải trái phép"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77635/noi-dung.html",
+      "sha256": "fdb2ad4c40320337a8c520187e263864459aa4bd670734a9f2d1537168809d17",
+      "bytes": 20914,
+      "content_type": "text/html"
+    }
+  ]
+}

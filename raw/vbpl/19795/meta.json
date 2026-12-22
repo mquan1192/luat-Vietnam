@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19795",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19795",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "700b11d99e43164dfdbd304f74bb4c234fd9b0b38ba40d7a5266dca325e718c7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/04/2003",
+    "Ngày hiệu lực": "03/04/2003",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "30/2003/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện một số điểm của Nghị định số 28/2003/NÐ-CP ngày 31/3/2003 của Chính phủ quy định việc phát hành Công trái xây dựng tổ quốc năm 2003 - Công trái giáo dục"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19795/noi-dung.html",
+      "sha256": "700b11d99e43164dfdbd304f74bb4c234fd9b0b38ba40d7a5266dca325e718c7",
+      "bytes": 36389,
+      "content_type": "text/html"
+    }
+  ]
+}

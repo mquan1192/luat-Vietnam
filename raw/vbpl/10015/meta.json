@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10015",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10015",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "293ef856e073aac065d511b38abbaa8a2b49c03a2a7696f6934d9db79a425cb6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/06/1994",
+    "Ngày hiệu lực": "08/06/1994",
+    "Người ký": "Nguyễn Đình Lộc",
+    "Số, ký hiệu": "984/PLHS-HC",
+    "Trích yếu": "Về việc triển khai thực hiện nghị quyết 38/CP về cải cách một bước thủ tục hành chính trong việc giải quyết công việc của công dân và tổ chức"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10015/noi-dung.html",
+      "sha256": "293ef856e073aac065d511b38abbaa8a2b49c03a2a7696f6934d9db79a425cb6",
+      "bytes": 13843,
+      "content_type": "text/html"
+    }
+  ]
+}

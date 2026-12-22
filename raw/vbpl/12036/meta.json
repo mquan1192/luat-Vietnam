@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12036",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12036",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "34e551a25532a9c043453c44cb8e17f9cbc119cefaad55641e476501f42c5049",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/05/2009",
+    "Ngày hiệu lực": "04/07/2009",
+    "Người ký": "Phạm Sỹ Danh",
+    "Số, ký hiệu": "101/2009/TT-BTC",
+    "Trích yếu": "Hướng dẫn quản lý, sử dụng và quyết toán kinh phí bảo đảm thực hiện các dự án, chương trình thuộc Đề án “Hỗ trợ thanh niên học nghề và tạo việc làm giai đoạn 2008 – 2015\""
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12036/noi-dung.html",
+      "sha256": "34e551a25532a9c043453c44cb8e17f9cbc119cefaad55641e476501f42c5049",
+      "bytes": 22630,
+      "content_type": "text/html"
+    }
+  ]
+}

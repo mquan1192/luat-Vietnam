@@ -1,0 +1,87 @@
+{
+  "id": "vbpl-10187",
+  "so_ky_hieu": "287-QĐ/CTN",
+  "loai": "Nghị quyết",
+  "co_quan": "Chủ tịch nước",
+  "ngay_ban_hanh": "1994-11-15",
+  "ngay_hieu_luc": "1994-11-15",
+  "trich_yeu": "Phê chuẩn Hiệp định giữa nước CHXHCN Việt Nam và nước Cộng hoà Hung-ga-ri về tránh đánh thuế hai lần và ngăn ngừa việc chốn lậu thuế đối với thuế đánh vào thu nhập",
+  "nguoi_ky": "Lê Đức Anh",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10187",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "de05ece01004f5baaeec1d2b1667e86b5585c5b1dfd576af15a1ee4e661c3f16",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/10187/noi-dung.html",
+        "sha256": "de05ece01004f5baaeec1d2b1667e86b5585c5b1dfd576af15a1ee4e661c3f16",
+        "bytes": 6357,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/287-qd-ctn-1994.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHỦ TỊCH NƯỚC",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 287-QĐ/CTN",
+        "Hà Nội, ngày 15 tháng 11 năm 1994",
+        "QUYẾT ĐỊNH",
+        "PHÊ CHUẨN HIỆP ĐỊNH GIỮA NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM VÀ NƯỚC CỘNG HOÀ HUNG-GA-RI VỀ TRÁNH ĐÁNH THUẾ HAI LẦN VÀ NGĂN NGỪA VIỆC TRỐN LẬU THUẾ ĐỐI VỚI ĐÁNH THUẾ VÀO THU NHẬP",
+        "CHỦ TỊCH NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Căn cứ vào Điều 103 và Điều 106 của Hiến pháp nước Cộng hoà xã hội chủ nghĩa Việt Nam năm 1992;",
+        "Căn cứ vào Pháp lệnh về Ký kết và thực hiện Điều ước quốc tế của nước Cộng hoà xã hội xã hội chủ nghĩa Việt Nam ngày 17 tháng 10 năm 1989;",
+        "Theo đề nghị của Chính phủ tại Công văn số 6208/QHQT ngày 7 tháng 11 năm 1994;",
+        "QUYẾT ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Phê chuẩn Hiệp định giữa nước Cộng hoà xã hội chủ nghĩa Việt Nam và nước Cộng hoà Hung-ga-ri về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với thuế đánh vào thu nhập do Phó Thủ tướng Chính phủ Trần Đức Lương được Chủ tịch nước uỷ quyền ký ngày 26 tháng 8 năm 1994 tại Budapest (Hung-ga-ri)."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Bộ trưởng Bộ Ngoại giao có trách nhiệm làm thủ tục đối ngoại về việc phê chuẩn Hiệp định này và thông báo cho các cơ quan hữu quan ngày bắt đầu có hiệu lực của Hiệp định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Thủ tướng Chính phủ, Chủ nhiệm Văn phòng Chủ tịch nước chịu trách nhiệm thi hành Quyết định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "CHỦ TỊCH NƯỚC",
+        "(Đã ký)",
+        "Lê Đức Anh"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Đối ngoại, hội nhập"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "10187"
+  }
+}

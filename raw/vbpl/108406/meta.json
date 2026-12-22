@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108406",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108406",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "34249ae4e595c986419316bd9c48fbefcdaa90d0244ebae74f2653a06d82d14e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Công Thương",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/10/2008",
+    "Ngày hiệu lực": "03/11/2008",
+    "Người ký": "Lê Dương Quang, Phạm Sỹ Danh",
+    "Số, ký hiệu": "85/2008/TTLT-BTC-BCT",
+    "Trích yếu": "Hướng dẫn chế độ quản lý, sử dụng kinh phí ngân sách nhà nước chi thực hiện Đề án phát triển và ứng dụng công nghệ sinh học trong lĩnh vực công nghiệp chế biến đến năm 2020"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108406/noi-dung.html",
+      "sha256": "34249ae4e595c986419316bd9c48fbefcdaa90d0244ebae74f2653a06d82d14e",
+      "bytes": 27665,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "13123",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13123",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c6f28a332c1ed3a18e855916c1aef83928710620b2b896ef583c010becf82c07",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/11/2007",
+    "Ngày hiệu lực": "03/12/2007",
+    "Người ký": "Nguyễn Công Nghiệp",
+    "Số, ký hiệu": "128/2007/TT-BTC",
+    "Trích yếu": "Hướng dẫn việc sử dụng nguồn vốn để cải tạo, xây dựng mới và bảo trì công sở; xác định giá trị tài sản công sở của các cơ quan hành chính nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/13123/noi-dung.html",
+      "sha256": "c6f28a332c1ed3a18e855916c1aef83928710620b2b896ef583c010becf82c07",
+      "bytes": 45477,
+      "content_type": "text/html"
+    }
+  ]
+}

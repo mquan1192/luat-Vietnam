@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8581",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8581",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8cf8f0dc3b511a0f12d3e48846c4a9188f688af91eb8596f3aab3f27ce5741c4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/04/1997",
+    "Ngày hiệu lực": "13/05/1997",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "40/CP",
+    "Trích yếu": "Về việc di chuyển địa điểm thị trấn huyện lỵ huyện Mường Lay, tỉnh Lai Châu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8581/noi-dung.html",
+      "sha256": "8cf8f0dc3b511a0f12d3e48846c4a9188f688af91eb8596f3aab3f27ce5741c4",
+      "bytes": 8744,
+      "content_type": "text/html"
+    }
+  ]
+}

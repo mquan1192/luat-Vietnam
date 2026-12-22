@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "26001",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=26001",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6a6e9d387a48a8dd641a4715f6fc844b385609c4b80fddbb3f3929d6dbdd637c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thông tin và Truyền thông",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/12/2009",
+    "Ngày hiệu lực": "01/02/2010",
+    "Người ký": "Nguyễn Minh Hồng",
+    "Số, ký hiệu": "37/2009/TT-BTTTT",
+    "Trích yếu": "Quy định về hồ sơ và thủ tục liên quan đến cấp phép, đăng ký, công nhận các tổ chức cung cấp dịch vụ chứng thực chữ ký số"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/26001/noi-dung.html",
+      "sha256": "6a6e9d387a48a8dd641a4715f6fc844b385609c4b80fddbb3f3929d6dbdd637c",
+      "bytes": 53634,
+      "content_type": "text/html"
+    }
+  ]
+}

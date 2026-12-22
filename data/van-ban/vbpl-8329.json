@@ -1,0 +1,99 @@
+{
+  "id": "vbpl-8329",
+  "so_ky_hieu": "98/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1997-09-13",
+  "ngay_hieu_luc": "1997-09-28",
+  "trich_yeu": "Ban hành \"Quy chế hoạt động của báo chí Việt Nam liên quan đến nước ngoài\"",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8329",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "cfac29378624476bbd7a2f0d02368cebcb8a929558e2a0bc86d4a9b98cce2752",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/8329/noi-dung.html",
+        "sha256": "cfac29378624476bbd7a2f0d02368cebcb8a929558e2a0bc86d4a9b98cce2752",
+        "bytes": 5544,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/98-cp-1997.md",
+  "so_dieu": 4,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 98/CP",
+        "Hà Nội, ngày 13 tháng 9 năm 1997",
+        "NGHỊ ĐỊNH",
+        "Ban hành \"Quy chế hoạt động của báo chí Việt Nam liên quan đến nước ngoài\"",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Căn cứ Luật Báo chí ngày 28 tháng 12 năm 1989;",
+        "Để tăng cường quản lý và đảm bảo các điều kiện thuận lợi cho hoạt động của báo chí Việt Nam liên quan đến nước ngoài;",
+        "Theo đề nghị của Bộ trưởng Bộ Văn hoá - Thông tin và Bộ trưởng Bộ ngoại giao,",
+        "NGHỊ ĐỊNH"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Ban hành kèm theo Nghị định này:",
+      "noi_dung": [
+        "\"Quy chế hoạt động của báo chí Việt Nam liên quan đến nước ngoài\"."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "1. Cơ quan báo chí, cơ quan chủ quản báo chí, tổ chức Hội Nhà báo Việt Nam; người đứng đầu cơ quan báo chí, tổ chức Hội Nhà báo Việt Nam; nhà báo Việt Nam; phóng viên, biên tập viên của cơ quan báo chí Việt Nam; người nước ngoài làm việc tại cơ quan báo chí Việt Nam; cơ quan, tổ chức, cá nhân có liên quan đến hoạt động của báo chí Việt Nam liên quan đến nước ngoài có trách nhiệm chấp hành Quy chế này.",
+        "2. Cơ quan, tổ chức, cá nhân có hành vi vi phạm các quy định của Quy chế này thì tuỳ theo mức độ vi phạm, sẽ bị xử lý theo các quy định hiện hành của pháp luật Việt Nam."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Nghị định này có hiệu lực sau 15 ngày kể từ ngày ban hành. Những quy định trước đây trái với Quy chế ban hành kèm theo Nghị định này đều bãi bỏ.",
+        "Bộ trưởng Bộ Văn hoá - Thông tin và Bộ trưởng Bộ Ngoại giao có trách nhiệm ra Thông tư hướng dẫn thi hành Quy chế ban hành kèm theo Nghị định này trước ngày 30 tháng 9 năm 1997."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "KT. THỦ TƯỚNG CHÍNH PHỦ",
+        "PHÓ THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "8329"
+  }
+}

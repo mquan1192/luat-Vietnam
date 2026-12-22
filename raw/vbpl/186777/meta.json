@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "186777",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=186777",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b18bdb0c9a9d6410ff194c72dae5ae9ebd822ac248e2a488758806b364dd609f",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/08/2025",
+    "Ngày hiệu lực": "13/08/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "95/2025/UBTVQH15",
+    "Trích yếu": "quy định Danh mục nhiệm vụ, hoạt động và định mức khoán chi cho từng nhiệm vụ, hoạt động đối với nội dung thẩm tra, thông qua văn bản quy phạm pháp luật của Quốc hội, Ủy ban Thường vụ Quốc hội và thẩm tra, phê chuẩn, quyết định việc gia nhập điều ước quốc tế, tổ chức quốc tế thuộc thẩm quyền của Quốc hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/186777/noi-dung.html",
+      "sha256": "b18bdb0c9a9d6410ff194c72dae5ae9ebd822ac248e2a488758806b364dd609f",
+      "bytes": 254951,
+      "content_type": "text/html"
+    }
+  ]
+}

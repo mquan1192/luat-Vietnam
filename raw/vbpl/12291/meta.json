@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12291",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12291",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "40c14f3edb7734a1f3dd7a4614be1a27be34a933e726bdf6f5413f7fd64b1127",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/03/2009",
+    "Ngày hiệu lực": "01/04/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "26/2009/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết thi hành một số điều của Luật Thuế tiêu thụ đặc biệt"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12291/noi-dung.html",
+      "sha256": "40c14f3edb7734a1f3dd7a4614be1a27be34a933e726bdf6f5413f7fd64b1127",
+      "bytes": 31474,
+      "content_type": "text/html"
+    }
+  ]
+}

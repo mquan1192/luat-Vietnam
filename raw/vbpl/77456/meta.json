@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77456",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77456",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3d61113789e56ef72fd23d6dc315e3af4ea475960767f3572f7538e8ccdc9d96",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nội vụ, Bộ Y tế",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/09/1967",
+    "Ngày hiệu lực": "07/09/1967",
+    "Người ký": "Tô Quang Ðẩu, Đào Thiện Thi, Nguyễn Văn Tín",
+    "Số, ký hiệu": "22-TT/LB",
+    "Trích yếu": "Hướng dẫn thi hành Thông tư số 187-TTg/NC ngày 10-10-1966 của Thủ tướng Chính phủ về chính sách đối với cán bộ xã đến tuổi già yếu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77456/noi-dung.html",
+      "sha256": "3d61113789e56ef72fd23d6dc315e3af4ea475960767f3572f7538e8ccdc9d96",
+      "bytes": 22169,
+      "content_type": "text/html"
+    }
+  ]
+}

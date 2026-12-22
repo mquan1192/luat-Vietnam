@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10910",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10910",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "07f4c1dde81056ee18ae7775810253599020e114c47d64f9a8bf0348b37c0a18",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ, Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/06/1992",
+    "Ngày hiệu lực": "20/06/1992",
+    "Người ký": "Phạm Tâm Long, Trịnh Hồng Dương, Nguyễn Thị Tuyết",
+    "Số, ký hiệu": "02/TTLN",
+    "Trích yếu": "Hướng dẫn việc xử lý một số hành vi xâm phạm đến việc quản lý thị trường ở vùng biên giới Việt Trung"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10910/noi-dung.html",
+      "sha256": "07f4c1dde81056ee18ae7775810253599020e114c47d64f9a8bf0348b37c0a18",
+      "bytes": 14846,
+      "content_type": "text/html"
+    }
+  ]
+}

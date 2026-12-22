@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "134333",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=134333",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ec913191c5e5d76ae4cd0dd8c9e7699cb0cdfb6cb641fdcdb7d7191e8a3d2b19",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/10/2013",
+    "Ngày hiệu lực": "01/12/2013",
+    "Người ký": "Thượng tướng Nguyễn Thành Cung",
+    "Số, ký hiệu": "181/2013/TT-BQP",
+    "Trích yếu": "Quy định tiêu chuẩn thi đua và xếp loại chấp hành án phạt tù tại các trịa giam, trại tạm giam quân sự"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/134333/noi-dung.html",
+      "sha256": "ec913191c5e5d76ae4cd0dd8c9e7699cb0cdfb6cb641fdcdb7d7191e8a3d2b19",
+      "bytes": 64325,
+      "content_type": "text/html"
+    }
+  ]
+}

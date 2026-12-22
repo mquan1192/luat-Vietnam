@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6110",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6110",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8dd9b7eaec7be2a0fbdfcfd4def1e98ed8e07c36628299751545d10bb87f1e54",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/08/2000",
+    "Ngày hiệu lực": "13/09/2000",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "41/2000/NĐ-CP",
+    "Trích yếu": "Về việc chia tách, thành lập xã thuộc các huyện Ngọc Hiển, Đầm Dơi, Thới Bình, tỉnh Cà Mau"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6110/noi-dung.html",
+      "sha256": "8dd9b7eaec7be2a0fbdfcfd4def1e98ed8e07c36628299751545d10bb87f1e54",
+      "bytes": 8585,
+      "content_type": "text/html"
+    }
+  ]
+}

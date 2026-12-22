@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110500",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110500",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "747d21b5ebf784355866847a5964b3d9280dfc08a7deadcdb911d8ffbe5c6af2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/10/2004",
+    "Ngày hiệu lực": "07/11/2004",
+    "Người ký": "Nguyễn Công Nghiệp",
+    "Số, ký hiệu": "96 /2004/TT-BTC",
+    "Trích yếu": "Hướng dẫn quản lý, thanh toán, thu hồi và quyết toán vốn ứng trước dự toán ngân sách năm sau cho các dự án đầu tư xây dựng cơ bản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110500/noi-dung.html",
+      "sha256": "747d21b5ebf784355866847a5964b3d9280dfc08a7deadcdb911d8ffbe5c6af2",
+      "bytes": 21522,
+      "content_type": "text/html"
+    }
+  ]
+}

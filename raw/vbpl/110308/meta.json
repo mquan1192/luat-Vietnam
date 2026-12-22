@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "110308",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110308",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "78a7b4f51b9a22b48c093b7eab827f008ad37453124a136ded9657daf7806814",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương, Bộ Kế hoạch và Đầu tư, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/10/2009",
+    "Người ký": "Cao Viết Sinh, Nguyễn Cẩm Tú, Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "198/2009/TTLT-BTC-BCT-BKH",
+    "Trích yếu": "Thông tư hướng dẫn việc trao đổi, cung cấp thông tin liên quan đến người nộp thuế trong lĩnh vực quản lý nhà nước về thuế, hải quan, đầu tư, thương mại và công nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110308/noi-dung.html",
+      "sha256": "78a7b4f51b9a22b48c093b7eab827f008ad37453124a136ded9657daf7806814",
+      "bytes": 33943,
+      "content_type": "text/html"
+    }
+  ]
+}

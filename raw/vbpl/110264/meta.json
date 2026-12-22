@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "110264",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110264",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "26ca6f87b38249f31ef5f873b720033c0ccd4012a22a8bbc376b69cc4c518c4e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/06/2009",
+    "Người ký": "Đỗ Hữu Hào, Phạm Sĩ Danh",
+    "Số, ký hiệu": "111/2009/TTLT-BTC-BCT",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện tiết kiệm điện trong các cơ quan nhà nước, đơn vị sự nghiệp công lập"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110264/noi-dung.html",
+      "sha256": "26ca6f87b38249f31ef5f873b720033c0ccd4012a22a8bbc376b69cc4c518c4e",
+      "bytes": 26895,
+      "content_type": "text/html"
+    }
+  ]
+}

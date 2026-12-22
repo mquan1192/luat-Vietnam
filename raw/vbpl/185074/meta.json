@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "185074",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=185074",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c156163c68d23ff5668965048e4f737d8a11a7a21fae2a54fb3840297ad0244d",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/12/2025",
+    "Ngày hiệu lực": "12/12/2025",
+    "Người ký": "Đang cập nhật",
+    "Số, ký hiệu": "258/2025/QH15",
+    "Trích yếu": "Về thí điểm một số cơ chế, chính sách đặc thù để thực hiện các dự án lớn, quan trọng trên địa bàn Thủ đô"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/185074/noi-dung.html",
+      "sha256": "c156163c68d23ff5668965048e4f737d8a11a7a21fae2a54fb3840297ad0244d",
+      "bytes": 46142,
+      "content_type": "text/html"
+    }
+  ]
+}

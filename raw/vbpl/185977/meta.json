@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "185977",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=185977",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0d40ede075e56325ec44f23f75c5f169fb31ed9aa5f1733f8be5652cad3af286",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Ngoại giao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/12/2025",
+    "Ngày hiệu lực": "25/01/2025",
+    "Người ký": "Lê Thị Thu Hằng",
+    "Số, ký hiệu": "12/2025/TT-BNG",
+    "Trích yếu": "Bãi bỏ Thông tư liên tịch số 01/2001/BNG-TCBĐ của Bộ Ngoại giao và Tổng cục Bưu điện về phát hình đi quốc tế của phóng viên nước ngoài tại Việt Nam qua mạng lưới viễn thông công cộng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/185977/noi-dung.html",
+      "sha256": "0d40ede075e56325ec44f23f75c5f169fb31ed9aa5f1733f8be5652cad3af286",
+      "bytes": 10079,
+      "content_type": "text/html"
+    }
+  ]
+}

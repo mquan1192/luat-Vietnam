@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "37534",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=37534",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0fdf651955cae0e70dc9334e5400a52d8c3f5e657fa553746f07fe971c7de80d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/10/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "Đinh La Thăng",
+    "Số, ký hiệu": "50/2014/TT-BGTVT",
+    "Trích yếu": "Quy định về quản lý cảng, bến thủy nội địa"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/37534/noi-dung.html",
+      "sha256": "0fdf651955cae0e70dc9334e5400a52d8c3f5e657fa553746f07fe971c7de80d",
+      "bytes": 127448,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "135842",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=135842",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "01fccff03d5bc1d4e4d2cf3282de951a283b531280640d90e5c9f1c77239caf8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/12/2018",
+    "Ngày hiệu lực": "08/02/2019",
+    "Người ký": "Nguyễn Hữu Độ",
+    "Số, ký hiệu": "31/2018/TT-BGDĐT",
+    "Trích yếu": "Quy định thời gian tập sự theo chức danh nghề nghiệp giáo viên, giảng viên trong các cơ sở giáo dục công lập"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/135842/noi-dung.html",
+      "sha256": "01fccff03d5bc1d4e4d2cf3282de951a283b531280640d90e5c9f1c77239caf8",
+      "bytes": 13762,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "vbpl-15418",
+  "so_ky_hieu": "751/2005/NQ-UBTVQH11",
+  "loai": "Nghị quyết",
+  "co_quan": "Uỷ ban Thường vụ Quốc hội",
+  "ngay_ban_hanh": "2005-03-02",
+  "ngay_hieu_luc": "2005-03-02",
+  "trich_yeu": "Về Ngày truyền thống của Văn phòng Quốc hội",
+  "nguoi_ky": "Nguyễn Văn An",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15418",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "6eea4eb03bb417477364cd0b94719b0231a623bda30895a512b72eb6be8277cb",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/15418/noi-dung.html",
+        "sha256": "6eea4eb03bb417477364cd0b94719b0231a623bda30895a512b72eb6be8277cb",
+        "bytes": 7450,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/751-2005-nq-ubtvqh11.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| UỶ BAN THƯỜNG VỤ QUỐC HỘI -------- Số: 751/2005/NQ- UBTVQH11 | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------------------- Hà Nội, ngày 2 tháng 3 năm 2005 |",
+        "NGHỊ QUYẾT",
+        "Về ngày truyền thống của Văn phòng Quốc hội",
+        "_________________________",
+        "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "Căn cứ Luật Tổ chức Quốc hội đã được Quốc hội Khóa X, kỳ họp thứ 10 thông qua ngày 25 tháng 12 năm 2001;",
+        "Để phát huy vai trò, truyền thống của Văn phòng Quốc hội và động viên cán bộ, công chức, viên chức công tác tại Văn phòng Quốc hội;",
+        "Xét đề nghị của Chủ nhiệm Văn phòng Quốc hội,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Hàng năm lấy ngày 02 tháng 3 là \"Ngày truyền thống của Văn phòng Quốc hội\"."
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Việc tổ chức Ngày truyền thống của Văn phòng Quốc hội hàng năm phải thiết thực, tiết kiệm, có hiệu quả, tránh hình thức, bảo đảm các yêu cầu sau đây:",
+        "1. Giáo dục truyền thống của Văn phòng Quốc hội, động viên phong trào thi đua lao động, nâng cao kỷ luật, đạo đức cách mạng của cán bộ, công chức, viên chức trong Văn phòng;",
+        "2. Biểu dương khen thưởng bằng các hình thức thích hợp đối với tập thể, cá nhân có thành tích xuất sắc trong việc xây dựng Văn phòng Quốc hội, gương mẫu trong việc thực hiện chủ trương, đường lối, chính sách của Đảng, pháp luật của Nhà nước."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Nghị quyết này có hiệu lực kể từ ngày ký.",
+      "noi_dung": [
+        "Chủ nhiệm Văn phòng Quốc hội và các cơ quan, tổ chức hữu quan chịu trách nhiệm thi hành Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "CHỦ TỊCH",
+        "(Đã ký)",
+        "Nguyễn Văn An"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "15418"
+  }
+}

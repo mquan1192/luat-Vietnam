@@ -345,7 +345,8 @@
     },
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "71/2003/NĐ-CP"
+      "so_ky_hieu": "71/2003/NĐ-CP",
+      "id": "vbpl-21442"
     }
   ],
   "bi_tac_dong": [
@@ -355,5 +356,11 @@
       "id": "congbao-32070"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2020-11-15",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "113416"
+  }
 }

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110079",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110079",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ed712ffa211600db8919051fed6fe85a1aebc3b50851017a866a4e1b1372c267",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/05/1977",
+    "Ngày hiệu lực": "01/07/1977",
+    "Người ký": "Ðào Thiện Thi",
+    "Số, ký hiệu": "06 TC / TQD",
+    "Trích yếu": "Về chế độ thu tài chính tạm thời áp dụng đối với các xí nghiệp quốc doanh ở các tỉnh và thành phố phía Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110079/noi-dung.html",
+      "sha256": "ed712ffa211600db8919051fed6fe85a1aebc3b50851017a866a4e1b1372c267",
+      "bytes": 28762,
+      "content_type": "text/html"
+    }
+  ]
+}

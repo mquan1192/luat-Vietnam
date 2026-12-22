@@ -1,0 +1,91 @@
+{
+  "id": "vbpl-9066",
+  "so_ky_hieu": "53/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1996-09-18",
+  "ngay_hieu_luc": "1996-09-18",
+  "trich_yeu": "Về giải thể Tổ phái viên của Chính phủ ở các tỉnh Miền Trung, Tây Nguyên và tỉnh, thành phía Nam",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9066",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "950c0b858fefcfe7278a5c7a8d19777e0c5cf69c96cc3294f4974a5ff05e542d",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/9066/noi-dung.html",
+        "sha256": "950c0b858fefcfe7278a5c7a8d19777e0c5cf69c96cc3294f4974a5ff05e542d",
+        "bytes": 7686,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/53-cp-1996.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 53/CP",
+        "Ngày 18 tháng 9 năm 1996",
+        "NGHỊ ĐỊNH",
+        "Về giải thể Tổ phái viên của Chính phủ ở các tỉnh miền Trung, Tây Nguyên và tỉnh, thành phía Nam",
+        "_______________________________________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Căn cứ Quyết định của Bộ Chính trị số 05/QĐ-TW ngày 8 tháng 9 năm 1996 về giải thể hai Tổ Phái viên I và II của Đảng và Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Giải thể các Tổ Phái viên của Chính phủ sau đây:",
+      "noi_dung": [
+        "1. Tổ Phái viên của Chính phủ ở một số tỉnh, thành phía nam đã được thành lập theo Nghị định số 103/CP ngày 28 tháng 12 năm 1993 của Chính phủ.",
+        "2. Tổ Phái viên của Chính phủ ở các tỉnh Miền Trung và Tây Nguyên đã được thành lập theo Nghị định số 49/CP ngày 11 tháng 6 năm 1994 của Chính phủ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Giao Ban Tổ chức - Cán bộ Chính phủ chủ trì phối hợp với Ban Tổ chức Trung ương, Văn phòng Chính phủ và hai Tổ Phái viên triển khai thực hiện Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Nghị định này có hiệu lực từ ngày ký ban hành.",
+      "noi_dung": [
+        "Trưởng Phái viên của Chính phủ, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Võ Văn Kiệt"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "9066"
+  }
+}

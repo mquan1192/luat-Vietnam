@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9099",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9099",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "da678ff684166bfb4ca9d025428c43967125fade15c446f5568e67af4bd5bb17",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/08/1996",
+    "Ngày hiệu lực": "01/09/1996",
+    "Người ký": "Chu Văn Nguyễn",
+    "Số, ký hiệu": "05/TT-NH1",
+    "Trích yếu": "Hướng dẫn phạm vi áp dụng trần lãi suất cho vay trên địa bàn nông thôn và phương pháp tính chênh lệch lãi suất bình quân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9099/noi-dung.html",
+      "sha256": "da678ff684166bfb4ca9d025428c43967125fade15c446f5568e67af4bd5bb17",
+      "bytes": 28414,
+      "content_type": "text/html"
+    }
+  ]
+}

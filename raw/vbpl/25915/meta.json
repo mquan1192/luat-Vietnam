@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25915",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25915",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "df9364feb5e71024a852bb5e31f083e0e04c041cec9d1843336e5443c4b30b59",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/11/2009",
+    "Ngày hiệu lực": "15/01/2010",
+    "Người ký": "Nguyễn Thái Lai",
+    "Số, ký hiệu": "26/2009/TT-BTNMT",
+    "Trích yếu": "Quy định về Định mức kinh tế - kỹ thuật điều tra, đánh giá tài nguyên nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25915/noi-dung.html",
+      "sha256": "df9364feb5e71024a852bb5e31f083e0e04c041cec9d1843336e5443c4b30b59",
+      "bytes": 1235159,
+      "content_type": "text/html"
+    }
+  ]
+}

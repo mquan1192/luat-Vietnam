@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21476",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21476",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "270792333a5c32846cf0e78b84e38fe2d586f2e163ba709f70edf3012b51ab76",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/06/2003",
+    "Ngày hiệu lực": "16/07/2003",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "16/2003/CT-TTg",
+    "Trích yếu": "Về việc tăng cường quản lý, chỉ đạo, tổ chức thực hiện Chương trình Phát triển kinh tế - xã hội các xã đặc biệt khó khăn vùng đồng bào dân tộc miền núi, biên giới và vùng sâu, vùng xa (Chương trình 135)"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21476/noi-dung.html",
+      "sha256": "270792333a5c32846cf0e78b84e38fe2d586f2e163ba709f70edf3012b51ab76",
+      "bytes": 10475,
+      "content_type": "text/html"
+    }
+  ]
+}

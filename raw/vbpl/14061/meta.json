@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14061",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14061",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a7d6d06c4232b20ccb7cef511b972b71157d74659c3d7f513bcd3308cefce396",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/05/2007",
+    "Ngày hiệu lực": "06/07/2007",
+    "Người ký": "Đỗ Quang Trung",
+    "Số, ký hiệu": "02/2007/TT-BNV",
+    "Trích yếu": "Hướng dẫn xếp lương khi nâng ngạch, chuyển ngạch, chuyển loại công chức, viên chức"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14061/noi-dung.html",
+      "sha256": "a7d6d06c4232b20ccb7cef511b972b71157d74659c3d7f513bcd3308cefce396",
+      "bytes": 22092,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78133",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78133",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ba61618f1db03da42b788fec5cf2a15f8769b8c691d73a7725ce83b252084adf",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/04/1976",
+    "Ngày hiệu lực": "26/04/1976",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "08 TC/NSĐP",
+    "Trích yếu": "Hướng dẫn việc cấp phát chăn sợi và áo rét sợi cho quân nhân đào ngũ đi lao động bắt buộc và dài ngày ở công trường xây dựng cơ bản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78133/noi-dung.html",
+      "sha256": "ba61618f1db03da42b788fec5cf2a15f8769b8c691d73a7725ce83b252084adf",
+      "bytes": 10151,
+      "content_type": "text/html"
+    }
+  ]
+}

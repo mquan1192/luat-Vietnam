@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110871",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110871",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6b432b5e0e8093058f6d47eb2b228c08e53eb27906d0bca4d761cd21f0dcd94c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Công Thương, Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/05/2011",
+    "Ngày hiệu lực": "28/06/2011",
+    "Người ký": "Đỗ Hoàng Anh Tuấn, Nguyễn Thành Biên, Nguyễn Hồng Trường",
+    "Số, ký hiệu": "62/2011/TTLT/BTC-BCT-BGTVT",
+    "Trích yếu": "Sửa đổi, bổ sung Mục IV của Thông tư liên tịch số 08/2004/TTLT-BTM-BTC-BGTVT ngày 17 tháng 12 năm 2004 hướng dẫn thực hiện dịch vụ trung chuyển container tại các cảng biển Việt Nam của Bộ Thương mại (nay là Bộ Công Thương), Bộ Tài chính, Bộ Giao thông vận tải"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110871/noi-dung.html",
+      "sha256": "6b432b5e0e8093058f6d47eb2b228c08e53eb27906d0bca4d761cd21f0dcd94c",
+      "bytes": 7203,
+      "content_type": "text/html"
+    }
+  ]
+}

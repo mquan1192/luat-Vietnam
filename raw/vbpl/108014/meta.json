@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108014",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108014",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b1512ae19d5a7c5af0748f1e732ec2ed4c4a2c7007ba2c9bc1bd4bad4f1cc45b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/01/2009",
+    "Người ký": "Trần Văn Hiếu",
+    "Số, ký hiệu": "07/2009/TT-BTC",
+    "Trích yếu": "hướng dẫn mẫu biểu thực hiện công khai quản lý, sử dụng tài sản nhà nước và báo cáo số liệu tình hình quản lý, sử dụng tài sản nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108014/noi-dung.html",
+      "sha256": "b1512ae19d5a7c5af0748f1e732ec2ed4c4a2c7007ba2c9bc1bd4bad4f1cc45b",
+      "bytes": 20834,
+      "content_type": "text/html"
+    }
+  ]
+}

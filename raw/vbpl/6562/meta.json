@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6562",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6562",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7b5b9cc8d8ce37955f9c10374675bc94801f0731850579cf9d8800324528a011",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Uỷ ban Thể dục thể thao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/08/1999",
+    "Ngày hiệu lực": "01/08/1999",
+    "Người ký": "Nguyễn Thị Kim Ngân, Lương Quốc Dũng",
+    "Số, ký hiệu": "98/1999/TTLT/BTC-UBTDTT",
+    "Trích yếu": "Hướng dẫn nội dung và mức chi chương trình quốc gia về thể thao"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6562/noi-dung.html",
+      "sha256": "7b5b9cc8d8ce37955f9c10374675bc94801f0731850579cf9d8800324528a011",
+      "bytes": 21401,
+      "content_type": "text/html"
+    }
+  ]
+}

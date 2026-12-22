@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND104202",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND104202",
+  "fetched_at": "2026-12-22T01:11:18.895447746Z",
+  "page_sha256": "ccb7aea5b537e2cac77435e798c4f14a2a68f14776c5cc91243e3535e9b9124e",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Kinh doanh thương mại",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "05/02/2020",
+    "Ngày công bố": "25/02/2020",
+    "Ngày hiệu lực": "15/04/2020",
+    "Số, ký hiệu": "36/2020/AL",
+    "Trích yếu": "Án lệ số 36/2020/AL về hiệu lực của hợp đồng thế chấp quyền sử dụng đất khi giấy chứng nhận quyền sử dụng đất bị thu hồi, hủy bỏ",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "36-2020-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND104202",
+      "path": "raw/anle/TAND104202/36-2020-AL.pdf",
+      "sha256": "ccb7aea5b537e2cac77435e798c4f14a2a68f14776c5cc91243e3535e9b9124e",
+      "bytes": 224882,
+      "content_type": "application/pdf"
+    }
+  ]
+}

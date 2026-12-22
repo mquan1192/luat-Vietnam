@@ -546,6 +546,11 @@
       "id": "congbao-37650"
     },
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "50/2022/NĐ_CP",
+      "id": "vbpl-155221"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "27/2020/NĐ-CP",
       "id": "congbao-30842"
@@ -556,5 +561,11 @@
       "id": "congbao-46402"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2025-10-14",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "36944"
+  }
 }

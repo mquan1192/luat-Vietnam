@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108053",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108053",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "045f1b4e328eb1ba98497e7a0613442d4e1b432cf00dc5ca62a08d6507af0472",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/06/1976",
+    "Ngày hiệu lực": "21/06/1976",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "10 TC/ HCVX",
+    "Trích yếu": "Về việc thanh toán tiền vé đi tàu biển Thống nhất."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108053/noi-dung.html",
+      "sha256": "045f1b4e328eb1ba98497e7a0613442d4e1b432cf00dc5ca62a08d6507af0472",
+      "bytes": 6364,
+      "content_type": "text/html"
+    }
+  ]
+}

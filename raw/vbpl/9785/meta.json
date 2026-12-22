@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9785",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9785",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "67f16d9bda76d57c764e201882adca8906406a12ce57ccd91cedcbd62890c807",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ, Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/01/1995",
+    "Ngày hiệu lực": "07/01/1995",
+    "Người ký": "Đang cập nhật",
+    "Số, ký hiệu": "02/TTLN",
+    "Trích yếu": "Hướng dẫn áp dụng Điều 186, Điều 188 Bộ luật hình sự"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9785/noi-dung.html",
+      "sha256": "67f16d9bda76d57c764e201882adca8906406a12ce57ccd91cedcbd62890c807",
+      "bytes": 18126,
+      "content_type": "text/html"
+    }
+  ]
+}

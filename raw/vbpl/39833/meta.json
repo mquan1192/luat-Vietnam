@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "39833",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=39833",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "abb005ec54d3484f52eb3d63a070c51878081e98adc61d596018c27bdae38315",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/11/2007",
+    "Ngày hiệu lực": "20/12/2007",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "135/2007/TT-BTC",
+    "Trích yếu": "Hướng dẫn một số điểm về tổ chức thực hiện dự toán ngân sách nhà nước năm 2008"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/39833/noi-dung.html",
+      "sha256": "abb005ec54d3484f52eb3d63a070c51878081e98adc61d596018c27bdae38315",
+      "bytes": 105978,
+      "content_type": "text/html"
+    }
+  ]
+}

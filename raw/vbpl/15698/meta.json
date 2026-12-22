@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15698",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15698",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7c5fa2e7c54fa07cc7df8863dd64ead40019046c40982864e337b9d9c953d053",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/02/2005",
+    "Ngày hiệu lực": "05/03/2005",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "02/2005/CT-TTg",
+    "Trích yếu": "Về một số biện pháp đẩy nhanh tiến độ, bảo đảm hoàn thành cơ bản chương trình xây dựng cụm, tuyến dân cư và nhà ở vùng ngập lũ đồng bằng sông Cửu Long trong năm 2005"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15698/noi-dung.html",
+      "sha256": "7c5fa2e7c54fa07cc7df8863dd64ead40019046c40982864e337b9d9c953d053",
+      "bytes": 17679,
+      "content_type": "text/html"
+    }
+  ]
+}

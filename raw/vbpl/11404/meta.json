@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11404",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11404",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a940fd720e538409588760451feaa7bddecc92b24aa8e73ac866eb14d4454618",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/06/1991",
+    "Ngày hiệu lực": "11/06/1991",
+    "Người ký": "Phan Văn Dĩnh",
+    "Số, ký hiệu": "36-TC/TCT",
+    "Trích yếu": "Hướng dẫn thực hiện chính sách thuế đối với hoạt động lao động sản xuất và nghiên cứu khoa học của nhà trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11404/noi-dung.html",
+      "sha256": "a940fd720e538409588760451feaa7bddecc92b24aa8e73ac866eb14d4454618",
+      "bytes": 14184,
+      "content_type": "text/html"
+    }
+  ]
+}

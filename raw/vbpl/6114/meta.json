@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6114",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6114",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e910888fb3c66955890fd6205ca0b0b3bc71a7ab3f9eda04649bde4d27d26564",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/07/2000",
+    "Ngày hiệu lực": "13/07/2000",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "23/2000/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh đưa cây Thảo quả ra ngoài nhóm IIA của Danh mục thực vật rừng, động vật rừng quý, hiếm ban hành kèm theo Nghị định số 18/HĐBT ngày 17/1/1992 của Hội đồng Bộ trưởng (nay là Chính phủ)"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6114/noi-dung.html",
+      "sha256": "e910888fb3c66955890fd6205ca0b0b3bc71a7ab3f9eda04649bde4d27d26564",
+      "bytes": 6404,
+      "content_type": "text/html"
+    }
+  ]
+}

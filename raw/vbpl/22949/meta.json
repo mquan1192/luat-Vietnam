@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22949",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22949",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6037499cdf3671b39b67d5a771fe23adceed86f97defd51b32116498495e976f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/12/2001",
+    "Ngày hiệu lực": "04/12/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "13/2001/NQ-CP",
+    "Trích yếu": "Phiên họp Chính phủ thường kỳ tháng 11 năm 2001"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22949/noi-dung.html",
+      "sha256": "6037499cdf3671b39b67d5a771fe23adceed86f97defd51b32116498495e976f",
+      "bytes": 17492,
+      "content_type": "text/html"
+    }
+  ]
+}

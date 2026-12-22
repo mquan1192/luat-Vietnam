@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "13192",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13192",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c73cec6cced463ce7882b5098103998b573899f88cfbf7320c0ef316aa2e59e2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/10/2007",
+    "Ngày hiệu lực": "05/11/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "51/2007/NQ-CP",
+    "Trích yếu": "Phiên họp Chính phủ thường kỳ tháng 9 năm 2007"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/13192/noi-dung.html",
+      "sha256": "c73cec6cced463ce7882b5098103998b573899f88cfbf7320c0ef316aa2e59e2",
+      "bytes": 29693,
+      "content_type": "text/html"
+    }
+  ]
+}

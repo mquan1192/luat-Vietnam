@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10587",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10587",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "be542167161229992403e05c5a9286fb1365eefb22dd2b2543139910183ef56b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/06/1993",
+    "Ngày hiệu lực": "01/04/1993",
+    "Người ký": "Trần Ðình Hoan, Hồ Tế",
+    "Số, ký hiệu": "13/LB-TT",
+    "Trích yếu": "Thông tư hướng dẫn tạm thời việc điều chỉnh lương hưu và trợ cấp đối với các đối tượng hưởng chính sách xã hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10587/noi-dung.html",
+      "sha256": "be542167161229992403e05c5a9286fb1365eefb22dd2b2543139910183ef56b",
+      "bytes": 84821,
+      "content_type": "text/html"
+    }
+  ]
+}

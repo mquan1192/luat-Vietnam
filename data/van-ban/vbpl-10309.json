@@ -1,0 +1,104 @@
+{
+  "id": "vbpl-10309",
+  "so_ky_hieu": "68-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1994-07-11",
+  "ngay_hieu_luc": "1994-07-11",
+  "trich_yeu": "Về việc thành lập huyện Tân Phước thuộc tỉnh Tiền Giang",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10309",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "c2dc2618b8a3a10e6a2c12315770a5fc66b50e2e9e3be407fa9257e3fb5bf3b0",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/10309/noi-dung.html",
+        "sha256": "c2dc2618b8a3a10e6a2c12315770a5fc66b50e2e9e3be407fa9257e3fb5bf3b0",
+        "bytes": 13549,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/68-cp-1994.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 68-CP | Hà Nội, ngày 11 tháng 7 năm 1994 |",
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 68-CP NGÀY 11-7-1994 VỀ VIỆC THÀNH LẬP HUYỆN TÂN PHƯỚC THUỘC TỈNH TIỀN GIANG",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Theo đề nghị của Chủ tịch Uỷ ban nhân dân tỉnh Tiền Giang và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "-Thành lập huyện Tân Phước thuộc tỉnh Tiền Giang trên cơ sở diện tích tự nhiên 10.634,72 hécta (trong đó có 580 hécta giao lại cho Long An), nhân khẩu 5.698 của huyện Cai Lậy và diện tích tự nhiên 23.486,53 hécta (trong đó có 550,81 hécta giao cho tỉnh Long An), nhân khẩu 36.333 của huyện Châu Thành.",
+        "Huyện Tân Phước có 32.991,44 hécta; nhân khẩu 42.031; Gồm 13 đơn vị hành chính là:",
+        "1- Xã Phú Mỹ có diện tích tự nhiên 1.228,80 hécta; nhân khẩu 8.091.",
+        "Địa giới xã Phú Mỹ: phía Đông giáp tỉnh Long An; phía Tây giáp xã Hưng Thạnh; phía Nam giáp xã Tân Hoà Thành; phía Bắc giáp tỉnh Long An và xã Tân Hoà Đông.",
+        "2- Xã Tân Hoà Thành có diện tích tự nhiên 1.747 hécta; nhân khẩu 8.360.",
+        "Địa giới xã Tân Hoà Thành: phía Đông giáp tỉnh Long An; phía Tây giáp xã Tân Lập 2; phía Nam giáp xã Tân Lý Đông và xã Tân Lập 1; phía Bắc giáp xã Phú Mỹ và xã Hưng Thạnh.",
+        "3- Xã Hưng Thạnh có diện tích tự nhiên 3.124,07 hécta; nhân khẩu 5.340.",
+        "Địa giới xã Hưng Thạnh: phía Đông giáp xã Phú Mỹ; phía Tây giáp xã Mỹ Phước; phía Nam giáp xã Tân Lập 2 và xã Tân Hoà Thành; phía Bắc giáp xã Tân Hoà Đông.",
+        "4- Xã Mỹ Phước có diện tích tự nhiên 3.900,82 hécta; nhân khẩu 2.972.",
+        "Địa giới xã Mỹ Phước: phía Đông giáp xã Hưng Thạnh; phía Tây giáp xã Tân Hoà Tây; phía Nam giáp xã Tân Lập 2, xã Phước Lập và thị trấn Mỹ Phước; phía Bắc giáp xã Thạnh Mỹ và xã Thạnh Tân.",
+        "5- Xã Tân Hoà Đông có diện tích tự nhiên 2.614 hécta; nhân khẩu 1.181.",
+        "Địa giới xã Tân Hoà Đông: phía Đông giáp tỉnh Long An; phía Tây giáp xã Thạnh Mỹ; phía Nam giáp xã Hưng Thạnh và xã Phú Mỹ; phía Bắc giáp tỉnh Long An.",
+        "6- Xã Tân Hoà Tây có diện tích tự nhiên 3.352 hécta; nhân khẩu 2.853.",
+        "Địa giới xã Tân Hoà Tây: phía Đông giáp xã Mỹ Phước; phía Tây giáp xã Phú Cường; phía Nam giáp xã Mỹ Hạnh Đông; phía Bắc giáp xã Thạnh Tân và xã Thạnh Hoà.",
+        "7- Xã Thạnh Mỹ có diện tích tự nhiên 2.805,54 hécta; nhân khẩu 789.",
+        "Địa giới xã Thạnh Mỹ: phía Đông giáp xã Tân Hoà Đông; phía Tây giáp xã Thạnh Tân; phía Nam giáp xã Mỹ Phước; phía Bắc giáp tỉnh Long An.",
+        "8- Xã Thạnh Hoà có diện tích tự nhiên 2.662,27 hécta; nhân khẩu 627.",
+        "Địa giới xã Thạnh Hoà: Phía Đông giáp xã Thạnh Mỹ; phía Tây giáp tỉnh Long An; phía Nam giáp xã Tân Hoà Tây; phía Bắc giáp tỉnh Long An.",
+        "9- Xã Thạnh Tân có diện tích tự nhiên 3.319,8 hécta; nhân khẩu 541.",
+        "Địa giới xã Thạnh Tân: phía Đông giáp xã Thạnh Mỹ; phía Tây giáp xã Thạnh Hoà; phía Nam giáp xã Tân Hoà Tây và xã Mỹ Phước; phía Bắc giáp tỉnh Long An.",
+        "10- Xã Phước Lập có diện tích tự nhiên 3.442,78 hécta; nhân khẩu 5942.",
+        "Địa giới xã Phước Lập: phía Đông giáp xã Tân Lập 1 và xã Tân Lập 2; phía Tây giáp huyện Châu Thành và xã Mỹ Hạnh Đông, xã Tân Phú huyện Cai Lậy; phía Nam giáp xã Long Định; phía Bắc giáp xã Mỹ Phước và thị trấn Mỹ Phước.",
+        "11- Xã Tân Lập 1 có diện tích tự nhiên 2.870,99 hécta; nhân khẩu 1800.",
+        "Địa giới xã Tân Lập 1: phía Đông giáp xã Tân Lý Đông; phía Tây giáp xã Phước Lập; phía Nam giáp xã Long Định, xã Tam Hiệp, xã Thân Cửu Nghĩa; phía Bắc giáp xã Tân Lập 2 và xã Tân Hoà Thành.",
+        "12- Xã Tân Lập 2 có diện tích tự nhiên 1.647,11 hécta; nhân khẩu 1525.",
+        "Địa giới xã Tân Lập 2: phía Đông giáp xã Hưng Thạnh và xã Tân Hoà Thành; phía Tây giáp xã Phước Lập; phía Nam giáp xã Tân Lập 1; phía Bắc giáp xã Mỹ Phước và xã Hưng Thạnh.",
+        "13- Thị trấn Mỹ Phước có diện tích tự nhiên 247,57 hécta; nhân khẩu 2000.",
+        "Địa giới thị trấn Mỹ Phước: phía Đông, phía Tây, phía Nam giáp xã Phước Lập; phía Bắc giáp xã Mỹ Phước.",
+        "- Huyện Cai Lậy còn lại diện tích tự nhiên 40.893,66 hécta; nhân khẩu 314.243; gồm 28 đơn vị hành chính là các xã Ngũ Hiệp, Tam Bình, Tân Phong, Long Trung, Hội Xuân, Hiệp Đức, Long Tiên, Mỹ Long, Phú Quý, Long Khánh, Cẩm Sơn, Phú An, Nhị Quý, Nhị Mỹ, Thanh Hoà, Bình Phú, Phú Nhuận, Tân Bình, Tân Hội, Tân Phú, Mỹ Hạnh Trung, Mỹ Hạnh Đông, Mỹ Phước Tây, Phú Cường, Thạnh Lộc, Mỹ Thành Bắc, Mỹ Thành Nam và thị trấn Cai Lậy.",
+        "Địa giới huyện Cai Lậy: phía Đông giáp huyện Châu Thành; phía Tây giáp huyện Cái Bè; phía Nam giáp tỉnh Bến Tre; phía Bắc giáp tỉnh Long An và huyện Tân Phước.",
+        "- Huyện Châu Thành còn lại diện tích tự nhiên 25.376,03 hécta; nhân khẩu 243.880. Gồm 24 đơn vị hành chính là các xã Phú Phong, Kim Sơn, Song Thuận, Bàn Long, Vĩnh Kim, Bình Trưng, Hữu Đạo, Đông Hoà, Long Hưng, Dưỡng Điềm, Điềm Hy, Nhị Bình, Long Định, Tam Hiệp, Phước Thạnh, Thạnh Phú, Bình Đức, Thân Cửu Nghĩa, Tân Lý Tây, Tân Lý Đông, Tân Hội Đông, Tân Hương, Long An và thị trấn Tân Hiệp.",
+        "Địa giới huyện Châu Thành: phía Đông giáp huyện Chợ Gạo và thành phố Mỹ Tho; phía Tây giáp huyện Cai Lậy; phía Nam giáp tỉnh Bến Tre; phía Bắc giáp huyện Tân Phước."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Nghị định này có hiệu lực từ ngày ký, những quy định trong các văn bản trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "- Chủ tịch Uỷ ban nhân dân tỉnh Tiền Giang và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này.",
+        "Võ Văn Kiệt",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "10309"
+  }
+}

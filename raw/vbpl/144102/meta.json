@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "144102",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=144102",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3e474b9106004e34b30163531eb2df4e9fb1a14f535e65e9b0ff775edfcb535c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/08/2020",
+    "Ngày hiệu lực": "12/10/2020",
+    "Người ký": "Lê Thành Long",
+    "Số, ký hiệu": "05/2020/TT-BTP",
+    "Trích yếu": "Quy định chi tiết một số điều và biện pháp thi hành Nghị định số 08/2020/NĐ-CP ngày 08 tháng 01 năm 2020 của Chính phủ về tổ chức và hoạt động của Thừa phát lại"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/144102/noi-dung.html",
+      "sha256": "3e474b9106004e34b30163531eb2df4e9fb1a14f535e65e9b0ff775edfcb535c",
+      "bytes": 121947,
+      "content_type": "text/html"
+    }
+  ]
+}

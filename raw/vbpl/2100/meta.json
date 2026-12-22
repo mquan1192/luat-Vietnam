@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2100",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2100",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "486c3840950688aa1a7e1f03e54d08ec75ebd7cb428f1b19bfadb214de33ac54",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/06/1989",
+    "Ngày hiệu lực": "30/06/1989",
+    "Người ký": "Lê Quang Đạo",
+    "Số, ký hiệu": "Không số",
+    "Trích yếu": "Về việc phân vạch địa giới hành chính của các tỉnh Nghĩa Bình, Phú Khánh và Bình Trị Thiên"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2100/noi-dung.html",
+      "sha256": "486c3840950688aa1a7e1f03e54d08ec75ebd7cb428f1b19bfadb214de33ac54",
+      "bytes": 7769,
+      "content_type": "text/html"
+    }
+  ]
+}

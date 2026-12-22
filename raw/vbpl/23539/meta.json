@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23539",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23539",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "07ca7b78a03d2d4c1f21e3ccf2fb68095d7f2c82c208b8aeb3ac55f2da6b7374",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Ban Vật Giá Chính Phủ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/03/2001",
+    "Ngày hiệu lực": "05/04/2001",
+    "Người ký": "Trần Văn Tá, Nguyễn Ngọc Vinh",
+    "Số, ký hiệu": "16/2001/TTLT/BTC-BVGCP",
+    "Trích yếu": "Hướng dẫn việc thu, quản lý và sử dụng tiền xử phạt đối với hành vi vi phạm hành chính trong lĩnh vực giá cả"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23539/noi-dung.html",
+      "sha256": "07ca7b78a03d2d4c1f21e3ccf2fb68095d7f2c82c208b8aeb3ac55f2da6b7374",
+      "bytes": 11818,
+      "content_type": "text/html"
+    }
+  ]
+}

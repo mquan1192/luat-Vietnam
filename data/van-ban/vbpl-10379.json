@@ -1,0 +1,80 @@
+{
+  "id": "vbpl-10379",
+  "so_ky_hieu": "24/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1994-03-23",
+  "ngay_hieu_luc": "1994-03-23",
+  "trich_yeu": "Về việc điều chỉnh địa giới huyện, xã và thành lập xã mới thuộc tỉnh Phú Yên",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10379",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "50681e382f438ff2a70cf56f7e4350d62cb0ef587ec313b1762f45a937a68c6f",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/10379/noi-dung.html",
+        "sha256": "50681e382f438ff2a70cf56f7e4350d62cb0ef587ec313b1762f45a937a68c6f",
+        "bytes": 8144,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/24-cp-1994.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 24/CP",
+        "Hà Nội, ngày 23 tháng 3 năm 1994",
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 24/CP NGÀY 23/3/1994 VỀ VIỆC ĐIỀU CHỈNH ĐỊA GIỚI",
+        "HUYỆN, XÃ VÀ THÀNH LẬP MỘT SỐ XÃ MỚI THUỘC TỈNH PHÚ YÊN",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Uỷ ban Nhân dân tỉnh Phú Yên và Ban tổ chức - Cán bộ Chính phủ;",
+        "NGHỊ ĐỊNH"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Nay điều chỉnh địa giới huyện, xã và thành lập xã mới thuộc tỉnh Phú Yên như sau:",
+        "1. Tách 4 buôn: buôn Bưng, buôn Bai, buôn Gao, buôn Học B của xã KRông Pa thuộc huyện Sơn Hoà (bao gồm 774 hécta diện tích tự nhiên với 1. 374 nhân khẩu) để giao cho huyện Sông Hinh quản lý",
+        "- Xã KRông Pa còn lại 1.186 hécta diện tích tự nhiên với 1.797 nhân khẩu.",
+        "- Huyện Sơn Hoà còn lại 93.286 hécta diện tích tự nhiên với 36.072 nhân khẩu.",
+        "- Huyện Sông Hinh có 89.175 hécta diện tích tự nhiên với 22.463 nhân khẩu.",
+        "2. Thành lập xã Ea Lâm thuộc huyện Sông Hinh trên cơ sở 2.850 hécta diện tích tự nhiên của xã EaBá và 774 hécta diện tích tự nhiên với 1.374 nhân khẩu từ huyện Sơn Hoà chuyển sang.",
+        "- Xã Ea Lâm (mới) có 3.624 hécta diện tích tự nhiên với 1.374 nhân khẩu.",
+        "Địa giới xã Ea Lâm ở phía Đông giáp huyện Sơn Hoà; phía Tây giáp tỉnh Gia Lai; phía Nam giáp xã Eabar và xã Ea Bá; phía Bắc giáp huyện Sơn Hoà tỉnh Gia Lai.",
+        "- Xã Ea Bá còn lại 8.310 hécta diện tích tự nhiên với 1.251 nhân khẩu.",
+        "- Huyện Sông Hinh có 10 đơn vị hành chính bao gồm các xã EaBia, EaTrol, Sông Hinh, Sơn Giang, EaBá, EaBar, Đức Bình Đông, Đức Bình Tây, EaLâm và thị trấn Hai Riêng.",
+        "(Ranh giới các đơn vị hành chính mới thể hiện trên bản đồ kèm theo tờ trình của Uỷ ban nhân dân tỉnh)."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Uỷ ban nhân dân tỉnh Phú Yên và Ban tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này.",
+        "Võ Văn Kiệt",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "10379"
+  }
+}

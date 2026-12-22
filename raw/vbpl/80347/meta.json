@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80347",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80347",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f7abb46aabb4545c2da72c72c769a8e84883b683efab4411179cfd6199f5adcc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/01/1990",
+    "Ngày hiệu lực": "01/01/1990",
+    "Người ký": "Ngô Thiết Thạch",
+    "Số, ký hiệu": "06 TC/CTĐN",
+    "Trích yếu": "Hướng dẫn việc thực hiện quyền tự chủ tài chính của các đơn vị kinh doanh, dịch vụ trong ngành du lịch theo Quyết định số 04-CT ngày 03/01/1990 của Chủ tịch Hội đồng Bộ trưởng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80347/noi-dung.html",
+      "sha256": "f7abb46aabb4545c2da72c72c769a8e84883b683efab4411179cfd6199f5adcc",
+      "bytes": 35121,
+      "content_type": "text/html"
+    }
+  ]
+}

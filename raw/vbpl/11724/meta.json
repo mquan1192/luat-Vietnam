@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11724",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11724",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9516fe52d58b098865612e80a92e2714f8d53bfbe0df301b5fad3e2886c6ca9a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/06/2009",
+    "Ngày hiệu lực": "08/08/2009",
+    "Người ký": "Phạm Sỹ Danh",
+    "Số, ký hiệu": "129/2009/TT-BTC",
+    "Trích yếu": "Quy định việc lập dự toán, quản lý và sử dụng kinh phí thực hiện Đề án Đơn giản hoá thủ tục hành chính trên các lĩnh vực quản lý nhà nước giai đoạn 2007-2010"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11724/noi-dung.html",
+      "sha256": "9516fe52d58b098865612e80a92e2714f8d53bfbe0df301b5fad3e2886c6ca9a",
+      "bytes": 30019,
+      "content_type": "text/html"
+    }
+  ]
+}

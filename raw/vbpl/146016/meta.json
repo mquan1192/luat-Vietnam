@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "146016",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=146016",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "54e373803d1b3661bce1b2e71e3a1e422beb4934ed65c5196c31b1abf2aa9fb3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/12/2020",
+    "Ngày hiệu lực": "15/02/2021",
+    "Người ký": "Lê Minh Ngân",
+    "Số, ký hiệu": "19/2020/TT-BTNMT",
+    "Trích yếu": "Ban hành Danh mục chất phân tán được phép sử dụng trong vùng biển Việt Nam và hướng dẫn về quy trình sử dụng chất phân tán trong ứng phó với sự cố tràn dầu trên biển"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/146016/noi-dung.html",
+      "sha256": "54e373803d1b3661bce1b2e71e3a1e422beb4934ed65c5196c31b1abf2aa9fb3",
+      "bytes": 67182,
+      "content_type": "text/html"
+    }
+  ]
+}

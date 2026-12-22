@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10568",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10568",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "db4f449b8ef73accffa8a96e046eacf82f0abb7a1d1782e0ddd285ece8d45cd8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lâm nghiệp",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/05/1993",
+    "Ngày hiệu lực": "24/05/1993",
+    "Người ký": "Nguyễn Quang Hà",
+    "Số, ký hiệu": "08/KHKT",
+    "Trích yếu": "Về công tác giống cây rừng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10568/noi-dung.html",
+      "sha256": "db4f449b8ef73accffa8a96e046eacf82f0abb7a1d1782e0ddd285ece8d45cd8",
+      "bytes": 76135,
+      "content_type": "text/html"
+    }
+  ]
+}

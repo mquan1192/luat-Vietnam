@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24652",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24652",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "825ff4b7e907e09641787a31d1b8148b4aa55b6cd40a48bfd50e8b24a1350617",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/11/2003",
+    "Ngày hiệu lực": "28/11/2003",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "108/2003/TT-BTC",
+    "Trích yếu": "hướng dẫn cơ chế tài chính áp dụng đối với các dự án vệ sinh môi trường sử dụng nguồn vốn Hỗ trợ phát triển chính thức (ODA)"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24652/noi-dung.html",
+      "sha256": "825ff4b7e907e09641787a31d1b8148b4aa55b6cd40a48bfd50e8b24a1350617",
+      "bytes": 13943,
+      "content_type": "text/html"
+    }
+  ]
+}

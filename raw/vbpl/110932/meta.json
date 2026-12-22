@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110932",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110932",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1d7866d9f46ed6d9ab2e0e0c08ebbe3450d5c2b673550242b45fad48dc0a779e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nông nghiệp và Phát triển nông thôn, Bộ Tài nguyên và Môi trường, Bộ Y tế",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/11/2015",
+    "Ngày hiệu lực": "27/12/2015",
+    "Người ký": "Đỗ Hoàng Anh Tuấn, Vũ Văn Tám, Nguyễn Linh Ngọc, Nguyễn Thanh Long",
+    "Số, ký hiệu": "178/2015/TTLT-BTC-BNNPTNT-BTNMT-BYT",
+    "Trích yếu": "Hướng dẫn thực hiện Cơ chế một cửa quốc gia"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110932/noi-dung.html",
+      "sha256": "1d7866d9f46ed6d9ab2e0e0c08ebbe3450d5c2b673550242b45fad48dc0a779e",
+      "bytes": 92105,
+      "content_type": "text/html"
+    }
+  ]
+}

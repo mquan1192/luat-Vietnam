@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6195",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6195",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "182ab663dd16316ea2e41b7053fdfd767053edda012ba407833b09029a7fb8b0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/07/2000",
+    "Ngày hiệu lực": "19/07/2000",
+    "Người ký": "Vũ Văn Ninh",
+    "Số, ký hiệu": "74/2000/TT-BTC",
+    "Trích yếu": "hướng dẫn thi hành quyết định số 39/2000/QÐ-ttg ngày 27/3/2000 của thủ tướng chính phủ quy định tạm thời ưu đãi về thuế đối với hoạt động kinh doanh chứng khoán"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6195/noi-dung.html",
+      "sha256": "182ab663dd16316ea2e41b7053fdfd767053edda012ba407833b09029a7fb8b0",
+      "bytes": 10202,
+      "content_type": "text/html"
+    }
+  ]
+}

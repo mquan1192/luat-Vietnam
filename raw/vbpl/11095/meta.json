@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11095",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11095",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "54330463343192d402cf2fc860a8976fe2959f79f9e5f60b9443cbd36de63a25",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/10/1992",
+    "Ngày hiệu lực": "17/10/1992",
+    "Người ký": "Nguyễn Khánh",
+    "Số, ký hiệu": "12-TTg",
+    "Trích yếu": "Về công tác phòng chống sốt rét ở Tây Nguyên"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11095/noi-dung.html",
+      "sha256": "54330463343192d402cf2fc860a8976fe2959f79f9e5f60b9443cbd36de63a25",
+      "bytes": 9657,
+      "content_type": "text/html"
+    }
+  ]
+}

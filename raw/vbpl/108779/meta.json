@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108779",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108779",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1c43835b861e97fa62846bca27fc6a7ade80822e367a2a717580e954ac4a4418",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/05/1996",
+    "Ngày hiệu lực": "22/05/1996",
+    "Người ký": "Tào Hữu Phùng",
+    "Số, ký hiệu": "26-TC/HCSN",
+    "Trích yếu": "của Bộ Tài chính số 26 TC/HCSN ngày 22 tháng 5 năm 1996 hướng dẫn cấp phát quản lý, quyết toán kinh phí hỗ trợ xây dựng các dự án luật. pháp lệnh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108779/noi-dung.html",
+      "sha256": "1c43835b861e97fa62846bca27fc6a7ade80822e367a2a717580e954ac4a4418",
+      "bytes": 13818,
+      "content_type": "text/html"
+    }
+  ]
+}

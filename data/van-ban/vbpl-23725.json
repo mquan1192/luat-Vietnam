@@ -1,0 +1,108 @@
+{
+  "id": "vbpl-23725",
+  "so_ky_hieu": "823/2009/UBTVQH12",
+  "loai": "Nghị quyết",
+  "co_quan": "Uỷ ban Thường vụ Quốc hội",
+  "ngay_ban_hanh": "2009-10-03",
+  "ngay_hieu_luc": "2009-11-01",
+  "trich_yeu": "Phê chuẩn việc sửa đổi, bổ sung mục III Bảng phụ cấp chức vụ đối với cán bộ lãnh đạo của Nhà nước và đại biểu Quốc hội hoạt động chuyên trách ban hành kèm theo Nghị quyết số 730/2004/NQ-UBTVQH11 ngày 30 tháng 9 năm 2004 của Ủy ban thường vụ quốc hội về việc phê chuẩn bảng lương chức vụ, bảng phụ cấp chức vụ đối với cán bộ lãnh đạo của Nhà nước; bảng lương chuyên môn, nghiệp vụ ngành Tòa án, ngành Kiểm sát",
+  "nguoi_ky": "Nguyễn Phú Trọng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23725",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "f5958ae36c5d0c887631d0097076ccdcaa04351d62334ee86478eb9f7a7caae8",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/23725/noi-dung.html",
+        "sha256": "f5958ae36c5d0c887631d0097076ccdcaa04351d62334ee86478eb9f7a7caae8",
+        "bytes": 7619,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/823-2009-ubtvqh12.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "UỶ BAN THƯỜNG VỤ QUỐC HỘI",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 823/2009/UBTVQH12",
+        "Ngày 3 tháng 10 năm 2009",
+        "NGHỊ QUYẾT",
+        "Phê chuẩn việc sửa đổi, bổ sung mục III Bảng phụ cấp chức vụ đối với cán bộ",
+        "lãnh đạo của Nhà nước và đại biểu Quốc hội hoạt động chuyên trách ban hành",
+        "kèm theo Nghị quyết số 730/2004/NQ-UBTVQH11 ngày 30 tháng 9 năm 2004 của",
+        "Ủy ban thường vụ quốc hội về việc phê chuẩn bảng lương chức vụ, bảng phụ cấp",
+        "chức vụ đối với cán bộ lãnh đạo của Nhà nước; bảng lương",
+        "chuyên môn, nghiệp vụ ngành Tòa án, ngành Kiểm sát",
+        "___________________",
+        "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;",
+        "Căn cứ Luật tổ chức Quốc hội số 30/2001/QH10 đã được sửa đổi, bổ sung một số điều theo Luật số 83/2007/QH11;",
+        "Căn cứ Luật tổ chức Tòa án nhân dân số 33/2002/QH10, Luật tổ chức Viện Kiểm sát nhân dân số 34/2002/QH10;",
+        "Xét đề nghị của Chính phủ,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Phê chuẩn việc bổ sung Bảng phụ cấp chức vụ đối với số chức danh lãnh đạo của thành phố thuộc tỉnh là đô thị loại I vào mục III Bảng phụ cấp chức vụ đối với cán bộ lãnh đạo của Nhà nước và đại biểu Quốc hội hoạt động chuyên trách ban hành kèm theo Nghị quyết số 730/2004/NQ-UBTVQH11 ngày 30 tháng 9 năm 2004 của Ủy ban thường vụ Quốc hội về việc phê chuẩn Bảng lương chức vụ, Bảng phụ cấp chức vụ đối với cán bộ lãnh đạo của Nhà nước; Bảng lương chuyên môn, nghiệp vụ ngành Tòa án, ngành Kiểm sát."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày 01 tháng 11 năm 2009.",
+      "noi_dung": [
+        "Chính phủ hướng dẫn thi hành Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "CHỦ TỊCH",
+        "(Đã ký)",
+        "Nguyễn Phú Trọng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "730/2004/NQ-UBTVQH11",
+      "id": "vbpl-18142"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "25/2026/UBTVQH16",
+      "id": "vanban-220519"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "66/2025/UBTVQH15",
+      "id": "congbao-44121"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "23725"
+  }
+}

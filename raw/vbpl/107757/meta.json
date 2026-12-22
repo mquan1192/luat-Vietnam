@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107757",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107757",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "80ac1b43df6eb1458563d9f0e9f6179ef0d636fa811f5a6f6b29b46f2391b976",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nông nghiệp và Phát triển nông thôn, Ban Tổ chức - Cán bộ Chính phủ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/06/1999",
+    "Ngày hiệu lực": "19/04/1999",
+    "Người ký": "Nguyễn Thị Kim Ngân, Nguyễn Trọng Điều, Phạm Hồng Giang",
+    "Số, ký hiệu": "18/1999/TTLT/BTCCP-BTC-BNN&PTN",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện Quyết định số 93/1999/QÐ-TTg ngày 5/4/1999 của Thủ tướng Chính phủ về chế độ bồi dưỡng đối với kiểm soát viên đê điều tham gia trực tiếp xử lý sự cố khi có báo động lụt bão"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107757/noi-dung.html",
+      "sha256": "80ac1b43df6eb1458563d9f0e9f6179ef0d636fa811f5a6f6b29b46f2391b976",
+      "bytes": 5433,
+      "content_type": "text/html"
+    }
+  ]
+}

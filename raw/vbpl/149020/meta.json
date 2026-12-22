@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "149020",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=149020",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "56935d336eb2ff14a33a352b96fda19742b63e758b7656a3034684b81d547c27",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/08/2016",
+    "Ngày hiệu lực": "26/08/2016",
+    "Người ký": "Nguyễn Hòa Bình",
+    "Số, ký hiệu": "03/2016/NQ-HĐTP",
+    "Trích yếu": "Hướng dẫn thi hành một số quy định của Luật phá sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/149020/noi-dung.html",
+      "sha256": "56935d336eb2ff14a33a352b96fda19742b63e758b7656a3034684b81d547c27",
+      "bytes": 27768,
+      "content_type": "text/html"
+    }
+  ]
+}

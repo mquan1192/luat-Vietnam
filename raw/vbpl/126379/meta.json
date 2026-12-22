@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "126379",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=126379",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "eb8d4a0a14c5ef8f7cb67c59ba90e676b9d25a0dcf76c47c45f3df11a79ffad7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/03/2008",
+    "Ngày hiệu lực": "31/03/2008",
+    "Người ký": "Thượng tướng Nguyễn Huy Hiệu",
+    "Số, ký hiệu": "25/2008/TT-BQP",
+    "Trích yếu": "Hướng dẫn thực hiện một số điều của Nghị định số 148/2006/NĐ-CP ngày 04/12/2006 của Chính phủ về quy hoạch, xây dựng, quản lý và bảo vệ vành đai an toàn các kho đạn dược, vật liệu nổ, nhà máy sản xuất đạn dược, vật liệu nổ do Bộ Quốc phòng quản lý"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/126379/noi-dung.html",
+      "sha256": "eb8d4a0a14c5ef8f7cb67c59ba90e676b9d25a0dcf76c47c45f3df11a79ffad7",
+      "bytes": 44593,
+      "content_type": "text/html"
+    }
+  ]
+}

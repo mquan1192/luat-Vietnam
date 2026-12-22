@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75141",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75141",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bac56334f47d818c276f2571b118d865d89b20cf75aab627ef0575829c9e45a7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nội vụ, Bộ Lao động",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/03/1960",
+    "Ngày hiệu lực": "11/03/1960",
+    "Người ký": "Tô Quang Ðẩu, Nguyễn Văn Tạo, Nguyễn Thanh Sơn",
+    "Số, ký hiệu": "14-TT/LB",
+    "Trích yếu": "Bổ sung Thông tư liên Bộ nội vụ - Tài chính số 43-TT/LB ngày 30/11/1957 về một số chế độ tạm thời đối với cán bộ, công nhân, nhân viên công tác ở miền núi và hải đảo xa xôi"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75141/noi-dung.html",
+      "sha256": "bac56334f47d818c276f2571b118d865d89b20cf75aab627ef0575829c9e45a7",
+      "bytes": 11963,
+      "content_type": "text/html"
+    }
+  ]
+}

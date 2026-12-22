@@ -1,0 +1,98 @@
+{
+  "id": "vbpl-7562",
+  "so_ky_hieu": "55/NQ-UBTVQH10",
+  "loai": "Nghị quyết",
+  "co_quan": "Uỷ ban Thường vụ Quốc hội",
+  "ngay_ban_hanh": "1998-07-30",
+  "ngay_hieu_luc": "1998-09-14",
+  "trich_yeu": "Về việc ban hành Quy chế thực hiện dân chủ trong hoạt động của cơ quan",
+  "nguoi_ky": "Nông Đức Mạnh",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7562",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "e8c1c280b5bb8929fa27862bba35eab292118d1f1f2dba4ab39f6aca73940aea",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/7562/noi-dung.html",
+        "sha256": "e8c1c280b5bb8929fa27862bba35eab292118d1f1f2dba4ab39f6aca73940aea",
+        "bytes": 11000,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/55-nq-ubtvqh10-1998.md",
+  "so_dieu": 4,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| UỶ BAN THƯỜNG VỤ QUỐC HỘI ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 55/NQ-UBTVQH10 | Hà Nội, ngày 30 tháng 8 năm 1998 |",
+        "NGHỊ QUYẾT",
+        "Về việc ban hành Quy chế thực hiện dân chủ trong hoạt động của cơ quan",
+        "UỶ BAN THƯỜNG VỤ QUỐC HỘI",
+        "Để phát huy vai trò làm chủ của cán bộ, công chức trong cơ quan nhà nước, thực hiện phương châm \"dân biết, dân bàn, dân làm, dân kiểm tra\", thể hiện bản chất Nhà nước Cộng hoà xã hội chủ nghĩa Việt Nam là Nhà nước của nhân dân, do nhân dân và vì nhân dân;",
+        "Căn cứ vào Hiến pháp nước Cộng hoà xã hội chủ nghĩa Việt Nam năm 1992;",
+        "Căn cứ vào Điều 56 của Luật ban hành văn bản quy phạm pháp luật;",
+        "Trên cơ sở Tờ trình của Chính phủ số 786/CP-CCHC ngày 13 tháng 07 năm 1998 và ý kiến của Thường trực Uỷ ban Pháp luật của Quốc hội",
+        "QUYẾT ĐỊNH"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "1. Giao Chính phủ ban hành Quy chế thực hiện dân chủ trong hoạt động của cơ quan hành chính nhà nước với những nội dung sau đây:",
+        "a. Quy định phạm vi thực hiện dân chủ trong nội bộ cơ quan gồm:",
+        "Trách nhiệm của Thủ trưởng cơ quan; - Trách nhiệm của cán bộ, công chức;",
+        "Những việc cán bộ, công chức phải được biết;",
+        "Những việc cán bộ, công chức tham gia ý kiến, thủ trưởng cơ quan quyết định;",
+        "Những việc cán bộ, công chức giám sát; kiểm tra;",
+        "b. Quy định phạm vi thực hiện dân chủ trong quan hệ và giải quyết công việc ở ngoài cơ quan hành chính gồm:",
+        "Quan hệ với công dân, cơ quan, tổ chức;",
+        "Quan hệ với cơ quan cấp trên; - Quan hệ với cơ quan cấp dưới.",
+        "2. Thủ trưởng các cơ quan khác của Nhà nước căn cứ vào Nghị quyết này và Quy chế của Chính phủ ban hành quy chế thực hiện dân chủ trong hoạt động của cơ quan mình."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Giao Chánh án Toà án nhân dân tối cao ban hành Quy chế thực hiện dân chủ trong hoạt động hành chính của cơ quan Toà án nhân dân tối cao; Bộ trưởng Bộ Tư pháp phối hợp với Chánh án Toà án nhân dân tối cao, Bộ trưởng Bộ Quốc phòng ban hành Quy chế thực hiện dân chủ trong hoạt động hành chính của Toà án nhân dân địa phương, Toà án quân sự các cấp."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Giao Viện trưởng Viện kiểm sát nhân dân tối cao ban hành Quy chế thực hiện dân chủ trong hoạt động hành chính của Viện kiểm sát nhân dân các cấp; Viện trưởng Viện kiểm sát nhân dân tối cao phối hợp với Bộ trưởng Bộ Quốc phòng ban hành Quy chế thực hiện dân chủ trong hoạt động hành chính của Viện kiểm sát quân sự các cấp."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "Chính phủ, Toà án nhân dân tối cao, Viện kiểm sát nhân dân tối cao trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm tổ chức thực hiện Nghị quyết này.",
+        "Căn cứ vào Nghị quyết này, tổ chức chính trị, tổ chức chính trị - xã hội hướng dẫn các cơ quan thuộc hệ thông tổ chức của mình xây dựng Quy chế thực hiện dân chủ trong hoạt động của cơ quan."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "CHỦ TỊCH QUỐC HỘI",
+        "(Đã ký)",
+        "Nông Đức Mạnh"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "7562"
+  }
+}

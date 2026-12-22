@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17578",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17578",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f34a198a7fa1d55cbb00ad62bff4bef15869112329e86b2178a94a162a046290",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/09/2005",
+    "Ngày hiệu lực": "01/10/2005",
+    "Người ký": "Nguyễn Công Nghiệp",
+    "Số, ký hiệu": "76/2005/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung Thông tư số 79/2004/TT-BTC ngày 10/8/2004 của Bộ Tài chính hướng dẫn thực hiện Quyết định số 78/2004/QĐ-TTg ngày 7/5/2004 của Thủ tướng Chính phủ về việc điều chỉnh, bổ sung một số cơ chế chính sách để đẩy nhanh tiến độ xây dựng cụm, tuyến dân cư và nhà ở tại các tỉnh thường xuyên ngập lũ vùng đồng bằng sông Cửu Long"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17578/noi-dung.html",
+      "sha256": "f34a198a7fa1d55cbb00ad62bff4bef15869112329e86b2178a94a162a046290",
+      "bytes": 6623,
+      "content_type": "text/html"
+    }
+  ]
+}

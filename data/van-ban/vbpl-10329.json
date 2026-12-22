@@ -1,0 +1,68 @@
+{
+  "id": "vbpl-10329",
+  "so_ky_hieu": "42/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1994-05-28",
+  "ngay_hieu_luc": "1994-05-28",
+  "trich_yeu": "Về việc thành lập thị trấn huyện lỵ Ninh Hải thuộc huyện Ninh Hải, tỉnh Ninh Thuận",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10329",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "3324fec9b118c71e2b16a337bc3ec3b0a9572572813a982e19d62aff4a2cdcd2",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/10329/noi-dung.html",
+        "sha256": "3324fec9b118c71e2b16a337bc3ec3b0a9572572813a982e19d62aff4a2cdcd2",
+        "bytes": 4664,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/42-cp-1994.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 42-CP | Hà Nội, ngày 28 tháng 5 năm 1994 |",
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 42-CP NGÀY 28-5-1994 VỀ VIỆC THÀNH LẬP THỊ TRẤN HUYỆN LỴ NINH HẢI THUỘC HUYỆN NINH HẢI, TỈNH NINH THUẬN",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992,",
+        "Theo đề nghị của Uỷ ban nhân dân tỉnh Ninh Thuận và Ban tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Nay thành lập thị trấn Khánh Hải (thị trấn huyện lỵ ) thuộc huyện Ninh Hải, bao gồm các thôn Dư Khánh I, Dư Khánh II, Ninh Chữ và Cà Dú của xã Khánh Hải.",
+        "- Thị trấn Khánh Hải có 896,42 hécta với 11.321 nhân khẩu.",
+        "- Địa giới thị trấn Khánh Hải : Phía đông giáp xã Tri Hải và biển Đông; Phía tây giáp xã Thành Hải và xã Hộ Hải; phía Nam giáp xã Văn Hải; phía Bắc giáp xã Tri Hải và xã Phương Hải."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Uỷ ban nhân dân tỉnh Ninh Thuận và Ban Tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này.",
+        "Võ Văn Kiệt",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "10329"
+  }
+}

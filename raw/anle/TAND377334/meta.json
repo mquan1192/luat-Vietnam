@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND377334",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND377334",
+  "fetched_at": "2026-12-22T01:09:33.688727828Z",
+  "page_sha256": "a776234be9294274ae64de77ffa52a7daf472b3495e4b5c646e88fcbee1c7a31",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "21/05/2026",
+    "Ngày công bố": "29/05/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Số, ký hiệu": "83/2026/AL",
+    "Trích yếu": "Về trách nhiệm bồi thường của doanh nghiệp bảo hiểm khi cơ quan cso thẩm quyền chưa xác định được người gây ra thiệt hại về tài sản",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "83-2026-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND377334",
+      "path": "raw/anle/TAND377334/83-2026-AL.pdf",
+      "sha256": "a776234be9294274ae64de77ffa52a7daf472b3495e4b5c646e88fcbee1c7a31",
+      "bytes": 8335665,
+      "content_type": "application/pdf"
+    }
+  ]
+}

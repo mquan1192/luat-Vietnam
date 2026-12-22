@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "18838",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=18838",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e2034ffe449244008644a141f00c740c1cfe9139f0c0686401825ebd993cf476",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công nghiệp",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/03/2004",
+    "Ngày hiệu lực": "31/03/2004",
+    "Người ký": "Hoàng Trung Hải",
+    "Số, ký hiệu": "09/2004/CT-BCN",
+    "Trích yếu": "Về đẩy mạnh sắp xếp, đổi mới doanh nghiệp nhà nước theo tinh thần Nghị quyết Trung ương 3, Nghị quyết Trung ương 9 (Khoá IX) của Đảng và tổ chức triển khai thực hiện Luật Doanh nghiệp nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/18838/noi-dung.html",
+      "sha256": "e2034ffe449244008644a141f00c740c1cfe9139f0c0686401825ebd993cf476",
+      "bytes": 16488,
+      "content_type": "text/html"
+    }
+  ]
+}

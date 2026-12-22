@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "119733",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=119733",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fefb78b1a227a574a97e1f66a79b88bdc8e09f6d8268bca2df6c836e39e92441",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/10/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "266/2016/UBTVQH14",
+    "Trích yếu": "Ban hành các nguyên tắc, tiêu chí và định mức phân bổ dự toán chi thường xuyên ngân sách nhà nước năm 2017"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/119733/noi-dung.html",
+      "sha256": "fefb78b1a227a574a97e1f66a79b88bdc8e09f6d8268bca2df6c836e39e92441",
+      "bytes": 94613,
+      "content_type": "text/html"
+    }
+  ]
+}

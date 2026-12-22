@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1596",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1596",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3267ed5445d74ca9bbe9ab482ccd5c6dbb7a66bf62166d4e6f1f8819c9209bb7",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Nông nghiệp Trung ương, Bộ Giáo dục",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/04/1976",
+    "Ngày hiệu lực": "16/04/1976",
+    "Người ký": "Hồ Trúc, Lê Duy Trinh",
+    "Số, ký hiệu": "7/CT-LB",
+    "Trích yếu": "Về việc tăng cường chỉ đạo các trường bổ túc văn hoá và phổ cập khoa học kỹ thuật nông nghiệp ở nông thôn hiện nay"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1596/noi-dung.html",
+      "sha256": "3267ed5445d74ca9bbe9ab482ccd5c6dbb7a66bf62166d4e6f1f8819c9209bb7",
+      "bytes": 8866,
+      "content_type": "text/html"
+    }
+  ]
+}

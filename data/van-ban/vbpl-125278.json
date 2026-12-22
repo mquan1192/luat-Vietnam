@@ -1,0 +1,97 @@
+{
+  "id": "vbpl-125278",
+  "so_ky_hieu": "379/2017/UBTVQH14",
+  "loai": "Nghị quyết",
+  "co_quan": "Uỷ ban Thường vụ Quốc hội",
+  "ngay_ban_hanh": "2017-05-04",
+  "ngay_hieu_luc": "2017-05-04",
+  "trich_yeu": "Điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2017",
+  "nguoi_ky": "Nguyễn Thị Kim Ngân",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=125278",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "d82ddd8cc67585fa88d6a16876538946c955abf472ec6a78d6e8cc0faa0288aa",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/125278/noi-dung.html",
+        "sha256": "d82ddd8cc67585fa88d6a16876538946c955abf472ec6a78d6e8cc0faa0288aa",
+        "bytes": 15672,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/379-2017-ubtvqh14.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "UỶ BAN THƯỜNG VỤ QUỐC HỘI",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 379/2017/UBTVQH14",
+        "Hà Nội, ngày 4 tháng 5 năm 2017",
+        "NGHỊ QUYẾT",
+        "Điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2017",
+        "________________",
+        "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;",
+        "Căn cứ Luật Tổ chức Quốc hội số 57/2014/QH13;",
+        "Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 80/2015/QH13;",
+        "Sau khi xem xét Tờ trình của Chính phủ, Tòa án Nhân dân Tối cao, Báo cáo thẩm tra của Ủy ban Pháp luật, Hội đồng Dân tộc và các Ủy ban khác của Quốc hội về việc điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2017 của Quốc hội và ý kiến của các cơ quan hữu quan;",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2017",
+      "noi_dung": [
+        "1. Bổ sung vào Chương trình xây dựng luật, pháp lệnh năm 2017 tại kỳ họp thứ 3 của Quốc hội các dự thảo, dự án sau đây:",
+        "a) Nghị quyết của Quốc hội về việc thi hành Bộ luật Hình sự (cho ý kiến, thông qua tại kỳ họp thứ 3 theo quy trình tại một kỳ họp);",
+        "b) Nghị quyết của Quốc hội về Xử lý nợ xấu của các tổ chức tín dụng (cho ý kiến, thông qua tại kỳ họp thứ 3 theo quy trình tại một kỳ họp);",
+        "c) Luật sửa đổi, bổ sung một số điều của Luật các Tổ chức tín dụng (cho ý kiến tại kỳ họp thứ 3, thông qua tại kỳ họp thứ 4).",
+        "2. Lùi thời gian trình Quốc hội cho ý kiến từ kỳ họp thứ 3 sang cho ý kiến tại kỳ họp thứ 4 các dự án sau đây:",
+        "a) Luật Cạnh tranh (sửa đổi);",
+        "b) Luật Bảo vệ bí mật nhà nước.",
+        "3. Đưa ra khỏi Chương trình xây dựng luật, pháp lệnh năm 2017 các dự án sau đây:",
+        "a) Luật sửa đổi, bổ sung một số điều của Bộ luật Lao động;",
+        "b) Luật Biện pháp khẩn cấp tạm thời trước khi khởi kiện."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Phân công cơ quan trình, cơ quan thẩm tra, cơ quan tham gia thẩm tra các dự thảo, dự án được bổ sung vào kỳ họp thứ 3",
+      "noi_dung": [
+        "Phân công cơ quan trình, cơ quan thẩm tra, cơ quan tham gia thẩm tra các dự thảo, dự án được bổ sung vào Chương trình xây dựng luật, pháp lệnh năm 2017 tại kỳ họp thứ 3 như sau:",
+        "| STT | Tên dự án | Cơ quan trình | Cơ quan chủ trì thẩm tra | Cơ quan tham gia thẩm tra |",
+        "| 1. | Nghị quyết của Quốc hội về việc thi hành Bộ luật Hình sự | Chính phủ | Ủy ban Tư pháp | HĐDT và các Ủy ban của QH |",
+        "| 2. | Nghị quyết của Quốc hội về Xử lý nợ xấu của các tổ chức tín dụng | Chính phủ | Ủy ban Kinh tế | Ủy ban Pháp luật, Ủy ban Tài chính, Ngân sách |",
+        "| 3. | Luật sửa đổi, bổ sung một số điều của Luật các Tổ chức tín dụng | Chính phủ | Ủy ban Kinh tế | Ủy ban Pháp luật, Ủy ban Tài chính, Ngân sách |"
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "CHỦ TỊCH",
+        "(Đã ký)",
+        "Nguyễn Thị Kim Ngân"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "125278"
+  }
+}

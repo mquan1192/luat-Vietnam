@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2473",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2473",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "56ca1a7043ad1d542357b7014678353f9c7bbebaab7806f33101be63594d3fbb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thuỷ sản",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/05/1988",
+    "Ngày hiệu lực": "18/05/1988",
+    "Người ký": "Võ Văn Trác",
+    "Số, ký hiệu": "2/TS-TT",
+    "Trích yếu": "Hướng dẫn thực hiện Chỉ thị số 125-CT ngày 28-04-1988 của Chủ tịch Hội đồng Bộ trưởng về việc xây dựng quy hoạch nuôi trồng thuỷ sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2473/noi-dung.html",
+      "sha256": "56ca1a7043ad1d542357b7014678353f9c7bbebaab7806f33101be63594d3fbb",
+      "bytes": 20775,
+      "content_type": "text/html"
+    }
+  ]
+}

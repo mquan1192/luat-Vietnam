@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "45075",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=45075",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1ba61b95913cc68eef2609c1b6e7f8de80ecdb9c4a8a2f8c7a09ff55a9029533",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/10/2008",
+    "Ngày hiệu lực": "05/11/2008",
+    "Người ký": "Lê Bạch Hồng",
+    "Số, ký hiệu": "25/2008/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn quy trình xác định hộ gia đình cận nghèo theo quy định tại khoản 4 điều 1 quyết định số 117/2008/qđ-ttg ngày 27/8/2008 của thủ tướng chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/45075/noi-dung.html",
+      "sha256": "1ba61b95913cc68eef2609c1b6e7f8de80ecdb9c4a8a2f8c7a09ff55a9029533",
+      "bytes": 12695,
+      "content_type": "text/html"
+    }
+  ]
+}

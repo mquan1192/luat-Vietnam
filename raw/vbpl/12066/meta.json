@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12066",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12066",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "718619734ac904caed257b4871d475dcb49c810565109ecc2ed150ade3b3bfe6",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/05/2009",
+    "Ngày hiệu lực": "01/06/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "21/NQ-CP",
+    "Trích yếu": "Ban hành Chiến lược quốc gia phòng, chống tham nhũng đến năm 2020"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12066/noi-dung.html",
+      "sha256": "718619734ac904caed257b4871d475dcb49c810565109ecc2ed150ade3b3bfe6",
+      "bytes": 7301,
+      "content_type": "text/html"
+    }
+  ]
+}

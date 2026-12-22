@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "67352",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=67352",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f99947167a197893b6c591b65f28441773fd5caca97b678c8a7b6b58523021ab",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/02/2015",
+    "Ngày hiệu lực": "14/04/2015",
+    "Người ký": "Nguyễn Thanh Hòa",
+    "Số, ký hiệu": "08/2015/TT-BLĐTBXH",
+    "Trích yếu": "Ban hành chương trình, giáo trình môn học giáo dục quốc phòng và an ninh dùng cho trình độ trung cấp nghề, trình độ cao đẳng nghề"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/67352/noi-dung.html",
+      "sha256": "f99947167a197893b6c591b65f28441773fd5caca97b678c8a7b6b58523021ab",
+      "bytes": 6879,
+      "content_type": "text/html"
+    }
+  ]
+}

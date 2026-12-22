@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11245",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11245",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3abb37c74781ae5a0dcc09a3d6588c623bcf1bba98078bb41fc1fc3e42d7e4bf",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/08/1991",
+    "Ngày hiệu lực": "14/08/1991",
+    "Người ký": "Nguyễn Văn Đàn",
+    "Số, ký hiệu": "22-BYT/TT",
+    "Trích yếu": "Quy định về tuổi của người lái xe cơ giới đường bộ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11245/noi-dung.html",
+      "sha256": "3abb37c74781ae5a0dcc09a3d6588c623bcf1bba98078bb41fc1fc3e42d7e4bf",
+      "bytes": 5789,
+      "content_type": "text/html"
+    }
+  ]
+}

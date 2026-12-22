@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "ba6c12d0-8424-11f1-a50d-8fec4546f7b0",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3042105345af42d95b63601cabae461df2815d12979aabb9cb962d454f87677c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/05/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "55/2026/TT-BCA",
+    "Trích yếu": "Quy định danh mục các công trình xây dựng trong trại giam, cơ sở giáo dục bắt buộc, trường giáo dưỡng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/ba6c12d0-8424-11f1-a50d-8fec4546f7b0/noi-dung.html",
+      "sha256": "3042105345af42d95b63601cabae461df2815d12979aabb9cb962d454f87677c",
+      "bytes": 72082,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -183,7 +183,8 @@
   "quan_he": [
     {
       "loai": "thay_the",
-      "so_ky_hieu": "95/CP"
+      "so_ky_hieu": "95/CP",
+      "id": "vbpl-10629"
     }
   ],
   "bi_tac_dong": [
@@ -193,5 +194,11 @@
       "id": "vanban-53799"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2008-01-20",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "20651"
+  }
 }

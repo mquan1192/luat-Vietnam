@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "13719",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13719",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "11fec4b9f40c0b254ae9e792af8ebb196b3a5a3857dce94047f53ffca16ad4c4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Bưu chính, Viễn thông",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/04/2007",
+    "Ngày hiệu lực": "18/05/2007",
+    "Người ký": "Đỗ Trung Tá",
+    "Số, ký hiệu": "05/2007/CT-BBCVT",
+    "Trích yếu": "Về việc tăng cường quản lý thiết bị phát sóng vô tuyến điện trên phương tiện nghề cá, bảo đảm an toàn cho thông tin vô tuyến điện trên biển"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/13719/noi-dung.html",
+      "sha256": "11fec4b9f40c0b254ae9e792af8ebb196b3a5a3857dce94047f53ffca16ad4c4",
+      "bytes": 9565,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "vbpl-78584",
+  "so_ky_hieu": "27/2005/CT-BNN",
+  "loai": "Chỉ thị",
+  "co_quan": "Bộ Nông nghiệp",
+  "ngay_ban_hanh": "2005-05-20",
+  "ngay_hieu_luc": "2005-05-20",
+  "trich_yeu": "Về việc tăng cường công tác đảm bảo an toàn hồ chứa trong mùa mưa lũ năm 2005 do Bộ Nông nghiệp và phát triển nông thôn ban hành",
+  "nguoi_ky": "Cao Đức Phát",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78584",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "b23e3655a7aeffca25b07ab02eb66b8002e0d93292892e079d2e9b44187c94c7",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/78584/noi-dung.html",
+        "sha256": "b23e3655a7aeffca25b07ab02eb66b8002e0d93292892e079d2e9b44187c94c7",
+        "bytes": 8166,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/chi-thi/27-2005-ct-bnn.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "BỘ nông nghiệp và",
+        "phát triển nông thôn",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 27/2005/CT-BNN",
+        "Hà Nội, ngày 20 tháng 5 năm 2005",
+        "CHỈ THỊ",
+        "Về việc tăng cường công tác đảm bảo an toàn hồ chứa trong mùa mưa lũ năm 2005 do Bộ Nông nghiệp và phát triển nông thôn ban hành",
+        "_____________________________",
+        "Hiện nay ở Miền Bắc đã bước vào mùa mưa bão. Theo nhận định của Trung tâm dự báo khí tượng thuỷ văn quốc gia: tình hình thời tiết thuỷ văn mùa mưa bão năm 2005 có khả năng xẩy ra bất thường ở nhiều nơi, cần đề phòng bão mạnh, lũ lớn có thể xảy ra ở Bắc Bộ và Trung Bộ.",
+        "Theo báo cáo của các địa phương, hiện nay cả nước có 852 hồ /1.967 hồ cần được sửa chữa, nâng cấp. Để chủ động phòng chống lũ bão và bảo đảm an toàn cho các hồ chứa nước, Bộ Nông nghiệp và PTNT yêu cầu Chủ tịch Uỷ ban nhân dân các tỉnh, thành phố trực thuộc Trung ương tập trung thực hiện một số việc sau:",
+        "l- Kiện toàn Ban chỉ huy phòng chống lụt bão các cấp để có kế hoạch và đủ hiệu lực điều hành công tác phòng chống lũ, bão đạt hiệu quả;",
+        "2- Hoàn thành việc sửa chữa, nâng cấp các công trình đầu mối hồ chứa nước trước ngày 31/5/2005 đối với các tỉnh phía Bắc và các tỉnh Tây Nguyên; trước ngày 31/8/2005 đối với các tỉnh phía Nam. Các hồ chứa nước đang thi công cần sớm thi công đạt đến cao trình vượt lũ; có quy trình tích nước phù hợp cho các hồ đưa vào tích nước vụ đầu;",
+        "3- Tổ chức rà soát, kiểm tra hiện trạng an toàn các hồ chứa, xây dựng phương án chống lũ cho các hồ chứa nước lớn và các hồ có nguy cơ mất an toàn. Chuẩn bị vật tư, nhân lực dự phòng tại công trình đầu mối, thực hiện phương châm bốn tại chỗ để xử lý, ứng cứu công trình kịp thời và có phương án di dời dân cư vùng hạ lưu khi tình huống xấu xảy ra;",
+        "4- Tổ chức thường trực, canh coi, thực hiện nghiêm túc chế độ báo cáo về tình hình liên quan đến an toàn hồ, đập trong mùa mưa lũ;",
+        "5- Sở Nông nghiệp và Phát triển nông thôn tham mưu cho Uỷ ban nhân dân tỉnh, thành phố trong việc chỉ đạo, đôn đốc các đơn vị, cơ quan triển khai công tác bảo đảm an toàn hồ chứa; thường xuyên báo cáo Uỷ ban nhân dân tỉnh, thành phố, Bộ Nông nghiệp và Phát triển nông thôn;",
+        "6- Sử dụng phương tiện thông tin đại chúng để tuyên truyền các thông tin liên quan đến an toàn hồ chứa nước và phương án phòng chống lũ cho các hồ chứa. Cục Thuỷ lợi phối hợp với Trung tâm dự báo khí tượng thuỷ văn quốc gia, các Sở Nông nghiệp và Phát triển nông thôn, các đơn vị liên quan theo dõi diễn biến tình hình thời tiết; phối hợp với Văn phòng Bạn chỉ đạo phòng chống lụt bão Trung ương giúp Bộ chỉ đạo công tác bảo đảm an toàn cho các hồ chứa nước trong mùa mưa lũ năm 2005./.",
+        "BỘ TRƯỞNG BỘ NÔNG NGHIỆP VÀ",
+        "PHÁT TRIỂN NÔNG THÔN",
+        "(Đã ký)",
+        "Cao Đức Phát"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "78584"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8676",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8676",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ce208be3e161cd8b30761a3f789c3bb587933b4b42ec32648914507c449fc69d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Ban Tổ chức - Cán bộ Chính phủ, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/01/1997",
+    "Ngày hiệu lực": "01/01/1997",
+    "Người ký": "Trần Đình Hoan, Đỗ Quang Trung, Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "04/LB-TT",
+    "Trích yếu": "Thực hiện điều chỉnh mức lương và trợ cấp đối với công chức, viên chức hành chính sự nghiệp; người nghỉ hưu, nghỉ mất sức, cán bộ xã, phường và một số đối tượng hưởng chính sách xã hội năm 1997"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8676/noi-dung.html",
+      "sha256": "ce208be3e161cd8b30761a3f789c3bb587933b4b42ec32648914507c449fc69d",
+      "bytes": 54672,
+      "content_type": "text/html"
+    }
+  ]
+}

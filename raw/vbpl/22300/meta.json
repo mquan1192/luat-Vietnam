@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22300",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22300",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "100c7e508c4dbfabf21cfd48ecc6a6c9d8de51614ad9dcc937af3f88c41229a7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/06/2002",
+    "Ngày hiệu lực": "01/01/2002",
+    "Người ký": "Nguyễn Công Nghiệp",
+    "Số, ký hiệu": "56/2002/TT-BTC",
+    "Trích yếu": "Hướng dẫn việc cấp phát, quản lý, sử dụng và thanh quyết toán kinh phí tổng điều tra các cơ sở kinh tế, hành chính, sự nghiệp năm 2002"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22300/noi-dung.html",
+      "sha256": "100c7e508c4dbfabf21cfd48ecc6a6c9d8de51614ad9dcc937af3f88c41229a7",
+      "bytes": 9437,
+      "content_type": "text/html"
+    }
+  ]
+}

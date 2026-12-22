@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8383",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8383",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "19aa71dfef2fb52394c6a9898e126524ec972a0313fd8981676aa9fe2df85eff",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/08/1997",
+    "Ngày hiệu lực": "05/09/1997",
+    "Người ký": "Trần Hồng Quân",
+    "Số, ký hiệu": "12/GD-ĐT",
+    "Trích yếu": "Về việc hướng dẫn hoạt động thanh tra trong bậc trung học phổ thông"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8383/noi-dung.html",
+      "sha256": "19aa71dfef2fb52394c6a9898e126524ec972a0313fd8981676aa9fe2df85eff",
+      "bytes": 44705,
+      "content_type": "text/html"
+    }
+  ]
+}

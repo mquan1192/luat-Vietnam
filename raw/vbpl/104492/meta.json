@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "104492",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=104492",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ca4dd81d2256b49248f8ff6242b8f032aafb744857f7a7a7f1beda4a9c2e343c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/11/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "134/206/NĐ-CP",
+    "Trích yếu": "Quy định chế độ cử tuyển vào các cơ sở giáo dục trình độ đại học, cao đẳng, trung cấp thuộc hệ thống giáo dục quốc dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/104492/noi-dung.html",
+      "sha256": "ca4dd81d2256b49248f8ff6242b8f032aafb744857f7a7a7f1beda4a9c2e343c",
+      "bytes": 51959,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11801",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11801",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0ba964dc520dc5d38fa209cc8a35bef98dae246b1c206ca64ab361146538f94d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/07/2009",
+    "Ngày hiệu lực": "28/08/2009",
+    "Người ký": "Trần Văn Tuấn",
+    "Số, ký hiệu": "07/2009/TT-BNV",
+    "Trích yếu": "Hướng dẫn việc chuyển biên chế và viên chức cấp tỉnh, cấp huyện của Bảo hiểm xã hội nông dân Nghệ An sang Bảo hiểm xã hội Nghệ An thuộc Bảo hiểm xã hội Việt Nam quản lý"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11801/noi-dung.html",
+      "sha256": "0ba964dc520dc5d38fa209cc8a35bef98dae246b1c206ca64ab361146538f94d",
+      "bytes": 16737,
+      "content_type": "text/html"
+    }
+  ]
+}

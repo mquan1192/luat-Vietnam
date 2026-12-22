@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "67318",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=67318",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c180bbe8efa34140c7b7d6f97c89f05ec49c6e6eb96ce7c44d4e29937de80648",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/03/2015",
+    "Ngày hiệu lực": "05/05/2015",
+    "Người ký": "Trương Chí Trung",
+    "Số, ký hiệu": "35/2015/TT-BTC",
+    "Trích yếu": "Quy định việc quản lý và sử dụng kinh phí thực hiện Giải báo chí Quốc gia"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/67318/noi-dung.html",
+      "sha256": "c180bbe8efa34140c7b7d6f97c89f05ec49c6e6eb96ce7c44d4e29937de80648",
+      "bytes": 30810,
+      "content_type": "text/html"
+    }
+  ]
+}

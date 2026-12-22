@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78536",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78536",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "035ab2a7f4a9057f02885c269e4723ebc623cf3b88cdca6edacc7d31e15007f4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/03/1982",
+    "Ngày hiệu lực": "26/03/1982",
+    "Người ký": "Chu Tam Thức",
+    "Số, ký hiệu": "09-TCCB",
+    "Trích yếu": "Hướng dẫn việc xếp lương cho cán bộ chỉ đạo và quản lý ngành thuế CTN ở địa phương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78536/noi-dung.html",
+      "sha256": "035ab2a7f4a9057f02885c269e4723ebc623cf3b88cdca6edacc7d31e15007f4",
+      "bytes": 46822,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108343",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108343",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "36fc5ee3aa727128cd90b6e8667ec92dc77939bcd141b53a3eaf673d527939f3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/07/1993",
+    "Ngày hiệu lực": "27/07/1993",
+    "Người ký": "Phan Văn Dĩnh",
+    "Số, ký hiệu": "63 - TC/TCT",
+    "Trích yếu": "HƯớNG DẫN Xử Lý TIềN PHạT NộP CHậM THUế XUấT, NHậP KHẩU"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108343/noi-dung.html",
+      "sha256": "36fc5ee3aa727128cd90b6e8667ec92dc77939bcd141b53a3eaf673d527939f3",
+      "bytes": 6214,
+      "content_type": "text/html"
+    }
+  ]
+}

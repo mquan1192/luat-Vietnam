@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "71380",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=71380",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "07bddedbe84f639a02684e67e2746d277178b64c5ee38878659b7a00d8aea2f2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/12/2012",
+    "Ngày hiệu lực": "25/01/2013",
+    "Người ký": "Bùi Văn Ga",
+    "Số, ký hiệu": "48/2012/TT-BGDĐT",
+    "Trích yếu": "Ban hành Đề cương chi tiết 11 môn học dự bị đại học"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/71380/noi-dung.html",
+      "sha256": "07bddedbe84f639a02684e67e2746d277178b64c5ee38878659b7a00d8aea2f2",
+      "bytes": 5859,
+      "content_type": "text/html"
+    }
+  ]
+}

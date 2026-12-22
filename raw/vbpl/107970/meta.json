@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107970",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107970",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "75e84294596e9db64da6b036fd1314c0ac07accb9a6fb1a28de8bac9c5f7e7c4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an, Bộ Tài chính, Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/01/2010",
+    "Ngày hiệu lực": "26/02/2010",
+    "Người ký": "Nguyễn Công Nghiệp, Lê Thế Tiệm, Phan Trung Kiên",
+    "Số, ký hiệu": "04/2010 /TTLT-BTC-BCA-BQP",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ lao động và sử dụng kết quả lao động, dạy nghề của phạm nhân trong các trại giam."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107970/noi-dung.html",
+      "sha256": "75e84294596e9db64da6b036fd1314c0ac07accb9a6fb1a28de8bac9c5f7e7c4",
+      "bytes": 58038,
+      "content_type": "text/html"
+    }
+  ]
+}

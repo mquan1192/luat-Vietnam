@@ -587,5 +587,11 @@
     "Giáo dục, khoa học, thông tin",
     "Doanh nghiệp, đầu tư, thương mại"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "het_tu": "2027-03-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "0eca66b0-84a2-11f1-bd3d-d19773eea279"
+  }
 }

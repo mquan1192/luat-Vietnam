@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "18498",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=18498",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3eb056da870c27d6df9e23f01c1c27d0bc819afc6eaf28570b8e0ac0bd52dc0c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/01/2005",
+    "Ngày hiệu lực": "02/02/2005",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "03/2005/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện quy chế công khai tài chính đối với các cấp ngân sách nhà nước và chế độ báo cáo tình hình thực hiện công khai tài chính"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/18498/noi-dung.html",
+      "sha256": "3eb056da870c27d6df9e23f01c1c27d0bc819afc6eaf28570b8e0ac0bd52dc0c",
+      "bytes": 41553,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19230",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19230",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "015e6ddd439491e3973c95aef7e313c49c9189062ca3663955d870a9a442176d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/08/2004",
+    "Ngày hiệu lực": "19/09/2004",
+    "Người ký": "Mai Ái Trực",
+    "Số, ký hiệu": "18/2004/TT-BTNMT",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định số 109/2003/NĐ-CP ngày 23 tháng 9 năm 2003 của Chính phủ về bảo tồn và phát triển bền vững các vùng đất ngập nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19230/noi-dung.html",
+      "sha256": "015e6ddd439491e3973c95aef7e313c49c9189062ca3663955d870a9a442176d",
+      "bytes": 42062,
+      "content_type": "text/html"
+    }
+  ]
+}

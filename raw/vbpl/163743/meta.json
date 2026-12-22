@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "163743",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=163743",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "af8274e8fea18ba0242164f1f1fb2fc64390875f1c1f8d11a7d86ba81132751e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/10/2023",
+    "Ngày hiệu lực": "14/12/2023",
+    "Người ký": "Võ Thành Hưng",
+    "Số, ký hiệu": "66/2023/TT-BTC",
+    "Trích yếu": "Bãi bỏ Thông tư số 219/2009/TT-BTC ngày 19 tháng 11 năm 2009 của Bộ Tài chính Quy định một số định mức chi tiêu áp dụng cho các dự án/chương trình sử dụng nguồn vốn Hỗ trợ phát triển chính thức (ODA) và Thông tư số 192/2011/TT-BTC ngày 26 tháng 12 năm 2011 của Bộ Tài chính sửa đổi bổ sung một số điều của Thông tư số 219/2009/TT-BTC ngày 19 tháng 11 năm 2009"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/163743/noi-dung.html",
+      "sha256": "af8274e8fea18ba0242164f1f1fb2fc64390875f1c1f8d11a7d86ba81132751e",
+      "bytes": 12259,
+      "content_type": "text/html"
+    }
+  ]
+}

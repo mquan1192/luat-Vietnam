@@ -1,0 +1,75 @@
+{
+  "id": "vbpl-23",
+  "so_ky_hieu": "79-TP/NĐ",
+  "loai": "Nghị định",
+  "co_quan": "Bộ Tư pháp",
+  "ngay_ban_hanh": "1946-02-24",
+  "ngay_hieu_luc": "1946-03-11",
+  "trich_yeu": "Về việc quy định quyền hạn, nhiệm vụ của Chánh nhất toà thượng thẩm Thuận Hoá, toà thượng thẩm Sài Gòn",
+  "nguoi_ky": "Vũ Trọng Khánh",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "f0b8efadd3205c8b2845410d41f68cafbcbea273af2fc287d9a7f2d2ac27ee22",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/23/noi-dung.html",
+        "sha256": "f0b8efadd3205c8b2845410d41f68cafbcbea273af2fc287d9a7f2d2ac27ee22",
+        "bytes": 5129,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/79-tp-nd-1946.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| BỘ TƯ PHÁP ****** | VIỆT NAM DÂN CHỦ CỘNG HÒA Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 79-TP/NĐ | Hà Nội, ngày 24 tháng 02 năm 1946 |",
+        "BỘ TRƯỞNG BỘ TƯ PHÁP",
+        "Chiếu theo điều thứ 5 Sắc lệnh ngày 14 tháng 02 năm 1946 tổ chức lại tòa án quân sự,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "– Ủy cho ông Chánh nhất tòa Thượng thẩm Thuận Hóa quyền chỉ định, sau khi thỏa hiệp với ông Chủ tịch Ủy ban hành chính Trung bộ, những thẩm phán chuyên môn ngồi ghế hội thẩm thứ nhì trong các tòa án qưân sự thiết lập tại Trung bộ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "– Ủy cho ông Chánh nhất tòa Thượng thẩm Sài Gòn, quyền chỉ định, sau khi thỏa hiệp với ông Chủ tịch Ủy ban hành chính Nam bộ, những thẩm phán chuyên môn ngồi ghế hội thẩm thứ nhì trong các tòa án quân sự thiết lập tại Nam bộ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "– Ông Đổng lý sự vụ bộ Tư pháp và các ông Chánh nhất Thượng thẩm Thuận hóa và Sài Gòn chiếu nghị định thi hành."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "BỘ TRƯỞNG BỘ TƯ PHÁP",
+        "Vũ Trọng Khánh"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "23"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "155200",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=155200",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e49a770519b214a2a923dc0751c2e918821fed9d662d60e50775690f9d18be2f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/04/2022",
+    "Ngày hiệu lực": "20/05/2022",
+    "Người ký": "Trần Xuân Hà",
+    "Số, ký hiệu": "23/2022/TT-BTC",
+    "Trích yếu": "Hướng dẫn quản lý tài chính nhà nước đối với nguồn viện trợ không hoàn lại của nước ngoài thuộc nguồn thu ngân sách nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/155200/noi-dung.html",
+      "sha256": "e49a770519b214a2a923dc0751c2e918821fed9d662d60e50775690f9d18be2f",
+      "bytes": 178171,
+      "content_type": "text/html"
+    }
+  ]
+}

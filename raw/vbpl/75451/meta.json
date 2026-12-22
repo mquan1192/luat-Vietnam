@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75451",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75451",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f51bd0e486e051f08b218177e9d84c82735b32096ceeecf7929048832360d100",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Thương nghiệp, Ngân hàng quốc gia",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/1959",
+    "Ngày hiệu lực": "01/01/1959",
+    "Người ký": "Nguyễn Thanh Sơn, Đang cập nhật, Tạ Hoàng Cơ",
+    "Số, ký hiệu": "127-TT/LB",
+    "Trích yếu": "Về việc nộp vào kho bạc các khoản tiền lợi nhuận, tiền khấu hao cơ bản cũng như các khoản tiền khác mà các xí nghiệp thương nghiệp quốc doanh phải nộp cho dự toán nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75451/noi-dung.html",
+      "sha256": "f51bd0e486e051f08b218177e9d84c82735b32096ceeecf7929048832360d100",
+      "bytes": 39038,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND014320",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND014320",
+  "fetched_at": "2026-12-22T01:12:05.522579303Z",
+  "page_sha256": "f8e50b35365f454e5e77e00dc09bcb84cafc0b344c990cf189a565338f05f776",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Kinh doanh thương mại",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "14/12/2017",
+    "Ngày công bố": "15/02/2018",
+    "Ngày hiệu lực": "15/02/2018",
+    "Số, ký hiệu": "13/2017/AL",
+    "Trích yếu": "Hiệu lực thanh toán của thư tín dụng (L/C) trong trường hợp hợp đồng mua bán hàng hóa quốc tế là cơ sở của L/C bị huỷ bỏ",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "13-2017-AL.docx",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND014320",
+      "path": "raw/anle/TAND014320/13-2017-AL.docx",
+      "sha256": "f8e50b35365f454e5e77e00dc09bcb84cafc0b344c990cf189a565338f05f776",
+      "bytes": 26806,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    }
+  ]
+}

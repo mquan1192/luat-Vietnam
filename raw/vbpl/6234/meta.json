@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6234",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6234",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "50c711b3ac7563c53475ccf9c12edcf8f8bdbcd3bd183f06afb7ea23f9a01b0a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/05/2000",
+    "Ngày hiệu lực": "23/05/2000",
+    "Người ký": "Cao Đức Phát",
+    "Số, ký hiệu": "50/2000/TT-BNNPTNT/ĐCĐC",
+    "Trích yếu": "Hướng dẫn thực hiện quyết định số 1146/QĐ-TTg ngày 08/12/1999 của Thủ tướng Chính Phủ về hỗ trợ di dân đến định cư tại các xã biên giới của các tỉnh Lào Cai, Lạng Sơn, Cao Bằng, Lai Châu, Hà Giang, Quảng Ninh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6234/noi-dung.html",
+      "sha256": "50c711b3ac7563c53475ccf9c12edcf8f8bdbcd3bd183f06afb7ea23f9a01b0a",
+      "bytes": 9957,
+      "content_type": "text/html"
+    }
+  ]
+}

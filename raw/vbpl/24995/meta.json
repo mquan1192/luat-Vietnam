@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24995",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24995",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "02c8180c34078d9cc6e7b25eef02a19a99b0636fdd5753da2915932b858073a2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/03/2003",
+    "Ngày hiệu lực": "03/05/2003",
+    "Người ký": "Nguyễn Sinh Hùng, Võ Hồng Phúc",
+    "Số, ký hiệu": "02/2003/TTLT-BKH-BTC",
+    "Trích yếu": "Thông tư hướng dẫn lập kế hoạch tài chính đối với các chương trình, dự án sử dụng nguồn vốn hỗ trợ phát triển chính thức (ODA)"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24995/noi-dung.html",
+      "sha256": "02c8180c34078d9cc6e7b25eef02a19a99b0636fdd5753da2915932b858073a2",
+      "bytes": 48576,
+      "content_type": "text/html"
+    }
+  ]
+}

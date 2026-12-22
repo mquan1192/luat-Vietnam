@@ -1,0 +1,28 @@
+{
+  "source": "anle",
+  "id": "TAND057547",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND057547",
+  "fetched_at": "2026-12-22T01:11:38.308403391Z",
+  "page_sha256": "89c01e51fd6f721ab6c16c224c69e438aafa8af0cfd6343e571991157ef7e583",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "17/10/2018",
+    "Ngày hiệu lực": "03/12/2018",
+    "Số, ký hiệu": "26/2018/AL",
+    "Trích yếu": "Án lệ số 26/2018/AL về xác định thời điểm bắt đầu tính thời hiệu và thời hiệu yêu cầu chia di sản thừa kế là bất động sản",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "26-2018-AL.docx",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND057547",
+      "path": "raw/anle/TAND057547/26-2018-AL.docx",
+      "sha256": "89c01e51fd6f721ab6c16c224c69e438aafa8af0cfd6343e571991157ef7e583",
+      "bytes": 17731,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    }
+  ]
+}

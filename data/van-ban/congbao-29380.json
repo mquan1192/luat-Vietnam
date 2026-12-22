@@ -563,7 +563,8 @@
   "quan_he": [
     {
       "loai": "thay_the",
-      "so_ky_hieu": "203/2013/NĐ-CP"
+      "so_ky_hieu": "203/2013/NĐ-CP",
+      "id": "vbpl-32650"
     }
   ],
   "bi_tac_dong": [
@@ -578,5 +579,10 @@
       "id": "congbao-45461"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het_mot_phan",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "137800"
+  }
 }

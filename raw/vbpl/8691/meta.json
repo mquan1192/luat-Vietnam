@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8691",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8691",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "991b6ae8cb3d245aee32559d2bd306b35aa0b29eb7562edfdf0bfde0b63e8379",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/03/1997",
+    "Ngày hiệu lực": "01/03/1997",
+    "Người ký": "Ngô Thế Dân",
+    "Số, ký hiệu": "02/NN-KNKL-TT",
+    "Trích yếu": "Hướng dẫn thi hành Nghị định 07/CP của Chính phủ về quản lý giống cây trồng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8691/noi-dung.html",
+      "sha256": "991b6ae8cb3d245aee32559d2bd306b35aa0b29eb7562edfdf0bfde0b63e8379",
+      "bytes": 25289,
+      "content_type": "text/html"
+    }
+  ]
+}

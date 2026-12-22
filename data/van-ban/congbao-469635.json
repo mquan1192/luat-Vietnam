@@ -5804,5 +5804,10 @@
       "so_ky_hieu": "34/2025/TT-BCA"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "401e82e0-7cf1-11f1-962a-a92b40ea08f1"
+  }
 }

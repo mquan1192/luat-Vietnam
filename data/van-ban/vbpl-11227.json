@@ -1,0 +1,77 @@
+{
+  "id": "vbpl-11227",
+  "so_ky_hieu": "01NQ-UBTVQH9",
+  "loai": "Nghị quyết",
+  "co_quan": "Uỷ ban Thường vụ Quốc hội",
+  "ngay_ban_hanh": "1992-09-26",
+  "ngay_hieu_luc": "1992-09-26",
+  "trich_yeu": "Đổi tên Văn phòng Quốc hội và Hội đồng Nhà nước",
+  "nguoi_ky": "Nông Đức Mạnh",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11227",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "1ab98a38762f04dbcc75103ea187acaec7709bc5c953b020b51f1e2603fec3e0",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/11227/noi-dung.html",
+        "sha256": "1ab98a38762f04dbcc75103ea187acaec7709bc5c953b020b51f1e2603fec3e0",
+        "bytes": 6025,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/01nq-ubtvqh9-1992.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "UỶ BAN THƯỜNG VỤ QUỐC HỘI",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 01NQ-UBTVQH9",
+        "Hà Nội, ngày 26 tháng 9 năm 1992",
+        "NGHỊ QUYẾT",
+        "UỶ BAN THƯỜNG VỤ QUỐC HỘI",
+        "Căn cứ vào Điều 79, Luật tổ chức Quốc hội.",
+        "Theo đề nghị của Chủ nhiệm Văn phòng Quốc hội và Hội đồng Nhà nước khoá VIII;",
+        "NGHỊ QUYẾT:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay đổi tên Văn phòng Quốc hội và Hội đồng Nhà nước thành Văn phòng Quốc hội để tiếp tục thực hiện chức năng, nhiệm vụ của cơ quan giúp việc Quốc hội, Uỷ ban thường vụ Quốc hội, Hội đồng dân tộc và các Uỷ ban của Quốc hội khoá IX."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Đồng chí Vũ Mão, Uỷ viên Uỷ ban thường vụ Quốc hội kiêm chức vụ Chủ nhiệm Văn phòng Quốc hội, chịu trách nhiệm dự thảo đề án tổ chức lại bộ máy giúp việc của Quốc hội, Uỷ ban thường vụ Quốc hội, của Hội đồng dân tộc và các Uỷ ban của Quốc hội trình Uỷ ban thường vụ Quốc hội xem xét và quyết định."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "CHỦ TỊCH",
+        "(Đã ký)",
+        "Nông Đức Mạnh"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "11227"
+  }
+}

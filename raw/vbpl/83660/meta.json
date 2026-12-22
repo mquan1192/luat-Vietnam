@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "83660",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=83660",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f01f557df3fc00da395a939da5890b7546f1016275713aa82ab421be16918f38",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo, Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/07/1995",
+    "Ngày hiệu lực": "05/09/1995",
+    "Người ký": "Trần Xuân Nhĩ, Tào Hữu Phùng, Lê Duy Ðồng",
+    "Số, ký hiệu": "17/TTLB",
+    "Trích yếu": "Thông tư liên Bộ hướng dẫn chế độ trả lương dạy thêm giờ và phụ cấp dạy lớp ghép của ngành Giaó dục và Ðào tạo."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/83660/noi-dung.html",
+      "sha256": "f01f557df3fc00da395a939da5890b7546f1016275713aa82ab421be16918f38",
+      "bytes": 25090,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "123252",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=123252",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1a0b2824df0141228dfab09298204f3f5c3156c554ba46a2a845d683408d37c5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/05/2017",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "Nguyễn Thanh Long",
+    "Số, ký hiệu": "25/2017/TT-BYT",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật của Bộ trưởng Bộ Y tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/123252/noi-dung.html",
+      "sha256": "1a0b2824df0141228dfab09298204f3f5c3156c554ba46a2a845d683408d37c5",
+      "bytes": 6301,
+      "content_type": "text/html"
+    }
+  ]
+}

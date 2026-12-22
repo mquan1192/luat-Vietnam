@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "27855",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=27855",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6add771069c4c1addec094e4b7676ff59ed7906a92de5067b27838169b165c13",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/09/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "Trần Xuân Hà",
+    "Số, ký hiệu": "150/2012/TT-BTC",
+    "Trích yếu": "Hướng dẫn cập nhật kiến thức hàng năm cho kiểm toán viên đăng ký hành nghề kiểm toán"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/27855/noi-dung.html",
+      "sha256": "6add771069c4c1addec094e4b7676ff59ed7906a92de5067b27838169b165c13",
+      "bytes": 72531,
+      "content_type": "text/html"
+    }
+  ]
+}

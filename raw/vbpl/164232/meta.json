@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "164232",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=164232",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "810778be37e835588f9de6742de4a34d27de9bc09855df4661a9e4ce8557ddd1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/08/2023",
+    "Ngày hiệu lực": "28/09/2023",
+    "Người ký": "Hoàng Minh Sơn",
+    "Số, ký hiệu": "15/2023/TT-BGDĐT",
+    "Trích yếu": "Hướng dẫn về vị trí việc làm công chức nghiệp vụ chuyên ngành Giáo dục"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/164232/noi-dung.html",
+      "sha256": "810778be37e835588f9de6742de4a34d27de9bc09855df4661a9e4ce8557ddd1",
+      "bytes": 14694,
+      "content_type": "text/html"
+    }
+  ]
+}

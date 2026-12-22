@@ -1,0 +1,99 @@
+{
+  "id": "vbpl-70185",
+  "so_ky_hieu": "819/2014/UBTVQH13",
+  "loai": "Nghị quyết",
+  "co_quan": "Uỷ ban Thường vụ Quốc hội",
+  "ngay_ban_hanh": "2014-10-08",
+  "ngay_hieu_luc": "2014-10-08",
+  "trich_yeu": "Điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2014 và nhiệm kỳ Quốc hội khóa XIII",
+  "nguoi_ky": "Nguyễn Sinh Hùng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=70185",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "3032e00c647f2962808f652d893e2ad3e429047af0556c50fac2a3a80b1c88e9",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/70185/noi-dung.html",
+        "sha256": "3032e00c647f2962808f652d893e2ad3e429047af0556c50fac2a3a80b1c88e9",
+        "bytes": 6334,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/819-2014-ubtvqh13.md",
+  "so_dieu": 4,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| ỦY BAN THƯỜNG VỤ QUỐC HỘI ------- | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- |",
+        "| Nghị quyết số: 819/2014/UBTVQH13 | Hà Nội, ngày 08 tháng 10 năm 2014 |",
+        "NGHỊ QUYẾT",
+        "Điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2014",
+        "và nhiệm kỳ Quốc hội khóa XIII",
+        "______________",
+        "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;",
+        "Căn cứ Luật tổ chức Quốc hội số 30/2001/QH10 đã được sửa đổi, bổ sung một số điều theo Luật số 83/2007/QH11;",
+        "Căn cứ Luật ban hành văn bản quy phạm pháp luật số 17/2008/QH12;",
+        "Sau khi xem xét các tờ trình của Chính phủ về điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2014 và Báo cáo của Ủy ban pháp luật,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Rút khỏi Chương trình xây dựng luật, pháp lệnh năm 2014 các dự án sau:",
+        "1. Luật đơn vị hành chính - kinh tế đặc biệt;",
+        "2. Nghị quyết của Quốc hội về cơ chế ưu đãi đối với cơ sở nghiên cứu khoa học và công nghệ đặc biệt;",
+        "3. Nghị quyết của Quốc hội về tham gia lực lượng gìn giữ hòa bình thế giới."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Bổ sung dự án Luật sửa đổi, bổ sung một số điều của các Luật liên quan đến một số chính sách thuế nhằm tháo gỡ khó khăn cho doanh nghiệp vào Chương trình xây dựng luật, pháp lệnh nhiệm kỳ Quốc hội khóa XIII và Chương trình xây dựng luật, pháp lệnh năm 2014 xem xét, thông qua tại kỳ họp thứ 8 theo quy trình tại một kỳ họp."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Phân công Chính phủ trình dự án; Ủy ban tài chính - ngân sách chủ trì thẩm tra; Ủy ban pháp luật và Ủy ban kinh tế tham gia thẩm tra dự án Luật sửa đổi, bổ sung một số điều của các Luật liên quan đến một số chính sách thuế nhằm tháo gỡ khó khăn cho doanh nghiệp."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "Nghị quyết này có hiệu lực từ ngày ký./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "CHỦ TỊCH",
+        "(Đã ký)",
+        "Nguyễn Sinh Hùng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "70185"
+  }
+}

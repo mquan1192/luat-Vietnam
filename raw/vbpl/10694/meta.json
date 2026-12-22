@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10694",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10694",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "04515d06fa8b99e06bcc845b5876738b791fc7457e0d1825bd2901ec4133a5fc",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/06/1993",
+    "Ngày hiệu lực": "09/06/1993",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "39-CP",
+    "Trích yếu": "Về chức năng, nhiệm vụ, quyền hạn và tổ chức bộ máy của Uỷ ban Nhà nước về hợp tác và đầu tư"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10694/noi-dung.html",
+      "sha256": "04515d06fa8b99e06bcc845b5876738b791fc7457e0d1825bd2901ec4133a5fc",
+      "bytes": 15525,
+      "content_type": "text/html"
+    }
+  ]
+}

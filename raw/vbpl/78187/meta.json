@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78187",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78187",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f0b623638e16e1334f66a8cb7f9c2cbb475d7da731ef7ac04e3f0c21b70c9e12",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/03/1978",
+    "Ngày hiệu lực": "30/03/1978",
+    "Người ký": "Nguyễn Ly, Đang cập nhật",
+    "Số, ký hiệu": "04-TT/LB",
+    "Trích yếu": "Về việc thu thuế nông nghiệp và giá để thanh toán tiền thóc thuế nông nghiệp nộp vào ngân sách"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78187/noi-dung.html",
+      "sha256": "f0b623638e16e1334f66a8cb7f9c2cbb475d7da731ef7ac04e3f0c21b70c9e12",
+      "bytes": 17218,
+      "content_type": "text/html"
+    }
+  ]
+}

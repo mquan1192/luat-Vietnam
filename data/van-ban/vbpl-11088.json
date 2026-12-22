@@ -1,0 +1,92 @@
+{
+  "id": "vbpl-11088",
+  "so_ky_hieu": "3-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1992-10-26",
+  "ngay_hieu_luc": "1992-12-01",
+  "trich_yeu": "Về việc thành lập Tổng cục Bưu điện",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11088",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "fbecac882d044ce67a8475a762a22019bd4802116afffe205abf0616f21032a0",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/11088/noi-dung.html",
+        "sha256": "fbecac882d044ce67a8475a762a22019bd4802116afffe205abf0616f21032a0",
+        "bytes": 6795,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/3-cp-1992.md",
+  "so_dieu": 4,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 3-CP",
+        "Hà Nội, ngày 26 tháng 10 năm 1992",
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 3-CP NGÀY 26 THÁNG 10 NĂM 1992 VỀ VIỆC THÀNH LẬP TỔNG CỤC BƯU ĐIỆN",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Căn cứ Nghị quyết của Chính phủ ngày 17 tháng 10 năm 1992;",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "- Nay thành lập Tổng cục Bưu điện.",
+      "noi_dung": [
+        "Tổng cục Bưu điện là cơ quan thuộc Chính phủ có chức năng quản lý Nhà nước về bưu chính viễn thông, kỹ thuật truyền dẫn tín hiệu phát sóng, phát thanh, truyền hình và công nghiệp bưu điện trong cả nước."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Tổng cục trưởng Tổng cục bưu điện thoả thuận với Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ trình Thủ tướng Chính phủ dự thảo nghị định của Chính phủ quy định nhiệm vụ, quyền hạn và tổ chức bộ máy của Tổng cục bưu điện."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "- Tổng cục Bưu điện bắt đầu hoạt động từ ngày 1 tháng 11 năm 1992.",
+      "noi_dung": [
+        "Bộ trưởng Bộ Giao thông vận tải bàn giao nhiệm vụ, tổ chức bộ máy và cán bộ làm công tác quản lý Nhà nước về bưu chính viễn thông, các đơn vị kinh tế và sự nghiệp về bưu chính - viễn thông cho tổng cục bưu điện quản lý."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "- Tổng cục trưởng Tổng cục Bưu điện, Bộ trưởng Bộ Giao thông vận tải; Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Võ Văn Kiệt"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "11088"
+  }
+}

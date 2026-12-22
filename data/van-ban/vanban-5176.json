@@ -512,5 +512,12 @@
       "so_ky_hieu": "97/CP",
       "id": "vanban-2741"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2009-04-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "7755"
+  }
 }

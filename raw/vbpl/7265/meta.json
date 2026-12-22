@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7265",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7265",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "46b422bade63bf7ce4544d38b6ec0480d799f8b9f35fa10521033857f713ad30",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/01/1999",
+    "Ngày hiệu lực": "28/01/1999",
+    "Người ký": "Nguyễn Công Tạn",
+    "Số, ký hiệu": "06/1999/CT-TTg",
+    "Trích yếu": "Về tổ chức Tết trồng cây ''Đời đời nhớ ơn Bác Hồ'' lần thứ 40"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7265/noi-dung.html",
+      "sha256": "46b422bade63bf7ce4544d38b6ec0480d799f8b9f35fa10521033857f713ad30",
+      "bytes": 14171,
+      "content_type": "text/html"
+    }
+  ]
+}

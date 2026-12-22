@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6545",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6545",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c3003957dffe3eeb50e3a8b1ffa22a97016378100b9f6e6aa932021f7a4e3311",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học, Công nghệ và Môi trường, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/11/1999",
+    "Ngày hiệu lực": "01/11/1999",
+    "Người ký": "Chu Tuấn Nhạ, Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "04/1999/TTLT/BKH-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Quy chế Quản lý và sử dụng nguồn viện trợ của các tổ chức phi Chính phủ nước ngoài"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6545/noi-dung.html",
+      "sha256": "c3003957dffe3eeb50e3a8b1ffa22a97016378100b9f6e6aa932021f7a4e3311",
+      "bytes": 23114,
+      "content_type": "text/html"
+    }
+  ]
+}

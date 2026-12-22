@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12548",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12548",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b9c44ac85111a1781e35e99cb5d5e2f86ed5246b633a49762743dfccf193aca7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/01/2009",
+    "Ngày hiệu lực": "07/03/2009",
+    "Người ký": "Cao Đức Phát",
+    "Số, ký hiệu": "04/2009/TT-BNN",
+    "Trích yếu": "Hướng dẫn nhiệm vụ của Cán bộ, nhân viên chuyên môn, kỹ thuật ngành Nông nghiệp và phát triển nông thôn công tác trên địa bàn cấp xã"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12548/noi-dung.html",
+      "sha256": "b9c44ac85111a1781e35e99cb5d5e2f86ed5246b633a49762743dfccf193aca7",
+      "bytes": 29126,
+      "content_type": "text/html"
+    }
+  ]
+}

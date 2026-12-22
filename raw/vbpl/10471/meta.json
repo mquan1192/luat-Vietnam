@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10471",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10471",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "628843663f0bf4debe2d8199960e5c506c12a773652d4ca27e9d2ae0f470abe6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/04/1993",
+    "Ngày hiệu lực": "01/01/1993",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "32/TC-ĐT",
+    "Trích yếu": "Hướng dẫn việc quản lý, cấp phát, cho vay vốn NSNN đầu tư cho các chương trình, dự án sử dụng đất trống, đồi núi trọc, rừng, bãi bồi ven biển và mặt nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10471/noi-dung.html",
+      "sha256": "628843663f0bf4debe2d8199960e5c506c12a773652d4ca27e9d2ae0f470abe6",
+      "bytes": 47414,
+      "content_type": "text/html"
+    }
+  ]
+}

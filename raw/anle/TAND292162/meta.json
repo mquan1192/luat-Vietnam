@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND292162",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND292162",
+  "fetched_at": "2026-12-22T01:10:14.088017401Z",
+  "page_sha256": "ea912100f32ad84cc0bfb052eec8d9645c07921870d3b6660f6e7985011e5dab",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Hành chính",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "01/02/2023",
+    "Ngày công bố": "24/02/2023",
+    "Ngày hiệu lực": "27/03/2023",
+    "Số, ký hiệu": "63/2023/AL",
+    "Trích yếu": "Về xem xét quyết định hành chính có liên quan đến hành vi hành chính bị khiếu kiện",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "63-2023-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND292162",
+      "path": "raw/anle/TAND292162/63-2023-AL.pdf",
+      "sha256": "ea912100f32ad84cc0bfb052eec8d9645c07921870d3b6660f6e7985011e5dab",
+      "bytes": 364443,
+      "content_type": "application/pdf"
+    }
+  ]
+}

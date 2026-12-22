@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "142347",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=142347",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9cbc367a6be3fc39147d7d142094cb13ee5095aaea78690b4384fed6b3e5d033",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/11/2019",
+    "Ngày hiệu lực": "15/01/2020",
+    "Người ký": "Nguyễn Ngọc Thiện",
+    "Số, ký hiệu": "12/2019/TT-BVHTTDL",
+    "Trích yếu": "Bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Văn hóa - Thông tin ban hành, liên tịch ban hành."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/142347/noi-dung.html",
+      "sha256": "9cbc367a6be3fc39147d7d142094cb13ee5095aaea78690b4384fed6b3e5d033",
+      "bytes": 8399,
+      "content_type": "text/html"
+    }
+  ]
+}

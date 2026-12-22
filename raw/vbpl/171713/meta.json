@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "171713",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=171713",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5edf22d61cb6f985a33c82e19da7f310272e819782427742702a37ae19e37159",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/11/2024",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "Trần Văn Thuấn",
+    "Số, ký hiệu": "37/2024/TT-BYT",
+    "Trích yếu": "quy định nguyên tắc, tiêu chí xây dựng, cập nhật, ghi thông tin, cấu trúc danh mục và hướng dẫn thanh toán đối với thuốc hóa dược, sinh phẩm, thuốc phóng xạ và chất đánh dấu thuộc phạm vi được hưởng của người tham gia bảo hiểm y tế do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/171713/noi-dung.html",
+      "sha256": "5edf22d61cb6f985a33c82e19da7f310272e819782427742702a37ae19e37159",
+      "bytes": 104167,
+      "content_type": "text/html"
+    }
+  ]
+}

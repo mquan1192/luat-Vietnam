@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7241",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7241",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3a09f59d200e0bd4278d4b9a1b08c95c773145fbae0bfe1fb73e2b4086d0c6b5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/03/1999",
+    "Ngày hiệu lực": "16/03/1999",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "08/1999/NĐ-CP",
+    "Trích yếu": "Về việc thành lập các phường Đông Lễ và Đông Lương thuộc thị xã Đông Hà, tỉnh Quảng Trị"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7241/noi-dung.html",
+      "sha256": "3a09f59d200e0bd4278d4b9a1b08c95c773145fbae0bfe1fb73e2b4086d0c6b5",
+      "bytes": 7515,
+      "content_type": "text/html"
+    }
+  ]
+}

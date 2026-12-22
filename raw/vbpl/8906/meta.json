@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8906",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8906",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "05566b0e52259d8ec67ea55f22c1ad75634c2c6d79713a95537e4951db600fe8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/11/1996",
+    "Ngày hiệu lực": "02/11/1996",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "63-TC/ĐTPT",
+    "Trích yếu": "Hướng dẫn việc quản lý, cấp phát vốn dầu tư XDCB thuộc nguồn vốn ngân sách Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8906/noi-dung.html",
+      "sha256": "05566b0e52259d8ec67ea55f22c1ad75634c2c6d79713a95537e4951db600fe8",
+      "bytes": 78247,
+      "content_type": "text/html"
+    }
+  ]
+}

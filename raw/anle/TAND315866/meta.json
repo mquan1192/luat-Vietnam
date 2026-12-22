@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND315866",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND315866",
+  "fetched_at": "2026-12-22T01:10:02.096829586Z",
+  "page_sha256": "14f91b3f764c0eaa558533fe1ba8848904d2b2daf02981a8753d811ea19e71d6",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "18/08/2023",
+    "Ngày công bố": "01/10/2023",
+    "Ngày hiệu lực": "01/11/2023",
+    "Số, ký hiệu": "69/2023/AL",
+    "Trích yếu": "Về thẩm quyền của Trọng tài thương mại trong việc giải quyết tranh chấp thỏa thuận bảo mật thông tin và không cạnh tranh",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "69-2023-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND315866",
+      "path": "raw/anle/TAND315866/69-2023-AL.pdf",
+      "sha256": "14f91b3f764c0eaa558533fe1ba8848904d2b2daf02981a8753d811ea19e71d6",
+      "bytes": 463668,
+      "content_type": "application/pdf"
+    }
+  ]
+}

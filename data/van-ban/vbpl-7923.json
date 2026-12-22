@@ -1,0 +1,94 @@
+{
+  "id": "vbpl-7923",
+  "so_ky_hieu": "04/1998/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1998-01-09",
+  "ngay_hieu_luc": "1998-01-24",
+  "trich_yeu": "Về việc thành lập một số thị trấn huyện lỵ và xã thuộc các huyện Cư M'gar, Ea H'leo và Krông Bông, Tỉnh Đắk Lắk",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7923",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "2c936692f3258b0c861e2365bc32147d36ff9bbd07b521b7ad7f3674dd6812df",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/7923/noi-dung.html",
+        "sha256": "2c936692f3258b0c861e2365bc32147d36ff9bbd07b521b7ad7f3674dd6812df",
+        "bytes": 6980,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/04-1998-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 04/1998/NĐ-CP",
+        "Hà Nội, ngày 9 tháng 1 năm 1998",
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ -4/2998/NĐ-CP NGÀY 09 THÁNG 01 NĂM 1998 VỀ VIỆC THÀNH LẬP MỘT SỐ THỊ TRẤN HUYỆN LỴ VÀ XÃ THUỘC CÁC HUYỆN CƯ M'GAR, EA H'LEO VÀ KRÔNG BÔNG, TỈNH ĐẮK LẮK",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch ủy ban nhân dân tỉnh Đắk Lắk và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay thành lập thị trấn huyện lỵ các huyện Cư M'gar, Ea H'leo và Krông Bông, tỉnh Đắc Lắk như sau:",
+        "1. Thành lập thị trấn Quảng Phú - thị trấn huyện lỵ và xã Quảng Tiến thuộc huyện Cư M'gar trên cơ sở toàn bộ diện tích và dân số của xã Quảng Phú:",
+        "a) Thị trấn Quảng Phú có 1.007 ha diện tích tự nhiên và 8.568 nhân khẩu.",
+        "Địa giới hành chính thị trấn Quảng Phú: Đông và Nam giáp xã Quảng Tiến; Tây giáp xã Quảng Tiến và xã Cư M'gar; Bắc giáp xã Ea Kpam và xã Cư M'gar.",
+        "b) Xã Quảng Tiến có 2.666 ha diện tích tự nhiên và 5.281 nhân khẩu.",
+        "Địa giới hành chính xã Quảng Tiến: Đông giáp xã Ea Drơng; Tây giáp xã Ea M'nang và xã Cư M'gar; Nam giáp thị trấn Ea Pốk; Bắc giáp thị trấn Quảng Phú và xã Cư M'gar.",
+        "2. Thành lập thị trấn Ea Drăng, thị trấn huyện lỵ huyện Ea H'leo trên cơ sở 1.688 ha diện tích tự nhiên và 12.275 nhân khẩu của xã Ea Khăl.",
+        "Địa giới hành chính thị trấn Ea Drăng: Đông giáp xã Dliê Yang; Tây và Nam giáp xã Ea Khăl; Bắc giáp xã Ea Ral.",
+        "Sau khi điều chỉnh địa giới hành chính xã Ea Khăl còn lại 7.087 ha diện tích tự nhiên và 3.611 nhân khẩu.",
+        "3. Thành lập thị trấn Krông Kmar, thị trấn huyện lỵ huyện Krông Bông trên cơ sở 530 ha diện tích tự nhiên và 6.000 nhân khẩu của xã Khuê Ngọc Điền.",
+        "Địa giới hành chính thị trấn Krông Kmar: Đông và Bắc giáp xã Khuê Ngọc Điền; Tây và Nam giáp xã Hòa Sơn.",
+        "Sau khi điều chỉnh địa giới hành chính, xã Khuê Ngọc Điền có 6.234 ha diện tích tự nhiên và 4.228 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày kể từ ngày ban hành. Mọi quy định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Ủy ban Nhân dân tỉnh Đắk Lắk và Bộ trưởng, Trưởng ban Tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "7923"
+  }
+}

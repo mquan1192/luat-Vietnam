@@ -1,0 +1,91 @@
+{
+  "id": "vbpl-5920",
+  "so_ky_hieu": "67/2000/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2000-11-09",
+  "ngay_hieu_luc": "2000-11-24",
+  "trich_yeu": "Về việc điều chỉnh địa giới hành chính để thành lập xã, phường thuộc huyện Chư Sê và thành phố Pleiku, tỉnh Gia Lai",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5920",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "6b3e5a2993e832434bbc5afd41f149c849bb78fc7c94eba886d448f166e7ebd0",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/5920/noi-dung.html",
+        "sha256": "6b3e5a2993e832434bbc5afd41f149c849bb78fc7c94eba886d448f166e7ebd0",
+        "bytes": 8468,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/67-2000-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ________ | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc __________________ |",
+        "| Số: 67/2000/NĐ-CP | Hà Nội, ngày 09 tháng 11 năm 2000 |",
+        "NGHỊ ĐỊNH",
+        "Về việc điều chỉnh địa giới hành chính để thành lập xã, phường thuộc huyện Chư Sê và thành phố Pleiku, tỉnh Gia Lai",
+        "_______________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch ủy ban nhân dân tỉnh Gia Lai và Bộ trưởng, Trưởng Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay điều chỉnh địa giới hành chính để thành lập xã, phường thuộc huyện Chư Sê và thành phố Pleiku, tỉnh Gia Lai như sau :",
+        "1. Thành lập xã Ia Phang thuộc huyện Chư Sê trên cơ sở 12.710,5 ha diện tích tự nhiên và 5.214 nhân khẩu của xã Nhơn Hòa.",
+        "Địa giới hành chính xã Ia Phang : Đông giáp huyện Ayun Pa; Tây giáp xã Nhơn Hòa và xã Ia Le; Nam giáp xã Ia Le và huyện Ayun Pa; Bắc giáp xã Ia Hrú và xã HBông.",
+        "Sau khi điều chỉnh địa giới hành chính để thành lập xã Ia Phang, xã Nhơn Hòa có 5.689,5 ha diện tích tự nhiên và 8.116 nhân khẩu.",
+        "2. Thành lập xã Ia Dreng thuộc huyện Chư Sê trên cơ sở 2.351,7 ha diện tích tự nhiên và 2.486 nhân khẩu của xã Ia Hrú.",
+        "Địa giới hành chính xã Ia Dreng : Đông giáp xã Ia Hrú; Tây giáp xã HLốp và xã Ia Ko; Nam giáp xã Nhơn Hòa; Bắc giáp xã Ia Blang và xã Ia HLốp.",
+        "Sau khi điều chỉnh địa giới hành chính để thành lập xã Ia Dreng, xã Ia Hrú có 6.178,3 ha diện tích tự nhiên và 7.701 nhân khẩu.",
+        "3. Thành lập phường Yên Thế thuộc thành phố Pleiku trên cơ sở 1.187 ha diện tích tự nhiên và 12.916 nhân khẩu của xã Biển Hồ.",
+        "Địa giới hành chính phường Yên Thế : Đông giáp xã Biển Hồ; Tây giáp huyện Ia Grai; Nam giáp phường Thống Nhất và huyện Ia Grai; Bắc giáp huyện Ia Grai và huyện Chư Păh.",
+        "Sau khi điều chỉnh địa giới hành chính để thành lập phường Yên Thế, xã Biển Hồ có 2.019,2 ha diện tích tự nhiên và 4.432 nhân khẩu.",
+        "4. Thành lập phường Trà Bá thuộc thành phố Pleiku trên cơ sở 758,67 ha diện tích tự nhiên và 13.990 nhân khẩu của xã Trà Bá.",
+        "Địa giới hành chính phường Trà Bá : Đông giáp xã Chư á; Tây giáp phường Hội Phú; Nam giáp xã Chư HDrông; Bắc giáp phường Hoa Lư và xã Trà Đa.",
+        "Sau khi điều chỉnh địa giới hành chính để thành lập phường Trà Bá, xã Trà Bá có 2.360,33 ha diện tích tự nhiên và 4.610 nhân khẩu.",
+        "5. Đổi tên xã Trà Bá thuộc thành phố Pleiku thành xã Chư HDrông."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày ký. Mọi quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch ủy ban nhân dân tỉnh Gia Lai, Bộ trưởng, Trưởng Ban Tổ chức - Cán bộ Chính phủ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "| Nơi nhận : - UBND tỉnh Gia Lai, - Ban Tổ chức Trung ương, - Ban Tổ chức - Cán bộ Chính phủ, - Các Bộ : Công an, Quốc phòng, - Các Tổng cục : Thống kê, Địa chính, - Cục Lưu trữ Nhà nước, - Công báo, - VPCP : BTCN, các PCN, các Vụ : ĐP2, TCCB, TH, QHQH, - Lưu : NC (3b), Văn thư. | TM. CHÍNH PHỦ THỦ TƯỚNG (Đã ký) Phan Văn Khải |"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "5920"
+  }
+}

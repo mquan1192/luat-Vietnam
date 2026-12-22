@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16167",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16167",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "61cd525e2b7232d7ede34504299214ee02218f6d65becd0ffabad390b4757feb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/04/2006",
+    "Ngày hiệu lực": "14/06/2006",
+    "Người ký": "Nguyễn Văn Rinh, Trần Văn Tá",
+    "Số, ký hiệu": "75/2006/TTLT/BQP-BTC",
+    "Trích yếu": "Hướng dẫn kinh phí mua báo Quân đội nhân dân đối với cơ quan thực hiện công tác quốc phòng ở các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ; Ban Chỉ huy quân sự xã, phường, thị trấn; Ban Chỉ huy quân sự cơ quan, tổ chức và đơn vị dân quân tự vệ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16167/noi-dung.html",
+      "sha256": "61cd525e2b7232d7ede34504299214ee02218f6d65becd0ffabad390b4757feb",
+      "bytes": 12417,
+      "content_type": "text/html"
+    }
+  ]
+}

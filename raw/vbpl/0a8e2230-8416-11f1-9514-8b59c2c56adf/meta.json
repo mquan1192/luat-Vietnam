@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "0a8e2230-8416-11f1-9514-8b59c2c56adf",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e87d8156660649789f097aca81a0ab4ac11affbf0d1a20c8cd2ac81915804bc8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/02/2026",
+    "Ngày hiệu lực": "12/04/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "22/2026/TT-BCA",
+    "Trích yếu": "Quy định chương trình, nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo thuộc phạm vi quản lý của Bộ Công an"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/0a8e2230-8416-11f1-9514-8b59c2c56adf/noi-dung.html",
+      "sha256": "e87d8156660649789f097aca81a0ab4ac11affbf0d1a20c8cd2ac81915804bc8",
+      "bytes": 101851,
+      "content_type": "text/html"
+    }
+  ]
+}

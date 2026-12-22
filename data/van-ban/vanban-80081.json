@@ -649,7 +649,7 @@
     {
       "loai": "sua_doi",
       "so_ky_hieu": "68/2009/NĐ-CP",
-      "id": "vanban-89903"
+      "id": "vbpl-11681"
     },
     {
       "loai": "thay_the",
@@ -657,5 +657,10 @@
       "id": "congbao-26570"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "16394"
+  }
 }

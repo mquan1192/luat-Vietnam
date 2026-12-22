@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80269",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80269",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4d201fc9913ae63070be548e2b786e86259fbcf420deb046d56747d62c6321bf",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/11/1989",
+    "Ngày hiệu lực": "08/11/1989",
+    "Người ký": "Ngô Thiết Thạch",
+    "Số, ký hiệu": "50 TC/TCĐN",
+    "Trích yếu": "Hướng dẫn quản lý quỹ tạm giữ của ngân sách nhà nước ở các sứ quán, cơ quan đại diện ngoại giao ta ở nước ngoài"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80269/noi-dung.html",
+      "sha256": "4d201fc9913ae63070be548e2b786e86259fbcf420deb046d56747d62c6321bf",
+      "bytes": 24476,
+      "content_type": "text/html"
+    }
+  ]
+}

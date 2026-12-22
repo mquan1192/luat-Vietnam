@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "171711",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=171711",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ba0696133522d252e46e8c6487b4f4e962b2d4bda192ef37b6e81bec48a151b8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/11/2024",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "Trần Văn Thuấn",
+    "Số, ký hiệu": "35/2024/TT-BYT",
+    "Trích yếu": "quy định tiêu chuẩn chất lượng cơ bản đối với bệnh viện do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/171711/noi-dung.html",
+      "sha256": "ba0696133522d252e46e8c6487b4f4e962b2d4bda192ef37b6e81bec48a151b8",
+      "bytes": 12682,
+      "content_type": "text/html"
+    }
+  ]
+}

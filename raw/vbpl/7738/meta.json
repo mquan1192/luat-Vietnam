@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7738",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7738",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ea6178af87068ce739744e5a652b289089569b348907ac7755f4a1447b52880c",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/05/1998",
+    "Ngày hiệu lực": "04/06/1998",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "23/1998/CT-TTg",
+    "Trích yếu": "Về tăng cường sự phối hợp với Uỷ ban Mặt trận Tổ quốc Việt Nam đẩy mạnh Cuộc vận động \"Toàn dân đoàn kết xây dựng cuộc sống mới ở khu dân cư\""
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7738/noi-dung.html",
+      "sha256": "ea6178af87068ce739744e5a652b289089569b348907ac7755f4a1447b52880c",
+      "bytes": 14448,
+      "content_type": "text/html"
+    }
+  ]
+}

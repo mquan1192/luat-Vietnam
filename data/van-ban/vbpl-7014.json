@@ -1,0 +1,93 @@
+{
+  "id": "vbpl-7014",
+  "so_ky_hieu": "83/1999/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1999-08-25",
+  "ngay_hieu_luc": "1999-08-25",
+  "trich_yeu": "Về việc thành lập phường, thị trấn thuộc thị xã Uông Bí và huyện Cô Tô, tỉnh Quảng Ninh.",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7014",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "fc9254ab7804f5643424b512de85877ce78c3a04ac0512faaf207f029f838d24",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/7014/noi-dung.html",
+        "sha256": "fc9254ab7804f5643424b512de85877ce78c3a04ac0512faaf207f029f838d24",
+        "bytes": 8883,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/83-1999-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 83/1999/NĐ-CP",
+        "Hà Nội, ngày 25 tháng 8 năm 1999",
+        "NGHỊ ĐỊNH",
+        "Về việc thành lập phường, thị trấn thuộc thị xã Uông Bí và huyện Cô Tô, tỉnh Quảng Ninh",
+        "_____________________________________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Ủy ban Nhân dân tỉnh Quảng Ninh và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay thành lập phường và thị trấn thuộc thị xã Uông Bí và huyện Cô Tô, tỉnh Quảng Ninh như sau:",
+        "1. Thành lập phường Nam Khê thuộc thị xã Uông Bí trên cơ sở toàn bộ diện tích và dân số của xã Nam Khê.",
+        "Phường Nam Khê có 910 ha diện tích tự nhiên và 4.873 nhân khẩu.",
+        "Địa giới hành chính phường Nam Khê: Đông giáp huyện Yên Hưng, Tây giáp phường Trưng Vương, Nam giáp huyện Yên Hưng, Bắc giáp huyện Hoành Bồ.",
+        "2. Thành lập phường Yên Thanh thuộc thị xã Uông Bí trên cơ sở 1.626 ha diện tích tự nhiên và 6.969 nhân khẩu của xã Phương Đông.",
+        "Địa giới hành chính phường Yên Thanh: Đông giáp phường Quang Trung, Tây giáp xã Phương Đông, Nam giáp sông Đá Bạc, Bắc giáp phường Thanh Sơn.",
+        "Sau khi điều chỉnh địa giới hành chính xã Phương Đông có 2.466,9 ha diện tích tự nhiên và 10.064 nhân khẩu.",
+        "3. Thành lập thị trấn Cô Tô - thị trấn huyện lỵ huyện Cô Tô trên cơ sở 650 ha diện tích tự nhiên và 2.011 nhân khẩu của xã Cô Tô.",
+        "Địa giới hành chính thị trấn Cô Tô: Đông giáp xã Thanh Lân, Tây giáp xã Minh Châu, Nam giáp biển Đông, Bắc giáp xã Cô Tô.",
+        "Sau khi điều chỉnh địa giới hành chính xã Cô Tô có 1.654 ha diện tích tự nhiên và1.015 nhân khẩu và được đổi tên thành xã Đồng Tiến."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành kể từ ngày ký ban hành. Các quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Ủy ban nhân dân tỉnh Quảng Ninh, Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "7014"
+  }
+}

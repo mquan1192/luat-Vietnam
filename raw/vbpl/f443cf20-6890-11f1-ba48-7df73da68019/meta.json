@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "f443cf20-6890-11f1-ba48-7df73da68019",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2d520d033516c31bad311fc521741e92a069b1641f9f69aebc0350d636ef1d81",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/04/2026",
+    "Ngày hiệu lực": "22/04/2026",
+    "Người ký": "Lê Tấn Cận",
+    "Số, ký hiệu": "44/2026/TT-BTC",
+    "Trích yếu": "Quy định về mẫu báo cáo giám sát, đánh giá đầu tư; chế độ báo cáo trực tuyến và quản lý vận hành hệ thống thông tin về giám sát, đánh giá đầu tư"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/f443cf20-6890-11f1-ba48-7df73da68019/noi-dung.html",
+      "sha256": "2d520d033516c31bad311fc521741e92a069b1641f9f69aebc0350d636ef1d81",
+      "bytes": 293098,
+      "content_type": "text/html"
+    }
+  ]
+}

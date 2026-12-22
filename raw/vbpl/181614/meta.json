@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "181614",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=181614",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "156e2f5525a1bd72e578d5d1ead7a4f317b9f901283efce5aec0db33838874e0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/07/2015",
+    "Ngày hiệu lực": "01/03/2016",
+    "Người ký": "Đinh La Thăng",
+    "Số, ký hiệu": "35/2015/TT-BGTVT",
+    "Trích yếu": "Ban hành Quy chuẩn kỹ thuật quốc gia về hệ thống nâng xếp ô tô"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/181614/noi-dung.html",
+      "sha256": "156e2f5525a1bd72e578d5d1ead7a4f317b9f901283efce5aec0db33838874e0",
+      "bytes": 5774,
+      "content_type": "text/html"
+    }
+  ]
+}

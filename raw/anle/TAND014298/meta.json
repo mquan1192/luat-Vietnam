@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND014298",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND014298",
+  "fetched_at": "2026-12-22T01:12:27.273035557Z",
+  "page_sha256": "14908cc61244df889685dbc701d2444443f16662a428c5c3dfca5f4fd1e8e824",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "06/04/2016",
+    "Ngày công bố": "06/04/2016",
+    "Ngày hiệu lực": "25/05/2016",
+    "Số, ký hiệu": "02/2016/AL",
+    "Trích yếu": "Về vụ án “Tranh chấp đòi lại tài sản”",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "02-2016-AL.docx",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND014298",
+      "path": "raw/anle/TAND014298/02-2016-AL.docx",
+      "sha256": "14908cc61244df889685dbc701d2444443f16662a428c5c3dfca5f4fd1e8e824",
+      "bytes": 18215,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    }
+  ]
+}

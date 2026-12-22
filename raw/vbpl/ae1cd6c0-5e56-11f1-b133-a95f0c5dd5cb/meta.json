@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "ae1cd6c0-5e56-11f1-b133-a95f0c5dd5cb",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4ac37a501ba193ebb978c9a154037a35fbc2e4c47336e2d31b9b5f6c3171be4d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/05/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Nguyễn Thị Liên Hương",
+    "Số, ký hiệu": "13/2026/TT-BYT",
+    "Trích yếu": "Quy định về hoạt động tiêm chủng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/ae1cd6c0-5e56-11f1-b133-a95f0c5dd5cb/noi-dung.html",
+      "sha256": "4ac37a501ba193ebb978c9a154037a35fbc2e4c47336e2d31b9b5f6c3171be4d",
+      "bytes": 77604,
+      "content_type": "text/html"
+    }
+  ]
+}

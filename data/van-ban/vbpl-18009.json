@@ -1,0 +1,101 @@
+{
+  "id": "vbpl-18009",
+  "so_ky_hieu": "84/2005/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2005-07-07",
+  "ngay_hieu_luc": "2005-07-30",
+  "trich_yeu": "Về việc thành lập xã thuộc huyện Ninh Hải và thành lập huyện Thuận Bắc, tỉnh Ninh Thuận",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=18009",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "8a92331b0fa4a7d8fed86e63da582cf6bf078b59d843403537ccea2c74f73ee7",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/18009/noi-dung.html",
+        "sha256": "8a92331b0fa4a7d8fed86e63da582cf6bf078b59d843403537ccea2c74f73ee7",
+        "bytes": 11790,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/84-2005-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 84/2005/NĐ-CP",
+        "Hà Nội, ngày 07 tháng 7 năm 2005",
+        "NGHỊ ĐỊNH",
+        "Về việc thành lập xã thuộc huyện",
+        "Ninh Hải và thành lập huyện Thuận Bắc, tỉnh Ninh Thuận",
+        "_________________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ và Uỷ ban nhân dân tỉnh Ninh Thuận,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay điều chỉnh địa giới hành chính để thành lập xã thuộc huyện Ninh Hải và điều chỉnh địa giới hành chính huyện Ninh Hải để thành lập huyện Thuận Bắc, tỉnh Ninh Thuận như sau:",
+        "1. Thành lập xã Thanh Hải thuộc huyện Ninh Hải trên cơ sở 661,20 ha diện tích tự nhiên và 6.332 nhân khẩu của xã Nhơn Hải. Xã Thanh Hải có 661,20 ha diện tích tự nhiên tự nhiên và 6.332 nhân khẩu.",
+        "Địa giới hành chính xã Thanh Hải: Đông giáp xã Vĩnh Hải; Tây giáp xã Nhơn Hải; Nam giáp biển Đông; Bắc giáp xã Vĩnh Hải.",
+        "Sau khi điều chỉnh địa giới hành chính thành lập xã Thanh Hải, xã Nhơn Hải còn lại 3.088,80 ha diện tích tự nhiên và 13.316 nhân khẩu.",
+        "2. Thành lập xã Bắc Sơn thuộc huyện Ninh Hải trên cơ sở 6.280 ha diện tích tự nhiên và 5.954 nhân khẩu của xã Phương Hải.",
+        "Xã Bắc Sơn có 6.280 ha diện tích tự nhiên và 5.954 nhân khẩu. Địa giới hành chính xã Bắc Sơn: Đông giáp xã Vĩnh Hải; Tây giáp các xã Lợi Hải, Bắc Phong, Phương Hải; Nam giáp xã Tri Hải, Nhơn Hải; Bắc giáp các xã Lợi Hải, Công Hải.",
+        "Sau khi điều chỉnh địa giới hành chính thành lập xã Bắc Sơn, xã Phương Hải còn lại 743,20 ha diện tích tự nhiên và 6.149 nhân khẩu.",
+        "3. Điều chỉnh 361 ha diện tích tự nhiên và 3.969 nhân khẩu của xã Hộ Hải thuộc huyện Ninh Hải về xã Tân Hải quản lý.",
+        "4. Thành lập xã Bắc Phong thuộc huyện Ninh Hải trên cơ sở 2.193 ha diện tích tự nhiên và 6.142 nhân khẩu của xã Tân Hải.",
+        "Xã Bắc Phong có 2.193 ha diện tích tự nhiên và 6.142 nhân khẩu. Địa giới hành chính xã Bắc Phong: Đông giáp các xã Lợi Hải, Bắc Sơn, Phương Hải; Tây giáp xã Xuân Hải và huyện Bác Ái; Nam giáp các xã Xuân Hải, Tân Hải; Bắc giáp xã Phước Kháng, Lợi Hải.",
+        "Sau khi điều chỉnh địa giới hành chính và thành lập xã Bắc Phong:",
+        "- Xã Tân Hải còn lại 908 ha diện tích tự nhiên và 8.666 nhân khẩu.",
+        "- Xã Hộ Hải còn lại 1.239 ha diện tích tự nhiên và 13.469 nhân khẩu.",
+        "5. Thành lập huyện Thuận Bắc trên cơ sở 31.993 ha diện tích tự nhiên và 34.675 nhân khẩu của huyện Ninh Hải.",
+        "Huyện Thuận Bắc có 31.993 ha diện tích tự nhiên và 34.675 nhân khẩu, có 6 đơn vị hành chính trực thuộc gồm các xã Lợi Hải, Công Hải, Phước Chiến, Phước Kháng, Bắc Sơn, Bắc Phong.",
+        "Địa giới hành chính huyện Thuận Bắc: Đông giáp huyện Ninh Hải và biển Đông; Tây giáp huyện Bắc Ái; Nam giáp huyện Ninh Hải, Bắc giáp huyện Bắc Ái và tỉnh Khánh Hoà.",
+        "Sau khi điều chỉnh địa giới hành chính thành lập huyện Thuận Bắc, huyện Ninh Hải còn lại 25.125,20 ha diện tích tự nhiên và 91.336 nhân khẩu, có 9 đơn vị hành chính trực thuộc gồm các xã Tri Hải, Nhơn Hải, Thanh Hải, Vĩnh Hải, Hộ Hải, Tân Hải, Xuân Hải, Phương Hải và thị trấn Khánh Hải."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo. Mọi quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Uỷ ban nhân dân tỉnh Ninh Thuận, Bộ trưởng Bộ Nội vụ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "18009"
+  }
+}

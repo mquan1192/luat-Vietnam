@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10718",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10718",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1a7e8df2226c520bbc018a2826eaea58bfd59df76d9083da1441c20dae9752f2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/05/1993",
+    "Ngày hiệu lực": "01/01/1993",
+    "Người ký": "Trần Đình Hoan",
+    "Số, ký hiệu": "7-LĐTBXH",
+    "Trích yếu": "Hướng dẫn về chế độ trợ cấp cho hộ gia đình đi xây dựng các vùng kinh tế mới theo Quyết định số 327-CT ngày 15-09-1992 của Chủ tịch Hội đồng Bộ trưởng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10718/noi-dung.html",
+      "sha256": "1a7e8df2226c520bbc018a2826eaea58bfd59df76d9083da1441c20dae9752f2",
+      "bytes": 20605,
+      "content_type": "text/html"
+    }
+  ]
+}

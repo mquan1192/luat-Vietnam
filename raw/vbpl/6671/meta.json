@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6671",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6671",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "193fb8a43693d1f8e2b333c29fd5380164ec5b91fc2b7ffe1c63d3d575947dcb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/10/1999",
+    "Ngày hiệu lực": "02/10/1999",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "123/1999/TT-BTC",
+    "Trích yếu": "Hướng dẫn về mặt tài chính khi thực hiên chế độ tuần làm việc 40 giờ đối với các cơ quan, đơn vị hành chính, sự nghiệp, tổ chửc chính trị, tổ chức chính trị - xã hội và các đơn vị có sử dụng kinh phí từ ngân sách nhà nước ở địa phương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6671/noi-dung.html",
+      "sha256": "193fb8a43693d1f8e2b333c29fd5380164ec5b91fc2b7ffe1c63d3d575947dcb",
+      "bytes": 10075,
+      "content_type": "text/html"
+    }
+  ]
+}

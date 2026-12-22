@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "26478",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=26478",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "436f9d075ea9fa293fc208a0761d1b186a6c342e4fc592c78a1f2016b1fcbf13",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/04/2011",
+    "Ngày hiệu lực": "01/06/2011",
+    "Người ký": "Nguyễn Thành Biên",
+    "Số, ký hiệu": "17/2011/TT-BCT",
+    "Trích yếu": "Thực hiện quy tắc xuất xứ trong Bản Thỏa thuận về việc thúc đẩy thương mại song phương giữa Bộ Công thương nước Cộng hòa xã hội chủ nghĩa Việt Nam và Bộ Thương mại Vương quốc Campuchia áp dụng cho những mặt hàng có xuất xứ từ một bên ký kết được hưởng ưu đãi thuế quan khi nhập khẩu trực tiếp vào lãnh thổ của bên ký kết kia"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/26478/noi-dung.html",
+      "sha256": "436f9d075ea9fa293fc208a0761d1b186a6c342e4fc592c78a1f2016b1fcbf13",
+      "bytes": 11760,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107805",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107805",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "dc8f0b74dbc5a7ce3f87db1358a1a9e7ee0f613caf2a66410fbc8334b78c81a9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/12/2008",
+    "Ngày hiệu lực": "19/12/2008",
+    "Người ký": "Vũ Văn Ninh",
+    "Số, ký hiệu": "05/2008/CT-BTC",
+    "Trích yếu": "Về việc thực hành tiết kiệm, chống lãng phí tại các đơn vị và tổ chức thuộc Bộ Tài chính trong dịp tết Nguyên đán Kỷ Sửu 2009"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107805/noi-dung.html",
+      "sha256": "dc8f0b74dbc5a7ce3f87db1358a1a9e7ee0f613caf2a66410fbc8334b78c81a9",
+      "bytes": 14407,
+      "content_type": "text/html"
+    }
+  ]
+}

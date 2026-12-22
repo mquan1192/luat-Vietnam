@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12197",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12197",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "529f52d9aef3262f04e60ce28df19649a7ffb1152addf1e1cbb4383bd107b750",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thông tin và Truyền thông",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/04/2009",
+    "Ngày hiệu lực": "01/06/2009",
+    "Người ký": "Lê Nam Thắng",
+    "Số, ký hiệu": "14/2009/TT-BTTTT",
+    "Trích yếu": "Về việc điều chỉnh một số quy định tại Quyết định 43/2008/QĐ-BTTTT ngày 17/7/2008 của Bộ Thông tin và Truyền thông về việc ban hành cước kết nối nội tỉnh đối với cuộc liên lạc đường dài liên tỉnh và liên lạc di động gọi cố định"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12197/noi-dung.html",
+      "sha256": "529f52d9aef3262f04e60ce28df19649a7ffb1152addf1e1cbb4383bd107b750",
+      "bytes": 7293,
+      "content_type": "text/html"
+    }
+  ]
+}

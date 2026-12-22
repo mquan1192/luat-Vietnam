@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12106",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12106",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ebef2dc18c731b402405fc24e0d94109d5b21cffa03a801ba4aef5b0cd78ca82",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/04/2009",
+    "Ngày hiệu lực": "29/04/2009",
+    "Người ký": "Trần Văn Tuấn",
+    "Số, ký hiệu": "03/2009/TT-BNV",
+    "Trích yếu": "Hướng dẫn về tên gọi Văn phòng Uỷ ban nhân dân huyện, quận và biển tên cơ quan Uỷ ban nhân dân huyện, quận, phường nơi thực hiện thí điểm không tổ chức Hội đồng nhân dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12106/noi-dung.html",
+      "sha256": "ebef2dc18c731b402405fc24e0d94109d5b21cffa03a801ba4aef5b0cd78ca82",
+      "bytes": 6394,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "177883",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=177883",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7e1a9f5e312d6e9a0af3001a59641790218ab0ea0de7231bdbaa61b4826ac516",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/10/1999",
+    "Người ký": "Nguyễn Văn Sản",
+    "Số, ký hiệu": "14/1999/TT-BTP",
+    "Trích yếu": "hướng dẫn về việc xét chọn danh hiệu Anh hùng lao động trong ngành Tư pháp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/177883/noi-dung.html",
+      "sha256": "7e1a9f5e312d6e9a0af3001a59641790218ab0ea0de7231bdbaa61b4826ac516",
+      "bytes": 23046,
+      "content_type": "text/html"
+    }
+  ]
+}

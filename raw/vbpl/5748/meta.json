@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "5748",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5748",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fb61400337d9e45ddeae04a7142341873871ebb7c596f482b7e0e30672d60ba6",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/12/2000",
+    "Ngày hiệu lực": "01/04/2001",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "24/2000/QH10",
+    "Trích yếu": "Luật Kinh doanh bảo hiểm số 24/2000/QH10"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/5748/noi-dung.html",
+      "sha256": "fb61400337d9e45ddeae04a7142341873871ebb7c596f482b7e0e30672d60ba6",
+      "bytes": 263598,
+      "content_type": "text/html"
+    }
+  ]
+}

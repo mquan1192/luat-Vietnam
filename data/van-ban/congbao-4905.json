@@ -158,5 +158,12 @@
       "id": "congbao-6130"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2013-12-31",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "26830",
+    "trai_voi": "74/2014/NĐ-CP"
+  }
 }

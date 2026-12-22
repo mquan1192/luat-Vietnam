@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "114305",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=114305",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "37a1733104d44cfb060b4d4e7c010324cd7023f307bfa1cc293fca2890469c9c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/03/2013",
+    "Ngày hiệu lực": "18/04/2013",
+    "Người ký": "Đại tướng Phùng Quang Thanh",
+    "Số, ký hiệu": "20/2013/TT-BQP",
+    "Trích yếu": "Quy định về hợp nhất văn bản quy phạm pháp luật của Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/114305/noi-dung.html",
+      "sha256": "37a1733104d44cfb060b4d4e7c010324cd7023f307bfa1cc293fca2890469c9c",
+      "bytes": 59100,
+      "content_type": "text/html"
+    }
+  ]
+}

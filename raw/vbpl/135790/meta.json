@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "135790",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=135790",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e29a8a0a3289cb3de4a26e8df38bddc4055ec2cc8542de0db881329287e0417e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/07/2018",
+    "Ngày hiệu lực": "15/09/2018",
+    "Người ký": "Trần Văn Hiếu",
+    "Số, ký hiệu": "61/2018/TT-BTC",
+    "Trích yếu": "Quy định nội dung và mức chi để thực hiện chế độ dinh dưỡng đối với huấn luyện viên, vận động viên thể thao thành tích cao"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/135790/noi-dung.html",
+      "sha256": "e29a8a0a3289cb3de4a26e8df38bddc4055ec2cc8542de0db881329287e0417e",
+      "bytes": 29573,
+      "content_type": "text/html"
+    }
+  ]
+}

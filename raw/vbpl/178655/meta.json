@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "178655",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=178655",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0102a39688a8a13f2198e365d706651e73d4ea9443e1b7307d9346ffcd14c23e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Hoàng Trung",
+    "Số, ký hiệu": "12/2025/TT-BNNMT",
+    "Trích yếu": "Quy định phân cấp, phân định thẩm quyền quản lý nhà nước trong lĩnh vực trồng trọt và bảo vệ thực vật"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/178655/noi-dung.html",
+      "sha256": "0102a39688a8a13f2198e365d706651e73d4ea9443e1b7307d9346ffcd14c23e",
+      "bytes": 585918,
+      "content_type": "text/html"
+    }
+  ]
+}

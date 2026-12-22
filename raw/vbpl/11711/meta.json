@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11711",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11711",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "47076143dee282c4d2db5f7373779867dfe83eaeebe729616e956cbe12307730",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Công Thương",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/07/2009",
+    "Ngày hiệu lực": "04/09/2009",
+    "Người ký": "Đỗ Hữu Hào, Phạm Sỹ Danh",
+    "Số, ký hiệu": "147/2009/TTLT-BTC-BCT",
+    "Trích yếu": "Quy định chế độ quản lý, sử dụng kinh phí ngân sách nhà nước thực hiện Đề án phát triển nhiên liệu sinh học"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11711/noi-dung.html",
+      "sha256": "47076143dee282c4d2db5f7373779867dfe83eaeebe729616e956cbe12307730",
+      "bytes": 31928,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "33514",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=33514",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ab1a05e26a9569fcf06e9d917c8548ffd837db5a2936c8727cd3df47e934992d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp, Trung ương Hội Cựu chiến binh Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/06/2008",
+    "Ngày hiệu lực": "09/07/2008",
+    "Người ký": "Hoàng Thế Liên, Phạm Hữu Bồng",
+    "Số, ký hiệu": "02/2008/TTLT-BTP-TWHCCBVN",
+    "Trích yếu": "Hướng dẫn phối hợp xây dựng văn bản quy phạm pháp luật, tuyên truyền, phổ biến, giáo dục pháp luật, trợ giúp pháp lý đối với Cựu chiến binh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/33514/noi-dung.html",
+      "sha256": "ab1a05e26a9569fcf06e9d917c8548ffd837db5a2936c8727cd3df47e934992d",
+      "bytes": 30031,
+      "content_type": "text/html"
+    }
+  ]
+}

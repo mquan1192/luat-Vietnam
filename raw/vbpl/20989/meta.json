@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "20989",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=20989",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3ab9e30a1664b594661c669fd8242a731234d8a560ea98d02cfc90b46f4c3fed",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/10/2003",
+    "Ngày hiệu lực": "19/11/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "126/2003/NĐ-CP",
+    "Trích yếu": "Về việc thành lập thị trấn Thiên Tôn thuộc huyện Hoa Lư, tỉnh Ninh Bình"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/20989/noi-dung.html",
+      "sha256": "3ab9e30a1664b594661c669fd8242a731234d8a560ea98d02cfc90b46f4c3fed",
+      "bytes": 7033,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "178fc0d0-5ce1-11f1-ac50-5bf0e0f553da",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0e3288ed162e45942ec3b57fa874adaba261828d70dda4cb4a8ce921b11a1034",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/05/2026",
+    "Ngày hiệu lực": "01/06/2026",
+    "Người ký": "Nguyễn Mạnh Khương",
+    "Số, ký hiệu": "10/2026/TT-BNV",
+    "Trích yếu": "Quy định phân cấp thẩm quyền của Bộ trưởng Bộ Nội vụ quản lý trong các lĩnh vực ngân sách, tài sản công, đầu tư xây dựng và đầu tư ứng dụng công nghệ thông tin"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/178fc0d0-5ce1-11f1-ac50-5bf0e0f553da/noi-dung.html",
+      "sha256": "0e3288ed162e45942ec3b57fa874adaba261828d70dda4cb4a8ce921b11a1034",
+      "bytes": 44141,
+      "content_type": "text/html"
+    }
+  ]
+}

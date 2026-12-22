@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "159072",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=159072",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5a61c95b76d057071b81642e1ce965d0b515d6890cf86c369d05cfde1b2e6239",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/12/2022",
+    "Ngày hiệu lực": "01/02/2023",
+    "Người ký": "Nguyễn Văn Hùng",
+    "Số, ký hiệu": "13/2022/TT-BVHTTDL",
+    "Trích yếu": "quy định danh mục và thời hạn định kỳ chuyển đổi vị trí công tác trong các cơ quan, tổ chức, đơn vị thuộc phạm vi quản lý của Bộ Văn hóa, Thể thao và Du lịch và thuộc phạm vi quản lý theo ngành văn hóa, thể thao và du lịch tại chính quyền địa phương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/159072/noi-dung.html",
+      "sha256": "5a61c95b76d057071b81642e1ce965d0b515d6890cf86c369d05cfde1b2e6239",
+      "bytes": 16917,
+      "content_type": "text/html"
+    }
+  ]
+}

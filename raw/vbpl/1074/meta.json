@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1074",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1074",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "411deb0e8d8ac8dc2ad7a8dbd91e1f3667e33d842b34bba9cfc669fc749e3c97",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/05/1955",
+    "Ngày hiệu lực": "02/06/1955",
+    "Người ký": "Phạm Văn Đồng",
+    "Số, ký hiệu": "532/TTg",
+    "Trích yếu": "Về việc thành lập Vụ quản lý nhân công"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1074/noi-dung.html",
+      "sha256": "411deb0e8d8ac8dc2ad7a8dbd91e1f3667e33d842b34bba9cfc669fc749e3c97",
+      "bytes": 3712,
+      "content_type": "text/html"
+    }
+  ]
+}

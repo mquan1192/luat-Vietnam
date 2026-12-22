@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "85616",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=85616",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ea3a611e94dfd0486882266038ef1260997fee22418aa681929c5af03da2caf9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/05/2010",
+    "Ngày hiệu lực": "15/07/2010",
+    "Người ký": "Nguyễn Văn Được",
+    "Số, ký hiệu": "73/2010/TT-BQP",
+    "Trích yếu": "Hướng dẫn xếp lương khi nâng loại, chuyển loại, chuyển nhóm quân nhân chuyên nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/85616/noi-dung.html",
+      "sha256": "ea3a611e94dfd0486882266038ef1260997fee22418aa681929c5af03da2caf9",
+      "bytes": 20841,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11991",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11991",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c1cae07c40424d2dd2ae243a15912770b5ed4495d673d065a3192c4162a1951a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/06/2009",
+    "Ngày hiệu lực": "03/06/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "23/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính để mở rộng thị trấn Yên Ninh thuộc huyện Yên Khánh, tỉnh Ninh Bình"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11991/noi-dung.html",
+      "sha256": "c1cae07c40424d2dd2ae243a15912770b5ed4495d673d065a3192c4162a1951a",
+      "bytes": 7929,
+      "content_type": "text/html"
+    }
+  ]
+}

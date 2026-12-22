@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77529",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77529",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9c13dada4d504fec4b4fd75e6804cbc96973aad2282340fcb5cb43f8ed1c8045",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/11/1970",
+    "Ngày hiệu lực": "20/11/1970",
+    "Người ký": "Đặng Việt Châu",
+    "Số, ký hiệu": "371-TC/TTR",
+    "Trích yếu": "Hướng dẫn thi hành điều lệ tổ chức thanh tra tài chính"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77529/noi-dung.html",
+      "sha256": "9c13dada4d504fec4b4fd75e6804cbc96973aad2282340fcb5cb43f8ed1c8045",
+      "bytes": 27821,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77601",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77601",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d94b6b02164d404fb87b88b962ed58f3381c4c95d7b635acdb9a76d9a436e5ca",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Viện trưởng Viện kiểm sát nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/12/1971",
+    "Ngày hiệu lực": "01/01/1972",
+    "Người ký": "Trần Hiệu, Nguyễn Thanh Sơn",
+    "Số, ký hiệu": "01-TT-VKS-BTC",
+    "Trích yếu": "Về việc quản lý kinh phí của các viện kiểm sát nhân dân địa phương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77601/noi-dung.html",
+      "sha256": "d94b6b02164d404fb87b88b962ed58f3381c4c95d7b635acdb9a76d9a436e5ca",
+      "bytes": 19494,
+      "content_type": "text/html"
+    }
+  ]
+}

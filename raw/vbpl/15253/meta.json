@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15253",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15253",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "01c030e9116ee608a344e33174cb6a6477f4389dffea7f1c722ba6e2ea8b28dd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/08/2006",
+    "Ngày hiệu lực": "28/09/2006",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "78/2006/TT-BTC",
+    "Trích yếu": "Hướng dẫn Chế độ tài chính áp dụng tại các Khu kinh tế cửa khẩu biên giới do Ủy ban nhân dân cấp Tỉnh quản lý"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15253/noi-dung.html",
+      "sha256": "01c030e9116ee608a344e33174cb6a6477f4389dffea7f1c722ba6e2ea8b28dd",
+      "bytes": 26246,
+      "content_type": "text/html"
+    }
+  ]
+}

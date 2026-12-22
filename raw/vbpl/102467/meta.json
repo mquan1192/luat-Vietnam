@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "102467",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=102467",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0a6c6c10743d9f87caa0e532e26ddaf19d3cd24314b829eebe55eac669e4b2e9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/11/2008",
+    "Ngày hiệu lực": "26/12/2008",
+    "Người ký": "Trần Văn Tuấn",
+    "Số, ký hiệu": "08/2008/TT-BNV",
+    "Trích yếu": "Hướng dẫn trình tự, thủ tục cấp giấy phép sản xuất, kinh doanh sản phẩm mật mã dân sự và cấp giấy chứng nhận hợp chuẩn, giấy chứng nhận hợp quy sản phẩm mật mã dân sự"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/102467/noi-dung.html",
+      "sha256": "0a6c6c10743d9f87caa0e532e26ddaf19d3cd24314b829eebe55eac669e4b2e9",
+      "bytes": 57120,
+      "content_type": "text/html"
+    }
+  ]
+}

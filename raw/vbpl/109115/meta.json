@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "109115",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109115",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f6bfcdfec35a042e4d87936df2801b22f280177798cfb02a7d8ca4a970dcebd5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/07/1982",
+    "Ngày hiệu lực": "14/07/1982",
+    "Người ký": "Trần Tiêu",
+    "Số, ký hiệu": "11-YT/TC/TT",
+    "Trích yếu": "Thông tư hướng dẫn thi hành Quyết định số 252-CT ngày 13/11/1981 của Chủ tịch Hội đồng Bộ trưởng về việc sửa đổi chế độ ăn của người bệnh điều trị ở các bệnh viện, trạm y tế cơ sở có giường bệnh và viện điều dưỡng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109115/noi-dung.html",
+      "sha256": "f6bfcdfec35a042e4d87936df2801b22f280177798cfb02a7d8ca4a970dcebd5",
+      "bytes": 19044,
+      "content_type": "text/html"
+    }
+  ]
+}

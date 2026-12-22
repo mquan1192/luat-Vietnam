@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7210",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7210",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1d9690e64403b48fc6ca061a6e29c544d46ace701aa310748597213b75a8b698",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/05/1999",
+    "Ngày hiệu lực": "05/05/1999",
+    "Người ký": "Đào Đình Bình",
+    "Số, ký hiệu": "186/1999/CT-BGTVT",
+    "Trích yếu": "Về nâng cao trách nhiệm của thuyền trưởng trong việc điều động phương tiện thủy qua cầu và đường dây điện qua sông"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7210/noi-dung.html",
+      "sha256": "1d9690e64403b48fc6ca061a6e29c544d46ace701aa310748597213b75a8b698",
+      "bytes": 11848,
+      "content_type": "text/html"
+    }
+  ]
+}

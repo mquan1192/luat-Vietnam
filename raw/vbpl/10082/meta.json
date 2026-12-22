@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10082",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10082",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9df2365b99d994355f07437b700edfcb8b6b31ce58430e9831441aaf359658f9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lâm nghiệp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/06/1994",
+    "Ngày hiệu lực": "18/06/1994",
+    "Người ký": "Nguyễn Quang Hà",
+    "Số, ký hiệu": "06/LN-KL",
+    "Trích yếu": "Hướng dẫn thi hành Nghị định 02/CP ngày 15/1/1994 về giao đất lâm nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10082/noi-dung.html",
+      "sha256": "9df2365b99d994355f07437b700edfcb8b6b31ce58430e9831441aaf359658f9",
+      "bytes": 35650,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "vbpl-25295",
+  "so_ky_hieu": "927/2010/UBTVQH12",
+  "loai": "Nghị quyết",
+  "co_quan": "Uỷ ban Thường vụ Quốc hội",
+  "ngay_ban_hanh": "2010-04-19",
+  "ngay_hieu_luc": "2010-04-19",
+  "trich_yeu": "Về việc ban hành Chiến lược phát triển kiểm toán nhà nước đến năm 2020",
+  "nguoi_ky": "Nguyễn Phú Trọng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25295",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "5d9847680654d9ea5deba82ed2569d08151c37e4f4f29fa5eeea4bdbc6bdb651",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/25295/noi-dung.html",
+        "sha256": "5d9847680654d9ea5deba82ed2569d08151c37e4f4f29fa5eeea4bdbc6bdb651",
+        "bytes": 4932,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/927-2010-ubtvqh12.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| UỶ BAN THƯỜNG VỤ QUỐC HỘI | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc |",
+        "| Nghị quyết số: 927/2010/UBTVQH12 | Hà Nội, ngày 19 tháng 4 năm 2010 |",
+        "NGHỊ QUYẾT",
+        "Về việc ban hành Chiến lược phát triển kiểm toán nhà",
+        "nước đến năm 2020",
+        "UỶ BAN THƯỜNG VỤ QUỐC HỘI",
+        "NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;",
+        "Căn cứ Luật Tổ chức Quốc hội, Luật Kiểm toán Nhà nước;",
+        "Theo đề nghị của Tổng Kiểm toán Nhà nước,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Ban hành kèm theo Nghị quyết này Chiến lược phát triển Kiểm toán Nhà nước đến năm 2020."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị quyết này có hiệu lực từ ngày 19 tháng 4 năm 2010./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. UỶ BAN THƯỜNG VỤ QUỐC HỘI",
+        "CHỦ TỊCH",
+        "(Đã ký)",
+        "Nguyễn Phú Trọng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "25295"
+  }
+}

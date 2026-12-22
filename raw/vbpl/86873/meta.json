@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "86873",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=86873",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3a9c9f1b4455fb3e6fb04aeb677fade982df3bbfdb43f9ced7c0e82695c27516",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/07/1972",
+    "Ngày hiệu lực": "16/07/1972",
+    "Người ký": "Lê Thanh Nghị",
+    "Số, ký hiệu": "189-TTg",
+    "Trích yếu": "Về việc chuyển hướng công tác thông tin trong tình hình mới"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/86873/noi-dung.html",
+      "sha256": "3a9c9f1b4455fb3e6fb04aeb677fade982df3bbfdb43f9ced7c0e82695c27516",
+      "bytes": 10017,
+      "content_type": "text/html"
+    }
+  ]
+}

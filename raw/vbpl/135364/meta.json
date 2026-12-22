@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "135364",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=135364",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "01b351c821e0bee57443c71b980b56dbe6fe2c35fec557fa4ebd6c3ebf159fdf",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/05/2019",
+    "Ngày hiệu lực": "01/07/2019",
+    "Người ký": "Nguyễn Xuân Phúc",
+    "Số, ký hiệu": "39/2019/NĐ-CP",
+    "Trích yếu": "Về tổ chức và hoạt động của Quỹ Phát triển doanh nghiệp nhỏ và vừa"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/135364/noi-dung.html",
+      "sha256": "01b351c821e0bee57443c71b980b56dbe6fe2c35fec557fa4ebd6c3ebf159fdf",
+      "bytes": 170021,
+      "content_type": "text/html"
+    }
+  ]
+}

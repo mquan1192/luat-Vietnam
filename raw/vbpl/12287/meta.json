@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12287",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12287",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "104fa3235619a90ff73b26db44a62355bf0b881d08ccf99f9871c6f2fc5ae506",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/03/2009",
+    "Ngày hiệu lực": "25/04/2009",
+    "Người ký": "Phạm Sỹ Danh, Bùi Hồng Lĩnh",
+    "Số, ký hiệu": "47/2009/TTLT-BTC-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn cấp phát, quản lý và sử dụng kinh phí thực hiện chính sách ưu đãi người có công với cách mạng và người trực tiếp tham gia kháng chiến do ngành Lao động - Thương binh và Xã hội quản lý"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12287/noi-dung.html",
+      "sha256": "104fa3235619a90ff73b26db44a62355bf0b881d08ccf99f9871c6f2fc5ae506",
+      "bytes": 67884,
+      "content_type": "text/html"
+    }
+  ]
+}

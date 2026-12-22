@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "179118",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=179118",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d77a14464f5236818392a1d442baa128cedaf35495953c4b1d72776ed712e867",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Dân tộc và Tôn giáo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Y Vinh Tơr",
+    "Số, ký hiệu": "04/2025/TT-BDTTG",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 01/2022/TT-UBDT ngày 26 tháng 5 năm 2022 của Ủy ban Dân tộc quy định quy trình giám sát, đánh giá thực hiện Chương trình mục tiêu quốc gia phát triển kinh tế - xã hội vùng đồng bào dân tộc thiểu số và miền núi giai đoạn 2021 - 2030; giai đoạn I: từ năm 2021 đến năm 2025."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/179118/noi-dung.html",
+      "sha256": "d77a14464f5236818392a1d442baa128cedaf35495953c4b1d72776ed712e867",
+      "bytes": 23311,
+      "content_type": "text/html"
+    }
+  ]
+}

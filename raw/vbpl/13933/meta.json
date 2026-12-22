@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "13933",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13933",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9603a20519f3a3a4585f682ce080959a27e91a5bbc27e6b338c94023cf5e5b95",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Dân tộc",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/06/2007",
+    "Ngày hiệu lực": "01/08/2007",
+    "Người ký": "Ksor Phước",
+    "Số, ký hiệu": "04/2007/TT-UBDT",
+    "Trích yếu": "Hướng dẫn một số nội dung về Thanh tra công tác dân tộc"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/13933/noi-dung.html",
+      "sha256": "9603a20519f3a3a4585f682ce080959a27e91a5bbc27e6b338c94023cf5e5b95",
+      "bytes": 26266,
+      "content_type": "text/html"
+    }
+  ]
+}

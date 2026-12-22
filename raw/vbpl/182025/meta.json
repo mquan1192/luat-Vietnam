@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "182025",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=182025",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "31b988f0b52f334ecffdfc407ee8f641e1555a8592d5b9aeb07d10a0f6401f38",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo, Bộ Khoa học, Công nghệ và Môi trường, Ban Tổ chức - Cán bộ Chính phủ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/03/1999",
+    "Ngày hiệu lực": "18/03/1999",
+    "Người ký": "Chu Tuấn Nhạ, Đỗ Quang Trung, Nguyễn Minh Hiền",
+    "Số, ký hiệu": "11/1999/TTLT-GDĐT-KHCNMT-TCCBC",
+    "Trích yếu": "Hướng dẫn Quyết định 68/1998/QĐ-TTg về mối quan hệ giữa cơ sở đào tạo, cơ sở nghiên cứu với doanh nghiệp Nhà nước của cơ sở đó"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/182025/noi-dung.html",
+      "sha256": "31b988f0b52f334ecffdfc407ee8f641e1555a8592d5b9aeb07d10a0f6401f38",
+      "bytes": 16660,
+      "content_type": "text/html"
+    }
+  ]
+}

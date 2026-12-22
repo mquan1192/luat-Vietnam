@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "159368",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=159368",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "895cedfcce75852b8778235dc3508df1d88f83c0470d121bf700e0990cedad22",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2022",
+    "Ngày hiệu lực": "01/03/2023",
+    "Người ký": "Trần Văn Thuấn",
+    "Số, ký hiệu": "20/2022/TT-BYT",
+    "Trích yếu": "ban hành Danh mục và tỷ lệ, điều kiện thanh toán đối với thuốc hóa dược, sinh phẩm, thuốc phóng xạ và chất đánh dấu thuộc phạm vi được hưởng của người tham gia bảo hiểm y tế."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/159368/noi-dung.html",
+      "sha256": "895cedfcce75852b8778235dc3508df1d88f83c0470d121bf700e0990cedad22",
+      "bytes": 48949,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1351,5 +1351,11 @@
       "id": "congbao-39725"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2023-07-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "91806"
+  }
 }

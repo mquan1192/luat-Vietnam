@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110770",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110770",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b347b8d29115b76f50c84ae243d3ac6462d929d533b2774e01b8142d11caf289",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/07/2006",
+    "Ngày hiệu lực": "08/08/2006",
+    "Người ký": "Nguyễn Lương Trào, Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "65/2006/TTLT-BTC-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn thực hiện chính sách dạy nghề đối với học sinh dân tộc thiểu số nội trú"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110770/noi-dung.html",
+      "sha256": "b347b8d29115b76f50c84ae243d3ac6462d929d533b2774e01b8142d11caf289",
+      "bytes": 24844,
+      "content_type": "text/html"
+    }
+  ]
+}

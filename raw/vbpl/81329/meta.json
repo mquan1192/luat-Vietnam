@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "81329",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=81329",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8cfa657c76fa930f451de75b948136fea777a8faafae44721494874cd4c00085",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thuỷ sản, Bộ Kế hoạch và Đầu tư, Bộ Tài chính, Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/12/1998",
+    "Ngày hiệu lực": "01/01/1999",
+    "Người ký": "Nguyễn Ngọc Hồng, Nguyễn Xuân Thảo, Lê Thị Băng Tâm, Nguyễn Văn Giàu",
+    "Số, ký hiệu": "04/1998/TTLT-BTS-BKHĐT-BTC-NHNN",
+    "Trích yếu": "Hướng dẫn về việc quản lý và sử dụng vốn tín dụng đầu tư theo kế hoạch nhà nước cho các dự án đóng mới, cải hoán tầu đánh bắt và tầu dịch vụ đánh bắt hải sản xa bờ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/81329/noi-dung.html",
+      "sha256": "8cfa657c76fa930f451de75b948136fea777a8faafae44721494874cd4c00085",
+      "bytes": 30004,
+      "content_type": "text/html"
+    }
+  ]
+}

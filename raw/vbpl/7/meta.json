@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "67b7b4e8f973cb854a38b8cb018a93c32b8d7dc3e2a3aa773a3634a6b7973ed6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ, Bộ Tài chính, Bộ Y tế",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/10/1950",
+    "Ngày hiệu lực": "28/10/1950",
+    "Người ký": "Phan Kế Toại, Trần Văn Bính, Hoàng Tích Trí",
+    "Số, ký hiệu": "362-LB-NĐ",
+    "Trích yếu": "Đặt thể lệ cho công chức và gia đình công chức nằm điều trị tại bệnh viên, cho công chức nghỉ dưỡng bệnh, nghỉ dài hạn vì mắc bệnh lao hay bệnh phong và cho nữ công chức nghỉ hộ sản và cho con bú"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7/noi-dung.html",
+      "sha256": "67b7b4e8f973cb854a38b8cb018a93c32b8d7dc3e2a3aa773a3634a6b7973ed6",
+      "bytes": 15173,
+      "content_type": "text/html"
+    }
+  ]
+}

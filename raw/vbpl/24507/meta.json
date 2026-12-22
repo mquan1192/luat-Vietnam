@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24507",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24507",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "35fb0428479796793bfa51e070e9a55258c94670923a84f52e05d24f864669a3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/01/2008",
+    "Ngày hiệu lực": "05/02/2008",
+    "Người ký": "Nguyễn Văn Liên",
+    "Số, ký hiệu": "01/2008/TT-BXD",
+    "Trích yếu": "Hướng dẫn thực hiện một số nội dung của Nghị định số 117/2007/NĐ-CP ngày 11/7/2007 của Chính phủ về sản xuất, cung cấp và tiêu thụ nước sạch"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24507/noi-dung.html",
+      "sha256": "35fb0428479796793bfa51e070e9a55258c94670923a84f52e05d24f864669a3",
+      "bytes": 26102,
+      "content_type": "text/html"
+    }
+  ]
+}

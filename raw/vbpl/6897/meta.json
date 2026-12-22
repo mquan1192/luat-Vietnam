@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6897",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6897",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "53fc4539d4f11292b4f0fd876dda18797a52b20ece2d2e79b86fd6d397d4a443",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/09/1999",
+    "Ngày hiệu lực": "20/09/1999",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "138/1999/NĐ-CP",
+    "Trích yếu": "Về việc phê chuẩn số đơn vị bầu cử, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu HĐND tỉnh của tỉnh Thái Bình nhiệm kỳ 1999 - 2004"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6897/noi-dung.html",
+      "sha256": "53fc4539d4f11292b4f0fd876dda18797a52b20ece2d2e79b86fd6d397d4a443",
+      "bytes": 23630,
+      "content_type": "text/html"
+    }
+  ]
+}

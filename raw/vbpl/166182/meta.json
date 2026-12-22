@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "166182",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=166182",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "56ee734f9725823e6d728819a2188737b3e2f01da8efbd829277dc8e3d8be211",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/12/2023",
+    "Ngày hiệu lực": "15/02/2024",
+    "Người ký": "Lê Minh Ngân",
+    "Số, ký hiệu": "24/2023/TT-BTNMT",
+    "Trích yếu": "Ban hành Định mức kinh tế - kỹ thuật điều tra, khảo sát tổng hợp tài nguyên, môi trường biển độ sâu từ 20m nước trở lên bằng tàu biển"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/166182/noi-dung.html",
+      "sha256": "56ee734f9725823e6d728819a2188737b3e2f01da8efbd829277dc8e3d8be211",
+      "bytes": 7648,
+      "content_type": "text/html"
+    }
+  ]
+}

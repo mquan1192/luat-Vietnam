@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23882",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23882",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7c9fa578e5a8eb5ad5ef7bca10a1f8f85e117a3a705f428e252db4862c946457",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/10/2008",
+    "Ngày hiệu lực": "26/11/2008",
+    "Người ký": "Nguyễn Công Nghiệp",
+    "Số, ký hiệu": "97/2008/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện chính sách hỗ trợ của Nhà nước đối với việc đầu tư phát triển điện ở nông thôn, miền núi, hải đảo"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23882/noi-dung.html",
+      "sha256": "7c9fa578e5a8eb5ad5ef7bca10a1f8f85e117a3a705f428e252db4862c946457",
+      "bytes": 49949,
+      "content_type": "text/html"
+    }
+  ]
+}

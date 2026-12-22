@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24633",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24633",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bbb4bd97ac64315510e45715c359bf9c538947de7bcec74edaf5a614967e0b81",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/06/2009",
+    "Ngày hiệu lực": "04/06/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "24/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã; thành lập xã, phường, thị trấn thuộc huyện U Minh, huyện Ngọc Hiển và thành phố Cà Mau, tỉnh Cà Mau"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24633/noi-dung.html",
+      "sha256": "bbb4bd97ac64315510e45715c359bf9c538947de7bcec74edaf5a614967e0b81",
+      "bytes": 13814,
+      "content_type": "text/html"
+    }
+  ]
+}

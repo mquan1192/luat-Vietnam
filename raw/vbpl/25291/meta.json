@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25291",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25291",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f26fb9f04b560e97ccaa9fe300a89a68f3cdcd02745e0e149602a1b9c320c1d4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/04/2010",
+    "Ngày hiệu lực": "04/06/2010",
+    "Người ký": "Phạm Minh Huân",
+    "Số, ký hiệu": "15/2010/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn điều chỉnh lương hưu, trợ cấp bảo hiểm xã hội và trợ cấp hàng tháng theo Nghị định số 29/2010/NĐ-CP ngày 25 tháng 3 năm 2010 và Nghị định số 28/2010/NĐ-CP ngày 25 tháng 3 năm 2010 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25291/noi-dung.html",
+      "sha256": "f26fb9f04b560e97ccaa9fe300a89a68f3cdcd02745e0e149602a1b9c320c1d4",
+      "bytes": 19971,
+      "content_type": "text/html"
+    }
+  ]
+}

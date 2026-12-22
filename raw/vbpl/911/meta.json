@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "911",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=911",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "30ccdd95a4cbd70825e61ebeb81bbeb65568bfb510e7c1a29a9e36961db1c187",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/06/1959",
+    "Ngày hiệu lực": "25/06/1959",
+    "Người ký": "Nguyễn Văn Tạo",
+    "Số, ký hiệu": "8/LĐ-TT",
+    "Trích yếu": "Về việc quy định những nguyên tắc và hướng tuyển chọn công nhân vào bổ túc và đào tạo thợ mới taị các cơ sở sản xuất quốc doanh, các công trường kiến thiết cơ bản và đi học nghề ở nước bạn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/911/noi-dung.html",
+      "sha256": "30ccdd95a4cbd70825e61ebeb81bbeb65568bfb510e7c1a29a9e36961db1c187",
+      "bytes": 25694,
+      "content_type": "text/html"
+    }
+  ]
+}

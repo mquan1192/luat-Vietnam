@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110019",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110019",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a21708aaa0905c659f44d687b7ad3d2d464157f769638172e56f0652456a605b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/1997",
+    "Ngày hiệu lực": "15/01/1998",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "99/1997/TT/BTC",
+    "Trích yếu": "Thông tư số 99/1997/TT/BTC"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110019/noi-dung.html",
+      "sha256": "a21708aaa0905c659f44d687b7ad3d2d464157f769638172e56f0652456a605b",
+      "bytes": 49983,
+      "content_type": "text/html"
+    }
+  ]
+}

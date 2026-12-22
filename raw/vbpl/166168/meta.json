@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "166168",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=166168",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ea5ffcebd93c84dd67f2e4601c77f66fb360079cd6d6ae05bfc4a19ed9be6427",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/10/2023",
+    "Ngày hiệu lực": "01/05/2024",
+    "Người ký": "Nguyễn Thị Phương Hoa",
+    "Số, ký hiệu": "17/2023/TT-BTNMT",
+    "Trích yếu": "Ban hành Quy chuẩn kỹ thuật quốc gia về bản đồ địa hình quốc gia tỷ lệ 1:500.000, 1:1.000.000"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/166168/noi-dung.html",
+      "sha256": "ea5ffcebd93c84dd67f2e4601c77f66fb360079cd6d6ae05bfc4a19ed9be6427",
+      "bytes": 134161,
+      "content_type": "text/html"
+    }
+  ]
+}

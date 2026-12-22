@@ -1,0 +1,93 @@
+{
+  "id": "vbpl-8114",
+  "so_ky_hieu": "118/1997/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1997-12-26",
+  "ngay_hieu_luc": "1998-01-11",
+  "trich_yeu": "Về việc chia tách, thành lập một số phường, thị trân thuộc thành phố Quy Nhơn, các huyện An Nhơn và Hoài Nhơn, tỉnh Bình Định",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8114",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "454c2ed965188dc3cb9265f93caba26fe461963e689cb14847a1b096af7e640d",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/8114/noi-dung.html",
+        "sha256": "454c2ed965188dc3cb9265f93caba26fe461963e689cb14847a1b096af7e640d",
+        "bytes": 8316,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/118-1997-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 118/1997/NĐ-CP | Hà Nội, ngày 26 tháng 12 năm 1997 |",
+        "NGHỊ ĐỊNH",
+        "Về việc chia tách, thành lập một số phường, thị trấn thuộc thành phố Quy Nhơn, các huyện An Nhơn và Hoài Nhơn, tỉnh Bình Định",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Uỷ ban nhân dân tỉnh Bình Định và Bộ trưởng, Trưởng ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay thành lập một số phường, thị trấn thuộc thành phố Quy Nhơn, các huyện An Nhơn và Hoài Nhơn, tỉnh Bình Định như sau:",
+        "1. Thành lập phường Ghềnh Ráng thuộc thành phố Quy Nhơn trên cơ sở 2.477,5 ha diện tích tự nhiên và 4.335 nhân khẩu của phường Quang Trung.",
+        "Địa giới hành chính phường Ghềnh Ráng: Bắc giáp phường Quang Trung; Đông giáp biển Đông; Nam giám tỉnh Phú Yên; Tây giáp phường Bùi Thị Xuân.",
+        "2. Thành lập phường Nguyễn Văn Cừ thuộc thành phố Quy Nhơn trên cơ sở 139,5 ha diện tích tự nhiên và 12.465 nhân khẩu của phường Quang Trung.",
+        "Địa giới hành chính phường Nguyễn Văn Cừ: Bắc giáp phường Ngô Mây; Đông giáp Biển Đông; Nam giáp phường Ghềnh Ráng; Tây giáp phường Quang Trung.",
+        "Sau khi điều chỉnh địa giới hành chính, phường Quang Trung có 775,0 ha diện tích tự nhiên và 8.273 nhân khẩu.",
+        "3. Thành lập phường Nhơn Bình thuộc thành phố Quy Nhơn trên cơ sở toàn bộ diện tích và dân số của xã Nhơn Bình.",
+        "Phường Nhơn Bình có 1.468,0 ha diện tích tự nhiên và 14.937 nhân khẩu.",
+        "4. Thành lập phường Nhơn Phú thuộc thành phố Quy Nhơn trên cơ sở toàn bộ diện tích và dân số của xã Nhơn Phú.",
+        "Phường Nhơn Phú có 1.319,0 ha diện tích tự nhiên và 13.860 nhân khẩu.",
+        "5. Thành lập thị trấn Tam Quan thuộc huyện Hoài Nhơn trên cơ sở toàn bộ diện tích và dân số của xã Tam Quan.",
+        "Thị trấn Tam Quan có 684,0 ha diện tích tự nhiên và 11.833 nhân khẩu.",
+        "6. Thành lập thị trấn Đập Đá thuộc huyện An Nhơn trên cơ sở toàn bộ diện tích và dân số của xã Đập Đá.",
+        "Thị trấn Đập Đá có 498,0 ha diện tích tự nhiên và 18.800 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực sau 15 ngày kể từ ngày ban hành. Mọi quy định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Uỷ ban nhân dân tỉnh Bình Định và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "8114"
+  }
+}

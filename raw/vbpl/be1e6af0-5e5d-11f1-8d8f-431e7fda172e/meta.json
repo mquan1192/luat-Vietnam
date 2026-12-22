@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "be1e6af0-5e5d-11f1-8d8f-431e7fda172e",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "31f83c304da35009b3745851485648f2f3dd616b1393af867bef63a24dc47e87",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Nguyễn Thị Bích Ngọc",
+    "Số, ký hiệu": "143/2025/TT-BTC",
+    "Trích yếu": "Hướng dẫn mức chi tổ chức thực hiện công tác thi đua, khen thưởng tại khoản 1 Điều 48 Nghị định số 152/2025/NĐ-CP ngày 14 tháng 06 năm 2025 của Chính phủ quy định về phân cấp, phân quyền trong lĩnh vực thi đua, khen thưởng; quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thi đua, khen thưởng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/be1e6af0-5e5d-11f1-8d8f-431e7fda172e/noi-dung.html",
+      "sha256": "31f83c304da35009b3745851485648f2f3dd616b1393af867bef63a24dc47e87",
+      "bytes": 15582,
+      "content_type": "text/html"
+    }
+  ]
+}

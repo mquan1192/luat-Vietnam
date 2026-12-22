@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "172923",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=172923",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "055b62bc6c527acff96924f3e7c0c5eec5b30b59a806dd3be3cd22c253f78663",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/11/2024",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "Luật số 51/2024/QH15",
+    "Trích yếu": "Luật Bảo hiểm y tế sửa đổi 2024 số Luật số 51/2024/QH15"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/172923/noi-dung.html",
+      "sha256": "055b62bc6c527acff96924f3e7c0c5eec5b30b59a806dd3be3cd22c253f78663",
+      "bytes": 107858,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "187046",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=187046",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "61f65cf013afe63f478d9045f4b465872018a832bf1564aa35046204cc9ef898",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Lê Tấn Cận",
+    "Số, ký hiệu": "151/2025/TT-BTС",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 69/2022/TT-BTC ngày 16 tháng 11 năm 2022 của Bộ trưởng Bộ Tài chính quy định chi tiết về chứng chỉ bảo hiểm, chứng chỉ đại lý bảo hiểm, chứng chỉ môi giới bảo hiểm, chứng chỉ về phụ trợ bảo hiểm được sửa đổi, bổ sung bởi Thông tư số 85/2024/TT-BTС"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/187046/noi-dung.html",
+      "sha256": "61f65cf013afe63f478d9045f4b465872018a832bf1564aa35046204cc9ef898",
+      "bytes": 57263,
+      "content_type": "text/html"
+    }
+  ]
+}

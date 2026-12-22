@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "109340",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109340",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "23f394311b794295545fe2d8fbbb5cffdd13fca0f641889a4acd866ab3cb941b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp, Bộ Tài chính, Tòa án nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/10/1998",
+    "Ngày hiệu lực": "09/11/1998",
+    "Người ký": "Lê Thế Tiệm, Hà Mạnh Trí, Trịnh Hồng Dương",
+    "Số, ký hiệu": "06/1998/TTLT/TANDTC-VKSNDTC-BC",
+    "Trích yếu": "Thông tư hướng dẫn một số vấn đề về bảo quản và xử lý tài sản là vật chứng, tài sản bị kê biên trong quá trình điều tra, truy tố, xét xử vụ án hình sự"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109340/noi-dung.html",
+      "sha256": "23f394311b794295545fe2d8fbbb5cffdd13fca0f641889a4acd866ab3cb941b",
+      "bytes": 30284,
+      "content_type": "text/html"
+    }
+  ]
+}

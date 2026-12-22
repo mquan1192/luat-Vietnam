@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "83783",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=83783",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0ebc91b532816958744e8f54dbc6ec4f94953aec73b81611f6a0bbe7465f9082",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/05/1994",
+    "Ngày hiệu lực": "04/05/1994",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "41 TC/VP",
+    "Trích yếu": "HƯớNG DẫN ÐềN Bù TàI SảN, ÐấT ÐAI Ðể CảI TạO MặT BằNG, NâNG CấP QUốC Lộ 5 ÐOạN KM 47 ÐếN KM 62"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/83783/noi-dung.html",
+      "sha256": "0ebc91b532816958744e8f54dbc6ec4f94953aec73b81611f6a0bbe7465f9082",
+      "bytes": 20106,
+      "content_type": "text/html"
+    }
+  ]
+}

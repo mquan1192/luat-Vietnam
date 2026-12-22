@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9073",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9073",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "080e09ac27c44efa547bda7d7060b1b4a9666ab6c885ff95ee66f994f694b08a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/09/1996",
+    "Ngày hiệu lực": "09/09/1996",
+    "Người ký": "Vũ Mộng Giao",
+    "Số, ký hiệu": "51-TC/CSTC",
+    "Trích yếu": "của Bộ Tài chính hướng dẫn các khoản thu ngân sách nhà nước đối với hoạt động cho người nước ngoài, người Việt Nam định cư ở nước ngoài thuê nhà tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9073/noi-dung.html",
+      "sha256": "080e09ac27c44efa547bda7d7060b1b4a9666ab6c885ff95ee66f994f694b08a",
+      "bytes": 42817,
+      "content_type": "text/html"
+    }
+  ]
+}

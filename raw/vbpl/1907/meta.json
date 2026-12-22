@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1907",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1907",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d26b6e20f5c7617a53757fc2c257375a1056ddd60c140dee7e3c0e126272c9cf",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/10/1990",
+    "Ngày hiệu lực": "20/10/1990",
+    "Người ký": "Cao Sĩ Kiêm",
+    "Số, ký hiệu": "222/NH-TT",
+    "Trích yếu": "Hướng dẫn thi hành chỉ thị 330-CT ngày 13-9-1990 của Chủ tịch Hội đồng Bộ trưởng về việc tăng cường quản lý ngoại hối"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1907/noi-dung.html",
+      "sha256": "d26b6e20f5c7617a53757fc2c257375a1056ddd60c140dee7e3c0e126272c9cf",
+      "bytes": 22421,
+      "content_type": "text/html"
+    }
+  ]
+}

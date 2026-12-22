@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND199116",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND199116",
+  "fetched_at": "2026-12-22T01:10:57.070712108Z",
+  "page_sha256": "7708572225b978dbfc043f7747744c51ae289a044d65bc003d211b91a4b99f9c",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Hình sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "25/11/2021",
+    "Ngày công bố": "31/12/2021",
+    "Ngày hiệu lực": "31/12/2021",
+    "Số, ký hiệu": "46/2021/AL",
+    "Trích yếu": "Về việc xác định tình tiết định khung hình phạt “Đối với trẻ em mà người phạm tội có trách nhiệm giáo dục” trong tội “Dâm ô đối với trẻ em”",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "46-2021-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND199116",
+      "path": "raw/anle/TAND199116/46-2021-AL.pdf",
+      "sha256": "7708572225b978dbfc043f7747744c51ae289a044d65bc003d211b91a4b99f9c",
+      "bytes": 252056,
+      "content_type": "application/pdf"
+    }
+  ]
+}

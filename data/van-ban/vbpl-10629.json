@@ -1,0 +1,162 @@
+{
+  "id": "vbpl-10629",
+  "so_ky_hieu": "95/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1993-12-04",
+  "ngay_hieu_luc": "1993-12-04",
+  "trich_yeu": "Về chức năng, nhiệm vụ, quyền hạn và tổ chức bộ máy của Bộ Thương mại",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10629",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "5aae75edb0e28c429b4f0637120997cd125515a245049aedce4000c10cbf5cb5",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/10629/noi-dung.html",
+        "sha256": "5aae75edb0e28c429b4f0637120997cd125515a245049aedce4000c10cbf5cb5",
+        "bytes": 21633,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/95-cp-1993.md",
+  "so_dieu": 6,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 95-CP | Hà Nội, ngày 04 tháng 12 năm 1993 |",
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 95-CP NGÀY 4-12-1993 VỀ CHỨC NĂNG, NHIỆM VỤ,",
+        "QUYỀN HẠN VÀ TỔ CHỨC BỘ MÁY CỦA BỘ THƯƠNG MẠI.",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Căn cứ Nghị định số 15-CP ngày 2-3-1993 của Chính phủ về nhiệm vụ, quyền hạn và trách nhiệm quản lý Nhà nước của Bộ, cơ quan ngang Bộ;",
+        "Xét đề nghị của Bộ trưởng Bộ Thương mại và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ.",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Bộ Thương mại là cơ quan của Chính phủ thực hiện chức năng quản lý Nhà nước đối với các hoạt động thương mại (bao gồm xuất nhập khẩu, kinh doanh vật tư, hàng tiêu dùng, dịch vụ thương mại) thuộc mọi thành phần kinh tế trong phạm vi cả nước, kể cả hoạt động thương mại của các tổ chức và cá nhân người nước ngoài được hoạt động tại Việt Nam."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Bộ Thương mại thực hiện các nhiệm vụ, quyền hạn và trách nhiệm quản lý Nhà nước của Bộ, cơ quan ngang Bộ quy định tại Nghị định số 15-CP ngày 2-3-1993 của Chính phủ và các nhiệm vụ, quyền hạn cụ thể sau đây:",
+        "1. Xây dựng, trình Chính phủ ban hành và ban hành theo thẩm quyền các quy chế về quản lý các hoạt động xuất nhập khẩu:",
+        "- Quản lý hạn ngạch xuất nhập khẩu, cấp hoặc thu hồi giấy phép kinh doanh xuất nhập khẩu đối với các tổ chức kinh tế theo sự phân cấp của Chính phủ.",
+        "- Cấp giấy phép xuất nhập khẩu cho các tổ chức liên doanh với nước ngoài theo Luật Đầu tư.",
+        "- Quản lý Nhà nước về các hoạt động tư vấn, môi giới, hội chợ và quảng cáo thương mại, giới thiệu hàng hoá và xúc tiến thương mại khác ở trong nước và với nước ngoài.",
+        "- Phối hợp với các cơ quan liên quan việc xét duyệt các chương trình, dự án đầu tư gián tiếp về thương mại.",
+        "- Xét cho phép các tổ chức kinh tế Việt Nam được cử đại diện, lập công ty, chi nhánh ở nước ngoài hoặc gia nhập các tổ chức kinh tế quốc tế.",
+        "- Xét cho phép các tổ chức kinh tế của nước ngoài lập văn phòng đại diện hoặc công ty, chi nhánh tại Việt Nam.",
+        "- Quản lý, chỉ đạo nghiệp vụ các cơ quan đại diện kinh tế - thương mại của Việt Nam đặt ở nước ngoài.",
+        "2. Soạn thảo trình Chính phủ ban hành hoặc ban hành theo thẩm quyền của Bộ các quy chế quản lý các hoạt động thương mại và dịch vụ thương mại trong nước, kế hoạch, chính sách phát triển kinh tế thương mại đối với miền núi, vùng cao, vùng đồng bào dân tộc ít người.",
+        "3. Tổ chức, chỉ đạo thực hiện kế hoạch nghiên cứu khoa học, ứng dụng tiến bộ khoa học và công nghệ trong hoạt động thương mại.",
+        "4. Tổ chức tiếp nhận, xử lý, cung cấp các loại thông tin kinh tế, thương mại trong nước và thế giới phục vụ cho sự chỉ đạo của Chính phủ và các tổ chức kinh tế.",
+        "5. Quản lý Nhà nước về công tác đo lường và chất lượng hàng hoá trong hoạt động thương mại thuộc lĩnh vực do Bộ Thương mại phụ trách trên thị trường cả nước.",
+        "6. Hướng dẫn và chỉ đạo cơ quan quản lý Nhà nước về thương mại ở địa phương về nghiệp vụ chuyên môn."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "- Tổ chức bộ máy của Bộ Thương mại gồm có:",
+      "noi_dung": [
+        "1. Các tổ chức giúp Bộ trưởng thực hiện chức năng quản lý Nhà nước:",
+        "1. Vụ Xuất nhập khẩu.",
+        "2. Vụ Kế hoạch - Thống kê.",
+        "3. Vụ Đầu tư.",
+        "4. Vụ Chính sách thị trường miền núi.",
+        "5. Vụ Chính sách thị trường đô thị và nông thôn.",
+        "6. Vụ Quản lý thị trường.",
+        "7. Vụ Chính sách thị trường các nước khu vực Châu á - Thái Bình Dương (gọi tắt là Vụ I).",
+        "8. Vụ chính sách thị trường các nước Châu u - Mỹ và các tổ chức kinh tế quốc tế (gọi tắt là Vụ II).",
+        "9. Vụ Chính sách thị trường các nước Châu Phi - Tây Nam á và Trung cận đông (gọi tắt là Vụ III).",
+        "10 Vụ Khoa học",
+        "11. Vụ Pháp chế.",
+        "12. Vụ Tài chính - kế toán.",
+        "13. Vụ Tổ chức - cán bộ.",
+        "14. Thanh tra Bộ",
+        "15. Văn phòng Bộ",
+        "16. Cục quản lý chất lượng hàng hoá và đo lường.",
+        "17. Các cơ quan đại diện kinh tế - thương mại của Việt Nam tại nước ngoài.",
+        "2. Các tổ chức sự nghiệp.",
+        "1. Viện Kinh tế - kỹ thuật thương mại.",
+        "2. Viện Kinh tế đối ngoại.",
+        "3. Các đơn vị sự nghiệp khác (có phụ lục kèm theo) do Bộ trưởng Bộ Thương mại tổ chức lại trình Thủ tướng Chính phủ quyết định sau khi có ý kiến bằng văn bản của các cơ quan có liên quan và ý kiến thẩm định của Ban Tổ chức - Cán bộ Chính phủ.",
+        "3. Các doanh nghiệp Nhà nước trực thuộc Bộ, Bộ có trách nhiệm sắp xếp lại theo Nghị định số 388-HĐBT ngày 20-11-1991 của Hội đồng Bộ trưởng và trình Thủ tướng Chính phủ quyết định.",
+        "Bộ trưởng Bộ Thương mại quy định nhiệm vụ, quyền hạn và biên chế cụ thể của các đơn vị trực thuộc Bộ trong tổng số biên chế được duyệt của Bộ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "- Bộ thương mại do Bộ trưởng lãnh đạo, giúp việc Bộ trưởng có các Thứ trưởng.",
+      "noi_dung": [
+        "Bộ trưởng Bộ Thương mại chịu trách nhiệm trước Quốc hội và Thủ tướng Chính phủ về toàn bộ công tác của Bộ. Các Thứ trưởng chịu trách nhiệm trước Bộ trưởng về công tác được phân công."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "noi_dung": [
+        "- Nghị định này có hiệu lực kể từ ngày ban hành. Bãi bỏ Nghị định số 387-HĐBT ngày 9-11-1990 của Hội đồng Bộ trưởng về chức năng, nhiệm vụ, quyền hạn và tổ chức của Bộ Thương nghiệp và các quy định khác trước đây trái với Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "noi_dung": [
+        "- Bộ trưởng Bộ Thương mại, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này.",
+        "Phan Văn Khải",
+        "(Đã ký)",
+        "PHỤ LỤC CÁC TỔ CHỨC SỰ NGHIỆP TRỰC THUỘC BỘ THƯƠNG MẠI",
+        "(Ban hành kèm theo Nghị định số 95-CP ngày 4-12-1993 của Chính phủ).",
+        "| STT | Tên tổ chức | Địa điểm |",
+        "| 1 | Trường Trung học Thương mại Trung ương 1 | Thanh Oai - Hà Tây |",
+        "| 2 | Trường Trung học Thương mại Trung ương 2 | Thành phố Đà Nồng |",
+        "| 3 | Trường Trung học Thương mại Trung ương 3 | Thành phố Hồ Chí Minh |",
+        "| 4 | Trường Trung học Thương mại Trung ương 4 | Thành phố Thái Nguyên |",
+        "| 5 | Trường Trung học Thương mại Trung ương 5 | Thị xã Thanh Hoá |",
+        "| 6 | Trường Kinh tế Đối ngoại | Thành phố Hồ Chí Minh |",
+        "| 7 | Trường công nhân kỹ thuật vật tư | Cẩm Bình - Hải Hưng |",
+        "| 8 | Trường Dạy nghề Thương mại | Thanh Trì - Hà Nội |",
+        "| 9 | Trường Trung học ăn uống dịch vụ Trung ương | Cẩm Bình - Hải Hưng |",
+        "| 10 | Trường Bồi dưỡng cán bộ quản lý | Thành phố Hà Nội |",
+        "| 11 | Trung tâm thông tin thương mại | Thành phố Hà Nội |",
+        "| 12 | Báo thương mại | Thành phố Hà Nội |",
+        "| 13 | Tạp chí Thương mại | Thành phố Hà Nội |",
+        "| 14 | Nhà điều dưỡng điều trị | Thị xã Đồ Sơn |"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "29/2004/NĐ-CP",
+      "id": "vanban-12498"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "10629"
+  }
+}

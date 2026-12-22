@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6137",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6137",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1277c2426c90fd31a8895e643b1c56e941fa6a3d3df1ade0f1817b87fcc311db",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/03/2000",
+    "Ngày hiệu lực": "17/01/2000",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "24/2000/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 08/2000/QÐ-TTG ngày 17/1/2000 của Thủ tướng Chính phủ về việc miễn, giảm thuế thu nhập doanh nghiệp đối với các hộ kinh doanh công thương nghiệp và dịch vụ bị thiên tai, hoả hoạn, tai nạn bất ngờ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6137/noi-dung.html",
+      "sha256": "1277c2426c90fd31a8895e643b1c56e941fa6a3d3df1ade0f1817b87fcc311db",
+      "bytes": 10978,
+      "content_type": "text/html"
+    }
+  ]
+}

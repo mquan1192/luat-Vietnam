@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15687",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15687",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2cb268d9845075a4542929358408b14f7b0fdf2ca2be566c5d9d6efaa948b89f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/01/2005",
+    "Ngày hiệu lực": "01/03/2005",
+    "Người ký": "Nguyễn Thị Hằng",
+    "Số, ký hiệu": "12/2005/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn một số điều của Nghị định số 113/2004/NĐ-CP ngày 16/04/2004 của Chính phủ quy định xử phạt hành chính về hành vi vi phạm pháp luật lao động"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15687/noi-dung.html",
+      "sha256": "2cb268d9845075a4542929358408b14f7b0fdf2ca2be566c5d9d6efaa948b89f",
+      "bytes": 23653,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7688",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7688",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "cb1198d43d4c746f6ae131e272f13253b224817dcca406005d7021e1686151e7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/05/1998",
+    "Ngày hiệu lực": "12/06/1998",
+    "Người ký": "Phạm Văn Trà",
+    "Số, ký hiệu": "1642/1998/TT-QP",
+    "Trích yếu": "Hướng dẫn thực hiện Chỉ thị số 15/TTg ngày 28/3/1998 của Thủ tướng Chính phủ về tổng kết 10 năm thực hiện ngày Biên phòng (3/3/1989-3/3/1999)"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7688/noi-dung.html",
+      "sha256": "cb1198d43d4c746f6ae131e272f13253b224817dcca406005d7021e1686151e7",
+      "bytes": 33022,
+      "content_type": "text/html"
+    }
+  ]
+}

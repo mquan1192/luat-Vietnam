@@ -1,0 +1,79 @@
+{
+  "id": "vbpl-174171",
+  "so_ky_hieu": "40/2000/QH10",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2000-12-09",
+  "trich_yeu": "Về đổi mới chương trình giáo dục phổ thông",
+  "nguoi_ky": "Nông Đức Mạnh",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=174171",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "4b7845c1e4036088d860c4e7ec405897c45849d5efe59162ad74aa01702610f1",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/174171/noi-dung.html",
+        "sha256": "4b7845c1e4036088d860c4e7ec405897c45849d5efe59162ad74aa01702610f1",
+        "bytes": 10568,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/40-2000-qh10.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "QUỐC HỘI",
+        "________",
+        "NGHỊ QUYẾT CỦA QUỐC HỘI",
+        "Số 40/2000/QH10 ngày 09/12/2000",
+        "Về đổi mới chương trình giáo dục phổ thông.",
+        "QUỐC HỘI",
+        "NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Căn cứ vào Điều 84 của Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992;",
+        "Căn cứ vào Luật Giáo dục;",
+        "Sau khi xem xét Tờ trình của Chính phủ về chủ trương đổi mới chương trình giáo dục phổ thông, báo cáo thẩm tra của Uỷ ban Văn hóa, giáo dục, thanh niên, thiếu niên và nhi đồng của Quốc hội và ý kiến của các vị đại biểu Quốc hội,",
+        "QUYẾT NGHỊ:",
+        "Tán thành đề nghị của Chính phủ về chủ trương đổi mới chương trình giáo dục phổ thông; đồng thời nhấn mạnh một số vấn đề sau:",
+        "I. MỤC TIẤU CỦA VIỆC ĐỔI MỚI CHƯƠNG TRÈNH GIÁO DỤC PHỔ THỄNG",
+        "Mục tiêu của việc đổi mới chương trình giáo dục phổ thông là xây dựng nội dung chương trình, phương pháp giáo dục, sách giáo khoa phổ thông mới nhằm nâng cao chất lượng giáo dục toàn diện thế hệ trẻ, đáp ứng yêu cầu phát triển nguồn nhân lực phục vụ công nghiệp hóa, hiện đại hóa đất nước, phù hợp với thực tiễn và truyền thống Việt Nam; tiếp cận trình độ giáo dục phổ thông ở các nước phát triển trong khu vực và thế giới.",
+        "Việc đổi mới chương trình giáo dục phổ thông phải quán triệt mục tiêu, yêu cầu về nội dung, phương pháp giáo dục của các bậc học, cấp học quy định trong Luật Giáo dục; khắc phục những mặt còn hạn chế của chương trình, sách giáo khoa hiện hành; tăng cường tính thực tiễn, kỹ năng thực hành, năng lực tự học; coi trọng kiến thức khoa học xã hội và nhân văn; bổ sung những thành tựu khoa học và công nghệ hiện đại phù hợp với khả năng tiếp thu của học sinh.",
+        "Bảo đảm sự thống nhất, kế thừa và phát triển của chương trình giáo dục; tăng cường tính liên thông giữa giáo dục phổ thông với giáo dục nghề nghiệp, giáo dục đại học; thực hiện phân luồng trong hệ thống giáo dục quốc dân để tạo sự cân đối về cơ cấu nguồn nhân lực; bảo đảm sự thống nhất về chuẩn kiến thức và kỹ năng, có phương án vận dụng chương trình, sách giáo khoa phù hợp với hoàn cảnh và điều kiện của các địa bàn khác nhau.",
+        "Đổi mới nội dung chương trình, sách giáo khoa, phương pháp dạy và học phải được thực hiện đồng bộ với việc nâng cấp và đổi mới trang thiết bị dạy học, tổ chức đánh giá, thi cử, chuẩn hóa trường sở, đào tạo, bồi dưỡng giáo viên và công tác quản lý giáo dục.",
+        "II. TIẾN ĐỘ THỰC HIỆN ĐỔI MỚI CHƯƠNG TRÌNH GIÁO DỤC PHỔ THÔNG",
+        "Việc xây dựng chương trình, biên soạn sách giáo khoa, triển khai thí điểm, tổng kết rút kinh nghiệm phải chu đáo, khẩn trương để đạt được các mục tiêu nêu trên; lần lượt triển khai đại trà việc áp dụng chương trình, sách giáo khoa mới bắt đầu ở lớp 1 và lớp 6 từ năm học2002 - 2003, bắt đầu ở lớp 10 từ năm học 2004 - 2005; đến năm học 2006 - 2007 tất cả các lớp cuối cấp đều thực hiện chương trình và sách giáo khoa mới.",
+        "III. TỔ CHỨC THỰC HIỆN ĐỔI MỚI CHƯƠNG TRÌNH GIÁO DỤC PHỔ THÔNG",
+        "1. Giao Chính phủ chỉ đạo việc thực hiện đổi mới chương trình giáo dục phổ thông; hàng năm báo cáo Uỷ ban Thường vụ Quốc hội về kết quả và tiến độ thực hiện.",
+        "Bộ Giáo dục và Đào tạo có trách nhiệm huy động, tập hợp các nhà khoa học, các nhà sư phạm, các cán bộ quản lý giáo dục am hiểu, có kinh nghiệm về giáo dục phổ thông và các giáo viên giỏi tham gia biên soạn, thí điểm, thẩm định chương trình, sách giáo khoa mới và hướng dẫn áp dụng đối với các địa bàn khác nhau; xây dựng đề án giảng dạy, học tập ngoại ngữ, tin học ở nhà trường phổ thông; đổi mới chương trình đào tạo ở các trường, các khoa sư phạm; tổ chức bồi dưỡng để giáo viên có đủ khả năng giảng dạy theo chương trình, sách giáo khoa mới; chỉ đạo địa phương xây dựng, phát triển các trường trung học phổ thông kỹ thuật bảo đảm để học sinh vừa có trình độ trung học phổ thông, vừa có kiến thức, kỹ năng nghề nghiệp, thực hiện phân luồng sau trung học cơ sở.",
+        "Bộ Tài chính, Bộ Kế hoạch và Đầu tư, Ban Tổ chức - Cán bộ Chính phủ và các Bộ, ngành có liên quan cùng với Bộ Giáo dục và Đào tạo bảo đảm các điều kiện về tài chính, cơ sở vật chất, biên chế, xây dựng chính sách đối với giáo viên để thực hiện có hiệu quả việc đổi mới chương trình giáo dục phổ thông.",
+        "Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương có trách nhiệm chỉ đạo việc thực hiện đổi mới chương trình giáo dục phổ thông ở địa phương; xây dựng đội ngũ giáo viên đủ về số lượng, đồng bộ về cơ cấu, đạt chuẩn đào tạo theo quy định của Luật Giáo dục; tiến hành nâng cấp và xây dựng trường, lớp, trang thiết bị theo hướng chuẩn hóa.",
+        "Uỷ ban Mặt trận Tổ quốc Việt Nam và các tổ chức thành viên của Mặt trận giám sát việc thực hiện đổi mới chương trình giáo dục phổ thông.",
+        "2. Giao Uỷ ban Thường vụ Quốc hội, Uỷ ban Văn hóa, giáo dục, thanh niên, thiếu niên và nhi đồng của Quốc hội giám sát việc triển khai thực hiện đổi mới chương trình giáo dục phổ thông; Hội đồng Dân tộc, các Uỷ ban khác của Quốc hội, Đoàn đại biểu Quốc hội, đại biểu Quốc hội, Hội đồng nhân dân các cấp và đại biểu Hội đồng nhân dân giám sát việc triển khai thực hiện đổi mới chương trình giáo dục phổ thông trong phạm vi trách nhiệm của mình."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Nghị quyết này đã được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam Khóa X, kỳ họp thứ 8 thông qua ngày 09 tháng 12 năm 2000./.",
+        "Chủ tịch Quốc hội",
+        "NÔNG ĐỨC MẠNH"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "174171"
+  }
+}

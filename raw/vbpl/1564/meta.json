@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1564",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1564",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3e9c2b52c07bac065f8846a56cb7eaf32f129593a8691e038c5941282ef07f7c",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Pháp lệnh",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/11/1978",
+    "Ngày hiệu lực": "02/12/1978",
+    "Người ký": "Trường Chinh",
+    "Số, ký hiệu": "Không số",
+    "Trích yếu": "Về việc Xin ân giảm án tử hình và xét duyệt án tử hình"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1564/noi-dung.html",
+      "sha256": "3e9c2b52c07bac065f8846a56cb7eaf32f129593a8691e038c5941282ef07f7c",
+      "bytes": 5498,
+      "content_type": "text/html"
+    }
+  ]
+}

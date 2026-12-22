@@ -1,0 +1,248 @@
+{
+  "id": "vbpl-10655",
+  "so_ky_hieu": "61-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1993-09-17",
+  "ngay_hieu_luc": "1993-09-17",
+  "trich_yeu": "Về án phí, lệ phí Toà án",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10655",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "ecc6f99cc764d6aa37a676e1c10554dabe77651c8a6edec2005aa90810475aff",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/10655/noi-dung.html",
+        "sha256": "ecc6f99cc764d6aa37a676e1c10554dabe77651c8a6edec2005aa90810475aff",
+        "bytes": 22660,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/61-cp-1993.md",
+  "so_dieu": 17,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 61-CP | Hà Nội, ngày 17 tháng 9 năm 1993 |",
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 61-CP NGÀY 17-9-1993 VỀ ÁN PHÍ, LỆ PHÍ TOÀ ÁN",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Căn cứ vào Bộ Luật Tố tụng hình sự ngày 26 tháng 8 năm 1988 và Pháp lệnh Thủ tục giải quyết các vụ án dân sự ngày 29 tháng 11 năm 1989;",
+        "Theo đề nghị của Bộ trưởng Bộ Tư pháp có sự thống nhất với Chánh án Toà án nhân dân tối cao,",
+        "NGHỊ ĐỊNH :"
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "1",
+      "tieu_de": ": ÁN PHÍ DÂN SỰ"
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "vi_tri": "Chương 1",
+      "noi_dung": [
+        "- án phí dân sự quy định tại Nghị định này bao gồm án phí dân sự sơ thẩm, án phí dân sự sơ thẩm đồng thời chung thẩm, án phí dân sự phúc thẩm."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "vi_tri": "Chương 1",
+      "noi_dung": [
+        "- Mức án phí dân sự sơ thẩm, án phí dân sự sơ thẩm đồng thời chung thẩm được quy định như sau:",
+        "1. Đối với các vụ án dân sự không có giá ngạch nộp năm mươi nghìn đồng.",
+        "2. Đối với các vụ án dân sự có giá ngạch được tính như sau:",
+        "a) Giá trị tài sản có tranh chấp từ một triệu đồng trở xuống nộp năm mươi nghìn đồng;",
+        "b) Giá trị tài sản có tranh chấp từ trên một triều đồng đến một trăm triều đồng nộp 5% của giá trị tài sản đó;",
+        "c) Giá trị tài sản có tranh chấp từ trên một trăm triệu đồng đến hai trăm triều đồng nộp năm triệu đồng, cộng thêm 4% của phần giá trị tài sản có tranh chấp vượt quá một trăm triệu đồng;",
+        "d) Giá trị tài sản có tranh chấp từ trên hai trăm triệu đến năm trăm triệu nộp chín triệu đồng, cộng thêm 3% của phần giá trị tài sản có tranh chấp vượt quá hai trăm triệu đồng;",
+        "đ) Giá trị tài sản có tranh chấp từ trên năm trăm triệu đồng đến một tỷ đồng nộp mười tám triệu đồng, cộng thêm 2% của phần giá trị tài sản có tranh chấp vượt quá năm trăm triệu đồng;",
+        "e) Giá trị tài sản có tranh chấp trên một tỷ đồng nộp hai mươi tám triệu đồng cộng thêm 1% của phần giá trị tài sản có tranh chấp vượt quá một tỷ đồng.",
+        "3. Đối với vụ án hôn nhân và gia đình mà có tranh chấp tài sản chung của vợ chồng, thì ngoài việc phải chịu án phí quy định tại khoản 1 Điều này, các đương sự còn phải chịu án phí đối với phần tài sản có tranh chấp như đối với vụ án dân sự có giá ngạch quy định tại khoản 2 Điều này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "vi_tri": "Chương 1",
+      "noi_dung": [
+        "- Mức án phí dân sự phúc thẩm đối với tất cả các loại vụ án dân sự là năm mươi nghìn đồng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "- Việc nộp tiền tạm ứng án phí dân sự được quy định như sau:",
+      "vi_tri": "Chương 1",
+      "noi_dung": [
+        "1. Nguyên đơn, bị đơn có yêu cầu đối với nguyên đơn, người có quyền lợi, nghĩa vụ liên quan có yêu cầu độc lập trong các vụ án dân sự không có giá ngạch hoặc có giá ngạch từ 1 triệu đồng trở xuống phải nộp tiền tạm ứng án phí sơ thẩm là năm mươi nghìn đồng; trong các vụ án dân sự có giá ngạch quy định tại các điểm b, c, d, e khoản 2 Điều 2 của Nghị định này phải nộp tiền tạm ứng án phí sơ thẩm là 50% của mức án phí sơ thẩm mà Toà án dự tính theo giá trị tài sản có tranh chấp, trừ trường hợp được miễn một phần hoặc toàn bộ án phí quy định tại Điều 7 của Nghị định này.",
+        "2. Người kháng cáo theo thủ tục phúc thẩm phải nộp tạm ứng án phí phúc thẩm trong thời hạn kháng cáo, theo mức quy định tại Điều 3 của Nghị định này.",
+        "3. Người đã nộp tiền tạm ứng án phí được hoàn trả toàn bộ, nếu theo quyết định của Toà án họ là người không phải chịu án phí hoặc được trả lại phần chênh lệch, nếu theo quyết định của Toà án họ phải chịu án phí ít hơn số tiền tạm ứng án phí mà họ đã nộp.",
+        "4. Nếu vụ án bị đình chỉ theo quy định tại các khoản 1, 2 Điều 46 của Pháp lệnh Thủ tục giải quyết các vụ án dân sự, thì số tiền tạm ứng án phí được nộp vào ngân sách Nhà nước."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "- Việc chịu án phí dân sự sơ thẩm được quy định như sau:",
+      "vi_tri": "Chương 1",
+      "noi_dung": [
+        "1. Các đương sự đều phải chịu án phí sơ thẩm đối với yêu cầu của họ không được Toà án chấp nhận. Kể cả các vụ án chia phần tài sản chung có tranh chấp trừ trường hợp được miễn một phần hoặc toàn bộ án phí quy định tại Điều 7 của Nghị định này.",
+        "Đối với tài sản chung mà các đương sự do không tự xác định được phần của mình, nếu họ yêu cầu Toà án giải quyết, thì các đương sự phải nộp án phí dân sự sơ thẩm đối với phần tài sản mà họ được hưởng theo mức án phí dân sự sơ thẩm đối với vụ án dân sự có giá ngạch quy định tại Điều 2 của Nghị định này.",
+        "2. Đối với vụ án ly hôn thì nguyên đơn phải nộp án phí dân sự sơ thẩm, không phụ thuộc vào việc Toà án chấp nhận hay không chấp nhận yêu cầu của nguyên đơn. Trong trường hợp thuận tình ly hôn, thì mỗi bên đương sự phải chịu một nửa án phí dân sự sơ thẩm.",
+        "3. Nếu việc giải quyết vụ án bị tạm đình chỉ, thì án phí được quyết định khi vụ án được tiếp tục giải quyết.",
+        "4. Trong trường hợp các đương sự đều phải nộp án phí mà có đương sự được miễn án phí, thì đương sự khác vẫn phải nộp án phí phần của mình theo quy định tại các khoản 1, 2 và 3 của Điều này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "tieu_de": "- Việc nộp án phí dân sự phúc thẩm được quy định như sau:",
+      "vi_tri": "Chương 1",
+      "noi_dung": [
+        "1. Đương sự kháng cáo phải nộp án phí phúc thẩm, nếu Toà án cấp phúc thẩm giữ nguyên bản án, quyết định sơ thẩm.",
+        "2. Đương sự kháng cáo không phải nộp án phí phúc thẩm, nếu Toà án cấp phúc thẩm, sửa bản án, quyết định sơ thẩm, huỷ một phần hoặc toàn bộ bản án, quyết định sơ thẩm.",
+        "3. Viện Kiểm sát kháng nghị, tổ chức xã hội kháng cáo vì lợi ích chung thì không phải nộp án phí phúc thẩm."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "tieu_de": "- Những trường hợp sau đây được miễn án phí:",
+      "vi_tri": "Chương 1",
+      "noi_dung": [
+        "a) Người yêu cầu cấp dưỡng, xin xác định cha, mẹ cho người con chưa thành niên ngoài giá thú;",
+        "b) Người lao động đòi tiền công lao đông;",
+        "c) Người đòi bồi thường thiệt hại về tính mạng, sức khoẻ;",
+        "d) Người khiếu nại về danh sách cử tri.",
+        "2. Viện Kiểm sát khởi tố, tổ chức xã hội khởi kiện vì lợi ích chung không phải nộp án phí.",
+        "3. Người có khó khăn về kinh tế được Uỷ ban nhân dân xã, phường, thị trấn, cơ quan, tổ chức xã hội chứng nhận thì có thể được Toà án cho miễn nộp một phần hoặc toàn bộ tiền tạm ứng án phí và có thể được Toà án miễn một phần hoặc toàn bộ án phí."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "2",
+      "tieu_de": ": ÁN PHÍ HÌNH SỰ"
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "vi_tri": "Chương 2",
+      "noi_dung": [
+        "- án phí hình sự bao gồm án phí hình sự sơ thẩm, án phí hình sự phúc thẩm, án phí hình sự sơ thẩm đồng thời chung thẩm, án phí hình sự phúc thẩm.",
+        "Mức án phí hình sự sơ thẩm, án phí hình sự sơ thẩm đồng thời chung thẩm, án phí hình sự phúc thẩm là năm mươi nghìn đồng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "vi_tri": "Chương 2",
+      "noi_dung": [
+        "- án phí hình sự sơ thẩm, án phí hình sự sơ thẩm đồng thời chung thẩm được quy định như sau:",
+        "1. Người bị kết án phải chịu án phí sơ thẩm theo mức quy định tại Điều 8 của Nghị định này.",
+        "2. Trong trường hợp vụ án được khởi tố theo yêu cầu của người bị hại, nếu Toà án tuyên bố bị cáo không phạm tội, thì người bị hại đã khởi kiện phải nộp án phí.",
+        "3. Đối với phần dân sự về bồi thường thiệt hại trong các vụ án hình sự thì người phải bồi thường phải nộp án phí dân sự sơ thẩm theo quy định tại Điều 2 của Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "tieu_de": "- Án phí hình sự phúc thẩm được quy định như sau:",
+      "vi_tri": "Chương 2",
+      "noi_dung": [
+        "1. Bị cáo kháng cáo phải nộp án phí phúc thẩm, nếu Toà án cấp phúc thẩm giữ nguyên quyết định về hình sự của bản án, quyết định sơ thẩm đối với bị cáo kháng cáo.",
+        "2. Người bị hại kháng cáo phải nộp án phí phúc thẩm trong trường hợp vụ án được khởi kiện theo yêu cầu của người bị hại và Toà án cấp phúc thẩm giữ nguyên quyết định bản án, quyết định sơ thẩm, tuyên bố bị cáo không phạm tội.",
+        "3. Viện Kiểm sát kháng nghị thì không phải nộp án phí phúc thẩm.",
+        "4. Đối với phần dân sự về bồi thường thiệt hại trong các vụ án hình sự thì người kháng cáo phải nộp án phí dân sự phúc thẩm theo quy định tại các khoản 1, 2 Điều 6 của Nghị định này."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "3",
+      "tieu_de": ": LỆ PHÍ"
+    },
+    {
+      "kind": "dieu",
+      "so": "11",
+      "vi_tri": "Chương 3",
+      "noi_dung": [
+        "- Bị cáo, đương sự đã được cấp bản án, quyết định theo quy định của pháp luật, nếu xin thêm bản sao trích lục bản án, trích lục quyết định hoặc bản sao toàn bộ bản án, quyết định thì phải nộp lệ phí là năm trăm đồng một trang."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "vi_tri": "Chương 3",
+      "noi_dung": [
+        "- Người đương nhiên được xoá án xin cấp giấy chứng nhận phải nộp lệ phí là hai mươi nghìn đồng.",
+        "Người xin Toà án ra quyết định xoá án phải nộp lệ phí là ba mươi nghìn đồng."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "4",
+      "tieu_de": ": ĐIỀU KHOẢN THI HÀNH"
+    },
+    {
+      "kind": "dieu",
+      "so": "13",
+      "vi_tri": "Chương 4",
+      "noi_dung": [
+        "- Bị cáo, đương sự là người nước ngoài phải nộp án phí, lệ phí theo quy định của Nghị định này, trừ trường hợp điều ước quốc tế mà Cộng hoà xã hội chủ nghĩa Việt Nam ký kết hoặc tham gia có quy định khác."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "14",
+      "vi_tri": "Chương 4",
+      "noi_dung": [
+        "- Khi giá cả trên thị trường tăng từ 20% trở lên, thì Bộ Tư pháp, Bộ Tài chính phối hợp với Toà án nhân dân tối cao điều chỉnh các mức án phí, lệ phí được xác định bằng số tiền cụ thể quy định tại Nghị định này theo sát thời giá."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "15",
+      "vi_tri": "Chương 4",
+      "noi_dung": [
+        "- Việc quản lý, thu, nộp ngân sách Nhà nước tiền tạm ứng án phí, lệ phí do Bộ Tài chính và Bộ Tư pháp phối hợp với Toà án nhân dân tối cao quy định cụ thể."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "16",
+      "vi_tri": "Chương 4",
+      "noi_dung": [
+        "- Nghị định này có hiệu lực kể từ ngày ký. Các quy định trước đây về án phí, lệ phí Toà án đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "17",
+      "vi_tri": "Chương 4",
+      "noi_dung": [
+        "- Bộ Tư pháp, Bộ Tài chính phối hợp với Toá án nhân dân tối cao hướng dẫn thi hành Nghị định này.",
+        "Phan Văn Khải",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "10655"
+  }
+}

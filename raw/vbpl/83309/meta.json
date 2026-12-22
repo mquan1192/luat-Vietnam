@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "83309",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=83309",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a157832b6860e038ea311a6c5816c9dde1bc55121743a1341a706e00fa4f720a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/02/1994",
+    "Ngày hiệu lực": "22/02/1994",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "11-TC/ TCT",
+    "Trích yếu": "Hướng dẫn bổ sung việc thi hành các quy định về tiền thuê mặt đất mặt nước, mặt biển đối với các dự án tìm kiếm, thăm dò khoáng sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/83309/noi-dung.html",
+      "sha256": "a157832b6860e038ea311a6c5816c9dde1bc55121743a1341a706e00fa4f720a",
+      "bytes": 22627,
+      "content_type": "text/html"
+    }
+  ]
+}

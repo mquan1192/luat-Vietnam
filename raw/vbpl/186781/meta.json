@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "186781",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=186781",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "de068440b2a6e137c94425418b28861d07a05c462fab8601222ea08e08e84d96",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/09/2025",
+    "Ngày hiệu lực": "26/09/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "104/2025/UBTVQH15",
+    "Trích yếu": "ban hành Quy chế làm việc mẫu của Hội đồng nhân dân xã, phường, đặc khu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/186781/noi-dung.html",
+      "sha256": "de068440b2a6e137c94425418b28861d07a05c462fab8601222ea08e08e84d96",
+      "bytes": 143422,
+      "content_type": "text/html"
+    }
+  ]
+}

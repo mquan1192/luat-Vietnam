@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21752",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21752",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4f77d2b723f2e702029bc2415f0c7f42d9a56784ea41c790652b4f340c4528fa",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/01/2003",
+    "Ngày hiệu lực": "21/01/2003",
+    "Người ký": "Nguyễn Sinh Hùng, Võ Hồng Phúc",
+    "Số, ký hiệu": "01/2003/TTLT/BKH-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 42/2002/QĐ-TTg ngày 19/3/2002 của Thủ tướng Chính phủ về quản lý và điều hành các chương trình mục tiêu quốc gia."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21752/noi-dung.html",
+      "sha256": "4f77d2b723f2e702029bc2415f0c7f42d9a56784ea41c790652b4f340c4528fa",
+      "bytes": 95003,
+      "content_type": "text/html"
+    }
+  ]
+}

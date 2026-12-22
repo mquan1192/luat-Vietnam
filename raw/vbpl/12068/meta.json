@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12068",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12068",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "918c1915151565c4bdc740d2d95e7d50365c7a997f88f36cd2fb7e8db5655344",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/05/2009",
+    "Ngày hiệu lực": "25/06/2009",
+    "Người ký": "Cao Đức Phát",
+    "Số, ký hiệu": "26/2009/TT-BNN",
+    "Trích yếu": "Hướng dẫn về cơ cấu tổ chức, nguồn kinh phí và chế độ thù lao đối với lực lượng quản lý đê nhân dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12068/noi-dung.html",
+      "sha256": "918c1915151565c4bdc740d2d95e7d50365c7a997f88f36cd2fb7e8db5655344",
+      "bytes": 15128,
+      "content_type": "text/html"
+    }
+  ]
+}

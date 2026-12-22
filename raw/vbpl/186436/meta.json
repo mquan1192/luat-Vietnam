@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "186436",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=186436",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c6ffa84d28b2795b542152305bd8349b5ca7154e7d9a8b6982024b8a20d3288a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/12/2025",
+    "Ngày hiệu lực": "29/12/2025",
+    "Người ký": "Trần Đức Thắng",
+    "Số, ký hiệu": "77/2025/TT-BNNMT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 15/2023/TT-BNNPTNT ngày 15 tháng 12 năm 2023 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn bãi bỏ các thông tư do Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành và Thông tư số 12/2025/TT-BNNMT ngày 19 tháng 6 năm 2025 của Bộ trưởng Bộ Nông nghiệp và Môi trường quy định phân cấp, phân định thẩm quyền quản lý nhà nước trong lĩnh vực trồng trọt và bảo vệ thực vật"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/186436/noi-dung.html",
+      "sha256": "c6ffa84d28b2795b542152305bd8349b5ca7154e7d9a8b6982024b8a20d3288a",
+      "bytes": 19893,
+      "content_type": "text/html"
+    }
+  ]
+}

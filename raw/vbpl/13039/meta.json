@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "13039",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13039",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fe0e525d35f7c610fb85e1a043d393af3ea4fd94f689af7a640817aea3b51492",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/11/2007",
+    "Ngày hiệu lực": "06/12/2007",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "132/2007/TT-BTC",
+    "Trích yếu": "Hướng dẫn kế toán áp dụng đối với Sở Giao dịch chứng khoán"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/13039/noi-dung.html",
+      "sha256": "fe0e525d35f7c610fb85e1a043d393af3ea4fd94f689af7a640817aea3b51492",
+      "bytes": 233198,
+      "content_type": "text/html"
+    }
+  ]
+}

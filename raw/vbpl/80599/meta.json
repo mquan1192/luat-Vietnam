@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80599",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80599",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9dd0e91c4346be14c36a04e63c0f7c8d3c9517eb60066f56207f48a13b931285",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hoá và Thông tin",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/07/2003",
+    "Ngày hiệu lực": "31/07/2003",
+    "Người ký": "Phạm Quang Nghị",
+    "Số, ký hiệu": "44/2003/TT-BVHTT",
+    "Trích yếu": "Hướng dẫn thực hiện nghị định số 24/2003/NĐ –CP ngày 13 tháng 3 năm 2003 của Chính phủ quy định chi tiết thi hành pháp lệnh quảng cáo"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80599/noi-dung.html",
+      "sha256": "9dd0e91c4346be14c36a04e63c0f7c8d3c9517eb60066f56207f48a13b931285",
+      "bytes": 56041,
+      "content_type": "text/html"
+    }
+  ]
+}

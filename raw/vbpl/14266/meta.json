@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14266",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14266",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8781d02381182dfe21e95a7ee91f26a2052406d69eb42e802c96a082146fb117",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Bưu chính, Viễn thông",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/02/2007",
+    "Ngày hiệu lực": "21/03/2007",
+    "Người ký": "Đỗ Trung Tá",
+    "Số, ký hiệu": "03/2007/CT-BBCVT",
+    "Trích yếu": "Về việc tăng cường đảm bảo an ninh thông tin trên mạng Internet"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14266/noi-dung.html",
+      "sha256": "8781d02381182dfe21e95a7ee91f26a2052406d69eb42e802c96a082146fb117",
+      "bytes": 12601,
+      "content_type": "text/html"
+    }
+  ]
+}

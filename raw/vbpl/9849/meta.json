@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9849",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9849",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ca037f8b1ab89c9d9b70d2f7b5ac70b598cc0b07bdff0f1fda4235a342895a97",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Công nghiệp thực phẩm, Bộ Thương mại",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/02/1995",
+    "Ngày hiệu lực": "06/02/1995",
+    "Người ký": "Nguyễn Thiện Luân, Nguyễn Xuân Quang",
+    "Số, ký hiệu": "02/TTLB-NN-TM",
+    "Trích yếu": "Về việc điều hành xuất khẩu gạo trong năm 1995"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9849/noi-dung.html",
+      "sha256": "ca037f8b1ab89c9d9b70d2f7b5ac70b598cc0b07bdff0f1fda4235a342895a97",
+      "bytes": 13870,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6767",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6767",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "25c3142b08d9681e9ab3082ac50455ed1ad3c501d68def4f05a95d46a331836a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/05/1999",
+    "Ngày hiệu lực": "05/05/1999",
+    "Người ký": "Tào Hữu Phùng",
+    "Số, ký hiệu": "47/1999/TT-BTC",
+    "Trích yếu": "hướng dẫn quản lý, cấp phát vốn đầu tư cho dự án hạ tầng cơ sở các xã đặc biệt khó khăn miền núi, vùng sâu, vùng xa"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6767/noi-dung.html",
+      "sha256": "25c3142b08d9681e9ab3082ac50455ed1ad3c501d68def4f05a95d46a331836a",
+      "bytes": 28497,
+      "content_type": "text/html"
+    }
+  ]
+}

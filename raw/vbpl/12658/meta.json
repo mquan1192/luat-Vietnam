@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12658",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12658",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9b08133d4dfda88a742483c111bc0ba2ac2d2838248425e4be2e3282d9bf3c75",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/12/2008",
+    "Ngày hiệu lực": "18/01/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "07/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã thuộc huyện Krông Búk, điều chỉnh địa giới hành chính huyện Krông Búk để thành lập thị xã Buôn Hồ và thành lập các phường trực thuộc thị xã Buôn Hồ, tỉnh Đắk Lắk"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12658/noi-dung.html",
+      "sha256": "9b08133d4dfda88a742483c111bc0ba2ac2d2838248425e4be2e3282d9bf3c75",
+      "bytes": 17948,
+      "content_type": "text/html"
+    }
+  ]
+}

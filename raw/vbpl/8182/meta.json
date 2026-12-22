@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8182",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8182",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d47d13e645776b35b11284aabb4b5b05108ad2e497c0fa96a509396e00215af7",
+  "attrs": {
+    "Cơ quan ban hành": "Tổng cục Bưu điện, Bộ Văn hoá và Thông tin",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/11/1997",
+    "Ngày hiệu lực": "13/12/1997",
+    "Người ký": "Mai Liêm Trực, Phan Khắc Hải",
+    "Số, ký hiệu": "06/1997/TTLT/BVHTT-TCBĐ",
+    "Trích yếu": "Về việc hướng dẫn thực hiện quản lý Nhà nước đối với các đài phát thanh truyền hình"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8182/noi-dung.html",
+      "sha256": "d47d13e645776b35b11284aabb4b5b05108ad2e497c0fa96a509396e00215af7",
+      "bytes": 18851,
+      "content_type": "text/html"
+    }
+  ]
+}

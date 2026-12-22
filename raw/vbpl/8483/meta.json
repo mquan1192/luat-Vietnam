@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8483",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8483",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "286317b681e69432e5fc621adb3c507ad71d92937d505ec2ad31cf1e2d3712d4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/06/1997",
+    "Ngày hiệu lực": "01/01/1997",
+    "Người ký": "Tào Hữu Phùng",
+    "Số, ký hiệu": "32/TC-HCSN",
+    "Trích yếu": "Hướng dẫn quản lý tài chính các chương trình khoa học công nghệ cấp Nhà nước giai đoạn 1996-2000"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8483/noi-dung.html",
+      "sha256": "286317b681e69432e5fc621adb3c507ad71d92937d505ec2ad31cf1e2d3712d4",
+      "bytes": 24447,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75387",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75387",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "166c048656ed6e4dcef6c5a58ad7987cd7fd355a484fcd2d42a6e922367f3ca9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Giao thông và Bưu điện, Ngân hàng quốc gia",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/10/1959",
+    "Ngày hiệu lực": "14/10/1959",
+    "Người ký": "Vũ Duy Hiệu, Nguyễn Như Quỳ, Trịnh Văn Bính",
+    "Số, ký hiệu": "39-LT/TT",
+    "Trích yếu": "Quy định cụ thể nguyên tắc cấp vốn cho các xưởng đóng tàu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75387/noi-dung.html",
+      "sha256": "166c048656ed6e4dcef6c5a58ad7987cd7fd355a484fcd2d42a6e922367f3ca9",
+      "bytes": 6882,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "174371",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=174371",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f4facd8f4c1c89b0a120f41286f131eb4f5210471bb9b6007a60545395b108ac",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2024",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "Mai Lương Khôi",
+    "Số, ký hiệu": "20/2024/TT-BTP",
+    "Trích yếu": "Quy định cơ chế, chính sách về giá dịch vụ đấu giá tài sản mà pháp luật quy định phải bán thông qua đấu giá; chi phí đăng thông báo lựa chọn tổ chức hành nghề đấu giá tài sản, chi phí thông báo công khai việc đấu giá trên Cổng Đấu giá tài sản quốc gia, chi phí sử dụng Cổng Đấu giá tài sản quốc gia để đấu giá bằng hình thức trực tuyến"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/174371/noi-dung.html",
+      "sha256": "f4facd8f4c1c89b0a120f41286f131eb4f5210471bb9b6007a60545395b108ac",
+      "bytes": 35297,
+      "content_type": "text/html"
+    }
+  ]
+}

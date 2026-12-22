@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22516",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22516",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "01ed328957ccb07f9780ed9d68050e24933e3c2230f885dfea9bf1a52bd3bbf0",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/04/2002",
+    "Ngày hiệu lực": "17/04/2002",
+    "Người ký": "Nguyễn Mạnh Cầm",
+    "Số, ký hiệu": "11/2002/CT-TTg",
+    "Trích yếu": "Về chấn chỉnh công tác quản lý, sử dụng viện trợ phi chính phủ nước ngoài"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22516/noi-dung.html",
+      "sha256": "01ed328957ccb07f9780ed9d68050e24933e3c2230f885dfea9bf1a52bd3bbf0",
+      "bytes": 10363,
+      "content_type": "text/html"
+    }
+  ]
+}

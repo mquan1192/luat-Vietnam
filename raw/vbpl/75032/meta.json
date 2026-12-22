@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75032",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75032",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1197f15b60297a5268bacdcaf946afed492cb6350005660660fb9f4caa9b9a74",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Văn hoá, Thông tin và Thể thao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/12/1961",
+    "Ngày hiệu lực": "04/12/1961",
+    "Người ký": "Trịnh Văn Bính, Nguyễn Đức Quý",
+    "Số, ký hiệu": "1030-TTLB",
+    "Trích yếu": "Thông tư liên bộ về việc thành lập và sử dụng quỹ trả nhuận bút của ngành sân khấu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75032/noi-dung.html",
+      "sha256": "1197f15b60297a5268bacdcaf946afed492cb6350005660660fb9f4caa9b9a74",
+      "bytes": 10100,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9302",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9302",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "82cda574084434a1e174562ec52bb188c3f0bc0e10f3dcf79d9e0cd066007f36",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/04/1996",
+    "Ngày hiệu lực": "27/04/1996",
+    "Người ký": "Nguyễn Khánh",
+    "Số, ký hiệu": "274/TTg",
+    "Trích yếu": "Về việc quy hoạch và sử dụng đất đai phục vụ sự nghiệp phát triển thể dục-thể thao"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9302/noi-dung.html",
+      "sha256": "82cda574084434a1e174562ec52bb188c3f0bc0e10f3dcf79d9e0cd066007f36",
+      "bytes": 5342,
+      "content_type": "text/html"
+    }
+  ]
+}

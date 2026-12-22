@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "87503",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=87503",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "45ef24702e7fe6802e423b56fd3d045408b07fe9ee2b77c3d06ce2ef9d08cd5d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/01/2013",
+    "Ngày hiệu lực": "09/01/2013",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "10/NQ-CP (2)",
+    "Trích yếu": "Về Quy hoạch sử dụng đất đến năm 2020 và Kế hoạch sử dụng đất 5 năm kỳ đầu (2011 - 2015) tỉnh Cà Mau"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/87503/noi-dung.html",
+      "sha256": "45ef24702e7fe6802e423b56fd3d045408b07fe9ee2b77c3d06ce2ef9d08cd5d",
+      "bytes": 497180,
+      "content_type": "text/html"
+    }
+  ]
+}

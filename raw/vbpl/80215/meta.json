@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80215",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80215",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "856cc3b26058d00b7e366e85e970be4fbbc843f29f249a418e714151e7271892",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/06/1989",
+    "Ngày hiệu lực": "17/06/1989",
+    "Người ký": "Hoàng Quy",
+    "Số, ký hiệu": "23 TC/TNN",
+    "Trích yếu": "Hướng dẫn thi hành pháp lệnh của Hội đồng Nhà nước và Nghị định số 52 - HĐBT ngày 27 tháng 5 năm 1989 của Hội đồng Bộ trưởng về thuế nông nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80215/noi-dung.html",
+      "sha256": "856cc3b26058d00b7e366e85e970be4fbbc843f29f249a418e714151e7271892",
+      "bytes": 43215,
+      "content_type": "text/html"
+    }
+  ]
+}

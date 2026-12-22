@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10964",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10964",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "610be856f9c61e81c9c643007133d64bf70922be3be6699df6a016a6b1a77c44",
+  "attrs": {
+    "Cơ quan ban hành": "Thanh Tra Nhà Nước",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/08/1992",
+    "Ngày hiệu lực": "20/08/1992",
+    "Người ký": "Nguyễn Kỳ Cẩm",
+    "Số, ký hiệu": "1-TT-TTr",
+    "Trích yếu": "Hướng dẫn thực hiện quyền thanh tra quy định tại Pháp lệnh Thanh tra và Nghị định số 244-HĐBT ngày 30 tháng 6 năm 1990 của Hội đồng Bộ trưởng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10964/noi-dung.html",
+      "sha256": "610be856f9c61e81c9c643007133d64bf70922be3be6699df6a016a6b1a77c44",
+      "bytes": 45350,
+      "content_type": "text/html"
+    }
+  ]
+}

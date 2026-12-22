@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "179310",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=179310",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9853e2f24f4b10705432c4dff0a0e970a4ed2d22d96427f08d1e005c7e26fa99",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/07/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "Nguyễn Trường Sơn",
+    "Số, ký hiệu": "20/2019/TT-BYT",
+    "Trích yếu": "quy định về Hệ thống chỉ tiêu thống kê cơ bản ngành y tế do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/179310/noi-dung.html",
+      "sha256": "9853e2f24f4b10705432c4dff0a0e970a4ed2d22d96427f08d1e005c7e26fa99",
+      "bytes": 8778,
+      "content_type": "text/html"
+    }
+  ]
+}

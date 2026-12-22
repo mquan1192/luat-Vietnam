@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "34222",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=34222",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b2b3c72a9e58214110ba34974ce434180f92b1934164c4dcc44c3869fc31389e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/11/2004",
+    "Ngày hiệu lực": "11/12/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "190/2004/NĐ-CP",
+    "Trích yếu": "Về điều chỉnh địa giới hành chính, thành lập xã thuộc các huyện Tân Uyên, Dầu Tiếng, Phú Giáo, tỉnh Bình Dương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/34222/noi-dung.html",
+      "sha256": "b2b3c72a9e58214110ba34974ce434180f92b1934164c4dcc44c3869fc31389e",
+      "bytes": 15609,
+      "content_type": "text/html"
+    }
+  ]
+}

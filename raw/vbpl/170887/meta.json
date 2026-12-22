@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "170887",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=170887",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5414b1b802ab26f87c9f06a6d386137ff252678dacfc6edfe98e0ce305a3a0da",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/10/2024",
+    "Ngày hiệu lực": "01/12/2024",
+    "Người ký": "Võ Thành Hưng",
+    "Số, ký hiệu": "72/2024/TT-BTC",
+    "Trích yếu": "Hướng dẫn kinh phí ngân sách nhà nước thực hiện việc xác định mức độ khuyết tật và cấp Giấy xác nhận khuyết tật"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/170887/noi-dung.html",
+      "sha256": "5414b1b802ab26f87c9f06a6d386137ff252678dacfc6edfe98e0ce305a3a0da",
+      "bytes": 14175,
+      "content_type": "text/html"
+    }
+  ]
+}

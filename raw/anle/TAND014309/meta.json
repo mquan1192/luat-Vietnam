@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND014309",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND014309",
+  "fetched_at": "2026-12-22T01:12:13.974941115Z",
+  "page_sha256": "5f4fce5caf56010d53a18f8bab7f739595349708e40155df5aa2afe1d917930c",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Kinh doanh thương mại",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "10/07/2016",
+    "Ngày công bố": "17/10/2016",
+    "Ngày hiệu lực": "01/12/2016",
+    "Số, ký hiệu": "09/2016/AL",
+    "Trích yếu": "Về vụ án kinh doanh, thương mại “Tranh chấp về hợp đồng mua bán hàng hóa”",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "09-2016-AL.doc",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND014309",
+      "path": "raw/anle/TAND014309/09-2016-AL.doc",
+      "sha256": "5f4fce5caf56010d53a18f8bab7f739595349708e40155df5aa2afe1d917930c",
+      "bytes": 141312,
+      "content_type": "application/msword"
+    }
+  ]
+}

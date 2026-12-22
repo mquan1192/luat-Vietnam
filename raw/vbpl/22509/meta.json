@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22509",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22509",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "deeacaf1d7d03379386d0ff5e280c2371e0db98b9e6acbf3e033ee1d4abe63ac",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/02/2002",
+    "Ngày hiệu lực": "28/01/2002",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "14/2002/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện chỉ thị số 01/2002/CT-ttg ngày 28/01/2002 của thủ tướng chính phủ về việc cấm sử dụng tiền, tài sản của nhà nước, tập thể để thưởng, biếu, tặng, cho các cá nhân, tổ chức không đúng quy định"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22509/noi-dung.html",
+      "sha256": "deeacaf1d7d03379386d0ff5e280c2371e0db98b9e6acbf3e033ee1d4abe63ac",
+      "bytes": 24441,
+      "content_type": "text/html"
+    }
+  ]
+}

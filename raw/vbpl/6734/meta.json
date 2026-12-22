@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6734",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6734",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ca6e3f124ed07cf73eea48c25375e5f42c5ce756d6b7b45dcf0b2c2eb7bc0fb0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Ban Tổ chức - Cán bộ Chính phủ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/09/1999",
+    "Ngày hiệu lực": "11/09/1999",
+    "Người ký": "Nguyễn Sinh Hùng, Đỗ Quang Trung",
+    "Số, ký hiệu": "110/1999/TTLT/BTC-BTCCBCP",
+    "Trích yếu": "Hướng dẫn việc bàn giao nhiệm vụ, công chức viên chức và biên chế của Cục Quản lý vốn và tài sản nhà nước tại doanh nghiệp sang Sở Tài chính - Vật giá tỉnh, thành phố trực thuộc Trung ương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6734/noi-dung.html",
+      "sha256": "ca6e3f124ed07cf73eea48c25375e5f42c5ce756d6b7b45dcf0b2c2eb7bc0fb0",
+      "bytes": 12573,
+      "content_type": "text/html"
+    }
+  ]
+}

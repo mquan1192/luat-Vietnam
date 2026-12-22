@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12292",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12292",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "00ac27f8ee3ccf2fa02469e8ab607b113dfef1599d6e386138f58f2c8043b286",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/03/2009",
+    "Ngày hiệu lực": "10/03/2009",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "334/CT-TTg",
+    "Trích yếu": "Về tăng cường các biện pháp tổ chức thực hiện Dự án trồng mới 5 triệu ha rừng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12292/noi-dung.html",
+      "sha256": "00ac27f8ee3ccf2fa02469e8ab607b113dfef1599d6e386138f58f2c8043b286",
+      "bytes": 14732,
+      "content_type": "text/html"
+    }
+  ]
+}

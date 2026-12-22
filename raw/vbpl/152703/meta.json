@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "152703",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152703",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bd873563f2fc68bce1ea4c066d976925652e750b8d833075a948399ec0418823",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an, Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao, Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/08/2021",
+    "Ngày hiệu lực": "01/10/2021",
+    "Người ký": "Lê Quốc Hùng, Nguyễn Trí Tuệ, Nguyễn Huy Tiến, Võ Minh Lương",
+    "Số, ký hiệu": "01/2021/TTLT-TANDTC-VKSNDTC- BCA-BQP",
+    "Trích yếu": "Quy định quan hệ phối hợp trong việc thực hiện trình tự, thủ tục hoãn, miễn chấp hành án phạt tù"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/152703/noi-dung.html",
+      "sha256": "bd873563f2fc68bce1ea4c066d976925652e750b8d833075a948399ec0418823",
+      "bytes": 51251,
+      "content_type": "text/html"
+    }
+  ]
+}

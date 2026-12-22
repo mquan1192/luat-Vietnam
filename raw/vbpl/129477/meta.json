@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "129477",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=129477",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "113df5957a8739e207b00005bc638035f9806f398636499877f67d42f028bbdf",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/06/2018",
+    "Ngày hiệu lực": "01/08/2018",
+    "Người ký": "Nguyễn Xuân Phúc",
+    "Số, ký hiệu": "87/2018/NĐ-CP",
+    "Trích yếu": "Về kinh doanh khí"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/129477/noi-dung.html",
+      "sha256": "113df5957a8739e207b00005bc638035f9806f398636499877f67d42f028bbdf",
+      "bytes": 166236,
+      "content_type": "text/html"
+    }
+  ]
+}

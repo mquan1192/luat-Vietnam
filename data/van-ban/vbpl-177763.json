@@ -1,0 +1,115 @@
+{
+  "id": "vbpl-177763",
+  "so_ky_hieu": "69/2025/UBTVQH15",
+  "loai": "Nghị quyết",
+  "co_quan": "Uỷ ban Thường vụ Quốc hội",
+  "ngay_ban_hanh": "2025-02-10",
+  "ngay_hieu_luc": "2025-02-10",
+  "trich_yeu": "Sửa đổi, bổ sung khoản 1 Điều 1 của Nghị quyết số 57/2024/UBTVQH15 ngày 15 tháng 11 năm 2024 của Ủy ban Thường vụ Quốc hội phê chuẩn đề nghị của Chánh án Tòa án nhân dân tối cao về cục, vụ và tương đương, cơ quan báo chí của Tòa án nhân dân tối cao",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=177763",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "4f5b8f21ba4b3ff9ecce9ebb60a895cf0fa5ab44192749c280398adb3e811092",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/177763/noi-dung.html",
+        "sha256": "4f5b8f21ba4b3ff9ecce9ebb60a895cf0fa5ab44192749c280398adb3e811092",
+        "bytes": 8318,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/69-2025-ubtvqh15.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "UỶ BAN THƯỜNG VỤ QUỐC HỘI",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 69/2025/UBTVQH15",
+        "Hà Nội, ngày 10 tháng 2 năm 2025",
+        "NGHỊ QUYẾT",
+        "SỬA ĐỔI, BỔ SUNG KHOẢN 1 ĐIỀU 1 CỦA NGHỊ QUYẾT SỐ 57/2024/UBTVQH15 NGÀY 15 THÁNG 11 NĂM 2024 CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI PHẤ CHUẨN ĐỀ NGHỊ CỦA CHÁNH ÁN TỀA ÁN NHÂN DÂN TỐI CAO VỀ CỤC, VỤ VÀ TƯƠNG ĐƯƠNG, CƠ QUAN BÁO CHÍ CỦA TỀA ÁN NHÂN DÂN TỐI CAO",
+        "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;",
+        "Căn cứ Luật Tổ chức Tòa án nhân dân số 34/2024/QH15,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Sửa đổi, bổ sung khoản 1 Điều 1 của Nghị quyết số 57/2024/UBTVQH15 như sau:",
+      "noi_dung": [
+        "\"1. Các cục, vụ và tương đương của Tòa án nhân dân tối cao gồm có:",
+        "a) Cục Kế hoạch - Tài chính;",
+        "b) Cục Công nghệ thông tin;",
+        "c) Vụ Giám đốc, kiểm tra về hình sự;",
+        "d) Vụ Giám đốc, kiểm tra về dân sự;",
+        "đ) Vụ Giám đốc, kiểm tra về kinh doanh - thương mại, phá sản, lao động, gia đình và người chưa thành niên;",
+        "e) Vụ Giám đốc, kiểm tra về hành chính;",
+        "g) Vụ Pháp chế và Quản lý khoa học;",
+        "h) Vụ Tổ chức - Cán bộ;",
+        "i) Vụ Hợp tác quốc tế;",
+        "k) Thanh tra Tòa án nhân dân tối cao.\"."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Hiệu lực thi hành",
+      "noi_dung": [
+        "Nghị quyết này có hiệu lực thi hành từ ngày thông qua."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Tổ chức thực hiện",
+      "noi_dung": [
+        "Chánh án Tòa án nhân dân tối cao có trách nhiệm thi hành Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Nghị quyết này được Ủy ban Thường vụ Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV, phiên họp thứ 42 thông qua ngày 10 tháng 02 năm 2025./.",
+        "CHỦ TỊCH QUỐC HỘI",
+        "(Đã ký)",
+        "Trần Thanh Mẫn"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "57/2024/UBTVQH15",
+      "id": "congbao-43335"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "85/2025/UBTVQH15",
+      "id": "vbpl-180139"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2025-07-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "177763"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77476",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77476",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "134535e7d071615143c88af9754a9de08f4056e199e6bd9900270f4e92fe9f22",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Tổng cục Bưu điện",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/05/1969",
+    "Ngày hiệu lực": "15/06/1969",
+    "Người ký": "Nguyễn Văn Đạt, Trịnh Văn Bính",
+    "Số, ký hiệu": "04-TT/LB",
+    "Trích yếu": "Quy định thu cước khoán đối với công văn, giấy tờ của cấp xã gửi đi"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77476/noi-dung.html",
+      "sha256": "134535e7d071615143c88af9754a9de08f4056e199e6bd9900270f4e92fe9f22",
+      "bytes": 4813,
+      "content_type": "text/html"
+    }
+  ]
+}

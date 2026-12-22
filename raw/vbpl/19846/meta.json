@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19846",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19846",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4d1b349d623851e3a9567daf4b2baa1d47ba156adf5d5a4e609d9a9aab7dd4ba",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/06/2003",
+    "Ngày hiệu lực": "17/07/2003",
+    "Người ký": "Nguyễn Công Nghiệp",
+    "Số, ký hiệu": "58/2003/TT-BTC",
+    "Trích yếu": "Hướng dẫn quản lý tài chính thực hiện Chương trình kiên cố hoá trường, lớp học"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19846/noi-dung.html",
+      "sha256": "4d1b349d623851e3a9567daf4b2baa1d47ba156adf5d5a4e609d9a9aab7dd4ba",
+      "bytes": 45458,
+      "content_type": "text/html"
+    }
+  ]
+}

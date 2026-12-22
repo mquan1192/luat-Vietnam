@@ -2336,5 +2336,12 @@
       "id": "vanban-220666"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2026-01-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "175027",
+    "trai_voi": "53/2026/QH16"
+  }
 }

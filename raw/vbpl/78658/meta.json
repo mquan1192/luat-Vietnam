@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78658",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78658",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c5e31cd426d88529dcf339fe709becb39be312b49f82138fd929717b240250ce",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/04/1984",
+    "Ngày hiệu lực": "01/04/1984",
+    "Người ký": "Hồ Tế, Đang cập nhật",
+    "Số, ký hiệu": "22-TC/NH",
+    "Trích yếu": "Hướng dẫn việc chuyển vốn, thanh toán vốn đầu tư xây dựng cơ bản giữa hai hệ thống tài chính - ngân hàng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78658/noi-dung.html",
+      "sha256": "c5e31cd426d88529dcf339fe709becb39be312b49f82138fd929717b240250ce",
+      "bytes": 29270,
+      "content_type": "text/html"
+    }
+  ]
+}

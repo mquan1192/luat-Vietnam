@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6201",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6201",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c230063f323b3e2441fc34af01b4e090950d01430363f17065f25b5a6148b3f7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thương mại",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/03/2000",
+    "Ngày hiệu lực": "14/03/2000",
+    "Người ký": "Mai Văn Dâu",
+    "Số, ký hiệu": "1055/2000/TT-BTM/XNK",
+    "Trích yếu": "Về việc hướng dẫn thực hiện văn bản số 192/CP-KTTH ngày 29/2/2000 của Chính phủ, về việc điều hành xuất khẩu gạo và nhập khẩu phân bón"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6201/noi-dung.html",
+      "sha256": "c230063f323b3e2441fc34af01b4e090950d01430363f17065f25b5a6148b3f7",
+      "bytes": 7414,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "82969",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82969",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8ece3f2d73c0ca9c937e704bf736f2a3c9765fb60220d4d114f573743e19aec3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/08/1997",
+    "Ngày hiệu lực": "22/08/1997",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "89-CP",
+    "Trích yếu": "Ban hành Quy chế tổ chức tiếp công dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/82969/noi-dung.html",
+      "sha256": "8ece3f2d73c0ca9c937e704bf736f2a3c9765fb60220d4d114f573743e19aec3",
+      "bytes": 29653,
+      "content_type": "text/html"
+    }
+  ]
+}

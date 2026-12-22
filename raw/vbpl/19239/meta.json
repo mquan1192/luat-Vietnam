@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19239",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19239",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "788b1a1233bdbee8f0095e2ac0601b1719af5a3b55ebcaa5ebb4b574ebd3e325",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/08/2004",
+    "Ngày hiệu lực": "21/09/2004",
+    "Người ký": "Phạm Thế Minh",
+    "Số, ký hiệu": "18/2004/CT-BGTVT",
+    "Trích yếu": "Về các biện pháp thực hiện Chỉ thị số 30/2004/CT-TTg của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19239/noi-dung.html",
+      "sha256": "788b1a1233bdbee8f0095e2ac0601b1719af5a3b55ebcaa5ebb4b574ebd3e325",
+      "bytes": 7237,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108164",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108164",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4a408373eb503f2b01cac2a0307dba0b9417e4b98497d6b9c8efe6e3ada74386",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội, Bộ Giáo dục và Đào tạo, Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/12/2001",
+    "Người ký": "Nguyễn Huy Hiệu, Nguyễn Lương Trào, Nguyễn Văn Vọng, Phạm Văn Trọng",
+    "Số, ký hiệu": "4086/2001/TTLT-BQP-BGDĐT-BLĐTBXH-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định số 15/2001/NĐ-CP ngày 01/5/2001 của Chính phủ về giáo dục quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108164/noi-dung.html",
+      "sha256": "4a408373eb503f2b01cac2a0307dba0b9417e4b98497d6b9c8efe6e3ada74386",
+      "bytes": 52748,
+      "content_type": "text/html"
+    }
+  ]
+}

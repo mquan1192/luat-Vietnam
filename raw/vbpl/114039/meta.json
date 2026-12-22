@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "114039",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=114039",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d199c0d52a5b9fc8aca878948153cdab1c1b32249f1d7b25041ec4e452362283",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/08/1999",
+    "Ngày hiệu lực": "05/09/1999",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "03/1999/NĐ-CP",
+    "Trích yếu": "Về quản lý hợp tác với nước ngoài trong lĩnh vực cải cách hành chính"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/114039/noi-dung.html",
+      "sha256": "d199c0d52a5b9fc8aca878948153cdab1c1b32249f1d7b25041ec4e452362283",
+      "bytes": 24407,
+      "content_type": "text/html"
+    }
+  ]
+}

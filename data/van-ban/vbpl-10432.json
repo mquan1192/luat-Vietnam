@@ -1,0 +1,93 @@
+{
+  "id": "vbpl-10432",
+  "so_ky_hieu": "31-L/CTN",
+  "loai": "Pháp lệnh",
+  "co_quan": "Uỷ ban Thường vụ Quốc hội",
+  "ngay_ban_hanh": "1994-03-15",
+  "ngay_hieu_luc": "1994-01-01",
+  "trich_yeu": "Thuế bổ sung đối với hộ gia đình sử dụng đất nông nghiệp vượt quá hạn mức diện tích",
+  "nguoi_ky": "Nông Đức Mạnh",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10432",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "b3dadef0cdd219a5f104588e67d6dfcfb78df4129d99157d1599efbb8517d3d1",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/10432/noi-dung.html",
+        "sha256": "b3dadef0cdd219a5f104588e67d6dfcfb78df4129d99157d1599efbb8517d3d1",
+        "bytes": 6610,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/phap-lenh/31-l-ctn-1994.md",
+  "so_dieu": 4,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "UỶ BAN THƯỜNG VỤ",
+        "QUỐC HỘI",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Hà Nội, ngày 15 tháng 03 năm 1994",
+        "PHÁP LỆNH",
+        "Thuế bổ sung đối với hộ gia đình sử dụng đất nông nghiệp vượt quá hạn mức diện tích",
+        "Căn cứ vào Điều 91 của Hiến pháp nước Cộng hoà xã hội chủ nghĩa Việt Nam năm 1992;",
+        "Căn cứ vào Điều 44 của Luật đất đai và Điều 10 của Luật thuế sử dụng đất nông nghiệp;",
+        "Pháp lệnh này quy định thuế bổ sung đối với hộ gia đình sử dụng đất nông nghiệp vượt quá mức diện tích."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Hộ gia đình sử dụng đất nông nghiệp vượt quá mức diện tích theo quy định của pháp luật, thì ngoài việc phải nộp thuế theo quy định tại Điều 9 của Luật thuế sử dụng đất nông nghiệp trên toàn bộ diện tích sử dụng, còn phải nộp thuế bổ sung đối với phần diện tích trên hạn mức."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Mức thuế bổ sung đối với phần diện tích trên hạn mức bằng 20% (hai mươi phần trăm) mức thuế sử dụng đất nông nghiệp.",
+        "Mức thuế sử dụng đất nông nghiệp để tính thuế bổ sung là mức thuế ghi thu bình quân của hộ gia đình sử dụng đất nông nghiệp."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Pháp lệnh này có hiệu lực kể từ ngày 1 tháng 1 năm 1994."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "Chính phủ quy định chi tiết thi hành Pháp lệnh này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Pháp lệnh này đã được Uỷ ban thường vụ Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam khoá IX thông qua ngày 15 tháng 03 năm 1994.",
+        "(Đã ký)",
+        "Nông Đức Mạnh"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "10432"
+  }
+}

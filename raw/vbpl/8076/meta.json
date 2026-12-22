@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8076",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8076",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d01151b7c921e8271e01c26707ba22c0ea29f2cda4d123718e8d45c649907307",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/04/1997",
+    "Ngày hiệu lực": "09/05/1997",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "267/TTg",
+    "Trích yếu": "Về tăng cường trách nhiệm thực hiện Pháp lệnh Bảo vệ bí mật Nhà nước trong tình hình mới"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8076/noi-dung.html",
+      "sha256": "d01151b7c921e8271e01c26707ba22c0ea29f2cda4d123718e8d45c649907307",
+      "bytes": 10057,
+      "content_type": "text/html"
+    }
+  ]
+}

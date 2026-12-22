@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19729",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19729",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "27bf530adacc5d8064d705cf5486d38733bb76fed45e0ae0d16d2161a7557713",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/03/2003",
+    "Ngày hiệu lực": "17/03/2003",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "385/2003/NQ-UBTVQH11",
+    "Trích yếu": "Quy định tổng biên chế, số lượng Kiểm sát viên, Điều tra Viên của Viện kiểm sát quân sự"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19729/noi-dung.html",
+      "sha256": "27bf530adacc5d8064d705cf5486d38733bb76fed45e0ae0d16d2161a7557713",
+      "bytes": 7414,
+      "content_type": "text/html"
+    }
+  ]
+}

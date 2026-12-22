@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9457",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9457",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4ea66591e81d6a8fe59b0f407e1e4fe69c14f7f7400d244af9a46792c75de54c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công nghiệp nhẹ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/06/1995",
+    "Ngày hiệu lực": "09/06/1995",
+    "Người ký": "Đặng Vũ Chư",
+    "Số, ký hiệu": "04/CT-KHKT",
+    "Trích yếu": "Về việc chấn chỉnh quản lý nhãn hiệu hàng hoá"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9457/noi-dung.html",
+      "sha256": "4ea66591e81d6a8fe59b0f407e1e4fe69c14f7f7400d244af9a46792c75de54c",
+      "bytes": 10324,
+      "content_type": "text/html"
+    }
+  ]
+}

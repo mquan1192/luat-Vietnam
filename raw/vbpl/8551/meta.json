@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8551",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8551",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "dd9af554fa22d6c123995a54df1969559a49f0d10703c8b9ac8ec941f05ad029",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/04/1997",
+    "Ngày hiệu lực": "13/05/1997",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "39/CP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Pháp lệnh về lực lượng dự bị động viên"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8551/noi-dung.html",
+      "sha256": "dd9af554fa22d6c123995a54df1969559a49f0d10703c8b9ac8ec941f05ad029",
+      "bytes": 70450,
+      "content_type": "text/html"
+    }
+  ]
+}

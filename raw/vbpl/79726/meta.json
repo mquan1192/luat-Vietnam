@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79726",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79726",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "af99ec4be0edf39294cc02f754ceabff7659bedf5715d828cf8630a68b84cae2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/11/1986",
+    "Ngày hiệu lực": "26/11/1986",
+    "Người ký": "Trần Tiêu",
+    "Số, ký hiệu": "42-TC/CTN",
+    "Trích yếu": "Hướng dẫn thi hành Pháp lệnh ngày 6 tháng 11 năm 1986 của Hội đồng Nhà nước và nghị định số 143-HĐBT ngày 18-11-1986 của Hội đồng Bộ trưởng về Thuế Công thương nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79726/noi-dung.html",
+      "sha256": "af99ec4be0edf39294cc02f754ceabff7659bedf5715d828cf8630a68b84cae2",
+      "bytes": 17473,
+      "content_type": "text/html"
+    }
+  ]
+}

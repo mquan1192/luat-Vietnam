@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9025",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9025",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5740d8a7e6cfeb4ad2a84210ca9a23ab416c008aff1a72ee8d20decff19cc469",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/11/1996",
+    "Ngày hiệu lực": "27/11/1996",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "Không số",
+    "Trích yếu": "Về công tác xây dựng pháp luật đến hết nhiệm kỳ Quốc hội khoá IX"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9025/noi-dung.html",
+      "sha256": "5740d8a7e6cfeb4ad2a84210ca9a23ab416c008aff1a72ee8d20decff19cc469",
+      "bytes": 18517,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14452",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14452",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "469249b1f423a65819305ac92e042433c26d9bd20665a3bd9d69d5bad6b520a2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/07/2004",
+    "Ngày hiệu lực": "22/08/2004",
+    "Người ký": "Lê Duy Đồng",
+    "Số, ký hiệu": "11/2004/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn áp dụng Danh mục chức vụ lãnh đạo trong lực lượng Quân đội, Công an và ngành Cơ yếu làm cơ sở điều chỉnh lương hưu theo Điểm b Khoản 2 Điều 1 Nghị định số 31/2004/NĐ-CP ngày 19/01/2004 của Chính phủ."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14452/noi-dung.html",
+      "sha256": "469249b1f423a65819305ac92e042433c26d9bd20665a3bd9d69d5bad6b520a2",
+      "bytes": 8949,
+      "content_type": "text/html"
+    }
+  ]
+}

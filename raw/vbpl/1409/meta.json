@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1409",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1409",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d9465c47693ed590743f4a69ca667cba4d31e08c2c3ea19f5ecc63b44e10a50a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/06/1980",
+    "Ngày hiệu lực": "21/06/1980",
+    "Người ký": "Trần Văn Hiển",
+    "Số, ký hiệu": "12/NT",
+    "Trích yếu": "Hướng dẫn bổ sung về việc tổ chức thương nghiệp cấp huyện"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1409/noi-dung.html",
+      "sha256": "d9465c47693ed590743f4a69ca667cba4d31e08c2c3ea19f5ecc63b44e10a50a",
+      "bytes": 53547,
+      "content_type": "text/html"
+    }
+  ]
+}

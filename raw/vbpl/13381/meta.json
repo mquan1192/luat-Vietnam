@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "13381",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13381",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b5b02e2ed25dbbdda4e6f76af0f47ea96699f5c5320bab2459e062f875439986",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/07/2007",
+    "Ngày hiệu lực": "12/08/2007",
+    "Người ký": "Hứa Đức Nhị",
+    "Số, ký hiệu": "68/2007/CT-BNN",
+    "Trích yếu": "Về tăng cường quản lý khai thác và tiêu thụ gỗ sưa"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/13381/noi-dung.html",
+      "sha256": "b5b02e2ed25dbbdda4e6f76af0f47ea96699f5c5320bab2459e062f875439986",
+      "bytes": 7008,
+      "content_type": "text/html"
+    }
+  ]
+}

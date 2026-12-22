@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "40472",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=40472",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ed01d2b91e3581c7fa89a06e643d3600c313333fd0e8a622daca07914cb8adc6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng, Bộ Y tế, Bộ Nông nghiệp và Phát triển nông thôn, Bộ Văn hoá và Thông tin",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/02/2007",
+    "Ngày hiệu lực": "15/03/2007",
+    "Người ký": "Đinh Quang Ngữ, Nguyễn Văn Liên, Bùi Bá Bổng, Nguyễn Thị Xuyên",
+    "Số, ký hiệu": "06/2007/TTLT",
+    "Trích yếu": "Hướng dẫn thủ tục cấp giấy phép thực hiện quảng cáo một cửa liên thông"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/40472/noi-dung.html",
+      "sha256": "ed01d2b91e3581c7fa89a06e643d3600c313333fd0e8a622daca07914cb8adc6",
+      "bytes": 55647,
+      "content_type": "text/html"
+    }
+  ]
+}

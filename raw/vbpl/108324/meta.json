@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108324",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108324",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "70555a3628231099dd62c2facad0ceaadb7b29d144d1c1b310fc0b3cc3062d8b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/01/2011",
+    "Ngày hiệu lực": "15/03/2011",
+    "Người ký": "Nguyễn Trọng Đàm, Trương Chí Trung",
+    "Số, ký hiệu": "11/2011/TTLT/BTC-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn quản lý và sử dụng kinh phí thực hiện Quyết định số 32/2010/QĐ-TTg ngày 25 tháng 3 năm 2010 của Thủ tướng Chính phủ phê duyệt Đề án phát triển nghề công tác xã hội giai đoạn 2010-2020."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108324/noi-dung.html",
+      "sha256": "70555a3628231099dd62c2facad0ceaadb7b29d144d1c1b310fc0b3cc3062d8b",
+      "bytes": 40356,
+      "content_type": "text/html"
+    }
+  ]
+}

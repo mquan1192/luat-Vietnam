@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23785",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23785",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4c5e8bffcf8b53a663d0f5581c27d44bcf287e4578cf867b7a4264c264d219a8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thông tin và Truyền thông",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/11/2009",
+    "Ngày hiệu lực": "15/01/2010",
+    "Người ký": "Lê Nam Thắng",
+    "Số, ký hiệu": "35/2009/TT-BTTTT",
+    "Trích yếu": "Về việc ban hành cước kết nối cuộc gọi giữa mạng viễn thông cố định mặt đất đường dài trong nước và mạng viễn thông cố định mặt đất nội hạt"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23785/noi-dung.html",
+      "sha256": "4c5e8bffcf8b53a663d0f5581c27d44bcf287e4578cf867b7a4264c264d219a8",
+      "bytes": 6220,
+      "content_type": "text/html"
+    }
+  ]
+}

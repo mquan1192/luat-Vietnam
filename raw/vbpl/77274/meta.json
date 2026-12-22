@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77274",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77274",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f7efabbd5ef031fe4c618b639cc783c14020a195f3fa5138b14d1b0f0356fee5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/01/1966",
+    "Ngày hiệu lực": "07/01/1966",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "03-TC/TQD",
+    "Trích yếu": "sửa đổi một số điểm trong thông tư số 01-TC/TT ngày 05-01-1965 và số 25-TC/TQD ngày 30-06-1965 về thuế sát sinh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77274/noi-dung.html",
+      "sha256": "f7efabbd5ef031fe4c618b639cc783c14020a195f3fa5138b14d1b0f0356fee5",
+      "bytes": 8237,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "95744",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=95744",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "34ff0bb987b462c3e8509bf8764b2245660e233768e55aaf177b654742a2ab7f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng, Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/12/2015",
+    "Ngày hiệu lực": "01/02/2016",
+    "Người ký": "Thượng tướng Nguyễn Thành Cung, Huỳnh Văn Tí, Huỳnh Quang Hải",
+    "Số, ký hiệu": "138/2015/TTLT-BQP-BLĐBXH-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 49/2015/QĐ-TTg ngày 14 tháng 10 năm 2015 của Thủ tướng Chính phủ về một số chế độ, chính sách đối với dân công hỏa tuyến tham gia kháng chiến chống Pháp, chống Mỹ, chiến tranh bảo vệ Tổ quốc và làm nhiệm vụ quốc tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/95744/noi-dung.html",
+      "sha256": "34ff0bb987b462c3e8509bf8764b2245660e233768e55aaf177b654742a2ab7f",
+      "bytes": 63506,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "83279",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=83279",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b5d4307d1aa9d27ba91177ace0f874d7f2dd38517b4316d7abacf3301d179c7c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/08/2000",
+    "Ngày hiệu lực": "08/10/2000",
+    "Người ký": "Trần Xuân Hà",
+    "Số, ký hiệu": "170/2009/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện hỗ trợ kinh phí cho việc sắp xếp lao động sau cổ phần hoá đối với các doanh nghiệp thuộc Tập đoàn Dệt May Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/83279/noi-dung.html",
+      "sha256": "b5d4307d1aa9d27ba91177ace0f874d7f2dd38517b4316d7abacf3301d179c7c",
+      "bytes": 18910,
+      "content_type": "text/html"
+    }
+  ]
+}

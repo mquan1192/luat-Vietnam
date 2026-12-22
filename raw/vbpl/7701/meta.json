@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7701",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7701",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e64e2c510b7945af31795fd38662b4e2b7dab57f51b877f229b3391e14d96362",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/06/1998",
+    "Ngày hiệu lực": "19/06/1998",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "35/1998/NĐ-CP",
+    "Trích yếu": "Về việc thành lập xã Bình Thanh Đông và xã Bình Thanh Tây thuộc huyện Bình Sơn, tỉnh Quảng Ngãi"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7701/noi-dung.html",
+      "sha256": "e64e2c510b7945af31795fd38662b4e2b7dab57f51b877f229b3391e14d96362",
+      "bytes": 6287,
+      "content_type": "text/html"
+    }
+  ]
+}

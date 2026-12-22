@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "160057",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=160057",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "59cd6ae89a8af33858e9016ae7121248b097a7227ec6dc2fd7b15eb463ac2488",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/02/2023",
+    "Ngày hiệu lực": "01/04/2023",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "03/2023/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 22/2016/TT-BCT ngày 3 tháng 10 năm 2016 của Bộ trưởng Bộ Công Thương thực hiện Quy tắc xuất xứ hàng hoá trong Hiệp định Thương mại hàng hoá ASEAN"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/160057/noi-dung.html",
+      "sha256": "59cd6ae89a8af33858e9016ae7121248b097a7227ec6dc2fd7b15eb463ac2488",
+      "bytes": 1291270,
+      "content_type": "text/html"
+    }
+  ]
+}

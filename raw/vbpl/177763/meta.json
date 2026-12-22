@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "177763",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=177763",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4f5b8f21ba4b3ff9ecce9ebb60a895cf0fa5ab44192749c280398adb3e811092",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/02/2025",
+    "Ngày hiệu lực": "10/02/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "69/2025/UBTVQH15",
+    "Trích yếu": "Sửa đổi, bổ sung khoản 1 Điều 1 của Nghị quyết số 57/2024/UBTVQH15 ngày 15 tháng 11 năm 2024 của Ủy ban Thường vụ Quốc hội phê chuẩn đề nghị của Chánh án Tòa án nhân dân tối cao về cục, vụ và tương đương, cơ quan báo chí của Tòa án nhân dân tối cao"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/177763/noi-dung.html",
+      "sha256": "4f5b8f21ba4b3ff9ecce9ebb60a895cf0fa5ab44192749c280398adb3e811092",
+      "bytes": 8318,
+      "content_type": "text/html"
+    }
+  ]
+}

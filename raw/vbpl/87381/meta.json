@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "87381",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=87381",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4e7fe361c12c0f621085fca350f48e576e1481987de3c2a3ba04b07aa0855748",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/02/2010",
+    "Ngày hiệu lực": "23/02/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "10/NQ-CP (1)",
+    "Trích yếu": "Ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 42/2009/QH12 của Quốc hội về việc nâng cao hiệu lực, hiệu quả thực hiện chính sách, pháp luật quản lý, sử dụng vốn, tài sản Nhà nước tại tập đoàn, tổng công ty Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/87381/noi-dung.html",
+      "sha256": "4e7fe361c12c0f621085fca350f48e576e1481987de3c2a3ba04b07aa0855748",
+      "bytes": 20946,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "180292",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=180292",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5fefece205db2eb7b53e03eb067828369c1b2025d86971cb1edeadceffa40251",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/06/2020",
+    "Ngày hiệu lực": "06/08/2020",
+    "Người ký": "Đại tướng Tô Lâm",
+    "Số, ký hiệu": "70/2020/TT-BCA",
+    "Trích yếu": "Quy định về quản lý, sử dụng các hệ thống kỹ thuật xử lý ô nhiễm môi trường trong Công an nhân dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/180292/noi-dung.html",
+      "sha256": "5fefece205db2eb7b53e03eb067828369c1b2025d86971cb1edeadceffa40251",
+      "bytes": 31784,
+      "content_type": "text/html"
+    }
+  ]
+}

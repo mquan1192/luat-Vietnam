@@ -112,8 +112,19 @@
     {
       "loai": "sua_doi",
       "so_ky_hieu": "69/2025/UBTVQH15",
-      "id": "congbao-44198"
+      "id": "vbpl-177763"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "85/2025/UBTVQH15",
+      "id": "vbpl-180139"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2025-07-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "174676"
+  }
 }

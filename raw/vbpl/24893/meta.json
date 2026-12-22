@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24893",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24893",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0a72af45227166d261eac2a74f4d6b30bcf5aa9b568d5068ee150f9ba6735841",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/12/2009",
+    "Ngày hiệu lực": "01/02/2010",
+    "Người ký": "Đỗ Hoàng Anh Tuấn, Đặng Quang Phương, Hoàng Nghĩa Mai",
+    "Số, ký hiệu": "239/2009/TTLT-BTC-VKSNDTC-TANDTC",
+    "Trích yếu": "Hướng dẫn việc thông báo, gửi, cung cấp thông tin, tài liệu liên quan đến người phạm tội, cá nhân và tổ chức vi phạm pháp luật"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24893/noi-dung.html",
+      "sha256": "0a72af45227166d261eac2a74f4d6b30bcf5aa9b568d5068ee150f9ba6735841",
+      "bytes": 41334,
+      "content_type": "text/html"
+    }
+  ]
+}

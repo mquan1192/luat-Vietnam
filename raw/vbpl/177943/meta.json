@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "177943",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=177943",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a7bf125e8ae016d98771e16def8ad8b040f916a9381e98d6e2f1e914b82aa8d9",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/05/2025",
+    "Ngày hiệu lực": "23/05/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "200/2025/QH151",
+    "Trích yếu": "Về việc bổ sung dự toán ngân sách nhà nước chi thường xuyên (nguồn vốn viện trợ không hoàn lại của nước ngoài) năm 2025"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/177943/noi-dung.html",
+      "sha256": "a7bf125e8ae016d98771e16def8ad8b040f916a9381e98d6e2f1e914b82aa8d9",
+      "bytes": 8620,
+      "content_type": "text/html"
+    }
+  ]
+}

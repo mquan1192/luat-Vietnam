@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107711",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107711",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e0ae2d00afe160dd13884159011e8c791fe7224be8c30417b670bef40b8a3532",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/05/2008",
+    "Ngày hiệu lực": "24/06/2008",
+    "Người ký": "Trần Văn Tuấn, Vũ Văn Ninh",
+    "Số, ký hiệu": "02/2008/TTLT-BNV-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định số 118/2006/NĐ-CP ngày 10 tháng 10 năm 2006 của Chính phủ về việc xử lý trách nhiệm vật chất đối với cán bộ, công chức"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107711/noi-dung.html",
+      "sha256": "e0ae2d00afe160dd13884159011e8c791fe7224be8c30417b670bef40b8a3532",
+      "bytes": 12019,
+      "content_type": "text/html"
+    }
+  ]
+}

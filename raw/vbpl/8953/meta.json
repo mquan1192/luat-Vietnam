@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8953",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8953",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6c3c42084dedf845a85a09e4b5bad63e4084b6d07d9da1e45d81652a8a9a400c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư, Bộ Tư pháp, Bộ Tài chính, Bộ Thương mại, Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/10/1996",
+    "Ngày hiệu lực": "25/10/1996",
+    "Người ký": "Trần Xuân Giá, Nguyễn Ngọc Hiến, Vũ Mộng Giao, Trương Đình Tuyển, Lê Mạnh Hùng",
+    "Số, ký hiệu": "16-TT/LB",
+    "Trích yếu": "Hướng dẫn thực hiện Chỉ thị số 657/TTg ngày 13/9/1996 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8953/noi-dung.html",
+      "sha256": "6c3c42084dedf845a85a09e4b5bad63e4084b6d07d9da1e45d81652a8a9a400c",
+      "bytes": 49939,
+      "content_type": "text/html"
+    }
+  ]
+}

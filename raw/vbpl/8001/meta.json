@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8001",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8001",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3fef18a04ee21207f53d7d9029d093246104eb43622bc517c152ec1f3b782c19",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/01/1998",
+    "Ngày hiệu lực": "06/02/1998",
+    "Người ký": "Vũ Mộng Giao",
+    "Số, ký hiệu": "11/1998/TT-BTC",
+    "Trích yếu": "Hướng dẫn về thuế đối với các chương trình dự án sử dụng nguông hỗ trợ phát triển chính thức"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8001/noi-dung.html",
+      "sha256": "3fef18a04ee21207f53d7d9029d093246104eb43622bc517c152ec1f3b782c19",
+      "bytes": 13405,
+      "content_type": "text/html"
+    }
+  ]
+}

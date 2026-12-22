@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78002",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78002",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "10bb53190b11cdf79fa396fd946f40d626f7a8bf3b5b03eb1fc7b52d66eaf149",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/12/1975",
+    "Ngày hiệu lực": "02/12/1975",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "39-TC/CNXD",
+    "Trích yếu": "Hướng dẫn thi hành việc tăng thêm quỹ tiền thưởng và quỹ phúc lợi cho các xí nghiệp trong năm 1975"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78002/noi-dung.html",
+      "sha256": "10bb53190b11cdf79fa396fd946f40d626f7a8bf3b5b03eb1fc7b52d66eaf149",
+      "bytes": 6923,
+      "content_type": "text/html"
+    }
+  ]
+}

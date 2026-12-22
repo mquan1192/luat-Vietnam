@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "175439",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=175439",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ca55dcd0e5bdcd90d7efbb74c68ef3ff9be5d80ce9ab00eb0a8ac687826c8fa7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/02/2025",
+    "Ngày hiệu lực": "01/03/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "28/2025/NĐ-CP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Ngoại giao"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/175439/noi-dung.html",
+      "sha256": "ca55dcd0e5bdcd90d7efbb74c68ef3ff9be5d80ce9ab00eb0a8ac687826c8fa7",
+      "bytes": 46329,
+      "content_type": "text/html"
+    }
+  ]
+}

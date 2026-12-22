@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11645",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11645",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c10597c2346843ddac7debe26df6c7d9ce3ca7fc642a732d600735e7901b3ab2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an, Bộ Tài chính, Bộ Giao thông vận tải, Bộ Tư pháp, Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/11/2008",
+    "Ngày hiệu lực": "07/12/2008",
+    "Người ký": "Đỗ Hoàng Anh Tuấn, Trần Đại Quang, Nguyễn Hồng Trường, Hoàng Thế Liên, Ðặng Thanh Bình",
+    "Số, ký hiệu": "100/2008/TTLT-BTC-BGTVT-BCA-BTP-NHNNVN",
+    "Trích yếu": "Hướng dẫn thi hành Khoản 2 Điều 47 Nghị định số 146/2007/NĐ-CP ngày 14/9/2000 quy định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11645/noi-dung.html",
+      "sha256": "c10597c2346843ddac7debe26df6c7d9ce3ca7fc642a732d600735e7901b3ab2",
+      "bytes": 18869,
+      "content_type": "text/html"
+    }
+  ]
+}

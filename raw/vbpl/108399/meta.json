@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108399",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108399",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "19f604ed887d585b74d2ad146da017a29c2ebb7a1e57b5603f4ea57e12ad9e32",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính, Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/01/1998",
+    "Ngày hiệu lực": "14/02/1998",
+    "Người ký": "Trần Ðình Hoan, Nguyễn Sinh Hùng, Trần Xuân Giá",
+    "Số, ký hiệu": "01/1998/TT-LTBLÐTBXH-BTC-BKHÐT",
+    "Trích yếu": "hướng dẫn thi hành Nghị định số 81/CP ngày 23/11/1995 của Chính phủ về lao động là người tàn tật."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108399/noi-dung.html",
+      "sha256": "19f604ed887d585b74d2ad146da017a29c2ebb7a1e57b5603f4ea57e12ad9e32",
+      "bytes": 51507,
+      "content_type": "text/html"
+    }
+  ]
+}

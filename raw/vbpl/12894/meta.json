@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12894",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12894",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "aba37ef4e39e94a8c43410306ad33c675a54ac53eadcaae7c1f2d079ea441d2d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/12/2007",
+    "Ngày hiệu lực": "28/01/2008",
+    "Người ký": "Phạm Khôi Nguyên, Trần Văn Tuấn",
+    "Số, ký hiệu": "12/2007/TTLT-BTNMT-BNV",
+    "Trích yếu": "Hướng dẫn thực hiện một số điều của Nghị định số 81/2007/NĐ-CP ngày 23 tháng 5 năm 2007 của Chính phủ quy định tổ chức, bộ phận chuyên môn về bảo vệ môi trường tại cơ quan nhà nước và doanh nghiệp nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12894/noi-dung.html",
+      "sha256": "aba37ef4e39e94a8c43410306ad33c675a54ac53eadcaae7c1f2d079ea441d2d",
+      "bytes": 38073,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17181",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17181",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6bf27ce1283015d1a8935fb03c4711031fe4a8b46ff364484ea817290a79672e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/11/2005",
+    "Ngày hiệu lực": "18/12/2005",
+    "Người ký": "Trương Chí Trung",
+    "Số, ký hiệu": "102/2005/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Quy chế hoạt động của lực lượng hải quan chuyên trách phòng, chống buôn lậu, vận chuyển trái phép hàng hoá qua biên giới ban hành kèm theo Quyết định số 65/2004/QĐ-TTg, ngày 19/04/2004 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17181/noi-dung.html",
+      "sha256": "6bf27ce1283015d1a8935fb03c4711031fe4a8b46ff364484ea817290a79672e",
+      "bytes": 35193,
+      "content_type": "text/html"
+    }
+  ]
+}

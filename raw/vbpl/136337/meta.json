@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "136337",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=136337",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3205e3e7e801d5a0ac6914ff6e1cd03ef8bf225c9da62fe540d9c8fc7c45a6f4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/10/2015",
+    "Ngày hiệu lực": "05/12/2015",
+    "Người ký": "Nguyễn Linh Ngọc",
+    "Số, ký hiệu": "45/2015/TT-BTNMT",
+    "Trích yếu": "Ban hành Quy trình và Định mức kinh tế - kỹ thuật chuyển giao công nghệ thông tin ngành tài nguyên và môi trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/136337/noi-dung.html",
+      "sha256": "3205e3e7e801d5a0ac6914ff6e1cd03ef8bf225c9da62fe540d9c8fc7c45a6f4",
+      "bytes": 598331,
+      "content_type": "text/html"
+    }
+  ]
+}

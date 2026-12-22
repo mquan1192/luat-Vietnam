@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108201",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108201",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6aaa689e250e5711850aaf781e908800163c37fa282b810939490b14f9bc6367",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/09/1995",
+    "Ngày hiệu lực": "11/09/1995",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "68 TC/HCSN",
+    "Trích yếu": "hướng dẫn cấp phát, quản lý, sử dụng và quyết toán kinh phí cho các đội trí thức trẻ tình nguyện tham gia phát triển nông thôn."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108201/noi-dung.html",
+      "sha256": "6aaa689e250e5711850aaf781e908800163c37fa282b810939490b14f9bc6367",
+      "bytes": 10713,
+      "content_type": "text/html"
+    }
+  ]
+}

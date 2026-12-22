@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9789",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9789",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "efe3997f7b02676f74fcf626ca80e01b4191aada4b11262b7338b8ab141bec40",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/09/1995",
+    "Ngày hiệu lực": "01/10/1995",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "290NQ/UBTVQH9",
+    "Trích yếu": "Về việc sửa đổi, bổ sung khung thuế suất một số nhóm hàng trong biểu thuế xuất khẩu, biểu thuế thuế nhập khẩu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9789/noi-dung.html",
+      "sha256": "efe3997f7b02676f74fcf626ca80e01b4191aada4b11262b7338b8ab141bec40",
+      "bytes": 68682,
+      "content_type": "text/html"
+    }
+  ]
+}

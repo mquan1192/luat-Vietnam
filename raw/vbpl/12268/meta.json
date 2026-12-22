@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12268",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12268",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "10ce4d8fe615ade89cda25dc5e62d40f684f4f545ff66d1210c62bbcc3839e21",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/03/2009",
+    "Ngày hiệu lực": "26/04/2009",
+    "Người ký": "Hứa Đức Nhị",
+    "Số, ký hiệu": "13/2009/TT-BNN",
+    "Trích yếu": "Hướng dẫn một số vấn đề quản lý, sử dụng nguồn thu từ xử lý vi phạm hành chính đối với hành vi buôn lậu, gian lận thương mại trong lĩnh vực quản lý rừng, bảo vệ rừng và quản lý lâm sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12268/noi-dung.html",
+      "sha256": "10ce4d8fe615ade89cda25dc5e62d40f684f4f545ff66d1210c62bbcc3839e21",
+      "bytes": 12538,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "vbpl-183989",
+  "so_ky_hieu": "80/2025/UBTVQH15",
+  "loai": "Nghị quyết",
+  "co_quan": "Uỷ ban Thường vụ Quốc hội",
+  "ngay_ban_hanh": "2025-06-06",
+  "ngay_hieu_luc": "2025-06-06",
+  "trich_yeu": "Ban hành Quy chế làm việc mẫu của Hội đồng Dân tộc và các Ủy ban của Quốc hội",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=183989",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "55a30439263e03f5bab5ef8a74c7e6a63fb9fe27be02e08224e7564738135a8d",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/183989/noi-dung.html",
+        "sha256": "55a30439263e03f5bab5ef8a74c7e6a63fb9fe27be02e08224e7564738135a8d",
+        "bytes": 6466,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/80-2025-ubtvqh15.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 80/2025/UBTVQH15",
+        "Hà Nội, ngày 06 tháng 6 năm 2025",
+        "NGHỊ QUYẾT",
+        "Ban hành Quy chế làm việc mẫu",
+        "của Hội đồng Dân tộc và các Ủy ban của Quốc hội",
+        "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "Căn cứ Luật Tổ chức Quốc hội số 57/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 65/2020/QH14 và Luật số 62/2025/QH15;",
+        "Căn cứ Nghị quyết số 178/2025/QH15 ngày 18 tháng 02 năm 2025 của Quốc hội về việc tổ chức các cơ quan của Quốc hội;",
+        "Căn cứ Nghị quyết số 71/2025/UBTVQH15 ngày 18 tháng 02 năm 2025 của Ủy ban Thường vụ Quốc hội về nhiệm vụ, quyền hạn cụ thể và cơ cấu tổ chức của Hội đồng Dân tộc, các Ủy ban của Quốc hội;",
+        "Xét đề nghị của Ủy ban Công tác đại biểu tại Tờ trình số 374/TTr-UBCTĐB15 ngày 28 tháng 5 năm 2025,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Ban hành kèm theo Nghị quyết này Quy chế làm việc mẫu của Hội đồng Dân tộc và các Ủy ban của Quốc hội."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Hội đồng Dân tộc, các Ủy ban của Quốc hội, căn cứ vào Quy chế làm việc mẫu của Hội đồng Dân tộc và các Ủy ban của Quốc hội và quy định khác của pháp luật có liên quan, ban hành Quy chế làm việc phù hợp với nhiệm vụ, quyền hạn, đặc điểm, tình hình cụ thể của cơ quan mình.",
+        "Quá trình thực hiện, nếu có vướng mắc phát sinh hoặc có quy định, yêu cầu mới cần sửa đổi, bổ sung cho phù hợp thì Thường trực Hội đồng Dân tộc, Thường trực Ủy ban của Quốc hội gửi ý kiến đến Thường trực Ủy ban Công tác đại biểu để tổng hợp và báo cáo Ủy ban Thường vụ Quốc hội xem xét, quyết định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "1. Nghị quyết này có hiệu lực thi hành từ ngày ký ban hành.",
+        "2. Nghị quyết số 238/2021/NQ-UBTVQH15 ngày 27 tháng 8 năm 2021 của Ủy ban Thường vụ Quốc hội ban hành Quy chế làm việc mẫu của Hội đồng Dân tộc và các Ủy ban của Quốc hội hết hiệu lực kể từ ngày Nghị quyết này có hiệu lực thi hành.",
+        "3. Hội đồng Dân tộc, các Ủy ban của Quốc hội, các cơ quan, tổ chức và cá nhân có liên quan theo trách nhiệm thi hành Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Nghị quyết này được Ủy ban Thường vụ Quốc hội nước Cộng hòa xã hội Chủ nghĩa Việt Nam khóa XV thông qua tại phiên họp thứ 46 ngày 06 tháng 6 năm 2025.",
+        "TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "CHỦ TỊCH",
+        "(Đã ký)",
+        "Trần Thanh Mẫn"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "238/2021/NQ-UBTVQH15"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "183989"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10295",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10295",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4a0a1e5b20951cd558931d95a34e1c13489c472487fb97b76b0f8714b4cf6c31",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/08/1994",
+    "Ngày hiệu lực": "01/08/1994",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "81-CP",
+    "Trích yếu": "Quy định chi tiết thi hành Luật Bầu cử đại biểu Hội đồng Nhân dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10295/noi-dung.html",
+      "sha256": "4a0a1e5b20951cd558931d95a34e1c13489c472487fb97b76b0f8714b4cf6c31",
+      "bytes": 28968,
+      "content_type": "text/html"
+    }
+  ]
+}

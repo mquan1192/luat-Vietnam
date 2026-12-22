@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "146823",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=146823",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5f93eda9aba6231c4b06a88126a6a7e3297854f60b3b903ba09bfeb080b38ece",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/12/2017",
+    "Ngày hiệu lực": "06/02/2018",
+    "Người ký": "Nguyễn Hữu Độ",
+    "Số, ký hiệu": "33/2017/TT-BGDĐT",
+    "Trích yếu": "Quy định tiêu chuẩn, quy trình biên soạn, chỉnh sửa sách giáo khoa; tiêu chuẩn tổ chức, cá nhân biên soạn sách giáo khoa; tổ chức và hoạt động của Hội đồng quốc gia thẩm định sách giáo khoa"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/146823/noi-dung.html",
+      "sha256": "5f93eda9aba6231c4b06a88126a6a7e3297854f60b3b903ba09bfeb080b38ece",
+      "bytes": 68810,
+      "content_type": "text/html"
+    }
+  ]
+}

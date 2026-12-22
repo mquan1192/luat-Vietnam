@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "167476",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=167476",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "78270a5a466fa89a1b7d15159c30fa6dd3c3a2ee3a48e81ac163760a35da2064",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/11/2022",
+    "Ngày hiệu lực": "30/12/2022",
+    "Người ký": "Nguyễn Thị Phương Hoa",
+    "Số, ký hiệu": "16/2022/TT-BTNMT",
+    "Trích yếu": "Ban hành Định mức kinh tế - kỹ thuật thu nhận và xử lý dữ liệu ảnh số từ tàu bay không người lái phục vụ xây dựng, cập nhật cơ sở dữ liệu nền địa lý quốc gia tỷ lệ 1:2000, 1:5000 và thành lập bản đồ địa hình tỷ lệ 1:500, 1:1000"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/167476/noi-dung.html",
+      "sha256": "78270a5a466fa89a1b7d15159c30fa6dd3c3a2ee3a48e81ac163760a35da2064",
+      "bytes": 8041,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110341",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110341",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e9d3980da7bd69f161fe2f18febb2263b35943f1589c552fb72a8aacc53187f5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/02/1998",
+    "Ngày hiệu lực": "31/12/1997",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "21/1998/TT-BTC",
+    "Trích yếu": "hướng dẫn công tác lập và kiểm tra báo cáo tài chính năm 1997 của doanh nghiệp Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110341/noi-dung.html",
+      "sha256": "e9d3980da7bd69f161fe2f18febb2263b35943f1589c552fb72a8aacc53187f5",
+      "bytes": 16891,
+      "content_type": "text/html"
+    }
+  ]
+}

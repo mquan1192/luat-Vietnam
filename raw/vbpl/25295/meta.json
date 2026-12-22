@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25295",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25295",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5d9847680654d9ea5deba82ed2569d08151c37e4f4f29fa5eeea4bdbc6bdb651",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/04/2010",
+    "Ngày hiệu lực": "19/04/2010",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "927/2010/UBTVQH12",
+    "Trích yếu": "Về việc ban hành Chiến lược phát triển kiểm toán nhà nước đến năm 2020"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25295/noi-dung.html",
+      "sha256": "5d9847680654d9ea5deba82ed2569d08151c37e4f4f29fa5eeea4bdbc6bdb651",
+      "bytes": 4932,
+      "content_type": "text/html"
+    }
+  ]
+}

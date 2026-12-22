@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75113",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75113",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0d16ed52b3c05d7b8c76c1d84e14d4c894823bee3c8f0c628ef35df04ae92ca9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Tổng cục Lâm nghiệp",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/12/1960",
+    "Ngày hiệu lực": "01/01/1961",
+    "Người ký": "Trịnh Văn Bính, Nguyễn Tạo",
+    "Số, ký hiệu": "07-TT/TC/LN",
+    "Trích yếu": "Về việc ủy quyền cho các ủy ban hành chính khu tự trị thái – mèo và các tỉnh, chỉ đạo và giám đốc công tác quản lý tài vụ các cơ sở kinh doanh của tổng cục lâm nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75113/noi-dung.html",
+      "sha256": "0d16ed52b3c05d7b8c76c1d84e14d4c894823bee3c8f0c628ef35df04ae92ca9",
+      "bytes": 28722,
+      "content_type": "text/html"
+    }
+  ]
+}

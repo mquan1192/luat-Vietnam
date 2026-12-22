@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23725",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23725",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f5958ae36c5d0c887631d0097076ccdcaa04351d62334ee86478eb9f7a7caae8",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/10/2009",
+    "Ngày hiệu lực": "01/11/2009",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "823/2009/UBTVQH12",
+    "Trích yếu": "Phê chuẩn việc sửa đổi, bổ sung mục III Bảng phụ cấp chức vụ đối với cán bộ lãnh đạo của Nhà nước và đại biểu Quốc hội hoạt động chuyên trách ban hành kèm theo Nghị quyết số 730/2004/NQ-UBTVQH11 ngày 30 tháng 9 năm 2004 của Ủy ban thường vụ quốc hội về việc phê chuẩn bảng lương chức vụ, bảng phụ cấp chức vụ đối với cán bộ lãnh đạo của Nhà nước; bảng lương chuyên môn, nghiệp vụ ngành Tòa án, ngành Kiểm sát"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23725/noi-dung.html",
+      "sha256": "f5958ae36c5d0c887631d0097076ccdcaa04351d62334ee86478eb9f7a7caae8",
+      "bytes": 7619,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "124101",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=124101",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0b695fd1e0cca413f40ce9e1a4013bcd39edf95c8984433f309c697b7d3a2c46",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/09/2007",
+    "Ngày hiệu lực": "26/10/2007",
+    "Người ký": "Thượng tướng Nguyễn Văn Được",
+    "Số, ký hiệu": "152/2007/TT-BQP",
+    "Trích yếu": "Hướng dẫn chuyển xếp lương đối với sỹ quan; công nhân viên chức quốc phòng; hạ sỹ quan, binh sỹ chuyển sang phục vụ theo chế độ quân nhân chuyên nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/124101/noi-dung.html",
+      "sha256": "0b695fd1e0cca413f40ce9e1a4013bcd39edf95c8984433f309c697b7d3a2c46",
+      "bytes": 44995,
+      "content_type": "text/html"
+    }
+  ]
+}

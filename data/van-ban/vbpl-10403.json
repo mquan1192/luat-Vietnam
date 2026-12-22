@@ -1,0 +1,89 @@
+{
+  "id": "vbpl-10403",
+  "so_ky_hieu": "12/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1994-02-22",
+  "ngay_hieu_luc": "1994-02-22",
+  "trich_yeu": "Về việc thành lập Tổng cục Địa chính",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10403",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "56bf9c5d525f19159148ed10c31d37989d9d80159aca0de93cc40c2e21119396",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/10403/noi-dung.html",
+        "sha256": "56bf9c5d525f19159148ed10c31d37989d9d80159aca0de93cc40c2e21119396",
+        "bytes": 7906,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/12-cp-1994.md",
+  "so_dieu": 4,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 12/CP",
+        "Hà Nội, ngày 22 tháng 2 năm 1994",
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 12/CP NGÀY 22/2/1994 VỀ VIỆC THÀNH LẬP TỔNG",
+        "CỤC ĐỊA CHÍNH",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992.",
+        "Căn cứ Nghị quyết của Chính phủ trong hội nghị Chính phủ ngày 3 tháng 1 năm 1994;",
+        "Theo đề nghị của Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ;",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Thành lập Tổng cục Địa chính trên cơ sở hợp nhất và tổ chức lại Tổng cục Quản lý ruộng đất và Cục Đo đạc và bản đồ Nhà nước.",
+        "Tổng cục Địa chính là cơ quan thuộc Chính phủ, thực hiện chức năng quản lý Nhà nước về đất đai và đo đạc bản đồ.",
+        "Địa điểm Tổng cục đóng tại Hà nội (Trụ sở của Cục đo đạc và bản đồ Nhà nước hiện nay)."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Tổng cục trưởng Tổng cục Địa chính có trách nhiệm trình Chính phủ ban hành Nghị định về chức năng, nhiệm vụ và tổ chức bộ máy của Tổng cục Địa chính."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "- Các ông đương nhiệm Tổng cục trưởng Tổng cục Quản lý ruộng đất, Cục trưởng Cục đo đạc và bản đồ Nhà nước chịu trách nhiệm về toàn bộ công việc của hai cơ quan này cho đến khi bàn giao xong cho ông Tổng cục trưởng Tổng cục Địa chính. Thời hạn phải bàn giao xong trước ngày 1 tháng 5 năm 1994. Tổng cục Địa chính bắt đầu hoạt động từ ngày 1 tháng 5 năm 1994."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "- Nghị định này thi hành từ ngày ban hành.",
+      "noi_dung": [
+        "Bãi bỏ các Nghị định số 404/CP ngày 9-11-1979 của Hội đồng Chính phủ về chức năng, nhiệm vụ và tổ chức của Tổng cục Quản lý ruộng đất, Nghị định số 106-CP ngày 3-5-1974 của Hội đồng Chính phủ quy định nhiệm vụ, quyền hạn và tổ chức bộ máy của Cục Đo đạc và bản đồ Nhà nước, và các quy định khác trước đây trái với Nghị định này.",
+        "Tổng cục trưởng Tổng cục Địa chính, Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này.",
+        "Võ Văn Kiệt",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "10403"
+  }
+}

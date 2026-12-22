@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "125142",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=125142",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8fbbd8c069f23c5dd1d0ac684eee33635138da6b288640e12d8e0ba5152dab68",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/12/2011",
+    "Ngày hiệu lực": "01/02/2012",
+    "Người ký": "Đại tướng Trần Đại Quang",
+    "Số, ký hiệu": "77/2011/TT-BCA",
+    "Trích yếu": "Quy định quy chuẩn quốc gia về dự trữ nhà nước đối với phương tiện giao thông cơ giới đường bộ, xe máy chuyên dùng do Bộ Công an quản lý"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/125142/noi-dung.html",
+      "sha256": "8fbbd8c069f23c5dd1d0ac684eee33635138da6b288640e12d8e0ba5152dab68",
+      "bytes": 94303,
+      "content_type": "text/html"
+    }
+  ]
+}

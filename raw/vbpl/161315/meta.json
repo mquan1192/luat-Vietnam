@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "161315",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=161315",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "914b789dbcc01360dc840802322df74e606f5027e3a095dba1a0eb9e0de34c5e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/06/2023",
+    "Ngày hiệu lực": "12/08/2023",
+    "Người ký": "Thượng tướng Vũ Hải Sản",
+    "Số, ký hiệu": "41/2023/TT-BQP",
+    "Trích yếu": "Hướng dẫn thực hiện mức lương cơ sở đối với các đối tượng đang hưởng lương hoặc phụ cấp quân hàm từ ngân sách nhà nước trong các cơ quan, đơn vị thuộc Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/161315/noi-dung.html",
+      "sha256": "914b789dbcc01360dc840802322df74e606f5027e3a095dba1a0eb9e0de34c5e",
+      "bytes": 32780,
+      "content_type": "text/html"
+    }
+  ]
+}

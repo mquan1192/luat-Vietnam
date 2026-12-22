@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "141733",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=141733",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e6f4f20d928e62562b86a46b0a01f127236a4442f74cf83546ce58042d417d4a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/02/2018",
+    "Ngày hiệu lực": "20/03/2018",
+    "Người ký": "Thượng tướng Phan Văn Giang",
+    "Số, ký hiệu": "16/2018/TT-BQP",
+    "Trích yếu": "Ban hành Quy chế phối hợp bảo đảm bay giữa Quân chủng Phòng không - Không quân và Tổng công ty Trực thăng Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/141733/noi-dung.html",
+      "sha256": "e6f4f20d928e62562b86a46b0a01f127236a4442f74cf83546ce58042d417d4a",
+      "bytes": 6676,
+      "content_type": "text/html"
+    }
+  ]
+}

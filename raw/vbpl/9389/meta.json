@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9389",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9389",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9ef059ff518a76782dcb540baa7cb129b67990bbf73b3eae1a221aaaddfaae8d",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/01/1996",
+    "Ngày hiệu lực": "06/01/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "12/TTg",
+    "Trích yếu": "Về việc tiếp tục thực hiện nghiêm túc Quyết định số 432/TTg ngày 7/8/1995 để bảo vệ, phát triển rừng ngập mặn và vùng bãi bồi huyện Ngọc Hiển, tỉnh Minh Hải"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9389/noi-dung.html",
+      "sha256": "9ef059ff518a76782dcb540baa7cb129b67990bbf73b3eae1a221aaaddfaae8d",
+      "bytes": 9873,
+      "content_type": "text/html"
+    }
+  ]
+}

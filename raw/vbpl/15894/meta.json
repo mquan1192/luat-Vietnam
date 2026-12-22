@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15894",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15894",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "39e56b877ed3909d6e8a5df10b4fc96de1c223e529589b94a98914734b8a2a16",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/06/2006",
+    "Ngày hiệu lực": "05/07/2006",
+    "Người ký": "Trương Chí Trung",
+    "Số, ký hiệu": "50/2006/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện ưu đãi về thuế nhập khẩu, thuế thu nhập doanh nghiệp đối với dự án Nhà máy lọc dầu Dung Quất"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15894/noi-dung.html",
+      "sha256": "39e56b877ed3909d6e8a5df10b4fc96de1c223e529589b94a98914734b8a2a16",
+      "bytes": 21757,
+      "content_type": "text/html"
+    }
+  ]
+}

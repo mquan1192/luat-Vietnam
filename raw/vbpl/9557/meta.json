@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9557",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9557",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8c54db01a8d9a3294957b52dca1aecd4e3ab6dd8707e2c42e4b8052b0586437a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/09/1995",
+    "Ngày hiệu lực": "12/09/1995",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "67/TC-ĐTPT",
+    "Trích yếu": "Hướng dẫn việc quản lý, sử dụng nguồn vốn đầu tư của dự án giáo dục tiểu học"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9557/noi-dung.html",
+      "sha256": "8c54db01a8d9a3294957b52dca1aecd4e3ab6dd8707e2c42e4b8052b0586437a",
+      "bytes": 30836,
+      "content_type": "text/html"
+    }
+  ]
+}

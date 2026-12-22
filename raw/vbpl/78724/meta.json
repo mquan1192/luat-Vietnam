@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78724",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78724",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2d679fabf4a536c636910907f7e8231d3bb980b7defeaac8d237ee35d371eb9c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/09/2007",
+    "Ngày hiệu lực": "17/09/2007",
+    "Người ký": "Bùi Bá Bổng",
+    "Số, ký hiệu": "75/2007/TT-BNN",
+    "Trích yếu": "Ban hành Quy chế quản lý chương trình, dự án khuyến nông quốc gia"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78724/noi-dung.html",
+      "sha256": "2d679fabf4a536c636910907f7e8231d3bb980b7defeaac8d237ee35d371eb9c",
+      "bytes": 27616,
+      "content_type": "text/html"
+    }
+  ]
+}

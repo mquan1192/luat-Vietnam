@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "156514",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=156514",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "894201cb11b8cdea4a0a43a563deb4d2be089fd909478c4f73a1c5608729140c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/10/2022",
+    "Ngày hiệu lực": "10/12/2022",
+    "Người ký": "Phùng Đức Tiến",
+    "Số, ký hiệu": "15/2022/TT-BNNPTNT",
+    "Trích yếu": "Quy định về việc kiểm tra, giám sát vệ sinh thú y và an toàn thực phẩm đối với mật ong"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/156514/noi-dung.html",
+      "sha256": "894201cb11b8cdea4a0a43a563deb4d2be089fd909478c4f73a1c5608729140c",
+      "bytes": 72463,
+      "content_type": "text/html"
+    }
+  ]
+}

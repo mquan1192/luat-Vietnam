@@ -1,0 +1,94 @@
+{
+  "id": "vbpl-7028",
+  "so_ky_hieu": "68/1999/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1999-08-09",
+  "ngay_hieu_luc": "1999-08-24",
+  "trich_yeu": "Về việc chia huyện Tiên Sơn, Gia Lương để tái lập các huyện Tiên Du, Tiên Sơn, Gia Bình và Lương Tài, tỉnh Bắc Ninh",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7028",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "33b33398906e56f72ee785a87e1308ec06cc02ab0db124a25de36359b3204b69",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/7028/noi-dung.html",
+        "sha256": "33b33398906e56f72ee785a87e1308ec06cc02ab0db124a25de36359b3204b69",
+        "bytes": 7621,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/68-1999-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 68/1999/NĐ-CP",
+        "Hà Nội, ngày 09 tháng 08 năm 1999",
+        "NGHỊ ĐỊNH",
+        "Về việc chia huyện Tiên Sơn, Gia Lương để tái lập các huyện Tiên Du, Tiên Sơn, Gia Bình và Lương Tài, tỉnh Bắc Ninh",
+        "___________________________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Ủy ban Nhân dân tỉnh Bắc Ninh và Bộ trưởng, Trưởng banBan Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay chia huyện Tiên Sơn và huyện Gia Lương để tái lập các huyện Tiên Du, Từ Sơn, Gia Bình và Lương Tài tỉnh Bắc Ninh như sau:",
+        "1. Chia huyện Tiên Sơn thành huyện Tiên Du và huyện Từ Sơn.",
+        "Huyện Tiên Du có 10.630,03 ha diện tích tự nhiên và 125.157 nhân khẩu; gồm 16 đơn vị hành chính trực thuộc là các xã : Cảnh Hưng, Đại Đồng, Hạp Lĩnh, Hoàn Sơn, Hiên Vân, Khắc Niệm, Liên Bão, Lạc Vệ, Nội Duệ, Minh Đạo, Phú Lâm, Phật Tích, Tân Chi, Tri Phương, Việt Đoàn và thị trấn Lim.",
+        "Địa giới hành chính huyện Tiên Du : Đông giáp huyện Quế Võ; Tây giáp huyện Từ Sơn; Nam giáp huyện Thuận Thành và thành phố Hà Nội; Bắc giáp huyện Yên Phong và thị xã Bắc Ninh.",
+        "Huyện Từ Sơn có 6.027,7 ha diện tích tự nhiên và 114.825 nhân khẩu; gồm 11 đơn vị hành chính trực thuộc là các xã : Châu Khê, Đình Bảng, Đồng Quang, Đồng Nguyên, Hương Mạc, Phù Chẩn, Phù Khê, Tân Hồng, Tam Sơn, Tương Giang và thị trấn Từ Sơn.",
+        "Địa giới hành chính huyện Từ Sơn : Đông giáp huyện Tiên Du; Tây giáp thành phố Hà Nội; Nam giáp thành phố Hà Nội; Bắc giáp các huyện Yên Phong, Tiên Du.",
+        "2. Chia huyện Gia Lương thành huyện Gia Bình và huyện Lương Tài.",
+        "Huyện Gia Bình có 10.752,81 ha diện tích tự nhiên và 103.092 nhân khẩu; gồm 13 đơn vị hành chính trực thuộc là các xã : Vạn Ninh, Cao Đức, Bình Dương, Thái Bảo, Nhân Thắng, Xuân Lai, Đại Lai, Song Giang, Giang Sơn, Đông Cứu, Lãng Ngâm, Đại Bái và Quỳnh Phú.",
+        "Địa giới hành chính huyện Gia Bình : Đông giáp tỉnh Hải Dương; Tây giáp huyện Thuận Thành; Nam giáp huyện Lương Tài; Bắc giáp huyện Quế Võ.",
+        "Huyện Lương Tài có 10.116,15 ha diện tích tự nhiên và 101.540 nhân khẩu; gồm 14 đơn vị hành chính trực thuộc là các xã : Quảng Phú, Tân Lãng, Bình Định, Lâm Thao, Phú Lương, Trung Chính, Trừng Xá, Phú Hòa, Lai Hạ, Mỹ Hương, Minh Tân, An Thịnh, Trung Kênh và thị trấn Thứa.",
+        "Địa giới hành chính huyện Lương Tài : Đông giáp tỉnh Hải Dương; Tây giáp huyện Thuận Thành; Nam giáp tỉnh Hải Dương; Bắc giáp huyện Gia Bình."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày kể từ ngày ký ban hành, các quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Ủy ban nhân dân tỉnh Bắc Ninh, Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "7028"
+  }
+}

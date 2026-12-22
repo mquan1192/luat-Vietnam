@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110855",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110855",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8671b0825d5ab38cfb73645327be43b4fbe4ff5fb0c134f1041283042d781950",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Giao thông vận tải, Bộ Thông tin và Truyền thông",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/12/2009",
+    "Ngày hiệu lực": "01/02/2010",
+    "Người ký": "Lê Mạnh Hùng, Nguyễn Thành Hưng, Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "235/2009/TTLT/BTC-BGTVT-BTT",
+    "Trích yếu": "Hướng dẫn việc trao đổi, cung cấp thông tin hải quan, thông tin về người nộp thuế trong lĩnh vực hải quan, thuế, giao thông vận tải, thông tin và truyền thông"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110855/noi-dung.html",
+      "sha256": "8671b0825d5ab38cfb73645327be43b4fbe4ff5fb0c134f1041283042d781950",
+      "bytes": 29444,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24175",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24175",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "89d7a95b258d3c52ffa837c7010b34eb8b3af1eb51c4d0d10a37b34d17396269",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/07/2008",
+    "Ngày hiệu lực": "08/08/2008",
+    "Người ký": "Võ Hồng Phúc",
+    "Số, ký hiệu": "04/2008/TT-BKH",
+    "Trích yếu": "Hướng dẫn một số quy định tại nghị định số 151/2007/NĐ-CP ngày 10 tháng 10 năm 2007 của Chính phủ về tổ chức và hoạt động của tổ hợp tác"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24175/noi-dung.html",
+      "sha256": "89d7a95b258d3c52ffa837c7010b34eb8b3af1eb51c4d0d10a37b34d17396269",
+      "bytes": 25803,
+      "content_type": "text/html"
+    }
+  ]
+}

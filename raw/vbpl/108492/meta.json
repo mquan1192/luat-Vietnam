@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108492",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108492",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "221ec0e85af67bcff6ecc9eb6d34fcc3e5bfb44a1383289682e49dd5494c80b4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/07/1999",
+    "Ngày hiệu lực": "21/07/1999",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "85/1999/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện Quy chế tổ chức huy động, quản lý và sử dụng các khoản đóng góp tự nguyện của nhân dân để xây dựng cơ sở hạ tầng của các xã, thị trấn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108492/noi-dung.html",
+      "sha256": "221ec0e85af67bcff6ecc9eb6d34fcc3e5bfb44a1383289682e49dd5494c80b4",
+      "bytes": 29941,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND315861",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND315861",
+  "fetched_at": "2026-12-22T01:10:12.095729001Z",
+  "page_sha256": "99bc7e99092f799f4ebcc504ad507fd20ea20bbe69a22b497de7457a342ade28",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Hình sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "18/08/2023",
+    "Ngày công bố": "01/10/2023",
+    "Ngày hiệu lực": "01/11/2023",
+    "Số, ký hiệu": "64/2023/AL",
+    "Trích yếu": "Về định khung hình phạt và tình tiết định khung tăng nặng “có tổ chức” trong tội “Bắt cóc nhằm chiếm đoạt tài sản”",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "64-2023-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND315861",
+      "path": "raw/anle/TAND315861/64-2023-AL.pdf",
+      "sha256": "99bc7e99092f799f4ebcc504ad507fd20ea20bbe69a22b497de7457a342ade28",
+      "bytes": 480488,
+      "content_type": "application/pdf"
+    }
+  ]
+}

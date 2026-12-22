@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9642",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9642",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a35713bab08cc288f822a78ab974d4e0064d7ef6a8f82a55e55b1a2541c00b08",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/12/1995",
+    "Ngày hiệu lực": "29/12/1995",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "855/TTg",
+    "Trích yếu": "Về chuẩn bị lực lượng, tổ chức lưu thông hàng hoá, ổn định thị trường, giá cả và trật tự, an toàn xã hội trong dịp Tết Bính Tý 1996"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9642/noi-dung.html",
+      "sha256": "a35713bab08cc288f822a78ab974d4e0064d7ef6a8f82a55e55b1a2541c00b08",
+      "bytes": 16865,
+      "content_type": "text/html"
+    }
+  ]
+}

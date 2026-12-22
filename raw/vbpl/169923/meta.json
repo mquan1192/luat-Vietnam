@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "169923",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=169923",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e98526fc7e79abc7d115b48fee63c47a17abb7cb7d5b5a86eb052fc3b7b6301c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/06/2024",
+    "Ngày hiệu lực": "15/08/2024",
+    "Người ký": "Thượng tướng Lương Tam Quang",
+    "Số, ký hiệu": "26/2024/TT-BCA",
+    "Trích yếu": "Quy định thống kê, tổng hợp, xây dựng, quản lý, khai thác, sử dụng Cơ sở dữ liệu về tai nạn giao thông đường bộ, tai nạn giao thông đường sắt, tai nạn giao thông đường thủy nội địa"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/169923/noi-dung.html",
+      "sha256": "e98526fc7e79abc7d115b48fee63c47a17abb7cb7d5b5a86eb052fc3b7b6301c",
+      "bytes": 151821,
+      "content_type": "text/html"
+    }
+  ]
+}

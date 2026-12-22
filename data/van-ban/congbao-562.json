@@ -1282,6 +1282,11 @@
     },
     {
       "loai": "sua_doi",
+      "so_ky_hieu": "107/2020/QH14",
+      "id": "vbpl-148392"
+    },
+    {
+      "loai": "sua_doi",
       "so_ky_hieu": "146/2020/NĐ-CP",
       "id": "congbao-32736"
     },
@@ -1296,5 +1301,10 @@
       "id": "vanban-187432"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het_mot_phan",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "25495"
+  }
 }

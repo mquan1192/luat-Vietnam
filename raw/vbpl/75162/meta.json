@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75162",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75162",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "96ad6f3d5f1adda2568ab24e9c5265133c4635b5eabb8debcbc23b603400b0c8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/07/1960",
+    "Ngày hiệu lực": "07/07/1960",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "23-TC/ST",
+    "Trích yếu": "Quy định cụ thể việc thi hành nghị định của hội đồng chính phủ số 22-cp ngày 30-06-1960 về việc trích nộp lãi của hợp tác xã mua bán cơ sở cho ngân sách nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75162/noi-dung.html",
+      "sha256": "96ad6f3d5f1adda2568ab24e9c5265133c4635b5eabb8debcbc23b603400b0c8",
+      "bytes": 16064,
+      "content_type": "text/html"
+    }
+  ]
+}

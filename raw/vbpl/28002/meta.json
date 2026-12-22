@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "28002",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=28002",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c84cde08eebb2670a83c3b7d0a151e6731b334fbdbe76548d4ff1e280dca71a8",
+  "attrs": {
+    "Cơ quan ban hành": "Viện trưởng Viện kiểm sát nhân dân tối cao, Tòa án nhân dân tối cao, Bộ Công an, Bộ Tư pháp, Bộ Quốc phòng, Bộ Tài chính, Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/11/2012",
+    "Ngày hiệu lực": "17/12/2012",
+    "Người ký": "Hoàng Nghĩa Mai, Đặng Quang Phương, Trung tướng Phạm Quý Ngọ, Phạm Quý Tỵ, Thượng tướng Nguyễn Thành Cung, Nguyễn Đăng Khoa, Trương Chí Trung",
+    "Số, ký hiệu": "05/2012/TTLT-VKSNDTC-TANDTCBCA- BTP-BQP-BTC-BNN&PTNT",
+    "Trích yếu": "Hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng hình sự"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/28002/noi-dung.html",
+      "sha256": "c84cde08eebb2670a83c3b7d0a151e6731b334fbdbe76548d4ff1e280dca71a8",
+      "bytes": 95355,
+      "content_type": "text/html"
+    }
+  ]
+}

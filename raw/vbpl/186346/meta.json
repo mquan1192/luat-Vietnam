@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "186346",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=186346",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9a102b0978baaffabdeef59a69e48fe7356e6eb169fc1719e4ea576c8ecb41f7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/12/2025",
+    "Ngày hiệu lực": "06/02/2026",
+    "Người ký": "Lê Công Thành",
+    "Số, ký hiệu": "73/2025/TT-BNNMT",
+    "Trích yếu": "Ban hành định mức kinh tế - kỹ thuật công tác điều tra, đánh giá địa chất môi trường khu vực có khoáng sản độc hại"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/186346/noi-dung.html",
+      "sha256": "9a102b0978baaffabdeef59a69e48fe7356e6eb169fc1719e4ea576c8ecb41f7",
+      "bytes": 6286,
+      "content_type": "text/html"
+    }
+  ]
+}

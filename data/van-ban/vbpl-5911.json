@@ -1,0 +1,107 @@
+{
+  "id": "vbpl-5911",
+  "so_ky_hieu": "77/2000/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2000-12-15",
+  "ngay_hieu_luc": "2001-01-01",
+  "trich_yeu": "Về việc điều chỉnh mức tiền lương tối thiểu, mức trợ cấp và sinh hoạt phí đối với các đối tượng hưởng lương, phụ cấp, trợ cấp và sinh hoạt phí",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5911",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "4614cde5df6fff6f38c87dff5fe151ffb2cffb20db5ef3a8a835d2b7a81e44ed",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/5911/noi-dung.html",
+        "sha256": "4614cde5df6fff6f38c87dff5fe151ffb2cffb20db5ef3a8a835d2b7a81e44ed",
+        "bytes": 9778,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/77-2000-nd-cp.md",
+  "so_dieu": 6,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ________ | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc __________________ |",
+        "| Số: 77/2000/NĐ-CP | Hà Nội, ngày 15 tháng 12 năm 2000 |",
+        "NGHỊ ĐỊNH",
+        "Về việc điều chỉnh mức tiền lương tối thiểu, mức trợ cấp và sinh hoạt phí",
+        "đối với các đối tượng hưởng lương, phụ cấp, trợ cấp và sinh hoạt phí",
+        "___________________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Theo đề nghị của Bộ trưởng, Trưởng Ban Tổ chức - Cán bộ Chính phủ, Bộ trưởng Bộ Lao động - Thương binh và Xã hội và Bộ trưởng Bộ Tài chính,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Từ ngày 01 tháng 01 năm 2001 điều chỉnh mức tiền lương tối thiểu, mức trợ cấp và sinh hoạt phí đối với các đối tượng hưởng lương, phụ cấp, trợ cấp và sinh hoạt phí như sau:",
+        "1. Nâng mức lương tối thiểu từ 180.000 đồng/tháng theo quy định tại Nghị định số 175/1999/NĐ-CP ngày 15 tháng 12 năm 1999 và Nghị định số 10/2000/NĐ-CP ngày 27 tháng 3 năm 2000 của Chính phủ lên 210.000 đồng/tháng áp dụng đối với các đối tượng hưởng lương, phụ cấp từ nguồn kinh phí thuộc ngân sách nhà nước và người lao động trong các doanh nghiệp;",
+        "2. Tăng mức sinh hoạt phí hàng tháng đối với cán bộ xã, phường, thị trấn đang công tác và đã nghỉ hưu quy định tại Nghị định số 175/1999/NĐ-CP ngày 15 tháng 12 năm 1999 của Chính phủ tương ứng với mức nâng tiền lương tối thiểu từ 180.000 đồng lên 210.000 đồng/tháng;",
+        "3. Tăng mức lương hưu và mức trợ cấp hàng tháng theo chế độ bảo hiểm xã hội quy định tại Nghị định số 175/1999/NĐ-CP ngày 15 tháng 12 năm 1999 của Chính phủ và Quyết định số 234/1999/QĐ-TTg ngày 22 tháng 12 năm 1999 của Thủ tướng Chính phủ tương ứng với mức nâng tiền lương tối thiểu từ 180.000 đồng lên 210.000 đồng/tháng;",
+        "4. Tăng thêm 26,7% quỹ trợ cấp, phụ cấp đối với người có công so với quỹ hiện hành quy định tại Nghị định số 175/1999/NĐ-CP ngày 15 tháng 12 năm 1999 của Chính phủ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "1. Ban Tổ chức - Cán bộ Chính phủ chủ trì, phối hợp với các Bộ, ngành liên quan hướng dẫn thực hiện việc điều chỉnh mức tiền lương tối thiểu và mức sinh hoạt phí quy định tại khoản 1 và 2 Điều 1 Nghị định này.",
+        "2. Bộ Lao động - Thương binh và Xã hội chủ trì, phối hợp với các Bộ, ngành liên quan hướng dẫn thực hiện việc điều chỉnh mức tiền lương tối thiểu đối với doanh nghiệp, mức lương hưu và mức trợ cấp đối với các đối tượng hưởng trợ cấp hàng tháng theo chế độ bảo hiểm xã hội và mức trợ cấp đối với người có công quy định tại các khoản 1, 3 và 4 Điều 1 Nghị định này.",
+        "3. Bộ Tài chính bố trí qũy tiền lương, phụ cấp, trợ cấp và sinh hoạt phí tăng thêm quy định tại Nghị định này trong dự toán ngân sách nhà nước các cấp theo phân cấp hiện hành và thực hiện việc quyết toán quỹ tiền lương, phụ cấp, trợ cấp và sinh hoạt phí thuộc ngân sách nhà nước theo quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Bộ Quốc phòng, Bộ Công an, sau khi có thỏa thuận của Ban Tổ chức - Cán bộ Chính phủ, Bộ Tài chính và Bộ Lao động - Thương binh và Xã hội, hướng dẫn thi hành những quy định của Nghị định này đối với các lực lượng vũ trang thuộc phạm vi quản lý."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "Ban Tổ chức - Cán bộ Chính phủ phối hợp với các Bộ, ngành và địa phương khẩn trương nghiên cứu xây dựng Đề án cải cách chính sách tiền lương và trợ cấp xã hội theo tinh thần Nghị quyết Hội nghị lần thứ 7 Ban Chấp hành Trung ương Đảng khóa VIII trình Chính phủ xem xét, quyết định để triển khai thực hiện vào năm 2002."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "Nghị định này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2001.",
+      "noi_dung": [
+        "Các khoản trích và chế độ được hưởng theo lương hoặc sinh hoạt phí theo quy định của Nhà nước được tính lại tương ứng với việc điều chỉnh mức tiền lương tối thiểu và mức sinh hoạt phí quy định tại Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "noi_dung": [
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này.",
+        "Nguyễn Tấn Dũng",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "5911"
+  }
+}

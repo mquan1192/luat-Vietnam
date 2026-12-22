@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9609",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9609",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "82c600f86b07d3d35cdd23928d845cb4f8475e0cea47db368a780cc4dfdb90e0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thương mại",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/02/1995",
+    "Ngày hiệu lực": "10/02/1995",
+    "Người ký": "Mai Văn Dâu",
+    "Số, ký hiệu": "3/TM-PC",
+    "Trích yếu": "Hướng dẫn thực hiện Quy chế đặt và hoạt động của Văn phòng đại diện tổ chức kinh tế nước ngoài tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9609/noi-dung.html",
+      "sha256": "82c600f86b07d3d35cdd23928d845cb4f8475e0cea47db368a780cc4dfdb90e0",
+      "bytes": 32567,
+      "content_type": "text/html"
+    }
+  ]
+}

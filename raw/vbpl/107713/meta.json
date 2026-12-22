@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107713",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107713",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "839dd2aa6b9a9fcdc53e0e7dd602f44b7f2dc28ffb8f0f8b1fde9a192541a428",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/08/2008",
+    "Ngày hiệu lực": "01/09/2008",
+    "Người ký": "Phạm Sỹ Danh",
+    "Số, ký hiệu": "73/2008/TT- BTC",
+    "Trích yếu": "Hướng dẫn lập, quản lý, sử dụng Quỹ giải quyết việc làm địa phương và kinh phí quản lý Quỹ quốc gia về việc làm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107713/noi-dung.html",
+      "sha256": "839dd2aa6b9a9fcdc53e0e7dd602f44b7f2dc28ffb8f0f8b1fde9a192541a428",
+      "bytes": 23345,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "153311",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=153311",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c624e78e04ab27c4dc93f2b93bfddda91ec58ef50a0f4160eed92242abcd5e83",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/02/2022",
+    "Ngày hiệu lực": "24/03/2022",
+    "Người ký": "Nguyễn Đức Chi",
+    "Số, ký hiệu": "06/2022/TT-BTC",
+    "Trích yếu": "Hướng dẫn công tác giám sát tuân thủ của Ủy ban Chứng khoán Nhà nước đối với hoạt động trong lĩnh vực chứng khoán của Sở giao dịch chứng khoán Việt Nam và các công ty con, Tổng công ty lưu ký và bù trừ chứng khoán Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/153311/noi-dung.html",
+      "sha256": "c624e78e04ab27c4dc93f2b93bfddda91ec58ef50a0f4160eed92242abcd5e83",
+      "bytes": 402552,
+      "content_type": "text/html"
+    }
+  ]
+}

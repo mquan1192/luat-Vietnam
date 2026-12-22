@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9066",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9066",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "950c0b858fefcfe7278a5c7a8d19777e0c5cf69c96cc3294f4974a5ff05e542d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/09/1996",
+    "Ngày hiệu lực": "18/09/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "53/CP",
+    "Trích yếu": "Về giải thể Tổ phái viên của Chính phủ ở các tỉnh Miền Trung, Tây Nguyên và tỉnh, thành phía Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9066/noi-dung.html",
+      "sha256": "950c0b858fefcfe7278a5c7a8d19777e0c5cf69c96cc3294f4974a5ff05e542d",
+      "bytes": 7686,
+      "content_type": "text/html"
+    }
+  ]
+}

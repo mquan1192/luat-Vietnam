@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2651",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2651",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1029b781c5c731946c5af329646be2ced0faf4d0f63f7d0a7d34a1a8ef0b612c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lâm nghiệp",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/09/1987",
+    "Ngày hiệu lực": "07/09/1987",
+    "Người ký": "Phan Xuân Đợt",
+    "Số, ký hiệu": "43-LN/KL",
+    "Trích yếu": "Về việc quản lý, bảo vệ và sử dụng hợp lý, tiết kiệm các loại gỗ quý, hiếm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2651/noi-dung.html",
+      "sha256": "1029b781c5c731946c5af329646be2ced0faf4d0f63f7d0a7d34a1a8ef0b612c",
+      "bytes": 10241,
+      "content_type": "text/html"
+    }
+  ]
+}

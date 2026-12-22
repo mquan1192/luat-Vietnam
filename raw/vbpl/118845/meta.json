@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "118845",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=118845",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "26c9d8e6c06819d6384bb0b1a3fd63fa08f9d02e548b320d99291d0e30a815e2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/12/2016",
+    "Ngày hiệu lực": "30/01/2017",
+    "Người ký": "Phạm Mạnh Hùng",
+    "Số, ký hiệu": "25/2016a/TT-BGDĐT",
+    "Trích yếu": "Bãi bỏ văn bản quy phạm pháp luật của Bộ Giáo dục và Đào tạo"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/118845/noi-dung.html",
+      "sha256": "26c9d8e6c06819d6384bb0b1a3fd63fa08f9d02e548b320d99291d0e30a815e2",
+      "bytes": 7872,
+      "content_type": "text/html"
+    }
+  ]
+}

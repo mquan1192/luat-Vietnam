@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "3671",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3671",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1afd33e58865d61b68ec52e5332bdbd2216867793814b5208a9437941940e0de",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thương binh và xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/06/1982",
+    "Ngày hiệu lực": "05/06/1982",
+    "Người ký": "Nguyễn Kiện",
+    "Số, ký hiệu": "196/TBXH",
+    "Trích yếu": "Về việc bổ sung Thông tư số 2-TBXH ngày 22-2-1982 của Bộ Thương binh và xã hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/3671/noi-dung.html",
+      "sha256": "1afd33e58865d61b68ec52e5332bdbd2216867793814b5208a9437941940e0de",
+      "bytes": 8226,
+      "content_type": "text/html"
+    }
+  ]
+}

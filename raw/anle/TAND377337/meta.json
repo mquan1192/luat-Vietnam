@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND377337",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND377337",
+  "fetched_at": "2026-12-22T01:08:39.363722080Z",
+  "page_sha256": "abbca765c40492768de4af53392c1e6387f6332dbd6ce8b0acfbd56c6545aca3",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Kinh doanh thương mại",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "21/05/2026",
+    "Ngày công bố": "29/05/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Số, ký hiệu": "87/2026/AL",
+    "Trích yếu": "Về thứ tự ưu tiên thanh toán khi xử lý tài sản bảo đảm",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "87-2026-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND377337",
+      "path": "raw/anle/TAND377337/87-2026-AL.pdf",
+      "sha256": "abbca765c40492768de4af53392c1e6387f6332dbd6ce8b0acfbd56c6545aca3",
+      "bytes": 4157031,
+      "content_type": "application/pdf"
+    }
+  ]
+}

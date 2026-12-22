@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "179242",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=179242",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "32637e8cab280813bee0dbfaf7e5a8acec529bef83507b20171e198e66af0cce",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Nguyễn Văn Hùng",
+    "Số, ký hiệu": "10/2025/TT-BVHTTDL",
+    "Trích yếu": "hướng dẫn chức năng, nhiệm vụ, quyền hạn của Sở Văn hóa, Thể thao và Du lịch, Sở Văn hóa và Thể thao, Sở Du lịch thuộc Ủy ban nhân dân cấp tỉnh; chức năng, nhiệm vụ, quyền hạn của Phòng Văn hóa - Xã hội thuộc Ủy ban nhân dân cấp xã trong các lĩnh vực thuộc phạm vi quản lý nhà nước của Bộ Văn hóa, Thể thao và Du lịch"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/179242/noi-dung.html",
+      "sha256": "32637e8cab280813bee0dbfaf7e5a8acec529bef83507b20171e198e66af0cce",
+      "bytes": 80092,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11763",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11763",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9861e033db02324bddd27dedb5fa0862f647b9691c9158b17ed6afeadc0eda66",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/07/2009",
+    "Ngày hiệu lực": "22/07/2009",
+    "Người ký": "Trần Văn Hiếu",
+    "Số, ký hiệu": "149/2009/TT-BTC",
+    "Trích yếu": "Về việc sửa đổi, bổ sung Điều 5 Biểu giá một số dịch vụ chuyên ngành hàng không ban hành kèm theo Quyết định số 13/2006/QĐ-BTC ngày 13/3/2006 của Bộ trưởng Bộ Tài chính về giá một số dịch vụ chuyên ngành hàng không"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11763/noi-dung.html",
+      "sha256": "9861e033db02324bddd27dedb5fa0862f647b9691c9158b17ed6afeadc0eda66",
+      "bytes": 9005,
+      "content_type": "text/html"
+    }
+  ]
+}

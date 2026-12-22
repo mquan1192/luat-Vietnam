@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7124",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7124",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "eccaf29cde029af818784e43e4677cf3854621f2a3349e97d0115b51631981d3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/03/1999",
+    "Ngày hiệu lực": "01/01/1999",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "14/1999/NĐ-CP",
+    "Trích yếu": "Về ban hành Danh mục hàng hóa và thuế suất của Việt Nam để thực hiện Hiệp định về Ưu đãi thuế quan có hiệu lực chung (CEPT) của các nước ASEAN cho năm 1999"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7124/noi-dung.html",
+      "sha256": "eccaf29cde029af818784e43e4677cf3854621f2a3349e97d0115b51631981d3",
+      "bytes": 7038,
+      "content_type": "text/html"
+    }
+  ]
+}

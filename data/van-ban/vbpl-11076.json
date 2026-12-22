@@ -1,0 +1,101 @@
+{
+  "id": "vbpl-11076",
+  "so_ky_hieu": "9-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1992-11-14",
+  "ngay_hieu_luc": "1992-12-01",
+  "trich_yeu": "Về tiêu chuẩn hành lý miễn thuế của khách xuất - nhập cảnh",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11076",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "20c6327a2b8f7f720b1614747e424845afd8ed2a989cc1421fe8348186ea0cd8",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/11076/noi-dung.html",
+        "sha256": "20c6327a2b8f7f720b1614747e424845afd8ed2a989cc1421fe8348186ea0cd8",
+        "bytes": 6377,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/9-cp-1992.md",
+  "so_dieu": 5,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 9-CP",
+        "Hà Nội, ngày 14 tháng 11 năm 1992",
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 9-CP NGÀY 14 THÁNG 11 NĂM 1992 VỀ TIÊU CHUẨN HÀNH LÝ MIỄN THUẾ CỦA KHÁCH XUẤT - NHẬP CẢNH",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Căn cứ Luật thuế xuất khẩu, thuế nhập khẩu ngày 26 tháng 12 năm 1991;",
+        "Căn cứ Pháp lệnh Hải quan ngày 20 tháng 2 năm 1990;",
+        "Theo đề nghị của Tổng cục Hải quan, Bộ Tài chính và Bộ Thương mại.",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Khách xuất nhập cảnh tại các cửa khẩu được hưởng tiêu chuẩn (danh mục và định lượng) hành lý miễn thuế ban hành kèm theo Nghị định này và do Tổng cục Hải quan công bố."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Các vật phẩm ngoài tiêu chuẩn hành lý nói ở điều 1 trên đây đều được coi là hàng hoá, thì ngoài thủ tục kiểm tra Hải quan, còn chịu điều chỉnh bởi những quy định khác có liên quan và là đối tượng chịu thuế xuất khẩu hoặc thuế nhập khẩu theo luật định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "- Mọi hành vi vi phạm thủ tục hải quan đều bị xử lý theo pháp luật hiện hành."
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "- Nghị định này có hiệu lực thi hành từ ngày 1 tháng 12 năm 1992. Các quy định trước đây trái với nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "noi_dung": [
+        "- Tổng cục trưởng Tổng cục Hải quan chịu trách nhiệm hướng dẫn và tổ chức việc thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "PHÓ THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "11076"
+  }
+}

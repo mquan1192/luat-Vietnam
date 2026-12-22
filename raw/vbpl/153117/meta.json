@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "153117",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=153117",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e330c739894e3929087c70f71907850dcd6fb9cc81933f4e8ba9ff8add2098db",
+  "attrs": {
+    "Cơ quan ban hành": "Viện trưởng Viện kiểm sát nhân dân tối cao, Tòa án nhân dân tối cao, Bộ Công an, Bộ Quốc phòng, Bộ Nông nghiệp và Phát triển nông thôn, Bộ Tài chính, Bộ Tư pháp",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/06/2020",
+    "Ngày hiệu lực": "15/07/2020",
+    "Người ký": "Nguyễn Huy Tiến, Nguyễn Trí Tuệ, Lê Quý Vương, Thượng tướng Lê Chiêm, Hà Công Tuấn, Vũ Thị Mai, Đặng Hoàng Oanh",
+    "Số, ký hiệu": "01/2020/TTLT-VKSNDTC-TANDTC-BCA-BQP-BNN&PTNT-BTC-BTP",
+    "Trích yếu": "Quy định phối hợp thực hiện một số điều của bộ luật tố tụng hình sự về quản lý, giải quyết các vụ án, vụ việc tạm đình chỉ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/153117/noi-dung.html",
+      "sha256": "e330c739894e3929087c70f71907850dcd6fb9cc81933f4e8ba9ff8add2098db",
+      "bytes": 69898,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79840",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79840",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9c457dbfb05db033bab3590ee44ee641f4885403c595457b62fa3927b355af94",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/10/1987",
+    "Ngày hiệu lực": "21/10/1987",
+    "Người ký": "Lý Tài Luận",
+    "Số, ký hiệu": "50 TC/HCVX",
+    "Trích yếu": "Sửa đổi lại mức chi về đón tiếp chuyên gia nước ngoài công tác tại nước ta."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79840/noi-dung.html",
+      "sha256": "9c457dbfb05db033bab3590ee44ee641f4885403c595457b62fa3927b355af94",
+      "bytes": 13929,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15470",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15470",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "80ed67aa7e25e3ebfbd0f5b2dccc7c0ca1f3cfa601148e7b82f3748c0ffdc0dc",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/02/2005",
+    "Ngày hiệu lực": "19/03/2005",
+    "Người ký": "Phạm Gia Khiêm",
+    "Số, ký hiệu": "03/2005/CT-TTg",
+    "Trích yếu": "Về tăng cường quản lý nhà nước đối với quan hệ hôn nhân và gia đình có yếu tố nước ngoài"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15470/noi-dung.html",
+      "sha256": "80ed67aa7e25e3ebfbd0f5b2dccc7c0ca1f3cfa601148e7b82f3748c0ffdc0dc",
+      "bytes": 28965,
+      "content_type": "text/html"
+    }
+  ]
+}

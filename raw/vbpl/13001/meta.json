@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "13001",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13001",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0b82ece21b753c79a7252fd0b0a09a5d228fe82cdfc2c6914be777e185a0d5e7",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/11/2007",
+    "Ngày hiệu lực": "14/11/2007",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "09/2007/QH12",
+    "Trích yếu": "Về phân bổ ngân sách trung ương năm 2008"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/13001/noi-dung.html",
+      "sha256": "0b82ece21b753c79a7252fd0b0a09a5d228fe82cdfc2c6914be777e185a0d5e7",
+      "bytes": 11620,
+      "content_type": "text/html"
+    }
+  ]
+}

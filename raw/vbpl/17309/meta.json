@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17309",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17309",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a82d2c010f0bfd910fa9d2c8b51a55aef5a6a6e187aec75f8f1e117ae0ede60a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường, Bộ Quốc phòng, Bộ Công an, Bộ Bưu chính, Viễn thông",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/10/2005",
+    "Ngày hiệu lực": "18/11/2005",
+    "Người ký": "Đặng Hùng Võ, Phùng Quang Thanh, Nguyễn Khánh Toàn, Lê Nam Thắng",
+    "Số, ký hiệu": "06/2005/TTLT/BTNMT-BQP-BCA-BBCVT",
+    "Trích yếu": "Hướng dẫn quản lý công tác bay chụp ảnh mặt đất từ máy bay và thu, truyền, phát dữ liệu đo đạc, bản đồ, không ảnh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17309/noi-dung.html",
+      "sha256": "a82d2c010f0bfd910fa9d2c8b51a55aef5a6a6e187aec75f8f1e117ae0ede60a",
+      "bytes": 16000,
+      "content_type": "text/html"
+    }
+  ]
+}

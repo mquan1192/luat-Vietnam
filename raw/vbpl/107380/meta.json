@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107380",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107380",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2078a1aa1cb2c94cd9c27e58c63195dae4ee301197a3a39b713f9772ff1cfa57",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/12/1980",
+    "Ngày hiệu lực": "15/12/1980",
+    "Người ký": "Ðào Thiện Thi",
+    "Số, ký hiệu": "23 - TC/CTN",
+    "Trích yếu": "hướng dẫn việc thi hành pháp lệnh ngày 23 tháng 6 năm 1980 của uỷ ban thường vụ quốc hội và chỉ thị số 202 ttg ngày 25 tháng 6 năm 1980 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107380/noi-dung.html",
+      "sha256": "2078a1aa1cb2c94cd9c27e58c63195dae4ee301197a3a39b713f9772ff1cfa57",
+      "bytes": 22682,
+      "content_type": "text/html"
+    }
+  ]
+}

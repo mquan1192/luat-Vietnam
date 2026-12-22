@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "105924",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=105924",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3f0257067eb5cd22a68854de9ea2a18f731c3b51569c544a29cc559bb9744b5a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/12/2008",
+    "Ngày hiệu lực": "02/12/2008",
+    "Người ký": "Bùi Bá Bổng",
+    "Số, ký hiệu": "3599/CT-BNN-VP",
+    "Trích yếu": "Tăng cường công tác phòng chống dịch lở mồm long móng đang có chiều hướng gia tăng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/105924/noi-dung.html",
+      "sha256": "3f0257067eb5cd22a68854de9ea2a18f731c3b51569c544a29cc559bb9744b5a",
+      "bytes": 5518,
+      "content_type": "text/html"
+    }
+  ]
+}

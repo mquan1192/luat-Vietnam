@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6106",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6106",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "334b64cfbed1815599a93e8a5b0451edd46b1104669b6690018d5674f8a19bf2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/09/2000",
+    "Ngày hiệu lực": "10/10/2000",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "53/2000/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính, mở rộng thị xã Phủ Lý, tỉnh Hà Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6106/noi-dung.html",
+      "sha256": "334b64cfbed1815599a93e8a5b0451edd46b1104669b6690018d5674f8a19bf2",
+      "bytes": 13539,
+      "content_type": "text/html"
+    }
+  ]
+}

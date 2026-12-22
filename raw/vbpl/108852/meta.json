@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108852",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108852",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8756173a5fb8c24d1864771a1b8989e5f96cc135385a5717896e2dab3a89bc1f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/08/1997",
+    "Ngày hiệu lực": "31/12/1996",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "57-TC/TCDN",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 76-TC/TCDN ngày 15/11/1996 của Bộ Tài chính về việc hướng dẫn chế độ quản lý doanh thu, chi phí và giá thành sản phẩm, dịch vụ tại các doanh nghiệp Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108852/noi-dung.html",
+      "sha256": "8756173a5fb8c24d1864771a1b8989e5f96cc135385a5717896e2dab3a89bc1f",
+      "bytes": 5625,
+      "content_type": "text/html"
+    }
+  ]
+}

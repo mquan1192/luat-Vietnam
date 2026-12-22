@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "c6e17750-5439-11f1-8ec3-ff0c4c53dab2",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5d487933fb4c42aeef9624c50eb8db1ddb8529de76aa139ef0fb304ee187c10b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/12/2025",
+    "Ngày hiệu lực": "18/12/2025",
+    "Người ký": "Đỗ Thành Trung",
+    "Số, ký hiệu": "120/2025/TT-BTC",
+    "Trích yếu": "Hướng dẫn một số điều của Nghị định số 186/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ quy định chi tiết một số điều của Luật Quản lý, sử dụng tài sản công"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/c6e17750-5439-11f1-8ec3-ff0c4c53dab2/noi-dung.html",
+      "sha256": "5d487933fb4c42aeef9624c50eb8db1ddb8529de76aa139ef0fb304ee187c10b",
+      "bytes": 442709,
+      "content_type": "text/html"
+    }
+  ]
+}

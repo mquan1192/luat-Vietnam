@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "37018",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=37018",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5efbdf0e99d185a4c8f0e0904a1eeaec2f39807927e11e568fbfe82a0ff753e7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/05/2014",
+    "Ngày hiệu lực": "14/07/2014",
+    "Người ký": "Thượng tướng Đỗ Bá Tỵ",
+    "Số, ký hiệu": "38/2014/TT-BQP",
+    "Trích yếu": "Ban hành Chương trình, nội dung; chương trình khung bồi dưỡng kiến thức quốc phòng và an ninh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/37018/noi-dung.html",
+      "sha256": "5efbdf0e99d185a4c8f0e0904a1eeaec2f39807927e11e568fbfe82a0ff753e7",
+      "bytes": 146616,
+      "content_type": "text/html"
+    }
+  ]
+}

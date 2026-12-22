@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11635",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11635",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7cd78f99e256e9d4d5c7f7c2ada113f975e6348f74ea4b79da3d126b34cade6a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an, Viện trưởng Viện kiểm sát nhân dân tối cao, Tòa án nhân dân tối cao, Bộ Tư pháp",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/12/2007",
+    "Ngày hiệu lực": "18/01/2008",
+    "Người ký": "Thượng tướng Lê Thế Tiệm, Hoàng Nghĩa Mai, Đặng Quang Phương, Hoàng Thế Liên",
+    "Số, ký hiệu": "17/2007/TTLT-BCA-VKSNDTC-TANDTC-BTP",
+    "Trích yếu": "Hướng dẫn áp dụng một số quy định tại Chương XVIII “ Các tội phạm về ma túy” của Bộ luật Hình sự năm 1999"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11635/noi-dung.html",
+      "sha256": "7cd78f99e256e9d4d5c7f7c2ada113f975e6348f74ea4b79da3d126b34cade6a",
+      "bytes": 114849,
+      "content_type": "text/html"
+    }
+  ]
+}

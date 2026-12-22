@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "81942",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=81942",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f0d81b1ba1efa4b1d1518279eb7527317a5283b1a9f11a401da48807917cb1e6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/09/2015",
+    "Ngày hiệu lực": "31/10/2015",
+    "Người ký": "Doãn Mậu Diệp, Trần Anh Tuấn",
+    "Số, ký hiệu": "36/2015/TTLT-BLĐTBXH-BNV",
+    "Trích yếu": "Quy định mã số và tiêu chuẩn chức danh nghề nghiệp viên chức chuyên ngành kiểm định kỹ thuật an toàn lao động"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/81942/noi-dung.html",
+      "sha256": "f0d81b1ba1efa4b1d1518279eb7527317a5283b1a9f11a401da48807917cb1e6",
+      "bytes": 48104,
+      "content_type": "text/html"
+    }
+  ]
+}

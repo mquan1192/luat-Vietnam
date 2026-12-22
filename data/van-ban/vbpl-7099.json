@@ -1,0 +1,97 @@
+{
+  "id": "vbpl-7099",
+  "so_ky_hieu": "42/1999/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1999-06-25",
+  "ngay_hieu_luc": "1999-07-10",
+  "trich_yeu": "Về việc thành lập xã thuộc các huyện Đầm Dơi, Trần Văn Thời, Cái Nước và Ngọc Hiển, tỉnh Cà Mau",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7099",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "67a638a0bf02768679386e7a69791999ecbd1831abce6dae3461d5d33d064730",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/7099/noi-dung.html",
+        "sha256": "67a638a0bf02768679386e7a69791999ecbd1831abce6dae3461d5d33d064730",
+        "bytes": 9106,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/42-1999-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 42/1999/NĐ-CP",
+        "Hà Nội, ngày 25 tháng 6 năm 1999",
+        "NGHỊ ĐỊNH CỦA CHÍNH PHỦ",
+        "Về việc thành lập xã thuộc các huyện Đầm Dơi, Trần VănThời,",
+        "Cái Nước và Ngọc Hiển, tỉnh Cà Mau",
+        "______________________________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Ủy ban nhân dân tỉnh Cà Mau và Bộ trưởng, Trưởng Ban banTổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Thành lập xã thuộc các huyện Đầm Dơi, Trần Văn Thời, Cái Nước và Ngọc Hiển, tỉnh Cà Mau như sau :",
+        "1. Thành lập xã Quách Phẩm Bắc thuộc huyện Đầm Dơi trên cơ sở có 4.061,5 ha diện tích tự nhiên và 10.291 nhân khẩu của xã Quách Phẩm.",
+        "Địa giới hành chính xã Quách Phẩm Bắc : Đông giáp xã Tân Duyệt; Tây giáp huyện Cái Nước; Nam giáp xã Quách Phẩm; Bắc giáp xã Trần Phán Nam.",
+        "Sau khi điều chỉnh địa giới hành chính, xã Quách Phẩm có 3.082,09 ha diện tích tự nhiên và 11.379 nhân khẩu.",
+        "2. Thành lập xã Khánh Bình Tây Bắc thuộc huyện Trần Văn Thời trên cơ sở có 9.864 ha diện tích tự nhiên và 17.212 nhân khẩu của xã Khánh Bình Tây.",
+        "Địa giới hành chính xã Khánh Bình Tây Bắc : Đông giáp xã Trần Hợi; Tây giáp biển; Nam giáp xã Bình Khánh Tây; Bắc giáp xã huyện U Minh.",
+        "Sau khi điều chỉnh địa giới hành chính, xã Khánh Bình Tây có 5.436 ha diện tích tự nhiên và 13.489 nhân khẩu.",
+        "3. Thành lập xã Việt Thắng thuộc huyện Cái Nước trên cơ sở có 3.865,27 ha diện tích tự nhiên và 10.300 nhân khẩu của xã Trần Thới.",
+        "Địa giới hành chính xã Việt Thắng : Đông giáp xã Trần Thới; Tây giáp xã Tân Hưng Tây; Nam giáp huyện Ngọc Hiển; Bắc giáp xã Tân Hưng Đông.",
+        "Sau khi điều chỉnh địa giới hành chính, xã Trần Thới có 3.830,13 ha diện tích tự nhiên và 13.734 nhân khẩu.",
+        "4. Thành lập xã Tân Ân Tây thuộc huyện Ngọc Hiển trên cơ sở 11.096 ha diện tích tự nhiên và 10.030 nhân khẩu của xã Tân Ân.",
+        "Địa giới hành chính xã Tân Ân Tây : Đông giáp xã Tam Giang; Tây giáp xã Viển An Đông; Nam giáp xã Tân Ân; Bắc giáp xã thị trấn Năm Căn.",
+        "Sau khi điều chỉnh địa giới hành chính xã Tân Ân có 13.114,56 ha diện tích tự nhiên và 11.368 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày kể từ ngày ban hành. Mọi quy định trước đây trái với Nghị định này đều bị bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Uỷ ban nhân dân tỉnh Cà Mau, Bộ trưởng, Trưởng Ban Tổ chức - Cán bộ Chính phủ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "7099"
+  }
+}

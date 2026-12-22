@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2694",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2694",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3445caed6d250df137bb94e67f03fc8c7205df1c056e2d522b5b890f3b8abc40",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/06/1987",
+    "Ngày hiệu lực": "01/05/1987",
+    "Người ký": "Nguyễn Kỳ Cẩm",
+    "Số, ký hiệu": "3-LĐTBXH/TT",
+    "Trích yếu": "Hướng dẫn về trợ cấp khó khăn cho công nhân, viên chức khu vực hành chính sự nghiệp và các đối tượng thương binh - xã hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2694/noi-dung.html",
+      "sha256": "3445caed6d250df137bb94e67f03fc8c7205df1c056e2d522b5b890f3b8abc40",
+      "bytes": 18432,
+      "content_type": "text/html"
+    }
+  ]
+}

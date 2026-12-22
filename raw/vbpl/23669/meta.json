@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23669",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23669",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2fb647ab8efebc7c54483afee7f5004265a59791f4a97658059935892fa47182",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/10/2009",
+    "Ngày hiệu lực": "12/12/2009",
+    "Người ký": "Phạm Sỹ Danh",
+    "Số, ký hiệu": "208/2009/TT-BTC",
+    "Trích yếu": "Quy định chế độ chi tiêu tổ chức các hoạt động của năm Việt Nam làm Chủ tịch ASEAN 2010"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23669/noi-dung.html",
+      "sha256": "2fb647ab8efebc7c54483afee7f5004265a59791f4a97658059935892fa47182",
+      "bytes": 55601,
+      "content_type": "text/html"
+    }
+  ]
+}

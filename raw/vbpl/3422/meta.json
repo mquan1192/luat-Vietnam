@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "3422",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3422",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0d8d46b19c6ace57acff02b2e1a29f41772dc03f4e50a176bb48e9b0f36386d8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ, Bộ Ngoại giao, Bộ Tư pháp, Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/03/1984",
+    "Ngày hiệu lực": "27/03/1984",
+    "Người ký": "Hà Văn Lâu, Nguyễn Minh Tiến, Phùng Văn Tửu, Nguyễn Thị Ngọc Khanh, Nguyễn Quốc Hồng",
+    "Số, ký hiệu": "139/TT-LB",
+    "Trích yếu": "Về việc thi hành hiệp định tương trợ tư pháp và pháp lý về các vấn đề dân sự, gia đình và hình sự đã ký với nước ta với Liên Xô và các nước xã hội chủ nghĩa"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/3422/noi-dung.html",
+      "sha256": "0d8d46b19c6ace57acff02b2e1a29f41772dc03f4e50a176bb48e9b0f36386d8",
+      "bytes": 24546,
+      "content_type": "text/html"
+    }
+  ]
+}

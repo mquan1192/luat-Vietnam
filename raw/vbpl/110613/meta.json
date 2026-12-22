@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "110613",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110613",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "69f32899b43bffe68933b04146d9e9cb1b6b5a3d7c4dcdb4ffc1b9cca2f763df",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/01/2005",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "01/2005/CT/BTC",
+    "Trích yếu": "của Bộ trưởng Bộ Tài chính về kiểm điểm tự phê bình và phê bình năm 2004 đối với cán bộ lãnh đạo các đơn vị thuộc Bộ Tài chính"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110613/noi-dung.html",
+      "sha256": "69f32899b43bffe68933b04146d9e9cb1b6b5a3d7c4dcdb4ffc1b9cca2f763df",
+      "bytes": 24517,
+      "content_type": "text/html"
+    }
+  ]
+}

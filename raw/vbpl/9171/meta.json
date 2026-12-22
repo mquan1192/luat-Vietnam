@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9171",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9171",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6abaad7760d1d7a1bb9f7f58280e60d26ba8407bddd875d0c87a845a41a8af81",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học, Công nghệ và Môi trường, Bộ Thương mại",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/07/1996",
+    "Ngày hiệu lực": "12/07/1996",
+    "Người ký": "Chu Hảo, Trương Đình Tuyển",
+    "Số, ký hiệu": "12/TT-LB",
+    "Trích yếu": "Hướng dẫn việc tổ chức thanh tra, kiểm tra và xử lý các vi phạm về đo lường, chất lượng hàng hóa lưu thông trên thị trường nội địa"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9171/noi-dung.html",
+      "sha256": "6abaad7760d1d7a1bb9f7f58280e60d26ba8407bddd875d0c87a845a41a8af81",
+      "bytes": 16310,
+      "content_type": "text/html"
+    }
+  ]
+}

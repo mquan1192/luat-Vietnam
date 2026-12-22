@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7033",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7033",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9711ba107abfa2e0e74b2ea2144facf935880f9d3cfca1f0e575ff4dbc861f2c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/07/1999",
+    "Ngày hiệu lực": "08/08/1999",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "60/1999/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính và chia các huyện Mỹ Văn và Châu Giang, tỉnh Hưng Yên"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7033/noi-dung.html",
+      "sha256": "9711ba107abfa2e0e74b2ea2144facf935880f9d3cfca1f0e575ff4dbc861f2c",
+      "bytes": 10866,
+      "content_type": "text/html"
+    }
+  ]
+}

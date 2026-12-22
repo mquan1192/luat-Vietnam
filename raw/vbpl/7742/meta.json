@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7742",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7742",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "aaa586a1ad48790225ca5adabb50400728aab57a0a98ee26a3b8d01dd6ae7192",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/05/1998",
+    "Ngày hiệu lực": "01/06/1998",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "31/1998/NĐ-CP",
+    "Trích yếu": "Về việc thành lập một số xã, phường thuộc thị xã Sơn La và các huyện Yên Châu, Mộc Châu, Mai Sơn tỉnh Sơn La"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7742/noi-dung.html",
+      "sha256": "aaa586a1ad48790225ca5adabb50400728aab57a0a98ee26a3b8d01dd6ae7192",
+      "bytes": 10205,
+      "content_type": "text/html"
+    }
+  ]
+}

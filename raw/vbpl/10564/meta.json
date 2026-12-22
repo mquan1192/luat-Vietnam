@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10564",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10564",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f38c8d3e0f48c76a5739b73f76cc74d68cd8272202e095ca09668c6678bffab1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/03/1993",
+    "Ngày hiệu lực": "24/03/1993",
+    "Người ký": "Tào Hữu Phùng",
+    "Số, ký hiệu": "26/TC-HCVX",
+    "Trích yếu": "Về chế độ thu tiền lệ phí cấp hộ chiếu, các loại giấy tờ, chứng nhận cho người nước ngoài và công dân Việt Nam nhập cảnh, xuất cảnh và cư trú"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10564/noi-dung.html",
+      "sha256": "f38c8d3e0f48c76a5739b73f76cc74d68cd8272202e095ca09668c6678bffab1",
+      "bytes": 24023,
+      "content_type": "text/html"
+    }
+  ]
+}

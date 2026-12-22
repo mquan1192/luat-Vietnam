@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11927",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11927",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a24310d15910e18dbbba403647875367b4a1fde88e407674e735d856b15a972d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/06/2009",
+    "Ngày hiệu lực": "17/07/2009",
+    "Người ký": "Trần Quốc Thắng",
+    "Số, ký hiệu": "15/2009/TT-BKHCN",
+    "Trích yếu": "Hướng dẫn trình tự, thủ tục đăng ký việc sử dụng phụ gia không thông dụng để sản xuất, chế biến, pha chế xăng và nhiên liệu điêzen"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11927/noi-dung.html",
+      "sha256": "a24310d15910e18dbbba403647875367b4a1fde88e407674e735d856b15a972d",
+      "bytes": 29754,
+      "content_type": "text/html"
+    }
+  ]
+}

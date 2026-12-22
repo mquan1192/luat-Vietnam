@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "181750",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=181750",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4639f328b3cd38594295fcc573db6f02bf18f6ce9479975b3969eb2c7c814900",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/08/2025",
+    "Ngày hiệu lực": "15/08/2025",
+    "Người ký": "Đại tướng Nguyễn Tân Cương",
+    "Số, ký hiệu": "87/2025/TT-BQP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 13/2022/TT-BQP ngày 29 tháng 01 năm 2022 của Bộ trưởng Bộ Quốc phòng quy định về xét, công nhận danh hiệu Giảng viên dạy giỏi, Giáo viên dạy giỏi trong Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/181750/noi-dung.html",
+      "sha256": "4639f328b3cd38594295fcc573db6f02bf18f6ce9479975b3969eb2c7c814900",
+      "bytes": 9750,
+      "content_type": "text/html"
+    }
+  ]
+}

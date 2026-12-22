@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6470",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6470",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b59d83b442376d07ee505589b42bb1fdea0eb9f366503894293036a40e6972df",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thương mại",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/12/1999",
+    "Ngày hiệu lực": "01/03/2000",
+    "Người ký": "Lương Văn Tự",
+    "Số, ký hiệu": "34/1999/TT-BTM",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 178/1999/QĐ-TTg ngày 30/8/1999 của Thủ tướng Chính phủ ban hành Quy chế Ghi nhãn hàng hóa lưu thông trong nước và hàng hóa xuất khẩu, nhập khẩu."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6470/noi-dung.html",
+      "sha256": "b59d83b442376d07ee505589b42bb1fdea0eb9f366503894293036a40e6972df",
+      "bytes": 34782,
+      "content_type": "text/html"
+    }
+  ]
+}

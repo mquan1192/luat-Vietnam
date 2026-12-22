@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22172",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22172",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "158e3300e918fcd8ce2f5bcbf6b49c1e615083407ce141805b5edbe60df0c427",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/09/2002",
+    "Ngày hiệu lực": "12/10/2002",
+    "Người ký": "Phùng Khắc Kế",
+    "Số, ký hiệu": "05/2002/TT-NHNN",
+    "Trích yếu": "Hướng dẫn việc cho vay vốn đối với người sản xuất, doanh nghiệp ký kết hợp đồng tiêu thụ nông sản hàng hoá theo Quyết định số 80/2002/QĐ-TTg ngày 24/6/2002 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22172/noi-dung.html",
+      "sha256": "158e3300e918fcd8ce2f5bcbf6b49c1e615083407ce141805b5edbe60df0c427",
+      "bytes": 14867,
+      "content_type": "text/html"
+    }
+  ]
+}

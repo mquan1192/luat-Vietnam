@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23655",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23655",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2b9fe409ae37a77b499743025fac12436e892313f484e659bcb8fa5ebb9e38e8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/09/2009",
+    "Ngày hiệu lực": "08/09/2009",
+    "Người ký": "Nguyễn Hữu Chí",
+    "Số, ký hiệu": "174/2009/TT-BTC",
+    "Trích yếu": "Hướng dẫn cơ chế huy động và quản lý các nguồn vốn tại 11 xã thực hiện Đề án \"Chương trình xây dựng thí điểm mô hình nông thôn mới thời kỳ công nghiệp hoá, hiện đại hoá\""
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23655/noi-dung.html",
+      "sha256": "2b9fe409ae37a77b499743025fac12436e892313f484e659bcb8fa5ebb9e38e8",
+      "bytes": 55817,
+      "content_type": "text/html"
+    }
+  ]
+}

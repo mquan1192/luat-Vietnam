@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17633",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17633",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4baccc71d116dbd090b702f5436428cb96f6e3d335eaf400793130219eb75e75",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/08/2005",
+    "Ngày hiệu lực": "15/09/2005",
+    "Người ký": "Đỗ Quang Trung",
+    "Số, ký hiệu": "86/2005/TT-BNV",
+    "Trích yếu": "Hướng dẫn về biên chế của Ban quản lý rừng phòng hộ, Ban quản lý rừng đặc dụng khi thực hiện Đề án sắp xếp, đổi mới và phát triển lâm trường quốc doanh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17633/noi-dung.html",
+      "sha256": "4baccc71d116dbd090b702f5436428cb96f6e3d335eaf400793130219eb75e75",
+      "bytes": 13952,
+      "content_type": "text/html"
+    }
+  ]
+}

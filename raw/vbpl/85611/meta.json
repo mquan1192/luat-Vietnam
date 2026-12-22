@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "85611",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=85611",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "59d16f077195508a15e21736f39f3d2a2519594b805683bfc5222b43accac1be",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/09/2009",
+    "Ngày hiệu lực": "23/09/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "48/NQ-CP",
+    "Trích yếu": "Về cơ chế, chính sách giảm tổn thất sau thu hoạch đối với nông sản, thủy sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/85611/noi-dung.html",
+      "sha256": "59d16f077195508a15e21736f39f3d2a2519594b805683bfc5222b43accac1be",
+      "bytes": 30422,
+      "content_type": "text/html"
+    }
+  ]
+}

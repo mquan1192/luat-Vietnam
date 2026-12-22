@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "173601",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=173601",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "42503b6ea46bb898074775a5932cea4b256b3eeebe9cbaab680cec3034167512",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/12/2024",
+    "Ngày hiệu lực": "15/12/2024",
+    "Người ký": "Đỗ Đức Duy",
+    "Số, ký hiệu": "33/2024/TT-BTNMT (1)",
+    "Trích yếu": "Ban hành Danh mục địa danh các đảo đá, bãi cạn, bãi ngầm và một số đối tượng địa lý khác trên vùng biển Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/173601/noi-dung.html",
+      "sha256": "42503b6ea46bb898074775a5932cea4b256b3eeebe9cbaab680cec3034167512",
+      "bytes": 7209,
+      "content_type": "text/html"
+    }
+  ]
+}

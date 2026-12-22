@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "174741",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=174741",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c1e0f0b0dee45c4c9240ca8287e4e03fda7b30a2f627183823dda1be7cd43d05",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/01/2025",
+    "Ngày hiệu lực": "04/03/2025",
+    "Người ký": "Nguyễn Thị Liên Hương",
+    "Số, ký hiệu": "Thông tư 05/2025/TT-BYT",
+    "Trích yếu": "quy định định mức kinh tế - kỹ thuật dịch vụ y tế dự phòng về lĩnh vực phòng, chống bệnh do ký sinh trùng, côn trùng tại cơ sở y tế công lập do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/174741/noi-dung.html",
+      "sha256": "c1e0f0b0dee45c4c9240ca8287e4e03fda7b30a2f627183823dda1be7cd43d05",
+      "bytes": 7109,
+      "content_type": "text/html"
+    }
+  ]
+}

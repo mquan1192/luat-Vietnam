@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11818",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11818",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c737c89e72a894fcce1e7d87937cc8466e23b15e9b9656ab0a98f4dc04aad3b7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/07/2009",
+    "Ngày hiệu lực": "23/08/2009",
+    "Người ký": "Bùi Bá Bổng",
+    "Số, ký hiệu": "40/2009/TT-BNNPTNT",
+    "Trích yếu": "Ban hành “Danh mục bổ sung giống cây trồng được phép sản xuất kinh doanh ở Việt Nam”"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11818/noi-dung.html",
+      "sha256": "c737c89e72a894fcce1e7d87937cc8466e23b15e9b9656ab0a98f4dc04aad3b7",
+      "bytes": 6483,
+      "content_type": "text/html"
+    }
+  ]
+}

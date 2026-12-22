@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75427",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75427",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "123425587fcb1e2335db0bd54b228e683410bc1bcbe00f776fe6de5263132094",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/10/1958",
+    "Ngày hiệu lực": "10/10/1958",
+    "Người ký": "Nguyễn Thanh Sơn",
+    "Số, ký hiệu": "108-TC/KTKT",
+    "Trích yếu": "Quy định việc tính vào giá thành những khoản chi phí trong khi chấp hành các chế độ về tiền lương và phụ cấp khác của nhà nước ở các xí nghiệp, công, nông, lâm trường."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75427/noi-dung.html",
+      "sha256": "123425587fcb1e2335db0bd54b228e683410bc1bcbe00f776fe6de5263132094",
+      "bytes": 10413,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND332756",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND332756",
+  "fetched_at": "2026-12-22T01:09:58.094740187Z",
+  "page_sha256": "5d4560b79524ca59d3c6dafa47cef8ced7ca905218c6f5cf7b808f09059711f1",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "20/02/2024",
+    "Ngày công bố": "15/05/2024",
+    "Ngày hiệu lực": "15/06/2024",
+    "Số, ký hiệu": "71/2024/AL",
+    "Trích yếu": "Về việc đình chỉ giải quyết vụ án với lý do sự việc đã được giải quyết bằng quyết định có hiệu lực của cơ quan nhà nước có thẩm quyền và không thuộc thẩm quyền giải quyết của Tòa án",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "71-2024-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND332756",
+      "path": "raw/anle/TAND332756/71-2024-AL.pdf",
+      "sha256": "5d4560b79524ca59d3c6dafa47cef8ced7ca905218c6f5cf7b808f09059711f1",
+      "bytes": 540533,
+      "content_type": "application/pdf"
+    }
+  ]
+}

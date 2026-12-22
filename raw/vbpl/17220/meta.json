@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "17220",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17220",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "39d35a52ebe8fe9ad6c00d0246c7a126ab6765643e2f0bf2508b885425001460",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/09/2003",
+    "Người ký": "Bùi Bá Bổng, Trần Văn Tá",
+    "Số, ký hiệu": "80/2003/TTLT/BNN-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 178/2001/QĐ-TTg ngày 12/11/2001 của Thủ tướng Chính phủ về quyền hưởng lợi, nghĩa vụ của hộ gia đình, cá nhân được giao, được thuê, nhận khoán rừng và đất nông nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17220/noi-dung.html",
+      "sha256": "39d35a52ebe8fe9ad6c00d0246c7a126ab6765643e2f0bf2508b885425001460",
+      "bytes": 28604,
+      "content_type": "text/html"
+    }
+  ]
+}

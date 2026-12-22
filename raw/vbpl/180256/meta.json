@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "180256",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=180256",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "16cb5ee2158b1b5e18b09a12962e07e58b45260ea6e92c05de0bc069fa51b5e2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/09/2023",
+    "Ngày hiệu lực": "15/11/2023",
+    "Người ký": "Đại tướng Tô Lâm",
+    "Số, ký hiệu": "45/2023/TT-BCA",
+    "Trích yếu": "Quy định về cung cấp thông tin của lực lượng Công an nhân dân trên môi trường mạng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/180256/noi-dung.html",
+      "sha256": "16cb5ee2158b1b5e18b09a12962e07e58b45260ea6e92c05de0bc069fa51b5e2",
+      "bytes": 79395,
+      "content_type": "text/html"
+    }
+  ]
+}

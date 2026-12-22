@@ -1,0 +1,88 @@
+{
+  "id": "vbpl-6111",
+  "so_ky_hieu": "40/2000/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2000-08-29",
+  "ngay_hieu_luc": "2000-09-13",
+  "trich_yeu": "Về việc thành lập xã Thanh Lòa và Lộc Yên thuộc huyện Cao Lộc, tỉnh Lạng Sơn",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6111",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "24bc3dd543a66035d25c5f8e4a7a80886cdc8a70e4cd0643976fb78e65d6be66",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/6111/noi-dung.html",
+        "sha256": "24bc3dd543a66035d25c5f8e4a7a80886cdc8a70e4cd0643976fb78e65d6be66",
+        "bytes": 6572,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/40-2000-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 40/2000/NĐ-CP",
+        "Hà Nội, ngày 29 tháng 08 năm 2000",
+        "NGHỊ ĐỊNH",
+        "Việc thành lập xã Thanh Lòa và xã Lộc Yên thuộc huyện Cao Lộc, tỉnh Lạng Sơn",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Uỷ ban nhân dân tỉnh Lạng Sơn và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay thành lập xã Thanh Lòa và xã Lộc Yên thuộc huyện Cao Lộc, tỉnh Lạng Sơn như sau:",
+        "1. Thành lập xã Thanh Lòa trên cơ sở 3.764 ha diện tích tự nhiên và 1.508 nhân khẩu của xã Lộc Thanh.",
+        "Địa giới hành chính xã Thanh Lòa: Đông giáp xã Cao Lâu; Tây giáp xã Bảo Lâm, Thạch Đạn; Nam giáp xã Lộc Yên; Bắc giáp nước Cộng hòa nhân dân Trung Hoa.",
+        "2. Thành lập xã Lộc Yên trên cơ sở toàn bộ diện tích tự nhiên và dân số còn lại của xã Lộc Thanh.",
+        "Xã Lộc Yên có 3.103 ha diện tích tự nhiên và 1.704 nhân khẩu.",
+        "Địa giới hành chính xã Lộc Yên: Đông giáp xã Cao Lâu; Tây giáp xã Thạch Đạn; Nam giáp xã Hòa Cư và Hải Yến; Bắc giáp xã Thanh Lòa."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày kể từ ngày ký. Mọi quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Uỷ ban nhân dân tỉnh Lạng Sơn, Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "6111"
+  }
+}

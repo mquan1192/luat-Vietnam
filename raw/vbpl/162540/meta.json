@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "162540",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=162540",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a75c4380494422db2cbb722b71678166c9a4e0cdc2446936ec584e5820f2eafe",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/11/2019",
+    "Ngày hiệu lực": "15/01/2020",
+    "Người ký": "Đại tướng Tô Lâm",
+    "Số, ký hiệu": "65/2019/TT-BCA",
+    "Trích yếu": "Quy định về thi hành án hình sự tại cộng đồng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/162540/noi-dung.html",
+      "sha256": "a75c4380494422db2cbb722b71678166c9a4e0cdc2446936ec584e5820f2eafe",
+      "bytes": 124579,
+      "content_type": "text/html"
+    }
+  ]
+}

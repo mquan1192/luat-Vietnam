@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "153893",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=153893",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "179415a5ab2eff3b725e19383e9dd4ea4c044900c49302cefc3919f84f3a89cb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/04/2022",
+    "Ngày hiệu lực": "21/05/2022",
+    "Người ký": "Đại tướng Tô Lâm",
+    "Số, ký hiệu": "15/2022/TT-BCA",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 43/2017/TT-BCA ngày 20 tháng 10 năm 2017 của Bộ trưởng Bộ Công an quy định về trình tự cấp, thu hồi Giấy chứng nhận đủ điều kiện về an ninh, trật tự và sát hạch, cấp Chứng chỉ nghiệp vụ bảo vệ; Thông tư số 45/2017/TT-BCA ngày 20 tháng 10 năm 2017 của Bộ trưởng Bộ Công an quy định về trình tự đăng ký mẫu con dấu, thu hồi và hủy con dấu, hủy giá trị sử dụng con dấu, kiểm tra việc quản lý và sử dụng con dấu; Thông tư số 58/2020/TT-BCA ngày 16 tháng 6 năm 2020 của Bộ trưởng Bộ Công an quy định quy trình cấp, thu hồi đăng ký, biển số phương tiện giao thông cơ giới đường bộ; Thông tư số 65/2020/TT-BCA ngày 19 tháng 6 năm 2020 của Bộ trưởng Bộ Công an quy định nhiệm vụ, quyền hạn, hình thức, nội dung và quy trình tuần tra, kiểm soát, xử lý vi phạm hành chính về giao thông đường bộ của Cảnh sát giao thông; Thông tư số 68/2020/TT-BCA ngày 19 tháng 6 năm 2020 của Bộ trưởng Bộ Công an quy định về quy trình tuần tra, kiểm soát và xử lý vi phạm hành chính của Cảnh sát đường thủy; Thông tư số 73/2021/TT-BCA ngày 29 tháng 6 năm 2021 của Bộ trưởng Bộ Công an quy định về mẫu hộ chiếu, giấy thông hành và các biểu mẫu liên quan"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/153893/noi-dung.html",
+      "sha256": "179415a5ab2eff3b725e19383e9dd4ea4c044900c49302cefc3919f84f3a89cb",
+      "bytes": 239952,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "131413",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=131413",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "715c6d78872869d0f01535d5a22bfc0e4a891c8039b8d5d537a2ceea4a2c85a6",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/07/2017",
+    "Ngày hiệu lực": "05/09/2017",
+    "Người ký": "Nguyễn Xuân Phúc",
+    "Số, ký hiệu": "85/2017/2017/NĐ-CP",
+    "Trích yếu": "Quy định cơ cấu, nhiệm vụ, quyền hạn của hệ thống tổ chức thống kê tập trung và thống kê bộ, cơ quan ngang bộ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/131413/noi-dung.html",
+      "sha256": "715c6d78872869d0f01535d5a22bfc0e4a891c8039b8d5d537a2ceea4a2c85a6",
+      "bytes": 27183,
+      "content_type": "text/html"
+    }
+  ]
+}

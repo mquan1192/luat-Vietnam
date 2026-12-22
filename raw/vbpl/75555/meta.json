@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75555",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75555",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b203351c6883e5fdbe75f7fb61266a7791c6bbf03185d1330559ae26f3bf0b54",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/11/1957",
+    "Ngày hiệu lực": "05/11/1957",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "1169-TC/HCP",
+    "Trích yếu": "Về việc điều chỉnh một vài điểm về chế độ đối với cán bộ đi công tác nước ngoài"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75555/noi-dung.html",
+      "sha256": "b203351c6883e5fdbe75f7fb61266a7791c6bbf03185d1330559ae26f3bf0b54",
+      "bytes": 30183,
+      "content_type": "text/html"
+    }
+  ]
+}

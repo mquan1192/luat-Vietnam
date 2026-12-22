@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "146440",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=146440",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "56a0df50622aec2689c5636d5859afd3c1db837d32803390856117afa06dc4b7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/01/2020",
+    "Ngày hiệu lực": "20/02/2020",
+    "Số, ký hiệu": "03/2020/TT-BTC",
+    "Trích yếu": "Bãi bỏ Thông tư số 26/2013/TT-BTC ngày 11 tháng 3 năm 2013 của Bộ Tài chính quy định thủ tục giải ngân và cơ chế tài chính đối với nguồn vốn tín dụng và viện trợ của Chính phủ Liên bang Nga cho Dự án Nhà máy điện hạt nhân Ninh Thuận 1"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/146440/noi-dung.html",
+      "sha256": "56a0df50622aec2689c5636d5859afd3c1db837d32803390856117afa06dc4b7",
+      "bytes": 8127,
+      "content_type": "text/html"
+    }
+  ]
+}

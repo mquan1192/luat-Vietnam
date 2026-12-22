@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78441",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78441",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6d94dd953eb0d16ec248e5c667de26c5338e02811c0467a09ef5dea81026d28e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/02/1981",
+    "Ngày hiệu lực": "16/02/1981",
+    "Người ký": "Dương Văn Dật",
+    "Số, ký hiệu": "03 TTLB-CS",
+    "Trích yếu": "hướng dẫn thi hành nghị quyết số 1181 TVQH/K6"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78441/noi-dung.html",
+      "sha256": "6d94dd953eb0d16ec248e5c667de26c5338e02811c0467a09ef5dea81026d28e",
+      "bytes": 23579,
+      "content_type": "text/html"
+    }
+  ]
+}

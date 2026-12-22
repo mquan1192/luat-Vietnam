@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75376",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75376",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7eff41951240bca53b55a2b0a8690e9ebcaae2ab162d597f84e85645a3e6cb41",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/10/1960",
+    "Ngày hiệu lực": "13/10/1960",
+    "Người ký": "Nguyễn Thanh Sơn",
+    "Số, ký hiệu": "33-TC/HCP-1",
+    "Trích yếu": "Hướng dẫn thi hành nghị định số 42-cp ngày 14-9-1960 của hội đồng chính phủ quy định chính sách đối với những người đào, mò, nhặt được các loại kim khí quý, đá quý, hoặc chỉ dẫn chỗ chôn giấu những thứ trên"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75376/noi-dung.html",
+      "sha256": "7eff41951240bca53b55a2b0a8690e9ebcaae2ab162d597f84e85645a3e6cb41",
+      "bytes": 9231,
+      "content_type": "text/html"
+    }
+  ]
+}

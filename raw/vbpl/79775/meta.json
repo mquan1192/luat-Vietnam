@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79775",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79775",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "984f4e25a2bd0e6332c1a3f561c01292889acfbfa790c21fd7da1d67a6b620dd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/12/1986",
+    "Ngày hiệu lực": "01/10/1986",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "52-TC/ĐT",
+    "Trích yếu": "Hướng dẫn việc lập dự toán và hạch toán tiền lãi trả ngân hàng về vay vốn lưu động đối với đơn vị nhận thầu xây lắp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79775/noi-dung.html",
+      "sha256": "984f4e25a2bd0e6332c1a3f561c01292889acfbfa790c21fd7da1d67a6b620dd",
+      "bytes": 12458,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80205",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80205",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4abe116026e476077ebdf28edf7bb3de640725a23a09cd405b8164200b1dbe62",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/05/1989",
+    "Ngày hiệu lực": "11/05/1989",
+    "Người ký": "Lý Tài Luận",
+    "Số, ký hiệu": "13/TCĐN",
+    "Trích yếu": "Hướng dẫn về thanh toán nợ theo Chỉ thị số 90/CT ngày 20/4/1989 của Chủ tịch HĐBT"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80205/noi-dung.html",
+      "sha256": "4abe116026e476077ebdf28edf7bb3de640725a23a09cd405b8164200b1dbe62",
+      "bytes": 28927,
+      "content_type": "text/html"
+    }
+  ]
+}

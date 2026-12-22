@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15920",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15920",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d2498206c4abdf9f0b5e63bce5fc46430700e2c72cbbac43f50f05e9dc9e4d5b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/06/2006",
+    "Ngày hiệu lực": "16/07/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "64/2006/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, phường của thị xã Hà Giang và huyện Vị Xuyên, tỉnh Hà Giang"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15920/noi-dung.html",
+      "sha256": "d2498206c4abdf9f0b5e63bce5fc46430700e2c72cbbac43f50f05e9dc9e4d5b",
+      "bytes": 9090,
+      "content_type": "text/html"
+    }
+  ]
+}

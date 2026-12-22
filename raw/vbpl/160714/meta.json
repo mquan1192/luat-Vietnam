@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "160714",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=160714",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bf12a9650158c6893953ada393671546b85f8f407e5feff1c1b34a61f66ae9e4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/05/2023",
+    "Ngày hiệu lực": "10/07/2023",
+    "Người ký": "Nguyễn Văn Hùng",
+    "Số, ký hiệu": "06/2023/TT-BVHTTDL",
+    "Trích yếu": "hướng dẫn về vị trí việc làm công chức nghiệp vụ chuyên ngành văn hóa, gia đình, thể dục, thể thao và du lịch trong cơ quan, tổ chức hành chính thuộc ngành, lĩnh vực văn hóa, thể thao và du lịch"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/160714/noi-dung.html",
+      "sha256": "bf12a9650158c6893953ada393671546b85f8f407e5feff1c1b34a61f66ae9e4",
+      "bytes": 14726,
+      "content_type": "text/html"
+    }
+  ]
+}

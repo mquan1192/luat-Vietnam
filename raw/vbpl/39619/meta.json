@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "39619",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=39619",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e54217006efe848274671d9a6b1dbfa23506f3e295f4d805294888f8d3e210d9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/09/1996",
+    "Ngày hiệu lực": "17/09/1996",
+    "Người ký": "Ngô Thế Dân",
+    "Số, ký hiệu": "08/NN-KNKL/TT",
+    "Trích yếu": "Hướng dẫn thi hành Nghị định 15/CP ngày 19/3/1996 về quản lý thức ăn chăn nuôi"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/39619/noi-dung.html",
+      "sha256": "e54217006efe848274671d9a6b1dbfa23506f3e295f4d805294888f8d3e210d9",
+      "bytes": 30841,
+      "content_type": "text/html"
+    }
+  ]
+}

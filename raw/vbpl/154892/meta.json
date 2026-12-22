@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "154892",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=154892",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "524dad5999d9a3130d8ebdd4f4e1e5b07e1c415857b472a566bf74d6738c1da2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/12/2021",
+    "Ngày hiệu lực": "12/02/2022",
+    "Người ký": "Thượng tướng Vũ Hải Sản",
+    "Số, ký hiệu": "174/2021/TT-BQP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành một số nội dung tại Nghị định số 06/2021/NĐ-CP ngày 21 tháng 01 năm 2021 của Chính phủ về quản lý chất lượng; thi công xây dựng và bảo trì công trình xây dựng trong Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/154892/noi-dung.html",
+      "sha256": "524dad5999d9a3130d8ebdd4f4e1e5b07e1c415857b472a566bf74d6738c1da2",
+      "bytes": 95848,
+      "content_type": "text/html"
+    }
+  ]
+}

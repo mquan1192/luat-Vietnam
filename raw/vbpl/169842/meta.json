@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "169842",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=169842",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "cae4b8a249e1842b66bc00c6580bc2acb8650cd054847a6905c47fa56480b597",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/07/2024",
+    "Ngày hiệu lực": "01/09/2024",
+    "Người ký": "Đào Hồng Lan",
+    "Số, ký hiệu": "11/2024/TT-BYT",
+    "Trích yếu": "Quy định cụ thể tiêu chuẩn, điều kiện xét thăng hạng chức danh nghề nghiệp viên chức chuyên ngành y, dược, dân số"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/169842/noi-dung.html",
+      "sha256": "cae4b8a249e1842b66bc00c6580bc2acb8650cd054847a6905c47fa56480b597",
+      "bytes": 18431,
+      "content_type": "text/html"
+    }
+  ]
+}

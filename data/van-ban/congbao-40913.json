@@ -908,5 +908,11 @@
     "Tài chính, thuế, ngân hàng",
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2024-06-30",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "8cbd1e10-6f7f-11f1-a337-0fcb5306a9b4"
+  }
 }

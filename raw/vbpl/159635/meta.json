@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "159635",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=159635",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8e7d6c1307ff171576b01948e8d9389b3bcafa3d41c95bdbff3bbd5d5b74b50b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/03/2023",
+    "Ngày hiệu lực": "25/04/2023",
+    "Người ký": "Cao Anh Tuấn",
+    "Số, ký hiệu": "15/2023/TT-BTC",
+    "Trích yếu": "Hướng dẫn chế độ thu, nộp và hạch toán các khoản đóng góp vào Quỹ Dịch vụ viễn thông công ích Việt Nam đến năm 2025"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/159635/noi-dung.html",
+      "sha256": "8e7d6c1307ff171576b01948e8d9389b3bcafa3d41c95bdbff3bbd5d5b74b50b",
+      "bytes": 25586,
+      "content_type": "text/html"
+    }
+  ]
+}

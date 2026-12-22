@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107784",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107784",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4c7f8886227d9749e76eaf661a9c4ae75dac9851d21c1ae0135f16ef053a963b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/03/2011",
+    "Ngày hiệu lực": "12/05/2011",
+    "Người ký": "Phạm Quý Tiêu, Trần Văn Hiếu",
+    "Số, ký hiệu": "43/2011/TTLT/BTC-BGTVT",
+    "Trích yếu": "Về sửa đổi, bổ sung Thông tư liên tịch số 103/2008/TTLT/BTC-BGTVT ngày 2/11/2008 của liên tịch Bộ Tài chính – Bộ Giao thông vận tải hướng dẫn về quản lý giá cước vận chuyển hàng không nội địa và giá dịch vụ hàng không tại cảng hàng không, sân bay Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107784/noi-dung.html",
+      "sha256": "4c7f8886227d9749e76eaf661a9c4ae75dac9851d21c1ae0135f16ef053a963b",
+      "bytes": 17709,
+      "content_type": "text/html"
+    }
+  ]
+}

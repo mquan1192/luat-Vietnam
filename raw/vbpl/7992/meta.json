@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7992",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7992",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9dfbc74b876a492b8ae572d698debf2f69be1e6bea14dc187cda0fca957e0adc",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/01/1998",
+    "Ngày hiệu lực": "06/02/1998",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "05/1998/CT-TTg",
+    "Trích yếu": "Về việc tăng cường công tác quản lý và đầu tư xây dựng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7992/noi-dung.html",
+      "sha256": "9dfbc74b876a492b8ae572d698debf2f69be1e6bea14dc187cda0fca957e0adc",
+      "bytes": 11951,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6185",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6185",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "722091fcdd7913f66f63a270365c7f2f088d2cf1e535690302104d3a4b91f6b9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/03/2000",
+    "Ngày hiệu lực": "05/01/2000",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "23/2000/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 05/2000/QÐ-TTG ngày 5/1/2000 của Thủ tướng Chính phủ về sửa đổi, bổ sung Quyết định số 95/1998/QÐ-TTG ngày 18 tháng 5 năm 1998 của Thủ tướng Chính phủ về xử lý, thanh toán nợ giai đoạn II"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6185/noi-dung.html",
+      "sha256": "722091fcdd7913f66f63a270365c7f2f088d2cf1e535690302104d3a4b91f6b9",
+      "bytes": 24247,
+      "content_type": "text/html"
+    }
+  ]
+}

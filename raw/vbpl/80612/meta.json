@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80612",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80612",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5d728bfa1070ef77930d965d249877c8310cf62951f6a28d2f48c5b487d54bc3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hoá và Thông tin",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/05/2005",
+    "Ngày hiệu lực": "21/05/2005",
+    "Người ký": "Trần Chiến Thắng",
+    "Số, ký hiệu": "139/CT-BVHTT",
+    "Trích yếu": "Về việc phát động đợt thi đua chào mừng các ngày lễ lớn trong 2 năm 2004-2005"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80612/noi-dung.html",
+      "sha256": "5d728bfa1070ef77930d965d249877c8310cf62951f6a28d2f48c5b487d54bc3",
+      "bytes": 15541,
+      "content_type": "text/html"
+    }
+  ]
+}

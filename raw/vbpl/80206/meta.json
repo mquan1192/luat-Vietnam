@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80206",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80206",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f06fad28c10c60d281088eea16b88ef7151ffce82f282e2a3499a4934a99feb2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Y tế",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/06/1989",
+    "Ngày hiệu lực": "01/07/1989",
+    "Người ký": "Hoàng Quy, Phạm Song",
+    "Số, ký hiệu": "13/TTLB",
+    "Trích yếu": "Hướng dẫn việc sử dụng ngoại tệ viện trợ và tự có của ngành y tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80206/noi-dung.html",
+      "sha256": "f06fad28c10c60d281088eea16b88ef7151ffce82f282e2a3499a4934a99feb2",
+      "bytes": 20001,
+      "content_type": "text/html"
+    }
+  ]
+}

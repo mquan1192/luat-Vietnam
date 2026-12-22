@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "178669",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=178669",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "554786c2e60a47215c94966e9f43e3eab7955ce7b38c07e74926bfcdd2faec56",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Đỗ Đức Duy",
+    "Số, ký hiệu": "19/2025/TT-BNNMT",
+    "Trích yếu": "Hướng dẫn chức năng, nhiệm vụ, quyền hạn của cơ quan chuyên môn về Nông nghiệp và Môi trường thuộc Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương và Ủy ban nhân dân xã, phường, đặc khu thuộc tỉnh, thành phố trực thuộc trung ương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/178669/noi-dung.html",
+      "sha256": "554786c2e60a47215c94966e9f43e3eab7955ce7b38c07e74926bfcdd2faec56",
+      "bytes": 171370,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24939",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24939",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "06836cd82d524e866305d652e39c8f02b8bda699d64fae1fb256deb4f35805df",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/02/2010",
+    "Ngày hiệu lực": "28/03/2010",
+    "Người ký": "Hà Hùng Cường, Trần Văn Tuấn",
+    "Số, ký hiệu": "02/2010/TTLT-BTP-BNV",
+    "Trích yếu": "Hướng dẫn xếp hạng các đơn vị sự nghiệp công lập thuộc ngành Tư pháp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24939/noi-dung.html",
+      "sha256": "06836cd82d524e866305d652e39c8f02b8bda699d64fae1fb256deb4f35805df",
+      "bytes": 83522,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "vbpl-8367",
+  "so_ky_hieu": "658/TTg",
+  "loai": "Chỉ thị",
+  "co_quan": "Thủ tướng Chính phủ",
+  "ngay_ban_hanh": "1997-08-20",
+  "ngay_hieu_luc": "1997-09-04",
+  "trich_yeu": "Về việc thúc đẩy triển khai cổ phần hoá doanh nghiệp Nhà nước",
+  "nguoi_ky": "Trần Đức Lương",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8367",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "641a0a33d1dfc72184738f22767020880d8351ecd4a92f5d8fa07db1405795be",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/8367/noi-dung.html",
+        "sha256": "641a0a33d1dfc72184738f22767020880d8351ecd4a92f5d8fa07db1405795be",
+        "bytes": 9290,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/chi-thi/658-ttg-1997.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| THỦ TƯỚNG CHÍNH PHỦ | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "| Số: 658-TTg | Hà Nội, ngày 20 tháng 8 năm 1997 |",
+        "CHỈ THỊ",
+        "Về việc thúc đẩy triển khai cổ phần hoá doanh nghiệp Nhà nước",
+        "Chủ trương cổ phần hoá một bộ phận doanh nghiệp Nhà nước thực hiện trong mấy năm qua đã bước đầu đạt được một số kết quả, nhưng nhìn chung việc triển khai còn chậm. Nhằm tiếp tục triển khai tích cực và vững chắc việc cổ phần hoá một bộ phận doanh nghiệp Nhà nước theo tinh thần Nghị quyết Đại hội lần thứ VIII của Đảng và thông báo ý kiến của Bộ Chính trị số 63-TB/TW ngày 4 tháng 4 năm 1997, Thủ tướng Chính phủ chỉ thị:",
+        "1. Ban Chỉ đạo Trung ương cổ phần hoá rà soát lại các văn bản hiện hành, trình Chính phủ sửa đổi, bổ sung cho phù hợp với tinh thần chỉ đạo của Bộ Chính trị. Các Bộ chức năng rà soát lại các văn bản đã ban hành nghiên cứu, sửa đổi bổ sung và cụ thể hoá cho phù hợp, tạo cơ sở pháp lý đồng bộ, đẩy nhanh việc thực hiện chuyển một số doanh nghiệp Nhà nước thành công ty cổ phần.",
+        "2. Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, uỷ ban nhân dân các cấp phải quán triệt sâu sắc và giải thích cho nhân dân và người lao động trong các doanh nghiệp về quan điểm, chủ trương của Đảng và Chính phủ đối với việc cổ phần hoá một bộ phận doanh nghiệp Nhà nước nhằm tạo chuyển biến căn bản về nhận thức đối với chủ trương này. Ban Chỉ đạo Trung ương cổ phần hoá phối hợp với các cơ quan và các tổ chức liên quan tuyên truyền để mọi người thấy rõ lợi ích của việc bỏ vốn đầu tư cho sản xuất thông qua việc mua cổ phiếu của các doanh nghiệp cổ phần hoá.",
+        "3. Bộ Kế hoạch và Đầu tư xây dựng nguyên tắc phân loại doanh nghiệp Nhà nước cần tiếp tục giữ 100% vốn Nhà nước, loại mà Nhà nước cần giữ cổ phần chi phối, cổ phần đặc biệt trình Chính phủ quyết định trong tháng 8 năm 1997.",
+        "Căn cứ vào nguyên tắc trên trong tháng 9 năm 1997 các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Uỷ ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các Tổng công ty Nhà nước do Thủ tướng Chính phủ quyết định thành lập theo Quyết định số 91/TTg ngày 7 tháng 3 năm 1994 lựa chọn và báo cáo Thủ tướng Chính phủ danh sách doanh nghiệp Nhà nước trực thuộc có đủ điều kiện thực hiện cổ phần hoá trong năm 1997 và năm 1998.",
+        "4. Khẩn trương kiện toàn và bổ sung các thành viên Ban Chỉ đạo cổ phần hoá để tăng cường chỉ đạo công tác cổ phần hoá ở các Bộ, ngành và địa phương. Những Bộ, ngành và địa phương chưa thành lập Ban Chỉ đạo cổ phần hoá cần khẩn trương xúc tiến thành lập ngay Ban Chỉ đạo cổ phần hoá của Bộ, ngành và địa phương mình theo đúng Quyết định số 548/TTg ngày 13 tháng 8 năm 1996 của Thủ tướng Chính phủ.",
+        "5. Ban Chỉ đạo Trung ương cổ phần hoá lập kế hoạch triển khai cụ thể công tác cổ phần hoá từ nay đến hết năm 1997, trình Thủ tướng Chính phủ duyệt để thi hành và giúp Thủ tướng Chính phủ tập trung chỉ đạo các Bộ, các địa phương có nhiều doanh nghiệp Nhà nước có thể tiến hành cổ phần hoá, đặc biệt là các tỉnh, thành phố: Hà Nội, Hồ Chí Minh, Hải Phòng, Đà Nẵng, Bà Rịa - Vũng Tàu, Đồng Nai, Bình Dương... và các Bộ: Giao Thông vận tải, Công nghiệp, Nông nghiệp và Phát triển nông thôn, Thương mại... Quý IV năm 1997 cần tổ chức sơ kết việc thực hiện cổ phần hoá theo Nghị định số 28/CP ngày 7 tháng 5 1996 của Chính phủ.",
+        "6. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Hội đồng Quản trị các Tổng công ty Nhà nước do Thủ tướng Chính phủ quyết định thành lập xây dựng kế hoạch triển khai và tổ chức thực hiện đúng tiến độ và mục tiêu cổ phần hoá, phù hợp với các chủ trương của Đảng và Nhà nước. Hàng tháng báo cáo về Ban Chỉ đạo Trung ương cổ phần hoá để tổng hợp báo cáo Chính phủ.",
+        "7. Giao cho Uỷ ban chứng khoán Quốc gia chủ trì, phối hợp với Bộ Tài chính xây dựng đề án thành lập Trung tâm giao dịch cổ phiếu, trái phiếu trình Thủ tướng Chính phủ xem xét quyết định trong tháng 9 năm 1997.",
+        "Trưởng ban Ban Chỉ đạo Trung ương cổ phần hoá, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Hội đồng Quản trị các Tổng Công ty Nhà nước do Thủ tướng Chính phủ quyết định thành lập chịu trách nhiệm tổ chức chỉ đạo và hướng dẫn thực hiện tốt Chỉ thị này.",
+        "Trần Đức Lương",
+        "(Đã ký"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "8367"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110778",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110778",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0736fd07e889d2450c6d97435dbd6563297cdf39462307a1657eddf772cd739a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/09/2006",
+    "Ngày hiệu lực": "16/10/2006",
+    "Người ký": "Trần Văn Tá, Nguyễn Trọng Điều",
+    "Số, ký hiệu": "84/2006/TTLT-BTC-BNV",
+    "Trích yếu": "Hướng dẫn thực hiện bổ nhiệm và xếp lương vào ngạch công chức ngành Dự trữ quốc gia quy định tại Quyết định số 136/2005/QĐ-BNV ngày 19/12/2005 của Bộ trưởng Bộ Nội vụ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110778/noi-dung.html",
+      "sha256": "0736fd07e889d2450c6d97435dbd6563297cdf39462307a1657eddf772cd739a",
+      "bytes": 12328,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80462",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80462",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "af49526c0a1d14d9a40f503470b3902ac0b1ae46805cbb58773db7b9bdae3960",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường, Bộ Văn hoá và Thông tin",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/03/2006",
+    "Ngày hiệu lực": "01/05/2006",
+    "Người ký": "Đặng Hùng Võ, Đỗ Quý Doãn",
+    "Số, ký hiệu": "03/2006/TTLT-BTNMT-BVHTT",
+    "Trích yếu": "Hướng dẫn quản lý hoạt động xuất bản bản đồ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80462/noi-dung.html",
+      "sha256": "af49526c0a1d14d9a40f503470b3902ac0b1ae46805cbb58773db7b9bdae3960",
+      "bytes": 17900,
+      "content_type": "text/html"
+    }
+  ]
+}

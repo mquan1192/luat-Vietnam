@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "c719fda0-5d67-11f1-95fb-e96a4daf114a",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "58138b9e394847dc473715394dd1daa5b1097c1a5cafc5a3a6a448f5487203e7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/12/2025",
+    "Ngày hiệu lực": "24/12/2025",
+    "Người ký": "Đỗ Thành Trung",
+    "Số, ký hiệu": "128/2025/TT-BTC",
+    "Trích yếu": "Quy định về quản lý, sử dụng các khoản thu, chi liên quan trong quá trình lựa chọn nhà đầu tư thực hiện dự án đầu tư theo phương thức đối tác công tư"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/c719fda0-5d67-11f1-95fb-e96a4daf114a/noi-dung.html",
+      "sha256": "58138b9e394847dc473715394dd1daa5b1097c1a5cafc5a3a6a448f5487203e7",
+      "bytes": 16306,
+      "content_type": "text/html"
+    }
+  ]
+}

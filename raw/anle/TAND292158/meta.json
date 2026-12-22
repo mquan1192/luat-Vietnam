@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND292158",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND292158",
+  "fetched_at": "2026-12-22T01:10:22.161939026Z",
+  "page_sha256": "c637e210e570c6b5e117958226750f4ba2b8430b3358c128906e17e483398160",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Hình sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "01/02/2023",
+    "Ngày công bố": "24/02/2023",
+    "Ngày hiệu lực": "27/03/2023",
+    "Số, ký hiệu": "59/2023/AL",
+    "Trích yếu": "Về lỗi cố ý gián tiếp trong vụ án “Giết người”",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "59-2023-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND292158",
+      "path": "raw/anle/TAND292158/59-2023-AL.pdf",
+      "sha256": "c637e210e570c6b5e117958226750f4ba2b8430b3358c128906e17e483398160",
+      "bytes": 372100,
+      "content_type": "application/pdf"
+    }
+  ]
+}

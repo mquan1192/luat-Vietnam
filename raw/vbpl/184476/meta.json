@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "184476",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=184476",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ebd4e2786f58334ee43ec50cc1e5a99c9a09c97a6c233c07cb2b332c05e51935",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/11/2025",
+    "Ngày hiệu lực": "26/12/2025",
+    "Người ký": "Lê Tấn Cận",
+    "Số, ký hiệu": "106/2025/TT-BTC",
+    "Trích yếu": "Bãi bỏ Thông tư liên tịch số 152/2014/TTLT-BTC-BGTVT ngày 15 tháng 10 năm 2014 của Bộ trưởng Bộ Tài chính, Bộ trưởng Bộ Giao thông vận tải hướng dẫn thực hiện giá cước vận tải bằng xe ô tô và giá dịch vụ hỗ trợ vận tải đường bộ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/184476/noi-dung.html",
+      "sha256": "ebd4e2786f58334ee43ec50cc1e5a99c9a09c97a6c233c07cb2b332c05e51935",
+      "bytes": 9212,
+      "content_type": "text/html"
+    }
+  ]
+}

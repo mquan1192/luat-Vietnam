@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "153953",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=153953",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "45673644320c10ec072f4c3ae8cfd9ac35706fb8eac308e747d18efadac3d0f5",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/01/2017",
+    "Ngày hiệu lực": "24/02/2017",
+    "Người ký": "Nguyễn Hòa Bình",
+    "Số, ký hiệu": "02/2017/NQ-HĐTP",
+    "Trích yếu": "Ban hành một số biểu mẫu trong tố tụng hành chính"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/153953/noi-dung.html",
+      "sha256": "45673644320c10ec072f4c3ae8cfd9ac35706fb8eac308e747d18efadac3d0f5",
+      "bytes": 6381,
+      "content_type": "text/html"
+    }
+  ]
+}

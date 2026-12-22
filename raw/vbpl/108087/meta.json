@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108087",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108087",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bab9c1fa27c3fec23162e5166c093499edd3e6ab39f4009c5625f0498fedbed1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư, Bộ Tài chính, Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/03/2010",
+    "Ngày hiệu lực": "29/04/2010",
+    "Người ký": "Nguyễn Bích Đạt, Phạm Sĩ Liêm, Nguyễn Văn Đức",
+    "Số, ký hiệu": "07/2010/TTLT-BTNMT-BTC- BKHĐT",
+    "Trích yếu": "Hướng dẫn quản lý, sử dụng kinh phí ngân sách nhà nước thực hiện Chương trình mục tiêu quốc gia ứng phó với biến đổi khí hậu giai đoạn 2009-2015"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108087/noi-dung.html",
+      "sha256": "bab9c1fa27c3fec23162e5166c093499edd3e6ab39f4009c5625f0498fedbed1",
+      "bytes": 30452,
+      "content_type": "text/html"
+    }
+  ]
+}

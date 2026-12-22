@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8991",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8991",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d73e5229a04e705da4f3408fa8445efad75dcd1c2159071f3ef6e52f72e0fe76",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/11/1996",
+    "Ngày hiệu lực": "01/01/1997",
+    "Người ký": "Vũ Mộng Giao",
+    "Số, ký hiệu": "62-TC/CĐKT",
+    "Trích yếu": "Hướng dẫn chuyển sổ khi áp dụng hệ thống tài khoản kế toán mới đối với các đơn vị hành chính sự nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8991/noi-dung.html",
+      "sha256": "d73e5229a04e705da4f3408fa8445efad75dcd1c2159071f3ef6e52f72e0fe76",
+      "bytes": 11326,
+      "content_type": "text/html"
+    }
+  ]
+}

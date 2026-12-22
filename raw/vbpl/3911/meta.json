@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "3911",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3911",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5eeeca9284792e9345c1b2e2acd723b326406810657305afe1ef50f243d842b9",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/02/1981",
+    "Ngày hiệu lực": "06/03/1981",
+    "Người ký": "Tố Hữu",
+    "Số, ký hiệu": "50-TTg",
+    "Trích yếu": "Về việc tổ chức năm quốc tế về những người tàn tật"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/3911/noi-dung.html",
+      "sha256": "5eeeca9284792e9345c1b2e2acd723b326406810657305afe1ef50f243d842b9",
+      "bytes": 16019,
+      "content_type": "text/html"
+    }
+  ]
+}

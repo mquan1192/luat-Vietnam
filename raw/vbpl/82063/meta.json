@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "82063",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82063",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "28d47a8bd6538c3d5edb0f9b5ae86996ecb106c6d113ac1506bc6c8c05abf871",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Năng lượng",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/09/1992",
+    "Ngày hiệu lực": "21/09/1992",
+    "Người ký": "Phạm Văn Trọng, Lê Liêm",
+    "Số, ký hiệu": "44/TT/LB",
+    "Trích yếu": "Quy định việc thanh toán cho các đơn vị xuất khẩu hàng hoá để nhập vật tư, thiết bị của các công trình XDCB thuộc Bộ Năng lượng quản lý"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/82063/noi-dung.html",
+      "sha256": "28d47a8bd6538c3d5edb0f9b5ae86996ecb106c6d113ac1506bc6c8c05abf871",
+      "bytes": 21995,
+      "content_type": "text/html"
+    }
+  ]
+}

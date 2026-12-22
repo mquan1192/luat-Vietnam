@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19714",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19714",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f4d812affcb2d49eacbf15bf39dc11942f2568a40b99179f3eac9999f907bb24",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Pháp lệnh",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/03/2003",
+    "Ngày hiệu lực": "01/07/2003",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "10/2003/PL-UBTVQH11",
+    "Trích yếu": "Phòng, chống mại dâm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19714/noi-dung.html",
+      "sha256": "f4d812affcb2d49eacbf15bf39dc11942f2568a40b99179f3eac9999f907bb24",
+      "bytes": 64643,
+      "content_type": "text/html"
+    }
+  ]
+}

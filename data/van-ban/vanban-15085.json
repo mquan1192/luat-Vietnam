@@ -692,10 +692,21 @@
   ],
   "bi_tac_dong": [
     {
+      "loai": "sua_doi",
+      "so_ky_hieu": "14/2006/CT-TTg",
+      "id": "vbpl-16371"
+    },
+    {
       "loai": "thay_the",
       "so_ky_hieu": "24/2009/NĐ-CP",
       "id": "vanban-84297"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2009-04-20",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "16824"
+  }
 }

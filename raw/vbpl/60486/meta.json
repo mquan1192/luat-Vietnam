@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "60486",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=60486",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "098dd2a491ca7b0dc6efb8c73d0d07d2ca640b7eaa2ed0a0632f64da93af75a3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/10/2004",
+    "Ngày hiệu lực": "07/11/2004",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "95/2004/TT-BTC",
+    "Trích yếu": "Hướng dẫn một số chính sách hỗ trợ tài chính và ưu đãi về thuế phát triển vùng nguyên liệu và công nghiệp chế biến nông, lâm, thuỷ sản, muối"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/60486/noi-dung.html",
+      "sha256": "098dd2a491ca7b0dc6efb8c73d0d07d2ca640b7eaa2ed0a0632f64da93af75a3",
+      "bytes": 24560,
+      "content_type": "text/html"
+    }
+  ]
+}

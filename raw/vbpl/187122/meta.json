@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "187122",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=187122",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "74957d6901a2aa9c3b63df5f16b1ccaebe527146d0ba3a65ce1907f0856f983f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/02/2026",
+    "Ngày hiệu lực": "12/02/2026",
+    "Người ký": "Thượng tướng Nguyễn Văn Hiền",
+    "Số, ký hiệu": "13/2026/TT-BQP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành một số điều của Luật Hóa chất thuộc phạm vi quản lý của Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/187122/noi-dung.html",
+      "sha256": "74957d6901a2aa9c3b63df5f16b1ccaebe527146d0ba3a65ce1907f0856f983f",
+      "bytes": 41191,
+      "content_type": "text/html"
+    }
+  ]
+}

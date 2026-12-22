@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "180270",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=180270",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d4db126779207f22a47c2e1f68c8db4f785be220c633b272d2828c3ec6488481",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/01/2021",
+    "Ngày hiệu lực": "15/03/2021",
+    "Người ký": "Đại tướng Tô Lâm",
+    "Số, ký hiệu": "11/2021/TT-BCA",
+    "Trích yếu": "Quy định về xét tặng Kỷ niệm chương “Bảo vệ an ninh Tổ quốc”"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/180270/noi-dung.html",
+      "sha256": "d4db126779207f22a47c2e1f68c8db4f785be220c633b272d2828c3ec6488481",
+      "bytes": 24811,
+      "content_type": "text/html"
+    }
+  ]
+}

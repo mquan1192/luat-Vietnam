@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25012",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25012",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "481fb1ba0a725eb40768dd4539cfaa4c8b1f7a80508ca3a66167f710ee185a7c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/02/2010",
+    "Ngày hiệu lực": "22/03/2010",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "20/2010/TT-BTC",
+    "Trích yếu": "Hướng dẫn sửa đổi, bổ sung một số thủ tục hành chính về Thuế thu nhập cá nhân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25012/noi-dung.html",
+      "sha256": "481fb1ba0a725eb40768dd4539cfaa4c8b1f7a80508ca3a66167f710ee185a7c",
+      "bytes": 19766,
+      "content_type": "text/html"
+    }
+  ]
+}

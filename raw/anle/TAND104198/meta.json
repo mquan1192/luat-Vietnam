@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND104198",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND104198",
+  "fetched_at": "2026-12-22T01:11:26.908468639Z",
+  "page_sha256": "30fc95598318f3869103d1f733180a01f231c82b2ffdb796aca51b66582e1776",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "05/02/2020",
+    "Ngày công bố": "25/02/2020",
+    "Ngày hiệu lực": "15/04/2020",
+    "Số, ký hiệu": "32/2020/AL",
+    "Trích yếu": "Án lệ số 32/2020/AL về trường hợp đất do cá nhân khai phá nhưng sau đó xuất cảnh định cư ở nước ngoài và người khác đã quản lý, sử dụng ổn định, lâu dài",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "32-2020-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND104198",
+      "path": "raw/anle/TAND104198/32-2020-AL.pdf",
+      "sha256": "30fc95598318f3869103d1f733180a01f231c82b2ffdb796aca51b66582e1776",
+      "bytes": 256178,
+      "content_type": "application/pdf"
+    }
+  ]
+}

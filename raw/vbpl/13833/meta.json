@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "13833",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13833",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bc1bdd700677accaff3bfef0ce1b134273e4c2c3c3a62c4f5a47ae5ad4a3b93a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/06/2007",
+    "Ngày hiệu lực": "18/08/2007",
+    "Người ký": "Lê Đình Tiến",
+    "Số, ký hiệu": "12/2007/TT-BKHCN",
+    "Trích yếu": "Hướng dẫn một số điều của Nghị định số 51/2006/NĐ-CP ngày 19/05/2006 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực an toàn và kiểm soát bức xạ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/13833/noi-dung.html",
+      "sha256": "bc1bdd700677accaff3bfef0ce1b134273e4c2c3c3a62c4f5a47ae5ad4a3b93a",
+      "bytes": 34031,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "168511",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=168511",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b674180f01432790221bf1fe7d56b8720fbf13a0e41d9fd4163d4fce3b97951c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/06/2024",
+    "Ngày hiệu lực": "20/08/2024",
+    "Người ký": "Nguyễn Văn Hùng",
+    "Số, ký hiệu": "04/2024/TT-BVHTTDL",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 06/2017/TT-BVHTTDL ngày 15 tháng 12 năm 2017 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch quy định chi tiết một số điều của Luật Du lịch và Thông tư số 13/2019/TT-BVHTTDL ngày 25 tháng 11 năm 2019 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch sửa đổi, bổ sung một số điều của hông tư số 06/2017/TT-BVHTTDL ngày 15 tháng 12 năm 2017 của Bộ Văn hóa, Thể thao và Du lịch quy định chi tiết một số điều của Luật Du lịch"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/168511/noi-dung.html",
+      "sha256": "b674180f01432790221bf1fe7d56b8720fbf13a0e41d9fd4163d4fce3b97951c",
+      "bytes": 21644,
+      "content_type": "text/html"
+    }
+  ]
+}

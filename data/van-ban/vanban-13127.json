@@ -129,7 +129,14 @@
     },
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "81/CP"
+      "so_ky_hieu": "81/CP",
+      "id": "vbpl-9631"
     }
-  ]
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "18286"
+  }
 }

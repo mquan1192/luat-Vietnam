@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17290",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17290",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3926157b0f70c80793227ba0d920826399f1f393216e5520efe11b7810c6981b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/10/2005",
+    "Ngày hiệu lực": "01/01/2006",
+    "Người ký": "Trương Chí Trung",
+    "Số, ký hiệu": "94/2005/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung Thông tư số 05/2000/TT-BTC ngày 12/1/2000 của Bộ Tài chính hướng dẫn tính thuế và kê khai, nộp thuế thuế giá trị gia tăng đối với ngành điện"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17290/noi-dung.html",
+      "sha256": "3926157b0f70c80793227ba0d920826399f1f393216e5520efe11b7810c6981b",
+      "bytes": 6849,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "37711",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=37711",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "798ca91666f4d33d21997ee2335d859df97c2f9c1a191be07ceff7cc16ea7a2b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/08/2014",
+    "Ngày hiệu lực": "10/10/2014",
+    "Người ký": "Nguyễn Vinh Hiển, Trương Chí Trung",
+    "Số, ký hiệu": "125/2014/TTLT-BTC-BGDĐT",
+    "Trích yếu": "Hướng dẫn nội dung, mức chi cho hoạt động kiểm định chất lượng giáo dục cơ sở giáo dục mầm non, phổ thông và thường xuyên"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/37711/noi-dung.html",
+      "sha256": "798ca91666f4d33d21997ee2335d859df97c2f9c1a191be07ceff7cc16ea7a2b",
+      "bytes": 13310,
+      "content_type": "text/html"
+    }
+  ]
+}

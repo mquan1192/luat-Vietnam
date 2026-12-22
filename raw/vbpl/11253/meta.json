@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11253",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11253",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4404cbf8082dd9739ca6e280ad0e33e75766318a957d7b2e157c9f406127f72d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/03/1991",
+    "Ngày hiệu lực": "30/09/1991",
+    "Người ký": "Nguyễn Văn Đàn",
+    "Số, ký hiệu": "07-BYT/TT",
+    "Trích yếu": "Hướng dẫn việc đăng ký của các công ty nước ngoài được phép xuất nhập khẩu thuốc - nguyên liệu làm thuốc với các tổ chức công ty của nước Cộng hoà xã hội chủ nghĩa Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11253/noi-dung.html",
+      "sha256": "4404cbf8082dd9739ca6e280ad0e33e75766318a957d7b2e157c9f406127f72d",
+      "bytes": 17951,
+      "content_type": "text/html"
+    }
+  ]
+}

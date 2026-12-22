@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108598",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108598",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0ca556fe47efa5686c2a0b3dd8aba2d85a8c256d4f7217388a5eda22f027696b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/03/1995",
+    "Người ký": "Vũ Mộng Giao",
+    "Số, ký hiệu": "19 TC/TCT",
+    "Trích yếu": "hướng dẫn thực hiện Nghị định số 193/CP ngày 29-12-1994 của Chính phủ về lệ phí trước bạ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108598/noi-dung.html",
+      "sha256": "0ca556fe47efa5686c2a0b3dd8aba2d85a8c256d4f7217388a5eda22f027696b",
+      "bytes": 52386,
+      "content_type": "text/html"
+    }
+  ]
+}

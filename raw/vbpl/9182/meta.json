@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9182",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9182",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6b522c3623f982a1379ee89f4cae8daa24d294eba727006c613b6d852c9e2ebc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/07/1996",
+    "Ngày hiệu lực": "01/01/1996",
+    "Người ký": "Tào Hữu Phùng",
+    "Số, ký hiệu": "35/TC-HCSN",
+    "Trích yếu": "Hướng dẫn quản lý kinh phí cho các chương trình mục tiêu ngành phát thanh-truyền hình"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9182/noi-dung.html",
+      "sha256": "6b522c3623f982a1379ee89f4cae8daa24d294eba727006c613b6d852c9e2ebc",
+      "bytes": 19920,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108665",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108665",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e037a5f61c40b7fbbb271e6e1abb1e5bda58ea4bec3b4f45c2856ff15dd2723e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/08/1997",
+    "Ngày hiệu lực": "15/08/1997",
+    "Người ký": "Vũ Mộng Giao",
+    "Số, ký hiệu": "54-TC/TCT",
+    "Trích yếu": "hướng dẫn chế độ thu, nộp và quản lý lệ phí đối với công dân Việt Nam định cư ở nước ngoài hồi hương về Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108665/noi-dung.html",
+      "sha256": "e037a5f61c40b7fbbb271e6e1abb1e5bda58ea4bec3b4f45c2856ff15dd2723e",
+      "bytes": 12302,
+      "content_type": "text/html"
+    }
+  ]
+}

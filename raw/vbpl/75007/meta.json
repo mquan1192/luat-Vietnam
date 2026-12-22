@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75007",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75007",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "dae458bd4089720131168176687fc961d330b14fcad8ba114e4e7370fec2d3b3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lâm nghiệp",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/01/1958",
+    "Ngày hiệu lực": "06/01/1958",
+    "Người ký": "Trịnh Văn Bính, Lê Duy Trinh",
+    "Số, ký hiệu": "01-TT/LB",
+    "Trích yếu": "Giải thích về chế độ tiền thưởng cho người phát hiện các vụ phạm pháp lâm nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75007/noi-dung.html",
+      "sha256": "dae458bd4089720131168176687fc961d330b14fcad8ba114e4e7370fec2d3b3",
+      "bytes": 16485,
+      "content_type": "text/html"
+    }
+  ]
+}

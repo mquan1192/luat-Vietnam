@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10692",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10692",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "df05499da79b8a5c0715f111b136056b3f8ad3f1f02e45366f573685e1f6b964",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/06/1993",
+    "Ngày hiệu lực": "12/06/1993",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "41-CP",
+    "Trích yếu": "Về chức năng, nhiệm vụ, quyền hạn và tổ chưc bộ máy của Uỷ ban Thanh niên Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10692/noi-dung.html",
+      "sha256": "df05499da79b8a5c0715f111b136056b3f8ad3f1f02e45366f573685e1f6b964",
+      "bytes": 13659,
+      "content_type": "text/html"
+    }
+  ]
+}

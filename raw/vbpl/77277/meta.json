@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77277",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77277",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "64bb33051bb7693cc38fe0c8d1fab836919858982a65d02af80c680565489599",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/03/1966",
+    "Ngày hiệu lực": "05/03/1966",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "08-TC/TQD",
+    "Trích yếu": "giải thích và quy định chi tiết thi hành chế độ thuế buôn chuyến mới"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77277/noi-dung.html",
+      "sha256": "64bb33051bb7693cc38fe0c8d1fab836919858982a65d02af80c680565489599",
+      "bytes": 32368,
+      "content_type": "text/html"
+    }
+  ]
+}

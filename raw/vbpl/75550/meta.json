@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75550",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75550",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bbc2eb9e1df5f922db6f1a9d41a8ec362e6df0f0aeedddc16de2c2344954efdd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Y tế",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/10/1956",
+    "Ngày hiệu lực": "10/11/1956",
+    "Người ký": "Trịnh Văn Bính, Hoàng Tích Trí",
+    "Số, ký hiệu": "1100-TC-HCP-TT",
+    "Trích yếu": "Giải thích và bổ sung chế độ thuốc men, bồi dưỡng cho cán bộ, công nhân viên và các con bị đau ốm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75550/noi-dung.html",
+      "sha256": "bbc2eb9e1df5f922db6f1a9d41a8ec362e6df0f0aeedddc16de2c2344954efdd",
+      "bytes": 20604,
+      "content_type": "text/html"
+    }
+  ]
+}

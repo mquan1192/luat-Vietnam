@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16283",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16283",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4ff38c7d1a41355fb44640cb163be74e4c3dbd51122d89890243dd780285ceb2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/03/2006",
+    "Ngày hiệu lực": "30/04/2006",
+    "Người ký": "Đàm Hữu Đắc",
+    "Số, ký hiệu": "02/2006/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn thực hiện quyết định số 313/2005/QĐ-TTg ngày 02 tháng 12 năm 2005 của Thủ tướng Chính phủ về một số chế độ đối với người nhiễm HIV/AIDS và những người trực tiếp quản lý, điều trị, chăm sóc người nhiễm HIV/AIDS trong các cơ sở bảo trợ xã hội của nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16283/noi-dung.html",
+      "sha256": "4ff38c7d1a41355fb44640cb163be74e4c3dbd51122d89890243dd780285ceb2",
+      "bytes": 16839,
+      "content_type": "text/html"
+    }
+  ]
+}

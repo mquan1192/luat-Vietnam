@@ -80,5 +80,19 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Đối ngoại, hội nhập"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "23/1999/NĐ-CP",
+      "id": "vbpl-7115"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "1999-04-30",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "9625"
+  }
 }

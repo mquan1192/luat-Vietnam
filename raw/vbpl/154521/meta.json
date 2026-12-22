@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "154521",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=154521",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "92487996f624125f348c19ea7e220deeb88a0b85d97d1555178ee2f47cb784dc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/11/2021",
+    "Ngày hiệu lực": "20/01/2022",
+    "Người ký": "Trần Văn Tùng",
+    "Số, ký hiệu": "10/2021/TT-BKHCN",
+    "Trích yếu": "Quy định biện pháp thi hành một số điều của Nghị định số 13/2019/NĐ-CP ngày 01 tháng 02 năm 2019 của Chính phủ về doanh nghiệp khoa học và công nghệ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/154521/noi-dung.html",
+      "sha256": "92487996f624125f348c19ea7e220deeb88a0b85d97d1555178ee2f47cb784dc",
+      "bytes": 30878,
+      "content_type": "text/html"
+    }
+  ]
+}

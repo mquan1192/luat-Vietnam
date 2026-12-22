@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9909",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9909",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "88dc68d6d2bfabde511cd54870dea61ba664b1b87727a22c5c18f4bbd227b98c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/05/1995",
+    "Ngày hiệu lực": "23/05/1995",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "33/CP",
+    "Trích yếu": "Về việc sửa đổi khoản 1 Điều 6 của Nghị định 95/CP ngày 27/8/1994 về thu một phần viện phí"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9909/noi-dung.html",
+      "sha256": "88dc68d6d2bfabde511cd54870dea61ba664b1b87727a22c5c18f4bbd227b98c",
+      "bytes": 5281,
+      "content_type": "text/html"
+    }
+  ]
+}

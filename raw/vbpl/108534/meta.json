@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108534",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108534",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "10f6e3dfaa363b6ed39c9648db03161b5575e42d6ff3d416bfdf969716811f1e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư, Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/07/2000",
+    "Ngày hiệu lực": "20/07/2000",
+    "Người ký": "Lê Duy Ðồng, Nguyễn Thị Kim Ngân, Phan Quang Trung",
+    "Số, ký hiệu": "16/2000/TTLT-BLÐTBXH-BTC-BKHÐT",
+    "Trích yếu": "Thông tư hướng dẫn sửa đổi, bổ sung một số điểm trong Thông tư số 08/1999/TTLT-BLÐTBXH-BTC-BKHÐT ngày 15/3/1999 về hướng dẫn giải quyết các dự án vay vốn từ Quỹ Quốc gia hỗ trợ việc làm (Quỹ Quốc gia giải quyết việc làm) bị rủi ro"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108534/noi-dung.html",
+      "sha256": "10f6e3dfaa363b6ed39c9648db03161b5575e42d6ff3d416bfdf969716811f1e",
+      "bytes": 12581,
+      "content_type": "text/html"
+    }
+  ]
+}

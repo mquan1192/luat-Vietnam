@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "164935",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=164935",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a452da7075d06379d19d870fea617416595c5cdb98a87da9a153867bb29577a4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Ngoại giao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/12/2023",
+    "Ngày hiệu lực": "15/02/2024",
+    "Người ký": "Bùi Thanh Sơn",
+    "Số, ký hiệu": "06/2023/TT-BNG",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 01/2011/TT-BNG ngày 20 tháng 6 năm 2011 của Bộ Ngoại giao quy định thủ tục cấp giấy phép nhập cảnh thi hài, hài cốt, tro cốt về Việt Nam; Thông tư số 02/2011/TT-BNG ngày 27 tháng 6 năm 2011 của Bộ Ngoại giao hướng dẫn thủ tục đăng ký công dân Việt Nam ở nước ngoài; Thông tư số 04/2020/TT-BNG ngày 25 tháng 9 năm 2020 của Bộ trưởng Bộ Ngoại giao hướng dẫn việc cấp, gia hạn, hủy giá trị sử dụng hộ chiếu ngoại giao, hộ chiếu công vụ và cấp công hàm đề nghị phía nước ngoài cấp thị thực"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/164935/noi-dung.html",
+      "sha256": "a452da7075d06379d19d870fea617416595c5cdb98a87da9a153867bb29577a4",
+      "bytes": 17277,
+      "content_type": "text/html"
+    }
+  ]
+}

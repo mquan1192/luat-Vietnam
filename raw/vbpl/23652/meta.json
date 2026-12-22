@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23652",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23652",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "65dad402cb881c1a1323bb725f968030e2fd2ac0342ab58864ac533b4e999690",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/09/2009",
+    "Ngày hiệu lực": "25/10/2009",
+    "Người ký": "Cao Lại Quang",
+    "Số, ký hiệu": "31/2009/TT-BXD",
+    "Trích yếu": "Ban hành tiêu chuẩn quy hoạch xây dựng nông thôn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23652/noi-dung.html",
+      "sha256": "65dad402cb881c1a1323bb725f968030e2fd2ac0342ab58864ac533b4e999690",
+      "bytes": 341322,
+      "content_type": "text/html"
+    }
+  ]
+}

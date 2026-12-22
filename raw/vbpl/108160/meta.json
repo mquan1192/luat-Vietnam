@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108160",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108160",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e5e38f2dc4c6030990ee5f8035ee987dcccd210f312547c198bba8378ab9bb9a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/07/2000",
+    "Người ký": "Nguyễn Đình Liêu, Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "17/2000/TTLT-BLĐTBXH-BTC",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện một số chế độ đối với người tham gia kháng chiến và con đẻ của họ bị nhiễm chất độc hoá học do Mỹ sử dụng trong chiến tranh ở Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108160/noi-dung.html",
+      "sha256": "e5e38f2dc4c6030990ee5f8035ee987dcccd210f312547c198bba8378ab9bb9a",
+      "bytes": 18651,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14790",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14790",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "052054add521edfd41c26cad274185c0640a44521115d76c3e73eebfd812279f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/10/2006",
+    "Ngày hiệu lực": "26/12/2006",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "91/2006/TT-BTC",
+    "Trích yếu": "Hướng dẫn Nghị định số 53/2006/NĐ-CP ngày 25/05/2006 của Chính phủ về chính sách khuyến khích phát triển các cơ sở cung ứng dịch vụ ngoài công lập"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14790/noi-dung.html",
+      "sha256": "052054add521edfd41c26cad274185c0640a44521115d76c3e73eebfd812279f",
+      "bytes": 86429,
+      "content_type": "text/html"
+    }
+  ]
+}

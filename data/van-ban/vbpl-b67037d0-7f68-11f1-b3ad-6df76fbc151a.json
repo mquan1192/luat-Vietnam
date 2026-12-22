@@ -1,0 +1,96 @@
+{
+  "id": "vbpl-b67037d0-7f68-11f1-b3ad-6df76fbc151a",
+  "so_ky_hieu": "27/2026/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2026-05-14",
+  "ngay_hieu_luc": "2026-07-20",
+  "trich_yeu": ", về việc kết thúc hoạt động và giải thể Quỹ Hỗ trợ Phụ nữ nghèo",
+  "nguoi_ky": "Nguyễn Văn Thắng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/van-ban/trung-uong",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "e1f1078ca25fc93b4d3cab2edf95ce541e9ba3e8bc30a3ad58b158214c2a39c9",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/b67037d0-7f68-11f1-b3ad-6df76fbc151a/noi-dung.html",
+        "sha256": "e1f1078ca25fc93b4d3cab2edf95ce541e9ba3e8bc30a3ad58b158214c2a39c9",
+        "bytes": 13058,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/27-2026-nq-cp.md",
+  "so_dieu": 4,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ _______ Số: 27/2026/NQ-CP | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc _________________ Hà Nội, ngày 14 tháng 5 năm 2026 |",
+        "NGHỊ QUYẾT",
+        "Về việc kết thúc hoạt động và giải thể Quỹ Hỗ trợ Phụ nữ nghèo",
+        "Căn cứ Luật Tổ chức Chính phủ số 63/2025/QH15;",
+        "Căn cứ Nghị quyết số 792/NQ-UBTVQH14 ngày 22 tháng 10 năm 2019 của Ủy ban Thường vụ Quốc hội về một số nhiệm vụ và giải pháp đẩy mạnh việc thực hiện chính sách pháp luật về quản lý, sử dụng các quỹ tài chính nhà nước ngoài ngân sách nhà nước;",
+        "Theo đề nghị của Bộ trưởng Bộ Tài chính;",
+        "Chính phủ ban hành Nghị quyết về việc kết thúc hoạt động và giải thể Quỹ Hỗ trợ phụ nữ nghèo."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Phạm vi điều chỉnh",
+      "noi_dung": [
+        "Nghị quyết quy định về việc kết thúc hoạt động và giải thể Quỹ Hỗ trợ Phụ nữ nghèo trực thuộc Hội Liên hiệp Phụ nữ Việt Nam."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Đối tượng áp dụng",
+      "noi_dung": [
+        "Đối tượng áp dụng của Nghị quyết gồm:",
+        "1. Hội Liên hiệp Phụ nữ Việt Nam.",
+        "2. Quỹ Hỗ trợ Phụ nữ nghèo.",
+        "3. Cơ quan, tổ chức, cá nhân khác có liên quan đến việc kết thúc hoạt động, giải thể Quỹ Hỗ trợ Phụ nữ nghèo."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Kết thúc hoạt động và giải thể Quỹ Hỗ trợ Phụ nữ nghèo",
+      "noi_dung": [
+        "1. Thống nhất việc kết thúc hoạt động và giải thể Quỹ Hỗ trợ Phụ nữ nghèo trực thuộc Hội Liên hiệp Phụ nữ Việt Nam.",
+        "2. Giao Hội Liên hiệp Phụ nữ Việt Nam thực hiện giải thể Quỹ Hỗ trợ Phụ nữ nghèo áp dụng theo quy định về giải thể đối với doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ do cơ quan đại diện chủ sở hữu quyết định giải thể quy định tại Nghị định số 57/2026/NĐ-CP ngày 12 tháng 02 năm 2026 của Chính phủ về cơ cấu lại vốn nhà nước tại doanh nghiệp và các văn bản sửa đổi, bổ sung, thay thế (nếu có) (không bao gồm các nội dung liên quan đến đăng ký kinh doanh của doanh nghiệp; vai trò, chức năng, nhiệm vụ của Chủ tịch Hội đồng thành viên hoặc Chủ tịch công ty của doanh nghiệp thay bằng vai trò, chức năng, nhiệm vụ của Giám đốc Quỹ Hỗ trợ Phụ nữ nghèo hoặc người được giao phụ trách Quỹ)."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "Điều khoản thi hành",
+      "noi_dung": [
+        "1. Nghị quyết này có hiệu lực thi hành từ ngày 20 tháng 7 năm 2026.",
+        "2. Hội Liên hiệp Phụ nữ Việt Nam có trách nhiệm:",
+        "a) Chỉ đạo việc kết thúc hoạt động và giải thể Quỹ Hỗ trợ Phụ nữ nghèo; thực hiện chế độ, chính sách đối với người lao động của Quỹ đảm bảo công khai, minh bạch; không làm thất thoát vốn, tài sản của Nhà nước theo quy định của pháp luật và báo cáo kết quả giải thể Quỹ với Ban Thường trực Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;",
+        "b) Thực hiện vai trò cơ quan đại diện chủ sở hữu đối với Quỹ Hỗ trợ Phụ nữ nghèo khi thực hiện giải thể Quỹ theo quy định tại Nghị định số 57/2026/NĐ-CP và các văn bản sửa đổi, bổ sung, thay thế (nếu có);",
+        "c) Hoàn trả ngân sách trung ương phần vốn chủ sở hữu của Quỹ còn lại sau khi hoàn tất các nghĩa vụ tài chính và số lãi thu hồi được sau khi trừ chi phí liên quan đến việc thu hồi nợ lãi (nếu có); làm việc với các đơn vị tài trợ để xử lý nguồn vốn tài trợ cho Quỹ Hỗ trợ Phụ nữ nghèo (nếu có) theo quy định của pháp luật.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương, Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam, Chủ tịch Hội Liên hiệp Phụ nữ Việt Nam và các tổ chức, cá nhân khác có liên quan chịu trách nhiệm thi hành Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "| Nơi nhận: - Ban Bí thư Trung ương Đảng; - Thủ tướng, các Phó Thủ tướng Chính phủ; - Các bộ, cơ quan ngang bộ; - HĐND, UBND các tỉnh, thành phố trực thuộc trung ương; - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Tổng Bí thư; - Văn phòng Chủ tịch nước; - Hội đồng Dân tộc và các Ủy ban của Quốc hội; - Văn phòng Quốc hội; - Tòa án nhân dân tối cao; - Viện kiểm sát nhân dân tối cao; - Kiểm toán nhà nước; - Hội Liên hiệp Phụ nữ Việt Nam; - Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam; - Cơ quan trung ương của các tổ chức chính trị - xã hội; - VPCP: BTCN, các PCN, Trợ lý TTg, TGĐ cổng TTĐT, các Vụ, Cục, đơn vị trực thuộc, Công báo; - Lưu: VT, KTTH (2b). | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Văn Thắng |"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "b67037d0-7f68-11f1-b3ad-6df76fbc151a"
+  }
+}

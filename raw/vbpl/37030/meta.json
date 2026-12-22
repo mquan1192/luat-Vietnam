@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "37030",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=37030",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e37d87f64802842fa63ce1b2076b35709b47efd7f256b15d49a16f6edb480c97",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng, Bộ Tài chính, Bộ Y tế",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/09/2007",
+    "Ngày hiệu lực": "07/11/2007",
+    "Người ký": "Trần Văn Tá, Nguyễn Văn Được, Nguyễn Thị Xuyên",
+    "Số, ký hiệu": "135/2007/TTLT-BQP-BYT-BTC",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện một số điều NĐ số 153/2006/NĐ-CP quy định về khám bệnh, chữa bệnh và tiêu chuẩn vật chất về y tế đối với người đang làm công tác cơ yếu; thực hiện bảo hiểm y tế bắt buộc đối với nhân thân người đang làm công tác cơ yếu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/37030/noi-dung.html",
+      "sha256": "e37d87f64802842fa63ce1b2076b35709b47efd7f256b15d49a16f6edb480c97",
+      "bytes": 35809,
+      "content_type": "text/html"
+    }
+  ]
+}

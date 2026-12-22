@@ -1,0 +1,91 @@
+{
+  "id": "vbpl-7478",
+  "so_ky_hieu": "80/1998/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1998-09-30",
+  "ngay_hieu_luc": "1998-10-15",
+  "trich_yeu": "Về việc thành lập thị trấn và xã thuộc huyện Châu Thành, tỉnh Tây Ninh",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7478",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "1c94200240378c201b4a603fed860ddd9ab007d9d637c62354b9ba8a95242e4c",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/7478/noi-dung.html",
+        "sha256": "1c94200240378c201b4a603fed860ddd9ab007d9d637c62354b9ba8a95242e4c",
+        "bytes": 5999,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/80-1998-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 80/1998/NĐ-CP",
+        "Hà Nội, ngày 30 tháng 9 năm 1998",
+        "NGHỊ ĐỊNH",
+        "Về việc thành lập thị trấn và xã thuộc huyện Châu Thành, tỉnh Tây Ninh",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Ủy ban Nhân dân tỉnh Tây Ninh và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Nay thành lập thị trấn và xã thuộc huyện Châu Thành, tỉnh Tây Ninh như sau:",
+      "noi_dung": [
+        "1. Thành lập thị trấn Châu Thành thuộc huyện Châu Thành trên cơ sở điều chỉnh 573 ha diện tích tự nhiên và 7.858 nhân khẩu của xã Trí Bình; 182 ha diện tích tự nhiên và 1.100 nhân khẩu của xã Thái Bình.",
+        "Thị trấn Châu Thành có 755 ha diện tích tự nhiên và 8.958 nhân khẩu.",
+        "Địa giới hành chính thị trấn Châu Thành: Đông và Bắc giáp xã Thái Bình; Tây và Nam giáp xã Trí Bình.",
+        "Sau khi điều chỉnh địa giới hành chính:",
+        "Xã Trí Bình có 2.034 ha diện tích tự nhiên và 6.696 nhân khẩu.",
+        "Xã Thái Bình có 6.369,5 ha diện tích tự nhiên và 21.709 nhân khẩu.",
+        "2. Thành lập xã Đồng Khởi thuộc huyện Châu Thành trên 3.471 ha diện tích tự nhiên và 10.791 nhân khẩu của xã Thái Bình.",
+        "Địa giới hành chính xã Đồng Khởi: Đông giáp xã Bình Minh (thị xã Tây Ninh); Tây giáp xã Hảo Đước; Nam giáp xã Thái Bình; Bắc giáp xã Trà Vọng.",
+        "Sau khi điều chỉnh địa giới hành chính xã Thái Bình có 2.898,5 ha diện tích tự nhiên và 10.990 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày kể từ ngày ký. Mọi quy định trước đây trái với Nghị định này đều bị bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Uỷ ban Nhân dân tỉnh Tây Ninh, Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ và Thủ trưởng các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "7478"
+  }
+}

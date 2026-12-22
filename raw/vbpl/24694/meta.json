@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24694",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24694",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9a0f8b11414f0fa2218f4010321ef76a3084f349b206c31d0652474d58109998",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/11/1951",
+    "Ngày hiệu lực": "03/11/1951",
+    "Người ký": "Nguyễn Văn Tạo",
+    "Số, ký hiệu": "33/LĐ-TT",
+    "Trích yếu": "Giải thích nhiệm vụ và quyền hạn các uỷ ban kháng chiến hành chính và các cơ quan lao động trong công tác thi đua ái quốc"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24694/noi-dung.html",
+      "sha256": "9a0f8b11414f0fa2218f4010321ef76a3084f349b206c31d0652474d58109998",
+      "bytes": 14360,
+      "content_type": "text/html"
+    }
+  ]
+}

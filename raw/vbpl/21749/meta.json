@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21749",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21749",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "849d84006ccb472c498ac2519bbd87b859fb98bc9a049773810c2717e3753af2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/01/2003",
+    "Ngày hiệu lực": "14/01/2003",
+    "Người ký": "Vũ Văn Ninh",
+    "Số, ký hiệu": "02/2003/CT-BTC",
+    "Trích yếu": "Về việc đẩy mạnh thực hành tiết kiệm, chống lãng phí trong dịp tổng kết cuối năm, đón mừng năm mới của ngành tài chính"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21749/noi-dung.html",
+      "sha256": "849d84006ccb472c498ac2519bbd87b859fb98bc9a049773810c2717e3753af2",
+      "bytes": 11463,
+      "content_type": "text/html"
+    }
+  ]
+}

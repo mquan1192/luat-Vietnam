@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11266",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11266",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "95699484309085c23b13055a8d25cd22e593f378e72d6ee4b9d8411120a018c3",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/01/1991",
+    "Ngày hiệu lực": "17/01/1991",
+    "Người ký": "Chu Văn Nguyễn",
+    "Số, ký hiệu": "9/NH-TT",
+    "Trích yếu": "Hướng dẫn thực hiện Quy chế cấp giấy phép hoạt động cho các tổ chức tín dụng Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11266/noi-dung.html",
+      "sha256": "95699484309085c23b13055a8d25cd22e593f378e72d6ee4b9d8411120a018c3",
+      "bytes": 24367,
+      "content_type": "text/html"
+    }
+  ]
+}

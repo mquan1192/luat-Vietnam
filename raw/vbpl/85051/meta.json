@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "85051",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=85051",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "dc925d8f1fe95b4aa408d7b25c8d746bec3a3ce34aede4483504b575d41a00bd",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/05/2009",
+    "Ngày hiệu lực": "06/05/2009",
+    "Người ký": "Hoàng Trung Hải",
+    "Số, ký hiệu": "580/CT-TTg",
+    "Trích yếu": "Về công tác phòng, chống thiên tai, lụt, bão và tìm kiếm cứu nạn năm 2009"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/85051/noi-dung.html",
+      "sha256": "dc925d8f1fe95b4aa408d7b25c8d746bec3a3ce34aede4483504b575d41a00bd",
+      "bytes": 22602,
+      "content_type": "text/html"
+    }
+  ]
+}

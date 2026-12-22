@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11413",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11413",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "313e792e5476cbf13537797c7d7094a2053450146a5ffd5c1d8da6851f3c1a29",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng, Bộ Lao động - Thương binh và Xã hội, Bộ Nội vụ, Bộ Tài chính, Bộ Ngoại giao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/12/1991",
+    "Ngày hiệu lực": "06/12/1991",
+    "Người ký": "Phạm Sĩ Liêm, Bùi Ngọc Thanh, Lê Minh Hương, Phạm Văn Trọng, Lê Mai",
+    "Số, ký hiệu": "2240-TT/LB",
+    "Trích yếu": "Hướng dẫn việc cho thuê nhà, thuê lao động đối với đoàn Ngoại giao"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11413/noi-dung.html",
+      "sha256": "313e792e5476cbf13537797c7d7094a2053450146a5ffd5c1d8da6851f3c1a29",
+      "bytes": 16603,
+      "content_type": "text/html"
+    }
+  ]
+}

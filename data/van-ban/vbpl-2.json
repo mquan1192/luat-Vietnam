@@ -1,0 +1,127 @@
+{
+  "id": "vbpl-2",
+  "so_ky_hieu": "18/NĐ",
+  "loai": "Nghị định",
+  "co_quan": "Bộ Lao động",
+  "ngay_ban_hanh": "1948-04-30",
+  "ngay_hieu_luc": "1948-04-30",
+  "trich_yeu": "Thành lập tại mỗi liên khu một hội đồng ấn định lương cho công nhân",
+  "nguoi_ky": "Nguyễn Văn Tạo",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "78430dae54b4283a467d919f5e3a9b2428de28d0268a619c711e11084e9141e2",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/2/noi-dung.html",
+        "sha256": "78430dae54b4283a467d919f5e3a9b2428de28d0268a619c711e11084e9141e2",
+        "bytes": 7987,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/18-nd-1948.md",
+  "so_dieu": 8,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "BỘ LAO ĐỘNG",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 18/NĐ",
+        "Ngày 30 tháng 4 năm 1948",
+        "NGHỊ ĐỊNH CỦA BỘ LAO ĐỘNG",
+        "Thành lập tại mỗi liên khu một hội đồng ấn định lương cho công nhân",
+        "BỘ TRƯỞNG BỘ LAO ĐỘNG",
+        "Chiểu Sắc lệnh số 29/SL ngày 12/03/1947 quy định chế độ công nhân trong toàn cõi Việt Nam, nhất là Điều 60 Sắc lệnh ấy;",
+        "Chiểu Sắc lệnh số 169/SL ngày 14/4/1948 thành lập ở mỗi liên khu kháng chiến hành chính một Sở Lao động;",
+        "Xét tình thế hiện thời,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Nay thành lập ở mỗi liên khu kháng chiến hành chính trong toàn cõi Việt Nam một Hội đồng để ấn định lương tối thiểu cho công nhân và giá nhân công tối đa."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "- Hội đồng gồm có:",
+      "noi_dung": [
+        "- Chủ tịch Uỷ ban kháng chiến hành chính liên khu...................... Chủ tịch",
+        "- Giám đốc Sở Lao động liên khu ................................................. Thư ký",
+        "- Giám đốc hoặc đại diện Sở Kinh tế liên khu ............................... Hội viên",
+        "- Thư ký liên hiệp công đoàn liên khu........................................... Hội viên",
+        "- 1 đại biểu giới phụ nữ................................................................ Hội viên",
+        "- 2 đại biểu giới thương gia, kỹ nghệ........................................... Hội viên",
+        "- 2 đại biểu giới nông gia............................................................. Hội viên",
+        "- 2 đại biểu nông dân.................................................................. Hội viên",
+        "Danh sách hội viên sẽ do Uỷ ban kháng chiến hành chính liên khu gửi lên Bộ trưởng Bộ Lao động để duyệt y."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "- Hội đồng họp một năm hai kỳ vào tháng 6 và tháng chạp dương lịch.",
+      "noi_dung": [
+        "Khi cần, có thể có những phiên họp bất thường do Giám đốc Sở Lao động liên khu triệu tập."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "- Hội đồng xét theo mức sinh hoạt tối thiểu của một công nhân không chuyên nghiệp sinh sống một mình, trong một ngày, trong liên khu mà định lương tối thiểu.",
+        "Hội đồng cũng xét theo sự nhu cầu của thị trường nhân công mà đặt - tuỳ theo trường hợp - giá nhân công tối đa cho một hay nhiều hạng công nhân để tránh những yêu sách quá đáng làm trở ngại cho việc sản xuất, gặt hái và chuyên chở."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "noi_dung": [
+        "- Quyết nghị của Hội đồng được thi hành ngay, do Chủ tịch Uỷ ban kháng chiến hành chính liên khu công bố nhưng phải theo đúng các điều khoản 56, 57, 58, 59, 61, 62, 63 và 65 của Sắc lệnh số 29/SL ngày 12/03/1947 và phải gửi ngay bản sao quyết nghị lên Bộ trưởng Bộ Lao động để ban bố nghị định hợp lệ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "noi_dung": [
+        "- Những người có chân trong Hội đồng định giá lương tối thiểu và giá nhân công tối đa được hưởng 30 đồng phụ cấp mỗi ngày họp và tiền vãng phản theo thể lệ hiện hành."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "tieu_de": "- Kinh phí của Hội đồng sẽ do ngân sách Bộ Lao động đài thọ."
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "noi_dung": [
+        "- Các ông Chánh Văn phòng Bộ Lao động, Chủ tịch Uỷ ban kháng chiến hành chính các liên Khu và Giám đốc các Sở Lao động chịu uỷ nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "BỘ TRƯỞNG",
+        "(Đã ký)",
+        "Nguyễn Văn Tạo"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "2"
+  }
+}

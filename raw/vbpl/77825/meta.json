@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77825",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77825",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fa519d24895e1862ba5676b6bc13a4513239405d22e0de29982bb3e603a12db7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/10/1972",
+    "Ngày hiệu lực": "20/10/1972",
+    "Người ký": "Đinh Văn Bảy, Đào Thiện Thi",
+    "Số, ký hiệu": "09-TT/LB",
+    "Trích yếu": "Hướng dẫn thi hành Thông tư số 234-TTg ngày 14-8-1972 của Thủ tướng Chính phủ về việc giải quyết một số vấn đề trước mắt về tiền lương và vốn sản xuất, kinh doanh của xí nghiệp trong thời chiến"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77825/noi-dung.html",
+      "sha256": "fa519d24895e1862ba5676b6bc13a4513239405d22e0de29982bb3e603a12db7",
+      "bytes": 44783,
+      "content_type": "text/html"
+    }
+  ]
+}

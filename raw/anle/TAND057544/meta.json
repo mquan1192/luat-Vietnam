@@ -1,0 +1,28 @@
+{
+  "source": "anle",
+  "id": "TAND057544",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND057544",
+  "fetched_at": "2026-12-22T01:11:44.494226814Z",
+  "page_sha256": "606d9d694a457a75106ff9c1b6c44dced679cc9eaccd6480fa4f6147d220f5bd",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự, Khác",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "17/10/2018",
+    "Ngày hiệu lực": "03/12/2018",
+    "Số, ký hiệu": "23/2018/AL",
+    "Trích yếu": "Án lệ số 23/2018/AL về hiệu lực của hợp đồng bảo hiểm nhân thọ khi bên mua bảo hiểm không đóng phí bảo hiểm do lỗi của doanh nghiệp bảo hiểm",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "23-2018-AL.docx",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND057544",
+      "path": "raw/anle/TAND057544/23-2018-AL.docx",
+      "sha256": "606d9d694a457a75106ff9c1b6c44dced679cc9eaccd6480fa4f6147d220f5bd",
+      "bytes": 14928,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    }
+  ]
+}

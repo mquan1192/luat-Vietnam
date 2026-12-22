@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1921",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1921",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "99a44cca596ec56beb5703a6807b4da08b7dc8d5cfde816023609c9373f31892",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thương nghiệp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/12/1990",
+    "Ngày hiệu lực": "01/12/1990",
+    "Người ký": "Hoàng Minh Thắng",
+    "Số, ký hiệu": "4241-TN/TCCB",
+    "Trích yếu": "Hướng dẫn về chức năng, nhiệm vụ và tổ chức hệ thống quản lý thương nghiệp của các tỉnh, thành phố và đặc khu trực thuộc Trung ương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1921/noi-dung.html",
+      "sha256": "99a44cca596ec56beb5703a6807b4da08b7dc8d5cfde816023609c9373f31892",
+      "bytes": 16196,
+      "content_type": "text/html"
+    }
+  ]
+}

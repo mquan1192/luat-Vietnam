@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "160122",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=160122",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6dab38e68798a02fb34fb0b94556d1b631d9a1b0bfb96b1aa77fb5093d48fffe",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/02/2023",
+    "Ngày hiệu lực": "01/04/2023",
+    "Người ký": "Nguyễn Thị Liên Hương",
+    "Số, ký hiệu": "02/2023/TT-BYT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 15/2016/TT-BYT ngày 15 tháng 5 năm 2016 của Bộ Y tế quy định về bệnh nghề nghiệp được hưởng bảo hiểm xã hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/160122/noi-dung.html",
+      "sha256": "6dab38e68798a02fb34fb0b94556d1b631d9a1b0bfb96b1aa77fb5093d48fffe",
+      "bytes": 7642,
+      "content_type": "text/html"
+    }
+  ]
+}

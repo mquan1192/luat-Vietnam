@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7732",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7732",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b47ef1cfc27346d575aa71832c94b7c7c8c62c7b82b794a37a84e7aad71b01e3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/05/1998",
+    "Ngày hiệu lực": "07/06/1998",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "71/1998/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện việc miễn, giảm thuế lợi tức theo Quyết định số 29/1998/QĐ-TTg ngày 9/2/1998 của Thủ tướng Chính phủ về giải pháp hỗ trợ phát triển một số lĩnh vực thuộc ngành cơ khí"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7732/noi-dung.html",
+      "sha256": "b47ef1cfc27346d575aa71832c94b7c7c8c62c7b82b794a37a84e7aad71b01e3",
+      "bytes": 15913,
+      "content_type": "text/html"
+    }
+  ]
+}

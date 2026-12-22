@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "82213",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82213",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fc1b4e88be71a0e8294c79086901cb4f7d47243d150fa7df72e97cb54867e8c0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/12/1993",
+    "Ngày hiệu lực": "29/12/1993",
+    "Người ký": "Phạm Sĩ Liêm",
+    "Số, ký hiệu": "1192/TT-LB",
+    "Trích yếu": "hướng dẫn việc chuyển nhà khách, nhà nghỉ của các bộ, Ngành, đoàn thể và ubnd các tỉnh, thành phố trực thuộc trung ương sang kinh doanh khách sạn du lịch."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/82213/noi-dung.html",
+      "sha256": "fc1b4e88be71a0e8294c79086901cb4f7d47243d150fa7df72e97cb54867e8c0",
+      "bytes": 29300,
+      "content_type": "text/html"
+    }
+  ]
+}

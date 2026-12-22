@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8612",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8612",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9fe9539163bca0c753864c61df627cd5960de2b13282d3bac79093024129ee84",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam, Bộ Văn hoá và Thông tin",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/03/1997",
+    "Ngày hiệu lực": "25/03/1997",
+    "Người ký": "Cao Sĩ Kiêm, Nguyễn Khoa Điềm",
+    "Số, ký hiệu": "15/TTLB-BC",
+    "Trích yếu": "Hướng dẫn thông tin trên báo chí về ngành Ngân hàng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8612/noi-dung.html",
+      "sha256": "9fe9539163bca0c753864c61df627cd5960de2b13282d3bac79093024129ee84",
+      "bytes": 12049,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17758",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17758",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "083abf4f433e0085ec70226e16b39d7ddf7b269beba02b6ac39cbc8094f628b2",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/08/2005",
+    "Ngày hiệu lực": "25/08/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "28/2005/CT-TTg",
+    "Trích yếu": "Về việc thực hiện các biện pháp bình ổn giátrong những tháng cuối năm 2005"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17758/noi-dung.html",
+      "sha256": "083abf4f433e0085ec70226e16b39d7ddf7b269beba02b6ac39cbc8094f628b2",
+      "bytes": 25081,
+      "content_type": "text/html"
+    }
+  ]
+}

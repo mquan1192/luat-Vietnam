@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "140863",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=140863",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d3b82738a2d45f7c49b9ad26aa24717972cd5ba3aa6da924607b02b2c2c2a6b9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/12/2019",
+    "Ngày hiệu lực": "15/02/2020",
+    "Người ký": "Lê Quân",
+    "Số, ký hiệu": "40/2019/TT-BLĐTBXH",
+    "Trích yếu": "Quy định danh mục cơ sở vật chất, trang thiết bị đánh giá kỹ năng nghề quốc gia cho nghề Điện tử công nghiệp ở các bậc trình độ kỹ năng nghề 1, 2, 3"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/140863/noi-dung.html",
+      "sha256": "d3b82738a2d45f7c49b9ad26aa24717972cd5ba3aa6da924607b02b2c2c2a6b9",
+      "bytes": 5958,
+      "content_type": "text/html"
+    }
+  ]
+}

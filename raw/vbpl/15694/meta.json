@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15694",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15694",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "43759309448c8e24e3e9e28652b2aa973d10968834d450830bec06b38219c457",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/01/2005",
+    "Ngày hiệu lực": "13/03/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "746/2005/NQ-UBTVQH11",
+    "Trích yếu": "Về việc giải thích điểm c khoản 2 Điều 241 của Luật Thương mại"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15694/noi-dung.html",
+      "sha256": "43759309448c8e24e3e9e28652b2aa973d10968834d450830bec06b38219c457",
+      "bytes": 7047,
+      "content_type": "text/html"
+    }
+  ]
+}

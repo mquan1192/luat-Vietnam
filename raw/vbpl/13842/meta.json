@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "13842",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13842",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "39f865b15f51bb703b4b5b598e5078eeafa5b24f706c0eed72ccbc5f698f2db3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Quốc phòng, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/05/2007",
+    "Ngày hiệu lực": "12/06/2007",
+    "Người ký": "Bùi Hồng Lĩnh, Nguyễn Văn Được, Trần Văn Tuấn",
+    "Số, ký hiệu": "07/2007/TTLT/BLĐTBXH-BQP-BNV",
+    "Trích yếu": "Hướng dẫn xác nhận liệt sĩ, thương binh, người hưởng chính sách như thương binh, bệnh binh ở địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/13842/noi-dung.html",
+      "sha256": "39f865b15f51bb703b4b5b598e5078eeafa5b24f706c0eed72ccbc5f698f2db3",
+      "bytes": 9487,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "139367",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=139367",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fe092c26911b134d648c40a1e158c3553360b05c3b63467deebfe74ed52bc0ff",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/03/2018",
+    "Ngày hiệu lực": "25/04/2018",
+    "Người ký": "Thượng tướng Tô Lâm",
+    "Số, ký hiệu": "08/2018/TT-BCA",
+    "Trích yếu": "Quy định chi tiết một số điều của Nghị định số 83/2017/NĐ-CP ngày 18/7/2017 quy định về công tác cứu nạn, cứu hộ của lực lượng phòng cháy và chữa cháy"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/139367/noi-dung.html",
+      "sha256": "fe092c26911b134d648c40a1e158c3553360b05c3b63467deebfe74ed52bc0ff",
+      "bytes": 64343,
+      "content_type": "text/html"
+    }
+  ]
+}

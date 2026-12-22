@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "153609",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=153609",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "646c90acd426f9d2cb658e8ca1c8df3445807ce1e7fb089e61abaee391d1f6bf",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Pháp lệnh",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/08/2008",
+    "Ngày hiệu lực": "01/07/2009",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "05/2008/UBTVQH12",
+    "Trích yếu": "Thủ tục bắt giữ tàu biển"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/153609/noi-dung.html",
+      "sha256": "646c90acd426f9d2cb658e8ca1c8df3445807ce1e7fb089e61abaee391d1f6bf",
+      "bytes": 164131,
+      "content_type": "text/html"
+    }
+  ]
+}

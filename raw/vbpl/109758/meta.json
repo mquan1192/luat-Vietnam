@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "109758",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109758",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "71ef32c2c16832d4cc65d86fcaf6f610606f6f71c0c0feed6c60eca036d5fb2f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/12/2010",
+    "Người ký": "Vũ Văn Ninh",
+    "Số, ký hiệu": "05/CT-BTC",
+    "Trích yếu": "Về việc bình ổn giá trong dịp Tết Nguyên đán Tân Mão và quý I năm 2011"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109758/noi-dung.html",
+      "sha256": "71ef32c2c16832d4cc65d86fcaf6f610606f6f71c0c0feed6c60eca036d5fb2f",
+      "bytes": 30667,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "237a274c796e686ec453d61faf9ae34a899b1c355fd741bbc98df9c3fb58c540",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/07/1949",
+    "Ngày hiệu lực": "01/05/1949",
+    "Người ký": "Tạ Quang Bửu",
+    "Số, ký hiệu": "99/NĐ",
+    "Trích yếu": "Ấn định chế độ nhân viên Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6/noi-dung.html",
+      "sha256": "237a274c796e686ec453d61faf9ae34a899b1c355fd741bbc98df9c3fb58c540",
+      "bytes": 39651,
+      "content_type": "text/html"
+    }
+  ]
+}

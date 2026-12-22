@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "5681",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5681",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ce981f05a8dc45951cc823be5ccff246867c271a2afcc7394efb58d0f8129077",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/11/2000",
+    "Ngày hiệu lực": "05/09/2000",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "113/2000/TT-BTC",
+    "Trích yếu": "Hướng dẫn tạm thời về chế độ và mức chi hoạt động thí điểm chương trình và sách giáo khoa trung học cơ sở thuộc Dự án phát triển giáo dục trung học cơ sở"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/5681/noi-dung.html",
+      "sha256": "ce981f05a8dc45951cc823be5ccff246867c271a2afcc7394efb58d0f8129077",
+      "bytes": 14820,
+      "content_type": "text/html"
+    }
+  ]
+}

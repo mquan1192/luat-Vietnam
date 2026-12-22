@@ -1,0 +1,28 @@
+{
+  "source": "anle",
+  "id": "TAND057540",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND057540",
+  "fetched_at": "2026-12-22T01:11:52.608528201Z",
+  "page_sha256": "9f50f1c85c2cdc7ecf1b468f96cc8657bdbad5275b209e2e8de26166eb74980e",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Hình sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "17/10/2018",
+    "Ngày hiệu lực": "03/12/2018",
+    "Số, ký hiệu": "19/2018/AL",
+    "Trích yếu": "Về xác định giá trị tài sản bị chiếm đoạt trong tội “Tham ô tài sản”",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "19-2018-AL.docx",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND057540",
+      "path": "raw/anle/TAND057540/19-2018-AL.docx",
+      "sha256": "9f50f1c85c2cdc7ecf1b468f96cc8657bdbad5275b209e2e8de26166eb74980e",
+      "bytes": 16670,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    }
+  ]
+}

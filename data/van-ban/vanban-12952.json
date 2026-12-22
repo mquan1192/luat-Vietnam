@@ -565,5 +565,12 @@
       "so_ky_hieu": "26/CP",
       "id": "vanban-3145"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2006-09-03",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "19991"
+  }
 }

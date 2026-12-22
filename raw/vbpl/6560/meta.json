@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6560",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6560",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d13ca29f8eb5920ed5ac98d13e52bd78a9a5591a53eed7402d03c4704d732a5f",
+  "attrs": {
+    "Cơ quan ban hành": "Tổng cục Ðịa chính, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/09/1999",
+    "Ngày hiệu lực": "06/10/1999",
+    "Người ký": "Nguyễn Thị Kim Ngân, Nguyễn Đình Bồng",
+    "Số, ký hiệu": "1442/1999/TTLT/TCĐC-BTC",
+    "Trích yếu": "Hướng dẫn cấp giấy chứng nhận quyền sử dụng đất theo Chỉ thị số 18/1999/CT-TTg ngày 01/7/1999 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6560/noi-dung.html",
+      "sha256": "d13ca29f8eb5920ed5ac98d13e52bd78a9a5591a53eed7402d03c4704d732a5f",
+      "bytes": 11930,
+      "content_type": "text/html"
+    }
+  ]
+}

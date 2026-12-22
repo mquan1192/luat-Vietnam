@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "109907",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109907",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "89077d66716efe37f31f8b6d52be005eaeb40e39581744a9e553f7ab8596ac6e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/08/2009",
+    "Người ký": "Vũ Văn Ninh",
+    "Số, ký hiệu": "02/CT-BTC",
+    "Trích yếu": "Về việc đẩy nhanh tiến độ thực hiện cải cách hành chính, hiện đại hóa ngành hải quan giai đoạn 2009-2010"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109907/noi-dung.html",
+      "sha256": "89077d66716efe37f31f8b6d52be005eaeb40e39581744a9e553f7ab8596ac6e",
+      "bytes": 20473,
+      "content_type": "text/html"
+    }
+  ]
+}

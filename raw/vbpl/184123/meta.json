@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "184123",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=184123",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d4773d959a96813a7416503d68b3037964d94c2e50b177fc6ca3dc4ed68f86ad",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/09/2025",
+    "Ngày hiệu lực": "13/10/2025",
+    "Người ký": "Phạm Ngọc Thưởng",
+    "Số, ký hiệu": "22/2025/TT-BGDĐT",
+    "Trích yếu": "quy định Chương trình giáo dục nâng cao dành cho môn chuyên trong trường trung học phổ thông chuyên"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/184123/noi-dung.html",
+      "sha256": "d4773d959a96813a7416503d68b3037964d94c2e50b177fc6ca3dc4ed68f86ad",
+      "bytes": 4225,
+      "content_type": "text/html"
+    }
+  ]
+}

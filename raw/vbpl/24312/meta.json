@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24312",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24312",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "48b02492552276e69a25219d6f87e777679314a3b86b8c716bfc7a5da6890343",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/05/2008",
+    "Ngày hiệu lực": "15/06/2008",
+    "Người ký": "Nguyễn Việt Thắng",
+    "Số, ký hiệu": "62/2008/TT-BNN",
+    "Trích yếu": "Sửa đổi, bổ sung một số nội dung của Thông tư số 02/2006/TT-BTS ngày 20 tháng 3 năm 2006 của Bộ Thủy sản hướng dẫn thi hành Nghị định số 59/2005/NĐ - CP ngày 4 tháng 5 năm 2005 của Chính phủ về điều kiện sản xuất, kinh doanh một số ngành nghề thủy sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24312/noi-dung.html",
+      "sha256": "48b02492552276e69a25219d6f87e777679314a3b86b8c716bfc7a5da6890343",
+      "bytes": 13329,
+      "content_type": "text/html"
+    }
+  ]
+}

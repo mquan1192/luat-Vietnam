@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "148065",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=148065",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c53fceff22a8615f4891719936486dd694b96d6abeb8d79b581007ba017e4b10",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/12/2018",
+    "Ngày hiệu lực": "15/03/2019",
+    "Người ký": "Nguyễn Viết Tiến",
+    "Số, ký hiệu": "49/2018/TT-BYT",
+    "Trích yếu": "Hướng dẫn hoạt động xét nghiệm trong khám bệnh, chữa bệnh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/148065/noi-dung.html",
+      "sha256": "c53fceff22a8615f4891719936486dd694b96d6abeb8d79b581007ba017e4b10",
+      "bytes": 47323,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14919",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14919",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "62c3fec45c918f8494fe4303ac67a179230364a0d54da2a790d46edd7f6c8396",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/11/2006",
+    "Ngày hiệu lực": "15/12/2006",
+    "Người ký": "Lê Đức Thuý",
+    "Số, ký hiệu": "04/2006/CT-NHNN",
+    "Trích yếu": "Về việc tăng cường công tác bảo mật thông tin trong hệ thống Ngân hàng Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14919/noi-dung.html",
+      "sha256": "62c3fec45c918f8494fe4303ac67a179230364a0d54da2a790d46edd7f6c8396",
+      "bytes": 16737,
+      "content_type": "text/html"
+    }
+  ]
+}

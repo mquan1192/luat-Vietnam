@@ -1,0 +1,93 @@
+{
+  "id": "vbpl-7032",
+  "so_ky_hieu": "61/1999/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1999-07-27",
+  "ngay_hieu_luc": "1999-08-11",
+  "trich_yeu": "Về việc thành lập thị trấn huyện lỵ và xã thuộc các huyện Krông Nô, Đắk R'Lấp, Krông Năng và Krông Búk, tỉnh Đắk Lắk",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7032",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "295f7fa7523d60a6614ad177abd62cac26c26f9d09ab1ec063257feb2469bba9",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/7032/noi-dung.html",
+        "sha256": "295f7fa7523d60a6614ad177abd62cac26c26f9d09ab1ec063257feb2469bba9",
+        "bytes": 13201,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/61-1999-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ****** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 61/1999/NĐ-CP | Hà Nội, ngày 27 tháng 07 năm 1999 |",
+        "NGHỊ ĐỊNH",
+        "Về việc thành lập thị trấn huyện lỵ và xã thuộc các huyện",
+        "Krông Nô, Đắk R'Lấp, Krông Năng và Krông Búk, tỉnh Đắk Lắk",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch ủy ban nhân dân tỉnh Đắk Lắk và Bộ trưởng, Trưởng Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay điều chỉnh địa giới hành chính để thành lập thị trấn huyện lỵ của các huyện Krông Nô, Đắk R'Lấp, Krông Năng và các xã Chứ KBô và Ea Ngai thuộc huyện Krông Búk, tỉnh Đắk Lắk như sau:",
+        "1. Thành lập thị trấn Đắk Mâm - thị trấn huyện lỵ huyện Krông Nô trên cơ sở toàn bộ diện tích và dân số của xã Đắk Mâm.",
+        "Thị trấn Đắk Mâm có 2.582 ha diện tích tự nhiên và 4.120 nhân khẩu.",
+        "Địa giới hành chính thị trấn Đắk Mâm : Đông giáp các xã Đắk Rồ, Nam Đà; Tây giáp xã Đắk Sôr; Nam giáp xã Đắk Rồ; Bắc giáp xã Nam Đà.",
+        "2. Thành lập thị trấn Kiến Đức - thị trấn huyện lỵ huyện Đắk R'Lấp trên cơ sở 1.560 ha diện tích tự nhiên và 4.574 nhân khẩu của xã Kiến Đức.",
+        "Thị trấn Kiến Đức có 1.560 ha diện tích tự nhiên và 4.574 nhân khẩu.",
+        "Địa giới hành chính thị trấn Kiến Đức : Đông; Tây; Nam giáp xã Kiến Thành (mới); Bắc giáp xã Quảng Tân.",
+        "Sau khi điều chỉnh địa giới hành chính, xã Kiến Đức có 4.370 ha diện tích tự nhiên và 3.721 nhân khẩu. Đổi tên xã Kiến Đức thành xã Kiến Thành.",
+        "3. Thành lập thị trấn Krông Năng - thị trấn huyện lỵ huyện Krông Năng trên cơ sở toàn bộ diện tích, dân số của xã Krông Năng.",
+        "Thị trấn Krông Năng có 2.483 ha diện tích tự nhiên và 9.098 nhân khẩu.",
+        "Địa giới hành chính thị trấn Krông Năng : Đông giáp xã Tam Giang; Tây giáp xã Ea Hồ; Nam giáp xã Phú Xuân; Bắc giáp xã Phú Lộc.",
+        "4. Thành lập xã Chứ KBô thuộc huyện Krông Búk trên cơ sở 6.295 ha diện tích tự nhiên và 7.957 nhân khẩu của xã Pơng Drang.",
+        "Địa giới hành chính xã Chứ KBô : Đông giáp huyện Krông Năng; Tây giáp xã Cư Pơng; Nam giáp các xã Pơng Drang và Ea Ngai; Bắc giáp xã Cư Né.",
+        "5. Thành lập xã Ea Ngai thuộc huyện Krông Búk trên cơ sở 3.545 ha diện tích tự nhiên và 3.339 nhân khẩu của xã Pơng Drang.",
+        "Địa giới hành chính xã Ea Ngai : Đông giáp xã Pơng Drang; Tây giáp xã Cư Pơng và huyện Cư M'gar; Nam giáp xã Đoàn Kết và huyện Cư M'gar; Bắc giáp các xã Chứ KBô và Pơng Drang.",
+        "Sau khi điều chỉnh địa giới hành chính xã Pơng Drang có 6.160 ha diện tích tự nhiên và 21.961 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày kể từ ngày ký ban hành. Các quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch ủy ban nhân dân tỉnh Đắk Lắk, Bộ trưởng, Trưởng Ban Tổ chức - Cán bộ Chính phủ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "| Nơi nhận: - UBND tỉnh Đắk Lắk, - Ban Tổ chức Trung ương, - Ban Tổ chức - Cán bộ Chính phủ, - Các Bộ : Công an, Quốc phòng, - Các Tổng cục : Thống kê, Địa chính, - Cục Lưu trữ Nhà nước, - Công báo, - VPCP : BTCN, các PCN, các Vụ : ĐP2, TCCB, TH, - Lưu : NC (3b), Văn thư. | TM. CHÍNH PHỦ THỦ TƯỚNG (Đã ký) Phan Văn Khải |"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "7032"
+  }
+}

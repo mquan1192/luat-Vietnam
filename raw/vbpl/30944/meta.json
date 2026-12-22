@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "30944",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=30944",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "95a930a6093e97631ca1a30b847ee61c79b7f24b0b5900e99ae4bd6146175707",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/07/1958",
+    "Ngày hiệu lực": "31/07/1958",
+    "Người ký": "Phạm Văn Đồng",
+    "Số, ký hiệu": "355-TTg",
+    "Trích yếu": "Quy định việc quản lý các loại kim khí quý, đá quý, ngọc trai"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/30944/noi-dung.html",
+      "sha256": "95a930a6093e97631ca1a30b847ee61c79b7f24b0b5900e99ae4bd6146175707",
+      "bytes": 13236,
+      "content_type": "text/html"
+    }
+  ]
+}

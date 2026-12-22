@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "110753",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110753",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4029f1da5e56796d82d206c917ebd3065a62b35645266348232cfdc423609f85",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/03/2006",
+    "Người ký": "Nguyễn Văn Rinh, Trần Văn Tá",
+    "Số, ký hiệu": "44/2006/TTLT-BQP-BTC",
+    "Trích yếu": "hướng dẫn thực hiện Quyết định số 215/2005/QĐ-TTg ngày 31 tháng 8 năm 2005 của Thủ tướng Chính phủ Quy định chế độ bồi dưỡng đối với lực lượng phòng, chống tội phạm ma tuý thuộc Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110753/noi-dung.html",
+      "sha256": "4029f1da5e56796d82d206c917ebd3065a62b35645266348232cfdc423609f85",
+      "bytes": 8322,
+      "content_type": "text/html"
+    }
+  ]
+}

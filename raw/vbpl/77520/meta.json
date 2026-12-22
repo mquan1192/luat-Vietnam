@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77520",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77520",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "56c69521b20e645a06d9da27af2713c53f99b53070946ecc347783327f925d4b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/09/1970",
+    "Ngày hiệu lực": "22/09/1970",
+    "Người ký": "Nguyễn Thanh Sơn",
+    "Số, ký hiệu": "285-TC/VP",
+    "Trích yếu": "Quy định chế độ, tiêu chuẩn, chỉ tiêu về hội nghị và tiếp khách"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77520/noi-dung.html",
+      "sha256": "56c69521b20e645a06d9da27af2713c53f99b53070946ecc347783327f925d4b",
+      "bytes": 29956,
+      "content_type": "text/html"
+    }
+  ]
+}

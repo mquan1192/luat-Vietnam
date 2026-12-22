@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "138940",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=138940",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9eb40f25a019d90ce4ce076630d54d6c3b36bf2a32273c6c4fd1434f5fbcf87c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/08/2016",
+    "Ngày hiệu lực": "18/10/2016",
+    "Người ký": "Nguyễn Thị Phương Hoa",
+    "Số, ký hiệu": "23/2016/TT-BTNMT",
+    "Trích yếu": "Ban hành Danh mục địa danh dân cư, sơn văn, thủy văn, kinh tế - xã hội phục vụ công tác thành lập bản đồ tỉnh Đồng Nai"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/138940/noi-dung.html",
+      "sha256": "9eb40f25a019d90ce4ce076630d54d6c3b36bf2a32273c6c4fd1434f5fbcf87c",
+      "bytes": 4549,
+      "content_type": "text/html"
+    }
+  ]
+}

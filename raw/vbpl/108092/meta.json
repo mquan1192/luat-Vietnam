@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108092",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108092",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "58758acaa3027b4184065d3ab4e909954a49018d5faa8f983c9f7351e1faca78",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/05/1993",
+    "Ngày hiệu lực": "06/05/1993",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "36-TC/CN",
+    "Trích yếu": "hướng dẫn những vấn đề tài chính trong việc thực hiện thí điểm cổ phần hoá các doanh nghiệp Nhà nước theo Quyết định số 202/CT ngày 8/6/1992 và Chỉ thị số 84/TTg ngày 4/3/1993 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108092/noi-dung.html",
+      "sha256": "58758acaa3027b4184065d3ab4e909954a49018d5faa8f983c9f7351e1faca78",
+      "bytes": 45216,
+      "content_type": "text/html"
+    }
+  ]
+}

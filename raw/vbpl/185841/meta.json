@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "185841",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=185841",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b2ed6f7512b340acd1ebfb386d6a31b31517ddda2365a7e84e078c065d2bfc6e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/11/2025",
+    "Ngày hiệu lực": "05/01/2026",
+    "Người ký": "Cao Anh Tuấn",
+    "Số, ký hiệu": "110/2025/TT-BTС",
+    "Trích yếu": "Quy định mức thu, chế độ thu, nộp phí thẩm định cấp giấy phép kinh doanh karaoke, vũ trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/185841/noi-dung.html",
+      "sha256": "b2ed6f7512b340acd1ebfb386d6a31b31517ddda2365a7e84e078c065d2bfc6e",
+      "bytes": 20428,
+      "content_type": "text/html"
+    }
+  ]
+}

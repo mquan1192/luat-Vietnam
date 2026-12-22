@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11083",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11083",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8a86d60cc401879066060bfdf80280ee6c9c7acd625e18c8af167b4e386e123c",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/10/1992",
+    "Ngày hiệu lực": "29/10/1992",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "40-TTg",
+    "Trích yếu": "Quy định một số điểm trong quan hệ làm việc giữa các đồng chí phụ trách bộ máy hành chính các cấp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11083/noi-dung.html",
+      "sha256": "8a86d60cc401879066060bfdf80280ee6c9c7acd625e18c8af167b4e386e123c",
+      "bytes": 15276,
+      "content_type": "text/html"
+    }
+  ]
+}

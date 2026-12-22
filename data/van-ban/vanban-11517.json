@@ -301,11 +301,19 @@
     },
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "12/2000/NĐ-CP"
+      "so_ky_hieu": "12/2000/NĐ-CP",
+      "id": "vbpl-6333"
     },
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "52/1999/NĐ-CP"
+      "so_ky_hieu": "52/1999/NĐ-CP",
+      "id": "vbpl-7042"
     }
-  ]
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "21775"
+  }
 }

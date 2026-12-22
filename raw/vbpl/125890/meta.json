@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "125890",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=125890",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "be843e4d223cb31044d39ad65d2eff2f2ca688d757f1584240b2c3fe8532f6f6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường, Uỷ ban Trung ương Mặt trận Tổ quốc Việt Nam",
+    "Loại văn bản": "Nghị quyết liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/10/2004",
+    "Ngày hiệu lực": "08/12/2004",
+    "Người ký": "Mai Ái Trực, Huỳnh Đảm",
+    "Số, ký hiệu": "01/2004/NQLT-MTTQ-BTNMT",
+    "Trích yếu": "Về việc phối hợp thực hiện chiến lược bảo vệ môi trường quốc gia"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/125890/noi-dung.html",
+      "sha256": "be843e4d223cb31044d39ad65d2eff2f2ca688d757f1584240b2c3fe8532f6f6",
+      "bytes": 22255,
+      "content_type": "text/html"
+    }
+  ]
+}

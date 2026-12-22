@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "181191",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=181191",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "dbda757e0262b8630c4e8213c1db3413554caa05f131a50eb67a81d34a5502eb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/07/2025",
+    "Ngày hiệu lực": "18/08/2025",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "34/2025/TT-BYT",
+    "Trích yếu": "sửa đổi Thông tư 06/2011/TT-BYT của Bộ trưởng Bộ Y tế quy định về quản lý mỹ phẩm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/181191/noi-dung.html",
+      "sha256": "dbda757e0262b8630c4e8213c1db3413554caa05f131a50eb67a81d34a5502eb",
+      "bytes": 48512,
+      "content_type": "text/html"
+    }
+  ]
+}

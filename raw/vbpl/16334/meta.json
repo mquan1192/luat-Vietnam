@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16334",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16334",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e9c4284098afc400f49685346fd693d6dfa3c672d5df2c3c92cc4ce2bdd75c65",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/03/2006",
+    "Ngày hiệu lực": "01/05/2006",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "25/2006/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện việc hỗ trợ doanh nghiệp nông, lâm nghiệp Nhà nước, Ban quản lý rừng đặc dụng, Ban quản lý rừng phòng hộ sử dụng lao động là người dân tộc thiểu số cư trú hợp pháp tại các tỉnh Tây Nguyên"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16334/noi-dung.html",
+      "sha256": "e9c4284098afc400f49685346fd693d6dfa3c672d5df2c3c92cc4ce2bdd75c65",
+      "bytes": 43329,
+      "content_type": "text/html"
+    }
+  ]
+}

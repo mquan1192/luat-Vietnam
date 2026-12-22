@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108056",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108056",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ef5e778dd5edb928682cabcb4d3ab0f300f06db982beec027a62b49a2071080a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Ban Tài chính - Quản trị Trung ương",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/09/1997",
+    "Người ký": "Nguyễn Sinh Hùng, Trần Lưu Vỵ",
+    "Số, ký hiệu": "04/1997/TTLB/BTCQTTU-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện cơ chế quản lý tài chính Đảng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108056/noi-dung.html",
+      "sha256": "ef5e778dd5edb928682cabcb4d3ab0f300f06db982beec027a62b49a2071080a",
+      "bytes": 27568,
+      "content_type": "text/html"
+    }
+  ]
+}

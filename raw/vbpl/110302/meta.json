@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110302",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110302",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "959bc21951214c4ab130f41e88408f98e166214cf8a46307b6da627b4e7da286",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/03/1996",
+    "Ngày hiệu lực": "11/03/1996",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "18TC/ÐTPT",
+    "Trích yếu": "bổ sung, sửa đổi hướng dẫn chế độ quản lý nguồn vốn vay của Quỹ Hợp tác kinh tế hải ngoại Nhật Bản (OECF) cho các dự án xây dựng cơ bản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110302/noi-dung.html",
+      "sha256": "959bc21951214c4ab130f41e88408f98e166214cf8a46307b6da627b4e7da286",
+      "bytes": 8404,
+      "content_type": "text/html"
+    }
+  ]
+}

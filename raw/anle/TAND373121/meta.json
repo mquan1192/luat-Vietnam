@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND373121",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND373121",
+  "fetched_at": "2026-12-22T01:09:52.085427739Z",
+  "page_sha256": "784cf62d12dc56a0bfaac5b1489d02d600c76db06459444915d481ee3f27b6a0",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Hình sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "24/12/2025",
+    "Ngày công bố": "25/12/2025",
+    "Ngày hiệu lực": "01/02/2026",
+    "Số, ký hiệu": "74/2025/AL",
+    "Trích yếu": "Về việc định tội danh “Trộm cắp tài sản” đối với hành vi chiếm đoạt tài sản của mình đang bị cơ quan có thẩm quyền tạm giữ",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "74-2025-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND373121",
+      "path": "raw/anle/TAND373121/74-2025-AL.pdf",
+      "sha256": "784cf62d12dc56a0bfaac5b1489d02d600c76db06459444915d481ee3f27b6a0",
+      "bytes": 520400,
+      "content_type": "application/pdf"
+    }
+  ]
+}

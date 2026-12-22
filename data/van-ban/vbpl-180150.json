@@ -1,0 +1,99 @@
+{
+  "id": "vbpl-180150",
+  "so_ky_hieu": "1744/NQ-UBTVQH15",
+  "loai": "Nghị quyết",
+  "co_quan": "Uỷ ban Thường vụ Quốc hội",
+  "ngay_ban_hanh": "2025-06-27",
+  "ngay_hieu_luc": "2025-07-01",
+  "trich_yeu": "Về Danh sách Ủy viên Hội đồng tuyển chọn, giám sát Thẩm phán quốc gia",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=180150",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "08a903f4506939c3728afe3bfde3538a241b82c6eb837ae3e458abbb63d4f1ff",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/180150/noi-dung.html",
+        "sha256": "08a903f4506939c3728afe3bfde3538a241b82c6eb837ae3e458abbb63d4f1ff",
+        "bytes": 10549,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/1744-nq-ubtvqh15-2025.md",
+  "so_dieu": 4,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| ỦY BAN THƯỜNG VỤ QUỐC HỘI Số: 1744/NQ-UBTVQH15 | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Hà Nội, ngày 27 tháng 6 năm 2025 |",
+        "NGHỊ QUYẾT",
+        "Về Danh sách Ủy viên Hội đồng tuyển chọn, giám sát Thẩm phán quốc gia",
+        "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 203/2025/QH15;",
+        "Căn cứ Luật Tổ chức Tòa án nhân dân số 34/2024/QH15 đã được sửa đổi, bổ sung một số điều theo Luật số 81/2025/QH15;",
+        "Xét đề nghị của Chánh án Tòa án nhân dân tối cao tại Tờ trình số 442/TTr-TANDTC ngày 03 tháng 6 năm 2025 và Báo cáo thẩm tra số 546/BC-UBPLTP15 ngày 23 tháng 6 năm 2025 của Ủy ban Pháp luật và Tư pháp của Quốc hội;",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Danh sách Ủy viên Hội đồng tuyển chọn, giám sát Thẩm phán quốc gia gồm có:",
+        "1. Chánh án Tòa án quân sự trung ương;",
+        "2. 01 thủ trưởng đơn vị thuộc Tòa án nhân dân tối cao là Thẩm phán Tòa án nhân dân, 01 Chánh tòa Tòa Phúc thẩm Tòa án nhân dân tối cao, 01 Chánh án Tòa án nhân dân cấp tỉnh do Chánh án Tòa án nhân dân tối cao chỉ định;",
+        "3. Ông Hoàng Công Thủy, Phó Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;",
+        "4. Ông Nguyễn Khánh Ngọc, Chủ tịch Hội Luật gia Việt Nam;",
+        "5. Ông Phạm Thanh Hà, Phó Chủ nhiệm Văn phòng",
+        "6. Bà Đặng Hoàng Oanh, Thứ trưởng Bộ Tư pháp;",
+        "7. Ông Võ Minh Lương, Thứ trưởng Bộ Quốc phòng;",
+        "8. Ông Trương Hải Long, Thứ trưởng Bộ Nội vụ;",
+        "9. Ông Bùi Văn Khắng, Thứ trưởng Bộ Tài chính."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Ủy viên Hội đồng tuyển chọn, giám sát Thẩm phán quốc gia hoạt động theo quy định của Luật Tổ chức Tòa án nhân dân và Quy chế hoạt động của Hội đồng tuyển chọn, giám sát Thẩm phán quốc gia."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Các ông, bà có tên tại Điều 1 và các cơ quan, tổ chức có liên quan chịu trách nhiệm thi hành Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "Nghị quyết này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "CHỦ TỊCH",
+        "(Đã ký)",
+        "Trần Thanh Mẫn"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "180150"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110295",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110295",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "00b29aadb1cf5f557f97d19fbd5499c62252ddd83ef0716b0c7f1787acab7e6c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công nghiệp, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/08/1999",
+    "Ngày hiệu lực": "10/09/1999",
+    "Người ký": "Ðặng Vũ Chư, Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "04/1999/TTLT/BCN-BTC",
+    "Trích yếu": "Thông tư hướng dẫn giao nhận và hoàn trả vốn lưới điện trung áp nông thôn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110295/noi-dung.html",
+      "sha256": "00b29aadb1cf5f557f97d19fbd5499c62252ddd83ef0716b0c7f1787acab7e6c",
+      "bytes": 29119,
+      "content_type": "text/html"
+    }
+  ]
+}

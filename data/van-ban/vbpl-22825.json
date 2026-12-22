@@ -1,0 +1,91 @@
+{
+  "id": "vbpl-22825",
+  "so_ky_hieu": "51/2001/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2001-08-16",
+  "ngay_hieu_luc": "2001-09-01",
+  "trich_yeu": "Về việc điều chỉnh địa giới hành chính huyện Hoành Bồ để mở rộng thành phố Hạ Long và thành lập phường thuộc thị xã Cẩm Phả, tỉnh Quảng Ninh.",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22825",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "c2addb204a11eb75c3c391c362075f155fa8849c30bf6c5cc74e36b686ca1957",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/22825/noi-dung.html",
+        "sha256": "c2addb204a11eb75c3c391c362075f155fa8849c30bf6c5cc74e36b686ca1957",
+        "bytes": 8491,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/51-2001-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 51/2001/NĐ-CP",
+        "Ngày 16 tháng 8 năm 2001",
+        "NGHỊ ĐỊNH CỦA CHÍNH PHỦ",
+        "Về việc điều chỉnh địa giới hành chính huyện Hoành Bồ để mở rộng thành phố",
+        "Hạ Long và thành lập phường thuộc thị xã Cẩm Phả, tỉnh Quảng Ninh",
+        "CHÍNH PHỦ",
+        "Xét đề nghị của Chủ tịch Uỷ ban nhân dân tỉnh Quảng Ninh và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ;",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay điều chỉnh địa giới hành chính huyện Hoành Bồ để mở rộng thành phố Hạ Long và thành lập phường thuộc thị xã Cẩm Phả, tỉnh Quảng Ninh như sau:",
+        "1. Điều chỉnh địa giới hành chính huyện Hoành Bồ: sáp nhập toàn bộ diện tích tự nhiên và dân số của 2 xã Việt Hưng và Đại Yên thuộc huyện Hoành Bồ vào thành phố Hạ Long.",
+        "Sau khi sáp nhập 2 xã nói trên, thành phố Hạ Long có 63.611 ha diện tích tự nhiên và 181.446 nhân khẩu, có 20 đơn vị hành chính trực thuộc gồm 16 phường: Bạch Đằng, Hồng Gai, Hà Khẩu, Giếng Đáy, Bãi Cháy, Trần Hưng Đạo, Yết Kiêu, Cao Xanh, Hà Khánh, Cao Thắng, Hà Lầm, Hà Trung, Hà Phong, Hà Tu, Hồng Hà, Hồng Hải và 4 xã: Hùng Thắng, Tuần Châu, Việt Hưng và Đại Yên.",
+        "Sau khi điều chỉnh địa giới hành chính, chuyển 2 xã Việt Hưng và Đại Yên về thành phố Hạ Long, huyện Hoành Bồ có: 82.353 ha diện tích tự nhiên và 38.317 nhân khẩu; có 13 đơn vị hành chính trực thuộc gồm 12 xã: Lê Lợi, Sơn Dương, Quảng La, Dân Chủ, Bằng Cả, Thống Nhất, Vũ Oai, Đồng Lâm, Đồng Sơn, Tân Dân, Hòa Bình, Kỳ Thượng và thị trấn Trới.",
+        "2. Thành lập phường Cẩm Bình và phường Quang Hanh thuộc thị xã Cẩm Phả trên cơ sở giữ nguyên trạng diện tích tự nhiên và dân số của 2 xã Cẩm Bình và Quang Hanh.",
+        "Phường Cẩm Bình có 106,57 ha diện tích tự nhiên và 7.441 nhân khẩu.",
+        "Địa giới hành chính phường Cẩm Bình: Đông giáp phường Cẩm Đông; Tây giáp phường Cẩm Thành; Nam giáp biển Đông; Bắc giáp phường Cẩm Tây.",
+        "Phường Quang Hanh có 5.615,1 ha diện tích tự nhiên và 12.197 nhân khẩu.",
+        "Địa giới hành chính phường Quang Hanh: Đông giáp phường Cẩm Thạch; Tây giáp thành phố Hạ Long; Nam giáp biển Đông; Bắc giáp xã Dương Huy."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày ký. Mọi quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Uỷ ban nhân dân tỉnh Quảng Ninh, Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "22825"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108859",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108859",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1378255f8d27b954540f7a95f8bb7ea126f00060f3ee3fb98859491facd8b355",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/04/1993",
+    "Ngày hiệu lực": "01/01/1993",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "30-TC/CÐTC",
+    "Trích yếu": "hướng dẫn chế độ bảo toàn và phát triển vốn đối với các ngân hàng thương mại quốc doanh, ngân hàng đầu tư và phát triển"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108859/noi-dung.html",
+      "sha256": "1378255f8d27b954540f7a95f8bb7ea126f00060f3ee3fb98859491facd8b355",
+      "bytes": 28684,
+      "content_type": "text/html"
+    }
+  ]
+}

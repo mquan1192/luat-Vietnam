@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "135319",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=135319",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b6440cc22f484b0f399a2571a4ce5bd3bef995baf1242158bfcdc7c22ef2d9b4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/06/2013",
+    "Ngày hiệu lực": "14/08/2013",
+    "Người ký": "Đại tướng Phùng Quang Thanh",
+    "Số, ký hiệu": "79/2013/TT-BQP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức và mối quan hệ công tác của tổ chức pháp chế, cán bộ pháp chế trong Quân đội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/135319/noi-dung.html",
+      "sha256": "b6440cc22f484b0f399a2571a4ce5bd3bef995baf1242158bfcdc7c22ef2d9b4",
+      "bytes": 84188,
+      "content_type": "text/html"
+    }
+  ]
+}

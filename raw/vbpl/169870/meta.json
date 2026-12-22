@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "169870",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=169870",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bb80a2191c24b2167faac9325655f5d0bf20d6200cf082f30c8880f00597cf9f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/09/2024",
+    "Ngày hiệu lực": "01/11/2024",
+    "Người ký": "Trần Tiến Dũng",
+    "Số, ký hiệu": "09/2024/TT-BTP",
+    "Trích yếu": "Quy định tiêu chuẩn, điều kiện xét thăng hạng chức danh nghề nghiệp viên chức trợ giúp viên pháp lý"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/169870/noi-dung.html",
+      "sha256": "bb80a2191c24b2167faac9325655f5d0bf20d6200cf082f30c8880f00597cf9f",
+      "bytes": 16553,
+      "content_type": "text/html"
+    }
+  ]
+}

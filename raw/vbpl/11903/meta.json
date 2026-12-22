@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11903",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11903",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "da0fbd15db30b9a0180ef7edbf6787425de35a553780a547de4afa47c4102ddf",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng, Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/06/2009",
+    "Ngày hiệu lực": "06/08/2009",
+    "Người ký": "Nguyễn Khắc Nghiên, Nguyễn Danh Thái",
+    "Số, ký hiệu": "32/2009/TTLT-BQP-BVHTTDL",
+    "Trích yếu": "Về tiêu chuẩn rèn luyện thể lực trong quân đội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11903/noi-dung.html",
+      "sha256": "da0fbd15db30b9a0180ef7edbf6787425de35a553780a547de4afa47c4102ddf",
+      "bytes": 13378,
+      "content_type": "text/html"
+    }
+  ]
+}

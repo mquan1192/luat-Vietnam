@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19499",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19499",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "735823f7fff493ab6b1f5fffe921845f1a67d9ac7773ad298a238680c32f706f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thuỷ sản",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/03/2004",
+    "Ngày hiệu lực": "19/04/2004",
+    "Người ký": "Tạ Quang Ngọc",
+    "Số, ký hiệu": "02/2004/TT-BTS",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định số 70/2003/NÐ-CP ngày17/6/2003 của Chính phủ Quy định về xử phạt vi phạm hành chính trong lĩnh vực thủy sản."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19499/noi-dung.html",
+      "sha256": "735823f7fff493ab6b1f5fffe921845f1a67d9ac7773ad298a238680c32f706f",
+      "bytes": 321448,
+      "content_type": "text/html"
+    }
+  ]
+}

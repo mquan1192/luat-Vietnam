@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7771",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7771",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6c64acfcb26e6b999cb845d945b395fd8978088c00f3d94818b04ac7acc64d22",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Uỷ ban Bảo vệ và Chăm sóc trẻ em Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/05/1998",
+    "Ngày hiệu lực": "19/05/1998",
+    "Người ký": "Đàm Hữu Đắc, Nguyễn Thụy Bảo",
+    "Số, ký hiệu": "07/1998/TTLT/BLĐTBXH-UBBVCSTEVN",
+    "Trích yếu": "Hướng dẫn thực hiện quyết định số 19/1998/QĐ-TTG ngày 24 tháng 01 năm 1998 của Thủ tướng Chính phủ về quản lý và thực hiện các mục tiêu, nhiệm vụ của các Chương trình quốc gia cũ."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7771/noi-dung.html",
+      "sha256": "6c64acfcb26e6b999cb845d945b395fd8978088c00f3d94818b04ac7acc64d22",
+      "bytes": 19463,
+      "content_type": "text/html"
+    }
+  ]
+}

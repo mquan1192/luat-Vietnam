@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14421",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14421",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0d00d81c48f2e5dbe2570d59abd7cd30b80b86d0cb0f3af66d3eab27fb9df1da",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/04/2007",
+    "Ngày hiệu lực": "18/04/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "04/NĐ-CP",
+    "Trích yếu": "Phê chuẩn số lượng, danh sách các đơn vị bầu cử bổ sung và số đại biểu được bầu bổ sung ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Quảng Ngãi nhiệm kỳ 2004 - 2009"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14421/noi-dung.html",
+      "sha256": "0d00d81c48f2e5dbe2570d59abd7cd30b80b86d0cb0f3af66d3eab27fb9df1da",
+      "bytes": 5947,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "vbpl-8450",
+  "so_ky_hieu": "487/TTg",
+  "loai": "Chỉ thị",
+  "co_quan": "Thủ tướng Chính phủ",
+  "ngay_ban_hanh": "1997-07-03",
+  "ngay_hieu_luc": "1997-07-18",
+  "trich_yeu": "Về tổ chức và hoạt động của Hội Cựu chiến binh trong cơ quan hành chính, sự nghiệp, doanh nghiệp Nhà nước",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8450",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "2aade958fa4e75a1681d6bcf4a98f165015500a1ca4f76c09b072a7eb6f2bc9d",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/8450/noi-dung.html",
+        "sha256": "2aade958fa4e75a1681d6bcf4a98f165015500a1ca4f76c09b072a7eb6f2bc9d",
+        "bytes": 6623,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/chi-thi/487-ttg-1997.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| THỦ TƯỚNG CHÍNH PHỦ ------------------- | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ---------------------------------- |",
+        "| Số: 487-TTg | Hà Nội, ngày 03 tháng 7 năm 1997 |",
+        "CHỈ THỊ",
+        "Về tổ chức và hoạt động của Hội Cựu chiến binh trong cơ quan hành chính,",
+        "sự nghiệp, doanh nghiệp Nhà nước",
+        "Từ ngày thành lập đến nay, Hội Cựu chiến binh Việt Nam đã hoạt động đúng hướng, có hiệu quả, được xã hội thừa nhận. Là chỗ dựa tin cậy của Đảng và của chính quyền, Hội đã tự khẳng định được mình là một đoàn thể chính trị - xã hội, đại biểu ý chí và nguyện vọng của cựu chiến binh, có uy tín trong nhân dân.",
+        "Để tập hợp, đoàn kết, giáo dục cựu chiến binh tiếp tục giữ vững và phát huy bản chất, truyền thống tốt đẹp của \"Bộ đội Cụ Hồ\", tham gia thực hiện tốt các nhiêm vụ chính trị, góp phần giáo dục truyền thống cách mạng cho thế hệ trẻ và chăm lo bảo vệ quyền lợi chính đáng cho hội viên Cựu chiến binh, Thủ tướng Chính phủ chỉ thị:",
+        "1. Thủ trưởng các cơ quan hành chính, sự nghiệp, doanh nghiệp nhà nước có trách nhiệm chỉ đạo và tạo điều kiện thuận lợi cho việc thành lập tổ chức Hội Cựu chiến binh ở cơ quan, đơn vị mình và quan tâm, hỗ trợ các điều kiện cần thiết cho hoạt động của tổ chức Hội như đối với các đoàn thể chính trị - xã hội khác.",
+        "2. Ban Tổ chức - Cán bộ Chính phủ phối hợp với Trung ương Hội Cựu chiến binh Việt Nam hướng dẫn về quy mô tổ chức và nội dung hoạt động của tổ chức Hội Cựu chiến binh ở các cơ quan, đơn vị nói trên, bảo đảm tính thiết thực, tránh hình thức, chủ yếu là hoạt động kiêm nhiệm.",
+        "3. Bộ Tài chính hướng dẫn việc thực hiện các chế độ, chính sách cho cán bộ và kinh phí hoạt động của Hội trong các cơ quan nói trên theo quy định hiện hành.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan trực thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân các cấp tổ chức triển khai thực hiện chỉ thị này. Ban Tổ chức - Cán bộ Chính phủ theo dõi, tổng hợp tình hình thực hiện chỉ thị này để phản ánh với Thủ tướng trong báo cáo định kỳ của Ban./.",
+        "KT. THỦ TƯỚNG",
+        "PHÓ THỦ TƯỚNG",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "8450"
+  }
+}

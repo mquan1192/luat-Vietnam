@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "110557",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110557",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4afb02262a4d9d5597b6e09cb940502589a7c730139057a6fd478ff79e7078a0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/09/2004",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "06/2004/CT-BTC",
+    "Trích yếu": "Về việc tiếp tục đổi mới, đẩy mạnh hơn nữa phong trào thi đua yêu nước, phấn đấu hoàn thành nhiệm vụ tài chính - ngân sách nhà nước hai năm 2004 - 2005 và 5 năm 2001 - 2005"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110557/noi-dung.html",
+      "sha256": "4afb02262a4d9d5597b6e09cb940502589a7c730139057a6fd478ff79e7078a0",
+      "bytes": 19293,
+      "content_type": "text/html"
+    }
+  ]
+}

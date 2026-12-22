@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10468",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10468",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8a6319c959f2d303d6b149ffc9d60c2123f8020fc50b54605aa86c5c67039e20",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/01/1993",
+    "Ngày hiệu lực": "29/01/1993",
+    "Người ký": "Ngô Xuân Lộc",
+    "Số, ký hiệu": "04/BXD-VLXD",
+    "Trích yếu": "Hướng dẫn thực hiện công tác quản lý khai thác và sử dụng khoáng sản làm vật liệu xây dựng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10468/noi-dung.html",
+      "sha256": "8a6319c959f2d303d6b149ffc9d60c2123f8020fc50b54605aa86c5c67039e20",
+      "bytes": 20984,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2347",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2347",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4807ab6e6a51ce53c94ef0155ae65f4796ce957651c15ea4c47f35ab865711b3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ, Bộ Ngoại giao, Bộ Tư pháp, Viện trưởng Viện kiểm sát nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/09/1988",
+    "Ngày hiệu lực": "23/09/1988",
+    "Người ký": "Cao Đăng Chiếm, Trần Quang Cơ, Trần Đông, Nguyễn Quốc Hồng",
+    "Số, ký hiệu": "01/TTLN",
+    "Trích yếu": "Hướng dẫn việc điều tra, xử lý các vụ vi phạm luật lệ giao thông đường bộ do người, phương tiện giao thông nước ngoài gây ra"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2347/noi-dung.html",
+      "sha256": "4807ab6e6a51ce53c94ef0155ae65f4796ce957651c15ea4c47f35ab865711b3",
+      "bytes": 31985,
+      "content_type": "text/html"
+    }
+  ]
+}

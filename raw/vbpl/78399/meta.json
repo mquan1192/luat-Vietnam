@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78399",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78399",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7ff6d03a1b558b4f3beb21533fb6f74f1fef475ae4b9bb87002cb14bb81b1414",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Thuỷ lợi",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/07/1980",
+    "Ngày hiệu lực": "10/07/1980",
+    "Người ký": "Đang cập nhật",
+    "Số, ký hiệu": "8-TT/LB",
+    "Trích yếu": "Hướng dẫn việc thu thuỷ lợi phí bằng hiện vật"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78399/noi-dung.html",
+      "sha256": "7ff6d03a1b558b4f3beb21533fb6f74f1fef475ae4b9bb87002cb14bb81b1414",
+      "bytes": 14073,
+      "content_type": "text/html"
+    }
+  ]
+}

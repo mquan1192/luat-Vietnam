@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "156981",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=156981",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e2b9bbd9e4608471b74ff0fbe31307a568b7e3ecf19a2e6dd2e9b8a9a3956ba0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/11/2022",
+    "Ngày hiệu lực": "22/12/2022",
+    "Người ký": "Tạ Anh Tuấn",
+    "Số, ký hiệu": "66/2022/TT-BTC",
+    "Trích yếu": "Bãi bỏ Thông tư số 142/2011/TT-BTC ngày 20 tháng 10 năm 2011 của Bộ Tài chính Hướng dẫn quản lý tài chính đối với nguồn vốn vay Quỹ Kuwait và Quỹ Saudi"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/156981/noi-dung.html",
+      "sha256": "e2b9bbd9e4608471b74ff0fbe31307a568b7e3ecf19a2e6dd2e9b8a9a3956ba0",
+      "bytes": 5721,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "179773",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=179773",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e3dc08747a6d2b8a1a504013d76fb7d5d3dba2b8e5c97247c220e62452ba0dbd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/07/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Đại tướng Nguyễn Tân Cương",
+    "Số, ký hiệu": "64/2025/TT-BQP",
+    "Trích yếu": "Quy định về chế độ báo cáo, thông báo việc hạn chế hoặc tạm dừng hoạt động ở vành đai biên giới, khu vực biên giới, qua lại biên giới tại cửa khẩu, lối mở biên giới đất liền"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/179773/noi-dung.html",
+      "sha256": "e3dc08747a6d2b8a1a504013d76fb7d5d3dba2b8e5c97247c220e62452ba0dbd",
+      "bytes": 25867,
+      "content_type": "text/html"
+    }
+  ]
+}

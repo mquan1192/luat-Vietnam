@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "109956",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109956",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7f063cfce6878b72ee86dc4c20038451c9cb2e7cbb34abf5d6eb3410f4538f51",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/11/1999",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "139/99/TT-BTC",
+    "Trích yếu": "Hướng dẫn quản lý , sử dụng tiền , hàng cứu trợ khắc phục hậu quả lũ lụt và một số biện pháp nhằm tiếp tục hỗ trợ công tác khắc phục hậu quả bão lũ ở các tỉnh miền Trung"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109956/noi-dung.html",
+      "sha256": "7f063cfce6878b72ee86dc4c20038451c9cb2e7cbb34abf5d6eb3410f4538f51",
+      "bytes": 23652,
+      "content_type": "text/html"
+    }
+  ]
+}

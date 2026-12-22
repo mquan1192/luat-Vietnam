@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "107466",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107466",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "29cc0ae441dc7bb5bf466a763a8e4c0c30ecfbbd6f4cf7dfb093ce68d2820328",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/12/1989",
+    "Người ký": "Trịnh Hồng Dương",
+    "Số, ký hiệu": "05-89/TTLN",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện quy định của Pháp lệnh thi hành án dân sự về Hội đồng định giá"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107466/noi-dung.html",
+      "sha256": "29cc0ae441dc7bb5bf466a763a8e4c0c30ecfbbd6f4cf7dfb093ce68d2820328",
+      "bytes": 8902,
+      "content_type": "text/html"
+    }
+  ]
+}

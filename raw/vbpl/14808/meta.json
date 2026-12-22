@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14808",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14808",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "faacc83d59b1feb7fe2b9b61576c61be1a49f003103d3c2db4e405551086e3c0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/10/2006",
+    "Ngày hiệu lực": "18/11/2006",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "98/2006/TT-BTC",
+    "Trích yếu": "Hướng dẫn việc bồi thường thiệt hại và xử lý kỷ luật đối với cán bộ, công chức, viên chức vi phạm quy định của pháp luật về thực hành tiết kiệm, chống lãng phí"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14808/noi-dung.html",
+      "sha256": "faacc83d59b1feb7fe2b9b61576c61be1a49f003103d3c2db4e405551086e3c0",
+      "bytes": 20396,
+      "content_type": "text/html"
+    }
+  ]
+}

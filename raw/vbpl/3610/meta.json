@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "3610",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3610",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "afcc80ef4b68f9ab44050819aaf33a4db2c6b6a1fe1fcbcf88d4f60812503d36",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/11/1983",
+    "Ngày hiệu lực": "29/11/1983",
+    "Người ký": "Nguyễn Duy Cương",
+    "Số, ký hiệu": "30/BYT-TT",
+    "Trích yếu": "Về khuyến khích con cháu lương y giỏi theo học nghề y học cổ truyền dân tộc và bố trí công tác sau khi tốt nghiệp để phục vụ công tác thừa kế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/3610/noi-dung.html",
+      "sha256": "afcc80ef4b68f9ab44050819aaf33a4db2c6b6a1fe1fcbcf88d4f60812503d36",
+      "bytes": 5950,
+      "content_type": "text/html"
+    }
+  ]
+}

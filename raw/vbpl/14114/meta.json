@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14114",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14114",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e498c1d82f7d79a979ec879a31ad14108b11b633404a2f5c4b314bb89b2d9fee",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/05/2007",
+    "Ngày hiệu lực": "08/07/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "88/2007/NĐ-CP",
+    "Trích yếu": "Về thoát nước đô thị và khu công nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14114/noi-dung.html",
+      "sha256": "e498c1d82f7d79a979ec879a31ad14108b11b633404a2f5c4b314bb89b2d9fee",
+      "bytes": 80577,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "132654",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=132654",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "013dc5ae0a04126e1fea3b0721212bb2e219d09a953d74a9c2a459a43caf9acc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/12/2018",
+    "Ngày hiệu lực": "21/01/2019",
+    "Người ký": "Nguyễn Chí Dũng",
+    "Số, ký hiệu": "Thông tư số 04/2018/TT-BKHĐT",
+    "Trích yếu": "Về cơ chế, chính sách khuyến khích doanh nghiệp đầu tư vào nông nghiệp, nông thôn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/132654/noi-dung.html",
+      "sha256": "013dc5ae0a04126e1fea3b0721212bb2e219d09a953d74a9c2a459a43caf9acc",
+      "bytes": 37621,
+      "content_type": "text/html"
+    }
+  ]
+}

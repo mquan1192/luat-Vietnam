@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23886",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23886",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2fd265f356495bd7b7ea4f382acaa728de8c8b2cbf22be70744e799adaa5b2e9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/07/2007",
+    "Ngày hiệu lực": "26/08/2007",
+    "Người ký": "Nguyễn Thị Hằng",
+    "Số, ký hiệu": "09/2007/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn một số điều của Nghị định số 67/2007/NĐ-CP ngày 13 tháng 4 năm 2007 của Chính phủ về chính sách trợ giúp các đối tượng bảo trợ xã hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23886/noi-dung.html",
+      "sha256": "2fd265f356495bd7b7ea4f382acaa728de8c8b2cbf22be70744e799adaa5b2e9",
+      "bytes": 52790,
+      "content_type": "text/html"
+    }
+  ]
+}

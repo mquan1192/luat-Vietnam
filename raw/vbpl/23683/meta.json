@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23683",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23683",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d0ccd2dc1307ecdf28f17627a9e41f3f6a5b49878a936f07323358a6c44c62dc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/10/2009",
+    "Ngày hiệu lực": "11/12/2009",
+    "Người ký": "Nguyễn Vinh Hiển",
+    "Số, ký hiệu": "31/2009/TT-BGDĐT",
+    "Trích yếu": "Ban hành Quy định về công tác phòng, chống tệ nạn ma tuý tại các cơ sở giáo dục thuộc hệ thống giáo dục quốc dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23683/noi-dung.html",
+      "sha256": "d0ccd2dc1307ecdf28f17627a9e41f3f6a5b49878a936f07323358a6c44c62dc",
+      "bytes": 5569,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "vbpl-8301",
+  "so_ky_hieu": "100/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1997-09-23",
+  "ngay_hieu_luc": "1997-10-08",
+  "trich_yeu": "Về việc thành lập các xã Thạnh Lợi, Hoà Bình thuộc các huyện Tháp Mười và Tam Nông tỉnh Đồng Tháp",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8301",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "8356a4f1380f5fee7b9a21438749b8f497728d04bde5e84580662e5452fadfdd",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/8301/noi-dung.html",
+        "sha256": "8356a4f1380f5fee7b9a21438749b8f497728d04bde5e84580662e5452fadfdd",
+        "bytes": 7547,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/100-cp-1997.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 100-CP",
+        "Hà Nội, ngày 23 tháng 9 năm 1997",
+        "NGHỊ ĐỊNH",
+        "Về việc thành lập các xã Thạnh Lợi, Hoà Bình, thuộc các huyện Tháp Mười và Tam Nông, tỉnh Đồng Tháp",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Uỷ ban nhân dân tỉnh Đồng Tháp và Bộ trưởng, Trưởng Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay thành lập xã Thạnh Lợi, xã Hoà Bình thuộc các huyện Tháp Mười, Tam Nông tỉnh Đồng Tháp.",
+        "1. Thành lập xã Hoà Bình thuộc huyện Tam Nông trên cơ sở 2.197,4 ha diện tích tự nhiên và 2.598 nhân khẩu của xã Tân Công Sính; 694,8 ha diện tích tự nhiên và 31 nhân dân của xã Phú Cường.",
+        "Xã Hoà Bình có 2.892,2 ha diện tích tự nhiên và 2.629 nhân khẩu.",
+        "Địa giới hành chính xã Hoà Bình: Đông giáp tỉnh Long An; Tây giáp xã Tân Công Sính; Nam giáp huyện Tháp Mười và xã Phú Cường; Bắc giáp huyện Tân Hồng và tỉnh Long An.",
+        "Sau khi điều chỉnh địa giới hành chính:",
+        "Xã Tân Công Sính còn lại 7.331,69 ha diện tích tự nhiên và 3.475 nhân khẩu.",
+        "Xã Phú Cường còn lại 5.506,17 ha diện tích tự nhiên và 6.215 nhân khẩu.",
+        "2. Thành lập xã Thạnh Lợi thuộc huyện Tháp Mười trên cơ sở 4.268 ha diện tích tự nhiên và 3.310 nhân khẩu của xã Hưng Thạnh.",
+        "Địa giới hành chính xã Thạnh Lợi: Đông giáp tỉnh Long An; Tây giáp xã Hưng Thạnh; Nam giáp xã Hưng Thạnh và xã Trường Xuân; Bắc giáp huyện Tam Nông và tỉnh Long An.",
+        "Sau khi điều chỉnh địa giới hành chính xã Hưng Thạnh còn lại 5.060,25 ha diện tích tự nhiên và 4.443 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực sau 15 ngày kể từ ngày ký. Mọi quy định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Uỷ ban nhân dân tỉnh Đồng Tháp và Bộ trưởng, Trưởng Ban Tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Võ Văn Kiệt"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "8301"
+  }
+}

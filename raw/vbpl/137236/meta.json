@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "137236",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=137236",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bc563909dd945847a86b92571ff3d58cb7e3d36e52fb7300701757dbcd7af965",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/03/2019",
+    "Ngày hiệu lực": "01/06/2019",
+    "Người ký": "Nguyễn Trường Sơn",
+    "Số, ký hiệu": "06/2019/TT-BYT",
+    "Trích yếu": "quy định cơ quan, tổ chức thực hiện, nội dung, thời gian đào tạo để cấp chứng chỉ đào tạo nghiệp vụ giám định pháp y, pháp y tâm thần"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/137236/noi-dung.html",
+      "sha256": "bc563909dd945847a86b92571ff3d58cb7e3d36e52fb7300701757dbcd7af965",
+      "bytes": 17727,
+      "content_type": "text/html"
+    }
+  ]
+}

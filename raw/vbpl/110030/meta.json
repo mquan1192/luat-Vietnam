@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110030",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110030",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f167e56500746cf680414de8216a05c2477734bfe9aa48fa1c6e01cb5c95079f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Uỷ ban Thể dục thể thao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/03/2003",
+    "Ngày hiệu lực": "01/01/2003",
+    "Người ký": "Lê Quốc Dũng, Nguyễn Công Nghiệp",
+    "Số, ký hiệu": "23/2003/TTLT-BTC-UBTDTT",
+    "Trích yếu": "Thông tư hướng dẫn công tác quản lý tài chính đối với Ðại hội thể thao Ðông Nam á lần thứ 22 (SEA Games 22)"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110030/noi-dung.html",
+      "sha256": "f167e56500746cf680414de8216a05c2477734bfe9aa48fa1c6e01cb5c95079f",
+      "bytes": 40281,
+      "content_type": "text/html"
+    }
+  ]
+}

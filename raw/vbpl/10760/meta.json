@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10760",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10760",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e1e826c5cbd685e67ad9d12762937425252705dbd0612c5561b97f3768b0ff45",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/03/1993",
+    "Ngày hiệu lực": "02/03/1993",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "12-CP",
+    "Trích yếu": "Ban hành bản Quy định về sắp xếp lại tổ chức và đổi mới cơ chế quản lý các doanh nghiệp nông nghiệp Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10760/noi-dung.html",
+      "sha256": "e1e826c5cbd685e67ad9d12762937425252705dbd0612c5561b97f3768b0ff45",
+      "bytes": 18360,
+      "content_type": "text/html"
+    }
+  ]
+}

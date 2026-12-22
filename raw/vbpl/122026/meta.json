@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "122026",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=122026",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "232d15e0d96a4892c11b3f85428af88f738dd841a9b837b175a5cbf3f8dc6fdb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "01/12/2016",
+    "Người ký": "Lê Quốc Doanh",
+    "Số, ký hiệu": "22/2016/TTLT-BNNPTNT-",
+    "Trích yếu": "Quy định loại cây lâu năm được chứng nhận quyền sở hữu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/122026/noi-dung.html",
+      "sha256": "232d15e0d96a4892c11b3f85428af88f738dd841a9b837b175a5cbf3f8dc6fdb",
+      "bytes": 18333,
+      "content_type": "text/html"
+    }
+  ]
+}

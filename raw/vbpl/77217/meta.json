@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77217",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77217",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a84a0ca42e6a7cda7a0aac65c3871edbecba3f3c0cd3fc2d72e88a48061a9780",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/10/1964",
+    "Ngày hiệu lực": "01/01/1965",
+    "Người ký": "Trần Dương, Trịnh Văn Bính",
+    "Số, ký hiệu": "19-TT-LB",
+    "Trích yếu": "Quy định thủ tục cấp phát và kiểm soát chỉ tiêu quỹ tiền lương thuộc khu vực không sản xuất vật chất"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77217/noi-dung.html",
+      "sha256": "a84a0ca42e6a7cda7a0aac65c3871edbecba3f3c0cd3fc2d72e88a48061a9780",
+      "bytes": 22236,
+      "content_type": "text/html"
+    }
+  ]
+}

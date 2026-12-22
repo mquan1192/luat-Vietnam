@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6590",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6590",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fbbb0e6c5b8cc49b930a41fc7847b970a90f38fcfe178e6aadc90504a3b9b4e7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/08/1999",
+    "Ngày hiệu lực": "27/08/1999",
+    "Người ký": "Nguyễn Văn Đẳng",
+    "Số, ký hiệu": "122/1999/TT-BNN/PTLN",
+    "Trích yếu": "Hướng dẫn về xuất khẩu chi tiết sản phẩm gỗ mỹ nghệ và sản phẩm mộc tinh chế hoàn chỉnh bằng gỗ rừng tự nhiên trong nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6590/noi-dung.html",
+      "sha256": "fbbb0e6c5b8cc49b930a41fc7847b970a90f38fcfe178e6aadc90504a3b9b4e7",
+      "bytes": 11414,
+      "content_type": "text/html"
+    }
+  ]
+}

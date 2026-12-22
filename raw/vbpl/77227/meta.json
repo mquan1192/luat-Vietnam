@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77227",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77227",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8c2d70b1b2702324792a85f2d4597057a7a2f7ae6adf1babec951f45627a9452",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nội thương, Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/12/1964",
+    "Ngày hiệu lực": "10/12/1964",
+    "Người ký": "Trần Dương, Nguyễn Văn Ðào, Đào Thiện Thi",
+    "Số, ký hiệu": "27-LB",
+    "Trích yếu": "Giải thích và bổ sung Thông tư liên bộ số 21-LB-NH-NT-TC ngày 12-12-1962 về việc giải quyết một số vấn đề liên quan giữa công tác cho vay thương nghiệp của ngân hàng với nhiệm vụ nộp ngân sách nhà nước và bảo đảm vốn kinh doanh của các đơn vị mậu dịch quốc doanh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77227/noi-dung.html",
+      "sha256": "8c2d70b1b2702324792a85f2d4597057a7a2f7ae6adf1babec951f45627a9452",
+      "bytes": 89377,
+      "content_type": "text/html"
+    }
+  ]
+}

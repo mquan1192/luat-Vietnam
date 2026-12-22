@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108066",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108066",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6e6a77035524067824bc1db9f6e00a78c1389282350bf7d777261f78c34a1946",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Kế hoạch và Đầu tư, Bộ Xây dựng",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/11/1997",
+    "Người ký": "Trần Xuân Giá, Nguyễn Mạnh Kiểm, Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "07/1997/TTLT/BXD-BKH ĐT-BTC",
+    "Trích yếu": "về việc sửa đổi việc hướng dẫn uỷ quyền phê duyệt thiết kế kỹ thuật và tổng dự toán của Thông tư liên bộ số 04/TTLB hướng dẫn thực hiện điều lệ quản lý đầu tư và xây dựng ban hành kèm theo NĐ 42/CP ngày 16/7/1996"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108066/noi-dung.html",
+      "sha256": "6e6a77035524067824bc1db9f6e00a78c1389282350bf7d777261f78c34a1946",
+      "bytes": 8900,
+      "content_type": "text/html"
+    }
+  ]
+}

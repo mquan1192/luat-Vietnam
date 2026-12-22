@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75188",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75188",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f91de130a264362eaa58e49fa6f14aeb1e200ac726a969dc493d06e9dc848fde",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/03/1958",
+    "Ngày hiệu lực": "21/03/1958",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "28-TC/SM",
+    "Trích yếu": "Về việc quy định trách nhiệm quản lý đê cống ở đồng muối."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75188/noi-dung.html",
+      "sha256": "f91de130a264362eaa58e49fa6f14aeb1e200ac726a969dc493d06e9dc848fde",
+      "bytes": 11724,
+      "content_type": "text/html"
+    }
+  ]
+}

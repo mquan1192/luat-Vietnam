@@ -215,5 +215,10 @@
     "Tài nguyên, môi trường, nông nghiệp",
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "79936"
+  }
 }

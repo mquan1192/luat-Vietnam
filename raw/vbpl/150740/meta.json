@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "150740",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=150740",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7d8f4432ec20f59e297127bd345a2fab987948402f113c13098d035c9387600e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/11/2020",
+    "Ngày hiệu lực": "25/12/2020",
+    "Người ký": "Nguyễn Ngọc Thiện",
+    "Số, ký hiệu": "08/2020/TT-BVHTTDL",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật phần mỹ thuật trong xây dựng công trình tượng đài và phù điêu."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/150740/noi-dung.html",
+      "sha256": "7d8f4432ec20f59e297127bd345a2fab987948402f113c13098d035c9387600e",
+      "bytes": 472193,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10302",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10302",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e1cc58d079401ce689344d8ecd9937833d683da91f02536bf73f8682b43e1a49",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/07/1994",
+    "Ngày hiệu lực": "01/07/1994",
+    "Người ký": "Lê Ngọc Hoàn, Phạm Văn Trọng",
+    "Số, ký hiệu": "59-TT/LB",
+    "Trích yếu": "Hướng dẫn quy định chế độ thu, quản lý và sử dụng tiền thu phí sử dụng đường Thăng Long - Nội Bài"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10302/noi-dung.html",
+      "sha256": "e1cc58d079401ce689344d8ecd9937833d683da91f02536bf73f8682b43e1a49",
+      "bytes": 17467,
+      "content_type": "text/html"
+    }
+  ]
+}

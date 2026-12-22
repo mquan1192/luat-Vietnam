@@ -1,0 +1,82 @@
+{
+  "id": "vbpl-10293",
+  "so_ky_hieu": "83-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1994-08-06",
+  "ngay_hieu_luc": "1994-08-06",
+  "trich_yeu": "Về việc chia huyện Sơn Hà thành huyện Sơn Tây và huyện Sơn Hà thuộc tỉnh Quảng Ngãi",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10293",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "8024ad03739ac0e8b54d323db13fe90803b785783ca0f3b8a8bc95c962b71ca2",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/10293/noi-dung.html",
+        "sha256": "8024ad03739ac0e8b54d323db13fe90803b785783ca0f3b8a8bc95c962b71ca2",
+        "bytes": 6653,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/83-cp-1994.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 83-CP",
+        "Hà Nội, ngày 06 tháng 8 năm 1994",
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 83-CP NGÀY 6-8-1994 VỀ VIỆC CHIA HUYỆN SƠN HÀ THÀNH",
+        "HUYỆN SƠN TÂY VÀ HUYỆN SƠN HÀ THUỘC TỈNH QUẢNG NGÃI",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Theo đề nghị của Chủ tịch Uỷ ban nhân dân tỉnh Quảng Ngãi và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ;",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Chia huyện Sơn Hà thuộc tỉnh Quảng Ngãi thành huyện Sơn Tây và huyện Sơn Hà.",
+      "noi_dung": [
+        "- Huyện Sơn Tây có diện tích tự nhiên 41.893 hécta; nhân khẩu 13.315. Gồm 4 xã là xã Sơn Tinh, xã Sơn Dung, xã Sơn Mùa, xã Sơn Tân.",
+        "Địa giới huyện Sơn Tây: phía Đông giáp huyện Sơn Hà; phía Tây giáp huyện KonPlông, tỉnh Kon Tum và huyện Trà My, tỉnh Quảng Nam - Đà Nẵng; phía Nam giáp huyện KonPlông, tỉnh Kon Tum; phía Bắc giáp huyện Trà Bông.",
+        "- Huyện Sơn Hà có diện tích tự nhiên 73.910 hécta; nhân khẩu 56.395. Gồm 12 xã là xã Sơn Hạ, xã Sơn Thành, xã Sơn Nham, xã Sơn Cao, xã Sơn Linh, xã Sơn Giang, xã Sơn Thuỷ, xã Sơn Kỳ, xã Sơn Ba, xã Sơn Bao, xã Sơn Thượng, xã Sơn Lăng.",
+        "Địa giới huyện Sơn Hà: phía Đông giáp huyện Tư Nghĩa, huyện Sơn Tịnh và huyện Minh Long; phía Tây giáp huyện Sơn Tây; phía Nam giáp huyện KonPlông, tỉnh Kon Tum và huyện Ba Tơ; phía Bắc giáp huyện Trà Bông."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực kể từ ngày ký, những quy định trong các văn bản trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Uỷ ban nhân dân tỉnh Quảng Ngãi và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này.",
+        "Đang cập nhật",
+        "(Đã ký)",
+        "Võ Văn Kiệt"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "10293"
+  }
+}

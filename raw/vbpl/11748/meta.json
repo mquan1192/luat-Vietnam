@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11748",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11748",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0a8f5a6305ab32b9554564c8b3a1e8b7723cd7ee9c66c29bd96ede0add489532",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/08/2009",
+    "Ngày hiệu lực": "01/10/2009",
+    "Người ký": "Trần Xuân Hà",
+    "Số, ký hiệu": "158/2009/TT-BTC",
+    "Trích yếu": "Về việc ban hành Biểu thuế nhập khẩu ưu đãi đặc biệt của Việt Nam để thực hiện Hiệp định Đối tác kinh tế Việt Nam - Nhật Bản giai đoạn 2009 - 2012"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11748/noi-dung.html",
+      "sha256": "0a8f5a6305ab32b9554564c8b3a1e8b7723cd7ee9c66c29bd96ede0add489532",
+      "bytes": 10147,
+      "content_type": "text/html"
+    }
+  ]
+}

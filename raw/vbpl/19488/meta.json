@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19488",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19488",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8b3e9c4e0f56129d4529a893c4f0cff37527ee08f39188c5df32719670d4a3d0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thuỷ sản",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/06/2004",
+    "Ngày hiệu lực": "13/07/2004",
+    "Người ký": "Tạ Quang Ngọc",
+    "Số, ký hiệu": "06/2004/CT-BTS",
+    "Trích yếu": "Về việc chấn chỉnh công tác quản lý Tài chính Kế toán tại các đơn vị hành chính, sự nghiệp trực thuộc Bộ Thuỷ sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19488/noi-dung.html",
+      "sha256": "8b3e9c4e0f56129d4529a893c4f0cff37527ee08f39188c5df32719670d4a3d0",
+      "bytes": 20704,
+      "content_type": "text/html"
+    }
+  ]
+}

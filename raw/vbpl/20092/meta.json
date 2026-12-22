@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "20092",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=20092",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a20a0a36ada31f79c5cc6134c878968944154c7ec02482079bf1c93e37e93093",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/03/2004",
+    "Ngày hiệu lực": "21/04/2004",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "12/2004/CT-TTg",
+    "Trích yếu": "Tăng cường thực hiện công tác bảo đảm trật tự an toàn giao thông năm 2004"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/20092/noi-dung.html",
+      "sha256": "a20a0a36ada31f79c5cc6134c878968944154c7ec02482079bf1c93e37e93093",
+      "bytes": 21028,
+      "content_type": "text/html"
+    }
+  ]
+}

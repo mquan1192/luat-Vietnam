@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "144166",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=144166",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5acdf015b3f7d9595f9d9e5ff43507856593afc3982ddead3af939d047c388e3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/06/2020",
+    "Ngày hiệu lực": "10/08/2020",
+    "Người ký": "Nguyễn Trường Sơn",
+    "Số, ký hiệu": "10/2020/TT-BYT",
+    "Trích yếu": "Quy định về thử tương đương sinh học của thuốc"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/144166/noi-dung.html",
+      "sha256": "5acdf015b3f7d9595f9d9e5ff43507856593afc3982ddead3af939d047c388e3",
+      "bytes": 52301,
+      "content_type": "text/html"
+    }
+  ]
+}

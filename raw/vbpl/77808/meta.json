@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77808",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77808",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ad0afcf332e046abd1fcc3168f37cfb9cff933117ed3c346f03263a26b1e3451",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/02/1972",
+    "Ngày hiệu lực": "21/02/1972",
+    "Người ký": "Ðặng Ðình Long",
+    "Số, ký hiệu": "02-TC/TDT/P1",
+    "Trích yếu": "về việc trợ cấp cho gia đình cán bộ công nhân viên đi công tác lâu dài ở c"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77808/noi-dung.html",
+      "sha256": "ad0afcf332e046abd1fcc3168f37cfb9cff933117ed3c346f03263a26b1e3451",
+      "bytes": 11114,
+      "content_type": "text/html"
+    }
+  ]
+}

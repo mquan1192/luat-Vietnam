@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16367",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16367",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "53506677b98eddada22ce4b63631844bf1d12a85898bb4482f17ae87a9ded6e5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/04/2006",
+    "Ngày hiệu lực": "03/05/2006",
+    "Người ký": "Trương Chí Trung",
+    "Số, ký hiệu": "28/2006/TT-BTC",
+    "Trích yếu": "Hướng dẫn hoàn thuế tiêu thụ đặc biệt đối với thuốc lá điếu sản xuất trong nước xuất khẩu có nhãn mác nước ngoài đã nộp thuế tiêu thụ đặc biệt trong nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16367/noi-dung.html",
+      "sha256": "53506677b98eddada22ce4b63631844bf1d12a85898bb4482f17ae87a9ded6e5",
+      "bytes": 23866,
+      "content_type": "text/html"
+    }
+  ]
+}

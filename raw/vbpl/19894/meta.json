@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19894",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19894",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "22eabadf99d8623e2b8db2dfeb0a8480fec9b09384dc6219aa162adcd45d5565",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/02/2003",
+    "Ngày hiệu lực": "18/04/2003",
+    "Người ký": "Hoàng Văn Huây",
+    "Số, ký hiệu": "03/2003/CT-BKHCN",
+    "Trích yếu": "Về việc tăng cường công tác tuyên truyền, phổ biến pháp luật về khoa học và công nghệ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19894/noi-dung.html",
+      "sha256": "22eabadf99d8623e2b8db2dfeb0a8480fec9b09384dc6219aa162adcd45d5565",
+      "bytes": 19339,
+      "content_type": "text/html"
+    }
+  ]
+}

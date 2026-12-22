@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "157851",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=157851",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "121e9206fa0b8e07a5ecd1fae839ed942be9b399827c248b0fbabd8b213497ad",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/11/2019",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "Nguyễn Hồng Diên",
+    "Số, ký hiệu": ".38/2019/TT-BCT",
+    "Trích yếu": "38/2019/TT-BCT Quy chuẩn kỹ thuật đối với trạm biến áp sử dụng trong hầm mỏ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/157851/noi-dung.html",
+      "sha256": "121e9206fa0b8e07a5ecd1fae839ed942be9b399827c248b0fbabd8b213497ad",
+      "bytes": 8084,
+      "content_type": "text/html"
+    }
+  ]
+}

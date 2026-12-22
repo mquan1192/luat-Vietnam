@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "18424",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=18424",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f1357d38a395bd4b6e21465886af56374d9ecf8d515092d42072633926648803",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Bưu chính, Viễn thông",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/03/2005",
+    "Ngày hiệu lực": "15/04/2005",
+    "Người ký": "Đỗ Trung Tá",
+    "Số, ký hiệu": "03/2005/CT-BBCVT",
+    "Trích yếu": "Về đẩy mạnh công tác đấu tranh phòng, chống tội phạm và tham nhũng trong lĩnh vực bưu chính, viễn thông và công nghệ thông tin"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/18424/noi-dung.html",
+      "sha256": "f1357d38a395bd4b6e21465886af56374d9ecf8d515092d42072633926648803",
+      "bytes": 14378,
+      "content_type": "text/html"
+    }
+  ]
+}

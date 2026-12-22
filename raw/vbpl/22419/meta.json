@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22419",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22419",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4c3898da8d33bd23a863110746c69494502c128fa4ccd5ac658464d9e93f0410",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/06/2002",
+    "Ngày hiệu lực": "29/03/2002",
+    "Người ký": "Bộ Tài chính",
+    "Số, ký hiệu": "52/2002/TTLT/BTC-BCN",
+    "Trích yếu": "The Inter-Ministerial Circular providing guidelines on amending and supplementing joint Circular No 92/TTLT/BTC-BCN-TCHQ of November 2001 of MOF, the Ministry of Industry and General Department of Customs guiding the realization of the tax preference policy for manufacture of motorcycles and their engines (&lt;font color=\"red\"&gt;Content Attached&lt;/font&gt;)"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22419/noi-dung.html",
+      "sha256": "4c3898da8d33bd23a863110746c69494502c128fa4ccd5ac658464d9e93f0410",
+      "bytes": 342692,
+      "content_type": "text/html"
+    }
+  ]
+}

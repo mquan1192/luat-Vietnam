@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80186",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80186",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "cc4f7cdfce53db8b94069b96d1a50e58ff0b84dd9959562cdb1209a8cff1361a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/12/1988",
+    "Ngày hiệu lực": "01/01/1989",
+    "Người ký": "Chu Tam Thức",
+    "Số, ký hiệu": "50-TC/NSNN",
+    "Trích yếu": "Hướng dẫn bổ sung mục lục ngân sách nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80186/noi-dung.html",
+      "sha256": "cc4f7cdfce53db8b94069b96d1a50e58ff0b84dd9959562cdb1209a8cff1361a",
+      "bytes": 7264,
+      "content_type": "text/html"
+    }
+  ]
+}

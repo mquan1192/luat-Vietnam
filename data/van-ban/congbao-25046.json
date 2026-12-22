@@ -1099,10 +1099,21 @@
   ],
   "bi_tac_dong": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "148/2021/NĐ-CP",
+      "id": "vbpl-154327"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "140/2020/NĐ-CP",
       "id": "congbao-32601"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2026-02-13",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "125892"
+  }
 }

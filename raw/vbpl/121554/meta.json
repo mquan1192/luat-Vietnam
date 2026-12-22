@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "121554",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=121554",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a337961ac153c1bc35480068847299cd85fccc0da6e5a3524a6853806f488ead",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/05/2017",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "Nguyễn Hòa Bình",
+    "Số, ký hiệu": "04/2017/NQ-HĐTP",
+    "Trích yếu": "Hướng dẫn một số quy định tại khoản 1 và khoản 3 Điều 192 Bộ Luật tố tụng dân sự số 92/2015/QH13 về trả lại đơn khởi kiện, quyền nộp đơn khởi kiện lại vụ án"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/121554/noi-dung.html",
+      "sha256": "a337961ac153c1bc35480068847299cd85fccc0da6e5a3524a6853806f488ead",
+      "bytes": 34163,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "182753",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=182753",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9979789f5fc63e65b89d5c772060aae9acda60171e55824bff4c6d1785146828",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/09/2025",
+    "Ngày hiệu lực": "17/09/2025",
+    "Người ký": "Nguyễn Hòa Bình",
+    "Số, ký hiệu": "07/2025/NQ-CP",
+    "Trích yếu": "Về chính sách, chế độ đối với đối tượng chịu sự tác động do thực hiện sắp xếp tổ chức bộ máy, đơn vị hành chính các cấp theo Kết luận 183-KL/TW ngày 1/8/2025 của Bộ Chính trị, Ban Bí thư"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/182753/noi-dung.html",
+      "sha256": "9979789f5fc63e65b89d5c772060aae9acda60171e55824bff4c6d1785146828",
+      "bytes": 40291,
+      "content_type": "text/html"
+    }
+  ]
+}

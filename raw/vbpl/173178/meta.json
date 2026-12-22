@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "173178",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=173178",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "182c3d8fb8ba7ae1056f8d3c9ae045bfad0653c8409999a91865bdb07128321f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/12/2024",
+    "Ngày hiệu lực": "25/01/2025",
+    "Người ký": "Phùng Đức Tiến",
+    "Số, ký hiệu": "19/2024/TT-BNNPTNT",
+    "Trích yếu": "Quy định kỹ thuật đo đạc, báo cáo, thẩm định giảm nhẹ phát thải khí nhà kính và kiểm kê khí nhà kính lĩnh vực chăn nuôi"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/173178/noi-dung.html",
+      "sha256": "182c3d8fb8ba7ae1056f8d3c9ae045bfad0653c8409999a91865bdb07128321f",
+      "bytes": 90875,
+      "content_type": "text/html"
+    }
+  ]
+}

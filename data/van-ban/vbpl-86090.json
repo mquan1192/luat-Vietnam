@@ -1,0 +1,86 @@
+{
+  "id": "vbpl-86090",
+  "so_ky_hieu": "70/NQ-CP1",
+  "loai": "Nghị quyết",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2012-11-01",
+  "ngay_hieu_luc": "2012-11-01",
+  "trich_yeu": "Ban hành Chương trình hành động của Chính Phủ thực hiện Nghị quyết số 15-NQ/TW ngày 01 tháng 6 năm 2012 của Ban chấp hành Trung Ương Đảng khóa XI một số vấn đề về chính sách xã hội giai đoạn 2012 - 2020",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=86090",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "975ac97d9e9039ce0e1299121b74add9de35c5f63d5990d2dac847a61204ab98",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/86090/noi-dung.html",
+        "sha256": "975ac97d9e9039ce0e1299121b74add9de35c5f63d5990d2dac847a61204ab98",
+        "bytes": 6949,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/70-nq-cp1-2012.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 70/NQ-CP1",
+        "Hà Nội, ngày 01 tháng 11 năm 2012",
+        "NGHỊ QUYẾT",
+        "Ban hành Chương trình hành động của Chính Phủ thực hiện Nghị quyết số 15-NQ/TW ngày 01 tháng 6 năm 2012 của Ban chấp hành Trung Ương Đảng khóa XI một số vấn đề về chính sách xã hội giai đoạn 2012 - 2020",
+        "________________________________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Căn cứ Nghị quyết số 15-NQ/TW ngày 01 tháng 6 năm 2012 của Ban Chấp hành Trung ương Đảng khóa XI một sô vấn đề về chính sách xã hội giai đoạn 2012 - 2020;",
+        "Xét đề nghị của Bộ trưởng Bộ Lao động - Thương binh và Xã hội,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Ban hành kèm theo Nghị quyết này Chương trình hành động của Chính phủ triển khai thực hiện Nghị quyết số 15-NQ/TW ngày 01 tháng 6 năm 2012 Ban Chấp hành Trung ương Đảng khóa XI một số vấn đề về chính sách xã hội giai đoạn 2012 - 2020."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "86090"
+  }
+}

@@ -773,5 +773,11 @@
       "so_ky_hieu": "123/2003/NĐ-CP",
       "id": "vanban-12300"
     }
-  ]
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "11700"
+  }
 }

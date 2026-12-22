@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "13811",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13811",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "069ccc43ffabadc6e01fdf01c1d2b69e2631007b4f8a35ae202c229cfb4db377",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/04/2007",
+    "Ngày hiệu lực": "02/06/2007",
+    "Người ký": "Cao Đức Phát",
+    "Số, ký hiệu": "28/2007/CT-BNN",
+    "Trích yếu": "Đẩy mạnh thực hiện quy hoạch phát triển ngành nghề nông thôn và phòng chống ô nhiễm môi trường làng nghề"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/13811/noi-dung.html",
+      "sha256": "069ccc43ffabadc6e01fdf01c1d2b69e2631007b4f8a35ae202c229cfb4db377",
+      "bytes": 12097,
+      "content_type": "text/html"
+    }
+  ]
+}

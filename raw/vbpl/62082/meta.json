@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "62082",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=62082",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "29796a74d59e13af7ff92bfc0e73a581a301bb0cc3e9fc0c9a74e2a8245a900d",
+  "attrs": {
+    "Cơ quan ban hành": "Ban Vật Giá Chính Phủ, Bộ Công nghiệp",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/02/2000",
+    "Ngày hiệu lực": "01/03/2000",
+    "Người ký": "Lê Văn Tân, Lê Huy Côn",
+    "Số, ký hiệu": "02/2000/TTLT-BVGCP-BCN",
+    "Trích yếu": "Về việc bổ sung, sửa đổi Thông tư liên tịch số 01/1999/TTLT/BVGCP-BCN về hướng dẫn thực hiện giá bán điện tiêu dùng sinh hoạt đến hộ dân nông thôn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/62082/noi-dung.html",
+      "sha256": "29796a74d59e13af7ff92bfc0e73a581a301bb0cc3e9fc0c9a74e2a8245a900d",
+      "bytes": 7866,
+      "content_type": "text/html"
+    }
+  ]
+}

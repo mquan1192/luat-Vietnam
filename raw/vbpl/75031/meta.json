@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75031",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75031",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3b4ec7a874a67ba7c118eee0a08157cb1e301fa5083af13014844cb055e7fce3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/06/1961",
+    "Ngày hiệu lực": "15/06/1961",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "376-TC/NHKT/TT",
+    "Trích yếu": "về việc quyết định tiến hành công tác cho vay ngắn hạn về kiến thiết cơ bản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75031/noi-dung.html",
+      "sha256": "3b4ec7a874a67ba7c118eee0a08157cb1e301fa5083af13014844cb055e7fce3",
+      "bytes": 63333,
+      "content_type": "text/html"
+    }
+  ]
+}

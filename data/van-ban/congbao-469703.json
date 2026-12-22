@@ -646,7 +646,7 @@
     {
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "193/2025/QH15",
-      "id": "congbao-44288"
+      "id": "vbpl-177029"
     },
     {
       "loai": "bai_bo_mot_phan",
@@ -664,5 +664,10 @@
       "id": "congbao-44730"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "2ac52350-686e-11f1-b924-494b4f899991"
+  }
 }

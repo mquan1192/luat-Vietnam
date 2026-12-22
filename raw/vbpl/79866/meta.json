@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79866",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79866",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8e626af2a1a0ab502539d11507285b11ac05b719059256a9f74dd54465bebfa1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/01/2002",
+    "Ngày hiệu lực": "12/02/2002",
+    "Người ký": "Trần Xuân Giá",
+    "Số, ký hiệu": "01/2002/TT-BKH",
+    "Trích yếu": "Hướng dẫn quy trình chuyển đổi doanh nghiệp nhà nước thành công ty trách nhiệm hữu hạn một thành viên"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79866/noi-dung.html",
+      "sha256": "8e626af2a1a0ab502539d11507285b11ac05b719059256a9f74dd54465bebfa1",
+      "bytes": 14604,
+      "content_type": "text/html"
+    }
+  ]
+}

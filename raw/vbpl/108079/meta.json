@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108079",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108079",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "cd114c79555c678f2a8dd311c9cdbc55ad8a8134cb30790c3d71b97ba2122f84",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Kế hoạch và Đầu tư, Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/02/1996",
+    "Người ký": "Lê Thị Băng Tâm, Phạm Gia Khiêm, Nguyễn Lương Trào",
+    "Số, ký hiệu": "03/1996/TTLT/BLĐTBXH-BTC-BKH ĐT",
+    "Trích yếu": "của Bộ Lao động - Thương binh và Xã hội , Tài chính, Kế hoạch và Đầu tư hướng dẫn bổ sung và sửa đổi về chính sách cho vay đối với các dự án nhỏ giải quyết việc làm theo nghị quyết 120/HĐBT ngày 11/4/1992 của Hội Đồng Bộ trưởng (nay là Chính phủ)"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108079/noi-dung.html",
+      "sha256": "cd114c79555c678f2a8dd311c9cdbc55ad8a8134cb30790c3d71b97ba2122f84",
+      "bytes": 14681,
+      "content_type": "text/html"
+    }
+  ]
+}

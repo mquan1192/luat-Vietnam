@@ -109,5 +109,11 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "het_tu": "2027-02-28",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "186962"
+  }
 }

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2549",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2549",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bd0449bb773764f3a8f66d5f305813bc9120534d0268fcca4fa0ee33799305d3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/01/1988",
+    "Ngày hiệu lực": "01/01/1988",
+    "Người ký": "Hoàng Minh Thắng",
+    "Số, ký hiệu": "1/NT",
+    "Trích yếu": "Hướng dẫn thi hành việc tiêu thụ sản phẩm theo Quyết định số 217-HĐBT của Hội đồng Bộ trưởng về chính sách đổi mới kế hoạch hoá và hạch toán kinh doanh xã hội chủ nghĩa đối với xí nghiệp quốc doanh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2549/noi-dung.html",
+      "sha256": "bd0449bb773764f3a8f66d5f305813bc9120534d0268fcca4fa0ee33799305d3",
+      "bytes": 18967,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "119000",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=119000",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e51ee72321573994680564100570b3bd33fe2046f445a8a3ea1907ec565d9864",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/12/2015",
+    "Ngày hiệu lực": "10/02/2016",
+    "Người ký": "Nguyễn Trọng Đàm",
+    "Số, ký hiệu": "55/2015/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn việc tiếp nhận, quản lý và giáo dục người chưa thành niên không có nơi cư trú ổn định bị áp dụng biện pháp giáo dục tại xã, phường, thị trấn tại các cơ sở trợ giúp trẻ em"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/119000/noi-dung.html",
+      "sha256": "e51ee72321573994680564100570b3bd33fe2046f445a8a3ea1907ec565d9864",
+      "bytes": 32827,
+      "content_type": "text/html"
+    }
+  ]
+}

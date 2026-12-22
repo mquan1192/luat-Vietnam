@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19965",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19965",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5d3343054a98408ba581d758f281511b64de6b705a5962e2517c69cef1f9dff9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/03/2004",
+    "Ngày hiệu lực": "12/04/2004",
+    "Người ký": "Huỳnh Thị Nhân, Phạm Duy Anh",
+    "Số, ký hiệu": "05/2004/TTLT-BGTVT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện chuyển giao quyền thu phí sử dụng đường bộ có thời hạn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19965/noi-dung.html",
+      "sha256": "5d3343054a98408ba581d758f281511b64de6b705a5962e2517c69cef1f9dff9",
+      "bytes": 59236,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75167",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75167",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ca3156dbce3ec51194b230746e3946e750f7c8bc811c6da8a6773045468d4d54",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/06/1959",
+    "Ngày hiệu lực": "02/06/1959",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "25-TC/HCP",
+    "Trích yếu": "Về việc thanh toán công phiếu kháng chiến nam bộ và công thải nam bộ."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75167/noi-dung.html",
+      "sha256": "ca3156dbce3ec51194b230746e3946e750f7c8bc811c6da8a6773045468d4d54",
+      "bytes": 8894,
+      "content_type": "text/html"
+    }
+  ]
+}

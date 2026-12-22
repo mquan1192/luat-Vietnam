@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "82058",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82058",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4ad94c8a1f1aed13fe1a5e4e32e7255181f6140d8816eeb222e3623507f28e86",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/12/1992",
+    "Ngày hiệu lực": "23/12/1992",
+    "Người ký": "Phan Văn Dĩnh",
+    "Số, ký hiệu": "29/TT-LB",
+    "Trích yếu": "Hướng dẫn việc cấp tiền thưởng các Nhà giáo Nhân dân và Nhà giáo ưu tú"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/82058/noi-dung.html",
+      "sha256": "4ad94c8a1f1aed13fe1a5e4e32e7255181f6140d8816eeb222e3623507f28e86",
+      "bytes": 13253,
+      "content_type": "text/html"
+    }
+  ]
+}

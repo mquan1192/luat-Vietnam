@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9719",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9719",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e3c713f71e615500d8579a6f333d7863c72693c63f1b75f4927bc451d5b16d62",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/06/1995",
+    "Ngày hiệu lực": "20/06/1995",
+    "Người ký": "Lã Ngọc Khuê",
+    "Số, ký hiệu": "124/CT",
+    "Trích yếu": "Về việc chấn chỉnh công tác đào tạo lái xe ô tô trên các cơ sở đào tạo trong toàn quốc"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9719/noi-dung.html",
+      "sha256": "e3c713f71e615500d8579a6f333d7863c72693c63f1b75f4927bc451d5b16d62",
+      "bytes": 26407,
+      "content_type": "text/html"
+    }
+  ]
+}

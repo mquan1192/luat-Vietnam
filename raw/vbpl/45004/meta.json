@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "45004",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=45004",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "55fbfdc72df77fec9c3b738f9a961a409145657d14d6a57b1673e7cff9b4a414",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/09/2014",
+    "Ngày hiệu lực": "29/10/2014",
+    "Người ký": "Lê Quốc Doanh",
+    "Số, ký hiệu": "32/2014/TT-BNNPTTN",
+    "Trích yếu": "Quy định hoạt động quan trắc, cảnh báo môi trường ngành Nông nghiệp và phát triển nông thôn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/45004/noi-dung.html",
+      "sha256": "55fbfdc72df77fec9c3b738f9a961a409145657d14d6a57b1673e7cff9b4a414",
+      "bytes": 30661,
+      "content_type": "text/html"
+    }
+  ]
+}

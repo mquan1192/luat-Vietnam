@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "161944",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=161944",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0cff79c1257f14056734fbb1594a1d57c1bc96b2b4b71f7026773772829aab6b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/11/2010",
+    "Ngày hiệu lực": "18/12/2010",
+    "Người ký": "Thượng tướng Nguyễn Văn Được",
+    "Số, ký hiệu": "148/2010/TT-BQP",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ thôi việc đối với công chức trong Quân đội nhân dân Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/161944/noi-dung.html",
+      "sha256": "0cff79c1257f14056734fbb1594a1d57c1bc96b2b4b71f7026773772829aab6b",
+      "bytes": 26086,
+      "content_type": "text/html"
+    }
+  ]
+}

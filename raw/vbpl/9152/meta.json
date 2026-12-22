@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9152",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9152",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3a425f70e33307ef74b02d2b71298387d5a3711ac255f923095c7179f6d3a0e2",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/08/1996",
+    "Ngày hiệu lực": "01/08/1996",
+    "Người ký": "Lê Văn Châu",
+    "Số, ký hiệu": "08/CT-NH1",
+    "Trích yếu": "Về một số biện pháp chấn chỉnh việc chấp hành quy định một khách hàng vay vốn nhiều tổ chức tín dụng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9152/noi-dung.html",
+      "sha256": "3a425f70e33307ef74b02d2b71298387d5a3711ac255f923095c7179f6d3a0e2",
+      "bytes": 12391,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -556,5 +556,12 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "142/CP"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2012-07-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "20156"
+  }
 }

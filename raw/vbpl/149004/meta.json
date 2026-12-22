@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "149004",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=149004",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "efc16c5c823f550958ee8f7bb4476fec4aa382fc483cec4cf4c76b5810a5fffd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/06/2021",
+    "Ngày hiệu lực": "16/08/2021",
+    "Người ký": "Nguyễn Thị Phương Hoa",
+    "Số, ký hiệu": "06/2021/TT-BTNMT",
+    "Trích yếu": "Ban hành danh mục địa danh dân cư, sơn văn, thủy văn, kinh tế - xã hội phục vụ công tác thành lập bản đồ tỉnh Kon Tum"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/149004/noi-dung.html",
+      "sha256": "efc16c5c823f550958ee8f7bb4476fec4aa382fc483cec4cf4c76b5810a5fffd",
+      "bytes": 5541,
+      "content_type": "text/html"
+    }
+  ]
+}

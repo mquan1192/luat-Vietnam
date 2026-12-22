@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "49375",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=49375",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a88cfe36dbc2459031715b0c22e297472e70495e771a3e6edc8c7f57f27e3e72",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/02/2015",
+    "Ngày hiệu lực": "20/03/2015",
+    "Người ký": "Phạm Minh Huân",
+    "Số, ký hiệu": "05/2015/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn điều chỉnh lương hưu, trợ cấp bảo hiểm xã hội và trợ cấp hàng tháng theo Nghị định số 09/2015/NĐ-CP ngày 22/01/2015 của Chính Phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/49375/noi-dung.html",
+      "sha256": "a88cfe36dbc2459031715b0c22e297472e70495e771a3e6edc8c7f57f27e3e72",
+      "bytes": 16488,
+      "content_type": "text/html"
+    }
+  ]
+}

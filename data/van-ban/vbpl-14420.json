@@ -1,0 +1,88 @@
+{
+  "id": "vbpl-14420",
+  "so_ky_hieu": "05/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2007-04-02",
+  "ngay_hieu_luc": "2007-04-18",
+  "trich_yeu": "Phê chuẩn số lượng, danh sách các đơn vị bầu cử bổ sung và số đại biểu được bầu bổ sung ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân thành phố Hồ Chí Minh nhiệm kỳ 2004 - 2009",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14420",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "6b3516e04026d26cc4ed98df8ab7a6c86f0a100d008ab2168162ca4a5de53f52",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/14420/noi-dung.html",
+        "sha256": "6b3516e04026d26cc4ed98df8ab7a6c86f0a100d008ab2168162ca4a5de53f52",
+        "bytes": 6245,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/05-nd-cp-2007.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 05/NĐ-CP",
+        "Hà Nội, ngày 2 tháng 4 năm 2007",
+        "NGHỊ ĐỊNH",
+        "Phê chuẩn số lượng, danh sách các đơn vị bầu cử bổ sung và số",
+        "đại biểu được bầu bổ sung ở mỗi đơn vị bầu cử đại biểu Hội",
+        "đồng nhân dân thành phố Hồ Chí Minh nhiệm kỳ 2004 - 2009",
+        "___________________",
+        "CHÍNH PHỦ",
+        "Căn cứ Điều 9, Điều 10 và Điều 11 của Luật Bầu cử đại biểu Hội đồng nhân dân ngày 26 tháng 11 năm 2003;",
+        "Căn cứ Nghị quyết số 1102/NQ-UBTVQH11 của Ủy ban Thường vụ Quốc hội ngày 20 tháng 3 năm 2007 về công bố ngày bầu cử bổ sung đại biểu Hội đồng nhân dân thành phố Hồ Chí Minh nhiệm kỳ 2004 - 2009;",
+        "Theo đề nghị của Chủ tịch Ủy ban nhân dân thành phố Hồ Chí Minh và Bộ trưởng Bộ Nội vụ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Phê chuẩn số lượng 02 (hai) đơn vị bầu cử bổ sung, 02 (hai) đại biểu Hội đồng nhân dân thành phố và số đại biểu được bầu ở mỗi đơn vị bầu cử bổ sung đại biểu Hội đồng nhân dân thành phố Hồ Chí Minh nhiệm kỳ 2004 - 2009 (có danh sách kèm theo)."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Hội đồng nhân dân, Chủ tịch Ủy ban nhân dân thành phố Hồ Chí Minh, Bộ trưởng Bộ Nội vụ và Bộ trưởng, Chủ nhiệm Văn phòng Chính phủ chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "14420"
+  }
+}

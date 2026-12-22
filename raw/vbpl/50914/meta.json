@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "50914",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=50914",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fc0171d08ca4ea2f869800a4e0e95c9bd3b51ec47f553b2ce509c8e99935f562",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/12/2009",
+    "Ngày hiệu lực": "01/12/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "2008/CT-TTg",
+    "Trích yếu": "Về việc tăng cường thực hiện các giải pháp thúc đẩy sản xuất kinh doanh, lưu thông hàng hoá, bình ổn thị trường và phục vụ Tết Nguyên đán Canh Dần 2010"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/50914/noi-dung.html",
+      "sha256": "fc0171d08ca4ea2f869800a4e0e95c9bd3b51ec47f553b2ce509c8e99935f562",
+      "bytes": 15248,
+      "content_type": "text/html"
+    }
+  ]
+}

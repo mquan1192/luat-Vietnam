@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "147385",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=147385",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fff7bb8bff41c34185e2cad98dffc618384a41b967152bfe56f6f9f771833de8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "01/03/2021",
+    "Người ký": "Nguyễn Trường Sơn",
+    "Số, ký hiệu": "30/2020/TT-BYT",
+    "Trích yếu": "quy định chi tiết và hướng dẫn biện pháp thi hành một số điều của Nghị định số 146/2018/NĐ-CP ngày 17 tháng 10 năm 2018 của Chính phủ quy định chi tiết và hướng dẫn biện pháp thi hành một số điều của Luật bảo hiểm y tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/147385/noi-dung.html",
+      "sha256": "fff7bb8bff41c34185e2cad98dffc618384a41b967152bfe56f6f9f771833de8",
+      "bytes": 87666,
+      "content_type": "text/html"
+    }
+  ]
+}

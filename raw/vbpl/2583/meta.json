@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2583",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2583",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "33b15cab69d6903e68ba9eaa3390d2dc0379f8a09486ae27dc6ff9e17293bc67",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/12/1987",
+    "Ngày hiệu lực": "01/01/1988",
+    "Người ký": "Lữ Minh Châu",
+    "Số, ký hiệu": "130/NH-TT",
+    "Trích yếu": "Hướng dẫn triển khai công tác tiền tệ, tín dụng, thanh toán để thực hiện bản quy định về các chính sách đổi mới KHH và hạch toán KD XHCN đối với xí nghiệp quốc doanh ban hành kèm theo QĐ số 217-HĐBT ngày 14-11-1987 của HĐBT"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2583/noi-dung.html",
+      "sha256": "33b15cab69d6903e68ba9eaa3390d2dc0379f8a09486ae27dc6ff9e17293bc67",
+      "bytes": 45083,
+      "content_type": "text/html"
+    }
+  ]
+}

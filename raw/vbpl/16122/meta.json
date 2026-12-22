@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16122",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16122",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8ce1cbe89ca60576d4becdbec084e183fc639919738a8e467ea0c8070b7b5a8e",
+  "attrs": {
+    "Cơ quan ban hành": "Văn phòng Chính phủ, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/04/2005",
+    "Ngày hiệu lực": "09/05/2005",
+    "Người ký": "Huỳnh Thị Nhân, Nguyễn Công Sự",
+    "Số, ký hiệu": "28/2005/TTLT/BTC-VPCP",
+    "Trích yếu": "Hướng dẫn chế độ chi tiêu tổ chức Đại hội Thi đua toàn quốc lần thứ VII năm 2005"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16122/noi-dung.html",
+      "sha256": "8ce1cbe89ca60576d4becdbec084e183fc639919738a8e467ea0c8070b7b5a8e",
+      "bytes": 14160,
+      "content_type": "text/html"
+    }
+  ]
+}

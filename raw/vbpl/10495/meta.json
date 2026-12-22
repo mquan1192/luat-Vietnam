@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10495",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10495",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "db6077fe95459bfca59c03d3b96a907c15eae02a855d72217652f652995e9bc8",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/12/1993",
+    "Ngày hiệu lực": "30/12/1993",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "Không số",
+    "Trích yếu": "Về thực hành tiết kiệm, chống lãng phí, chống tham nhũng, chống buôn lậu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10495/noi-dung.html",
+      "sha256": "db6077fe95459bfca59c03d3b96a907c15eae02a855d72217652f652995e9bc8",
+      "bytes": 13603,
+      "content_type": "text/html"
+    }
+  ]
+}

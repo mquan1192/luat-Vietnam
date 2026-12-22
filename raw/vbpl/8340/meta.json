@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8340",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8340",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9f81a0198f0fe26634ea534bdff462f16781bec39b8a948241ade215ee87eafd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/08/1997",
+    "Ngày hiệu lực": "22/08/1997",
+    "Người ký": "Vũ Mộng Giao",
+    "Số, ký hiệu": "58/TC-TCT",
+    "Trích yếu": "Hướng dẫn sửa đổi, bổ sung Thông tư số 19-TC/TCT ngày 16/3/1995 của Bộ Tài chính về lệ phí trước bạ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8340/noi-dung.html",
+      "sha256": "9f81a0198f0fe26634ea534bdff462f16781bec39b8a948241ade215ee87eafd",
+      "bytes": 14712,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "97002",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=97002",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2125e669475b110878f5250c8835fe1e1408f39ba14f988d57597550ce32fb37",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/01/2016",
+    "Ngày hiệu lực": "01/03/2016",
+    "Người ký": "Thượng tướng Nguyễn Chí Vịnh",
+    "Số, ký hiệu": "04/2016/TT-BQP",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và mối quan hệ công tác của Trung tâm Gìn giữ hòa bình Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/97002/noi-dung.html",
+      "sha256": "2125e669475b110878f5250c8835fe1e1408f39ba14f988d57597550ce32fb37",
+      "bytes": 14047,
+      "content_type": "text/html"
+    }
+  ]
+}

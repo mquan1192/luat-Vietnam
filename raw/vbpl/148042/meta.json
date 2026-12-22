@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "148042",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=148042",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2e11ec5d1718500f03abb2a31b29278e302f4ca040d7b91d8dda6352db045124",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/05/2021",
+    "Ngày hiệu lực": "15/07/2021",
+    "Người ký": "Nguyễn Thị Phương Hoa",
+    "Số, ký hiệu": "04/2021/TT-BTNMT",
+    "Trích yếu": "Ban hành Danh mục địa danh dân cư, sơn văn, thủy văn, kinh tế - xã hội phục vụ công tác thành lập bản đồ tỉnh GIa Lai"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/148042/noi-dung.html",
+      "sha256": "2e11ec5d1718500f03abb2a31b29278e302f4ca040d7b91d8dda6352db045124",
+      "bytes": 10061,
+      "content_type": "text/html"
+    }
+  ]
+}

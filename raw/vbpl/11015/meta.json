@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11015",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11015",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c3732e951a4172657f0984bb7d28bf579b6bee1229ff26d7839db773bd7c5a10",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/12/1992",
+    "Ngày hiệu lực": "30/12/1992",
+    "Người ký": "Cao Sĩ Kiêm",
+    "Số, ký hiệu": "17/TT-NH3",
+    "Trích yếu": "Hướng dẫn việc giải quyết khiếu nại, tố cáo trong ngành Ngân hàng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11015/noi-dung.html",
+      "sha256": "c3732e951a4172657f0984bb7d28bf579b6bee1229ff26d7839db773bd7c5a10",
+      "bytes": 30184,
+      "content_type": "text/html"
+    }
+  ]
+}

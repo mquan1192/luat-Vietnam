@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19198",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19198",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ed042eeee1bb9c8bfefd7f8fb7fd61771253ab60ac10ba278944c6e3c578362d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/09/2004",
+    "Ngày hiệu lực": "30/09/2004",
+    "Người ký": "Đào Đình Bình",
+    "Số, ký hiệu": "21/2004/CT-BGTVT",
+    "Trích yếu": "Về việc chấn chỉnh công tác nghiệm thu đề tài và quản lý, sử dụng, thanh toán, quyết toán kinh phí nghiên cứu khoa học công nghệ trong ngành Giao thông vận tải"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19198/noi-dung.html",
+      "sha256": "ed042eeee1bb9c8bfefd7f8fb7fd61771253ab60ac10ba278944c6e3c578362d",
+      "bytes": 10791,
+      "content_type": "text/html"
+    }
+  ]
+}

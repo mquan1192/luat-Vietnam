@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "109348",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109348",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5ac92b3db3adeeca8cee9ea6f237fa13095d65588a459da746b36f3325ec94b4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/12/1998",
+    "Ngày hiệu lực": "01/01/1998",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "184/1998/TT-BTC",
+    "Trích yếu": "hướng dẫn kế toán vật tư, hàng hoá tồn kho, giá trị khối lượng SCL, XDCB hoàn thành ở thời điểm cuối năm của các đơn vị HCSN"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109348/noi-dung.html",
+      "sha256": "5ac92b3db3adeeca8cee9ea6f237fa13095d65588a459da746b36f3325ec94b4",
+      "bytes": 28672,
+      "content_type": "text/html"
+    }
+  ]
+}

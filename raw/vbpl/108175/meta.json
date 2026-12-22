@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108175",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108175",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d4acd53bc5f5b14cfd3f4ca9a0ff8961e9837079d88f330c1e2f8c8dc0996f3f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Công nghiệp, Bộ Khoa học, Công nghệ và Môi trường",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/10/1999",
+    "Người ký": "Lê Huy Côn, Phạm Khôi Nguyên, Phạm Văn Trọng",
+    "Số, ký hiệu": "126/1999/TTLT/BTC-BCN-BKHCNMT",
+    "Trích yếu": "Hướng dẫn việc ký quỹ để phục hồi môi trường trong khai thác khoáng sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108175/noi-dung.html",
+      "sha256": "d4acd53bc5f5b14cfd3f4ca9a0ff8961e9837079d88f330c1e2f8c8dc0996f3f",
+      "bytes": 32834,
+      "content_type": "text/html"
+    }
+  ]
+}

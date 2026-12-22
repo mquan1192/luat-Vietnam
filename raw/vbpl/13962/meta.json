@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "13962",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13962",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fe2355b61bbe317b9591f213ee3c72a95f384828722387900b1ac2fb0cd74c65",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/03/2007",
+    "Ngày hiệu lực": "23/04/2007",
+    "Người ký": "Hồ Nghĩa Dũng",
+    "Số, ký hiệu": "03/2007/CT-BGTVT",
+    "Trích yếu": "Về việc đẩy mạnh công tác sắp xếp, đổi mới, phát triển và nâng cao hiệu quả hoạt động của doanh nghiệp trong ngành Giao thông vận tải năm 2007"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/13962/noi-dung.html",
+      "sha256": "fe2355b61bbe317b9591f213ee3c72a95f384828722387900b1ac2fb0cd74c65",
+      "bytes": 22399,
+      "content_type": "text/html"
+    }
+  ]
+}

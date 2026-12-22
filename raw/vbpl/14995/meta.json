@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14995",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14995",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "682bf6e4300d0294f0efd6867b5019839c1fafbe2fd7de895d9c7b2f636db3a0",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/10/2006",
+    "Ngày hiệu lực": "07/11/2006",
+    "Người ký": "Đặng Quang Phương",
+    "Số, ký hiệu": "186/2006/CT-CA",
+    "Trích yếu": "Về công tác thi hành án hình sự"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14995/noi-dung.html",
+      "sha256": "682bf6e4300d0294f0efd6867b5019839c1fafbe2fd7de895d9c7b2f636db3a0",
+      "bytes": 10632,
+      "content_type": "text/html"
+    }
+  ]
+}

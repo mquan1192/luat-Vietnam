@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21230",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21230",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c17405b8ba67e46e945c96e581a58fd831c932217062dcb027f1614a61dbe817",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/09/2003",
+    "Ngày hiệu lực": "30/09/2003",
+    "Người ký": "Vũ Khoan",
+    "Số, ký hiệu": "20/2003/CT-TTg",
+    "Trích yếu": "Về việc tăng cường các biện pháp cấp bách giải quyết tình trạng lợi dụng thương, bệnh binh, người tàn tật vận chuyển, buôn bán hàng lậu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21230/noi-dung.html",
+      "sha256": "c17405b8ba67e46e945c96e581a58fd831c932217062dcb027f1614a61dbe817",
+      "bytes": 15108,
+      "content_type": "text/html"
+    }
+  ]
+}

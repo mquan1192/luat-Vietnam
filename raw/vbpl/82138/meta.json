@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "82138",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82138",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3e527eeffe41adcfa554d03ed22f2b88e4c17be36e8311659a5b7b62be0af9a2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/07/1992",
+    "Ngày hiệu lực": "01/01/1992",
+    "Người ký": "Lý Tài Luận",
+    "Số, ký hiệu": "34 TC/ĐT",
+    "Trích yếu": "Quy định việc quản lý và cấp phát vốn đầu tư các dự án xây dựng vùng kinh tế mới và định canh định cư"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/82138/noi-dung.html",
+      "sha256": "3e527eeffe41adcfa554d03ed22f2b88e4c17be36e8311659a5b7b62be0af9a2",
+      "bytes": 13013,
+      "content_type": "text/html"
+    }
+  ]
+}

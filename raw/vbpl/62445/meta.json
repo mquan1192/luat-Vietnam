@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "62445",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=62445",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "70c89bff407e2904ee1a4feb944697cbb6d8616ff7c44172ff6824c4fa875912",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/03/2011",
+    "Ngày hiệu lực": "25/03/2011",
+    "Người ký": "Hoàng Trung Hải",
+    "Số, ký hiệu": "447/CT-TTg",
+    "Trích yếu": "Về tăng cường xử lý vi phạm pháp luật về đê điều và quản lý việc khai thác, vận chuyển, kinh doanh cát sỏi gây ảnh hưởng đến an toàn đê điều"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/62445/noi-dung.html",
+      "sha256": "70c89bff407e2904ee1a4feb944697cbb6d8616ff7c44172ff6824c4fa875912",
+      "bytes": 7983,
+      "content_type": "text/html"
+    }
+  ]
+}

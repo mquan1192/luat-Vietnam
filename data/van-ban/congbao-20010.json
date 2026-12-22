@@ -1807,7 +1807,23 @@
       "loai": "sua_doi",
       "so_ky_hieu": "169/2018/NĐ-CP",
       "id": "congbao-28009"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "98/2021/NĐ-CP",
+      "id": "vbpl-153631"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "98/2021/NĐ-CP",
+      "id": "vbpl-e84f3720-76c0-11f1-99be-6126445423de"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2022-01-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "112623"
+  }
 }

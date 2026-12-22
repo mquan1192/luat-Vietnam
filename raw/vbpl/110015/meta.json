@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110015",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110015",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d4daa4ab63606f1acd62f758dde6f4e6d1704565df9bd68d73455992f9acb1ad",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/11/2011",
+    "Ngày hiệu lực": "25/12/2011",
+    "Người ký": "Nguyễn Thị Minh, Lê Khánh Hải",
+    "Số, ký hiệu": "149/2011/TTLT/BTC- BVHTTDL",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ dinh dưỡng đặc thù đối với vận động viên, huấn luyện viên thể thao thành tích cao"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110015/noi-dung.html",
+      "sha256": "d4daa4ab63606f1acd62f758dde6f4e6d1704565df9bd68d73455992f9acb1ad",
+      "bytes": 23564,
+      "content_type": "text/html"
+    }
+  ]
+}

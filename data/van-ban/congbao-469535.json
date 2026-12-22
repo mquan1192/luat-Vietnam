@@ -179,5 +179,10 @@
       "id": "vanban-91023"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "f6e54110-4b5c-11f1-8c06-b5d7fb756254"
+  }
 }

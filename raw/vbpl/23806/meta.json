@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23806",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23806",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "25a0678835d745df163c02cef80c94ee02fff80c30e13434401adbcabce38021",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/11/2009",
+    "Ngày hiệu lực": "02/01/2010",
+    "Người ký": "Nguyễn Thanh Hoà",
+    "Số, ký hiệu": "39/2009/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn thi hành Điều 12 của Nghị định số 39/2003/NĐ-CP ngày 18 tháng 4 năm 2003 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật lao động về việc làm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23806/noi-dung.html",
+      "sha256": "25a0678835d745df163c02cef80c94ee02fff80c30e13434401adbcabce38021",
+      "bytes": 11323,
+      "content_type": "text/html"
+    }
+  ]
+}

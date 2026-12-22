@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6576",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6576",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "27bfb9cee3cc3446c55a9d652e8b53082b0399b6e12a27601febe03ba168db91",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/09/1999",
+    "Ngày hiệu lực": "24/09/1999",
+    "Người ký": "Trần Xuân Giá",
+    "Số, ký hiệu": "02/1999/TT-BKH",
+    "Trích yếu": "Hướng dẫn trình tự, thủ tục cấp ưu đãi đầu tư theo Nghị dịnh số 51/1999/NĐ-CP ngày 08/7/1999 của Chính phủ quy định chi tiết thi hành Luật Khuyến khích đầu tư trongnước (sửa đổi) số 03/1998/QHlO"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6576/noi-dung.html",
+      "sha256": "27bfb9cee3cc3446c55a9d652e8b53082b0399b6e12a27601febe03ba168db91",
+      "bytes": 33854,
+      "content_type": "text/html"
+    }
+  ]
+}

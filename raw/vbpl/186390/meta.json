@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "186390",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=186390",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "173a50b24fa3c4b71dadaf6bc97a8c9bab93d2ac9a512628204137d5d31a7e89",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/10/2025",
+    "Ngày hiệu lực": "15/12/2025",
+    "Người ký": "Nguyễn Đức Chi",
+    "Số, ký hiệu": "102/2025/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 91/2020/TT-BTC quy định chỉ tiêu an toàn tài chính và biện pháp xử lý dái với tổ chức kỉnh doanh chứng khoán không đáp ứng chí tiêu an toàn tài chính"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/186390/noi-dung.html",
+      "sha256": "173a50b24fa3c4b71dadaf6bc97a8c9bab93d2ac9a512628204137d5d31a7e89",
+      "bytes": 874608,
+      "content_type": "text/html"
+    }
+  ]
+}

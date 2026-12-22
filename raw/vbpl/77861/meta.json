@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77861",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77861",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b158bddacebf828ef55dc13dd3e54a9e5944b9e14aa0d6980696882a57d4e170",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/12/1972",
+    "Ngày hiệu lực": "13/12/1972",
+    "Người ký": "Nguyễn Đôn, Đào Thiện Thi",
+    "Số, ký hiệu": "20-TT-LB",
+    "Trích yếu": "Hướng dẫn thi hành một số điểm về chế độ đãi ngộ dân quân tự vệ, quân nhân dự bị trong huấn luyện quân sự, chiến đấu và phục vụ chiến đấu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77861/noi-dung.html",
+      "sha256": "b158bddacebf828ef55dc13dd3e54a9e5944b9e14aa0d6980696882a57d4e170",
+      "bytes": 25886,
+      "content_type": "text/html"
+    }
+  ]
+}

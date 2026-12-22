@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9397",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9397",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5dc4f37cf8075e95c768138d8c739dd108b69295d29bf219ac4bf5d3f705d425",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư, Ban Tổ chức - Cán bộ Chính phủ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/01/1996",
+    "Ngày hiệu lực": "02/01/1996",
+    "Người ký": "Đỗ Quốc Sam, Phan Ngọc Tường",
+    "Số, ký hiệu": "01/BKH-TCCP-TTLB",
+    "Trích yếu": "Hướng dẫn chức năng, nhiệm vụ và cơ cấu tổ chức của cơ quan kế hoạch đầu tư thuộc Uỷ ban nhân dân địa phương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9397/noi-dung.html",
+      "sha256": "5dc4f37cf8075e95c768138d8c739dd108b69295d29bf219ac4bf5d3f705d425",
+      "bytes": 18338,
+      "content_type": "text/html"
+    }
+  ]
+}

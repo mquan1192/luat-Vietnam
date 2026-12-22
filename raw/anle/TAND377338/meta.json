@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND377338",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND377338",
+  "fetched_at": "2026-12-22T01:08:31.585118590Z",
+  "page_sha256": "87408652adfaeb7d8874059611cfb3a927ef1fb531724f90adfb5a1e250559e1",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Hôn nhân & Gia đình",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "21/05/2026",
+    "Ngày công bố": "29/05/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Số, ký hiệu": "88/2026/AL",
+    "Trích yếu": "Về ủy quyền tham gia tố tụng trong vụ án tranh chấp về nuôi con",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "88-2026-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND377338",
+      "path": "raw/anle/TAND377338/88-2026-AL.pdf",
+      "sha256": "87408652adfaeb7d8874059611cfb3a927ef1fb531724f90adfb5a1e250559e1",
+      "bytes": 3732353,
+      "content_type": "application/pdf"
+    }
+  ]
+}

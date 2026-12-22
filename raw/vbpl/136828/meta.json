@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "136828",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=136828",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "568009df90fbbeb0911e74ad3971129348e21aa63b0a701a4169484f60cca71a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/10/2018",
+    "Ngày hiệu lực": "23/11/2018",
+    "Người ký": "Trần Tuấn Anh",
+    "Số, ký hiệu": "33/2018/TT-BCT",
+    "Trích yếu": "quy định về Thẻ kiểm tra thị trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/136828/noi-dung.html",
+      "sha256": "568009df90fbbeb0911e74ad3971129348e21aa63b0a701a4169484f60cca71a",
+      "bytes": 53040,
+      "content_type": "text/html"
+    }
+  ]
+}

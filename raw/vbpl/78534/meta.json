@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78534",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78534",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3d972178deab4e3fc594ebb39f663402e79c3b2f0311d78543ac296140ee51d4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/03/1982",
+    "Ngày hiệu lực": "19/03/1982",
+    "Người ký": "Chu Tam Thức",
+    "Số, ký hiệu": "7 TC/VP",
+    "Trích yếu": "Quy định thống nhất chế độ chi ngoài giá thành và phí lưu thông"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78534/noi-dung.html",
+      "sha256": "3d972178deab4e3fc594ebb39f663402e79c3b2f0311d78543ac296140ee51d4",
+      "bytes": 9101,
+      "content_type": "text/html"
+    }
+  ]
+}

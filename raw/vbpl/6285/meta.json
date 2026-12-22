@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6285",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6285",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9bd38b0462cf073fb561b0d175da5e5b8d75e201551642aaa013e82f28a48e96",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/06/2000",
+    "Ngày hiệu lực": "29/06/2000",
+    "Người ký": "Lã Ngọc Khuê",
+    "Số, ký hiệu": "239/2000/TT-BGTVT",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định số 92/1999/NĐ-CP ngày 4/9/1999 của Chính phủ về xử phạt vi phạm hành chính trong lĩnh vực hàng hải"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6285/noi-dung.html",
+      "sha256": "9bd38b0462cf073fb561b0d175da5e5b8d75e201551642aaa013e82f28a48e96",
+      "bytes": 22301,
+      "content_type": "text/html"
+    }
+  ]
+}

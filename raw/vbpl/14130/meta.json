@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14130",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14130",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e27a680d44f8f5df4f33550624196f093c68c10edd18db8e220d2944269a61a7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/05/2007",
+    "Ngày hiệu lực": "28/06/2007",
+    "Người ký": "Hứa Đức Nhị",
+    "Số, ký hiệu": "45/2007/CT-BNN",
+    "Trích yếu": "Về việc khẩn trương triển khai đổi mới tổ chức và hoạt động của Kiểm lâm ở địa phương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14130/noi-dung.html",
+      "sha256": "e27a680d44f8f5df4f33550624196f093c68c10edd18db8e220d2944269a61a7",
+      "bytes": 8657,
+      "content_type": "text/html"
+    }
+  ]
+}

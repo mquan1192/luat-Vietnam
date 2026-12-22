@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7823",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7823",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "427b89c9ae3760a6870091c794b62f31ce51771f379dfc8203f711090a6df385",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/04/1998",
+    "Ngày hiệu lực": "01/05/1998",
+    "Người ký": "Vũ Mộng Giao",
+    "Số, ký hiệu": "51/1998/TT-BTC",
+    "Trích yếu": "Hướng dẫn thủ tục thu nộp, thẩm quyền xét miễn giảm và quyết toán về thuế doanh thu, thuế lợi tức; thủ tục giải quyết vướng mắc về thuế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7823/noi-dung.html",
+      "sha256": "427b89c9ae3760a6870091c794b62f31ce51771f379dfc8203f711090a6df385",
+      "bytes": 15537,
+      "content_type": "text/html"
+    }
+  ]
+}

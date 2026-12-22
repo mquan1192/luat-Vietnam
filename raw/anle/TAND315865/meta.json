@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND315865",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND315865",
+  "fetched_at": "2026-12-22T01:10:04.289904537Z",
+  "page_sha256": "5f3a5b6af3defb8668cfe9acf7c83c986bfe4763d5ceab6d41d232a19065fee9",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "18/08/2023",
+    "Ngày công bố": "01/10/2023",
+    "Ngày hiệu lực": "01/11/2023",
+    "Số, ký hiệu": "68/2023/AL",
+    "Trích yếu": "Về quyền nhận di sản bằng hiện vật là nhà ở của người thừa kế là người Việt Nam định cư ở nước ngoài",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "68-2023-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND315865",
+      "path": "raw/anle/TAND315865/68-2023-AL.pdf",
+      "sha256": "5f3a5b6af3defb8668cfe9acf7c83c986bfe4763d5ceab6d41d232a19065fee9",
+      "bytes": 483908,
+      "content_type": "application/pdf"
+    }
+  ]
+}

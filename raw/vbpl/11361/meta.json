@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11361",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11361",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f9ec154fc6f365a6d22278f9aa1ce727c7f39b7110d57d5c7fdea3b47d375ade",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/04/1991",
+    "Ngày hiệu lực": "24/04/1991",
+    "Người ký": "Phạm Song",
+    "Số, ký hiệu": "13-BYT/TT",
+    "Trích yếu": "Bổ sung thông tư 19-BYT/TT ngày 26/7/1988 về quy định tạm thời chế độ thu tiền khám chữa bệnh và dịch vụ y tế đối với người nước ngoài"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11361/noi-dung.html",
+      "sha256": "f9ec154fc6f365a6d22278f9aa1ce727c7f39b7110d57d5c7fdea3b47d375ade",
+      "bytes": 3647,
+      "content_type": "text/html"
+    }
+  ]
+}

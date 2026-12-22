@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8781",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8781",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b723fd5cd05fcc37035e59e359e6148ccab0555f2b367907a990a33884ba5079",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/01/1997",
+    "Ngày hiệu lực": "02/01/1997",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "01/CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới thành phố Nam Định thuộc tỉnh Nam Hà"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8781/noi-dung.html",
+      "sha256": "b723fd5cd05fcc37035e59e359e6148ccab0555f2b367907a990a33884ba5079",
+      "bytes": 3884,
+      "content_type": "text/html"
+    }
+  ]
+}

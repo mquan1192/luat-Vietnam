@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23987",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23987",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "16897b48257b6439eb22a7b11018f1d571f2f989956059f40c6773d54d2fac13",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/12/2008",
+    "Ngày hiệu lực": "09/01/2009",
+    "Người ký": "Nguyễn Văn Đức, Phạm Sỹ Danh",
+    "Số, ký hiệu": "118/2008/TTLT-BTC-BTNMT",
+    "Trích yếu": "Hướng dẫn việc quản lý, sử dụng và thanh quyết toán kinh phí sự nghiệp kinh tế đối vói hoạt động quản lý tài nguyên nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23987/noi-dung.html",
+      "sha256": "16897b48257b6439eb22a7b11018f1d571f2f989956059f40c6773d54d2fac13",
+      "bytes": 40481,
+      "content_type": "text/html"
+    }
+  ]
+}

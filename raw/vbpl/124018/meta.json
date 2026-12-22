@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "124018",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=124018",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1190d30fd3edd76618db7cde651cecaa2444426aa935996f6c6be73400b11078",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/05/2004",
+    "Ngày hiệu lực": "22/06/2004",
+    "Người ký": "Nguyễn Văn Rinh, Nguyễn Trọng Điều",
+    "Số, ký hiệu": "65/2004/TTLT-BQP-BNV",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định của Chính phủ về biệt phái sĩ quan Quân đội nhân dân Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/124018/noi-dung.html",
+      "sha256": "1190d30fd3edd76618db7cde651cecaa2444426aa935996f6c6be73400b11078",
+      "bytes": 19090,
+      "content_type": "text/html"
+    }
+  ]
+}

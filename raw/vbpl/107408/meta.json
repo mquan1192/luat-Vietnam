@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107408",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107408",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "235adecd55852c8f1f0d4c06012ede0a78a9010d50e633910ec71de6e9970001",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/11/2006",
+    "Ngày hiệu lực": "01/01/2007",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "104/2006/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện việc quản lý, sử dụng ngân sách và tài sản nhà nước đối với một số hoạt động thuộc lĩnh vực Cơ yếu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107408/noi-dung.html",
+      "sha256": "235adecd55852c8f1f0d4c06012ede0a78a9010d50e633910ec71de6e9970001",
+      "bytes": 26945,
+      "content_type": "text/html"
+    }
+  ]
+}

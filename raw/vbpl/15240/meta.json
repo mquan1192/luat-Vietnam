@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15240",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15240",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "de4b30b6fd2730b5e9eb9893aada61e7085ff7180f68bef2ed81eb24eafdeb51",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/09/2006",
+    "Ngày hiệu lực": "04/10/2006",
+    "Người ký": "Nguyễn Thị Hằng",
+    "Số, ký hiệu": "13/2006/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn việc điều chỉnh lương hưu và trợ cấp bảo hiểm xã hội theo Nghị định số 93/2006/NĐ-CP ngày 07 tháng 9 năm 2006 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15240/noi-dung.html",
+      "sha256": "de4b30b6fd2730b5e9eb9893aada61e7085ff7180f68bef2ed81eb24eafdeb51",
+      "bytes": 39916,
+      "content_type": "text/html"
+    }
+  ]
+}

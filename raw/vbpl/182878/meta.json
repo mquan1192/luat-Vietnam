@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "182878",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=182878",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9a85f513c6060175b281482e1061eb9bb256ad6cb0ea23a3f9df4d7a79ea4339",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/08/2025",
+    "Ngày hiệu lực": "29/08/2025",
+    "Người ký": "Nguyễn Văn Hùng",
+    "Số, ký hiệu": "12/2025/TT-BVHTTDL",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 32/2021/TT-BTTTT ngày 31 tháng 12 năm 2021 của Bộ trưởng Bộ Thông tin và Truyền thông hướng dẫn thực hiện xuất bản phẩm sử dụng ngân sách nhà nước."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/182878/noi-dung.html",
+      "sha256": "9a85f513c6060175b281482e1061eb9bb256ad6cb0ea23a3f9df4d7a79ea4339",
+      "bytes": 19689,
+      "content_type": "text/html"
+    }
+  ]
+}

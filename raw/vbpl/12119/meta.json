@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12119",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12119",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "53138e62967a821d669ee1e880bbf591b943147d2984f9961ddc328030aa16fb",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/05/2009",
+    "Ngày hiệu lực": "05/05/2009",
+    "Người ký": "Nguyễn Đồng Tiến",
+    "Số, ký hiệu": "09/2009/TT-NHNN",
+    "Trích yếu": "Quy định chi tiết thi hành việc hỗ trợ lãi suất vay vốn mua máy móc, thiết bị, vật tư phục vụ sản xuất nông nghiệp và vật liệu xây dựng nhà ở khu vực nông thôn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12119/noi-dung.html",
+      "sha256": "53138e62967a821d669ee1e880bbf591b943147d2984f9961ddc328030aa16fb",
+      "bytes": 40149,
+      "content_type": "text/html"
+    }
+  ]
+}

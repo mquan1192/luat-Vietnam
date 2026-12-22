@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108311",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108311",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5d71099333688b55430bda3baf9d2ac9bfa014a65d1d13c7998c47c0bc4d5c5f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/09/1997",
+    "Ngày hiệu lực": "24/09/1997",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "68-TC/TCDN",
+    "Trích yếu": "hướng dẫn việc quản lý sử dụng một số khoản hỗ trợ tài chính của Nhà nước đối với doanh nghiệp Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108311/noi-dung.html",
+      "sha256": "5d71099333688b55430bda3baf9d2ac9bfa014a65d1d13c7998c47c0bc4d5c5f",
+      "bytes": 34907,
+      "content_type": "text/html"
+    }
+  ]
+}

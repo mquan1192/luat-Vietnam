@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75442",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75442",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "06e480cc3b65f48c8dbae32b7ea6e7492dcdc4e0a57cc0a08cbd4f3a9e72b239",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/12/1958",
+    "Ngày hiệu lực": "24/12/1958",
+    "Người ký": "Nguyễn Thanh Sơn",
+    "Số, ký hiệu": "123-TC/HCP/P3",
+    "Trích yếu": "Bổ sung thêm về thể lệ đổi tiền miền nam cho bộ đội, cán bộ và đồng bào miền nam tập kết ra Bắc"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75442/noi-dung.html",
+      "sha256": "06e480cc3b65f48c8dbae32b7ea6e7492dcdc4e0a57cc0a08cbd4f3a9e72b239",
+      "bytes": 27927,
+      "content_type": "text/html"
+    }
+  ]
+}

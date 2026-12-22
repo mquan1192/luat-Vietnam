@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "178804",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=178804",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3b45bae1766881aaa48dd01a947c693d1d5380ac04eec774c0f632ace6e2af53",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "40/2025/TT-BCT",
+    "Trích yếu": "Quy định về cấp Giấy chứng nhận xuất xứ hàng hóa và chấp thuận bằng văn bản cho thương nhân tự chứng nhận xuất xứ hàng hóa xuất khẩu theo khoản 6 Điều 28 Nghị định số 146/2025/NĐ-CP ngày 12 tháng 6 năm 2025 của Chính phủ quy định về phân quyền, phân cấp trong lĩnh vực công nghiệp và thương mại"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/178804/noi-dung.html",
+      "sha256": "3b45bae1766881aaa48dd01a947c693d1d5380ac04eec774c0f632ace6e2af53",
+      "bytes": 74292,
+      "content_type": "text/html"
+    }
+  ]
+}

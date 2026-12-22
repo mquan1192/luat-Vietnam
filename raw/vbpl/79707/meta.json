@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79707",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79707",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9c36ed6d56c1d4589b97f91ba154ea56dd4aca36ad4ca9895dda8ee306a25393",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Uỷ ban Khoa học và Kỹ thuật Nhà nước",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/07/1986",
+    "Ngày hiệu lực": "01/01/1986",
+    "Người ký": "Hồ Tế, Đang cập nhật",
+    "Số, ký hiệu": "10 LB-TC-ĐT/TK",
+    "Trích yếu": "Quy định về quản lý và hạch toán sản phẩm sản xuất bằng phụ tùng, linh kiện tiết kiệm trong ngành điện tử và kỹ thuật tin học"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79707/noi-dung.html",
+      "sha256": "9c36ed6d56c1d4589b97f91ba154ea56dd4aca36ad4ca9895dda8ee306a25393",
+      "bytes": 11190,
+      "content_type": "text/html"
+    }
+  ]
+}

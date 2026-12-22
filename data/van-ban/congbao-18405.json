@@ -5009,10 +5009,25 @@
   ],
   "bi_tac_dong": [
     {
+      "loai": "huong_dan",
+      "so_ky_hieu": "02/2016/NQ-HĐTP",
+      "id": "vbpl-121224"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "04/2016/NQ-HĐTP",
+      "id": "vbpl-153919"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "85/2025/QH15",
       "id": "congbao-45520"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het_mot_phan",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "96035"
+  }
 }

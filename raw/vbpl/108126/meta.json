@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108126",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108126",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "54f630fd462ae438dba5b2423d45c82e9f2467898510cedd2d8e068d28446c5f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/03/1976",
+    "Ngày hiệu lực": "19/03/1976",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "04 / TTLB",
+    "Trích yếu": "Quy nhiệm nhiệm vụ của các Sở, Ty Tài chính và các Sở, Ty, Công ty Ngoại thương quản lý toàn diện các Công ty Ngoại thương trực thuộc Uỷ ban hành chính tỉnh, thành phố."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108126/noi-dung.html",
+      "sha256": "54f630fd462ae438dba5b2423d45c82e9f2467898510cedd2d8e068d28446c5f",
+      "bytes": 16969,
+      "content_type": "text/html"
+    }
+  ]
+}

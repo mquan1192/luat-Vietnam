@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "82443",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82443",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1523daac419df35526d058687e0f33bb8bc7bb5c7d0aecaa824b2bad4ceed7f3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/01/1994",
+    "Ngày hiệu lực": "12/01/1994",
+    "Người ký": "Vũ Mộng Giao",
+    "Số, ký hiệu": "04 TC/CĐKT",
+    "Trích yếu": "Hướng dẫn kế toán một số điểm bổ sung về chế độ sử dụng vốn trong các doanh nghiệp nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/82443/noi-dung.html",
+      "sha256": "1523daac419df35526d058687e0f33bb8bc7bb5c7d0aecaa824b2bad4ceed7f3",
+      "bytes": 35407,
+      "content_type": "text/html"
+    }
+  ]
+}

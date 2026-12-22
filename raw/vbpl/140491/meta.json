@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "140491",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=140491",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f51f20c02f5decca0b401a99d1420dddd24549c9410d2a9e3da39d4d1765c3c6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/04/2019",
+    "Ngày hiệu lực": "10/04/2019",
+    "Số, ký hiệu": "19/2019/TT-BTC",
+    "Trích yếu": "Bãi bỏ Thông tư số 304/2016/TT-BTC ngày 15/11/2016 của Bộ trưởng Bộ Tài chính ban hành Bảng giá tính lệ phí trước bạ đối với ô tô, xe máy"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/140491/noi-dung.html",
+      "sha256": "f51f20c02f5decca0b401a99d1420dddd24549c9410d2a9e3da39d4d1765c3c6",
+      "bytes": 5745,
+      "content_type": "text/html"
+    }
+  ]
+}

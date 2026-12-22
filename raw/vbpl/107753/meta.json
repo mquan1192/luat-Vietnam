@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107753",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107753",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "cd460d3694b85bd1bf2644339c66629e5d2a6482585e55187992c5d0d620e0a2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo, Bộ Lao động - Thương binh và Xã hội, Bộ Nội vụ, Bộ Tài chính, Uỷ ban Dân tộc",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/04/2008",
+    "Ngày hiệu lực": "05/05/2008",
+    "Người ký": "Đàm Hữu Đắc, Phạm Vũ Luận, Đỗ Hoàng Anh Tuấn, Trần Hữu Thắng, Bế Trường Thành",
+    "Số, ký hiệu": "13/2008/TTLT-BGDĐT-BLĐTBXH-BTC-BNV-UBDT",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện một số điều của Nghị định số 134/2006/NĐ-CP ngày 14/11/2006 của Chính phủ quy định chế độ cử tuyển vào các cơ sở giáo dục trình độ đại học, cao đẳng, trung cấp thuộc hệ thống giáo dục quốc dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107753/noi-dung.html",
+      "sha256": "cd460d3694b85bd1bf2644339c66629e5d2a6482585e55187992c5d0d620e0a2",
+      "bytes": 45101,
+      "content_type": "text/html"
+    }
+  ]
+}

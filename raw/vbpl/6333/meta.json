@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6333",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6333",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6405b6e3b505d753ed31a4e3d16951a1ed4c16c3da280c6351ff25f05fb98a9c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/05/2000",
+    "Ngày hiệu lực": "20/05/2000",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "12/2000/NĐ-CP",
+    "Trích yếu": "Về việc sửa đổi, bổ sung một số điều của Quy chế quản lý đầu tư và xây dựng ban hành kèm theo Nghị định số 52/1999/NĐ-CP ngày 08 tháng 7 năm 1999 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6333/noi-dung.html",
+      "sha256": "6405b6e3b505d753ed31a4e3d16951a1ed4c16c3da280c6351ff25f05fb98a9c",
+      "bytes": 51510,
+      "content_type": "text/html"
+    }
+  ]
+}

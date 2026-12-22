@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "132234",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=132234",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a53784a42dce695d7230288d7b1f0e78e0778ae5a7442614ead67db63918440b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "Nguyễn Thanh Long",
+    "Số, ký hiệu": "41/2016/TT-BYT",
+    "Trích yếu": "Quy định danh mục vi sinh vật gây bệnh truyền nhiễm theo nhóm nguy cơ và cấp độ an toàn sinh học phù hợp kỹ thuật xét nghiệm."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/132234/noi-dung.html",
+      "sha256": "a53784a42dce695d7230288d7b1f0e78e0778ae5a7442614ead67db63918440b",
+      "bytes": 6536,
+      "content_type": "text/html"
+    }
+  ]
+}

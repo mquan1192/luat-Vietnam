@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8830",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8830",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "42cb5408a309fb5b7c4b1edb879f90aca0811429b4da7a893f705b9f28e1765d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thương mại, Tổng cục Du lịch",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/01/1996",
+    "Ngày hiệu lực": "10/01/1996",
+    "Người ký": "Trương Đình Tuyển, Đỗ Quang Trung",
+    "Số, ký hiệu": "27/LB.TCDL-TM",
+    "Trích yếu": "Quy định về điều kiện kinh doanh tại cơ sở lưu trú du lịch và nhà hàng ăn uống"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8830/noi-dung.html",
+      "sha256": "42cb5408a309fb5b7c4b1edb879f90aca0811429b4da7a893f705b9f28e1765d",
+      "bytes": 28856,
+      "content_type": "text/html"
+    }
+  ]
+}

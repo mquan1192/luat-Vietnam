@@ -1,0 +1,28 @@
+{
+  "source": "anle",
+  "id": "TAND057542",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND057542",
+  "fetched_at": "2026-12-22T01:11:48.517451184Z",
+  "page_sha256": "18311f7ad7b0268045798b9ca7f3a3253196765e8bf405f119bd99afeafd3681",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Kinh doanh thương mại",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "17/10/2018",
+    "Ngày hiệu lực": "03/12/2018",
+    "Số, ký hiệu": "21/2018/AL",
+    "Trích yếu": "Án lệ số 21/2018/AL về lỗi và thiệt hại trong trường hợp đơn phương chấm dứt hợp đồng cho thuê tài sản",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "21-2018-AL.docx",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND057542",
+      "path": "raw/anle/TAND057542/21-2018-AL.docx",
+      "sha256": "18311f7ad7b0268045798b9ca7f3a3253196765e8bf405f119bd99afeafd3681",
+      "bytes": 14857,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    }
+  ]
+}

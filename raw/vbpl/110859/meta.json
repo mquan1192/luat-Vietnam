@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110859",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110859",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e6aea618975d613ed8b87c1df81be1f469ebed27e41ae8d8c47426cb73bfe8e8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/11/2008",
+    "Ngày hiệu lực": "20/12/2008",
+    "Người ký": "Trần Xuân Hà",
+    "Số, ký hiệu": "106/2008/TT-BTC",
+    "Trích yếu": "Hướng dẫn kế toán khi chuyển doanh nghiệp 100% vốn nhà nước thành công ty cổ phần"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110859/noi-dung.html",
+      "sha256": "e6aea618975d613ed8b87c1df81be1f469ebed27e41ae8d8c47426cb73bfe8e8",
+      "bytes": 51819,
+      "content_type": "text/html"
+    }
+  ]
+}

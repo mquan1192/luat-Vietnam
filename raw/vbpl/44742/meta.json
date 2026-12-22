@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "44742",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=44742",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5165078466e01cfe0f50e8e9a28d838740a75e589023bbbb992fc587b41498d0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/09/2000",
+    "Ngày hiệu lực": "01/07/2000",
+    "Người ký": "Lê Duy Ðồng, Nguyễn Thị Hằng",
+    "Số, ký hiệu": "21/2000/TTLT-BLĐTBXH-BTC",
+    "Trích yếu": "Thông tư liên tịch của Bộ Lao động - Thương binh và Xã hội - Bộ Tài chính số 21/2000/TTLT-BLĐTBXH-BTC ngày 25 tháng 9 năm 2000 hướng dẫn chế độ trợ cấp cho những người đã hết tuổi lao động tại thời điểm ngừng hưởng trợ cấp mất sức lao động hàng tháng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/44742/noi-dung.html",
+      "sha256": "5165078466e01cfe0f50e8e9a28d838740a75e589023bbbb992fc587b41498d0",
+      "bytes": 15843,
+      "content_type": "text/html"
+    }
+  ]
+}

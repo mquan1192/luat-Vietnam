@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "173844",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=173844",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "130afb67e010cdd021a62e816e34dd9e0977746a5fc845a2c68d8484007d129b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/12/2024",
+    "Ngày hiệu lực": "10/02/2025",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "Thông tư 47/2024/TT-BYT",
+    "Trích yếu": "quy định Định mức kinh tế - kỹ thuật dịch vụ điều trị nghiện chất dạng thuốc phiện bằng thuốc methadone tại các đơn vị sự nghiệp công lập do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/173844/noi-dung.html",
+      "sha256": "130afb67e010cdd021a62e816e34dd9e0977746a5fc845a2c68d8484007d129b",
+      "bytes": 169227,
+      "content_type": "text/html"
+    }
+  ]
+}

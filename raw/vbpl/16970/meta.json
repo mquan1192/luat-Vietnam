@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16970",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16970",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "462827c05792cee93df5badf5c49ff484b24372ecd90032ce792549538b26978",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/12/2005",
+    "Ngày hiệu lực": "30/12/2005",
+    "Người ký": "Phùng Khắc Kế",
+    "Số, ký hiệu": "07/2005/CT-NHNN",
+    "Trích yếu": "Về việc tăng cường công tác dự phòng cho các hệ thống thông tin nghiệp vụ trong ngành Ngân hàng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16970/noi-dung.html",
+      "sha256": "462827c05792cee93df5badf5c49ff484b24372ecd90032ce792549538b26978",
+      "bytes": 15994,
+      "content_type": "text/html"
+    }
+  ]
+}

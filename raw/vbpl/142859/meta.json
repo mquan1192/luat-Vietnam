@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "142859",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=142859",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "723e2e4cb99787f6041535c5207ad1e19f762e35d5da238e0b0c6af0f593f5e7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/07/2020",
+    "Ngày hiệu lực": "22/08/2020",
+    "Người ký": "Đại tướng Ngô Xuân Lịch",
+    "Số, ký hiệu": "87/2020/TT-BQP",
+    "Trích yếu": "Quy định màu sắc và dấu hiệu nhận biết trên các bộ phận khác của từng loại máy bay Cảnh sát biển Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/142859/noi-dung.html",
+      "sha256": "723e2e4cb99787f6041535c5207ad1e19f762e35d5da238e0b0c6af0f593f5e7",
+      "bytes": 30716,
+      "content_type": "text/html"
+    }
+  ]
+}

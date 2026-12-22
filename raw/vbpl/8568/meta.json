@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8568",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8568",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "34645ea03bd57a6a3555613f22ed9266df656c0b8dad7d5d1cf7f340175e9dcd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/04/1997",
+    "Ngày hiệu lực": "23/04/1997",
+    "Người ký": "Trần Xuân Giá",
+    "Số, ký hiệu": "05/BKH-CSHT",
+    "Trích yếu": "Hướng dẫn về việc xây mới trụ sở làm việc"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8568/noi-dung.html",
+      "sha256": "34645ea03bd57a6a3555613f22ed9266df656c0b8dad7d5d1cf7f340175e9dcd",
+      "bytes": 17534,
+      "content_type": "text/html"
+    }
+  ]
+}

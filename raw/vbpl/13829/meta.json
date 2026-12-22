@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "13829",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13829",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ff15abbcb24c6a9f616274f383128e0842744264fac7be8f22664cf3c3281197",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/03/2007",
+    "Ngày hiệu lực": "23/04/2007",
+    "Người ký": "Trần Quốc Thắng",
+    "Số, ký hiệu": "02/2007/TT-BKHCN",
+    "Trích yếu": "Hướng dẫn thi hành một số điều của Nghị định số 127/2004/NĐ-CP ngày 31/5/2004 của Chính phủ quy định về xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/13829/noi-dung.html",
+      "sha256": "ff15abbcb24c6a9f616274f383128e0842744264fac7be8f22664cf3c3281197",
+      "bytes": 38803,
+      "content_type": "text/html"
+    }
+  ]
+}

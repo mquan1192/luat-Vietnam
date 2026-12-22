@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9606",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9606",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c861855aa2e994e09317d8112c34ce244a1cc93207313e0a82a23fd80c6056ff",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học, Công nghệ và Môi trường, Bộ Nông nghiệp và Công nghiệp thực phẩm, Bộ Thuỷ sản",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/03/1995",
+    "Ngày hiệu lực": "22/03/1995",
+    "Người ký": "Đặng Hữu, Nguyễn Công Tạn, Nguyễn Tấn Trịnh",
+    "Số, ký hiệu": "4/LB-TT",
+    "Trích yếu": "Hướng dẫn thi hành Chỉ thị số 151/TTg ngày 11/3/1995 của Thủ tướng Chính phủ về tập trung lực lượng nhằm nhanh chóng diệt trừ nạn ốc bươu vàng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9606/noi-dung.html",
+      "sha256": "c861855aa2e994e09317d8112c34ce244a1cc93207313e0a82a23fd80c6056ff",
+      "bytes": 12963,
+      "content_type": "text/html"
+    }
+  ]
+}

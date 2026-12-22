@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6359",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6359",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f7685af12fce7bf661b73e21fd31adaf30a88a516e0f1fac862ae3d0446f91aa",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/02/2000",
+    "Ngày hiệu lực": "16/02/2000",
+    "Người ký": "Nguyễn Thị Hằng",
+    "Số, ký hiệu": "04/2000/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn cách tính số lao động sử dụng theo quy định tại Điều 54 Nghị định số 12/CP ngày 18/2/1997 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6359/noi-dung.html",
+      "sha256": "f7685af12fce7bf661b73e21fd31adaf30a88a516e0f1fac862ae3d0446f91aa",
+      "bytes": 9769,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "123118",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=123118",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "710c1495b32885cd8a23b37be4fd85e6f2b047ce1dcda329df4f643774972b96",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/07/1999",
+    "Ngày hiệu lực": "17/07/1999",
+    "Người ký": "Chưa xác định",
+    "Số, ký hiệu": "02/1999/TTLT-BVCSTE-HLHPN",
+    "Trích yếu": "Về tăng cường phối hợp hoạt động xây dựng gia đình hạnh phúc, nuôi dạy con tốt, ngăn chặn tình trạng xâm hại trẻ em, đặc biệt là trẻ em gái"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/123118/noi-dung.html",
+      "sha256": "710c1495b32885cd8a23b37be4fd85e6f2b047ce1dcda329df4f643774972b96",
+      "bytes": 14306,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND373131",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND373131",
+  "fetched_at": "2026-12-22T01:09:41.131140153Z",
+  "page_sha256": "81a28383986b4513f323a368ab1c5c3e8299482113870c4c207ebeea6bc88d1d",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "24/12/2025",
+    "Ngày công bố": "25/12/2025",
+    "Ngày hiệu lực": "01/02/2026",
+    "Số, ký hiệu": "80/2025/AL",
+    "Trích yếu": "Về việc tặng cho vé số của vợ, chồng",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "80-2025-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND373131",
+      "path": "raw/anle/TAND373131/80-2025-AL.pdf",
+      "sha256": "81a28383986b4513f323a368ab1c5c3e8299482113870c4c207ebeea6bc88d1d",
+      "bytes": 416149,
+      "content_type": "application/pdf"
+    }
+  ]
+}

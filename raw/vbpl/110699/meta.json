@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110699",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110699",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9b5c718c91a5ef33b207d0190063a7fcbca1e2d8fd244b397335a1a3ae427047",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/01/2006",
+    "Ngày hiệu lực": "22/02/2006",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "07/2006/TT-BTC",
+    "Trích yếu": "Hướng dẫn chế độ tài chính áp dụng tại Khu kinh tế Nhơn Hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110699/noi-dung.html",
+      "sha256": "9b5c718c91a5ef33b207d0190063a7fcbca1e2d8fd244b397335a1a3ae427047",
+      "bytes": 80396,
+      "content_type": "text/html"
+    }
+  ]
+}

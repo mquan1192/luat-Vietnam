@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9470",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9470",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2de75e39fa3aed68e4ce8817279701e7526838ee9df3fabb513438ff53cd393f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/01/1995",
+    "Ngày hiệu lực": "20/07/1995",
+    "Người ký": "Bùi Văn Sướng",
+    "Số, ký hiệu": "19/TT-PC-VT",
+    "Trích yếu": "Hướng dẫn cấp chứng chỉ hành nghề kinh doanh vận tải hàng hoá, hành khách công cộng bằng đường bộ, đường thuỷ nội địa cho cá nhân và nhóm kinh doanh quy định tại Nghị định 66-HĐBT ngày 2/3/1992"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9470/noi-dung.html",
+      "sha256": "2de75e39fa3aed68e4ce8817279701e7526838ee9df3fabb513438ff53cd393f",
+      "bytes": 9656,
+      "content_type": "text/html"
+    }
+  ]
+}

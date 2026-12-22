@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24872",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24872",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0ad3590ff037f5d1e716504d4db7fdf30ef723475c5cd59135aaa9db6bf93248",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/12/2009",
+    "Ngày hiệu lực": "13/02/2010",
+    "Người ký": "Phạm Minh Huân",
+    "Số, ký hiệu": "42/2009/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn thực hiện một số chế độ, chính sách đối với người lao động theo Nghị định số 109/2008/NĐ-CP ngày 10 tháng 10 năm 2008 của Chính phủ về bán, giao doanh nghiệp 100% vốn nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24872/noi-dung.html",
+      "sha256": "0ad3590ff037f5d1e716504d4db7fdf30ef723475c5cd59135aaa9db6bf93248",
+      "bytes": 38620,
+      "content_type": "text/html"
+    }
+  ]
+}

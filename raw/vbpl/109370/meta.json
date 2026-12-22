@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "109370",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109370",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bd3251f333b880bcaa2d60cd3a44099230c6a48f7d259d647b276b8d82268392",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/02/2002",
+    "Ngày hiệu lực": "23/02/2002",
+    "Người ký": "Lê Thị Thu Ba, Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "15/2002/TTLT/BTC-BTP",
+    "Trích yếu": "hướng dẫn chơ chế quản lý tài chính về kinh phí tổ chức cưỡng chế thi hành án dân sự , kinh phí để lại cho UBND xã, phường tham gia thực hiện công tác thi hành án đã thu nộp vào nSNN"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109370/noi-dung.html",
+      "sha256": "bd3251f333b880bcaa2d60cd3a44099230c6a48f7d259d647b276b8d82268392",
+      "bytes": 14108,
+      "content_type": "text/html"
+    }
+  ]
+}

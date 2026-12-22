@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "144432",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=144432",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3862edb040019194c111a6d5a573ef94c7e65e8e6f748707b828030c966367e5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/06/2020",
+    "Ngày hiệu lực": "05/08/2020",
+    "Người ký": "Thượng tướng Phan Văn Giang",
+    "Số, ký hiệu": "75/2020/TT-BQP",
+    "Trích yếu": "Quy định việc áp dụng các hình thức kỷ luật, trình tự, thủ tục, thời hiệu, thời hạn và thẩm quyền xử lý kỷ luật đối với Dân quân tự vệ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/144432/noi-dung.html",
+      "sha256": "3862edb040019194c111a6d5a573ef94c7e65e8e6f748707b828030c966367e5",
+      "bytes": 72732,
+      "content_type": "text/html"
+    }
+  ]
+}

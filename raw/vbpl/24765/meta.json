@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24765",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24765",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "88c01132851ce2cc04925c18b39680fd5994ea6b4ff0e7673601aaccfd8e4a62",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thuỷ sản",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/09/2000",
+    "Ngày hiệu lực": "01/01/2001",
+    "Người ký": "Nguyễn Việt Thắng",
+    "Số, ký hiệu": "03/2000/TT-BTS",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 178/1999/QĐ-TTg ngày 30/08/1999 của Thủ tướng Chính phủ ban hành Quy chế ghi nhãn hàng hoá lưu thông trong nước và hàng hoá xuất khẩu, nhập khẩu đối với hàng hoá thủy sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24765/noi-dung.html",
+      "sha256": "88c01132851ce2cc04925c18b39680fd5994ea6b4ff0e7673601aaccfd8e4a62",
+      "bytes": 59467,
+      "content_type": "text/html"
+    }
+  ]
+}

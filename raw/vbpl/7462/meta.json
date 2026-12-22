@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7462",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7462",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e429e6d50b0ce56833c5d37490d6b206914ea7d6e8e28b04c16919c7f3b94608",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Ban Tài chính - Quản trị Trung ương",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/09/1998",
+    "Ngày hiệu lực": "28/09/1998",
+    "Người ký": "Nguyễn Sinh Hùng, Chu Văn Rỵ",
+    "Số, ký hiệu": "129/1998/TTLT/BTC-TCQTTW",
+    "Trích yếu": "Hướng dẫn bổ sung một số điểm quy định tại Thông tư số 04-TT/LB ngày 24/9/97 của Ban Tài chính quản trị Trung ương và Bộ Tài chính"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7462/noi-dung.html",
+      "sha256": "e429e6d50b0ce56833c5d37490d6b206914ea7d6e8e28b04c16919c7f3b94608",
+      "bytes": 5550,
+      "content_type": "text/html"
+    }
+  ]
+}

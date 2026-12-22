@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "183860",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=183860",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "798eae0ac50730b0012f9d2e3c156c01d2008caf28c0c28db648cbc5e3960175",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/11/2024",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "66/2024/TT-BCA",
+    "Trích yếu": "Quy định về đào tạo, sát hạch, cấp Giấy phép lái xe; bồi dưỡng kiến thức pháp luật về giao thông đường bộ cho người điều khiển xe máy chuyên dùng trong Công an nhân dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/183860/noi-dung.html",
+      "sha256": "798eae0ac50730b0012f9d2e3c156c01d2008caf28c0c28db648cbc5e3960175",
+      "bytes": 421307,
+      "content_type": "text/html"
+    }
+  ]
+}

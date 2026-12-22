@@ -999,5 +999,11 @@
       "id": "congbao-12118"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2014-09-15",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "17443"
+  }
 }

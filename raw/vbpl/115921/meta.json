@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "115921",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=115921",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2ed0f8ddd741ccbf5431c6cc488c697fac449944c53d081e2ee8ddb183c0a8ba",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/07/1997",
+    "Ngày hiệu lực": "29/07/1997",
+    "Người ký": "Chu Văn Nguyễn",
+    "Số, ký hiệu": "03/1997/TT-NH2",
+    "Trích yếu": "Hướng dẫn hạch toán nghiệp vụ cho thuê tài chính"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/115921/noi-dung.html",
+      "sha256": "2ed0f8ddd741ccbf5431c6cc488c697fac449944c53d081e2ee8ddb183c0a8ba",
+      "bytes": 36432,
+      "content_type": "text/html"
+    }
+  ]
+}

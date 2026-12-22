@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "131033",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=131033",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "def6766812c4a44fefeb6b82f80c6d8d4a91bb6b2c15600c5bf5b565b64d5157",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/08/2018",
+    "Ngày hiệu lực": "10/10/2018",
+    "Người ký": "Nguyễn Hữu Độ",
+    "Số, ký hiệu": "18/2018/TT-BGDĐT",
+    "Trích yếu": "Ban hành Quy định về kiểm định chất lượng giáo dục và công nhận đạt chuẩn quốc gia đối với trường trung học cơ sở, trường trung học phổ thông và trường phổ thông có nhiều cấp học"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/131033/noi-dung.html",
+      "sha256": "def6766812c4a44fefeb6b82f80c6d8d4a91bb6b2c15600c5bf5b565b64d5157",
+      "bytes": 84808,
+      "content_type": "text/html"
+    }
+  ]
+}

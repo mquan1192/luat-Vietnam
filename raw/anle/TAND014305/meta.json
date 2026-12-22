@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND014305",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND014305",
+  "fetched_at": "2026-12-22T01:12:17.137021944Z",
+  "page_sha256": "7af425a523da41417a2f45d804ed5e0ee0021be313d91e51962db6fb65373bce",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "10/07/2016",
+    "Ngày công bố": "10/07/2016",
+    "Ngày hiệu lực": "01/12/2016",
+    "Số, ký hiệu": "07/2016/AL",
+    "Trích yếu": "Công nhận hợp đồng mua bán nhà được xác lập trước ngày 01-7-1991",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "07-2016-AL.doc",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND014305",
+      "path": "raw/anle/TAND014305/07-2016-AL.doc",
+      "sha256": "7af425a523da41417a2f45d804ed5e0ee0021be313d91e51962db6fb65373bce",
+      "bytes": 101376,
+      "content_type": "application/msword"
+    }
+  ]
+}

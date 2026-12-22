@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19372",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19372",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0f9c8a35c10d6d7ba6859b5919cf4956408771260a70047a4c7d72a85491632f",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/08/2004",
+    "Ngày hiệu lực": "27/08/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "30/2004/CT-TTg",
+    "Trích yếu": "Về các biện pháp kiềm chế tốc độ tăng giá thị trường trong thời gian trước mắt"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19372/noi-dung.html",
+      "sha256": "0f9c8a35c10d6d7ba6859b5919cf4956408771260a70047a4c7d72a85491632f",
+      "bytes": 31996,
+      "content_type": "text/html"
+    }
+  ]
+}

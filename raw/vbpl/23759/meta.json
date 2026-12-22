@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23759",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23759",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a4aaf8406a979d21a44ee959ff43c726eb39b40f7a9b9d2764aaa2a8f2db28c9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/10/2009",
+    "Ngày hiệu lực": "01/12/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "82/2009/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 63/2008/NĐ-CP ngày 13 tháng 5 năm 2008 của Chính phủ về phí bảo vệ môi trường đối với khai thác khoáng sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23759/noi-dung.html",
+      "sha256": "a4aaf8406a979d21a44ee959ff43c726eb39b40f7a9b9d2764aaa2a8f2db28c9",
+      "bytes": 8101,
+      "content_type": "text/html"
+    }
+  ]
+}

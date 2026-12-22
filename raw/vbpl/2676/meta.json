@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2676",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2676",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3384941b493de444432f80a462258d41bc41266ff18754c3501f60bbb09c096d",
+  "attrs": {
+    "Cơ quan ban hành": "Tổng cục Bưu điện, Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/07/1987",
+    "Ngày hiệu lực": "27/07/1987",
+    "Người ký": "Nguyễn Văn Chuẩn, Lê Đức Niệm",
+    "Số, ký hiệu": "8-TTLB/NH/BĐ",
+    "Trích yếu": "Gửi nhận, chuyển và phát các bì chứng từ Ngân hàng qua Bưu điện"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2676/noi-dung.html",
+      "sha256": "3384941b493de444432f80a462258d41bc41266ff18754c3501f60bbb09c096d",
+      "bytes": 13908,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75025",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75025",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e7665e44c93b11e78fdd3305ed55816d08ad4ecea027da6aca18f6c16bc9d56c",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam, Bộ Tài chính, Bộ Thuỷ lợi",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/02/1961",
+    "Ngày hiệu lực": "09/02/1961",
+    "Người ký": "Lê Viết Lượng, Trịnh Văn Bính, Trần Quý Kiên",
+    "Số, ký hiệu": "51-LB",
+    "Trích yếu": "Thông tư liên bộ về biện pháp tạm thời cho vay máy bơm nước cho hợp tác xã sản xuất nông nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75025/noi-dung.html",
+      "sha256": "e7665e44c93b11e78fdd3305ed55816d08ad4ecea027da6aca18f6c16bc9d56c",
+      "bytes": 16637,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8514",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8514",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c1699b7a0e31b9dc89880be2ee50371b675e4bca6c6f747b7f783d57ad4263ef",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/05/1997",
+    "Ngày hiệu lực": "12/06/1997",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "53/CP",
+    "Trích yếu": "Về việc thành lập thị trấn Yên Lạc thuộc huyện Yên Lạc, tỉnh Vĩnh Phúc"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8514/noi-dung.html",
+      "sha256": "c1699b7a0e31b9dc89880be2ee50371b675e4bca6c6f747b7f783d57ad4263ef",
+      "bytes": 5286,
+      "content_type": "text/html"
+    }
+  ]
+}

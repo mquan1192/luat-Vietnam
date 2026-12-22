@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "186009",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=186009",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bd9ab172ecec165fa30cb9154fa38e5fdfe44631675bd6f936e37dcd01ed0b1a",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/12/2025",
+    "Ngày hiệu lực": "01/03/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "253/2025/QH15",
+    "Trích yếu": "Về các cơ chế, chính sách phát triển năng lượng quốc gia giai đoạn 2026 - 2030"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/186009/noi-dung.html",
+      "sha256": "bd9ab172ecec165fa30cb9154fa38e5fdfe44631675bd6f936e37dcd01ed0b1a",
+      "bytes": 60727,
+      "content_type": "text/html"
+    }
+  ]
+}

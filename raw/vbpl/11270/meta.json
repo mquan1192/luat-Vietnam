@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11270",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11270",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ed6532dea1778a5a4eb37ce649de0c88f152655df8a7434d37a144f91643e735",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/05/1991",
+    "Ngày hiệu lực": "01/05/1991",
+    "Người ký": "Phan Văn Dĩnh",
+    "Số, ký hiệu": "29/TC-TCT",
+    "Trích yếu": "Hướng dẫn về tiền thưởng đối với các đội chống thất thu thuế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11270/noi-dung.html",
+      "sha256": "ed6532dea1778a5a4eb37ce649de0c88f152655df8a7434d37a144f91643e735",
+      "bytes": 17042,
+      "content_type": "text/html"
+    }
+  ]
+}

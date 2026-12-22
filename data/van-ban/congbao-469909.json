@@ -101,5 +101,11 @@
     "Tài chính, thuế, ngân hàng",
     "Doanh nghiệp, đầu tư, thương mại"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "het_tu": "2027-06-26",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "ebb463e0-80c0-11f1-b290-a5cae38c9987"
+  }
 }

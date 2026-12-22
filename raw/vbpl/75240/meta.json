@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75240",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75240",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2b389a8eb158a0d277813d0d6d4386616d97d1ad453dee8ccbdaec634547931b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/04/1963",
+    "Ngày hiệu lực": "01/04/1963",
+    "Người ký": "Trịnh Văn Bính, Nguyễn Đăng",
+    "Số, ký hiệu": "09-TC-HC-VX",
+    "Trích yếu": "về chế độ cung cấp nước uống cho cán bộ, công nhân, viên chức, trong giờ làm việc ở các cơ quan, xí nghiệp nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75240/noi-dung.html",
+      "sha256": "2b389a8eb158a0d277813d0d6d4386616d97d1ad453dee8ccbdaec634547931b",
+      "bytes": 6391,
+      "content_type": "text/html"
+    }
+  ]
+}

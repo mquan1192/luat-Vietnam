@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9480",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9480",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "16aa97656b0cbe4d2a6effcf236253ce35d09ff2b4545e3b738405caeb6b19cb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/08/1995",
+    "Ngày hiệu lực": "01/05/1995",
+    "Người ký": "Lê Duy Đồng, Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "19/LB-TT",
+    "Trích yếu": "Hướng dẫn thực hiện về chế độ phụ cấp quản lý trại giam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9480/noi-dung.html",
+      "sha256": "16aa97656b0cbe4d2a6effcf236253ce35d09ff2b4545e3b738405caeb6b19cb",
+      "bytes": 13261,
+      "content_type": "text/html"
+    }
+  ]
+}

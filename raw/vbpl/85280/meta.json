@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "85280",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=85280",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9d5a09be413be7ab8346c25ab9be26e35145731529f067561277557f9cedc11b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công nghiệp",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/03/2006",
+    "Ngày hiệu lực": "15/03/2006",
+    "Người ký": "Hoàng Trung Hải",
+    "Số, ký hiệu": "04/2006/CT-BCN",
+    "Trích yếu": "Về việc đảm bảo cung cấp điện an toàn, ổn định mùa khô năm 2006"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/85280/noi-dung.html",
+      "sha256": "9d5a09be413be7ab8346c25ab9be26e35145731529f067561277557f9cedc11b",
+      "bytes": 17638,
+      "content_type": "text/html"
+    }
+  ]
+}

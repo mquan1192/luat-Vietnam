@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "5967",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5967",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d38c1564a2a1a0b836bdbf07ee94af6aebf84d38de521b250c9ac4fa03d59126",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/09/2000",
+    "Ngày hiệu lực": "06/09/2000",
+    "Người ký": "Vũ Văn Ninh",
+    "Số, ký hiệu": "91/2000/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện Nghị quyết số 09/2000/NQ-CP ngày 15/6/2000 của Chính phủ về miễn thuế GTGT và thuế TNDN trên khâu lưu thông để khuyến khích tiêu thụ sản phẩm nông nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/5967/noi-dung.html",
+      "sha256": "d38c1564a2a1a0b836bdbf07ee94af6aebf84d38de521b250c9ac4fa03d59126",
+      "bytes": 6171,
+      "content_type": "text/html"
+    }
+  ]
+}

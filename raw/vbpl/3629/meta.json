@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "3629",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3629",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "eddcaff5f3cd556de80d4f16632efa843ad09f24cdc7c5d5950e104b5aa981b4",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/04/1983",
+    "Ngày hiệu lực": "05/04/1983",
+    "Người ký": "Phạm Hưng",
+    "Số, ký hiệu": "03/TATC",
+    "Trích yếu": "Hướng dẫn giải quyết một số vấn đề về bồi thường thiệt hại trong tai nạn ôtô"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/3629/noi-dung.html",
+      "sha256": "eddcaff5f3cd556de80d4f16632efa843ad09f24cdc7c5d5950e104b5aa981b4",
+      "bytes": 25714,
+      "content_type": "text/html"
+    }
+  ]
+}

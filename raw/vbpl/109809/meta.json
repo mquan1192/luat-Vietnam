@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "109809",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109809",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6a0aaabe0c761479641724b5082a7795aa4f76e49eb450acaf995ea83c259348",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/02/2003",
+    "Ngày hiệu lực": "01/12/2002",
+    "Người ký": "Nguyễn Sinh Hùng, Nguyễn Thị Hằng, Ðỗ Quang Trung",
+    "Số, ký hiệu": "03/2003/TTLT/BLÐTBXH-BTC-BNV",
+    "Trích yếu": "Thông tư hướng dẫn chế độ đối với người lao động trực tiếp tham gia và phục vụ công tác phân giới, cắm mốc biên giới trên đất liền Việt Nam - Trung Quốc"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109809/noi-dung.html",
+      "sha256": "6a0aaabe0c761479641724b5082a7795aa4f76e49eb450acaf995ea83c259348",
+      "bytes": 30490,
+      "content_type": "text/html"
+    }
+  ]
+}

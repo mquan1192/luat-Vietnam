@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "107560",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107560",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4203652be4506121ca331d2356f43021b3dc97b45d9ba9a27be5f5611f0a0ddd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/06/2007",
+    "Người ký": "Vũ Văn Ninh",
+    "Số, ký hiệu": "02/2007/CT-BTC",
+    "Trích yếu": "Về việc tổ chức triển khai Nghị định số 47/2007/NĐ-CP ngày 27/3/2007 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật phòng, chống tham nhũng về vai trò, trách nhiệm của xã hội trong phòng, chống tham nhũng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107560/noi-dung.html",
+      "sha256": "4203652be4506121ca331d2356f43021b3dc97b45d9ba9a27be5f5611f0a0ddd",
+      "bytes": 44026,
+      "content_type": "text/html"
+    }
+  ]
+}

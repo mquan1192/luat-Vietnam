@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "142267",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=142267",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "dbbf6b9cfde9c35705095bb680448bdf00066b07ffd7aaa00f0241b8a7fac1a4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/05/2020",
+    "Ngày hiệu lực": "01/07/2020",
+    "Số, ký hiệu": "40/2020/TT-BTC",
+    "Trích yếu": "Huớng dẫn chế độ báo cáo trong lĩnh vực kế toán, kiểm toán độc lập tại Nghị định số 174/2016/NĐ-CP ngày 30/12/2016 của Chính phủ quy định chi tiết một số điều của Luật kế toán và Nghị định số 17/2012/NĐ-CP ngày 13/3/2012 của Chính phủ quy định chi tiết và hướng dẫn thi hành một sô điều của Luật kiểm toán độc lập"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/142267/noi-dung.html",
+      "sha256": "dbbf6b9cfde9c35705095bb680448bdf00066b07ffd7aaa00f0241b8a7fac1a4",
+      "bytes": 36977,
+      "content_type": "text/html"
+    }
+  ]
+}

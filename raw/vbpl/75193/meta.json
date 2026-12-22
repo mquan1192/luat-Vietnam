@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75193",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75193",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f2b88ae6269046b09bac95411d16c1bc9c9538522738adb7c51d7360d4c4f444",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/03/1958",
+    "Ngày hiệu lực": "21/03/1958",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "29-TC/HCP",
+    "Trích yếu": "Về việc cán bộ mang theo đồ đạc, xe cộ của cơ quan khi thuyên chuyển công tác"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75193/noi-dung.html",
+      "sha256": "f2b88ae6269046b09bac95411d16c1bc9c9538522738adb7c51d7360d4c4f444",
+      "bytes": 13628,
+      "content_type": "text/html"
+    }
+  ]
+}

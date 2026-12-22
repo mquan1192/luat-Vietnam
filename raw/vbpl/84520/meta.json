@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "84520",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=84520",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "762a434d8beebd5e9bda9412106240bb2b312aecc4fcfa3ebb88cc25bcab929d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/04/1963",
+    "Ngày hiệu lực": "16/04/1963",
+    "Người ký": "Nguyễn Đăng",
+    "Số, ký hiệu": "04-LĐ-TT",
+    "Trích yếu": "Hướng dẫn việc giải quyết vấn đề tiền lương của quân nhân tình nguyện chuyển ngành sau 01-5-1960"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/84520/noi-dung.html",
+      "sha256": "762a434d8beebd5e9bda9412106240bb2b312aecc4fcfa3ebb88cc25bcab929d",
+      "bytes": 9336,
+      "content_type": "text/html"
+    }
+  ]
+}

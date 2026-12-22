@@ -265,5 +265,11 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "het_tu": "2027-02-28",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "7b3f1e00-83fb-11f1-bdcf-25c042fb5fda"
+  }
 }

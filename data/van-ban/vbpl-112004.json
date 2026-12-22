@@ -1,0 +1,124 @@
+{
+  "id": "vbpl-112004",
+  "so_ky_hieu": "144/2016/QH13",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2016-06-29",
+  "ngay_hieu_luc": "2016-06-30",
+  "trich_yeu": "Về lùi hiệu lực thi hành của Bộ luật hình sự số 100/2015/QH13, Bộ luật tố tụng hình sự số 101/2015/QH13, Luật Tổ chức cơ quan điều tra hình sự số 99/2015/QH13, Luật Thi hành tạm giữ, tạm giam số 94/2015/QH13 và bổ sung dự án Luật sửa đổi, bổ sung Bộ luật hình sự số 100/2015/QH13 vào chương trình xây dựng luật, pháp lệnh 2016",
+  "nguoi_ky": "Nguyễn Thị Kim Ngân",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=112004",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "9fda2cbb9f43dd6ce542638ed364e50b3d18957305a63bbb482850de8e20b7f6",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/112004/noi-dung.html",
+        "sha256": "9fda2cbb9f43dd6ce542638ed364e50b3d18957305a63bbb482850de8e20b7f6",
+        "bytes": 5231,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/144-2016-qh13.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "NGHỊ QUYẾT",
+        "VỀ VIỆC LÙI HIỆU LỰC THI HÀNH CỦA BỘ LUẬT HÌNH SỰ",
+        "SỐ 100/2015/QH13, BỘ LUẬT TỐ TỤNG HÌNH SỰ",
+        "SỐ 101/2015/QH13, LUẬT TỔ CHỨC CƠ QUAN ĐIỀU TRA HÌNH SỰ",
+        "SỐ 99/2015/QH13, LUẬT THI HÀNH TẠM GIỮ, TẠM GIAM",
+        "SỐ 94/2015/QH13 VÀ BỔ SUNG DỰ ÁN LUẬT SỬA ĐỔI, BỔ SUNG",
+        "MỘT SỐ ĐIỀU CỦA BỘ LUẬT HÌNH SỰ SỐ 100/2015/QH13 VÀO",
+        "CHƯƠNG TRÌNH XÂY DỰNG LUẬT, PHÁP LỆNH NĂM 2016",
+        "QUỐC HỘI",
+        "NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;",
+        "Xét Tờ trình số 1152/TTr-UBTVQH13 ngày 27 tháng 6 năm 2016 của Ủy ban thường vụ Quốc hội;",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "1. Bổ sung dự án Luật sửa đổi, bổ sung một số điều của Bộ luật Hình sự số 100/2015/QH13 vào chương trình xây dựng luật, pháp lệnh năm 2016 và trình Quốc hội khoá XIV tại kỳ họp thứ hai.",
+        "2. Lùi hiệu lực thi hành của Bộ luật Hình sự số 100/2015/QH13, Bộ luật tố tụng hình sự số 101/2015/QH13; Luật Tổ chức cơ quan điều tra hình sự số 99/2015/QH13; Luật Thi hành tạm giữ, tạm giam số 94/2015/QH13 từ ngày 1 tháng 7 năm 2016 đến ngày Luật sửa đổi, bổ sung một số điều của Bộ luật hình sự số 100/2015/QH13 có hiệu lực thi hành, trừ quy định tại điểm a và điểm b khoản 4 Điều này.",
+        "3. Tiếp tục áp dụng Bộ luật Hình sự số 15/1999/QH10 (được sửa đổi, bổ sung một số điều theo Luật số 37/2009/QH12); Bộ luật tố tụng hình sự số 19/2003/QH11; Pháp lệnh tổ chức điều tra hình sự số 23/2004/PL-UBTVQH11 (được sửa đổi, bổ sung một số điều theo Pháp lệnh số 30/2006/PL-UBTVQH11 và Pháp lệnh số 09/2009/PL-UBTVQH12); Nghị định số 89/1998/NĐ-CP ban hành Quy chế về tạm giữ, tạm giam (được sửa đổi, bổ sung một số điều theo Nghị định số 98/2002/NĐ-CP và Nghị định số 09/2011/NĐ-CP của Chính phủ) cho đến ngày Luật sửa đổi, bổ sung một số điều của Bộ luật Hình sự số 100/2015/QH13 có hiệu lực thi hành.",
+        "4. Kể từ ngày 01 tháng 07 năm 2016:",
+        "a) Thực hiện các quy định có lợi cho người phạm tội tại khoản 3 Điều 7 Bộ luật Hình sự số 100/2015/QH13 và điểm b khoản 1 Điều 1 Nghị quyết số 109/2015/QH13 về việc thi hành Bộ luật Hình sự; tiếp tục áp dụng khoản 2 Điều 1 và các quy định khác có lợi cho người phạm tội tại Nghị quyết số 109/2015/QH13;",
+        "b) Áp dụng các quy định của Bộ luật tố tụng hình sự số 101/2015/QH13 để thi hành các quy định có lợi cho người phạm tội của Bộ luật Hình sự số 100/2015/QH13 và Nghị quyết số 109/2015/QH13 tại điểm a khoản này;",
+        "c) Các quy định khác tại Nghị quyết số 109/2015/QH13 về việc thi hành Bộ luật Hình sự và tại Nghị quyết số 110/2015/QH13 về việc thi hành Bộ luật tố tụng hình sự có ghi thời điểm “ngày 01 tháng 7 năm 2016” được lùi đến thời điểm “ngày Luật sửa đổi, bổ sung một số điều của Bộ luật Hình sự số 100/2015/QH13 có hiệu lực thi hành”."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "1. Giao Tòa án nhân dân tối cao hướng dẫn thi hành điểm a và điểm b khoản 4 Điều 1 của Nghị Quyết này.",
+        "2. Ủy ban Thường vụ Quốc hội, Chính phủ, Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao trong phạm vi chức năng, nhiệm vụ, quyền hạn của mình chịu trách nhiệm thi hành Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Nghị quyết này có hiệu lực thi hành kể từ ngày 30 tháng 6 năm 2016.",
+        "_________________________________________________________________________"
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Nghị quyết này đã được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XIII thông qua ngày 29 tháng 6 năm 2016."
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng",
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "100/2015/QH13",
+      "id": "congbao-18442"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "101/2015/QH13",
+      "id": "congbao-18457"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "94/2015/QH13",
+      "id": "congbao-18437"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "99/2015/QH13",
+      "id": "congbao-18445"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "41/2017/QH14",
+      "id": "congbao-24114"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2017-07-05",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "112004"
+  }
+}

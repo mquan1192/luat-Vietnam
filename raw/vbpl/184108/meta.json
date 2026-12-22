@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "184108",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=184108",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "89f80eb0b344c0c9cc2e2ae775ea76e292f4f59afde780299c5dc36b6b4fd5fb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/09/2025",
+    "Ngày hiệu lực": "23/09/2025",
+    "Người ký": "Phạm Ngọc Thưởng",
+    "Số, ký hiệu": "21/2025/TT-BGDĐT",
+    "Trích yếu": "quy định chế độ trả tiền lương dạy thêm giờ đối với nhà giáo trong các cơ sở giáo dục công lập."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/184108/noi-dung.html",
+      "sha256": "89f80eb0b344c0c9cc2e2ae775ea76e292f4f59afde780299c5dc36b6b4fd5fb",
+      "bytes": 38376,
+      "content_type": "text/html"
+    }
+  ]
+}

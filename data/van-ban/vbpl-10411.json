@@ -1,0 +1,119 @@
+{
+  "id": "vbpl-10411",
+  "so_ky_hieu": "8/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1994-02-01",
+  "ngay_hieu_luc": "1994-02-01",
+  "trich_yeu": "Về nhiệm vụ, quyền hạn và tổ chức bộ máy của Bộ Lâm nghiệp",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10411",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "55b195bcab3af068263b1248e0778be21de9a51bf46849c59e663ac291b7a6c4",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/10411/noi-dung.html",
+        "sha256": "55b195bcab3af068263b1248e0778be21de9a51bf46849c59e663ac291b7a6c4",
+        "bytes": 14426,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/8-cp-1994.md",
+  "so_dieu": 4,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 8/CP",
+        "Hà Nội, ngày 01 tháng 02 năm 1994",
+        "NGHỊ ĐỊNH CỦA CHÍNH PHỦ",
+        "Về nhiệm vụ, quyền hạn và tổ chức của bộ máy Bộ Lâm nghiệp",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Căn cứ Nghị định số 15-CP ngày 2-3-1993 của Chính phủ về nhiệm vụ, quyền hạn và trách nhiệm quản lý Nhà nước của Bộ, cơ quan ngang Bộ;",
+        "Xét đề nghị của Bộ trưởng Bộ Lâm nghiệp và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ;",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Bộ Lâm nghiệp là cơ quan của Chính phủ, thực hiện chức năng quản lý Nhà nước về quản lý, bảo vệ, xây dựng, phát triển rừng, sử dụng rừng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Bộ Lâm nghiệp có trách nhiệm tổ chức thực hiện việc quản lý Nhà nước về bảo vệ và phát triển rừng theo quy định tại Luật Bảo vệ và phát triển rừng, thực hiện nhiệm vụ, quyền hạn và trách nhiệm quản lý Nhà nước của Bộ, cơ quan ngang Bộ quy định tại nghị định số 15-CP ngày 2-3-1993 của Chính phủ và các nhiệm vụ, quyền hạn cụ thể sau đây:",
+        "1. Trình Chính phủ quy hoạch, kế hoạch quản lý và phát riển rừng phòng hộ, rừng đặc dụng, rừng sản xuất; quy hoạch và kế hoạch khai thác, chế biến, sử dụng hợp lý lâm sản, đặc sản, động vật rừng; các chương trình dự án quốc gia và liên tỉnh về lâm nghiệp, bao gồm cả trồng rừng phủ xanh đồi núi trọc; về bảo vệ, phát triển động vật, thực vật quý hiếm, và theo dõi, chỉ đạo thực hiện các quy hoạch, kế hoạch, chương trình, dự án nói trên sau khi đã được Chính phủ, Thủ tướng Chính phủ phê duyệt.",
+        "2. Trình Chính phủ quyết định kế hoạch khai thác gỗ và lâm sản, đặc sản hàng năm, các chính sách, chế độ về quản lý, bảo vệ, phát triển rừng, sử dụng rừng và đất trồng rừng, và tổ chức thực hiện kế hoạch, chính sách, chế độ đó.",
+        "3. Xây dựng và ban hành quy trình, quy phạm, tiêu chuẩn, định mức kinh tế kỹ thuật về trồng rừng, nuôi rừng, khai thác, chế biến lâm sản, việc đóng, mở cửa rừng; việc cấp, thu hồi các loại giấy phép: đóng, mở cửa rừng, khai thác, vận chuyển, chế biến gỗ và lâm sản.",
+        "4. Xác định cơ cấu cây, con trong lâm nghiệp phù hợp với cơ cấu kinh tế lâm nghiệp, đặc điểm sinh thái từng vùng; tổ chức chỉ đạo công tác khuyến lâm. Thống nhất quản lý giống cây rừng và động vật rừng; phối hợp với các ngành có liên quan về việc quản lý xuất nhập khẩu giống con, giống cây rừng theo quy định của Chính phủ.",
+        "5. Tổ chức chỉ đạo công tác kiểm lâm theo quy định của Luật Bảo vệ và phát triển rừng và các quy định của Chính phủ về công tác kiểm lâm.",
+        "6. Tổ chức chỉ đạo công tác thanh tra chuyên ngành về lâm nghiệp, về quản lý và bảo vệ rừng, về quản lý sử dụng lâm sản."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Tổ chức bộ máy của Bộ Lâm nghiệp.",
+      "noi_dung": [
+        "I. CÁC TỔ CHỨC GIÚP BỘ TRƯỞNG THỰC HIỆN CHỨC NĂNG QUẢN LÝ NHÀ NƯỚC:",
+        "1. Vụ Lâm sinh,",
+        "2. Vụ Công nghiệp rừng,",
+        "3. Cục Kiểm lâm,",
+        "4. Vụ Khoa học - Công nghệ,",
+        "5. Vụ Hợp tác quốc tế,",
+        "6. Thanh tra Bộ,",
+        "7. Vụ kế hoạch - Thống kê,",
+        "8. Vụ Tài chính - Kế toán,",
+        "9. Vụ Tổ chức - Lao động,",
+        "10. Văn phòng Bộ.",
+        "II. CÁC TỔ CHỨC SỰ NGHIỆP,",
+        "1. Viện Khoa học lâm nghiệp Việt Nam,",
+        "2. Viện điều tra quy hoạch rừng,",
+        "3. Các Vườn quốc gia,",
+        "4. Trường Đại học Lâm nghiệp,",
+        "5. Trường Cán bộ quản lý lâm nghiệp.",
+        "6. Tạp chí Lâm nghiệp.",
+        "7. Đối với các trường trung học, công nhân hiện có, Bộ Lâm nghiệp cùng Ban Tổ chức - Cán bộ Chính phủ và các Bộ có liên quan nghiên cứu sắp xếp trình Thủ tướng Chính phủ quyết định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành từ ngày ban hành, các quy định trước đây trái với Nghị định này đều bãi bỏ.",
+        "Bộ trưởng Bộ Lâm nghiệp, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "(Đã ký)",
+        "Võ Văn Kiệt"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "10411"
+  }
+}

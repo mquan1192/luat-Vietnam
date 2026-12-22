@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "50642",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=50642",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "24350da81381ebff1fcab01eb2665f52ac46d6068cb49bcf6ee446ad1f328bba",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/03/2004",
+    "Ngày hiệu lực": "26/03/2004",
+    "Người ký": "Phan Diễn",
+    "Số, ký hiệu": "36-NQ/TW",
+    "Trích yếu": "Về công tác đối với người Việt Nam ở nước ngoài"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/50642/noi-dung.html",
+      "sha256": "24350da81381ebff1fcab01eb2665f52ac46d6068cb49bcf6ee446ad1f328bba",
+      "bytes": 31029,
+      "content_type": "text/html"
+    }
+  ]
+}

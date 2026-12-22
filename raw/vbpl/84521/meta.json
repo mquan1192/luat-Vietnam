@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "84521",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=84521",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "019d0cb5001bfaa00c529a110ab7c778908f2445ee641788708ecce2b4dc7bbd",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/01/1960",
+    "Ngày hiệu lực": "18/01/1960",
+    "Người ký": "Phạm Hùng",
+    "Số, ký hiệu": "23-TTg",
+    "Trích yếu": "Về việc thi hành chế độ dân công trong công tác đắp đê"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/84521/noi-dung.html",
+      "sha256": "019d0cb5001bfaa00c529a110ab7c778908f2445ee641788708ecce2b4dc7bbd",
+      "bytes": 7332,
+      "content_type": "text/html"
+    }
+  ]
+}

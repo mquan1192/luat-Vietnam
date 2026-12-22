@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "844",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=844",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "98db140c3fb8323a591502170286aef2a039126a25a47f2c2f81b14cab12326c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/02/1956",
+    "Ngày hiệu lực": "21/02/1956",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "156-TC-HCP",
+    "Trích yếu": "Về việc trả lương và phụ cấp cho cán bộ, công nhân viên"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/844/noi-dung.html",
+      "sha256": "98db140c3fb8323a591502170286aef2a039126a25a47f2c2f81b14cab12326c",
+      "bytes": 12595,
+      "content_type": "text/html"
+    }
+  ]
+}

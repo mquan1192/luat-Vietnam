@@ -1,0 +1,93 @@
+{
+  "id": "vbpl-5925",
+  "so_ky_hieu": "62/2000/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2000-10-30",
+  "ngay_hieu_luc": "2000-11-14",
+  "trich_yeu": "Về việc thành lập xã thuộc các huyện Đơn Dương, Đức Trọng và Bảo Lâm, tỉnh Lâm Đồng",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5925",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "5f00929526c035b8167b80755afecb736338468800a4ab75f4f8f6ebe892c434",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/5925/noi-dung.html",
+        "sha256": "5f00929526c035b8167b80755afecb736338468800a4ab75f4f8f6ebe892c434",
+        "bytes": 8766,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/62-2000-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 62/2000/NĐ-CP",
+        "Hà Nội, ngày 30 tháng 10 năm 2000",
+        "NGHỊ ĐỊNH",
+        "Về việc thành lập xã thuộc các huyện Đơn Dương,",
+        "Đức Trọng và Bảo Lâm, tỉnh Lâm Đồng",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Ủy ban nhân dân tỉnh Lâm Đồng và Bộ trưởng, Trưởng ban Ban Tổ chức Cán bộ - Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay thành lập xã thuộc các huyện Đơn Dương, Đức Trọng và Bảo Lâm, tỉnh Lâm Đồng như sau:",
+        "1. Thành lập xã Đạ Ròn thuộc huyện Đơn Dương trên cơ sở 3.349,3 ha diện tích tự nhiên và 9.133 nhân khẩu của thị trấn Thạnh Mỹ.",
+        "Địa giới hành chính xã Đạ Ròn: Đông giáp thị trấn Thạnh Mỹ; Tây giáp huyện Đức Trọng; Nam giáp xã Tu Tra; Bắc giáp thành phố Đà Lạt.",
+        "Sau khi điều chỉnh địa giới hành chính thị trấn Thạnh Mỹ có 2.130,7 ha diện tích tự nhiên và 9.142 nhân khẩu.",
+        "2. Thành lập xã Tân Thành thuộc huyện Đức Trọng trên cơ sở 2.270 ha diện tích tự nhiên và 5.326 nhân khẩu của xã Tân Hội.",
+        "Địa giới hành chính xã Tân Thành: Đông giáp xã Phú Hội; Tây giáp huyện Lâm Hà; Nam giáp xã Ninh Gia; Bắc giáp xã Tân Hội.",
+        "Sau khi điều chỉnh địa giới hành chính xã Tân Hội có 2.360 ha diện tích tự nhiên và 10.902 nhân khẩu.",
+        "3. Thành lập xã B' Lá thuộc huyện Bảo Lâm trên cơ sở 7.424 ha diện tích tự nhiên và 3.302 nhân khẩu của xã Lộc Quảng.",
+        "Địa giới hành chính xã B' Lá: Đông giáp xã Lộc Phú và thị trấn Lộc Thắng; Tây giáp xã Lộc Bảo và xã Lộc Bắc; Nam giáp xã Lộc Quảng; Bắc giáp xã Lộc Bảo và xã Lộc Lâm.",
+        "Sau khi điều chỉnh địa giới hành chính xã Lộc Quảng có 3.226 ha diện tích tự nhiên và 3.873 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày ký. Mọi quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Ủy ban nhân dân tỉnh Lâm Đồng, Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "5925"
+  }
+}

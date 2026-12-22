@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "167693",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=167693",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "75da16bf451c2d4a13250af6204471d6edf54cba35dcb2a661b4df80e8db013a",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/05/2024",
+    "Ngày hiệu lực": "18/06/2024",
+    "Người ký": "Nguyễn Hòa Bình",
+    "Số, ký hiệu": "02/2024/NQ-HĐTP",
+    "Trích yếu": "Hướng dẫn áp dụng một số quy định tại Điều 313 của Bộ luật Hình sự"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/167693/noi-dung.html",
+      "sha256": "75da16bf451c2d4a13250af6204471d6edf54cba35dcb2a661b4df80e8db013a",
+      "bytes": 17422,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77211",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77211",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6044be558fcda737e488bb7c61e29fdb624ad9e9f11ec1cd932fba131d2fcfd4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thuỷ lợi, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/06/1964",
+    "Ngày hiệu lực": "12/06/1964",
+    "Người ký": "Đào Thiện Thi, Phan Mỹ",
+    "Số, ký hiệu": "12-TT-LB",
+    "Trích yếu": "Về việc chấp hành trình tự xây dựng cơ bản tại các công trường thủy lợi"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77211/noi-dung.html",
+      "sha256": "6044be558fcda737e488bb7c61e29fdb624ad9e9f11ec1cd932fba131d2fcfd4",
+      "bytes": 9817,
+      "content_type": "text/html"
+    }
+  ]
+}

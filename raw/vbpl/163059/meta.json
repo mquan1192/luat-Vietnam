@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "163059",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=163059",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "290f4468ec394c83c73e5a38c057aa72e55275e4afd2127eec210890da1e630a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/10/2022",
+    "Ngày hiệu lực": "20/11/2022",
+    "Người ký": "Đại tướng Tô Lâm",
+    "Số, ký hiệu": "35/2022/TT-BCA",
+    "Trích yếu": "Quy định về theo dõi tình hình thi hành pháp luật trong Công an nhân dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/163059/noi-dung.html",
+      "sha256": "290f4468ec394c83c73e5a38c057aa72e55275e4afd2127eec210890da1e630a",
+      "bytes": 57904,
+      "content_type": "text/html"
+    }
+  ]
+}

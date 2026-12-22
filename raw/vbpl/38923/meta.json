@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "38923",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=38923",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "993f302d9d563f89d07885a2e3abe6231d82a11f1d28134e6f56421ab02f1cac",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/08/2003",
+    "Ngày hiệu lực": "21/09/2003",
+    "Người ký": "Đặng Hùng Võ, Nguyễn Công Nghiệp",
+    "Số, ký hiệu": "83/2003/TTLT-BTC-BTN&MT",
+    "Trích yếu": "hướng dẫn việc phân cấp, quản lý và thanh quyết toán kinh phí đo đạc bản đồ và quản lý đất đai"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/38923/noi-dung.html",
+      "sha256": "993f302d9d563f89d07885a2e3abe6231d82a11f1d28134e6f56421ab02f1cac",
+      "bytes": 21847,
+      "content_type": "text/html"
+    }
+  ]
+}

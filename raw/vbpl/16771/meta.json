@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16771",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16771",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1d7dabdf7038cb3c4376fa33ad35fe1b14f6c9b0f29ec005df51a86264547694",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/12/2005",
+    "Ngày hiệu lực": "29/01/2006",
+    "Người ký": "Nguyễn Đồng Tiến, Lê Thị Băng Tâm",
+    "Số, ký hiệu": "09/2005/TTLT/NHNN-BTC",
+    "Trích yếu": "Hướng dẫn việc khoanh nợ và tiếp tục cho vay vốn của tổ chức tín dụng đối với các chủ chăn nuôi gia cầm, nhưng bị thiệt hại do dịch cúm gia cầm gây ra theo Quyết định số 309/2005/QĐ-TTg ngày 26/11/2005 của Thủ tướng Chính Phủ về việc hỗ trợ kinh phí phòng chống dịch cúm gia cầm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16771/noi-dung.html",
+      "sha256": "1d7dabdf7038cb3c4376fa33ad35fe1b14f6c9b0f29ec005df51a86264547694",
+      "bytes": 16442,
+      "content_type": "text/html"
+    }
+  ]
+}

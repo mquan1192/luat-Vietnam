@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80195",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80195",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7c259ff98300860393b1f0315a3494ee00e8791a7d747518967e42a573ff2ac0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/07/1988",
+    "Ngày hiệu lực": "18/07/1988",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "64 TT-LB",
+    "Trích yếu": "Quy định việc thanh toán và quản lý vốn thiết bị vật tư kỹ thuật điện từ 35KV trở xuống theo QÐ số 294-CT ngày 12/10/1987 của Chủ tịch Hội đồng Bộ trưởng."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80195/noi-dung.html",
+      "sha256": "7c259ff98300860393b1f0315a3494ee00e8791a7d747518967e42a573ff2ac0",
+      "bytes": 24322,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14928",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14928",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3b1da4ef8fe2b03fdeb3348e23f3c5f17c97809551a48bc7e8fdcb5935aaaf6d",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/11/2006",
+    "Ngày hiệu lực": "24/12/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "37/2006/CT-TTg",
+    "Trích yếu": "Về việc thực hiện kết luận của Bộ Chính trị về một số biện pháp tăng cường lãnh đạo và quản lý báo chí"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14928/noi-dung.html",
+      "sha256": "3b1da4ef8fe2b03fdeb3348e23f3c5f17c97809551a48bc7e8fdcb5935aaaf6d",
+      "bytes": 22663,
+      "content_type": "text/html"
+    }
+  ]
+}

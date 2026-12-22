@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23809",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23809",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b196913b9fb76fd7ec6b016018c97b8634df2dc086b259c27b540b48bed5f941",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/11/2009",
+    "Ngày hiệu lực": "01/01/2010",
+    "Người ký": "Nguyễn Thành Biên",
+    "Số, ký hiệu": "34/2009/TT-BCT",
+    "Trích yếu": "Về việc nhập khẩu theo hạn ngạch thuế quan năm 2010 với thuế suất thuế nhập khẩu 0% đối với hàng hóa có xuất xứ từ Lào"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23809/noi-dung.html",
+      "sha256": "b196913b9fb76fd7ec6b016018c97b8634df2dc086b259c27b540b48bed5f941",
+      "bytes": 9264,
+      "content_type": "text/html"
+    }
+  ]
+}

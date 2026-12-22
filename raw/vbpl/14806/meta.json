@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14806",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14806",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "126844cc8e3950f9806ebf21c1d63cdbdf60d873c157e5b4cc80d1014c5460e9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/12/2006",
+    "Ngày hiệu lực": "14/01/2007",
+    "Người ký": "Diệp Kỉnh Tần",
+    "Số, ký hiệu": "116/2006/TT-BNN",
+    "Trích yếu": "Hướng dẫn thực hiện một số nội dung của Nghị định số 66/2006/NĐ-CP ngày 07/7/2006 của Chính phủ về phát triển ngành nghề nông thôn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14806/noi-dung.html",
+      "sha256": "126844cc8e3950f9806ebf21c1d63cdbdf60d873c157e5b4cc80d1014c5460e9",
+      "bytes": 49121,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12284",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12284",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "32ad21fa91817da020041a85dff374fcfd3589dc17c638096967ddc4f57abad4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/03/2009",
+    "Ngày hiệu lực": "26/04/2009",
+    "Người ký": "Bùi Bá Bổng",
+    "Số, ký hiệu": "14/2009/TT-BNN",
+    "Trích yếu": "Hướng dẫn quản lý môi trường trong chế biến thủy sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12284/noi-dung.html",
+      "sha256": "32ad21fa91817da020041a85dff374fcfd3589dc17c638096967ddc4f57abad4",
+      "bytes": 51904,
+      "content_type": "text/html"
+    }
+  ]
+}

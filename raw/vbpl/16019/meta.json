@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16019",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16019",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "571bfa25b3dbcae53a31cdc2007aa2db52d59929a5d5a615f30e872bf9c50b91",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/06/2006",
+    "Ngày hiệu lực": "09/07/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "59/2006/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết Luật Thương mại về hàng hóa, dịch vụ cấm kinh doanh, hạn chế kinh doanh và kinh doanh có điều kiện"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16019/noi-dung.html",
+      "sha256": "571bfa25b3dbcae53a31cdc2007aa2db52d59929a5d5a615f30e872bf9c50b91",
+      "bytes": 30371,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12566",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12566",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "edd9a6e0f1347319dca6a0db13d95cef9b6ec16f2e881fbbfa7e032a95429c00",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/01/2009",
+    "Ngày hiệu lực": "01/04/2009",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "724/2009/UBTVQH12",
+    "Trích yếu": "Danh sách huyện, quận, phường của các tỉnh, thành phố trực thuộc trung ương thực hiện thí điểm không tổ chức Hội đồng nhân dân huyện, quận, phường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12566/noi-dung.html",
+      "sha256": "edd9a6e0f1347319dca6a0db13d95cef9b6ec16f2e881fbbfa7e032a95429c00",
+      "bytes": 31655,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9487",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9487",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "749a8b36148d4302f78daca4598e6799e8778855e808b4a357e9c39fd10eef0e",
+  "attrs": {
+    "Cơ quan ban hành": "Ban Tổ chức - Cán bộ Chính phủ, Bộ Lao động - Thương binh và Xã hội, Tổng Liên đoàn Lao động Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/06/1995",
+    "Ngày hiệu lực": "24/06/1995",
+    "Người ký": "Tô Tử Hạ, Lê Duy Đồng, Cù Thị Hậu",
+    "Số, ký hiệu": "125/TT-LB",
+    "Trích yếu": "Hướng dẫn việc giao nhiệm vụ, tổ chức và nhân sự bảo hiểm xã hội của hệ thống lao động - thương binh và xã hội Tổng Liên đoàn lao động Việt Nam sang bảo hiểm xã hội Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9487/noi-dung.html",
+      "sha256": "749a8b36148d4302f78daca4598e6799e8778855e808b4a357e9c39fd10eef0e",
+      "bytes": 22237,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "id": "vbpl-10485",
+  "so_ky_hieu": "23/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1993-03-23",
+  "ngay_hieu_luc": "1993-04-01",
+  "trich_yeu": "Quy định chi tiết thi hành Nghị quyết số 32-NQ/UBTVQH9 ngày 10/3/93 của Uỷ ban Thường vụ Quốc hội về việc bổ sung Pháp lệnh thuế thu nhập đối với người có thu nhập cao",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10485",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "b5e112114d203f84cdaff9828e8ef0e51bcd8c5206fcf9b74f379fcf25dd2de7",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/10485/noi-dung.html",
+        "sha256": "b5e112114d203f84cdaff9828e8ef0e51bcd8c5206fcf9b74f379fcf25dd2de7",
+        "bytes": 20880,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/23-cp-1993.md",
+  "so_dieu": 14,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 23/CP",
+        "Hà Nội, ngày 23 tháng 3 năm 1993",
+        "NGHỊ ĐỊNH",
+        "Quy định chi tiết thi hành nghị quyết số 32/NQ-UBTVQH9 ngày 10 tháng 3 năm 1993 của Uỷ ban thường vụ quốc hội về việc bổ sung pháp lệnh thuế thu nhập đối với người có thu nhập cao",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Căn cứ Nghị quyết số 32/NQ-UBTVQH9 ngày 10-3-1993 của Uỷ ban Thường vụ Quốc hội về việc bổ sung Pháp lệnh Thuế thu nhập đối với người có thu nhập cao;",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "I",
+      "tieu_de": "PHẠM VI ÁP DỤNG"
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "- Các cá nhân không đăng ký kinh doanh nhà cửa, nhưng có bán nhà cùng với việc chuyển quyền sử dụng đất có nhà đó, mà có thu nhập cao phát sinh từ hoạt động trên, đều phải nộp thuế thu nhập không thường xuyên theo quy định tại Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "-Thu nhập thuộc diện chịu thuế thu nhập không thường xuyên quy định tại Nghị định này là khoản chênh lệch giữa giá bán và giá vốn của các loại nhà sau đây: nhà tự xây dựng, nhà được mua do bán hoá giá, nhà mua lại, nhà được hưởng quyền thừa kế, nhà được biếu tặng, và các loại nhà khác được pháp luật cho phép bán cùng với việc chuyển quyền sử dụng đất có nhà đó.",
+        "Nếu nhà và đất thuộc quyền sở hữu và quyền sử dụng hợp pháp của nhiều người thì thu nhập chịu thuế được tính riêng cho từng người theo phần mà người đó được hưởng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "- Giá bán và giá vốn của nhà đem bán cùng với việc chuyển quyền sử dụng đất có nhà đó, được xác định cụ thể như sau:",
+        "1. Giá bán: là giá thanh toán thực tế giữa người mua và người bán tại thời điểm bán nhà cùng với việc chuyển quyền sử dụng đất có nhà đó. Trường hợp người mua, người bán kê khai không đúng giá thực tế thì được tính theo bảng giá tối thiểu do Bộ Tài chính và Bộ Xây dựng quy định theo từng thời kỳ.",
+        "2. Giá vốn: là chi phí để xây dựng nhà, mua nhà cùng với đất có nhà đó, chi phí trả cho việc nhận quyền sử dụng đất (lệ phí cấp đất, lệ phí trước bạ v.v...) và các chi phí khác (nếu có) của nhà đem bán cùng với việc chuyển quyền sử dụng đất có nhà đó.",
+        "Riêng đối với nhà được hưởng quyền thừa kế, biếu tặng trước ngày 31-3-1993 giá vốn được xác định theo giá thị trường tại thời điểm ngày 31-3-1993. Các trường hợp thừa kế, biếu tặng sau ngày 31-3-1993 thì được tính theo giá thị trường tại thời điểm được hưởng quyền thừa kế, biếu tặng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "- Những khoản thu nhập do bán nhà và chuyển quyền sử dụng đất sau đây không thuộc diện chịu thuế thu nhập cao theo Nghị định này:",
+        "1. Thu nhập do bán nhà và chuyển quyền sử dụng đất thuộc đối tượng kinh doanh của các tổ chức, cá nhân có đăng ký kinh doanh nhà, môi giới trong việc mua bán nhà, cho thuê nhà.",
+        "2. Thu nhập do bán nhà, chuyển quyền sử dụng đất của các doanh nghiệp Nhà nước, các cơ quan hành chính sự nghiệp, lực lượng vũ trang, các tổ chức đoàn thể."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "II",
+      "tieu_de": "CĂN CỨ TÍNH THUẾ VÀ BIỂU THUẾ"
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "- Căn cứ tính thuế là thu nhập phát sinh trong mỗi lần bán nhà, cùng với việc chuyển quyền sử dụng đất có nhà đó của từng cá nhân theo quy định tại Điều 2 và thuế suất theo quy định tại Điều 7 của Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "- Đối với trường hợp mua bán nhà cùng với việc chuyển quyền sử dụng đất nói ở các điều trên mà thanh toán bằng ngoại tệ, bằng vàng hoặc bằng hiện vật thì phải quy đổi ra tiền Việt Nam để làm căn cứ tính thuế.",
+        "Ngoại tệ, vàng được tính theo tỷ giá mua do Ngân hàng Nhà nước công bố; hiện vật được tính theo giá thị trường tại thời điểm bán nhà và chuyển quyền sử dụng đất."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "- Thuế suất đối với thu nhập do bán nhà cùng với việc chuyển quyền sử dụng đất có nhà đó (thu nhập chịu thuế quy định ở Điều 2) được áp dụng theo \"Biểu thuế luỹ tiến từng phần đối với thu nhập không thường xuyên\", quy định tại Điều 12 của Pháp lệnh Thu nhập thuế đối với người có thu nhập cao và phần b, Điểm 1 của Nghị quyết số 32-NQ/UBTVQH9 ngày 10-3-1993 của Uỷ ban Thường vụ Quốc hội, cụ thể:",
+        "Biểu thuế luỹ tiến từng phần đối với thu nhập do bán nhà cùng với việc chuyển quyền sử dụng đất có nhà đó:",
+        "| Bậc | Thu nhập 1 lần phát sinh | Thuế suất (%) |",
+        "| 1 |  | đến 1.800.000đ | 0 |",
+        "| 2 | Trên 1.800.000đ | - 3.800.000đ | 5 |",
+        "| 3 | 3.800.000đ | - 9.500.000đ | 10 |",
+        "| 4 | 9.500.000đ | - 19.000.000đ | 15 |",
+        "| 5 | 19.000.000đ | - 28.000.000đ | 20 |",
+        "| 6 | 28.000.000đ | - 50.000.000đ | 30 |",
+        "| 7 | 50.000.000đ |  | 60 |"
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "III",
+      "tieu_de": "KÊ KHAI NỘP THUẾ THU NHẬP"
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "- Thuế thu nhập đối với khoản thu nhập phát sinh do bán nhà cùng với việc chuyển quyền sử dụng đất có nhà đó, nộp một lần trong thời hạn 30 ngày kể từ ngày phát sinh thu nhập."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "- Trong mọi trường hợp bán nhà cùng với việc chuyển quyền sử dụng đất có nhà đó, người bán phải kê khai đầy đủ các giấy tờ cần thiết đối với việc bán nhà cùng với việc chuyển quyền sử dụng đất có nhà đó để làm cơ sở xác định thu nhập và thực hiện nộp thuế đầy đủ, đúng thời hạn quy định trong Nghị định này và hướng dẫn của Bộ Tài chính."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "vi_tri": "Chương III",
+      "noi_dung": [
+        "- Bộ Tài chính tổ chức việc thu thuế thu nhập theo quy định tại Nghị định này. Uỷ ban nhân dân các cấp có trách nhiệm chỉ đạo các ngành chức năng phối hợp và tạo điều kiện để cơ quan thu thuế thu đủ tiền thuế vào Ngân sách Nhà nước."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "IV",
+      "tieu_de": "GIẢM, MIỄN THUẾ"
+    },
+    {
+      "kind": "dieu",
+      "so": "11",
+      "tieu_de": "- Các trường hợp sau đây được xét giảm, miễn thuế thu nhập theo Nghị định này:",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1. Do hoàn cảnh khó khăn, do di chuyển đến nơi khác mà phải bán nhà cùng với việc chuyển quyền sử dụng đất có nhà đó thì được miễn thuế thu nhập theo Nghị định này.",
+        "2. Các hộ gia đình thuộc diện chính sách: gia đình thương binh liệt sĩ, gia đình có công với cách mạng, các gia đình có khó khăn đột xuất do thiên tai địch hoạ, tai nạn bất ngờ, bệnh tật phải bán nhà cùng với việc chuyển quyền sử dụng đất có nhà đó, thì được giảm thuế một lần và mức giảm tối đa không quá 50% số thuế phải nộp.",
+        "Bộ Tài chính hướng dẫn nguyên tắc, thủ tục và mức độ xét miễn giảm cụ thể cho các đối tượng trên."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "V",
+      "tieu_de": "XỬ LÝ VI PHẠM VÀ KHEN THƯỞNG"
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "- Việc xử lý các hành vi vi phạm và khen thưởng các thành tích đối với các tổ chức và cá nhân trong việc thi hành thuế thu nhập đối với người có thu nhập cao do bán nhà và chuyển quyền sử dụng đất có nhà đó, được thực hiện theo quy định tại các Điều 21, 22, 23, 24 và 25 của Pháp lệnh Thuế thu nhập đối với người có thu nhập cao được Hội đồng Nhà nước thông qua ngày 27 tháng 12 năm 1990."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "VI",
+      "tieu_de": "ĐIỀU KHOẢN THI HÀNH"
+    },
+    {
+      "kind": "dieu",
+      "so": "13",
+      "tieu_de": "- Nghị định này có hiệu lực thi hành từ ngày 1-4-1993.",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "Điểm 6, Điều 3 Nghị định số 119/HĐBT ngày 17-4-1991 của Hội đồng Bộ trưởng (nay là Chính phủ) quy định chi tiết thi hành Pháp lệnh Thuế thu nhập đối với người có thu nhập cao được sửa đổi lại như sau: \"6/ Tiền thu về nhượng bán tài sản (trừ nhà cửa) thuộc sở hữu cá nhân\"."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "14",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "- Bộ trưởng Bộ Tài chính hướng dẫn thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "( đã ký )",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "26/2004/NĐ-CP",
+      "id": "vanban-12495"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "10485"
+  }
+}

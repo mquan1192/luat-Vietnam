@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "82127",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82127",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1bc48a38ccd0cb29f29846990c006ca1d25689861387b54e434edf7b32157830",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/06/1992",
+    "Ngày hiệu lực": "20/06/1992",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "24 TC/KBNN",
+    "Trích yếu": "QUY ÐịNH VIệC QUảN Lý, PHáT HàNH Và THANH TOáN TíN PHIếU KHO BạC NHà NƯớC"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/82127/noi-dung.html",
+      "sha256": "1bc48a38ccd0cb29f29846990c006ca1d25689861387b54e434edf7b32157830",
+      "bytes": 16062,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND014329",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND014329",
+  "fetched_at": "2026-12-22T01:11:58.513598349Z",
+  "page_sha256": "762c2ad4288938f6c49a3b87823f92404fa2335fe98b9d29ff8e0c54a94ca02b",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "14/12/2017",
+    "Ngày công bố": "15/02/2018",
+    "Ngày hiệu lực": "15/02/2018",
+    "Số, ký hiệu": "16/2017/AL",
+    "Trích yếu": "Công nhận hợp đồng chuyển nhượng quyền sử dụng đất là di sản thừa kế do một trong các đồng thừa kế chuyển nhượng",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "16-2017-AL.docx",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND014329",
+      "path": "raw/anle/TAND014329/16-2017-AL.docx",
+      "sha256": "762c2ad4288938f6c49a3b87823f92404fa2335fe98b9d29ff8e0c54a94ca02b",
+      "bytes": 25665,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    }
+  ]
+}

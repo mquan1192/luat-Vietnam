@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16916",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16916",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7f62faee6e167afaed6526f2ffa575a4a6fa8ff9451b6787ff6dfba6656f43f7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/12/2005",
+    "Ngày hiệu lực": "07/01/2006",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "110/2005/TT-BTC",
+    "Trích yếu": "Hướng dẫn chế độ hạch toán, thu nộp các khoản đóng góp cho Quỹ dịch vụ viễn thông công ích Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16916/noi-dung.html",
+      "sha256": "7f62faee6e167afaed6526f2ffa575a4a6fa8ff9451b6787ff6dfba6656f43f7",
+      "bytes": 18857,
+      "content_type": "text/html"
+    }
+  ]
+}

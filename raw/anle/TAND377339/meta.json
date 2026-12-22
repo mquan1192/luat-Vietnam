@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND377339",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND377339",
+  "fetched_at": "2026-12-22T01:08:23.248148857Z",
+  "page_sha256": "f2ce83e0a6ada7be236f53320385cd99543d8551e0444e239e837e92b6d0d5f4",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Hành chính",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "21/05/2026",
+    "Ngày công bố": "29/05/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Số, ký hiệu": "89/2026/AL",
+    "Trích yếu": "Về việc bồi thường, hỗ trợ khi nhà nước thu hồi đất đối với tài sản là nhà mua thanh lý để ở trên đất của cơ quan nhà nước",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "89-2026-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND377339",
+      "path": "raw/anle/TAND377339/89-2026-AL.pdf",
+      "sha256": "f2ce83e0a6ada7be236f53320385cd99543d8551e0444e239e837e92b6d0d5f4",
+      "bytes": 5963100,
+      "content_type": "application/pdf"
+    }
+  ]
+}

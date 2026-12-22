@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "109857",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109857",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "542bff97572b8e977600714429253b466abd2e7b0f82e4cf9cc2822bcc7b9213",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/11/2002",
+    "Ngày hiệu lực": "20/11/2002",
+    "Người ký": "Nguyễn Công Nghiệp",
+    "Số, ký hiệu": "105/TTLT/BTC-BYT",
+    "Trích yếu": "Bổ sung Thông tư liên tịch số 51/2002/TTLT/BTC/BYT ngày 3/6/2002 hướng dẫn nội dung và mức chi Chương trình mục tiêu quốc gia Phòng chống một số bệnh xã hội, bệnh dịch nguy hiểm và HIV/AIDS."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109857/noi-dung.html",
+      "sha256": "542bff97572b8e977600714429253b466abd2e7b0f82e4cf9cc2822bcc7b9213",
+      "bytes": 8507,
+      "content_type": "text/html"
+    }
+  ]
+}

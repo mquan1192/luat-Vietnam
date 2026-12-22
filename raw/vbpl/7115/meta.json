@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7115",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7115",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5e42c005e5c2190f7867b90403723e974fdd53d438fc5d54d7500112a25bde31",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/04/1999",
+    "Ngày hiệu lực": "30/04/1999",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "23/1999/NĐ-CP",
+    "Trích yếu": "Về chế độ đối với quân nhân, cán bộ đi chiến trường B, C, K trong thời kỳ chống Mỹ cứu nước không có thân nhân phải trực tiếp nuôi dưỡng và quân nhân, cán bộ được Đảng cử ở lại miền Nam sau Hiệp định Giơnevơ năm 1954"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7115/noi-dung.html",
+      "sha256": "5e42c005e5c2190f7867b90403723e974fdd53d438fc5d54d7500112a25bde31",
+      "bytes": 8365,
+      "content_type": "text/html"
+    }
+  ]
+}

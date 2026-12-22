@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "60466",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=60466",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2384617a1e0acdf2d1f8a4ddc832b7664351973844f0331ba27578770a762651",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính, Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/12/2005",
+    "Ngày hiệu lực": "07/01/2006",
+    "Người ký": "Nguyễn Thị Hằng, Nguyễn Sinh Hùng, Võ Hồng Phúc",
+    "Số, ký hiệu": "34/2005/TTLT-BLĐTBXH-BTC-BKHĐT",
+    "Trích yếu": "Hướng dẫn một số điều của Quyết định số 71/2005/QĐ-TTg ngày 05/4/2005 của Thủ tướng Chính phủ về cơ chế quản lý, điều hành vốn cho vay của Quỹ quốc gia về việc làm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/60466/noi-dung.html",
+      "sha256": "2384617a1e0acdf2d1f8a4ddc832b7664351973844f0331ba27578770a762651",
+      "bytes": 28906,
+      "content_type": "text/html"
+    }
+  ]
+}

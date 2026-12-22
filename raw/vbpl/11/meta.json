@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "27acf7871c4c54af08560f0296394c19ce5a0f5f0fda73947f9f825cd42d0b50",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/03/1950",
+    "Ngày hiệu lực": "29/03/1950",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "5-TT",
+    "Trích yếu": "Ấn định luật lệ hưu bổng trong thời kỳ kháng chiến"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11/noi-dung.html",
+      "sha256": "27acf7871c4c54af08560f0296394c19ce5a0f5f0fda73947f9f825cd42d0b50",
+      "bytes": 26919,
+      "content_type": "text/html"
+    }
+  ]
+}

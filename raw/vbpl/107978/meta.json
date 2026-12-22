@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "107978",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107978",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "605c48c3819c06146296740667e8b6c826fb15edaa4c9e07ab5d06730624e74d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/09/1997",
+    "Người ký": "Phạm Văn Trọng, Nguyễn Trọng Xuyên",
+    "Số, ký hiệu": "62/1997/TTLT/BTC-BQP",
+    "Trích yếu": "của bộ tài chính - bộ quốc phòng về phân công trách nhiệm và quyền hạn giữa bộ tài chính và bộ quốc phòng trong việc quản lý tài chính doanh nghiệp thuộc bộ quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107978/noi-dung.html",
+      "sha256": "605c48c3819c06146296740667e8b6c826fb15edaa4c9e07ab5d06730624e74d",
+      "bytes": 14079,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1104,5 +1104,18 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "29/2022/UBTVQH15",
+      "id": "vbpl-165538"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2023-02-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "138711"
+  }
 }

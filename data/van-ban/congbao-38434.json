@@ -333,7 +333,8 @@
     },
     {
       "loai": "thay_the",
-      "so_ky_hieu": "68/2000/NĐ-CP"
+      "so_ky_hieu": "68/2000/NĐ-CP",
+      "id": "vbpl-5919"
     }
   ],
   "bi_tac_dong": [
@@ -343,5 +344,10 @@
       "id": "congbao-469906"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het_mot_phan",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "158651"
+  }
 }

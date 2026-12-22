@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23802",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23802",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b89be3efe629f03bc3d943d257cb0b45b767f397c34bd4477690db5922b77cf1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/11/2009",
+    "Ngày hiệu lực": "17/12/2009",
+    "Người ký": "Cao Minh Quang",
+    "Số, ký hiệu": "19/2009/TT-BYT",
+    "Trích yếu": "Bãi bỏ Quyết định số 3556/2001/QĐ-BYT ngày 17/8/2001 của Bộ trưởng Bộ Y tế về việc ban hành quy trình và danh mục thanh tra Dược và Quyết định số 38/2007/QĐ-BYT ngày 25/10/2007 của Bộ trưởng Bộ Y tế về việc ban hành quy trình sửa đổi, bổ sung quy trình và danh mục thanh tra Dược"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23802/noi-dung.html",
+      "sha256": "b89be3efe629f03bc3d943d257cb0b45b767f397c34bd4477690db5922b77cf1",
+      "bytes": 6821,
+      "content_type": "text/html"
+    }
+  ]
+}

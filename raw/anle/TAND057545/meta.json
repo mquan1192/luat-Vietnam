@@ -1,0 +1,28 @@
+{
+  "source": "anle",
+  "id": "TAND057545",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND057545",
+  "fetched_at": "2026-12-22T01:11:42.543682677Z",
+  "page_sha256": "84ba553a4a88f8f7903be4b308aa5ec88fdbf662f1a4d9149242c755347400cb",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự, Khác",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "17/10/2018",
+    "Ngày hiệu lực": "03/12/2018",
+    "Số, ký hiệu": "24/2018/AL",
+    "Trích yếu": "Án lệ số 24/2018/AL về di sản thừa kế chuyển thành tài sản thuộc quyền sở hữu, quyền sử dụng hợp pháp của cá nhân",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "24-2018-AL.docx",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND057545",
+      "path": "raw/anle/TAND057545/24-2018-AL.docx",
+      "sha256": "84ba553a4a88f8f7903be4b308aa5ec88fdbf662f1a4d9149242c755347400cb",
+      "bytes": 18659,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    }
+  ]
+}

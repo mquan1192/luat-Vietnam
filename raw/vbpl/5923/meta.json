@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "5923",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5923",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a59ade8eb91ac620f983107ce1684003d087fc853fcafb408abf922c38dc1177",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/11/2000",
+    "Ngày hiệu lực": "21/11/2000",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "64/2000/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính huyện Châu Thành để tái lập huyện Châu Thành A, tỉnh Cần Thơ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/5923/noi-dung.html",
+      "sha256": "a59ade8eb91ac620f983107ce1684003d087fc853fcafb408abf922c38dc1177",
+      "bytes": 7270,
+      "content_type": "text/html"
+    }
+  ]
+}

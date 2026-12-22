@@ -170,5 +170,19 @@
       "loai": "thay_the",
       "so_ky_hieu": "23/CP"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "01/NĐ-CP",
+      "id": "vbpl-14707"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2007-01-04",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "21240"
+  }
 }

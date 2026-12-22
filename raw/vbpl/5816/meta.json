@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "5816",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5816",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a7a2e153df100d677ed7700bb072fa802df9c6c19a585ef1656ea037c464eb1b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/10/2000",
+    "Người ký": "Nguyễn Văn Ðẳng, Trần Văn Tá",
+    "Số, ký hiệu": "109/2000/TTLT/BNN-BTC",
+    "Trích yếu": "Thông tư liên tịch của bộ Nông nghiệp và PTNT - Bộ Tài chính số 109/2000/TTLT/BNN-BTC ngày 20 tháng 10 năm 2000 hướng dẫn thực hiện quyết định số 187/1999/QĐ-TTg ngày 16 tháng 9 năm 1999 của Thủ tướng Chính phủ về đổi mới tổ chức và cơ chế quản lý lâm trường quốc doanh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/5816/noi-dung.html",
+      "sha256": "a7a2e153df100d677ed7700bb072fa802df9c6c19a585ef1656ea037c464eb1b",
+      "bytes": 72851,
+      "content_type": "text/html"
+    }
+  ]
+}

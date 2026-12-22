@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "20551",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=20551",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d615adac4b72b101b55811d84609c8cdde39a6d1581cda253e72a7c2c34b4295",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/12/2003",
+    "Ngày hiệu lực": "14/01/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "30/2003/CT-TTg",
+    "Trích yếu": "Về việc chỉ đạo tổ chức thực hiện chia tách tỉnh và điều chỉnh địa giới hành chính các tỉnhLai Châu, Đắk Lắk, Cần Thơ và Lào Cai"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/20551/noi-dung.html",
+      "sha256": "d615adac4b72b101b55811d84609c8cdde39a6d1581cda253e72a7c2c34b4295",
+      "bytes": 30504,
+      "content_type": "text/html"
+    }
+  ]
+}

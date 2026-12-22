@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22664",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22664",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ed7871532d7cd1c032f5f338779f19bae960c2d6bcc6ba6f357abe892f2d891a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thuỷ sản",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/09/2001",
+    "Ngày hiệu lực": "24/09/2001",
+    "Người ký": "Nguyễn Thị Hồng Minh",
+    "Số, ký hiệu": "07/2001/CT-BTS",
+    "Trích yếu": "Về việc cấm sử dụng chloramphenicol và quản lý việc dùng hóa chất, thuốc thú y trong sản xuất thủy sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22664/noi-dung.html",
+      "sha256": "ed7871532d7cd1c032f5f338779f19bae960c2d6bcc6ba6f357abe892f2d891a",
+      "bytes": 17568,
+      "content_type": "text/html"
+    }
+  ]
+}

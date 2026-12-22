@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110247",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110247",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "755d3d72c9274505924539719620a8190bc5832c30a27fc2e3340330b7aebf13",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Xây dựng, Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/05/2012",
+    "Ngày hiệu lực": "29/06/2012",
+    "Người ký": "Trần Văn Hiếu, Cao Lại Quang, Hoàng Văn Thắng",
+    "Số, ký hiệu": "75/2012/TTLT-BTC-BXD-BNNPTNN",
+    "Trích yếu": "Hướng dẫn nguyên tắc, phương pháp xác định và thẩm quyền quyết định giá tiêu thụ nước sạch tại các đô thị, khu công nghiệp và khu vực nông thôn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110247/noi-dung.html",
+      "sha256": "755d3d72c9274505924539719620a8190bc5832c30a27fc2e3340330b7aebf13",
+      "bytes": 86490,
+      "content_type": "text/html"
+    }
+  ]
+}

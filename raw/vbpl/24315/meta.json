@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24315",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24315",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7f52e1ae46546f7536251c003538c31cb37d9861a43cfc5b1dc06f92f946111a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/05/2008",
+    "Ngày hiệu lực": "15/06/2008",
+    "Người ký": "Nguyễn Công Nghiệp",
+    "Số, ký hiệu": "37/2008/TT-BTC",
+    "Trích yếu": "Hướng dẫn chính sách hỗ trợ dầu hoả thắp sáng cho các hộ đồng bào dân tộc thiểu số, hộ thuộc diện chính sách và hộ nghèo ở những nơi chưa có điện lưới"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24315/noi-dung.html",
+      "sha256": "7f52e1ae46546f7536251c003538c31cb37d9861a43cfc5b1dc06f92f946111a",
+      "bytes": 23139,
+      "content_type": "text/html"
+    }
+  ]
+}

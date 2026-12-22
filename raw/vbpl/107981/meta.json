@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107981",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107981",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d526c8f1d4f056c4825a60c43034701db5fb3f1a169033e4d5407b19fe3e75ea",
+  "attrs": {
+    "Cơ quan ban hành": "Hội Cựu chiến binh Việt Nam, Bộ Tài chính, Bộ Quốc phòng, Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/07/2007",
+    "Ngày hiệu lực": "29/08/2007",
+    "Người ký": "Phạm Hữu Bồng, Đỗ Hoàng Anh Tuấn, Nguyễn Huy Hiệu, Bùi Hồng Lĩnh",
+    "Số, ký hiệu": "10/2007/TTLT-BLĐTB&XH-HCCBVN-BTC-BQP",
+    "Trích yếu": "Hướng dẫn thực hiện một số điều Nghị định số 150/2006/NĐ-CP ngày 12 tháng 12 năm 2006 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều Pháp lệnh Cựu chiến binh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107981/noi-dung.html",
+      "sha256": "d526c8f1d4f056c4825a60c43034701db5fb3f1a169033e4d5407b19fe3e75ea",
+      "bytes": 32637,
+      "content_type": "text/html"
+    }
+  ]
+}

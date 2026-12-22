@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24882",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24882",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "216c8afa8bb1c8ae5bcb6970e3eb863b6353d6134535a238b1f3ba62e2c8fac5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/12/2009",
+    "Ngày hiệu lực": "07/02/2010",
+    "Người ký": "Nguyễn Văn Ninh, Trần Văn Tuấn",
+    "Số, ký hiệu": "04/2009/TTLT-BNV-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ phụ cấp thâm niên nghề đối với cán bộ công chức đã được xếp lương theo các ngạch hoặc chức danh chuyên ngành toà án, kiểm sát, kiểm toán, thanh tra, thi hành án dân sự và kiểm lâm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24882/noi-dung.html",
+      "sha256": "216c8afa8bb1c8ae5bcb6970e3eb863b6353d6134535a238b1f3ba62e2c8fac5",
+      "bytes": 20415,
+      "content_type": "text/html"
+    }
+  ]
+}

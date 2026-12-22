@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "146689",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=146689",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fdf53fa6b47c521fe6b934653e66e7c26c1be57c0cab013c191647195866754b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/10/2020",
+    "Ngày hiệu lực": "05/12/2020",
+    "Người ký": "Thượng tướng Phan Văn Giang",
+    "Số, ký hiệu": "127/2020/TT-BQP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Quy chế tổ chức vận chuyển cấp cứu người bị thương, bị bệnh trên các vùng biển, đảo, vùng sâu, vùng xa bằng máy bay quân sự ban hành kèm theo Thông tư số 193/2016/TT-BQP ngày 26 tháng 11 năm 2016 của Bộ trưởng Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/146689/noi-dung.html",
+      "sha256": "fdf53fa6b47c521fe6b934653e66e7c26c1be57c0cab013c191647195866754b",
+      "bytes": 16107,
+      "content_type": "text/html"
+    }
+  ]
+}

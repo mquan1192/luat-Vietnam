@@ -718,5 +718,12 @@
       "id": "congbao-25976"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2008-06-14",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "15289",
+    "trai_voi": "85/2011/NĐ-CP"
+  }
 }

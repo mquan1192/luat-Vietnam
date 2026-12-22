@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "174443",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=174443",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "de92a35a01215a7b8ab56791810bd5537c5de24adec79fa223f6f3e6af333f2f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/12/2024",
+    "Ngày hiệu lực": "09/02/2025",
+    "Người ký": "Hoàng Minh Sơn",
+    "Số, ký hiệu": "25/2024/TT-BGDĐT",
+    "Trích yếu": "Ban hành Chế độ báo cáo thống kê ngành giáo dục"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/174443/noi-dung.html",
+      "sha256": "de92a35a01215a7b8ab56791810bd5537c5de24adec79fa223f6f3e6af333f2f",
+      "bytes": 20488,
+      "content_type": "text/html"
+    }
+  ]
+}

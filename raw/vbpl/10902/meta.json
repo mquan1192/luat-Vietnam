@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10902",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10902",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3a611a8c2a736a982bf66ba51e744b4654afeb11e25a580eb1ca1a24174b7fab",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Y tế",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/12/1992",
+    "Ngày hiệu lực": "30/12/1992",
+    "Người ký": "Phạm Văn Trọng, Lê Văn Truyền",
+    "Số, ký hiệu": "86-LB/TT",
+    "Trích yếu": "Hướng dẫn chế độ quản lý tài chính đề án POD thuộc nguồn viện trợ của Chính phủ Thuỵ Điển cho ngành y tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10902/noi-dung.html",
+      "sha256": "3a611a8c2a736a982bf66ba51e744b4654afeb11e25a580eb1ca1a24174b7fab",
+      "bytes": 14363,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "171629",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=171629",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9c7d877aa10a563b4645626a38ec0b3e19eff509a56c7ccfd28b6042394a2200",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/10/2024",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "Nguyễn Văn Hùng",
+    "Số, ký hiệu": "11/2024/TT-BVHTTDL",
+    "Trích yếu": "quy định về định mức kinh tế - kỹ thuật dịch vụ bảo tồn và phát triển các môn thể thao dân tộc."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/171629/noi-dung.html",
+      "sha256": "9c7d877aa10a563b4645626a38ec0b3e19eff509a56c7ccfd28b6042394a2200",
+      "bytes": 21351,
+      "content_type": "text/html"
+    }
+  ]
+}

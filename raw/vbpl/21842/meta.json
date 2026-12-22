@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21842",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21842",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "dcaddbd4360cd9fc3042656231d81b8b02d7ab1b806a531631876e03280b3eb6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn, Bộ Công an, Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/12/2002",
+    "Ngày hiệu lực": "21/12/2002",
+    "Người ký": "Nguyễn Văn Đẳng, Lê Thế Tiệm, Nguyễn Văn Rinh",
+    "Số, ký hiệu": "144/2002/TTLT/BNNPTNT-BCA-BQP",
+    "Trích yếu": "Hướng dẫn việc phối hợp giữa các lực lượng KIểm lâm, công an, quân đội trong công tác bảo vệ rừng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21842/noi-dung.html",
+      "sha256": "dcaddbd4360cd9fc3042656231d81b8b02d7ab1b806a531631876e03280b3eb6",
+      "bytes": 23039,
+      "content_type": "text/html"
+    }
+  ]
+}

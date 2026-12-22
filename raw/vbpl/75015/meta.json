@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75015",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75015",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "52ba6fd392605a522de27a121a99d1659e5f7d1cc8b52dfcf5f12d25a72e321b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nông lâm",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/10/1959",
+    "Ngày hiệu lực": "01/01/1960",
+    "Người ký": "Trịnh Văn Bính, Nguyễn Tạo",
+    "Số, ký hiệu": "05-LB/TC/NL",
+    "Trích yếu": "Quy định nguồn vốn và các loại vốn sử dụng trong ngành lâm nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75015/noi-dung.html",
+      "sha256": "52ba6fd392605a522de27a121a99d1659e5f7d1cc8b52dfcf5f12d25a72e321b",
+      "bytes": 15311,
+      "content_type": "text/html"
+    }
+  ]
+}

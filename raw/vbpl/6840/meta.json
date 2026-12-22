@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6840",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6840",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a0c1a5eb2f8cec554a35d8b7a98bd348938ebee036182739fe0c301d62f466d3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/10/1999",
+    "Ngày hiệu lực": "02/10/1999",
+    "Người ký": "Nguyễn Thị Hằng",
+    "Số, ký hiệu": "23/1999/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ giảm giờ làm việc trong tuần đối với các doanh nghiệp Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6840/noi-dung.html",
+      "sha256": "a0c1a5eb2f8cec554a35d8b7a98bd348938ebee036182739fe0c301d62f466d3",
+      "bytes": 8994,
+      "content_type": "text/html"
+    }
+  ]
+}

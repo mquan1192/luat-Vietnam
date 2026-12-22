@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9738",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9738",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "cf89c0847d0c7bacbd6af56b088537716eaaec2b3cb5fc974d0ae914e62d4a74",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thương mại",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/06/1995",
+    "Ngày hiệu lực": "01/07/1995",
+    "Người ký": "Trương Đình Tuyển",
+    "Số, ký hiệu": "13/TM-CSTTTM",
+    "Trích yếu": "Hướng dẫn phạm vi, đối tượng thực hiện Nghị định của Chính phủ số 02/CP ngày 5-1-1995 và trình tự, thủ tục, thẩm quyền cấp giấy chứng nhận thì điều kiện kinh doanh đối với loại hàng hoá, dịch vụ kinh doanh có điều kiện"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9738/noi-dung.html",
+      "sha256": "cf89c0847d0c7bacbd6af56b088537716eaaec2b3cb5fc974d0ae914e62d4a74",
+      "bytes": 38385,
+      "content_type": "text/html"
+    }
+  ]
+}

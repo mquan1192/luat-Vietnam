@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "110487",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110487",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "335657f34c8dd47fa894fd6961f69980b5b5bf122416eaf9e8b25be0696f113a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/02/2004",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "02/2004/CT-BTC",
+    "Trích yếu": "của Bộ Trưởng Bộ Tài chính về việc tiếp tục đẩy mạnh phong trào thi đua yêu nước, thiết thực lập thành tích chào mừng 60 năm thành lập ngành và Đại hội Thi đua yêu nước thời kỳ đổi mới ngành Tài chính lần thứ II"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110487/noi-dung.html",
+      "sha256": "335657f34c8dd47fa894fd6961f69980b5b5bf122416eaf9e8b25be0696f113a",
+      "bytes": 26941,
+      "content_type": "text/html"
+    }
+  ]
+}

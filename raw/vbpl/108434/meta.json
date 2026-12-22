@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108434",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108434",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "75c07d910647ec417782e5caece4a26a55480e07edbc7e53de8fc18892e9b762",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/11/1956",
+    "Người ký": "Nguyễn Văn Tạo, Lê Văn Hiến, Phạm Văn Bạch",
+    "Số, ký hiệu": "21-TT-LB",
+    "Trích yếu": "Thông tư giải thích và hướng dẫn thi hành nghị quyết của hội đồng chính phủ về việc tăng lương cho công nhân, cán bộ, viên chức."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108434/noi-dung.html",
+      "sha256": "75c07d910647ec417782e5caece4a26a55480e07edbc7e53de8fc18892e9b762",
+      "bytes": 23760,
+      "content_type": "text/html"
+    }
+  ]
+}

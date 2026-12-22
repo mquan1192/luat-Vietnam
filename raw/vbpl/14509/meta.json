@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14509",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14509",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f70541b2c4ac56a4a19d917f56f65ffe7a07cf8a6b4c9b53264a34c95c4fe4fc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/01/2007",
+    "Ngày hiệu lực": "16/02/2007",
+    "Người ký": "Trần Xuân Hà",
+    "Số, ký hiệu": "05/2007/TT-BTC",
+    "Trích yếu": "Hướng dẫn một số nội dung Quyết định số 212/2006/QĐ-TTg ngày 20/9/2006 của Thủ tướng Chính phủ về tín dụng đối với các cơ sở sản xuất, kinh doanh, dịch vụ và doanh nghiệp sử dụng người lao động là người sau cai nghiện ma tuý"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14509/noi-dung.html",
+      "sha256": "f70541b2c4ac56a4a19d917f56f65ffe7a07cf8a6b4c9b53264a34c95c4fe4fc",
+      "bytes": 23222,
+      "content_type": "text/html"
+    }
+  ]
+}

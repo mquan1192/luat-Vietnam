@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75238",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75238",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "caa982f7d8c6214d6a27102698dc284f183b5a62dee727f25ead4b861801ca0e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Tổng cục Bưu điện và Truyền thanh, Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/01/1963",
+    "Ngày hiệu lực": "16/01/1963",
+    "Người ký": "Tạ Hoàng Cơ, Ngô Huy Văn, Trịnh Văn Bính",
+    "Số, ký hiệu": "02-057-TT/LB",
+    "Trích yếu": "Quy định một số nguyên tắc về cấp vốn và cho vay trong định mức vốn lưu động đối với các xí nghiệp bưu điện"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75238/noi-dung.html",
+      "sha256": "caa982f7d8c6214d6a27102698dc284f183b5a62dee727f25ead4b861801ca0e",
+      "bytes": 9770,
+      "content_type": "text/html"
+    }
+  ]
+}

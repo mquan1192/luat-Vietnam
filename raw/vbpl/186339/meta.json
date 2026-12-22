@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "186339",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=186339",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "551b29a3014ec7d05ab655dde939d229f06d7fb5cd7ce09f391778562a4261bf",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2025",
+    "Ngày hiệu lực": "15/02/2026",
+    "Người ký": "Nguyễn Thị Phương Hoa",
+    "Số, ký hiệu": "79/2025/TT-BNNMT",
+    "Trích yếu": "Quy định chi tiết trình tự, thủ tục giao doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ thực hiện khảo sát dự án điện gió ngoài khơi trước khi lựa chọn nhà đầu tư"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/186339/noi-dung.html",
+      "sha256": "551b29a3014ec7d05ab655dde939d229f06d7fb5cd7ce09f391778562a4261bf",
+      "bytes": 38655,
+      "content_type": "text/html"
+    }
+  ]
+}

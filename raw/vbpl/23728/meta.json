@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23728",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23728",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3bf6b73d21e4a422a8b8b33ecac710355a0e3e3808d72bbf45b7fc1825ef7b48",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/10/2009",
+    "Ngày hiệu lực": "15/11/2009",
+    "Người ký": "Nguyễn Hữu Chí",
+    "Số, ký hiệu": "192/2009/TT-BTC",
+    "Trích yếu": "Hướng dẫn thí điểm việc nộp tiền sử dụng đất đối với dự án khu đô thị mới, dự án nhà ở, dự án hạ tầng kỹ thuật khu công nghiệp tại Nghị quyết số 33/2008/NQ-CP ngày 31/12/2008 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23728/noi-dung.html",
+      "sha256": "3bf6b73d21e4a422a8b8b33ecac710355a0e3e3808d72bbf45b7fc1825ef7b48",
+      "bytes": 34370,
+      "content_type": "text/html"
+    }
+  ]
+}

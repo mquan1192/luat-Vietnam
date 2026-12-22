@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "149143",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=149143",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8f864e94d73a5d97a452cc4154f8d9048983c74e697be2f168acbc6e704b98e8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/04/2021",
+    "Ngày hiệu lực": "29/05/2021",
+    "Người ký": "Trung tướng Vũ Hải Sản",
+    "Số, ký hiệu": "37/2021/TT-BQP",
+    "Trích yếu": "Quy định phân loại, khám sức khỏe, phân cấp nhiệm vụ quản lý sức khỏe đối với quân nhân, công chức quốc phòng, công nhân và viên chức quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/149143/noi-dung.html",
+      "sha256": "8f864e94d73a5d97a452cc4154f8d9048983c74e697be2f168acbc6e704b98e8",
+      "bytes": 843586,
+      "content_type": "text/html"
+    }
+  ]
+}

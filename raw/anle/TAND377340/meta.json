@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND377340",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND377340",
+  "fetched_at": "2026-12-22T01:08:06.870399041Z",
+  "page_sha256": "9cc86cb81189ea115518c6e0b74578950c258a7823f48ea600bdcba02cf4fba2",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Hành chính",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "21/05/2026",
+    "Ngày công bố": "29/05/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Số, ký hiệu": "90/2026/AL",
+    "Trích yếu": "Về thẩm quyền hủy giấy chứng nhận quyền sử dụng đất của Tòa án",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "90-2026-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND377340",
+      "path": "raw/anle/TAND377340/90-2026-AL.pdf",
+      "sha256": "9cc86cb81189ea115518c6e0b74578950c258a7823f48ea600bdcba02cf4fba2",
+      "bytes": 5854604,
+      "content_type": "application/pdf"
+    }
+  ]
+}

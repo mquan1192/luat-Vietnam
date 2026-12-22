@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "127767",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=127767",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1d9db6e1b6ff8079d9fe76510f54ac662a369c2cad34509ba33ff3af71cc7eb2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/08/2017",
+    "Ngày hiệu lực": "01/10/2017",
+    "Người ký": "Nguyễn Ngọc Thiện",
+    "Số, ký hiệu": "03/2017/TT- BVHTTDL",
+    "Trích yếu": "quy định một số nội dung về an toàn, vệ sinh lao động đối với người lao động làm việc trong lĩnh vực nghệ thuật, thể dục thể thao."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/127767/noi-dung.html",
+      "sha256": "1d9db6e1b6ff8079d9fe76510f54ac662a369c2cad34509ba33ff3af71cc7eb2",
+      "bytes": 32227,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10485",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10485",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b5e112114d203f84cdaff9828e8ef0e51bcd8c5206fcf9b74f379fcf25dd2de7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/03/1993",
+    "Ngày hiệu lực": "01/04/1993",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "23/CP",
+    "Trích yếu": "Quy định chi tiết thi hành Nghị quyết số 32-NQ/UBTVQH9 ngày 10/3/93 của Uỷ ban Thường vụ Quốc hội về việc bổ sung Pháp lệnh thuế thu nhập đối với người có thu nhập cao"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10485/noi-dung.html",
+      "sha256": "b5e112114d203f84cdaff9828e8ef0e51bcd8c5206fcf9b74f379fcf25dd2de7",
+      "bytes": 20880,
+      "content_type": "text/html"
+    }
+  ]
+}

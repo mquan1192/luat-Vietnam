@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "134238",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=134238",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "623e0ebfe1c0c5be3f33ca24ea76330cd70f05cc59ca6539d3b6e904a0799d35",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/04/2018",
+    "Ngày hiệu lực": "01/05/2018",
+    "Người ký": "Chưa xác định",
+    "Số, ký hiệu": "52/2018/TT-BQP",
+    "Trích yếu": "Bãi bỏ một số văn bản quy phạm pháp luật về quân sự, quốc phòng do Bộ trưởng Bộ Quốc phòng ban hành, liên tịch ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/134238/noi-dung.html",
+      "sha256": "623e0ebfe1c0c5be3f33ca24ea76330cd70f05cc59ca6539d3b6e904a0799d35",
+      "bytes": 5915,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "31682",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=31682",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ab19332c94bd34dbae25c50b5cc84a822193de1db7b40957a74976e027e22835",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/09/2007",
+    "Ngày hiệu lực": "07/10/2007",
+    "Người ký": "Trương Chí Trung, Nguyễn Công Thành",
+    "Số, ký hiệu": "106/2007/TTLT/BTC-BTNMT",
+    "Trích yếu": "Sửa đổi, bổ sung Thông tư liên tịch số 125/2003/TTLT-BTC-BTNMT ngày 18/12/2003 của liên Bộ Tài chính - Bộ Tài nguyên và Môi trường hướng dẫn thực hiện Nghị định số 67/2003/NĐ-CP ngày 13/6/2003 của Chính phủ về phí bảo vệ môi trường đối với nước thải"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/31682/noi-dung.html",
+      "sha256": "ab19332c94bd34dbae25c50b5cc84a822193de1db7b40957a74976e027e22835",
+      "bytes": 59753,
+      "content_type": "text/html"
+    }
+  ]
+}

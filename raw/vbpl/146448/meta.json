@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "146448",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=146448",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8aeef8ad34f2c5903d9bb653e4e1fd06c2bd262fac2e8316d7269a9cac3bc782",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "15/02/2021",
+    "Số, ký hiệu": "120/2020/TT-BTC",
+    "Trích yếu": "Quy định giao dịch cổ phiếu niêm yết, đăng ký giao dịch và chứng chỉ quỹ, trái phiếu doanh nghiệp, chứng quyền có bảo đảm niêm yết trên hệ thống giao dịch chứng khoán"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/146448/noi-dung.html",
+      "sha256": "8aeef8ad34f2c5903d9bb653e4e1fd06c2bd262fac2e8316d7269a9cac3bc782",
+      "bytes": 61155,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19956",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19956",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "68dc3db55c43319f7a49e9b324bc5923ac165c6a5f0351ab073f168ca63bb630",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/03/2004",
+    "Ngày hiệu lực": "15/04/2004",
+    "Người ký": "Trần Văn Tá, Nguyễn Văn Rinh",
+    "Số, ký hiệu": "27/2004/TTLT-BQP-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 215/2003/QĐ-TTg ngày 24/10 /2003 của Thủ tướng Chính phủ về chế độ đối với quân nhân, công nhân viên quốc phòng trực tiếp làm công tác quản lý, giáo dục, chăm sóc, khám chữa bệnh hoặc đấu tranh với những đối tượng bị nhiễm HIV/AIDS"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19956/noi-dung.html",
+      "sha256": "68dc3db55c43319f7a49e9b324bc5923ac165c6a5f0351ab073f168ca63bb630",
+      "bytes": 15886,
+      "content_type": "text/html"
+    }
+  ]
+}

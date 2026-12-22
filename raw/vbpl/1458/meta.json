@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1458",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1458",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9e1e205a4eca93dec79b82becca95095b0de44ab7326d8e955088011a6abfab0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thương binh và xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/10/1980",
+    "Ngày hiệu lực": "29/10/1980",
+    "Người ký": "Dương Quốc Chính",
+    "Số, ký hiệu": "22/TBXH",
+    "Trích yếu": "Hướng dẫn thi hành khoản phụ cấp tạm thời cho người về hưu, về nghỉ việc vì mất sức lao động và thương binh có thương tật nặng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1458/noi-dung.html",
+      "sha256": "9e1e205a4eca93dec79b82becca95095b0de44ab7326d8e955088011a6abfab0",
+      "bytes": 22307,
+      "content_type": "text/html"
+    }
+  ]
+}

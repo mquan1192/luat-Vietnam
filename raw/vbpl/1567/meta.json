@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1567",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1567",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a3aaf73314bcc8439b3b22c5d81751782ac32ad8be1da131f551617e58ed0df8",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/05/1978",
+    "Ngày hiệu lực": "26/05/1978",
+    "Người ký": "Trường Chinh",
+    "Số, ký hiệu": "245/NQ-QHK6",
+    "Trích yếu": "Về việc quyết định lấy ý kiến tại nhà của các thành viên Uỷ ban Thường vụ Quốc hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1567/noi-dung.html",
+      "sha256": "a3aaf73314bcc8439b3b22c5d81751782ac32ad8be1da131f551617e58ed0df8",
+      "bytes": 6804,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16051",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16051",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d179195f9227e652199194f7032380c017813e727cc919aaf7ee758ecc7dc2e2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng, Bộ Tài chính, Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/04/2006",
+    "Ngày hiệu lực": "02/06/2006",
+    "Người ký": "Nguyễn Văn Rinh, Trần Văn Tá, Trần Đình Khiển",
+    "Số, ký hiệu": "74/2006/TTLT/BQP-BTC-BKH&ĐT",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định Số 123/2003/NĐ-CP ngày 22 tháng 10 năm 2003 của Chính phủ quy định về tiêu chuẩn vật chất hậu cần đối với quân nhân tại ngũ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16051/noi-dung.html",
+      "sha256": "d179195f9227e652199194f7032380c017813e727cc919aaf7ee758ecc7dc2e2",
+      "bytes": 9997,
+      "content_type": "text/html"
+    }
+  ]
+}

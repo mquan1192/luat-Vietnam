@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110864",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110864",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d440f1455ebfacffbfce151e4dec39a4c8da720ddacb41a9f400785fd5d2dda2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/05/2014",
+    "Ngày hiệu lực": "18/07/2014",
+    "Người ký": "Trần Anh Tuấn, Nguyễn Công Nghiệp",
+    "Số, ký hiệu": "72/2014/TTLT-BTC-BNV",
+    "Trích yếu": "Quy định chế độ tự chủ, tự chịu trách nhiệm về sử dụng kinh phí quản lý hành chính đổi với các cơ quan nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110864/noi-dung.html",
+      "sha256": "d440f1455ebfacffbfce151e4dec39a4c8da720ddacb41a9f400785fd5d2dda2",
+      "bytes": 99811,
+      "content_type": "text/html"
+    }
+  ]
+}

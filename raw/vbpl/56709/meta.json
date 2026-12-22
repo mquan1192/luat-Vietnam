@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "56709",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=56709",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bac93b5b5413893da3dd4217c08ddd7c7acd56353ba96c06cdfb9386c8be337b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/06/1994",
+    "Ngày hiệu lực": "01/07/1994",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "54 TC/TCT",
+    "Trích yếu": "HƯớNG DẫN THựC HIệN ÐIềU 4-QUYếT ÐịNH Số 280 TTg NGàY 28/5/1994 CủA THủ TƯớNG CHíNH PHủ Về VIệC BAN HàNH BIểU THUế XUấT KHẩU, BIểU THUế NHậP KHẩU KèM THEO NGHị ÐịNH Số 54 CP"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/56709/noi-dung.html",
+      "sha256": "bac93b5b5413893da3dd4217c08ddd7c7acd56353ba96c06cdfb9386c8be337b",
+      "bytes": 10903,
+      "content_type": "text/html"
+    }
+  ]
+}

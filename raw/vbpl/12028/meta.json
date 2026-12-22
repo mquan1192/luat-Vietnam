@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12028",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12028",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "463ffc320f80ee8aff8cd19a0a1c6e7ea5bfd1866e8c20aac3806a645a4f6168",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/05/2009",
+    "Ngày hiệu lực": "04/07/2009",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "98/2009/TT-BTC",
+    "Trích yếu": "Về việc hướng dẫn thủ tục và nghĩa vụ thuế đối với dầu thô cung cấp cho Nhà máy lọc dầu Dung Quất"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12028/noi-dung.html",
+      "sha256": "463ffc320f80ee8aff8cd19a0a1c6e7ea5bfd1866e8c20aac3806a645a4f6168",
+      "bytes": 9656,
+      "content_type": "text/html"
+    }
+  ]
+}

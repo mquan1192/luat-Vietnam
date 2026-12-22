@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15972",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15972",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a984f1c720843cdc3d252d852465b13450bda2d60a72271f16587555b352524f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/05/2006",
+    "Ngày hiệu lực": "20/06/2006",
+    "Người ký": "Đặng Hùng Võ",
+    "Số, ký hiệu": "05/2006/TT-BTNMT",
+    "Trích yếu": "Hướng dẫn thực hiện một số điều của Nghị định số 182/2004/NĐ-CP ngày 29 tháng 10 năm 2004 của Chính phủ về xử phạt vi phạm hành chính trong lĩnh vực đất đai"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15972/noi-dung.html",
+      "sha256": "a984f1c720843cdc3d252d852465b13450bda2d60a72271f16587555b352524f",
+      "bytes": 14655,
+      "content_type": "text/html"
+    }
+  ]
+}

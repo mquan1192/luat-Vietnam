@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "70185",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=70185",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3032e00c647f2962808f652d893e2ad3e429047af0556c50fac2a3a80b1c88e9",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/10/2014",
+    "Ngày hiệu lực": "08/10/2014",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "819/2014/UBTVQH13",
+    "Trích yếu": "Điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2014 và nhiệm kỳ Quốc hội khóa XIII"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/70185/noi-dung.html",
+      "sha256": "3032e00c647f2962808f652d893e2ad3e429047af0556c50fac2a3a80b1c88e9",
+      "bytes": 6334,
+      "content_type": "text/html"
+    }
+  ]
+}

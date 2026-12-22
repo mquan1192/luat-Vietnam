@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75220",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75220",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "69fca54a1deb7b1e3be4770442dec2083af78b1b13f875bdcc15552b6cc345fb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/08/1962",
+    "Ngày hiệu lực": "01/08/1962",
+    "Người ký": "Nguyễn Thanh Sơn, Tô Quang Ðẩu",
+    "Số, ký hiệu": "38-TT-LB",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành nghị định số 14-CP ngày 02-02-1962 của hội đồng chính phủ về việc trợ cấp cho gia đình liệt sĩ, gia đình quân nhân, cán bộ, công nhân, viên chức từ trần hay mất tích gặp khó khăn trong đời sống"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75220/noi-dung.html",
+      "sha256": "69fca54a1deb7b1e3be4770442dec2083af78b1b13f875bdcc15552b6cc345fb",
+      "bytes": 28211,
+      "content_type": "text/html"
+    }
+  ]
+}

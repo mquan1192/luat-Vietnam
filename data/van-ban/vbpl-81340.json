@@ -1,0 +1,111 @@
+{
+  "id": "vbpl-81340",
+  "so_ky_hieu": "1018/NQ-UBTVQH12",
+  "loai": "Nghị quyết",
+  "co_quan": "Uỷ ban Thường vụ Quốc hội",
+  "ngay_ban_hanh": "2011-01-21",
+  "ngay_hieu_luc": "2011-01-21",
+  "trich_yeu": "Công bố ngày bầu cử và thành lập Hội đồng bầu cử đại biểu Quốc hội khoá XIII và Hội đồng nhân dân các cấp nhiệm kỳ 2011 – 2016",
+  "nguoi_ky": "Nguyễn Phú Trọng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=81340",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "9802ff00ad32cb34a61e72235578b3f761d3aad43401c941610433412e48377c",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/81340/noi-dung.html",
+        "sha256": "9802ff00ad32cb34a61e72235578b3f761d3aad43401c941610433412e48377c",
+        "bytes": 13919,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/1018-nq-ubtvqh12-2011.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "UỶ BAN THƯỜNG VỤ QUỐC HỘI",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 1018/NQ-UBTVQH12",
+        "Hà Nội, ngày 21 tháng 01 năm 2011",
+        "NGHỊ QUYẾT",
+        "Công bố ngày bầu cử và thành lập Hội đồng bầu cử đại biểu Quốc hội khoá",
+        "XIII và Hội đồng nhân dân các cấp nhiệm kỳ 2011 – 2016",
+        "_________________________________",
+        "UỶ BAN THƯỜNG VỤ QUỐC HỘI",
+        "Căn cứ Hiến pháp nước Cộng hoà xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;",
+        "Căn cứ Luật bầu cử đại biểu Quốc hội số 31/2001/QH10, Luật bầu cử đại biểu Hội đồng nhân dân số 12/2003/QH11, Luật sửa đổi, bổ sung một số điều của Luật bầu cử đại biểu Quốc hội và Luật bầu cử đại biểu Hội đồng nhân dân số 63/2010/QH12;",
+        "Căn cứ Nghị quyết số 05/2007/QH12 về việc rút ngắn nhiệm kỳ Quốc hội khóa XII;",
+        "Căn cứ Nghị quyết số 25/2008/QH12 về việc kéo dài nhiệm kỳ Hội đồng nhân dân;",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Tổ chức cuộc bầu cử đại biểu Quốc hội khoá XIII và bầu cử đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2011 - 2016 vào ngày Chủ nhật, 22 tháng 5 năm 2011."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Thành lập Hội đồng bầu cử để phụ trách tổ chức việc bầu cử đại biểu Quốc hội khoá XIII và bầu cử đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2011-2016, gồm các ông (bà):",
+        "1. Ông Nguyễn Phú Trọng, Tổng Bí thư Ban chấp hành Trung ương Đảng, Chủ tịch Quốc hội, Chủ tịch Hội đồng bầu cử;",
+        "2. Bà Tòng Thị Phóng, Uỷ viên Bộ Chính trị, Phó Chủ tịch Quốc hội, Phó Chủ tịch Thường trực Hội đồng bầu cử;",
+        "3. Ông Nguyễn Sinh Hùng, Uỷ viên Bộ Chính trị, Phó Thủ tướng Thường trực Chính phủ, Phó Chủ tịch Hội đồng bầu cử;",
+        "4. Bà Nguyễn Thị Doan, Uỷ viên Trung ương Đảng, Phó Chủ tịch nước, Phó Chủ tịch Hội đồng bầu cử;",
+        "5. Ông Huỳnh Đảm, Chủ tịch Uỷ ban Trung ương Mặt trận Tổ quốc Việt Nam, Phó Chủ tịch Hội đồng bầu cử;",
+        "6. Ông Trương Vĩnh Trọng, Phó Thủ tướng Chính phủ, Ủy viên;",
+        "7. Ông Uông Chu Lưu, Uỷ viên Trung ương Đảng, Phó Chủ tịch Quốc hội, Ủy viên;",
+        "8. Ông Huỳnh Ngọc Sơn, Uỷ viên Trung ương Đảng, Phó Chủ tịch Quốc hội, Ủy viên;",
+        "9. Ông Nguyễn Đức Kiên, Phó Chủ tịch Quốc hội, Ủy viên;",
+        "10. Ông Phùng Quang Thanh, Uỷ viên Bộ Chính trị, Bộ trưởng Bộ Quốc phòng, Uỷ viên;",
+        "11. Ông Lê Hồng Anh, Uỷ viên Bộ Chính trị, Bộ trưởng Bộ Công an, Uỷ viên;",
+        "12. Ông Phạm Minh Tuyên, Uỷ viên Uỷ ban thường vụ Quốc hội, Trưởng Ban Công tác đại biểu, Tổng Thư ký Hội đồng bầu cử;",
+        "13. Ông Vũ Trọng Kim, Uỷ viên Trung ương Đảng, Phó Chủ tịch kiêm Tổng Thư ký Uỷ ban Trung ương Mặt trận Tổ quốc Việt Nam, Uỷ viên;",
+        "14. Ông Trần Đình Đàn, Uỷ viên Uỷ ban thường vụ Quốc hội, Chủ nhiệm Văn phòng Quốc hội, Uỷ viên;",
+        "15. Ông Trần Văn Tuấn, Bộ trưởng Bộ Nội vụ, Uỷ viên;",
+        "16. Ông Nguyễn Văn Quynh, Uỷ viên Trung ương Đảng, Phó Trưởng Ban Tổ chức Trung ương, Uỷ viên;",
+        "17. Ông Đặng Ngọc Tùng, Uỷ viên Trung ương Đảng, Chủ tịch Tổng liên đoàn lao động Việt Nam, Uỷ viên;",
+        "18. Bà Nguyễn Thị Thanh Hòa, Uỷ viên Trung ương Đảng, Chủ tịch Hội liên hiệp phụ nữ Việt Nam, Uỷ viên;",
+        "19. Ông Nguyễn Quốc Cường, Uỷ viên Trung ương Đảng, Chủ tịch Hội nông dân Việt Nam, Uỷ viên;",
+        "20. Ông Võ Văn Thưởng, Uỷ viên Trung ương Đảng, Bí thư thứ nhất Ban chấp hành Trung ương Đoàn thanh niên cộng sản Hồ Chí Minh, Uỷ viên;",
+        "21. Ông Trần Hanh, Chủ tịch Hội cựu chiến binh Việt Nam, Uỷ viên."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Hội đồng bầu cử thực hiện nhiệm vụ, quyền hạn theo quy định của pháp luật về bầu cử và hết nhiệm vụ sau khi bàn giao hồ sơ cuộc bầu cử cho Uỷ ban thường vụ Quốc hội khoá XIII."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. UỶ BAN THƯỜNG VỤ QUỐC HỘI",
+        "CHỦ TỊCH",
+        "(Đã ký)",
+        "Nguyễn Phú Trọng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "81340"
+  }
+}

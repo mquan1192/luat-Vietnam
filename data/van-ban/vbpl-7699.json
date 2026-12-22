@@ -1,0 +1,88 @@
+{
+  "id": "vbpl-7699",
+  "so_ky_hieu": "34/1998/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1998-05-30",
+  "ngay_hieu_luc": "1998-06-15",
+  "trich_yeu": "Về việc thành lập xã Thuận Đức thị xã Đồng Hới, tỉnh Quảng Bình",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7699",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "e1c60a98e81f9e2cc8fde8e2dd183c9777053e6c7edc7c61c97f71dcb0cb851a",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/7699/noi-dung.html",
+        "sha256": "e1c60a98e81f9e2cc8fde8e2dd183c9777053e6c7edc7c61c97f71dcb0cb851a",
+        "bytes": 6483,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/34-1998-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 34/1998/NĐ-CP",
+        "Hà Nội, ngày 30 tháng 5 năm 1998",
+        "NGHỊ ĐỊNH",
+        "Về việc thành lập xã Thuận Đức thuộc thị xã Đồng Hới, tỉnh Quảng Bình",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Uỷ ban Nhân dân tỉnh Quảng Bình và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ;",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Nay thành lập xã Thuận Đức thuộc thị xã Đồng Hới trên cơ sở 4.322 ha diện tích tự nhiên và 2.412 nhân khẩu của phường Đồng Sơn; 206 ha diện tích tự nhiên và 238 nhân khẩu của phường Bắc Lý và 350 nhân khẩu của xã Đức Ninh đang xây dựng kinh tế mới ở phía Tây phường Đồng Sơn.",
+        "Xã Thuận Đức có 4.528 ha diện tích tự nhiên và 3.000 nhân khẩu.",
+        "Địa giới hành chính xã Thuận Đức: Đông giáp các phường Bắc Lý, Đồng Sơn, xã Nghĩa Ninh, xã Vĩnh Ninh (huyện Quảng Ninh); Tây giáp huyện Bố Trạch, Nam giáp huyện Quảng Ninh; Bắc giáp huyện Bố Trạch.",
+        "Sau khi điều chỉnh địa giới hành chính:",
+        "Phường Đồng Sơn có 1.965 ha diện tích tự nhiên và 11.438 nhân khẩu.",
+        "Phường Bắc Lý có 1.019 ha diện tích tự nhiên và 12.282 nhân khẩu. Xã Đức Ninh có 10.650 nhân khẩu, còn diện tích tự nhiên không thay đổi."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Nghị định này có hiệu lực thi hành sau 15 ngày kể từ ngày ban hành. Mọi quy định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "- Chủ tịch Uỷ ban Nhân dân tỉnh Quảng Bình, Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ và Thủ trưởng các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "7699"
+  }
+}

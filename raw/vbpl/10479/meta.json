@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10479",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10479",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6c9db12b44525cf49467bbf935e40a76ba866a4a1b9825fd0701ee3b72eb021f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/03/1993",
+    "Ngày hiệu lực": "01/01/1993",
+    "Người ký": "Tào Hữu Phùng",
+    "Số, ký hiệu": "27/TC-HCVX",
+    "Trích yếu": "Hướng dẫn một số chính sách tài chính đối với các doanh nghiệp Nhà nước chuyên tổ chức biểu diễn nghệ thuật"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10479/noi-dung.html",
+      "sha256": "6c9db12b44525cf49467bbf935e40a76ba866a4a1b9825fd0701ee3b72eb021f",
+      "bytes": 10233,
+      "content_type": "text/html"
+    }
+  ]
+}

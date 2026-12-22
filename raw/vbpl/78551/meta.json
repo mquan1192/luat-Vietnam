@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78551",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78551",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "20e2c78784dd52efe77a661cd7d0e212d806ccce78aa2f7a93377c6030fca72e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/10/1982",
+    "Ngày hiệu lực": "01/08/1982",
+    "Người ký": "Trần Tiêu",
+    "Số, ký hiệu": "24-TC/TNVT",
+    "Trích yếu": "Hướng dẫn bù tiền các mặt hàng cung cấp định lượng theo quyết định số 134-HĐBT ngày 17-8-1982 của Hội đồng Bộ trưởng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78551/noi-dung.html",
+      "sha256": "20e2c78784dd52efe77a661cd7d0e212d806ccce78aa2f7a93377c6030fca72e",
+      "bytes": 21673,
+      "content_type": "text/html"
+    }
+  ]
+}

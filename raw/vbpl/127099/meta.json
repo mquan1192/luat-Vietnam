@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "127099",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=127099",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e49a2824ee3a1645590403fb648430b151ad0438902e03a4e184f7d8837e6d96",
+  "attrs": {
+    "Cơ quan ban hành": "Viện trưởng Viện kiểm sát nhân dân tối cao, Tòa án nhân dân tối cao, Bộ Công an, Bộ Tư pháp",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/12/2017",
+    "Ngày hiệu lực": "01/02/2018",
+    "Người ký": "Bùi Mạnh Cường, Nguyễn Trí Tuệ, Lê Quý Vương, Trần Tiến Dũng",
+    "Số, ký hiệu": "01/2017/TTLT-VKSNDTC-TANDTC-BCA-BTP",
+    "Trích yếu": "Quy định những trường hợp cần thiết phải trưng cầu giám định tư pháp trong giải quyết vụ án, vụ việc về tham nhũng, kinh tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/127099/noi-dung.html",
+      "sha256": "e49a2824ee3a1645590403fb648430b151ad0438902e03a4e184f7d8837e6d96",
+      "bytes": 40110,
+      "content_type": "text/html"
+    }
+  ]
+}

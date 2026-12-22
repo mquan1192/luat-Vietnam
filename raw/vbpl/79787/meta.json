@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79787",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79787",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d2b1f1033a6e1811d62a5376f96024df0f2ea6f9fbdeedbe16a155fb4c4f3856",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/01/1987",
+    "Ngày hiệu lực": "10/01/1987",
+    "Người ký": "Chu Tam Thức",
+    "Số, ký hiệu": "05 TC/CĐTC",
+    "Trích yếu": "Hướng dẫn việc thực hiện tiền thưởng cuối năm đối với công nhân viên chức khu vực HCSN và lực lượng vũ trang"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79787/noi-dung.html",
+      "sha256": "d2b1f1033a6e1811d62a5376f96024df0f2ea6f9fbdeedbe16a155fb4c4f3856",
+      "bytes": 29530,
+      "content_type": "text/html"
+    }
+  ]
+}

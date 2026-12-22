@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2146",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2146",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c93e62e7e44bd1e674d4e9bbf4f2423a267d64fa29370e21cfa7019b86fb3ee8",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/12/1989",
+    "Ngày hiệu lực": "04/12/1989",
+    "Người ký": "Ngô Tuấn Kiệt",
+    "Số, ký hiệu": "159-NH/TT",
+    "Trích yếu": "Hướng dẫn thi hành Quyết định số 146-NH/QĐ ngày 01-11-1989 về thể lệ thanh toán bằng séc định mức"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2146/noi-dung.html",
+      "sha256": "c93e62e7e44bd1e674d4e9bbf4f2423a267d64fa29370e21cfa7019b86fb3ee8",
+      "bytes": 34867,
+      "content_type": "text/html"
+    }
+  ]
+}

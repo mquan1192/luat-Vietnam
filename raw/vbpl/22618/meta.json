@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22618",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22618",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0bd1de69f2aed872ba8997ac401c96401750f84956b81b034b866383929cf3e3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/03/2002",
+    "Ngày hiệu lực": "01/03/2002",
+    "Người ký": "Vũ Văn Ninh",
+    "Số, ký hiệu": "21/2002/TT-BTC",
+    "Trích yếu": "hướng dẫn việc miễn thuế tài nguyên đối với vật liệu khai thác sử dụng xây dựng đường hồ chí minh (giai đoạn i)"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22618/noi-dung.html",
+      "sha256": "0bd1de69f2aed872ba8997ac401c96401750f84956b81b034b866383929cf3e3",
+      "bytes": 16503,
+      "content_type": "text/html"
+    }
+  ]
+}

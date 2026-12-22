@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "179257",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=179257",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f7c661f165c2050987cea1ddca81cf7d1a4edfceb96b0ec4ac8608deb6131f60",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Đào Hồng Lan",
+    "Số, ký hiệu": "Thông tư 20/2025/TT-BYT",
+    "Trích yếu": "Hướng dẫn chức năng, nhiệm vụ, quyền hạn của cơ quan chuyên môn về y tế thuộc Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và Ủy ban nhân dân xã, phường, đặc khu thuộc tỉnh, thành phố trực thuộc Trung ương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/179257/noi-dung.html",
+      "sha256": "f7c661f165c2050987cea1ddca81cf7d1a4edfceb96b0ec4ac8608deb6131f60",
+      "bytes": 63006,
+      "content_type": "text/html"
+    }
+  ]
+}

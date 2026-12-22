@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19496",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19496",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ee35abb824ca8a87ae73534c4464e54ae17fbb7392f71024d87746b04122b2cd",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/07/2004",
+    "Ngày hiệu lực": "13/08/2004",
+    "Người ký": "Phạm Gia Khiêm",
+    "Số, ký hiệu": "27/2004/CT-TTg",
+    "Trích yếu": "Về tăng cường hoạt động vì sự tiến bộ của phụ nữ ở các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ và Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19496/noi-dung.html",
+      "sha256": "ee35abb824ca8a87ae73534c4464e54ae17fbb7392f71024d87746b04122b2cd",
+      "bytes": 11141,
+      "content_type": "text/html"
+    }
+  ]
+}

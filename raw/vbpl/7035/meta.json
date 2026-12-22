@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7035",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7035",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d7525ca738b31b59e990586366fcea14c6c881b88687d975c69dabda8ead378a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/07/1999",
+    "Ngày hiệu lực": "08/08/1999",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "58/1999/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính, tái lập các huyện Dầu Tiếng, Phú Giáo, Dĩ An và thành lập xã thuộc các huyện Dầu Tiếng và Dĩ An tỉnh Bình Dương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7035/noi-dung.html",
+      "sha256": "d7525ca738b31b59e990586366fcea14c6c881b88687d975c69dabda8ead378a",
+      "bytes": 14002,
+      "content_type": "text/html"
+    }
+  ]
+}

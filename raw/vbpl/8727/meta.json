@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8727",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8727",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "828776fd94134723f0bd7352a10488de975abb02e3eb9e18145340fc920e2319",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/02/1997",
+    "Ngày hiệu lực": "13/03/1997",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "19/CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính thành phố Nam Định, huyện Hải Hậu, chia các huyện Xuân Thuỷ, Nam Ninh và thành lập thị trấn Thịnh Long thuộc huyện Hải Hậu, tỉnh Nam Định"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8727/noi-dung.html",
+      "sha256": "828776fd94134723f0bd7352a10488de975abb02e3eb9e18145340fc920e2319",
+      "bytes": 7948,
+      "content_type": "text/html"
+    }
+  ]
+}

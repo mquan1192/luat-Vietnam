@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24806",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24806",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f5537e71cabb741d9085a41bb5e4e906d41313a67ae01306e90b31043b1378c1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Y tế, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/11/2004",
+    "Ngày hiệu lực": "07/12/2004",
+    "Người ký": "Nguyễn Đình Liêu, Lê Ngọc Trọng, Huỳnh Thị Nhân",
+    "Số, ký hiệu": "14/2004/TTLT/BLĐTBXH-BYT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện chế độ đối với người tham gia kháng chiến và con đẻ của họ bị hậu quả do nhiễm chất độc hoá học do mỹ sử dụng trong chiến tranh ở việt nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24806/noi-dung.html",
+      "sha256": "f5537e71cabb741d9085a41bb5e4e906d41313a67ae01306e90b31043b1378c1",
+      "bytes": 25503,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "vbpl-11240",
+  "so_ky_hieu": "28/BYT-CT",
+  "loai": "Chỉ thị",
+  "co_quan": "Bộ Y tế",
+  "ngay_ban_hanh": "1991-12-25",
+  "ngay_hieu_luc": "1991-12-25",
+  "trich_yeu": "Về việc triển khai thực hiện Pháp lệnh bảo hộ lao động",
+  "nguoi_ky": "Nguyễn Văn Đàn",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11240",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "b9d676b436f19bc53c0bfb786e85c2db242287505e1c2f602129995e608e1cbc",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/11240/noi-dung.html",
+        "sha256": "b9d676b436f19bc53c0bfb786e85c2db242287505e1c2f602129995e608e1cbc",
+        "bytes": 10126,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/chi-thi/28-byt-ct-1991.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| BỘ Y TẾ ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 28/BYT-CT | Hà Nội, ngày 25 tháng 12 năm 1991 |",
+        "CHỈ THỊ",
+        "VỀ VIỆC TRIỂN KHAI THỰC HIỆN PHÁP LỆNH BẢO HỘ LAO ĐỘNG",
+        "Ngày 4/11/1991 Hội đồng Bộ trưởng đã có Chỉ thị số 359/CT về việc triển khai thực hiện Pháp lệnh Bảo hộ lao động đã được Hội đồng Nhà nước ban hành ngày 10/9/1991.",
+        "Trên cơ sở Luật Bảo vệ sức khoẻ, các Điều lệ vệ sinh và Thanh tra Nhà nước về y tế (ban hành theo Nghị định số 23/HĐBT ngày 24/1/1991 của HĐBT); để triển khai thực hiện có hiệu quả các nội dung của Pháp lệnh về Vệ sinh lao động và thanh tra vệ sinh lao động, góp phần tích cực nâng cao hiệu lực quản lý Nhà nước trong lĩnh vực bảo vệ sức khoẻ nhân dân; Bộ Y tế chỉ thị các đơn vị trực thuộc, các Sở Y tế tỉnh thành phố, y tế các ngành:",
+        "1. Tổ chức học tập, nghiên cứu Pháp lệnh Bảo hộ lao động cho cán bộ thuộc đơn vị quản lý, nhất là các đơn vị về vệ sinh phòng bệnh, trạm VSLĐ và các thanh tra viên về y tế để nắm vững các quy định về VSLĐ, 5 nhiệm vụ của thanh tra Nhà nước về VSLĐ (Điều 37 của Pháp lệnh).",
+        "2. Phối hợp với Sở Lao động TBXH, công đoàn cấp tỉnh tổ chức cho lãnh đạo, công nhân các nhà máy, xí nghiệp trong địa phương học tập về vệ sinh lao động. Đối với các Trung tâm y tế ngành, tùy điều kiện có thể phối hợp với Ban an toàn lao động hoặc Sở y tế địa phương để tổ chức học tập cho cán bộ, công nhân của các nhà máy, xí nghiệp của Bộ, ngành mình.",
+        "3. Các Sở y tế tỉnh, thành phố khẩn trương xây dựng, củng cố Thanh tra Sở y tế theo hướng dẫn của Bộ (theo Thông tư 08/BYT-TT ngày 2/7/1991 của Bộ Y tế). Tuỳ điều kiện về tổ chức, biên chế các Sở y tế tỉnh, thành phố trực thuộc Trung ương có thể cử các thanh tra viên về vệ sinh (trong đó có VSLĐ) là các cán bộ chuyên ngành về vệ sinh ở các Trạm/Trung tâm Y học dự phòng hoặc Trạm vệ sinh lao động. Các hoạt động Thanh tra Nhà nước về VSLĐ phải theo sự hướng dẫn chung của thanh tra Bộ Y tế và 5 nhiệm vụ và quyền hạn đã quy định tại Điều 37 của Pháp lệnh BHLĐ.",
+        "4. Các cơ sở khám chữa bệnh cần được phân công và có kế hoạch tổ chức khám sức khoẻ định kỳ, phát hiện và điều trị bệnh nghề nghiệp, tổ chức cấp cứu kịp thời những người bị tai nạn ở các nhà máy, xí nghiệp; điều trị và điều dưỡng phục hồi chức năng cho người lao động, trong phạm được giao. Công tác khám tuyển công nhân, khám sức khỏe định kỳ và xếp loại sức khỏe cho công nhân vẫn thực hiện theo các văn bản quy định của Bộ Y tế.",
+        "Viện y học lao động hướng dẫn các Trung tâm y tế ngành, các bệnh viện tỉnh, thành phố về chuyên môn kỹ thuật trong việc phòng chống, phát hiện bệnh nghề nghiệp và tổ chức các cơ sở điều trị bệnh nghề nghiệp hiện có.",
+        "5. Các Trạm/Trung tâm y học dự phòng hoặc Trạm VSLĐ tỉnh, thành phố cần khẩn trương hoàn thiện việc điều tra, lập hồ sơ vệ sinh lao động các nhà máy, xí nghiệp để đánh giá thực trạng và có kiến nghị khắc phục những tồn tại. Củng cố các phòng xét nghiệm phục vụ công tác VSLĐ của các Trạm/Trung tâm y học dự phòng/ Trạm VSLĐ, những nơi không có phòng xét nghiệm cần có kế hoạch xây dựng hoặc ký kết hợp đồng với Viện y học lao động, Viện Pasteur Nha Trang, Viện Vệ sinh công cộng, Viện VSDT Tây Nguyên để thực hiện các xét nghiệm cần thiết.",
+        "6. Các Viện YHLĐ, Pasteur Nha trang, VSDT Tây Nguyên, Viện Vệ sinh công cộng cần có kế hoạch đào tạo, bồi dưỡng chuyên môn kỹ thuật cho các cán bộ chuyên trách, thanh tra viên về VSLĐ của các tỉnh, thành phố và các ngành, đặc biệt về kỹ thuật giám sát môi trường lao động. Đồng thời cần triển khai việc nghiên cứu, đánh giá và tham mưu cho Bộ để Bộ sớm ban hành các tiêu chuẩn về VSLĐ, VSMT phù hợp với khả năng và tình hình hiện nay trên cơ sở các luật đã định.",
+        "Để nâng cao hiệu lực quản lý Nhà nước về VSLĐ các đơn vị trực thuộc Bộ, các Sở Y tế tỉnh và thành phố trực thuộc Trung ương, các Trung tâm y tế ngành phải có kế hoạch triển khai thực hiện Chỉ thị này. Kế hoạch và kết quả triển khai thực hiện các đơn vị, địa phương cần báo cáo đầy đủ về Bộ.",
+        "Nguyễn Văn Đàn",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "11240"
+  }
+}

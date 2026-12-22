@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "3875",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3875",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4080f3774d3d9836fd8c1086af05d6bf2367c6e2f84677d2ea01faa3acaf553f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/07/1981",
+    "Ngày hiệu lực": "09/07/1981",
+    "Người ký": "Võ Trí Cao, Nguyễn Văn Chuẩn",
+    "Số, ký hiệu": "16/TT-LB",
+    "Trích yếu": "Hướng dẫn về việc xác định vốn lưu động định mức phù hợp với việc cải tiến công tác phân phối lưu thông"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/3875/noi-dung.html",
+      "sha256": "4080f3774d3d9836fd8c1086af05d6bf2367c6e2f84677d2ea01faa3acaf553f",
+      "bytes": 43963,
+      "content_type": "text/html"
+    }
+  ]
+}

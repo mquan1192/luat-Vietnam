@@ -1,0 +1,64 @@
+{
+  "id": "vbpl-6508",
+  "so_ky_hieu": "35/1999/CT-TTg",
+  "loai": "Chỉ thị",
+  "co_quan": "Thủ tướng Chính phủ",
+  "ngay_ban_hanh": "1999-12-30",
+  "ngay_hieu_luc": "1999-12-30",
+  "trich_yeu": "Về việc thi hành Luật Doanh nghiệp.",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6508",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "fc1fbee26be7b2180a650402d5bccfc34f778afeb65a208d56a2248b514e9244",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/6508/noi-dung.html",
+        "sha256": "fc1fbee26be7b2180a650402d5bccfc34f778afeb65a208d56a2248b514e9244",
+        "bytes": 8657,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/chi-thi/35-1999-ct-ttg.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| THỦ TƯỚNG CHÍNH PHỦ | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "| Số: 35/1999/CT-TTg | Hà Nội, ngày 30 tháng 12 năm 1999 |",
+        "CHỈ THỊ",
+        "Về việc thi hành Luật Doanh nghiệp",
+        "_____________",
+        "Luật Doanh nghiệp đã được kỳ họp thứ 5, Quốc hội khóa X thông qua, có hiệu lực từ ngày 01 tháng 01 năm 2000. Để đảm bảo hiệu lực thi hành của Luật Doanh nghiệp, trong khi Chính phủ chưa kịp ban hành các Nghị định hướng dẫn thi hành Luật Doanh nghiệp, Thủ tướng Chính phủ chỉ thị:",
+        "1. Bộ trưởng Bộ Kế hoạch và Đầu tư phối hợp với các Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chỉ đạo các Sở Kế hoạch và Đầu tư thực hiện nhiệm vụ đăng ký kinh doanh theo quy định tại Luật Doanh nghiệp cho đến khi có quyết định mới.",
+        "2. Bộ trưởng Bộ Kế hoạch và Đầu tư, căn cứ vào quy định có liên quan của Luật Doanh nghiệp, ban hành mẫu đơn đăng ký kinh doanh, mẫu giấy chứng nhận đăng ký kinh doanh cho các doanh nghiệp hoạt động theo Luật Doanh nghiệp; đồng thời, trực tiếp hướng dẫn các Sở Kế hoạch và Đầu tư thực hiện đăng ký kinh doanh và các nhiệm vụ khác của cơ quan đăng ký kinh doanh, theo quy định của Luật Doanh nghiệp.",
+        "3. Các Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương trong phạm vi nhiệm vụ, quyền hạn của mình chỉ đạo thực hiện Luật Doanh nghiệp trong phạm vi địa phương.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ trong phạm vi nhiệm vụ, quyền hạn của mình, phối hợp và hỗ trợ ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương giải quyết các vấn đề phát sinh trong quá trình thi hành Luật Doanh nghiệp.",
+        "5. Tổ công tác thi hành Luật Doanh nghiệp được thành lập theo Quyết định số 1253/QĐ-TTg ngày 29 tháng 12 năm 1999 của Thủ tướng Chính phủ khẩn trương thực hiện việc rà soát, đánh giá, phân loại các văn bản quy phạm pháp luật, các loại giấy phép có liên quan đến việc thi hành Luật Doanh nghiệp trình Thủ tướng Chính phủ xem xét, quyết định bãi bỏ, sửa đổi, bổ sung hoặc tiếp tục duy trì.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có trách nhiệm phối hợp, tạo điều kiện để Tổ công tác thi hành Luật Doanh nghiệp thực hiện nhiệm vụ nêu trên.",
+        "6. Văn phòng Chính phủ phối hợp với Bộ Kế hoạch và Đầu tư, Bộ Tư pháp và các cơ quan có liên quan khẩn trương hoàn thành các thủ tục theo quy định của pháp luật để trình Chính phủ ban hành các Nghị định hướng dẫn thi hành Luật Doanh nghiệp trong thời hạn sớm nhất.",
+        "7. Chỉ thị này có hiệu lực kể từ ngày ký. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương có trách nhiệm tổ chức thực hiện Chỉ thị này.",
+        "Bộ trưởng Bộ Kế hoạch và Đầu tư có trách nhiệm theo dõi và báo cáo Thủ tướng Chính phủ về việc triển khai thực hiện Chỉ thị này.",
+        "KT. THỦ TƯỚNG",
+        "PHÓ THỦ TƯỚNG",
+        "(Đã ký)",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "6508"
+  }
+}

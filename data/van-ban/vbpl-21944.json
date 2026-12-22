@@ -1,0 +1,85 @@
+{
+  "id": "vbpl-21944",
+  "so_ky_hieu": "25/2002/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2002-03-21",
+  "ngay_hieu_luc": "2002-03-21",
+  "trich_yeu": "Phê chuẩn đơn vị bầu cử và số lượng đại biểu Hội đồng nhân dân tỉnh bầu cử bổ sung của tỉnh Quảng Bình nhiệm kỳ 1999 - 2004.",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21944",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "989925ce44eae1ddfa36a00a2a76d477641d17faa5928fd91e00bc862fa8de7c",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/21944/noi-dung.html",
+        "sha256": "989925ce44eae1ddfa36a00a2a76d477641d17faa5928fd91e00bc862fa8de7c",
+        "bytes": 13857,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/25-2002-nd-cp.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 25/2002/NĐ-CP | Hà Nội, ngày 21 tháng 3 năm 2002 |",
+        "NGHỊ ĐỊNH",
+        "Phê chuẩn đơn vị bầu cử và số lượng đại biểu Hội đồng nhân dân tỉnh bầu cử bổ sung của tỉnh Quảng Bình nhiệm kỳ 1999 - 2004.",
+        "CHÍNH PHỦ",
+        "Căn cứ Điều 9, Điều 10, Điều 11 và Điều 59 của Luật Bầu cử đại biểu Hội đồng nhân dân (sửa đổi) ngày 21 tháng 6 năm 1994;",
+        "Theo đề nghị của Chủ tịch Uỷ ban nhân dân tỉnh Quảng Bình Văn bản số 212/UB ngày 08/3/2002 và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ tại Tờ trình số 69/TTr-BTCCBCP ngày 18/3/2002,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Phê chuẩn bầu cử bổ sung 3 (ba) đại biểu Hội đồng nhân dân tỉnh được bầu tại đơn vị bầu cử số 8 thuộc huyện Bố Trạch, Đơn vị bầu cử số 12 thuộc thị xã Đồng Hới và đơn vị bầu cử số 16 thuộc huyện Lệ Thuỷ, tỉnh Quảng Bình."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Chủ tịch Hội đồng nhân dân, Chủ tịch Uỷ ban nhân dân tỉnh Quảng Bình; Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ và Bộ trưởng, Chủ nhiệm Văn phòng Chính phủ chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH SÁCH ĐƠN VỊ BẦU CỬ VÀ SỐ ĐẠI BIỂU ĐƯỢC BẦU MỖI ĐƠN VỊ BẦU CỬ ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN TỈNH QUẢNG BÌNH",
+      "noi_dung": [
+        "| Số thứ tự | Đơn vị hành chính | Đơn vị bầu cử | Số đại biểu được bầu ở mỗi đơn vị |",
+        "| 1 | Huyện Bố Trạch | Đơn vị bầu cử số 8 | 1 đại biểu |",
+        "| 2 | Thị xã Đồng Hới | Đơn vị bầu cử số 12 | 1 đại biểu |",
+        "| 3 | Huyện Lệ Thuỷ | Đơn vị bầu cử số 16 | 1 đại biểu |"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "21944"
+  }
+}

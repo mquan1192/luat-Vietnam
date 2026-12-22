@@ -139,5 +139,11 @@
   "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
-  ]
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "dc162f10-6e26-11f1-b49e-6bd43de9a646"
+  }
 }

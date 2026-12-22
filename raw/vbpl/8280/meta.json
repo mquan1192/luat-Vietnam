@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8280",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8280",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b2c8f3993a25e5fd43a6be7ec3dd6164c35d54487365aa2b96f879b747ca0a71",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/09/1997",
+    "Ngày hiệu lực": "10/10/1997",
+    "Người ký": "Ngô Xuân Lộc",
+    "Số, ký hiệu": "06/BXD-CSXD",
+    "Trích yếu": "Hướng dẫn một số vấn đề về quản lý xây dựng trong việc thực hiện \"Quy chế đầu tư theo hình thức hợp đồng xây dựng-kinh doanh-chuyển giao (B.O.T) áp dụng cho đầu tư trong nước\" ban hành kèm theo Nghị định 77/CP ngày 18/6/97 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8280/noi-dung.html",
+      "sha256": "b2c8f3993a25e5fd43a6be7ec3dd6164c35d54487365aa2b96f879b747ca0a71",
+      "bytes": 30843,
+      "content_type": "text/html"
+    }
+  ]
+}

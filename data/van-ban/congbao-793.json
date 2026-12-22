@@ -944,10 +944,21 @@
   ],
   "bi_tac_dong": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "203/2013/NĐ-CP",
+      "id": "vbpl-32650"
+    },
+    {
       "loai": "thay_the",
       "so_ky_hieu": "158/2016/NĐ-CP",
       "id": "congbao-21428"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2017-01-15",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "27504"
+  }
 }

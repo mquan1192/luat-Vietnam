@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108616",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108616",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "305ce55f9a5562f49cc891ee2bfa9132a00753487c2d7c30599bd0b530a24531",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/08/1998",
+    "Ngày hiệu lực": "01/08/1998",
+    "Người ký": "Nguyễn Thị Kim Ngân, Lê Vũ Hùng",
+    "Số, ký hiệu": "54/1998/TTLT-GD&ÐT-TC",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện thu, chi và quản lý học phí ở các cơ sở giao dục và đào tạo công lập thuộc hệ thống giáo dục quốc dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108616/noi-dung.html",
+      "sha256": "305ce55f9a5562f49cc891ee2bfa9132a00753487c2d7c30599bd0b530a24531",
+      "bytes": 43671,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "vbpl-177963",
+  "so_ky_hieu": "149/1999/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1999-09-20",
+  "ngay_hieu_luc": "1999-09-20",
+  "trich_yeu": "Phê chuẩn số đơn vị bầu cử, danh sách các đơn vị bầu cử và số đại biểu được bầu cử ở mỗi đơn vị bầu cử đại biểu HĐND tỉnh nhiệm kỳ 1999-2004 của tỉnh Hà Giang",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=177963",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "9c229115bbca3cc9fda79b001e07eb7c95e00adc51a9da2663a0b43dd52a71c1",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/177963/noi-dung.html",
+        "sha256": "9c229115bbca3cc9fda79b001e07eb7c95e00adc51a9da2663a0b43dd52a71c1",
+        "bytes": 20467,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/149-1999-nd-cp.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 149/1999/NĐ-CP | Hà Nội, ngày 20 tháng 9 năm 1999 |",
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 149/1999/NĐ-CP NGÀY 20 THÁNG 9 NĂM 1999 PHÊ CHUẨN SỐ ĐƠN VỊ BẦU CỬ, DANH SÁCH CÁC ĐƠN VỊ BẦU CỬ VÀ SỐ ĐẠI BIỂU ĐƯỢC BẦU Ở MỖI ĐƠN VỊ BẦU CỬ ĐẠI BIỂU HĐND TỈNH CỦA TỈNH HÀ GIANG NHIỆM KỲ 1999-2004",
+        "CHÍNH PHỦ",
+        "Căn cứ Điều 9, Điều 10 và Điều 11 của Luật Bầu cử đại biểu Hội đồng nhân dân (sửa đổi) ngày 21 tháng 6 năm 1994;",
+        "Theo đề nghị của Chủ tịch Ủy ban nhân dân tỉnh Hà Giang và Bộ trưởng - Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Phê chuẩn số lượng 51 (năm mươi mốt) đại biểu Hội đồng nhân dân tỉnh, 21 (hai mươi mốt) đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu HĐND tỉnh Hà Giang (có danh sách kèm theo)."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Chủ tịch Ủy ban nhân dân tỉnh Hà Giang, Bộ trưởng - Trưởng ban Ban Tổ chức - Cán bộ Chính phủ và Bộ trưởng, Chủ nhiệm Văn phòng Chính phủ chịu trách nhiệm thi hành Nghị định này.",
+        "Nguyễn Tấn Dũng",
+        "(Đã ký)",
+        "DANH SÁCH",
+        "ĐƠN VỊ BẦU CỬ VÀ SỐ ĐẠI BIỂU ĐƯỢC BẦU Ở MỖI ĐƠN VỊ BẦU CỬ ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN TỈNH HÀ GIANG",
+        "| STT | Đơn vị hành chính | Đơn vị bầu cử | Số đại biểu được bầu ở mỗi đơn vị |",
+        "| 1 | Huyện Mèo Vạc | Đơn vị bầu cử số 01 Đơn vị bầu cử số 02 | 03 đại biểu 02 đại biểu |",
+        "| 2 | Huyện Đồng Văn | Đơn vị bầu cử số 03 Đơn vị bầu cử số 04 | 03 đại biểu 02 đại biểu |",
+        "| 3 | Huyện Yên Minh | Đơn vị bầu cử số 05 Đơn vị bầu cử số 06 | 02 đại biểu 03 đại biểu |",
+        "| 4 | Huyện Quản Bạ | Đơn vị bầu cử số 07 Đơn vị bầu cử số 08 | 02 đại biểu 02 đại biểu |",
+        "| 5 | Thị xã Hà Giang | Đơn vị bầu cử số 09 Đơn vị bầu cử số 10 | 02 đại biểu 02 đại biểu |",
+        "| 6 | Huyện Bắc Mê | Đơn vị bầu cử số 11 Đơn vị bầu cử số 12 | 02 đại biểu 02 đại biểu |",
+        "| 7 | Huyện Vị Xuyên | Đơn vị bầu cử số 13 Đơn vị bầu cử số 14 | 03 đại biểu 03 đại biểu |",
+        "| 8 | Huyện Bắc Quang | Đơn vị bầu cử số 15 Đơn vị bầu cử số 16 Đơn vị bầu cử số 17 | 03 đại biểu 03 đại biểu 02 đại biểu |",
+        "| 9 | Huyện Hoàng Su Phì | Đơn vị bầu cử số 18 Đơn vị bầu cử số 19 | 02 đại biểu 03 đại biểu |",
+        "| 10 | Huyện Xín Mần | Đơn vị bầu cử số 20 Đơn vị bầu cử số 21 | 02 đại biểu 03 đại biểu |",
+        "Tổng hợp: - Bầu 03 đại biểu có 09 đơn vị",
+        "- Bầu 02 đại biểu có 12 đơn vị."
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "177963"
+  }
+}

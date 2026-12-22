@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108061",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108061",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6f478da812ba18a703d80169270855157a3620927cc687b9ea5352a5cd2bf4f3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/02/1997",
+    "Người ký": "Phạm Văn Trọng, Lê Duy Ðồng",
+    "Số, ký hiệu": "06/1997/TTLB/BLĐTBXH-BTC",
+    "Trích yếu": "hướng dẫn chế độ bồi dưỡng đối với công nhân, viên chức một số ngành, nghề đặc biệt trong các doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108061/noi-dung.html",
+      "sha256": "6f478da812ba18a703d80169270855157a3620927cc687b9ea5352a5cd2bf4f3",
+      "bytes": 28137,
+      "content_type": "text/html"
+    }
+  ]
+}

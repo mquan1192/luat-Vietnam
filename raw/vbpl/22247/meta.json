@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22247",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22247",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ac748cc515deab4a018c6e3b4dc3abf3d32b6ad6531a1ad7ae993be847ad9e4e",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam, Bộ Xây dựng, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/08/2002",
+    "Ngày hiệu lực": "23/08/2002",
+    "Người ký": "Nguyễn Văn Giàu, Nguyễn Tấn Vạn, Vũ Văn Ninh",
+    "Số, ký hiệu": "72/2002/TTLT/BTC-BXD-NHNN",
+    "Trích yếu": "Hướng dẫn thực hiện chính sách cho các hộ dân vùng ngập lũ mua trả chậm nền nhà và nhà ở trong cụm, tuyến dân cư vùng đồng bằng sông Cửu Long"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22247/noi-dung.html",
+      "sha256": "ac748cc515deab4a018c6e3b4dc3abf3d32b6ad6531a1ad7ae993be847ad9e4e",
+      "bytes": 68151,
+      "content_type": "text/html"
+    }
+  ]
+}

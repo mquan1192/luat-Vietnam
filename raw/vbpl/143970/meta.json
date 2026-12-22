@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "143970",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=143970",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0e62e9fc334d4a269a12a8348312c6849f17d321b7a6b8c06c85762bf7358e1d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/05/2020",
+    "Ngày hiệu lực": "09/07/2020",
+    "Người ký": "Nguyễn Ngọc Thiện",
+    "Số, ký hiệu": "02/2020/TT-BVHTTDL",
+    "Trích yếu": "Quy định về bảo quản, thanh lọc tài nguyên thông tin và tài nguyên thông tin hạn chế sử dụng trong thư viện."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/143970/noi-dung.html",
+      "sha256": "0e62e9fc334d4a269a12a8348312c6849f17d321b7a6b8c06c85762bf7358e1d",
+      "bytes": 99401,
+      "content_type": "text/html"
+    }
+  ]
+}

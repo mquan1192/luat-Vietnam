@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "37906",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=37906",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3e0e6dddd1495ddb8fc0354fa5c78c06047c43176ac46fd9662e8b389254dae5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ, Uỷ ban Trung ương Mặt trận Tổ quốc Việt Nam",
+    "Loại văn bản": "Nghị quyết liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/11/2014",
+    "Ngày hiệu lực": "10/01/2015",
+    "Người ký": "Nguyễn Tấn Dũng, Nguyễn Thiện Nhân",
+    "Số, ký hiệu": "01/2014/NQLT/CP-UBTƯMTTQVN",
+    "Trích yếu": "Hướng dẫn phối hợp thực hiện một số quy định của pháp luật về hòa giải ở cơ sở"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/37906/noi-dung.html",
+      "sha256": "3e0e6dddd1495ddb8fc0354fa5c78c06047c43176ac46fd9662e8b389254dae5",
+      "bytes": 45527,
+      "content_type": "text/html"
+    }
+  ]
+}

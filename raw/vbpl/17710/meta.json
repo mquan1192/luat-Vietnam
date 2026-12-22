@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17710",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17710",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ad8df81c85aa629ae50680d69b5601e55d54cc16b9eff4fb5bca11cbec6c25e9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/08/2005",
+    "Ngày hiệu lực": "05/09/2005",
+    "Người ký": "Nguyễn Thị Hằng",
+    "Số, ký hiệu": "21/2005/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn bổ sung Thông tư số 11/2005/TT-BLĐTBXH ngày 05/01/2005 về điều chỉnh lương hưu và trợ cấp bảo hiểm xã hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17710/noi-dung.html",
+      "sha256": "ad8df81c85aa629ae50680d69b5601e55d54cc16b9eff4fb5bca11cbec6c25e9",
+      "bytes": 22553,
+      "content_type": "text/html"
+    }
+  ]
+}

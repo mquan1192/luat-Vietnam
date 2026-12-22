@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "109044",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109044",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "70698e64b31387d670749b21b3a31fab2c4d4a4774a04a309b74649ef26924ca",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/12/1998",
+    "Ngày hiệu lực": "01/01/1999",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "181/1998/TT-BTC",
+    "Trích yếu": "hướng dẫn kế toán thuế giá trị gia tăng đối với hoạt động dịch vụ bưu chính viễn thông"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109044/noi-dung.html",
+      "sha256": "70698e64b31387d670749b21b3a31fab2c4d4a4774a04a309b74649ef26924ca",
+      "bytes": 22039,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "8062",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8062",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9498c7e84618bc0d7e6505deae0f07cb6e2903bd2811a6f445de515c356222bc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp, Bộ Tài chính, Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/06/1997",
+    "Người ký": "Nguyễn Thị Tuyết, Tào Hữu Phùng, Trịnh Hồng Dương, Nguyễn Ngọc Hiến",
+    "Số, ký hiệu": "01/TTLT",
+    "Trích yếu": "Thông tư liên tịch của Toà án Nhân dân tối cao - Viện Kiểm sát Nhân dân tối cao - Bộ Tư pháp - Bộ Tài chính số 01/TTLT ngày 19 tháng 6 năm 1997 hướng dẫn việc xét xử và thi hành án về tài sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8062/noi-dung.html",
+      "sha256": "9498c7e84618bc0d7e6505deae0f07cb6e2903bd2811a6f445de515c356222bc",
+      "bytes": 46807,
+      "content_type": "text/html"
+    }
+  ]
+}

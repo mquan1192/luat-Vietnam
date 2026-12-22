@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10918",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10918",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "dde780cbc68127cacbd1c7adb083829b180bfcb1138756dcfe4546ee43b0ff25",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/09/1992",
+    "Ngày hiệu lực": "30/09/1992",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "Không số",
+    "Trích yếu": "Quy định danh sách các Bộ và các cơ quan ngang bộ của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10918/noi-dung.html",
+      "sha256": "dde780cbc68127cacbd1c7adb083829b180bfcb1138756dcfe4546ee43b0ff25",
+      "bytes": 10479,
+      "content_type": "text/html"
+    }
+  ]
+}

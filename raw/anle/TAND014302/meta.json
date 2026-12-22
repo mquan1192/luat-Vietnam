@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND014302",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND014302",
+  "fetched_at": "2026-12-22T01:12:19.171588915Z",
+  "page_sha256": "a53a4a6e96affc8a31011b5a17068a7c6d5ffe0d0d44b50c652dfd1780f8419a",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "06/04/2016",
+    "Ngày công bố": "06/04/2016",
+    "Ngày hiệu lực": "25/05/2016",
+    "Số, ký hiệu": "06/2016/AL",
+    "Trích yếu": "Về vụ án “Tranh chấp thừa kế”",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "06-2016-AL.docx",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND014302",
+      "path": "raw/anle/TAND014302/06-2016-AL.docx",
+      "sha256": "a53a4a6e96affc8a31011b5a17068a7c6d5ffe0d0d44b50c652dfd1780f8419a",
+      "bytes": 16280,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    }
+  ]
+}

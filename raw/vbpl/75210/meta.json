@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75210",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75210",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fb4b8fc060b15c7ba488b9f9a62b967c14521ad3c7aef620d4eb772c6a7d4009",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Tổng cục Lâm nghiệp",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/07/1962",
+    "Ngày hiệu lực": "01/10/1962",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "07/TT-LB",
+    "Trích yếu": "Về việc miễn giảm tiền lâm sản đối với gỗ cành ngọn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75210/noi-dung.html",
+      "sha256": "fb4b8fc060b15c7ba488b9f9a62b967c14521ad3c7aef620d4eb772c6a7d4009",
+      "bytes": 11704,
+      "content_type": "text/html"
+    }
+  ]
+}

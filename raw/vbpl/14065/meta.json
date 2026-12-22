@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14065",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14065",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4ac2d8b9dcd5c56984ef669b61d22f000f5bf7a95adf755f0fbb4a18eb8fd13d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/05/2007",
+    "Ngày hiệu lực": "06/07/2007",
+    "Người ký": "Hồ Nghĩa Dũng, Đỗ Quang Trung",
+    "Số, ký hiệu": "06/2007/TTLT-BGTVT-BNV",
+    "Trích yếu": "Hướng dẫn về xếp hạng các đơn vị sự nghiệp, dịch vụ công lập thuộc ngành giao thông vận tải"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14065/noi-dung.html",
+      "sha256": "4ac2d8b9dcd5c56984ef669b61d22f000f5bf7a95adf755f0fbb4a18eb8fd13d",
+      "bytes": 44048,
+      "content_type": "text/html"
+    }
+  ]
+}

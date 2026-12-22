@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "150951",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=150951",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "706ebda58924d0dda1b8a9eae29369d3fc9308923d06780e4c69a187d4558663",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/09/2021",
+    "Ngày hiệu lực": "03/11/2021",
+    "Người ký": "Nguyễn Đức Chi",
+    "Số, ký hiệu": "77/2021/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 200/2015/TT-BTC ngày 15 tháng 12 năm 2015 của Bộ Tài chính hướng dẫn một số nộỉ dung về giám sát đầu tư vốn nhà nước vào doanh nghiệp; giám sát tài chính, đánh giá hiệu quả hoạt động và công khai thông tin tài chính của doanh nghiệp nhà nước và doanh nghiệp có vốn nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/150951/noi-dung.html",
+      "sha256": "706ebda58924d0dda1b8a9eae29369d3fc9308923d06780e4c69a187d4558663",
+      "bytes": 20752,
+      "content_type": "text/html"
+    }
+  ]
+}

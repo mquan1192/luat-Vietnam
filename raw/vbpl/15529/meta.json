@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15529",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15529",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8407b4d6c50f0451d2a7fe3e9db62d619b1446a440bae50ccdc5ffd3b021ddb1",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/08/2006",
+    "Ngày hiệu lực": "05/09/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "30/2006/CT-TTg",
+    "Trích yếu": "Về một số biện pháp cấp bách phòng trừ rầy nâu, bệnh vàng lùn, lùn xoắn lá trên lúa"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15529/noi-dung.html",
+      "sha256": "8407b4d6c50f0451d2a7fe3e9db62d619b1446a440bae50ccdc5ffd3b021ddb1",
+      "bytes": 13360,
+      "content_type": "text/html"
+    }
+  ]
+}

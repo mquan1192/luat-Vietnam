@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15505",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15505",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "365bb89470070a1e927c09f026879df612e5864f27608a23aba47f5c6853d3fa",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/07/2006",
+    "Ngày hiệu lực": "05/09/2006",
+    "Người ký": "Lê Duy Đồng",
+    "Số, ký hiệu": "08/2006/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ tiền lương và phụ cấp lương đối với công nhân, nhân viên, viên chức xây dựng công trình thuỷ điện Đồng Nai 4"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15505/noi-dung.html",
+      "sha256": "365bb89470070a1e927c09f026879df612e5864f27608a23aba47f5c6853d3fa",
+      "bytes": 9707,
+      "content_type": "text/html"
+    }
+  ]
+}

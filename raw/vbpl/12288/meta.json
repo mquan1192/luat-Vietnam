@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12288",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12288",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "255d900bb3f5ca330975e0f7528f5e3865371441a1a35fd99db63390b57877a4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Công an",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/03/2009",
+    "Ngày hiệu lực": "25/04/2009",
+    "Người ký": "Trần Xuân Hà, Lê Thế Tiệm",
+    "Số, ký hiệu": "46/2009/TTLT/BTC-BCA",
+    "Trích yếu": "Hướng dẫn phối hợp xử lý vi phạm pháp luật trong lĩnh vực chứng khoán và thị trường chứng khoán"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12288/noi-dung.html",
+      "sha256": "255d900bb3f5ca330975e0f7528f5e3865371441a1a35fd99db63390b57877a4",
+      "bytes": 24874,
+      "content_type": "text/html"
+    }
+  ]
+}

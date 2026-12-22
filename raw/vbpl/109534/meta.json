@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "109534",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109534",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "23131c43bdab5c2ec08334b0a67e1dd76bf362399bc2db17c41f505e9e68e104",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lao động",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/11/1956",
+    "Người ký": "Lê Văn Hiến, Nguyễn Văn Tạo",
+    "Số, ký hiệu": "20-IĐ-LĐ-TC",
+    "Trích yếu": "Về việc quy định phụ cấp khu vực cho một số xí nghiệp và công trường, nông lâm trường ở miền rừng núi"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109534/noi-dung.html",
+      "sha256": "23131c43bdab5c2ec08334b0a67e1dd76bf362399bc2db17c41f505e9e68e104",
+      "bytes": 19422,
+      "content_type": "text/html"
+    }
+  ]
+}

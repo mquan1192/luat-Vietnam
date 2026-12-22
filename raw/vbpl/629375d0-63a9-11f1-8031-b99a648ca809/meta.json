@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "629375d0-63a9-11f1-8031-b99a648ca809",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3a35f7a2fb29fb417e7224c2c734964f1c1cddaf4089691f49ebc4287054a715",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/04/2026",
+    "Ngày hiệu lực": "21/05/2026",
+    "Người ký": "Nguyễn Văn Hùng",
+    "Số, ký hiệu": "07/2026/TT-BVHTTDL",
+    "Trích yếu": "Hướng dẫn thực hiện một số nội dung thuộc Chương trình mục tiêu quốc gia về phát triển văn hóa giai đoạn 2025 - 2035, giai đoạn I: từ năm 2025 đến năm 2030 thuộc phạm vi quản lý nhà nước của Bộ Văn hóa, Thể thao và Du lịch"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/629375d0-63a9-11f1-8031-b99a648ca809/noi-dung.html",
+      "sha256": "3a35f7a2fb29fb417e7224c2c734964f1c1cddaf4089691f49ebc4287054a715",
+      "bytes": 44005,
+      "content_type": "text/html"
+    }
+  ]
+}

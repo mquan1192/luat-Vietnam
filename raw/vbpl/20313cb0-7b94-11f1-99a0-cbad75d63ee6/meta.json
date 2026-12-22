@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "20313cb0-7b94-11f1-99a0-cbad75d63ee6",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0a20277dcbe13e3bb97497f21c567d474cea83e0a19c0cdad38e5a7aa9e62d80",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/12/2025",
+    "Ngày hiệu lực": "11/12/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "257/2025/QH15",
+    "Trích yếu": "Phê duyệt chủ trương đầu tư Chương trình mục tiêu quốc gia xây dựng nông thôn mới, giảm nghèo bền vững và phát triển kinh tế - xã hội vùng đồng bào dân tộc thiểu số và miền núi giai đoạn 2026 – 2035"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/20313cb0-7b94-11f1-99a0-cbad75d63ee6/noi-dung.html",
+      "sha256": "0a20277dcbe13e3bb97497f21c567d474cea83e0a19c0cdad38e5a7aa9e62d80",
+      "bytes": 33487,
+      "content_type": "text/html"
+    }
+  ]
+}

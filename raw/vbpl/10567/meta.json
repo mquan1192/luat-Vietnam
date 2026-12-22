@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10567",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10567",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4f74c3cad861c95a5244b9b91b7fe0b13e348854a30f681b8619f83833147571",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lâm nghiệp, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/09/1993",
+    "Ngày hiệu lực": "21/09/1993",
+    "Người ký": "Trần Sơn Thuỷ, Phạm Tâm Long",
+    "Số, ký hiệu": "09/TTLB-LN-NV",
+    "Trích yếu": "Về việc tổ chức lực lượng công an tham gia công tác lâm nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10567/noi-dung.html",
+      "sha256": "4f74c3cad861c95a5244b9b91b7fe0b13e348854a30f681b8619f83833147571",
+      "bytes": 18376,
+      "content_type": "text/html"
+    }
+  ]
+}

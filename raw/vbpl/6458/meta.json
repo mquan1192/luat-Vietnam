@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6458",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6458",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f871500f645c54929bf6ccfea02af11b5e332dd7059b413e4d9472259a69f8e4",
+  "attrs": {
+    "Cơ quan ban hành": "Thanh Tra Nhà Nước, Ban Tổ chức - Cán bộ Chính phủ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/08/1999",
+    "Ngày hiệu lực": "12/08/1999",
+    "Người ký": "Tạ Hữu Thanh, Đỗ Quang Trung",
+    "Số, ký hiệu": "619/1999/TTLT/TTNN-BTCCBCP",
+    "Trích yếu": "Hướng dẫn thực hiện việc tuyển dụng, chuyển ngạch; nâng ngạch, quản lý và xử lý kỷ luật công chức thanh tra. Thi hành Pháp lệnh Thanh tra ngày 01 tháng 4 năm 1990; Pháp lệnh Cán bộ công chức ngày 26 tháng 2 năm 1998"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6458/noi-dung.html",
+      "sha256": "f871500f645c54929bf6ccfea02af11b5e332dd7059b413e4d9472259a69f8e4",
+      "bytes": 40551,
+      "content_type": "text/html"
+    }
+  ]
+}

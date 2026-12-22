@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19633",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19633",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "80923033d88710501d5cca2f97545e7d605e593a0183589e9faa6967185c5ff5",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/05/2004",
+    "Ngày hiệu lực": "22/06/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "17/2004/CT-TTg",
+    "Trích yếu": "Về đẩy mạnh giải ngân nguồn vốn Hỗ trợ phát triển chính thức (ODA)"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19633/noi-dung.html",
+      "sha256": "80923033d88710501d5cca2f97545e7d605e593a0183589e9faa6967185c5ff5",
+      "bytes": 16483,
+      "content_type": "text/html"
+    }
+  ]
+}

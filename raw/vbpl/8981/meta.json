@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8981",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8981",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "50baeaae7aaed4a455a2300117ee1d43553326eebca3426e271ad6128f4bcc78",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/10/1996",
+    "Ngày hiệu lực": "01/11/1996",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "60-CP",
+    "Trích yếu": "Quy định về việc Chính phủ hướng dẫn và kiểm tra đối với Hội đồng nhân dân trong việc thực hiện các văn bản của cơ quan Nhà nước cấp trên"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8981/noi-dung.html",
+      "sha256": "50baeaae7aaed4a455a2300117ee1d43553326eebca3426e271ad6128f4bcc78",
+      "bytes": 27264,
+      "content_type": "text/html"
+    }
+  ]
+}

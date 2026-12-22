@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9283",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9283",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "426b57bfebceac41a920c292eedfa3f5cbe75c08fb97062a6d9b9198e0574d68",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thương mại",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/06/1996",
+    "Ngày hiệu lực": "28/06/1996",
+    "Người ký": "Trương Đình Tuyển",
+    "Số, ký hiệu": "10/TM-PC",
+    "Trích yếu": "Hướng dẫn việc thực hiện Quy chế đại lý mua bán hàng hóa"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9283/noi-dung.html",
+      "sha256": "426b57bfebceac41a920c292eedfa3f5cbe75c08fb97062a6d9b9198e0574d68",
+      "bytes": 12811,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "vbpl-7805",
+  "so_ky_hieu": "24/1998/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1998-05-04",
+  "ngay_hieu_luc": "1998-04-01",
+  "trich_yeu": "Về việc sửa đổi, bổ sung thuế suất thuế doanh thu đối với một số sản phẩm, ngành nghề kinh doanh",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7805",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "25537de370ba4d328d210fe4e381e34598108cd8484a9405d90572945d340677",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/7805/noi-dung.html",
+        "sha256": "25537de370ba4d328d210fe4e381e34598108cd8484a9405d90572945d340677",
+        "bytes": 9867,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/24-1998-nd-cp.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 24/1998/NĐ-CP | Hà Nội, ngày 04 tháng 5 năm 1998 |",
+        "NGHỊ ĐỊNH",
+        "Về việc sửa đổi, bổ sung thuế suất thuế doanh thu đối với một số sản phẩm, ngành nghề kinh doanh",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Căn cứ Luật thuế doanh thu ngày 30 tháng 6 năm 1990; Luật sửa đổi, bổ sung một số điều của Luật thuế doanh thu ngày 5 tháng 7 năm 1993;",
+        "Căn cứ Nghị quyết số 47/1998/NQ-UBTVQH10 ngày 25 tháng 3 năm 1998 của ủy ban Thường vụ Quốc hội về việc sửa đổi, bổ sung thuế suất thuế doanh thu đối với một số sản phẩm, ngành nghề kinh doanh;",
+        "Căn cứ Nghị định số 96/CP ngày 27 tháng 12 năm 1995 của Chính phủ quy định chi tiết thi hành Luật thuế doanh thu và Luật sửa đổi, bổ sung một số điều của Luật thuế doanh thu;",
+        "Theo đề nghị của Bộ trưởng Bộ Tài chính,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Sửa đổi, bổ sung một số mức thuế suất thuế doanh thu trong Biểu thuế doanh thu ban hành kèm theo Nghị định số 96/CP ngày 27 tháng 12 năm 1995 của Chính phủ quy định chi tiết thi hành Luật thuế doanh thu và Luật sửa đổi, bổ sung một số điều của Luật thuế doanh thu như sau:",
+        "1- Tại Mục 1- Ngành sản xuất sửa đổi bổ sung các điểm 4, 5, 6, 12, 13, 15 như sau:",
+        "\"4. Luyện, cán, kéo kim loại và luyện cốc: 2%\"",
+        "\"5. Sản xuất, lắp ráp sản phẩm cơ khí: 2%",
+        "Riêng:",
+        "Máy móc, thiết bị, công cụ, phương tiện vận tải và phụ tùng, chi tiết của máy móc, thiết bị, phương tiện vận tải; sản xuất các sản phẩm bằng thép: cột điện, cầu giao thông, bộ khung kho hoàn chỉnh 1%",
+        "Máy giặt, điều hòa nhiệt độ, tủ lạnh, máy hút bụi, hút ẩm, bình nóng lạnh, bếp ga, ô tô từ 24 chỗ ngồi trở xuống 4%\"",
+        "\"6. Sản suất, lắp ráp sản phẩm điện tử 4%\"",
+        "\"12. Xay, xát, chế biến lương thực: 2%",
+        "Riêng mỳ ăn liền 4%\"",
+        "\"13. Sản xuất, chế biến thực phẩm (bao gồm cả thuốc lá lá, thuốc lá sợi, thuốc lào, cồn, cà phê, mỳ chính, đường, bánh kẹo...) 6%",
+        "Riêng:",
+        "Muối 0,5%",
+        "Nước đá dùng cho đánh bắt thủy sản; Bã khô lạc, khô dầu thu hồi từ sản xuất các loại dầu 2%",
+        "Đường thô, đường mật và đường tinh luyện được sản xuất từ đường thô, đường mật. 4%",
+        "Bột canh, nước chấm các loại, dầu thực vật, chè, sữa các loại 4%",
+        "Nước ngọt, nước giải khát 8%\"",
+        "Điểm 15:",
+        "\"a) Sợi các loại (bao gồm cả sợi len dệt thảm,sợi đay, tơ, cói, sợi tổng hợp), chỉ 2%",
+        "Riêng sợi len 4%\"",
+        "2- Tại Mục II - Ngành xây dựng sửa đổi bổ sung điểm 1 như sau:",
+        "\"1. Hoạt động xây lắp; hoạt động khảo sát, thiết kế và hoạt động khác trong xây dựng 4%",
+        "Riêng hoạt động xây dựng không bao thầu vật tư, nguyên liệu 6%\"",
+        "3- Tại Mục III - Ngành vận tải sửa đổi bổ sung điểm 2 như sau:",
+        "\"2. Vận tải hành khách, hành lý; vận tải hàng không (kể cả hành khách, hành lý và hàng hóa) 4%",
+        "Riêng vận tải hành khách nội thành,nội thị bằng xe buýt 0%\"",
+        "4- Tại Mục IV - Ngành dịch vụ bổ sung tiết K vào điểm 16 như sau:",
+        "\"k) Kinh doanh trò chơi điện tử 10%\""
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành từ ngày 1 tháng 4 năm 1998. Các quy định trước đây trái với Nghị định này đều bãi bỏ.",
+        "Bộ trưởng Bộ Tài chính hướng dẫn thi hành Nghị định này.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "PHÓ THỦ TƯỚNG",
+        "(Đã ký)",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "7805"
+  }
+}

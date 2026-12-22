@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15333",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15333",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "66b60f1150ccdab1432bb31f567d2675c767d023d165c3a2cb5b55f2c5d157e5",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/09/2006",
+    "Ngày hiệu lực": "06/10/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "32/2006/CT-TTg",
+    "Trích yếu": "Về một số biện pháp cần làm ngay để chấn chỉnh kỷ luật, kỷ cương hành chính trong giải quyết công việc của người dân và doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15333/noi-dung.html",
+      "sha256": "66b60f1150ccdab1432bb31f567d2675c767d023d165c3a2cb5b55f2c5d157e5",
+      "bytes": 15839,
+      "content_type": "text/html"
+    }
+  ]
+}

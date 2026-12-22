@@ -88,7 +88,8 @@
   "quan_he": [
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "05/1999/NĐ-CP"
+      "so_ky_hieu": "05/1999/NĐ-CP",
+      "id": "vbpl-7251"
     },
     {
       "loai": "sua_doi",
@@ -96,5 +97,10 @@
       "id": "vanban-47341"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "32434"
+  }
 }

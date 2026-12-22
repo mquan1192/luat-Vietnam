@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "37015",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=37015",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5a28596366d806108b704351d525b3e277b4f2e649e540c20da800242675f3b1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/05/2014",
+    "Ngày hiệu lực": "07/07/2014",
+    "Người ký": "Lê Hữu Đức",
+    "Số, ký hiệu": "26/2014/TT-BQP",
+    "Trích yếu": "Ban hành Danh mục bệnh hiểm nghèo, Danh mục bệnh cần chữa trị dài ngày để thực hiện chế độ, chính sách trong Quân đội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/37015/noi-dung.html",
+      "sha256": "5a28596366d806108b704351d525b3e277b4f2e649e540c20da800242675f3b1",
+      "bytes": 20173,
+      "content_type": "text/html"
+    }
+  ]
+}

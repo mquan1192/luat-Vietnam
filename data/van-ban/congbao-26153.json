@@ -554,7 +554,7 @@
     {
       "loai": "thay_the",
       "so_ky_hieu": "56/2009/NĐ-CP",
-      "id": "vanban-88612"
+      "id": "vbpl-11878"
     }
   ],
   "bi_tac_dong": [
@@ -564,5 +564,11 @@
       "id": "congbao-34251"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2021-10-15",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "130720"
+  }
 }

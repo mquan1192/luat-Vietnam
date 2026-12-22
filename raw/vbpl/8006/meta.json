@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8006",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8006",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "13ec47de6f44341f343ae493d3f3ae9a1e26920b89189e53f98d7b966d606873",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/01/1998",
+    "Ngày hiệu lực": "23/01/1998",
+    "Người ký": "Vũ Mộng Giao",
+    "Số, ký hiệu": "04/1998/TT-BTC",
+    "Trích yếu": "Hướng dẫn thủ tục hoàn trả tiền lệ phí giao thông qua giá xăng dầu đối với xăng, dầu diêzen xuất khẩu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8006/noi-dung.html",
+      "sha256": "13ec47de6f44341f343ae493d3f3ae9a1e26920b89189e53f98d7b966d606873",
+      "bytes": 9942,
+      "content_type": "text/html"
+    }
+  ]
+}

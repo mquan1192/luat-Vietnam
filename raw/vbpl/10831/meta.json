@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10831",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10831",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "997da57a657901d37a4eb00e75a24a2e0542b9f0316290084ea4d64fbff145c2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/12/1992",
+    "Ngày hiệu lực": "11/12/1992",
+    "Người ký": "Lê Ngọc Trọng",
+    "Số, ký hiệu": "10-BYT/CT",
+    "Trích yếu": "Về việc tăng cường công tác thanh tra việc sinh thực phẩm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10831/noi-dung.html",
+      "sha256": "997da57a657901d37a4eb00e75a24a2e0542b9f0316290084ea4d64fbff145c2",
+      "bytes": 5249,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND332760",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND332760",
+  "fetched_at": "2026-12-22T01:09:56.352288330Z",
+  "page_sha256": "d9a5058264abd7a915995b458af3534382f7c7fff281c951fc5bc08793fb2d0e",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "20/02/2024",
+    "Ngày công bố": "15/05/2024",
+    "Ngày hiệu lực": "15/06/2024",
+    "Số, ký hiệu": "72/2024/AL",
+    "Trích yếu": "Về xác định di sản thừa kế là quyền sử dụng đất trong trường hợp di chúc không thể hiện diện tích đất cụ thể",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "72-2024-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND332760",
+      "path": "raw/anle/TAND332760/72-2024-AL.pdf",
+      "sha256": "d9a5058264abd7a915995b458af3534382f7c7fff281c951fc5bc08793fb2d0e",
+      "bytes": 539496,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1488",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1488",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5ba195284ff298c5b7f6348ff002a9a3136e205b629ff34d1232e7b13ca4a9f0",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/06/1980",
+    "Ngày hiệu lực": "01/07/1980",
+    "Người ký": "Tố Hữu",
+    "Số, ký hiệu": "202/TTg",
+    "Trích yếu": "Hướng dẫn thi hành Pháp lệnh ngày 23/6/1980 về việc sửa đổi, bổ sung một số điểm về chính sách thuế công thương nghiệp và thuế sát sinh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1488/noi-dung.html",
+      "sha256": "5ba195284ff298c5b7f6348ff002a9a3136e205b629ff34d1232e7b13ca4a9f0",
+      "bytes": 13366,
+      "content_type": "text/html"
+    }
+  ]
+}

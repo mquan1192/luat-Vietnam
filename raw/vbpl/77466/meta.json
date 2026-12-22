@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77466",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77466",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fce54c0483b79354c9188db6a75f80613f70a1939c5501e6fc8915d81159f65c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/09/1958",
+    "Ngày hiệu lực": "25/09/1958",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "127-BTC/NN",
+    "Trích yếu": "Giải thích thêm về cách thi hành điều lệ thuế nông nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77466/noi-dung.html",
+      "sha256": "fce54c0483b79354c9188db6a75f80613f70a1939c5501e6fc8915d81159f65c",
+      "bytes": 14402,
+      "content_type": "text/html"
+    }
+  ]
+}

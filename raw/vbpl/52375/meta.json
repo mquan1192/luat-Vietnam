@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "52375",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=52375",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d87f6012602972654915916ad99121a4760287e2247f32b2739eb6554a914b8a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/07/2007",
+    "Ngày hiệu lực": "20/08/2007",
+    "Người ký": "Mai Ái Trực",
+    "Số, ký hiệu": "07/2007/TT-BTNMT",
+    "Trích yếu": "Hướng dẫn phân loại và quyết định danh mục cơ sở gây ô nhiễm môi trường cần phải xử lý"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/52375/noi-dung.html",
+      "sha256": "d87f6012602972654915916ad99121a4760287e2247f32b2739eb6554a914b8a",
+      "bytes": 31371,
+      "content_type": "text/html"
+    }
+  ]
+}

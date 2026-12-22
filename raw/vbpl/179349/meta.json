@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "179349",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=179349",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "61f8612a1eaf6fe95a84e183c8b034aabcf5a45291abe23d10598755bd665837",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/05/2020",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "Trương Quốc Cường",
+    "Số, ký hiệu": "6/2020/TT-BYT",
+    "Trích yếu": "quy định về hệ thống chỉ tiêu thống kê dược - mỹ phẩm do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/179349/noi-dung.html",
+      "sha256": "61f8612a1eaf6fe95a84e183c8b034aabcf5a45291abe23d10598755bd665837",
+      "bytes": 109434,
+      "content_type": "text/html"
+    }
+  ]
+}

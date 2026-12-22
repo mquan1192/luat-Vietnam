@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80358",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80358",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b687e0767594763b6eea03c38c33e6c3837bea4ab5cff8bbe07724b341718775",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/08/1990",
+    "Ngày hiệu lực": "17/08/1990",
+    "Người ký": "Hoàng Quy, Cao Sĩ Kiêm",
+    "Số, ký hiệu": "12/TT-LB",
+    "Trích yếu": "Về việc giao công tác của hệ thống quỹ ngân sách nhà nước và các quỹ dự trữ tài chính nhà nước thuộc ngân hàng nhà nước sang hệ thống kho bạc nhà nước trực thuộc Bộ Tài chính"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80358/noi-dung.html",
+      "sha256": "b687e0767594763b6eea03c38c33e6c3837bea4ab5cff8bbe07724b341718775",
+      "bytes": 63964,
+      "content_type": "text/html"
+    }
+  ]
+}

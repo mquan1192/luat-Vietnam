@@ -1,0 +1,87 @@
+{
+  "id": "vbpl-8302",
+  "so_ky_hieu": "102/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1997-09-24",
+  "ngay_hieu_luc": "1997-10-09",
+  "trich_yeu": "Về việc thành lập thị trấn Khoái Châu thuộc huyện Châu Giang, tỉnh Hưng Yên",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8302",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "7d6cbbc0bef11345a0ad2d8cb9606423144ba4c30f7533dda73db11278bc0573",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/8302/noi-dung.html",
+        "sha256": "7d6cbbc0bef11345a0ad2d8cb9606423144ba4c30f7533dda73db11278bc0573",
+        "bytes": 6026,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/102-cp-1997.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 102-CP",
+        "Hà Nội, ngày 24 tháng 9 năm 1997",
+        "NGHỊ ĐỊNH",
+        "Về việc thành lập thị trấn Khoái Châu thuộc huyện Châu Giang, tỉnh Hưng Yên",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Uỷ ban nhân dân tỉnh Hưng Yên và Bộ trưởng - Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay thành lập thị trấn Khoái Châu, thị trấn huyện lỵ huyện Châu Giang, tỉnh Hưng Yên trên cơ sở toàn bộ diện tích và dân số của xã Kim Ngưu (gồm 402,79 ha diện tích tự nhiên và 9.662 nhân khẩu) và 10,13 ha diện tích tự nhiên của xã An Vĩ.",
+        "Thị trấn Khoái Châu có 412,92 ha diện tích tự nhiên và 9.662 nhân khẩu.",
+        "Địa giới thị trấn Khoái Châu: Đông giáp xã Dân Tiến và xã Tân Dân; Tây giáp xã Bình Kiều; Nam giáp xã Phùng Hưng; Bắc giáp xã An Vĩ.",
+        "Sau khi điều chỉnh địa giới hành chính:",
+        "Xã An Vĩ có 486,43 ha diện tích tự nhiên và 6.700 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực sau 15 ngày kể từ ngày ban hành. Mọi quy định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Uỷ ban nhân dân tỉnh Hưng Yên và Bộ trưởng - Trưởng ban Ban Tổ chức - Cán bộ chính phủ chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Võ Văn Kiệt"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "8302"
+  }
+}

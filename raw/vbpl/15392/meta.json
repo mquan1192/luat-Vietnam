@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15392",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15392",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "058b3992c38bd41364cfb8cab756abc8ef89fc808df68ab0ebf93de6d95bf954",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/03/2005",
+    "Ngày hiệu lực": "12/04/2005",
+    "Người ký": "Nguyễn Thị Hằng",
+    "Số, ký hiệu": "15/2005/TT-BLĐTBXH",
+    "Trích yếu": "Sửa đổi, bổ sung một số điểm của Thông tư số 22/2003/TT-BLĐTBXH ngày 13/10/2003 hướng dẫn về người lao động Việt Nam làm việc ở nước ngoài và Thông tư số 05/2004/TT-BLĐTBXH ngày 12/03/2004 hướng dẫn về chế độ trợ cấp một lần đối với thân nhân người có công với cách mạng đã chết trước ngày 01/01/1995."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15392/noi-dung.html",
+      "sha256": "058b3992c38bd41364cfb8cab756abc8ef89fc808df68ab0ebf93de6d95bf954",
+      "bytes": 4571,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78667",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78667",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ecc6db118ca050e6f8ee2971cb23aaf1097b1c23d4f90cb23ed731db3fbd4437",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/11/1984",
+    "Ngày hiệu lực": "01/01/1984",
+    "Người ký": "Lê Bá Thuỷ",
+    "Số, ký hiệu": "48 TC/XS",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ khen thưởng vật chất đối với ngành xổ số kiến thiết"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78667/noi-dung.html",
+      "sha256": "ecc6db118ca050e6f8ee2971cb23aaf1097b1c23d4f90cb23ed731db3fbd4437",
+      "bytes": 27740,
+      "content_type": "text/html"
+    }
+  ]
+}

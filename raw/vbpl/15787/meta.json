@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15787",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15787",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4e844f1f26f07376e4c781b63c94900c2cb240fa54c60fa760b56effa8f4468e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/05/2006",
+    "Ngày hiệu lực": "27/06/2006",
+    "Người ký": "Phạm Văn Trà",
+    "Số, ký hiệu": "102/2006/TT-BQP",
+    "Trích yếu": "Hướng dẫn thực hiện Chỉ thị số 36/2005/CT-TTg ngày 17/10/2005 của Thủ tướng Chính phủ về tiếp tục chỉ đạo xây dựng cơ sở vững mạnh toàn diện để đáp ứng yêu cầu nhiệm vụ quốc phòng, an ninh trong tình hình mới"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15787/noi-dung.html",
+      "sha256": "4e844f1f26f07376e4c781b63c94900c2cb240fa54c60fa760b56effa8f4468e",
+      "bytes": 43366,
+      "content_type": "text/html"
+    }
+  ]
+}

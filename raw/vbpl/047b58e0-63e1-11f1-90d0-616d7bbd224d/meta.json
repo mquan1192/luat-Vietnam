@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "047b58e0-63e1-11f1-90d0-616d7bbd224d",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3d9ff30b4b0e8d16a1eb6c5c2e587ab07642032be05970d450d9fd6fd6fcdea2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/02/2026",
+    "Ngày hiệu lực": "21/03/2026",
+    "Người ký": "Nguyễn Đức Chi",
+    "Số, ký hiệu": "10/2026/TT-BTC",
+    "Trích yếu": "Thông tư Bãi bỏ một số Thông tư của Bộ Tài chính hướng dẫn Nghị định số 93/2017/NĐ-CP ngày 07 tháng 8 năm 2017 của Chính phủ về chế độ tài chính đối với tổ chức tín dụng, chi nhánh ngân hàng nước ngoài và giám sát tài chính, đánh giá hiệu quả đầu tư vốn nhà nước tại tổ chức tín dụng do Nhà nước nắm giữ 100% vốn điều lệ và tổ chức tín dụng có vốn nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/047b58e0-63e1-11f1-90d0-616d7bbd224d/noi-dung.html",
+      "sha256": "3d9ff30b4b0e8d16a1eb6c5c2e587ab07642032be05970d450d9fd6fd6fcdea2",
+      "bytes": 12845,
+      "content_type": "text/html"
+    }
+  ]
+}

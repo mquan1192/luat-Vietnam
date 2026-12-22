@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108015",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108015",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "52efdce4f746ee5a5d36b228e45e2ff36bd0ab660b1ea739b7fa786494bd7dfb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Công an, Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/09/2010",
+    "Ngày hiệu lực": "07/11/2010",
+    "Người ký": "Lê Thế Tiệm, Phan Trung Kiên, Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "146/2010/TTLT/BTC-BCA-BQP",
+    "Trích yếu": "Hướng dẫn việc trao đổi, cung cấp thông tin hải quan và thông tin về người nộp thuế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108015/noi-dung.html",
+      "sha256": "52efdce4f746ee5a5d36b228e45e2ff36bd0ab660b1ea739b7fa786494bd7dfb",
+      "bytes": 143720,
+      "content_type": "text/html"
+    }
+  ]
+}

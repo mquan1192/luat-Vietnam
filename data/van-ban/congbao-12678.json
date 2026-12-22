@@ -1464,7 +1464,8 @@
     },
     {
       "loai": "thay_the",
-      "so_ky_hieu": "04/2002/PL-UBTVQH11"
+      "so_ky_hieu": "04/2002/PL-UBTVQH11",
+      "id": "vbpl-21921"
     },
     {
       "loai": "thay_the",
@@ -1476,7 +1477,17 @@
       "loai": "thay_the",
       "so_ky_hieu": "34/2024/QH15",
       "id": "congbao-42553"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "số: 34/2024/QH15",
+      "id": "vbpl-170570"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "44169"
+  }
 }

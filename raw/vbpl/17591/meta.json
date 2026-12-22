@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17591",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17591",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "68dc71aa7205cc86b41e9c64c943b045b761d40953dc8098cecdeffe3bcd1b67",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/08/2005",
+    "Ngày hiệu lực": "30/09/2005",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "70/2005/TT-BTC",
+    "Trích yếu": "Hướng dẫn Quy chế quản lý tài chính đối với Quỹ Đầu tư phát triển Thành phố Hà Nội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17591/noi-dung.html",
+      "sha256": "68dc71aa7205cc86b41e9c64c943b045b761d40953dc8098cecdeffe3bcd1b67",
+      "bytes": 55044,
+      "content_type": "text/html"
+    }
+  ]
+}

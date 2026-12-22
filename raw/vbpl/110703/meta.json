@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "110703",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110703",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6f6c6fd9a428b509c6f80422f14f5cdc47e374cc408a4204c4326fa11206698f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/05/2005",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "04 CT/BTC",
+    "Trích yếu": "Về việc triển khai thực hiện kế hoạch cải cách và hiện đại hoá ngành thuế đến năm 2010."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110703/noi-dung.html",
+      "sha256": "6f6c6fd9a428b509c6f80422f14f5cdc47e374cc408a4204c4326fa11206698f",
+      "bytes": 13719,
+      "content_type": "text/html"
+    }
+  ]
+}

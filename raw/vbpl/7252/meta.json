@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7252",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7252",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7b65db869df36bf36c7d501a2d56ca4591f236d7b8f7df5e84339a12bb00dc3a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/02/1999",
+    "Ngày hiệu lực": "25/02/1999",
+    "Người ký": "Phạm Gia Khiêm",
+    "Số, ký hiệu": "06/1999/NĐ-CP",
+    "Trích yếu": "Sửa đổi khoản 1 Điều 7 Nghị định của Chính phủ số 79/CP ngày 06/11/1993 quy định chi tiết thi hành Luật Xuất bản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7252/noi-dung.html",
+      "sha256": "7b65db869df36bf36c7d501a2d56ca4591f236d7b8f7df5e84339a12bb00dc3a",
+      "bytes": 5277,
+      "content_type": "text/html"
+    }
+  ]
+}

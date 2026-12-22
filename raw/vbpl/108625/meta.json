@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108625",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108625",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "76e12a915c9ab35655a631ad9a0f30fd8342e6e48a36218a1f2ac2287f1e8f68",
+  "attrs": {
+    "Cơ quan ban hành": "Tổng cục Du lịch, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/11/1995",
+    "Ngày hiệu lực": "31/12/1994",
+    "Người ký": "Vũ Mộng Giao, Ðỗ Quang Trung",
+    "Số, ký hiệu": "88-TTLB",
+    "Trích yếu": "Thông tư hướng dẫn việc thu và sử dụng phí phục vụ trong ngành du lịch"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108625/noi-dung.html",
+      "sha256": "76e12a915c9ab35655a631ad9a0f30fd8342e6e48a36218a1f2ac2287f1e8f68",
+      "bytes": 10689,
+      "content_type": "text/html"
+    }
+  ]
+}

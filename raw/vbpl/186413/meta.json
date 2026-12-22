@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "186413",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=186413",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d54479c9c625bbfbaa822bcb05d1738ecc811e4265aa72be0f62860489849720",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Võ Văn Hưng",
+    "Số, ký hiệu": "22/2025/TT-BNNMT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của các Thông tư quy định chế độ báo cáo định kỳ thuộc phạm vi quản lý nhà nước của Bộ Nông nghiệp và Môi trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/186413/noi-dung.html",
+      "sha256": "d54479c9c625bbfbaa822bcb05d1738ecc811e4265aa72be0f62860489849720",
+      "bytes": 34345,
+      "content_type": "text/html"
+    }
+  ]
+}

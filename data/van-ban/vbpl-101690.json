@@ -1,0 +1,83 @@
+{
+  "id": "vbpl-101690",
+  "so_ky_hieu": "128/2016/QH13",
+  "loai": "Nghị quyết",
+  "co_quan": "Chủ tịch Quốc hội",
+  "ngay_ban_hanh": "2016-04-07",
+  "ngay_hieu_luc": "2016-04-08",
+  "trich_yeu": "Miễn nhiệm chức vụ Viện trưởng Viện kiểm sát nhân dân tối cao",
+  "nguoi_ky": "Nguyễn Thị Kim Ngân",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=101690",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "d75a2210f2b68c6c4756d6caa7585bcdb02420d9eff4c4ac0d10343069b9a294",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/101690/noi-dung.html",
+        "sha256": "d75a2210f2b68c6c4756d6caa7585bcdb02420d9eff4c4ac0d10343069b9a294",
+        "bytes": 7103,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/128-2016-qh13.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHỦ TỊCH QUỐC HỘI",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Nghị quyết số: 128/2016/QH13",
+        "NGHỊ QUYẾT",
+        "MIỄN NHIỄM CHỨC VỤ VIỆN TRƯỞNG VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO",
+        "QUỐC HỘI",
+        "NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;",
+        "Căn cứ Luật tổ chức Quốc hội số 57/2014/QH13;",
+        "Căn cứ Luật tổ chức Viện kiểm sát nhân dân số 63/2014/QH13;",
+        "Căn cứ Nội quy kỳ họp Quốc hội ban hành kèm theo Nghị quyết số 102/2015/QH13;",
+        "Căn cứ đề nghị của Chủ tịch nước tại Tờ trình số 07/TTr-CTN ngày 07 tháng 4 năm 2016;",
+        "Căn cứ Biên bản kiểm phiếu miễn nhiễm chức vụ Chánh án Tòa án nhân dân tối cao ngày 07 tháng 4 năm 2016,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Miễn nhiệm chức vụ Viện trưởng Viện kiểm sát nhân dân tối cao nước Cộng hòa xã hội chủ nghĩa Việt Nam đối với ông Nguyễn Hòa Bình."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị quyết này có hiệu lực thi hành kể từ khi được Quốc hội bầu được Viện trưởng Viện kiểm sát nhân dân tối cao mới."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Nghị quyết này đã được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XIII, kỳ họp thứ 11 thông qua ngày 07 tháng 4 năm 2016.",
+        "CHỦ TỊCH QUỐC HỘI",
+        "(Đã ký)",
+        "Nguyễn Thị Kim Ngân"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "101690"
+  }
+}

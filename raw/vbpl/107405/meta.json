@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107405",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107405",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b593ecb5913902c62e0071c0219bb4ad24adaf484009d60f5e2047baa078c90d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ, Bộ Tài chính, Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/08/2006",
+    "Ngày hiệu lực": "04/09/2006",
+    "Người ký": "Trần Văn Tá, Nguyễn Trọng Điều, Nguyễn Công Thành",
+    "Số, ký hiệu": "07/2006/TTLT-BTNMT-BNV-BTC",
+    "Trích yếu": "hướng dẫn thực hiện Quyết định 83/2006/QĐ-TTg ngày 17/04/2006 của Thủ tướng Chính phủ về chế độ phụ cấp ưu đãi nghề khí tượng thủy văn thuộc ngành Tài nguyên và Môi trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107405/noi-dung.html",
+      "sha256": "b593ecb5913902c62e0071c0219bb4ad24adaf484009d60f5e2047baa078c90d",
+      "bytes": 24503,
+      "content_type": "text/html"
+    }
+  ]
+}

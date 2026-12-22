@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7697",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7697",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b134e486cc61d2abf785481dc534ae224cd49bfb058689ee639d95d1c362a038",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/05/1998",
+    "Ngày hiệu lực": "22/05/1998",
+    "Người ký": "Nguyễn Thị Hằng",
+    "Số, ký hiệu": "08/1998/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn cách tính số lao động bình quân năm theo quy định tại Nghị định số 07/1998/NĐ-CP ngày 15/01/1998 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7697/noi-dung.html",
+      "sha256": "b134e486cc61d2abf785481dc534ae224cd49bfb058689ee639d95d1c362a038",
+      "bytes": 12218,
+      "content_type": "text/html"
+    }
+  ]
+}

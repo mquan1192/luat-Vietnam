@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10550",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10550",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fe1d8d7a4bf4c823983e4b2cc6531a40f909696448f4f2b9471c7ed593d46c5c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Tổng Liên đoàn Lao động Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/11/1993",
+    "Ngày hiệu lực": "01/01/1993",
+    "Người ký": "Tào Hữu Phùng, Cù Thị Hậu",
+    "Số, ký hiệu": "86/TT-LB",
+    "Trích yếu": "Hướng dẫn tạm thời phương thức thu, nộp quỹ BHXH (5%) và kinh phí công đoàn (2%)"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10550/noi-dung.html",
+      "sha256": "fe1d8d7a4bf4c823983e4b2cc6531a40f909696448f4f2b9471c7ed593d46c5c",
+      "bytes": 7547,
+      "content_type": "text/html"
+    }
+  ]
+}

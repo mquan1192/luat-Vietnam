@@ -159,10 +159,20 @@
   ],
   "bi_tac_dong": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "08/NĐ-CP",
+      "id": "vbpl-13683"
+    },
+    {
       "loai": "thay_the",
       "so_ky_hieu": "48/2008/NĐ-CP",
       "id": "vanban-63578"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "19318"
+  }
 }

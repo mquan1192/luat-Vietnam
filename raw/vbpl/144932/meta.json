@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "144932",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=144932",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "079fe8aded9f462d5df5a685d529626c46508ce0e9689ba47d2670a8c1476f1b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/10/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "Thượng tướng Phan Văn Giang",
+    "Số, ký hiệu": "120/2020/TT-BQP",
+    "Trích yếu": "Quy định phân cấp kỹ thuật phi công, thành viên tổ bay trong Quân đội nhân dân Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/144932/noi-dung.html",
+      "sha256": "079fe8aded9f462d5df5a685d529626c46508ce0e9689ba47d2670a8c1476f1b",
+      "bytes": 113957,
+      "content_type": "text/html"
+    }
+  ]
+}

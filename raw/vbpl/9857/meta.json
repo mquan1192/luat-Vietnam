@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9857",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9857",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2b68860ae10d7c99cdad71a06b28b9328bf457e6303e7d18ca44408f053d8b74",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/05/1995",
+    "Ngày hiệu lực": "26/05/1995",
+    "Người ký": "Chu Văn Nguyễn",
+    "Số, ký hiệu": "03/CT-NH2",
+    "Trích yếu": "Về việc chấn chỉnh công tác thanh toán liên hàng và cập nhật công tác kế toán trong ngành Ngân hàng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9857/noi-dung.html",
+      "sha256": "2b68860ae10d7c99cdad71a06b28b9328bf457e6303e7d18ca44408f053d8b74",
+      "bytes": 26481,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19648",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19648",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e8cfea165b9410eea1c3c2e56ecc8386b0edd692a9a359e56d38255d8c7969b1",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/06/2004",
+    "Ngày hiệu lực": "05/07/2004",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "21/2004/CT-TTg",
+    "Trích yếu": "Về công tác phòng, chống lụt, bão và công tác tìm kiếm cứu nạn năm 2004"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19648/noi-dung.html",
+      "sha256": "e8cfea165b9410eea1c3c2e56ecc8386b0edd692a9a359e56d38255d8c7969b1",
+      "bytes": 14090,
+      "content_type": "text/html"
+    }
+  ]
+}

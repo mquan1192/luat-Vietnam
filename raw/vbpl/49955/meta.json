@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "49955",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=49955",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7f6a973021285970409c4b9600105886b94ea7232a8f50a08415abc01353b17a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/06/2013",
+    "Ngày hiệu lực": "13/06/2013",
+    "Người ký": "Đinh La Thăng",
+    "Số, ký hiệu": "10/CT-BGTVT",
+    "Trích yếu": "Về việc triển khai thực hiện quyết liệt các giải pháp đồng bộ nhằm kéo giảm tai nạn giao thông trong hoạt động vận tải đường bộ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/49955/noi-dung.html",
+      "sha256": "7f6a973021285970409c4b9600105886b94ea7232a8f50a08415abc01353b17a",
+      "bytes": 21563,
+      "content_type": "text/html"
+    }
+  ]
+}

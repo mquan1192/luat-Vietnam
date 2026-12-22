@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107710",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107710",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "018e3f33dd35fbed9d341d58b1f6e988a44e52f485842e801e9dda1e09dda8f5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/03/2008",
+    "Ngày hiệu lực": "12/04/2008",
+    "Người ký": "Vũ Văn Ninh, Trần Văn Tuấn",
+    "Số, ký hiệu": "01/2008/TTLT-BNV-BTC",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện Nghị định số 19/2008/NĐ-CP ngày 14 tháng 02 năm 2008 của Chính phủ quy định chế độ phụ cấp trách nhiệm trong hoạt động phòng, chống tham nhũng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107710/noi-dung.html",
+      "sha256": "018e3f33dd35fbed9d341d58b1f6e988a44e52f485842e801e9dda1e09dda8f5",
+      "bytes": 23436,
+      "content_type": "text/html"
+    }
+  ]
+}

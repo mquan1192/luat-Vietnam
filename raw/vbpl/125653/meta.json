@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "125653",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=125653",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "204e9827ada7fa45acbd2ac6fe650ef7af60ce9fb96bab13c5e4b0602497f310",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/11/2017",
+    "Ngày hiệu lực": "15/12/2017",
+    "Người ký": "Nguyễn Xuân Phúc",
+    "Số, ký hiệu": "119/NĐ-CP",
+    "Trích yếu": "Quy định về xử phạt vi phạm hành chính trong lĩnh vực tiêu chuẩn, đo lường và chất lượng sản phẩm, hàng hóa"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/125653/noi-dung.html",
+      "sha256": "204e9827ada7fa45acbd2ac6fe650ef7af60ce9fb96bab13c5e4b0602497f310",
+      "bytes": 265892,
+      "content_type": "text/html"
+    }
+  ]
+}

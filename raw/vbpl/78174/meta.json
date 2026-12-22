@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78174",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78174",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "598647155dd228c68147c4084e20b0d3e3e18a366541278837c576b12ed019c5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/12/1977",
+    "Ngày hiệu lực": "02/12/1977",
+    "Người ký": "Đào Thiện Thi, Đang cập nhật",
+    "Số, ký hiệu": "15 TT-LB/TC-NH",
+    "Trích yếu": "Hướng dẫn việc tập trung, điều hoà vốn lưu động thừa ở các xí nghiệp quốc doanh do thực hiện chủ trương cải tiến và mở rộng tín dụng ngân hàng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78174/noi-dung.html",
+      "sha256": "598647155dd228c68147c4084e20b0d3e3e18a366541278837c576b12ed019c5",
+      "bytes": 16821,
+      "content_type": "text/html"
+    }
+  ]
+}

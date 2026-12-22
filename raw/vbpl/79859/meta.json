@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79859",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79859",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1c40f3ae376d200630e4253254b355f3699b9d3c0eb6bb1b1b25fd6b8b73a8c2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/05/2009",
+    "Ngày hiệu lực": "13/07/2009",
+    "Người ký": "Phạm Sỹ Danh, Bành Tiến Long",
+    "Số, ký hiệu": "109/2009/TTLT/BTC-BGDĐT",
+    "Trích yếu": "Hướng dẫn một số chế độ tài chính đối với học sinh các trường phổ thông dân tộc nội trú và các trường dự bị đại học dân tộc"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79859/noi-dung.html",
+      "sha256": "1c40f3ae376d200630e4253254b355f3699b9d3c0eb6bb1b1b25fd6b8b73a8c2",
+      "bytes": 28936,
+      "content_type": "text/html"
+    }
+  ]
+}

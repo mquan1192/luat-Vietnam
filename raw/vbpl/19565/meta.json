@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19565",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19565",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "319398ee391e09784412942b72a2ca48b445f5e8a42c6c4f8635738093ba5341",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/06/2004",
+    "Ngày hiệu lực": "01/07/2004",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "48/2004/TT-BTC",
+    "Trích yếu": "Hướng dẫn cơ chế tài chính thực hiện bàn giao và xử lý vốn vay đầu tư tài sản đường giao thông, hệ thống điện, công trình thuỷ lợi, trường học, trạm xá của nông, lâm trường về địa phương và Tổng công ty Điện lực Việt Nam quản lý"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19565/noi-dung.html",
+      "sha256": "319398ee391e09784412942b72a2ca48b445f5e8a42c6c4f8635738093ba5341",
+      "bytes": 20968,
+      "content_type": "text/html"
+    }
+  ]
+}

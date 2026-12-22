@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "110520",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110520",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9db8f5ddd0ce00b160b7602ddac73c97ed2c373700fdea57d272017f4263f27d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/07/2004",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "05/2004/CT-BTC",
+    "Trích yếu": "Về việc đẩy mạnh triển khai Luật Kế toán và các văn bản hướng dẫn Luật Kế toán"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110520/noi-dung.html",
+      "sha256": "9db8f5ddd0ce00b160b7602ddac73c97ed2c373700fdea57d272017f4263f27d",
+      "bytes": 24088,
+      "content_type": "text/html"
+    }
+  ]
+}

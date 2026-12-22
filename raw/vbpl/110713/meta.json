@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "110713",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110713",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8cb38d6fffa22c495506777ff7495a3b7e584f78cc38419376f8a36c8651ecfa",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/06/2005",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "05/CT-BTC",
+    "Trích yếu": "Về việc thực hiện tiết kiệm đối với các đơn vị trong nội bộ ngành Tài chính"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110713/noi-dung.html",
+      "sha256": "8cb38d6fffa22c495506777ff7495a3b7e584f78cc38419376f8a36c8651ecfa",
+      "bytes": 13716,
+      "content_type": "text/html"
+    }
+  ]
+}

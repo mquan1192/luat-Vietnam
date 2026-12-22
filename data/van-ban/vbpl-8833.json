@@ -1,0 +1,61 @@
+{
+  "id": "vbpl-8833",
+  "so_ky_hieu": "867/CT-QP",
+  "loai": "Chỉ thị",
+  "co_quan": "Bộ Quốc phòng",
+  "ngay_ban_hanh": "1996-05-10",
+  "ngay_hieu_luc": "1996-05-10",
+  "trich_yeu": "Về việc thi hành Nghị định của Chính phủ về xử phạt vi phạm hành chính trong lĩnh vực quốc phòng",
+  "nguoi_ky": "Nguyễn Trọng Xuyên",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8833",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "3c19ff491dc0590ad6d5a54a0e8eaa1e5dac569e96e4ce816662ff3a77da5eef",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/8833/noi-dung.html",
+        "sha256": "3c19ff491dc0590ad6d5a54a0e8eaa1e5dac569e96e4ce816662ff3a77da5eef",
+        "bytes": 8538,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/chi-thi/867-ct-qp-1996.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| BỘ QUỐC PHÒNG | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "| Số: 867/CT-QP | Hà Nội, ngày 10 tháng 5 năm 1996 |",
+        "CHỈ THỊ",
+        "Về việc thi hành nghị định của chính phủ về xử phạt",
+        "vi phạm hành chính trong lĩnh vực quốc phòng",
+        "Ngày 1 tháng 10 năm1996 Chính phủ đã ban hành nghị định số 55/CP quy định về hoạt động của tàu quân sự nước ngoài khi vào thăm nước Cộng hoà XHCN Việt Nam. Đây là một văn bảnpháp lý quan trọng góp phần tăng cường và mở rộng quan hệ hữu nghị và hợp tácgiữa nước ta với các nước trên thế giới, là cơ sở pháp lý nhằm bảo vệ chủ quyềnquốc gia và tăng cường quản lý vùng biển và các hải cảng.",
+        "Để thống nhất nhậnthức và triển khai thực hiện những nội dung đã quy định trong nghị định củaChính phủ Bộ chỉ thị:",
+        "1. Bộ Tổng tham mưu chủ trì phối hợp với Cục Đối ngoại BQP,Bộ tư lệnh Hải quân, Bộ tư lệnh Biên phòng và các cơ quan có liên quan tổ chứcnghiên cứu soạn thảo văn bản hướng dẫn chi tiết việc thực hiện nghị định số 55/CP của Chính phủ trình Bộ ban hành. Tổ chức phổ biến Nghị định và văn bảnhướng dẫn của bộ đến các cơ quan, đơn vị cán bộ chiến sĩ làm nhiệm vụ quản lý,bảo vệ trên các cảng, vùng biển, các cơ quan, ban ngành của Nhà nước và địaphương có liên quan để thống nhất thực hiện.",
+        "2. Bộ tư lệnh Hải quân chủ trì phối hợp với Cục tác chiến,Cục Đối ngoại, Bộ Tư lệnh Biên phòng và Văn phòng BQP rà soát lại các văn bảncủa nhà nước, của quân đội có liên quan đến tổ chức, quản lý, hoạt động của tầutại các cảng quân sự, gấp rút biên soạn \"quy chế cảng quân sự\" chophù hợp với các quy định mới của Chính phủ trong Nghị định 55/CP. Trình Bộ ban hành trước 30/12/1996.",
+        "3. Trong thời gian chuẩn bị các văn bản hướng dẫn tổ chứcthực hiện nghị định của Chính phủ, tất cả các hoạt đọng đón tiếp, quản lý tàuquân sự nước ngoài ra, vào, trú đậu tại các cảng vẫn thực hiện theo các quyđịnh hiện hành. Nếu có điểm nào không phù hợp thì vận dụng quy định mới củaChính phủ tại Nghị định 55/CP thực hiện, phải bảo đảm hoạt động ra vào cảng củatàu quân sự và các hoạt động quản lý cảng được bình thường không xáo trộn lớn.",
+        "Nhận được chỉ thị này các cơ quan, đơn vị có liên quan gấp rút triển khai thực hiện.",
+        "KT.Bộ trưởng Bộ Quốc phòng",
+        "Thứ trưởng",
+        "(Đã ký)",
+        "Nguyễn Trọng Xuyên"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "8833"
+  }
+}

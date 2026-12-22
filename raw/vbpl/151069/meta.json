@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "151069",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=151069",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "efcbd01d659c4b3706b4d41100c2fce3e5c7c45dc2417022dc45946e12655d46",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/10/2020",
+    "Ngày hiệu lực": "01/12/2020",
+    "Người ký": "Nguyễn Ngọc Thiện",
+    "Số, ký hiệu": "07/2020/TT-BVHTTDL",
+    "Trích yếu": "quy định nội dung tập huấn cho người lái phương tiện và nội dung hướng dẫn kỹ năng an toàn cho người tham gia hoạt động vui chơi, giải trí dưới nước."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/151069/noi-dung.html",
+      "sha256": "efcbd01d659c4b3706b4d41100c2fce3e5c7c45dc2417022dc45946e12655d46",
+      "bytes": 11495,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14586",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14586",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1f91c94093aebac68db93805afb522d5f7ee92c75638775b9118e5655be4379d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/02/2007",
+    "Ngày hiệu lực": "13/03/2007",
+    "Người ký": "Nguyễn Văn Được",
+    "Số, ký hiệu": "25/2007/TT-BQP",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ phụ cấp kiêm nhiệm đối với sĩ quan kiêm nhiệm chức danh lãnh đạo đứng đầu cơ quan, đơn vị khác"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14586/noi-dung.html",
+      "sha256": "1f91c94093aebac68db93805afb522d5f7ee92c75638775b9118e5655be4379d",
+      "bytes": 10661,
+      "content_type": "text/html"
+    }
+  ]
+}

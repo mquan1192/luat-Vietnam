@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "175002",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=175002",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "07989ef9133c87b1fc7f1a020c2c16ed7540d2614491e366ff6643f138640e6b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/02/2025",
+    "Ngày hiệu lực": "01/02/2025",
+    "Người ký": "Trương Thanh Hoài",
+    "Số, ký hiệu": "06/2025/TT-BCT",
+    "Trích yếu": "Quy định điều độ, vận hành, thao tác, xử lý sự cố, khởi động đen và khôi phục hệ thống điện quốc gia"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/175002/noi-dung.html",
+      "sha256": "07989ef9133c87b1fc7f1a020c2c16ed7540d2614491e366ff6643f138640e6b",
+      "bytes": 1778229,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17604",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17604",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "cfa8c8a6bdcba3157938d7669cff64deae3733948e3e738d592805c9f73edefb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/04/2005",
+    "Ngày hiệu lực": "01/05/2005",
+    "Người ký": "Đỗ Quang Trung",
+    "Số, ký hiệu": "36/2005/TT-BNV",
+    "Trích yếu": "Về xếp hạng Ban quản lý Khu Công nghiệp, Ban quản lý Khu Kinh tế, Ban quản lý Khu Kinh tế mở, Ban quản lý Khu Kinh tế cửa khẩu, Ban quản lý Khu Kinh tế - Thương mại, Ban quản lý Khu Công nghệ cao và các Ban quản lý có tên gọi khác"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17604/noi-dung.html",
+      "sha256": "cfa8c8a6bdcba3157938d7669cff64deae3733948e3e738d592805c9f73edefb",
+      "bytes": 19733,
+      "content_type": "text/html"
+    }
+  ]
+}

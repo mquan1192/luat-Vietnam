@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107868",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107868",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "af9baae186f2e321bedc39a9e0535aa013ef04e91d76866b808354f8f4c06e64",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/10/1989",
+    "Ngày hiệu lực": "01/01/1989",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "39 / TTLB",
+    "Trích yếu": "Quy định tạm thời cơ chế hoạt động tài chính của Công ty Dầu khí quốc gia Việt nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107868/noi-dung.html",
+      "sha256": "af9baae186f2e321bedc39a9e0535aa013ef04e91d76866b808354f8f4c06e64",
+      "bytes": 24555,
+      "content_type": "text/html"
+    }
+  ]
+}

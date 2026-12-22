@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8642",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8642",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ce9bffe98100556d54871b0f9cec8237768f53d34bfbbd31a67b633afc497116",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/04/1997",
+    "Ngày hiệu lực": "03/04/1997",
+    "Người ký": "Cao Sĩ Kiêm",
+    "Số, ký hiệu": "03/CT-NH7",
+    "Trích yếu": "Về việc tăng cường quản lý Nhà nước đối với hoạt động kinh doanh vàng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8642/noi-dung.html",
+      "sha256": "ce9bffe98100556d54871b0f9cec8237768f53d34bfbbd31a67b633afc497116",
+      "bytes": 12121,
+      "content_type": "text/html"
+    }
+  ]
+}

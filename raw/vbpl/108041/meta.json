@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108041",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108041",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a8851e4b43e1c2ef0bb45435dca5eb226ba111a1b233a5d99b5684b00d340714",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Tổng cục Ðịa chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/11/1999",
+    "Ngày hiệu lực": "03/12/1999",
+    "Người ký": "Nguyễn Thị Kim Ngân, Chu Văn Thỉnh",
+    "Số, ký hiệu": "134/1999/TTLB/BTC-TCÐC",
+    "Trích yếu": "hướng dẫn chế độ quản lý, cấp phát và thanh quyết toán kinh phí tổng kiểm kê đất đai và xây dựng bản đồ hiện trạng sử dụng đất đến năm 2000"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108041/noi-dung.html",
+      "sha256": "a8851e4b43e1c2ef0bb45435dca5eb226ba111a1b233a5d99b5684b00d340714",
+      "bytes": 14614,
+      "content_type": "text/html"
+    }
+  ]
+}

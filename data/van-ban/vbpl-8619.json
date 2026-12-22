@@ -1,0 +1,90 @@
+{
+  "id": "vbpl-8619",
+  "so_ky_hieu": "22/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1997-03-17",
+  "ngay_hieu_luc": "1997-04-02",
+  "trich_yeu": "Về việc thành lập thị trấn và điều chỉnh địa giới hành chính một số xã thuộc các huyện Quảng Điền, Nam Đông, tỉnh Thừa Thiên-Huế",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8619",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "40c0db45fe7f96eb7924d3af370aa7c9dddaa496dcd7de0515214eedf9cdf317",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/8619/noi-dung.html",
+        "sha256": "40c0db45fe7f96eb7924d3af370aa7c9dddaa496dcd7de0515214eedf9cdf317",
+        "bytes": 5652,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/22-cp-1997.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 22-CP | Hà Nội, ngày 17 tháng 3 năm 1997 |",
+        "NGHỊ ĐỊNH",
+        "Về việc thành lập thị trấn và điều chỉnh địa giới hành chính",
+        "một số xã thuộc các huyện Quảng Điền, Nam Đông, tỉnh Thừa Thiên - Huế",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Uỷ ban nhân dân tỉnh Thừa Thiên - Huế và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Nay thành lập thị trấn và điều chỉnh địa giới hành chính một số xã thuộc các huyện Quảng Điền, Nam Đông, tỉnh Thừa Thiên - Huế như sau:",
+        "1. Thành lập thị trấn Sịa, thị trấn huyện lỵ thuộc huyện Quảng Điền trên cơ sở 1.118,4 ha diện tích tự nhiên và 8.610 nhân khẩu của xã Quảng Phước.",
+        "Địa giới hành chính thị trấn Sịa: Đông giáp xã Quảng Phước, Tây giáp các xã Quảng Lợi, Quảng Vinh; Nam giáp các xã Quảng Thọ, Quảng Vinh; Bắc giáp Phá Tam Giang.",
+        "2. Sát nhập thôn Mai Dương thuộc xã Quảng An vào phần còn lại của xã Quản Phước.",
+        "Sau khi điều chỉnh địa giới hành chính:",
+        "Xã Quảng Phước có 1.287,5 ha diện tích tự nhiên và 7.742 nhân khẩu.",
+        "Xã Quảng An có 1.002 ha diện tích tự nhiên và 9.166 nhân khẩu.",
+        "3. Thành lập thị trấn Khe Tre, thị trấn huyện lỵ thuộc huyện Nam Đông trên cơ sở 435 ha diện tích tự nhiên và 3.725 nhân khẩu của xã Hương Lộc.",
+        "Địa giới hành chính thị trấn Khe Tre: Đông giáp xã Hương Lộc; Tây giáp xã Hương Hoà; Nam giáp xã Thượng Lộc; Bắc giáp xã Hương Phú.",
+        "4. Thành lập xã Hương Hòa trên cơ sở 1.040 ha diện tích tự nhiên và 1.891 nhân khẩu của xã Hương Lộc.",
+        "Địa giới hành chính xã Hương Hoà: Đông giáp thị trấn Khe Tre; Tây giáp xã Hương Sơn; Nam giáp các xã Thượng Lộ, Thượng Nhật; Bắc giáp xã Hương Phú.",
+        "Xã Hương Lộc sau khi điều chỉnh địa giới hành chính có 6.375 ha diện tích tự nhiên và 2.421 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Nghị định này có hiệu lực sau 15 ngày kể từ ngày ký. Mọi quy định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Uỷ ban Nhân dân tỉnh Thừa Thiên - Huế và Bộ trưởng - Trưởng ban Ban Tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Võ Văn Kiệt",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "8619"
+  }
+}

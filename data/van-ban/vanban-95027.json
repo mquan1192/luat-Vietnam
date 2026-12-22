@@ -391,5 +391,19 @@
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp",
     "Tài chính, thuế, ngân hàng"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "55/2015/NĐ-CP",
+      "id": "vbpl-67618"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2015-07-25",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "26165"
+  }
 }

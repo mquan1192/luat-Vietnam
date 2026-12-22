@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6453",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6453",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "727827cffaeeae7d84ff28d6fa9a92f8841713981584c0933f7493cc19c2dc57",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/07/1999",
+    "Ngày hiệu lực": "16/07/1999",
+    "Người ký": "Nguyễn Công Tạn",
+    "Số, ký hiệu": "19/1999/CT-TTg",
+    "Trích yếu": "Về việc thực hiện các biện pháp đẩy mạnh tiêu thụ gỗ rừng trồng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6453/noi-dung.html",
+      "sha256": "727827cffaeeae7d84ff28d6fa9a92f8841713981584c0933f7493cc19c2dc57",
+      "bytes": 9180,
+      "content_type": "text/html"
+    }
+  ]
+}

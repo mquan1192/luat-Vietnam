@@ -1958,5 +1958,10 @@
       "id": "congbao-41429"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "chua",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "1add3c70-8033-11f1-9838-03b17791d6e9"
+  }
 }

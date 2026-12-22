@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22485",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22485",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9f3eb1b6c373d7b54deaf188ac5d30440b0522c09ba80af99dd4af2b6f8a59f7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Khoa học, Công nghệ và Môi trường",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/04/2002",
+    "Ngày hiệu lực": "18/04/2002",
+    "Người ký": "Nguyễn Thị Kim Ngân, Bùi Mạnh Hải",
+    "Số, ký hiệu": "35/2002/TTLT/BTC-BKHCNMT",
+    "Trích yếu": "Hướng dẫn công tác quản lý tài chính đối với các chương trình khoa học và công nghệ trọng điểm cấp nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22485/noi-dung.html",
+      "sha256": "9f3eb1b6c373d7b54deaf188ac5d30440b0522c09ba80af99dd4af2b6f8a59f7",
+      "bytes": 19383,
+      "content_type": "text/html"
+    }
+  ]
+}

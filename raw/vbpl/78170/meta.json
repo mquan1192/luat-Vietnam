@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78170",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78170",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "146c74c09ccd154724affc7b1ba9ab2ea7d14ed3ca24d1e237af921193a0f1f3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/11/1977",
+    "Ngày hiệu lực": "25/11/1977",
+    "Người ký": "Dương Văn Dật, Đang cập nhật",
+    "Số, ký hiệu": "14/TT-LB",
+    "Trích yếu": "Về việc khoá sổ thu, chi ngân sách nhà nước cuối năm 1977"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78170/noi-dung.html",
+      "sha256": "146c74c09ccd154724affc7b1ba9ab2ea7d14ed3ca24d1e237af921193a0f1f3",
+      "bytes": 49061,
+      "content_type": "text/html"
+    }
+  ]
+}

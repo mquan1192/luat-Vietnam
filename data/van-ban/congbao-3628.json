@@ -527,5 +527,18 @@
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "42/2022/NĐ-CP",
+      "id": "vbpl-155422"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2022-08-15",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "26495"
+  }
 }

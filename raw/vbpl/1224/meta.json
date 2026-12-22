@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1224",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1224",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8955e83ed42b27bccc00a6fa93e86d30be350a6d9571945a7a0bdd86de88ced5",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Pháp lệnh",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/01/1970",
+    "Ngày hiệu lực": "27/01/1970",
+    "Người ký": "Tôn Đức Thắng",
+    "Số, ký hiệu": "Số hiệu:17/LCT",
+    "Trích yếu": "Về việc đặt các danh hiệu vinh dự Nhà nước: Anh hùng lao động và Anh hùng lực lượng vũ trang nhân dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1224/noi-dung.html",
+      "sha256": "8955e83ed42b27bccc00a6fa93e86d30be350a6d9571945a7a0bdd86de88ced5",
+      "bytes": 8670,
+      "content_type": "text/html"
+    }
+  ]
+}

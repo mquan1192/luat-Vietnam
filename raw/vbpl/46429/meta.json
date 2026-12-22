@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "46429",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=46429",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "862b8aa1b295d283b46ec27e669eec9a72e53712ea7114c776760de83ac4b919",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/08/2014",
+    "Ngày hiệu lực": "15/10/2014",
+    "Người ký": "Nguyễn Đình Toàn",
+    "Số, ký hiệu": "13/2014/TT-BXD",
+    "Trích yếu": "Ban hành tiêu chuẩn kỹ năng nghề Quốc gia đối với các nghề: Kỹ thuật Sơn mài và Khảm trai; Khoan đào đường hầm; Phân tích Cơ lý – hóa xi măng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/46429/noi-dung.html",
+      "sha256": "862b8aa1b295d283b46ec27e669eec9a72e53712ea7114c776760de83ac4b919",
+      "bytes": 6418,
+      "content_type": "text/html"
+    }
+  ]
+}

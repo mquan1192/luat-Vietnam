@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "160121",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=160121",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d5cad1eb846cba363f8d55768116969a37d11cf673f9ff4ac9c7dbae5ac362d5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/02/2023",
+    "Ngày hiệu lực": "15/04/2023",
+    "Người ký": "Trần Văn Thuấn",
+    "Số, ký hiệu": "01/2023/TT-BYT",
+    "Trích yếu": "quy định chi tiết về hoạt động và mối quan hệ công tác của Hội đồng Giám định y khoa các cấp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/160121/noi-dung.html",
+      "sha256": "d5cad1eb846cba363f8d55768116969a37d11cf673f9ff4ac9c7dbae5ac362d5",
+      "bytes": 79459,
+      "content_type": "text/html"
+    }
+  ]
+}

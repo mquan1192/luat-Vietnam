@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "5953",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5953",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7e12a14fdd58a226f81e361c7cfcd9279a873c0b66b2e5006c03789343bf2a41",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/07/2000",
+    "Ngày hiệu lực": "15/08/2000",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "80/2000/TT-BTC",
+    "Trích yếu": "hướng dẫn xử lý thuốc lá sản xuất trong nước không dán tem bị tịch thu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/5953/noi-dung.html",
+      "sha256": "7e12a14fdd58a226f81e361c7cfcd9279a873c0b66b2e5006c03789343bf2a41",
+      "bytes": 8133,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -7,6 +7,7 @@ ngay_ban_hanh: 2012-09-26
 nguon: https://congbao.chinhphu.vn/van-ban/so-49-2012-tt-bnnptnt-14958.htm
 fetched_at: 2026-12-14T12:02:02.168650889+00:00
 linh_vuc: ["Doanh nghiệp, đầu tư, thương mại"]
+tinh_trang: het_hieu_luc
 ---
 
 # Thông tư số 49/2012/TT-BNNPTNT: Ban hành “Danh mục bổ sung giống vật nuôi được phép sản xuất, kinh doanh”
@@ -21,7 +22,8 @@ linh_vuc: ["Doanh nghiệp, đầu tư, thương mại"]
 | Người ký | không nêu |
 | Trích yếu | Ban hành “Danh mục bổ sung giống vật nuôi được phép sản xuất, kinh doanh” |
 | Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Hết hiệu lực |
+| Tình trạng trên vbpl.vn (bản chụp 08/08/2026) | Hết hiệu lực toàn bộ từ 14/08/2015 |
 
 ## Nguồn
 

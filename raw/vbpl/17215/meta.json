@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17215",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17215",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b74fd054ded93b212197074ef83c60eb4af8509f6a57c2fcc9a438bb8227d3af",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/11/2005",
+    "Ngày hiệu lực": "13/12/2005",
+    "Người ký": "Cao Đức Phát",
+    "Số, ký hiệu": "75/2005/CT-BNN",
+    "Trích yếu": "Về việc tăng cường thực hiện công tác phòng cháy, chữa cháy rừng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17215/noi-dung.html",
+      "sha256": "b74fd054ded93b212197074ef83c60eb4af8509f6a57c2fcc9a438bb8227d3af",
+      "bytes": 13594,
+      "content_type": "text/html"
+    }
+  ]
+}

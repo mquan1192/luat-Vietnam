@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110883",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110883",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b5bc5670d26569144ca30c5f370c82876a8da2f2999b39fc285f408b869e78d0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/07/2015",
+    "Ngày hiệu lực": "10/09/2015",
+    "Người ký": "Nguyễn Hữu Chí",
+    "Số, ký hiệu": "109/2015/TT-BTC",
+    "Trích yếu": "Quy định về định mức chi phí nhập, chi phí xuất tạỉ cửa kho và chi phí bảo quản hạt giống Iúa, hạt giống ngô dự trữ quốc gia do Bộ Nông nghiệp và Phát triển nông thôn quản lý"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110883/noi-dung.html",
+      "sha256": "b5bc5670d26569144ca30c5f370c82876a8da2f2999b39fc285f408b869e78d0",
+      "bytes": 10335,
+      "content_type": "text/html"
+    }
+  ]
+}

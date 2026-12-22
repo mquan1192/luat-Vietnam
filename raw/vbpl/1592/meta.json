@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1592",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1592",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ff2723648485f9a071ac5b05cf21100b84e91db90019e9b7700891dafa677204",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/09/1976",
+    "Ngày hiệu lực": "01/09/1976",
+    "Người ký": "Hồ Trúc",
+    "Số, ký hiệu": "20/TT-GD",
+    "Trích yếu": "Về chế độ nghỉ hè hàng năm của giáo viên giảng dạy trong các trường học"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1592/noi-dung.html",
+      "sha256": "ff2723648485f9a071ac5b05cf21100b84e91db90019e9b7700891dafa677204",
+      "bytes": 13571,
+      "content_type": "text/html"
+    }
+  ]
+}

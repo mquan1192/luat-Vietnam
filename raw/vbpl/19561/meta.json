@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19561",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19561",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e9baef610f9e4467d340561add8574b1f8f26b84ea6903fe6128365184b90643",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/05/2004",
+    "Ngày hiệu lực": "26/06/2004",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "46/2004/TT-BTC",
+    "Trích yếu": "Hướng dẫn cơ chế quản lý tài chính Dự án Đa dạng hoá thu nhập nông thôn tỉnh Tuyên Quang"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19561/noi-dung.html",
+      "sha256": "e9baef610f9e4467d340561add8574b1f8f26b84ea6903fe6128365184b90643",
+      "bytes": 36409,
+      "content_type": "text/html"
+    }
+  ]
+}

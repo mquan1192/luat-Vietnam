@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "186332",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=186332",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5f6982249f1de3f2896edad52d50bf850a200c37990a9a3f9540933f70dcfe81",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Phùng Đức Tiến",
+    "Số, ký hiệu": "81/2025/TT-BNNMT",
+    "Trích yếu": "Quy định ghi, nộp báo cáo, nhật ký khai thác thủy sản; kiểm tra tàu cá và giám sát sản lượng thủy sản tại cảng cá; danh sách tàu cá khai thác thủy sản bất hợp pháp; xác nhận nguyên liệu, chứng nhận nguồn gốc thủy sản khai thác"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/186332/noi-dung.html",
+      "sha256": "5f6982249f1de3f2896edad52d50bf850a200c37990a9a3f9540933f70dcfe81",
+      "bytes": 93959,
+      "content_type": "text/html"
+    }
+  ]
+}

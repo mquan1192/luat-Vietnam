@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "101924",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=101924",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3ba2a23eadcb6ef32a37e61904383d7b79f7fea9c3b611a04ac52792c28a5100",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/12/2003",
+    "Ngày hiệu lực": "14/01/2004",
+    "Người ký": "Trần Minh Tuấn",
+    "Số, ký hiệu": "08/2003/CT-NHNN",
+    "Trích yếu": "Về việc nâng cao chất lượng tín dụng của các tổ chức tín dụng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/101924/noi-dung.html",
+      "sha256": "3ba2a23eadcb6ef32a37e61904383d7b79f7fea9c3b611a04ac52792c28a5100",
+      "bytes": 12867,
+      "content_type": "text/html"
+    }
+  ]
+}

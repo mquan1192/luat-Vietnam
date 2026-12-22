@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "170150",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=170150",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "94619870dc4afb9662abf4119925199d23456f73614aa3ef1cff1a5779c4869e",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/12/2001",
+    "Ngày hiệu lực": "10/01/2002",
+    "Người ký": "Chưa xác định",
+    "Số, ký hiệu": "02/2001/TTLT-TANDTC-VKSNDTC-BCA-BTP",
+    "Trích yếu": "Về việc hướng dẫn áp dụng một số quy định tại Chương XIV “Các tội xâm phạm sở hữu” của Bộ luật Hình sự năm 1999"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/170150/noi-dung.html",
+      "sha256": "94619870dc4afb9662abf4119925199d23456f73614aa3ef1cff1a5779c4869e",
+      "bytes": 67187,
+      "content_type": "text/html"
+    }
+  ]
+}

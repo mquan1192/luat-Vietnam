@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8746",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8746",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f3c85e40ed0900c14ba5ff04095d05d977b534386e6d594333fb342ed5a939a7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/01/1997",
+    "Ngày hiệu lực": "14/02/1997",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "08/CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính một số xã thuộc các huyện Yên Minh, Bắc Quang - tỉnh Hà Giang"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8746/noi-dung.html",
+      "sha256": "f3c85e40ed0900c14ba5ff04095d05d977b534386e6d594333fb342ed5a939a7",
+      "bytes": 7124,
+      "content_type": "text/html"
+    }
+  ]
+}

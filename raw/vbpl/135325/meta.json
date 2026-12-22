@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "135325",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=135325",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2e81e45d3f85016fa94cab7f7ec266d6b71fbcc233fbab741f8a79baee4a6178",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/12/2018",
+    "Ngày hiệu lực": "11/02/2019",
+    "Người ký": "Đinh Tiến Dũng",
+    "Số, ký hiệu": "130/2018/TT-BTC",
+    "Trích yếu": "quy định chế độ báo cáo thống kê ngành dự trữ quốc gia"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/135325/noi-dung.html",
+      "sha256": "2e81e45d3f85016fa94cab7f7ec266d6b71fbcc233fbab741f8a79baee4a6178",
+      "bytes": 19671,
+      "content_type": "text/html"
+    }
+  ]
+}

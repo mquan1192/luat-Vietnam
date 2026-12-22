@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21948",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21948",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4a1d37acf44b23db0371093d37a1f7d67288962e5c36026695573bce7d9f7c20",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/03/2002",
+    "Ngày hiệu lực": "21/03/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "23/2002/NĐ-CP",
+    "Trích yếu": "Phê chuẩn đơn vị bầu cử và số lượng đại biểu Hội đồng nhân dân tỉnh bầu cử bổ sung của tỉnh Quảng Ngãi nhiệm kỳ 1999 - 2004"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21948/noi-dung.html",
+      "sha256": "4a1d37acf44b23db0371093d37a1f7d67288962e5c36026695573bce7d9f7c20",
+      "bytes": 12259,
+      "content_type": "text/html"
+    }
+  ]
+}

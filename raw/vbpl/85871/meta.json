@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "85871",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=85871",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5a082e4c33f544afb63787f10238de6ec770d4bd897d3130f1277d08f8c94fcb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/03/2004",
+    "Ngày hiệu lực": "23/04/2004",
+    "Người ký": "Trương Chí Trung",
+    "Số, ký hiệu": "26/2004/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện qui định về thuế chuyển lợi nhuận ra nước ngoài và hoàn thuế thu nhập doanh nghiệp tái đầu tư đối với nhà đầu tư nước ngoài"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/85871/noi-dung.html",
+      "sha256": "5a082e4c33f544afb63787f10238de6ec770d4bd897d3130f1277d08f8c94fcb",
+      "bytes": 12989,
+      "content_type": "text/html"
+    }
+  ]
+}

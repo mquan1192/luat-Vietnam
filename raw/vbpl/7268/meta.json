@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7268",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7268",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9d6969ae528036769f2e2a30b5b435080ffd84885a2b86d28c99c077626f85df",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/04/1999",
+    "Ngày hiệu lực": "02/05/1999",
+    "Người ký": "Ngô Xuân Lộc",
+    "Số, ký hiệu": "09/1999/CT-TTg",
+    "Trích yếu": "Về việc kiểm tra đảm bảo an toàn các cầu đang sử dụng trên các tuyến đường trong cả nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7268/noi-dung.html",
+      "sha256": "9d6969ae528036769f2e2a30b5b435080ffd84885a2b86d28c99c077626f85df",
+      "bytes": 12734,
+      "content_type": "text/html"
+    }
+  ]
+}

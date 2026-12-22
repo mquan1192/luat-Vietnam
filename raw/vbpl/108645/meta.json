@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108645",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108645",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8af132b4312dbc6d134f7fe655c78468e2779092d196110b836ddac6c27be7f8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/06/1997",
+    "Ngày hiệu lực": "30/06/1997",
+    "Người ký": "Phan Văn Trọng",
+    "Số, ký hiệu": "29-TC/TCT",
+    "Trích yếu": "hướng dẫn sửa đổi, bổ sung Thông tư số 117-TC/TCT ngày 24/12/1994 của Bộ Tài chính về việc thu lệ phí giao thông quá giá xăng dầu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108645/noi-dung.html",
+      "sha256": "8af132b4312dbc6d134f7fe655c78468e2779092d196110b836ddac6c27be7f8",
+      "bytes": 10983,
+      "content_type": "text/html"
+    }
+  ]
+}

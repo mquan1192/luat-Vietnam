@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107587",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107587",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0e9def568ecb9f27cbf18efcde480b897738efa35ee846597b8714f2ee0fc1ba",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/09/1997",
+    "Ngày hiệu lực": "01/09/1997",
+    "Người ký": "Vũ Mộng Giao",
+    "Số, ký hiệu": "60A-TC/TCT",
+    "Trích yếu": "hướng dẫn sửa đổi TT 30-TC/TCT ngày 23/5/91 HD chế độ quản lý thu thuế đối với ngành khai thác thuỷ sản và TT 69-TC/TCT ngày 27/11/91 HD việc chuyển chế độ thu tiền nuôi rừng sang thu thuế tài nguyên đối với khai thác sản phẩm rừng tự nhiên"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107587/noi-dung.html",
+      "sha256": "0e9def568ecb9f27cbf18efcde480b897738efa35ee846597b8714f2ee0fc1ba",
+      "bytes": 4310,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "32650",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=32650",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a5be0b8b17203849ca10c52a20f0743041f1b25d312f8be024c985ee3cb323de",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/11/2013",
+    "Ngày hiệu lực": "20/01/2014",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "203/2013/NĐ-CP",
+    "Trích yếu": "Quy định về phương pháp tính, mức thu tiền cấp quyền khai thác khoáng sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/32650/noi-dung.html",
+      "sha256": "a5be0b8b17203849ca10c52a20f0743041f1b25d312f8be024c985ee3cb323de",
+      "bytes": 44639,
+      "content_type": "text/html"
+    }
+  ]
+}

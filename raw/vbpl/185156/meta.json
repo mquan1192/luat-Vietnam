@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "185156",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=185156",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "64f3731e823e7b7e93136c1d62f24497200434feaeaa35aa0589e5ae295ede33",
+  "attrs": {
+    "Cơ quan ban hành": "Thanh tra Chính phủ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/09/2025",
+    "Ngày hiệu lực": "30/09/2025",
+    "Người ký": "Nguyễn Văn Quảng",
+    "Số, ký hiệu": "06/2025/TT-TTCP",
+    "Trích yếu": "Quy định chế độ thông tin, báo cáo công tác thanh tra, tiếp công dân, giải quyết khiếu nại, tố cáo và phòng, chống tham nhũng, tiêu cực"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/185156/noi-dung.html",
+      "sha256": "64f3731e823e7b7e93136c1d62f24497200434feaeaa35aa0589e5ae295ede33",
+      "bytes": 345623,
+      "content_type": "text/html"
+    }
+  ]
+}

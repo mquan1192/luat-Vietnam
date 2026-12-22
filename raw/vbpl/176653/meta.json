@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "176653",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=176653",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "50106f6063c00b2d502533995bcd13884a739cb1788226243a571c57d647bb73",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an, Viện trưởng Viện kiểm sát nhân dân tối cao, Tòa án nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/03/2025",
+    "Ngày hiệu lực": "01/03/2025",
+    "Người ký": "Trung tướng Nguyễn Văn Long, Nguyễn Đức Thái, Nguyễn Văn Tiến",
+    "Số, ký hiệu": "03/2025/TTLT-BCA-VKSNDTC-TANDTC",
+    "Trích yếu": "Quy định về xử lý một số vấn đề liên quan đến áp dụng các biện pháp xử lý hành chính đưa vào trường giáo dưỡng, cơ sở giáo dục bắt buộc, cơ sở cai nghiện bắt buộc và biện pháp đưa vào cơ sở cai nghiện bắt buộc đối với người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi khi sắp xếp tổ chức bộ máy nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/176653/noi-dung.html",
+      "sha256": "50106f6063c00b2d502533995bcd13884a739cb1788226243a571c57d647bb73",
+      "bytes": 59195,
+      "content_type": "text/html"
+    }
+  ]
+}

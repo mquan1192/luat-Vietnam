@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "142724",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=142724",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "191f79d544f9f8aa009804108d2eb5af5ced9b1bfa220f5dd262be6a67598989",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/04/2020",
+    "Ngày hiệu lực": "01/06/2020",
+    "Người ký": "Huỳnh Quang Hải",
+    "Số, ký hiệu": "30/2020/TT-BTC",
+    "Trích yếu": "Hướng dẫn một số điều của Nghị định số 30/2018/NĐ-CP ngày 07 tháng 3 năm 2018 của Chính phủ quy định chi tiết việc thành lập và hoạt động của Hội đồng định giá tài sản; trình tự, thủ tục định giá tài sản trong tố tụng hình sự và Nghị định số 97/2019/NĐ-CP ngày 23 tháng 12 năm 2019 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 30/2018/NĐ-CP"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/142724/noi-dung.html",
+      "sha256": "191f79d544f9f8aa009804108d2eb5af5ced9b1bfa220f5dd262be6a67598989",
+      "bytes": 103519,
+      "content_type": "text/html"
+    }
+  ]
+}

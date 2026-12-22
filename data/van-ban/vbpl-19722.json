@@ -1,0 +1,84 @@
+{
+  "id": "vbpl-19722",
+  "so_ky_hieu": "382/2003/NQ-UBTVQH11",
+  "loai": "Nghị quyết",
+  "co_quan": "Uỷ ban Thường vụ Quốc hội",
+  "ngay_ban_hanh": "2003-03-17",
+  "ngay_hieu_luc": "2003-03-17",
+  "trich_yeu": "Về việc phê chuẩn bộ máy giúp việc của các toà án quân sự",
+  "nguoi_ky": "Nguyễn Văn An",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19722",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "5090b404fceda2125c642aa85a33178595c3600f258729515ea4832bd397bb7b",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/19722/noi-dung.html",
+        "sha256": "5090b404fceda2125c642aa85a33178595c3600f258729515ea4832bd397bb7b",
+        "bytes": 6392,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/382-2003-nq-ubtvqh11.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "UỶ BAN THƯỜNG",
+        "VỤ QUỐC HỘI",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 382/2003/NQ-",
+        "UBTVQH11",
+        "Hà Nội, ngày 17 tháng 3 năm 2003",
+        "NGHỊ QUYẾT",
+        "Về việc phê chuẩn bộ máy giúp việc của các Toà án quân sự",
+        "___________________",
+        "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "Căn cứ vào Hiến pháp nước Cộng hoà xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung theo Nghị quyết số 51/2001/QH10 ngày 25 tháng 12 năm 2001 của Quốc hội khoá X, kỳ họp thứ 10;",
+        "Căn cứ vào Luật tổ chức Toà án nhân dân;",
+        "Căn cứ vào Pháp lệnh tổ chức Toà án quân sự;",
+        "Xét đề nghị của Chánh án Toà án nhân dân tối cao;",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Phê chuẩn Quyết định số 31/2003/TCCB ngày 10 tháng 3 năm 2003 của Chánh án Toà án nhân dân tối cao quy định bộ máy giúp việc của các Toà án quân sự."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Chánh án Toà án nhân dân tối cao, Bộ trưởng Bộ Quốc phòng trong phạm vi nhiệm vụ, quyền hạn của mình chịu trách nhiệm thi hành Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "CHỦ TỊCH",
+        "(Đã ký)",
+        "Nguyễn Văn An"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "19722"
+  }
+}

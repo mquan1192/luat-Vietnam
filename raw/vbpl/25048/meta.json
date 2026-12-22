@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25048",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25048",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "dce81c4cd2f8627a6b11d531d7133af35151557ca717f24348f3254152a2aa59",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/02/2010",
+    "Ngày hiệu lực": "29/03/2010",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "23/2010/TT-BTC",
+    "Trích yếu": "Về việc sửa đổi thuế suất thuế xuất khẩu đối với một số mặt hàng trong Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25048/noi-dung.html",
+      "sha256": "dce81c4cd2f8627a6b11d531d7133af35151557ca717f24348f3254152a2aa59",
+      "bytes": 7591,
+      "content_type": "text/html"
+    }
+  ]
+}

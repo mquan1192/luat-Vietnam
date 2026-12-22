@@ -1,0 +1,68 @@
+{
+  "id": "vbpl-10920",
+  "so_ky_hieu": "Không số",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "1992-04-15",
+  "ngay_hieu_luc": "1992-04-15",
+  "trich_yeu": "Về địa giới hành chính tỉnh, thành phố trực thuộc Trung ương",
+  "nguoi_ky": "Lê Quang Đạo",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10920",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "8c72a8150aefef5d97308f092a955a0e41e3092d76d27eab0daacffa9715703e",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/10920/noi-dung.html",
+        "sha256": "8c72a8150aefef5d97308f092a955a0e41e3092d76d27eab0daacffa9715703e",
+        "bytes": 4963,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/khong-so-1992-vbpl-10920.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| QUỐC HỘI ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "Hà Nội, ngày 15 tháng 4 năm 1992",
+        "NGHỊ QUYẾT",
+        "VỀ ĐỊA GIỚI HÀNH CHÍNH TỈNH, THÀNH PHỐ TRỰC THUỘC TRUNG ƯƠNG",
+        "QUỐC HỘI NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Căn cứ vào Điều 84 của Hiến pháp nước Cộng hoà xã hội chủ nghĩa Việt Nam;",
+        "Sau khi nghe Tờ trình của Hội đồng Bộ trưởng và ý kiến của các đại biểu Quốc hội;",
+        "QUYẾT NGHỊ"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Giữ nguyên địa giới hành chính của các tỉnh, thành phố trực thuộc Trung ương như hiện nay để ổn định tình hình và tổ chức hành chính, tập trung sức thực hiện tốt nhiệm vụ kinh tế - xã hội của cả nước cũng như ở địa phương."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Hội đồng Bộ trưởng, Hội đồng nhân dân, Uỷ ban nhân dân các cấp chịu trách nhiệm thi hành Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Nghị quyết này được Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam khoá VIII, kỳ họp thứ 11 thông qua ngày 15/4/1992.",
+        "CHỦ TỊCH",
+        "(Đã ký)",
+        "Lê Quang Đạo"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc"
+}

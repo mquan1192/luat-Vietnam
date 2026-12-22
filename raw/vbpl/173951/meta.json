@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "173951",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=173951",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0d543bf40b1c4d66254f24e5924d7fc9a6c3a9bf06b3de892ee551a43f05e1b6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/01/2025",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "Trần Văn Thuấn",
+    "Số, ký hiệu": "Thông tư 01/2025/TT-BYT",
+    "Trích yếu": "hướng dẫn Luật Bảo hiểm y tế do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/173951/noi-dung.html",
+      "sha256": "0d543bf40b1c4d66254f24e5924d7fc9a6c3a9bf06b3de892ee551a43f05e1b6",
+      "bytes": 101722,
+      "content_type": "text/html"
+    }
+  ]
+}

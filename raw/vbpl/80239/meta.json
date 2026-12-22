@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80239",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80239",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e3f713d9016b13552af897523a1a76ff353002a28523ee23dfbaf2c12670d55b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/10/1989",
+    "Ngày hiệu lực": "17/10/1989",
+    "Người ký": "Chu Tam Thức",
+    "Số, ký hiệu": "42 TC/CTN",
+    "Trích yếu": "Hướng dẫn thi hành Chỉ thị số 65-HĐBTcủa Hội đồng Bộ trưởng giải quyết một số vấn đề cấp bách về kinh tế - xã hội đối với các tỉnh miền núi biên giới phía bắc"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80239/noi-dung.html",
+      "sha256": "e3f713d9016b13552af897523a1a76ff353002a28523ee23dfbaf2c12670d55b",
+      "bytes": 18865,
+      "content_type": "text/html"
+    }
+  ]
+}

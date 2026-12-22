@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14257",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14257",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6f6c3f6249f4389b2a671026f192b721a7cd6e83f041e7f76333e4813f4e0519",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/02/2007",
+    "Ngày hiệu lực": "02/04/2007",
+    "Người ký": "Phùng Quang Thanh",
+    "Số, ký hiệu": "30/2007/TT-BQP",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 203/2006/QĐ-TTg ngày 31 tháng 08 năm 2006 của Thủ tướng Chính phủ về việc quy định ngành nghề chuyên môn của công dân nữ cần cho quân đội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14257/noi-dung.html",
+      "sha256": "6f6c3f6249f4389b2a671026f192b721a7cd6e83f041e7f76333e4813f4e0519",
+      "bytes": 42415,
+      "content_type": "text/html"
+    }
+  ]
+}

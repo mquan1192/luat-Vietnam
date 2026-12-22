@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "51279",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=51279",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fe68cae0930c22df8d17ab8ac86a5e3f88c447ea9672d2f246e2cf054902ee12",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/06/2008",
+    "Ngày hiệu lực": "29/06/2008",
+    "Người ký": "Hoàng Trung Hải",
+    "Số, ký hiệu": "17/2008/CT-TTg",
+    "Trích yếu": "Về một số giải pháp cấp bách đẩy mạnh công tác xử lý triệt để các cơ sở gây ô nhiễm môi trường nghiêm trọng theo Quyết định số 64/2003/QĐ-TTG ngày 22 tháng 4 năm 2003 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/51279/noi-dung.html",
+      "sha256": "fe68cae0930c22df8d17ab8ac86a5e3f88c447ea9672d2f246e2cf054902ee12",
+      "bytes": 32690,
+      "content_type": "text/html"
+    }
+  ]
+}

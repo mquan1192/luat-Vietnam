@@ -1392,5 +1392,10 @@
     "Hình sự, an ninh, quốc phòng",
     "Đất đai, xây dựng, giao thông"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "55f29b20-7d04-11f1-a5a9-e19df80f2c89"
+  }
 }

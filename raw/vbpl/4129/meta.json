@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "4129",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=4129",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "00ac2682855b1f25cfc4fc36a97af699e41d6a227601be9d030b9b00d0efa2d2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/08/1999",
+    "Ngày hiệu lực": "30/08/1999",
+    "Người ký": "Nguyễn Thị Hằng",
+    "Số, ký hiệu": "18/1999/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định thư sửa đổi, bổ sung Hiệp định hợp tác lao động giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa dân chủ nhân dân Lào."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/4129/noi-dung.html",
+      "sha256": "00ac2682855b1f25cfc4fc36a97af699e41d6a227601be9d030b9b00d0efa2d2",
+      "bytes": 47140,
+      "content_type": "text/html"
+    }
+  ]
+}

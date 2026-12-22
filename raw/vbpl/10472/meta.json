@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10472",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10472",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3c2d1646b869051bbc7ceca7de4f0bc10117e29a10c829098c5c058180ab8907",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/03/1993",
+    "Ngày hiệu lực": "19/03/1993",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "21/TC-ĐT",
+    "Trích yếu": "Hướng dẫn quản lý và sử dụng kinh phí thẩm tra luận chứng kinh kế kỹ thuật"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10472/noi-dung.html",
+      "sha256": "3c2d1646b869051bbc7ceca7de4f0bc10117e29a10c829098c5c058180ab8907",
+      "bytes": 15942,
+      "content_type": "text/html"
+    }
+  ]
+}

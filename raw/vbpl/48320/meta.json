@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "48320",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=48320",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "dc272841c0db5052b0161d6eb5bac80718f1166b4655fb8d58b6707288484dc7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/06/2010",
+    "Ngày hiệu lực": "31/07/2010",
+    "Người ký": "Nguyễn Hữu Chí",
+    "Số, ký hiệu": "89/2010/TT-BTC",
+    "Trích yếu": "Hướng dẫn chế độ báo cáo công khai quản lý, sử dụng tài sản nhà nước tại cơ quan nhà nước, đơn vị sự nghiệp công lập, tổ chức được giao quản lý, sử dụng tài sản nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/48320/noi-dung.html",
+      "sha256": "dc272841c0db5052b0161d6eb5bac80718f1166b4655fb8d58b6707288484dc7",
+      "bytes": 62430,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "159338",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=159338",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "489ac5ff018b5af9bd3c93ef681b6ef760c2081823337d5fd54a8c22b21fb0fa",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/08/2022",
+    "Ngày hiệu lực": "01/08/2022",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "05/2022/TT-BYT",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Nghị định số 98/2021/NĐ-CP ngày 08 tháng 11 năm 2021 của Chính phủ về quản lý trang thiết bị y tế."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/159338/noi-dung.html",
+      "sha256": "489ac5ff018b5af9bd3c93ef681b6ef760c2081823337d5fd54a8c22b21fb0fa",
+      "bytes": 41495,
+      "content_type": "text/html"
+    }
+  ]
+}

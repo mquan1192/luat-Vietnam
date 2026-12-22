@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14576",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14576",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5f160b404d82fde2c361f6eefe87cfcdcb1bb5a35f08aa23a860fc3d7b87a5aa",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/02/2007",
+    "Ngày hiệu lực": "08/03/2007",
+    "Người ký": "Đỗ Quang Trung",
+    "Số, ký hiệu": "01/2007/TT-BNV",
+    "Trích yếu": "Hướng dẫn một số nội dung về tổ chức bầu cử đại biểu Quốc hội khóa XII và bầu cử bổ sung đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2004 - 2009"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14576/noi-dung.html",
+      "sha256": "5f160b404d82fde2c361f6eefe87cfcdcb1bb5a35f08aa23a860fc3d7b87a5aa",
+      "bytes": 38679,
+      "content_type": "text/html"
+    }
+  ]
+}

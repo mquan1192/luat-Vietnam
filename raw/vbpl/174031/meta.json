@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "174031",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=174031",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8aae7f55ec4a7f81cad565e589507b1c16e7a16e3d5da78228d584f0c6ab7284",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2024",
+    "Ngày hiệu lực": "01/03/2025",
+    "Người ký": "Trần Văn Thuấn",
+    "Số, ký hiệu": "Thông tư 50/2024/TT-BYT",
+    "Trích yếu": "về Danh mục bệnh hiểm nghèo để các tổ chức, cá nhân vận động, tiếp nhận, phân phối và sử dụng các nguồn đóng góp tự nguyện hỗ trợ bệnh nhân mắc bệnh hiểm nghèo do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/174031/noi-dung.html",
+      "sha256": "8aae7f55ec4a7f81cad565e589507b1c16e7a16e3d5da78228d584f0c6ab7284",
+      "bytes": 7249,
+      "content_type": "text/html"
+    }
+  ]
+}

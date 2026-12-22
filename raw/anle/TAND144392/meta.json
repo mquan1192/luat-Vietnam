@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND144392",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND144392",
+  "fetched_at": "2026-12-22T01:11:13.190722970Z",
+  "page_sha256": "75263bade3c758ba1353d01b274fcdad01d30725b7612cba7c0e818b8016f1af",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "13/08/2020",
+    "Ngày công bố": "02/10/2020",
+    "Ngày hiệu lực": "15/11/2020",
+    "Số, ký hiệu": "39/2020/AL",
+    "Trích yếu": "Án lệ số 39/2020/AL về xác định giao dịch dân sự có điều kiện vô hiệu do điều kiện không thể xảy ra",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "39-2020-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND144392",
+      "path": "raw/anle/TAND144392/39-2020-AL.pdf",
+      "sha256": "75263bade3c758ba1353d01b274fcdad01d30725b7612cba7c0e818b8016f1af",
+      "bytes": 301242,
+      "content_type": "application/pdf"
+    }
+  ]
+}

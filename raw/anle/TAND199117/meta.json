@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND199117",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND199117",
+  "fetched_at": "2026-12-22T01:10:46.109902951Z",
+  "page_sha256": "6fdf48584a8276e16634c551ea679c5d929219ed4e13c921f23065a089ab2e07",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Hình sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "25/11/2021",
+    "Ngày công bố": "31/12/2021",
+    "Ngày hiệu lực": "31/12/2021",
+    "Số, ký hiệu": "47/2021/AL",
+    "Trích yếu": "Về việc xác định tội danh trong trường hợp bị cáo dùng hung khí nguy hiểm đâm vào vùng trọng yếu của cơ thể bị hại",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "47-2021-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND199117",
+      "path": "raw/anle/TAND199117/47-2021-AL.pdf",
+      "sha256": "6fdf48584a8276e16634c551ea679c5d929219ed4e13c921f23065a089ab2e07",
+      "bytes": 225050,
+      "content_type": "application/pdf"
+    }
+  ]
+}

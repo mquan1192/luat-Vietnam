@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "86855",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=86855",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "46bb929554cefec92bf9abec9123b3e9beade647006b78392b1b31c8bfea656f",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/02/1978",
+    "Ngày hiệu lực": "08/03/1978",
+    "Người ký": "Vũ Tuân",
+    "Số, ký hiệu": "119-TTg",
+    "Trích yếu": "Về việc thu hồi vật tư, thiết bị toàn bộ rải rác ở các nơi"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/86855/noi-dung.html",
+      "sha256": "46bb929554cefec92bf9abec9123b3e9beade647006b78392b1b31c8bfea656f",
+      "bytes": 9029,
+      "content_type": "text/html"
+    }
+  ]
+}

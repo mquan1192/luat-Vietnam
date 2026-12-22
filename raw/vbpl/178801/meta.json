@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "178801",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=178801",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "67a2b7ac4c83bcb9c72e18527fd36f987eb4a5b45721dae39ab615d06880765e",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/09/2023",
+    "Ngày hiệu lực": "01/01/2024",
+    "Người ký": "Vương Đình Huệ",
+    "Số, ký hiệu": "37/2023/UBTVQH15",
+    "Trích yếu": "Quy định việc các cơ quan thanh tra được trích một phần từ các khoản tiền thu hồi phát hiện qua thanh tra sau khi nộp vào ngân sách nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/178801/noi-dung.html",
+      "sha256": "67a2b7ac4c83bcb9c72e18527fd36f987eb4a5b45721dae39ab615d06880765e",
+      "bytes": 15646,
+      "content_type": "text/html"
+    }
+  ]
+}

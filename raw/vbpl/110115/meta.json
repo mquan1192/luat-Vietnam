@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110115",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110115",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0ad382c0cb1637840ec58a419ae9f1e102e43b57e2e82e1eaff8691c04fa8813",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Công an, Bộ Nội vụ, Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/02/2004",
+    "Ngày hiệu lực": "06/03/2004",
+    "Người ký": "Trần Văn Tá, Nguyễn Khánh Toàn, Đàm Hữu Đắc, Nguyễn Trọng Điều",
+    "Số, ký hiệu": "03/2004/TTLT-BCA-BTC-BNV-BLĐTB & XH",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 22/2003/QĐ-TTg, ngày 30/1/2003 của Thủ tướng Chính phủ về chế độ đối với cán bộ, chiến sỹ lực lượng Công an nhân dân trực tiếp làm công tác quản lý, giáo dục, chăm sóc, khám chữa bệnh và đấu tranh với đối tượng bị nhiễm HIV/AIDS"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110115/noi-dung.html",
+      "sha256": "0ad382c0cb1637840ec58a419ae9f1e102e43b57e2e82e1eaff8691c04fa8813",
+      "bytes": 19772,
+      "content_type": "text/html"
+    }
+  ]
+}

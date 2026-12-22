@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "109559",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109559",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "95d078f5dd9eba60664cae75001c01eaaf0c54a17be6165e3849d6f2df318d21",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/06/1998",
+    "Ngày hiệu lực": "14/07/1998",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "92/1998/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện giao hàng trả nợ Công hoà Slovakia"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109559/noi-dung.html",
+      "sha256": "95d078f5dd9eba60664cae75001c01eaaf0c54a17be6165e3849d6f2df318d21",
+      "bytes": 8230,
+      "content_type": "text/html"
+    }
+  ]
+}

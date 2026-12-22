@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "174363",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=174363",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9e673ee4607f18fc0c2c639b3223eb26988c266de44285bd439a37182d8aefc3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/12/2024",
+    "Ngày hiệu lực": "10/02/2025",
+    "Người ký": "Mai Lương Khôi",
+    "Số, ký hiệu": "15/2024/TT-BTP",
+    "Trích yếu": "Quy định mã số, tiêu chuẩn chức danh nghề nghiệp công chứng viên, đấu giá viên, hỗ trợ pháp lý và hỗ trợ nghiệp vụ trong lĩnh vực tư pháp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/174363/noi-dung.html",
+      "sha256": "9e673ee4607f18fc0c2c639b3223eb26988c266de44285bd439a37182d8aefc3",
+      "bytes": 52565,
+      "content_type": "text/html"
+    }
+  ]
+}

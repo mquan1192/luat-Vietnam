@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108144",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108144",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2f042989068f80afb92d991ad8d27999c09e5cc3c608a32019e5e45b8468e752",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/12/1991",
+    "Ngày hiệu lực": "30/12/1991",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "82/TC-CN",
+    "Trích yếu": "hướng dẫn chế độ bảo toàn và phát triển vốn kinh doanh đối với các doanh nghiệp Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108144/noi-dung.html",
+      "sha256": "2f042989068f80afb92d991ad8d27999c09e5cc3c608a32019e5e45b8468e752",
+      "bytes": 63225,
+      "content_type": "text/html"
+    }
+  ]
+}

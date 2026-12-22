@@ -1,0 +1,94 @@
+{
+  "id": "vbpl-7017",
+  "so_ky_hieu": "80/1999/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1999-08-24",
+  "ngay_hieu_luc": "1999-08-24",
+  "trich_yeu": "Về việc thành lập xã thuộc các huyện Thốt Nốt và Phụng Hiệp, tỉnh Cần Thơ",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7017",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "4e9ff0f1280a54a11866b4005b8f744c6531bf01dec21af23d9a4eeefcb36258",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/7017/noi-dung.html",
+        "sha256": "4e9ff0f1280a54a11866b4005b8f744c6531bf01dec21af23d9a4eeefcb36258",
+        "bytes": 6175,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/80-1999-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 80/1999/NĐ-CP",
+        "Hà Nội, ngày 24 tháng 8 năm 1999",
+        "NGHỊ ĐỊNH",
+        "Về việc thành lập xã thuộc các",
+        "huyện Thốt Nốt và Phụng Hiệp, tỉnh Cần Thơ",
+        "____________________________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch ủy ban nhân dân tỉnh Cần Thơ và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Nay thành lập xã thuộc các huyện Thốt Nốt và Phụng Hiệp, tỉnh Cần Thơ như sau:",
+      "noi_dung": [
+        "1. Thành lập xã Trung Kiên thuộc huyện Thốt Nốt trên cơ sở 1.348,94 ha diện tích tự nhiên và 23.979 nhân khẩu của xã Trung Nhứt, 115 ha diện tích tự nhiên, 1.942 nhân khẩu của xã Thuận Hưng.",
+        "Xã Trung Kiên có 1.463,94 ha diện tích tự nhiên và 25.921 nhân khẩu.",
+        "Địa giới hành chính xã Trung Kiên : Đông giáp xã Thuận Hưng; Tây giáp thị trấn Thốt Nốt; Nam giáp xã Trung An; Bắc giáp xã Tân Lộc.",
+        "Sau khi điều chỉnh địa giới hành chính:",
+        "Xã Trung Nhứt có 2.522,99 ha diện tích tự nhiên và 20.725 nhân khẩu.",
+        "Xã Thuận Hưng có 2.819,87 ha diện tích tự nhiên và 25.465 nhân khẩu.",
+        "2. Thành lập xã Tân Long thuộc huyện Phụng Hiệp trên cơ sở 2.172 ha diện tích tự nhiên và 15.799 nhân khẩu của xã Long Thạnh.",
+        "Địa giới hành chính xã Tân Long : Đông giáp huyện Châu Thành; Tây giáp xã Long Thạnh; Nam giáp xã Hòa Mỹ; Bắc giáp xã Long Thạnh.",
+        "Sau khi điều chỉnh địa giới hành chính, xã Long Thạnh có 2.605 ha diện tích tự nhiên và 17.541 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành kể từ ngày ký ban hành. Các quy định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Ủy ban nhân dân tỉnh Cần Thơ, Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "7017"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75405",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75405",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6845adf5d50685a4e9f5765b5eea0eb86dcec0a81c5ebb1ccd293e797e06dd4d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/05/1958",
+    "Ngày hiệu lực": "06/05/1958",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "54-TC/KTKT/TH",
+    "Trích yếu": "Về việc thanh toán những khoản chi phí về trả lương và phụ cấp cho cán bộ, công nhân viên chờ việc, già yếu không làm được việc và cho thôi việc về sản xuất, ở các xí nghiệp, công trường, nông trường, lâm trường."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75405/noi-dung.html",
+      "sha256": "6845adf5d50685a4e9f5765b5eea0eb86dcec0a81c5ebb1ccd293e797e06dd4d",
+      "bytes": 12454,
+      "content_type": "text/html"
+    }
+  ]
+}

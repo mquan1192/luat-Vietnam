@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "124100",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=124100",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5d67f3040b41d5aa8d0a83e61654322068ba0f6802d8a3241bc3549dfe33258e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/01/2010",
+    "Ngày hiệu lực": "13/03/2010",
+    "Người ký": "Đại tướng Phùng Quang Thanh",
+    "Số, ký hiệu": "07/2010/TT-BQP",
+    "Trích yếu": "Quy định xếp loại, nhóm đối với quân nhân chuyên nghiệp và xếp nhóm đối với công nhân viên chức quốc phòng trong Quân đội nhân dân Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/124100/noi-dung.html",
+      "sha256": "5d67f3040b41d5aa8d0a83e61654322068ba0f6802d8a3241bc3549dfe33258e",
+      "bytes": 14162,
+      "content_type": "text/html"
+    }
+  ]
+}

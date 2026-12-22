@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23797",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23797",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "06a87594960b9f079c1e5ca07cb6819f73d5febbb9dc6b77479d110971f84a80",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/11/2009",
+    "Ngày hiệu lực": "05/01/2010",
+    "Người ký": "Nguyễn Thị Xuyên",
+    "Số, ký hiệu": "20/2009/TT-BYT",
+    "Trích yếu": "Bãi bỏ Quyết định số 28/2007/QĐ-BYT ngày 10/5/2007 của Bộ trưởng Bộ Y tế quy định giá tối đa của một số khối lượng máu toàn phần và chế phẩm máu đạt tiêu chuẩn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23797/noi-dung.html",
+      "sha256": "06a87594960b9f079c1e5ca07cb6819f73d5febbb9dc6b77479d110971f84a80",
+      "bytes": 5810,
+      "content_type": "text/html"
+    }
+  ]
+}

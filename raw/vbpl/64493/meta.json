@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "64493",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=64493",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "772d881c5995bf7dbc2fffc74a38638848563e199a7015d11a3cc4a1928ce02f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/04/2011",
+    "Ngày hiệu lực": "27/04/2011",
+    "Người ký": "Cao Đức Phát",
+    "Số, ký hiệu": "1159/CT-BNN-QLCL",
+    "Trích yếu": "Về triển khai kiểm tra, đánh giá điều kiện đảm bảo chất lượng, an toàn thực phẩm các cơ sở sản xuất kinh doanh vật tư nông nghiệp và sản phẩm nông, lâm, thuỷ sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/64493/noi-dung.html",
+      "sha256": "772d881c5995bf7dbc2fffc74a38638848563e199a7015d11a3cc4a1928ce02f",
+      "bytes": 16742,
+      "content_type": "text/html"
+    }
+  ]
+}

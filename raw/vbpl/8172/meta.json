@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8172",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8172",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8c6122dd1e178527207624ec77296919c98c2fe2ad41cea08553bb2b550f5fc0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học, Công nghệ và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/11/1997",
+    "Ngày hiệu lực": "04/11/1997",
+    "Người ký": "Chu Hảo",
+    "Số, ký hiệu": "1888/1997/TT-BKHCN",
+    "Trích yếu": "Hướng dẫn thi hành Nghị định số 57/CP ngày 31/5/1997 của Chính phủ quy định về xử phạt vi phạm hành chính trong lĩnh vực đo lường và chất lượng hàng hoá"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8172/noi-dung.html",
+      "sha256": "8c6122dd1e178527207624ec77296919c98c2fe2ad41cea08553bb2b550f5fc0",
+      "bytes": 79630,
+      "content_type": "text/html"
+    }
+  ]
+}

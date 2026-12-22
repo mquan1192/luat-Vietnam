@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25111",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25111",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3643127c4a87627039df81e09acc1de2a9a80be77d02730e797b8ef5c1b2db1e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/03/2010",
+    "Ngày hiệu lực": "10/04/2010",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "39/2010/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 12/2010/QĐ-TTg ngày 12 tháng 02 năm 2010 của Thủ tướng Chính phủ về việc gia hạn nộp thuế thu nhập doanh nghiệp nhằm tiếp tục tháo gỡ khó khăn cho doanh nghiệp, góp phần thúc đẩy phát triển kinh tế năm 2010"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25111/noi-dung.html",
+      "sha256": "3643127c4a87627039df81e09acc1de2a9a80be77d02730e797b8ef5c1b2db1e",
+      "bytes": 17176,
+      "content_type": "text/html"
+    }
+  ]
+}

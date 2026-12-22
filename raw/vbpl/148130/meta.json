@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "148130",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=148130",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4203606d33dc9a21c43171660e462771f39ed20d634d056db3b7112dadad9243",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/06/2021",
+    "Ngày hiệu lực": "23/07/2021",
+    "Người ký": "Trung tướng Vũ Hải Sản",
+    "Số, ký hiệu": "58/2021/TT-BQP",
+    "Trích yếu": "Hướng dẫn thực hiện quy định về thí điểm một số chính sách để tháo gỡ vướng mắc, tồn đọng trong quản lý, sử dụng đất quốc phòng kết hợp với hoạt động lao động sản xuất, xây dựng kinh tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/148130/noi-dung.html",
+      "sha256": "4203606d33dc9a21c43171660e462771f39ed20d634d056db3b7112dadad9243",
+      "bytes": 60964,
+      "content_type": "text/html"
+    }
+  ]
+}

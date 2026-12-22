@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22292",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22292",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e941df3a4e36ee69cc4e0fd34d8973484ef41e3e4de1a00e3b88df4cf7326ff2",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/07/2002",
+    "Ngày hiệu lực": "15/08/2002",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "16/2002/CT-TTg",
+    "Trích yếu": "Về việc tiếp tục tăng cường công tác quản lý nhà nước đối với các hoạt động khảo sát, thăm dò, khai thác cát, sỏi và nạo vét kết hợp tận thu cát, sỏi lòng sông"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22292/noi-dung.html",
+      "sha256": "e941df3a4e36ee69cc4e0fd34d8973484ef41e3e4de1a00e3b88df4cf7326ff2",
+      "bytes": 11472,
+      "content_type": "text/html"
+    }
+  ]
+}

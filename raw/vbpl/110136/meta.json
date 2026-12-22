@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110136",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110136",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "de0078baadbacfbde06a9fef2aaef584c077949dcd2c564e6bd4eadb3c569c7b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/11/2011",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "Phạm Sỹ Danh",
+    "Số, ký hiệu": "159/2011/TT- BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số quy định tại Thông tư số 138/2007/TT-BTC ngày 29/11/2007 của Bộ Tài chính hướng dẫn quản lý, thanh toán, quyết toán vốn đầu tư bồi thường, hỗ trợ và tái định cư dự án Thủy điện Sơn La"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110136/noi-dung.html",
+      "sha256": "de0078baadbacfbde06a9fef2aaef584c077949dcd2c564e6bd4eadb3c569c7b",
+      "bytes": 17921,
+      "content_type": "text/html"
+    }
+  ]
+}

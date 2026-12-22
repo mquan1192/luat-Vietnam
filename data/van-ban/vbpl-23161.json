@@ -1,0 +1,65 @@
+{
+  "id": "vbpl-23161",
+  "so_ky_hieu": "06/2001/CT-NHNN",
+  "loai": "Chỉ thị",
+  "co_quan": "Ngân hàng Nhà nước Việt Nam",
+  "ngay_ban_hanh": "2001-07-30",
+  "ngay_hieu_luc": "2001-07-30",
+  "trich_yeu": "Về cho vay mới để tiếp tục chăm sóc cây cà phê trên địa bàn các tỉnh Gia Lai, Kon Tum, ĐăkLăk, Lâm Đồng.",
+  "nguoi_ky": "Lê Đức Thuý",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23161",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "713b54fd7b47660f6ef0b6e1051fa261c2c48c48e4e116c923e7be238c964d55",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/23161/noi-dung.html",
+        "sha256": "713b54fd7b47660f6ef0b6e1051fa261c2c48c48e4e116c923e7be238c964d55",
+        "bytes": 10614,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/chi-thi/06-2001-ct-nhnn.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| NGÂN HÀNG NHÀ NƯỚC ****** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 06/2001/CT-NHNN | Hà Nội, ngày 30 tháng 07 năm 2001 |",
+        "CHỈ THỊ",
+        "Về cho vay mới để tiếp tục chăm sóc cây cà phê trên địa bàn các tỉnh Gia Lai, Kon Tum, ĐăkLăk, Lâm Đồng",
+        "Để tiếp tục duy trì diện tích cà phê có khả năng mang lại hiệu quả kinh tế và xử lý khó khăn trong quan hệ tín dụng giữa các tổ chức tín dụng với các khách hàng có nhu cầu vay vốn chăm sóc cây cà phê trong điều kiện giá cà phê vẫn ở mức thấp, có thể không đủ bù đắp chi phí sản xuất; Thống đốc Ngân hàng Nhà nước yêu cầu Tổng giám đốc (Giám đốc) các tổ chức tín dụng, Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, Giám đốc chi nhánh Ngân hàng Nhà nước các tỉnh Gia Lai, Kon Tum, ĐăkLăk, Lâm Đồng thực hiện một số nội dung sau:",
+        "1. Đối với các tổ chức tín dụng.",
+        "1.1/ Ngoài việc thực hiện cho gia hạn nợ, giãn nợ đối với những khoản cho vay cây cà phê đã được Chính phủ quy định và các văn bản hướng dẫn của Ngân hàng Nhà nước, các tổ chức tín dụng được cho vay ở mức cần thiết, hợp lý để duy trì, chăm sóc cây cà phê phù hợp với quy hoạch, kế hoạch phát triển kinh tế của ngành và địa phương, coi việc cho vay chăm sóc cây cà phê là để bảo tồn một loại tài sản cố định quan trọng, lâu dài cho nông nghiệp ở Tây Nguyên.",
+        "1.2/ Cần tiếp cận trực tiếp với các khách hàng vay, nắm vững diện tích cây cà phê cần đưọc duy trì chăm sóc để có giải pháp xử lý thích hợp về vốn, nếu các khách hàng có nhu cầu vay vốn.",
+        "1.3/ Ngoài việc thực hiện cho vay theo các quy định hiện hành, các tổ chức tín dụng xem xét cho vay để chăm sóc cây cà phê kể cả trong điều kiện hiện nay bị lỗ do giá cà phê vẫn ở mức thấp không đủ bù đắp chi phí sản xuất; nhưng không áp dụng cho vay trong các trường hợp sau:",
+        "- Vườn cà phê năng suất thấp, chi phí quá cao so với mức trung bình, điều kiện sản xuất khó khăn, không có khả năng phục hồi.",
+        "- Vườn cà phê già cỗi, giống cà phê không phù hợp với yêu cầu của thị trường.",
+        "- Vườn cà phê trong quy hoạch tỉnh có chủ trương chuyển đổi cơ cấu cây trồng vật nuôi. Trường hợp này các tổ chức tín dụng xem xét cho vay đối tượng cây trồng vật nuôi mới để chuyển đổi cơ cấu.",
+        "2. Đối với các đơn vị thuộc Ngân hàng Nhà nước:",
+        "2.1/ Các đơn vị tại trụ sở chính của Ngân hàng Nhà nước.",
+        "Để đảm bảo sự điều hành của Ngân hàng Nhà nước không ách tắc, trong phạm vi chức năng nhiệm vụ của mình, các Vụ, Cục cần xử lý các vướng mắc, đề nghị trong hoạt động tín dụng của các tổ chức tín dụng và các đơn vị có liên quan nhanh chóng, kịp thời.",
+        "2.2/ Chi nhánh Ngân hàng Nhà nước các tỉnh.",
+        "a. Đôn đốc chỉ đạo các tổ chức tín dụng trên địa bàn, nâng cao trách nhiệm trong hoạt động nghiệp vụ, tạo mọi điều kiện thuận lợi cho khách hàng vay vốn.",
+        "b. Kiểm tra, giám sát tình hình thực hiện cho vay của tổ chức tín dụng, nếu có các khó khăn vướng mắc thì phản ánh và báo cáo các cấp có thẩm quyền liên quan để xem xét xử lý kịp thời.",
+        "c. Hàng tháng yêu cầu các tổ chức tín dụng trên địa bàn gửi báo cáo chi nhánh Ngân hàng Nhà nước tình hình cho vay chăm sóc cây cà phê trên địa bàn, đồng thời tổng hợp báo cáo về Ngân hàng Nhà nước Việt Nam.",
+        "Trên đây là một số nội dung chỉ đạo của Thống đốc Ngân hàng Nhà nước về tiếp tục cho vay chăm sóc cây cà phê trên địa bàn các tỉnh Gia Lai, Kon Tum, ĐăkLăk, Lâm Đồng. Yêu cầu Tổng giám đốc (giám đốc) các tổ chức tín dụng, Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước Việt Nam, Giám đốc chi nhánh Ngân hàng Nhà nước tỉnh, thành phố trực thuộc trung ương có trách nhiệm thực hiện nghiêm túc Chỉ thị này./.",
+        "THỐNG ĐỐC NGÂN HÀNG NHÀ NƯỚC",
+        "(Đã ký)",
+        "Lê Đức Thuý"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "23161"
+  }
+}

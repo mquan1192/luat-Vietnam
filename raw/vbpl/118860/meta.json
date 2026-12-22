@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "118860",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=118860",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "21a73b90e487baaf9626e4dfca742d5f1f4c6cde143526dfb4a567476a965341",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/01/2016",
+    "Ngày hiệu lực": "09/03/2016",
+    "Người ký": "Trần Văn Hiếu",
+    "Số, ký hiệu": "08/2017/TT-BTC",
+    "Trích yếu": "Hướng dẫn quản lý và sử dụng tiền ký quỹ cải tạo, phục hồi môi trường đối với hoạt động khai thác khoáng sản tại Quỹ Bảo vệ môi trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/118860/noi-dung.html",
+      "sha256": "21a73b90e487baaf9626e4dfca742d5f1f4c6cde143526dfb4a567476a965341",
+      "bytes": 32191,
+      "content_type": "text/html"
+    }
+  ]
+}

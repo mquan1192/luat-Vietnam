@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24418",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24418",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ff852a01770407c10ecd935371dd391ce5e61662bd63aea587507eee885239ab",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Quốc phòng, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/03/2008",
+    "Ngày hiệu lực": "10/04/2008",
+    "Người ký": "Nguyễn Văn Được, Huỳnh Thị Nhân, Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "05/2008/TTLT-BLĐTBXH-BQP-BTC",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện một số chế độ đối với quân nhân, công nhân viên chức quốc phòng trực tiếp thực hiện nhiệm vụ rà phá bom, mìn, vật nổ theo quyết định số 122/2007/QĐ-TTg ngày 27 tháng 7 năm 2007 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24418/noi-dung.html",
+      "sha256": "ff852a01770407c10ecd935371dd391ce5e61662bd63aea587507eee885239ab",
+      "bytes": 18379,
+      "content_type": "text/html"
+    }
+  ]
+}

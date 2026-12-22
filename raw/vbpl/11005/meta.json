@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11005",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11005",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "763728efe48bc0fcb15011bac6c9b0a932c3b735acfbe56d4c5af44a475488fe",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/04/1992",
+    "Ngày hiệu lực": "11/04/1992",
+    "Người ký": "Trần Đình Hoan, Hoàng Quy",
+    "Số, ký hiệu": "05/TT-LB",
+    "Trích yếu": "Hướng dẫn việc cấp phát, quản lý và sử dụng kinh phí hỗ trợ giải quyết chính sách đối với người lao động thôi việc khi giải thể doanh nghiệp Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11005/noi-dung.html",
+      "sha256": "763728efe48bc0fcb15011bac6c9b0a932c3b735acfbe56d4c5af44a475488fe",
+      "bytes": 26200,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1614",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1614",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2f9d74da248cba6fa6d9065cdc983813c1d6a663ad7cbd8fe546d68ce49420a3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế, Bộ Lao động, Bộ Thương binh và xã hội, Tổng Công đoàn Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/09/1975",
+    "Ngày hiệu lực": "15/10/1975",
+    "Người ký": "Nguyễn Song Tùng, Hoàng Đình Cầu, Lê Tất Đắc, Vũ Định",
+    "Số, ký hiệu": "09-TT/LB",
+    "Trích yếu": "Quy định vùng miền núi khí hậu xấu được ưu đãi trong chế độ đãi ngộ khi ốm đau, mất sức lao động do Bộ Lao động - Bộ Thương binh Xã hội - Bộ Y tế - Tổng Công đoàn Việt Nam ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1614/noi-dung.html",
+      "sha256": "2f9d74da248cba6fa6d9065cdc983813c1d6a663ad7cbd8fe546d68ce49420a3",
+      "bytes": 6856,
+      "content_type": "text/html"
+    }
+  ]
+}

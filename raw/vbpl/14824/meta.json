@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14824",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14824",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "deb3e6a6966f94c4aa1b10ddf83049009591366d95daeb29b74c9b5f5e7a32b0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thuỷ sản, Hội Nông dân Việt Nam",
+    "Loại văn bản": "Nghị quyết liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/09/2006",
+    "Ngày hiệu lực": "03/11/2006",
+    "Người ký": "Tạ Quang Ngọc, Vũ Ngọc Kỳ",
+    "Số, ký hiệu": "03/2006/NQLT/BTS-HNDVN",
+    "Trích yếu": "Về phối hợp phát triển kinh tế thuỷ sản giai đoạn 2006 - 2010"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14824/noi-dung.html",
+      "sha256": "deb3e6a6966f94c4aa1b10ddf83049009591366d95daeb29b74c9b5f5e7a32b0",
+      "bytes": 20493,
+      "content_type": "text/html"
+    }
+  ]
+}

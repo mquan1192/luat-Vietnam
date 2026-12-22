@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "82031",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82031",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "dee30df1f35fdf056c7ac5a076e7920e232f1f444de62d6c58dbec26c1112e6b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/03/1992",
+    "Ngày hiệu lực": "07/03/1992",
+    "Người ký": "Lý Tài Luận, Bùi Ngọc Thanh",
+    "Số, ký hiệu": "03 TT/LB",
+    "Trích yếu": "Hướng dẫn thực hiện trợ cấp thêm đối với công nhân, viên chức hành chính - sự nghiệp lực lượng vũ trang và các đối tượng hưởng chính sách xã hội."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/82031/noi-dung.html",
+      "sha256": "dee30df1f35fdf056c7ac5a076e7920e232f1f444de62d6c58dbec26c1112e6b",
+      "bytes": 14948,
+      "content_type": "text/html"
+    }
+  ]
+}

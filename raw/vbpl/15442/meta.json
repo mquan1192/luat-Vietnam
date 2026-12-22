@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15442",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15442",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bd65b57bfa5df61ff962964741cd712b9f58a871156e9391df59a1e8526cb923",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/08/2006",
+    "Ngày hiệu lực": "26/09/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "16/2006/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh quy hoạch sử dụng đất đến năm 2010 và kế hoạch sử dụng đất 5 năm (2006 - 2010) tỉnh Lào Cai"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15442/noi-dung.html",
+      "sha256": "bd65b57bfa5df61ff962964741cd712b9f58a871156e9391df59a1e8526cb923",
+      "bytes": 571232,
+      "content_type": "text/html"
+    }
+  ]
+}

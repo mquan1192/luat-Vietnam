@@ -1,0 +1,95 @@
+{
+  "id": "vbpl-11087",
+  "so_ky_hieu": "5-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1992-10-26",
+  "ngay_hieu_luc": "1992-11-15",
+  "trich_yeu": "Về việc thành lập Tổng cục Du lịch",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11087",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "b14ef6bda65accb1ee4db23f262cf357679a7ca3fd1dc0c1a4f4ef8f32384e6a",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/11087/noi-dung.html",
+        "sha256": "b14ef6bda65accb1ee4db23f262cf357679a7ca3fd1dc0c1a4f4ef8f32384e6a",
+        "bytes": 6576,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/5-cp-1992.md",
+  "so_dieu": 4,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 5-CP",
+        "Hà Nội, ngày 26 tháng 10 năm 1992",
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 5-CP NGÀY 26 THÁNG 10 NĂM 1992 VỀ VIỆC THÀNH LẬP TỔNG CỤC DU LỊCH",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Căn cứ Nghị quyết của Chính phủ tại phiên họp ngày 17 tháng 10 năm 1992;",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "- Nay thành lập Tổng cục du lịch",
+      "noi_dung": [
+        "Tổng cục du lịch là cơ quan thuộc Chính phủ có chức năng quản lý Nhà nước đối với các hoạt động du lịch trong cả nước."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Tổng cục trưởng Tổng cục du lịch thoả thuận với Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ trình Thủ tướng Chính phủ dự thảo nghị định của Chính phủ quy định nhiệm vụ, quyền hạn và tổ chức bộ máy của Tổng cục Du lịch."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "- Tổng cục du lịch bắt đầu hoạt động từ ngày 15 tháng 11 năm 1992.",
+      "noi_dung": [
+        "Bộ trưởng Bộ Thương mại bàn giao nhiệm vụ, tổ chức bộ máy và cán bộ làm công tác quản lý Nhà nước về du lịch, các đơn vị kinh tế và sự nghiệp về du lịch cho Tổng cục Du lịch quản lý."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "- Tổng cục trưởng Tổng cục Du lịch, Bộ trưởng Bộ Thương mại, Bộ trưởng Trưởng ban Ban Tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Võ Văn Kiệt"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "11087"
+  }
+}

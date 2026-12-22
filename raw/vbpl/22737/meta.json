@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "22737",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22737",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "860e77b95a1fa3830e905659cde7c3714fdfe620457da75576a0e8aab2baddd9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/01/2002",
+    "Người ký": "Bộ Tài chính",
+    "Số, ký hiệu": "08/2002/TT-BTC",
+    "Trích yếu": "Circular No. 08/2002/T-BTC OF JANUARY 23, 2002 guiding the application of import tax calculation prices under foreign trade contracts (&lt;font color=\"red\"&gt;Content Attached&lt;/font&gt;)"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22737/noi-dung.html",
+      "sha256": "860e77b95a1fa3830e905659cde7c3714fdfe620457da75576a0e8aab2baddd9",
+      "bytes": 33115,
+      "content_type": "text/html"
+    }
+  ]
+}

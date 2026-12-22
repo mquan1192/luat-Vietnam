@@ -112,5 +112,13 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Doanh nghiệp, đầu tư, thương mại"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "145/1999/NĐ-CP",
+      "id": "vbpl-6932"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

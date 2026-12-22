@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10023",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10023",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "495bfda4becbc4ac736acea08c169c5154835e2e746be329dd7ac9b50464c228",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/07/1994",
+    "Ngày hiệu lực": "18/07/1994",
+    "Người ký": "Nguyễn Trọng Nhân",
+    "Số, ký hiệu": "06/BYT-CT",
+    "Trích yếu": "Về việc tăng cường công tác an toàn vệ sinh thực phẩm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10023/noi-dung.html",
+      "sha256": "495bfda4becbc4ac736acea08c169c5154835e2e746be329dd7ac9b50464c228",
+      "bytes": 6187,
+      "content_type": "text/html"
+    }
+  ]
+}

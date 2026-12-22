@@ -1937,6 +1937,11 @@
   "bi_tac_dong": [
     {
       "loai": "huong_dan",
+      "so_ky_hieu": "03/2016/NQ-HĐTP",
+      "id": "vbpl-149020"
+    },
+    {
+      "loai": "huong_dan",
       "so_ky_hieu": "22/2015/NĐ-CP",
       "id": "congbao-7653"
     },
@@ -1951,5 +1956,11 @@
       "id": "congbao-468702"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2026-03-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "36869"
+  }
 }

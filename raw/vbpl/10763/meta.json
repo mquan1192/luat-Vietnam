@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10763",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10763",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5c0d8cf7fa8d5238a51bcbc6d9c9870dcad83be64734cf4e7a1974e3eb57ed33",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/03/1993",
+    "Ngày hiệu lực": "02/03/1993",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "13-TC/ĐT",
+    "Trích yếu": "Hướng dẫn sửa đổi, bổ sung và đền bù thiệt hại đất nông nghiệp, đất có rừng khi chuyển sang sử dụng vào mục đích khác"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10763/noi-dung.html",
+      "sha256": "5c0d8cf7fa8d5238a51bcbc6d9c9870dcad83be64734cf4e7a1974e3eb57ed33",
+      "bytes": 7099,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "4148",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=4148",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b8fb1e93dcfa3c18365afb64e79b3a8c7b5c3efdc42414e6e2c5d5e01ffa61e4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thương mại",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/07/1999",
+    "Ngày hiệu lực": "01/10/1999",
+    "Người ký": "Lê Danh Vĩnh",
+    "Số, ký hiệu": "14/1999/TT-BTM",
+    "Trích yếu": "Hướng dẫn điều kiện kinh doanh xăng dầu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/4148/noi-dung.html",
+      "sha256": "b8fb1e93dcfa3c18365afb64e79b3a8c7b5c3efdc42414e6e2c5d5e01ffa61e4",
+      "bytes": 25040,
+      "content_type": "text/html"
+    }
+  ]
+}

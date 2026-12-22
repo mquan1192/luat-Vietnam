@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8834",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8834",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "88a67eaecad5ac017fc48373e0af2401dfb8f5a922e71a8344dc45fdde9dba45",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thương mại",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/03/1996",
+    "Ngày hiệu lực": "08/03/1996",
+    "Người ký": "Trương Đình Tuyển",
+    "Số, ký hiệu": "05/TM-QLTT",
+    "Trích yếu": "Hướng dẫn tổ chức thực hiện Nghị định số 01/CP ngày 03/01/96 của Chính phủ về xử phạt vi phạm hành chính trong lĩnh vực thương mại"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8834/noi-dung.html",
+      "sha256": "88a67eaecad5ac017fc48373e0af2401dfb8f5a922e71a8344dc45fdde9dba45",
+      "bytes": 56243,
+      "content_type": "text/html"
+    }
+  ]
+}

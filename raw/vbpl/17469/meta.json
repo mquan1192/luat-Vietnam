@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17469",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17469",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5f74a29528c17a946b9a2d3b18942241775369d5b105013bce8b6289653b3781",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Bưu chính, Viễn thông",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/09/2005",
+    "Ngày hiệu lực": "10/10/2005",
+    "Người ký": "Đỗ Trung Tá",
+    "Số, ký hiệu": "08/2005/CT-BBCVT",
+    "Trích yếu": "Về việc thúc đẩy ứng dụng công nghệ thông tin trong lĩnh vực bưu chính và chuyển phát"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17469/noi-dung.html",
+      "sha256": "5f74a29528c17a946b9a2d3b18942241775369d5b105013bce8b6289653b3781",
+      "bytes": 19943,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6105",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6105",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e6f28c8c1e88f0e2e2e0a1c170c8f06ce62693ad405b52ce380b5d52b31678f2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/09/2000",
+    "Ngày hiệu lực": "10/10/2000",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "52/2000/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính huyện Bảo Lạc để thành lập huyện Bảo Lâm tỉnh Cao Bằng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6105/noi-dung.html",
+      "sha256": "e6f28c8c1e88f0e2e2e0a1c170c8f06ce62693ad405b52ce380b5d52b31678f2",
+      "bytes": 7015,
+      "content_type": "text/html"
+    }
+  ]
+}

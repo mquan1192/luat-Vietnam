@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "82177",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82177",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "35fc9162d585fe94d145d7b8d1aabe01075f7fc40464591dd43496830423777f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Tổng cục Thể dục thể thao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/08/1993",
+    "Ngày hiệu lực": "03/08/1993",
+    "Người ký": "Tào Hữu Phùng, Lê Bửu",
+    "Số, ký hiệu": "66/TTLB",
+    "Trích yếu": "Hướng dẫn quản lý ngân sách ngành thể dục thể thao"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/82177/noi-dung.html",
+      "sha256": "35fc9162d585fe94d145d7b8d1aabe01075f7fc40464591dd43496830423777f",
+      "bytes": 18247,
+      "content_type": "text/html"
+    }
+  ]
+}

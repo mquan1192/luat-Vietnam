@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108437",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108437",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "50fd0343fab8db00a698a6e0a8e809199d2e5630453ed6c9b976d79c1aeb3de7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội, Bộ Giao thông và Bưu điện",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/08/1956",
+    "Người ký": "Lê Văn Hiến, Trịnh Văn Bính, Nguyễn Hữu Mai",
+    "Số, ký hiệu": "13-TT-LB",
+    "Trích yếu": "Thông tư giải thích và hướng dẫn việc thi hành các khoản phụ cấp cho lái xe và phụ lái xe ô tô"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108437/noi-dung.html",
+      "sha256": "50fd0343fab8db00a698a6e0a8e809199d2e5630453ed6c9b976d79c1aeb3de7",
+      "bytes": 15997,
+      "content_type": "text/html"
+    }
+  ]
+}

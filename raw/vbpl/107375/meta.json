@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107375",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107375",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c98951e19b988dd80b4ed329b9497e462bada5aa7324258c06f29417ab09d3d6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/01/1984",
+    "Ngày hiệu lực": "31/01/1984",
+    "Người ký": "Phùng Văn Tửu, Phạm Thị Mai Cương",
+    "Số, ký hiệu": "1-TT/LB",
+    "Trích yếu": "Thông tư hướng dẫn thi hành Nghị định số 46-HÐBT ngày 10/5/1983 của Hội đồng Bộ trưởng quy định việc xử lý bằng biện pháp hành chính các hành vi đầu cơ, buôn lậu, làm hàng giả, kinh doanh trái phép"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107375/noi-dung.html",
+      "sha256": "c98951e19b988dd80b4ed329b9497e462bada5aa7324258c06f29417ab09d3d6",
+      "bytes": 97460,
+      "content_type": "text/html"
+    }
+  ]
+}

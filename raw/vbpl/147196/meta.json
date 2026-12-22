@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "147196",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=147196",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "221cd20841d1631e1b9c918db23482495da9f70c103f5fd13c30825470c28a8c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/12/2020",
+    "Ngày hiệu lực": "01/02/2021",
+    "Người ký": "Nguyễn Thanh Long",
+    "Số, ký hiệu": "23/2020/TT-BYT",
+    "Trích yếu": "Quy định việc xét tặng Giải thưởng Đặng Văn Ngữ trong lĩnh vực Y tế dự phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/147196/noi-dung.html",
+      "sha256": "221cd20841d1631e1b9c918db23482495da9f70c103f5fd13c30825470c28a8c",
+      "bytes": 71983,
+      "content_type": "text/html"
+    }
+  ]
+}

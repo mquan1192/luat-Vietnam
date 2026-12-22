@@ -1,0 +1,83 @@
+{
+  "id": "vbpl-12066",
+  "so_ky_hieu": "21/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2009-05-12",
+  "ngay_hieu_luc": "2009-06-01",
+  "trich_yeu": "Ban hành Chiến lược quốc gia phòng, chống tham nhũng đến năm 2020",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12066",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "718619734ac904caed257b4871d475dcb49c810565109ecc2ed150ade3b3bfe6",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/12066/noi-dung.html",
+        "sha256": "718619734ac904caed257b4871d475dcb49c810565109ecc2ed150ade3b3bfe6",
+        "bytes": 7301,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/21-nq-cp-2009.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 21/NQ-CP",
+        "Hà Nội, Ngày 12 tháng 5 năm 2009",
+        "NGHỊ QUYẾT",
+        "Ban hành Chiến lược quốc gia phòng, chống tham nhũng đến năm 2020",
+        "______________________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Căn cứ Luật Phòng, chống tham nhũng ngày 29 tháng 11 năm 2005;",
+        "Căn cứ Nghị quyết số 04-NQ/TW ngày 21 tháng 08 năm 2006 của Hội nghị lần thứ ba Ban Chấp hành Trung ương Đảng khóa X về tăng cường sự lãnh đạo của Đảng đối với công tác phòng, chống tham nhũng, lãng phí;",
+        "Căn cứ Nghị quyết số 27/2008/NQ-CP ngày 28 tháng 11 năm 2008 của Chính phủ;",
+        "Xét đề nghị của Tổng Thanh tra,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Ban hành Chiến lược quốc gia phòng, chống tham nhũng đến năm 2020."
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày 01 tháng 6 năm 2009."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chánh Văn phòng Ban chỉ đạo Trung ương về phòng, chống tham nhũng, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Thủ trưởng các cơ quan, tổ chức, đơn vị có liên quan chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "12066"
+  }
+}

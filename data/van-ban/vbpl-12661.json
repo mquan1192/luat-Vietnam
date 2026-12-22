@@ -1,0 +1,90 @@
+{
+  "id": "vbpl-12661",
+  "so_ky_hieu": "08/2008/PL-UBTVQH12",
+  "loai": "Pháp lệnh",
+  "co_quan": "Uỷ ban Thường vụ Quốc hội",
+  "ngay_ban_hanh": "2008-12-27",
+  "ngay_hieu_luc": "2009-02-01",
+  "trich_yeu": "Sửa đổi điều 10 của Pháp lệnh Dân số",
+  "nguoi_ky": "Nguyễn Phú Trọng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12661",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "616a5fcd7cf65a4dcc7e2c0500da5b30ef686eb56837fd9f0dcea00575eb0a36",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/12661/noi-dung.html",
+        "sha256": "616a5fcd7cf65a4dcc7e2c0500da5b30ef686eb56837fd9f0dcea00575eb0a36",
+        "bytes": 6493,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/phap-lenh/08-2008-pl-ubtvqh12.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 08/2008/PL-UBTVQH12",
+        "Hà Nội, ngày 27 tháng 12 năm 2008",
+        "PHÁP LỆNH",
+        "Sửa đổi điều 10 của Pháp lệnh Dân số",
+        "________________",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;",
+        "Căn cứ Nghị quyết số 27/2008/QH12 về Chương trình xây dựng luật, pháp lệnh năm 2009 và bổ sung Chương trình xây dựng luật, pháp lệnh của Quốc hội nhiệm kỳ khóa XII (2007 – 2011);",
+        "Ủy ban thường vụ Quốc hội ban hành Pháp lệnh sửa đổi Điều 10 của Pháp lệnh dân số 06/2003/PL-UBTVQH11."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Sửa đổi Điều 10 của Pháp lệnh dân số năm 2003 như sau:",
+      "noi_dung": [
+        "\"Điều 10. Quyền và nghĩa vụ của mỗi cặp vợ chồng, cá nhân trong việc thực hiện cuộc vận động dân số và kế hoạch hóa gia đình, chăm sóc sức khỏe sinh sản:",
+        "1. Quyết định thời gian và khoảng cách sinh con;",
+        "2. Sinh một hoặc hai con, trừ trường hợp đặc biệt do Chính phủ quy định;",
+        "3. Bảo vệ sức khỏe, thực hiện các biện pháp phòng ngừa bệnh nhiễm khuẩn đường sinh sản, bệnh lây truyền qua đường tình dục, HIV/AIDS và thực hiện các nghĩa vụ khác liên quan đến sức khỏe sinh sản\"."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Hiệu lực thi hành.",
+      "noi_dung": [
+        "Pháp lệnh này có hiệu lực thi hành từ ngày 01 tháng 02 năm 2009./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "CHỦ TỊCH",
+        "(Đã ký)",
+        "Nguyễn Phú Trọng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Y tế, dược, thực phẩm"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "07/2025/UBTVQH15",
+      "id": "vbpl-179969"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het_mot_phan",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "12661"
+  }
+}

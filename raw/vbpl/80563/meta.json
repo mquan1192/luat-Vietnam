@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80563",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80563",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9515d9e2d34cfe2458c0b173e0374658a8330972693f8ad9ab5c9a4c0363dbab",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Thanh Tra Nhà Nước",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/09/1991",
+    "Ngày hiệu lực": "16/09/1991",
+    "Người ký": "Đang cập nhật",
+    "Số, ký hiệu": "1/TT-LB",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ trang phục đối với thanh tra viên thuộc hệ thống thanh tra nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80563/noi-dung.html",
+      "sha256": "9515d9e2d34cfe2458c0b173e0374658a8330972693f8ad9ab5c9a4c0363dbab",
+      "bytes": 9988,
+      "content_type": "text/html"
+    }
+  ]
+}

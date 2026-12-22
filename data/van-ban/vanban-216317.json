@@ -151,5 +151,10 @@
     "Giáo dục, khoa học, thông tin",
     "Tài chính, thuế, ngân hàng"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "26f6a970-685e-11f1-a80f-235b0dd78960"
+  }
 }

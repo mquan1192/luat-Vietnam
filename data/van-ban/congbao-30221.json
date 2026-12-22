@@ -100,5 +100,18 @@
       "so_ky_hieu": "2016/NĐ-CP"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "09/2021/NĐ-CP",
+      "id": "vbpl-147605"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2021-02-09",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "139477"
+  }
 }

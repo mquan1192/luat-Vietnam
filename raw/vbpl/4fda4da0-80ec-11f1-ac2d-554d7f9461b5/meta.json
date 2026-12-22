@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "4fda4da0-80ec-11f1-ac2d-554d7f9461b5",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "74d6cfa490bc5a25142a0d5a8347d1f9d19a98efd0a361bd7faa5473e80a2244",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/07/2026",
+    "Ngày hiệu lực": "01/09/2026",
+    "Người ký": "Lê Tấn Cận",
+    "Số, ký hiệu": "100/2026/TT-BTC",
+    "Trích yếu": ", Bãi bỏ toàn bộ 06 Thông tư do Bộ trướng Bộ Tài chính ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/4fda4da0-80ec-11f1-ac2d-554d7f9461b5/noi-dung.html",
+      "sha256": "74d6cfa490bc5a25142a0d5a8347d1f9d19a98efd0a361bd7faa5473e80a2244",
+      "bytes": 11438,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25098",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25098",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "97b0a96f0040ce12b7aae8d4bc99025a20535377328aa8666367d9f2f5536b19",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/03/2010",
+    "Ngày hiệu lực": "11/05/2010",
+    "Người ký": "Phạm Vũ Luận",
+    "Số, ký hiệu": "10/2010/TT-BGDĐT",
+    "Trích yếu": "Ban hành chương trình khung Giáo dục đại học ngành Công tác xã hội trình độ đại học, cao đẳng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25098/noi-dung.html",
+      "sha256": "97b0a96f0040ce12b7aae8d4bc99025a20535377328aa8666367d9f2f5536b19",
+      "bytes": 8263,
+      "content_type": "text/html"
+    }
+  ]
+}

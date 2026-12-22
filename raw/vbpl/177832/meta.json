@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "177832",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=177832",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8993f2b27a65a12ca5075843e91ba954537cfd16f57a170896a931edb4c9493d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2024",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "99/2024/TT-BCA",
+    "Trích yếu": "Quy định đăng ký khám bệnh, chữa bệnh bảo hiểm y tế ban đầu và chuyển người bệnh giữa các cơ sở khám bệnh, chữa bệnh thuộc Bộ Công an"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/177832/noi-dung.html",
+      "sha256": "8993f2b27a65a12ca5075843e91ba954537cfd16f57a170896a931edb4c9493d",
+      "bytes": 28813,
+      "content_type": "text/html"
+    }
+  ]
+}

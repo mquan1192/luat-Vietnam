@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "68063",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=68063",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c6d254bf3124aabbca1a9d046760654cdced64de5ec862d346bb42fe4b6651a6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/11/2012",
+    "Ngày hiệu lực": "04/01/2013",
+    "Người ký": "Cao Lại Quang",
+    "Số, ký hiệu": "08/2012/TT-BXD",
+    "Trích yếu": "Hướng dẫn thực hiện bảo đảm cấp nước an toàn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/68063/noi-dung.html",
+      "sha256": "c6d254bf3124aabbca1a9d046760654cdced64de5ec862d346bb42fe4b6651a6",
+      "bytes": 33612,
+      "content_type": "text/html"
+    }
+  ]
+}

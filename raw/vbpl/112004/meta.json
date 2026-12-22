@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "112004",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=112004",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9fda2cbb9f43dd6ce542638ed364e50b3d18957305a63bbb482850de8e20b7f6",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/06/2016",
+    "Ngày hiệu lực": "30/06/2016",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "144/2016/QH13",
+    "Trích yếu": "Về lùi hiệu lực thi hành của Bộ luật hình sự số 100/2015/QH13, Bộ luật tố tụng hình sự số 101/2015/QH13, Luật Tổ chức cơ quan điều tra hình sự số 99/2015/QH13, Luật Thi hành tạm giữ, tạm giam số 94/2015/QH13 và bổ sung dự án Luật sửa đổi, bổ sung Bộ luật hình sự số 100/2015/QH13 vào chương trình xây dựng luật, pháp lệnh 2016"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/112004/noi-dung.html",
+      "sha256": "9fda2cbb9f43dd6ce542638ed364e50b3d18957305a63bbb482850de8e20b7f6",
+      "bytes": 5231,
+      "content_type": "text/html"
+    }
+  ]
+}

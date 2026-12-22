@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14403",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14403",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "92a78daa954b65211cf5715e97f5628c53236b4165932d491020a9ecc0c09faa",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/05/2007",
+    "Ngày hiệu lực": "04/06/2007",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "10/2007/CT-TTg",
+    "Trích yếu": "Về việc triển khai thi hành Luật Bình đẳng giới"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14403/noi-dung.html",
+      "sha256": "92a78daa954b65211cf5715e97f5628c53236b4165932d491020a9ecc0c09faa",
+      "bytes": 17338,
+      "content_type": "text/html"
+    }
+  ]
+}

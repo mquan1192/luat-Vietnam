@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "13165",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13165",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a24eef4fa0648caa513415d12f9c53b66787aa5d8910cc217ab06e53997609b3",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/10/2007",
+    "Ngày hiệu lực": "20/11/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "22/2007/CT-TTg",
+    "Trích yếu": "Về phát triển doanh nghiệp dân doanh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/13165/noi-dung.html",
+      "sha256": "a24eef4fa0648caa513415d12f9c53b66787aa5d8910cc217ab06e53997609b3",
+      "bytes": 34239,
+      "content_type": "text/html"
+    }
+  ]
+}

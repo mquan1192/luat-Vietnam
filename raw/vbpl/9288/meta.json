@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9288",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9288",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d8294466905a6ba76118bb61b43f2b8e3088ee5b001a199f05274d1dda18913e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/06/1996",
+    "Ngày hiệu lực": "25/06/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "393/TTg",
+    "Trích yếu": "Về quy hoạch dân cư, tăng cường cơ sở hạ tầng, sắp xếp sản xuất ở vùng dân tộc và miền núi"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9288/noi-dung.html",
+      "sha256": "d8294466905a6ba76118bb61b43f2b8e3088ee5b001a199f05274d1dda18913e",
+      "bytes": 29381,
+      "content_type": "text/html"
+    }
+  ]
+}

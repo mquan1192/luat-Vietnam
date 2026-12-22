@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77820",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77820",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0320644ac146c91fad81bad381b0a0817b1d4b03151506c7487c81fa63b12f4c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Y tế",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/03/1972",
+    "Ngày hiệu lực": "01/01/1972",
+    "Người ký": "Ðặng Ðình Long, Nguyễn Văn Tín",
+    "Số, ký hiệu": "06-TT/LB",
+    "Trích yếu": "Về việc quản lý chi tiêu ở các bệnh viện theo định mức"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77820/noi-dung.html",
+      "sha256": "0320644ac146c91fad81bad381b0a0817b1d4b03151506c7487c81fa63b12f4c",
+      "bytes": 29946,
+      "content_type": "text/html"
+    }
+  ]
+}

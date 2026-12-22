@@ -318,5 +318,24 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng",
     "Tài nguyên, môi trường, nông nghiệp"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "05/2009/NĐ- CP VĂN BẢN TRÙNG",
+      "id": "vbpl-12660"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "05/2009/NĐ-CP",
+      "id": "vbpl-34224"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2009-01-19",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "7512"
+  }
 }

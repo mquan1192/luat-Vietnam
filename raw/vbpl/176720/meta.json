@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "176720",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=176720",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "009ffdae0f05f5a3e9e4b7552985ae5ce0f722cbb55977c28f44c1680cba8479",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/04/2025",
+    "Ngày hiệu lực": "04/04/2025",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "002/2025/TT-BNV",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 01/2025/TT-BNV ngày 17 tháng 01 năm 2025 hướng dẫn thực hiện chính sách, chế độ đối với cán bộ, công chức, viên chức và người lao động trong thực hiện sắp xếp tổ chức bộ máy của hệ thống chính trị"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/176720/noi-dung.html",
+      "sha256": "009ffdae0f05f5a3e9e4b7552985ae5ce0f722cbb55977c28f44c1680cba8479",
+      "bytes": 44987,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11887",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11887",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b1d72629f5372233d3f8affa56bc366af63e6126043865ecd676f7c62f33a01d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư, Bộ Nông nghiệp và Phát triển nông thôn, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/06/2009",
+    "Ngày hiệu lực": "30/07/2009",
+    "Người ký": "53, 334",
+    "Số, ký hiệu": "35/2009/TTLT-BNNPTNT-BKHĐT-BTC",
+    "Trích yếu": "Hướng dẫn chế độ quản lý, sử dụng và thanh quyết toán kinh phí ngân sách nhà nước thực hiện Chương trình hành động quốc gia chống sa mạc hóa giai đoạn 2006 - 2010 và định hướng đến năm 2020"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11887/noi-dung.html",
+      "sha256": "b1d72629f5372233d3f8affa56bc366af63e6126043865ecd676f7c62f33a01d",
+      "bytes": 37220,
+      "content_type": "text/html"
+    }
+  ]
+}

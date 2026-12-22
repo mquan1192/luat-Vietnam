@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12500",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12500",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7b667621970874390790012d78c8faddf57001ec623287f49c41fd51362af023",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế, Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/12/2008",
+    "Ngày hiệu lực": "07/02/2009",
+    "Người ký": "Cao Minh Quang, Trần Quốc Thắng",
+    "Số, ký hiệu": "11/2008/TTLT-BYT-BKHCN",
+    "Trích yếu": "Hướng dẫn xây dựng, thẩm định, công bố Bộ tiêu chuẩn quốc gia về thuốc và ban hành, xuất bản Dược điển Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12500/noi-dung.html",
+      "sha256": "7b667621970874390790012d78c8faddf57001ec623287f49c41fd51362af023",
+      "bytes": 46832,
+      "content_type": "text/html"
+    }
+  ]
+}

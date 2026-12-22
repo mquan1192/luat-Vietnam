@@ -1,0 +1,106 @@
+{
+  "id": "vbpl-16238",
+  "so_ky_hieu": "05/2006/NQLT/CP-UBTWMTTQVN",
+  "loai": "Nghị quyết liên tịch",
+  "co_quan": "Chính phủ, Uỷ ban Trung ương Mặt trận Tổ quốc Việt Nam",
+  "ngay_ban_hanh": "2006-04-21",
+  "ngay_hieu_luc": "2006-05-16",
+  "trich_yeu": "Về việc ban hành Quy chế \"Mặt trận Tổ quốc Việt Nam giám sát cán bộ, công chức, đảng viên ở khu dân cư\"",
+  "nguoi_ky": "Phan Văn Khải, Phạm Thế Duyệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16238",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "728345743e91a6eba6ec264ff2f114906993d4c7868edd804e9b7156df911d2e",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/16238/noi-dung.html",
+        "sha256": "728345743e91a6eba6ec264ff2f114906993d4c7868edd804e9b7156df911d2e",
+        "bytes": 5954,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet-lien-tich/05-2006-nqlt-cp-ubtwmttqvn.md",
+  "so_dieu": 4,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "Chính phủ - Uỷ ban",
+        "Trung ương Mặt",
+        "trận Tổ quốc",
+        "Việt Nam",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 05/2006/NQLT/CP-UBTWMTTQVN",
+        "Hà Nội, ngày 21 tháng 04 năm 2006",
+        "NGHỊ QUYẾT LIÊN TỊCH",
+        "Về việc ban hành Quy chế “Mặt trận Tổ quốc Việt Nam giám sát cán bộ,",
+        "công chức, đảng viên ở khu dân cư”",
+        "____________",
+        "CHÍNH PHỦ - ỦY BAN TRUNG ƯƠNG MẶT TRẬN",
+        "TỔ QUỐC VIỆT NAM",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Căn cứ Luật Mặt trận Tổ quốc Việt Nam;",
+        "Căn cứ Luật Ban hành văn bản quy phạm pháp luật và Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật năm 2002;",
+        "Căn cứ Quy chế phối hợp công tác giữa Chính phủ và Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;",
+        "Theo đề nghị của Bộ trưởng Bộ Nội vụ và Ban Thường trực Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam,",
+        "NGHỊ QUYẾT"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Ban hành kèm theo Nghị quyết này bản Quy chế \"Mặt trận Tổ quốc Việt Nam giám sát cán bộ, công chức, Đảng viên ở khu dân cư\"."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Quy chế này áp dụng ở một số xã, phường, thị trấn (gọi chung là cấp xã); thôn, làng, ấp, bản, khu phố, tổ dân phố, cụm dân cư (gọi chung là khu dân cư) tại thành phố Hà Nội, thành phố Hồ Chí Minh và các tỉnh: Ninh Bình, Quảng Bình, Tiền Giang."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Nghị quyết này có hiệu lực sau 15 ngày, kể từ ngày đăng Công báo."
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các cấp, Ủy ban Mặt trận Tổ quốc các cấp, các cơ quan, tổ chức, đơn vị và cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Phan Văn Khải",
+        "TM. ỦY BAN TRUNG ƯƠNG",
+        "MẶT TRẬN TỔ QUỐC VIỆT NAM",
+        "CHỦ TỊCH",
+        "(Đã ký)",
+        "Phạm Thế Duyệt"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "16238"
+  }
+}

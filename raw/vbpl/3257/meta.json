@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "3257",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3257",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "476051b3ad0616f1656f5c693daf609975ab89ca024cf3175724c1fff8034ad7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lâm nghiệp, Trung ương Đoàn thanh niên cộng sản Hồ Chí Minh",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/06/1985",
+    "Ngày hiệu lực": "20/06/1985",
+    "Người ký": "Phan Xuân Đợt, Vũ Mão",
+    "Số, ký hiệu": "03",
+    "Trích yếu": "Về việc tổ chức và động viên tuổi trẻ xung kích đẩy mạnh trồng cây gây rừng, bảo vệ rừng và phát triển kinh tế lâm nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/3257/noi-dung.html",
+      "sha256": "476051b3ad0616f1656f5c693daf609975ab89ca024cf3175724c1fff8034ad7",
+      "bytes": 24477,
+      "content_type": "text/html"
+    }
+  ]
+}

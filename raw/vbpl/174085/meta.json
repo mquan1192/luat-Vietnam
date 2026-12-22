@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "174085",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=174085",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "746b8f82cb6ccf82db9deceaaaa89f63d5521bc26c37b6c61f2c772167c13982",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2024",
+    "Ngày hiệu lực": "15/02/2024",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "14/2024/TT-BNV",
+    "Trích yếu": "Ban hành quy định cập nhật, khai thác, quản lý và sử dụng cơ sở dữ liệu chuyên ngành Nội vụ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/174085/noi-dung.html",
+      "sha256": "746b8f82cb6ccf82db9deceaaaa89f63d5521bc26c37b6c61f2c772167c13982",
+      "bytes": 59548,
+      "content_type": "text/html"
+    }
+  ]
+}

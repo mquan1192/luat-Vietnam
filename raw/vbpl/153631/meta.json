@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "153631",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=153631",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d36c0ca1c92b778b1d7c3eb137dbc2fb32576d9aca40ddb58a008191509e38d9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/11/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "Vũ Đức Đam",
+    "Số, ký hiệu": "98/2021/NĐ-CP",
+    "Trích yếu": "Về quản lý trang thiết bị y tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/153631/noi-dung.html",
+      "sha256": "d36c0ca1c92b778b1d7c3eb137dbc2fb32576d9aca40ddb58a008191509e38d9",
+      "bytes": 304502,
+      "content_type": "text/html"
+    }
+  ]
+}

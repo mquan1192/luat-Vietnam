@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19349",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19349",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "56153e9e5702d0acf818c6218e57e1425af68a6016d52d4aee529cb1b28a68d4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Ngoại giao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/06/2004",
+    "Ngày hiệu lực": "01/07/2004",
+    "Người ký": "Nguyễn Lương Trào, Nguyễn Phú Bình",
+    "Số, ký hiệu": "07/2004/TTLT-BLĐTBXH-BNG",
+    "Trích yếu": "Hướng dẫn thực hiện một số Điều, Khoản thuộc Nghị định 183/CP ngày 18/11/1994 của Chính phủ quy định chi tiết thi hành pháp lệnh về cơ quan đại diện nước Cộng hoà xã hội chủ nghĩa Việt Nam ở nước ngoài trong lĩnh vực lao động thương binh xã hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19349/noi-dung.html",
+      "sha256": "56153e9e5702d0acf818c6218e57e1425af68a6016d52d4aee529cb1b28a68d4",
+      "bytes": 17438,
+      "content_type": "text/html"
+    }
+  ]
+}

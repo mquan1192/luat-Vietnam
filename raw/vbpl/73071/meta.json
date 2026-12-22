@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "73071",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=73071",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "234c7fddb6a3d869fb66e27f18eb7e6a38e0d5d9aba9c29607dac7887360e78e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/06/2015",
+    "Ngày hiệu lực": "03/08/2015",
+    "Người ký": "Trần Việt Thanh",
+    "Số, ký hiệu": "10/2015/TT-BKHCN",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 26/2011/TT-BKHCN ngày 4/10/2011 của Bộ trưởng Bộ Khoa học và Công nghệ quy định về trang phục, phù hiệu, biển hiệu, thẻ kiểm soát viên chất lượng đối với công chức chuyên ngành kiểm soát chất lượng sản phẩm, hàng hóa"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/73071/noi-dung.html",
+      "sha256": "234c7fddb6a3d869fb66e27f18eb7e6a38e0d5d9aba9c29607dac7887360e78e",
+      "bytes": 18223,
+      "content_type": "text/html"
+    }
+  ]
+}

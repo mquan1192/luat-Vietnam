@@ -1,0 +1,28 @@
+{
+  "source": "anle",
+  "id": "TAND057539",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND057539",
+  "fetched_at": "2026-12-22T01:11:54.540489872Z",
+  "page_sha256": "9378bbc42fb8c16543c00e4b1988c3ca756693098890e3f0d9d6c04e62890d90",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Hình sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "17/10/2018",
+    "Ngày hiệu lực": "03/12/2018",
+    "Số, ký hiệu": "18/2018/AL",
+    "Trích yếu": "Về hành vi giết người đang thi hành công vụ trong tội “Giết người”",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "18-2018-AL.docx",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND057539",
+      "path": "raw/anle/TAND057539/18-2018-AL.docx",
+      "sha256": "9378bbc42fb8c16543c00e4b1988c3ca756693098890e3f0d9d6c04e62890d90",
+      "bytes": 19496,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    }
+  ]
+}

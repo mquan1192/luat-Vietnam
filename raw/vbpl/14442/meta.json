@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14442",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14442",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1d9993d2ff5cdbb5cc78b7c59709e6463a093d2c2a6aa685dcf3177d2e7d89c3",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/04/2007",
+    "Ngày hiệu lực": "09/05/2007",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "78/2007/QH11",
+    "Trích yếu": "Về việc thực hiện Nghị quyết của Quốc hội về công trình quan trọng quốc gia khí - điện - đạm tại Bà Rịa - Vũng Tàu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14442/noi-dung.html",
+      "sha256": "1d9993d2ff5cdbb5cc78b7c59709e6463a093d2c2a6aa685dcf3177d2e7d89c3",
+      "bytes": 8983,
+      "content_type": "text/html"
+    }
+  ]
+}

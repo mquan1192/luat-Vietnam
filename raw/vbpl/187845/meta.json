@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "187845",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=187845",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ce0e78eeef649b8168cd6d4e00b35824ae80597c3aa52d0a978b461cd76ed8b3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/01/2026",
+    "Ngày hiệu lực": "10/01/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "05/2026/TT- BCA",
+    "Trích yếu": "Quy định chế độ, chính sách đối với cán bộ, chiến sĩ Công an nhân dân theo quy định tại Nghị định số 23/2012/NĐ-CP ngày 03 tháng 4 năm 2012 của Chính phủ quy định một số chế độ đối với đối tượng tham gia chiến tranh bảo vệ Tổ quốc, làm nhiệm vụ quốc tế ở Campuchia, giúp bạn Lào sau ngày 30 tháng 4 năm 1975 có từ đủ 20 năm trở lên phục vụ trong quân đội, công an đã phục viên, xuất ngũ, thôi việc"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/187845/noi-dung.html",
+      "sha256": "ce0e78eeef649b8168cd6d4e00b35824ae80597c3aa52d0a978b461cd76ed8b3",
+      "bytes": 51504,
+      "content_type": "text/html"
+    }
+  ]
+}

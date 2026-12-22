@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "165036",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=165036",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6ab62399a971b53698c767d82ce35d249b5fdfd745bb531a384e62e90600d133",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/12/2023",
+    "Ngày hiệu lực": "05/02/2024",
+    "Người ký": "Nguyễn Đức Chi",
+    "Số, ký hiệu": "73/2023/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 117/2020/TT-BTC ngày 31 tháng 12 năm 2020 của Bộ trưởng Bộ Tài chính quy định phương pháp tính khoản thu trái pháp luật, số lợi bất hợp pháp có được do thực hiện hành vi vi phạm pháp luật về chứng khoán và thị trường chứng khoán"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/165036/noi-dung.html",
+      "sha256": "6ab62399a971b53698c767d82ce35d249b5fdfd745bb531a384e62e90600d133",
+      "bytes": 21666,
+      "content_type": "text/html"
+    }
+  ]
+}

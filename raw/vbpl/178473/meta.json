@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "178473",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=178473",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b97f9c0e877f2c67d06951e6a7412f107e2e7134b34de261410b4491e927cf1d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Trần Quốc Phương",
+    "Số, ký hiệu": "38/2025/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 22/2021/TT-BTC ngày 29 tháng 3 năm 2021 của Bộ trưởng Bộ Tài chính quy định về việc thành lập, nhiệm vụ, quyền hạn và cơ chế hoạt động của Hội đồng giám sát xổ số"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/178473/noi-dung.html",
+      "sha256": "b97f9c0e877f2c67d06951e6a7412f107e2e7134b34de261410b4491e927cf1d",
+      "bytes": 6450,
+      "content_type": "text/html"
+    }
+  ]
+}

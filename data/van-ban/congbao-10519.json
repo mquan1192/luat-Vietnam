@@ -296,7 +296,18 @@
       "loai": "sua_doi",
       "so_ky_hieu": "62/2019/NĐ-CP",
       "id": "congbao-29296"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "112/2024/NĐ-CP",
+      "id": "vbpl-169866"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2019-09-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "59610"
+  }
 }

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2533",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2533",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "379137bd7ca1c1589fb0d4e2b23f86e54570342424ed2998fbf3ee99eaa628d2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lâm nghiệp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/02/1988",
+    "Ngày hiệu lực": "23/02/1988",
+    "Người ký": "Phan Thanh Xuân",
+    "Số, ký hiệu": "3/LN-KL",
+    "Trích yếu": "Hướng dẫn việc kiểm soát lâm sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2533/noi-dung.html",
+      "sha256": "379137bd7ca1c1589fb0d4e2b23f86e54570342424ed2998fbf3ee99eaa628d2",
+      "bytes": 16957,
+      "content_type": "text/html"
+    }
+  ]
+}

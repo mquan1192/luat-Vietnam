@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107453",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107453",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "336f1cb6f2c2426177b0a5a217688bc5843f2522e337619c6054b55feb01293b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/09/2009",
+    "Ngày hiệu lực": "12/11/2009",
+    "Người ký": "Đỗ Hoàng Anh Tuấn, Nguyễn Xuân Cường",
+    "Số, ký hiệu": "186/2009/TTLT-BTC-BTN&MT",
+    "Trích yếu": "Hướng dẫn phương pháp xác định giá trị, phương thức, thủ tục thanh toán tiền sử dụng số liệu, thông tin về kết quả điều tra, thăm dò khoáng sản của Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107453/noi-dung.html",
+      "sha256": "336f1cb6f2c2426177b0a5a217688bc5843f2522e337619c6054b55feb01293b",
+      "bytes": 83394,
+      "content_type": "text/html"
+    }
+  ]
+}

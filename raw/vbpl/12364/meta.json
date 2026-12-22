@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12364",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12364",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6d170d0e6223c37aa205b0bfec37ede9403f1a618f2888b659be1e3d08002931",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/02/2009",
+    "Ngày hiệu lực": "10/04/2009",
+    "Người ký": "Phạm Sỹ Danh, Trần Quốc Thắng",
+    "Số, ký hiệu": "34/2009/TTLT/BTC-BKHCN",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều Thông tư liên tịch số 39/2005/TTLT/BTC-BKHCN ngày 23/5/2005 Hướng dẫn quản lý tài chính của Chương trình “Xây dựng mô hình ứng dụng và chuyển giao khoa học và công nghệ phục vụ phát triển kinh tế xã hội nông thôn và miền núi giai đoạn từ nay đến năm 2010”"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12364/noi-dung.html",
+      "sha256": "6d170d0e6223c37aa205b0bfec37ede9403f1a618f2888b659be1e3d08002931",
+      "bytes": 18886,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108258",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108258",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0fdac2602d13e82c41077465305046088a3d35466766cc43939c6b6d7430c7d8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/12/1980",
+    "Ngày hiệu lực": "11/12/1980",
+    "Người ký": "Ðào Thiện Thi",
+    "Số, ký hiệu": "22-TT/LB",
+    "Trích yếu": "Thông tư hướng dẫn thi hành việc trợ cấp tiền tàu xe cho công nhân, viên chức và quân nhân về hưu, nghỉ việc vì mất sức lao động"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108258/noi-dung.html",
+      "sha256": "0fdac2602d13e82c41077465305046088a3d35466766cc43939c6b6d7430c7d8",
+      "bytes": 6330,
+      "content_type": "text/html"
+    }
+  ]
+}

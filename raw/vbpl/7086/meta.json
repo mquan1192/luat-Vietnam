@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7086",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7086",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "72714f1c4b347274370f8d619e4d49f3130334ddd49054615c3648662e758877",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/04/1999",
+    "Ngày hiệu lực": "04/05/1999",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "25/1999/NĐ-CP",
+    "Trích yếu": "Về phương thức trả nhà ở, giá cho thuê nhà ở khi chưa trả lại nhà và thủ tục xác lập quyền sở hữu nhà ở được quy định tại Nghị quyết số 58/1998/NQ-UBTVQH10 ngày 20/08/1998 của ủy ban Thường vụ Quốc hội về giao dịch dân sự về nhà ở được xác lập trước ngày 01/07/1991"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7086/noi-dung.html",
+      "sha256": "72714f1c4b347274370f8d619e4d49f3130334ddd49054615c3648662e758877",
+      "bytes": 151914,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "183369",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=183369",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e5a909013d5a912d82886bd9fcdde8487983ce458ca6c5e8a41b613b5fe3faa0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/10/2025",
+    "Ngày hiệu lực": "25/10/2025",
+    "Người ký": "Lê Đức Luận",
+    "Số, ký hiệu": "40/2025/TT-BYT",
+    "Trích yếu": "quy định về đấu thầu thuốc tại cơ sở y tế công lập do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/183369/noi-dung.html",
+      "sha256": "e5a909013d5a912d82886bd9fcdde8487983ce458ca6c5e8a41b613b5fe3faa0",
+      "bytes": 1810901,
+      "content_type": "text/html"
+    }
+  ]
+}

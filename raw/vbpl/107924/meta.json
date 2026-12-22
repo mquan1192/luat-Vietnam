@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107924",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107924",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f58ee7b7b2396e68a56071f37a2abd7bc969411a2372b39f705048489e504e5d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/07/1993",
+    "Ngày hiệu lực": "07/07/1993",
+    "Người ký": "Phan Văn Dĩnh",
+    "Số, ký hiệu": "54 - TC/TCT",
+    "Trích yếu": "HƯớNG DẫN VIệC Xử Lý HàNG DO CáC ÐốI TƯợNG Là NGƯờI VIệT NAM LAO ÐộNG, CÔNG TáC, HọC TậP TạI CáC NƯớC SNG (LIÊN XÔ Cũ) GửI Về."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107924/noi-dung.html",
+      "sha256": "f58ee7b7b2396e68a56071f37a2abd7bc969411a2372b39f705048489e504e5d",
+      "bytes": 9119,
+      "content_type": "text/html"
+    }
+  ]
+}

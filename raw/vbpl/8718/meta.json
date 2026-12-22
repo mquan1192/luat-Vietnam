@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8718",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8718",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7d636c2e62ce3ddb229098a0fc1b1d30b689abcab2b9b15f04606a29a41dfeaf",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/02/1997",
+    "Ngày hiệu lực": "06/03/1997",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "13/CP",
+    "Trích yếu": "Về việc thành lập thị trấn huyện lỵ huyện Thuận Thanh, tỉnh Bắc Ninh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8718/noi-dung.html",
+      "sha256": "7d636c2e62ce3ddb229098a0fc1b1d30b689abcab2b9b15f04606a29a41dfeaf",
+      "bytes": 5585,
+      "content_type": "text/html"
+    }
+  ]
+}

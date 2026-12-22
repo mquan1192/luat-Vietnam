@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "163747",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=163747",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e15e2b9275f1ff1eab63f4f2ef3470e43a163732bb8c94d4c00f0ac3f6eb0abe",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/11/2023",
+    "Ngày hiệu lực": "05/01/2024",
+    "Người ký": "Võ Thành Hưng",
+    "Số, ký hiệu": "71/2023/TT-BTC",
+    "Trích yếu": "Bãi bỏ Thông tư số 56/2011/TT-BTC ngày 29 tháng 4 năm 2011 của Bộ Tài chính Hướng dẫn phương pháp tính toán các chỉ tiêu giám sát và tổ chức hoạt động giám sát nợ công và nợ nước ngoài của quốc gia"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/163747/noi-dung.html",
+      "sha256": "e15e2b9275f1ff1eab63f4f2ef3470e43a163732bb8c94d4c00f0ac3f6eb0abe",
+      "bytes": 9032,
+      "content_type": "text/html"
+    }
+  ]
+}

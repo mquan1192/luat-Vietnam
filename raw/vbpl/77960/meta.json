@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77960",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77960",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b1ed0e1201f39525278e838b941ea19108d1c970a7f6f2335096a3fb97aad9df",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Tổng cục Lâm nghiệp",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/11/1974",
+    "Ngày hiệu lực": "01/01/1974",
+    "Người ký": "Hoàng Văn Diệm, Hoàng Bửu Đôn",
+    "Số, ký hiệu": "28-TT/LB",
+    "Trích yếu": "Quy định chế độ tạm thời về trang bị đồng phục và phương tiện chuyên dùng cho lực lượng kiểm lâm nhân dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77960/noi-dung.html",
+      "sha256": "b1ed0e1201f39525278e838b941ea19108d1c970a7f6f2335096a3fb97aad9df",
+      "bytes": 25887,
+      "content_type": "text/html"
+    }
+  ]
+}

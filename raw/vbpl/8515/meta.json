@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8515",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8515",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "224afedf95c52941490f66cf6b063996637aaecedc07215f302922870242fd89",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/05/1997",
+    "Ngày hiệu lực": "12/06/1997",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "54/CP",
+    "Trích yếu": "Về việc thành lập các phường Phú Thọ, Phú Hòa thuộc thị xã Thủ Dầu Một và thị trấn Tân Phước Khánh thuộc huyện Tân Uyên, tỉnh Bình Dương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8515/noi-dung.html",
+      "sha256": "224afedf95c52941490f66cf6b063996637aaecedc07215f302922870242fd89",
+      "bytes": 5727,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "41954",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=41954",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3ce2d3b84e1a23192bbbdbab2ff19f31a86f10703ec6908318ea8a237ceb41b9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/12/2010",
+    "Ngày hiệu lực": "15/02/2011",
+    "Người ký": "Nguyễn Vinh Hiển",
+    "Số, ký hiệu": "41/2010/TT-BGDĐT",
+    "Trích yếu": "Ban hành điều lệ trường tiểu học"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/41954/noi-dung.html",
+      "sha256": "3ce2d3b84e1a23192bbbdbab2ff19f31a86f10703ec6908318ea8a237ceb41b9",
+      "bytes": 141362,
+      "content_type": "text/html"
+    }
+  ]
+}

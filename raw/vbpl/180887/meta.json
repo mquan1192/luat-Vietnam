@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "180887",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=180887",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "426be79ba6b8316e91cd3c88088ec06bf70d112eb6922c4d2be9a228d1761f5d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/03/1997",
+    "Ngày hiệu lực": "01/01/1997",
+    "Người ký": "Lê Duy Hồng",
+    "Số, ký hiệu": "07/1997/TT-LĐTBXH",
+    "Trích yếu": "Của Bộ Lao động Thương binh và Xã hội hướng dẫn thực hiện chế độ tiền lương đối với công nhân, viên chức xây dựng công trình thuỷ điện YALY"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/180887/noi-dung.html",
+      "sha256": "426be79ba6b8316e91cd3c88088ec06bf70d112eb6922c4d2be9a228d1761f5d",
+      "bytes": 10172,
+      "content_type": "text/html"
+    }
+  ]
+}

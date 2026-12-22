@@ -210,7 +210,14 @@
   "quan_he": [
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "78/2003/NĐ-CP"
+      "so_ky_hieu": "78/2003/NĐ-CP",
+      "id": "vbpl-21460"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "19377"
+  }
 }

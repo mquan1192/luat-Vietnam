@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "184087",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=184087",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c9755a3ee9d231e43bb66996fd0a5d05c269461bf5f8a11e259d0df8a0c54508",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/09/2025",
+    "Ngày hiệu lực": "16/10/2025",
+    "Người ký": "Thượng tướng Vũ Hải Sản",
+    "Số, ký hiệu": "98/2025/TT-BQP",
+    "Trích yếu": "Hướng dẫn thực hiện một số điều của Nghị định số 188/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Bảo hiểm y tế đối với các đối tượng thuộc phạm vi quản lý của Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/184087/noi-dung.html",
+      "sha256": "c9755a3ee9d231e43bb66996fd0a5d05c269461bf5f8a11e259d0df8a0c54508",
+      "bytes": 88803,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16357",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16357",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9ff54965c473e65f0761f8adf2c3ed707040d82f581955a2d2122896e5bfcd08",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/03/2006",
+    "Ngày hiệu lực": "25/04/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "34/2006/NĐ-CP",
+    "Trích yếu": "Về việc thành lập thị trấn Cát Thành thuộc huyện Trực Ninh, tỉnh Nam Định"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16357/noi-dung.html",
+      "sha256": "9ff54965c473e65f0761f8adf2c3ed707040d82f581955a2d2122896e5bfcd08",
+      "bytes": 4335,
+      "content_type": "text/html"
+    }
+  ]
+}

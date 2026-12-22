@@ -431,5 +431,11 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "het_tu": "2031-06-24",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "f744e5d0-7f68-11f1-b891-fd5b30971458"
+  }
 }

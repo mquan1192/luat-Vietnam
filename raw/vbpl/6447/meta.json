@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6447",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6447",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "10bf44b531de7bc56d9aace31f735afc95b8115c8980e31bf7ee9048c4d37f9f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/11/1999",
+    "Ngày hiệu lực": "26/11/1999",
+    "Người ký": "Trần Xuân Giá",
+    "Số, ký hiệu": "05/1999/TT-BKHĐT",
+    "Trích yếu": "Hướng dẫn quản lỷ các dự án quy hoạch."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6447/noi-dung.html",
+      "sha256": "10bf44b531de7bc56d9aace31f735afc95b8115c8980e31bf7ee9048c4d37f9f",
+      "bytes": 43612,
+      "content_type": "text/html"
+    }
+  ]
+}

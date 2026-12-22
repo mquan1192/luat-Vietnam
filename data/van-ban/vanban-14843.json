@@ -134,7 +134,8 @@
   "quan_he": [
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "89/1999/NĐ-CP"
+      "so_ky_hieu": "89/1999/NĐ-CP",
+      "id": "vbpl-7169"
     }
   ],
   "bi_tac_dong": [
@@ -149,5 +150,11 @@
       "id": "congbao-6327"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2017-02-14",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "17700"
+  }
 }

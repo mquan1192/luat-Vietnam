@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "150959",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=150959",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f602ff5a8b2c0d82c086d57ec21ff45664b2c832b8f118d517d3c8a7d240472e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/01/2021",
+    "Ngày hiệu lực": "01/03/2021",
+    "Người ký": "Huỳnh Quang Hải",
+    "Số, ký hiệu": "04/2021/TT-BTC",
+    "Trích yếu": "Quy định chi tiết một số điều của Nghị định số 03/2021/NĐ-CP ngày 15 tháng 01 năm 2021 của Chính phủ về bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/150959/noi-dung.html",
+      "sha256": "f602ff5a8b2c0d82c086d57ec21ff45664b2c832b8f118d517d3c8a7d240472e",
+      "bytes": 132546,
+      "content_type": "text/html"
+    }
+  ]
+}

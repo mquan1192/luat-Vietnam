@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10790",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10790",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e15fd40ede91609b5d6b3c9bfad0c2a6184f87b90a0427fae231408b687d9fca",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/01/1993",
+    "Ngày hiệu lực": "18/01/1993",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "3-CP",
+    "Trích yếu": "Về nhiệm vụ, quyền hạn và tổ chức bộ máy của Ban việt kiều Trung ương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10790/noi-dung.html",
+      "sha256": "e15fd40ede91609b5d6b3c9bfad0c2a6184f87b90a0427fae231408b687d9fca",
+      "bytes": 14824,
+      "content_type": "text/html"
+    }
+  ]
+}

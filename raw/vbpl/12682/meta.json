@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12682",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12682",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "19ed35c968b8654dcd943bee8d9f3ceff0f2819f7837e019b304a1f0ca34c5b0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/11/2008",
+    "Ngày hiệu lực": "25/12/2008",
+    "Người ký": "Huỳnh Thị Nhân",
+    "Số, ký hiệu": "28/2008/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn xác định đơn giá tiền lương của Tổng công ty Bưu chính Việt Nam theo Quyết định số 65/2008/QĐ-TTg ngày 22 tháng 5 năm 2008 của Thủ tướng Chính phủ về cung ứng dịch vụ bưu chính công ích"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12682/noi-dung.html",
+      "sha256": "19ed35c968b8654dcd943bee8d9f3ceff0f2819f7837e019b304a1f0ca34c5b0",
+      "bytes": 18147,
+      "content_type": "text/html"
+    }
+  ]
+}

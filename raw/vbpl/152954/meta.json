@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "152954",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152954",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d1c3832a1318047191a6ac1b27a054251be895370c1b6241f1a28003d9ee9466",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/12/2021",
+    "Ngày hiệu lực": "01/02/2022",
+    "Người ký": "Nguyễn Trường Sơn",
+    "Số, ký hiệu": "24/2021/TT-BYT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều Thông tư số 46/2013/TT-BYT ngày 31 tháng 12 năm 2013 của Bộ trưởng Bộ Y tế quy định chức năng, nhiệm vụ và cơ cấu tổ chức của cơ sở phục hồi chức năng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/152954/noi-dung.html",
+      "sha256": "d1c3832a1318047191a6ac1b27a054251be895370c1b6241f1a28003d9ee9466",
+      "bytes": 21944,
+      "content_type": "text/html"
+    }
+  ]
+}

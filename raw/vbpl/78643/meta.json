@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78643",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78643",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3c2ee0590b8074b920831cdae8f82dafaa5ff55ba676cea8892e01c59c4d0e4d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/02/1984",
+    "Ngày hiệu lực": "01/01/1984",
+    "Người ký": "Chu Tam Thức",
+    "Số, ký hiệu": "06 TC/CNA",
+    "Trích yếu": "Hướng dẫn việc trích quỹ phúc lợi của các đơn vị xí nghiệp TW nộp cho ngân sách địa phương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78643/noi-dung.html",
+      "sha256": "3c2ee0590b8074b920831cdae8f82dafaa5ff55ba676cea8892e01c59c4d0e4d",
+      "bytes": 18219,
+      "content_type": "text/html"
+    }
+  ]
+}

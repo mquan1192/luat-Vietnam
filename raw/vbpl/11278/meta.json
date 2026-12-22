@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11278",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11278",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3402a0cc60d9103f1f6d8564c7093949121469a8707284da8b1f3c52542248ec",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông và Bưu điện",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/05/1991",
+    "Ngày hiệu lực": "24/05/1991",
+    "Người ký": "Lê Khả",
+    "Số, ký hiệu": "117-BĐ",
+    "Trích yếu": "Hướng dẫn việc nhận, gửi, chuyển và phát bưu kiện, bưu phẩm có hàng hoá gửi trong nước qua đường bưu điện"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11278/noi-dung.html",
+      "sha256": "3402a0cc60d9103f1f6d8564c7093949121469a8707284da8b1f3c52542248ec",
+      "bytes": 19000,
+      "content_type": "text/html"
+    }
+  ]
+}

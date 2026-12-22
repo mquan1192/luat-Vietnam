@@ -486,5 +486,11 @@
     "Hình sự, an ninh, quốc phòng",
     "Doanh nghiệp, đầu tư, thương mại"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "het_tu": "2027-03-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "85020bb0-7d9c-11f1-acf3-bbe8089ae6af"
+  }
 }

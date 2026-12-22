@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110714",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110714",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4eec76b56580e049b2d59a2f39edc53f9f59cff98c724d0d6e80f3180990069f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/06/2005",
+    "Ngày hiệu lực": "10/07/2005",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "46/2005/TT- BTC",
+    "Trích yếu": "Hướng dẫn một số vấn đề về tài chính khi sắp xếp, đổi mới và phát triển nông, lâm trường quốc doanh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110714/noi-dung.html",
+      "sha256": "4eec76b56580e049b2d59a2f39edc53f9f59cff98c724d0d6e80f3180990069f",
+      "bytes": 37612,
+      "content_type": "text/html"
+    }
+  ]
+}

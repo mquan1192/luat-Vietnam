@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17122",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17122",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8e31c2fd27e34c4b8622fc908a438ff9a330201e32466fa74088c36684473e77",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/11/2005",
+    "Ngày hiệu lực": "03/12/2005",
+    "Người ký": "Đỗ Quang Trung",
+    "Số, ký hiệu": "118/2005/TT-BNV",
+    "Trích yếu": "Hướng dẫn tính trợ cấp thôi việc đối với người thôi việc do tinh giản biên chế theo Nghị quyết số 16/2000/NQ-CP ngày 18/10/2000 và Nghị quyết số 09/2003/NQ-CP ngày 28/7/2003 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17122/noi-dung.html",
+      "sha256": "8e31c2fd27e34c4b8622fc908a438ff9a330201e32466fa74088c36684473e77",
+      "bytes": 18742,
+      "content_type": "text/html"
+    }
+  ]
+}

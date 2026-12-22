@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78699",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78699",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "007c87403b0b3ec2860f6ca53cf587602573f4c7c2b008af71ff1e588bf18e40",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/03/1985",
+    "Ngày hiệu lực": "15/03/1985",
+    "Người ký": "Lý Tài Luận",
+    "Số, ký hiệu": "08 TC/CĐTC",
+    "Trích yếu": "Qui định chế độ thông tin, báo cáo về việc phát hành công trái xây dựng tổ quốc"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78699/noi-dung.html",
+      "sha256": "007c87403b0b3ec2860f6ca53cf587602573f4c7c2b008af71ff1e588bf18e40",
+      "bytes": 18946,
+      "content_type": "text/html"
+    }
+  ]
+}

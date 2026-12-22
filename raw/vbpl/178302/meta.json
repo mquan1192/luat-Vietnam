@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "178302",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=178302",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7e97c26eb1bdd390049e1364e9888bdb6b7457f17527a36a73dc65ebb1defe58",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/12/2023",
+    "Ngày hiệu lực": "01/01/2024",
+    "Người ký": "Nguyễn Thị Liên Hương",
+    "Số, ký hiệu": "Thông tư 28/2023/TT-BYT của Bộ Y tế",
+    "Trích yếu": "quy định phạm vi hoạt động khám bệnh, chữa bệnh và nội dung chuyên môn, nghiệp vụ của chương trình đào tạo nhân viên y tế làm việc tại y tế cơ quan, đơn vị, tổ chức mà không thành lập cơ sở khám bệnh, chữa bệnh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/178302/noi-dung.html",
+      "sha256": "7e97c26eb1bdd390049e1364e9888bdb6b7457f17527a36a73dc65ebb1defe58",
+      "bytes": 50150,
+      "content_type": "text/html"
+    }
+  ]
+}

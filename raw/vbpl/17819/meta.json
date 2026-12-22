@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17819",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17819",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2b2eb14f02eb40997dadf095eb78e7fe322fd31f3fdfd091f0aff45f25b4b871",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng, Bộ Công an, Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/11/2003",
+    "Ngày hiệu lực": "02/03/2004",
+    "Người ký": "Nguyễn Văn Rinh, Nguyễn Khánh Toàn, Lê Duy Đồng",
+    "Số, ký hiệu": "270/2003/TTLT/BQP-BCA-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn thực hiện một số điểm Nghị định số 89/2003/NĐ-CP ngày 5 tháng 8 năm 2003 của Chính phủ về việc sửa đổi, bổ sung một số điều của Điều lệ Bảo hiểm xã hội đối với sĩquan, quân nhân chuyên nghiệp, hạ sĩ quan, binh sĩ Quân đội nhân dân và Công an nhân dân ban hành kèm theo Nghị định số 45/CP ngày 15 tháng 7 năm 1995 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17819/noi-dung.html",
+      "sha256": "2b2eb14f02eb40997dadf095eb78e7fe322fd31f3fdfd091f0aff45f25b4b871",
+      "bytes": 53591,
+      "content_type": "text/html"
+    }
+  ]
+}

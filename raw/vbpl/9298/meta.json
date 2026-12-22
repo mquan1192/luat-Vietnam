@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9298",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9298",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4c6f35f0b833209b5f2fd86876d91bd0e011cff56b9c3464076ad4489edf3524",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/03/1996",
+    "Ngày hiệu lực": "03/04/1996",
+    "Người ký": "Trần Đức Lương",
+    "Số, ký hiệu": "166/TTg",
+    "Trích yếu": "Về việc tổ chức thực hiện Quyết định số 118/TTg ngày 27/02/1996 của Thủ tướng Chính phủ hỗ trợ người có công với cách mạng cải thiện nhà ở"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9298/noi-dung.html",
+      "sha256": "4c6f35f0b833209b5f2fd86876d91bd0e011cff56b9c3464076ad4489edf3524",
+      "bytes": 9862,
+      "content_type": "text/html"
+    }
+  ]
+}

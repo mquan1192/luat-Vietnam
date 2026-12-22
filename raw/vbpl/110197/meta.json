@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "110197",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110197",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3a07a965cc5fdabd6e3691e459f6e7ac3a6d9e79b9f2b99333808f94dbd61c54",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/12/2003",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "10/2003/CT-BTC",
+    "Trích yếu": "của BỘ trưởng Bộ Tài chính về việc triển khai Quyết định số 119/2003/QĐ-TTg ngày 11/6/2003 của Thủ tướng Chính phủ phê duyệt kế hoạch tổng thể ứng dụng công nghệ thông tin ngành Tài chính năm 2010"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110197/noi-dung.html",
+      "sha256": "3a07a965cc5fdabd6e3691e459f6e7ac3a6d9e79b9f2b99333808f94dbd61c54",
+      "bytes": 14244,
+      "content_type": "text/html"
+    }
+  ]
+}

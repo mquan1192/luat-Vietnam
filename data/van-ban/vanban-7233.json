@@ -126,5 +126,11 @@
       "so_ky_hieu": "35/L/CTN",
       "id": "vanban-2015"
     }
-  ]
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "6155"
+  }
 }

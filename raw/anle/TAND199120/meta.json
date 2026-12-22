@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND199120",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND199120",
+  "fetched_at": "2026-12-22T01:10:40.110462350Z",
+  "page_sha256": "8e329f558a0784586e97ae9d3b17bab6c4785b961f2a08761b7a8274d87af650",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "25/11/2021",
+    "Ngày công bố": "31/12/2021",
+    "Ngày hiệu lực": "31/12/2021",
+    "Số, ký hiệu": "50/2021/AL",
+    "Trích yếu": "Về quyền khởi kiện vụ án đòi lại tài sản của người được giao tài sản theo bản án, quyết định có hiệu lực pháp luật",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "50-2021-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND199120",
+      "path": "raw/anle/TAND199120/50-2021-AL.pdf",
+      "sha256": "8e329f558a0784586e97ae9d3b17bab6c4785b961f2a08761b7a8274d87af650",
+      "bytes": 249253,
+      "content_type": "application/pdf"
+    }
+  ]
+}

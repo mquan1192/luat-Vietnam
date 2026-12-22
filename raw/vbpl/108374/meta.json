@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108374",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108374",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "778409c1fc13c3dd4ba613148d22870d0abb83013e4ceabdd57bd47dcac77d50",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/04/1998",
+    "Ngày hiệu lực": "23/04/1998",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "45/1998/TT/BTC",
+    "Trích yếu": "hướng dẫn thực hiện giao hàng trả nợ Rumani"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108374/noi-dung.html",
+      "sha256": "778409c1fc13c3dd4ba613148d22870d0abb83013e4ceabdd57bd47dcac77d50",
+      "bytes": 7664,
+      "content_type": "text/html"
+    }
+  ]
+}

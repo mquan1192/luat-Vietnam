@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "46317",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=46317",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "88db6ab3ed9322674b35e9b2377f199d282526b225a7c52712d768919d01a8f0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/09/2014",
+    "Ngày hiệu lực": "01/11/2014",
+    "Người ký": "Nguyễn Hữu Chí",
+    "Số, ký hiệu": "138/2014/TT-BTC",
+    "Trích yếu": "Quy định về định mức chi phí nhập, định mức chi phí xuất tại cửa kho và định mức chi phí bảo quản thuốc nổ Pentrit (TEN) dự trữ quốc gia"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/46317/noi-dung.html",
+      "sha256": "88db6ab3ed9322674b35e9b2377f199d282526b225a7c52712d768919d01a8f0",
+      "bytes": 9783,
+      "content_type": "text/html"
+    }
+  ]
+}

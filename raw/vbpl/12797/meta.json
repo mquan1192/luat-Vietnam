@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12797",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12797",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4222e1b80947ebb01a2fdf4d8b8427caeca050e0fd490fb1d7717dedf1103d47",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/01/2008",
+    "Ngày hiệu lực": "29/02/2008",
+    "Người ký": "Phùng Quang Thanh",
+    "Số, ký hiệu": "14/2008/TT-BQP",
+    "Trích yếu": "Hướng dẫn thực hiện một số điều của Nghị định số 103/2007/NĐ-CP ngày 14/6/2007 của Chính phủ quy định trách nhiệm của người đứng đầu cơ quan, tổ chức, đơn vị và trách nhiệm cán bộ, công chức, viên chức trong việc thực hành tiết kiệm, chống lãng phí"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12797/noi-dung.html",
+      "sha256": "4222e1b80947ebb01a2fdf4d8b8427caeca050e0fd490fb1d7717dedf1103d47",
+      "bytes": 24567,
+      "content_type": "text/html"
+    }
+  ]
+}

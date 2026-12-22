@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "70311",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=70311",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3e20af319fec63dc868de23e1068ae8dac40115a575a82780c691b5d833ab33c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/03/2012",
+    "Ngày hiệu lực": "04/05/2012",
+    "Người ký": "Thượng tướng Trần Đại Quang",
+    "Số, ký hiệu": "13/2012/TT-BCA",
+    "Trích yếu": "Ban hành tiêu chuẩn Quốc gia trong lĩnh vực an ninh thuộc Bộ Công an về phương tiện thủy Công an nhân dân; về kho tổng hợp; kho vũ khí, vật liệu nổ, công cụ hỗ trợ trong Công an nhân dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/70311/noi-dung.html",
+      "sha256": "3e20af319fec63dc868de23e1068ae8dac40115a575a82780c691b5d833ab33c",
+      "bytes": 7955,
+      "content_type": "text/html"
+    }
+  ]
+}

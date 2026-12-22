@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108239",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108239",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9194ab2586064a7104b84c5803807906f5628ce0a717b5ea6d0c7c8344e2a146",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/07/1996",
+    "Ngày hiệu lực": "05/07/1996",
+    "Người ký": "Vũ Mộng Giao",
+    "Số, ký hiệu": "32-TC/TCT",
+    "Trích yếu": "hướng dẫn thi hành việc miễn, giảm thuế đối với các cơ sở dậy nghề theo quy định của Bộ Luật Lao động"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108239/noi-dung.html",
+      "sha256": "9194ab2586064a7104b84c5803807906f5628ce0a717b5ea6d0c7c8344e2a146",
+      "bytes": 18423,
+      "content_type": "text/html"
+    }
+  ]
+}

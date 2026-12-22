@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80684",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80684",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d29f54ec8bf44e4cd50658872c322eaaa5c42e0c9d424a599e377e9246da1dd0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Văn hoá, Thông tin và Thể thao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/08/1991",
+    "Ngày hiệu lực": "01/09/1991",
+    "Người ký": "Lý Tài Luận, Vũ Khắc Liên",
+    "Số, ký hiệu": "462/TTLB",
+    "Trích yếu": "Hướng dẫn chế độ cấp phát, quản lý tài chính đối với các nhà văn hóa cấp tỉnh, thành phố, huyện, quận, thị xã"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80684/noi-dung.html",
+      "sha256": "d29f54ec8bf44e4cd50658872c322eaaa5c42e0c9d424a599e377e9246da1dd0",
+      "bytes": 29080,
+      "content_type": "text/html"
+    }
+  ]
+}

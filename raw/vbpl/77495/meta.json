@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77495",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77495",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1a81fadb53b32c5b763f9b67731f88d1902b0be29aa76e9250a60a4fe5c0e919",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/1969",
+    "Ngày hiệu lực": "01/01/1970",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "301-TCHC/VX",
+    "Trích yếu": "hướng dẫn việc cấp phát khoản phụ cấp cho các đối tượng được mua vải tiêu chuẩn theo giá cung cấp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77495/noi-dung.html",
+      "sha256": "1a81fadb53b32c5b763f9b67731f88d1902b0be29aa76e9250a60a4fe5c0e919",
+      "bytes": 7525,
+      "content_type": "text/html"
+    }
+  ]
+}

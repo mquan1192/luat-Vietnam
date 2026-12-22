@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77885",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77885",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7123e7f1913a35364dc3f50afaf5e64717bfb2bd05563b9ad869146bc6f944f8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/07/1973",
+    "Ngày hiệu lực": "27/07/1973",
+    "Người ký": "Đào Thiện Thi, Nguyễn Đăng",
+    "Số, ký hiệu": "09-TT/LB",
+    "Trích yếu": "Giải thích thêm về chế độ phụ cấp chức vụ kế toán trưởng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77885/noi-dung.html",
+      "sha256": "7123e7f1913a35364dc3f50afaf5e64717bfb2bd05563b9ad869146bc6f944f8",
+      "bytes": 19517,
+      "content_type": "text/html"
+    }
+  ]
+}

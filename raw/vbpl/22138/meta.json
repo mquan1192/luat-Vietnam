@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22138",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22138",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1d6419de37e29c6b2295cdb797f69af6ad2179195fe4a68f5efe73bc76cec744",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/08/2002",
+    "Ngày hiệu lực": "01/05/2002",
+    "Người ký": "Nguyễn Thị Kim Ngân, Nguyễn Văn Rinh",
+    "Số, ký hiệu": "104/2002/TTLT/BQP-BTC",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện Quyết định số 47/2002/QÐ-TTg ngày 11/4/2002 của Thủ tướng Chính phủ về chế độ đối với quân nhân, công nhân viên quốc phòng tham gia kháng chiến chống pháp đã phục viên (giải ngũ, thôi việc) từ ngày 31/12/1960 trở về trước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22138/noi-dung.html",
+      "sha256": "1d6419de37e29c6b2295cdb797f69af6ad2179195fe4a68f5efe73bc76cec744",
+      "bytes": 35877,
+      "content_type": "text/html"
+    }
+  ]
+}

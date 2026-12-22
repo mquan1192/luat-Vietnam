@@ -1,0 +1,61 @@
+{
+  "id": "vbpl-1603",
+  "so_ky_hieu": "39/NQ-QHK6",
+  "loai": "Nghị quyết",
+  "co_quan": "Uỷ ban Thường vụ Quốc hội",
+  "ngay_ban_hanh": "1976-12-06",
+  "ngay_hieu_luc": "1976-12-06",
+  "trich_yeu": "Về chế độ tiền lương của Chủ nhiệm các uỷ ban của Quốc hội và các thành viên",
+  "nguoi_ky": "Xuân Thủy",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1603",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "714338e6be06c317672102da1855a78225811585ef0a9aec90aa2e7e3e1b1a9d",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/1603/noi-dung.html",
+        "sha256": "714338e6be06c317672102da1855a78225811585ef0a9aec90aa2e7e3e1b1a9d",
+        "bytes": 5119,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/39-nq-qhk6-1976.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| UỶ BAN THƯỜNG VỤ QUỐC HỘI | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "| Số: 39-NQ/QHK6 | Hà Nội, ngày 06 tháng 12 năm 1976 |",
+        "QUYẾT ĐỊNH",
+        "CHỦ TỊCH UỶ BAN THƯỜNG VỤ QUỐC HỘI",
+        "Căn cứ vào Điều 33 và 54 của Luật tổ chức Quốc hội nước Việt Nam dân chủ cộng hoà quy định việc thành lập các Uỷ ban của Quốc hội,",
+        "Căn cứ vào nghị quyết số 435 NQ/QHK4 ngày 28 tháng 3 năm 1974 của Uỷ ban thường vụ Quốc hội đặt chức vụ Chủ nhiệm Văn phòng Uỷ ban thường vụ Quốc hội,",
+        "Theo đề nghị của Tổng thư ký Uỷ ban thường vụ Quốc hội.",
+        "QUYẾT ĐỊNH:",
+        "1- Chủ nhiệm Uỷ ban của Quốc hội chuyên trách công tác của Uỷ ban, Chủ nhiệm Văn phòng Uỷ ban thường vụ Quốc hội hưởng lương và chế độ cung cấp ngang Bộ trưởng.",
+        "Chủ nhiệm Uỷ ban của Quốc hội không chuyên trách công tác của Uỷ ban, hưởng lương và chế độ cung cấp ở cơ quan mình làm công tác chính, và được hưởng một khoản phụ cấp chức vụ hàng năm tối đa là 240đ. Khoản phụ cấp này cộng với lương chính không được cao hơn mức lương chính của Chủ nhiệm chuyên trách công tác Uỷ ban.",
+        "2- Phó Chủ nhiệm Uỷ ban của Quốc hội chuyên trách công tác của Uỷ ban hưởng lương và chế độ cung cấp ngang Thứ trưởng.",
+        "Phó Chủ nhiệm Uỷ ban của Quốc hội không chuyên trách công tác Uỷ ban hưởng lương và chế độ cung cấp ở cơ quan mình làm công tác chính, và được hưởng một khoản phụ cấp chức vụ hàng năm tối đa là 180đ. Khoản phụ cấp này cộng với lương chính không được cao hơn mức lương chính của Phó Chủ nhiệm chuyên trách công tác Uỷ ban.",
+        "3- Quyết định này được thi hành từ ngày ký./.",
+        "Xuân Thuỷ",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "1603"
+  }
+}

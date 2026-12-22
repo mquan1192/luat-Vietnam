@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25255",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25255",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e82134c9aebe1bbc527c81fe9b179d87fc41899acd15393280accc3262e30c39",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/05/2010",
+    "Ngày hiệu lực": "25/06/2010",
+    "Người ký": "Nguyễn Hữu Chí",
+    "Số, ký hiệu": "72/2010/TT-BTC",
+    "Trích yếu": "Hướng dẫn cơ chế đặc thù về quản lý, sử dụng chi phí quản lý dự án đầu tư tại 11 xã thực hiện Đề án “Chương trình xây dựng thí điểm mô hình nông thôn mới thời kỳ công nghiệp hoá, hiện đại hoá\""
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25255/noi-dung.html",
+      "sha256": "e82134c9aebe1bbc527c81fe9b179d87fc41899acd15393280accc3262e30c39",
+      "bytes": 45687,
+      "content_type": "text/html"
+    }
+  ]
+}

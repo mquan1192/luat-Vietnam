@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108438",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108438",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "19e045a6eba9d116c1dfe7765704daca6ca07cece11b0b8880a1b0272a8ff582",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/08/1956",
+    "Người ký": "Nguyễn Xiển, Phan Kế Toại",
+    "Số, ký hiệu": "5-TT-LB",
+    "Trích yếu": "Thông tư về việc tổ chức và định biên chế cho các khu điều dưỡng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108438/noi-dung.html",
+      "sha256": "19e045a6eba9d116c1dfe7765704daca6ca07cece11b0b8880a1b0272a8ff582",
+      "bytes": 8717,
+      "content_type": "text/html"
+    }
+  ]
+}

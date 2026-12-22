@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9918",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9918",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d5f2fac9dd35d681a020bc9ef817e0ec30668112482bbbb0307f0a1834c45e05",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/02/1995",
+    "Ngày hiệu lực": "11/02/1995",
+    "Người ký": "Vũ Mộng Giao",
+    "Số, ký hiệu": "12/TC-TCT",
+    "Trích yếu": "Hướng dẫn bổ sung Thông tư số 70-TC/TCT ngày 18-8-1994 về việc thực hiện các khoản thu ngân sách Nhà nước đối với hoạt động cho thuê nhà"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9918/noi-dung.html",
+      "sha256": "d5f2fac9dd35d681a020bc9ef817e0ec30668112482bbbb0307f0a1834c45e05",
+      "bytes": 9025,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12775",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12775",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "79beda6a6d6bb4ecf4388fe45b204e624b122c82eb4f3fca9b0acfbb4dcd4b2d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/03/2008",
+    "Ngày hiệu lực": "12/04/2008",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "24/2008/TT-BTC",
+    "Trích yếu": "Hướng dẫn quản lý, sử dụng và thanh quyết toán kinh phí sự nghiệp kinh tế thực hiện các nhiệm vụ, dự án quy hoạch"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12775/noi-dung.html",
+      "sha256": "79beda6a6d6bb4ecf4388fe45b204e624b122c82eb4f3fca9b0acfbb4dcd4b2d",
+      "bytes": 35417,
+      "content_type": "text/html"
+    }
+  ]
+}

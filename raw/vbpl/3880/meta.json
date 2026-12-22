@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "3880",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3880",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f42a04529ad32ecf58215f0b8cffd54058a17876d9d2ff688718d7e93425642b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/11/1981",
+    "Ngày hiệu lực": "17/11/1981",
+    "Người ký": "Nguyễn Thị Bình",
+    "Số, ký hiệu": "31/TT",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định của Hội đồng Chính phủ về công tác hướng nghiệp trong nhà trường phổ thông và sử dụng hợp lý học sinh phổ thông tốt nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/3880/noi-dung.html",
+      "sha256": "f42a04529ad32ecf58215f0b8cffd54058a17876d9d2ff688718d7e93425642b",
+      "bytes": 28621,
+      "content_type": "text/html"
+    }
+  ]
+}

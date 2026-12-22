@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "36500",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=36500",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a06caf1e2b4e6959de6cdc3ba73372229324118180233f98b41166df537cbe0d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo, Bộ Tư pháp",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/1998",
+    "Ngày hiệu lực": "01/01/1999",
+    "Người ký": "Nguyễn Tấn Phát, Hà Hùng Cường",
+    "Số, ký hiệu": "09/1998/TTLT-BGDĐT-BTP",
+    "Trích yếu": "Hướng dẫn việc cấp giấy chứng nhận trình độ tiếng Việt cho người nước ngoài xin nhập quốc tịch Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/36500/noi-dung.html",
+      "sha256": "a06caf1e2b4e6959de6cdc3ba73372229324118180233f98b41166df537cbe0d",
+      "bytes": 12173,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9272",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9272",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e34e97a3be6a3fb095af0b2b8270448bd13d7d274905fdaf0084c4012d41d52f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hoá và Thông tin",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/03/1996",
+    "Ngày hiệu lực": "20/03/1996",
+    "Người ký": "Lưu Trần Tiêu",
+    "Số, ký hiệu": "18/VHTT",
+    "Trích yếu": "Về ứng dụng và phát triển công nghệ thông tin trong hoạt động ngành Văn hóa thông tin"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9272/noi-dung.html",
+      "sha256": "e34e97a3be6a3fb095af0b2b8270448bd13d7d274905fdaf0084c4012d41d52f",
+      "bytes": 31658,
+      "content_type": "text/html"
+    }
+  ]
+}

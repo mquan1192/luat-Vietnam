@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "61473",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=61473",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4460e9e9374e563c7cc3785bada3b73841026d509a779cc8786ac79cb9b176e0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/05/2007",
+    "Ngày hiệu lực": "18/05/2007",
+    "Người ký": "Nguyễn Thiện Nhân",
+    "Số, ký hiệu": "2516/CT-BGDĐT",
+    "Trích yếu": "Về việc thực hiện cuộc vận động “học tập và làm theo tấm gương đạo đức Hồ Chí Minh” trong ngành giáo dục"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/61473/noi-dung.html",
+      "sha256": "4460e9e9374e563c7cc3785bada3b73841026d509a779cc8786ac79cb9b176e0",
+      "bytes": 13649,
+      "content_type": "text/html"
+    }
+  ]
+}

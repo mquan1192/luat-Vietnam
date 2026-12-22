@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "174190",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=174190",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "50763088c97160537a1273e19e262b87571fdad319da284f7eec1b1ddc11bc60",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2024",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Nguyễn Thị Liên Hương",
+    "Số, ký hiệu": "Thông tư 52/2024/TT-BYT",
+    "Trích yếu": "về Quy chuẩn kỹ thuật quốc gia và quy định kiểm tra, giám sát chất lượng nước sạch sử dụng cho mục đích sinh hoạt do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/174190/noi-dung.html",
+      "sha256": "50763088c97160537a1273e19e262b87571fdad319da284f7eec1b1ddc11bc60",
+      "bytes": 807981,
+      "content_type": "text/html"
+    }
+  ]
+}

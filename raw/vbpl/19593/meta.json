@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19593",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19593",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4f4a2ffa100596749017ebeeaf39a5e59e68917003443b160362dd5be96bc66a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/06/2004",
+    "Ngày hiệu lực": "18/06/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "23/2004/CT-TTg",
+    "Trích yếu": "của Thủ tướng Chính phủ về việc tiếp tục đẩy mạnh các biện pháp tiết kiệm xăng dầu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19593/noi-dung.html",
+      "sha256": "4f4a2ffa100596749017ebeeaf39a5e59e68917003443b160362dd5be96bc66a",
+      "bytes": 18455,
+      "content_type": "text/html"
+    }
+  ]
+}

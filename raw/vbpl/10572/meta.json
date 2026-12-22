@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10572",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10572",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "957ed47d328f5689aaa7841ffa54726d661e6d0087a021bb00efa7873ff65d32",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/12/1993",
+    "Ngày hiệu lực": "01/01/1994",
+    "Người ký": "Phan Văn Dĩnh",
+    "Số, ký hiệu": "100/TC-TCT",
+    "Trích yếu": "Hướng dẫn thu, quản lý, sử dụng lệ phí đặt và hoạt động của văn phòng thường trú các tổ chức kinh tế nước ngoài tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10572/noi-dung.html",
+      "sha256": "957ed47d328f5689aaa7841ffa54726d661e6d0087a021bb00efa7873ff65d32",
+      "bytes": 7632,
+      "content_type": "text/html"
+    }
+  ]
+}

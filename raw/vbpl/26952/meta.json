@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "26952",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=26952",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4cf1d9e5f63dec479e881d7013a4cf462098e8ccf29487c19dd8fce88f55af06",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/06/2009",
+    "Ngày hiệu lực": "10/06/2009",
+    "Người ký": "Hà Hùng Cường",
+    "Số, ký hiệu": "01/CT-BTP",
+    "Trích yếu": "Về việc tăng cường ứng dụng công nghệ thông tin trong ngành Tư pháp giai đoạn 2009-2010"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/26952/noi-dung.html",
+      "sha256": "4cf1d9e5f63dec479e881d7013a4cf462098e8ccf29487c19dd8fce88f55af06",
+      "bytes": 21796,
+      "content_type": "text/html"
+    }
+  ]
+}

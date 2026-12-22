@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24005",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24005",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "907f979c9feee3e2549c927a422e2eb8f5288c6237b02bf68f1eb2210df1e93a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/12/2008",
+    "Ngày hiệu lực": "16/01/2009",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "31/2008/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ lao động, tiền lương đối với doanh nghiệp khoa học và công nghệ được chuyển đổi từ các tổ chức nghiên cứu khoa học và phát triển công nghệ công lập theo Nghị định số 80/2007/NĐ-CP ngày 19 tháng 05 năm 2007 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24005/noi-dung.html",
+      "sha256": "907f979c9feee3e2549c927a422e2eb8f5288c6237b02bf68f1eb2210df1e93a",
+      "bytes": 37089,
+      "content_type": "text/html"
+    }
+  ]
+}

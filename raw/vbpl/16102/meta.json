@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16102",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16102",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "24747fe865f7b207d316cd5dfd5a2a446a7f25ce1b2a4cfb030a89a422d489d9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/04/2006",
+    "Ngày hiệu lực": "23/05/2006",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "36/2006/TT-BTC",
+    "Trích yếu": "Hướng dẫn về điều kiện và thủ tục cấp phép hoạt động, đăng ký hoạt động tư vấn về giá đất"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16102/noi-dung.html",
+      "sha256": "24747fe865f7b207d316cd5dfd5a2a446a7f25ce1b2a4cfb030a89a422d489d9",
+      "bytes": 36051,
+      "content_type": "text/html"
+    }
+  ]
+}

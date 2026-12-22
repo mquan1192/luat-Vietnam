@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108344",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108344",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d352f03b9cd07f30a7f60867f0b510af77f8208c616143173a4164fdd112a9fc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/07/2000",
+    "Ngày hiệu lực": "26/07/2000",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "66/2000/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ quản lý và sử dụng vốn tín dụng ấn Ðộ thuộc Hiệp định 600 triệu rupi ký ngày 1/12/1999 giữa Chính phủ nước Cộng hoà Xã hội Chủ nghĩa Việt Nam và Chính phủ nước Cộng hoà ấn Ðộ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108344/noi-dung.html",
+      "sha256": "d352f03b9cd07f30a7f60867f0b510af77f8208c616143173a4164fdd112a9fc",
+      "bytes": 20309,
+      "content_type": "text/html"
+    }
+  ]
+}

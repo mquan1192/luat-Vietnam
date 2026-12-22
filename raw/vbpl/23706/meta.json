@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23706",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23706",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3deb47d1fe88b97b918a9759f8c373d5dee8b0e5b4f2528440ed065dfd851544",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/10/2009",
+    "Ngày hiệu lực": "27/11/2009",
+    "Người ký": "Phạm Sỹ Danh",
+    "Số, ký hiệu": "199/2009/TT-BTC",
+    "Trích yếu": "Quy định cơ chế tài chính thực hiện Chương trình hỗ trợ giảm nghèo nhanh và bền vững đối với các huyện nghèo"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23706/noi-dung.html",
+      "sha256": "3deb47d1fe88b97b918a9759f8c373d5dee8b0e5b4f2528440ed065dfd851544",
+      "bytes": 43758,
+      "content_type": "text/html"
+    }
+  ]
+}

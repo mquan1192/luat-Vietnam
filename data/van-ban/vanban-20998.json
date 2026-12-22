@@ -748,7 +748,8 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "64/1998/NĐ-CP"
+      "so_ky_hieu": "64/1998/NĐ-CP",
+      "id": "vbpl-7539"
     },
     {
       "loai": "thay_the",
@@ -768,5 +769,11 @@
       "id": "congbao-6972"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2013-09-05",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "14354"
+  }
 }

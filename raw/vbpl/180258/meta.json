@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "180258",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=180258",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2671e6cb000cc30396337a3b71bb61785178224185bda65f267fffac1f25ac57",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2022",
+    "Ngày hiệu lực": "01/01/2023",
+    "Người ký": "Đại tướng Tô Lâm",
+    "Số, ký hiệu": "68/2022/TT-BCA",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 73/2021/TT-BCA ngày 29/6/2021 của Bộ trưởng Bộ Công an quy định về mẫu hộ chiếu, giấy thông hành và các biểu mẫu liên quan"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/180258/noi-dung.html",
+      "sha256": "2671e6cb000cc30396337a3b71bb61785178224185bda65f267fffac1f25ac57",
+      "bytes": 7876,
+      "content_type": "text/html"
+    }
+  ]
+}

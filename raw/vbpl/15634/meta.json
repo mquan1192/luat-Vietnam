@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15634",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15634",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "69493e1e57cdb5b46510902901f38f4aeefbe96f5785000d6137e168c7a1b540",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/06/2006",
+    "Ngày hiệu lực": "24/07/2006",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "64/2006/TT-BTC",
+    "Trích yếu": "Hướng dẫn thi hành QĐ số 42/2006/QĐ-TTg ngày 16/2/2006 của Thủ tướng Chính phủ về một số cơ chế tài chính ngân sách ưu đãi đối với Thành phố Cần Thơ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15634/noi-dung.html",
+      "sha256": "69493e1e57cdb5b46510902901f38f4aeefbe96f5785000d6137e168c7a1b540",
+      "bytes": 29381,
+      "content_type": "text/html"
+    }
+  ]
+}

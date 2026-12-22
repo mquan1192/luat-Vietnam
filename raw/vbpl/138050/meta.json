@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "138050",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=138050",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d1c97a913b0ada5762d16764776135861584a056edc717f3511bb67ef3b26195",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/08/2016",
+    "Ngày hiệu lực": "26/09/2016",
+    "Người ký": "Nguyễn Viết Tiến",
+    "Số, ký hiệu": "31/2016/TT-BYT",
+    "Trích yếu": "Quy định chi Tiết mẫu hồ sơ mời thầu mua sắm dược liệu và vị thuốc cổ truyền tại cơ sở y tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/138050/noi-dung.html",
+      "sha256": "d1c97a913b0ada5762d16764776135861584a056edc717f3511bb67ef3b26195",
+      "bytes": 15039,
+      "content_type": "text/html"
+    }
+  ]
+}

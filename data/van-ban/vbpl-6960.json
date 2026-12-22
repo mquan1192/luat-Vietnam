@@ -1,0 +1,95 @@
+{
+  "id": "vbpl-6960",
+  "so_ky_hieu": "124/1999/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1999-09-20",
+  "ngay_hieu_luc": "1999-09-20",
+  "trich_yeu": "Về việc phê chuẩn số đơn vị bầu cử, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu HĐND tỉnh của tỉnh Bình Dương nhiệm kỳ 1999 - 2004",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6960",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "ba96389386e094bd1c8e8b929d6ea065da9558bf7ab2c2ee5950cff1d82b0908",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/6960/noi-dung.html",
+        "sha256": "ba96389386e094bd1c8e8b929d6ea065da9558bf7ab2c2ee5950cff1d82b0908",
+        "bytes": 26436,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/124-1999-nd-cp.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "| Số: 124/1999/NĐ-CP | Hà Nội, ngày 20 tháng 9 năm 1999 |",
+        "NGHỊ ĐỊNH",
+        "Về việc phê chuẩn số đơn vị bầu cử, danh sách các đơn vị bầu cử",
+        "và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu HĐND",
+        "tỉnh của tỉnh Bình Dương nhiệm kỳ 1999 – 2004",
+        "CHÍNH PHỦ",
+        "Căn cứ Điều 9, Điều 10 và Điều 11 của Luật Bầu cử đại biểu Hội đồng nhân dân (sửa đổi) ngày 21 tháng 6 năm 1994;",
+        "Theo đề nghị của Chủ tịch Uỷ ban nhân dân tỉnh Bình Dương và Bộ trưởng - Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Phê chuẩn số lượng 45 (bốn mươi nhăm) đại biểu Hội đồng nhân dân tỉnh, 18 (mười tám) đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu HĐND tỉnh Bình Dương (có danh sách kèm theo)."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Chủ tịch Uỷ ban nhân dân tỉnh Bình Dương, Bộ trưởng - Trưởng ban Ban Tổ chức - Cán bộ Chính phủ và Bộ trưởng, Chủ nhiệm Văn phòng Chính phủ chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH SÁCH",
+      "noi_dung": [
+        "ĐƠN VỊ BẦU CỬ VÀ SỐ ĐẠI BIỂU ĐƯỢC BẦU Ở MỖI ĐƠN VỊ BẦU CỬ ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN TỈNH BÌNH DƯƠNG",
+        "| STT | ĐƠN VỊ HÀNH CHÍNH | ĐƠN VỊ BẦU CỬ | SỐ ĐẠI BIỂU ĐƯỢC BẦU Ở MỖI ĐƠN VỊ |",
+        "| 1 | Thị xã Thủ Dầu Một | Đơn vị bầu cử số 01 Đơn vị bầu cử số 02 Đơn vị bầu cử số 03 | 03 đại biểu 03 đại biểu 03 đại biểu |",
+        "| 2 | Huyện Thuận An | Đơn vị bầu cử số 04 Đơn vị bầu cử số 05 Đơn vị bầu cử số 06 | 03 đại biểu 02 đại biểu 02 đại biểu |",
+        "| 3 | Huyện Dĩ An | Đơn vị bầu cử số 07 Đơn vị bầu cử số 08 | 03 đại biểu 03 đại biểu |",
+        "| 4 | Huyện Tân Uyên | Đơn vị bầu cử số 09 Đơn vị bầu cử số 10 Đơn vị bầu cử số 11 | 03 đại biểu 02 đại biểu 02 đại biểu |",
+        "| 5 | Huyện Phú Giáo | Đơn vị bầu cử số 12 Đơn vị bầu cử số 13 | 02 đại biểu 02 đại biểu |",
+        "| 6 | Huyện Bến Cát | Đơn vị bầu cử số 14 Đơn vị bầu cử số 15 Đơn vị bầu cử số 16 | 03 đại biểu 02 đại biểu 02 đại biểu |",
+        "| 7 | Huyện Dầu Tiếng | Đơn vị bầu cử số 17 Đơn vị bầu cử số 18 | 03 đại biểu 02 đại biểu |",
+        "Tổng hợp: - Bầu 03 đại biểu có 09 đơn vị",
+        "- Bầu 02 đại biểu có 09 đơn vị."
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "6960"
+  }
+}

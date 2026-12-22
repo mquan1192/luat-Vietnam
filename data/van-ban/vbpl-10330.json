@@ -1,0 +1,74 @@
+{
+  "id": "vbpl-10330",
+  "so_ky_hieu": "41/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1994-05-28",
+  "ngay_hieu_luc": "1994-05-28",
+  "trich_yeu": "Về việc thành lập thị trấn Bát Xát thuộc huyện Bát Xát, tỉnh Lào Cai",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10330",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "98ec62e3a71393a4f95d056e34ff82d5de606bb2099c418f8faa7e18b3cc60b6",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/10330/noi-dung.html",
+        "sha256": "98ec62e3a71393a4f95d056e34ff82d5de606bb2099c418f8faa7e18b3cc60b6",
+        "bytes": 5421,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/41-cp-1994.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "*****",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "*********",
+        "Số: 41/CP",
+        "Hà Nội, ngày 28 tháng 5 năm 1994",
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 41-CP NGÀY 28-5-1994 VỀ VIỆC THÀNH LẬP THỊ TRẤN BÁT XÁT THUỘC HUYỆN BÁT XÁT, TỈNH LÀO CAI",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Theo đề nghị của Uỷ ban Nhân dân tỉnh Lào Cai và Ban Tổ chức - Cán bộ Chính phủ;",
+        "NGHỊ ĐỊNH"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Nay thành lập thị trấn Bát Xát (thị trấn huyện lỵ) thuộc huyện Bát Xát trên cơ sở 149 hécta diện tích tự nhiên với 2.495 nhân khẩu của xã Bản Qua, bao gồm các thôn Lá Nuộc, Đông Phón, Đông Thái, Bản Lợi.",
+        "Địa giới thị trấn Bát Xát: phía Đông, phía Tây, phía Nam, phía Bắc giáp xã Bản Qua.",
+        "Xã Bản Qua còn lại 6.815 hécta diện tích tự nhiên với 4.031 nhân khẩu; bao gồm các thôn Bản Pho, Lùng Thàng, Bản Cát, Vi Phái, Ná Năm, Hải Khê, Bản Vai, Tân Bảo, Bản Náng, Bản Trang, Bản Qua, Châu Giang, Bản Vên, Bản Tùng.",
+        "Địa giới xã Bản Qua: Phía Đông giáp tỉnh Vân Nam Trung quốc; phía Tây giáp xã Mường Vi, Pu Cheo, phía Nam giáp xã Quang Kim Phìn Ngan; phía Bắc giáp xã Bản Vược."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Uỷ ban Nhân dân tỉnh Lào Cai và Ban Tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này.",
+        "Võ Văn Kiệt",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "10330"
+  }
+}

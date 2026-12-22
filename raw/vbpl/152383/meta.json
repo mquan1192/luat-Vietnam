@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "152383",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152383",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7f5c23fce4210e5c4e32fe5d27d363b518bdf95185d693b331fbcf119b184448",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2021",
+    "Ngày hiệu lực": "15/12/2022",
+    "Người ký": "Thượng tướng Nguyễn Tân Cương",
+    "Số, ký hiệu": "188/2021/TT-BQP",
+    "Trích yếu": "Quy định về định mức giờ chuẩn giảng dạy và nghiên cứu khoa học đối với nhà giáo trong Quân đội nhân dân Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/152383/noi-dung.html",
+      "sha256": "7f5c23fce4210e5c4e32fe5d27d363b518bdf95185d693b331fbcf119b184448",
+      "bytes": 43703,
+      "content_type": "text/html"
+    }
+  ]
+}

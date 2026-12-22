@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17704",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17704",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d26043aa8a44b773c02f8102ef0acc3a1f4240e840dc2e25cb34b792c16cf7ca",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/08/2005",
+    "Ngày hiệu lực": "14/09/2005",
+    "Người ký": "Võ Hồng Phúc",
+    "Số, ký hiệu": "04/2005/TT-BKH",
+    "Trích yếu": "Hướng dẫn trình tự, thủ tục thành lập mới, tổ chức lại, đăng ký kinh doanh và giải thể công ty nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17704/noi-dung.html",
+      "sha256": "d26043aa8a44b773c02f8102ef0acc3a1f4240e840dc2e25cb34b792c16cf7ca",
+      "bytes": 100859,
+      "content_type": "text/html"
+    }
+  ]
+}

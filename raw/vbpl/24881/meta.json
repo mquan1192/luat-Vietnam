@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24881",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24881",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "28656339873d766309410e137ae898bb83d3f0bcb4a45e34b385bd2b6a1ebd46",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/01/2010",
+    "Ngày hiệu lực": "05/03/2010",
+    "Người ký": "Nguyễn Thành Biên",
+    "Số, ký hiệu": "04/2010/TT-BCT",
+    "Trích yếu": "Thực hiện quy tắc xuất xứ trong Bản Thoả thuận giữa Bộ Công thương Nước Cộng hoà xã hội chủ nghĩa Việt Nam và Bộ Công thương Nước Cộng hoà dân chủ nhân dân Lào về quy tắc xuất xứ áp dụng cho các mặt hàng được hưởng ưu đãi thuế suất thuế nhập khẩu Việt Nam - Lào"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24881/noi-dung.html",
+      "sha256": "28656339873d766309410e137ae898bb83d3f0bcb4a45e34b385bd2b6a1ebd46",
+      "bytes": 38980,
+      "content_type": "text/html"
+    }
+  ]
+}

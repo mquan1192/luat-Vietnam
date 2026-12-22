@@ -1,0 +1,95 @@
+{
+  "id": "vbpl-9503",
+  "so_ky_hieu": "69/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1995-10-28",
+  "ngay_hieu_luc": "1995-10-28",
+  "trich_yeu": "Về việc thành lập Quận Tây Hồ thuộc thành phố Hà Nội",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9503",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "f85b5a6c9ef7d36c27c52a5271b5d3e1414c1032df2bd21e599c7c4f4780ef65",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/9503/noi-dung.html",
+        "sha256": "f85b5a6c9ef7d36c27c52a5271b5d3e1414c1032df2bd21e599c7c4f4780ef65",
+        "bytes": 7083,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/69-cp-1995.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 57-CP",
+        "Hà Nội, ngày 07 tháng 10 năm 1995",
+        "NGHỊ ĐỊNH",
+        "Về việc thành lập quận Tây Hồ thuộc thành phố Hà Nội",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Uỷ ban nhân dân thành phố Hà Nội và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay thành lập quận Tây Hồ và các phường thuộc quận Tây Hồ thuộc thành phố Hà Nội như sau:",
+        "1. Thành lập quận Tây Hồ trên cơ sở các phường: Bưởi, Thuỵ Khê, Yên Phụ của quận Ba Đình và các xã: Tứ Liên, Nhật Tân, Quảng An, Xuân La, Phú Thượng của huyện Tư Liêm.",
+        "2. Thành lập các phường: Tứ Liên, Nhật Tân, Quảng An, Xuân La, Phú Thượng thuộc quận Tây Hồ trên cơ sở các xã Tứ Liên, Nhật Tân, Quảng An, Xuân La, Phú Thượng cũ.",
+        "Phường Tứ Liên có 351,1 hécta diện tích tự nhiên và 4480 nhân khẩu;",
+        "Phường Nhật Tân có 103,5 hécta diện tích tự nhiên và 6914 nhân khẩu;",
+        "Phường Quảng An có 345,8 hécta diện tích tự nhiên và 4796 nhân khẩu;",
+        "Phường Xuân La có 217,7 hécta diện tích tự nhiên và 6386 nhân khẩu;",
+        "Phường Phú Thượng có 601,6 hécta diện tích tự nhiên và 7386 nhân khẩu;",
+        "3. Quận Tây Hồ có diện tích tự nhiên: 2.042,7 hécta và 69.713 nhân khẩu; gồm 8 phường: Bưởi, Thuỵ Khê, Yên Phụ, Tứ Liên, Nhật Tân, Quảng An, Xuân La, Phú Thượng.",
+        "Địa giới quận Tây Hồ: phía Đông giáp huyện Gia Lâm và quận Ba Đình; phía Tây giáp huyện Từ Liêm; phía Nam giáp quận Ba Đình; phía Bắc giáp huyện Đông Anh.",
+        "Sau khi điều chỉnh địa giới hành chính:",
+        "Quận Ba Đình còn lại 909 hécta diện tích tự nhiên và 170.348 nhân khẩu gồm 12 phường: Phúc Xá, Nguyễn Trung Trực, Trúc Bạch, Quán Thánh, Cống Vị, Cầu Giấy, Ngọc Hà, Kim Mã, Đội Cấn, Điện Biên, Giảng Võ, Thành Công.",
+        "Huyện Từ Liêm còn lại 8.870 hécta diện tích tự nhiên và 288.023 nhân khẩu gồm 24 đơn vị hành chính là các xã: Dịch Vọng, Yên Hoà, Trung Hoà, Nhân Chính, Cổ Nhuế, Xuân Phương, Tây Mỗ, Đại Mỗ, Phú Diễn, Tây Tựu, Thượng Cát, Liên Mạc, Thuỵ Phương, Đông Ngạc, Xuân Đỉnh, Mễ Trì, Minh Khai, Mỹ Đình, Trung Văn, và các thị trấn: Cầu Giấy, Nghĩa Đô, Cầu Diễn, Mai Dịch, Nghĩa Tân."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực từ ngày ký. Các quy định trước đây trái với Nghị định này đều bị bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Uỷ ban nhân dân thành phố Hà Nội và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "ĐANG CẬP NHẬT",
+        "(Đã ký)",
+        "Võ Văn Kiệt"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "9503"
+  }
+}

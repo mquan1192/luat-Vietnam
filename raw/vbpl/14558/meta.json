@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14558",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14558",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9a672ff799a7cb6d4d96fed0ff7ecbb54412071a023bd33df43ff415393fef36",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/02/2007",
+    "Ngày hiệu lực": "07/03/2007",
+    "Người ký": "Nguyễn Hồng Quân",
+    "Số, ký hiệu": "02/2007/CT-BXD",
+    "Trích yếu": "Về việc đẩy mạnh công tác cấp giấy phép xây dựng và tăng cường quản lý trật tự xây dựng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14558/noi-dung.html",
+      "sha256": "9a672ff799a7cb6d4d96fed0ff7ecbb54412071a023bd33df43ff415393fef36",
+      "bytes": 17854,
+      "content_type": "text/html"
+    }
+  ]
+}

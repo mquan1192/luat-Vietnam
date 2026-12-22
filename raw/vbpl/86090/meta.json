@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "86090",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=86090",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "975ac97d9e9039ce0e1299121b74add9de35c5f63d5990d2dac847a61204ab98",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/11/2012",
+    "Ngày hiệu lực": "01/11/2012",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "70/NQ-CP1",
+    "Trích yếu": "Ban hành Chương trình hành động của Chính Phủ thực hiện Nghị quyết số 15-NQ/TW ngày 01 tháng 6 năm 2012 của Ban chấp hành Trung Ương Đảng khóa XI một số vấn đề về chính sách xã hội giai đoạn 2012 - 2020"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/86090/noi-dung.html",
+      "sha256": "975ac97d9e9039ce0e1299121b74add9de35c5f63d5990d2dac847a61204ab98",
+      "bytes": 6949,
+      "content_type": "text/html"
+    }
+  ]
+}

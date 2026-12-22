@@ -633,11 +633,19 @@
   "quan_he": [
     {
       "loai": "thay_the",
-      "so_ky_hieu": "02/2000/NĐ-CP"
+      "so_ky_hieu": "02/2000/NĐ-CP",
+      "id": "vbpl-6379"
     },
     {
       "loai": "thay_the",
       "so_ky_hieu": "05/2000/TTLB-BKH-TCCBCP"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2006-09-27",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "20138"
+  }
 }

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "40134",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=40134",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5015beeafa84b71c7f6236a17fbe04e2ea55a8b5e74d6c8fd7c90d84155e40bc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thương mại, Tổng cục Du lịch",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/10/2000",
+    "Ngày hiệu lực": "01/11/2000",
+    "Người ký": "Mai Văn Dâu, Vũ Tuấn Cảnh",
+    "Số, ký hiệu": "20/2000/TTLT-BTM-TCDL",
+    "Trích yếu": "Hướng dẫn, thực hiện Nghị định số 45/2000/NĐ-CP ngày 06/9/2000 của Chính phủ quy định về Văn phòng đại diện, Chi nhánh của Thương nhân nước ngoài và của Doanh nghiệp du lịch nước ngoài tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/40134/noi-dung.html",
+      "sha256": "5015beeafa84b71c7f6236a17fbe04e2ea55a8b5e74d6c8fd7c90d84155e40bc",
+      "bytes": 15426,
+      "content_type": "text/html"
+    }
+  ]
+}

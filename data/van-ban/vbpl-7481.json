@@ -1,0 +1,86 @@
+{
+  "id": "vbpl-7481",
+  "so_ky_hieu": "73/1998/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1998-09-15",
+  "ngay_hieu_luc": "1998-09-30",
+  "trich_yeu": "Về việc thành lập thị trấn Hưng Nguyên thuộc huyện Hưng Nguyên, tỉnh Nghệ An",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7481",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "52ed48960321370e2692e5d98ccfb6a70d6b285a26ec1af790837b2d62a88314",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/7481/noi-dung.html",
+        "sha256": "52ed48960321370e2692e5d98ccfb6a70d6b285a26ec1af790837b2d62a88314",
+        "bytes": 4973,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/73-1998-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 73/1998/NĐ-CP",
+        "Hà Nội, ngày 15 tháng 9 năm 1998",
+        "NGHỊ ĐỊNH CỦA CHÍNH PHỦ",
+        "Về việc thành lập thị trấn Hưng Nguyên thuộc huyện",
+        "Hưng Nguyên, tỉnh Nghệ An",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch ủy ban Nhân dân tỉnh Nghệ An và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay thành lập thị trấn Hưng Nguyên, thị trấn huyện lỵ huyện Hưng Nguyên, tỉnh Nghệ An trên cơ sở toàn bộ diện tích và dân số của xã Hưng Thái; 8,7359 ha diện tích tự nhiên và 564 nhân khẩu của xã Hưng Đạo.",
+        "Thị trấn Hưng Nguyên có 702,7759 ha diện tích tự nhiên và 6.735 nhân khẩu.",
+        "Địa giới hành chính thị trấn Hưng Nguyên: Đông giáp xã Hưng Chính; Tây giáp xã Hưng Đạo và xã Hưng Thông; Nam giáp xã Hưng Tân và xã Hưng Mỹ; Bắc giáp xã Hưng Tây.",
+        "Sau khi điều chỉnh địa giới hành chính xã Hưng Đạo có 1.007,1741 ha diện tích tự nhiên và 7.302 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày kể từ ngày ban hành. Mọi quy định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Uỷ ban Nhân dân tỉnh Nghệ An, Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ và Thủ trưởng các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "7481"
+  }
+}

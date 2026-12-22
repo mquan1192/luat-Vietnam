@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108448",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108448",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a02db0c275313485755841a608a265de62e2f4bacf8b72ec5d9a9a858893aa94",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Uỷ ban Kế hoạch Nhà nước, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/03/1993",
+    "Người ký": "Trần Ðình Hoan, Hồ Tế, Ðỗ Quốc Sam",
+    "Số, ký hiệu": "3/TTLB",
+    "Trích yếu": "Hướng dẫn thực hiện chương trình viện trợ nhân đạo của chính phủ cộng hoà liên bang séc và slôvakia (cũ) để hỗ trợ tạo việc làm và dạy nghề cho lao động việt nam về nước trước thời hạn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108448/noi-dung.html",
+      "sha256": "a02db0c275313485755841a608a265de62e2f4bacf8b72ec5d9a9a858893aa94",
+      "bytes": 18883,
+      "content_type": "text/html"
+    }
+  ]
+}

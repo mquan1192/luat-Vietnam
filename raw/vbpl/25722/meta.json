@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25722",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25722",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2f67ee8e60de0e516ad0d5940efe53c52ae0c48a2e989418dd8b55251d9e22c9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/01/2009",
+    "Ngày hiệu lực": "09/01/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "01/NQ-CP",
+    "Trích yếu": "Về những giải pháp chủ yếu chỉ đạo, điều hành thực hiện kế hoạch phát triển kinh tế xã hội và dự toán ngân sách nhà nước năm 2009"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25722/noi-dung.html",
+      "sha256": "2f67ee8e60de0e516ad0d5940efe53c52ae0c48a2e989418dd8b55251d9e22c9",
+      "bytes": 84561,
+      "content_type": "text/html"
+    }
+  ]
+}

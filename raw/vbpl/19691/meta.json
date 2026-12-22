@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "19691",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19691",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c2c22fe9ab0ecbc459b5f34a63e73b51f37f88733fc23f319636519e8767a85e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/04/2004",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "04/2004/CT-BTC",
+    "Trích yếu": "về việc tăng cường công tác thực hành tiết kiệm, chống lãng phí trong ngành tài chính"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19691/noi-dung.html",
+      "sha256": "c2c22fe9ab0ecbc459b5f34a63e73b51f37f88733fc23f319636519e8767a85e",
+      "bytes": 21807,
+      "content_type": "text/html"
+    }
+  ]
+}

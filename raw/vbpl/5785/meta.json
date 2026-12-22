@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "5785",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5785",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "69147cf455355bda7a260707febf147d56d02a7aff71360fa169c6872cafd64c",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/09/2000",
+    "Ngày hiệu lực": "19/09/2000",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "16/2000/CT-TTg",
+    "Trích yếu": "Về xây dựng kế hoạch phát triển kinh tế - xã hội 5 năm 2001- 2005"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/5785/noi-dung.html",
+      "sha256": "69147cf455355bda7a260707febf147d56d02a7aff71360fa169c6872cafd64c",
+      "bytes": 18179,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11327",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11327",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "52f2cfd9d79c0821914fd625b22d44cc36be7d9565238b0df33bb871e561405f",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/12/1991",
+    "Ngày hiệu lực": "10/01/1992",
+    "Người ký": "Lê Quang Đạo",
+    "Số, ký hiệu": "Không số",
+    "Trích yếu": "Về việc phân vạch lại địa giới hành chính một số tỉnh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11327/noi-dung.html",
+      "sha256": "52f2cfd9d79c0821914fd625b22d44cc36be7d9565238b0df33bb871e561405f",
+      "bytes": 9597,
+      "content_type": "text/html"
+    }
+  ]
+}

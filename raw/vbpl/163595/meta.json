@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "163595",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=163595",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "07c6b759afc6f0d0f9bba6e03543f813a5259664e1bf366d0c1c4ddcb74d3cad",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/11/2023",
+    "Ngày hiệu lực": "15/01/2024",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "17/2023/TT-BNV",
+    "Trích yếu": "ban hành Nội quy và quy chế tổ chức kiểm định chất lượng đầu vào công chức"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/163595/noi-dung.html",
+      "sha256": "07c6b759afc6f0d0f9bba6e03543f813a5259664e1bf366d0c1c4ddcb74d3cad",
+      "bytes": 4600,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80203",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80203",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ad8605de9f37a9ede5add0ec36d3951abf0299338385d0c772e344fb7dbec044",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/04/1989",
+    "Ngày hiệu lực": "01/01/1989",
+    "Người ký": "Hoàng Quy",
+    "Số, ký hiệu": "08 TC/TCĐN",
+    "Trích yếu": "Hướng dẫn việc thanh toán và thu nộp ngân sách nhà nước hàng nhập khẩu theo QĐ số 43/CT ngày 3/3/1989 của Chủ tịch HĐBT"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80203/noi-dung.html",
+      "sha256": "ad8605de9f37a9ede5add0ec36d3951abf0299338385d0c772e344fb7dbec044",
+      "bytes": 17726,
+      "content_type": "text/html"
+    }
+  ]
+}

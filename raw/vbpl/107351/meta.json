@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "107351",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107351",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9477c9bd8d0acd05f932de95c8a0346a7f25d4aee650b26b969a6f96a2cefa9e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/06/1999",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "84/1999/TT-BTC",
+    "Trích yếu": "hướng dẫn xây dựng dự toán ngân sách Nhà nước năm 2000"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107351/noi-dung.html",
+      "sha256": "9477c9bd8d0acd05f932de95c8a0346a7f25d4aee650b26b969a6f96a2cefa9e",
+      "bytes": 71810,
+      "content_type": "text/html"
+    }
+  ]
+}

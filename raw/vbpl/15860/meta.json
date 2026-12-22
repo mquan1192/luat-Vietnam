@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15860",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15860",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e7225cfb45bd6fe433249897a69976a65daef7080398672297975aa86152513f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/06/2006",
+    "Ngày hiệu lực": "13/07/2006",
+    "Người ký": "Trần Xuân Hà",
+    "Số, ký hiệu": "53/2006/TT-BTC",
+    "Trích yếu": "Hướng dẫn áp dụng kế toán quản trị trong doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15860/noi-dung.html",
+      "sha256": "e7225cfb45bd6fe433249897a69976a65daef7080398672297975aa86152513f",
+      "bytes": 56966,
+      "content_type": "text/html"
+    }
+  ]
+}

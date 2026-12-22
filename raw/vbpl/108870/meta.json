@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108870",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108870",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "be661422687d84f1c6b34b35c9f662f842560eab6fe8e655f864c06bc1c80d56",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/04/1987",
+    "Ngày hiệu lực": "14/04/1987",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "29-TC/GTBÐ",
+    "Trích yếu": "hướng dẫn thực hiện Quyết định số 318-CT ngày 20-12-1986 của Chủ tịch Hội đồng Bộ trưởng về thành phần và nhiệm vụ của Hội đồng thanh lý hàng tồn đọng ở các cảng biển"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108870/noi-dung.html",
+      "sha256": "be661422687d84f1c6b34b35c9f662f842560eab6fe8e655f864c06bc1c80d56",
+      "bytes": 22203,
+      "content_type": "text/html"
+    }
+  ]
+}

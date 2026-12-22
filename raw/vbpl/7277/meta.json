@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7277",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7277",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a46e8a630e7552844a5b033c8910e6115c34e93d4410a9d08b9a8b6f8cfaa314",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công nghiệp",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/01/1999",
+    "Ngày hiệu lực": "11/01/1999",
+    "Người ký": "Đặng Vũ Chư",
+    "Số, ký hiệu": "01/1999/CT-BCN",
+    "Trích yếu": "Về việc tổ chức, chỉ đạo phong trào thi đua yêu nước trong ngành Công nghiệp năm 1999"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7277/noi-dung.html",
+      "sha256": "a46e8a630e7552844a5b033c8910e6115c34e93d4410a9d08b9a8b6f8cfaa314",
+      "bytes": 21009,
+      "content_type": "text/html"
+    }
+  ]
+}

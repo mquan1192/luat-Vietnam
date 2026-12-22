@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "132229",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=132229",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e1a1763de11dae76fd94e937cbbdf14ff5f57812bdede85aaf7ada8eec5220e6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/10/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "Trương Quốc Cường",
+    "Số, ký hiệu": "29/2018/TT-BYT",
+    "Trích yếu": "Ban hành Thông tư quy định về thử thuốc trên lâm sàng."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/132229/noi-dung.html",
+      "sha256": "e1a1763de11dae76fd94e937cbbdf14ff5f57812bdede85aaf7ada8eec5220e6",
+      "bytes": 118814,
+      "content_type": "text/html"
+    }
+  ]
+}

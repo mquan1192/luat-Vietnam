@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6371",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6371",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "57b4c26aa8b8cd708b1e2b334e52439c6fa9f3173f51ec060fcdaf8bc2defab7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/01/2000",
+    "Ngày hiệu lực": "05/05/1999",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "08/2000/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung Thông tư số 63/1999/TT-BTC ngày 7/6/1999 của Bộ Tài chính. về việc hướng dẫn chế độ quản lý doanh thu, chi phí và giá thành sản phẩm, dịch vụ tại các doanh nghiệp Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6371/noi-dung.html",
+      "sha256": "57b4c26aa8b8cd708b1e2b334e52439c6fa9f3173f51ec060fcdaf8bc2defab7",
+      "bytes": 7290,
+      "content_type": "text/html"
+    }
+  ]
+}

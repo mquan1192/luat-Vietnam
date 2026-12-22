@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "82144",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82144",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b62a26096c293b0726d02aae0141411e0c5c151f9884db01fdf86f6961a89894",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Ban Tổ chức - Cán bộ Chính phủ, Uỷ ban Vật giá Nhà nước",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/08/1992",
+    "Ngày hiệu lực": "05/08/1992",
+    "Người ký": "Hồ Tế, Phan Ngọc Tường, Phan Văn Tiệm",
+    "Số, ký hiệu": "37-TTLB",
+    "Trích yếu": "Thông tư liên Bộ Tài chính, Uỷ ban Vật giá Nhà nước và Ban Tổ chức - Cán bộ của Chính phủ hướng dẫn về chức năng, nhiệm vụ, cơ cấu bộ máy và biên chế sở tài chính - vật giá"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/82144/noi-dung.html",
+      "sha256": "b62a26096c293b0726d02aae0141411e0c5c151f9884db01fdf86f6961a89894",
+      "bytes": 25341,
+      "content_type": "text/html"
+    }
+  ]
+}

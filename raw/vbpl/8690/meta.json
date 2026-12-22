@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8690",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8690",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1dcc2e22c5486aac4d5f3bbdbfc3e2792ef00ce2db2909df29f3a5dbc1aadd75",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/02/1997",
+    "Ngày hiệu lực": "24/02/1997",
+    "Người ký": "Nguyễn Công Tạn",
+    "Số, ký hiệu": "07/NN-QLN-CT",
+    "Trích yếu": "Về việc tăng cường quản lý, đẩy mạnh công tác tu bổ, sửa chữa, bảo đảm an toàn các hồ chứa nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8690/noi-dung.html",
+      "sha256": "1dcc2e22c5486aac4d5f3bbdbfc3e2792ef00ce2db2909df29f3a5dbc1aadd75",
+      "bytes": 12422,
+      "content_type": "text/html"
+    }
+  ]
+}

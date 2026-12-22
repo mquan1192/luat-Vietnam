@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6343",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6343",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "76158d3af719b9ed5819998289df66f368003d0b7d7cac1871be7de66735e37f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/07/2000",
+    "Ngày hiệu lực": "07/07/2000",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "21/2000/NĐ-CP",
+    "Trích yếu": "Về việc thành lập thị xã Cam Ranh, tỉnh Khánh Hòa và thành lập các phường thuộc thị xã"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6343/noi-dung.html",
+      "sha256": "76158d3af719b9ed5819998289df66f368003d0b7d7cac1871be7de66735e37f",
+      "bytes": 11948,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78391",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78391",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6d02fd8ce061bc0d13b2e672adbb050ce2b198630420eabaf172e1b58f73358d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/02/1980",
+    "Ngày hiệu lực": "01/02/1980",
+    "Người ký": "Ðào Thiện Thi",
+    "Số, ký hiệu": "06 TC/CTN",
+    "Trích yếu": "Hướng dẫn một số điểm về việc thi hành thuế công thương nghiệp nhằm đẩy mạnh sản xuất hàng tiêu dùng và hàng xuất khẩu."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78391/noi-dung.html",
+      "sha256": "6d02fd8ce061bc0d13b2e672adbb050ce2b198630420eabaf172e1b58f73358d",
+      "bytes": 43561,
+      "content_type": "text/html"
+    }
+  ]
+}

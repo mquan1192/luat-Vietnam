@@ -619,5 +619,10 @@
       "id": "congbao-45564"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het_mot_phan",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "9cb6f8b0-5ff1-11f1-839d-9f2a267bc281"
+  }
 }

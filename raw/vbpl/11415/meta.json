@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11415",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11415",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f5a0ca14fc4f98dc9dc677e68d6c9124d24f7d6c480f86c8a499378d7f95a297",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lâm nghiệp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/12/1991",
+    "Ngày hiệu lực": "03/12/1991",
+    "Người ký": "Phan Xuân Đợt",
+    "Số, ký hiệu": "07-KH",
+    "Trích yếu": "Hướng dẫn lập dự án gọi vốn đầu tư nước ngoài thuộc lĩnh vực lâm nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11415/noi-dung.html",
+      "sha256": "f5a0ca14fc4f98dc9dc677e68d6c9124d24f7d6c480f86c8a499378d7f95a297",
+      "bytes": 11882,
+      "content_type": "text/html"
+    }
+  ]
+}

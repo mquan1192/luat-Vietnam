@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110840",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110840",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "95b91ca50116c80dda91281f6d25580b263908c19545639e6adab921372cc5a1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Tư pháp",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/06/2016",
+    "Ngày hiệu lực": "25/07/2016",
+    "Người ký": "Huỳnh Quang Hải, Trần Tiến Dũng",
+    "Số, ký hiệu": "07/2016/TTLT-BTP-BTC",
+    "Trích yếu": "Hướng dẫn bảo đảm tài chính từ ngân sách nhà nước để thi hành án"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110840/noi-dung.html",
+      "sha256": "95b91ca50116c80dda91281f6d25580b263908c19545639e6adab921372cc5a1",
+      "bytes": 53851,
+      "content_type": "text/html"
+    }
+  ]
+}

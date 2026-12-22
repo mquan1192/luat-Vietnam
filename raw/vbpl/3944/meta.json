@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "3944",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3944",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e07a0c59dd12fb44d142124d78a9d7da3c34096362752a68b7efad1a7396257e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lâm nghiệp, Bộ Tài chính, Ngân hàng Nhà nước Việt Nam, Uỷ ban Kế hoạch Nhà nước",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/07/1981",
+    "Ngày hiệu lực": "17/07/1981",
+    "Người ký": "Trần Văn Quế, Hồ Viết Thắng, Nguyễn Văn Chuẩn, Nguyễn Ly",
+    "Số, ký hiệu": "26/TT-LB",
+    "Trích yếu": "Hướng dẫn thi hành chính sách đầu tư xây dựng các vùng kinh tế lâm nghiệp theo Quyết định số 95-CP ngày 27/3/1980 của Hội đồng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/3944/noi-dung.html",
+      "sha256": "e07a0c59dd12fb44d142124d78a9d7da3c34096362752a68b7efad1a7396257e",
+      "bytes": 67008,
+      "content_type": "text/html"
+    }
+  ]
+}

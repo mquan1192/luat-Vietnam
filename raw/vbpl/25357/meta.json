@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25357",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25357",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "86b294dd5bde0ff7e55b0b99134387705e6fb7abc50858bba9b462713d06aad2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/12/1979",
+    "Ngày hiệu lực": "07/12/1979",
+    "Người ký": "Trần Văn Lự, Trần Quyết",
+    "Số, ký hiệu": "223-TT/LB",
+    "Trích yếu": "Quy định nguyên tắc và hướng dẫn về thủ tục đồng bệ xe ca, bệ xe chuyên dùng, rơ-moóc, sơ mi rơ-moóc; thay thế các tổng thành của xe bằng các tổng thành khác nhãn hiệu và thông số kỹ thuật đối với các loại xe cơ giới đường bộ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25357/noi-dung.html",
+      "sha256": "86b294dd5bde0ff7e55b0b99134387705e6fb7abc50858bba9b462713d06aad2",
+      "bytes": 32873,
+      "content_type": "text/html"
+    }
+  ]
+}

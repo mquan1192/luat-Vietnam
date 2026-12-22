@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22771",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22771",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "df2ed693b9c3fecb804d91375037c87b72523d277c58b783c10c588cbc14401e",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/11/2001",
+    "Ngày hiệu lực": "30/11/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "29/2001/CT-TTg",
+    "Trích yếu": "Về việc đẩy mạnh thực hành tiết kiệm, chống lãng phí"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22771/noi-dung.html",
+      "sha256": "df2ed693b9c3fecb804d91375037c87b72523d277c58b783c10c588cbc14401e",
+      "bytes": 22430,
+      "content_type": "text/html"
+    }
+  ]
+}

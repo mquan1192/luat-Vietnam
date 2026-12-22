@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10827",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10827",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "cab71c5b88050a759f8e5041d2e696f417447022ec8b62bb05156cfa9d21a241",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng, Bộ Y tế",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/10/1992",
+    "Ngày hiệu lực": "25/10/1992",
+    "Người ký": "Nguyễn Trọng Xuyên, Đoàn Thuý Ba",
+    "Số, ký hiệu": "13/TTLT",
+    "Trích yếu": "Quy định việc khám sức khoẻ, kiểm tra sức khoẻ, tiêu chuẩn sức khoẻ và giám định sức khoẻ để thực hiện Luật nghĩa vụ quân sự"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10827/noi-dung.html",
+      "sha256": "cab71c5b88050a759f8e5041d2e696f417447022ec8b62bb05156cfa9d21a241",
+      "bytes": 83637,
+      "content_type": "text/html"
+    }
+  ]
+}

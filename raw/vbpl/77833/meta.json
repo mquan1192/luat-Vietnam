@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77833",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77833",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "aec8c721a77a11abe4466a85f200131b47e20e142abf4b3d4bcfdc994c5b2d07",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/07/1972",
+    "Ngày hiệu lực": "28/07/1972",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "11 TC/CĐKT",
+    "Trích yếu": "Quy định về cách thức áp dụng hình thức kế toán nhật ký chứng từ (NKCT) trong các ngành kinh tế quốc dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77833/noi-dung.html",
+      "sha256": "aec8c721a77a11abe4466a85f200131b47e20e142abf4b3d4bcfdc994c5b2d07",
+      "bytes": 47919,
+      "content_type": "text/html"
+    }
+  ]
+}

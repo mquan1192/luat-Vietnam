@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22065",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22065",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e3f497db0a353b5242ce9e3dcf7a2868b6890f21db545c45bd05c265ef6c08e5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/03/2002",
+    "Ngày hiệu lực": "27/03/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "31/2002/NĐ-CP",
+    "Trích yếu": "Phê chuẩn đơn vị bầu cử và số lượng đại biểu Hội đồng nhân dân tỉnh bầu cử bổ sung của tỉnh Yên Bái nhiệm kỳ 1999-2004"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22065/noi-dung.html",
+      "sha256": "e3f497db0a353b5242ce9e3dcf7a2868b6890f21db545c45bd05c265ef6c08e5",
+      "bytes": 11577,
+      "content_type": "text/html"
+    }
+  ]
+}

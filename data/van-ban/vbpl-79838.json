@@ -1,0 +1,77 @@
+{
+  "id": "vbpl-79838",
+  "so_ky_hieu": "19/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2010-04-08",
+  "ngay_hieu_luc": "2010-04-08",
+  "trich_yeu": "Về việc thành lập thành phố Bảo Lộc thuộc tỉnh Lâm Đồng",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79838",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "c6284a157ad7b12100323ae54bdddcc43bc51b57cd956406e71ed99c520d7254",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/79838/noi-dung.html",
+        "sha256": "c6284a157ad7b12100323ae54bdddcc43bc51b57cd956406e71ed99c520d7254",
+        "bytes": 5209,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/19-nq-cp-2010.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ------- | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc -------------- |",
+        "| Số: 19/NQ-CP | Hà Nội, ngày 08 tháng 04 năm 2010 |",
+        "NGHỊ QUYẾT",
+        "Về việc thành lập thành phố Bảo Lộc thuộc tỉnh Lâm Đồng",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ và Chủ tịch Ủy ban nhân dân tỉnh Lâm Đồng,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Thành lập thành phố Bảo Lộc thuộc tỉnh Lâm Đồng trên cơ sở toàn bộ diện tích tự nhiên, dân số và các đơn vị hành chính trực thuộc của thị xã Bảo Lộc.",
+        "Thành phố Bảo Lộc có diện tích tự nhiên 23.256,28 ha và 153.362 nhân khẩu, 11 đơn vị hành chính cấp xã, gồm các phường: 1, 2, Lộc Phát, Lộc Tiến, B’Lao, Lộc Sơn và các xã ĐamBri, Lộc Thanh, Lộc Nga, Lộc Châu, Đại Lào.",
+        "Địa giới hành chính thành phố Bảo Lộc: phía Bắc, phía Đông và phía Nam giáp huyện Bảo Lâm, phía Tây giáp huyện Đạ Huoai."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Bộ trưởng Bộ Nội vụ, Chủ tịch Ủy ban nhân dân tỉnh Lâm Đồng và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "| Nơi nhận: - Thủ tướng, các Phó Thủ tướng Chính phủ; - Hội đồng Dân tộc và Ủy ban Pháp luật của Quốc hội; - Ban Tổ chức Trung ương; - Các Bộ: Nội vụ, Công an, Quốc phòng, Xây dựng, Tài nguyên và Môi trường, Kế hoạch và Đầu tư, Tài chính, Giao thông vận tải; - HĐND, UBND tỉnh Lâm Đồng; - Tổng cục Thống kê (Bộ Kế hoạch và Đầu tư); - Cục Văn thư và Lưu trữ Nhà nước, - VPCP: BTCN, các PCN, các Vụ: ĐP, TCCB, TH, KTN, TCCV, PL, Cổng TTĐT, Công báo; - Lưu: Văn thư, NC (5b) | TM. CHÍNH PHỦ THỦ TƯỚNG (Đã ký) Nguyễn Tấn Dũng |"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "79838"
+  }
+}

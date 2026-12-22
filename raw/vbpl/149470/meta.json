@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "149470",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=149470",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c86e77ad1cd9eff8563654f56d2a19fb0766302588e16fedc7c7cfb9e56ab575",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/12/2017",
+    "Ngày hiệu lực": "01/03/2018",
+    "Người ký": "Phạm Lê Tuấn",
+    "Số, ký hiệu": "48/2017/TT-BYT",
+    "Trích yếu": "Quy định trích chuyển dữ liệu điện tử trong quản lý và thanh toán chi phí khám bệnh, chữa bệnh bảo hiểm y tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/149470/noi-dung.html",
+      "sha256": "c86e77ad1cd9eff8563654f56d2a19fb0766302588e16fedc7c7cfb9e56ab575",
+      "bytes": 41337,
+      "content_type": "text/html"
+    }
+  ]
+}

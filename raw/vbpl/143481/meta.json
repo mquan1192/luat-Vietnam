@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "143481",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=143481",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0f464f1319a39df68fb46eb40e7b963fe93d936307de2d7397659006dd67c22d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/03/2020",
+    "Ngày hiệu lực": "10/05/2020",
+    "Người ký": "Nguyễn Xuân Phúc",
+    "Số, ký hiệu": "34/2020/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung Điều 3 Nghị định số 02/2018/NĐ-CP ngày 04 tháng 01 năm 2018 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Đài Truyền hình Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/143481/noi-dung.html",
+      "sha256": "0f464f1319a39df68fb46eb40e7b963fe93d936307de2d7397659006dd67c22d",
+      "bytes": 15644,
+      "content_type": "text/html"
+    }
+  ]
+}

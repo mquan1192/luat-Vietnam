@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "131728",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=131728",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d2180593ce65e16eb2883c9674261b63818b775de5236569de31cfb9dfd7f0cc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/11/2011",
+    "Ngày hiệu lực": "15/03/2011",
+    "Người ký": "Nguyễn Linh Ngọc",
+    "Số, ký hiệu": "02/2011/TT-BTNMT",
+    "Trích yếu": "Quy định kỹ thuật đo địa vật lý lỗ khoan"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/131728/noi-dung.html",
+      "sha256": "d2180593ce65e16eb2883c9674261b63818b775de5236569de31cfb9dfd7f0cc",
+      "bytes": 122894,
+      "content_type": "text/html"
+    }
+  ]
+}

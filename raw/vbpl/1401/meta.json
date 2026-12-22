@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1401",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1401",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9a90fdf9dd83b912ec4a79bc1e49ec948c82e0b0d614df5fa9181c3d642ddfc0",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/10/1980",
+    "Ngày hiệu lực": "01/10/1980",
+    "Người ký": "Tố Hữu",
+    "Số, ký hiệu": "276/TTg",
+    "Trích yếu": "Về việc sắp xếp và sử dụng quân nhân xuất ngũ."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1401/noi-dung.html",
+      "sha256": "9a90fdf9dd83b912ec4a79bc1e49ec948c82e0b0d614df5fa9181c3d642ddfc0",
+      "bytes": 6051,
+      "content_type": "text/html"
+    }
+  ]
+}

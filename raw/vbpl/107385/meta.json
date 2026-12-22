@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "107385",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107385",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "22bb5d58baa50ffb58dfc0891fa4fadd7e7e6f2537d6e93d157b93e5bfe4a50a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội thương, Bộ Tài chính, Bộ Lao động, Bộ Y tế",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/08/1981",
+    "Người ký": "Nguyễn Tăng Ấm, Trần Phương, Ðào Thiện Thi, Võ Trí Cao",
+    "Số, ký hiệu": "12-TT/LB",
+    "Trích yếu": "Thông tư hướng dẫn việc thực hiện chế độ bồi dưỡng bằng hiện vật cho công nhân, nhân viên làm việc trong các ngành nghề đặc biệt có hại đến sức khoẻ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107385/noi-dung.html",
+      "sha256": "22bb5d58baa50ffb58dfc0891fa4fadd7e7e6f2537d6e93d157b93e5bfe4a50a",
+      "bytes": 14802,
+      "content_type": "text/html"
+    }
+  ]
+}

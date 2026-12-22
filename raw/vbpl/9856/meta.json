@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9856",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9856",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ac794e29261927e4c72b2a67f4715e5104a74bdb78d11bba8297b46e78ac09ab",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/07/1995",
+    "Ngày hiệu lực": "01/07/1995",
+    "Người ký": "Tào Hữu Phùng",
+    "Số, ký hiệu": "58/TC-HCSN",
+    "Trích yếu": "Hướng dẫn tạm thời phương thức thu nộp bảo hiểm xã hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9856/noi-dung.html",
+      "sha256": "ac794e29261927e4c72b2a67f4715e5104a74bdb78d11bba8297b46e78ac09ab",
+      "bytes": 12686,
+      "content_type": "text/html"
+    }
+  ]
+}

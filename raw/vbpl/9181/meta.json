@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9181",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9181",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1109b237813726252090c090a5c75c93f8e09eb62b2603529d1467c96507a4f7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/07/1996",
+    "Ngày hiệu lực": "17/07/1996",
+    "Người ký": "Tào Hữu Phùng",
+    "Số, ký hiệu": "37/TC-HCSN",
+    "Trích yếu": "Quy định về công tác quản lý ngân sách chương trình quốc gia về công nghệ thông tin"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9181/noi-dung.html",
+      "sha256": "1109b237813726252090c090a5c75c93f8e09eb62b2603529d1467c96507a4f7",
+      "bytes": 16562,
+      "content_type": "text/html"
+    }
+  ]
+}

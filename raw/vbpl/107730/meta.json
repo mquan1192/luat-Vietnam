@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107730",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107730",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ffd6d6fb788604e16ee99917844ab6fd8145f81a70746a4b4f76bf3b6a944fcf",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/12/1998",
+    "Ngày hiệu lực": "06/01/1999",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "171/1998/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện kiểm toán nội bộ tại doanh nghiệp Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107730/noi-dung.html",
+      "sha256": "ffd6d6fb788604e16ee99917844ab6fd8145f81a70746a4b4f76bf3b6a944fcf",
+      "bytes": 7110,
+      "content_type": "text/html"
+    }
+  ]
+}

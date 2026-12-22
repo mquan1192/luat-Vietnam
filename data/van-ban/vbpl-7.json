@@ -1,0 +1,247 @@
+{
+  "id": "vbpl-7",
+  "so_ky_hieu": "362-LB-NĐ",
+  "loai": "Nghị định",
+  "co_quan": "Bộ Nội vụ, Bộ Tài chính, Bộ Y tế",
+  "ngay_ban_hanh": "1950-10-28",
+  "ngay_hieu_luc": "1950-10-28",
+  "trich_yeu": "Đặt thể lệ cho công chức và gia đình công chức nằm điều trị tại bệnh viên, cho công chức nghỉ dưỡng bệnh, nghỉ dài hạn vì mắc bệnh lao hay bệnh phong và cho nữ công chức nghỉ hộ sản và cho con bú",
+  "nguoi_ky": "Phan Kế Toại, Trần Văn Bính, Hoàng Tích Trí",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "67b7b4e8f973cb854a38b8cb018a93c32b8d7dc3e2a3aa773a3634a6b7973ed6",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/7/noi-dung.html",
+        "sha256": "67b7b4e8f973cb854a38b8cb018a93c32b8d7dc3e2a3aa773a3634a6b7973ed6",
+        "bytes": 15173,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/362-lb-nd-1950.md",
+  "so_dieu": 23,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "Bộ Nội vụ - Bộ Tài chính - Bộ Y tế",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 362-LB-NĐ",
+        "Ngày 28 tháng 10 năm 1950",
+        "NGHỊ ĐỊNH CỦA BỘ NỘI VỤ, BỘ TÀI CHÍNH VÀ BỘ Y TẾ",
+        "Đặt thể lệ cho công chức và gia đình công chức nằm điều trị tại bệnh viên,",
+        "cho công chức nghỉ dưỡng bệnh, nghỉ dài hạn vì mắc bệnh lao hay",
+        "bệnh phong và cho nữ công chức nghỉ hộ sản và cho con bú",
+        "BỘ TRƯỞNG BỘ NỘI VỤ",
+        "BỘ TRƯỞNG BỘ TÀI CHÍNH",
+        "BỘ TRƯỞNG BỘ Y TẾ",
+        "Chiểu Sắc lệnh số 76/SL ngày 20 tháng 5 năm 1950 đặt quy chế công chức Việt Nam, nhất là Điều 77;",
+        "Xét tình thế hiện thời.",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "- Nay đặt những thể lệ cho:",
+      "noi_dung": [
+        "a) Công chức và gia đình công chức nằm điều trị tại bệnh viện;",
+        "b) Công chức nghỉ dưỡng bệnh, nghỉ dài hạn vì mắc bệnh lao hay bệnh phong;",
+        "c) Nữ công chức nghỉ hộ sản và nghỉ cho con bú. Nằm điều trị ở bệnh viện"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Công chức chính ngạch, tuyển tạm hay tuyển theo hợp đồng và gia đình công chức được chữa bệnh và phát thuốc không mất tiền."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "- Trong thời kỳ nằm điều trị hay có gia đình nằm điều trị ở bệnh viện, công chức được hưởng cả lương và các khoản phụ cấp, nhưng phải tự túc về ăn uống. Duy tại những bệnh viện có tổ chức việc ăn uống, riêng bản thân công chức được trừ một nửa tiền ăn.",
+        "Nghỉ dưỡng bệnh"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "- Công chức chính ngạch có thể được nghỉ dưỡng bệnh từ một ngày đến 12 tháng và hưởng:",
+        "1. ba tháng đầu, cả lương theo ngạch trật và cả phụ cấp gia đình;",
+        "2. ba tháng thứ hai, nửa lương và nửa phụ cấp gia đình;",
+        "3. ba tháng thứ ba và ba tháng cuối cùng, một phần tư lương và một phần tư phụ cấp gia đình."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "- Công chức tuyển theo hợp đồng có thể được nghỉ dưỡng bệnh:",
+      "noi_dung": [
+        "a) Từ một ngày đến 6 tháng, nếu đã làm việc được một năm trở lên, và hưởng:",
+        "1. hai tháng đầu cả lương định trong hợp đồng và cả phụ cấp gia đình;",
+        "2. hai tháng thứ hai, nửa lương và nửa phụ cấp gia đình;",
+        "3. hai tháng cuối cùng, một phần tư lương và một phần tư phụ cấp gia đình.",
+        "b) Từ một ngày đến hai tháng, nếu chưa làm việc được một năm, và hưởng cả lương và phụ cấp gia đình."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "noi_dung": [
+        "- Mỗi hạn nghỉ không được ấn định quá ba tháng đối với công chức chính ngạch, hai tháng đối với công chức tuyển theo hợp đồng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "noi_dung": [
+        "- Công chức phải được Hội đồng Giám định Y khoa khám sức khoẻ và đề nghị mới được nghỉ dưỡng bệnh từ 1 tháng trở lên. Mỗi lần gia hạn nghỉ cũng phải do đề nghị của Hội đồng Giám định Y khoa."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "noi_dung": [
+        "- Sau khi nghỉ hết những hạn định trong điều 4 hay điều 5, nếu chưa khỏi, công chức chính ngạch hay tuyển theo hợp đồng sẽ được nghỉ dài hạn không lương hoặc sẽ phải thôi việc vì thiếu sức khoẻ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "noi_dung": [
+        "- Thời gian nghỉ dưỡng bệnh cũng được tính vào thâm niên về phương diện thăng thưởng và hưu bổng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "noi_dung": [
+        "- Thời gian nghỉ dưỡng bệnh không trừ vào thời hạn nghỉ phép hàng năm mà công chức được hưởng.",
+        "Nghỉ hộ sản - cho con bú"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "11",
+      "noi_dung": [
+        "- Nữ công chức chính ngạch, tuyển tạm và tuyển theo hợp đồng được nghỉ một tháng trước khi đẻ và một tháng sau khi đẻ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "noi_dung": [
+        "- Trong thời kỳ nghỉ hộ sản, nữ công chức được hưởng cả lương và các khoản phụ cấp."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "13",
+      "noi_dung": [
+        "- Khi xin phép nghỉ hộ sản, nữ công chức phải đính theo đơn giấy của y sĩ, công ước định ngày sinh nở."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "14",
+      "noi_dung": [
+        "- Trong hạn một năm kể từ ngày đẻ, nữ công chức có thể cho con bú tại cơ quan mình làm việc. Lúc cho con bú được nghỉ ba mươi phút trong giờ làm buổi sáng và ba mươi phút trong giờ làm buổi chiều."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "15",
+      "noi_dung": [
+        "- Thời gian nghỉ hộ sản và các giờ cho con bú không trừ vào thời hạn nghỉ phép hàng năm mà nữ công chức được hưởng.",
+        "Nghỉ dài hạn"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "16",
+      "noi_dung": [
+        "- Công chức chính ngạch bị mắc bệnh lao hay bệnh phong, sau khi qua Hội đồng Giám định y khoa xét định được nghỉ dài hạn nhiều nhất là sáu mươi tháng, chia làm mười hạn, mỗi hạn sáu tháng.",
+        "Sau mỗi hạn, phải đưa ra Hội đồng Giám định Y khoa khám lại."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "17",
+      "tieu_de": "- Công chức nghỉ dài hạn được hưởng:",
+      "noi_dung": [
+        "1. Trong sáu hạn đầu, cả lương theo ngạch trật và cả phụ cấp gia đình",
+        "2. Trong bốn hạn cuối, nửa lương và nửa phụ cấp gia đình;"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "18",
+      "noi_dung": [
+        "- Trong thời gian nghỉ dài hạn, công chức đặt dưới quyền kiểm soát Y tế của vị Trưởng ty Y tế tỉnh nơi mình nghỉ điều dưỡng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "19",
+      "noi_dung": [
+        "- Sau khi nghỉ hết mười hạn ấy, công chức nào đươc Hội đồng Giám định Y khoa chứng nhận đã khỏi hẳn bệnh có thể được gọi ra làm việc, hoặc phải nghỉ gia hạn không lương nếu chưa có chỗ bổ dụng.",
+        "Nếu chưa khỏi, công chức sẽ phải thôi việc và được hưởng khoản trợ cấp định ở Điều 84 Quy chế công chức."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "20",
+      "noi_dung": [
+        "- Thời gian nghỉ dài hạn vì mắc bệnh lao hay bệnh phong cũng được tính vào thâm niên về phương diện thăng thưởng và hưu bổng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "21",
+      "noi_dung": [
+        "- Công chức tuyển theo hợp đồng vì mắc bệnh lao hay bệnh phong bắt buộc phải thôi việc và được hưởng khoản trợ cấp định ở Điều 84 Quy chế công chức.",
+        "Điều khoản chung"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "22",
+      "noi_dung": [
+        "- Một thông tư liên bộ Nội vụ - Tài chính - Y tế sẽ ấn định chi tiết thi hành nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "23",
+      "noi_dung": [
+        "- Các ông Đổng lý Văn phòng các Bộ Nội vụ - Tài chính và Y tế chiểu nghị định thi hành.",
+        "(Đã ký)",
+        "Phan Kế Toại",
+        "(Đã ký)",
+        "Trần Văn Bính",
+        "(Đã ký)",
+        "Hoàng Tích Trí"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "7"
+  }
+}

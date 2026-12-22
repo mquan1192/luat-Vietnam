@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "163304",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=163304",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c2e556a83f3de6579759d66c1c8c46c18316364cc7899871757add1f9c7ede97",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/07/2018",
+    "Ngày hiệu lực": "24/08/2018",
+    "Người ký": "Vũ Văn Tám",
+    "Số, ký hiệu": "07/2018/TT-BNNPTNT",
+    "Trích yếu": "Quy định về kiểm tra tạp chất trong tôm và sản phẩm tôm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/163304/noi-dung.html",
+      "sha256": "c2e556a83f3de6579759d66c1c8c46c18316364cc7899871757add1f9c7ede97",
+      "bytes": 42730,
+      "content_type": "text/html"
+    }
+  ]
+}

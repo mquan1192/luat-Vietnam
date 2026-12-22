@@ -216,5 +216,11 @@
       "id": "congbao-1003"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2013-12-31",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "28000"
+  }
 }

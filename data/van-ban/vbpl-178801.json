@@ -1,0 +1,146 @@
+{
+  "id": "vbpl-178801",
+  "so_ky_hieu": "37/2023/UBTVQH15",
+  "loai": "Nghị quyết",
+  "co_quan": "Uỷ ban Thường vụ Quốc hội",
+  "ngay_ban_hanh": "2023-09-06",
+  "ngay_hieu_luc": "2024-01-01",
+  "trich_yeu": "Quy định việc các cơ quan thanh tra được trích một phần từ các khoản tiền thu hồi phát hiện qua thanh tra sau khi nộp vào ngân sách nhà nước",
+  "nguoi_ky": "Vương Đình Huệ",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=178801",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "67a2b7ac4c83bcb9c72e18527fd36f987eb4a5b45721dae39ab615d06880765e",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/178801/noi-dung.html",
+        "sha256": "67a2b7ac4c83bcb9c72e18527fd36f987eb4a5b45721dae39ab615d06880765e",
+        "bytes": 15646,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/37-2023-ubtvqh15.md",
+  "so_dieu": 8,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Nghị quyết số: 37/2023/UBTVQH15",
+        "NGHỊ QUYẾT",
+        "Quy định việc các cơ quan thanh tra được trích một phần từ các khoản tiền thu hồi phát hiện qua thanh tra sau khi nộp vào ngân sách nhà nước",
+        "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;",
+        "Căn cứ Luật Tổ chức Quốc hội số 57/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 65/2020/QH14;",
+        "Căn cứ Luật Thanh tra số 11/2022/QH15;",
+        "Căn cứ Luật Ngân sách nhà nước số 83/2015/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 59/2020/QH14;",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Phạm vi điều chỉnh",
+      "noi_dung": [
+        "Nghị quyết này quy định việc các cơ quan thanh tra được trích một phần từ các khoản tiền thu hồi phát hiện qua thanh tra sau khi nộp vào ngân sách nhà nước; lập, giao dự toán, sử dụng, quyết toán nguồn kinh phí do các cơ quan thanh tra được trích."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Đối tượng áp dụng",
+      "noi_dung": [
+        "1. Cơ quan thanh tra.",
+        "2. Cơ quan, tổ chức, cá nhân khác có liên quan."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Đối tượng được trích",
+      "noi_dung": [
+        "Cơ quan thanh tra quy định tại các khoản 1, 2, 3 và 4 Điều 9 của Luật Thanh tra số 11/2022/QH15 được trích một phần từ các khoản tiền thu hồi phát hiện qua thanh tra sau khi nộp vào ngân sách nhà nước."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "Các khoản được trích",
+      "noi_dung": [
+        "1. Các khoản thu ngân sách nhà nước bị chiếm đoạt, chiếm giữ, sử dụng trái pháp luật hoặc bị thất thoát do hành vi trái pháp luật gây ra được thu hồi phát hiện qua thanh tra sau khi nộp vào ngân sách nhà nước.",
+        "2. Các khoản chi ngân sách nhà nước sai chế độ, tiêu chuẩn, định mức được thu hồi phát hiện qua thanh tra sau khi nộp vào ngân sách nhà nước."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "Mức trích",
+      "noi_dung": [
+        "1. Thanh tra Chính phủ được trích tối đa 30% tổng số tiền đã nộp vào ngân sách nhà nước đối với số nộp đến 50 tỷ đồng/năm; được trích thêm tối đa 20% tổng số tiền đã nộp vào ngân sách nhà nước đối với số nộp từ trên 50 tỷ đồng đến 80 tỷ đồng/năm; được trích thêm tối đa 10% tổng số tiền đã nộp vào ngân sách nhà nước đối với số nộp từ trên 80 tỷ đồng/năm.",
+        "2. Cơ quan thanh tra quy định tại điểm b khoản 1, điểm a và điểm b khoản 2, khoản 3 và khoản 4 Điều 9 của Luật Thanh tra số 11/2022/QH15 được trích tối đa 30% tổng số tiền đã nộp vào ngân sách nhà nước đối với số nộp đến 10 tỷ đồng/năm; được trích thêm tối đa 20% tổng số tiền đã nộp vào ngân sách nhà nước đối với số nộp từ trên 10 tỷ đồng đến 20 tỷ đồng/năm; được trích thêm tối đa 10% tổng số tiền đã nộp vào ngân sách nhà nước đối với số nộp từ trên 20 tỷ đồng/năm.",
+        "3. Cơ quan thanh tra quy định tại điểm c và điểm d khoản 1, điểm c khoản 2 Điều 9 của Luật Thanh tra số 11/2022/QH15 được trích tối đa 30% tổng số tiền đã nộp vào ngân sách nhà nước đối với số nộp đến 02 tỷ đồng/năm; được trích thêm tối đa 20% tổng số tiền đã nộp vào ngân sách nhà nước đối với số nộp từ trên 02 tỷ đồng đến 03 tỷ đồng/năm; được trích thêm tối đa 10% tổng số tiền đã nộp vào ngân sách nhà nước đối với số nộp từ trên 03 tỷ đồng/năm."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "tieu_de": "Sử dụng kinh phí được trích",
+      "noi_dung": [
+        "1. Chi cho công tác thanh tra, tiếp công dân, giải quyết khiếu nại, tố cáo, phòng, chống tham nhũng, tiêu cực và tuyên truyền, phổ biến, giáo dục pháp luật của cơ quan thanh tra.",
+        "2. Chi tăng cường cơ sở vật chất, mua sắm, sửa chữa tài sản, máy móc, trang thiết bị, phương tiện làm việc, phương tiện đi lại phục vụ công tác thanh tra, tiếp công dân, giải quyết khiếu nại, tố cáo và phòng, chống tham nhũng, tiêu cực.",
+        "3. Chi đào tạo, bồi dưỡng nghiệp vụ, tập huấn, hội nghị, hội thảo; chi cho các đoàn đi học tập kinh nghiệm trong nước và nước ngoài để nâng cao trình độ, năng lực chuyên môn cho cán bộ, công chức, viên chức trong các cơ quan thanh tra.",
+        "4. Chi khen thưởng, động viên tổ chức, cá nhân có thành tích trong công tác thanh tra, tiếp công dân, giải quyết khiếu nại, tố cáo và phòng, chống tham nhũng, tiêu cực. Mức chi khen thưởng, động viên cho cán bộ, công chức, viên chức và người lao động trong cơ quan thanh tra không vượt quá 1,0 lần tiền lương ngạch, bậc, chức vụ theo quy định của pháp luật cho đến khi thực hiện cải cách chính sách tiền lương theo Nghị quyết 27-NQ/TW ngày 21 tháng 5 năm 2018 của Hội nghị lần thứ bảy Ban Chấp hành Trung ương Đảng khóa XII về cải cách chính sách tiền lương đối với cán bộ, công chức, viên chức, lực lượng vũ trang và người lao động trong doanh nghiệp.",
+        "Đối với công chức của cơ quan thanh tra tại Bộ, ngành, địa phương được hưởng thu nhập tăng thêm theo cơ chế, chính sách đặc thù chỉ được áp dụng một mức cao nhất theo cơ chế, chính sách đặc thù của Bộ, ngành, địa phương hoặc mức chi khen thưởng, động viên theo quy định của Nghị quyết này.",
+        "5. Chi nghiệp vụ đặc thù phục vụ công tác thanh tra, tiếp công dân, giải quyết khiếu nại, tố cáo và phòng, chống tham nhũng, tiêu cực."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "tieu_de": "Lập dự toán, giao dự toán và quyết toán kinh phí được trích",
+      "noi_dung": [
+        "1. Cơ quan thanh tra lập dự toán kinh phí được trích một phần từ các khoản tiền thu hồi phát hiện qua thanh tra sau khi nộp vào ngân sách nhà nước theo quy định của pháp luật về ngân sách nhà nước, đầu tư công và pháp luật có liên quan. Dự toán chi ngân sách nhà nước của cơ quan thanh tra được lập căn cứ vào các nội dung sau đây:",
+        "a) Chế độ, tiêu chuẩn, định mức theo quy định;",
+        "b) Báo cáo của cơ quan thanh tra đối với các khoản thu hồi phát hiện qua thanh tra nộp vào ngân sách nhà nước, kèm theo tài liệu chứng minh đã nộp vào ngân sách nhà nước;",
+        "c) Nhu cầu chi của cơ quan thanh tra quy định tại Điều 6 và không vượt quá mức trích quy định tại Điều 5 của Nghị quyết này.",
+        "2. Cơ quan thanh tra thuộc ngân sách nhà nước cấp nào thì ngân sách nhà nước cấp đó có trách nhiệm bố trí dự toán chi ngân sách nhà nước hằng năm số kinh phí được trích.",
+        "3. Cơ quan có thẩm quyền giao cụ thể dự toán chi kinh phí được trích cho cơ quan thanh tra trong dự toán chi ngân sách nhà nước hằng năm của cơ quan thanh tra hoặc cơ quan chủ quản trong trường hợp cơ quan thanh tra không phải là đơn vị dự toán ngân sách.",
+        "4. Việc quyết toán chi kinh phí được trích thực hiện theo quy định của pháp luật về ngân sách nhà nước, đầu tư công và pháp luật có liên quan."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "tieu_de": "Hiệu lực thi hành",
+      "noi_dung": [
+        "Nghị quyết này có hiệu lực thi hành từ ngày thông qua và áp dụng từ năm ngân sách 2024."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Nghị quyết này được Ủy ban Thường vụ Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV thông qua ngày 06 tháng 9 năm 2023.",
+        "TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "CHỦ TỊCH",
+        "(Đã ký)",
+        "Vương Đình Huệ"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "178801"
+  }
+}

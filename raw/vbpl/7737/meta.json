@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7737",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7737",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4a18c04d2ac11fa665316454451ecc2cf7eee3b2191040204eb5519e2a38cf60",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/05/1998",
+    "Ngày hiệu lực": "30/05/1998",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "22/1998/CT-TTg",
+    "Trích yếu": "Về việc triển khai Quy chế thực hiện dân chủ ở xã"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7737/noi-dung.html",
+      "sha256": "4a18c04d2ac11fa665316454451ecc2cf7eee3b2191040204eb5519e2a38cf60",
+      "bytes": 9402,
+      "content_type": "text/html"
+    }
+  ]
+}

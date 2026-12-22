@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77527",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77527",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "496f2befa9079582fe4ab8e2eb8c7d91cade506cc3a2aa0a4c2b1e79a98a245c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/10/1970",
+    "Ngày hiệu lực": "13/10/1970",
+    "Người ký": "Nguyễn Thanh Sơn",
+    "Số, ký hiệu": "316-TC/VP",
+    "Trích yếu": "Hướng dẫn thêm về mức chi tiền ăn cho các đại biểu hội nghị và khách là người không ăn lương nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77527/noi-dung.html",
+      "sha256": "496f2befa9079582fe4ab8e2eb8c7d91cade506cc3a2aa0a4c2b1e79a98a245c",
+      "bytes": 4296,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "180881",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=180881",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8c19428c96ec4531ff2a48879413fe17183f57254359ad7edfeee6d13036f383",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/04/1999",
+    "Ngày hiệu lực": "30/04/1999",
+    "Người ký": "Đàm Hữu Đắc",
+    "Số, ký hiệu": "05/1998/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn bổ sung quy chế quản lý các trung tâm xã hội kèm theo Quyết định 600/LĐTBXH-QĐ ngày 15/4/1995 của Bộ trưởng Bộ Lao động Thương binh và Xã hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/180881/noi-dung.html",
+      "sha256": "8c19428c96ec4531ff2a48879413fe17183f57254359ad7edfeee6d13036f383",
+      "bytes": 16389,
+      "content_type": "text/html"
+    }
+  ]
+}

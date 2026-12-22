@@ -101,8 +101,14 @@
     },
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "59/2006/NĐ-CP"
+      "so_ky_hieu": "59/2006/NĐ-CP",
+      "id": "vbpl-16019"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "174969"
+  }
 }

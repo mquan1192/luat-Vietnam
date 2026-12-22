@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "128839",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=128839",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "93f736a676d18295460ce43833a16153a3b29a57218584f7e15d94ae5e3353e9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/04/2018",
+    "Ngày hiệu lực": "01/12/2018",
+    "Người ký": "Nguyễn Văn Công",
+    "Số, ký hiệu": "15/2018/TT-BGTVT",
+    "Trích yếu": "Ban hành Quy chuẩn kỹ thuật quốc gia về Kiểm soát và quản lý nước dằn và cặn nước dằn tàu biển, mã số đăng ký: QCVN 99: 2017/BGTVT; Quy chuẩn kỹ thuật quốc gia về Phân cấp và đóng tàu biển vỏ thép - Sửa đổi 2: 2017, mã số đăng ký: Sửa đổi 2: 2017 QCVN 21: 2015/BGTVT; Quy chuẩn kỹ thuật quốc gia về Trang bị an toàn tàu biển - Sửa đổi 1: 2017, mã số đăng ký: Sửa đổi 1: 2017 QCVN 42: 2015/BGTVT; Quy chuẩn kỹ thuật quốc gia về Phân cấp và đóng du thuyền - Sửa đổi 1: 2017, mã số đăng ký: Sửa đổi 1: 2017 QCVN 81: 2014/BGTVT; Quy chuẩn kỹ thuật quốc gia về phân cấp và giám sát kỹ thuật giàn cố định trên biển - Sửa đổi 1: 2017, mã số đăng ký: Sửa đổi 1: 2017 QCVN 49: 2017/BGTVT."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/128839/noi-dung.html",
+      "sha256": "93f736a676d18295460ce43833a16153a3b29a57218584f7e15d94ae5e3353e9",
+      "bytes": 7483,
+      "content_type": "text/html"
+    }
+  ]
+}

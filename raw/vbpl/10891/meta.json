@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10891",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10891",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c5ad951ab0488056defb002813e1f9a6e6b43c1693dd3566aa61602e3afc7527",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/11/1992",
+    "Ngày hiệu lực": "01/01/1993",
+    "Người ký": "Phan Văn Dĩnh",
+    "Số, ký hiệu": "74-TC/TCT",
+    "Trích yếu": "Hướng dẫn thu thuế môn bài năm 1993"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10891/noi-dung.html",
+      "sha256": "c5ad951ab0488056defb002813e1f9a6e6b43c1693dd3566aa61602e3afc7527",
+      "bytes": 17160,
+      "content_type": "text/html"
+    }
+  ]
+}

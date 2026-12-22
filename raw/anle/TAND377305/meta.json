@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND377305",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND377305",
+  "fetched_at": "2026-12-22T01:09:15.152384719Z",
+  "page_sha256": "43323e26be4d65a95933211b66606487b8c92bae824590e3fde27ccb7ad04982",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "21/05/2026",
+    "Ngày công bố": "29/05/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Số, ký hiệu": "84/2026/AL",
+    "Trích yếu": "Về chấm dứt việc nuôi con nuôi là người chưa thành niên khi người nhận con nuôi là người độc thân chết",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "84-2026-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND377305",
+      "path": "raw/anle/TAND377305/84-2026-AL.pdf",
+      "sha256": "43323e26be4d65a95933211b66606487b8c92bae824590e3fde27ccb7ad04982",
+      "bytes": 2582630,
+      "content_type": "application/pdf"
+    }
+  ]
+}

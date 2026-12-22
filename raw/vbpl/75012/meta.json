@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75012",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75012",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "157eacee3c17e224716a5fd0c94e695216a5cb17a478a98c9a057bd8741ab18f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/01/1959",
+    "Ngày hiệu lực": "22/01/1959",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "04-TC/CĐKT",
+    "Trích yếu": "Quy định phương pháp hạch toán những vật liệu ứ đọng và tài sản cố định thừa phát hiện trong quá trình hoặc sau khi kiểm kê, đánh giá tài sản và xét định vốn ở các xí nghiệp quốc doanh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75012/noi-dung.html",
+      "sha256": "157eacee3c17e224716a5fd0c94e695216a5cb17a478a98c9a057bd8741ab18f",
+      "bytes": 21917,
+      "content_type": "text/html"
+    }
+  ]
+}

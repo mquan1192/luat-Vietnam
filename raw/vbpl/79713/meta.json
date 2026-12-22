@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79713",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79713",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "040a4fcbe51eb98c74d2f1d8b1dd748edb80d4cce53bfb911a9960c62cb5f81b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/10/1986",
+    "Ngày hiệu lực": "27/10/1986",
+    "Người ký": "Trần Tiêu",
+    "Số, ký hiệu": "33-TC/CTN",
+    "Trích yếu": "Hướng dẫn thi hành các biện pháp cấp bách về thuế công thương nghiệp trong các quyết định số 117/HĐBT và số 118-HĐBT ngày 14/10/1986 của Hội đồng Bộ trưởng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79713/noi-dung.html",
+      "sha256": "040a4fcbe51eb98c74d2f1d8b1dd748edb80d4cce53bfb911a9960c62cb5f81b",
+      "bytes": 35791,
+      "content_type": "text/html"
+    }
+  ]
+}

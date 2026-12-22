@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "85505",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=85505",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2a314d5ee639644f6e49bf65117bfae1a450849460411b48021d9dfc1965536b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải, Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/11/1966",
+    "Ngày hiệu lực": "02/12/1966",
+    "Người ký": "Nguyễn Hữu Mai, Đang cập nhật",
+    "Số, ký hiệu": "08-TT/LB",
+    "Trích yếu": "Hướng dẫn và quy định cụ thể việc cung cấp lương thực cho người làm vận tải và xếp dỡ theo Quyết định số 84-CP ngày 04-05-1966 của Hội đồng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/85505/noi-dung.html",
+      "sha256": "2a314d5ee639644f6e49bf65117bfae1a450849460411b48021d9dfc1965536b",
+      "bytes": 14622,
+      "content_type": "text/html"
+    }
+  ]
+}

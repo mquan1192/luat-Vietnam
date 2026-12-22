@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND373123",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND373123",
+  "fetched_at": "2026-12-22T01:09:50.414929198Z",
+  "page_sha256": "5ac7a8f9d6f21807b8a9f5cd40f063dfbe9c395692520e9b044d851151b0e504",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Hình sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "24/12/2025",
+    "Ngày công bố": "25/12/2025",
+    "Ngày hiệu lực": "01/02/2026",
+    "Số, ký hiệu": "75/2025/AL",
+    "Trích yếu": "Về thủ đoạn gian dối để trộm cắp tài sản",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "75-2025-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND373123",
+      "path": "raw/anle/TAND373123/75-2025-AL.pdf",
+      "sha256": "5ac7a8f9d6f21807b8a9f5cd40f063dfbe9c395692520e9b044d851151b0e504",
+      "bytes": 455224,
+      "content_type": "application/pdf"
+    }
+  ]
+}

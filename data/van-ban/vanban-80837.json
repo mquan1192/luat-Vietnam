@@ -251,7 +251,8 @@
     },
     {
       "loai": "thay_the",
-      "so_ky_hieu": "96/2002/NĐ-CP"
+      "so_ky_hieu": "96/2002/NĐ-CP",
+      "id": "vbpl-21869"
     }
   ],
   "bi_tac_dong": [
@@ -261,5 +262,11 @@
       "id": "congbao-947"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2014-02-15",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "12413"
+  }
 }

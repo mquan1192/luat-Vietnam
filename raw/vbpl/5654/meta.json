@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "5654",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5654",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5fc61507e678d5809cd725ab6dc05e53046abcd0a9782173ad7ccbc01d5b8631",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/08/2000",
+    "Ngày hiệu lực": "24/08/2000",
+    "Người ký": "Lê Đức Thuý",
+    "Số, ký hiệu": "10/2000/CT-NHNN14",
+    "Trích yếu": "Về tín dụng phục vụ phát triển nông nghiệp nông thôn, nhằm thực hiện Nghị quyết số 09/2000/NQ-CP ngày 15/6/2000 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/5654/noi-dung.html",
+      "sha256": "5fc61507e678d5809cd725ab6dc05e53046abcd0a9782173ad7ccbc01d5b8631",
+      "bytes": 13689,
+      "content_type": "text/html"
+    }
+  ]
+}

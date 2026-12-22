@@ -1,0 +1,83 @@
+{
+  "id": "vbpl-11634",
+  "so_ky_hieu": "33/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2009-08-11",
+  "ngay_hieu_luc": "2009-08-11",
+  "trich_yeu": "Về việc thành lập thành phố Đông Hà thuộc tỉnh Quảng Trị",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11634",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "2403731b9a82fb07f7a0cb5a0dfb5e9ec653c84dccf2065e12a822955b183422",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/11634/noi-dung.html",
+        "sha256": "2403731b9a82fb07f7a0cb5a0dfb5e9ec653c84dccf2065e12a822955b183422",
+        "bytes": 6162,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/33-nq-cp-2009.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 33/NQ-CP",
+        "Hà Nội, ngày 11 tháng 8 năm 2009",
+        "NGHỊ QUYẾT",
+        "Về việc thành lập thành phố Đông Hà thuộc tỉnh Quảng Trị",
+        "________________________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ và Chủ tịch Ủy ban nhân dân tỉnh Quảng Trị,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Thành lập thành phố Đông Hà thuộc tỉnh Quảng Trị trên cơ sở toàn bộ diện tích tự nhiên, dân số và các đơn vị hành chính trực thuộc của thị xã Đông Hà.",
+        "Thành phố Đông Hà có diện tích tự nhiên 7.306,25 ha và 93.756 nhân khẩu, có 9 đơn vị hành chính cấp xã, gồm các phường: 1, 2, 3, 4, 5, Đông Giang, Đông Thanh, Đông Lương, Đông Lễ. Địa giới hành chính thành phố Đông Hà: Đông và Nam giáp huyện Triệu Phong; Tây giáp huyện Cam Lộ; Bắc giáp huyện Gio Linh và huyện Cam Lộ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Bộ trưởng Bộ Nội vụ, Chủ tịch Ủy ban nhân dân tỉnh Quảng Trị và Thủ trưởng các cơ quan liên quan chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "11634"
+  }
+}

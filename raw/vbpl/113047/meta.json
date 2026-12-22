@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "113047",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=113047",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "efda5be346792e66ddb4f5924aa2832a14eef44220d868d77a8a5f69afe45c48",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/01/2005",
+    "Ngày hiệu lực": "25/01/2005",
+    "Người ký": "Đỗ Quang Trung, Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "08/2005/TTLT-BNV-BTC",
+    "Trích yếu": "hướng dẫn thực hiện chế độ trả lương làm việc vào ban đêm, làm thêm giờ đối với cán bộ, công chức, viên chức"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/113047/noi-dung.html",
+      "sha256": "efda5be346792e66ddb4f5924aa2832a14eef44220d868d77a8a5f69afe45c48",
+      "bytes": 27726,
+      "content_type": "text/html"
+    }
+  ]
+}

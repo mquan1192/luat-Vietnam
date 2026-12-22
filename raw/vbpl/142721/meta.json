@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "142721",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=142721",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "738e323e31326f248137afe16f6501e996deca4d2676dedff2a3ab2bc8478355",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/04/2020",
+    "Ngày hiệu lực": "02/06/2020",
+    "Người ký": "Huỳnh Quang Hải",
+    "Số, ký hiệu": "28/2020/TT-BTC",
+    "Trích yếu": "Bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Tài chính ban hành trong lĩnh vực chứng khoán, kinh doanh bảo hiểm và tài chính ngân hàng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/142721/noi-dung.html",
+      "sha256": "738e323e31326f248137afe16f6501e996deca4d2676dedff2a3ab2bc8478355",
+      "bytes": 10828,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -251,5 +251,12 @@
       "so_ky_hieu": "19/2003/QH11",
       "id": "vanban-13583"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2004-07-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "6140"
+  }
 }

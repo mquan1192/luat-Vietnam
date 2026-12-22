@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6656",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6656",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c623382da4a3407985b8c59e383ebfd685d2a2d4f6c71e71f2ff7c15b8152de2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/07/1999",
+    "Ngày hiệu lực": "26/07/1999",
+    "Người ký": "Nguyễn Mạnh Kiểm",
+    "Số, ký hiệu": "05/1999/TT-BXD",
+    "Trích yếu": "Hướng dẫn cách tính tiền sử dụng đất được hỗ trợ đối với người có công với Cách mạng theo Quyết định số 118/TTg ngày 27/02/1996 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6656/noi-dung.html",
+      "sha256": "c623382da4a3407985b8c59e383ebfd685d2a2d4f6c71e71f2ff7c15b8152de2",
+      "bytes": 8208,
+      "content_type": "text/html"
+    }
+  ]
+}

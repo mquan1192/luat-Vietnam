@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22282",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22282",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bcf539b4cebcf392eb37a99c7737414228e520b9e6680d9c096c3591ea3914a6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/08/2002",
+    "Ngày hiệu lực": "02/08/2002",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "65/2002/TT-BTC",
+    "Trích yếu": "hướng dẫn cấp bù chênh lệch lãi suất cho các ngân hàng thương mại nhà nước khi thực hiện nhiệm vụ cho thương nhân vay để dự trữ, bán lẻ các mặt hàng thiết yếu và mua nông, lâm sản tại khu vực II, III miền núi, hải đảo, vùng đồng bào dân tộc"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22282/noi-dung.html",
+      "sha256": "bcf539b4cebcf392eb37a99c7737414228e520b9e6680d9c096c3591ea3914a6",
+      "bytes": 32338,
+      "content_type": "text/html"
+    }
+  ]
+}

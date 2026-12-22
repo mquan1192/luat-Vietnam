@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1843",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1843",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9af858106dc26cc7f10356951944db1e1908342d5821d01ab09359ff2c38a6b0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/02/1990",
+    "Ngày hiệu lực": "27/02/1990",
+    "Người ký": "Lý Tài Luận",
+    "Số, ký hiệu": "08/TC-TNVT",
+    "Trích yếu": "Hướng dẫn trợ giá muối IODAS theo chính sách xã hội đối với đồng bào các dân tộc miền núí"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1843/noi-dung.html",
+      "sha256": "9af858106dc26cc7f10356951944db1e1908342d5821d01ab09359ff2c38a6b0",
+      "bytes": 7755,
+      "content_type": "text/html"
+    }
+  ]
+}

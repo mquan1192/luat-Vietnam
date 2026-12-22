@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19399",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19399",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2f755d02df024e6543655a92b135e5ab7b812e27b53e850398eaf4fb589b8d56",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/11/2003",
+    "Ngày hiệu lực": "26/11/2003",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "20/2003/QH11",
+    "Trích yếu": "Về Chương trình hoạt động giám sát của Quốc hội năm 2004"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19399/noi-dung.html",
+      "sha256": "2f755d02df024e6543655a92b135e5ab7b812e27b53e850398eaf4fb589b8d56",
+      "bytes": 11200,
+      "content_type": "text/html"
+    }
+  ]
+}

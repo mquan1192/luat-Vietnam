@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21753",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21753",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7621f625ecb2923bb40186f4e5515101f412217567e57dc64d896cfaa79bdce9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/02/2003",
+    "Ngày hiệu lực": "15/10/2002",
+    "Người ký": "Trương Chí Trung",
+    "Số, ký hiệu": "14/2003/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 128/2002/QÐ-TTg ngày 30 tháng 9 năm 2002 của Thủ tướng Chính phủ về một số chính sách ưu đãi đối với Tổng công ty xuất nhập khẩu xây dựng Việt Nam (Bộ Xây dựng) sản xuất cấu kiện, vật liệu làm nhà ở cho các hộ dân vùng ngập lũ đồng bằng sông Cửu Long và các hộ đồng bào dân tộc thiểu số tại chỗ ở các tỉnh Tây Nguyên."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21753/noi-dung.html",
+      "sha256": "7621f625ecb2923bb40186f4e5515101f412217567e57dc64d896cfaa79bdce9",
+      "bytes": 25450,
+      "content_type": "text/html"
+    }
+  ]
+}

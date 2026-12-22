@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17619",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17619",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a78bfb1ea3b61841eded0a1d7a8c6c496a512cb9a0ce8d395e2784bbd28b5ddc",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/04/2005",
+    "Ngày hiệu lực": "22/04/2005",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "755/2005/NQ-UBTVQH11",
+    "Trích yếu": "Quy định việc giải quyết đối với một số trường hợp cụ thể về nhà đất trong quá trình thực hiện các chính sách quản lý nhà đất và chính sách cải tạo xã hội chủ nghĩa trước ngày 01 tháng 07 năm 1991"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17619/noi-dung.html",
+      "sha256": "a78bfb1ea3b61841eded0a1d7a8c6c496a512cb9a0ce8d395e2784bbd28b5ddc",
+      "bytes": 36028,
+      "content_type": "text/html"
+    }
+  ]
+}

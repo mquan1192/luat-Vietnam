@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "13989",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13989",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2eae82ad44fa83c7923510c4dd019923c8e38b3031e400c96296126b271f0e50",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ, Bộ Quốc phòng, Bộ Tư pháp, Bộ Tài chính, Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao, Bộ Công an",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/01/2007",
+    "Ngày hiệu lực": "16/04/2007",
+    "Người ký": "Lê Thế Tiệm, Trần Văn Tá, Nguyễn Văn Được, Dương Thanh Biểu, Hoàng Thế Liên, Trần Văn Tú, Trần Văn Tuấn",
+    "Số, ký hiệu": "01/2007/TTLT-TANDTC-VKSNDTC-BNV-BTC-BCA-BQP-BTP",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện Quyết định số 241/2006/QĐ-TTg ngày 25/10/2006 của Thủ tướng Chính phủ quy định về chế độ bồi dưỡng phiên tòa"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/13989/noi-dung.html",
+      "sha256": "2eae82ad44fa83c7923510c4dd019923c8e38b3031e400c96296126b271f0e50",
+      "bytes": 13832,
+      "content_type": "text/html"
+    }
+  ]
+}

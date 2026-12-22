@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22455",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22455",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5cee074a734baddd1b51e6a36f370324b2ba6e7bfd5a3825fa834de14f18d49a",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/05/2002",
+    "Ngày hiệu lực": "30/05/2002",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "12/2002/CT-TTg",
+    "Trích yếu": "Về việc đẩy mạnh công tác chăm sóc thương binh, gia đình liệt sĩ và người có công với cách mạng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22455/noi-dung.html",
+      "sha256": "5cee074a734baddd1b51e6a36f370324b2ba6e7bfd5a3825fa834de14f18d49a",
+      "bytes": 19510,
+      "content_type": "text/html"
+    }
+  ]
+}

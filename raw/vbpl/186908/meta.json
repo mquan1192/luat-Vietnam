@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "186908",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=186908",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e1e6d5cbb6ff25d17263f7a792497c46612a1cb2e4d245425b60c68b89d00a6e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/12/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Nguyễn Mạnh Khương",
+    "Số, ký hiệu": "25/2025/TT-BNV",
+    "Trích yếu": "Sửa đổi, bổ sung khoản 2 Điều 5 Thông tư số 28/2021/TT-BLĐTBXH ngày 28/12/2021 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội quy định chi tiết và hướng dẫn thi hành một số điều của Luật An toàn, vệ sinh lao động về chế độ đối với người lao động bị tai nạn lao động, bệnh nghề nghiệp."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/186908/noi-dung.html",
+      "sha256": "e1e6d5cbb6ff25d17263f7a792497c46612a1cb2e4d245425b60c68b89d00a6e",
+      "bytes": 7507,
+      "content_type": "text/html"
+    }
+  ]
+}

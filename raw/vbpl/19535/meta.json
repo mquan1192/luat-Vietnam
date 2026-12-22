@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19535",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19535",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3330a2d3fa7d9c694e4b710806a3bb7ca0d34b347a492480b7447c6b5cb3aaed",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thuỷ sản",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/01/2004",
+    "Ngày hiệu lực": "17/02/2004",
+    "Người ký": "Nguyễn Ngọc Hồng",
+    "Số, ký hiệu": "01/2004/TT-BTS",
+    "Trích yếu": "Hướng dẫn thực hiện khoản 1 Ðiều 1 Nghị định số 80/2002/NÐ-CP ngày 15/10/2002 của Chính phủ về việc sửa đổi, bổ sung một số điều của Nghị định số 72/1998/NÐ-CP ngày 15/9/1998 về đảm bảo an toàn cho người và phương tiện nghề cá khi hoạt động trên biển."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19535/noi-dung.html",
+      "sha256": "3330a2d3fa7d9c694e4b710806a3bb7ca0d34b347a492480b7447c6b5cb3aaed",
+      "bytes": 19120,
+      "content_type": "text/html"
+    }
+  ]
+}

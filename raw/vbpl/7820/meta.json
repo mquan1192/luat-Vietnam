@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7820",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7820",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ca1358c6ad44f6dc166f134602c1dc0189009550816e1285dc00095029a7f86f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/04/1998",
+    "Ngày hiệu lực": "28/04/1998",
+    "Người ký": "Vũ Mộng Giao",
+    "Số, ký hiệu": "49/1998/TT-BTC",
+    "Trích yếu": "Hướng dẫn sửa đổi, bổ sung Thông tư số 66-TT/LB ngày 12/8/1994 về hướng dẫn sửa đổi mức thu phí, lệ phí lãnh sự quy định tại Thông tư số 83-TT/LB ngày 4/10/1993"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7820/noi-dung.html",
+      "sha256": "ca1358c6ad44f6dc166f134602c1dc0189009550816e1285dc00095029a7f86f",
+      "bytes": 6159,
+      "content_type": "text/html"
+    }
+  ]
+}

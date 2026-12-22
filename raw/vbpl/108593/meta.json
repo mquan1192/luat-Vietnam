@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108593",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108593",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c57bb6309e1eff96d5e566a1080bf7f37f1f3827109c1cf5e81bc4ecc9e859e9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/12/2008",
+    "Ngày hiệu lực": "27/01/2009",
+    "Người ký": "Bành Tiến Long, Phạm Sỹ Danh",
+    "Số, ký hiệu": "125/2008/TTLT-BTC-BGD&ĐT",
+    "Trích yếu": "Hướng dẫn quản lý và sử dụng kinh phí thực hiện Chương trình mục tiêu quốc gia giáo dục và đào tạo đến năm 2010"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108593/noi-dung.html",
+      "sha256": "c57bb6309e1eff96d5e566a1080bf7f37f1f3827109c1cf5e81bc4ecc9e859e9",
+      "bytes": 76939,
+      "content_type": "text/html"
+    }
+  ]
+}

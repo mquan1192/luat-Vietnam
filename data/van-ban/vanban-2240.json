@@ -96,5 +96,13 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng",
     "Đất đai, xây dựng, giao thông"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "78/2000/NĐ-CP",
+      "id": "vbpl-5798"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

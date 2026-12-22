@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77609",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77609",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1f3374fc2257f2d09afa6a4fc32d9383e7f80dec1cbc7b4f6e0f1351fc43643d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/02/1971",
+    "Ngày hiệu lực": "12/02/1971",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "07-TC/GTTN",
+    "Trích yếu": "Hướng dẫn việc trích lập các quỹ xí nghiệp thương nghiệp quốc doanh ngành nội thương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77609/noi-dung.html",
+      "sha256": "1f3374fc2257f2d09afa6a4fc32d9383e7f80dec1cbc7b4f6e0f1351fc43643d",
+      "bytes": 38507,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "82086",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82086",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2b5b9bc45a36b4df96fd3a0dd9cd3debb5c632a7412892c627f1e25c6bf5154d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/03/2012",
+    "Ngày hiệu lực": "15/05/2012",
+    "Người ký": "Nguyễn Công Nghiệp",
+    "Số, ký hiệu": "38/2012/TT-BTC",
+    "Trích yếu": "Hướng dẫn quản lý, sử dụng kinh phí về tiếp tục đẩy mạnh việc học tập và làm theo tấm gương đạo đức Hồ Chí Minh ở các cấp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/82086/noi-dung.html",
+      "sha256": "2b5b9bc45a36b4df96fd3a0dd9cd3debb5c632a7412892c627f1e25c6bf5154d",
+      "bytes": 10110,
+      "content_type": "text/html"
+    }
+  ]
+}

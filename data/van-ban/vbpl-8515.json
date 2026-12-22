@@ -1,0 +1,91 @@
+{
+  "id": "vbpl-8515",
+  "so_ky_hieu": "54/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1997-05-28",
+  "ngay_hieu_luc": "1997-06-12",
+  "trich_yeu": "Về việc thành lập các phường Phú Thọ, Phú Hòa thuộc thị xã Thủ Dầu Một và thị trấn Tân Phước Khánh thuộc huyện Tân Uyên, tỉnh Bình Dương",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8515",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "224afedf95c52941490f66cf6b063996637aaecedc07215f302922870242fd89",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/8515/noi-dung.html",
+        "sha256": "224afedf95c52941490f66cf6b063996637aaecedc07215f302922870242fd89",
+        "bytes": 5727,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/54-cp-1997.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 54/CP",
+        "Hà Nội, ngày 28 tháng 5 năm 1997",
+        "NGHỊ ĐỊNH CỦA CHÍNH PHỦ",
+        "Về việc thành lập các phường Phú Thọ, Phú Hoà thuộc thị xã",
+        "Thủ Dầu Một và thị trấn Tân Phước Khánh thuộc huyện Tân Uyên, tỉnh Bình Dương",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Uỷ ban nhân dân tỉnh Bình Dương và Bộ trưởng - Trưởng ban Ban Tổ chức - Cán bộ Chính phủ;",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Nay thành lập các phường Phú Thọ, Phú Hoà thuộc thị xã Thủ Dầu Một và thị trấn Tân Phước Khánh thuộc huyện Tân Uyên như sau:",
+        "1. Thành lập phường Phú Thọ trên cơ sở toàn bộ diện tích và dân số của xã Phú Thọ.",
+        "Phường Phú Thọ có 504 ha diện tích tự nhiên và 10.163 nhân khẩu.",
+        "2. Thành lập phường Phú Hoà trên cơ sở toàn bộ diện tích và dân số của xã Phú Hoà.",
+        "Phường Phú Hoà có 1.503 ha diện tích tự nhiên và 15.386 nhân khẩu.",
+        "3. Thành lập thị trấn Tân Phước Khánh thuộc huyện Tân Uyên trên cơ sở toàn bộ diện tích và dân số của xã Tân Phước Khánh.",
+        "Thị trấn Tân Phước Khánh có 1.114 ha diện tích tự nhiên và 9.898 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Nghị định này có hiệu lực sau 15 ngày kể từ ngày ký. Mọi quy định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "- Chủ tịch Uỷ ban nhân dân tỉnh Bình Dương và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "KT. THỦ TƯỚNG",
+        "PHÓ THỦ TƯỚNG",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "8515"
+  }
+}

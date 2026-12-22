@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12020",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12020",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ddae9b8dddea756c8aa26a34a0e5a9b85dd181262e38f7313479839d528824c1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/05/2009",
+    "Ngày hiệu lực": "10/07/2009",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "106/2009/TT-BTC",
+    "Trích yếu": "Về việc quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí Nam hầm Hải Vân và trạm thu phí Hoà Phước, quốc lộ 1A, thành phố Đà Nẵng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12020/noi-dung.html",
+      "sha256": "ddae9b8dddea756c8aa26a34a0e5a9b85dd181262e38f7313479839d528824c1",
+      "bytes": 9474,
+      "content_type": "text/html"
+    }
+  ]
+}

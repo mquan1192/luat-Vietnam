@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "86235",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=86235",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ac4db5d77c9c3ad291a7bfa59ccaad9b8ebde41866a1a9eaec21c76c327deb73",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/09/2015",
+    "Ngày hiệu lực": "13/11/2015",
+    "Người ký": "Thượng tướng Nguyễn Thành Cung",
+    "Số, ký hiệu": "114/2015/TT-BQP",
+    "Trích yếu": "Quy định về bố trí, sử dụng và chế độ, chính sách đối với các đối tượng làm việc tại doanh nghiệp Quân đội thực hiện cổ phần hóa và tại công ty cổ phần có vốn góp của Nhà nước do Bộ Quốc phòng làm chủ sở hữu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/86235/noi-dung.html",
+      "sha256": "ac4db5d77c9c3ad291a7bfa59ccaad9b8ebde41866a1a9eaec21c76c327deb73",
+      "bytes": 33443,
+      "content_type": "text/html"
+    }
+  ]
+}

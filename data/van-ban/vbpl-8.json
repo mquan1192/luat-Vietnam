@@ -1,0 +1,132 @@
+{
+  "id": "vbpl-8",
+  "so_ky_hieu": "60/LD-NĐ",
+  "loai": "Nghị định",
+  "co_quan": "Bộ Lao động",
+  "ngay_ban_hanh": "1950-11-01",
+  "ngay_hieu_luc": "1950-11-01",
+  "trich_yeu": "Quy định về việc tuyển dụng các công nhân làm việc cho các doanh nghiệp quốc gia hay làm việc tạm thời cho Chính phủ",
+  "nguoi_ky": "Nguyễn Văn Tạo",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "08f59a66a02fba5df2b6dd2a5bf3126b185055bc32b6f7be4a769fa245c02180",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/8/noi-dung.html",
+        "sha256": "08f59a66a02fba5df2b6dd2a5bf3126b185055bc32b6f7be4a769fa245c02180",
+        "bytes": 6042,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/60-ld-nd-1950.md",
+  "so_dieu": 7,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "BỘ LAO ĐỘNG",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 60/LD-NĐ",
+        "Hà Nội, ngày 1 tháng 11 năm 1950",
+        "NGHỊ ĐỊNH CỦA BỘ TRƯỞNG BỘ LAO ĐỘNG",
+        "Quy định về việc tuyển dụng các công nhân làm việc cho",
+        "các doanh nghiệp quốc gia hay làm việc tạm thời cho Chính phủ",
+        "BỘ TRƯỞNG BỘ LAO ĐỘNG",
+        "Chiểu Sắc lệnh số 226/SL ngày 28/04/1946 tổ chức Bộ Lao động;",
+        "Chiểu Sắc lệnh số 77/SL ngày 22 tháng 5 năm 1950 đặt quy chế công nhân giúp việc Chính phủ;",
+        "Chiểu Sắc lệnh số 104/SL ngày 1 tháng 1 năm 1948 đặt ra các doanh nghiệp quốc gia.",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Những điều kiện tuyển dụng, lương bổng ban hành cho công nhân các Doanh nghiệp quốc gia và công nhân tạm thời làm việc cho Chính phủ, sẽ ấn định trong các bản giao kèo ký kết giữa cơ quan Giám đốc và công nhân hay đại biểu công nhân."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Giao kèo có thể ký với một người công nhân hay ký với tập thể công nhân do công đoàn đại diện."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "- Mức lương tối thiểu không được dưới mức tối thiểu quy định cho các công nhân giúp việc Chính phủ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "- Định xuất các phụ cấp nguy hiểm, hao mòn sức khoẻ và tiền thưởng năng suất cũng sẽ tuỳ ngành lao động mà ấn định trong các bản giao kèo."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "noi_dung": [
+        "- Công nhân làm việc tại các khu vực khí hậu xấu được xí nghiệp cấp phát thuốc men."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "noi_dung": [
+        "- Các điều kiện bảo vệ sức làm việc ấn định trong Sắc lếnh số 77-SL ngày 22 tháng 5 năm 1950, ở các chương sau đây:"
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "IV",
+      "tieu_de": "nói về thời giờ làm việc, ngày nghỉ, hàng năm, thể lệ lúc đau ốm, lúc thai sản."
+    },
+    {
+      "kind": "chuong",
+      "so": "V",
+      "tieu_de": ", điều 38,39,40,41 nói về công nhân chết hay bị tai nạn lao động."
+    },
+    {
+      "kind": "chuong",
+      "so": "VI",
+      "tieu_de": "nói về chế độ học nghề. Đều áp dụng cho công nhân các doanh nghiệp quốc gia."
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "Ông Đổng lý Văn phòng Bộ Lao động, các ông Chủ tịch Ủy ban kháng chiến hành chính liên khu chiểu nghị định thi hành./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "BỘ TRƯỞNG",
+        "(Đã ký)",
+        "Nguyễn Văn Tạo"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "8"
+  }
+}

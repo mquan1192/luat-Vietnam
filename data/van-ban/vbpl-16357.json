@@ -1,0 +1,87 @@
+{
+  "id": "vbpl-16357",
+  "so_ky_hieu": "34/2006/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2006-03-31",
+  "ngay_hieu_luc": "2006-04-25",
+  "trich_yeu": "Về việc thành lập thị trấn Cát Thành thuộc huyện Trực Ninh, tỉnh Nam Định",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16357",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "9ff54965c473e65f0761f8adf2c3ed707040d82f581955a2d2122896e5bfcd08",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/16357/noi-dung.html",
+        "sha256": "9ff54965c473e65f0761f8adf2c3ed707040d82f581955a2d2122896e5bfcd08",
+        "bytes": 4335,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/34-2006-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 34/2006/NĐ-CP",
+        "Hà Nội, ngày 31 tháng 03 năm 2006",
+        "NGHỊ ĐỊNH",
+        "Về việc thành lập thị trấn Cát Thành thuộc",
+        "huyện Trực Ninh, tỉnh Nam Định",
+        "_______________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ và Ủy ban nhân dân tỉnh Nam Định,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Thành lập thị trấn Cát Thành thuộc huyện Trực Ninh trên cơ sở toàn bộ diện tích tự nhiên và dân số của xã Cát Thành.",
+        "Thị trấn Cát Thành có 830,01 ha diện tích tự nhiên và 14.577 nhân khẩu.",
+        "Địa giới hành chính thị trấn Cát Thành: Đông giáp xã Việt Hùng; Tây giáp xã Trực Đạo; Nam giáp huyện Hải Hậu; Bắc giáp xã Trực Tuấn."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành 15 ngày, kể từ ngày đăng Công báo. Mọi quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Bộ trưởng Bộ Nội vụ, Ủy ban nhân dân tỉnh Nam Định và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "16357"
+  }
+}

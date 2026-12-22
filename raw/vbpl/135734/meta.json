@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "135734",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=135734",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bfda5407607d55e480937cffba7c0d375177355abc0147b0f2a7bb73811e6f22",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/06/2019",
+    "Ngày hiệu lực": "15/07/2019",
+    "Người ký": "Nguyễn Hòa Bình",
+    "Số, ký hiệu": "04/2019/NQ-HĐTP",
+    "Trích yếu": "Về quy trình lựa chọn, công bố và áp dụng án lệ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/135734/noi-dung.html",
+      "sha256": "bfda5407607d55e480937cffba7c0d375177355abc0147b0f2a7bb73811e6f22",
+      "bytes": 23456,
+      "content_type": "text/html"
+    }
+  ]
+}

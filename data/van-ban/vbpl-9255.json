@@ -1,0 +1,60 @@
+{
+  "id": "vbpl-9255",
+  "so_ky_hieu": "01/CT-NH20",
+  "loai": "Chỉ thị",
+  "co_quan": "Ngân hàng Nhà nước Việt Nam",
+  "ngay_ban_hanh": "1996-01-03",
+  "ngay_hieu_luc": "1996-01-03",
+  "trich_yeu": "Về mở rộng dịch vụ thanh toán của ngân hàng trong khu vực dân cư",
+  "nguoi_ky": "Cao Sĩ Kiêm",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9255",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "902b3ce3568aece840e87f938fcfdb419f391c4ec4ee5babb1aaa2a3be5087fe",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/9255/noi-dung.html",
+        "sha256": "902b3ce3568aece840e87f938fcfdb419f391c4ec4ee5babb1aaa2a3be5087fe",
+        "bytes": 11381,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/chi-thi/01-ct-nh20-1996.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| NGÂN HÀNG NHÀ NƯỚC Số: 01/CT-NH20 | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Hà Nội, ngày 3 tháng 1 năm 1996 |",
+        "CHỈ THỊ",
+        "CỦA THỐNG ĐỐC NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+        "Về mở rộng dịch vụ thanh toán của ngân hàng trong khu vực dân cư",
+        "Chủ trương mở rộng dịch vụ thanh toán của Ngân hàng trong khu vực dân cư đã được triển khai thí điểm tại Hà Nội, thành phố Hồ Chí Minh và mở rộng thêm ở 4 tỉnh: thành phố Hải Phòng, Quảng Nam - Đà Nẵng, Vũng Tàu, Cần Thơ. Qua một năm thực hiện đã đạt được kết quả bước đầu khả quan, khẳng định sự cần thiết phải phát huy mạnh mẽ hơn nữa. Theo đề nghị của Ban chỉ đạo thí điểm 6 tỉnh, thành phố. Thống đốc Ngân hàng Nhà nước quyết định triển khai đến tất cả các tỉnh, thành phố trong cả nước, yêu cầu giám đốc chi nhánh Ngân hàng Nhà nước tỉnh, thành phố; Tổng giám đốc, giám đốc các NHTM quốc doanh và cổ phần; Thủ trưởng các Vụ, Cục, Ban ở Ngân hàng Nhà nước TW quán triệt mục tiêu và thực hiện tốt các công việc sau đây:",
+        "1. Mở rộng dịch vụ Ngân hàng trong khu vực dân cư là một bộ phận quan trọng trong chiến lược phát triển của ngành Ngân hàng Việt Nam. Quan đó cần đạt các mục tiêu về khai thác vốn đầu tư; từng bước đưa công cụ thanh toán truyền thống và hiện đại vào dân cư, cải tạo và xoá bỏ dần tập quán chỉ sử dụng tiền mặt trong dân cư, nâng cao hiệu quả thanh toán trong nền kinh tế.",
+        "2. Giao cho Giám đốc Chi nhánh Ngân hàng Nhà nước tỉnh, thành phố chủ động cùng với các giám đốc NHTM trên địa bàn lập Ban chỉ đạo triển khai do giám đốc Ngân hàng Nhà nước làm trưởng Ban. Ban chỉ đạo cần lập kế hoạch, biện pháp triển khai kịp thời có hiệu quả: Phải xin ý kiến chỉ đạo của cấp Uỷ và Chính quyền địa phương. Phối hợp chặt chẽ với các Ban, ngành liên quan, làm tốt công tác tuyên truyền trên các phương tiện thông tin đại chúng. Hàng tháng tổ chức sơ kết tình hình báo cáo kết quả cụ thể, bổ sung biện pháp chỉ đạo, làm báo cáo gửi ban lãnh đạo Ngân hàng Nhà nước và cấp Uỷ, chính quyền tỉnh, thành phố sở tại theo mẫu báo cáo kèm theo chỉ thị này.",
+        "3. Yêu cầu Tổng giám đốc, giám đốc NHTM quốc doanh và cổ phần có kế hoạch, biện pháp và có văn bản chỉ đạo các chi nhánh tổ chức triển khai thực hiện trong hệ thống và phối hợp chặt chẽ với các Ban chỉ đạo tỉnh, thành phố.",
+        "4. Các Vụ: Nghiên cứu kinh tế, Kế toán - tài chính; Trung tâm tin học; phát hành và kho quỹ; Ban thường trực HĐTT (Trong đó giao cho Ban thường trực HĐTT làm đầu mối) trong phạm vi chức năng nhiệm vụ của mình có trách nhiệm hướng dẫn, giúp đỡ, tạo điều kiện thuận lợi cho các Ban chỉ đạo ở các tỉnh, thành phố tổ chức thực hiện; Giải quyết kịp thời yêu cầu của các địa phương; Tổng hợp tình hình làm báo cáo, thông báo hàng tháng.",
+        "5. Cần triển khai việc mở tài khoản cá nhân và sử dụng công cụ thánh toán không dùng tiền mặt xuống các đối tượng có điều kiện như người có thu nhập cao, doanh nghiệp tư nhân có doanh số thu, chi tiền mặt lớn; Phối hợp với các ngành thương nghiệp, dịch vụ các đơn vị cung ứng điện, dịch vụ Bưu điện, cho thuê nhà... tổ chức thanh toán qua tài khoản Ngân hàng. Cần có biện pháp triển khai từng bước, vững chắc, tránh ồ ạt, hình thức. Mỗi tỉnh, thành phố cần phải có điểm trọng tâm tập trung chỉ đạo có kết quả để mở rộng.",
+        "6. Đối với 6 tỉnh, thành phố đã triển khai thí điểm cần tiếp tục khai thác tốt những biện pháp tích cức đang áp dụng; chú trọng tiếp cận các doanh nghiệp, tổ chức, cá nhân có thu nhập cao; các Ngân hàng thương mại chủ động tổ chức ký hợp đồng tay ba giữa người sử dụng, bên cung ứng dịch vụ và ngân hàng mở tài khoản để thanh toán định kỳ tiền điện, nước, dịch vụ Bưu điện, nộp thuế...; Hợp tác với các nhà hàng, khách sạn, Hàng không, Trạm xăng dầu... để tăng thêm diện thu nhận thanh toán bằng séc cá nhân.",
+        "Đối với 47 tỉnh mới triển khai đợt này cần tích cực khẩn trương hoàn thành công tác chuẩn bị trong tháng 1 năm 1996 để triển khai đến khách hàng vào đầu tháng 2 năm 1996.",
+        "NGÂN HÀNG NHÀ NƯỚC",
+        "(Đã ký)",
+        "Cao Sĩ Kiêm"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "9255"
+  }
+}

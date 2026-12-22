@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND104199",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND104199",
+  "fetched_at": "2026-12-22T01:11:25.102347711Z",
+  "page_sha256": "bf966fbe19513fff93c35c6b24851e99ee9d1d95f133b2db22dd3eca5d202909",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "05/02/2020",
+    "Ngày công bố": "25/02/2020",
+    "Ngày hiệu lực": "15/04/2020",
+    "Số, ký hiệu": "33/2020/AL",
+    "Trích yếu": "Án lệ số 33/2020/AL về trường hợp cá nhân được Nhà nước giao đất nhưng không sử dụng mà để người khác quản lý, sử dụng ổn định, lâu dài",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "33-2020-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND104199",
+      "path": "raw/anle/TAND104199/33-2020-AL.pdf",
+      "sha256": "bf966fbe19513fff93c35c6b24851e99ee9d1d95f133b2db22dd3eca5d202909",
+      "bytes": 260963,
+      "content_type": "application/pdf"
+    }
+  ]
+}

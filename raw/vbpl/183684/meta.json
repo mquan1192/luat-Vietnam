@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "183684",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=183684",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3dbf35fe356042f584cd30e0622781b4ecd71809282e222e87fad5bd41c73777",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ, Uỷ ban Thường vụ Quốc hội, Uỷ ban Trung ương Mặt trận Tổ quốc Việt Nam",
+    "Loại văn bản": "Nghị quyết liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/09/2025",
+    "Ngày hiệu lực": "26/09/2025",
+    "Người ký": "Phạm Minh Chính, Trần Thanh Mẫn, Đỗ Văn Chiến",
+    "Số, ký hiệu": "100/2025/NQLT/UBTVQH15-CP- ĐCTUBTWMTTQVN",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị quyết liên tịch số 72/2025/NQLT/UBTVQH15-CP-ĐCTUBTWMTTQVN của Ủy ban Thường vụ Quốc hội, Chính phủ và Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam quy định chi tiết việc tổ chức tiếp xúc cử tri của đại biểu Quốc hội và đại biểu Hội đồng nhân dân các cấp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/183684/noi-dung.html",
+      "sha256": "3dbf35fe356042f584cd30e0622781b4ecd71809282e222e87fad5bd41c73777",
+      "bytes": 53026,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "171783",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=171783",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "724f8f45e8233e44ded86c0c52be176ff42e07715cad44ac08b42a5edb6942b7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/11/2024",
+    "Ngày hiệu lực": "06/01/2025",
+    "Người ký": "Phùng Đức Tiến",
+    "Số, ký hiệu": "15/2024/TT-BNNPTNT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 09/2016/TT-BNNPTNT ngày 01/6/2016 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định về kiểm soát giết mổ và kiểm tra vệ sinh thú y"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/171783/noi-dung.html",
+      "sha256": "724f8f45e8233e44ded86c0c52be176ff42e07715cad44ac08b42a5edb6942b7",
+      "bytes": 177916,
+      "content_type": "text/html"
+    }
+  ]
+}

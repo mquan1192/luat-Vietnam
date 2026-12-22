@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "20943",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=20943",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "487fdd6d4de4a084a0535111495c1ca45195607d0a14f9bff032ecd09add4436",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/11/2003",
+    "Ngày hiệu lực": "01/07/2004",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "23/2003/QH11",
+    "Trích yếu": "Về nhà đất do Nhà nước đã quản lý, bố trí sử dụng trong quá trình thực hiện các chính sách quản lý nhà đất và chính sách cải tạo xã hội chủ nghĩa trước ngày 1 tháng 7 năm 1991"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/20943/noi-dung.html",
+      "sha256": "487fdd6d4de4a084a0535111495c1ca45195607d0a14f9bff032ecd09add4436",
+      "bytes": 9386,
+      "content_type": "text/html"
+    }
+  ]
+}

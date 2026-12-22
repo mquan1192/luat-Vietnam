@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10549",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10549",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c1ab1dd9b83cf3d41588bd7a3c79b3a4a8983c19d22eaaef0480b790e37c1503",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học, Công nghệ và Môi trường, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/12/1993",
+    "Ngày hiệu lực": "02/12/1993",
+    "Người ký": "Đặng Hữu, Hồ Tế",
+    "Số, ký hiệu": "99/TC-KHCNMT",
+    "Trích yếu": "Hướng dẫn quản lý, thu chi tài chính trong hoạt động sáng kiến và sở hữu công nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10549/noi-dung.html",
+      "sha256": "c1ab1dd9b83cf3d41588bd7a3c79b3a4a8983c19d22eaaef0480b790e37c1503",
+      "bytes": 86016,
+      "content_type": "text/html"
+    }
+  ]
+}

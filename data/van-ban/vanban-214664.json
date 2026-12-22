@@ -452,7 +452,8 @@
   "quan_he": [
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "29/2022/UBTVQH15"
+      "so_ky_hieu": "29/2022/UBTVQH15",
+      "id": "vbpl-165538"
     }
   ],
   "bi_tac_dong": [
@@ -462,5 +463,10 @@
       "id": "congbao-470274"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "179902"
+  }
 }

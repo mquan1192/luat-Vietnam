@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110925",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110925",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ff4118411e87c7a9f6c73b3fe5628937014d17c2e477227211e279086045a706",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/12/2015",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "Trần Xuân Hà",
+    "Số, ký hiệu": "203/2015/TT-BTC",
+    "Trích yếu": "Hướng dẫn về giao dịch trên thị trường chứng khoán"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110925/noi-dung.html",
+      "sha256": "ff4118411e87c7a9f6c73b3fe5628937014d17c2e477227211e279086045a706",
+      "bytes": 81349,
+      "content_type": "text/html"
+    }
+  ]
+}

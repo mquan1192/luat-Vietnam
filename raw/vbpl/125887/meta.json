@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "125887",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=125887",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "68a16264cc7f08177a89788e01e42878ce389c083451a2de8048e0079046b495",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/02/2008",
+    "Người ký": "Cao Đức Phát",
+    "Số, ký hiệu": "36/2008/CT-BNN",
+    "Trích yếu": "Về việc tăng cường các hoạt động bảo vệ môi trường trong nông nghiệp và phát triển nông thôn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/125887/noi-dung.html",
+      "sha256": "68a16264cc7f08177a89788e01e42878ce389c083451a2de8048e0079046b495",
+      "bytes": 35135,
+      "content_type": "text/html"
+    }
+  ]
+}

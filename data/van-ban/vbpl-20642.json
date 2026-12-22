@@ -1,0 +1,63 @@
+{
+  "id": "vbpl-20642",
+  "so_ky_hieu": "03/2004/CT-TTg",
+  "loai": "Chỉ thị",
+  "co_quan": "Thủ tướng Chính phủ",
+  "ngay_ban_hanh": "2004-01-15",
+  "ngay_hieu_luc": "2004-02-06",
+  "trich_yeu": "Về một số biện pháp cấp bách phòng, chống hạn, bảo vệ sản xuất vụ Đông Xuân và Hè Thu năm 2004",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=20642",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "45509a9a5651435b68f56a98bcbef5ea2989689a1a4fbba6e6887aceeb636b36",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/20642/noi-dung.html",
+        "sha256": "45509a9a5651435b68f56a98bcbef5ea2989689a1a4fbba6e6887aceeb636b36",
+        "bytes": 10573,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/chi-thi/03-2004-ct-ttg.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| THỦ TƯỚNG CHÍNH PHỦ | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "| Số: 03/2004/CT-TTG | Hà Nội, ngày 15 tháng 01 năm 2004 |",
+        "CHỈ THỊ",
+        "Về một số biện pháp cấp bách phòng, chống hạn, bảo vệ sản xuất",
+        "vụ Đông Xuân và Hè Thu năm 2004",
+        "Từ những tháng cuối năm 2003 đến nay, diễn biến thời tiết có những bất lợi, gây thiếu nước và khô hạn cho sản xuất vụ Đông Xuân ở nhiều địa phương. Dòng chảy trên các sông ở Bắc bộ, miền Trung và các địa phương khác thiếu hụt 20 - 30% so với trung bình nhiều năm, có nơi thiếu hụt đến 40%. Tình hình thiếu nước, khô hạn diễn biến phức tạp và còn có khả năng xảy ra trên diện rộng.",
+        "Để chủ động phòng, chống và khắc phục hậu quả do hạn hán gây ra, đảm bảo đủ nước sinh hoạt cho nhân dân, phục vụ sản xuất nông nghiệp và nuôi trồng thủy sản, Thủ tướng Chính phủ chỉ thị các Bộ, ngành liên quan và ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương thực hiện ngay một số biện pháp sau đây :",
+        "1. Bộ Nông nghiệp và Phát triển nông thôn chỉ đạo ngay các địa phương kiểm tra, đánh giá lại nguồn nước thực tế ở các sông, suối, đầm, hồ, ao và nguồn nước ngầm hiện có của từng vùng, khu vực để có biện pháp điều chỉnh mùa vụ sản xuất, cơ cấu cây trồng, vật nuôi phù hợp với nguồn nước hiện có. Chỉ đạo, hướng dẫn các địa phương chuyển sang trồng một số loại cây màu thích hợp ở các vùng có khó khăn về nguồn nước.",
+        "2. ủy ban nhân dân các tỉnh theo dõi chặt chẽ tình hình thiếu nước, khô hạn, xâm nhập mặn và có phương án phòng, chống hạn, thiếu nước cụ thể cho từng ngành, trên từng địa bàn; có biện pháp xử lý kịp thời để hạn chế đến mức thấp nhất thiệt hại do thiếu nước, hạn hán gây ra, bảo vệ sản xuất, phòng, chống cháy rừng.",
+        "- Huy động các lực lượng tham gia tu sửa các công trình thủy lợi, cửa cống lấy nước, nạo vét kênh mương, sử dụng nước tiết kiệm.",
+        "- Đối với những vùng khan hiếm nước phải ưu tiên giải quyết nước sinh hoạt cho người, nước uống cho gia súc. Nơi nào không thể giải quyết được tại chỗ nước sinh hoạt cho dân thì phải có kế hoạch vận chuyển nước từ nơi khác đến cung cấp cho dân. Chủ động phòng, chống cháy rừng và dịch bệnh phát sinh do khô hạn kéo dài.",
+        "- Kiểm tra, có biện pháp trợ giúp kịp thời đối với nhân dân vùng bị hạn hán, kiên quyết không để xảy ra đói.",
+        "- Chuẩn bị tốt các điều kiện cần thiết về giống, phân bón, vật tư... phục vụ gieo trồng các loại rau màu, cây lương thực ngắn ngày để giải quyết lương thực thời kỳ giáp hạt; đồng thời chủ động sử dụng ngân sách của địa phương theo quy định để phục vụ công tác phòng, chống hạn, bảo vệ sản xuất và cứu trợ dân sinh kịp thời.",
+        "3. Bộ Tài nguyên và Môi trường chỉ đạo ngành Khí tượng Thủy văn theo dõi chặt chẽ tình hình thời tiết, khí hậu, có dự báo cảnh báo sớm về tình hình khô hạn, thiếu nước và thông báo kịp thời cho các Bộ, ngành, địa phương để chủ động đối phó có hiệu quả.",
+        "4. Bộ Công nghiệp, Tổng công ty Điện lực Việt Nam phối hợp chặt chẽ với Bộ Nông nghiệp và Phát triển nông thôn và các địa phương có kế hoạch điều tiết hợp lý hồ Hoà Bình, hồ Thác Bà và các hồ chứa thủy điện khác để đảm bảo vừa đáp ứng nhu cầu phát điện, đồng thời đảm bảo nước phục vụ sản xuất trong mùa khô.",
+        "5. Thành lập Tổ công tác chỉ đạo phòng, chống hạn của Chính phủ do một Thứ trưởng Bộ Nông nghiệp và Phát triển nông thôn làm Tổ trưởng, thành viên là đại diện các Bộ, ngành : Kế hoạch và Đầu tư, Tài chính, Lao động - Thương binh và Xã hội, Tổng công ty Điện lực Việt Nam, Trung tâm Khí tượng Thủy văn quốc gia và Văn phòng Chính phủ, có nhiệm vụ kiểm tra, đôn đốc các Bộ, ngành, địa phương trong việc phòng, chống hạn, bảo vệ sản xuất và khắc phục hậu quả do hạn hán gây ra, định kỳ báo cáo Thủ tướng Chính phủ.",
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Chỉ thị này ./.",
+        "KT. THỦ TƯỚNG CHÍNH PHỦ",
+        "PHÓ THỦ TƯỚNG",
+        "(Đã ký)",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "20642"
+  }
+}

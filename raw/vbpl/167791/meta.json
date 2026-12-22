@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "167791",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=167791",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7896a41d23c6fd8b114fc558225eb6c757efc2bcd27591df918c141affa37d97",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an, Viện trưởng Viện kiểm sát nhân dân tối cao, Tòa án nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/05/2023",
+    "Ngày hiệu lực": "01/07/2023",
+    "Người ký": "Trung tướng Lê Quốc Hùng, Nguyễn Hải Trâm, Nguyễn Trí Tuệ",
+    "Số, ký hiệu": "03/2023/TTLT-BCA-VKSNDTC-TANDTC",
+    "Trích yếu": "Quy định về phối hợp thông báo hoặc gửi, cung cấp thông tin, tài liệu liên quan đến người phạm tội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/167791/noi-dung.html",
+      "sha256": "7896a41d23c6fd8b114fc558225eb6c757efc2bcd27591df918c141affa37d97",
+      "bytes": 39333,
+      "content_type": "text/html"
+    }
+  ]
+}

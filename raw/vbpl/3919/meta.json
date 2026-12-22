@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "3919",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3919",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0485cb523ac3efc4b3d3ba6ac4bd7b4ef562f1f011883476069a043e2f017a70",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/01/1981",
+    "Ngày hiệu lực": "07/02/1981",
+    "Người ký": "Đỗ Mười",
+    "Số, ký hiệu": "21-TTg",
+    "Trích yếu": "Về việc nâng bậc lương năm 1981 cho công nhân, cán bộ, nhân viên Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/3919/noi-dung.html",
+      "sha256": "0485cb523ac3efc4b3d3ba6ac4bd7b4ef562f1f011883476069a043e2f017a70",
+      "bytes": 6058,
+      "content_type": "text/html"
+    }
+  ]
+}

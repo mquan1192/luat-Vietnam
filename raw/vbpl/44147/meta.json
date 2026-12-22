@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "44147",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=44147",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "df615ef94e3ccf394260354751589df98d0a128d212810e376ffe9890e93bb4d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/08/2014",
+    "Ngày hiệu lực": "21/08/2014",
+    "Người ký": "Nguyễn Công Nghiệp",
+    "Số, ký hiệu": "117/2014/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện một số điều của Nghị định số 67/2014/NĐ-CP ngày 07 tháng 7 năm 2014 của Chính phủ về một số chính sách phát triển thủy sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/44147/noi-dung.html",
+      "sha256": "df615ef94e3ccf394260354751589df98d0a128d212810e376ffe9890e93bb4d",
+      "bytes": 138322,
+      "content_type": "text/html"
+    }
+  ]
+}

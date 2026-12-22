@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80364",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80364",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ec2037a9c75bf1d7cdfbdca37b4d911a5afeb6cb3949efb4951a7cfba9e9e121",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Tổng cục Bưu điện",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/04/1990",
+    "Ngày hiệu lực": "12/04/1990",
+    "Người ký": "Lý Tài Luận, Lê Đức Niệm",
+    "Số, ký hiệu": "20/TTLB TC-BĐ",
+    "Trích yếu": "Về việc nhận, chuyển, phát công văn, điện báo của hệ thống kho bạc nhà nước qua bưu điện"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80364/noi-dung.html",
+      "sha256": "ec2037a9c75bf1d7cdfbdca37b4d911a5afeb6cb3949efb4951a7cfba9e9e121",
+      "bytes": 18853,
+      "content_type": "text/html"
+    }
+  ]
+}

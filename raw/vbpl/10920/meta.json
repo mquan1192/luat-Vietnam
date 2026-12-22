@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10920",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10920",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8c72a8150aefef5d97308f092a955a0e41e3092d76d27eab0daacffa9715703e",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/04/1992",
+    "Ngày hiệu lực": "15/04/1992",
+    "Người ký": "Lê Quang Đạo",
+    "Số, ký hiệu": "Không số",
+    "Trích yếu": "Về địa giới hành chính tỉnh, thành phố trực thuộc Trung ương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10920/noi-dung.html",
+      "sha256": "8c72a8150aefef5d97308f092a955a0e41e3092d76d27eab0daacffa9715703e",
+      "bytes": 4963,
+      "content_type": "text/html"
+    }
+  ]
+}

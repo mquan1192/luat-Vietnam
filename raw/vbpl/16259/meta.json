@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16259",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16259",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9b68b4668ca31e87f184e6f9bf3c530bfa9f10a49673dba35e22edf6e3abcb73",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/04/2006",
+    "Ngày hiệu lực": "15/05/2006",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "34/2006/TT-BTC",
+    "Trích yếu": "Hướng dẫn thi hành Quyết định số 13/2006/QĐ-TTg ngày 16/01/2006 của Thủ tướng Chính phủ về một số cơ chế tài chính ngân sách ưu đãi đối với Thành phố Đà Nẵng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16259/noi-dung.html",
+      "sha256": "9b68b4668ca31e87f184e6f9bf3c530bfa9f10a49673dba35e22edf6e3abcb73",
+      "bytes": 24772,
+      "content_type": "text/html"
+    }
+  ]
+}

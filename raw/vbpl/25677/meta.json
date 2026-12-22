@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25677",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25677",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "076bf6b3929b29ae39cd87c412d1a1abf141b08c04efd149e993a436e16342d8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/05/2005",
+    "Ngày hiệu lực": "15/07/2005",
+    "Người ký": "Huỳnh Thị Nhân, Bùi Mạnh Hải",
+    "Số, ký hiệu": "39/2005/TTLT/BTC-BKHCN",
+    "Trích yếu": "Hướng dẫn quản lý tài chính của Chương trình “Xây dựng mô hình ứng dụng và chuyển giao khoa học và công nghệ phục vụ phát triển kinh tế xã hội nông thôn và miền núi giai đoạn từ nay đến năm 2010”"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25677/noi-dung.html",
+      "sha256": "076bf6b3929b29ae39cd87c412d1a1abf141b08c04efd149e993a436e16342d8",
+      "bytes": 34998,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107693",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107693",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "104087413e25d02b23d972309f4ca65a63847945e543557576431a21c7c9a2b7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/01/1994",
+    "Ngày hiệu lực": "01/01/1994",
+    "Người ký": "Khúc Văn Thành",
+    "Số, ký hiệu": "06 /TTLB",
+    "Trích yếu": "HƯớNG DẫN CHế Ðộ THU Và Sử DụNG Lệ PHí CấP GIấY PHéP HàNH NGHề XâY DựNG"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107693/noi-dung.html",
+      "sha256": "104087413e25d02b23d972309f4ca65a63847945e543557576431a21c7c9a2b7",
+      "bytes": 12562,
+      "content_type": "text/html"
+    }
+  ]
+}

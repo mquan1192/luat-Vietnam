@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "109847",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109847",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5a2310ee7ab5aa9bfb09352e4bbe4fbd28a06a1688328e0a41146e169588f471",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/07/1997",
+    "Ngày hiệu lực": "09/08/1997",
+    "Người ký": "Ðỗ Như Ðính",
+    "Số, ký hiệu": "05/TTLT",
+    "Trích yếu": "Thông tư hướng dẫn việc kiểm tra và xử lý vi phạm đối với hàng hoá kinh doanh gửi qua đường Bưu điện trong cả nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109847/noi-dung.html",
+      "sha256": "5a2310ee7ab5aa9bfb09352e4bbe4fbd28a06a1688328e0a41146e169588f471",
+      "bytes": 25791,
+      "content_type": "text/html"
+    }
+  ]
+}

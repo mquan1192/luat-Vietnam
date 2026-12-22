@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11932",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11932",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "661d21d2c24fe35c0939cc0753f3ba803f57d41c65d019f51611f6a931b628eb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/05/2009",
+    "Ngày hiệu lực": "12/07/2009",
+    "Người ký": "Trần Quốc Thắng, Nguyễn Duy Thăng",
+    "Số, ký hiệu": "14/2009/TTLT-BKHCN-BNV",
+    "Trích yếu": "Hướng dẫn chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Chi cục tiêu chuẩn Đo lường Chất lượng thuộc Sở Khoa học và Công nghệ các tỉnh, thành phố trực thuộc Trung ương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11932/noi-dung.html",
+      "sha256": "661d21d2c24fe35c0939cc0753f3ba803f57d41c65d019f51611f6a931b628eb",
+      "bytes": 14693,
+      "content_type": "text/html"
+    }
+  ]
+}

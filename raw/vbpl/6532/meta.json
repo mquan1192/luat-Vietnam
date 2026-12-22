@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6532",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6532",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "22614fd8f79d9eec1d3f37039a36a9d84c6870dcd056648441892d70e02baa3e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/12/1999",
+    "Ngày hiệu lực": "01/01/2000",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "175/1999/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh mức tiền lương tối thiểu, mức trợ cấp và sinh hoạt phí đối với các đối tượng hưởng lương, phụ cấp, trợ cấp và sinh hoạt phí từ nguồn kinh phí thuộc ngân sách Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6532/noi-dung.html",
+      "sha256": "22614fd8f79d9eec1d3f37039a36a9d84c6870dcd056648441892d70e02baa3e",
+      "bytes": 12306,
+      "content_type": "text/html"
+    }
+  ]
+}

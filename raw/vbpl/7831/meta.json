@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7831",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7831",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "82ab2312d021a52efc4e00bc3a03ab039572084072cff4b496afcb9b1405d9fb",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/03/1998",
+    "Ngày hiệu lực": "01/04/1998",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "47/1998/NQ-UBTVQH10",
+    "Trích yếu": "Về việc sửa đổi, bổ sung thuế suất thuế doanh thu đối với một số ngành nghề trong biểu thuế doanh thu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7831/noi-dung.html",
+      "sha256": "82ab2312d021a52efc4e00bc3a03ab039572084072cff4b496afcb9b1405d9fb",
+      "bytes": 6484,
+      "content_type": "text/html"
+    }
+  ]
+}

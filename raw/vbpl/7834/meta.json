@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7834",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7834",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "868efe0c1bfba5ed03c11906dc7dab568bb9173c8cb97ee6d46ab20edb35885b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/03/1998",
+    "Ngày hiệu lực": "11/04/1998",
+    "Người ký": "Trần Xuân Giá",
+    "Số, ký hiệu": "03/1998/TT-BKH",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 52/1998/QĐ-TTg của Thủ tướng Chính phủ về việc triển khai kế hoạch tín dụng đầu tư năm 1998"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7834/noi-dung.html",
+      "sha256": "868efe0c1bfba5ed03c11906dc7dab568bb9173c8cb97ee6d46ab20edb35885b",
+      "bytes": 15465,
+      "content_type": "text/html"
+    }
+  ]
+}

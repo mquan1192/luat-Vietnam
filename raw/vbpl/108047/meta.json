@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108047",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108047",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "26b628038661a985b2f20b3d88157cc5d9338e4d205c712b49e2095555d4b467",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/07/1999",
+    "Ngày hiệu lực": "26/07/1999",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "88/1999/TT-BTC",
+    "Trích yếu": "hướng dẫn cơ chế quản lý tài chính cho dự án ngành cơ sở hạ tầng nông thôn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108047/noi-dung.html",
+      "sha256": "26b628038661a985b2f20b3d88157cc5d9338e4d205c712b49e2095555d4b467",
+      "bytes": 35562,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78197",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78197",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7984e101fce616f4d87502541f332279f25da5a902272a068df50f781c190ad3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/06/1978",
+    "Ngày hiệu lực": "01/07/1978",
+    "Người ký": "Võ Trí Cao",
+    "Số, ký hiệu": "13 LB",
+    "Trích yếu": "Về việc quy định chiết khấu thương nghiệp của ngành dược phẩm và chế độ thu tài chính Nhà nước đối với ngành dược phẩm."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78197/noi-dung.html",
+      "sha256": "7984e101fce616f4d87502541f332279f25da5a902272a068df50f781c190ad3",
+      "bytes": 13373,
+      "content_type": "text/html"
+    }
+  ]
+}

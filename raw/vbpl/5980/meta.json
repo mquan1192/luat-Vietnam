@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "5980",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5980",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f93f9e9f5532da169c8b8e3b16e74bfce8af6a15c67d3b611f838139cb898f93",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/10/2000",
+    "Ngày hiệu lực": "23/10/2000",
+    "Người ký": "Vũ Văn Ninh",
+    "Số, ký hiệu": "105/2000/TT-BTC",
+    "Trích yếu": "Hướng dẫn miễn nộp nợ thuế sử dụng đất nông nghiệp, thuế nhà đất từ năm 1999 trở về trước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/5980/noi-dung.html",
+      "sha256": "f93f9e9f5532da169c8b8e3b16e74bfce8af6a15c67d3b611f838139cb898f93",
+      "bytes": 69171,
+      "content_type": "text/html"
+    }
+  ]
+}

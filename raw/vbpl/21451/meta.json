@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21451",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21451",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ecfbda4f3c5c167c8b4ae6c25d7251c99b5743d9bde14421c5fc7b897030a78f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/06/2003",
+    "Ngày hiệu lực": "17/07/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "72/2003/NĐ-CP",
+    "Trích yếu": "Về việc chia tách huyện Hiên thành các huyện Đông Giang và Tây Giang, huyện Trà My thành các huyện Bắc Trà My và Nam Trà My, tỉnh Quảng Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21451/noi-dung.html",
+      "sha256": "ecfbda4f3c5c167c8b4ae6c25d7251c99b5743d9bde14421c5fc7b897030a78f",
+      "bytes": 9061,
+      "content_type": "text/html"
+    }
+  ]
+}

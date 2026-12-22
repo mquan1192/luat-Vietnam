@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12025",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12025",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e7a185257dcdbc6345c42aabc3b5e336d798fdec176fe0fe44432ef1a27a9ea2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư, Bộ Nông nghiệp và Phát triển nông thôn, Bộ Tài chính, Bộ Xây dựng, Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/05/2009",
+    "Ngày hiệu lực": "03/07/2009",
+    "Người ký": "Nguyễn Đồng Tiến, Hồ Xuân Hùng, Nguyễn Công Nghiệp, Trương Văn Đoan, Nguyễn Trần Nam",
+    "Số, ký hiệu": "08/2009/TTLT-BXD-BTC-BKHĐT-BNNPTNT-NHNN",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện Quyết định số 167/2008/QĐ-TTg ngày 12 tháng 12 năm 2008 của Thủ tướng Chính phủ về chính sách hỗ trợ hộ nghèo về nhà ở"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12025/noi-dung.html",
+      "sha256": "e7a185257dcdbc6345c42aabc3b5e336d798fdec176fe0fe44432ef1a27a9ea2",
+      "bytes": 52777,
+      "content_type": "text/html"
+    }
+  ]
+}

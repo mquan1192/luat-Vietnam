@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "169437",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=169437",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f43e1434b5481a2cb107b559ca926dc67a394a80c3eda2995d517aa171402fbd",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/02/2002",
+    "Ngày hiệu lực": "05/02/2002",
+    "Người ký": "Vương Đình Huệ",
+    "Số, ký hiệu": "44/2024/UBTVQH15",
+    "Trích yếu": "Quy định về thi đua, khen thưởng đối với đại biểu Quốc hội, các cơ quan của Quốc hội, các cơ quan thuộc Ủy ban Thường vụ Quốc hội và cán bộ, công chức thuộc thẩm quyền quản lý của Ủy ban Thường vụ Quốc hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/169437/noi-dung.html",
+      "sha256": "f43e1434b5481a2cb107b559ca926dc67a394a80c3eda2995d517aa171402fbd",
+      "bytes": 57913,
+      "content_type": "text/html"
+    }
+  ]
+}

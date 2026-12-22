@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107857",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107857",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8681650cc0ed9f3c192af0c1054ef69b55e4deb57cb35cf4c37a3181f739540f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/07/1998",
+    "Ngày hiệu lực": "28/07/1998",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "98/1998/TT-BTC",
+    "Trích yếu": "quy định trang bị, quản lý và sử dụng phương tiện thông tin điện thoại, FAX trong các cơ quan, đơn vị Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107857/noi-dung.html",
+      "sha256": "8681650cc0ed9f3c192af0c1054ef69b55e4deb57cb35cf4c37a3181f739540f",
+      "bytes": 11423,
+      "content_type": "text/html"
+    }
+  ]
+}

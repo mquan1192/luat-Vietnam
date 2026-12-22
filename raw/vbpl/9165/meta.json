@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9165",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9165",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b6373a050f0f2a18ea47871ec68bdf7f555c86edde748e8b226a70025c23f3ac",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thương mại, Tổng cục Hải quan",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/07/1996",
+    "Ngày hiệu lực": "15/08/1996",
+    "Người ký": "Mai Văn Dâu, Bùi Duy Bảo",
+    "Số, ký hiệu": "77/TM-TCHQ",
+    "Trích yếu": "Hướng dẫn điều chỉnh và bổ sung các quy định về việc thực hiện Nghị định 89/CP ngày 15/12/1995 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9165/noi-dung.html",
+      "sha256": "b6373a050f0f2a18ea47871ec68bdf7f555c86edde748e8b226a70025c23f3ac",
+      "bytes": 14610,
+      "content_type": "text/html"
+    }
+  ]
+}

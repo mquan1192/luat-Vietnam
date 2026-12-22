@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10903",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10903",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "68ffd2fd3f6761d28adfdc2729965371c63c5809893a8db1667b2a089d15e207",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/1992",
+    "Ngày hiệu lực": "01/11/1992",
+    "Người ký": "Trần Đình Hoan, Hồ Tế",
+    "Số, ký hiệu": "26-LB/TT",
+    "Trích yếu": "Hướng dẫn thực hiện trợ cấp tiền học trong tiền lương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10903/noi-dung.html",
+      "sha256": "68ffd2fd3f6761d28adfdc2729965371c63c5809893a8db1667b2a089d15e207",
+      "bytes": 7410,
+      "content_type": "text/html"
+    }
+  ]
+}

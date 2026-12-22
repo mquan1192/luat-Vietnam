@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77237",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77237",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "242bef1e031f7d2195619e3b7b1863f2ce30c365ef2a1b53ab7ffc83a1c529f6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Giáo dục",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/07/1964",
+    "Ngày hiệu lực": "30/07/1964",
+    "Người ký": "Đào Thiện Thi, Nguyễn Khánh Toàn",
+    "Số, ký hiệu": "37-TT-LB",
+    "Trích yếu": "Quy định chế độ tạm thời về việc xét cấp học bổng cho sinh viên, học sinh miền bắc ở các trường lớp đại học, trung học chuyên nghiệp và các trường lớp sơ cấp chuyên nghiệp, nghiệp vụ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77237/noi-dung.html",
+      "sha256": "242bef1e031f7d2195619e3b7b1863f2ce30c365ef2a1b53ab7ffc83a1c529f6",
+      "bytes": 30334,
+      "content_type": "text/html"
+    }
+  ]
+}

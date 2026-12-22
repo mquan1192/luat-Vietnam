@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15868",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15868",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f89b4527239ec08abdc0cebfa29d4f2c8be1572b7ecf98bbf67e20771889012a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ, Bộ Tài chính, Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/06/2006",
+    "Ngày hiệu lực": "29/06/2006",
+    "Người ký": "Ðỗ Quang Trung, Nguyễn Sinh Hùng, Hoàng Văn Phong",
+    "Số, ký hiệu": "12/2006/TTLT/BKHCN-BTC-BNV",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện Nghị định số 115/2005/NĐ-CP ngày 05 tháng 9 năm 2005 của Chính phủ quy định cơ chế tự chủ, tự chịu trách nhiệm của các tổ chức khoa học và công nghệ công lập"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15868/noi-dung.html",
+      "sha256": "f89b4527239ec08abdc0cebfa29d4f2c8be1572b7ecf98bbf67e20771889012a",
+      "bytes": 89552,
+      "content_type": "text/html"
+    }
+  ]
+}

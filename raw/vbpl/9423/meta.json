@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9423",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9423",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "51fe5cbf919f526ebe0339cff5034576019510b134c51ef967caf7ed39a99a1c",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/04/1996",
+    "Ngày hiệu lực": "18/04/1996",
+    "Người ký": "Trần Đức Lương",
+    "Số, ký hiệu": "191/TTg",
+    "Trích yếu": "Đẩy mạnh việc bán nhà ở thuộc sở hữu Nhà nước cho người đang thuê và cấp giấy chứng nhận quyền sở hữu nhà ở và quyền sử dụng đất ở tại đô thị"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9423/noi-dung.html",
+      "sha256": "51fe5cbf919f526ebe0339cff5034576019510b134c51ef967caf7ed39a99a1c",
+      "bytes": 12733,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "180087",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=180087",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1b9a6a4f1aab27e48a7eb8ced187b932a078a01cb8e98bfbe4fececd0fff3f60",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/06/2025",
+    "Ngày hiệu lực": "14/07/2025",
+    "Người ký": "Thượng tướng Võ Minh Lương",
+    "Số, ký hiệu": "60/2025/TT-BQP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 122/2024/TT-BQP ngày 31 tháng 12 năm 2024 của Bộ trưởng Bộ Quốc phòng quy định về thực hiện dân chủ ở cơ sở trong Quân đội nhân dân Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/180087/noi-dung.html",
+      "sha256": "1b9a6a4f1aab27e48a7eb8ced187b932a078a01cb8e98bfbe4fececd0fff3f60",
+      "bytes": 23070,
+      "content_type": "text/html"
+    }
+  ]
+}

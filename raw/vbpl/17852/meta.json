@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17852",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17852",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "916df834cf916756bc3ecd73c5023d8f06b9d115fd5b7858f35b60a492ebd9ad",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/01/2004",
+    "Ngày hiệu lực": "16/02/2004",
+    "Người ký": "Lê Duy Đồng",
+    "Số, ký hiệu": "01/2004/TT-BLĐTBXH",
+    "Trích yếu": "Về sửa đổi, bổ sung thông tư số 09/2003/TT-BLĐTBXH ngày 15/4/2003 của Bộ Lao động - Thương binh và Xã hội hướng dẫn thực hiện Quyết định số 187/2003/QĐ-TTg ngày 30/12/2002 của Thủ tướng Chính phủ về chế độ tiền lương và phụ cấp đối với cán bộ, viên chức ngân hàng chính sách xã hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17852/noi-dung.html",
+      "sha256": "916df834cf916756bc3ecd73c5023d8f06b9d115fd5b7858f35b60a492ebd9ad",
+      "bytes": 12393,
+      "content_type": "text/html"
+    }
+  ]
+}

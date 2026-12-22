@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12521",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12521",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3f9ea72e35bb602edd749f65934161a2721151f919aa99d123f166ddd7ae4749",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/02/2009",
+    "Ngày hiệu lực": "19/03/2009",
+    "Người ký": "Đỗ Hoàng Anh Tuấn, Nguyễn Duy Thăng",
+    "Số, ký hiệu": "19/2009/TTLT/BTC-BNV",
+    "Trích yếu": "Hướng dẫn chế độ thu nộp thuế thu nhập cá nhân đối với người làm việc trong tổ chức cơ yếu."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12521/noi-dung.html",
+      "sha256": "3f9ea72e35bb602edd749f65934161a2721151f919aa99d123f166ddd7ae4749",
+      "bytes": 37596,
+      "content_type": "text/html"
+    }
+  ]
+}

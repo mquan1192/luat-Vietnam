@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23892",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23892",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8575d0821e88b45515f3cbc339de70bda3ae2471bc939e19c5f6d8c064cab922",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Y tế, Bộ Công Thương",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/08/2007",
+    "Ngày hiệu lực": "16/10/2007",
+    "Người ký": "Trần Văn Tá, Cao Minh Quang, Nguyễn Cẩm Tú",
+    "Số, ký hiệu": "11/2007/TTLT-BYT-BTC-BCT",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện quản lý nhà nước về giá thuốc dùng cho người"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23892/noi-dung.html",
+      "sha256": "8575d0821e88b45515f3cbc339de70bda3ae2471bc939e19c5f6d8c064cab922",
+      "bytes": 77524,
+      "content_type": "text/html"
+    }
+  ]
+}

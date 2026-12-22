@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "96586",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=96586",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e3cad097c2c962e1f054f553fd3fee570263015b5c1b29d7d58126f77318026b",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2015",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "Nguyễn Thị Hồng",
+    "Số, ký hiệu": "35/2015/TT-NHNN",
+    "Trích yếu": "Quy định chế độ báo cáo thống kê áp dụng đối với các tổ chức tín dụng, chi nhánh ngân hàng nước ngoài"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/96586/noi-dung.html",
+      "sha256": "e3cad097c2c962e1f054f553fd3fee570263015b5c1b29d7d58126f77318026b",
+      "bytes": 70457,
+      "content_type": "text/html"
+    }
+  ]
+}

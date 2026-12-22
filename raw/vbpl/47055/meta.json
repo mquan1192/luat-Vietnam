@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "47055",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=47055",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c266028b18f8f4bc013aeac9746fdd04ce0240086f40be22a1340955d2cf4c20",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế, Bộ Tài chính, Bộ Công an, Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/09/2013",
+    "Ngày hiệu lực": "01/12/2013",
+    "Người ký": "Nguyễn Thanh Long, Huỳnh Vĩnh Ái, Thượng tướng Lê Quý Vương, Phạm Minh Huân",
+    "Số, ký hiệu": "29/2013/TTLT-BYT-BVHTTDL-BCA-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn việc thực hiện biện pháp can thiệp giảm tác hại trong dự phòng lây nhiễm HIV bằng bao cao su tại các cơ sở kinh doanh dịch vụ lưu trú"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/47055/noi-dung.html",
+      "sha256": "c266028b18f8f4bc013aeac9746fdd04ce0240086f40be22a1340955d2cf4c20",
+      "bytes": 32515,
+      "content_type": "text/html"
+    }
+  ]
+}

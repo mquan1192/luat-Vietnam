@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15784",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15784",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "955a252419f8482eab7fd0a452c8d7e6d61aa26a7a2d6f76356be809187b2256",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/12/2004",
+    "Ngày hiệu lực": "27/01/2005",
+    "Người ký": "Trương Chí Trung",
+    "Số, ký hiệu": "128/2004/TT-BTC",
+    "Trích yếu": "Sửa đổi Thông tư số 127/2003/TT-BTC ngày 22/12/2003 và Thông tư số 88/2004/TT-BTC ngày 01/09/2004 của Bộ Tài chính về mẫu tờ khai tự quyết toán thuế thu nhập doanh nghiệp và hướng dẫn lập tờ khai tự quyết toán thuế thu nhập doanh nghiệp."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15784/noi-dung.html",
+      "sha256": "955a252419f8482eab7fd0a452c8d7e6d61aa26a7a2d6f76356be809187b2256",
+      "bytes": 6420,
+      "content_type": "text/html"
+    }
+  ]
+}

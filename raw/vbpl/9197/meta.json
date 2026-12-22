@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9197",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9197",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c5ecf95f9f3c9fafb0e85ad9771878a21e87d9937fca1270c6d9357b3bbe7c7e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/06/1996",
+    "Ngày hiệu lực": "20/06/1996",
+    "Người ký": "Trần Đình Hoan",
+    "Số, ký hiệu": "14/LĐTBXH-TT",
+    "Trích yếu": "Hướng dẫn sửa đổi bổ sung 1 số điểm tại Thông tư số 05/LĐ-TBXH-TT ngày 12/2/96 của Bộ Lao động, Thương binh và Xã hội hướng dẫn việc xử phạt vi phạm hành chính về không ký kết hợp đồng lao động quy định tại Nghị định số 87/CP ngày 12/12/95 và 88/CP ngày 14/12/95 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9197/noi-dung.html",
+      "sha256": "c5ecf95f9f3c9fafb0e85ad9771878a21e87d9937fca1270c6d9357b3bbe7c7e",
+      "bytes": 5462,
+      "content_type": "text/html"
+    }
+  ]
+}

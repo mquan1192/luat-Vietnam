@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108275",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108275",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1e7499277c4662f92bc7015db959f6d02b1775dc7d2b28beafb8c70949c1feb9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/11/1998",
+    "Ngày hiệu lực": "11/12/1998",
+    "Người ký": "Nguyễn Văn Ðẳng, Lê Thị Băng Tâm",
+    "Số, ký hiệu": "152/1998/TTLT-TC-NN",
+    "Trích yếu": "Thông tư hướng dẫn cơ chế quản lý tài chính dự án \"Tăng cường phục hồi rừng theo phương thức nông lâm kết hợp tại Tây bắc Việt Nam\" do Chính phủ Nhật Bản viện trợ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108275/noi-dung.html",
+      "sha256": "1e7499277c4662f92bc7015db959f6d02b1775dc7d2b28beafb8c70949c1feb9",
+      "bytes": 19632,
+      "content_type": "text/html"
+    }
+  ]
+}

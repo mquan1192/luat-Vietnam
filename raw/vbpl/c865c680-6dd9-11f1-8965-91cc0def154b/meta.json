@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "c865c680-6dd9-11f1-8965-91cc0def154b",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c8654c9f64c2923510b4d8dd8497b55aaf9f49f47787da1ca36613dbe73152ec",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Dân tộc và Tôn giáo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/06/2026",
+    "Ngày hiệu lực": "01/08/2026",
+    "Người ký": "Nguyễn Đình Khang",
+    "Số, ký hiệu": "03/2026/TT-BDTTG",
+    "Trích yếu": "Bãi bỏ một số văn bản quy phạm pháp luật thuộc thẩm quyền của Bộ trưởng Bộ Dân tộc và Tôn giáo"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/c865c680-6dd9-11f1-8965-91cc0def154b/noi-dung.html",
+      "sha256": "c8654c9f64c2923510b4d8dd8497b55aaf9f49f47787da1ca36613dbe73152ec",
+      "bytes": 16172,
+      "content_type": "text/html"
+    }
+  ]
+}

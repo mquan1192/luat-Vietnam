@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "5925",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5925",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5f00929526c035b8167b80755afecb736338468800a4ab75f4f8f6ebe892c434",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/10/2000",
+    "Ngày hiệu lực": "14/11/2000",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "62/2000/NĐ-CP",
+    "Trích yếu": "Về việc thành lập xã thuộc các huyện Đơn Dương, Đức Trọng và Bảo Lâm, tỉnh Lâm Đồng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/5925/noi-dung.html",
+      "sha256": "5f00929526c035b8167b80755afecb736338468800a4ab75f4f8f6ebe892c434",
+      "bytes": 8766,
+      "content_type": "text/html"
+    }
+  ]
+}

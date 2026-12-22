@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19208",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19208",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7b9e3e868cf3eee5257191294e01315405da75ef23fa13b01d1754c125fe8d72",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công nghiệp, Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/11/2003",
+    "Ngày hiệu lực": "05/12/2003",
+    "Người ký": "Hoàng Trung Hải, Mai Ái Trực",
+    "Số, ký hiệu": "01/2003/TTLT-BCN-BTNMT",
+    "Trích yếu": "Hướng dẫn chuyển giao chức năng quản lý Nhà nước về tài nguyên khoáng sản từ Sở Công nghệ về Sở Tài nguyên và Môi trường thuộc tỉnh, thành phố trực thuộc Trung ương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19208/noi-dung.html",
+      "sha256": "7b9e3e868cf3eee5257191294e01315405da75ef23fa13b01d1754c125fe8d72",
+      "bytes": 10178,
+      "content_type": "text/html"
+    }
+  ]
+}

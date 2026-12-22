@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "179067",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=179067",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8de19539c30bb6de77d3d630a5eed5eb37c0e4f1c0b833c7a81e57b96e4af596",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Cao Anh Tuấn",
+    "Số, ký hiệu": "59/2025/TT-BTC",
+    "Trích yếu": "Sửa đổi, bỗ sung một số điều của các Thông tư về thuế sử dụng đất nông nghiệp do Bộ trưởng Bộ Tài chính ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/179067/noi-dung.html",
+      "sha256": "8de19539c30bb6de77d3d630a5eed5eb37c0e4f1c0b833c7a81e57b96e4af596",
+      "bytes": 25178,
+      "content_type": "text/html"
+    }
+  ]
+}

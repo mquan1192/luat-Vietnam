@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108633",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108633",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "247913a37f41096e2503b4ce4c5f7b06c1bb43127584d92d6300cf9b12664751",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/06/2008",
+    "Ngày hiệu lực": "22/07/2008",
+    "Người ký": "Phạm Sỹ Danh",
+    "Số, ký hiệu": "55/2008/TT-BTC",
+    "Trích yếu": "Hướng dẫn thí điểm xây dựng kế hoạch tài chính trung hạn và kế hoạch chi tiêu trung hạn giai đoạn 2009 - 2011"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108633/noi-dung.html",
+      "sha256": "247913a37f41096e2503b4ce4c5f7b06c1bb43127584d92d6300cf9b12664751",
+      "bytes": 61881,
+      "content_type": "text/html"
+    }
+  ]
+}

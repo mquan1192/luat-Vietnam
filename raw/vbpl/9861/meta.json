@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9861",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9861",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "df46b83ff18434aa7587d8e6d03694faf116297b764913259a3e052c5282c2fb",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/06/1995",
+    "Ngày hiệu lực": "07/06/1995",
+    "Người ký": "Đỗ Quế Lượng",
+    "Số, ký hiệu": "04/CT-NH5",
+    "Trích yếu": "Về việc tổng kết hoạt động của các loại hình doanh nghiệp trong ngành ngân hàng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9861/noi-dung.html",
+      "sha256": "df46b83ff18434aa7587d8e6d03694faf116297b764913259a3e052c5282c2fb",
+      "bytes": 13172,
+      "content_type": "text/html"
+    }
+  ]
+}

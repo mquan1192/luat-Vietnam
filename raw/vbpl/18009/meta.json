@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "18009",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=18009",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8a92331b0fa4a7d8fed86e63da582cf6bf078b59d843403537ccea2c74f73ee7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/07/2005",
+    "Ngày hiệu lực": "30/07/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "84/2005/NĐ-CP",
+    "Trích yếu": "Về việc thành lập xã thuộc huyện Ninh Hải và thành lập huyện Thuận Bắc, tỉnh Ninh Thuận"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/18009/noi-dung.html",
+      "sha256": "8a92331b0fa4a7d8fed86e63da582cf6bf078b59d843403537ccea2c74f73ee7",
+      "bytes": 11790,
+      "content_type": "text/html"
+    }
+  ]
+}

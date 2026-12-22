@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9615",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9615",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f0abd43e58209af6ebe4f95e4d2311329660ca9935a7ed78698116a8a5cd9b42",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học, Công nghệ và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/12/1995",
+    "Ngày hiệu lực": "29/12/1995",
+    "Người ký": "Đặng Hữu",
+    "Số, ký hiệu": "2262/TT-MTg",
+    "Trích yếu": "Về việc khắc phục sự cố tràn dầu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9615/noi-dung.html",
+      "sha256": "f0abd43e58209af6ebe4f95e4d2311329660ca9935a7ed78698116a8a5cd9b42",
+      "bytes": 24816,
+      "content_type": "text/html"
+    }
+  ]
+}

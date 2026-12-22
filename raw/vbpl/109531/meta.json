@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "109531",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109531",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "49d5653af1e8e1ff35048dea6bc3ed72edfbf8f527487172e79118f99e3922aa",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/01/2003",
+    "Ngày hiệu lực": "06/01/2003",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "01/2002/CT-BTC",
+    "Trích yếu": "của bộ trưởng Bộ Tài chính về việc bình ổn giá trong dịp tết nguyên đán quí mùi"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109531/noi-dung.html",
+      "sha256": "49d5653af1e8e1ff35048dea6bc3ed72edfbf8f527487172e79118f99e3922aa",
+      "bytes": 9148,
+      "content_type": "text/html"
+    }
+  ]
+}

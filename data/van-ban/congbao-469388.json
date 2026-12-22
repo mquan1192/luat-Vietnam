@@ -859,5 +859,10 @@
       "id": "vanban-30015"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "2e11a490-607e-11f1-8ef2-132418de204d"
+  }
 }

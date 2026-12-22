@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "827",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=827",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4074883cbc24e42cac60ab9ed1bcc2c48eb81585dedb14eb6b27bd8ca76fc35f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/10/1952",
+    "Ngày hiệu lực": "01/09/1952",
+    "Người ký": "Nguyễn Khánh Toàn",
+    "Số, ký hiệu": "320/NĐ",
+    "Trích yếu": "Quy định lại các khoản phụ cấp dạy giờ và phụ cấp Hiệu trưởng cho các cán bộ chuyên môn giáo dục"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/827/noi-dung.html",
+      "sha256": "4074883cbc24e42cac60ab9ed1bcc2c48eb81585dedb14eb6b27bd8ca76fc35f",
+      "bytes": 6825,
+      "content_type": "text/html"
+    }
+  ]
+}

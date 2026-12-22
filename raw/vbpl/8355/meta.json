@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8355",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8355",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "266e8ec34785bb900782437979fda6138ac4144161f5036914fddaa4f4e94da8",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/08/1997",
+    "Ngày hiệu lực": "07/09/1997",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "92/CP",
+    "Trích yếu": "Về việc sửa đổi, bổ sung một số điều của Điều lệ quản lý đầu tư và xây dựng ban hành kèm theo Nghị định số 42/CP ngày 16/7/96"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8355/noi-dung.html",
+      "sha256": "266e8ec34785bb900782437979fda6138ac4144161f5036914fddaa4f4e94da8",
+      "bytes": 5673,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14060",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14060",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "34bd2b52ccd3c5596d5cdd2d13da9f9bfdb82e3954e7ef6e7e32f4101bf5306a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/05/2007",
+    "Ngày hiệu lực": "06/07/2007",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "51/2007/TT-BTC",
+    "Trích yếu": "Hướng dẫn chế độ quản lý, sử dụng kinh phí ngân sách Nhà nước trang bị, nuôi dưỡng, huấn luyện chó nghiệp vụ của cơ quan Kiểm lâm làm công tác bảo vệ rừng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14060/noi-dung.html",
+      "sha256": "34bd2b52ccd3c5596d5cdd2d13da9f9bfdb82e3954e7ef6e7e32f4101bf5306a",
+      "bytes": 19894,
+      "content_type": "text/html"
+    }
+  ]
+}

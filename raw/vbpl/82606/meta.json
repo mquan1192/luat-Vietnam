@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "82606",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82606",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7d22f918cd222bf987c93c315cee3920bf8c99f23a1d076ab947bb2d02ae2720",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/11/1995",
+    "Ngày hiệu lực": "23/11/1995",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "87 TC/TCĐN",
+    "Trích yếu": "Hướng dẫn việc xét Quyết định tỷ giá và thanh toán hàng hoá xuất khẩu và dịch vụ trả nợ nước ngoài"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/82606/noi-dung.html",
+      "sha256": "7d22f918cd222bf987c93c315cee3920bf8c99f23a1d076ab947bb2d02ae2720",
+      "bytes": 26150,
+      "content_type": "text/html"
+    }
+  ]
+}

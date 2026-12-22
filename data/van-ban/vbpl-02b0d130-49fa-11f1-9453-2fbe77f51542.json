@@ -1,0 +1,84 @@
+{
+  "id": "vbpl-02b0d130-49fa-11f1-9453-2fbe77f51542",
+  "so_ky_hieu": "124/2026/UBTVQH15",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2026-04-03",
+  "ngay_hieu_luc": "2026-04-03",
+  "trich_yeu": "Ban hành Quy chế hoạt động đối ngoại của Quốc hội",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/van-ban/trung-uong",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "94c1ab7e75ed380f9b84b91bc39ec437f2f371056233223773508305f8d37e62",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/02b0d130-49fa-11f1-9453-2fbe77f51542/noi-dung.html",
+        "sha256": "94c1ab7e75ed380f9b84b91bc39ec437f2f371056233223773508305f8d37e62",
+        "bytes": 7571,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/124-2026-ubtvqh15.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| ỦY BAN THƯỜNG VỤ QUỐC HỘI Nghị quyết số : 124 /2026/UBTVQH15 | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT Độc lập - Tự do - Hạnh phúc Hà Nội, ngày 03 tháng 4 năm 2026 |",
+        "NGHỊ QUYẾT",
+        "Ban hành Quy chế hoạt động đối ngoại của Quốc hội",
+        "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;",
+        "Căn cứ Luật Tổ chức Quốc hội số 57/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 65/2020/QH14 và Luật số 62/2025/QH15;",
+        "Xét đề nghị của Ủy ban Quốc phòng, An ninh và Đối ngoại của Quốc hội,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Ban hành kèm theo Nghị quyết này Quy chế hoạt động đối ngoại của Quốc hội."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Ủy ban Thường vụ Quốc hội, thành viên Ủy ban Thường vụ Quốc hội, Đảng ủy Quốc hội, Hội đồng Dân tộc, các Ủy ban của Quốc hội, Nhóm Nghị sĩ hữu nghị, Nhóm Nữ đại biểu Quốc hội, Nhóm Đại biểu Quốc hội trẻ, Văn phòng Quốc hội, các đại biểu Quốc hội, Kiểm toán Nhà nước, Bộ Ngoại giao và các cơ quan, tổ chức, cá nhân liên quan theo trách nhiệm thi hành Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành.",
+        "Nghị quyết được Ủy ban Thường vụ Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa 15, phiên họp thứ 55 thông qua ngày 18 tháng 03 năm 2026."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "CHỦ TỊCH",
+        "Trần Thanh Mẫn"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Đối ngoại, hội nhập"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "02b0d130-49fa-11f1-9453-2fbe77f51542"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "vbpl-10310",
+  "so_ky_hieu": "65-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1994-07-11",
+  "ngay_hieu_luc": "1994-07-11",
+  "trich_yeu": "Về việc chia huyện Bảo Lộc thành thị xã Bảo Lộc và huyện Bảo Lâm và thành lập phường, xã mới thuộc thị xã Bảo Lộc và huyện Bảo Lâm, tỉnh Lâm Đồng",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10310",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "8fb91b5b45604b6f7072d5b7611e71348a2bc5d11e23fd9800adb08f358fc13e",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/10310/noi-dung.html",
+        "sha256": "8fb91b5b45604b6f7072d5b7611e71348a2bc5d11e23fd9800adb08f358fc13e",
+        "bytes": 13067,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/65-cp-1994.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 65-CP | Hà Nội, ngày 11 tháng 7 năm 1994 |",
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 65-CP NGÀY 11-7-1994 VỀ VIỆC CHIA HUYỆN BẢO LỘC THÀNH THỊ XÃ BẢO LỘC VÀ HUYỆN BẢO LÂM VÀ THÀNH LẬP PHƯỜNG, XÃ MỚI THUỘC THỊ XÃ BẢO LỘC VÀ HUYỆN BẢO LÂM, TỈNH LÂM ĐỒNG",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Theo đề nghị của Chủ tịch Uỷ ban nhân dân tỉnh Lâm Đồng và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Nay chia huyện Bảo Lộc thành hai đơn vị hành chính và thành lập phường, xã mới như sau:",
+        "Chia huyện Bảo Lộc thành thị xã Bảo Lộc và huyện Bảo Lâm",
+        "A- Thị xã Bảo Lộc có diện tích tự nhiên 24.740 hécta; nhân khẩu 118.346;",
+        "- Địa giới thị xã Bảo Lộc: phía Đông, phía Nam và phía Bắc giáp huyện Bảo Lâm; phía Tây giáp huyện Đa Huoai.",
+        "- Thành lập các phường, xã sau:",
+        "a) Chia thị trấn Blao thành 3 đơn vị hành chính là phường 1, phường 2 và phường Blao.",
+        "- Phường 1 có diện tích tự nhiên 300 hécta; nhân khẩu 16.328.",
+        "Địa giới phường 1: phía Đông giáp xã Lộc Thanh; phía Tây giáp phường 2; phía Nam giáp phường Lộc Phát; phía Bắc giáp xã Lộc Thanh.",
+        "- Phường 2 có diện tích tự nhiên 300 hécta; nhân khẩu 17.353.",
+        "Địa giới phường 2: phía Đông giáp phường 1; phía Tây giáp phường Lộc Tiến; phía Nam giáp phường Blao; phía Bắc giáp xã Đam Bri;",
+        "- Phường Blao có diện tích tự nhiên 400 hécta; nhân khẩu 19.329.",
+        "Địa giới phường Blao: phía Đông giáp phường Lộc Sơn; phía Tây giáp phường Lộc Tiến; phía Nam giáp xã Lộc Châu; phía Bắc giáp phường 1.",
+        "b) Thành lập xã Đam Bri trên cơ sở thôn Đam Bri, có diện tích tự nhiên 2.320 hécta; nhân khẩu 2.286 của xã Lộc Tân.",
+        "Địa giới xã Đam Bri: phía Đông giáp xã Lộc Thanh; phía Tây giáp xã Lộc Tân; phía Nam giáp xã Lộc Tân; phía Bắc giáp huyện Bảo Lâm.",
+        "c) Thành lập phường Lộc Tiến trên cơ sở xã Lộc Tiến, có diện tích tự nhiên 350 hécta; nhân khẩu 13.963.",
+        "Địa giới phường Lộc Tiến: phía Đông giáp phường Blao; phía Tây giáp xã Lộc Châu; phía Nam giáp xã Lộc Châu; phía Bắc giáp xã Lộc Châu và phường 2.",
+        "d) Thành lập phường Lộc Sơn trên cơ sở xã Lộc Sơn, có diện tích tự nhiên 450 hécta; nhân khẩu 11.970.",
+        "- Địa giới phường Lộc Sơn: phía Đông giáp xã Lộc Nga; phía Tây giáp phường Blao; phía Nam giáp xã Lộc Thành (huyện Bảo Lâm); phía Bắc giáp phường Lộc Phát.",
+        "e) Thành lập phường Lộc Phát trên cơ sở xã Lộc Phát, có diện tích tự nhiên 300 hécta; nhân khẩu 15.859.",
+        "- Địa giới phường Lộc Phát: phía Đông giáp xã Lộc Nga; phía Tây giáp phường Blao; phía Nam giáp phường Lộc Sơn; phía Bắc giáp xã Lộc Thanh.",
+        "Sau khi phân vạch, điều chỉnh địa giới, thị xã Bảo Lộc có 10 đơn vị hành chính là phường 1, phường 2, phường Blao, phường Lộc Sơn, phường Lộc Phát, phường Lộc Tiến và các xã Lộc Châu, Đam Bri, Lộc Thanh, Lộc Nga.",
+        "B- Huyện Bảo Lâm có diện tích tự nhiên 152.552 hécta; nhân khẩu 62.211.",
+        "- Địa giới huyện Bảo Lâm: phía Đông giáp huyện Di Linh; phía Tây giáp huyện Đạ Tẻh và thị xã Bảo Lộc; phái Nam giáp thị xã Bảo Lộc; phía Bắc giáp tỉnh Đăk Lăk.",
+        "- Thành lập các xã và thị trấn sau:",
+        "a) Chia xã Lộc Thắng thành thị trấn Lộc Thắng và xã Lộc Quảng.",
+        "- Thị trấn Lộc Thắng có diện tích tự nhiên 8.875 hécta; nhân khẩu 8.328.",
+        "Địa giới thị trấn Lộc Thắng: phía Đông giáp xã Lộc Ngãi; phía Tây giáp xã Lộc Quảng; phía Nam giáp thị xã Bảo Lộc; phía Bắc giáp xã Lộc Phú.",
+        "- Xã Lộc Quảng có diện tích tự nhiên 8.550 hécta; nhân khẩu 7.466.",
+        "Địa giới xã Lộc Quảng: phía Đông giáp thị trấn Lộc Thắng; phía Tây giáp xã Lộc Tân; phía Nam giáp xã Lộc Tân và thị xã Bảo Lộc; phía Bắc giáp xã Lộc Lâm.",
+        "b) Chia xã Lộc Lâm thành xã Lộc Lâm và xã Lộc Phú.",
+        "- Xã Lộc Lâm có diện tích tự nhiện 12.419 hécta; nhân khẩu 3.395.",
+        "Địa giới xã Lộc Lâm: phía Đông giáp xã Lộc Phú; phía Tây giáp xã Lộc Bảo; phía Nam giáp xã Lộc Quảng; phía Bắc giáp tỉnh Đăk Lăk.",
+        "- Xã Lộc Phú có diện tích tự nhiên 13.900 hécta; nhân khẩu 1.712.",
+        "Địa giới xã Lộc Phú: phía Đông giáp huyện Di Linh; phía Tây giáp xã Lộc Quảng; phía Nam giáp thị trấn Lộc Thắng; phía Bắc giáp xã Lộc Lâm.",
+        "c) Chia xã Lộc Bắc thành 2 xã Lộc Bắc và xã Lộc Bảo.",
+        "- Xã Lộc Bắc có diện tích tự nhiên 25.800 hécta; nhân khẩu 3.614.",
+        "Địa giới xã Lộc Bắc: phía Đông giáp xã Lộc Bảo; phía Tây và phía Nam giáp huyện Dạ Tẻh; phía Bắc giáp tỉnh Đăk Lăk.",
+        "- Xã Lộc Bảo có diện tích tự nhiên 25.303 hécta; nhân khẩu 713.",
+        "Địa giới xã Lộc Bảo: phía Đông giáp xã Lộc Lâm; phía Tây và phía Nam giáp xã Lộc Bắc; phía Bắc giáp tỉnh Đăk Lăk.",
+        "Sau khi phân vạch, điều chỉnh địa giới, huyện Bảo Lâm có 12 đơn vị hành chính là xã Lộc Quảng, xã Lộc Ngãi, xã Lộc Đức, xã Lộc Lâm, xã Lộc Phú, xã Lộc Bắc, xã Lộc Bảo, xã Lộc An, xã Lộc Tân, xã Lộc Thành, xã Lộc Nam và thị trấn Lộc Thắng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Nghị định này có hiệu lực từ ngày ký, những quy định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "- Chủ tịch Uỷ ban nhân dân tỉnh Lâm Đồng và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này.",
+        "Võ Văn Kiệt",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "10310"
+  }
+}

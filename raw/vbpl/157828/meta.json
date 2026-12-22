@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "157828",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=157828",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3bd65f8e2c63a09d20d5aaf195a1fa3545c4108a593421e353760b0afd2bfd6e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/12/2020",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "Nguyễn Hồng Diên",
+    "Số, ký hiệu": "48/2020/TT-BCT",
+    "Trích yếu": "ngày 21/12/2020 của bộ trưởng Bộ Công Thương ban hành quy chuẩn kỹ thuật quốc gia về an toàn trong sản xuất, kinh doanh, sử dụng, bảo quản và vận chuyển hóa chất nguy hiểm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/157828/noi-dung.html",
+      "sha256": "3bd65f8e2c63a09d20d5aaf195a1fa3545c4108a593421e353760b0afd2bfd6e",
+      "bytes": 5897,
+      "content_type": "text/html"
+    }
+  ]
+}

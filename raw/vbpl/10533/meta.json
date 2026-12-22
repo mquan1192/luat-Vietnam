@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10533",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10533",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3f434ebc09a321b563fb0b0cde933fcce9f6952d313761ea325b4bfe76f11f3f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Tổng Liên đoàn Lao động Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/08/1993",
+    "Ngày hiệu lực": "12/08/1993",
+    "Người ký": "Tào Hữu Phùng, Cù Thị Hậu",
+    "Số, ký hiệu": "69/TT-LB",
+    "Trích yếu": "Hướng dẫn thực hiện nghị định 133-HĐBT của Hội đồng Bộ trưởng về quản lý và sử dụng tài sản của công đoàn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10533/noi-dung.html",
+      "sha256": "3f434ebc09a321b563fb0b0cde933fcce9f6952d313761ea325b4bfe76f11f3f",
+      "bytes": 10067,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75531",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75531",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5d106fe47ed683130dea98d6afbb5cbfc3a1b261f22cdb154befbcec207467a6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/07/1957",
+    "Ngày hiệu lực": "19/07/1957",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "766-TC/HCP",
+    "Trích yếu": "Quy định chế độ đối với nhân viên thuê mượn theo hợp đồng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75531/noi-dung.html",
+      "sha256": "5d106fe47ed683130dea98d6afbb5cbfc3a1b261f22cdb154befbcec207467a6",
+      "bytes": 14800,
+      "content_type": "text/html"
+    }
+  ]
+}

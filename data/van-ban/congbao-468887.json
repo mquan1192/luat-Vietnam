@@ -696,5 +696,10 @@
       ]
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "ngung",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "fa874660-6ddf-11f1-be17-b3c4e7a48cd9"
+  }
 }

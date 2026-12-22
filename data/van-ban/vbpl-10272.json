@@ -1,0 +1,98 @@
+{
+  "id": "vbpl-10272",
+  "so_ky_hieu": "113-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1994-08-29",
+  "ngay_hieu_luc": "1994-08-29",
+  "trich_yeu": "Về việc thành lập thị xã Cửa Lò thuộc tỉnh Nghệ An",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10272",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "4b5a01d2e288bd9212900d67b27e99401b273aebefc5ccccc25b706a49c867b2",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/10272/noi-dung.html",
+        "sha256": "4b5a01d2e288bd9212900d67b27e99401b273aebefc5ccccc25b706a49c867b2",
+        "bytes": 9298,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/113-cp-1994-vbpl-10272.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 113-CP | Hà Nội, ngày 29 tháng 8 năm 1994 |",
+        "NGHỊ ĐỊNH",
+        "Về việc thành lập thị xã Cửa Lò thuộc tỉnh Nghệ An",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Uỷ ban nhân dân tỉnh Nghệ An và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Nay thành lập thị xã Cửa Lò thuộc tỉnh Nghệ An trên cơ sở thị trấn Cửa Lò và các xã Nghi Thu, Nghi Hưng, Nghi Hoà, Nghi Hải; 50 hécta diện tích tự nhiên; 2.291 nhân khẩu của xã Nghi Quang thuộc huyện Nghi Lộc.",
+        "Thị xã Cửa lò có diện tích tự nhiên 2.329 hécta; nhân khẩu 37.712, bao gồm các đơn vị hành chính:",
+        "1- Phường Nghi Tân được thành lập trên cơ sở diện tích tự nhiên 58 hécta; nhân khẩu 6.800 của thị trấn Cửa Lò; diện tích tự nhiên 50 hécta; nhân khẩu 2.291 của xã Nghi Quang.",
+        "Phường Nghi Tân có diện tích tự nhiên 108 hécta; nhân khẩu 9.091.",
+        "Địa giới phường Nghi Tân: phía Đông giáp phường Nghi Thuỷ; phía Tây, phía Nam và phía Bắc giáp huyện Nghi Lộc.",
+        "2- Phường Nghi Thuỷ được thành lập trên cơ sở diện tích tự nhiên 94 hécta; nhân khẩu 5.400 của thị trấn Cửa Lò.",
+        "Địa giới phường Nghi Thuỷ: phía Đông giáp biển Đông; phía Tây giáp phường Nghi Tân; phía Nam giáp phường Thu Thuỷ và huyện Nghi Lộc, phía Bắc giáp huyện Nghi Lộc.",
+        "3- Phường Thu Thuỷ được thành lập trên cơ sở phần còn lại của thị trấn Cửa Lò gồm 98 hécta diện tích tự nhiên; nhân khẩu 5.200.",
+        "Địa giới phường Thu Thuỷ: phía Đông giáp biển Đông; phía Tây giáp xã Nghi Thu và huyện Nghi Lộc; phía Nam giáp xã Nghi Thu; phía Bắc giáp phường Nghi Thuỷ.",
+        "4- Phường Nghi Hoà được thành lập trên cơ sở giữ nguyên diện tích, nhân khẩu của xã Nghi Hoà.",
+        "Phường Nghi Hoà có diện tích tự nhiên 350 hécta; nhân khẩu 3.000.",
+        "Địa giới phường Nghi Hoà: phía Đông giáp biển Đông; phía Tây giáp huyện Nghi Lộc; phía Nam giáp phường Nghi Hải; phía Bắc giáp xã Nghi Hưng.",
+        "5- Phường Nghi Hải được thành lập trên cơ sở giữ nguyên diện tích, nhân khẩu của xã Nghi Hải.",
+        "Phường Nghi Hải có diện tích tự nhiên 387 hécta; nhân khẩu 7.994.",
+        "Địa giới phường Nghi Hải: phía Đông giáp biển Đông; phía Tây giáp phường Nghi Hoà; phía Nam giáp huyện Nghi Xuân tỉnh Hà Tĩnh; phía Bắc giáp phường Nghi Hoà.",
+        "6- Xã Nghi Thu (giữ nguyên hiện trạng) có diện tích tự nhiên 323 hécta; nhân khẩu 2.701.",
+        "7- Xã Nghi Hưng (giữ nguyên hiện trạng) có diện tích tự nhiên 969 hécta; nhân khẩu 4.326.",
+        "Sau khi điều chỉnh địa giới:",
+        "Xã Nghi Quang (huyện Nghi Lộc) còn lại diện tích tự nhiên 509 hécta; nhân khẩu 4.503.",
+        "Địa giới xã Nghi Quang: phía Đông giáp phường Nghi Tân (thị xã Cửa Lò); phía Tây giáp xã Nghi Yên; phía Nam giáp xã Nghi Hợp; phía Bắc giáp xã Nghi Yên, Nghi Tiến, Nghi Thiết.",
+        "Huyện Nghi Lộc còn lại diện tích tự nhiên 38.316 hécta; nhân khẩu 167.538. Gồm 38 đơn vị hành chính là xã Nghi Kiều, Nghi Lâm, Nghi Văn, Nghi Hưng, Nghi Đồng, Nghi Công, Nghi Mỹ, Nghi Phương, Nghi Hoa, Nghi Thuận, Nghi Long, Nghi Trung, Nghi Diện, Nghi Vạn, Nghi Kim, Nghi Liên, Nghi Thịnh, Nghi Trường, Nghi emdashn, Nghi Đức, Nghi Xuân, Nghi Xá, Nghi Thạch, Nghi Phong, Nghi Thái, Nghi Thọ, Nghi Yên, Nghi Tiến, Nghi Thiết, Nghi Quang, Nghi Hợp, Nghi Khánh và thị trấn Quán Hành."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Nghị định này có hiệu lực kể từ ngày ban hành; mọi quy định trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "- Chủ tịch Uỷ ban nhân dân tỉnh Nghệ An và Ban Tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Võ Văn Kiệt",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "10272"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND104201",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND104201",
+  "fetched_at": "2026-12-22T01:11:21.400456424Z",
+  "page_sha256": "3552b5762f7b4d567527216ee52ae3ad807e4e340ddbea17afd1096515cd1185",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "05/02/2020",
+    "Ngày công bố": "25/02/2020",
+    "Ngày hiệu lực": "15/04/2020",
+    "Số, ký hiệu": "35/2020/AL",
+    "Trích yếu": "Án lệ số 35/2020/AL về người Việt Nam trước khi đi định cư ở nước ngoài giao lại đất nông nghiệp cho người ở trong nước sử dụng",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "35-2020-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND104201",
+      "path": "raw/anle/TAND104201/35-2020-AL.pdf",
+      "sha256": "3552b5762f7b4d567527216ee52ae3ad807e4e340ddbea17afd1096515cd1185",
+      "bytes": 296446,
+      "content_type": "application/pdf"
+    }
+  ]
+}

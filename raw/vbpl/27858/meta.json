@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "27858",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=27858",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "afec2fbfd3b933316be4e111673e59cf702c6eb57bb8840b089723f0af9b3d4f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/10/2012",
+    "Ngày hiệu lực": "12/12/2012",
+    "Người ký": "Bùi Cách Tuyến",
+    "Số, ký hiệu": "10/2012/TT-BTNMT",
+    "Trích yếu": "Ban hành Quy chuẩn kỹ thuật quốc gia về môi trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/27858/noi-dung.html",
+      "sha256": "afec2fbfd3b933316be4e111673e59cf702c6eb57bb8840b089723f0af9b3d4f",
+      "bytes": 8452,
+      "content_type": "text/html"
+    }
+  ]
+}

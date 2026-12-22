@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15413",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15413",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6303ceeb8be3409d19592f5e27b1ebf3221cafc43cf24de4f4a138e322955d51",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/08/2006",
+    "Ngày hiệu lực": "08/09/2006",
+    "Người ký": "Trần Xuân Hà",
+    "Số, ký hiệu": "75/2006/TT-BTC",
+    "Trích yếu": "Hướng dẫn một số nội dung Quyết định số 107/2006/QĐ-TTg ngày 18/05/2006 của Thủ tướng Chính phủ về tín dụng đối với học sinh, sinh viên"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15413/noi-dung.html",
+      "sha256": "6303ceeb8be3409d19592f5e27b1ebf3221cafc43cf24de4f4a138e322955d51",
+      "bytes": 10944,
+      "content_type": "text/html"
+    }
+  ]
+}

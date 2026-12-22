@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8329",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8329",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "cfac29378624476bbd7a2f0d02368cebcb8a929558e2a0bc86d4a9b98cce2752",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/09/1997",
+    "Ngày hiệu lực": "28/09/1997",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "98/CP",
+    "Trích yếu": "Ban hành \"Quy chế hoạt động của báo chí Việt Nam liên quan đến nước ngoài\""
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8329/noi-dung.html",
+      "sha256": "cfac29378624476bbd7a2f0d02368cebcb8a929558e2a0bc86d4a9b98cce2752",
+      "bytes": 5544,
+      "content_type": "text/html"
+    }
+  ]
+}

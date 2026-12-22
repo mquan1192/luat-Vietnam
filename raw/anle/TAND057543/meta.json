@@ -1,0 +1,28 @@
+{
+  "source": "anle",
+  "id": "TAND057543",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND057543",
+  "fetched_at": "2026-12-22T01:11:46.478495422Z",
+  "page_sha256": "dda1e884333939ec5bbfddcbb343928fd23037c341ae3909ab3559ae866dff8c",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Khác, Lao động",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "17/10/2018",
+    "Ngày hiệu lực": "03/12/2018",
+    "Số, ký hiệu": "22/2018/AL",
+    "Trích yếu": "Án lệ số 22/2018/AL về không vi phạm nghĩa vụ cung cấp thông tin tình trạng bệnh lý trong hợp đồng bảo hiểm nhân thọ",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "22-2018-AL.docx",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND057543",
+      "path": "raw/anle/TAND057543/22-2018-AL.docx",
+      "sha256": "dda1e884333939ec5bbfddcbb343928fd23037c341ae3909ab3559ae866dff8c",
+      "bytes": 22423,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    }
+  ]
+}

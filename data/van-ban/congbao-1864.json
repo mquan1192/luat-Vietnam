@@ -426,7 +426,17 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "307/2026/NĐ-CP",
       "id": "congbao-470214"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "127/2024/NĐ-CP",
+      "id": "vbpl-170381"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het_mot_phan",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "26092"
+  }
 }

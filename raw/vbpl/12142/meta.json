@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12142",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12142",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b08e8b81ad44601a5e2208f13ee44fdd771d3e8c24e5ab8b8cb0cca6fd54ac5c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Nội vụ, Bộ Tài chính, Bộ Công an",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/04/2009",
+    "Ngày hiệu lực": "24/05/2009",
+    "Người ký": "Đàm Hữu Đắc, Nguyễn Công Nghiệp, Đặng Văn Hiếu, Nguyễn Duy Thăng",
+    "Số, ký hiệu": "03/2009/TTLT-BCA-BLĐTBXH-BNV-BTC",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện chế độ, chính sách đối với cá nhân hoạt động khoa học và công nghệ được huy động phục vụ công tác công an"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12142/noi-dung.html",
+      "sha256": "b08e8b81ad44601a5e2208f13ee44fdd771d3e8c24e5ab8b8cb0cca6fd54ac5c",
+      "bytes": 38249,
+      "content_type": "text/html"
+    }
+  ]
+}

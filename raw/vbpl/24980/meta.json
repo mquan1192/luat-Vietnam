@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24980",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24980",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3aed7d0f8bd6619bb3eaed898435850ad433e9b64e9e59562fa329529bf25c91",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/12/2009",
+    "Ngày hiệu lực": "15/02/2010",
+    "Người ký": "Nguyễn Vinh Hiển",
+    "Số, ký hiệu": "39/2009/TT-BGDĐT",
+    "Trích yếu": "Ban hành Quy định giáo dục hoà nhập cho trẻ em có hoàn cảnh khó khăn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24980/noi-dung.html",
+      "sha256": "3aed7d0f8bd6619bb3eaed898435850ad433e9b64e9e59562fa329529bf25c91",
+      "bytes": 8740,
+      "content_type": "text/html"
+    }
+  ]
+}

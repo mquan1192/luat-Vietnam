@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "90960",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=90960",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ac7817f9175cc272580ea93c0f9f948e10089c9a9a330d5a0ba7f8a8b757a736",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/10/2015",
+    "Ngày hiệu lực": "08/01/2016",
+    "Người ký": "Đại tướng Trần Đại Quang",
+    "Số, ký hiệu": "48/2015/TT-BCA",
+    "Trích yếu": "Quy định về trang phục chữa cháy của lực lượng dân phòng, lực lượng phòng cháy và chữa cháy cơ sở, lực lượng phòng cháy và chữa cháy chuyên ngành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/90960/noi-dung.html",
+      "sha256": "ac7817f9175cc272580ea93c0f9f948e10089c9a9a330d5a0ba7f8a8b757a736",
+      "bytes": 34678,
+      "content_type": "text/html"
+    }
+  ]
+}

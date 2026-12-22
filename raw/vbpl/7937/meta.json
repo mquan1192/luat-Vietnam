@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7937",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7937",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ce1254a45eafab6b87b4affa4e51d3440deb6f247473c4a89a773fd27eafbec0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Thuỷ sản",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/01/1998",
+    "Ngày hiệu lực": "25/01/1998",
+    "Người ký": "Vũ Mộng Giao, Nguyễn Thị Hồng Minh",
+    "Số, ký hiệu": "07/1998/TTLT/BTC-BTS",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 358/TTg ngày 29/05/1997 của Thủ tướng chính phủ ưu đãi thuế đối với hoạt động khai thác hải sản ở vùng biển xa bờ."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7937/noi-dung.html",
+      "sha256": "ce1254a45eafab6b87b4affa4e51d3440deb6f247473c4a89a773fd27eafbec0",
+      "bytes": 25520,
+      "content_type": "text/html"
+    }
+  ]
+}

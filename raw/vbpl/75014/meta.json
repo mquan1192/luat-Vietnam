@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75014",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75014",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "97e9f8d7c693b9560ea4d03aa06c68d498d4cd07b14836c7940a3b11fb78a6ae",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông lâm, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/09/1957",
+    "Ngày hiệu lực": "13/09/1957",
+    "Người ký": "Nghiêm Xuân Yêm, Trịnh Văn Bính",
+    "Số, ký hiệu": "4-TT/LB",
+    "Trích yếu": "Giải thích chi tiết thi hành Nghị định số 1-NĐ/LB ngày 13-9-1957 cách tính toán về tiền thù lao"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75014/noi-dung.html",
+      "sha256": "97e9f8d7c693b9560ea4d03aa06c68d498d4cd07b14836c7940a3b11fb78a6ae",
+      "bytes": 14432,
+      "content_type": "text/html"
+    }
+  ]
+}

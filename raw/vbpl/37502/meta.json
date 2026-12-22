@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "37502",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=37502",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "84e72a244464bdb4fc308d129af28f1203172a2a11f5064e10244b455d742ac4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/01/2014",
+    "Ngày hiệu lực": "01/03/2014",
+    "Người ký": "Phạm Minh Huân",
+    "Số, ký hiệu": "01/2014/TT-BLĐTBXH",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thực hiện một số điều của Nghị định số 55/2013/NĐ-CP ngày 22/5/2013 của Chính phủ quy định chi tiết thi hành khoản 3 điều 54 của Bộ luật Lao động về việc cấp phép hoạt động cho thuê lại lao động, việc ký quỹ và danh mục công việc được thực hiện cho thuê lại lao động"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/37502/noi-dung.html",
+      "sha256": "84e72a244464bdb4fc308d129af28f1203172a2a11f5064e10244b455d742ac4",
+      "bytes": 51650,
+      "content_type": "text/html"
+    }
+  ]
+}

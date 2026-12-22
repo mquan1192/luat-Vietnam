@@ -1,0 +1,59 @@
+{
+  "id": "vbpl-23122",
+  "so_ky_hieu": "21/2001/CT-TTg",
+  "loai": "Chỉ thị",
+  "co_quan": "Thủ tướng Chính phủ",
+  "ngay_ban_hanh": "2001-09-11",
+  "ngay_hieu_luc": "2001-09-11",
+  "trich_yeu": "Về việc sử dụng ngân sách Nhà nước mua tài sản, vật tư, trang thiết bị xây dựng trụ sở cơ quan và phục vụ cho công tác quản lý hành chính.",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23122",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "dfda48918032f640635e6f7ca8c37d7569b166bd41e2869519bbde8d115fd02e",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/23122/noi-dung.html",
+        "sha256": "dfda48918032f640635e6f7ca8c37d7569b166bd41e2869519bbde8d115fd02e",
+        "bytes": 8430,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/chi-thi/21-2001-ct-ttg.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| THỦ TƯỚNG CHÍNH PHỦ ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 21/2001/CT-TTg | Hà Nội, ngày 11 tháng 09 năm 2001 |",
+        "CHỈ THỊ",
+        "Về việc sử dựng ngân sách nhà nước mua tài sản, vật tư, trang thiết bị xây dựng trụ sở cơ quan và phục vụ cho công tác quản lý hành chính",
+        "Thời gian qua, nhiều cơ quan, đơn vị sử dụng nguồn kinh phí ngân sách Nhà nước hoặc có nguồn gốc từ ngân sách Nhà nước để mua sắm tài sản, vật tư trang thiết bị đắt tiền được sản xuất tại nước ngoài để xây dựng trụ sở cơ quan và phục vụ cho công tác quản lý hành chính, trong khi nhiều loại tài sản, vật tư trang thiết bị nói trên trong nước đã sản xuất được, bảo đảm được yêu cầu và hiệu quả khi sử dụng. Tình trạng trên là khá phổ biến và kéo dài; không nêu gương trong việc thực hiện chủ trương tiết kiệm và sử dụng hàng sản xuất trong nước. Đây cũng là một kẽ hở làm nảy sinh tiêu cực, lãng phí.",
+        "Để góp phần tích cực thực hiện tiết kiệm, chống lãng phí, tạo điều kiện thúc đẩy sản xuất trong nước phát triển, Thủ tướng Chính phủ yêu cầu:",
+        "1. Từ ngày 01 tháng 10 năm 2001, tất cả các cơ quan, đơn vị khi sử dựng kinh phí thuộc ngân sách Nhà nước để mua sắm tài sản, vật tư, trang thiết bị để xây dựng trụ sở cơ quan và phục vụ cho công tác quản lý hành chính thì phải mua từ các nguồn hàng được sản xuất trong nước (trừ trường hợp các loại tài sản vật tư trang thiết bị mà hiện tại trong nước chưa sản xuất được).",
+        "2. Bộ Tài chính chủ trì phối hợp với các cơ quan liên quan hướng dẫn cụ thể việc thực hiện chủ trương này cho phù hợp với thực tế.",
+        "Hàng năm, Bộ Tài chính có trách nhiệm tổng hợp báo cáo Thủ tướng Chính phủ tình hình thực hiện quy định về mua sắm tài sản, vật tư, trang thiết bị để xây dựng trụ sở cơ quan và phục vụ cho công tác quản lý hành chính của các Bộ, cơ quan Trung ương, đơn vị và các địa phương, trên cơ sở đó đề xuất với Thủ tướng Chính phủ biện pháp quản lý và sử dụng một cách tiết kiệm, có hiệu quả, đúng mục đích và nhiệm vụ được giao.",
+        "3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Thủ trưởng các cơ quan Trung ương của các đoàn thể, Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các doanh nghiệp Nhà nước tổ chức thực hiện theo đúng Chỉ thị này.",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "23122"
+  }
+}

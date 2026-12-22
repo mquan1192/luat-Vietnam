@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1105",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1105",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c68f0c7c33cb1c0f55d13cdfbb2cc590e68c22dfefd6a43aee3d8fa110944dbc",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/12/1953",
+    "Ngày hiệu lực": "19/12/1953",
+    "Người ký": "Hồ Chí Minh",
+    "Số, ký hiệu": "Không số",
+    "Trích yếu": "Luật Cải cách ruộng đất số Không số"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1105/noi-dung.html",
+      "sha256": "c68f0c7c33cb1c0f55d13cdfbb2cc590e68c22dfefd6a43aee3d8fa110944dbc",
+      "bytes": 62100,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "3527",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3527",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "82cf3669e0bb939a4582c3f2adddbda5f8adca6e5b768a7394b4203cebac2091",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/07/1983",
+    "Ngày hiệu lực": "30/07/1983",
+    "Người ký": "Nguyễn Đình Doãn",
+    "Số, ký hiệu": "147/TT-GTVT",
+    "Trích yếu": "Hướng dẫn thi hành Nghị định số 10-HĐBT ngày 20/1/1982 của Hội đồng Bộ trưởng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/3527/noi-dung.html",
+      "sha256": "82cf3669e0bb939a4582c3f2adddbda5f8adca6e5b768a7394b4203cebac2091",
+      "bytes": 27067,
+      "content_type": "text/html"
+    }
+  ]
+}

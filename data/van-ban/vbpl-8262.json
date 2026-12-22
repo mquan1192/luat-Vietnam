@@ -1,0 +1,83 @@
+{
+  "id": "vbpl-8262",
+  "so_ky_hieu": "104/1997/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1997-10-20",
+  "ngay_hieu_luc": "1997-11-04",
+  "trich_yeu": "Về việc thành lập xã Eachà Rang thuộc huyện Sơn Hoà, tỉnh Phú Yên",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8262",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "83dfa964444ee2130770371e3c4cd037f8286fe7f1baf141b2a3e7bd05210e95",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/8262/noi-dung.html",
+        "sha256": "83dfa964444ee2130770371e3c4cd037f8286fe7f1baf141b2a3e7bd05210e95",
+        "bytes": 4478,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/104-1997-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 104/1997/NĐ-CP",
+        "Hà Nội, Ngày 20 tháng 10 năm 1997",
+        "NGHỊ ĐỊNH",
+        "Về việc thành lập xã Eachà Rang thuộc huyện Sơn Hoà, tỉnh Phú Yên",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Uỷ ban nhân dân tỉnh Phú Yên và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Thành lập xã Eachà Rang thuộc huyện Sơn Hoà, tỉnh Phú Yên trên cơ sở 8.280,55 ha diện tích tự nhiên và 1.220 nhân khẩu của xã Suối Trai.",
+        "Địa giới hành chính xã Eachà Rang: Đông giáp xã Sơn Phước và thị trấn Củng Sơn; Tây giáp xã Krông Pa và xã Chư Ngọc (thuộc huyện Krông Pa, tỉnh Gia Lai); Nam giáp xã Suối Trai; Bắc giáp xã Cà Lúi.",
+        "Sau khi điều chỉnh địa giới hành chính, xã Suối Trai có 6.295,45 ha diện tích tự nhiên và 1.309 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực sau 15 ngày kể từ ngày ký. Mọi quy định trước đây với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Uỷ ban nhân dân tỉnh Phú Yên và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "THỦ TƯỚNG",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "8262"
+  }
+}

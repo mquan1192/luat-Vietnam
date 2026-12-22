@@ -1,0 +1,67 @@
+{
+  "id": "vbpl-86912",
+  "so_ky_hieu": "734-TC",
+  "loai": "Nghị định",
+  "co_quan": "Bộ Tài chính",
+  "ngay_ban_hanh": "1946-09-03",
+  "ngay_hieu_luc": "1946-09-18",
+  "trich_yeu": "BỘ TRƯỞNG BỘ TÀI CHÍNH",
+  "nguoi_ky": "Lê Văn Hiến",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=86912",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "da33c349322557db5f6667dc15d1986d891ccf15d2e4120ac3f542168774947a",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/86912/noi-dung.html",
+        "sha256": "da33c349322557db5f6667dc15d1986d891ccf15d2e4120ac3f542168774947a",
+        "bytes": 8878,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/734-tc-1946.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| BỘ TÀI CHÍNH ****** | VIỆT NAM DÂN CHỦ CỘNG HÒA Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 734-TC | Hà Nội, ngày 03 tháng 09 năm 1946 |",
+        "BỘ TRƯỞNG BỘ TÀI CHÍNH",
+        "Chiếu chỉ nghị định ngày 26 tháng 6 năm 1940 của viên cựu Toàn quyến ấn định luật lệ cấp bài chỉ mua giấy ngoại quốc theo thuế suất đặc biệt;",
+        "Theo lời đề nghị của Tổng Giám đốc nha Thuế quan và Thuế gián thu;",
+        "Sau khi bộ Nội vụ và bộ Quốc gia Giáo dục thỏa hiệp.",
+        "NGHỊ ĐỊNH:",
+        "Điều thứ nhất: Việc nhập nội các loại giấy được hưởng thuế suất đặc biệt vẫn theo chế độ đạo nghị định ngày 26 tháng 6 năm 1940 thay đổi như sau đây:",
+        "Hội đồng giấy địa phương trước kia có hai, ở Hà Nội và Sài Gòn, để xét các đơn của năm xử Đông Dương. Nay chỉ có một hội đồng, họp ở Hà Nội, để xét cả các đơn của toàn quốc Việt Nam, Hội đồng này gồm có:",
+        "Tổng Giám đốc Thuế quan và Thuế gián thu hay đại diện chủ tịch;",
+        "Một đại biểu các chủ báo chí..........................................................................",
+        "Một đại biểu các nhà xuất bản..........................................................................",
+        "Một đại biểu các nhà sản xuất giấy.................................................................. hội viên;",
+        "Một đại diện nha Thông tin Tuyên truyền.......................................................",
+        "Một đại diện bộ Quốc gia Giáo dục................................................................",
+        "Chủ sự phòng Quan thuế nha Tổng Giám đốc Thuế quan và Thuế gián thu thư ký;",
+        "Đại biểu các chủ báo chí, các nhà xuất bản và các nhà sản xuất giấy sẽ do các liên đoàn ấy cử ra, hay nếu không có liên đoàn thì do Bộ Tài chính cử ra.",
+        "Các đơn xin, trước kia gửi đến các Khâm sứ, Thống đốc, hay Thống sứ rồi mới chuyển giao sang nha Tổng Giám đốc Thuế quan. Nay các đơn ấy đều gửi thẳng đến nha này.",
+        "Điều thứ 2: Ông Tổng Giám đốc Thuế quan và Thuế gián thu ủy nhiệm thi hành nghị định này.",
+        "BỘ TRƯỞNG BỘ TÀI CHÍNH",
+        "(Đã ký)",
+        "Lê Văn Hiến"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "86912"
+  }
+}
