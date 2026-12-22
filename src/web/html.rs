@@ -2534,6 +2534,12 @@ pub fn results_ex(
             today_vn(),
         ));
     }
+    if page == 0 && !f.td && f.sx.is_empty() {
+        s.push_str(&super::bien_bao::the_tim(
+            app,
+            r.them_dau.as_deref().unwrap_or(q),
+        ));
+    }
     s.push_str(&ai_chon_khung(app, q, f, xem, page, r));
     if let Some(d) = &r.so_do {
         s.push_str(&so_do(app, d, true));
@@ -2824,16 +2830,8 @@ impl Ngu<'_> {
         out
     }
 
-    /// Một dòng nội dung: bảng giữ như cũ; trong điều thì tách khoản, điểm, gạch đầu dòng.
-    fn dong(&mut self, s: &mut String, line: &str, in_table: &mut bool) {
-        if line.starts_with("| ") && line.ends_with(" |") {
-            render_line(s, line, in_table);
-            return;
-        }
-        if *in_table {
-            s.push_str("</table>");
-            *in_table = false;
-        }
+    /// Một dòng nội dung ngoài bảng; trong điều thì tách khoản, điểm, gạch đầu dòng.
+    fn dong(&mut self, s: &mut String, line: &str) {
         if self.art.is_empty() {
             let _ = write!(s, "<p>{}</p>", self.lien_ket(&esc(line)));
             return;
@@ -2906,26 +2904,6 @@ fn neo_van_ban(d: &VanBan) -> std::collections::HashSet<String> {
         out.insert(a);
     }
     out
-}
-
-fn render_line(s: &mut String, line: &str, in_table: &mut bool) {
-    if let Some(inner) = line.strip_prefix("| ").and_then(|l| l.strip_suffix(" |")) {
-        if !*in_table {
-            s.push_str("<table>");
-            *in_table = true;
-        }
-        s.push_str("<tr>");
-        for c in inner.split(" | ") {
-            let _ = write!(s, "<td>{}</td>", esc(c));
-        }
-        s.push_str("</tr>");
-        return;
-    }
-    if *in_table {
-        s.push_str("</table>");
-        *in_table = false;
-    }
-    let _ = write!(s, "<p>{}</p>", esc(line));
 }
 
 /// Thẻ "Đọc nhanh": lối tắt tới các điều người đọc thường tìm trước (phạm vi, đối tượng, giải thích
@@ -3212,7 +3190,7 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
     };
     let mut toc = String::new();
     let mut body = String::new();
-    let mut in_table = false;
+    let mut so_bang = 0;
     let mut in_art = false;
     let mut ngu = Ngu {
         app,
@@ -3233,10 +3211,6 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
             Kind::Muc => ("h3", 2),
             Kind::Dieu => ("h4", 3),
         };
-        if in_table {
-            body.push_str("</table>");
-            in_table = false;
-        }
         if in_art {
             body.push_str("</section>");
             in_art = false;
@@ -3330,12 +3304,23 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         };
         ngu.khoan = None;
         ngu.trong_diem = false;
+        let mut bang: Vec<Vec<&str>> = vec![];
         for line in &n.noi_dung {
-            ngu.dong(&mut body, line, &mut in_table);
+            if let Some(o) = super::bang::o_dong(line) {
+                bang.push(o);
+                continue;
+            }
+            if !bang.is_empty() {
+                so_bang += 1;
+                body.push_str(&super::bang::html(&bang, &format!("b{so_bang}")));
+                bang.clear();
+            }
+            ngu.dong(&mut body, line);
         }
-    }
-    if in_table {
-        body.push_str("</table>");
+        if !bang.is_empty() {
+            so_bang += 1;
+            body.push_str(&super::bang::html(&bang, &format!("b{so_bang}")));
+        }
     }
     if in_art {
         body.push_str("</section>");
@@ -3474,7 +3459,12 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         },
         ngay_tai.split(' ').next().unwrap_or(""),
     );
-    let nhanh = format!("{}{}", doc_nhanh(d), tim_trong(d));
+    let nhanh = format!(
+        "{}{}{}",
+        doc_nhanh(d),
+        tim_trong(d),
+        super::bang::o_tim(app, d)
+    );
     // Văn bản hết hiệu lực: cảnh báo đầu phần nội dung.
     let het = if d.tinh_trang == "het_hieu_luc" {
         let goi = if d.quan_he.is_empty() && d.bi_tac_dong.is_empty() {
@@ -3586,10 +3576,17 @@ pub fn huong_dan(app: &App) -> String {
             super::giao_thong::DUONG
         );
     }
+    if app.bien_bao.is_some() {
+        let _ = write!(
+            s,
+            r#"<section class="hd-s"><h2><b class="num">+</b>Biển báo và vạch kẻ đường</h2><div><p>Trang <a href="{b}{}">Biển báo và vạch kẻ đường</a> hiện hình, mã, ý nghĩa và mục quy định của từng biển. Gõ tên (ví dụ "cấm rẽ trái"), mã (ví dụ "P.123") hoặc chọn nhóm. Ở ô tìm chung, gõ mã biển hoặc thêm chữ "biển báo" cũng ra hình. Hình và lời tách từ bản Công báo của quy chuẩn.</p></div></section>"#,
+            super::bien_bao::DUONG
+        );
+    }
     s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>Sơ đồ quan hệ</h2><div><p>Tìm đúng tên một văn bản (ví dụ "luật bảo hiểm xã hội") thì trang kết quả có thêm sơ đồ: bên trái là văn bản mà nó thay thế, sửa đổi hoặc hướng dẫn, bên phải là văn bản ra sau tác động tới nó. Viền nét đứt là văn bản đã hết hiệu lực; bấm vào ô để mở văn bản. Ở trang văn bản, sơ đồ nằm trong mục "Sơ đồ quan hệ" thu gọn đầu trang. Quan hệ do máy tự nhận từ điều khoản thi hành, nên có thể thiếu.</p></div></section>"#);
     let _ = write!(
         s,
-        r#"<section class="hd-s"><h2><b class="num">+</b>Thay đổi gì?</h2><div><p>Với luật sửa đổi, trang <a href="{b}/thay-doi">Thay đổi gì?</a> đặt chữ trước khi sửa cạnh chữ sau khi sửa: chữ bỏ đi gạch ngang, chữ thêm vào gạch chân. Cột bên trái là chữ ngay trước lần sửa đó, đã gồm các lần sửa trước. Ở trang của luật gốc, điều nào đã bị sửa có ghi chú ngay dưới tên điều. Máy tự ghép nên có thể sót hoặc nhầm; câu lệnh chưa ghép được liệt kê ở cuối mỗi luật kèm lý do. Hiện mới có luật, bộ luật, pháp lệnh, chưa có nghị định.</p></div></section>"#
+        r#"<section class="hd-s"><h2><b class="num">+</b>Thay đổi gì?</h2><div><p>Với luật sửa đổi, trang <a href="{b}/thay-doi">Thay đổi gì?</a> đặt chữ trước khi sửa cạnh chữ sau khi sửa: chữ bỏ đi gạch ngang, chữ thêm vào gạch chân. Cột bên trái là chữ ngay trước lần sửa đó, đã gồm các lần sửa trước. Ở trang của luật gốc, điều nào đã bị sửa có ghi chú ngay dưới tên điều. Máy tự ghép nên có thể sót hoặc nhầm; câu lệnh chưa ghép được liệt kê ở cuối mỗi luật kèm lý do. Với luật mới thay cả luật cũ, trang ghép từng điều mới với điều cũ gần giống nhất theo tên và nội dung; "chưa thấy" chỉ có nghĩa là máy không tìm được điều tương ứng. Hiện mới có luật, bộ luật, pháp lệnh, chưa có nghị định.</p></div></section>"#
     );
     sec(
         &mut s,
@@ -3829,7 +3826,7 @@ pub fn tong_hop(app: &App) -> String {
     s.push_str("</div>");
     let _ = write!(
         s,
-        r#"<h2 class="sec">{ICON_VB}Thay đổi gì?</h2><p class="lede"><a href="{}/thay-doi">Xem điều cũ cạnh điều mới</a> của từng luật sửa đổi, bổ sung.</p>"#,
+        r#"<h2 class="sec">{ICON_VB}Thay đổi gì?</h2><p class="lede"><a href="{}/thay-doi">Xem điều cũ cạnh điều mới</a> của từng luật sửa đổi, và luật mới so với luật cũ mà nó thay.</p>"#,
         app.base
     );
     if !app.dieu_hanh.is_empty() {

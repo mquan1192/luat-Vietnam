@@ -1,6 +1,8 @@
 //! Web tra cứu: axum + Tantivy, HTML dựng ở máy chủ.
 
 pub mod ai_chon;
+pub mod bang;
+pub mod bien_bao;
 pub mod co_quan;
 pub mod doi;
 pub mod giao_thong;
@@ -151,6 +153,8 @@ pub struct App {
     pub tra_loi_nhap: bool,
     /// Bảng mức phạt giao thông và các lý do bảng có thể đã cũ; None = kho không có bảng.
     pub muc_phat: Option<(crate::muc_phat::Bang, Vec<String>)>,
+    /// Biển báo và vạch kẻ đường, tách từ quy chuẩn báo hiệu đường bộ.
+    pub bien_bao: Option<bien_bao::Bo>,
     /// Các lần luật sửa luật, cho trang "Thay đổi gì?" (đọc ở luồng nền sau khi mở).
     pub thay_doi: Arc<doi::KhoLuoi>,
     /// Luật Nhật Bản cho người Việt (`data/nuoc-ngoai/jp`), tách khỏi luật Việt Nam; None = không có dữ liệu.
@@ -498,6 +502,13 @@ impl App {
         } else {
             None
         };
+        let bien_bao = if cfg.data_root.join(bien_bao::FILE).exists() {
+            bien_bao::nap(&cfg.data_root)
+                .map_err(|e| eprintln!("Biển báo giao thông: không đọc được ({e:#})."))
+                .ok()
+        } else {
+            None
+        };
         let base = cfg.base.trim_end_matches('/').to_string();
         let nhat_ky = if cfg.nhat_ky {
             nhat_ky::NhatKy::mo(&cfg.index_dir)
@@ -537,6 +548,7 @@ impl App {
             tra_loi,
             tra_loi_nhap: cfg.tra_loi_nhap,
             muc_phat,
+            bien_bao,
             data_root: cfg.data_root,
             base,
             goc_base: cfg.goc_base,
@@ -1134,6 +1146,46 @@ async fn van_ban(State(app): St, AxPath(id): AxPath<String>) -> Response {
     }
 }
 
+#[derive(Deserialize, Default)]
+struct BangQ {
+    #[serde(default)]
+    q: String,
+    #[serde(default)]
+    trang: usize,
+}
+
+/// Tra từng dòng trong bảng của một văn bản.
+async fn van_ban_bang(
+    State(app): St,
+    AxPath(id): AxPath<String>,
+    Query(p): Query<BangQ>,
+) -> Response {
+    if !app.ids.contains(&id) {
+        return (StatusCode::NOT_FOUND, Html(html::not_found(&app))).into_response();
+    }
+    let Some(phep) = app.cua_van_ban.vao().await else {
+        return dang_dong(&app);
+    };
+    let app2 = app.clone();
+    let r = tokio::task::spawn_blocking(move || {
+        let _phep = phep;
+        search::load_doc(&app2.data_root, &id).map(|d| bang::trang(&app2, &d, p.q.trim(), p.trang))
+    });
+    match r.await {
+        Ok(Ok(s)) => Html(s).into_response(),
+        r => {
+            if let Ok(Err(e)) = r {
+                eprintln!("Không đọc được văn bản: {e:#}");
+            }
+            (
+                StatusCode::INTERNAL_SERVER_ERROR,
+                Html(html::server_error(&app)),
+            )
+                .into_response()
+        }
+    }
+}
+
 /// Danh sách luật sửa đổi có trang so sánh.
 async fn thay_doi_ds(State(app): St) -> Response {
     let a = app.clone();
@@ -1148,13 +1200,27 @@ async fn thay_doi_ds(State(app): St) -> Response {
 }
 
 /// "Thay đổi gì?" của một luật sửa đổi.
-async fn thay_doi(State(app): St, AxPath(id): AxPath<String>) -> Response {
+async fn thay_doi(app: St, AxPath(id): AxPath<String>) -> Response {
+    trang_doi(app, id, doi::trang).await
+}
+
+/// Luật mới so với luật cũ mà nó thay.
+async fn thay_the(app: St, AxPath((moi, cu)): AxPath<(String, String)>) -> Response {
+    trang_doi(app, moi, move |a, d| doi::trang_thay(a, d, &cu)).await
+}
+
+/// Dựng một trang so sánh ở luồng được phép chặn; không có gì để so thì 404.
+async fn trang_doi(
+    State(app): St,
+    id: String,
+    dung: impl FnOnce(&App, &crate::build::VanBan) -> Option<String> + Send + 'static,
+) -> Response {
     if !app.ids.contains(&id) {
         return (StatusCode::NOT_FOUND, Html(html::not_found(&app))).into_response();
     }
     let a = app.clone();
     let r = tokio::task::spawn_blocking(move || {
-        search::load_doc(&a.data_root, &id).map(|d| doi::trang(&a, &d))
+        search::load_doc(&a.data_root, &id).map(|d| dung(&a, &d))
     })
     .await;
     match r {
@@ -1387,6 +1453,12 @@ async fn sitemap(State(app): St) -> Response {
             ));
         }
     }
+    if let Some(b) = &app.bien_bao {
+        s.push_str(&format!("<url><loc>{u}{}</loc></url>\n", bien_bao::DUONG));
+        for d in b.trang_con() {
+            s.push_str(&format!("<url><loc>{u}{d}</loc></url>\n"));
+        }
+    }
     if let Some(k) = &app.nhat {
         s.push_str(&format!("<url><loc>{u}/luat-nhat</loc></url>\n"));
         for m in &k.muc {
@@ -1533,6 +1605,42 @@ async fn muc_phat_trang(State(app): St, Query(p): Query<MucPhatQ>) -> Response {
     }
 }
 
+async fn bien_bao_trang(State(app): St, Query(p): Query<MucPhatQ>) -> Response {
+    match bien_bao::trang(&app, p.q.trim(), &p.nhom) {
+        Some(s) => Html(s).into_response(),
+        None => not_found(State(app)).await,
+    }
+}
+
+async fn bien_bao_muc(State(app): St, AxPath(k): AxPath<String>) -> Response {
+    match bien_bao::mot_muc(&app, &k) {
+        Some(s) => Html(s).into_response(),
+        None => not_found(State(app)).await,
+    }
+}
+
+/// Hình biển báo; tên phải có trong dữ liệu nên không đọc được file ngoài thư mục hình.
+async fn bien_bao_hinh(State(app): St, AxPath(ten): AxPath<String>) -> Response {
+    let f = app
+        .bien_bao
+        .as_ref()
+        .and_then(|b| b.hinh(&app.data_root, &ten));
+    let Some(f) = f else {
+        return StatusCode::NOT_FOUND.into_response();
+    };
+    match tokio::task::spawn_blocking(move || std::fs::read(f)).await {
+        Ok(Ok(d)) => (
+            [
+                (header::CONTENT_TYPE, "image/webp"),
+                (header::CACHE_CONTROL, "public, max-age=604800"),
+            ],
+            d,
+        )
+            .into_response(),
+        _ => StatusCode::NOT_FOUND.into_response(),
+    }
+}
+
 async fn tra_loi_trang(State(app): St) -> Response {
     Html(html::tra_loi(&app)).into_response()
 }
@@ -1588,12 +1696,17 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/huong-dan", get(huong_dan))
         .route("/tra-loi", get(tra_loi_trang))
         .route(giao_thong::DUONG, get(muc_phat_trang))
+        .route(bien_bao::DUONG, get(bien_bao_trang))
+        .route("/giao-thong/bien-bao/{khoa}", get(bien_bao_muc))
+        .route("/giao-thong/hinh/{ten}", get(bien_bao_hinh))
         .route("/luat-nhat", get(nhat::chinh))
         .route("/luat-nhat/tim", get(nhat::tim))
         .route("/luat-nhat/{khoa}", get(nhat::luat))
         .route("/van-ban/{id}", get(van_ban))
+        .route("/van-ban/{id}/bang", get(van_ban_bang))
         .route("/thay-doi", get(thay_doi_ds))
         .route("/thay-doi/{id}", get(thay_doi))
+        .route("/thay-doi/{moi}/{cu}", get(thay_the))
         .route("/static/style.css", get(style))
         .route("/static/app.js", get(app_js))
         .route("/static/logo.svg", get(logo))

@@ -40,6 +40,10 @@ enum Cmd {
         /// văn bản hợp nhất thì in cả hai bản của các điều lệch.
         #[arg(long)]
         doi_chieu: bool,
+        /// Soát phần luật mới thay cả luật cũ: từng cặp luật, số điều ghép được, và so với các điều
+        /// trùng tên. Kèm số hiệu luật mới thì in từng điều.
+        #[arg(long)]
+        thay_the: bool,
     },
     /// Thu thập văn bản mới từ Công báo (congbao.chinhphu.vn), rồi dựng lại KB.
     Crawl {
@@ -695,6 +699,11 @@ fn main() -> Result<()> {
             van_ban,
             ..
         } => doi_chieu_hop_nhat(&cli.root, van_ban.as_deref())?,
+        Cmd::ThayDoi {
+            thay_the: true,
+            van_ban,
+            ..
+        } => in_thay_the(&cli.root, van_ban.as_deref())?,
         Cmd::ThayDoi { van_ban, loi, .. } => in_thay_doi(&cli.root, van_ban.as_deref(), loi)?,
         Cmd::TraLoi { ghi } => {
             if ghi {
@@ -765,6 +774,63 @@ fn run_build(store: &Store) -> Result<()> {
             g.canh_bao
         );
     }
+    Ok(())
+}
+
+fn in_thay_the(root: &std::path::Path, van_ban: Option<&str>) -> anyhow::Result<()> {
+    use luat::thay_the::{doi_chieu_ten, ghep, Doi};
+    let kho = luat::thay_doi::nap_luat(root)?;
+    let chon = van_ban.map(|v| kho.tra.theo_so(v).unwrap_or(v).to_string());
+    let ten = |id: &str| {
+        kho.tra
+            .muc(id)
+            .map_or_else(|| id.to_string(), |m| format!("{} {}", m.so, m.ten))
+    };
+    let (mut dung, mut sai, mut tong) = (0, 0, 0);
+    for c in kho.cap_thay() {
+        if chon.as_ref().is_some_and(|x| *x != c.moi) {
+            continue;
+        }
+        let moi = luat::web::search::load_doc(root, &c.moi)?;
+        let cu = luat::web::search::load_doc(root, &c.cu)?;
+        let (a, b) = kho.hai_ban(&moi, &cu);
+        let (x, y, z) = doi_chieu_ten(&a.dieu, &b.dieu);
+        dung += x;
+        sai += y;
+        tong += z;
+        println!(
+            "{}\t{}\t{}/{} điều mới có điều cũ\t{} điều cũ\ttrùng tên: đúng {x}, lệch {y} / {z}",
+            ten(&c.moi),
+            ten(&c.cu),
+            c.ghep,
+            c.tong,
+            a.dieu.len()
+        );
+        if chon.is_none() {
+            continue;
+        }
+        let g = ghep(&a.dieu, &b.dieu);
+        let in_ = |d: &luat::sua_doi::Dieu| format!("Điều {}. {}", d.so, d.ten);
+        for (d, k) in b.dieu.iter().zip(&g.moi) {
+            let kia = match k {
+                Doi::Cap(i) => format!("= {}", in_(&a.dieu[*i])),
+                Doi::Gan(i) => format!("~ {}", in_(&a.dieu[*i])),
+                Doi::Khong => "(mới)".into(),
+            };
+            println!("  {} {kia}", in_(d));
+        }
+        for (d, k) in a.dieu.iter().zip(&g.cu) {
+            match k {
+                Doi::Cap(_) => {}
+                Doi::Gan(j) => println!("  bỏ {} ~ {}", in_(d), in_(&b.dieu[*j])),
+                Doi::Khong => println!("  bỏ {}", in_(d)),
+            }
+        }
+    }
+    println!(
+        "{} cặp luật. Ghép bằng nội dung, so với điều trùng tên: đúng {dung}, lệch {sai} / {tong}.",
+        kho.cap_thay().len()
+    );
     Ok(())
 }
 
