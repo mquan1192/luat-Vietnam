@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "220739",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220739&classid=1",
+  "fetched_at": "2026-12-22T01:48:05.348181965Z",
+  "page_sha256": "65302735cd43a5060248d34ab936b478098394431f4d780f64e2b5eb09bbc820",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "20/12/2026",
+    "Ngày hiệu lực": "20/12/2026",
+    "Người ký": "Hoàng Thanh Tùng",
+    "Số, ký hiệu": "22/2026/TT-BTP",
+    "Trích yếu": "Hướng dẫn về nghiệp vụ kiểm soát thủ tục hành chính"
+  },
+  "files": [
+    {
+      "name": "22-btp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/22-btp.signed.pdf",
+      "path": "raw/vanban/220739/22-btp.signed.pdf",
+      "sha256": "91c11dc5d73b089f2ab36a2dea2a018325005a11bcffc75788064a8d5f9833b0",
+      "bytes": 652374,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "22-btp-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/22-btp-kem.pdf",
+      "path": "raw/vanban/220739/22-btp-kem.pdf",
+      "sha256": "209aeea6401721919777aa6a671faf691773bc5575d060e365e8ee22f2357019",
+      "bytes": 443889,
+      "content_type": "application/pdf"
+    }
+  ]
+}

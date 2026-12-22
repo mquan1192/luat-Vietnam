@@ -9,11 +9,11 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Công điện](#cong-dien) | 3 |
 | [Hiến pháp](#hien-phap) | 2 |
 | [Hướng dẫn](#huong-dan) | 1 |
-| [Luật](#luat) | 605 |
+| [Luật](#luat) | 606 |
 | [Lệnh](#lenh) | 1 |
-| [Nghị quyết](#nghi-quyet) | 2298 |
+| [Nghị quyết](#nghi-quyet) | 2297 |
 | [Nghị quyết liên tịch](#nghi-quyet-lien-tich) | 6 |
-| [Nghị định](#nghi-dinh) | 4228 |
+| [Nghị định](#nghi-dinh) | 4230 |
 | [Pháp lệnh](#phap-lenh) | 25 |
 | [Quyết định](#quyet-dinh) | 3 |
 | [Thông báo](#thong-bao) | 7 |
@@ -368,6 +368,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [30/2026/QH16](luat/30-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật Luật sư |
 | [31/2026/QH16](luat/31-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật Nuôi con nuôi |
 | [32/2026/QH16](luat/32-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật Văn bản quy phạm pháp luật |
+| [35/2026/QH16](luat/35-2026-qh16.md) | 20/11/2026 | 01/03/2027 | QUỐC HỘI | Luật Tổ chức cơ quan điều tra hình sự |
 | [37/2026/QH16](luat/37-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật Thỏa thuận quốc tế |
 | [39/2026/QH16](luat/39-2026-qh16.md) | 20/11/2026 | 01/07/2027 | Quốc hội | Luật An ninh dữ liệu |
 | [40/2026/QH16](luat/40-2026-qh16.md) | 20/11/2026 |  | Quốc hội | Luật Xử lý vi phạm hành chính |
@@ -1000,7 +1001,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [258/NQ-CP](nghi-quyet/258-nq-cp-2026.md) | 31/08/2026 |  | CHÍNH PHỦ | Về nhiệm vụ, giải pháp chủ yếu đẩy mạnh công tác cải cách thủ tục hành chính, góp phần thúc đẩy tăng trưởng hai con số giai đoạn 2026 - 2030 |
 | [17/2026/UBTVQH16](nghi-quyet/17-2026-ubtvqh16.md) | 28/08/2026 | 28/08/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Về chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Văn phòng Quốc hội |
 | [39/2026/NQ-CP](nghi-quyet/39-2026-nq-cp.md) | 25/08/2026 | 25/08/2026 | CHÍNH PHỦ | Về cơ chế chuyển tiếp sử dụng nhãn, bao bì hàng hóa đã in tên cũ khi doanh nghiệp thay đổi tên nhưng không thay đổi pháp nhân và chủ thể chịu trách nhiệm về hàng hóa |
-| [35/2026/QH16](nghi-quyet/35-2026-qh16.md) | 24/08/2026 | 20/09/2026 | Quốc hội | Về việc di chuyển 02 di tích lịch sử - văn hóa trong phạm vi thực hiện Dự án đầu tư xây dựng tuyến đường kết nối Cảng hàng không quốc tế Gia Bình với Thủ đô Hà Nội theo quy định tại Điều 2 của Nghị quyết số 256/2025/QH15 của Quốc hội |
 | [36/2026/QH16](nghi-quyet/36-2026-qh16.md) | 24/08/2026 | 01/09/2026 | Quốc hội | Về việc thành lập thành phố Quảng Ninh |
 | [38/2026/QH16](nghi-quyet/38-2026-qh16.md) | 24/08/2026 |  | Quốc hội | Về chủ trương đầu tư Dự án đầu tư xây dựng đường Vành đai 5 - Vùng Thủ đô Hà Nội |
 | [38/2026/NQ-CP](nghi-quyet/38-2026-nq-cp.md) | 20/08/2026 | 20/08/2026 | CHÍNH PHỦ | Quy định chế độ, mức đài thọ của Chính phủ Việt Nam cho đại biểu tham dự các hội nghị trong Năm APEC 2027 |
@@ -3277,17 +3277,19 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 
 | Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |
 |---|---|---|---|---|
+| [445/2026/NĐ-CP](nghi-dinh/445-2026-nd-cp.md) | 18/12/2026 | 01/02/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 110/2024/NĐ-CP ngày 30 tháng 8 năm 2024 của Chính phủ về công tác xã hội và Nghị định số 162/2025/NĐ-CP ngày 29 tháng 6 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Phòng, chống mua bán người |
+| [447/2026/NĐ-CP](nghi-dinh/447-2026-nd-cp.md) | 18/12/2026 | 01/01/2027 | Chính phủ | Về quản lý cán cân thanh toán quốc tế và trạng thái đầu tư quốc tế của Việt Nam |
 | [442/2026/NĐ-CP](nghi-dinh/442-2026-nd-cp.md) | 15/12/2026 | 30/01/2027 | Chính phủ | Quy định chức năng, nhiệm vụ và quyền hạn của đại học quốc gia |
 | [443/2026/NĐ-CP](nghi-dinh/443-2026-nd-cp.md) | 15/12/2026 | 01/02/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 105/2020/NĐ-CP ngày 08 tháng 9 năm 2020 của Chính phủ quy định chính sách phát triển giáo dục mầm non |
 | [441/2026/NĐ-CP](nghi-dinh/441-2026-nd-cp.md) | 14/12/2026 | 14/12/2026 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 320/2025/NĐ-CP ngày 15 tháng 12 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp được sửa đổi, bổ sung bởi Nghị định số 141/2026/NĐ-CP |
 | [440/2026/NĐ-CP](nghi-dinh/440-2026-nd-cp.md) | 13/12/2026 | 01/02/2027 | Chính phủ | Quy định chi tiết một số điều của Luật Hợp tác xã |
 | [439/2026/NĐ-CP](nghi-dinh/439-2026-nd-cp.md) | 11/12/2026 | 01/02/2027 | Chính phủ | Quy định việc thành lập và hoạt động kho, bãi, địa điểm tập kết, kiểm tra, giám sát hàng hóa xuất khẩu, nhập khẩu |
-| [437/2026/NĐ-CP](nghi-dinh/437-2026-nd-cp.md) | 08/12/2026 | 01/03/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 46/2020/NĐ-CP ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan |
-| [438/2026/NĐ-CP](nghi-dinh/438-2026-nd-cp.md) | 08/12/2026 | 01/02/2027 | Chính phủ | Quy định Cơ sở dữ liệu về di cư |
+| [437/2026/NĐ-CP](nghi-dinh/437-2026-nd-cp.md) | 08/12/2026 | 01/03/2027 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 46/2020/NĐ-CP ngày 9 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan. |
+| [438/2026/NĐ-CP](nghi-dinh/438-2026-nd-cp.md) | 08/12/2026 | 01/02/2027 | CHÍNH PHỦ | Quy định Cơ sở dữ liệu về di cư |
 | [435/2026/NĐ-CP](nghi-dinh/435-2026-nd-cp.md) | 05/12/2026 | 01/02/2027 | CHÍNH PHỦ | Sửa đổi, bổ sung Nghị định số 130/2024/NĐ-CP ngày 10 tháng 10 năm 2024 của Chính phủ quy định về thu phí sử dụng đường bộ cao tốc đối với phương tiện lưu thông trên tuyến đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực tiếp quản lý, khai thác |
-| [436/2026/NĐ-CP](nghi-dinh/436-2026-nd-cp.md) | 05/12/2026 | 01/03/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 52/2024/NĐ-CP ngày 15 tháng 5 năm 2024 của Chính phủ quy định về thanh toán không dùng tiền mặt |
-| [434/2026/NĐ-CP](nghi-dinh/434-2026-nd-cp.md) | 04/12/2026 | 04/12/2026 | Chính phủ | Sửa đổi, bổ sung một số điều của 06 Nghị định trong lĩnh vực quân sự, quốc phòng |
-| [433/2026/NĐ-CP](nghi-dinh/433-2026-nd-cp.md) | 03/12/2026 | 03/12/2026 | Chính phủ | Quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng cấp nước sạch |
+| [436/2026/NĐ-CP](nghi-dinh/436-2026-nd-cp.md) | 05/12/2026 | 01/03/2027 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 52/2024/NĐ-CP ngày 15 tháng 5 năm 2024 của Chính phủ quy định về thanh toán không dùng tiền mặt |
+| [434/2026/NĐ-CP](nghi-dinh/434-2026-nd-cp.md) | 04/12/2026 | 04/12/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của 06 Nghị định trong lĩnh vực quân sự, quốc phòng |
+| [433/2026/NĐ-CP](nghi-dinh/433-2026-nd-cp.md) | 03/12/2026 | 03/12/2026 | CHÍNH PHỦ | Quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng cấp nước sạch |
 | [432/2026/NĐ-CP](nghi-dinh/432-2026-nd-cp.md) | 01/12/2026 | 01/12/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 40/2012/NĐ-CP về nghiệp vụ phát hành tiền; bảo quản, vận chuyển tài sản quý và giấy tờ có giá trong hệ thống Ngân hàng Nhà nước, tổ chức tín dụng và chi nhánh ngân hàng nước ngoài |
 | [427/2026/NĐ-CP](nghi-dinh/427-2026-nd-cp.md) | 30/11/2026 | 01/12/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 19/2023/NĐ-CP ngày 28 tháng 4 năm 2023 của Chính phủ quy định chi tiết một số điều của Luật Phòng, chống rửa tiền |
 | [428/2026/NĐ-CP](nghi-dinh/428-2026-nd-cp.md) | 30/11/2026 | 15/01/2027 | CHÍNH PHỦ | Về kinh doanh casino |

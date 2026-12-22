@@ -1,0 +1,99 @@
+{
+  "source": "vanban",
+  "id": "220737",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220737&classid=1",
+  "fetched_at": "2026-12-22T01:48:30.312776384Z",
+  "page_sha256": "2c7a2150b6cd404243a72ef46657480f31f8b719391e3d48b76483035c863270",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "03/12/2026",
+    "Ngày hiệu lực": "15/12/2026",
+    "Người ký": "Hoàng Thanh Tùng",
+    "Số, ký hiệu": "20/2026/TT-BTP",
+    "Trích yếu": "Hướng dẫn đánh giá tác động thủ tục hành chính"
+  },
+  "files": [
+    {
+      "name": "20-btp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/20-btp.signed.pdf",
+      "path": "raw/vanban/220737/20-btp.signed.pdf",
+      "sha256": "bcf45989b1745d761f860f44ea07189a0f296510a16d43e42719ed7170ffa18e",
+      "bytes": 1254195,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "phuluci.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/phuluci.pdf",
+      "path": "raw/vanban/220737/phuluci.pdf",
+      "sha256": "55829f36f50d9d3b064b2ca38698504047ccb1bf8b50a4cd86f32180a650310b",
+      "bytes": 513618,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "phulucii.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/phulucii.pdf",
+      "path": "raw/vanban/220737/phulucii.pdf",
+      "sha256": "7d7060b9004fdfef9791a73eaee2471b1ec78174d8a17e83e2c161f1a74e14a3",
+      "bytes": 340102,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "bieumauso01.dgtdbhm.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/bieumauso01.dgtdbhm.pdf",
+      "path": "raw/vanban/220737/bieumauso01.dgtdbhm.pdf",
+      "sha256": "aa7aa425ac6ac434e9920d8a781c5ebb5d5ec1cb5a92e9321e142adcddf1b535",
+      "bytes": 847172,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "bieumauso02.dgtdsdbs.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/bieumauso02.dgtdsdbs.pdf",
+      "path": "raw/vanban/220737/bieumauso02.dgtdsdbs.pdf",
+      "sha256": "335a469a7e1e04975d526bc6a92e60ccb1dfeb9ec5e305235209757a047c3d67",
+      "bytes": 785837,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "bieumauso03.dgtdpc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/bieumauso03.dgtdpc.pdf",
+      "path": "raw/vanban/220737/bieumauso03.dgtdpc.pdf",
+      "sha256": "9e38ed65ec2ba1c4027c98e1924fc64d23867d585c505784c245a99c175e3d4e",
+      "bytes": 454595,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "bieumauso04.dgtdscm.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/bieumauso04.dgtdscm.pdf",
+      "path": "raw/vanban/220737/bieumauso04.dgtdscm.pdf",
+      "sha256": "a87ab876d86fc538d1b657d55954336fdadf3cfd59bdf25a29f229e1c269f139",
+      "bytes": 1289160,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "bieumauso05.nb-bhm.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/bieumauso05.nb-bhm.pdf",
+      "path": "raw/vanban/220737/bieumauso05.nb-bhm.pdf",
+      "sha256": "e53bc2516856205097119b2e4401e8d3531c6207c532c9ffeeaeac4a578bab34",
+      "bytes": 691849,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "bieumauso06.nb-sdbs.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/bieumauso06.nb-sdbs.pdf",
+      "path": "raw/vanban/220737/bieumauso06.nb-sdbs.pdf",
+      "sha256": "3d6487e52aa6d9becf4898e80fff573901695e7dc7828f7cef60946caacdd71d",
+      "bytes": 565497,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "bieumauso07.nb-pc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/bieumauso07.nb-pc.pdf",
+      "path": "raw/vanban/220737/bieumauso07.nb-pc.pdf",
+      "sha256": "70f708af054c667ee7f607b7c4cd712644bce473499383c8f4c7a2f3a68f531c",
+      "bytes": 451009,
+      "content_type": "application/pdf"
+    }
+  ]
+}

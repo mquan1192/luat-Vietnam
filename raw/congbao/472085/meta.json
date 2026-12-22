@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "472085",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-35-2026-qh16-472085.htm",
+  "fetched_at": "2026-12-22T01:45:31.148718967Z",
+  "page_sha256": "49e7213edef9b1e43bc042586fcd67a1b6bdde771b0b6f4a7de3ad3880c0cf0c",
+  "attrs": {
+    "Công báo": "652",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "20/11/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "35/2026/QH16",
+    "Trích yếu": "Luật Tổ chức cơ quan điều tra hình sự"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/652-47685.htm",
+  "cong_bao_title": "Công báo số 652 ngày 2026-12-22",
+  "files": [
+    {
+      "name": "2026_652_35/2026/QH16.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwdB2k2DsudjgPDCyuSn_pAGXoPOjkYKHeZqG4UGLBGJUfkAPOHqAHPdc15MT8kev5XFeYSdgQFF5wPguQS8fvLw~~&file_name=2026_652_35%2f2026%2fQH16.docx",
+      "path": "raw/congbao/472085/2026_652_35-2026-QH16.docx",
+      "sha256": "0a0409ff310014ae84a23534f1e9854b08adc4d9b11e61910e139033147d9ac2",
+      "bytes": 101648,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_652_35/2026/QH16.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwdB2k2DsudjgPDCyuSn_pAF7QIqT2CScl8D6Rx84O0J0wOe7stcof53jbosEemCJfUYSO5MhlPLLvGglROnXMMw~~&file_name=2026_652_35%2f2026%2fQH16.pdf"
+    }
+  ]
+}
