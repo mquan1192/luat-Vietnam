@@ -659,6 +659,34 @@ h2.sec .tag{margin-left:6px;padding:3px 8px;border:1.5px solid var(--pri);border
 .ddau-ft{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;margin:0;font-size:13.5px;line-height:1.5;color:var(--mute)}
 .ddau-ft a{color:var(--pri);font-weight:600;white-space:nowrap}
 @media (max-width:760px){.ddau{padding:14px 14px}.ddau h2{font-size:19px}.ddau blockquote{font-size:16px}}
+/* Khối "AI chọn": khung giữ chỗ cao cố định, nội dung về sau không đẩy phần bên dưới */
+.aichon{box-sizing:border-box;height:492px;overflow:auto;margin:0 0 16px;padding:16px 20px;border:1px solid color-mix(in srgb,var(--pri) 35%,var(--line));border-left:4px solid var(--pri);border-radius:12px;background:var(--paper)}
+.aichon-loi{height:auto}
+.aichon-k{display:flex;gap:4px 10px;flex-wrap:wrap;align-items:baseline;margin:0 0 10px;font-size:14px;line-height:1.5;color:var(--mute)}
+.aichon-loi .aichon-k{margin:0}
+.aichon-k b{flex:none;padding:1px 10px;border-radius:999px;background:var(--pri);color:var(--onpri);font:700 12px/1.7 var(--sans);letter-spacing:.04em}
+.aichon-ds{list-style:none;margin:0;padding:0}
+.aichon-ds li{padding:10px 0;border-top:1px solid var(--line)}
+.aichon-ds h3{margin:0 0 2px;font:700 17px/1.4 var(--sans);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.aichon-ds h3 a{color:var(--ink);text-decoration:none}
+.aichon-ds h3 a:hover,.aichon-ds h3 a:focus-visible{color:var(--pri);text-decoration:underline}
+.aichon-vb{margin:0 0 4px;color:var(--mute);font-size:14px;line-height:1.5;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.aichon-ds .snip{margin:0;max-width:none;font-size:15.5px;line-height:1.55;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.aichon-ft{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:space-between;margin:8px 0 0;font-size:13.5px;line-height:1.5;color:var(--mute)}
+.aichon-ft span{flex:1 1 320px}
+.aichon-sai{min-height:36px;padding:4px 14px;border:1px solid var(--edge);border-radius:999px;background:transparent;color:var(--ink);font:600 13.5px/1.4 var(--sans);cursor:pointer}
+.aichon-sai:hover{border-color:var(--pri);color:var(--pri)}
+.aichon-sai:disabled{cursor:default;opacity:.75}
+.aichon-sk i{display:block;height:92px;margin:0 0 14px;border-radius:10px;background:var(--wash)}
+@media(prefers-reduced-motion:no-preference){
+ .aichon-sk i{background:linear-gradient(100deg,var(--wash) 30%,color-mix(in srgb,var(--goldf) 22%,var(--wash)) 50%,var(--wash) 70%) 0 0/250% 100%;animation:aicho 1.6s linear infinite}
+ .aichon-sk i:nth-child(2){animation-delay:.15s}.aichon-sk i:nth-child(3){animation-delay:.3s}
+ .aichon-co{animation:aihien .35s ease-out}
+}
+@keyframes aicho{from{background-position:120% 0}to{background-position:-120% 0}}
+@keyframes aihien{from{opacity:.4}to{opacity:1}}
+@media print{.aichon{display:none}}
+@media(max-width:760px){.aichon{padding:14px;height:664px}}
 .dhl{margin:18px 0 0;padding:12px 14px;border:1px dashed var(--edge);border-radius:10px;color:var(--mute);font-size:14.5px;line-height:1.55}
 .dhl a{color:var(--pri);font-weight:600}
 .tbl.dh{min-width:640px}

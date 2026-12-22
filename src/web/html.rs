@@ -2035,6 +2035,83 @@ fn cach_tim_line(app: &App, r: &super::search::Results) -> String {
     format!(r#"<p class="aitag aitag-{lop}"><b>{nhan}</b><span>{cau}</span></p>"#)
 }
 
+/// Khối "AI chọn" có áp dụng cho lượt tìm này không: câu từ hai từ, không tìm trong tên văn bản,
+/// xếp theo độ khớp, không có ngoặc kép (người dùng muốn đúng cụm đã gõ).
+pub fn ai_chon_ap_dung(q: &str, td: bool, sx: &str) -> bool {
+    !td && sx.is_empty() && !q.contains('"') && q.split_whitespace().count() >= 2
+}
+
+/// Khung giữ chỗ của khối "AI chọn" (trang đầu): chiều cao cố định để khi kết quả AI về, phần
+/// bên dưới không bị đẩy đi. Trình duyệt tắt JavaScript thì khung ẩn (`<noscript>`).
+fn ai_chon_khung(
+    app: &App,
+    q: &str,
+    f: Filt,
+    xem: &str,
+    page: usize,
+    r: &super::search::Results,
+) -> String {
+    if app.ai_chon.is_none() || page > 0 || r.so_muc == 0 || !ai_chon_ap_dung(q, f.td, f.sx) {
+        return String::new();
+    }
+    let url = tim_url(app, q, f, xem, 0).replacen("/tim?", "/tim/ai?", 1);
+    format!(
+        r#"<section class="aichon" data-ai="{url}" aria-label="AI chọn" aria-busy="true"><p class="aichon-k"><b>AI chọn</b><span class="aichon-cho">AI đang đọc các điều đầu để chọn điều hợp câu hỏi nhất…</span></p><div class="aichon-sk" aria-hidden="true"><i></i><i></i><i></i></div></section><noscript><style>.aichon{{display:none}}</style></noscript>"#
+    )
+}
+
+/// Nội dung khối "AI chọn" (mảnh HTML trả cho `/tim/ai`).
+pub fn ai_chon_khoi(app: &App, q: &str, kq: &super::ai_chon::KetQua) -> String {
+    let mut s = String::from(r#"<p class="aichon-k"><b>AI chọn</b>"#);
+    if kq.chon.is_empty() {
+        s.push_str("<span>AI chưa thấy điều nào hợp câu hỏi trong các kết quả đầu.</span></p>");
+        return s;
+    }
+    let _ = write!(
+        s,
+        r#"<span>Mô hình {} đọc {} điều đầu của kết quả trong <span class="num">{}</span> ms, chọn {} điều hợp câu hỏi nhất.</span></p><ol class="aichon-ds" data-diem="{:.2}">"#,
+        crate::nghia::XEP_LAI_TEN,
+        kq.so_cham,
+        fmt_num(kq.ms as usize),
+        kq.chon.len(),
+        kq.diem_cao
+    );
+    for c in &kq.chon {
+        let h = &c.hit;
+        let link = esc(&voi_hl(app, &h.id, &h.anchor, q));
+        let cat = app.by_id.get(&h.id).map(|&i| &app.catalog[i]);
+        let vb = cat
+            .map(|c| {
+                let mut t = loai_so(c);
+                let g = ten_gon(c);
+                if !g.is_empty() {
+                    let _ = write!(t, ": {g}");
+                }
+                t
+            })
+            .unwrap_or_default();
+        let _ = write!(
+            s,
+            r#"<li><h3><a href="{link}">{}</a></h3><p class="aichon-vb num">{}{}</p><p class="snip">{}</p></li>"#,
+            esc(&h.heading),
+            esc(&vb),
+            cat.map(|c| tt_badge(&c.tinh_trang)).unwrap_or_default(),
+            h.snippet_html
+        );
+    }
+    let _ = write!(
+        s,
+        r#"</ol><p class="aichon-ft"><span>{}AI chỉ sắp xếp lại điều có sẵn trong kho, không tự viết câu trả lời. Cần đọc cả điều và đối chiếu hiệu lực.</span><button type="button" class="aichon-sai" data-q="{}">Kết quả này sai?</button></p>"#,
+        if kq.kem {
+            "Điểm của mô hình thấp: có thể kho chưa có điều trả lời câu hỏi này. "
+        } else {
+            ""
+        },
+        esc(q)
+    );
+    s
+}
+
 /// Thẻ "Điều khớp nhất": trích nguyên văn phần đầu của điều đứng đầu kết quả, cho câu hỏi. Không
 /// hiện khi văn bản đã hết hiệu lực (đọc nhầm quy định cũ tệ hơn là không có thẻ).
 fn dieu_dau_card(app: &App, q: &str, r: &super::search::Results) -> String {
@@ -2180,6 +2257,8 @@ pub fn results_ex(
             String::new()
         }
     );
+    // Phần nạp sau đứng trên cùng (người đọc đi từ trên xuống); kết quả tìm nhanh ở dưới.
+    s.push_str(&ai_chon_khung(app, q, f, xem, page, r));
     s.push_str(&cach_tim_line(app, r));
     s.push_str(&mo_rong_line(app, q, f, xem, r));
     s.push_str(&dieu_dau_card(app, q, r));

@@ -42,6 +42,7 @@ fn search_and_render() {
         nhat_ky: false,
         mo_hinh_dir: None,
         nhung_xa: None,
+        ai_chon_luong: 0,
     })
     .unwrap();
 
@@ -205,6 +206,7 @@ fn search_and_render() {
         nhat_ky: false,
         mo_hinh_dir: None,
         nhung_xa: None,
+        ai_chon_luong: 0,
     })
     .unwrap();
     assert_eq!(
@@ -248,6 +250,7 @@ fn rebuild_keeps_index_dir() {
         nhat_ky: false,
         mo_hinh_dir: None,
         nhung_xa: None,
+        ai_chon_luong: 0,
     })
     .unwrap();
     let r = app
@@ -306,6 +309,7 @@ fn get_site(base: &str, path: &str, site_url: Option<&str>) -> reqwest::blocking
             nhat_ky: false,
             mo_hinh_dir: None,
             nhung_xa: None,
+            ai_chon_luong: 0,
         })
         .unwrap(),
     );
@@ -553,6 +557,7 @@ fn ngay_khong_ro_va_cap_tieu_de() {
         nhat_ky: false,
         mo_hinh_dir: None,
         nhung_xa: None,
+        ai_chon_luong: 0,
     })
     .unwrap();
     let mut d = luat::web::search::load_doc(&root, "congbao-1").unwrap();
@@ -590,6 +595,7 @@ fn bu_loai_trong() {
         nhat_ky: false,
         mo_hinh_dir: None,
         nhung_xa: None,
+        ai_chon_luong: 0,
     })
     .unwrap();
     assert_eq!(app.loai_counts, vec![("Nghị định".to_string(), 1)]);
@@ -676,6 +682,7 @@ fn load_app(root: &std::path::Path) -> App {
         nhat_ky: false,
         mo_hinh_dir: None,
         nhung_xa: None,
+        ai_chon_luong: 0,
     })
     .unwrap()
 }
@@ -1161,6 +1168,7 @@ fn nhat_ky_cau_tim_khong_ra() {
             nhat_ky: true,
             mo_hinh_dir: None,
             nhung_xa: None,
+            ai_chon_luong: 0,
         })
         .unwrap(),
     );
@@ -1200,6 +1208,38 @@ fn nhat_ky_cau_tim_khong_ra() {
     assert_eq!((cot[1], cot[2]), ("khong", "hợp đồng tương lai"));
     // Không có địa chỉ IP hay giờ phút trong nhật ký.
     assert!(!s.contains("203.0.113.9") && cot[0].len() == 10, "{s}");
+
+    // Nút "Kết quả này sai?": ghi loại "sai"; câu có thông tin cá nhân hoặc trống thì bỏ qua.
+    let sai = |q: &str| {
+        c.post(format!("http://{addr}/phan-hoi"))
+            .form(&[("q", q)])
+            .send()
+            .unwrap()
+            .status()
+    };
+    assert_eq!(sai("Ly hôn đơn phương"), 204);
+    assert_eq!(sai("số 0912 345 678"), 204);
+    assert_eq!(sai("  "), 204);
+    let s = fs::read_to_string(index_dir.join("nhat-ky/tim-khong-ra.tsv")).unwrap();
+    let dong: Vec<&str> = s.lines().skip(1).collect();
+    assert_eq!(dong.len(), 1, "{s}");
+    assert!(dong[0].ends_with("\tsai\tly hôn đơn phương"), "{s}");
+
+    // Không có mô hình xếp lại: đường dẫn trả 204, trang kết quả không có khung "AI chọn".
+    let ai = c
+        .get(format!("http://{addr}/tim/ai"))
+        .query(&[("q", "thời hạn sử dụng đất")])
+        .send()
+        .unwrap();
+    assert_eq!(ai.status(), 204);
+    let trang = c
+        .get(format!("http://{addr}/tim"))
+        .query(&[("q", "thời hạn sử dụng đất")])
+        .send()
+        .unwrap()
+        .text()
+        .unwrap();
+    assert!(!trang.contains(r#"class="aichon""#));
     let _ = fs::remove_dir_all(&root);
 }
 
@@ -1706,6 +1746,7 @@ fn trang_tim_khong_in_ten_may_dich_vu_ai() {
         nhat_ky: false,
         mo_hinh_dir: Some(mo_hinh),
         nhung_xa: luat::nghia_xa::CauHinh::tu(Some(dia_chi.into()), Some("t".into())),
+        ai_chon_luong: 0,
     })
     .unwrap();
     assert!(app.search.co_dich_vu());

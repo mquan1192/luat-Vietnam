@@ -1,6 +1,6 @@
-//! Nhật ký câu tìm không ra kết quả: để biết người dùng hỏi gì mà kho hoặc từ điển chưa đáp
-//! được. Mỗi dòng chỉ có ngày, loại và câu tìm; không ghi địa chỉ IP, giờ, trình duyệt hay bất
-//! kỳ thông tin nào về người gõ. Tắt bằng `LUAT_NHAT_KY=0`.
+//! Nhật ký câu tìm không ra kết quả hoặc kết quả kém: để biết người dùng hỏi gì mà kho, từ điển
+//! hay trả lời soạn sẵn chưa đáp được, và làm bộ câu đo mới. Mỗi dòng chỉ có ngày, loại và câu
+//! tìm; không ghi địa chỉ IP, giờ, trình duyệt hay bất kỳ thông tin nào về người gõ. Tắt bằng `LUAT_NHAT_KY=0`.
 
 use std::fs::{self, OpenOptions};
 use std::io::Write;
@@ -21,6 +21,10 @@ pub enum Loai {
     Khong,
     /// Phải bỏ bớt một từ của câu mới có kết quả.
     Noi,
+    /// AI xếp lại thấy cả các điều đầu đều không hợp câu hỏi (điểm thấp).
+    Kem,
+    /// Người dùng bấm "Kết quả này sai?" ở khối AI chọn.
+    Sai,
 }
 
 pub struct NhatKy {
@@ -59,6 +63,8 @@ impl NhatKy {
             match loai {
                 Loai::Khong => "khong",
                 Loai::Noi => "noi",
+                Loai::Kem => "kem",
+                Loai::Sai => "sai",
             },
             q
         );

@@ -1,5 +1,6 @@
 //! Web tra cứu: axum + Tantivy, HTML dựng ở máy chủ.
 
+pub mod ai_chon;
 pub mod co_quan;
 pub mod html;
 pub mod nhat_ky;
@@ -111,6 +112,8 @@ pub struct App {
     pub nhat_ky: nhat_ky::NhatKy,
     /// Văn bản chỉ đạo điều hành (chỉ có số hiệu, ngày, trích yếu, liên kết nguồn), mới trước.
     pub dieu_hanh: Vec<DhMuc>,
+    /// Khối "AI chọn" (mô hình xếp lại); None = không có mô hình hoặc đã tắt.
+    pub ai_chon: Option<ai_chon::AiChon>,
 }
 
 /// Một văn bản chỉ đạo điều hành kèm các từ đã tách sẵn để lọc theo từ khóa.
@@ -194,6 +197,8 @@ pub struct Config {
     pub mo_hinh_dir: Option<PathBuf>,
     /// Dịch vụ embedding dùng chung (xem `crate::nghia_xa`); None = nhúng câu hỏi tại chỗ.
     pub nhung_xa: Option<crate::nghia_xa::CauHinh>,
+    /// Số luồng cho mô hình xếp lại của khối "AI chọn" (`<mô hình>/xep-lai`); 0 = tắt.
+    pub ai_chon_luong: usize,
 }
 
 /// Hàm nhúng câu hỏi qua dịch vụ dùng chung, có đường lui. Dịch vụ lỗi (quá hạn chờ, đang nghỉ sau
@@ -387,6 +392,34 @@ impl App {
                 }
             }
         }
+        // Khối "AI chọn" cũng là phần thêm: thiếu mô hình xếp lại thì trang không có khối này.
+        let ai_chon = match &cfg.mo_hinh_dir {
+            Some(dir) if cfg.ai_chon_luong > 0 && crate::nghia::co_xep_lai(dir) => {
+                match ai_chon::AiChon::mo(dir, cfg.ai_chon_luong) {
+                    Ok(a) => {
+                        eprintln!(
+                            "AI chọn: bật, mô hình {} ({} luồng).",
+                            crate::nghia::XEP_LAI_TEN,
+                            cfg.ai_chon_luong
+                        );
+                        Some(a)
+                    }
+                    Err(e) => {
+                        eprintln!("AI chọn: tắt (không nạp được mô hình xếp lại: {e:#}).");
+                        None
+                    }
+                }
+            }
+            Some(dir) if cfg.ai_chon_luong > 0 => {
+                eprintln!(
+                    "AI chọn: tắt (chưa có mô hình ở {}/{}).",
+                    dir.display(),
+                    crate::nghia::THU_MUC_XEP_LAI
+                );
+                None
+            }
+            _ => None,
+        };
         let base = cfg.base.trim_end_matches('/').to_string();
         let nhat_ky = if cfg.nhat_ky {
             nhat_ky::NhatKy::mo(&cfg.index_dir)
@@ -400,6 +433,7 @@ impl App {
         Ok(App {
             nhat_ky,
             dieu_hanh,
+            ai_chon,
             data_root: cfg.data_root,
             base,
             goc_base: cfg.goc_base,
@@ -785,6 +819,107 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
     }
 }
 
+/// Khối "AI chọn" của một lượt tìm (mảnh HTML, trang `/tim` gọi sau khi đã hiện kết quả nhanh).
+/// Không áp dụng (không có mô hình, câu một từ, có bộ sắp xếp khác...) thì trả 204.
+async fn tim_ai(State(app): St, Query(q): Query<ListQ>) -> Response {
+    let query = q.q.trim().to_string();
+    let td = q.td == "1";
+    let dung = q.dung == "1";
+    let sx = q.sx.clone();
+    if app.ai_chon.is_none() || !html::ai_chon_ap_dung(&query, td, &sx) {
+        return StatusCode::NO_CONTENT.into_response();
+    }
+    // Giữ giấy phép tới khi chấm xong (kể cả khi trình duyệt đã bỏ đi).
+    let phep = app
+        .ai_chon
+        .as_ref()
+        .map(|a| a.cho.clone().try_acquire_owned());
+    let Some(Ok(phep)) = phep else {
+        return StatusCode::SERVICE_UNAVAILABLE.into_response();
+    };
+    let xem: &'static str = match q.xem.as_str() {
+        "dieu" => "dieu",
+        "luat" => "luat",
+        _ => "",
+    };
+    let app2 = app.clone();
+    let (loai, nam, lv, tt, cq) = (
+        q.loai.clone(),
+        q.nam.clone(),
+        q.lv.clone(),
+        q.tt.clone(),
+        q.cq.clone(),
+    );
+    let qq = query.clone();
+    let r = tokio::task::spawn_blocking(move || {
+        let _phep = phep;
+        let fl = search::Filt {
+            loai: &loai,
+            nam: &nam,
+            lv: &lv,
+            tt: &tt,
+            dung,
+            cq: &cq,
+            td,
+            sx: "",
+        };
+        let che_do = if xem == "dieu" {
+            search::Xem::Dieu
+        } else {
+            search::Xem::VanBan
+        };
+        let r = app2
+            .search
+            .search_ex(&qq, fl, 0, PER_PAGE, xem == "luat", che_do)?;
+        // Câu đã thêm dấu thì mô hình đọc câu có dấu.
+        let cau = r.them_dau.clone().unwrap_or_else(|| qq.clone());
+        let khoa = format!(
+            "{qq}\u{1f}{loai}\u{1f}{nam}\u{1f}{lv}\u{1f}{tt}\u{1f}{cq}\u{1f}{xem}\u{1f}{dung}"
+        );
+        let ai = app2.ai_chon.as_ref().expect("đã kiểm ở trên");
+        ai.chon(&app2.data_root, &khoa, &cau, &r)
+    })
+    .await;
+    match r {
+        Ok(Ok(kq)) => {
+            let co_loc = [&q.loai, &q.nam, &q.lv, &q.tt, &q.cq]
+                .iter()
+                .any(|v| !v.is_empty());
+            if kq.kem && !co_loc && !dung {
+                app.nhat_ky.ghi(nhat_ky::Loai::Kem, &query);
+            }
+            (
+                [(header::CACHE_CONTROL, "no-store")],
+                Html(html::ai_chon_khoi(&app, &query, &kq)),
+            )
+                .into_response()
+        }
+        Ok(Err(e)) => {
+            eprintln!("AI chọn lỗi ({query}): {e:#}");
+            StatusCode::SERVICE_UNAVAILABLE.into_response()
+        }
+        Err(e) => {
+            eprintln!("Lỗi luồng AI chọn: {e}");
+            StatusCode::SERVICE_UNAVAILABLE.into_response()
+        }
+    }
+}
+
+#[derive(Deserialize)]
+struct PhanHoiQ {
+    #[serde(default)]
+    q: String,
+}
+
+/// Nút "Kết quả này sai?" ở khối AI chọn: ghi câu tìm vào nhật ký (không ghi gì về người bấm).
+async fn phan_hoi(State(app): St, axum::Form(f): axum::Form<PhanHoiQ>) -> StatusCode {
+    let q = f.q.trim();
+    if !q.is_empty() && q.chars().count() <= 300 {
+        app.nhat_ky.ghi(nhat_ky::Loai::Sai, q);
+    }
+    StatusCode::NO_CONTENT
+}
+
 async fn van_ban(State(app): St, AxPath(id): AxPath<String>) -> Response {
     // Chỉ nhận mã có trong danh mục: chặn đọc file ngoài data/.
     if !app.ids.contains(&id) {
@@ -1160,6 +1295,8 @@ pub fn router(app: Arc<App>) -> Router {
     let inner = Router::new()
         .route("/", get(home))
         .route("/tim", get(tim))
+        .route("/tim/ai", get(tim_ai))
+        .route("/phan-hoi", axum::routing::post(phan_hoi))
         .route("/danh-muc", get(danh_muc))
         .route("/tong-hop", get(tong_hop))
         .route("/dieu-hanh", get(dieu_hanh))
