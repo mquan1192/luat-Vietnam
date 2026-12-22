@@ -7,7 +7,7 @@ ngay_ban_hanh: 2011-04-27
 ngay_hieu_luc: 2011-04-27
 nguon: https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=64493
 fetched_at: 2026-08-08T12:13:09+00:00
-linh_vuc: ["Doanh nghiệp, đầu tư, thương mại", "Tài chính, thuế, ngân hàng"]
+linh_vuc: ["Doanh nghiệp, đầu tư, thương mại", "Tài nguyên, môi trường, nông nghiệp"]
 tinh_trang: con_hieu_luc
 ---
 
@@ -22,7 +22,7 @@ tinh_trang: con_hieu_luc
 | Ngày hiệu lực | 27/04/2011 |
 | Người ký | Cao Đức Phát |
 | Trích yếu | Về triển khai kiểm tra, đánh giá điều kiện đảm bảo chất lượng, an toàn thực phẩm các cơ sở sản xuất kinh doanh vật tư nông nghiệp và sản phẩm nông, lâm, thuỷ sản |
-| Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại; Tài chính, thuế, ngân hàng |
+| Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại; Tài nguyên, môi trường, nông nghiệp |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 | Tình trạng trên vbpl.vn (bản chụp 08/08/2026) | Còn hiệu lực |
 

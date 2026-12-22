@@ -7,7 +7,7 @@ ngay_ban_hanh: 2016-09-28
 ngay_hieu_luc: 2016-09-28
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-03-vbhn-bgddt-21116.htm
 fetched_at: 2026-12-14T09:37:14.392601475+00:00
-linh_vuc: ["Tài chính, thuế, ngân hàng", "Giáo dục, khoa học, thông tin"]
+linh_vuc: ["Giáo dục, khoa học, thông tin"]
 tinh_trang: con_hieu_luc
 ---
 
@@ -22,7 +22,7 @@ tinh_trang: con_hieu_luc
 | Ngày hiệu lực | 28/09/2016 |
 | Người ký | PHÙNG XUÂN NHẠ |
 | Trích yếu | hợp nhất Thông tư ban hành Quy định đánh giá học sinh tiểu học. |
-| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng; Giáo dục, khoa học, thông tin |
+| Lĩnh vực (tự phân loại) | Giáo dục, khoa học, thông tin |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn

@@ -7,7 +7,7 @@ ngay_ban_hanh: 1985-11-16
 ngay_hieu_luc: 1985-11-16
 nguon: https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=112385
 fetched_at: 2026-08-08T12:13:09+00:00
-linh_vuc: ["Tài chính, thuế, ngân hàng", "Giáo dục, khoa học, thông tin"]
+linh_vuc: ["Giáo dục, khoa học, thông tin"]
 tinh_trang: con_hieu_luc
 ---
 
@@ -22,7 +22,7 @@ tinh_trang: con_hieu_luc
 | Ngày hiệu lực | 16/11/1985 |
 | Người ký | Phan Hiền, Vũ Mão |
 | Trích yếu | Giữa Ban Bí thư Trung Đoàn TNCS Hồ Chí Minh và Bộ Tư pháp về việc tăng cường giáo dục pháp luật trong đoàn thanh niên và thanh niên |
-| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng; Giáo dục, khoa học, thông tin |
+| Lĩnh vực (tự phân loại) | Giáo dục, khoa học, thông tin |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 | Tình trạng trên vbpl.vn (bản chụp 08/08/2026) | Còn hiệu lực |
 

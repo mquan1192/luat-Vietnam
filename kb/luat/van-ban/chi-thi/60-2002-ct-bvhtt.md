@@ -7,7 +7,7 @@ ngay_ban_hanh: 2002-05-10
 ngay_hieu_luc: 2002-05-10
 nguon: https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80510
 fetched_at: 2026-08-08T12:13:09+00:00
-linh_vuc: ["Tài chính, thuế, ngân hàng", "Giáo dục, khoa học, thông tin"]
+linh_vuc: ["Giáo dục, khoa học, thông tin", "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"]
 tinh_trang: con_hieu_luc
 ---
 
@@ -22,7 +22,7 @@ tinh_trang: con_hieu_luc
 | Ngày hiệu lực | 10/05/2002 |
 | Người ký | Phạm Quang Nghị |
 | Trích yếu | Về đẩy mạnh công tác văn hóa - thông tin tại các vùng Tây nguyên, vùng đồng bằng sông Cửu Long và 6 tỉnh đặc biệt khó khăn miền núi phía Bắc |
-| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng; Giáo dục, khoa học, thông tin |
+| Lĩnh vực (tự phân loại) | Giáo dục, khoa học, thông tin; Văn hóa, thể thao, du lịch, dân tộc, tôn giáo |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 | Tình trạng trên vbpl.vn (bản chụp 08/08/2026) | Còn hiệu lực |
 

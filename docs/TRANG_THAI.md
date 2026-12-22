@@ -15,10 +15,10 @@ Trang này ghi tính năng nào đã phát hành, tính năng nào mới gộp v
 | Văn bản mới 3 tháng theo tám nhóm | | ✅ |
 | Án lệ, tình trạng hiệu lực và văn bản thiếu từ bản sao vbpl.vn | | ✅ |
 | Danh mục điều ước quốc tế | | Có dữ liệu, chưa có toàn văn |
-| Luật Nhật cho người Việt | | Có trang đọc và ô tìm riêng, đang dịch thêm |
+| Luật Nhật cho người Việt | | Có trang đọc và ô tìm riêng |
 | "Thay đổi gì?": điều cũ đặt cạnh điều mới | | ✅ |
 
-Đang làm, chưa gộp: tra mức phạt giao thông ([PR 30](https://github.com/mquan1192/luat-Vietnam/pull/30)), dịch thêm luật Nhật ([PR 33](https://github.com/mquan1192/luat-Vietnam/pull/33)).
+Đang làm, chưa gộp: tra mức phạt giao thông ([PR 30](https://github.com/mquan1192/luat-Vietnam/pull/30)).
 
 ## Số văn bản
 

@@ -7,7 +7,7 @@ ngay_ban_hanh: 2012-12-28
 ngay_hieu_luc: 2012-12-28
 nguon: https://congbao.chinhphu.vn/van-ban/cong-van-so-9013-bgddt-ngcbqlgd-1568.htm
 fetched_at: 2026-12-14T13:36:56.327037261+00:00
-linh_vuc: ["Tài chính, thuế, ngân hàng", "Giáo dục, khoa học, thông tin"]
+linh_vuc: ["Giáo dục, khoa học, thông tin"]
 tinh_trang: con_hieu_luc
 ---
 
@@ -22,7 +22,7 @@ tinh_trang: con_hieu_luc
 | Ngày hiệu lực | 28/12/2012 |
 | Người ký | NGUYỄN VINH HIỂN |
 | Trích yếu | về việc đính chính hiệu lực thi hành Thông tư 52/2012/TT-BGDĐT, ngày 19/12/2012 ban hành điều lệ hội thi giáo viên làm tổng phụ trách Đội giỏi. |
-| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng; Giáo dục, khoa học, thông tin |
+| Lĩnh vực (tự phân loại) | Giáo dục, khoa học, thông tin |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
