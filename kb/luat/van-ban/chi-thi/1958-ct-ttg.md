@@ -7,7 +7,7 @@ ngay_ban_hanh: 2010-10-25
 ngay_hieu_luc: 2010-10-25
 nguon: https://congbao.chinhphu.vn/van-ban/chi-thi-so-1958-ct-ttg-3925.htm
 fetched_at: 2026-12-14T00:27:43.975566216+00:00
-linh_vuc: ["Dân sự, gia đình, tư pháp", "Tài chính, thuế, ngân hàng"]
+linh_vuc: ["Dân sự, gia đình, tư pháp"]
 tinh_trang: con_hieu_luc
 ---
 
@@ -22,7 +22,7 @@ tinh_trang: con_hieu_luc
 | Ngày hiệu lực | 25/10/2010 |
 | Người ký | NGUYỄN TẤN DŨNG |
 | Trích yếu | về một số giải pháp cấp bách nhằm tăng cường năng lực, hiệu quả hoạt động giám định tư pháp. |
-| Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp; Tài chính, thuế, ngân hàng |
+| Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn

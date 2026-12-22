@@ -55,6 +55,24 @@
     {"hoi": "Sinh con tại Nhật, xin visa cho con", "chu_de": "cu-tru", "dieu": ["quan-ly-xuat-nhap-canh#22-2"]},
     {"hoi": "Về Việt Nam rồi quay lại Nhật", "chu_de": "cu-tru", "dieu": ["quan-ly-xuat-nhap-canh#26-2", "quan-ly-xuat-nhap-canh#26"]},
     {"hoi": "Xin vĩnh trú", "chu_de": "cu-tru", "dieu": ["quan-ly-xuat-nhap-canh#22"]},
-    {"hoi": "Xin nhập quốc tịch Nhật", "chu_de": "cu-tru", "dieu": ["quoc-tich#5", "quoc-tich#7", "quoc-tich#6", "quoc-tich#8"]}
+    {"hoi": "Xin nhập quốc tịch Nhật", "chu_de": "cu-tru", "dieu": ["quoc-tich#5", "quoc-tich#7", "quoc-tich#6", "quoc-tich#8"]},
+    {"hoi": "Về nước, xin lại tiền nenkin", "chu_de": "bao-hiem-thue", "dieu": ["luong-huu-phuc-loi#f29", "luong-huu-quoc-dan#f9-3-2", "thue-thu-nhap#213", "thue-thu-nhap#171", "thue-thu-nhap#173"]},
+    {"hoi": "Thu nhập thấp hoặc đang đi học, không đóng nổi nenkin", "chu_de": "bao-hiem-thue", "dieu": ["luong-huu-quoc-dan#90", "luong-huu-quoc-dan#90-3", "luong-huu-quoc-dan#94"]},
+    {"hoi": "Ốm lâu, không đi làm được", "chu_de": "bao-hiem-thue", "dieu": ["bao-hiem-y-te#99", "bao-hiem-y-te#104"]},
+    {"hoi": "Sinh con, xin trợ cấp", "chu_de": "bao-hiem-thue", "dieu": ["bao-hiem-y-te#101", "bao-hiem-y-te#102", "bao-hiem-y-te#106", "bao-hiem-y-te#114"]},
+    {"hoi": "Viện phí quá cao", "chu_de": "bao-hiem-thue", "dieu": ["bao-hiem-y-te#115", "bao-hiem-y-te-quoc-dan#57-2", "bao-hiem-y-te#74", "bao-hiem-y-te-quoc-dan#42"]},
+    {"hoi": "Nghỉ việc, chuyển bảo hiểm y tế", "chu_de": "bao-hiem-thue", "dieu": ["bao-hiem-y-te#36", "bao-hiem-y-te#37", "bao-hiem-y-te-quoc-dan#6", "bao-hiem-y-te-quoc-dan#7", "bao-hiem-y-te-quoc-dan#77"]},
+    {"hoi": "Công ty trừ bảo hiểm vào lương", "chu_de": "bao-hiem-thue", "dieu": ["bao-hiem-y-te#161", "bao-hiem-y-te#167", "luong-huu-phuc-loi#82"]},
+    {"hoi": "Thuế cư trú khi đi làm, khi nghỉ việc, khi về nước", "chu_de": "bao-hiem-thue", "dieu": ["thue-dia-phuong#318", "thue-dia-phuong#295", "thue-dia-phuong#321-3", "thue-dia-phuong#321-5"]},
+    {"hoi": "Khấu trừ người phụ thuộc trong thuế thu nhập", "chu_de": "bao-hiem-thue", "dieu": ["thue-thu-nhap#84"]},
+    {"hoi": "Công ty hoặc nghiệp đoàn giữ hộ chiếu, thẻ cư trú", "chu_de": "thuc-tap-ky-nang", "dieu": ["thuc-tap-ky-nang#48", "thuc-tap-ky-nang#111", "dao-tao-lao-dong#48", "dao-tao-lao-dong#111"]},
+    {"hoi": "Bị ép làm, bị đánh đập, đe dọa", "chu_de": "thuc-tap-ky-nang", "dieu": ["thuc-tap-ky-nang#46", "thuc-tap-ky-nang#108", "dao-tao-lao-dong#46", "dao-tao-lao-dong#108", "tieu-chuan-lao-dong#5"]},
+    {"hoi": "Bị bắt đặt cọc, phạt tiền nếu bỏ thực tập", "chu_de": "thuc-tap-ky-nang", "dieu": ["thuc-tap-ky-nang#47", "dao-tao-lao-dong#47", "tieu-chuan-lao-dong#16"]},
+    {"hoi": "Nghiệp đoàn thu tiền của thực tập sinh", "chu_de": "thuc-tap-ky-nang", "dieu": ["thuc-tap-ky-nang#28", "dao-tao-lao-dong#28"]},
+    {"hoi": "Thực tập sinh muốn tố cáo, xin tư vấn", "chu_de": "thuc-tap-ky-nang", "dieu": ["thuc-tap-ky-nang#49", "thuc-tap-ky-nang#50", "dao-tao-lao-dong#49", "dao-tao-lao-dong#50"]},
+    {"hoi": "Công ty không cho thực tập tiếp được nữa", "chu_de": "thuc-tap-ky-nang", "dieu": ["thuc-tap-ky-nang#19", "thuc-tap-ky-nang#33"]},
+    {"hoi": "Chuyển chỗ làm theo chế độ đào tạo lao động (từ 01/04/2027)", "chu_de": "thuc-tap-ky-nang", "dieu": ["dao-tao-lao-dong#8-2", "dao-tao-lao-dong#8-4", "dao-tao-lao-dong#9-2"]},
+    {"hoi": "Kỹ năng đặc định: lương và hợp đồng", "chu_de": "thuc-tap-ky-nang", "dieu": ["ky-nang-dac-dinh#1", "quan-ly-xuat-nhap-canh#2-5"]},
+    {"hoi": "Kỹ năng đặc định số 1: công ty phải hỗ trợ những gì", "chu_de": "thuc-tap-ky-nang", "dieu": ["ky-nang-dac-dinh#3", "ky-nang-dac-dinh#4", "quan-ly-xuat-nhap-canh#19-22"]}
   ]
 }

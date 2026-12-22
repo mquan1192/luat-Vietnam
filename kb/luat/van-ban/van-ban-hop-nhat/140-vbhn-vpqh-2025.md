@@ -7,7 +7,7 @@ ngay_ban_hanh: 2025-09-05
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-140-vbhn-vpqh-46183.htm
 fetched_at: 2026-12-13T05:43:47.551203613+00:00
-linh_vuc: ["Hình sự, an ninh, quốc phòng", "Tài chính, thuế, ngân hàng"]
+linh_vuc: ["Hình sự, an ninh, quốc phòng", "Giáo dục, khoa học, thông tin"]
 tinh_trang: con_hieu_luc
 ---
 
@@ -22,7 +22,7 @@ tinh_trang: con_hieu_luc
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Demo - Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Giáo dục quốc phòng và an ninh. |
-| Lĩnh vực (tự phân loại) | Hình sự, an ninh, quốc phòng; Tài chính, thuế, ngân hàng |
+| Lĩnh vực (tự phân loại) | Hình sự, an ninh, quốc phòng; Giáo dục, khoa học, thông tin |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn

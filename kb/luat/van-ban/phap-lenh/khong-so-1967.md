@@ -7,7 +7,6 @@ ngay_ban_hanh: 1967-10-30
 ngay_hieu_luc: 1967-10-30
 nguon: https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25395
 fetched_at: 2026-08-08T12:13:09+00:00
-linh_vuc: ["Tài nguyên, môi trường, nông nghiệp"]
 tinh_trang: con_hieu_luc
 ---
 
@@ -22,7 +21,7 @@ tinh_trang: con_hieu_luc
 | Ngày hiệu lực | 30/10/1967 |
 | Người ký | Trường Chinh |
 | Trích yếu | Trừng trị các tội phản cách mạng |
-| Lĩnh vực (tự phân loại) | Tài nguyên, môi trường, nông nghiệp |
+| Lĩnh vực (tự phân loại) | chưa phân loại |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 | Tình trạng trên vbpl.vn (bản chụp 08/08/2026) | Còn hiệu lực |
 
