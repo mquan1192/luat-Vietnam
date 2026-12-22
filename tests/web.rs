@@ -2068,3 +2068,119 @@ fn thay_doi_gi() {
     assert!(luat::web::doi::danh_sach(&app).contains("Luật 10/2026/QH16"));
     let _ = fs::remove_dir_all(&root);
 }
+
+/// Luật mới thay luật cũ: ghép điều dù đổi số, nêu điều chưa thấy ở mỗi bên, nối từ cả hai trang.
+#[test]
+fn luat_moi_thay_luat_cu() {
+    let root = fixture("thay-the");
+    let luat = |id: &str, so: &str, ngay: &str, thay: serde_json::Value, dieu: &[(&str, &str)]| {
+        let ct: Vec<_> = dieu
+            .iter()
+            .enumerate()
+            .map(|(i, (ten, dong))| {
+                serde_json::json!({"kind": "dieu", "so": (i + 1).to_string(), "tieu_de": ten, "noi_dung": [dong]})
+            })
+            .collect();
+        let muc = serde_json::json!({
+            "id": id, "so_ky_hieu": so, "loai": "Luật", "co_quan": "QUỐC HỘI",
+            "ngay_ban_hanh": ngay, "ngay_hieu_luc": null, "trich_yeu": "Luật Thư viện",
+            "so_dieu": dieu.len(), "kb_path": "kb/t.md", "nguon": ""});
+        let mut vb = muc.clone();
+        vb["nguon"] = serde_json::json!({"ten": "Công báo", "url": "https://congbao.chinhphu.vn/x.htm",
+            "fetched_at": "2026-12-13T05:00:00Z", "page_sha256": "ab", "files": []});
+        vb["cau_truc"] = ct.into();
+        vb["quan_he"] = thay;
+        fs::write(root.join(format!("data/van-ban/{id}.json")), vb.to_string()).unwrap();
+        muc
+    };
+    let chung = [
+        (
+            "Phạm vi điều chỉnh",
+            "Luật này quy định về tổ chức và hoạt động thư viện.",
+        ),
+        (
+            "Bạn đọc",
+            "Bạn đọc được mượn sách báo và sử dụng phòng đọc miễn phí.",
+        ),
+        (
+            "Người làm công tác thư viện",
+            "Người làm công tác thư viện được đào tạo nghiệp vụ, hưởng phụ cấp độc hại.",
+        ),
+        (
+            "Kinh phí",
+            "Ngân sách nhà nước bảo đảm kinh phí mua tài liệu hằng năm.",
+        ),
+        (
+            "Kiểm kê tài liệu",
+            "Tài liệu quý hiếm phải được kiểm kê, số hóa định kỳ.",
+        ),
+        (
+            "Khen thưởng",
+            "Tổ chức có thành tích xuất sắc được khen thưởng theo quy định.",
+        ),
+        (
+            "Liên thông thư viện",
+            "Các thư viện chia sẻ mục lục và cho mượn liên thư viện.",
+        ),
+    ];
+    let mut cu = chung.to_vec();
+    cu.push((
+        "Đăng ký hoạt động",
+        "Thư viện tư nhân nộp hồ sơ xin giấy phép tại sở <văn hóa>.",
+    ));
+    cu.push((
+        "Hiệu lực thi hành",
+        "Luật này có hiệu lực từ ngày 01 tháng 7 năm 2012.",
+    ));
+    let mut moi = vec![(
+        "Chuyển đổi số",
+        "Nền tảng điện tử dùng chung kết nối dữ liệu mở toàn quốc.",
+    )];
+    moi.extend(chung);
+    moi[2].1 = "Bạn đọc được mượn sách báo và sử dụng phòng đọc có thu tiền.";
+    moi.push((
+        "Hiệu lực thi hành",
+        "Luật này có hiệu lực từ ngày 01 tháng 7 năm 2026.",
+    ));
+    let muc = [
+        luat(
+            "congbao-10",
+            "11/2011/QH13",
+            "2011-06-01",
+            serde_json::json!([]),
+            &cu,
+        ),
+        luat(
+            "congbao-11",
+            "12/2025/QH15",
+            "2025-06-01",
+            serde_json::json!([{"loai": "thay_the", "so_ky_hieu": "11/2011/QH13", "id": "congbao-10"}]),
+            &moi,
+        ),
+    ];
+    let p = root.join("data/catalog.json");
+    let mut cat: serde_json::Value = serde_json::from_slice(&fs::read(&p).unwrap()).unwrap();
+    cat["van_ban"].as_array_mut().unwrap().extend(muc);
+    fs::write(&p, cat.to_string()).unwrap();
+    let app = load_app(&root);
+    app.thay_doi.lay();
+
+    let doc = |id: &str| luat::web::search::load_doc(&root, id).unwrap();
+    let (m, c) = (doc("congbao-11"), doc("congbao-10"));
+    let t = luat::web::doi::trang_thay(&app, &m, "congbao-10").expect("có trang so sánh");
+    // Điều 3 mới là Điều 2 cũ, chữ khác được tô.
+    assert!(t.contains("Luật cũ: Điều 2. Bạn đọc"), "{t}");
+    assert!(t.contains("<del>miễn phí</del>") && t.contains("<ins>có thu tiền</ins>"));
+    assert!(t.contains(r#"<details class="dt moi" id="m-dieu-1">"#));
+    assert!(t.contains(r#"<details class="dt bo" id="c-dieu-8">"#));
+    assert!(!t.contains("<văn hóa>"), "nội dung phải được thoát HTML");
+    // Chỉ cặp thật sự thay nhau mới có trang.
+    assert!(luat::web::doi::trang_thay(&app, &c, "congbao-11").is_none());
+    assert!(luat::web::doi::trang_thay(&app, &m, "../catalog").is_none());
+
+    let lk = r#"href="/luat/thay-doi/congbao-11/congbao-10""#;
+    assert!(html::van_ban(&app, &m).contains(lk));
+    assert!(html::van_ban(&app, &c).contains(lk));
+    assert!(luat::web::doi::danh_sach(&app).contains(lk));
+    let _ = fs::remove_dir_all(&root);
+}
