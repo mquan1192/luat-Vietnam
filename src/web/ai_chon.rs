@@ -8,8 +8,10 @@
 use anyhow::Result;
 use std::collections::HashMap;
 use std::path::Path;
-use std::sync::Mutex;
+use std::sync::Arc;
+use std::time::Duration;
 
+use super::hang_cho::{HangCho, Muc};
 use super::search::{Hit, Results};
 
 /// Số điều đầu của trang kết quả đưa cho mô hình chấm lại.
@@ -20,15 +22,23 @@ pub const SO_CHON: usize = 3;
 const K: f32 = 10.0;
 /// Mỗi điều đưa vào mô hình tối đa chừng này ký tự (mô hình còn cắt ở `XEP_LAI_TOKEN`).
 const KY_TU: usize = 2500;
-/// Bộ đệm theo câu hỏi: quá cỡ thì xóa hết (đơn giản, đủ cho lượt người dùng bấm lại, quay lại).
-const DEM_TOI_DA: usize = 128;
 /// Điểm cao nhất (logit) dưới mức này: mô hình thấy không điều nào hợp, ghi nhật ký "kem".
 /// Đo 22/12/2026: 4 câu kho không có đáp án đều từ -2,02 trở xuống; 95% câu AI chọn đúng từ -2,0 trở lên.
 pub const DIEM_KEM: f32 = -2.0;
 
-/// Số lượt chấm được nhận cùng lúc (một lượt chạy, còn lại chờ); quá thì từ chối, trang vẫn có
-/// kết quả tìm nhanh. Tránh dồn việc nặng CPU khi nhiều người tìm một lúc.
-pub const LUOT_CUNG_LUC: usize = 4;
+/// Hàng chờ của khối này: một lượt chấm mỗi lúc, tối đa 30 câu đứng chờ, nhớ 2.000 câu gần nhất.
+/// Kết quả nhớ trong bộ nhớ của tiến trình, nên dữ liệu đổi (máy chủ chạy lại) thì tính lại.
+const HANG: Muc = Muc {
+    cho: 30,
+    nho: 2000,
+    bo_sau: Duration::from_secs(10),
+    nho_loi: Duration::from_secs(30),
+};
+/// Mỗi lần trình duyệt hỏi, máy chủ giữ kết nối tối đa chừng này để chờ kết quả.
+pub const GIU_KET_NOI: Duration = Duration::from_secs(2);
+/// Như trên, khi còn câu khác đứng trước: trả lời sớm để trang hiện số thứ tự.
+pub const GIU_KHI_XEP: Duration = Duration::from_millis(300);
+
 /// Hai điều cùng số có tỷ lệ từ chung từ mức này trở lên là một điều (luật và văn bản hợp nhất).
 const TRUNG: f32 = 0.8;
 
@@ -56,11 +66,12 @@ pub struct KetQua {
     pub diem_cao: f32,
 }
 
+/// Hàm chấm: câu hỏi và các đoạn, trả điểm từng đoạn.
+type Cham = Box<dyn Fn(&str, &[String]) -> Result<Vec<f32>> + Send + Sync>;
+
 pub struct AiChon {
-    mh: crate::nghia::XepLai,
-    dem: Mutex<HashMap<String, KetQua>>,
-    /// Giấy phép cho lượt chấm (xem `LUOT_CUNG_LUC`).
-    pub cho: std::sync::Arc<tokio::sync::Semaphore>,
+    cham: Cham,
+    pub hang: HangCho<Arc<KetQua>>,
 }
 
 /// Các điều theo thứ tự trên trang kết quả (văn bản đầu nhóm, rồi từng điều trong đó).
@@ -154,18 +165,20 @@ fn giong(a: &str, b: &str) -> f32 {
 impl AiChon {
     /// Nạp mô hình xếp lại ở `<mo_hinh>/xep-lai`.
     pub fn mo(mo_hinh: &Path, luong: usize) -> Result<Self> {
+        let mh = crate::nghia::XepLai::mo(mo_hinh, luong)?;
+        Self::voi(Box::new(move |q, van| mh.cham(q, van)))
+    }
+
+    /// Dùng hàm chấm cho trước (kiểm thử không cần mô hình).
+    pub fn voi(cham: Cham) -> Result<Self> {
         Ok(AiChon {
-            mh: crate::nghia::XepLai::mo(mo_hinh, luong)?,
-            dem: Mutex::new(HashMap::new()),
-            cho: std::sync::Arc::new(tokio::sync::Semaphore::new(LUOT_CUNG_LUC)),
+            cham,
+            hang: HangCho::mo("ai-chon", HANG)?,
         })
     }
 
-    /// Chọn các điều hợp câu hỏi nhất trong kết quả `r`. `khoa` = khóa bộ đệm (câu hỏi + bộ lọc).
-    pub fn chon(&self, data_root: &Path, khoa: &str, q: &str, r: &Results) -> Result<KetQua> {
-        if let Some(k) = self.dem.lock().ok().and_then(|d| d.get(khoa).cloned()) {
-            return Ok(k);
-        }
+    /// Chọn các điều hợp câu hỏi nhất trong kết quả `r`.
+    pub fn chon(&self, data_root: &Path, q: &str, r: &Results) -> Result<KetQua> {
         let uv = ung_vien(r);
         let mut cache = HashMap::new();
         let van: Vec<String> = uv
@@ -173,7 +186,7 @@ impl AiChon {
             .map(|h| van_dieu(data_root, &h.id, &h.anchor, &mut cache))
             .collect();
         let t = std::time::Instant::now();
-        let diem = self.mh.cham(q, &van)?;
+        let diem = (self.cham)(q, &van)?;
         let ms = t.elapsed().as_millis();
         let diem_cao = diem.iter().copied().fold(f32::MIN, f32::max);
         let kem = diem_cao < DIEM_KEM;
@@ -197,20 +210,13 @@ impl AiChon {
                 hang_cu: i + 1,
             })
             .collect();
-        let kq = KetQua {
+        Ok(KetQua {
             chon,
             ms,
             so_cham: uv.len(),
             kem: kem && !uv.is_empty(),
             diem_cao,
-        };
-        if let Ok(mut d) = self.dem.lock() {
-            if d.len() >= DEM_TOI_DA {
-                d.clear();
-            }
-            d.insert(khoa.to_string(), kq.clone());
-        }
-        Ok(kq)
+        })
     }
 }
 

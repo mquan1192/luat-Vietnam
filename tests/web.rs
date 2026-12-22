@@ -2,6 +2,7 @@
 
 use luat::web::{html, App, Config};
 use std::fs;
+use std::sync::Arc;
 
 /// Mỗi test dùng một thư mục riêng (`ten`) vì các test chạy song song trong cùng tiến trình.
 fn fixture(ten: &str) -> std::path::PathBuf {
@@ -1254,6 +1255,99 @@ fn nhat_ky_cau_tim_khong_ra() {
         .text()
         .unwrap();
     assert!(!trang.contains(r#"class="aichon""#));
+    let _ = fs::remove_dir_all(&root);
+}
+
+#[test]
+fn ai_chon_xep_hang_khong_chan_trang_khac() {
+    use luat::web::{ai_chon::AiChon, hang_cho::Cua};
+    use std::sync::{atomic::AtomicUsize, atomic::Ordering, mpsc, Mutex};
+    use std::time::Duration;
+    let root = fixture("ai-hang");
+    let mut app = load_app(&root);
+    // Mô hình giả: mỗi lượt chấm phải đợi một tín hiệu mới xong.
+    let (mo, doi) = mpsc::channel::<bool>();
+    let doi = Mutex::new(doi);
+    let so_cham = Arc::new(AtomicUsize::new(0));
+    let dem = so_cham.clone();
+    app.ai_chon = Some(
+        AiChon::voi(Box::new(move |_, van| {
+            dem.fetch_add(1, Ordering::SeqCst);
+            anyhow::ensure!(doi.lock().unwrap().recv()?, "mô hình lỗi (thử)");
+            Ok(vec![1.0; van.len()])
+        }))
+        .unwrap(),
+    );
+    app.cua_tim = Cua::moi(1, 0, Duration::from_millis(50));
+    let app = Arc::new(app);
+    let std_listener = std::net::TcpListener::bind("127.0.0.1:0").unwrap();
+    std_listener.set_nonblocking(true).unwrap();
+    let addr = std_listener.local_addr().unwrap();
+    let app2 = app.clone();
+    std::thread::spawn(move || {
+        tokio::runtime::Builder::new_current_thread()
+            .enable_all()
+            .build()
+            .unwrap()
+            .block_on(async {
+                let l = tokio::net::TcpListener::from_std(std_listener).unwrap();
+                axum::serve(l, luat::web::router(app2)).await.unwrap();
+            });
+    });
+    let c = reqwest::blocking::Client::builder()
+        .no_proxy()
+        .build()
+        .unwrap();
+    let goi = |duong: &str, q: &str| {
+        let r = c
+            .get(format!("http://{addr}/luat{duong}"))
+            .query(&[("q", q)])
+            .send()
+            .unwrap();
+        (r.status().as_u16(), r.text().unwrap())
+    };
+    let toi_xong = |q: &str| loop {
+        let r = goi("/tim/ai", q);
+        if r.0 != 202 {
+            return r;
+        }
+    };
+
+    let (ma, chu) = goi("/tim/ai", "thời hạn sử dụng đất");
+    assert_eq!(ma, 202);
+    assert!(chu.contains("đang đọc"), "{chu}");
+    let (ma, chu) = goi("/tim/ai", "đất nông nghiệp");
+    assert_eq!(ma, 202);
+    assert!(chu.contains("trước bạn còn 1 câu"), "{chu}");
+    // AI đang bận: trang tìm và trang văn bản vẫn trả lời.
+    let (ma, trang) = goi("/tim", "thời hạn sử dụng đất");
+    assert_eq!(ma, 200);
+    assert!(trang.contains(r#"class="aichon""#));
+    assert_eq!(goi("/van-ban/congbao-1", "").0, 200);
+
+    mo.send(true).unwrap();
+    // Cùng câu, khác chữ hoa và khoảng trắng: dùng lại kết quả.
+    let (ma, chu) = toi_xong("Thời hạn  sử dụng ĐẤT");
+    assert_eq!(ma, 200);
+    assert!(chu.contains(r#"class="aichon-ds""#), "{chu}");
+    mo.send(false).unwrap();
+    assert_eq!(toi_xong("đất nông nghiệp").0, 500);
+    assert_eq!(so_cham.load(Ordering::SeqCst), 2);
+
+    // Hết lượt tìm: trang báo đang đông, không treo.
+    let rt = tokio::runtime::Builder::new_current_thread()
+        .build()
+        .unwrap();
+    let phep = rt.block_on(app.cua_tim.vao()).unwrap();
+    let r = c
+        .get(format!("http://{addr}/luat/tim"))
+        .query(&[("q", "thời hạn sử dụng đất")])
+        .send()
+        .unwrap();
+    assert_eq!(r.status(), 503);
+    assert_eq!(r.headers()["retry-after"], "5");
+    drop(phep);
+    assert_eq!(goi("/tim", "thời hạn sử dụng đất").0, 200);
     let _ = fs::remove_dir_all(&root);
 }
 

@@ -2,9 +2,10 @@
 
 use anyhow::Result;
 use clap::Parser;
-use luat::web::{router, search, App, Config};
+use luat::web::{cua_tim, router, search, App, Config, LUOT_VAN_BAN};
 use std::path::PathBuf;
 use std::sync::Arc;
+use std::time::Duration;
 
 /// Biến do sổ đăng ký trang của QHome đặt cho QLaw (repo qhome-network, `gen/sites.env`).
 const BIEN_QHOME_URL: &str = "QHOME_URL_QLAW";
@@ -107,7 +108,8 @@ fn main() -> Result<()> {
         .index
         .clone()
         .unwrap_or_else(|| search::default_index_dir(&cli.data));
-    let app = Arc::new(App::load(Config {
+    let luong = cli.threads.max(1);
+    let mut app = App::load(Config {
         data_root: cli.data.clone(),
         index_dir,
         base: cli.base.clone(),
@@ -137,26 +139,74 @@ fn main() -> Result<()> {
             cli.ai_chon_luong
         },
         tra_loi_nhap: !tat(&cli.tra_loi_nhap),
-    })?);
+    })?;
+    app.cua_tim = cua_tim(luong * 2);
+    let app = Arc::new(app);
+    // Mỗi cửa (trang tìm, trang văn bản) có đủ luồng của mình; "AI chọn" chạy ở luồng riêng.
     let rt = tokio::runtime::Builder::new_multi_thread()
-        .worker_threads(cli.threads.max(1))
-        .max_blocking_threads(cli.threads.max(1) * 2)
+        .worker_threads(luong)
+        .max_blocking_threads(luong * 2 + LUOT_VAN_BAN)
         .enable_all()
         .build()?;
-    rt.block_on(async move {
+    let app2 = app.clone();
+    let r: Result<()> = rt.block_on(async move {
         let listener = tokio::net::TcpListener::bind(&cli.listen).await?;
         eprintln!(
             "Đang phục vụ http://{}{}/",
             cli.listen,
             cli.base.trim_end_matches('/')
         );
-        axum::serve(listener, router(app))
-            .with_graceful_shutdown(async {
-                let _ = tokio::signal::ctrl_c().await;
-            })
-            .await?;
+        let (bao, dung) = tokio::sync::oneshot::channel();
+        let phuc_vu = axum::serve(listener, router(app2)).with_graceful_shutdown(async move {
+            tin_hieu_dung().await;
+            eprintln!("Đang dừng: trả lời nốt các lượt đang chạy.");
+            let _ = bao.send(());
+        });
+        tokio::select! {
+            r = phuc_vu => r?,
+            // Kết nối còn mở quá lâu thì không chờ nữa.
+            () = async {
+                if dung.await.is_err() {
+                    std::future::pending::<()>().await;
+                }
+                tokio::time::sleep(CHO_DUNG).await;
+            } => {}
+        }
         Ok(())
-    })
+    });
+    // Đợi lượt AI đang chạy: thoát giữa lúc mô hình tính có thể làm tiến trình đổ vỡ.
+    if let Some(ai) = &app.ai_chon {
+        ai.hang.dung(CHO_DUNG);
+    }
+    rt.shutdown_timeout(Duration::from_secs(5));
+    r
+}
+
+/// Chờ tối đa khi dừng (systemd mặc định chờ 90 giây rồi mới buộc dừng).
+const CHO_DUNG: Duration = Duration::from_secs(20);
+
+/// Ctrl+C, hoặc SIGTERM (systemctl stop, restart).
+async fn tin_hieu_dung() {
+    let ctrl_c = async {
+        if tokio::signal::ctrl_c().await.is_err() {
+            std::future::pending::<()>().await;
+        }
+    };
+    #[cfg(unix)]
+    let term = async {
+        match tokio::signal::unix::signal(tokio::signal::unix::SignalKind::terminate()) {
+            Ok(mut s) => {
+                s.recv().await;
+            }
+            Err(_) => std::future::pending::<()>().await,
+        }
+    };
+    #[cfg(not(unix))]
+    let term = std::future::pending::<()>();
+    tokio::select! {
+        () = ctrl_c => {}
+        () = term => {}
+    }
 }
 
 #[cfg(test)]

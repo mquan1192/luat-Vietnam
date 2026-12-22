@@ -2246,8 +2246,18 @@ fn ai_chon_khung(
     }
     let url = tim_url(app, q, f, xem, 0).replacen("/tim?", "/tim/ai?", 1);
     format!(
-        r#"<section class="aichon" data-ai="{url}" aria-label="AI chọn" aria-busy="true"><p class="aichon-k"><b>AI chọn</b><span class="aichon-cho">AI đang đọc các điều đầu để chọn điều hợp câu hỏi nhất…</span></p><div class="aichon-sk" aria-hidden="true"><i></i><i></i><i></i></div></section><noscript><style>.aichon{{display:none}}</style></noscript>"#
+        r#"<section class="aichon" data-ai="{url}" aria-label="AI chọn" aria-busy="true"><p class="aichon-k"><b>AI chọn</b><span class="aichon-cho" role="status">{}</span></p><div class="aichon-sk" aria-hidden="true"><i></i><i></i><i></i></div></section><noscript><style>.aichon{{display:none}}</style></noscript>"#,
+        ai_chon_dang_cho(0)
     )
+}
+
+/// Câu trạng thái trong khung chờ; `truoc` = số câu hỏi phải xong trước câu này.
+pub fn ai_chon_dang_cho(truoc: usize) -> String {
+    if truoc == 0 {
+        "AI đang đọc các điều đầu để chọn điều hợp câu hỏi nhất…".into()
+    } else {
+        format!("Đang chờ tới lượt, trước bạn còn {truoc} câu hỏi. Kết quả bên dưới đã đủ để đọc trước.")
+    }
 }
 
 /// Nội dung khối "AI chọn" (mảnh HTML trả cho `/tim/ai`).
@@ -3459,7 +3469,7 @@ pub fn huong_dan(app: &App) -> String {
         s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>Hỏi bằng lời thường</h2><div><p>Câu hỏi từ hai từ trở lên còn được so theo nghĩa với từng điều của các văn bản trong kho. Nhờ vậy câu nói đời thường (ví dụ "bị công ty đuổi việc vô cớ", "hàng xóm lấn đất") vẫn ra điều luật viết bằng chữ khác. Văn bản có mặt nhờ cách này ghi "gần nghĩa câu hỏi, không chứa đủ từ đã gõ"; thẻ đầu trang ghi "Điều gần nghĩa câu hỏi nhất" khi điều được chọn theo nghĩa. Máy so nghĩa có thể chọn nhầm điều nói về việc gần giống, nên hãy đọc cả điều. Bấm "Tìm đúng từ đã gõ", đặt cụm từ trong ngoặc kép, xem từng điều hoặc sắp theo ngày thì chỉ còn kết quả khớp từ. Đầu trang kết quả có một dòng nhãn: "AI" khi câu hỏi được so nghĩa (ghi tên mô hình, mô hình chạy ở dịch vụ AI dùng chung hay trên máy chủ này, hiểu câu hỏi mất bao lâu), "AI dự phòng" khi dịch vụ AI dùng chung không trả lời và mô hình trên máy chủ này làm thay, "Chỉ theo từ" khi không so nghĩa được, "Theo từ" khi kiểu tìm đó không dùng AI. Văn bản hoặc điều do AI đưa lên có nhãn "AI" cạnh tên.</p></div></section>"#);
     }
     if app.ai_chon.is_some() {
-        s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>AI chọn</h2><div><p>Trang kết quả hiện ngay danh sách tìm nhanh. Trong lúc đó một mô hình AI đọc 20 điều đầu, rồi điền ba điều hợp câu hỏi nhất vào khối "AI chọn" ở trên cùng sau khoảng một đến hai giây; cần gấp thì kéo xuống đọc danh sách bên dưới, thứ tự ở đó không đổi. AI chỉ chọn trong các điều có sẵn, không tự viết câu trả lời. Khi khối này chọn sai, bấm "Kết quả này sai?": trang chỉ ghi lại câu tìm và ngày, không ghi địa chỉ IP hay trình duyệt, để sửa máy tìm.</p></div></section>"#);
+        s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>AI chọn</h2><div><p>Trang kết quả hiện ngay danh sách tìm nhanh. Trong lúc đó một mô hình AI đọc 20 điều đầu, rồi điền ba điều hợp câu hỏi nhất vào khối "AI chọn" ở trên cùng sau khoảng một đến hai giây; cần gấp thì kéo xuống đọc danh sách bên dưới, thứ tự ở đó không đổi. Khi nhiều người cùng hỏi, khối này ghi còn bao nhiêu câu phía trước và tự điền khi tới lượt; tải lại trang vẫn giữ chỗ. AI chỉ chọn trong các điều có sẵn, không tự viết câu trả lời. Khi khối này chọn sai, bấm "Kết quả này sai?": trang chỉ ghi lại câu tìm và ngày, không ghi địa chỉ IP hay trình duyệt, để sửa máy tìm.</p></div></section>"#);
     }
     s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>Sơ đồ quan hệ</h2><div><p>Tìm đúng tên một văn bản (ví dụ "luật bảo hiểm xã hội") thì trang kết quả có thêm sơ đồ: bên trái là văn bản mà nó thay thế, sửa đổi hoặc hướng dẫn, bên phải là văn bản ra sau tác động tới nó. Viền nét đứt là văn bản đã hết hiệu lực; bấm vào ô để mở văn bản. Ở trang văn bản, sơ đồ nằm trong mục "Sơ đồ quan hệ" thu gọn đầu trang. Quan hệ do máy tự nhận từ điều khoản thi hành, nên có thể thiếu.</p></div></section>"#);
     sec(
@@ -3742,6 +3752,25 @@ pub fn not_found(app: &App) -> String {
 }
 
 /// Trang lỗi máy chủ: không lộ chi tiết nội bộ (chi tiết ghi ra log).
+/// Trang báo quá nhiều người dùng cùng lúc.
+pub fn dang_dong(app: &App) -> String {
+    let body = format!(
+        r#"<h1>Đang có nhiều người tìm cùng lúc</h1><p class="empty">{ICON_CAN}<span>Hãy tải lại trang này sau vài giây. Câu tìm nằm trong địa chỉ trang nên không bị mất.</span></p>"#
+    );
+    layout(
+        app,
+        Page {
+            title: "Đang đông",
+            q: "",
+            cur: "",
+            hero: None,
+            body,
+            desc: "Máy chủ đang có nhiều lượt tìm cùng lúc.".into(),
+            canon: None,
+        },
+    )
+}
+
 pub fn server_error(app: &App) -> String {
     let b = &app.base;
     let body = format!(
