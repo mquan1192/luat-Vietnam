@@ -864,3 +864,14 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
     matchMedia('(max-width:760px)').addEventListener('change', run);
   }
 })();
+
+/* ---------- Công cụ tính: thêm dấu ngăn hàng nghìn khi rời ô số tiền; đưa con trỏ tới ô sai đầu tiên ---------- */
+(() => {
+  for (const o of document.querySelectorAll('[data-tien]')) {
+    o.addEventListener('blur', () => {
+      const s = o.value.trim();
+      if (/^[1-9]\d{3,14}$/.test(s)) o.value = (+s).toLocaleString('vi-VN');
+    });
+  }
+  document.querySelector('.ct-f [aria-invalid]')?.focus();
+})();

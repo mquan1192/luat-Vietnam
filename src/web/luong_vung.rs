@@ -245,6 +245,16 @@ fn dang_dung(ds: &[Nd], nay: NaiveDate) -> &[Nd] {
     &ds[i..]
 }
 
+/// Mức lương tối thiểu tháng bốn vùng của nghị định đang áp dụng vào `nay`, kèm mã và số hiệu.
+pub fn muc_thang(ds: &[Nd], nay: NaiveDate) -> Option<(&str, &str, [i64; 4])> {
+    let n = dang_dung(ds, nay).first()?;
+    let mut m = [0; 4];
+    for (o, (thang, _)) in m.iter_mut().zip(&n.muc) {
+        *o = thang.replace('.', "").parse().ok()?;
+    }
+    Some((&n.id, &n.so, m))
+}
+
 pub fn co(app: &App) -> bool {
     !app.luong_vung.is_empty()
 }

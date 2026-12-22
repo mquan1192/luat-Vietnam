@@ -1,0 +1,970 @@
+# Trang /tinh: công cụ tính lương hưu, thuế thu nhập cá nhân, trợ cấp thôi việc.
+# Thuật ngữ theo docs/BAN_DICH.md và data/ban-dich.
+
+# --- Số, đơn vị ---
+
+{1} đồng
+en: {1} VND
+ja: {1}ドン
+
+−{1} đồng
+en: −{1} VND
+ja: −{1}ドン
+
+{1} năm
+en: {1} years
+ja: {1}年
+
+{1} tháng
+en: {1} months
+ja: {1}か月
+
+{1} năm {2} tháng
+en: {1} years {2} months
+ja: {1}年{2}か月
+
+{1} tuổi
+en: {1} years old
+ja: {1}歳
+
+{1} tuổi {2} tháng
+en: {1} years {2} months old
+ja: {1}歳{2}か月
+
+{1} × {2} đồng
+en: {1} × {2} VND
+ja: {1} × {2}ドン
+
+{1} × {2} × {3} đồng
+en: {1} × {2} × {3} VND
+ja: {1} × {2} × {3}ドン
+
+{1} người × {2} đồng
+en: {1} dependants × {2} VND
+ja: {1}人 × {2}ドン
+
+{1} tháng × {2} đồng
+en: {1} months × {2} VND
+ja: {1}か月 × {2}ドン
+
+0,5 tháng lương
+en: Half a month's pay
+ja: 賃金の0.5か月分
+
+1 tháng lương
+en: One month's pay
+ja: 賃金の1か月分
+
+năm
+en: years
+ja: 年
+
+tháng
+en: months
+ja: か月
+
+đồng
+en: VND
+ja: ドン
+
+người
+en: people
+ja: 人
+
+Tháng
+en: Month
+ja: 月
+
+Năm
+en: Year
+ja: 年
+
+# --- Tên văn bản ở cột Căn cứ ---
+
+{1} Luật Bảo hiểm xã hội 2024
+en: {1}, Law on Social Insurance 2024
+ja: 2024年社会保険法 {1}
+
+{1} Luật Thuế thu nhập cá nhân 2025
+en: {1}, Law on Personal Income Tax 2025
+ja: 2025年個人所得税法 {1}
+
+{1} Luật Việc làm 2025
+en: {1}, Law on Employment 2025
+ja: 2025年雇用法 {1}
+
+{1} Bộ luật Lao động 2019
+en: {1}, Labour Code 2019
+ja: 2019年労働法典 {1}
+
+{1} Nghị định {2}
+en: {1}, Decree {2}
+ja: 政令{2} {1}
+
+# --- Trang chung ---
+
+Công cụ tính
+en: Calculators
+ja: 計算ツール
+
+<b>+</b>Công cụ tính
+en: <b>+</b>Calculators
+ja: <b>+</b>計算ツール
+
+<a>Công cụ tính</a> › {1}
+en: <a>Calculators</a> › {1}
+ja: <a>計算ツール</a> › {1}
+
+Công cụ tính | QLaw
+en: Calculators | QLaw
+ja: 計算ツール | QLaw
+
+lương hưu, thuế tiền lương, trợ cấp thôi việc
+en: pension, tax on salary, severance allowance
+ja: 年金、給与の所得税、退職手当
+
+Nhập số của anh chị, trang tính theo quy định đang áp dụng và ghi điều luật bên cạnh từng bước.
+en: Enter your figures. The page calculates under the rules now in force and shows the legal basis next to each step.
+ja: 数字を入力すると、現在適用されている規定で計算し、各段階の横に根拠条文を示します。
+
+Tính lương hưu, thuế thu nhập cá nhân từ tiền lương, trợ cấp thôi việc và mất việc làm, kèm điều luật của từng bước.
+en: Calculate a Vietnamese pension, personal income tax on salary, and severance or job-loss allowance, with the legal basis for each step.
+ja: ベトナムの老齢年金、給与の個人所得税、退職手当・失職手当を、各段階の根拠条文とともに計算します。
+
+Kết quả để tham khảo.
+en: Results are for reference.
+ja: 計算結果は参考です。
+
+Số chính thức do cơ quan bảo hiểm xã hội, cơ quan thuế hoặc người sử dụng lao động xác định theo hồ sơ.
+en: The official figure is set by the social insurance agency, the tax authority or the employer, based on your records.
+ja: 正式な金額は、社会保険機関、税務当局又は使用者が記録に基づいて決定します。
+
+Tính
+en: Calculate
+ja: 計算する
+
+Bước tính
+en: Step
+ja: 計算の段階
+
+Kết quả
+en: Result
+ja: 結果
+
+Căn cứ:
+en: Legal basis:
+ja: 根拠:
+
+Chưa tính được
+en: Cannot calculate yet
+ja: まだ計算できません
+
+Sửa các ô sau rồi bấm lại nút Tính:
+en: Correct these fields, then press Calculate again:
+ja: 次の欄を直して、もう一度「計算する」を押してください:
+
+Điền các ô rồi bấm Tính.
+en: Fill in the fields, then press Calculate.
+ja: 各欄を入力して「計算する」を押してください。
+
+Kết quả hiện ở đây, mỗi bước kèm điều luật.
+en: The result appears here, with the legal basis for each step.
+ja: 結果は各段階の根拠条文とともにここに表示されます。
+
+Xem thử với số ví dụ
+en: Try it with sample figures
+ja: 例の数字で試す
+
+Các số đã nhập nằm trong địa chỉ trang: gửi liên kết này là gửi cả các số đó.
+en: The figures you entered are in the page address, so sharing this link also shares them.
+ja: 入力した数字はページのアドレスに含まれます。リンクを送ると、数字も一緒に伝わります。
+
+Công cụ này chưa tính
+en: What this calculator leaves out
+ja: この計算に含まれないもの
+
+Đọc công thức và ví dụ
+en: Read the formula and examples
+ja: 計算式と例を読む
+
+Đối chiếu quy định ngày {1}.
+en: Checked against the rules on {1}.
+ja: {1}に規定と照合しました。
+
+<b>Quy định dùng để tính có thể đã đổi.</b> Hãy mở điều luật ở cột Căn cứ để đối chiếu trước khi dùng kết quả.
+en: <b>The rules used here may have changed.</b> Open the articles in the Legal basis column and check them before using the result.
+ja: <b>計算に使う規定が変わった可能性があります。</b>結果を使う前に、根拠の欄の条文を開いて確認してください。
+
+# --- Lỗi nhập ---
+
+Chưa nhập ô này.
+en: This field is empty.
+ja: この欄が未入力です。
+
+Chưa chọn mục này.
+en: Nothing is selected here.
+ja: この項目が未選択です。
+
+Không đọc được số tiền.
+en: The amount could not be read.
+ja: 金額を読み取れません。
+
+Ghi như 15.000.000 hoặc 15,5 triệu.
+en: Write it as 15.000.000 or 15,5 triệu (15.5 million).
+ja: 15.000.000 又は 15,5 triệu(1,550万)のように入力してください。
+
+Số tiền quá nhỏ.
+en: The amount is too small.
+ja: 金額が小さすぎます。
+
+Ghi đủ số đồng, như 15.000.000, hoặc ghi 15 triệu.
+en: Write the full amount in VND, such as 15.000.000, or write 15 triệu (15 million).
+ja: 15.000.000 のようにドン単位ですべて書くか、15 triệu(1,500万)と入力してください。
+
+Số tiền quá lớn, tối đa 100 tỷ đồng.
+en: The amount is too large. The limit is 100 billion VND.
+ja: 金額が大きすぎます。上限は1,000億ドンです。
+
+Chỉ nhập số nguyên.
+en: Enter a whole number.
+ja: 整数で入力してください。
+
+Số tháng từ 0 đến 11.
+en: Months must be from 0 to 11.
+ja: 月数は0から11までです。
+
+Số lớn nhất nhận được là {1}.
+en: The largest number accepted is {1}.
+ja: 入力できる最大の数は{1}です。
+
+Năm sinh từ {1} đến {2}.
+en: The year of birth must be from {1} to {2}.
+ja: 生年は{1}年から{2}年までです。
+
+Tháng nghỉ hưu từ {1} đến hết năm {2}.
+en: The retirement month must be from {1} to the end of {2}.
+ja: 退職月は{1}から{2}年末までです。
+
+Thời gian đóng dài hơn khoảng từ lúc 15 tuổi đến lúc nghỉ hưu.
+en: The contribution period is longer than the time from age 15 to retirement.
+ja: 納付期間が、15歳から退職までの期間より長くなっています。
+
+Tiền lương đóng bảo hiểm thấp nhất là {1} đồng.
+en: The lowest salary for insurance contributions is {1} VND.
+ja: 保険料の算定に用いる賃金の下限は{1}ドンです。
+
+Không đóng thì ghi 0.
+en: Enter 0 if you do not contribute.
+ja: 納付していない場合は0と入力してください。
+
+Không đóng bảo hiểm thì ghi 0.
+en: Enter 0 if you pay no insurance.
+ja: 保険料を納付していない場合は0と入力してください。
+
+Tiền bảo hiểm lớn hơn thu nhập chịu thuế.
+en: The insurance contributions exceed the taxable income.
+ja: 保険料が課税所得を上回っています。
+
+Lớn hơn thu nhập chịu thuế.
+en: This is more than the taxable income.
+ja: 課税所得を上回っています。
+
+Phần đã đóng bảo hiểm thất nghiệp và đã trả trợ cấp dài hơn tổng thời gian làm việc.
+en: The periods with unemployment insurance and with allowance already paid add up to more than the total working time.
+ja: 失業保険に加入した期間と手当支給済みの期間の合計が、勤務期間の合計を超えています。
+
+# --- Lương hưu ---
+
+Tính lương hưu
+en: Pension calculator
+ja: 年金の計算
+
+Tính lương hưu | QLaw
+en: Pension calculator | QLaw
+ja: 年金の計算 | QLaw
+
+Tuổi nghỉ hưu, tỷ lệ hưởng, lương hưu mỗi tháng
+en: Retirement age, pension rate, monthly pension
+ja: 定年、支給率、年金月額
+
+Tính lương hưu. Tuổi nghỉ hưu, tỷ lệ hưởng, lương hưu mỗi tháng.
+en: Pension calculator. Retirement age, pension rate, monthly pension.
+ja: 年金の計算。定年、支給率、年金月額。
+
+Tính tuổi nghỉ hưu, tháng bắt đầu nhận lương hưu, tỷ lệ hưởng và số tiền mỗi tháng theo Luật Bảo hiểm xã hội 2024.
+en: Work out the retirement age, the first month of pension, the pension rate and the monthly amount under the Law on Social Insurance 2024.
+ja: 2024年社会保険法に基づき、定年、年金の支給開始月、支給率、月額を計算します。
+
+Giới tính
+en: Sex
+ja: 性別
+
+Nam
+en: Male
+ja: 男性
+
+Nữ
+en: Female
+ja: 女性
+
+Tháng, năm sinh
+en: Month and year of birth
+ja: 生年月
+
+Thời gian đóng bảo hiểm xã hội
+en: Time paying social insurance
+ja: 社会保険の納付期間
+
+Tính đến lúc nghỉ hưu, gồm cả phần sẽ đóng thêm.
+en: Up to retirement, including contributions still to come.
+ja: 退職時までの期間。これから納付する分も含みます。
+
+Mức bình quân tiền lương đóng bảo hiểm xã hội
+en: Average salary for social insurance contributions
+ja: 社会保険料の算定に用いた賃金の平均額
+
+Mỗi tháng, đã điều chỉnh theo trượt giá.
+en: Per month, already adjusted for inflation.
+ja: 月額。物価調整後の金額です。
+
+Cách tính ở
+en: Method:
+ja: 計算方法:
+
+Điều kiện làm việc, sức khỏe
+en: Working conditions and health
+ja: 労働条件・健康状態
+
+Bình thường
+en: Normal
+ja: 通常
+
+Từ đủ 15 năm làm việc nặng nhọc, độc hại, nguy hiểm hoặc ở vùng đặc biệt khó khăn
+en: 15 full years or more in arduous, hazardous or dangerous work, or in an especially disadvantaged area
+ja: 重労働・有害・危険な業務又は特別困難地域での勤務が満15年以上
+
+Từ đủ 15 năm khai thác than trong hầm lò
+en: 15 full years or more of underground coal mining
+ja: 坑内での石炭採掘が満15年以上
+
+Suy giảm khả năng lao động từ 61% đến dưới 81%
+en: Working capacity reduced by 61% to under 81%
+ja: 労働能力の低下が61%以上81%未満
+
+Suy giảm khả năng lao động từ 81% trở lên
+en: Working capacity reduced by 81% or more
+ja: 労働能力の低下が81%以上
+
+Tháng dự định nghỉ hưu
+en: Planned retirement month
+ja: 退職予定月
+
+Để trống thì tính theo tháng sớm nhất được nghỉ.
+en: Leave blank to use the earliest month allowed.
+ja: 空欄の場合は、退職できる最も早い月で計算します。
+
+Người vừa làm việc nặng nhọc, độc hại vừa bị suy giảm khả năng lao động.
+en: People who both did arduous or hazardous work and have reduced working capacity.
+ja: 重労働・有害業務に従事し、かつ労働能力が低下した人。
+
+Quân đội, công an, cơ yếu và người có thời gian đóng ở nước ngoài theo điều ước quốc tế.
+en: The army, police and cipher services, and people with contribution periods abroad under a treaty.
+ja: 軍、公安、暗号機関の人、及び条約に基づき外国での納付期間がある人。
+
+Mức bình quân tiền lương từ lịch sử đóng: anh chị cần có sẵn con số này.
+en: The average salary from your contribution history: you need to have this figure ready.
+ja: 納付記録からの平均賃金の算出。この金額はあらかじめご用意ください。
+
+Thay đổi sau này của lương cơ sở, mức tham chiếu và hệ số trượt giá.
+en: Later changes to the base salary, the reference level and the inflation adjustment.
+ja: 今後の基礎賃金、参照額、物価調整係数の変更。
+
+Chưa đủ tuổi nghỉ hưu
+en: Not yet at retirement age
+ja: 定年に達していません
+
+Sớm nhất là hết tháng {1}, khi đủ {2}.
+en: The earliest is the end of {1}, on turning {2}.
+ja: 最も早くて{1}末、{2}に達した時です。
+
+Lương hưu nhận từ tháng {1}.
+en: The pension is paid from {1}.
+ja: 年金は{1}から支給されます。
+
+Chưa đủ thời gian đóng
+en: Contribution period too short
+ja: 納付期間が足りません
+
+Còn thiếu {1} so với mức tối thiểu {2} năm đóng bảo hiểm xã hội.
+en: You are {1} short of the minimum {2} years of social insurance.
+ja: 社会保険の最低納付期間{2}年に{1}足りません。
+
+Thời gian đóng
+en: Contribution period
+ja: 納付期間
+
+Tối thiểu {1} năm, mỗi năm đủ 12 tháng
+en: At least {1} years, each of 12 full months
+ja: 最低{1}年、1年は満12か月
+
+Khi đã đủ tuổi, người đóng bảo hiểm xã hội bắt buộc được đóng tiếp một lần cho tối đa 6 tháng còn thiếu.
+en: On reaching retirement age, people in compulsory social insurance may pay in one go for up to 6 missing months.
+ja: 定年に達した強制社会保険の加入者は、不足する最大6か月分を一括で納付できます。
+
+Người không còn thuộc diện bắt buộc có thể đóng tiếp bảo hiểm xã hội tự nguyện.
+en: People no longer subject to compulsory insurance may continue with voluntary social insurance.
+ja: 強制加入の対象でなくなった人は、任意社会保険で納付を続けられます。
+
+Tuổi được nghỉ hưu
+en: Retirement age that applies
+ja: 適用される定年
+
+Vào tháng {1}
+en: Reached in {1}
+ja: {1}に到達
+
+Vào tháng {1}, thấp hơn {2} tuổi so với mức thông thường
+en: Reached in {1}, {2} years below the normal age
+ja: {1}に到達。通常より{2}歳早い
+
+Lương hưu mỗi tháng
+en: Monthly pension
+ja: 年金月額
+
+Nhận từ tháng {1}
+en: Paid from {1}
+ja: {1}から支給
+
+Tháng nghỉ hưu
+en: Retirement month
+ja: 退職月
+
+Lương hưu tính từ tháng liền sau
+en: The pension starts the following month
+ja: 年金は翌月から支給
+
+Thời gian đóng để tính mức hưởng
+en: Contribution period used for the rate
+ja: 支給率の算定に用いる納付期間
+
+Đã đóng {1}.
+en: You have paid for {1}.
+ja: 納付期間は{1}です。
+
+Lẻ 1 đến 6 tháng tính nửa năm, 7 đến 11 tháng tính một năm
+en: A remainder of 1 to 6 months counts as half a year, 7 to 11 months as a full year
+ja: 端数は1~6か月を半年、7~11か月を1年として計算
+
+Tỷ lệ hưởng
+en: Pension rate
+ja: 支給率
+
+Nữ: 45% cho 15 năm, thêm mỗi năm 2%, tối đa 75%
+en: Women: 45% for 15 years, plus 2% for each further year, up to 75%
+ja: 女性: 15年で45%、以後1年ごとに2%加算、上限75%
+
+Nam: 45% cho 20 năm, thêm mỗi năm 2%, tối đa 75%
+en: Men: 45% for 20 years, plus 2% for each further year, up to 75%
+ja: 男性: 20年で45%、以後1年ごとに2%加算、上限75%
+
+Nam đóng dưới 20 năm: 40% cho 15 năm, thêm mỗi năm 1%
+en: Men with under 20 years: 40% for 15 years, plus 1% for each further year
+ja: 男性で20年未満: 15年で40%、以後1年ごとに1%加算
+
+Giảm do nghỉ trước tuổi
+en: Reduction for early retirement
+ja: 早期退職による減額
+
+Không nghỉ sớm so với tuổi thông thường
+en: Not earlier than the normal age
+ja: 通常の定年より早くない
+
+Sớm {1}.
+en: Early by {1}.
+ja: {1}早い退職です。
+
+Mỗi năm giảm 2%, phần lẻ từ 6 tháng giảm 1%
+en: 2% off for each year, 1% off for a remainder of 6 months or more
+ja: 1年ごとに2%減、端数6か月以上は1%減
+
+{1} năm vượt trước tuổi nghỉ hưu × 0,5 tháng lương bình quân
+en: {1} extra years before retirement age × 0.5 months of average salary
+ja: 定年前の超過{1}年 × 平均賃金の0.5か月分
+
+{1} năm vượt sau tuổi nghỉ hưu × 2 tháng lương bình quân
+en: {1} extra years after retirement age × 2 months of average salary
+ja: 定年後の超過{1}年 × 平均賃金の2か月分
+
+Trợ cấp một lần khi nghỉ hưu
+en: One-time allowance on retirement
+ja: 退職時の一時金
+
+Số này thấp hơn mức tham chiếu {1} đồng.
+en: This is below the reference level of {1} VND.
+ja: この金額は参照額{1}ドンを下回っています。
+
+Người đóng bảo hiểm xã hội bắt buộc từ đủ 20 năm và đã tham gia trước 01/07/2025 được nhận ít nhất bằng mức tham chiếu.
+en: People with 20 full years or more of compulsory social insurance who joined before 1 July 2025 receive at least the reference level.
+ja: 強制社会保険の納付が満20年以上で、2025年7月1日より前に加入した人は、参照額以上を受け取れます。
+
+Phần đóng sau tuổi nghỉ hưu tính từ tháng đủ tuổi đến tháng nghỉ, coi như đóng liên tục.
+en: Contributions after retirement age are counted from the month that age is reached to the retirement month, assuming no gaps.
+ja: 定年後の納付期間は、定年到達月から退職月まで中断なく納付したものとして計算しています。
+
+Tháng lẻ trước tuổi được chuyển sang phần sau, theo cách ghi ở Luật 53/2026/QH16, hiệu lực từ 01/03/2027.
+en: Odd months before retirement age are carried to the later part, as worded in Law 53/2026/QH16, in force from 1 March 2027.
+ja: 定年前の端数の月は、2027年3月1日施行の法律53/2026/QH16の定め方に従い、定年後の期間に繰り入れています。
+
+# --- Thuế thu nhập cá nhân ---
+
+Tính thuế thu nhập cá nhân
+en: Personal income tax calculator
+ja: 個人所得税の計算
+
+Tính thuế thu nhập cá nhân | QLaw
+en: Personal income tax calculator | QLaw
+ja: 個人所得税の計算 | QLaw
+
+Từ tiền lương, theo tháng hoặc cả năm
+en: On salary, by month or for a full year
+ja: 給与が対象。月ごと又は年間
+
+Tính thuế thu nhập cá nhân. Từ tiền lương, theo tháng hoặc cả năm.
+en: Personal income tax calculator. On salary, by month or for a full year.
+ja: 個人所得税の計算。給与が対象。月ごと又は年間。
+
+Tính thuế thu nhập cá nhân từ tiền lương của cá nhân cư trú theo biểu thuế năm bậc, áp dụng từ kỳ tính thuế 2026.
+en: Personal income tax on the salary of a resident individual, using the five-bracket tax table that applies from tax year 2026.
+ja: 居住者の給与に対する個人所得税を、2026年課税期間から適用される5段階の税率表で計算します。
+
+Kỳ tính thuế
+en: Tax period
+ja: 課税期間
+
+Theo tháng
+en: Monthly
+ja: 月ごと
+
+Cả năm, để quyết toán
+en: Full year, for finalisation
+ja: 年間(確定申告用)
+
+Thu nhập chịu thuế từ tiền lương
+en: Taxable income from salary
+ja: 給与の課税所得
+
+Thu nhập chịu thuế
+en: Taxable income
+ja: 課税所得
+
+Mỗi tháng, trước khi trừ bảo hiểm và thuế, không gồm khoản được miễn thuế.
+en: Per month, before insurance and tax, without tax-exempt items.
+ja: 月額。保険料と税の控除前で、非課税分は除きます。
+
+Cả năm, trước khi trừ bảo hiểm và thuế, không gồm khoản được miễn thuế.
+en: For the full year, before insurance and tax, without tax-exempt items.
+ja: 年額。保険料と税の控除前で、非課税分は除きます。
+
+Tiền lương đóng bảo hiểm
+en: Salary for insurance contributions
+ja: 保険料の算定に用いる賃金
+
+Để trống nếu bằng thu nhập ở trên.
+en: Leave blank if it equals the income above.
+ja: 上の所得と同じ場合は空欄にしてください。
+
+Số người phụ thuộc
+en: Number of dependants
+ja: 扶養親族の数
+
+Vùng lương tối thiểu nơi làm việc
+en: Minimum wage region of the workplace
+ja: 勤務地の最低賃金地域
+
+Chỉ ảnh hưởng tới người có lương trên 20 lần lương tối thiểu.
+en: Only matters for salaries above 20 times the minimum wage.
+ja: 賃金が最低賃金の20倍を超える人にだけ影響します。
+
+Tra vùng theo xã, phường
+en: Look up the region by commune or ward
+ja: 社・坊から地域区分を調べる
+
+Hưu trí bổ sung, hưu trí tự nguyện, bảo hiểm nhân thọ
+en: Supplementary pension, voluntary pension, life insurance
+ja: 補足年金、任意年金、生命保険
+
+Chỉ khi có đóng.
+en: Only if you contribute.
+ja: 納付している場合のみ。
+
+Được trừ tối đa {1} đồng mỗi tháng cho tổng các khoản.
+en: Up to {1} VND per month is deductible for all of these together.
+ja: 控除できるのは合計で月{1}ドンまでです。
+
+Được trừ tối đa {1} đồng mỗi năm.
+en: Up to {1} VND per year is deductible.
+ja: 控除できるのは年{1}ドンまでです。
+
+Bảo hiểm bắt buộc đã đóng trong năm
+en: Compulsory insurance paid during the year
+ja: 年間に納付した強制保険料
+
+Phần người lao động đóng: bảo hiểm xã hội, y tế, thất nghiệp.
+en: The employee's share: social, health and unemployment insurance.
+ja: 労働者負担分の社会保険、医療保険、失業保険。
+
+Số tháng giảm trừ người phụ thuộc
+en: Months of dependant deduction
+ja: 扶養控除の月数
+
+Cộng số tháng của mọi người phụ thuộc.
+en: Add up the months for all dependants.
+ja: 扶養親族全員の月数を合計してください。
+
+Hai người cả năm là 24.
+en: Two people for the full year is 24.
+ja: 2人を1年間扶養した場合は24です。
+
+Chi phí khám bệnh, chữa bệnh
+en: Medical expenses
+ja: 医療費
+
+Học phí, chi phí đào tạo
+en: Tuition and training costs
+ja: 学費・研修費
+
+Của anh chị và người phụ thuộc, có hóa đơn.
+en: For you and your dependants, with invoices.
+ja: 本人と扶養親族の分で、請求書があるもの。
+
+Đóng góp từ thiện, nhân đạo
+en: Charitable and humanitarian donations
+ja: 慈善・人道目的の寄付
+
+Qua tổ chức, quỹ được phép hoạt động, có chứng từ.
+en: Through a licensed organisation or fund, with receipts.
+ja: 認可された団体・基金を通じたもので、証明書類があるもの。
+
+Cá nhân không cư trú, hợp đồng dưới 3 tháng và thu nhập khác ngoài tiền lương.
+en: Non-residents, contracts under 3 months, and income other than salary.
+ja: 非居住者、3か月未満の契約、給与以外の所得。
+
+Phần làm thêm giờ, phụ cấp, tiền ăn được miễn thuế: anh chị cần trừ ra trước khi nhập.
+en: Tax-exempt overtime, allowances and meals: subtract these before entering your income.
+ja: 非課税の時間外手当、諸手当、食事代。入力前に差し引いてください。
+
+Lương thỏa thuận theo số thực nhận, phải quy đổi ngược ra thu nhập chịu thuế.
+en: Salaries agreed as a net amount, which must be converted back to taxable income.
+ja: 手取り額で取り決めた賃金。課税所得への逆算が必要です。
+
+Thuế thu nhập cá nhân mỗi tháng
+en: Monthly personal income tax
+ja: 個人所得税の月額
+
+Thuế thu nhập cá nhân cả năm
+en: Personal income tax for the year
+ja: 個人所得税の年額
+
+Còn lại sau bảo hiểm bắt buộc và thuế: {1} đồng
+en: Left after compulsory insurance and tax: {1} VND
+ja: 強制保険料と税を引いた残り: {1}ドン
+
+Bảo hiểm xã hội {1}
+en: Social insurance {1}
+ja: 社会保険 {1}
+
+Bảo hiểm y tế {1}
+en: Health insurance {1}
+ja: 医療保険 {1}
+
+Bảo hiểm thất nghiệp {1}
+en: Unemployment insurance {1}
+ja: 失業保険 {1}
+
+Tính trên mức trần {1} đồng, bằng 20 lần mức tham chiếu
+en: Calculated on the cap of {1} VND, 20 times the reference level
+ja: 上限{1}ドン(参照額の20倍)で計算
+
+Tính trên mức trần {1} đồng, bằng 20 lần lương tối thiểu vùng theo Nghị định {2}
+en: Calculated on the cap of {1} VND, 20 times the regional minimum wage under Decree {2}
+ja: 上限{1}ドン(政令{2}による地域別最低賃金の20倍)で計算
+
+Bảo hiểm bắt buộc
+en: Compulsory insurance
+ja: 強制保険
+
+Giảm trừ bản thân
+en: Personal deduction
+ja: 本人控除
+
+Giảm trừ người phụ thuộc
+en: Dependant deduction
+ja: 扶養控除
+
+Hưu trí, bảo hiểm nhân thọ tự nguyện
+en: Voluntary pension and life insurance
+ja: 任意の年金・生命保険
+
+Khám bệnh, chữa bệnh
+en: Medical care
+ja: 医療
+
+Giáo dục, đào tạo
+en: Education and training
+ja: 教育・研修
+
+Từ thiện, nhân đạo
+en: Charity and humanitarian aid
+ja: 慈善・人道支援
+
+Đã nhập {1} đồng, chỉ được trừ tối đa {2} đồng
+en: You entered {1} VND, but at most {2} VND is deductible
+ja: 入力額は{1}ドン、控除できるのは{2}ドンまで
+
+Thu nhập tính thuế
+en: Assessable income
+ja: 税額計算の対象となる所得
+
+Các khoản giảm trừ lớn hơn thu nhập nên không phải nộp thuế
+en: Deductions exceed income, so no tax is due
+ja: 控除額が所得を上回るため、納税は不要です
+
+Thuế theo từng bậc
+en: Tax by bracket
+ja: 段階ごとの税額
+
+Bậc thu nhập tính thuế
+en: Income bracket
+ja: 所得の段階
+
+Phần ở bậc này
+en: Amount in this bracket
+ja: この段階の金額
+
+Thuế suất
+en: Rate
+ja: 税率
+
+Đến {1} đồng
+en: Up to {1} VND
+ja: {1}ドン以下
+
+Trên {1} đến {2} đồng
+en: Over {1} to {2} VND
+ja: {1}ドン超{2}ドン以下
+
+Trên {1} đồng
+en: Over {1} VND
+ja: {1}ドン超
+
+Mỗi người phụ thuộc chỉ được tính cho một người nộp thuế.
+en: Each dependant may be counted for one taxpayer only.
+ja: 扶養親族は、1人につき1人の納税者だけが控除を受けられます。
+
+Muốn trừ chi phí y tế, giáo dục hoặc đóng góp từ thiện, anh chị phải tự quyết toán với cơ quan thuế.
+en: To deduct medical or education costs or donations, you must finalise your tax directly with the tax authority.
+ja: 医療費、教育費、寄付の控除を受けるには、自分で税務当局に確定申告をする必要があります。
+
+# --- Trợ cấp thôi việc, mất việc làm ---
+
+Tính trợ cấp thôi việc, mất việc làm
+en: Severance and job-loss allowance calculator
+ja: 退職手当・失職手当の計算
+
+Tính trợ cấp thôi việc, mất việc làm | QLaw
+en: Severance and job-loss allowance calculator | QLaw
+ja: 退職手当・失職手当の計算 | QLaw
+
+Theo thời gian làm việc và lương 6 tháng cuối
+en: Based on time worked and pay for the last 6 months
+ja: 勤務期間と直近6か月の賃金から計算
+
+Tính trợ cấp thôi việc, mất việc làm. Theo thời gian làm việc và lương 6 tháng cuối.
+en: Severance and job-loss allowance calculator. Based on time worked and pay for the last 6 months.
+ja: 退職手当・失職手当の計算。勤務期間と直近6か月の賃金から計算。
+
+Tính số tiền người sử dụng lao động phải trả khi hợp đồng lao động chấm dứt, theo Bộ luật Lao động 2019.
+en: Work out what the employer must pay when an employment contract ends, under the Labour Code 2019.
+ja: 2019年労働法典に基づき、労働契約の終了時に使用者が支払う金額を計算します。
+
+Lý do nghỉ việc
+en: Reason for leaving
+ja: 退職の理由
+
+Hết hạn hợp đồng, hai bên thỏa thuận hoặc một bên chấm dứt đúng luật
+en: Contract expired, both sides agreed, or one side ended it lawfully
+ja: 契約期間の満了、双方の合意、又は一方による適法な終了
+
+Bị mất việc do đổi cơ cấu, công nghệ, lý do kinh tế, chia tách hoặc sáp nhập
+en: Job lost to restructuring, new technology, economic reasons, division or merger
+ja: 組織・技術の変更、経済的理由、分割又は合併による失職
+
+Tự ý bỏ việc, bị sa thải hoặc tự chấm dứt trái luật
+en: Walked off the job, dismissed for misconduct, or ended the contract unlawfully
+ja: 無断での離職、懲戒解雇、又は労働者による違法な契約終了
+
+Tổng thời gian làm việc cho người sử dụng lao động này
+en: Total time worked for this employer
+ja: この使用者のもとでの勤務期間の合計
+
+Gồm cả thử việc, nghỉ ốm đau, thai sản, nghỉ hằng năm.
+en: Including probation, sick leave, maternity leave and annual leave.
+ja: 試用期間、病気休暇、産休、年次有給休暇を含みます。
+
+Trong đó, thời gian đã đóng bảo hiểm thất nghiệp
+en: Of which, time with unemployment insurance
+ja: うち、失業保険に加入していた期間
+
+Gồm cả thời gian được trả tiền thay cho đóng bảo hiểm thất nghiệp cùng kỳ lương.
+en: Including time when the employer paid you money in place of unemployment insurance contributions.
+ja: 失業保険料に代わる金額を賃金とともに受け取った期間を含みます。
+
+Trong đó, thời gian đã được trả trợ cấp
+en: Of which, time already covered by an allowance
+ja: うち、手当が支給済みの期間
+
+Để trống nếu chưa nhận lần nào.
+en: Leave blank if you have never received one.
+ja: 受け取ったことがない場合は空欄にしてください。
+
+Tiền lương bình quân 6 tháng cuối
+en: Average pay for the last 6 months
+ja: 直近6か月の平均賃金
+
+Mỗi tháng, theo hợp đồng lao động, của 6 tháng liền trước khi nghỉ.
+en: Per month, under the employment contract, for the 6 consecutive months before leaving.
+ja: 退職直前の連続6か月間の、労働契約に基づく月額。
+
+Đã đủ điều kiện hưởng lương hưu
+en: Already qualifies for a pension
+ja: 年金の受給要件を満たしている
+
+Trợ cấp thất nghiệp do cơ quan bảo hiểm trả, là khoản khác với hai khoản này.
+en: Unemployment benefit, which the insurance agency pays separately from these two allowances.
+ja: 保険機関が支給する失業給付。この二つの手当とは別のものです。
+
+Thời gian làm ở khu vực nhà nước trước năm 1995 và trường hợp doanh nghiệp đã chia tách, sáp nhập.
+en: State-sector work before 1995, and employers that have been divided or merged.
+ja: 1995年より前の国営部門での勤務、及び企業が分割・合併された場合。
+
+Mức cao hơn luật ghi trong hợp đồng, thỏa ước lao động tập thể hoặc quy chế công ty.
+en: Higher amounts set in the contract, collective agreement or company rules.
+ja: 契約、労働協約又は社内規程で法定額を上回る額を定めている場合。
+
+Cán bộ, công chức, viên chức.
+en: Cadres, civil servants and public employees.
+ja: 幹部、公務員、公的機関の職員。
+
+Không có trợ cấp thôi việc
+en: No severance allowance
+ja: 退職手当はありません
+
+Người tự ý bỏ việc từ 5 ngày làm việc liên tục, bị sa thải hoặc đơn phương chấm dứt hợp đồng trái luật không được trả trợ cấp thôi việc.
+en: Employees who walk off the job for 5 or more consecutive working days, are dismissed for misconduct, or end the contract unlawfully receive no severance allowance.
+ja: 連続5営業日以上無断で離職した人、懲戒解雇された人、又は違法に契約を一方的に終了した人には、退職手当は支給されません。
+
+Chưa đủ điều kiện
+en: Conditions not met
+ja: 要件を満たしていません
+
+Cần làm việc thường xuyên cho người sử dụng lao động từ đủ 12 tháng.
+en: You need at least 12 full months of regular work for the employer.
+ja: その使用者のもとで満12か月以上、常時就労している必要があります。
+
+Người đã đủ điều kiện hưởng lương hưu nhận lương hưu, không nhận trợ cấp thôi việc.
+en: People who qualify for a pension receive the pension, not a severance allowance.
+ja: 年金の受給要件を満たす人は年金を受け取り、退職手当は受け取れません。
+
+Trợ cấp thôi việc bằng 0
+en: Severance allowance is zero
+ja: 退職手当は0です
+
+Toàn bộ thời gian làm việc đã có bảo hiểm thất nghiệp hoặc đã được trả trợ cấp.
+en: All of the time worked is covered by unemployment insurance or an allowance already paid.
+ja: 勤務期間のすべてが、失業保険の加入期間又は手当支給済みの期間です。
+
+Anh chị có thể xem điều kiện nhận trợ cấp thất nghiệp.
+en: You can check the conditions for unemployment benefit.
+ja: 失業給付の受給要件をご確認ください。
+
+Trợ cấp thôi việc
+en: Severance allowance
+ja: 退職手当
+
+Trợ cấp mất việc làm
+en: Job-loss allowance
+ja: 失職手当
+
+Người sử dụng lao động trả một lần
+en: Paid once by the employer
+ja: 使用者が一括で支給
+
+{1} trừ {2} đã đóng bảo hiểm thất nghiệp
+en: {1} less {2} with unemployment insurance
+ja: {1}から失業保険加入期間{2}を控除
+
+{1} trừ {2} đã được trả trợ cấp
+en: {1} less {2} already covered by an allowance
+ja: {1}から手当支給済みの{2}を控除
+
+{1} trừ {2} đã đóng bảo hiểm thất nghiệp, trừ {3} đã được trả trợ cấp
+en: {1} less {2} with unemployment insurance, less {3} already covered by an allowance
+ja: {1}から失業保険加入期間{2}と手当支給済みの{3}を控除
+
+Thời gian tính trợ cấp
+en: Time counted for the allowance
+ja: 手当の算定期間
+
+Làm tròn
+en: Rounded
+ja: 端数処理
+
+Lẻ đến 6 tháng tính nửa năm, trên 6 tháng tính một năm
+en: A remainder of up to 6 months counts as half a year, over 6 months as a full year
+ja: 端数は6か月以下を半年、6か月超を1年として計算
+
+Mức mỗi năm làm việc
+en: Rate per year worked
+ja: 勤続1年当たりの額
+
+Số tiền theo thời gian
+en: Amount for the time worked
+ja: 期間に応じた金額
+
+Mức tối thiểu
+en: Minimum amount
+ja: 最低額
+
+Trợ cấp mất việc làm ít nhất bằng 2 tháng lương
+en: Job-loss allowance is at least two months' pay
+ja: 失職手当は少なくとも賃金の2か月分
+
+Hạn trả: 14 ngày làm việc từ ngày chấm dứt hợp đồng, một số trường hợp được kéo dài đến 30 ngày.
+en: Payment is due within 14 working days of the end of the contract. In some cases this may be extended to 30 days.
+ja: 支払期限は契約終了日から14営業日以内です。場合により30日まで延長できます。
+
+Phần trợ cấp trong mức luật định không phải chịu thuế thu nhập cá nhân.
+en: The allowance is free of personal income tax up to the statutory amount.
+ja: 法定額までの手当には個人所得税がかかりません。
+
+Thời gian đã đóng bảo hiểm thất nghiệp được tính ở trợ cấp thất nghiệp, do cơ quan bảo hiểm trả.
+en: Time with unemployment insurance counts towards unemployment benefit, which the insurance agency pays.
+ja: 失業保険に加入していた期間は、保険機関が支給する失業給付の算定対象です。
+
+# --- Trang hướng dẫn ---
+
+Trang <a>Công cụ tính</a> tính lương hưu, thuế thu nhập cá nhân từ tiền lương, trợ cấp thôi việc và mất việc làm từ số anh chị nhập.
+en: The <a>Calculators</a> page works out pensions, personal income tax on salary, and severance and job-loss allowances from the figures you enter.
+ja: <a>計算ツール</a>のページでは、入力した数字から年金、給与の個人所得税、退職手当・失職手当を計算します。
+
+Mỗi bước ghi kết quả, cách tính và điều luật để mở ra đối chiếu.
+en: Each step shows the result, the method and the article, which you can open to check.
+ja: 各段階に結果、計算方法、根拠条文を示し、条文を開いて確認できます。
+
+Số tiền ghi như 15.000.000 hoặc 15,5 triệu đều được.
+en: Amounts can be written as 15.000.000 or 15,5 triệu (15.5 million).
+ja: 金額は 15.000.000 でも 15,5 triệu(1,550万)でも入力できます。
+
+Khi điều luật làm căn cứ thay đổi mà công thức chưa được soát lại, trang hiện cảnh báo.
+en: If an article used as the basis changes and the formula has not been reviewed yet, the page shows a warning.
+ja: 根拠条文が変わり、計算式の見直しがまだの場合は、警告を表示します。

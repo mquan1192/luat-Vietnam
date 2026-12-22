@@ -29,7 +29,7 @@ enum Cmd {
     /// Liệt kê chữ giao diện chưa có trong từ điển tiếng Anh, tiếng Nhật (src/web/dich), từ các
     /// trang tiếng Việt đã lưu thành file HTML.
     SoatDich { file: Vec<PathBuf> },
-    /// Soát các trả lời soạn sẵn (data/tra-loi) với văn bản trong kho; có thẻ cần soát lại thì mã thoát 2.
+    /// Soát các trả lời soạn sẵn (data/tra-loi) và công cụ tính (data/tinh) với văn bản trong kho; có thẻ cần soát lại thì mã thoát 2.
     TraLoi {
         /// Ghi băm hiện tại của căn cứ vào file (chỉ chạy sau khi đã đọc lại căn cứ).
         #[arg(long)]
@@ -719,12 +719,18 @@ fn main() -> Result<()> {
         Cmd::ThayDoi { van_ban, loi, .. } => in_thay_doi(&cli.root, van_ban.as_deref(), loi)?,
         Cmd::TraLoi { ghi } => {
             if ghi {
-                let n = luat::web::tra_loi::ghi_bam(&cli.root)?;
+                use luat::web::tra_loi::{ghi_bam, THU_MUC, THU_MUC_TINH};
+                let n = ghi_bam(&cli.root, THU_MUC)? + ghi_bam(&cli.root, THU_MUC_TINH)?;
                 eprintln!("Đã ghi băm căn cứ vào {n} file.");
             }
             let mut soat = 0;
-            for t in luat::web::tra_loi::nap(&cli.root) {
-                let tt = if t.duyet {
+            use luat::web::tra_loi::{nap, THU_MUC, THU_MUC_TINH};
+            let tinh = nap(&cli.root, THU_MUC_TINH).into_iter().map(|t| (true, t));
+            let the = nap(&cli.root, THU_MUC).into_iter().map(|t| (false, t));
+            for (la_tinh, t) in the.chain(tinh) {
+                let tt = if la_tinh {
+                    "công cụ tính"
+                } else if t.duyet {
                     "đã duyệt"
                 } else {
                     "bản nháp"

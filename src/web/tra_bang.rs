@@ -126,7 +126,9 @@ pub fn chinh(app: &App) -> Option<String> {
             app.base
         );
     }
-    s.push_str(r#"</div><p class="soan-ft">Văn bản khác có bảng dài cũng có ô "Tra trong bảng" ở đầu trang văn bản.</p>"#);
+    s.push_str(r#"</div><h2 class="sec">Công cụ tính</h2>"#);
+    s.push_str(&super::tinh::cac_o(app));
+    s.push_str(r#"<p class="soan-ft">Văn bản khác có bảng dài cũng có ô "Tra trong bảng" ở đầu trang văn bản.</p>"#);
     Some(layout(
         app,
         Page {

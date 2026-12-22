@@ -25,6 +25,7 @@ pub mod tcvn3;
 pub mod thay_doi;
 pub mod thay_the;
 pub mod thieu;
+pub mod tinh;
 pub mod tinh_trang;
 pub mod vanban;
 pub mod vbpl;
