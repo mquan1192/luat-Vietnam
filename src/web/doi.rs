@@ -6,8 +6,10 @@
 use super::html::{esc, fmt_num, layout, loai_so, ten_gon, Page, ICON_VB, ICON_WARN};
 use super::{App, CatItem};
 use crate::build::{vn_date, VanBan};
-use crate::sua_doi::{nhan_dong, Nhan, ThayDoi, Viec};
+use crate::structure::Kind;
+use crate::sua_doi::{nhan_dong, Dieu, Nhan, ThayDoi, Viec};
 use crate::thay_doi::{KhoSua, LanSua, SoSanh};
+use crate::thay_the::{ghep, Doi};
 use std::collections::{BTreeMap, HashMap, HashSet};
 use std::fmt::Write as _;
 use std::path::PathBuf;
@@ -178,6 +180,10 @@ fn khac(a: &[Tu], b: &[Tu]) -> Option<(Vec<bool>, Vec<bool>)> {
         if doi_canh(&da, i) && doi_canh(&db, j) {
             (da[i], db[j]) = (true, true);
         }
+    }
+    // Dấu cuối dòng đổi từ "." sang ";" không phải thay đổi nội dung.
+    if a.last().is_some_and(la_dau) && b.last().is_some_and(la_dau) {
+        (da[n - 1], db[m - 1]) = (false, false);
     }
     Some((da, db))
 }
@@ -629,6 +635,262 @@ pub fn trang(app: &App, d: &VanBan) -> Option<String> {
     ))
 }
 
+/* ---------- Luật mới thay cả luật cũ ---------- */
+
+/// Một điều trên trang so luật mới với luật cũ, gập sẵn; dòng đầu cho biết điều cũ và mức thay đổi.
+fn mot_dieu(lop: &str, neo: &str, nhan: &str, ten: &str, kia: &str, than: &str) -> String {
+    format!(
+        r#"<details class="dt {lop}" id="{neo}"><summary><span class="dt-t">{ten}</span><b class="dt-n">{nhan}</b><small>{kia}</small></summary><div class="dt-c">{than}</div></details>"#
+    )
+}
+
+fn ten_dieu(d: &Dieu) -> String {
+    let t = d.ten.trim().trim_end_matches('.');
+    if t.is_empty() {
+        format!("Điều {}", esc(&d.so))
+    } else {
+        format!("Điều {}. {}", esc(&d.so), esc(t))
+    }
+}
+
+/// Tên điều kèm các dòng, để đổi tên điều cũng hiện là thay đổi.
+fn ca_ten(d: &Dieu, kem: bool) -> Vec<String> {
+    let mut v = Vec::with_capacity(d.dong.len() + 1);
+    if kem {
+        v.push(d.ten.trim().trim_end_matches('.').to_string());
+    }
+    v.extend(d.dong.iter().cloned());
+    v
+}
+
+/// Trang so luật mới `d` với luật cũ mà nó thay. None khi hai văn bản không phải một cặp như vậy.
+pub fn trang_thay(app: &App, d: &VanBan, id_cu: &str) -> Option<String> {
+    let kho = app.thay_doi.lay();
+    if !kho.co_cap_thay(&d.id, id_cu) {
+        return None;
+    }
+    let goc = super::search::load_doc(&app.data_root, id_cu).ok()?;
+    let (cu, moi) = kho.hai_ban(d, &goc);
+    let g = ghep(&cu.dieu, &moi.dieu);
+    let ocr = la_ocr(Some(d)) || la_ocr(Some(&goc));
+    let (so_moi, so_cu) = (
+        format!("{} {}", d.loai, d.so_ky_hieu),
+        format!("{} {}", goc.loai, goc.so_ky_hieu),
+    );
+
+    // Tên chương đứng trước điều nào của luật mới.
+    let mut chuong: Vec<(usize, String)> = Vec::new();
+    let mut n = 0;
+    for x in &d.cau_truc {
+        match x.kind {
+            Kind::Dieu => n += 1,
+            Kind::Chuong => chuong.push((
+                n,
+                format!("Chương {}. {}", x.so, x.tieu_de.trim())
+                    .trim_end_matches([' ', '.'])
+                    .to_string(),
+            )),
+            _ => {}
+        }
+    }
+
+    let (mut than, mut toc) = (String::new(), String::new());
+    let (mut giu, mut sua, mut sua_it, mut rieng) = (0, 0, 0, 0);
+    let gan = |x: &Dieu, luat: &str, dau: &str| {
+        format!(
+            r##"<p class="fnote">Gần giống nhất: <a href="#{dau}{}">{}</a> của {luat}, nhưng điều đó đã ghép với điều khác. Có thể một điều được tách ra hoặc nhiều điều được gộp lại.</p>"##,
+            super::search::anchor_of(&x.so),
+            ten_dieu(x),
+        )
+    };
+    let mut ch = chuong.iter().enumerate().peekable();
+    for (j, m) in moi.dieu.iter().enumerate() {
+        while let Some((k, (_, t))) = ch.next_if(|(_, c)| c.0 <= j) {
+            let _ = write!(than, r#"<h2 class="dt-ch" id="ch{k}">{}</h2>"#, esc(t));
+            let _ = write!(toc, r##"<a class="lv1" href="#ch{k}">{}</a>"##, esc(t));
+        }
+        let neo = format!("m-{}", super::search::anchor_of(&m.so));
+        let Doi::Cap(i) = g.moi[j] else {
+            rieng += 1;
+            let mut c = String::new();
+            if let Doi::Gan(i) = g.moi[j] {
+                c.push_str(&gan(&cu.dieu[i], "luật cũ", "c-"));
+            }
+            let _ = write!(
+                c,
+                r#"<div class="lenh them"><div class="mot">{}</div></div>"#,
+                doan(&m.dong)
+            );
+            than.push_str(&mot_dieu(
+                "moi",
+                &neo,
+                "Chưa thấy ở luật cũ",
+                &ten_dieu(m),
+                "",
+                &c,
+            ));
+            continue;
+        };
+        let x = &cu.dieu[i];
+        let doi_ten = !nhu_nhau(&tach(&x.ten, ocr), &tach(&m.ten, ocr));
+        let (h, co_doi) = hai_cot(&ca_ten(x, doi_ten), &ca_ten(m, doi_ten), ocr, false);
+        let mut c = format!(
+            r#"<span id="c-{}"></span>"#,
+            super::search::anchor_of(&x.so)
+        );
+        if g.yeu[j] {
+            c.push_str(r#"<p class="fnote">Hai điều chỉ giống nhau một phần, máy ghép kém chắc hơn các điều khác.</p>"#);
+        }
+        if !x.da_sua.is_empty() {
+            let _ = write!(
+                c,
+                r#"<p class="fnote">Chữ cũ đã gồm các lần sửa trước: {}.</p>"#,
+                ds_luat(app, &x.da_sua, ", ")
+            );
+        }
+        if !x.thieu.is_empty() {
+            let _ = write!(
+                c,
+                r#"<p class="fnote can">{ICON_WARN}<span>Có phần sửa của {} máy chưa gộp được vào điều cũ, nên chữ cũ có thể chưa đủ.</span></p>"#,
+                ds_luat(app, &x.thieu, ", ")
+            );
+        }
+        let _ = write!(
+            c,
+            r#"<div class="hai"><div class="hg dau"><p class="cu">{so_cu}, Điều {}</p><p class="mo">{so_moi}, Điều {}</p></div>{h}</div>"#,
+            esc(&x.so),
+            esc(&m.so),
+            so_cu = esc(&so_cu),
+            so_moi = esc(&so_moi),
+        );
+        let (lop, nhan) = if co_doi {
+            sua += 1;
+            let ca = |d: &Dieu| tach(&d.dong.join(" "), ocr);
+            if giong(&ca(x), &ca(m)) >= SUA_IT {
+                sua_it += 1;
+                ("sua", "Sửa ít")
+            } else {
+                ("sua nhieu", "Sửa nhiều")
+            }
+        } else {
+            giu += 1;
+            ("giu", "Giữ nguyên chữ")
+        };
+        let kia = format!("Luật cũ: {}", ten_dieu(x));
+        than.push_str(&mot_dieu(lop, &neo, nhan, &ten_dieu(m), &kia, &c));
+    }
+    let bo: Vec<(usize, &Dieu)> = cu
+        .dieu
+        .iter()
+        .enumerate()
+        .filter(|(i, _)| !matches!(g.cu[*i], Doi::Cap(_)))
+        .collect();
+    if !bo.is_empty() {
+        let _ = write!(
+            than,
+            r#"<h2 class="dt-ch" id="bo">Điều của luật cũ chưa thấy ở luật mới</h2><p class="fnote">Có thể đã bỏ, gộp vào điều khác, hoặc chuyển sang luật hay nghị định khác.</p>"#
+        );
+        toc.push_str(r##"<a class="lv1" href="#bo">Điều của luật cũ chưa thấy ở luật mới</a>"##);
+        for &(i, x) in &bo {
+            let mut c = String::new();
+            if let Doi::Gan(j) = g.cu[i] {
+                c.push_str(&gan(&moi.dieu[j], "luật mới", "m-"));
+            }
+            let _ = write!(
+                c,
+                r#"<div class="lenh bo"><div class="mot">{}</div></div>"#,
+                doan(&x.dong)
+            );
+            than.push_str(&mot_dieu(
+                "bo",
+                &format!("c-{}", super::search::anchor_of(&x.so)),
+                "Chưa thấy ở luật mới",
+                &ten_dieu(x),
+                "",
+                &c,
+            ));
+        }
+    }
+    let ghi_ocr = if ocr {
+        " Có văn bản đọc từ bản scan nên chữ có thể sai; máy bỏ qua chỗ chỉ khác dấu tiếng Việt."
+    } else {
+        ""
+    };
+    let hl = d
+        .ngay_hieu_luc
+        .as_ref()
+        .map(|n| format!(", hiệu lực từ {}", vn_date(n)))
+        .unwrap_or_default();
+    let b = &app.base;
+    let body = format!(
+        r##"<div class="td"><details class="toc" open><summary>{ICON_VB}Các chương của luật mới</summary><nav aria-label="Các chương của luật mới">{toc}</nav></details><div class="td-n"><p class="kind"><a href="{b}/thay-doi">Thay đổi gì?</a></p><h1 class="title">{ty}: luật mới khác luật cũ thế nào?</h1><p class="sub">{lm}{hl}, thay {lc}. Chữ cũ là bản ngay trước khi luật mới ban hành, đã gồm các lần sửa máy gộp được.</p><ul class="dt-so"><li class="sua"><b class="num">{nhieu}</b> điều sửa nhiều</li><li class="sua"><b class="num">{sua_it}</b> điều sửa ít</li><li class="giu"><b class="num">{giu}</b> điều giữ nguyên chữ</li><li class="moi"><b class="num">{rieng}</b> điều chưa thấy ở luật cũ</li><li class="bo"><b class="num">{nbo}</b> điều cũ chưa thấy ở luật mới</li></ul><p class="warn" role="note">{ICON_WARN}<span><b>Máy tự ghép điều theo tên và nội dung, có thể ghép nhầm hoặc sót.</b> "Chưa thấy" không có nghĩa chắc chắn là quy định mới hay đã bỏ. Khi cần căn cứ pháp lý, hãy đối chiếu văn bản gốc.{ghi_ocr}</span></p>{than}</div></div>"##,
+        ty = esc(&viet_hoa(d.trich_yeu.trim().trim_end_matches('.'))),
+        lm = lk(app, &d.id, ""),
+        lc = lk(app, id_cu, ""),
+        nbo = bo.len(),
+        nhieu = sua - sua_it,
+    );
+    let title = format!("{so_moi} khác {so_cu} thế nào?");
+    Some(layout(
+        app,
+        Page {
+            title: &title,
+            q: "",
+            cur: "",
+            hero: None,
+            body,
+            desc: format!("So sánh từng điều của {so_moi} với {so_cu}."),
+            canon: Some(format!("/thay-doi/{}/{id_cu}", d.id)),
+        },
+    ))
+}
+
+/// Từ mức này trở lên, phần lớn chữ của điều cũ còn nguyên.
+const SUA_IT: f32 = 0.8;
+
+/// Số cặp luật hiện sẵn ở danh sách; còn lại gập.
+const CAP_HIEN: usize = 12;
+
+fn ds_cap(app: &App) -> String {
+    let muc: Vec<String> = app
+        .thay_doi
+        .lay()
+        .cap_thay()
+        .iter()
+        .filter_map(|c| {
+            let (m, k) = (tra(app, &c.moi)?, tra(app, &c.cu)?);
+            Some(format!(
+                r#"<li><a href="{}/thay-doi/{}/{}"><b class="num">{}</b><span>{}</span></a><small>Thay {}. {} trên {} điều có điều cũ tương ứng</small></li>"#,
+                app.base,
+                esc(&m.id),
+                esc(&k.id),
+                esc(&loai_so(m)),
+                esc(&ten_gon(m)),
+                esc(&loai_so(k)),
+                fmt_num(c.ghep),
+                fmt_num(c.tong)
+            ))
+        })
+        .collect();
+    if muc.is_empty() {
+        return String::new();
+    }
+    let (dau, sau) = muc.split_at(muc.len().min(CAP_HIEN));
+    let mut s = format!(
+        r#"<h2 class="sec" id="thay-the">Luật mới thay luật cũ</h2><ul class="td-ds">{}</ul>"#,
+        dau.concat()
+    );
+    if !sau.is_empty() {
+        let _ = write!(
+            s,
+            r#"<details class="td-nam"><summary>Các luật trước đó <small class="num">{} luật</small></summary><ul class="td-ds">{}</ul></details>"#,
+            fmt_num(sau.len()),
+            sau.concat()
+        );
+    }
+    s
+}
+
 /// Số điều khác nhau mà một văn bản sửa ở mọi luật, và số luật.
 fn dem(l: &LanSua) -> (usize, usize) {
     let dieu: HashSet<(&str, &str)> = l
@@ -657,7 +919,8 @@ pub fn danh_sach(app: &App) -> String {
     }
     let tong: usize = nam.values().map(Vec::len).sum();
     let mut s = format!(
-        r#"<h1>Thay đổi gì?</h1><p class="lede">Chọn một luật sửa đổi để xem điều cũ đặt cạnh điều mới, chỗ khác nhau được đánh dấu. Có {} luật, máy tự ghép; khi cần căn cứ pháp lý hãy đối chiếu văn bản gốc.</p>"#,
+        r#"<h1>Thay đổi gì?</h1><p class="lede">Chọn một luật để xem điều cũ đặt cạnh điều mới, chỗ khác nhau được đánh dấu. Máy tự ghép; khi cần căn cứ pháp lý hãy đối chiếu văn bản gốc.</p>{}<h2 class="sec" id="sua-doi">Luật sửa đổi, bổ sung <small class="num">{} luật</small></h2>"#,
+        ds_cap(app),
         fmt_num(tong)
     );
     if tong == 0 {
@@ -738,6 +1001,34 @@ pub fn dau(app: &App, d: &VanBan) -> Dau {
             app.base,
             esc(&d.id),
             fmt_num(n)
+        );
+    }
+    for c in kho
+        .cap_thay()
+        .iter()
+        .filter(|c| c.moi == d.id || c.cu == d.id)
+    {
+        let la_moi = c.moi == d.id;
+        let Some(kia) = tra(app, if la_moi { &c.cu } else { &c.moi }) else {
+            continue;
+        };
+        let _ = write!(
+            out.dau_trang,
+            r#"<p class="td-vao"><a class="pbtn" href="{}/thay-doi/{}/{}">{}</a><span>{} {}.</span></p>"#,
+            app.base,
+            esc(&c.moi),
+            esc(&c.cu),
+            if la_moi {
+                "So với luật cũ"
+            } else {
+                "So với luật mới"
+            },
+            if la_moi {
+                "Văn bản này thay"
+            } else {
+                "Văn bản này đã được thay bằng"
+            },
+            esc(&loai_so(kia))
         );
     }
     let mut lan: Vec<&str> = Vec::new();
@@ -852,6 +1143,19 @@ mod tests {
             "{h}"
         );
         assert!(h.contains("<del>2</del>. Khen thưởng"), "{h}");
+    }
+
+    /// "." thành ";" ở cuối dòng không được tô; chữ đổi trong dòng thì có.
+    #[test]
+    fn dau_cuoi_dong_khong_to() {
+        let (h, _) = hai_cot(
+            &d(&["2. Xây dựng căn cứ quân sự."]),
+            &d(&["2. Làm căn cứ quân sự;"]),
+            false,
+            false,
+        );
+        assert!(h.contains("<del>Xây dựng</del> căn cứ quân sự.</p>"), "{h}");
+        assert!(h.contains("<ins>Làm</ins> căn cứ quân sự;</p>"), "{h}");
     }
 
     #[test]
