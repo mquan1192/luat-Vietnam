@@ -158,6 +158,20 @@ fn footnote_fix(last: Option<u32>, so: &str) -> Option<String> {
     })
 }
 
+/// Toàn văn thành một khối mở đầu, không tách điều (án lệ).
+pub fn mot_khoi(blocks: &[Block]) -> Vec<Node> {
+    let mut n = Node::new(Kind::MoDau, "", "", "");
+    n.noi_dung = blocks
+        .iter()
+        .map(|b| match b {
+            Block::Para(p) => p.clone(),
+            Block::Row(r) => r.join(" | "),
+        })
+        .filter(|l| !l.trim().is_empty())
+        .collect();
+    vec![n]
+}
+
 pub fn split(blocks: &[Block]) -> Vec<Node> {
     let r = re();
     let mut nodes: Vec<Node> = vec![Node::new(Kind::MoDau, "", "", "")];

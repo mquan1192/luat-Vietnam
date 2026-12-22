@@ -25,11 +25,16 @@ pub struct Stats {
 pub enum Can {
     Pdf,
     Word,
+    /// Ảnh scan (.tif, .jpg, .png) hoặc trang HTML.
+    Khac,
 }
 
 /// Ghi chú do `build::extract` viết khi thiếu bước OCR hoặc chuyển đổi.
 pub fn can_tai(ghi_chu: &str) -> Option<Can> {
-    if ghi_chu.contains("chưa nhận dạng chữ") {
+    if ghi_chu.contains("Chưa có file gốc") || ghi_chu.contains("bản ảnh scan, chưa nhận dạng")
+    {
+        Some(Can::Khac)
+    } else if ghi_chu.contains("chưa nhận dạng chữ") {
         Some(Can::Pdf)
     } else if ghi_chu.contains("chưa chuyển đổi") {
         Some(Can::Word)
@@ -43,6 +48,10 @@ fn hop_loai(name: &str, can: Can) -> bool {
     match can {
         Can::Pdf => l.ends_with(".pdf"),
         Can::Word => l.ends_with(".doc") || l.ends_with(".rtf"),
+        Can::Khac => {
+            crate::ocr::la_anh(&l)
+                || ((l.ends_with(".html") || l.ends_with(".htm")) && !l.starts_with("noi-dung"))
+        }
     }
 }
 

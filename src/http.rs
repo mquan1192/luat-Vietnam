@@ -26,6 +26,14 @@ impl Fetcher {
             .user_agent(USER_AGENT)
             .timeout(Duration::from_secs(90))
             .connect_timeout(Duration::from_secs(20))
+            // Máy chủ *.toaan.gov.vn không gửi kèm chứng chỉ trung gian (lỗi cấu hình phía họ). Thêm
+            // đúng chứng chỉ đó, tải từ GlobalSign; việc kiểm tra TLS vẫn giữ nguyên.
+            .add_root_certificate(
+                reqwest::Certificate::from_pem(include_bytes!(
+                    "chung-chi/globalsign-rsa-ov-2018.pem"
+                ))
+                .context("chứng chỉ trung gian hỏng")?,
+            )
             .build()
             .context("không tạo được HTTP client")?;
         Ok(Self {

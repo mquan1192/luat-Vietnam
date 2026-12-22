@@ -1,12 +1,53 @@
 # Nguồn dữ liệu
 
-Kiểm tra truy cập ngày 13/12/2026 từ môi trường thu thập (máy chủ đám mây, ngoài Việt Nam).
+Trang này liệt kê các nguồn văn bản pháp luật công khai đã thử và cách kho dùng từng nguồn. Lần kiểm gần nhất là 22/12/2026, từ máy chủ đám mây ngoài Việt Nam, với công cụ tự giới thiệu là `luat-kb-crawler`. Nguồn nào chặn yêu cầu tự động thì kho không tìm cách vượt.
 
-| Nguồn | Vai trò | Kết quả kiểm tra | Cách dùng |
+## Nguồn đang dùng
+
+| Nguồn | Lấy gì | Lệnh | Nhịp |
 |---|---|---|---|
-| Công báo, <https://congbao.chinhphu.vn> | Văn bản đăng công báo, có file `.docx` và `.pdf` gốc; có loại "Văn bản hợp nhất" | HTTP 200, `robots.txt` cho phép mọi đường dẫn | Nguồn chính hiện tại |
-| CSDL quốc gia về pháp luật, <https://vbpl.vn> | Nguồn đầy đủ nhất, có tình trạng hiệu lực, cấu trúc tới điều / khoản / điểm; vận hành bản mới từ 23/4/2026 | HTTP 403 kèm trang kiểm tra JavaScript chống bot | Chưa dùng |
-| Bộ pháp điển, <https://phapdien.moj.gov.vn> | Pháp điển theo chủ đề | Máy chủ ngắt kết nối (connection reset) | Chưa dùng |
+| Công báo, <https://congbao.chinhphu.vn> | Văn bản quy phạm có file `.docx`, `.pdf`; văn bản hợp nhất của Văn phòng Quốc hội | `luat crawl` | Hằng ngày |
+| Hệ thống văn bản Chính phủ, <https://vanban.chinhphu.vn> | Văn bản của Quốc hội, Chính phủ, Thủ tướng, bộ, ngành; đăng sớm hơn Công báo khoảng hai tuần | `luat vanban` | Hằng ngày |
+| Hệ thống văn bản Chính phủ, mục chỉ đạo điều hành | Số hiệu, ngày, trích yếu, liên kết của công điện, thông báo, quyết định cá biệt | `luat dieu-hanh` | Hằng ngày |
+| CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai [th1nhng0/vietnamese-legal-documents](https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents) | Tình trạng hiệu lực; toàn văn của văn bản trung ương mà hai nguồn trên không có | `tools/vbpl_nap.py` | Chủ nhật, khi bản sao đổi |
+| Trang án lệ của Tòa án nhân dân tối cao, <https://anle.toaan.gov.vn> | Toàn bộ án lệ, trạng thái áp dụng | `luat an-le` | Chủ nhật |
+| CSDL Điều ước quốc tế, <https://treaty.mofa.gov.vn> | Danh mục điều ước đa phương, song phương: ngày ký, ngày hiệu lực, tình trạng, liên kết toàn văn | `luat dieu-uoc` | Chủ nhật |
+
+## Nguồn vào được, chưa dùng
+
+Các trang dưới đây trả lời bình thường. Phần lớn văn bản quy phạm của bộ, ngành đã có trong Công báo và vanban.chinhphu.vn; lợi ích thêm nằm ở văn bản hợp nhất, công văn hướng dẫn và văn bản địa phương.
+
+| Nguồn | Có thể lấy | Lưu ý |
+|---|---|---|
+| Công báo, mục Văn bản hợp nhất | Văn bản hợp nhất của bộ, ngành (317 trang danh sách; kho mới lấy của Văn phòng Quốc hội) | Dùng ngay `luat crawl`, bỏ `--chi-gom` |
+| Công báo TP. Hồ Chí Minh, <https://congbao.hochiminhcity.gov.vn> | Văn bản của HĐND, UBND thành phố | Cần thêm bộ đọc; mở phạm vi sang địa phương |
+| Bộ Công Thương, Bộ Công an, Bộ Nông nghiệp và Môi trường, Bộ Khoa học và Công nghệ, Bộ Văn hóa, Thể thao và Du lịch, Bộ Xây dựng, Bộ Tư pháp, Ngân hàng Nhà nước | Văn bản và công văn hướng dẫn của ngành | `robots.txt` của moit.gov.vn cấm `/content/download/`, của mst.gov.vn cấm `/api/`, `/ajax/` |
+| Tư liệu văn kiện Đảng, <https://tulieuvankien.dangcongsan.vn> | Danh mục văn bản của Đảng | `robots.txt` cấm tải file văn bản |
+| Xây dựng chính sách, <https://xaydungchinhsach.chinhphu.vn> | Bài giải thích chính sách | Không phải văn bản quy phạm |
+
+## Nguồn chặn hoặc không trả lời
+
+| Nguồn | Kết quả 22/12/2026 |
+|---|---|
+| vbpl.vn; mục danh sách văn bản của phapluat.gov.vn; vksndtc.gov.vn | HTTP 403 |
+| quochoi.vn, duthaoonline.quochoi.vn | Trang kiểm tra trình duyệt bằng JavaScript |
+| gdt.gov.vn (Cục Thuế) | "Request Rejected" |
+| phapdien.moj.gov.vn, congbobanan.toaan.gov.vn, dichvucong.gov.vn, moet.gov.vn, moh.gov.vn, moha.gov.vn, baohiemxahoi.gov.vn, customs.gov.vn, congbao.hanoi.gov.vn, vanban.hanoi.gov.vn | Máy chủ ngắt kết nối |
+| csdl.dichvucong.gov.vn, thutuc.dichvucong.gov.vn | HTTP 503 |
+| data.gov.vn, vanban.hochiminhcity.gov.vn | HTTP 502 |
+| thuvienphapluat.vn | Chặn yêu cầu tự động. Chỉ nhập file người dùng tự tải (`luat nhap`) |
+
+Nhóm ngắt kết nối có thể chỉ chặn địa chỉ ngoài Việt Nam. (Giả định cần xác nhận: thử lại từ máy nhà.)
+
+## Bản sao vbpl.vn
+
+Bộ dữ liệu do Thịnh Ngô tổng hợp từ vbpl.vn, giấy phép CC BY 4.0, bản đang dùng ghi trong `data/vbpl/nguon.json`. `tools/vbpl_nap.py` tải các tệp parquet đã công bố, không truy cập vbpl.vn.
+
+- **Tình trạng hiệu lực** (`data/vbpl/tinh-trang.tsv`): khớp với kho theo số hiệu và ngày ban hành. vbpl.vn ghi "Hết hiệu lực toàn bộ" thì `luat build` ghi văn bản là hết hiệu lực. Nếu kho thấy văn bản đã bị thay thế mà vbpl.vn còn ghi "Còn hiệu lực" thì giữ kết quả của kho, vì văn bản thay thế có thể ra sau ngày chụp. Trang KB ghi riêng tình trạng của vbpl.vn kèm ngày chụp.
+- **Toàn văn** (`raw/vbpl/`): chỉ nạp văn bản trung ương còn hiệu lực mà kho chưa có, hoặc kho có số hiệu nhưng chưa có nội dung. Bỏ văn bản quá ngắn, sai bảng mã hoặc nhảy số điều. Nhiều văn bản thiếu phụ lục đính kèm, nên trang KB có ghi chú đối chiếu bản gốc.
+- **Quyết định** còn hiệu lực (khoảng 4.800 văn bản) chưa nạp để giữ bộ nhớ của máy nhà trong hạn mức. Cần thì chạy `python3 tools/vbpl_nap.py --ep --loai "Quyết định"`.
+
+Bản sao không cập nhật hằng ngày, vì vậy tình trạng của văn bản mới dựa vào điều khoản thi hành mà kho tự đọc. API chính thức của Bộ Tư pháp vẫn là hướng tốt nhất: Bộ có công bố tài liệu [mô tả API CSDLQG](https://www.moj.gov.vn/qt/tintuc/Lists/ChiDaoDieuHanh/Attachments/1931/PL%2001%20Phuong%20an%20trich%20xuat%20va%20mo%20ta%20API%20CSDLQG.doc), điều kiện cấp quyền hiện nay chưa rõ, cần hỏi Bộ.
 
 ## Độ phủ của Công báo (ghi nhận 13/12/2026)
 
@@ -21,15 +62,6 @@ Ghi nhận khi đọc (bộ đọc `luat vanban`):
 - File: PDF (văn bản gần đây có lớp chữ; năm 2018–2021 nhiều bản là scan), văn bản cũ là `.doc` hoặc `.rtf`.
 - Lần thu 13/12/2026: luật của Quốc hội 1992–2026, 228 văn bản mới (352 số hiệu đã có từ Công báo được bỏ qua), 0 lỗi, khoảng 620 yêu cầu HTTP. 32 file PDF scan được OCR. Trích yếu ghi "Bộ Luật" viết hoa chữ L, bộ lọc so không phân biệt hoa thường.
 - Chất lượng OCR: đúng phần lớn chữ, sai rải rác dấu và số (vd. "QH!2" thay "QH12"); Bộ luật Lao động 45/2019/QH14 tách được 216/220 điều. Trang KB của văn bản OCR có cảnh báo.
-
-## Hướng xử lý vbpl.vn
-
-Không viết mã để vượt lớp chống bot. Hai hướng hợp lệ, theo thứ tự đề xuất:
-
-1. Xin dùng API chính thức. Bộ Tư pháp có công bố tài liệu "Phương án trích xuất và mô tả API CSDLQG" (phụ lục kèm văn bản chỉ đạo điều hành trên moj.gov.vn). Cần liên hệ Bộ Tư pháp để biết điều kiện cấp quyền.
-2. Thử chạy thu thập từ máy nhà (địa chỉ IP Việt Nam). Nếu vbpl.vn trả trang bình thường cho yêu cầu tự động thì thêm bộ đọc `vbpl` theo cùng khung với `congbao`; nếu vẫn gặp trang kiểm tra thì dừng, quay lại hướng 1.
-
-Khi có vbpl.vn, dữ liệu "tình trạng hiệu lực" (còn / hết hiệu lực, bị sửa đổi bởi văn bản nào) sẽ bổ sung cho Công báo, vốn chỉ có ngày hiệu lực ban đầu.
 
 ## Ghi nhận khi đọc Công báo
 

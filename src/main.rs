@@ -109,7 +109,22 @@ enum Cmd {
         #[arg(long, default_value_t = 1000)]
         delay_ms: u64,
     },
-    /// Nhận dạng chữ (OCR) cho PDF scan chưa có lớp chữ, rồi dựng lại KB.
+    /// Thu án lệ của Tòa án nhân dân tối cao (anle.toaan.gov.vn), cập nhật trạng thái án lệ đã có.
+    /// Bản tải về phần lớn là PDF scan: chạy `luat ocr` sau đó. Không dựng KB.
+    AnLe {
+        /// Dừng sau N án lệ mới.
+        #[arg(long)]
+        limit: Option<usize>,
+        #[arg(long, default_value_t = 2000)]
+        delay_ms: u64,
+    },
+    /// Thu danh mục điều ước quốc tế (treaty.mofa.gov.vn) vào data/dieu-uoc.json và kb/luat/dieu-uoc/.
+    /// Chỉ lấy thuộc tính và liên kết, không tải file.
+    DieuUoc {
+        #[arg(long, default_value_t = 1000)]
+        delay_ms: u64,
+    },
+    /// Nhận dạng chữ (OCR) cho PDF scan, trang scan lẫn trong PDF và ảnh scan chưa có lớp chữ, rồi dựng lại KB.
     Ocr {
         /// Độ phân giải ảnh trang (300 cho bản scan thường).
         #[arg(long, default_value_t = 300)]
@@ -133,7 +148,7 @@ enum Cmd {
     /// Tải lại file gốc của văn bản đang chờ OCR hoặc chờ chuyển .doc/.rtf (máy mới clone không có
     /// file gốc); sau đó chạy `luat chuyen-doc` và `luat ocr`.
     TaiGoc {
-        /// Chỉ tải một loại: pdf (chờ OCR) hoặc word (.doc/.rtf chờ chuyển). Mặc định cả hai.
+        /// Chỉ tải một loại: pdf (chờ OCR), word (.doc/.rtf chờ chuyển) hoặc khac (ảnh scan, HTML). Mặc định tất cả.
         #[arg(long)]
         chi: Option<String>,
         #[arg(long)]
@@ -401,6 +416,40 @@ fn main() -> Result<()> {
                 eprintln!("  ! vẫn chạm trần 500 kết quả: {c} (có thể thiếu)");
             }
         }
+        Cmd::AnLe { limit, delay_ms } => {
+            if delay_ms < 1000 {
+                bail!("--delay-ms phải từ 1000 trở lên (tôn trọng máy chủ nguồn)");
+            }
+            let mut f = Fetcher::new(Duration::from_millis(delay_ms))?;
+            let mut manifest = store.load_manifest()?;
+            let st = luat::an_le::thu(&mut f, &store, &mut manifest, limit)?;
+            eprintln!(
+                "Án lệ: nguồn có {}, {} mới, {} đổi thuộc tính, {} lỗi, {} yêu cầu HTTP.",
+                st.tong,
+                st.moi,
+                st.doi,
+                st.errors.len(),
+                f.requests
+            );
+            for e in &st.errors {
+                eprintln!("  lỗi: {e}");
+            }
+            if !st.errors.is_empty() {
+                std::process::exit(2);
+            }
+        }
+        Cmd::DieuUoc { delay_ms } => {
+            if delay_ms < 1000 {
+                bail!("--delay-ms phải từ 1000 trở lên (tôn trọng máy chủ nguồn)");
+            }
+            let mut f = Fetcher::new(Duration::from_millis(delay_ms))?;
+            let mut manifest = store.load_manifest()?;
+            let st = luat::dieu_uoc::thu(&mut f, &store, &mut manifest)?;
+            eprintln!(
+                "Điều ước quốc tế: {} điều ước, {} mới, {} đổi thuộc tính, {} yêu cầu HTTP.",
+                st.tong, st.moi, st.doi, f.requests
+            );
+        }
         Cmd::Ocr {
             dpi,
             limit,
@@ -424,7 +473,8 @@ fn main() -> Result<()> {
                 None => None,
                 Some("pdf") => Some(luat::tai_goc::Can::Pdf),
                 Some("word") => Some(luat::tai_goc::Can::Word),
-                Some(x) => bail!("--chi chỉ nhận pdf hoặc word, không phải '{x}'"),
+                Some("khac") => Some(luat::tai_goc::Can::Khac),
+                Some(x) => bail!("--chi chỉ nhận pdf, word hoặc khac, không phải '{x}'"),
             };
             let mut f = Fetcher::new(Duration::from_millis(delay_ms))?;
             let st = luat::tai_goc::run(&mut f, &store, chi, limit)?;
