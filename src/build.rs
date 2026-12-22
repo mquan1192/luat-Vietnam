@@ -373,8 +373,21 @@ pub fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)
     let tach = |blocks: Vec<docx::Block>| -> Vec<Node> {
         if m.source == crate::an_le::SOURCE {
             structure::mot_khoi(&prepare(blocks))
+        } else if m.source == crate::dieu_uoc::SOURCE {
+            crate::dieu_uoc::tach(&prepare(blocks))
         } else {
             structure::split(&prepare(blocks))
+        }
+    };
+
+    // Công hàm, thư trao đổi chỉ vài trăm chữ vẫn là toàn văn, không phải trang bìa.
+    let xong = |mut nodes: Vec<Node>, note: Option<String>| {
+        if m.source == crate::dieu_uoc::SOURCE {
+            structure::tach_cuoi(&mut nodes);
+            let note = crate::dieu_uoc::ghi_chu(&m.attrs, &nodes, note);
+            (nodes, note)
+        } else {
+            finish(nodes, note)
         }
     };
 
@@ -399,7 +412,7 @@ pub fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)
             );
         }
         let note = missing_note(&docx_parts, docx_local.len());
-        return Ok(finish(tach(blocks), note));
+        return Ok(xong(tach(blocks), note));
     }
 
     let doc_parts = parts(&[".doc", ".rtf"]);
@@ -449,7 +462,7 @@ pub fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)
                 base.push_str(" File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.");
             }
             let note = join_notes(missing_note(&doc_parts, doc_local.len()), Some(&base));
-            return Ok(finish(tach(blocks), note));
+            return Ok(xong(tach(blocks), note));
         }
         return Ok((
             vec![],
@@ -500,7 +513,7 @@ pub fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)
                 .to_string()
         };
         let note = join_notes(missing_note(&pdf_parts, pdf_local.len()), Some(&base));
-        return Ok(finish(tach(blocks), note));
+        return Ok(xong(tach(blocks), note));
     }
 
     // Vài văn bản cũ nguồn chỉ có ảnh scan (.tif) hoặc trang HTML.
@@ -527,7 +540,7 @@ pub fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)
             crate::ocr::cau_chat_luong(&anh_local)
         );
         let note = join_notes(missing_note(&anh_parts, anh_local.len()), Some(&base));
-        return Ok(finish(tach(blocks), note));
+        return Ok(xong(tach(blocks), note));
     }
     let html_parts = parts(&[".html", ".htm"]);
     let html_local: Vec<_> = html_parts.iter().filter_map(|f| local(f)).collect();
@@ -550,7 +563,7 @@ pub fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)
             structure::tach_cuoi(&mut nodes);
             return Ok((nodes, note));
         }
-        return Ok(finish(tach(blocks), note));
+        return Ok(xong(tach(blocks), note));
     }
     let note = if !doc_parts.is_empty() {
         "Nguồn chỉ có bản .doc (Word 97), chưa tải hoặc chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice)."
@@ -900,7 +913,12 @@ pub struct BuildStats {
 
 /// Loại văn bản đóng gói riêng (thư mục `goi/`, không vào git, phát hành qua GitHub Releases):
 /// nhiều văn bản, để trong git làm repo phình to.
-pub const LOAI_GOI: &[&str] = &["Thông tư", "Thông tư liên tịch", "Quyết định"];
+pub const LOAI_GOI: &[&str] = &[
+    "Thông tư",
+    "Thông tư liên tịch",
+    "Quyết định",
+    crate::dieu_uoc::LOAI,
+];
 /// Thư mục gói dữ liệu, cùng cấu trúc data/, kb/ như gốc repo.
 pub const GOI_DIR: &str = "goi";
 
@@ -998,6 +1016,11 @@ fn build_set(
                 }
             }
             docs.push(d);
+            continue;
+        }
+        // Điều ước chưa có toàn văn trên máy (chưa tải, chưa nhận dạng chữ) thì chưa thành văn bản;
+        // danh mục và liên kết vẫn ở data/dieu-uoc.json.
+        if m.source == crate::dieu_uoc::SOURCE && !has_local_original(store, &m) {
             continue;
         }
         docs.push(to_van_ban(store, &m).with_context(|| format!("dựng {} {}", m.source, m.id))?);

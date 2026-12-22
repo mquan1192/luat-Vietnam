@@ -2,9 +2,11 @@
 //! (treaty.mofa.gov.vn). Kho giữ thuộc tính và liên kết, không tải file. Dữ liệu ở
 //! `data/dieu-uoc.json`, trang KB ở `kb/luat/dieu-uoc/`.
 
+use crate::docx::Block;
 use crate::http::Fetcher;
-use crate::store::{write_if_changed, Manifest, Store};
-use anyhow::{bail, Result};
+use crate::store::{sha256_hex, write_if_changed, FileRef, Manifest, RawMeta, Store};
+use crate::structure::{self, Kind, Node};
+use anyhow::{bail, Context, Result};
 use regex::Regex;
 use scraper::{Html, Selector};
 use serde::{Deserialize, Serialize};
@@ -14,6 +16,9 @@ use std::sync::LazyLock;
 
 const BASE: &str = "https://treaty.mofa.gov.vn";
 pub const FILE: &str = "data/dieu-uoc.json";
+/// Danh sách viết tay: file cho điều ước mà nguồn không có file (chỉ ghi `ma`), và công ước nguồn
+/// chưa liệt kê (mã `BS-...`, ngày tham gia đối chiếu với UN Treaty Collection).
+pub const FILE_BO_SUNG: &str = "data/dieu-uoc-bo-sung.json";
 pub const KB_DIR: &str = "kb/luat/dieu-uoc";
 /// (khóa, đường dẫn trên nguồn, tên hiển thị)
 const NHOM: [(&str, &str, &str); 2] = [
@@ -52,6 +57,116 @@ pub struct DieuUoc {
     pub url: String,
     #[serde(default, skip_serializing_if = "Vec::is_empty")]
     pub files: Vec<TepTin>,
+    /// Nơi đăng file khi không phải Bộ Ngoại giao (chỉ có ở danh sách bổ sung).
+    #[serde(default, skip_serializing_if = "String::is_empty")]
+    pub nguon_file: String,
+    /// Ghi chú về bản dịch (chỉ có ở danh sách bổ sung).
+    #[serde(default, skip_serializing_if = "String::is_empty")]
+    pub ban_dich: String,
+}
+
+/// Nguồn trong `raw/dieuuoc/<mã>/`: toàn văn điều ước, dựng thành văn bản trong gói `goi/`.
+pub const SOURCE: &str = "dieuuoc";
+pub const LOAI: &str = "Điều ước quốc tế";
+const TEN_NGUON: &str = "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)";
+
+/// (chủ đề, có thuộc nhóm lấy toàn văn trước không, mẫu tìm trong tên viết thường). Xét theo thứ tự.
+const CHU_DE: [(&str, bool, &str); 15] = [
+    (
+        "Thuế",
+        true,
+        r"thuế hai lần|trốn (lậu )?thuế|đánh thuế|hành chính thuế|hiệp định thuế|xói mòn cơ sở",
+    ),
+    (
+        "Tương trợ tư pháp, dẫn độ",
+        true,
+        r"tương trợ|dẫn độ|chuyển giao người|tống đạt|thu thập chứng cứ|phán quyết|trọng tài|tư pháp và pháp lý",
+    ),
+    (
+        "Lao động, bảo hiểm xã hội",
+        true,
+        r"lao động|bảo hiểm xã hội|việc làm|thương lượng tập thể|di chuyển thể nhân|công ước số \d+",
+    ),
+    (
+        "Sở hữu trí tuệ",
+        true,
+        r"sở hữu (trí tuệ|công nghiệp)|sáng chế|nhãn hiệu|kiểu dáng|quyền tác giả|bản quyền|giống cây trồng|bản ghi âm|cuộc biểu diễn",
+    ),
+    (
+        "Quyền con người",
+        true,
+        r"quyền trẻ em|quyền của (người|trẻ)|các quyền|tra tấn|người khuyết tật|phụ nữ|phân biệt|con nuôi|buôn bán (người|trẻ em)",
+    ),
+    (
+        "Biển, biên giới, lãnh thổ",
+        true,
+        r"biên giới|phân định|vùng đánh cá|luật biển|thềm lục địa|vùng nước|cướp biển|cửa khẩu",
+    ),
+    ("Đầu tư", true, r"đầu tư"),
+    (
+        "Thương mại",
+        true,
+        r"thương mại|đối tác (kinh tế|toàn diện)|hợp tác kinh tế toàn diện|mua bán hàng hóa|hải quan|thuế quan|xuất xứ",
+    ),
+    (
+        "Thị thực, lãnh sự",
+        true,
+        r"thị thực|lãnh sự|hộ chiếu|nhập cảnh|cư trú|hợp pháp hóa",
+    ),
+    (
+        "Vay, viện trợ, hỗ trợ phát triển",
+        false,
+        r"\bvay\b|viện trợ|tín dụng|tài trợ|không hoàn lại|khoản vay|\boda\b|hợp tác phát triển|\bdự án\b",
+    ),
+    (
+        "Giao thông, bưu chính, viễn thông",
+        false,
+        r"hàng không|vận tải|vận chuyển|hàng hải|đường (bộ|sắt)|bưu chính|viễn thông|quá cảnh|cảng",
+    ),
+    (
+        "Môi trường, nông nghiệp, y tế",
+        false,
+        r"môi trường|khí hậu|đa dạng sinh học|chất thải|ô nhiễm|nông nghiệp|thú y|kiểm dịch|thủy sản|y tế|sức khỏe|lương thực",
+    ),
+    (
+        "An ninh, quốc phòng, phòng chống tội phạm",
+        false,
+        r"tội phạm|khủng bố|quốc phòng|an ninh|ma túy|vũ khí|hạt nhân",
+    ),
+    (
+        "Văn hóa, giáo dục, khoa học",
+        false,
+        r"văn hóa|giáo dục|khoa học|công nghệ|đào tạo|du lịch|thể thao|đại học",
+    ),
+    ("Khác", false, ""),
+];
+
+fn chu_de_cua(ten: &str) -> &'static (&'static str, bool, &'static str) {
+    static RE: LazyLock<Vec<Regex>> =
+        LazyLock::new(|| CHU_DE.iter().map(|c| Regex::new(c.2).unwrap()).collect());
+    let t = crate::build::nfc(ten).to_lowercase();
+    // Nguồn viết lẫn hai kiểu đặt dấu (hoá/hóa, thuỷ/thủy).
+    let t = t
+        .replace("oá", "óa")
+        .replace("uỷ", "ủy")
+        .replace("oả", "ỏa");
+    let i = RE
+        .iter()
+        .position(|r| r.is_match(&t))
+        .unwrap_or(CHU_DE.len() - 1);
+    &CHU_DE[i]
+}
+
+/// Chủ đề của điều ước, đoán theo tên.
+pub fn chu_de(ten: &str) -> &'static str {
+    chu_de_cua(ten).0
+}
+
+impl DieuUoc {
+    /// Thuộc nhóm lấy toàn văn trước: điều ước đa phương, và song phương trong các chủ đề hay tra.
+    pub fn uu_tien(&self) -> bool {
+        self.nhom == "da_phuong" || chu_de_cua(&self.ten).1
+    }
 }
 
 fn gon(s: &str) -> String {
@@ -159,11 +274,54 @@ fn trang_cuoi(html: &str) -> u32 {
         .unwrap_or(0)
 }
 
-pub fn doc(root: &std::path::Path) -> Vec<DieuUoc> {
+fn doc_goc(root: &std::path::Path) -> Vec<DieuUoc> {
     std::fs::read(root.join(FILE))
         .ok()
         .and_then(|b| serde_json::from_slice(&b).ok())
         .unwrap_or_default()
+}
+
+/// Danh mục của nguồn, đã ghép danh sách bổ sung.
+pub fn doc(root: &std::path::Path) -> Result<Vec<DieuUoc>> {
+    #[derive(Deserialize)]
+    struct BoSung {
+        ma: String,
+        files: Vec<TepTin>,
+        nguon_file: String,
+        ban_dich: String,
+        #[serde(flatten)]
+        con_lai: serde_json::Map<String, serde_json::Value>,
+    }
+    let mut ds = doc_goc(root);
+    let p = root.join(FILE_BO_SUNG);
+    if !p.exists() {
+        return Ok(ds);
+    }
+    let bs: Vec<BoSung> = serde_json::from_slice(&std::fs::read(&p)?)
+        .with_context(|| format!("đọc {FILE_BO_SUNG}"))?;
+    for b in bs {
+        match ds.iter_mut().find(|d| d.ma == b.ma) {
+            // Nguồn đã có file thì dùng file của nguồn.
+            Some(d) if !d.files.is_empty() => {}
+            Some(d) => {
+                d.files = b.files;
+                d.nguon_file = b.nguon_file;
+                d.ban_dich = b.ban_dich;
+            }
+            None => {
+                let mut v = b.con_lai;
+                v.insert("ma".into(), b.ma.clone().into());
+                let mut d: DieuUoc = serde_json::from_value(v.into())
+                    .with_context(|| format!("{FILE_BO_SUNG}: mục {}", b.ma))?;
+                d.files = b.files;
+                d.nguon_file = b.nguon_file;
+                d.ban_dich = b.ban_dich;
+                ds.push(d);
+            }
+        }
+    }
+    ds.sort_by(|a, b| b.ngay_ky.cmp(&a.ngay_ky).then(a.ma.cmp(&b.ma)));
+    Ok(ds)
 }
 
 pub struct Stats {
@@ -174,7 +332,7 @@ pub struct Stats {
 
 /// Đọc hết danh sách (khoảng 200 trang). Chỉ ghi khi đọc trọn cả hai nhóm.
 pub fn thu(f: &mut Fetcher, store: &Store, manifest: &mut Manifest) -> Result<Stats> {
-    let cu: BTreeMap<String, DieuUoc> = doc(&store.root)
+    let cu: BTreeMap<String, DieuUoc> = doc_goc(&store.root)
         .into_iter()
         .map(|d| (d.ma.clone(), d))
         .collect();
@@ -221,7 +379,7 @@ pub fn thu(f: &mut Fetcher, store: &Store, manifest: &mut Manifest) -> Result<St
         &store.root.join(FILE),
         format!("[\n{}\n]\n", dong.join(",\n")).as_bytes(),
     )?;
-    ghi_kb(store, &ds)?;
+    ghi_kb(store, &doc(&store.root)?)?;
     // Đọc lại ngay trước khi ghi: lệnh thu khác có thể vừa ghi manifest.
     *manifest = store.load_manifest()?;
     let e = manifest
@@ -242,6 +400,283 @@ fn vn(ngay: &str) -> String {
         [y, m, d] => format!("{d}/{m}/{y}"),
         _ => "không ghi".into(),
     }
+}
+
+fn attrs(d: &DieuUoc) -> BTreeMap<String, String> {
+    let vn = |s: &str| match s.split('-').collect::<Vec<_>>()[..] {
+        [y, m, d] => format!("{d}/{m}/{y}"),
+        _ => String::new(),
+    };
+    [
+        ("Loại văn bản", LOAI.to_string()),
+        ("Trích yếu", d.ten.clone()),
+        ("Mã hồ sơ", d.ma.clone()),
+        ("Nhóm", d.nhom.clone()),
+        ("Chủ đề", chu_de(&d.ten).to_string()),
+        ("Ngày ban hành", vn(&d.ngay_ky)),
+        ("Ngày hiệu lực", vn(&d.ngay_hieu_luc)),
+        ("Bên ký", d.ben_ky.clone()),
+        ("Trạng thái", d.tinh_trang.clone()),
+        ("Bản dịch", d.ban_dich.clone()),
+        (
+            "Nguồn",
+            if d.nguon_file.is_empty() {
+                TEN_NGUON.to_string()
+            } else {
+                d.nguon_file.clone()
+            },
+        ),
+    ]
+    .into_iter()
+    .filter(|(_, v)| !v.is_empty())
+    .map(|(k, v)| (k.to_string(), v))
+    .collect()
+}
+
+#[derive(Default)]
+pub struct TaiStats {
+    pub can: usize,
+    pub moi: usize,
+    pub doi: usize,
+    pub errors: Vec<String>,
+}
+
+fn co_dau_viet(c: char) -> bool {
+    "ăâđêôơưàáảãạằắẳẵặầấẩẫậèéẻẽẹềếểễệìíỉĩịòóỏõọồốổỗộờớởỡợùúủũụừứửữựỳýỷỹỵ"
+        .contains(c.to_lowercase().next().unwrap_or(c))
+}
+
+/// Đoạn viết bằng tiếng gì, đoán theo tỉ lệ chữ có dấu tiếng Việt và từ chức năng tiếng Anh.
+#[derive(Debug, Clone, Copy, PartialEq)]
+pub enum Tieng {
+    Viet,
+    Anh,
+    Khac,
+}
+
+pub fn tieng_cua(s: &str) -> Option<Tieng> {
+    let chu = s.chars().filter(|c| c.is_alphabetic()).count();
+    if chu < 40 {
+        return None;
+    }
+    if s.chars().filter(|c| co_dau_viet(*c)).count() * 100 >= chu * 10 {
+        return Some(Tieng::Viet);
+    }
+    let tu: Vec<String> = s
+        .split(|c: char| !c.is_alphabetic())
+        .filter(|w| !w.is_empty())
+        .map(str::to_lowercase)
+        .collect();
+    let anh = tu
+        .iter()
+        .filter(|w| {
+            matches!(
+                w.as_str(),
+                "the" | "of" | "and" | "to" | "in" | "for" | "shall" | "by" | "or" | "be" | "with"
+            )
+        })
+        .count();
+    Some(if anh * 100 >= tu.len() * 12 {
+        Tieng::Anh
+    } else {
+        Tieng::Khac
+    })
+}
+
+/// Tách bản tiếng Việt, tiếng Anh của một file song ngữ; bỏ bản tiếng khác (Nga, Pháp, Lào... mà
+/// phần nhận dạng chữ không đọc được). Đoạn ngắn theo ngôn ngữ của đoạn dài liền trước.
+/// Trả về (tiếng Việt, tiếng Anh, có bỏ phần tiếng khác không).
+pub fn tach_tieng(doan: Vec<String>) -> (Vec<String>, Vec<String>, bool) {
+    let nhan: Vec<Option<Tieng>> = doan.iter().map(|d| tieng_cua(d)).collect();
+    let dau = nhan.iter().flatten().next().copied().unwrap_or(Tieng::Viet);
+    let (mut viet, mut anh, mut khac) = (vec![], vec![], 0usize);
+    let mut dang = dau;
+    for (i, d) in doan.into_iter().enumerate() {
+        if let Some(t) = nhan[i] {
+            dang = t;
+        } else if d.chars().any(co_dau_viet) {
+            dang = Tieng::Viet;
+        } else if nhan[i + 1..]
+            .iter()
+            .flatten()
+            .next()
+            .is_some_and(|t| *t != dang)
+            && !d.chars().any(char::is_lowercase)
+        {
+            // Dòng tiêu đề in hoa ngay trước bản tiếng khác thuộc về bản đó.
+            dang = nhan[i + 1..]
+                .iter()
+                .flatten()
+                .next()
+                .copied()
+                .unwrap_or(dang);
+        }
+        match dang {
+            Tieng::Viet => viet.push(d),
+            Tieng::Anh => anh.push(d),
+            Tieng::Khac => khac += d.split_whitespace().count(),
+        }
+    }
+    (viet, anh, khac > 100)
+}
+
+const TEN_BAN_ANH: &str = "Bản tiếng Anh";
+
+/// Tách cấu trúc toàn văn điều ước: bản tiếng Việt chia điều như luật, bản tiếng Anh giữ nguyên khối
+/// ở cuối. Chỉ có bản tiếng Anh thì toàn văn là một khối mở đầu.
+pub fn tach(blocks: &[Block]) -> Vec<Node> {
+    let doan: Vec<String> = blocks
+        .iter()
+        .map(|b| match b {
+            Block::Para(p) => p.clone(),
+            Block::Row(r) => r.join(" | "),
+        })
+        .collect();
+    let so_tu = |v: &[String]| -> usize { v.iter().map(|l| l.split_whitespace().count()).sum() };
+    let (viet, anh, _) = tach_tieng(doan);
+    if so_tu(&viet) < 100 && so_tu(&anh) >= 100 {
+        let mut n = Node::new(Kind::MoDau, "", TEN_BAN_ANH, "");
+        n.noi_dung = anh;
+        return vec![n];
+    }
+    let mut nodes = structure::split(&viet.into_iter().map(Block::Para).collect::<Vec<_>>());
+    if so_tu(&anh) >= 150 {
+        let mut n = Node::new(Kind::PhuLuc, "", TEN_BAN_ANH, "");
+        n.noi_dung = anh;
+        nodes.push(n);
+    }
+    nodes
+}
+
+/// Ghi chú đầu văn bản: ngôn ngữ và giá trị của bản dịch, rồi tới cách lấy chữ.
+pub fn ghi_chu(
+    attrs: &BTreeMap<String, String>,
+    nodes: &[Node],
+    note: Option<String>,
+) -> Option<String> {
+    let mut v: Vec<String> = Vec::new();
+    let chi_anh = matches!(nodes, [n, ..] if n.kind == Kind::MoDau && n.tieu_de == TEN_BAN_ANH);
+    if let Some(b) = attrs.get("Bản dịch") {
+        v.push(b.clone());
+    } else if chi_anh {
+        v.push("Nguồn chỉ có bản tiếng Anh, chưa có bản dịch tiếng Việt.".into());
+    } else if attrs
+        .get("Trích yếu")
+        .is_some_and(|t| t.to_lowercase().contains("dịch không chính thức"))
+    {
+        v.push("Bản tiếng Việt là bản dịch không chính thức theo ghi chú của Bộ Ngoại giao; bản gốc tiếng nước ngoài có giá trị pháp lý.".into());
+    }
+    v.extend(note);
+    (!v.is_empty()).then(|| v.join(" "))
+}
+
+/// Gói `goi/` trên máy đã có toàn văn của điều ước này chưa.
+fn da_trich(store: &Store, ma: &str) -> bool {
+    store
+        .root
+        .join(crate::build::GOI_DIR)
+        .join("data/van-ban")
+        .join(format!("{SOURCE}-{ma}.json"))
+        .exists()
+}
+
+/// Tải file toàn văn vào `raw/dieuuoc/<mã>/`, nhóm ưu tiên trước; đã có thì chỉ cập nhật thuộc tính.
+/// `tat_ca`: lấy cả nhóm còn lại (vay, viện trợ, hợp tác ngành...).
+pub fn tai(f: &mut Fetcher, store: &Store, tat_ca: bool, limit: Option<usize>) -> Result<TaiStats> {
+    let mut ds: Vec<DieuUoc> = doc(&store.root)?
+        .into_iter()
+        .filter(|d| !d.files.is_empty() && (tat_ca || d.uu_tien()))
+        .collect();
+    ds.sort_by_key(|d| (!d.uu_tien(), d.nhom != "da_phuong"));
+    let mut st = TaiStats {
+        can: ds.len(),
+        ..Default::default()
+    };
+    for d in &ds {
+        let a = attrs(d);
+        let mut da_ghi = false;
+        if store.has_raw(SOURCE, &d.ma) {
+            let p = store.raw_dir(SOURCE, &d.ma).join("meta.json");
+            let mut m: RawMeta = serde_json::from_slice(&std::fs::read(&p)?)?;
+            if m.attrs != a {
+                m.attrs = a.clone();
+                store.write_raw_meta(&m)?;
+                st.doi += 1;
+            }
+            // meta.json nằm trong git, còn file gốc và toàn văn (gói goi/) thì không: máy chưa có cả
+            // hai thì phải tải lại.
+            let co_file = m
+                .files
+                .iter()
+                .all(|f| f.path.as_ref().is_some_and(|p| store.root.join(p).exists()));
+            if co_file || da_trich(store, &d.ma) {
+                continue;
+            }
+            da_ghi = true;
+        }
+        if limit.is_some_and(|l| st.moi >= l) {
+            continue;
+        }
+        let mut files = Vec::new();
+        let mut hash = Vec::new();
+        for (i, t) in d.files.iter().enumerate() {
+            let r = match f.get(&t.url) {
+                Ok(r) => r,
+                Err(e) => {
+                    st.errors.push(format!("{}: {e:#}", d.ma));
+                    break;
+                }
+            };
+            let duoi = match &r.body[..r.body.len().min(8)] {
+                [b'%', b'P', b'D', b'F', ..] => "pdf",
+                [b'P', b'K', ..] => "docx",
+                [0xD0, 0xCF, 0x11, 0xE0, ..] => "doc",
+                _ => {
+                    st.errors
+                        .push(format!("{}: file không phải PDF hay Word", d.ma));
+                    break;
+                }
+            };
+            let name = format!("{}-{}.{duoi}", d.ma, i + 1);
+            let path = store.write_raw_file(SOURCE, &d.ma, &name, &r.body)?;
+            let sha = sha256_hex(&r.body);
+            hash.extend_from_slice(sha.as_bytes());
+            files.push(FileRef {
+                name,
+                url: t.url.clone(),
+                path: Some(path),
+                sha256: Some(sha),
+                bytes: Some(r.body.len() as u64),
+                content_type: Some(r.content_type),
+            });
+        }
+        // Thiếu file nào thì không ghi meta.json: lần sau tải lại trọn bộ.
+        if files.len() < d.files.len() {
+            continue;
+        }
+        st.moi += 1;
+        eprintln!("  + {} {}", d.ma, d.ten);
+        // Tải lại file đã có meta.json thì giữ thời điểm thu cũ, trừ khi nguồn đổi file.
+        if da_ghi {
+            let p = store.raw_dir(SOURCE, &d.ma).join("meta.json");
+            let m: RawMeta = serde_json::from_slice(&std::fs::read(&p)?)?;
+            if m.page_sha256 == sha256_hex(&hash) {
+                continue;
+            }
+        }
+        store.write_raw_meta(&RawMeta {
+            source: SOURCE.into(),
+            id: d.ma.clone(),
+            url: d.url.clone(),
+            fetched_at: chrono::Utc::now(),
+            page_sha256: sha256_hex(&hash),
+            attrs: a,
+            cong_bao_url: None,
+            cong_bao_title: None,
+            files,
+        })?;
+    }
+    Ok(st)
 }
 
 /// Một trang KB cho mỗi nhóm và thập niên ký, cùng một trang mục lục.
@@ -319,6 +754,51 @@ fn ghi_kb(store: &Store, ds: &[DieuUoc]) -> Result<()> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn tach_song_ngu() {
+        let v = |s: &[&str]| s.iter().map(|x| x.to_string()).collect::<Vec<_>>();
+        let (viet, anh, khac) = tach_tieng(v(&[
+            "HIỆP ĐỊNH",
+            "Điều 1",
+            "Hiệp định này áp dụng cho các đối tượng là cư trú của một hoặc cả hai Nước ký kết.",
+            "AGREEMENT",
+            "Article 1",
+            "This Agreement shall apply to persons who are residents of one or both of the Contracting States.",
+        ]));
+        assert_eq!(viet.len(), 3);
+        assert_eq!(anh.len(), 3);
+        assert!(!khac);
+        assert_eq!(
+            tieng_cua("Настоящее Соглашение применяется к лицам, которые являются резидентами"),
+            Some(Tieng::Khac)
+        );
+    }
+
+    #[test]
+    fn chu_de_theo_ten() {
+        for (t, c) in [
+            ("Hiệp định về tránh đánh thuế hai lần với Nhật Bản", "Thuế"),
+            (
+                "Hiệp định tương trợ tư pháp về hình sự",
+                "Tương trợ tư pháp, dẫn độ",
+            ),
+            (
+                "Hiệp định về phân định vùng đặc quyền kinh tế",
+                "Biển, biên giới, lãnh thổ",
+            ),
+            (
+                "Công ước số 105 về Xóa bỏ lao động cưỡng bức",
+                "Lao động, bảo hiểm xã hội",
+            ),
+            (
+                "Hiệp định vay cho dự án đường cao tốc",
+                "Vay, viện trợ, hỗ trợ phát triển",
+            ),
+        ] {
+            assert_eq!(chu_de(t), c, "{t}");
+        }
+    }
 
     #[test]
     fn doc_danh_sach() {

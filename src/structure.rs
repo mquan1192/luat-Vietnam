@@ -34,7 +34,7 @@ pub struct Node {
 }
 
 impl Node {
-    fn new(kind: Kind, so: &str, tieu_de: &str, vi_tri: &str) -> Self {
+    pub(crate) fn new(kind: Kind, so: &str, tieu_de: &str, vi_tri: &str) -> Self {
         Node {
             kind,
             so: so.into(),

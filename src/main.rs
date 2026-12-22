@@ -125,8 +125,20 @@ enum Cmd {
         delay_ms: u64,
     },
     /// Thu danh mục điều ước quốc tế (treaty.mofa.gov.vn) vào data/dieu-uoc.json và kb/luat/dieu-uoc/.
-    /// Chỉ lấy thuộc tính và liên kết, không tải file.
+    /// Mặc định chỉ lấy thuộc tính và liên kết; `--tai` tải thêm file toàn văn vào raw/dieuuoc/.
     DieuUoc {
+        /// Tải toàn văn: điều ước đa phương, và song phương về thuế, tư pháp, đầu tư, thương mại...
+        #[arg(long)]
+        tai: bool,
+        /// Cùng `--tai`: lấy cả nhóm còn lại (vay, viện trợ, hợp tác ngành).
+        #[arg(long, requires = "tai")]
+        tat_ca: bool,
+        /// Cùng `--tai`: không đọc lại danh mục, chỉ tải file theo data/dieu-uoc.json.
+        #[arg(long, requires = "tai")]
+        chi_tai: bool,
+        /// Dừng sau N điều ước tải mới.
+        #[arg(long, requires = "tai")]
+        limit: Option<usize>,
         #[arg(long, default_value_t = 1000)]
         delay_ms: u64,
     },
@@ -137,6 +149,9 @@ enum Cmd {
         dpi: u32,
         #[arg(long)]
         limit: Option<usize>,
+        /// Chỉ một nguồn (tên thư mục trong raw/, vd. dieuuoc).
+        #[arg(long)]
+        nguon: Option<String>,
         /// Không dựng lại KB sau khi OCR.
         #[arg(long)]
         no_build: bool,
@@ -357,7 +372,7 @@ fn main() -> Result<()> {
                 eprintln!("  lỗi: {e}");
             }
             if ocr {
-                let n = luat::ocr::run(&store, 300, None)?;
+                let n = luat::ocr::run(&store, 300, None, None)?;
                 eprintln!("Đã OCR {n} file.");
             }
             if !no_build {
@@ -444,24 +459,50 @@ fn main() -> Result<()> {
                 std::process::exit(2);
             }
         }
-        Cmd::DieuUoc { delay_ms } => {
+        Cmd::DieuUoc {
+            tai,
+            tat_ca,
+            chi_tai,
+            limit,
+            delay_ms,
+        } => {
             if delay_ms < 1000 {
                 bail!("--delay-ms phải từ 1000 trở lên (tôn trọng máy chủ nguồn)");
             }
             let mut f = Fetcher::new(Duration::from_millis(delay_ms))?;
-            let mut manifest = store.load_manifest()?;
-            let st = luat::dieu_uoc::thu(&mut f, &store, &mut manifest)?;
-            eprintln!(
-                "Điều ước quốc tế: {} điều ước, {} mới, {} đổi thuộc tính, {} yêu cầu HTTP.",
-                st.tong, st.moi, st.doi, f.requests
-            );
+            if !chi_tai {
+                let mut manifest = store.load_manifest()?;
+                let st = luat::dieu_uoc::thu(&mut f, &store, &mut manifest)?;
+                eprintln!(
+                    "Điều ước quốc tế: {} điều ước, {} mới, {} đổi thuộc tính, {} yêu cầu HTTP.",
+                    st.tong, st.moi, st.doi, f.requests
+                );
+            }
+            if tai {
+                let st = luat::dieu_uoc::tai(&mut f, &store, tat_ca, limit)?;
+                eprintln!(
+                    "Toàn văn điều ước: cần {}, {} mới, {} đổi thuộc tính, {} lỗi, {} yêu cầu HTTP.",
+                    st.can,
+                    st.moi,
+                    st.doi,
+                    st.errors.len(),
+                    f.requests
+                );
+                for e in &st.errors {
+                    eprintln!("  lỗi: {e}");
+                }
+                if !st.errors.is_empty() {
+                    std::process::exit(2);
+                }
+            }
         }
         Cmd::Ocr {
             dpi,
             limit,
+            nguon,
             no_build,
         } => {
-            let n = luat::ocr::run(&store, dpi, limit)?;
+            let n = luat::ocr::run(&store, dpi, limit, nguon.as_deref())?;
             eprintln!("Đã OCR {n} file.");
             if !no_build {
                 run_build(&store)?;

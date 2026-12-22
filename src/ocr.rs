@@ -177,11 +177,11 @@ fn tin_cay_tsv(tsv: &str) -> f32 {
 }
 
 /// Chạy tesseract một ảnh; trả về chữ và độ tin cậy.
-fn tesseract(img: &Path, ra: &Path, psm: &str) -> Result<(String, f32)> {
+fn tesseract(img: &Path, ra: &Path, psm: &str, tieng: &str) -> Result<(String, f32)> {
     let out = Command::new("tesseract")
         .arg(img)
         .arg(ra)
-        .args(["-l", "vie", "--psm", psm, "txt", "tsv"])
+        .args(["-l", tieng, "--psm", psm, "txt", "tsv"])
         .env("OMP_THREAD_LIMIT", "1")
         .output()
         .context("không chạy được tesseract (cài tesseract-ocr, tesseract-ocr-vie)")?;
@@ -204,8 +204,11 @@ fn tesseract(img: &Path, ra: &Path, psm: &str) -> Result<(String, f32)> {
 /// Nhận dạng một trang PDF. Kém tin cậy thì thử thêm 400 dpi (chữ nhỏ), rồi tự dò hướng trang (scan
 /// xoay ngang), giữ kết quả tin cậy nhất.
 fn ocr_trang(pdf: &Path, trang: usize, dpi: u32, tmp: &Path) -> Result<(String, f32)> {
-    let thu = |dpi: u32, psm: &str| -> Result<(String, f32)> {
-        let goc = tmp.join(format!("t{trang}-{dpi}-{psm}"));
+    let dieu_uoc = pdf
+        .components()
+        .any(|c| c.as_os_str() == crate::dieu_uoc::SOURCE);
+    let thu = |dpi: u32, psm: &str, tieng: &str| -> Result<(String, f32)> {
+        let goc = tmp.join(format!("t{trang}-{dpi}-{psm}-{tieng}"));
         let st = Command::new("pdftoppm")
             .args(["-r", &dpi.to_string(), "-gray", "-png", "-singlefile"])
             .args(["-f", &trang.to_string(), "-l", &trang.to_string()])
@@ -218,18 +221,32 @@ fn ocr_trang(pdf: &Path, trang: usize, dpi: u32, tmp: &Path) -> Result<(String, 
             bail!("pdftoppm lỗi với {} trang {trang}", pdf.display());
         }
         let img = PathBuf::from(format!("{}.png", goc.display()));
-        let r = tesseract(&img, &goc, psm);
+        let r = tesseract(&img, &goc, psm, tieng);
         let _ = std::fs::remove_file(&img);
         r
     };
-    let mut tot = thu(dpi, "6")?;
+    let mut tot = thu(dpi, "6", "vie")?;
+    // Trang tiếng Anh (điều ước, phụ lục song ngữ) đọc lại bằng dữ liệu tiếng Anh; máy không cài thì
+    // giữ kết quả đang có. Trang tiếng khác thì hai bộ này đều không đọc được, thử lại vô ích.
+    match crate::dieu_uoc::tieng_cua(&tot.0) {
+        Some(crate::dieu_uoc::Tieng::Anh) => {
+            if let Ok(r) = thu(dpi, "6", "eng") {
+                if r.1 > tot.1 {
+                    tot = r;
+                }
+            }
+            return Ok(tot);
+        }
+        Some(crate::dieu_uoc::Tieng::Khac) if dieu_uoc => return Ok(tot),
+        _ => {}
+    }
     for (d, psm, nguong) in [(400, "4", TIN_CAY_THAP), (300, "1", 60.0)] {
         // Trang gần như trống (bìa, trang trắng) không đáng thử lại.
         if tot.1 >= nguong || so_chu(&tot.0) < 20 {
             break;
         }
         // Cách thử lại lỗi (vd. thiếu dữ liệu dò hướng) thì giữ kết quả đang có.
-        if let Ok(r) = thu(d, psm) {
+        if let Ok(r) = thu(d, psm, "vie") {
             // Kết quả bỏ sót quá nửa số chữ thì không lấy, dù phần còn lại tin cậy hơn.
             if r.1 > tot.1 && so_chu(&r.0) * 2 >= so_chu(&tot.0) {
                 tot = r;
@@ -323,7 +340,7 @@ fn lam_tron(diem: f32, nang: usize) -> f32 {
 /// Nhận dạng một file ảnh (tesseract tự đọc .tif nhiều trang).
 fn ocr_anh(img: &Path) -> Result<(String, ChatLuong)> {
     let tmp = thu_muc_tam(img)?;
-    let r = tesseract(img, &tmp.join("a"), "6");
+    let r = tesseract(img, &tmp.join("a"), "6", "vie");
     let _ = std::fs::remove_dir_all(&tmp);
     let (s, c) = r?;
     let n = s.matches('\u{c}').count().max(1);
@@ -339,10 +356,13 @@ fn ocr_anh(img: &Path) -> Result<(String, ChatLuong)> {
 }
 
 /// OCR mọi PDF scan, trang scan lẫn trong PDF và ảnh scan trong raw/ chưa có file `.ocr.txt`.
-/// Trả về số file đã làm.
-pub fn run(store: &Store, dpi: u32, limit: Option<usize>) -> Result<usize> {
+/// `nguon`: chỉ một thư mục nguồn trong raw/. Trả về số file đã làm.
+pub fn run(store: &Store, dpi: u32, limit: Option<usize>, nguon: Option<&str>) -> Result<usize> {
     let mut n = 0;
     for m in store.all_raw()? {
+        if nguon.is_some_and(|x| x != m.source) {
+            continue;
+        }
         // Văn bản đã có bản Word thì không cần OCR.
         if m.files.iter().any(|f| {
             let l = f.name.to_lowercase();
