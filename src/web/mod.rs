@@ -1098,13 +1098,27 @@ async fn thay_doi_ds(State(app): St) -> Response {
 }
 
 /// "Thay đổi gì?" của một luật sửa đổi.
-async fn thay_doi(State(app): St, AxPath(id): AxPath<String>) -> Response {
+async fn thay_doi(app: St, AxPath(id): AxPath<String>) -> Response {
+    trang_doi(app, id, doi::trang).await
+}
+
+/// Luật mới so với luật cũ mà nó thay.
+async fn thay_the(app: St, AxPath((moi, cu)): AxPath<(String, String)>) -> Response {
+    trang_doi(app, moi, move |a, d| doi::trang_thay(a, d, &cu)).await
+}
+
+/// Dựng một trang so sánh ở luồng được phép chặn; không có gì để so thì 404.
+async fn trang_doi(
+    State(app): St,
+    id: String,
+    dung: impl FnOnce(&App, &crate::build::VanBan) -> Option<String> + Send + 'static,
+) -> Response {
     if !app.ids.contains(&id) {
         return (StatusCode::NOT_FOUND, Html(html::not_found(&app))).into_response();
     }
     let a = app.clone();
     let r = tokio::task::spawn_blocking(move || {
-        search::load_doc(&a.data_root, &id).map(|d| doi::trang(&a, &d))
+        search::load_doc(&a.data_root, &id).map(|d| dung(&a, &d))
     })
     .await;
     match r {
@@ -1503,6 +1517,7 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/van-ban/{id}", get(van_ban))
         .route("/thay-doi", get(thay_doi_ds))
         .route("/thay-doi/{id}", get(thay_doi))
+        .route("/thay-doi/{moi}/{cu}", get(thay_the))
         .route("/static/style.css", get(style))
         .route("/static/app.js", get(app_js))
         .route("/static/logo.svg", get(logo))
