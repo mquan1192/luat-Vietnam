@@ -1,0 +1,27 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1356",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1356/hiep-dinh-thuong-mai-lien-chinh-phu-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-nuoc-cong-hoa-an",
+  "fetched_at": "2026-12-22T05:28:00.671525876Z",
+  "page_sha256": "9aafe42403c057b644f3d32f1fd283450b2be0da4f04b75c99cc6e2821c462be",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1356",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/02/1994",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định thương mại liên Chính phủ giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước Cộng hòa An-giê-ri Dân chủ nhân dân",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1356-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/38560227-55b7-49ce-8216-9bfda51ad422",
+      "path": "raw/dieuuoc/HB1356/HB1356-1.pdf",
+      "sha256": "af51bf374acd640c01052df2ec7654e28bdf8a8c0eb93e5f96cfe602ee964783",
+      "bytes": 213857,
+      "content_type": "application/pdf"
+    }
+  ]
+}

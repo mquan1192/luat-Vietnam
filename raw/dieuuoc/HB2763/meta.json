@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2763",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2763/hiep-dinh-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-vuong-quoc-tay-ban-nha-ve-khuyen-khich-va",
+  "fetched_at": "2026-12-22T05:08:31.512031396Z",
+  "page_sha256": "2b8a6ae094b170907b9b3125026d2f31e4f2d8a23da9b43b8851b6dec91ebcb8",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2763",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "20/02/2006",
+    "Ngày hiệu lực": "29/07/2011",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Vương quốc Tây Ban Nha về khuyến khích và bảo hộ đầu tư song phương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2763-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a326958c-8d0b-42a7-adcf-b08f7de56d95",
+      "path": "raw/dieuuoc/HB2763/HB2763-1.pdf",
+      "sha256": "5a769807f4918b2c76db6f971cf1f9c37ed9837eb8fc26088accb6c6527e7d08",
+      "bytes": 1570941,
+      "content_type": "application/pdf"
+    }
+  ]
+}

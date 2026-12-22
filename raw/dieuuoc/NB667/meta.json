@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB667",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB667/hiep-dinh-thuong-mai-hang-hoa-trong-khuon-kho-hiep-dinh-khung-ve-hop-tac-kinh-te-toan-dien-giua-hiep",
+  "fetched_at": "2026-12-22T03:49:55.556948535Z",
+  "page_sha256": "b2c6b4c35678a5115cdbde82617e2fc9782e846deebecfc8a69089f969ddaf86",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB667",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "13/08/2009",
+    "Ngày hiệu lực": "01/06/2010",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định Thương mại Hàng hóa trong khuôn khổ Hiệp định khung về hợp tác kinh tế toàn diện giữa Hiệp hội các quốc gia Đông Nam Á và nước Cộng hòa Ấn Độ [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB667-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/06198496-4517-4b63-8b93-e2296a33cd4b",
+      "path": "raw/dieuuoc/NB667/NB667-1.pdf",
+      "sha256": "945f3ac951976fd8944632e6799e68163576398ebc457318a8f041acc9ba54d4",
+      "bytes": 368852,
+      "content_type": "application/pdf"
+    }
+  ]
+}

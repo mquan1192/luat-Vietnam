@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB500",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB500/phu-luc-7-quy-dinh-ve-giao-thong-duong-bo-va-bien-bao-cua-hiep-dinh-giua-cac-chinh-phu-vuong-quoc",
+  "fetched_at": "2026-12-22T03:57:27.216568674Z",
+  "page_sha256": "532d834fca18a061e136067ec1799dc34a43b343911123457b0f36ac4ccdd4ab",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB500",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "30/04/2004",
+    "Ngày hiệu lực": "17/01/2007",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Phụ lục 7 \"Quy định về giao thông đường bộ và biển báo\" của Hiệp định giữa các Chính phủ Vương quốc Cam-pu-chia, Cộng hòa nhân dân Trung Hoa, Cộng hòa dân chủ nhân dân Lào, Liên bang Mi-an-ma, Vương quốc Thái Lan và Cộng hòa xã hội chủ nghĩa Việt Nam về tạo thuận lợi cho vận chuyển hàng hóa và người qua lại biên giới (Hiệp định GMS) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB500-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d561ff23-088a-4b56-af72-738fde450f9b",
+      "path": "raw/dieuuoc/NB500/NB500-1.pdf",
+      "sha256": "4f8d5d89a56063ac28481b93b9879b79c264bc3bec956eb8d9c6062340e9de36",
+      "bytes": 441790,
+      "content_type": "application/pdf"
+    }
+  ]
+}

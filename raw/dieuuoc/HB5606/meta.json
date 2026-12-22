@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5606",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5606/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-ma-lai-xi-a-lien",
+  "fetched_at": "2026-12-22T04:27:00.238161949Z",
+  "page_sha256": "dc4435ea418e326c8da81fa5fd88acfdd25121593f4338e434a59b1629cebff5",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5606",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "29/11/2022",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Ma-lai-xi-a liên quan Chương 17 (Doanh nghiệp thuộc sở hữu nhà nước và độc quyền được chỉ định) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5606-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/dcfcb92d-756d-4c9a-bc6b-4411647c8303",
+      "path": "raw/dieuuoc/HB5606/HB5606-1.pdf",
+      "sha256": "e6ab705a3a4980e56d2d1b705330a1b6407e243e2c5094fa38cd312cb1c8a9c8",
+      "bytes": 597986,
+      "content_type": "application/pdf"
+    }
+  ]
+}

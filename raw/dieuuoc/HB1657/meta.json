@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1657",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1657/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-hoi-dong-lien-bang-thuy-sy-ve",
+  "fetched_at": "2026-12-22T05:22:33.941436350Z",
+  "page_sha256": "f5a41935c731703b82369637e67376a97d5b507e859a2fd2211e9f2022109c66",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1657",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "06/05/1996",
+    "Ngày hiệu lực": "12/10/1997",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Hội đồng liên bang Thụy Sỹ về tránh đánh thuế hai lần đối với các loại thuế đánh vào thu nhập và vào tài sản và Nghị định thư giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Hội đồng liên bang Thụy Sỹ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1657-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1d8dfc03-8e23-4d52-95f7-e15af88a31de",
+      "path": "raw/dieuuoc/HB1657/HB1657-1.pdf",
+      "sha256": "076f2c365b69fe77c20c8f2881db3f38ae8dc0975d615ede1ce85c70fbf6a0a3",
+      "bytes": 2707923,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5268",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5268/hiep-dinh-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-cong-hoa-mo-dam-bich-ve-chuyen-giao-nguoi",
+  "fetched_at": "2026-12-22T04:18:22.362762123Z",
+  "page_sha256": "aec6f7c43d3f5362483227398e0781be37e073a9adc1ff3e0423bd0e281d588e",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5268",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "09/12/2019",
+    "Ngày hiệu lực": "12/05/2021",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Cộng hòa Mô-dăm-bích về chuyển giao người bị kết án phạt tù",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5268-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/0e141a81-5e56-4de1-828c-7d06a12431c8",
+      "path": "raw/dieuuoc/HB5268/HB5268-1.pdf",
+      "sha256": "419be105861e4172602024fa9d53577db28b85366607e6e74139f4b5c0c11126",
+      "bytes": 1715603,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1285",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1285/hiep-dinh-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-cong-hoa-lien-bang-duc-ve-khuyen-khich-va-bao",
+  "fetched_at": "2026-12-22T05:29:54.910325893Z",
+  "page_sha256": "4ed315db295eca959abbf4eb1d1dea70f655cf09399aa400dc969e67c7861360",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1285",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "03/04/1993",
+    "Ngày hiệu lực": "19/09/1998",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Cộng hòa Liên bang Đức về khuyến khích và bảo hộ đầu tư lẫn nhau",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1285-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/bfda28e5-6c9f-4de2-9c9d-3b78b92cca94",
+      "path": "raw/dieuuoc/HB1285/HB1285-1.pdf",
+      "sha256": "a29298a230b5e52aa0bbc869bdd6c78d3d18ec4d227d5c047251c61f06487b5a",
+      "bytes": 267971,
+      "content_type": "application/pdf"
+    }
+  ]
+}

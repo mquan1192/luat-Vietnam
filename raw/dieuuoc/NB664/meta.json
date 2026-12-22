@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "NB664",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB664/hiep-dinh-an-ninh-dau-khi-asean-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:03:14.074799907Z",
+  "page_sha256": "53e8e7dd9a21ced53c4224b1ca3930150c985736115c9ff4fd2ca73ca49f91b0",
+  "attrs": {
+    "Chủ đề": "An ninh, quốc phòng, phòng chống tội phạm",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB664",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "01/03/2009",
+    "Ngày hiệu lực": "22/03/2013",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định An ninh dầu khí ASEAN [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB664-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/11c58a4a-354c-4521-a04d-96468d6a7fc6",
+      "path": "raw/dieuuoc/NB664/NB664-1.pdf",
+      "sha256": "4a54961075cde9bc5209dc808e970d8946e8cd0c1a9a87aa392300b1425595a6",
+      "bytes": 5560131,
+      "content_type": "application/x-zip-compressed"
+    },
+    {
+      "name": "NB664-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/11c58a4a-354c-4521-a04d-96468d6a7fc6",
+      "path": "raw/dieuuoc/NB664/NB664-2.pdf",
+      "sha256": "377f20f851aaf095113ff62a2111c5480228d9c91000da71526e9359125b23ab",
+      "bytes": 74835,
+      "content_type": "application/x-zip-compressed"
+    }
+  ]
+}

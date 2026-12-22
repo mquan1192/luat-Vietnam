@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1358",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1358/hiep-dinh-hop-tac-kinh-te-van-hoa-khoa-hoc-ky-thuat-va-thuong-mai-giua-chinh-phu-nuoc-cong-hoa-xa",
+  "fetched_at": "2026-12-22T05:27:59.265231262Z",
+  "page_sha256": "38191e4b48e77fd7ee06a2e7dc64efe04b05aac5423f073354e35add52248377",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1358",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "26/02/1994",
+    "Ngày hiệu lực": "26/02/1994",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định hợp tác kinh tế, văn hóa, khoa học kỹ thuật và thương mại giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa nước Ma-li",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1358-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/40571fc5-ce25-4b21-ad54-097de0b8b24d",
+      "path": "raw/dieuuoc/HB1358/HB1358-1.pdf",
+      "sha256": "e6075c1828675b3d0994a60c5c610c15c6edc29fffab1ffcd846999f68350269",
+      "bytes": 194650,
+      "content_type": "application/pdf"
+    }
+  ]
+}

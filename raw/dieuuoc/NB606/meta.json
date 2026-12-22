@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB606",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB606/nghi-dinh-thu-hoi-nhap-nganh-van-tai-hang-khong-asean-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:57:08.721236969Z",
+  "page_sha256": "d7af691fd45cd76d17b1a97f976ab28ff427264e05d06c6395a2724ae8a11647",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB606",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "29/11/2004",
+    "Ngày hiệu lực": "31/08/2005",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư Hội nhập Ngành Vận tải Hàng không ASEAN [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB606-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/8cdc8757-6b3f-41ec-a4e4-4676cd67ddfd",
+      "path": "raw/dieuuoc/NB606/NB606-1.pdf",
+      "sha256": "285b95731beadb7a64bbee5c372f5c123d83d62f09745e28bc0d209d496f11f3",
+      "bytes": 242303,
+      "content_type": "application/pdf"
+    }
+  ]
+}

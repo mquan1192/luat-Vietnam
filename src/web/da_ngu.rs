@@ -83,6 +83,7 @@ tu_dien!(
     "giao-thong.txt",
     "luat-nhat.txt",
     "tinh.txt",
+    "quoc-te.txt",
     "ten-rieng.txt",
     "js.txt",
 );
@@ -1240,6 +1241,7 @@ fn co_ban_rieng(app: &App, duong: &str) -> bool {
             | "/tong-hop"
             | "/huong-dan"
             | "/thay-doi"
+            | "/quoc-te"
             | "/giao-thong/bien-bao"
     ) || duong == super::giao_thong::DUONG
 }

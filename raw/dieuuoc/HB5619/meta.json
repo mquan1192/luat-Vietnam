@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5619",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5619/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-niu-di-lan-ve-moi",
+  "fetched_at": "2026-12-22T04:30:08.709057457Z",
+  "page_sha256": "41063864fc4d20eb76b0985ab559d0b68b329dd3b6a6f5ab5f380a5c74c06470",
+  "attrs": {
+    "Chủ đề": "Lao động, bảo hiểm xã hội",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5619",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Niu Di-lân về mối quan hệ giữa Chương 19 (Lao động) và Chương 28 (Giải quyết tranh chấp) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5619-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/5e495453-e243-49fa-8fed-f18715aa1fb6",
+      "path": "raw/dieuuoc/HB5619/HB5619-1.pdf",
+      "sha256": "b6862e826adb375daa56f6a22061f682cb380bfce973a8034b336fbdba67b42e",
+      "bytes": 2060541,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5619-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/ba3ee686-c510-4313-be56-fa44547ec9b6",
+      "path": "raw/dieuuoc/HB5619/HB5619-2.pdf",
+      "sha256": "23be2748415be2ae46c9058d0bd70610b1280bfd86b647b73c8d5c6a024b48fe",
+      "bytes": 1020354,
+      "content_type": "application/pdf"
+    }
+  ]
+}

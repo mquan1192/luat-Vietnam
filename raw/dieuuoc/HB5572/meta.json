@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5572",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5572/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-bru-nay-da-rut-xa",
+  "fetched_at": "2026-12-22T04:23:16.086516356Z",
+  "page_sha256": "0f039146fdf205d98db4af0e3b71f3711195dba616baffc32f1269169e30877c",
+  "attrs": {
+    "Chủ đề": "Sở hữu trí tuệ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5572",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "12/07/2023",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Bru-nây Đa-rút-xa-lam liên quan đến Điều 18.47 (Bảo hộ dữ liệu thử nghiệm bí mật hoặc dữ liệu bí mật khác đối với nông hóa phẩm) của Chương 18 (Sở hữu trí tuệ) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5572-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/db70b597-6514-4bc8-9ef3-a61b2a8e7a27",
+      "path": "raw/dieuuoc/HB5572/HB5572-1.pdf",
+      "sha256": "8d7fb74dd15a6a78f8ec69b2d7fff9be3420f46cc930dd84ffa37fcfe34379e0",
+      "bytes": 2509915,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB729",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB729/hiep-dinh-da-bien-asean-ve-van-tai-hang-khong-va-06-nghi-dinh-thu-thuc-hien-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:50:06.689393951Z",
+  "page_sha256": "58c44a3eb5e2dbcbdf8f34e856bed380d46ee223db73ef6f5f1fa46efc01c7c1",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB729",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "20/05/2009",
+    "Ngày hiệu lực": "22/12/2009",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định đa biên ASEAN về vận tải hàng không và 06 Nghị định thư thực hiện [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB729-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e090e33e-6ab7-4871-b1e0-fe9057950ee3",
+      "path": "raw/dieuuoc/NB729/NB729-1.pdf",
+      "sha256": "901d4c34b2c87d6ef97645fabd2b5a0f785fcb1d2eeaaf9a6db61cb5cd184fed",
+      "bytes": 2231408,
+      "content_type": "application/pdf"
+    }
+  ]
+}

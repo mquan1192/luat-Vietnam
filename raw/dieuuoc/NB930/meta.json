@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB930",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB930/nghi-dinh-thu-thuc-hien-goi-cam-ket-thu-10-ve-dich-vu-van-tai-hang-khong-trong-khuon-kho-hiep-dinh",
+  "fetched_at": "2026-12-22T03:41:38.706409564Z",
+  "page_sha256": "ed00791c1991d4beb7c2e0449a80e15b8c35400db1c4cf050e3d98a739176b9b",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB930",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "13/10/2017",
+    "Ngày hiệu lực": "17/04/2021",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư thực hiện gói cam kết thứ 10 về dịch vụ vận tải hàng không trong khuôn khổ Hiệp định khung ASEAN về dịch vụ (AFAS) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB930-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/fdf65169-25bc-47b6-b87e-2fb3e60ff08c",
+      "path": "raw/dieuuoc/NB930/NB930-1.pdf",
+      "sha256": "995733ee52b25af76a32deb63fc916c154feb61c35c9fa6601c40c1deae169dc",
+      "bytes": 16736329,
+      "content_type": "application/pdf"
+    }
+  ]
+}

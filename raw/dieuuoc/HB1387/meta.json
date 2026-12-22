@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1387",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1387/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-vuong-quoc-lien-hiep",
+  "fetched_at": "2026-12-22T05:27:38.783771978Z",
+  "page_sha256": "75fe0347087f1849d331fdc7437afa6a1f524e6cf99b9611a1cca203ded570a1",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1387",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "09/04/1994",
+    "Ngày hiệu lực": "15/12/1994",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Liên hiệp Anh và Bắc Ai Len về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với thuế đánh vào thu nhập và lợi tức từ chuyển nhượng tài sản",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1387-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/3564b85e-e1f9-45ba-a050-005e00691d66",
+      "path": "raw/dieuuoc/HB1387/HB1387-1.pdf",
+      "sha256": "bca79f371b4f6290ea2bd679e766e9aaa0ce053c2a6464c2688f637ea804588e",
+      "bytes": 2892439,
+      "content_type": "application/pdf"
+    }
+  ]
+}

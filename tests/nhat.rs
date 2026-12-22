@@ -112,6 +112,8 @@ mod trang {
                 .total,
             0
         );
-        assert!(html::home(&app).contains("/luat/luat-nhat"));
+        assert!(html::home(&app).contains("/luat/quoc-te"));
+        let qt = luat::web::quoc_te::trang(&app, Default::default(), 0);
+        assert!(qt.contains("/luat/luat-nhat"));
     }
 }

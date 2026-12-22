@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB496",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB496/phu-luc-16-tieu-chi-cap-giay-phep-lai-xe-cua-hiep-dinh-giua-cac-chinh-phu-vuong-quoc-cam-pu-chia",
+  "fetched_at": "2026-12-22T03:54:49.849478946Z",
+  "page_sha256": "dd8d51c8f726727904402c15bdd0d4d7c13532fc05fe879f59d5b3c76916c161",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB496",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "16/12/2004",
+    "Ngày hiệu lực": "17/01/2007",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Phụ lục 16 \"Tiêu chí cấp giấy phép lái xe\" của Hiệp định giữa các Chính phủ Vương quốc Cam-pu-chia, Cộng hòa nhân dân Trung Hoa, Cộng hòa dân chủ nhân dân Lào, Liên bang Mi an ma, Vương quốc Thái Lan và Cộng hòa xã hội chủ nghĩa Việt Nam về tạo thuận lợi cho vận chuyển hàng hóa và người qua lại biên giới (Hiệp định GMS) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB496-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/fafd759a-8ebe-4c3d-9f28-8e82695ca085",
+      "path": "raw/dieuuoc/NB496/NB496-1.pdf",
+      "sha256": "6205519bcf76a9ebe289b295073dbc601cf3596c6427bc51a4d0e24ecf7d0609",
+      "bytes": 169323,
+      "content_type": "application/pdf"
+    }
+  ]
+}

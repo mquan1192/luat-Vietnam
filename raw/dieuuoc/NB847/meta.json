@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB847",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB847/hiep-dinh-ve-thuong-mai-dich-vu-trong-khuon-kho-hiep-dinh-khung-ve-hop-tac-kinh-te-toan-dien-giua",
+  "fetched_at": "2026-12-22T03:45:50.893404402Z",
+  "page_sha256": "44ed8e07b5304d49e37ff730eff17f3a27e6bf8fd49477846a6a9f2f6a9cbcad",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB847",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "13/11/2014",
+    "Ngày hiệu lực": "01/07/2015",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định về Thương mại dịch vụ trong khuôn khổ Hiệp định khung về Hợp tác kinh tế toàn diện giữa Hiệp hội các quốc gia Đông Nam Á và Cộng hòa Ấn Độ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB847-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b406cd8a-09cd-45de-bf45-7676e1c99740",
+      "path": "raw/dieuuoc/NB847/NB847-1.pdf",
+      "sha256": "e5b2e7ae9906260e126420e06add870c59f1d4b737e1f31fce009ebae966d50c",
+      "bytes": 1575291,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB560",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB560/hiep-dinh-hang-hai-thuong-mai-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu",
+  "fetched_at": "2026-12-22T05:32:41.706435744Z",
+  "page_sha256": "37cab1c3a0165ee6be19b964599ab2560f610d26df2d4aa725e4dbd4341a8873",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB560",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "22/01/1979",
+    "Ngày hiệu lực": "26/07/1979",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định Hàng hải thương mại giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Thái Lan",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB560-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/88897644-7efd-4cdd-b2bc-db6828819355",
+      "path": "raw/dieuuoc/HB560/HB560-1.pdf",
+      "sha256": "1a0dcb5b47ac656b6bacf10454bdce4a3147bda190ed36d955bc885eaa91cded",
+      "bytes": 2339634,
+      "content_type": "application/pdf"
+    }
+  ]
+}

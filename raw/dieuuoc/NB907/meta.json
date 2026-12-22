@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB907",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB907/hiep-dinh-xuc-tien-va-tao-thuan-loi-thuong-mai-trong-khu-vuc-tam-giac-phat-trien-campuchia-lao-viet",
+  "fetched_at": "2026-12-22T03:41:49.595761224Z",
+  "page_sha256": "9c05887e34668c456b65e05c1e94dee49bd939b28c360b21f86e71431eed6a17",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB907",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "23/11/2016",
+    "Ngày hiệu lực": "26/04/2018",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định xúc tiến và tạo thuận lợi thương mại trong Khu vực Tam giác phát triển Campuchia - Lào - Việt Nam (CLV DTA) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB907-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/4c610bc9-c8f5-450b-adab-17ac2ba227ea",
+      "path": "raw/dieuuoc/NB907/NB907-1.pdf",
+      "sha256": "491dd767fed477994add9d1935e40016d90d761974aece1f83a33f573b6fd992",
+      "bytes": 275571,
+      "content_type": "application/pdf"
+    }
+  ]
+}

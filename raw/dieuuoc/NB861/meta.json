@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB861",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB861/nghi-dinh-thu-so-2-ve-quyen-van-chuyen-5-thuoc-hiep-dinh-van-chuyen-hang-khong-giua-chinh-phu-cac",
+  "fetched_at": "2026-12-22T03:46:24.774032476Z",
+  "page_sha256": "39105e00f89fd7033d315c0e2cd2421d4ad176e7e57e216b77be0025038c38df",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB861",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "20/12/2013",
+    "Ngày hiệu lực": "03/12/2015",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư số 2 về quyền vận chuyển 5 thuộc Hiệp định Vận chuyển hàng không giữa Chính phủ các quốc gia thành viên Hiệp hội các quốc gia Đông Nam Á và Chính phủ nước Cộng hòa Nhân dân Trung Hoa",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB861-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/77ca3f71-c07f-4511-bcec-204c51063d34",
+      "path": "raw/dieuuoc/NB861/NB861-1.pdf",
+      "sha256": "5ddc79922c7f4f227200a5d07d3c032ada250f671f9cb0af50492b3a0c53b72a",
+      "bytes": 235103,
+      "content_type": "application/pdf"
+    }
+  ]
+}

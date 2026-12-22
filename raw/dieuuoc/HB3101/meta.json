@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3101",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3101/hiep-dinh-khuyen-khich-va-bao-ho-dau-tu-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-quy-phat",
+  "fetched_at": "2026-12-22T05:12:35.420228581Z",
+  "page_sha256": "b4aa0dcc8e44258179585cda223a812fd49ef8cc8b5c666ab6b31147289945c4",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3101",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "19/05/2003",
+    "Ngày hiệu lực": "19/08/2003",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định khuyến khích và bảo hộ đầu tư giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Quỹ Phát triển Quốc tế OPEC [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3101-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/c552f3d1-ab8e-4af9-b22b-5da2b2a1b401",
+      "path": "raw/dieuuoc/HB3101/HB3101-1.pdf",
+      "sha256": "1dde2a32655dca32e7525ebd730dda032e88de23b7216db0fcb2073bb92b1571",
+      "bytes": 481954,
+      "content_type": "application/pdf"
+    }
+  ]
+}

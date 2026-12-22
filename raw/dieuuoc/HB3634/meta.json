@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3634",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3634/hiep-dinh-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-nhat-ban-ve-doi-tac-kinh-te",
+  "fetched_at": "2026-12-22T05:01:39.909392850Z",
+  "page_sha256": "9e8003f2514f7c8d7149a85438bc8b62b58b36ad87be959a665ab77f83a5d83d",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3634",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "25/12/2008",
+    "Ngày hiệu lực": "01/10/2009",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Nhật Bản về đối tác kinh tế",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3634-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/0c9fbac8-2b01-44b8-b03f-fa86cea0f319",
+      "path": "raw/dieuuoc/HB3634/HB3634-1.pdf",
+      "sha256": "bae64f3ce8382a6c26ea109c8d20c5b48acfb286bd56d75a0578a1eb3218b210",
+      "bytes": 4667043,
+      "content_type": "application/pdf"
+    }
+  ]
+}

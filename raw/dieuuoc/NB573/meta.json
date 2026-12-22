@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB573",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB573/thoa-thuan-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-chinh-phu-nuoc-cong-hoa-dan-chu",
+  "fetched_at": "2026-12-22T03:52:51.393749377Z",
+  "page_sha256": "ddd95fdab177259e143f6328847514651ace812a5166d02513a0a8e2cd7dd0e9",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB573",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "02/11/2007",
+    "Ngày hiệu lực": "02/02/2008",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Thoả thuận giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam, Chính phủ nước Cộng hoà dân chủ nhân dân Lào và Chính phủ Vương quốc Thái Lan về hoạt động vận tải du lịch đường bộ [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB573-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/c6faed01-e550-4942-8a27-cdc4532e1780",
+      "path": "raw/dieuuoc/NB573/NB573-1.pdf",
+      "sha256": "b874c88ef46dc3406ca6428ccfd87c8c3f535896661cbe83a1fd10b7b6071c46",
+      "bytes": 959560,
+      "content_type": "application/pdf"
+    }
+  ]
+}

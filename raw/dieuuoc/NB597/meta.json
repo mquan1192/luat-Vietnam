@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB597",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB597/tuyen-bo-kua-la-lam-pua-ve-cap-cao-dong-a-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:54:07.875631934Z",
+  "page_sha256": "e51e066514a3cb64d2655520532b5429c16222a4a68b75fc93e10d1249063eb6",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB597",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "14/12/2005",
+    "Ngày hiệu lực": "14/12/2005",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Tuyên bố Kua-la Lăm-pua về Cấp cao Đông Á [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB597-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/74c9d990-aa62-4e22-9156-f69ef5193570",
+      "path": "raw/dieuuoc/NB597/NB597-1.pdf",
+      "sha256": "417c2df8b83cf8121d1f37d0e4087e86c12dee5a04b9c42b11a59ac2550fb1eb",
+      "bytes": 191266,
+      "content_type": "application/pdf"
+    }
+  ]
+}

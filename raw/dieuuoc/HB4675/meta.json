@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4675",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4675/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-a-dec",
+  "fetched_at": "2026-12-22T04:35:56.613132747Z",
+  "page_sha256": "df74ba2ed13b1b56a15b46f4f854489a1dd59a6dc9e91caf2fd1624698c237ac",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4675",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "14/05/2015",
+    "Ngày hiệu lực": "28/01/2016",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa A-déc-bai-gian về hợp tác và hỗ trợ hành chính lẫn nhau về các vấn đề hải quan",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4675-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/4f409a16-0e4a-48a8-acb9-e7240b924255",
+      "path": "raw/dieuuoc/HB4675/HB4675-1.pdf",
+      "sha256": "cfae515ef7b3139150723ebdbfdd6c1ac9e666e0cce909efc7d7a1da333fdc69",
+      "bytes": 7446481,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4675-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/633dc98e-33f9-4a30-834c-f02add84276a",
+      "path": "raw/dieuuoc/HB4675/HB4675-2.pdf",
+      "sha256": "d0d0a9fa69a1b9aa8592fc0098cbc808d32374ee31adcf34ad02753247dbb08d",
+      "bytes": 235690,
+      "content_type": "application/pdf"
+    }
+  ]
+}

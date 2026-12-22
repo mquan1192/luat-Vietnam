@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB836",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB836/nghi-dinh-thu-thuc-hien-goi-cam-ket-thu-6-ve-dich-vu-tai-chinh-trong-khuon-kho-hiep-dinh-khung-asean",
+  "fetched_at": "2026-12-22T03:45:19.271738865Z",
+  "page_sha256": "5828f7f0aaa49b4ac9dccc41c5f1056b84f5b8dbf9cfd370f9b26c19216aaba5",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB836",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "20/03/2015",
+    "Ngày hiệu lực": "16/12/2015",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư thực hiện gói cam kết thứ 6 về dịch vụ tài chính trong khuôn khổ Hiệp định khung ASEAN về dịch vụ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB836-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/62c0a2c4-1ccd-4aa6-ae82-6410185d0544",
+      "path": "raw/dieuuoc/NB836/NB836-1.pdf",
+      "sha256": "d5fe1cd1d52ef7c22c92066053a9fb9a50843feb08488f5d21cd74221732b2b6",
+      "bytes": 5864318,
+      "content_type": "application/pdf"
+    }
+  ]
+}

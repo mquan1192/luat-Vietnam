@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3181",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3181/hiep-dinh-lanh-su-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-nuoc-cong-hoa-be-la-rut",
+  "fetched_at": "2026-12-22T05:05:29.643204129Z",
+  "page_sha256": "2afe5db5688038d7b3edf7af23db25e2806be889b57f3f7d2dfe163d1d88263a",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3181",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "07/04/2008",
+    "Ngày hiệu lực": "25/06/2009",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định lãnh sự giữa nước Cộng hoà xã hội chủ nghĩa Việt Nam và nước Cộng hoà Bê-la-rút",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3181-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a06390b5-dba6-402f-9627-407dd0666bab",
+      "path": "raw/dieuuoc/HB3181/HB3181-1.pdf",
+      "sha256": "dbc987146ee21207e184bd3931ae8075438e36d316abafff652ac8632862b21b",
+      "bytes": 39421209,
+      "content_type": "application/pdf"
+    }
+  ]
+}

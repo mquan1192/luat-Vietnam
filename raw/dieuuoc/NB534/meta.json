@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB534",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB534/nghi-dinh-thu-danh-doi-xu-dac-biet-doi-voi-gao-va-duong-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:53:01.824495071Z",
+  "page_sha256": "f2f52cd294e3114d058327348d26dbc7ce6724870c91c0761373372326171422",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB534",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "23/08/2007",
+    "Ngày hiệu lực": "23/08/2007",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư dành đối xử đặc biệt đối với gạo và đường [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB534-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/624af56f-b30a-4168-bd8d-730b4fed20c7",
+      "path": "raw/dieuuoc/NB534/NB534-1.pdf",
+      "sha256": "7c21677e2237dbb6e61e48a3478d80669939d48232478955ea07bdf8cff73ec5",
+      "bytes": 230218,
+      "content_type": "application/pdf"
+    }
+  ]
+}

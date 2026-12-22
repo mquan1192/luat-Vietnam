@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1271",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1271/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-phap-ve",
+  "fetched_at": "2026-12-22T05:30:02.720623750Z",
+  "page_sha256": "0264962ccd13090b8c6d18e853a7463987f7a96f754f98f18bca975b1a89a5fc",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1271",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "10/02/1993",
+    "Ngày hiệu lực": "25/06/1994",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Pháp về tránh đánh thuế hai lần và ngăn ngừa việc trốn và lậu thuế đối với thuế đánh vào thu nhập và vào tài sản",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1271-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/34d8ef99-91a9-492e-a479-7da64dbc69e7",
+      "path": "raw/dieuuoc/HB1271/HB1271-1.pdf",
+      "sha256": "f2c6fab7f20951f3d1ef0d222ce00cb754f557b7f85af0f0781039f550e3cbcd",
+      "bytes": 709727,
+      "content_type": "application/pdf"
+    }
+  ]
+}

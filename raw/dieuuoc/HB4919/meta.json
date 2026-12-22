@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4919",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4919/van-ban-sua-doi-bo-sung-so-1-thoa-thuan-tai-tro-giua-uy-ban-dan-toc-thay-mat-chinh-phu-viet-nam-va",
+  "fetched_at": "2026-12-22T04:33:29.386295007Z",
+  "page_sha256": "b597ae1771b831b264cfbd54a6a6995a239805795441726c376090c35637e8cf",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4919",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "31/10/2016",
+    "Ngày hiệu lực": "31/10/2016",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Văn bản sửa đổi, bổ sung số 1 Thỏa thuận tài trợ giữa Ủy ban Dân tộc thay mặt Chính phủ Việt Nam và Bộ Ngoại giao và Thương mại Ai Len thay mặt Chính phủ Ai Len cho việc thực hiện Chương trình 135 năm 2016",
+    "Trạng thái": "Chưa hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4919-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/792a8fa1-7ce5-4122-aefb-05fe795b9272",
+      "path": "raw/dieuuoc/HB4919/HB4919-1.pdf",
+      "sha256": "382be1fdcadec20cc8ce55a4e69f2ecf99538c148f1f9a432afa8752d5de0a7d",
+      "bytes": 83003,
+      "content_type": "application/pdf"
+    }
+  ]
+}

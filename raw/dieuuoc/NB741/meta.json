@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB741",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB741/nghi-dinh-thu-thuc-hien-goi-cam-ket-thu-6-ve-dich-vu-van-tai-hang-khong-thuoc-khuon-kho-hiep-dinh",
+  "fetched_at": "2026-12-22T03:49:49.512878839Z",
+  "page_sha256": "3714d275b6fa9a44e77a5bc4a0ce08b8b39b7576c1b56718322a4ffda625a0bc",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB741",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "10/12/2009",
+    "Ngày hiệu lực": "14/01/2012",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư thực hiện Gói cam kết thứ 6 về dịch vụ vận tải hàng không thuộc khuôn khổ Hiệp định khung ASEAN về Dịch vụ (AFAS) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB741-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e05b0a63-0d04-4558-952e-43c5cc573a5f",
+      "path": "raw/dieuuoc/NB741/NB741-1.pdf",
+      "sha256": "0b4fb2ccf988a910847675157225892c4ea88453c308f7fb5979a9707b96ae60",
+      "bytes": 598910,
+      "content_type": "application/pdf"
+    }
+  ]
+}

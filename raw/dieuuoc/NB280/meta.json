@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB280",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB280/hiep-dinh-da-bien-ve-dich-vu-hang-khong-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-vuong",
+  "fetched_at": "2026-12-22T04:03:50.636851644Z",
+  "page_sha256": "6b2e8bc1e48b7cba78ba3bee74e7d72783e3e09d549629cb3b47d205e1a358d8",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB280",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "04/12/2003",
+    "Ngày hiệu lực": "23/04/2007",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định đa biên về dịch vụ hàng không giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam, Vương quốc Cam-pu-chia, Cộng hòa dân chủ nhân dân Lào và Liên bang Mi-an-ma (CLMV) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB280-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/967e9a59-3f13-496c-8e2c-c4027dfb8ac3",
+      "path": "raw/dieuuoc/NB280/NB280-1.pdf",
+      "sha256": "f9f62e0fab06d501140ee32b5dc12755b4dac02d986650dd1c494a9697a440fb",
+      "bytes": 1061785,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5611",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5611/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-lien-bang-me-hi-co",
+  "fetched_at": "2026-12-22T04:27:50.798176267Z",
+  "page_sha256": "3f0d8baf2a12fb7395829153c1264fd5e98ce092e5641489ed015aec482d68c0",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5611",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Liên bang Mê-hi-cô liên quan đến Điều 18.53 (Các biện pháp liên quan đến việc lưu hành một số dược phẩm nhất định) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5611-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/0b69d428-eba8-4f75-8d63-3b2569ebe51c",
+      "path": "raw/dieuuoc/HB5611/HB5611-1.pdf",
+      "sha256": "09f8ad302fb624e7754a7806796635d84750b7fc0a8448dc306be2e85cce1262",
+      "bytes": 832065,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5611-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b4ade545-160c-4ce5-ac73-88adaf2c721e",
+      "path": "raw/dieuuoc/HB5611/HB5611-2.pdf",
+      "sha256": "d454a5e16a379536f73c2ce708a529e5fc5a1d415b1d6444da61c9c6e6393db3",
+      "bytes": 1926902,
+      "content_type": "application/pdf"
+    }
+  ]
+}

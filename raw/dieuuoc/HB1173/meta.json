@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1173",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1173/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-nhan-dan",
+  "fetched_at": "2026-12-22T05:31:12.115270338Z",
+  "page_sha256": "19061f3195f14de40542f6e5fef20b7214af3385db486d3453326f30c99b0965",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1173",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "14/02/1992",
+    "Ngày hiệu lực": "15/03/1992",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa nhân dân Trung Hoa về việc miễn thị thực hộ chiếu cho công dân hai nước",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1173-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/302d09f6-a68b-4da6-860d-28c6a0c24a8b",
+      "path": "raw/dieuuoc/HB1173/HB1173-1.pdf",
+      "sha256": "598f33abea5c3f2d565103048c3a93b31c81844d469fc2876a996a29bd566f5c",
+      "bytes": 3030568,
+      "content_type": "application/pdf"
+    }
+  ]
+}

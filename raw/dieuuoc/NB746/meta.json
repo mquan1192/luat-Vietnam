@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB746",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB746/nghi-dinh-thu-bo-sung-lan-thu-hai-doi-voi-the-le-chung-lien-minh-buu-chinh-the-gioi-dich-khong-chinh",
+  "fetched_at": "2026-12-22T03:38:26.151387601Z",
+  "page_sha256": "a95f4d05aa65fe4c107349e380f299b838bc4b64c8d391376cea76fd18b78ddb",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB746",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "07/09/2018",
+    "Ngày hiệu lực": "05/09/2019",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư Bổ sung lần thứ Hai đối với Thể lệ chung Liên minh Bưu chính Thế giới [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB746-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e3cc42b9-4c18-4eef-8d9e-f55fa839ca50",
+      "path": "raw/dieuuoc/NB746/NB746-1.pdf",
+      "sha256": "4d88146fef078c65364e4b6472e58eb118f62841b64f93d4a25ef2e27528fc7c",
+      "bytes": 2133400,
+      "content_type": "application/pdf"
+    }
+  ]
+}

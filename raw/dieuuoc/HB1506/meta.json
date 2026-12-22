@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1506",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1506/hiep-dinh-thuong-mai-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong",
+  "fetched_at": "2026-12-22T05:26:01.601739078Z",
+  "page_sha256": "4af805e46d8b687671b46a1efaaa5bb674d2008a3b0a3c248fdc25e72cc8002c",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1506",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "23/03/1995",
+    "Ngày hiệu lực": "12/03/1996",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định thương mại giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hoà In-đô-nê-xi-a",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1506-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/ada82eba-353f-40c5-9592-c908655d07fd",
+      "path": "raw/dieuuoc/HB1506/HB1506-1.pdf",
+      "sha256": "e08fdca767e13ce117ade59a7ce93c8c891fa95574161e84465a6720ea96bd63",
+      "bytes": 463845,
+      "content_type": "application/pdf"
+    }
+  ]
+}

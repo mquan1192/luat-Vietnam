@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4111",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4111/hiep-dinh-ve-dan-do-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-vuong-quoc-tay-ban-nha",
+  "fetched_at": "2026-12-22T04:38:30.787530939Z",
+  "page_sha256": "8b36d3494a5119bc6276790c99f55a12560bdfdb24a76f43fc9a9e3c0a0bd7bf",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4111",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "01/10/2014",
+    "Ngày hiệu lực": "01/05/2017",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về dẫn độ giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Vương quốc Tây Ban Nha",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4111-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/fe36bf2e-2c26-4c4a-a07c-4d024bc59b53",
+      "path": "raw/dieuuoc/HB4111/HB4111-1.pdf",
+      "sha256": "a25a8cfe8e284c355e33c1b87deedc6132cf42c9fdeec34a6b684f43a001d13c",
+      "bytes": 1252572,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4111-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/173c393d-de36-4a52-aa1d-f026bc7f35ea",
+      "path": "raw/dieuuoc/HB4111/HB4111-2.pdf",
+      "sha256": "ef6bb1cd281e6b425e549aab160dbcc4b29d2a91d409c91b2b1b96e98b7c586d",
+      "bytes": 34469,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5601",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5601/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-ma-lai-xia-lien",
+  "fetched_at": "2026-12-22T04:26:27.738270088Z",
+  "page_sha256": "8c57615b62d18aec9d35530c4d8331a4783d1c3d03621fa834203a288210c9c5",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5601",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "29/11/2022",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Ma-lai-xia liên quan đến Điều 14.18. (Giải quyết tranh chấp) của Chương 14 (Thương mại điện tử) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5601-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/fff207ae-8af0-48dc-8021-50a692bf7a35",
+      "path": "raw/dieuuoc/HB5601/HB5601-1.pdf",
+      "sha256": "48e1ad340dbf4e6bc8fd43d57de381b5a6e5f06cf35af71f475fceee8b55ee3a",
+      "bytes": 810347,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5601-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/97afcf9e-db67-4b33-ae7b-f373aeeb3a4b",
+      "path": "raw/dieuuoc/HB5601/HB5601-2.pdf",
+      "sha256": "35c578c38ad4ea27147a963c14eb860aa0410ce18cbdf6362428b568f6c12560",
+      "bytes": 2067399,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1979",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1979/hiep-dinh-khung-hop-tac-tai-chinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-ngan-hang-dau",
+  "fetched_at": "2026-12-22T05:18:09.082915182Z",
+  "page_sha256": "fd02b463c7bca8b7cf4da0dee8ed3a254cac81f4a58e1ec64a8b4131d4618aac",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1979",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "04/10/1999",
+    "Ngày hiệu lực": "04/10/1999",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định khung hợp tác tài chính giữa Chính phủ Cộng hoà Xã hội chủ nghĩa Việt Nam và Ngân hàng đầu tư Bắc Âu",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1979-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/02cdaf26-ff19-4c04-a1f6-0ed6fda533bb",
+      "path": "raw/dieuuoc/HB1979/HB1979-1.pdf",
+      "sha256": "beff4ee99e9a416567c5dd2846eac73eb041878ef70f0dea8c70ce6ae07c49e7",
+      "bytes": 2493372,
+      "content_type": "application/pdf"
+    }
+  ]
+}

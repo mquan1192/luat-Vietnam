@@ -1,0 +1,29 @@
+{
+  "source": "dieuuoc",
+  "id": "NB35",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB35/cong-uoc-cua-lien-hop-quoc-ve-quyen-tre-em",
+  "fetched_at": "2026-12-22T04:05:46.187854378Z",
+  "page_sha256": "47abc105f201a723f62b331cf32a7592a184747a2b0371e19d7c82dc4cf4c982",
+  "attrs": {
+    "Bản dịch": "Chưa tìm được bản tiếng Việt từ nguồn chính thức; nội dung là bản tiếng Anh do Liên hợp quốc công bố.",
+    "Chủ đề": "Quyền con người",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB35",
+    "Nguồn": "Liên hợp quốc, UN Treaty Collection (treaties.un.org)",
+    "Ngày ban hành": "26/01/1990",
+    "Ngày hiệu lực": "02/09/1990",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước của Liên hợp quốc về Quyền trẻ em",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB35-1.pdf",
+      "url": "https://treaties.un.org/doc/Treaties/1990/09/19900902%2003-14%20AM/Ch_IV_11p.pdf",
+      "path": "raw/dieuuoc/NB35/NB35-1.pdf",
+      "sha256": "4b8e4c469eb2092b0ead045a39ef8b6924caa3173f05c135351b61a5dbecb21e",
+      "bytes": 7224714,
+      "content_type": "application/pdf"
+    }
+  ]
+}

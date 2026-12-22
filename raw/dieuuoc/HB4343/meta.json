@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4343",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4343/hiep-dinh-ve-hop-tac-lao-dong-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu",
+  "fetched_at": "2026-12-22T04:44:03.281966421Z",
+  "page_sha256": "314ec0e79b91742df2a86926182b75e96083f1adf930aa0a7b2f3d0e71011d7d",
+  "attrs": {
+    "Chủ đề": "Lao động, bảo hiểm xã hội",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4343",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "01/07/2013",
+    "Ngày hiệu lực": "01/07/2013",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về hợp tác lao động giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa dân chủ nhân dân Lào",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4343-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/943c2a13-bab6-4a9b-8cd6-1fe5029f062f",
+      "path": "raw/dieuuoc/HB4343/HB4343-1.pdf",
+      "sha256": "1778b645f06d8c383bb17824752ebf86930d6edc0cc3ea21a8ee24fcee8ed595",
+      "bytes": 3092814,
+      "content_type": "application/pdf"
+    }
+  ]
+}

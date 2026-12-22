@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1490",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1490/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-vuong-quoc-ha-lan-ve",
+  "fetched_at": "2026-12-22T05:26:07.341956054Z",
+  "page_sha256": "f69e2546dfb2bfc4ea7148586c7b74e13698925d91c8a67248a5d0e1c411d4b6",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1490",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/01/1995",
+    "Ngày hiệu lực": "22/10/1995",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Hà Lan về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập [Dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1490-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/f549afa8-ef3b-412e-8be3-c91adac9d458",
+      "path": "raw/dieuuoc/HB1490/HB1490-1.pdf",
+      "sha256": "0ce557de7bc23aa56f07564aebb13d3cd24c42bb26e142ef2bf68e6255a0e4c7",
+      "bytes": 1067746,
+      "content_type": "application/pdf"
+    }
+  ]
+}

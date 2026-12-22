@@ -1,0 +1,27 @@
+{
+  "source": "dieuuoc",
+  "id": "NB1024",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB1024/thoa-thuan-thanh-lap-trung-tam-asean-ve-bien-doi-khi-hau",
+  "fetched_at": "2026-12-22T03:34:27.522336647Z",
+  "page_sha256": "09d1aa6f80e8eca0ca5fa94d8a04606449a85458b4d9e7dde1f042d3bb4de021",
+  "attrs": {
+    "Chủ đề": "Môi trường, nông nghiệp, y tế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB1024",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "10/02/2025",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Thỏa thuận thành lập Trung tâm ASEAN về Biến đổi khí hậu",
+    "Trạng thái": "Chưa hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB1024-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/8e7f5e49-ee24-4636-b96a-6975b420e55a",
+      "path": "raw/dieuuoc/NB1024/NB1024-1.pdf",
+      "sha256": "3b6292561212e4d1e96285af65f833de1ce4c28d2eaee70fe638645a5e8910a7",
+      "bytes": 2319590,
+      "content_type": "application/pdf"
+    }
+  ]
+}

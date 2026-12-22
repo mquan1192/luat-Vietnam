@@ -1,0 +1,27 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5773",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5773/nghi-dinh-thu-ve-viec-sua-doi-hiep-dinh-giua-chinh-phu-nuoc-chxhcn-viet-nam-va-chinh-phu-nha-nuoc-co",
+  "fetched_at": "2026-12-22T04:09:07.781375205Z",
+  "page_sha256": "c57decd928041709ef7c9d292c6ee1a92880fee6a3499a2a0f2cdfe8f77ed993",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5773",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "17/11/2025",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Nghị định thư về việc sửa đổi Hiệp định giữa Chính phủ nước CHXHCN Việt Nam và Chính phủ Nhà nước Cô-oét về miễn thị thực cho người mang hộ chiếu ngoại giao hoặc hộ chiếu công vụ",
+    "Trạng thái": "Chưa hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5773-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/9da28ca9-1ef6-4184-885f-300a2aab025c",
+      "path": "raw/dieuuoc/HB5773/HB5773-1.pdf",
+      "sha256": "6f7f5682b9e0897a4e60d4004dcd9de4d870725113ddb4da78ee1c6c802b5541",
+      "bytes": 521139,
+      "content_type": "application/pdf"
+    }
+  ]
+}

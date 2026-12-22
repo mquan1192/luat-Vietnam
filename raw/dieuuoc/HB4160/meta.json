@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4160",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4160/hiep-dinh-thuong-mai-tu-do-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc",
+  "fetched_at": "2026-12-22T05:40:06.218398389Z",
+  "page_sha256": "54314203eeddc1ed42d97949659b1a5c51a0d6d29255d2168a6a9cd27c9d8ca7",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4160",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "11/11/2011",
+    "Ngày hiệu lực": "01/01/2014",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định thương mại tự do giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Chi Lê",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4160-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b532aa7b-ae5d-4dd7-b2b0-5c95b46a88ca",
+      "path": "raw/dieuuoc/HB4160/HB4160-1.pdf",
+      "sha256": "9b129b06cdf24550d87424dbf04f05b3d7d65362693502ff4fc7efd98409b6e8",
+      "bytes": 49718324,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1229",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1229/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-be-la-rut-ve",
+  "fetched_at": "2026-12-22T05:30:55.632731121Z",
+  "page_sha256": "b65c5710b0eff3cd1d6f5f8142a19836d28d4a36b8b531af5a071e1e5b3541ec",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1229",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/07/1992",
+    "Ngày hiệu lực": "25/12/1994",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa Bê-la-rút về khuyến khích và bảo hộ đầu tư",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1229-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/9ff0b6a8-035e-4788-b1d5-e39a867525e4",
+      "path": "raw/dieuuoc/HB1229/HB1229-1.pdf",
+      "sha256": "1d818adc2774686b1eece9baf4372f922ee0df2479717a7608128a8abee7bdc7",
+      "bytes": 1249117,
+      "content_type": "application/pdf"
+    }
+  ]
+}

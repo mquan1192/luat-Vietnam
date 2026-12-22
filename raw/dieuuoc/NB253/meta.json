@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB253",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB253/nghi-dinh-thu-hoi-nhap-nganh-cao-su-asean-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:56:17.358594078Z",
+  "page_sha256": "31ecac82042bcd3b9a57e72de825d0dd3a5d69caa913226902840c5a31845fed",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB253",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "29/11/2004",
+    "Ngày hiệu lực": "31/08/2005",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư Hội nhập ngành cao su ASEAN [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB253-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/0b5f949d-9513-42e8-8329-e529a2f91fb8",
+      "path": "raw/dieuuoc/NB253/NB253-1.pdf",
+      "sha256": "f4cd2d1dc6bba3d6336e167cdc21730caea9d44c92e1b6dac3843ba5ee64707f",
+      "bytes": 1886742,
+      "content_type": "application/pdf"
+    }
+  ]
+}

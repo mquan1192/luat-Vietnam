@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3780",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3780/ban-ghi-nho-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-phan",
+  "fetched_at": "2026-12-22T04:57:46.875532286Z",
+  "page_sha256": "41a8d07d883ab507781ab7dff878db48be4b11fdad00ca93d2b5f1063bb5a79d",
+  "attrs": {
+    "Chủ đề": "Lao động, bảo hiểm xã hội",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3780",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "16/11/2009",
+    "Ngày hiệu lực": "16/11/2009",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Bản ghi nhớ giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Phần Lan về hợp tác trong lĩnh vực Chính sách lao động và công nghiệp (Bản dịch không chính thức)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3780-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/69ba3b79-642e-41f5-b091-599c2dcc7d76",
+      "path": "raw/dieuuoc/HB3780/HB3780-1.pdf",
+      "sha256": "26c1fc2532684a34fd8528c9bef906a1b4378279c520346dbf4ce6f7777e920e",
+      "bytes": 204263,
+      "content_type": "application/pdf"
+    }
+  ]
+}

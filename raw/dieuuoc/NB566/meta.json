@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB566",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB566/ban-ghi-nho-giua-cac-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-nuoc-cong-hoa-dan-chu-nhan",
+  "fetched_at": "2026-12-22T03:52:10.691781403Z",
+  "page_sha256": "08061c190e944b797fefe7ed45731584c42dfb9205a1fd470da72833dc7e4a83",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB566",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "26/12/2007",
+    "Ngày hiệu lực": "25/01/2008",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Bản ghi nhớ giữa các Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam, nước Cộng hoà dân chủ nhân dân Lào và Vương quốc Thái Lan về hợp tác nhằm khai thác tối đa lợi ích của việc sử dụng cầu Hữu Nghị II (Mục-đa-hẳn Sa-vẳn-na-khẹt) và cơ sở hạ tầng giao thông dọc Hành lang kinh tế Đông Tây (EWEC) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB566-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/43f5f640-3a7a-4fe7-8ecd-21d4ad9fe279",
+      "path": "raw/dieuuoc/NB566/NB566-1.pdf",
+      "sha256": "a7636b4599a4c434734fc72fdf85411d1477a7f37efbe361f8cca0072e75151d",
+      "bytes": 777777,
+      "content_type": "application/pdf"
+    }
+  ]
+}

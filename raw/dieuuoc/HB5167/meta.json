@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5167",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5167/hiep-dinh-tuong-tro-tu-phap-ve-hinh-su-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-nhat-ban",
+  "fetched_at": "2026-12-22T04:17:01.625317771Z",
+  "page_sha256": "a2a1616af4cb9d14e88aabbc03acd0781b3220514e207bc7b990a300613493d2",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5167",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/11/2021",
+    "Ngày hiệu lực": "31/08/2022",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định tương trợ tư pháp về hình sự giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Nhật Bản",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5167-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/98f9490a-5725-43a8-874b-61259a1dd12b",
+      "path": "raw/dieuuoc/HB5167/HB5167-1.pdf",
+      "sha256": "a9015894a149e1909ccc1442ba367105dbc53bcd0a0a508178cb22a6915f9fef",
+      "bytes": 2259653,
+      "content_type": "application/pdf"
+    }
+  ]
+}

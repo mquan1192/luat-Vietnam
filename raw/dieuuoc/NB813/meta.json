@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB813",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB813/nghi-dinh-thu-sua-doi-mot-so-hiep-dinh-kinh-te-asean-lien-quan-den-thuong-mai-hang-hoa",
+  "fetched_at": "2026-12-22T03:47:19.039325801Z",
+  "page_sha256": "b46a5bfb1585c02095fad226007a26b267037e4cc9ba79cf80fc058eb8332464",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB813",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2013",
+    "Ngày hiệu lực": "10/09/2014",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư sửa đổi một số Hiệp định kinh tế ASEAN liên quan đến thương mại hàng hóa",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB813-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/25c11dbf-4c6b-422a-aee3-f0a5ce61c567",
+      "path": "raw/dieuuoc/NB813/NB813-1.pdf",
+      "sha256": "7722d1d26b7ad880532b07269f6428e6397a81f2f273261e08151ef83a826901",
+      "bytes": 402632,
+      "content_type": "application/pdf"
+    }
+  ]
+}

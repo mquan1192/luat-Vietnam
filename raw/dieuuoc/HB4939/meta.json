@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4939",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4939/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-cro-a-ti",
+  "fetched_at": "2026-12-22T04:21:40.693475478Z",
+  "page_sha256": "311473dae0d0e526f5e64d91c890b5322131f693b4656294af61fe137c3b5090",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4939",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "27/07/2018",
+    "Ngày hiệu lực": "23/05/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Crô-a-ti-a về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4939-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b3e1dff3-fa78-43ca-9526-f1eba6e303af",
+      "path": "raw/dieuuoc/HB4939/HB4939-1.pdf",
+      "sha256": "12c4580477bd7d2e2a43a8c32082c07856e6b5dc1bdf435f43c1ab69d55108c4",
+      "bytes": 4130722,
+      "content_type": "application/pdf"
+    }
+  ]
+}

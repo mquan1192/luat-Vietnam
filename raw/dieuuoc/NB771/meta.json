@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB771",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB771/thu-thoa-thuan-giua-cac-thanh-vien-hiep-dinh-thuong-mai-dich-vu-thuoc-hiep-dinh-khung-ve-hop-tac",
+  "fetched_at": "2026-12-22T03:52:21.655383034Z",
+  "page_sha256": "ef283c41deccd5a46b4da7df566b224adc7c45eac83cd52d82eb62cb01b51427",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB771",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "21/11/2007",
+    "Ngày hiệu lực": "01/05/2009",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Thư Thỏa thuận giữa các Thành viên Hiệp định Thương mại dịch vụ thuộc Hiệp định khung về hợp tác kinh tế toàn diện giữa Chính phủ các nước thành viên Hiệp hội các quốc gia Đông Nam Á và Đại Hàn Dân quốc [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB771-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/2a469a3b-28f1-4e78-9429-510c2572c639",
+      "path": "raw/dieuuoc/NB771/NB771-1.pdf",
+      "sha256": "14b50ba09d69d3c6f56cbfafee4f2606ec1b2fad16686081916853f2acd5b3b3",
+      "bytes": 138939,
+      "content_type": "application/pdf"
+    }
+  ]
+}

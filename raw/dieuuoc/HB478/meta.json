@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB478",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB478/hiep-dinh-ve-thuong-mai-va-hop-tac-kinh-te-khoa-hoc-va-ky-thuat-giua-chinh-phu-nuoc-cong-hoa-xa-hoi",
+  "fetched_at": "2026-12-22T05:32:44.400240104Z",
+  "page_sha256": "8b30152f09937a602bff746c5cb6eea099f1fba80dc466e129d325306ddcd2a3",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB478",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "11/09/1978",
+    "Ngày hiệu lực": "27/11/1978",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về thương mại và hợp tác kinh tế, khoa học và kỹ thuật giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Ghi-nê",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB478-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/23a64457-30b6-4eae-9f6b-e5fa4bcaf2cb",
+      "path": "raw/dieuuoc/HB478/HB478-1.pdf",
+      "sha256": "afe3d438a5a1975c360bb6921b3c33be8f29569976a54d41377dc1f477fbfb75",
+      "bytes": 676809,
+      "content_type": "application/pdf"
+    }
+  ]
+}

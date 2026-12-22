@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB101",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB101/dieu-le-trung-tam-dao-tao-lam-nghiep-cong-dong-khu-vuc-chau-a-thai-binh-duong-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:05:05.257722698Z",
+  "page_sha256": "56c877a6a3a66586639eb2857ab3d3ee6a5aa57892d8a69b223fc5e052a2933b",
+  "attrs": {
+    "Chủ đề": "Văn hóa, giáo dục, khoa học",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB101",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "14/05/1998",
+    "Ngày hiệu lực": "14/05/1998",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Điều lệ Trung tâm Đào tạo Lâm nghiệp Cộng đồng khu vực Châu Á - Thái Bình Dương [Dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB101-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/ead7f706-dba4-48bd-becb-3203b3690b09",
+      "path": "raw/dieuuoc/NB101/NB101-1.pdf",
+      "sha256": "76b99877c887a7aa35fdcb13de0387669450a021c31737d061eaa10b083494df",
+      "bytes": 521896,
+      "content_type": "application/pdf"
+    }
+  ]
+}

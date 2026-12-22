@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1361",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1361/hiep-dinh-ve-hop-tac-kinh-te-van-hoa-khoa-hoc-ky-thuat-va-thuong-mai-giua-chinh-phu-cong-hoa-xa-hoi",
+  "fetched_at": "2026-12-22T05:27:50.250029262Z",
+  "page_sha256": "8bfadfd7ecc253733224c819f486558f4085f9d72b3001e9bdc9111d65306d6f",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1361",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "03/03/1994",
+    "Ngày hiệu lực": "03/03/1994",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về hợp tác kinh tế, văn hóa, khoa học kỹ thuật và thương mại giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa Ghi-nê Bít-xao [Dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1361-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a88960aa-a6e4-471a-a930-efe31b4b6413",
+      "path": "raw/dieuuoc/HB1361/HB1361-1.pdf",
+      "sha256": "69afaf26eb5b96591483093eba42bb9f4327bb3f40683f9ee191cbfcc583647f",
+      "bytes": 162253,
+      "content_type": "application/pdf"
+    }
+  ]
+}

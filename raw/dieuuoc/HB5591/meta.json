@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5591",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5591/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-chi",
+  "fetched_at": "2026-12-22T04:25:16.638778758Z",
+  "page_sha256": "f5a0f8c4fa0e4818ba65059b665475b58f2ae5d7a853c72d61de889a5c3b0058",
+  "attrs": {
+    "Chủ đề": "Sở hữu trí tuệ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5591",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "21/02/2023",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Chi-lê về Điều 18.53 (Các biện pháp liên quan tới việc lưu hành một số dược phẩm nhất định) của Chương 18 (Sở hữu trí tuệ) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5591-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1ac4a166-c6af-433b-89e8-c4fef9708644",
+      "path": "raw/dieuuoc/HB5591/HB5591-1.pdf",
+      "sha256": "bf66eb32060e3e5e1ed1906835014d4c0d2b90e5a5c710b45af91e17534ac307",
+      "bytes": 694538,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5591-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b2f53ce3-40cb-4bd2-9ca1-f743adb59cde",
+      "path": "raw/dieuuoc/HB5591/HB5591-2.pdf",
+      "sha256": "5c8cb5badd364524453d2bedcad808a2b49689032b66c997b7a3d18f8fb6afdf",
+      "bytes": 3242134,
+      "content_type": "application/pdf"
+    }
+  ]
+}

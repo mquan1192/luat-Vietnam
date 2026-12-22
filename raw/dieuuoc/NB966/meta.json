@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB966",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB966/cong-uoc-so-98-ve-ap-dung-nhung-nguyen-tac-cua-quyen-to-chuc-va-thuong-luong-tap-the-gia-nhap-2019",
+  "fetched_at": "2026-12-22T03:36:50.569912448Z",
+  "page_sha256": "9cac16f32ed2b358ecd22960f7163814f178cf44bcca1671968968a3eae42665",
+  "attrs": {
+    "Chủ đề": "Lao động, bảo hiểm xã hội",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB966",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "05/07/2019",
+    "Ngày hiệu lực": "05/07/2020",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước số 98 về Áp dụng những nguyên tắc của quyền tổ chức và thương lượng tập thể (Gia nhập 2019) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB966-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d2272d1a-51a7-4019-a864-fa8b8cbc299d",
+      "path": "raw/dieuuoc/NB966/NB966-1.pdf",
+      "sha256": "7485d90749eb294181b52e420915c7e8f079c1f3b3a7ec97dccd73c1edded423",
+      "bytes": 501625,
+      "content_type": "application/pdf"
+    }
+  ]
+}

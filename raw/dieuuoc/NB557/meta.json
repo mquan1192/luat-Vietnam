@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB557",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB557/cong-uoc-asean-ve-chong-khung-bo-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:53:38.065294464Z",
+  "page_sha256": "c9b28ce84f68137fd0c8c270deba0218d3f4639c971b931c1f55d2e4cc931c3f",
+  "attrs": {
+    "Chủ đề": "An ninh, quốc phòng, phòng chống tội phạm",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB557",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "13/01/2007",
+    "Ngày hiệu lực": "27/05/2011",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước ASEAN về chống khủng bố [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB557-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/95aad4c0-af17-43fa-850f-5bf1cb0ab2c9",
+      "path": "raw/dieuuoc/NB557/NB557-1.pdf",
+      "sha256": "71f481c3324ce651d2c4ee5b2f3a72011cc7df1b99f9887c17c2248753ce731d",
+      "bytes": 6874063,
+      "content_type": "application/pdf"
+    }
+  ]
+}

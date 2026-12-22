@@ -1,0 +1,27 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5737",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5737/hiep-dinh-ve-dan-do-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-vuong-quoc-ma-roc",
+  "fetched_at": "2026-12-22T04:09:28.719955716Z",
+  "page_sha256": "1c44e0321a87dc04d145b0f2b802c32f9c66c59f34fcc2b2ce86ff970595e2b5",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5737",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "25/10/2025",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về dẫn độ giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Vương quốc Ma-rốc",
+    "Trạng thái": "Chưa hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5737-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/33e1cd73-45da-4a0f-996f-4245b8373cb9",
+      "path": "raw/dieuuoc/HB5737/HB5737-1.pdf",
+      "sha256": "3557c763b27534b93dfb3a950d2f3d942dda1c720314ce702c9686f0dd31986f",
+      "bytes": 10764679,
+      "content_type": "application/pdf"
+    }
+  ]
+}

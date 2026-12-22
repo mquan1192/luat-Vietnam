@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB241",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB241/hiep-dinh-khung-ve-hop-tac-kinh-te-toan-dien-giua-hiep-hoi-cac-quoc-gia-dong-nam-a-va-cong-hoa-nhan",
+  "fetched_at": "2026-12-22T04:04:02.694910729Z",
+  "page_sha256": "9785151930cb9df42164601a43155ca897ed9e52cb63d3421cb09678211e41cf",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB241",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "04/11/2002",
+    "Ngày hiệu lực": "26/11/2003",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định khung về hợp tác kinh tế toàn diện giữa Hiệp hội các quốc gia Đông Nam Á và Cộng hòa nhân dân Trung Hoa [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB241-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/bf1e4166-0c1f-4d56-a45f-729711ba0de1",
+      "path": "raw/dieuuoc/NB241/NB241-1.pdf",
+      "sha256": "721de08555da723766b85e2179e0f80f750e3b3018f7e3df642c541008a1957a",
+      "bytes": 1371758,
+      "content_type": "application/pdf"
+    }
+  ]
+}

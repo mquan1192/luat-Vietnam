@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4147",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4147/hiep-dinh-giua-chinh-phu-nuoc-chxhcn-viet-nam-va-chinh-phu-nuoc-cong-hoa-an-do-ve-viec-cho-phep-than",
+  "fetched_at": "2026-12-22T04:10:54.209661910Z",
+  "page_sha256": "d3908ee17ecaf0d5fbf393e79c1ba72e5a15d6c0811ae02285f5ac57cdab8e2c",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4147",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "01/08/2024",
+    "Ngày hiệu lực": "06/03/2025",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước CHXHCN Việt Nam và Chính phủ nước Cộng hòa Ấn Độ về việc cho phép thân nhân thành viên cơ quan đại diện ngoại giao, cơ quan lãnh sự làm việc có thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4147-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/77da119e-f1bd-4268-961d-7a836f288e81",
+      "path": "raw/dieuuoc/HB4147/HB4147-1.pdf",
+      "sha256": "8d381ca0a7b7cb3d36b136ac9b926b02883e0eedaee3c1342f938c2c319c9fd0",
+      "bytes": 4536607,
+      "content_type": "application/pdf"
+    }
+  ]
+}

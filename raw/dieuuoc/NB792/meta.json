@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB792",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB792/hiep-dinh-hai-quan-asean",
+  "fetched_at": "2026-12-22T03:48:34.474509560Z",
+  "page_sha256": "5f784fda92e545af86f8d721deafdafbd00ab166c2a7354ae39b462f1d3d9b2f",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB792",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "30/03/2012",
+    "Ngày hiệu lực": "07/11/2014",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định Hải quan ASEAN",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB792-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/3a177699-fa97-40af-905a-e7aa587a2cec",
+      "path": "raw/dieuuoc/NB792/NB792-1.pdf",
+      "sha256": "e1ec2f7905e9035c56508c75f62affe90de0a7d07d994a9f134287eb9474d41e",
+      "bytes": 2487084,
+      "content_type": "application/pdf"
+    }
+  ]
+}

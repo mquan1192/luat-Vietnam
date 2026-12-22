@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4036",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4036/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-lien-bang-nga-ve-hop",
+  "fetched_at": "2026-12-22T04:52:55.117670584Z",
+  "page_sha256": "51bddde036514721ee158a8c22a0ae6137983e3ad657f64ef3048c3d9d5a86cf",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4036",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "31/10/2010",
+    "Ngày hiệu lực": "22/04/2011",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Liên bang Nga về Hợp tác và hỗ trợ hành chính lẫn nhau về các vấn đề hải quan",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4036-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1cabc983-5bf3-42c8-807b-e50605da1d6d",
+      "path": "raw/dieuuoc/HB4036/HB4036-1.pdf",
+      "sha256": "a8958bb81d9883ec3ebd67c25a3ae91ed2d2b4046f1aafbff44da3801c0e225c",
+      "bytes": 1735788,
+      "content_type": "application/pdf"
+    }
+  ]
+}

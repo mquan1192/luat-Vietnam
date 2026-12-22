@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB596",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB596/tuyen-bo-chung-cua-cac-quoc-gia-thanh-vien-hiep-hoi-cac-quoc-gia-dong-nam-a-va-lien-bang-nga-ve-doi",
+  "fetched_at": "2026-12-22T03:54:13.604931083Z",
+  "page_sha256": "a2bba106b132d879625764108a354e956a9fe200e70e6f3efbb29d33a0cb1734",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB596",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "13/12/2005",
+    "Ngày hiệu lực": "13/12/2005",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Tuyên bố chung của các quốc gia thành viên Hiệp hội các quốc gia Đông Nam Á và Liên bang Nga về Đối tác Tiến bộ và Toàn diện [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB596-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/cc84353a-81b2-468c-a7af-e4731cdd58a2",
+      "path": "raw/dieuuoc/NB596/NB596-1.pdf",
+      "sha256": "853c3b8d4676c19dfff6c742e6b206d904c2cd58e700b87aa43b1b8277829f1c",
+      "bytes": 1012445,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1659",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1659/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-mong-co-ve-tranh",
+  "fetched_at": "2026-12-22T05:22:27.157424831Z",
+  "page_sha256": "359548057dab1f86a247aebd9ef9514fda41b096c9434ae7266c432fc24b526a",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1659",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "09/05/1996",
+    "Ngày hiệu lực": "11/10/1996",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ nước Mông Cổ về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1659-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d069c35b-7212-49a5-88bb-acfc90d75d3a",
+      "path": "raw/dieuuoc/HB1659/HB1659-1.pdf",
+      "sha256": "b0069709ac0eb5f5724dfe574455fc324e93dcedf68b9a960a641043d19c1320",
+      "bytes": 2459487,
+      "content_type": "application/pdf"
+    }
+  ]
+}

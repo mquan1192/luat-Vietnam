@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3289",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3289/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nha-nuoc-co-oet-ve",
+  "fetched_at": "2026-12-22T05:08:01.928498824Z",
+  "page_sha256": "ce399103577aee6f5c9136ddce35bbc57534e5bffdf328864061e87ee1d1aef4",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3289",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "23/05/2007",
+    "Ngày hiệu lực": "16/03/2011",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Nhà nước Cô-oét về khuyến khích và bảo hộ đầu tư lẫn nhau",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3289-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/26fdf480-50e9-44a4-be61-3f23e262b483",
+      "path": "raw/dieuuoc/HB3289/HB3289-1.pdf",
+      "sha256": "d49ec552f7b9ae65d263f15e6646ce9aa2676b995866fe1b72079bb9c4669dc4",
+      "bytes": 15484153,
+      "content_type": "application/pdf"
+    }
+  ]
+}

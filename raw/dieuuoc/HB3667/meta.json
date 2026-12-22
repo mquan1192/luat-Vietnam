@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3667",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3667/hiep-dinh-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-lien-hiep-vuong-quoc-anh-va-bac-ai-len-ve-tuong",
+  "fetched_at": "2026-12-22T05:01:30.634940373Z",
+  "page_sha256": "189aac4ca02911b74e39ff8557504b12d79486717192ea33a14b01ff15af8582",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3667",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "13/01/2009",
+    "Ngày hiệu lực": "30/09/2009",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Liên hiệp Vương quốc Anh và Bắc Ai-len về tương trợ tư pháp về hình sự",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3667-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/2775c111-9298-472e-b1f4-5bd6f90c73cc",
+      "path": "raw/dieuuoc/HB3667/HB3667-1.pdf",
+      "sha256": "647b6373820ec65c519293646f86f46ba75100493bb619bf6c16dfe39ff4d9a2",
+      "bytes": 20435016,
+      "content_type": "application/pdf"
+    }
+  ]
+}

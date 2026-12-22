@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB838",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB838/the-le-vien-thong-quoc-te-sua-doi-2012",
+  "fetched_at": "2026-12-22T03:47:41.928797679Z",
+  "page_sha256": "25b170b254635cb67fa40c12a6120c119345a9df1cb3c209c66f9b0bcfe666a0",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB838",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "14/12/2012",
+    "Ngày hiệu lực": "01/01/2015",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Thể lệ Viễn thông quốc tế sửa đổi 2012",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB838-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/6540e723-e5ad-494d-9d8f-69d93d7610c1",
+      "path": "raw/dieuuoc/NB838/NB838-1.pdf",
+      "sha256": "2587f172a7749b0968972f3e057d94908c8324a8d2b4ee9cb0101d0af385c773",
+      "bytes": 511330,
+      "content_type": "application/pdf"
+    }
+  ]
+}

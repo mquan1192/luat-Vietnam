@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1455",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1455/hiep-dinh-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-nuoc-cong-hoa-hung-ga-ri-ve-tranh-danh",
+  "fetched_at": "2026-12-22T05:26:40.364332907Z",
+  "page_sha256": "524683eff28e9b1488fe24c8d38c6256285a3fc957c0e0cdbc64ed9b666c3cbe",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1455",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "26/08/1994",
+    "Ngày hiệu lực": "30/06/1995",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa nước Cộng hoà xã hội chủ nghĩa Việt Nam và nước Cộng hoà Hung-ga-ri về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1455-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/022c4c24-4ab8-444f-9388-1fcb0e4cab02",
+      "path": "raw/dieuuoc/HB1455/HB1455-1.pdf",
+      "sha256": "81bf57cfdb1628e33015261c4ac2b606aa7531576d974376ef701fcdf1869084",
+      "bytes": 2312262,
+      "content_type": "application/pdf"
+    }
+  ]
+}

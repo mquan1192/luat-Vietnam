@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "NB669",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB669/hiep-dinh-dau-tu-toan-dien-asean-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:51:07.038172402Z",
+  "page_sha256": "ddcd197ed465fd0c94160caa3e2decc1c525777a447933c46cc7467aed29b627",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB669",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "26/02/2009",
+    "Ngày hiệu lực": "29/03/2012",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định Đầu tư toàn diện ASEAN [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB669-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/00a30cee-0c0b-45f2-8a47-1a04779874d9",
+      "path": "raw/dieuuoc/NB669/NB669-1.pdf",
+      "sha256": "23a44ee0ed5e340c8c8c751bced7127be420f48fcdd9b259d3d8c07126207808",
+      "bytes": 1376992,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB669-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/2f7325ee-45f7-481d-939a-aa3d4969400f",
+      "path": "raw/dieuuoc/NB669/NB669-2.pdf",
+      "sha256": "e438b92c8d17c9e925943fec5430c363034f1a8efad1a5787cd47b3c7291a397",
+      "bytes": 2032300,
+      "content_type": "application/pdf"
+    }
+  ]
+}

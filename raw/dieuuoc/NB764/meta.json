@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB764",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB764/ban-ghi-nho-giua-chinh-phu-cac-quoc-gia-thanh-vien-hiep-hoi-cac-quoc-gia-dong-nam-a-va-chinh-phu",
+  "fetched_at": "2026-12-22T03:49:34.149478983Z",
+  "page_sha256": "4757ceb69cd39fb3150854cefb599a51f633b9a092b7d543ffecb2078ab60ba9",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB764",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "12/11/2010",
+    "Ngày hiệu lực": "12/11/2010",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Bản ghi nhớ giữa Chính phủ các quốc gia thành viên Hiệp hội các quốc gia Đông Nam Á và Chính phủ Cộng hòa nhân dân Trung Hoa về cơ chế tham vấn hàng hải",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB764-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b66459de-6920-4078-b3f1-e716ed9dc1bd",
+      "path": "raw/dieuuoc/NB764/NB764-1.pdf",
+      "sha256": "8cb9c00b93a9d1c0122f1c71363218cce3288cae1d8c91dbc4554cc4001bb72d",
+      "bytes": 390182,
+      "content_type": "application/pdf"
+    }
+  ]
+}

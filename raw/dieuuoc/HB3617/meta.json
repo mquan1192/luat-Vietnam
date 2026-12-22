@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3617",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3617/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-vuong-quoc-ma-roc-ve",
+  "fetched_at": "2026-12-22T05:02:22.515957139Z",
+  "page_sha256": "b4d4321a9260a58fc40344925935c7d8702a1fd0f3efadd4b02ebebbdfeb64b2",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3617",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/11/2008",
+    "Ngày hiệu lực": "12/09/2012",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Ma-rốc về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3617-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/4ceab31c-5323-496e-ae05-9958a0c490d5",
+      "path": "raw/dieuuoc/HB3617/HB3617-1.pdf",
+      "sha256": "dd9ac7bbede20afd61ade289d082c0e2db12e7189e28a532f5696ac53213d520",
+      "bytes": 20585319,
+      "content_type": "application/x-zip-compressed"
+    },
+    {
+      "name": "HB3617-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/4ceab31c-5323-496e-ae05-9958a0c490d5",
+      "path": "raw/dieuuoc/HB3617/HB3617-2.pdf",
+      "sha256": "223e8c9c17e747a39557d73eabcc81e2cfe55930f545be7f0e4a84e9f0b95104",
+      "bytes": 1515673,
+      "content_type": "application/x-zip-compressed"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4451",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4451/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-ma-xe-do-ni-a",
+  "fetched_at": "2026-12-22T04:38:10.353016497Z",
+  "page_sha256": "47fedee9168246c3b805a481e8bcd81d5af69d37bf81d8bbd7cad0a6ef1159f3",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4451",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "15/10/2014",
+    "Ngày hiệu lực": "28/09/2025",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa Ma-xê-đô-ni-a về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4451-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/75a2563f-aae4-4fc7-afc1-20fde440c10b",
+      "path": "raw/dieuuoc/HB4451/HB4451-1.pdf",
+      "sha256": "fa36e340f2a167236c822fc1742c8134931ac1244ac014e006d2ab70541a5492",
+      "bytes": 3372815,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4451-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/698f2797-01e2-4224-b328-98e8bd74e856",
+      "path": "raw/dieuuoc/HB4451/HB4451-2.pdf",
+      "sha256": "ee9fc49df21992e5cf6f4e2cb3212caf46fed4861567b711f66b16366a855c9f",
+      "bytes": 36620,
+      "content_type": "application/pdf"
+    }
+  ]
+}

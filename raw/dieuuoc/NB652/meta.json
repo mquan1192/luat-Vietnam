@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB652",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB652/tuyen-bo-ve-lo-trinh-cong-dong-kinh-te-asean-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:52:33.659548568Z",
+  "page_sha256": "fe12117f1d19b3d8308f3b77d1a42095f807cde63191e671fd5ff15e6eadeefd",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB652",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "20/11/2007",
+    "Ngày hiệu lực": "20/11/2007",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Tuyên bố về lộ trình cộng đồng kinh tế ASEAN [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB652-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/836f68e3-1023-4e8a-8483-2fb01023c0d1",
+      "path": "raw/dieuuoc/NB652/NB652-1.pdf",
+      "sha256": "943220ee0f45e6b3e59d64c79c1a14e417ca71cc501db9c9cb6972ad8a7f255a",
+      "bytes": 3122442,
+      "content_type": "application/pdf"
+    }
+  ]
+}

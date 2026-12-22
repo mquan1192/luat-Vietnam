@@ -1,0 +1,309 @@
+# Từ điển giao diện, phần "quoc-te". Cách viết: docs/NGON_NGU.md.
+
+Quốc tế
+en: International
+ja: 国際
+
+Mục Quốc tế
+en: International section
+ja: 国際セクション
+
+Nhóm
+en: Group
+ja: 区分
+
+Chủ đề
+en: Topic
+ja: 分野
+
+Bên ký
+en: Other party
+ja: 締約相手
+
+Đa phương
+en: Multilateral
+ja: 多国間
+
+Song phương
+en: Bilateral
+ja: 二国間
+
+Có toàn văn
+en: Full text available
+ja: 全文あり
+
+Đọc
+en: Read
+ja: 読む
+
+Ngày ký
+en: Signed
+ja: 署名日
+
+Ngày ký, thông qua
+en: Signed or adopted
+ja: 署名・採択日
+
+Điều ước
+en: Treaty
+ja: 条約名
+
+Hiệu lực với Việt Nam
+en: In force for Viet Nam
+ja: ベトナムについての効力
+
+Không ghi
+en: Not stated
+ja: 記載なし
+
+Đang hiệu lực
+en: In force
+ja: 発効中
+
+Chưa hiệu lực
+en: Not yet in force
+ja: 未発効
+
+Chờ Công hàm Bạn
+en: Awaiting the other party's note
+ja: 相手国の公文待ち
+
+từ {1}
+en: from {1}
+ja: {1}から
+
+bản dịch không chính thức
+en: unofficial translation
+ja: 非公式訳
+
+Theo nước, tổ chức ký với Việt Nam
+en: By country or organisation that signed with Viet Nam
+ja: ベトナムと署名した国・機関別
+
+{1} điều ước.
+en: {1} treaties.
+ja: 条約{1}件。
+
+{1} điều ước khớp bộ lọc.
+en: {1} treaties match the filters.
+ja: 条件に一致する条約{1}件。
+
+{1} điều ước Việt Nam đã ký hoặc gia nhập, theo Cơ sở dữ liệu Điều ước quốc tế của Bộ Ngoại giao và danh sách bổ sung.
+en: {1} treaties that Viet Nam has signed or acceded to, from the Ministry of Foreign Affairs treaty database and a supplementary list.
+ja: ベトナムが署名または加入した条約{1}件。外務省の条約データベースと補足リストに基づきます。
+
+{1} điều ước có toàn văn trong kho và tìm được ở ô tìm kiếm; phần còn lại dẫn về nguồn.
+en: {1} treaties have full text here and can be found with the search box; the rest link to the source.
+ja: {1}件は全文を収録し、検索欄から探せます。残りは出典へのリンクです。
+
+Toàn văn đọc tại nguồn.
+en: Read the full text at the source.
+ja: 全文は出典でお読みください。
+
+Tìm theo tên điều ước
+en: Search by treaty title
+ja: 条約名で検索
+
+Tên điều ước, ví dụ: thuế hai lần Nhật Bản, CPTPP
+en: Treaty title in Vietnamese, e.g. thuế hai lần Nhật Bản, CPTPP
+ja: 条約名(ベトナム語)、例: thuế hai lần Nhật Bản、CPTPP
+
+Điều ước quốc tế Việt Nam ký kết, gia nhập: thương mại tự do, thuế, lao động, sở hữu trí tuệ, tương trợ tư pháp; ngày ký, hiệu lực và toàn văn.
+en: Treaties signed or acceded to by Viet Nam: free trade, tax, labour, intellectual property, mutual legal assistance; signing dates, status and full text.
+ja: ベトナムが署名・加入した条約: 自由貿易、租税、労働、知的財産、司法共助。署名日、効力、全文を掲載。
+
+{?1}. Toàn văn điều ước quốc tế Việt Nam tham gia, kèm nguồn.
+en: {?1}. Full text of a treaty to which Viet Nam is a party, with its source.
+ja: {?1}。ベトナムが参加する条約の全文と出典。
+
+Tương trợ tư pháp, dẫn độ
+en: Mutual legal assistance, extradition
+ja: 司法共助・犯罪人引渡し
+
+Sở hữu trí tuệ
+en: Intellectual property
+ja: 知的財産
+
+Quyền con người
+en: Human rights
+ja: 人権
+
+Biển, biên giới, lãnh thổ
+en: Sea, borders, territory
+ja: 海洋・国境・領土
+
+Đầu tư
+en: Investment
+ja: 投資
+
+Thương mại
+en: Trade
+ja: 貿易
+
+Thị thực, lãnh sự
+en: Visas, consular affairs
+ja: 査証・領事
+
+Vay, viện trợ, hỗ trợ phát triển
+en: Loans, aid, development assistance
+ja: 借款・援助・開発協力
+
+Giao thông, bưu chính, viễn thông
+en: Transport, post, telecommunications
+ja: 交通・郵便・通信
+
+Môi trường, nông nghiệp, y tế
+en: Environment, agriculture, health
+ja: 環境・農業・保健
+
+An ninh, quốc phòng, phòng chống tội phạm
+en: Security, defence, crime prevention
+ja: 安全保障・防衛・犯罪対策
+
+Văn hóa, giáo dục, khoa học
+en: Culture, education, science
+ja: 文化・教育・科学
+
+Khác
+en: Other
+ja: その他
+
+Trung Quốc
+en: China
+ja: 中国
+
+Hàn Quốc
+en: South Korea
+ja: 韓国
+
+Triều Tiên
+en: North Korea
+ja: 北朝鮮
+
+Lào
+en: Laos
+ja: ラオス
+
+Cam-pu-chia
+en: Cambodia
+ja: カンボジア
+
+Thái Lan
+en: Thailand
+ja: タイ
+
+Xinh-ga-po
+en: Singapore
+ja: シンガポール
+
+Ma-lai-xi-a
+en: Malaysia
+ja: マレーシア
+
+In-đô-nê-xi-a
+en: Indonesia
+ja: インドネシア
+
+Phi-líp-pin
+en: Philippines
+ja: フィリピン
+
+Mi-an-ma
+en: Myanmar
+ja: ミャンマー
+
+Ấn Độ
+en: India
+ja: インド
+
+Mông Cổ
+en: Mongolia
+ja: モンゴル
+
+Liên bang Nga, Liên Xô
+en: Russian Federation, Soviet Union
+ja: ロシア連邦・ソ連
+
+Bê-la-rút
+en: Belarus
+ja: ベラルーシ
+
+U-crai-na
+en: Ukraine
+ja: ウクライナ
+
+Pháp
+en: France
+ja: フランス
+
+Đức
+en: Germany
+ja: ドイツ
+
+Anh
+en: United Kingdom
+ja: イギリス
+
+I-ta-li-a
+en: Italy
+ja: イタリア
+
+Tây Ban Nha
+en: Spain
+ja: スペイン
+
+Hà Lan
+en: Netherlands
+ja: オランダ
+
+Bỉ
+en: Belgium
+ja: ベルギー
+
+Đan Mạch
+en: Denmark
+ja: デンマーク
+
+Thụy Điển
+en: Sweden
+ja: スウェーデン
+
+Phần Lan
+en: Finland
+ja: フィンランド
+
+Ba Lan
+en: Poland
+ja: ポーランド
+
+Hung-ga-ri
+en: Hungary
+ja: ハンガリー
+
+Thụy Sĩ
+en: Switzerland
+ja: スイス
+
+Hoa Kỳ
+en: United States
+ja: アメリカ
+
+Ca-na-đa
+en: Canada
+ja: カナダ
+
+Cu-ba
+en: Cuba
+ja: キューバ
+
+Ô-xtrây-li-a
+en: Australia
+ja: オーストラリア
+
+Liên minh châu Âu
+en: European Union
+ja: 欧州連合
+
+Ngân hàng Thế giới, ADB
+en: World Bank, ADB
+ja: 世界銀行・アジア開発銀行

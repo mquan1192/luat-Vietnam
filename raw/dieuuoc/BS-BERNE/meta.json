@@ -1,0 +1,29 @@
+{
+  "source": "dieuuoc",
+  "id": "BS-BERNE",
+  "url": "https://cov.gov.vn/van-ban-phap-luat.html?id=13",
+  "fetched_at": "2026-12-22T04:06:26.105441721Z",
+  "page_sha256": "0ffa378b7fd3da1cbf34d54cd3d81395abe4f67c3e3d7a119ea10b7f43fe18c2",
+  "attrs": {
+    "Bản dịch": "Bản dịch tiếng Việt do Cục Bản quyền tác giả đăng.",
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "BS-BERNE",
+    "Nguồn": "Cục Bản quyền tác giả (cov.gov.vn)",
+    "Ngày ban hành": "24/07/1971",
+    "Ngày hiệu lực": "26/10/2004",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước Berne về bảo hộ các tác phẩm văn học và nghệ thuật, Đạo luật Paris năm 1971 (gia nhập 2004)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "BS-BERNE-1.pdf",
+      "url": "https://static.cov.gov.vn/Uploaded/minhhoang/2025_10_08/vankienconguocberne_HUJH.pdf",
+      "path": "raw/dieuuoc/BS-BERNE/BS-BERNE-1.pdf",
+      "sha256": "54ccf10b8c13e961968960c4bbae90344f50acaf91e4c32a0e787f913a25ace5",
+      "bytes": 514258,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "dieuuoc",
+  "id": "BS-TRIPS",
+  "url": "https://cov.gov.vn/van-ban-phap-luat.html?id=12",
+  "fetched_at": "2026-12-22T04:05:33.947658653Z",
+  "page_sha256": "fb9eec81105d3b070027e226521f24f159217ce19dab493d54e68864f9f5d90e",
+  "attrs": {
+    "Bản dịch": "Bản dịch tiếng Việt do Cục Bản quyền tác giả đăng.",
+    "Chủ đề": "Sở hữu trí tuệ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "BS-TRIPS",
+    "Nguồn": "Cục Bản quyền tác giả (cov.gov.vn)",
+    "Ngày ban hành": "15/04/1994",
+    "Ngày hiệu lực": "11/01/2007",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định về các khía cạnh liên quan tới thương mại của quyền sở hữu trí tuệ (TRIPS)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "BS-TRIPS-1.doc",
+      "url": "https://static.cov.gov.vn/Uploaded/minhhoang/2025_10_08/hiepdinhtrips_UIWR.doc",
+      "path": "raw/dieuuoc/BS-TRIPS/BS-TRIPS-1.doc",
+      "sha256": "3009bf525e77219373703bcb16ea0c45a6b07dbd33fa350d4a3dad2bcdfbf955",
+      "bytes": 248832,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "NB851",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB851/nghi-dinh-thu-sua-doi-hiep-dinh-dau-tu-toan-dien-asean",
+  "fetched_at": "2026-12-22T03:46:10.093908350Z",
+  "page_sha256": "73545135f2be4be3242df1c4bf2e444e340cc5f433e81a920ec7104df0362004",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB851",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "26/08/2014",
+    "Ngày hiệu lực": "12/09/2016",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư sửa đổi Hiệp định Đầu tư toàn diện ASEAN",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB851-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/277894e6-76e6-437f-948d-b131b9516f78",
+      "path": "raw/dieuuoc/NB851/NB851-1.pdf",
+      "sha256": "2c26799e6fd84dd4a848d37a0423ec9a1cd51c7051c27dccfb5c0c8364cc3aa7",
+      "bytes": 20947,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB851-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d9df5f4e-e916-425c-a8dc-d5d7f87ef624",
+      "path": "raw/dieuuoc/NB851/NB851-2.pdf",
+      "sha256": "8b094f646e89f19241bfbd86a3b8c2d37a4196059d048530daddd8f618ec5438",
+      "bytes": 353668,
+      "content_type": "application/pdf"
+    }
+  ]
+}

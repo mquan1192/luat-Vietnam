@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3651",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3651/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nha-nuoc-i-xra-en-ve",
+  "fetched_at": "2026-12-22T04:58:45.253489801Z",
+  "page_sha256": "a1a77b853de07b9c0cf5093869edd2c19848ba157962d9320b8e83f6e2722b44",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3651",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "21/05/2009",
+    "Ngày hiệu lực": "06/12/2012",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa việt nam và Chính phủ Nhà nước I-xra-en về miễn thị thực cho người mang hộ chiếu ngoại giao",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3651-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b15923ba-b496-4f9f-8756-875f9646f9f6",
+      "path": "raw/dieuuoc/HB3651/HB3651-1.pdf",
+      "sha256": "bf35f5aa2264341a30ee657e49f3046b9508b36d918ed12123e7ff9a52324952",
+      "bytes": 2964555,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB718",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB718/nghi-dinh-thu-bo-sung-lan-thu-nhat-doi-voi-the-le-chung-lien-minh-buu-chinh-the-gioi-2008-dich-khong",
+  "fetched_at": "2026-12-22T03:51:38.274495961Z",
+  "page_sha256": "4d2dd3925a4d35c02ad6f64ee68f08c4dad577bd54c6c5b5faa5bac6bf7fcdba",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB718",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "12/08/2008",
+    "Ngày hiệu lực": "01/01/2010",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư Bổ sung lần thứ Nhất đối với Thể lệ chung Liên minh Bưu chính Thế giới 2008 [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB718-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/4c88ebc6-2f29-4c48-8c57-6cff2215f8cf",
+      "path": "raw/dieuuoc/NB718/NB718-1.pdf",
+      "sha256": "785e1ea0da166a59fd5dbbd8c8b7e6d6dbcd84399ca4ea9f8a8e6efd83ee74c5",
+      "bytes": 2825677,
+      "content_type": "application/pdf"
+    }
+  ]
+}

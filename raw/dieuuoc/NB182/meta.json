@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB182",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB182/quy-che-ve-trung-tam-quoc-te-ve-ky-thuat-di-truyen-va-cong-nghe-sinh-hoc-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:06:00.908366178Z",
+  "page_sha256": "318104595160621dec07e37a7ff84be1ebc4f032337b4695a2ab78cf648ea677",
+  "attrs": {
+    "Chủ đề": "Văn hóa, giáo dục, khoa học",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB182",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "17/09/1984",
+    "Ngày hiệu lực": "03/02/1994",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Quy chế về Trung tâm quốc tế về kỹ thuật di truyền và công nghệ sinh học [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB182-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a16001dd-7390-42d9-9dac-738173a7518f",
+      "path": "raw/dieuuoc/NB182/NB182-1.pdf",
+      "sha256": "c8ded93541146538aac8c0d49eb3d93c1b1f46308028e246952c4a476b703563",
+      "bytes": 526714,
+      "content_type": "application/pdf"
+    }
+  ]
+}

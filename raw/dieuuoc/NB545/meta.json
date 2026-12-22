@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB545",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB545/nghi-dinh-thu-thuc-hien-goi-cam-ket-thu-5-ve-dich-vu-van-tai-hang-khong-trong-khuon-kho-hiep-dinh",
+  "fetched_at": "2026-12-22T03:53:12.235696289Z",
+  "page_sha256": "3ae1f2f28a40ab0452c7a3a08f1ccdb72b6e51cffaa8b46b9e20abd2f15cd550",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB545",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/02/2007",
+    "Ngày hiệu lực": "15/08/2010",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư thực hiện Gói cam kết thứ 5 về dịch vụ vận tải hàng không trong khuôn khổ Hiệp định khung ASEAN về dịch vụ [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB545-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/f0fd1ea8-c677-4a6d-a251-c29af769401f",
+      "path": "raw/dieuuoc/NB545/NB545-1.pdf",
+      "sha256": "18ef4ca3e1c5aad5a2a1ce7e98b51f3419a68ecc775d48660e9709febadb21f5",
+      "bytes": 536636,
+      "content_type": "application/pdf"
+    }
+  ]
+}

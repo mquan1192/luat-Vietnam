@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1587",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1587/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-ca-na-da-ve-thuong-mai",
+  "fetched_at": "2026-12-22T05:25:09.443784755Z",
+  "page_sha256": "c88cc522a042fcde4c7648c9307455a0ad0164400d94be15fc332a764ad7db4c",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1587",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "13/11/1995",
+    "Ngày hiệu lực": "25/01/1996",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Ca-na-đa về thương mại và mậu dịch [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1587-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/9c87bede-1faa-43bf-abb0-bf7ac7ce288f",
+      "path": "raw/dieuuoc/HB1587/HB1587-1.pdf",
+      "sha256": "f4bac7cc0547c5d55127b4cd475180fc5e262de8e45ef967978072547550781f",
+      "bytes": 1922606,
+      "content_type": "application/pdf"
+    }
+  ]
+}

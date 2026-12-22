@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3624",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3624/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-bo-li-va",
+  "fetched_at": "2026-12-22T05:02:42.528170844Z",
+  "page_sha256": "d4295a35b30511b5247e9c2973eb5df3ba486e0cad8d9b6ff0a75f9aeccb24c2",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3624",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "20/11/2008",
+    "Ngày hiệu lực": "26/05/2009",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Bô-li-va Vê-nê-xu-ê-la về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập và tài sản",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3624-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a87273ac-3d54-4ee2-a380-66ae7dcd3f0d",
+      "path": "raw/dieuuoc/HB3624/HB3624-1.pdf",
+      "sha256": "6aa03dec168f46322f2e4194996f544e6f68f59ac065736c16dc8a49cf415504",
+      "bytes": 6024827,
+      "content_type": "application/pdf"
+    }
+  ]
+}

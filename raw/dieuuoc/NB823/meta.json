@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB823",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB823/the-le-chung-cua-lien-minh-buu-chinh-the-gioi-2012",
+  "fetched_at": "2026-12-22T03:48:13.566339550Z",
+  "page_sha256": "c2c15df13477132074302c37f8e5b1ac4af968c8a972294df1f565f06722343e",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB823",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "11/10/2012",
+    "Ngày hiệu lực": "01/01/2014",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Thể lệ chung của Liên minh Bưu chính Thế giới 2012",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB823-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/cd495b6e-2d6b-4175-9d99-a2a6b6407e4d",
+      "path": "raw/dieuuoc/NB823/NB823-1.pdf",
+      "sha256": "5128b4e3ff22321e6870b8f13092fd3f4b30ef0c2716e8af82765bff2e4f649d",
+      "bytes": 3780443,
+      "content_type": "application/pdf"
+    }
+  ]
+}

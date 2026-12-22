@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5388",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5388/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-vuong-quoc-o-man-ve-mien",
+  "fetched_at": "2026-12-22T04:16:30.995902567Z",
+  "page_sha256": "666365df47cb916bbb97ab0cca4f2e7df83526308302577db6bd84758cb37a67",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5388",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "28/04/2022",
+    "Ngày hiệu lực": "14/01/2023",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Ô-man về miễn thị thực cho người mang hộ chiếu ngoại giao, hộ chiếu đặc biệt, hộ chiếu công vụ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5388-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/88d5438e-6c59-4e4e-a162-35cda61af607",
+      "path": "raw/dieuuoc/HB5388/HB5388-1.pdf",
+      "sha256": "75bca8f211378f39ed1710d590d347e9e459edf6c83cfc9927cf6dc3b88832f4",
+      "bytes": 2720168,
+      "content_type": "application/pdf"
+    }
+  ]
+}

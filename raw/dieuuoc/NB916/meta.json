@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB916",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB916/hiep-dinh-cac-dich-vu-thanh-toan-qua-buu-chinh-2016-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:42:35.537403646Z",
+  "page_sha256": "691697478f0b9e12e598884e309d02e93b42002bd581e9592465f1d86b15288d",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB916",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "06/10/2016",
+    "Ngày hiệu lực": "01/01/2018",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định các dịch vụ thanh toán qua Bưu chính 2016 [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB916-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/6f379e13-3d29-4c88-913f-4cb9201eff43",
+      "path": "raw/dieuuoc/NB916/NB916-1.pdf",
+      "sha256": "35c3985ea548af3b5d3cbad424ca4c039c756bbd8558ee4cab383bb7d00625f9",
+      "bytes": 1963914,
+      "content_type": "application/pdf"
+    }
+  ]
+}

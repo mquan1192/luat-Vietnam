@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4135",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4135/hiep-dinh-ve-dan-do-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-cong-hoa-an-do",
+  "fetched_at": "2026-12-22T04:52:28.028920752Z",
+  "page_sha256": "18f6914cdde3768628e1e43c9bc7db43f12a4c9d52f6f1ffc8732a5af0fdc88d",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4135",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "12/10/2011",
+    "Ngày hiệu lực": "12/08/2013",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về dẫn độ giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Cộng hòa Ấn Độ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4135-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/9aa0faaf-f13d-4c8a-8c7d-7dc837ba0cb1",
+      "path": "raw/dieuuoc/HB4135/HB4135-1.pdf",
+      "sha256": "d8a46de73f913aa2bb4e6e547ab6dfdcb69260ecdc0cca36e9754d32ea49124a",
+      "bytes": 9684436,
+      "content_type": "application/pdf"
+    }
+  ]
+}

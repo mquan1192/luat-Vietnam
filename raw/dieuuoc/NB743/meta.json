@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB743",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB743/nghi-dinh-thu-cuoi-cung-cua-nghi-dinh-thu-bo-sung-cong-uoc-buu-chinh-the-gioi-2018-dich-khong-chinh",
+  "fetched_at": "2026-12-22T03:38:20.322327023Z",
+  "page_sha256": "8eaac3a6a37cbc65939b3acbb41f55120a7eaa3f8c27c4ff7042b01726b6216c",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB743",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "07/09/2018",
+    "Ngày hiệu lực": "05/09/2019",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư cuối cùng của Nghị định thư bổ sung Công ước Bưu chính Thế giới [2018] [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB743-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/54850b2e-9436-4e65-94a4-673b8fcff7af",
+      "path": "raw/dieuuoc/NB743/NB743-1.pdf",
+      "sha256": "9587434093bed11bd0ec9967fa7eec63bbb73a912ca4bd9b1a94e5ec6a675b8f",
+      "bytes": 86776,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB769",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB769/hiep-dinh-cac-dich-vu-thanh-toan-qua-buu-chinh-2012",
+  "fetched_at": "2026-12-22T03:48:06.143411547Z",
+  "page_sha256": "60cad3a20f2defc10c128be00dca29da15dbf0994ceb8890e5c26ff9ab922e2f",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB769",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "11/10/2012",
+    "Ngày hiệu lực": "01/01/2014",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định các dịch vụ thanh toán qua Bưu chính 2012",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB769-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/3b2958ca-f1dd-41f3-871a-eb7cad171e3a",
+      "path": "raw/dieuuoc/NB769/NB769-1.pdf",
+      "sha256": "3871deb2a2b2cd4455c60f7acce01589c91263b6c10efce82d58cd5665a506e1",
+      "bytes": 1684310,
+      "content_type": "application/pdf"
+    }
+  ]
+}

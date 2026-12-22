@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2794",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2794/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-bo-li-va",
+  "fetched_at": "2026-12-22T05:08:19.126289774Z",
+  "page_sha256": "019fde1940429fc3173d2722fad5f7030a76d8448a96cbc3a280e9253a5a85c6",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2794",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/05/2006",
+    "Ngày hiệu lực": "17/11/2006",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Bô-li-va-ri-a-na Vê-nê-xu-ê-la về miễn thị thực cho người mang hộ chiếu ngoại giao và hộ chiếu công vụ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2794-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/8737f09b-19cc-4c8d-8ad9-267282c46a1f",
+      "path": "raw/dieuuoc/HB2794/HB2794-1.pdf",
+      "sha256": "f884191c21bca559388a2354159cad9907c007baf72c09a3dffa5fdf4b4ab36d",
+      "bytes": 207133,
+      "content_type": "application/pdf"
+    }
+  ]
+}

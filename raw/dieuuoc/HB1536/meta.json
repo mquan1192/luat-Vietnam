@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1536",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1536/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-vuong-quoc-dan-mach-ve",
+  "fetched_at": "2026-12-22T05:25:42.513502262Z",
+  "page_sha256": "cebaf5c773da37d67840ac28c9801058bd10bdf05592f681c05b4d529c17b7a1",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1536",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "31/05/1995",
+    "Ngày hiệu lực": "24/04/1996",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Đan Mạch về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1536-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/43323e79-6cea-4c4e-b5c4-aff918269bdb",
+      "path": "raw/dieuuoc/HB1536/HB1536-1.pdf",
+      "sha256": "19b587bb6a13565c4e29df7cd2f3555cb1d2c4873dc625357e1d6239abfd2674",
+      "bytes": 3217573,
+      "content_type": "application/pdf"
+    }
+  ]
+}

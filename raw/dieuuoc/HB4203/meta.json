@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4203",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4203/nghi-dinh-thu-sua-doi-hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu",
+  "fetched_at": "2026-12-22T04:48:44.938154969Z",
+  "page_sha256": "a1eb45b0a09ae5f118d8397f76332a170572ce336d1a6c8b8ed92f90a00d2492",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4203",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/06/2012",
+    "Ngày hiệu lực": "01/04/2015",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Nghị định thư sửa đổi Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Cam-pu-chia về khuyến khích và bảo hộ đầu tư",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4203-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/cd9830e7-23d5-41eb-8c64-4cf36973efed",
+      "path": "raw/dieuuoc/HB4203/HB4203-1.pdf",
+      "sha256": "e4caf7f401bc1a5fce8cca7c1b457b176ddf60a7f8dcaf1dbe7c9caecabdd5b3",
+      "bytes": 6926551,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4203-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/81e387fd-b0af-4771-ba43-6030ca3553a3",
+      "path": "raw/dieuuoc/HB4203/HB4203-2.pdf",
+      "sha256": "1e4175525122a45ec9d6351f30d8e45211c1245192ccf1755ef82323ea806476",
+      "bytes": 22203,
+      "content_type": "application/pdf"
+    }
+  ]
+}

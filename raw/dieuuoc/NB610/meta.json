@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB610",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB610/nghi-dinh-thu-thuc-hien-goi-cam-ket-thu-3-ve-dich-vu-tai-chinh-trong-khuon-kho-hiep-dinh-khung-asean",
+  "fetched_at": "2026-12-22T03:54:42.945234635Z",
+  "page_sha256": "d74c236fb2298454963271607c8b0df145f1b32761ebf93d27087bad150a0014",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB610",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "06/04/2005",
+    "Ngày hiệu lực": "08/09/2008",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư thực hiện Gói cam kết thứ 3 về dịch vụ tài chính trong khuôn khổ Hiệp định khung ASEAN về dịch vụ [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB610-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/fa7b242b-eb23-4cb4-b545-5965a833ec43",
+      "path": "raw/dieuuoc/NB610/NB610-1.pdf",
+      "sha256": "fb6ae976505f73031c9941a55c1b9e7b6ef939031d55a06bb9ddab7a4600ec09",
+      "bytes": 1350546,
+      "content_type": "application/pdf"
+    }
+  ]
+}

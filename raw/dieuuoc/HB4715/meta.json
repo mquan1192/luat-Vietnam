@@ -1,0 +1,52 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4715",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4715/thoa-thuan-ve-viec-phai-cu-va-tiep-nhan-lao-dong-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet",
+  "fetched_at": "2026-12-22T04:35:12.207206180Z",
+  "page_sha256": "05dd2771a5860990c32103c6a82c85c55195a9acb90a99aa39e294289dbde268",
+  "attrs": {
+    "Chủ đề": "Lao động, bảo hiểm xã hội",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4715",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "23/07/2015",
+    "Ngày hiệu lực": "23/07/2015",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thỏa thuận về việc phái cử và tiếp nhận lao động giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Thái Lan [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4715-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b3cf90bf-7651-4d5d-8b8c-0f10cdc4631d",
+      "path": "raw/dieuuoc/HB4715/HB4715-1.pdf",
+      "sha256": "099597bf0012a1636997cc5914be9e05c1ac2405eea10f9f2abe4a1d4636d7cb",
+      "bytes": 232794,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4715-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/f27f7791-07c8-4e06-ae53-123041e3a1b1",
+      "path": "raw/dieuuoc/HB4715/HB4715-2.pdf",
+      "sha256": "db2c795ffff3a5ebd831947e92bee2fe0fa773ac4996427b3847261e484468a3",
+      "bytes": 18565,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4715-3.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/f83f1424-dccc-4079-802d-1ed2781fca8b",
+      "path": "raw/dieuuoc/HB4715/HB4715-3.pdf",
+      "sha256": "29471afc79407c297c11c2339643c97d1af9e9a0fdeaa169cb28d76a3b58668e",
+      "bytes": 104403,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4715-4.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/11ba3ffd-bc5d-4a1b-b835-1f060de665fc",
+      "path": "raw/dieuuoc/HB4715/HB4715-4.pdf",
+      "sha256": "7b7c6f374abee8e7ced5b88a6b9bba2b7f3e120bd94d2f8507aea7f1663ad397",
+      "bytes": 152552,
+      "content_type": "application/pdf"
+    }
+  ]
+}

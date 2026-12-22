@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3745",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3745/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-ca-dac",
+  "fetched_at": "2026-12-22T04:58:24.079707157Z",
+  "page_sha256": "df93763ef79bca54853014af7631703b2a4b94a57803fa0c95c5afc5c15bd9f5",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3745",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "15/09/2009",
+    "Ngày hiệu lực": "07/04/2014",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Ca-dắc-xtan về khuyến khích và bảo hộ đầu tư lẫn nhau",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3745-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/80af636c-1044-49b4-a103-37b943d5d667",
+      "path": "raw/dieuuoc/HB3745/HB3745-1.pdf",
+      "sha256": "97aaaf1dcd8b49be1e2f83dcdbc520745f2634bfb3311e2524c9a2487e47f9af",
+      "bytes": 1732217,
+      "content_type": "application/pdf"
+    }
+  ]
+}

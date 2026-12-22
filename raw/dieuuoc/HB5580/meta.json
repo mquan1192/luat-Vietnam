@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5580",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5580/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-o-xtray-li-a-lien",
+  "fetched_at": "2026-12-22T04:23:42.479629615Z",
+  "page_sha256": "c18a3b9c1992e7046abf76ed10ddf54bd700d271a7211443033c5906ed2138a1",
+  "attrs": {
+    "Chủ đề": "Sở hữu trí tuệ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5580",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Ô-xtrây-li-a liên quan đến Điều 18.47 (Bảo hộ dữ liệu thử nghiệm bí mật hoặc dữ liệu bí mật khác đối với nông hóa phẩm) của Chương 18 (Sở hữu trí tuệ) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5580-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/5dbbd070-346d-42b9-a564-d5af740cc179",
+      "path": "raw/dieuuoc/HB5580/HB5580-1.pdf",
+      "sha256": "0741fbfa20a5f41925e1c1dc77f8e226b37f82975955b46769de8c886274695c",
+      "bytes": 749955,
+      "content_type": "application/pdf"
+    }
+  ]
+}

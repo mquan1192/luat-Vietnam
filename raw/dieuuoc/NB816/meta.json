@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB816",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB816/nghi-dinh-thu-sua-doi-hiep-dinh-thanh-lap-trung-tam-nang-luong-asean",
+  "fetched_at": "2026-12-22T03:47:14.495970763Z",
+  "page_sha256": "568c2f12519f7e12f1727ff18f053af2daa9c57406fdfa8546749c41e6b0c6f4",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB816",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "25/09/2013",
+    "Ngày hiệu lực": "25/09/2013",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư sửa đổi Hiệp định thành lập Trung tâm Năng lượng ASEAN",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB816-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/bdfd81ef-707e-4198-bcd3-240ae8702c9a",
+      "path": "raw/dieuuoc/NB816/NB816-1.pdf",
+      "sha256": "924505df5d607e2bc7627c1da9885a3bd48179ae9d112fc083a53680b6d3487c",
+      "bytes": 327306,
+      "content_type": "application/pdf"
+    }
+  ]
+}

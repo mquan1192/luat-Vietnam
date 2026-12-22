@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4257",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4257/ban-ghi-nho-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-ai-xo-len-cong-quoc-lich-ten-xtanh-vuong",
+  "fetched_at": "2026-12-22T04:48:31.795209352Z",
+  "page_sha256": "ccb0d2d6933c252d2b631e07a0c17a30ded4861f430b2bd15a0ae051291e149e",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4257",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "03/07/2012",
+    "Ngày hiệu lực": "03/07/2012",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Bản ghi nhớ giữa nước Cộng hoà xã hội chủ nghĩa Việt Nam và Ai-xơ-len, Công quốc Lich-ten-xtanh, Vương quốc Na uy và Liên bang Thụy Sỹ về việc các nước thuộc khối EFTA công nhận quy chế kinh tế thị trường của Việt Nam trong bối cảnh khởi động đàm phán Hiệp định thương mại tự do giữa Việt Nam và các nước thuộc khối EFTA [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4257-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a4c3e1e5-dabb-4a2a-a2a9-9845355e6163",
+      "path": "raw/dieuuoc/HB4257/HB4257-1.pdf",
+      "sha256": "c91db0a869e222cec943d4ba9544766b2339bd6490a48414815ad8f559eef060",
+      "bytes": 1038473,
+      "content_type": "application/pdf"
+    }
+  ]
+}

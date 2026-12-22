@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB272",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB272/hiep-dinh-khung-asean-ve-dich-vu-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:05:16.338851180Z",
+  "page_sha256": "125934370588d130a9f8aa158ad05f96ef324e836fe5caf9153f73359d8fc135",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB272",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "15/12/1995",
+    "Ngày hiệu lực": "12/08/1998",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định Khung ASEAN về Dịch vụ [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB272-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/622987a9-4d42-4729-a7fc-f44106c6c066",
+      "path": "raw/dieuuoc/NB272/NB272-1.pdf",
+      "sha256": "1fda88102c1c105ecd619147923763101b9ace9104f628056be0bae3e14209e1",
+      "bytes": 269840,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4522",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4522/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-tho-nhi",
+  "fetched_at": "2026-12-22T04:39:41.336343812Z",
+  "page_sha256": "cb2bb2919c81c5c1cf749da0502de743dafcca9b55e45003a27a089ea35bd0d9",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4522",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/07/2014",
+    "Ngày hiệu lực": "09/06/2017",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Thổ Nhĩ Kỳ về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4522-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d386fb9e-82f8-4050-aa53-1f132144aeb6",
+      "path": "raw/dieuuoc/HB4522/HB4522-1.pdf",
+      "sha256": "a4373f0e78b3bcfadad23ff295b719dbc7a3dcea1504d785356f6c850f36c23b",
+      "bytes": 36720,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4522-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/96aad244-6eb6-470b-947f-abf4d05d4304",
+      "path": "raw/dieuuoc/HB4522/HB4522-2.pdf",
+      "sha256": "aa3d57b7b5564c7edb4b8703697cffe3c8e0b32b699bb489db19e3f900474802",
+      "bytes": 5132096,
+      "content_type": "application/pdf"
+    }
+  ]
+}

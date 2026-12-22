@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB707",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB707/hiep-dinh-da-bien-asean-ve-tu-do-hoa-hoan-toan-dich-vu-van-tai-hang-hoa-duong-khong-va-02-nghi-dinh",
+  "fetched_at": "2026-12-22T03:50:01.763376396Z",
+  "page_sha256": "1f6a1e076277efed0aa602d554311ea8522410eb777a2b5e2bce36a877292be3",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB707",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "20/05/2009",
+    "Ngày hiệu lực": "22/12/2009",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định đa biên ASEAN về tự do hóa hoàn toàn dịch vụ vận tải hàng hóa đường không và 02 Nghị định thư thực hiện [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB707-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/356f7df6-e1b4-4c17-9112-f17a64fd0980",
+      "path": "raw/dieuuoc/NB707/NB707-1.pdf",
+      "sha256": "ed83690f1e78356fb257cc5ddca439e18e71f602cabdcd9c8f579bb68c5843f0",
+      "bytes": 1442723,
+      "content_type": "application/pdf"
+    }
+  ]
+}

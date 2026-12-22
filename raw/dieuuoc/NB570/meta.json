@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB570",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB570/thoa-thuan-ve-thua-nhan-lan-nhau-trong-asean-ve-cac-dich-vu-kien-truc-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:52:37.618394285Z",
+  "page_sha256": "83e34e0a65dbc4a3a730c3d72d84012e32be28912f71ec53471f5e30dd2a86ce",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB570",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "19/11/2007",
+    "Ngày hiệu lực": "19/11/2007",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Thỏa thuận về thừa nhận lẫn nhau trong ASEAN về các dịch vụ kiến trúc [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB570-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/8f6190c7-f1a8-4547-b47b-12e6875cdb41",
+      "path": "raw/dieuuoc/NB570/NB570-1.pdf",
+      "sha256": "a3f09c2500072903845cd9715702e1e0861c9ec62e91bec966a120903fe26b88",
+      "bytes": 1313750,
+      "content_type": "application/pdf"
+    }
+  ]
+}

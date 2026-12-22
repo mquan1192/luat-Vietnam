@@ -1,0 +1,29 @@
+{
+  "source": "dieuuoc",
+  "id": "NB37",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB37/cong-uoc-quoc-te-ve-cac-quyen-kinh-te-xa-hoi-va-van-hoa-gia-nhap-1982",
+  "fetched_at": "2026-12-22T04:06:04.572707442Z",
+  "page_sha256": "c09371323254d03ff731bb7396efb7f951498a3fe509b3f5ece69d85279e44a3",
+  "attrs": {
+    "Bản dịch": "Chưa tìm được bản tiếng Việt từ nguồn chính thức; nội dung là bản tiếng Anh do Liên hợp quốc công bố.",
+    "Chủ đề": "Quyền con người",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB37",
+    "Nguồn": "Liên hợp quốc, UN Treaty Collection (treaties.un.org)",
+    "Ngày ban hành": "20/08/1982",
+    "Ngày hiệu lực": "24/12/1982",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước quốc tế về các quyền kinh tế, xã hội và văn hóa (gia nhập 1982)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB37-1.pdf",
+      "url": "https://treaties.un.org/doc/Treaties/1976/01/19760103%2009-57%20PM/Ch_IV_03.pdf",
+      "path": "raw/dieuuoc/NB37/NB37-1.pdf",
+      "sha256": "a1d8021bd882e4e31b2e4de8b258db8fbab8f4705e336ec05bdd543ec5f08875",
+      "bytes": 2503165,
+      "content_type": "application/pdf"
+    }
+  ]
+}

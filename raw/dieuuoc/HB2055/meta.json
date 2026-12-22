@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2055",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2055/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-lien-bang-cong-hoa-lien",
+  "fetched_at": "2026-12-22T05:16:09.142370446Z",
+  "page_sha256": "e0a80a55070f51b57f79d5929f08ae155d94c25d9e5d248007fd6a1fe2673d69",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2055",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "05/06/2000",
+    "Ngày hiệu lực": "01/09/2000",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Liên bang Cộng hoà Liên bang Nam Tư về miễn thị thực cho người mang hộ chiếu ngoại giao và hộ chiếu công vụ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2055-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d4739731-7171-480b-8792-f3688fd9195d",
+      "path": "raw/dieuuoc/HB2055/HB2055-1.pdf",
+      "sha256": "af8655173818a5d9127fdb01f19c26873482dbf275a1a3c6cbfbde39bec7f6cc",
+      "bytes": 933588,
+      "content_type": "application/pdf"
+    }
+  ]
+}

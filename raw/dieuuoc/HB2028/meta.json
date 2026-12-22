@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2028",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2028/hiep-dinh-tuong-tro-tu-phap-va-phap-ly-ve-cac-van-de-dan-su-va-hinh-su-giua-cong-hoa-xa-hoi-chu",
+  "fetched_at": "2026-12-22T05:17:34.005826201Z",
+  "page_sha256": "1ee67d76695d56bc1d3e9d7fb2ef255986cba79df255eb43502e5277a2f16b2a",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2028",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "06/04/2000",
+    "Ngày hiệu lực": "19/08/2002",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định tương trợ tư pháp và pháp lý về các vấn đề dân sự và hình sự giữa Cộng hoà xã hội chủ nghĩa Việt Nam và U-crai-na",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2028-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/c288afc0-6e3e-4de8-980e-8d7069b4bdea",
+      "path": "raw/dieuuoc/HB2028/HB2028-1.pdf",
+      "sha256": "aaef3ae5824f3fb9c2bb3739206b11f91b575ac8898e7e2daaf5718087d02eb1",
+      "bytes": 1547644,
+      "content_type": "application/pdf"
+    }
+  ]
+}

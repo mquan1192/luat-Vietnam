@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB877",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB877/nghi-dinh-thu-thuc-hien-goi-cam-ket-thu-8-ve-dich-vu-van-tai-hang-khong-trong-khuon-kho-hiep-dinh",
+  "fetched_at": "2026-12-22T03:46:32.584352692Z",
+  "page_sha256": "7f55a177b693518df6fb8922a92f6469714201a753901b3a11d3611e8e4c075f",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB877",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "20/12/2013",
+    "Ngày hiệu lực": "16/12/2016",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư thực hiện gói cam kết thứ 8 về dịch vụ vận tải hàng không trong khuôn khổ Hiệp định khung ASEAN về dịch vụ (AFAS)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB877-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/6cd0b4c4-bb6a-4424-a0bb-23a04add124f",
+      "path": "raw/dieuuoc/NB877/NB877-1.pdf",
+      "sha256": "e392e6d30e3893947a5eb47158c8a843eb83778b36c35f307167ed07f9959a72",
+      "bytes": 1797291,
+      "content_type": "application/pdf"
+    }
+  ]
+}

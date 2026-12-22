@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB270",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB270/ban-ghi-nho-asean-ve-du-an-duong-ong-dan-khi-dot-xuyen-asean-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:04:10.817336148Z",
+  "page_sha256": "fdcee7616340ca1792ff0b142ca13e44a2ce57cf763e03e04a2a25e619c08cf3",
+  "attrs": {
+    "Chủ đề": "Vay, viện trợ, hỗ trợ phát triển",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB270",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "05/07/2002",
+    "Ngày hiệu lực": "21/05/2004",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Bản ghi nhớ ASEAN về Dự án đường ống dẫn khí đốt xuyên ASEAN [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB270-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b4adef27-03ee-47aa-8b25-9fc457e1f92d",
+      "path": "raw/dieuuoc/NB270/NB270-1.pdf",
+      "sha256": "bb382d58efcd089aca6e0c31e610085977ec9834676d052f9fdb2e26f96c5991",
+      "bytes": 681305,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5249",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5249/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-pa-na-ma",
+  "fetched_at": "2026-12-22T04:19:09.316760771Z",
+  "page_sha256": "5b78487d26c812dbf62d75ec841c59969b1d4a8363602cf298cc47463a0e9637",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5249",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "07/06/2019",
+    "Ngày hiệu lực": "15/01/2021",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Pa-na-ma về miễn thị thực cho người mang hộ chiếu phổ thông",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5249-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d773aa06-75da-411d-adb5-95ae2affd050",
+      "path": "raw/dieuuoc/HB5249/HB5249-1.pdf",
+      "sha256": "2293b56eef854c6ca083d8c34fda2ea925ec2352bb688422ad072659f1119559",
+      "bytes": 465300,
+      "content_type": "application/pdf"
+    }
+  ]
+}

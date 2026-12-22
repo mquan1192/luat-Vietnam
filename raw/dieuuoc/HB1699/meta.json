@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1699",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1699/cong-ham-trao-doi-sua-doi-bo-sung-hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va",
+  "fetched_at": "2026-12-22T05:22:04.827299785Z",
+  "page_sha256": "c817434921698ac30254127c65ea60f03c19f8d5c2d35edb431592b6186bc4b4",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1699",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "22/11/1996",
+    "Ngày hiệu lực": "23/07/1997",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Công hàm trao đổi sửa đổi, bổ sung Hiệp định giữa Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Ô-xtơ-rây-li-a về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1699-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/c51ae97c-36c9-4151-bf3a-21f6f7d4504f",
+      "path": "raw/dieuuoc/HB1699/HB1699-1.pdf",
+      "sha256": "fd2279e58797eecfb6a79d5b4a75f635683cc8836e61064ae7eb978078ca9946",
+      "bytes": 770794,
+      "content_type": "application/pdf"
+    }
+  ]
+}

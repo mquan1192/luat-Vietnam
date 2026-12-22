@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3697",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3697/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nha-nuoc-ca-ta-ve",
+  "fetched_at": "2026-12-22T05:00:47.365400417Z",
+  "page_sha256": "2a85fca23004f2178beb4146b82c699b70e3ec9bfd472fc5fab772ab0e334b56",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3697",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2009",
+    "Ngày hiệu lực": "16/03/2011",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Nhà nước Ca-ta về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3697-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b10353fc-999a-4c07-96f1-b86529411a63",
+      "path": "raw/dieuuoc/HB3697/HB3697-1.pdf",
+      "sha256": "6f6e22c3710fefe339dc8f100807e3a1a842eed8dacdda94ddda1d52558f0bd9",
+      "bytes": 5251542,
+      "content_type": "application/pdf"
+    }
+  ]
+}

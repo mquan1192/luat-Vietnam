@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB531",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB531/nghi-dinh-thu-sua-doi-dieu-3-hiep-dinh-khung-asean-sua-doi-ve-cac-linh-vuc-uu-tien-hoi-nhap-dich",
+  "fetched_at": "2026-12-22T03:52:54.538123714Z",
+  "page_sha256": "ba8148a2a1b22f7dec01a979c870f3f5af6453cc18d65113b9ff692cea713dfe",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB531",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/08/2007",
+    "Ngày hiệu lực": "20/02/2008",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư sửa đổi Điều 3 Hiệp định khung ASEAN (sửa đổi) về các lĩnh vực ưu tiên hội nhập [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB531-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/6ea51ed6-aa58-45d2-9a52-3a87ccb13ad5",
+      "path": "raw/dieuuoc/NB531/NB531-1.pdf",
+      "sha256": "ee7a1dcfd8af301a9521a0cc7e57cd2de8236802730ce90f026902dd8447cae0",
+      "bytes": 106764,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3656",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3656/hiep-dinh-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-dai-han-dan-quoc-ve-chuyen-giao-nguoi-bi",
+  "fetched_at": "2026-12-22T04:58:36.170058877Z",
+  "page_sha256": "80e5b55eaa472d02f128c46d3001553dacdf7f3047707cfe207db55dc7c880af",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3656",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "29/05/2009",
+    "Ngày hiệu lực": "30/08/2010",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Đại Hàn Dân Quốc về chuyển giao người bị kết án phạt tù",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3656-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b8fe8c6a-29af-45ff-af34-141c713199f1",
+      "path": "raw/dieuuoc/HB3656/HB3656-1.pdf",
+      "sha256": "78fc7ff6f499e672eecedd5ad93e4f800e7bfcb3e536ae747f94ca3033cdddaa",
+      "bytes": 526411,
+      "content_type": "application/pdf"
+    }
+  ]
+}

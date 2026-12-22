@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3821",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3821/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-tuy-ni",
+  "fetched_at": "2026-12-22T04:55:24.978301492Z",
+  "page_sha256": "ea2f59ac867340c7c09365b1a5cd6050d6f077894a246673272d38e27254d18a",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3821",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "13/04/2010",
+    "Ngày hiệu lực": "06/03/2013",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Tuy-ni-di về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3821-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d369780f-5e38-4d7b-95e4-3067a4cd6011",
+      "path": "raw/dieuuoc/HB3821/HB3821-1.pdf",
+      "sha256": "1ef1baced361df568765abea588262a31a077efe67b5241beda43edec69a17c5",
+      "bytes": 37946162,
+      "content_type": "application/pdf"
+    }
+  ]
+}

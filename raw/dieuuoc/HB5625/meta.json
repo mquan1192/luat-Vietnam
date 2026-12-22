@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5625",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5625/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-pe-ru",
+  "fetched_at": "2026-12-22T04:30:47.240159331Z",
+  "page_sha256": "66fb8e8a000ffdd06b3714f1f4e1f9fdc0c19424f4cb15989c1010a76d166064",
+  "attrs": {
+    "Chủ đề": "Sở hữu trí tuệ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5625",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "19/09/2021",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Pê-ru liên quan đến Điều 18.53 (Các biện pháp liên quan tới việc lưu hành một số dược phẩm nhất định) của Chương 18 (Sở hữu trí tuệ) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5625-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/f1a8e51b-aebe-4eeb-ada0-175d8b6a0100",
+      "path": "raw/dieuuoc/HB5625/HB5625-1.pdf",
+      "sha256": "e3e954e6c65e254cf8d0020aeaebee3c3628adbfde7f70b7735ef0efa53f9172",
+      "bytes": 1086551,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5625-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/f3e360d2-d2c9-4aa2-b5fe-a6c03b885e41",
+      "path": "raw/dieuuoc/HB5625/HB5625-2.pdf",
+      "sha256": "49f739c3752fe0fb60b543cb90e98963c61c68392fc3473f100ad509e8edcf27",
+      "bytes": 1106340,
+      "content_type": "application/pdf"
+    }
+  ]
+}

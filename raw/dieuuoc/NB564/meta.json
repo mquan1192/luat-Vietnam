@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB564",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB564/van-kien-sua-doi-cong-uoc-cua-lien-minh-vien-thong-quoc-te-2006-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:53:49.351067412Z",
+  "page_sha256": "81a750d7b6bc692d6cca2a7dde78d4c6b9a89a93373e353d08a81f60170d8d8a",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB564",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/11/2006",
+    "Ngày hiệu lực": "01/01/2008",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Văn kiện sửa đổi Công ước của Liên minh viễn thông quốc tế 2006 [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB564-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/2cfd8bd6-e7eb-4db0-a3c6-a32b29b88685",
+      "path": "raw/dieuuoc/NB564/NB564-1.pdf",
+      "sha256": "12601ef00899792a0c271ec017cca62dee877992a81446356b6aa5de10884e59",
+      "bytes": 49934,
+      "content_type": "application/pdf"
+    }
+  ]
+}

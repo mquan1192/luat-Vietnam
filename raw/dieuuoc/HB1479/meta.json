@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1479",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1479/hiep-dinh-thuong-mai-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nha-nuoc-pa-le",
+  "fetched_at": "2026-12-22T05:26:18.732488181Z",
+  "page_sha256": "65037b392bbd6a9cc5c0afc28a62aa608e342501203b430213ac175b4e187898",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1479",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "18/11/1994",
+    "Ngày hiệu lực": "26/12/1994",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định thương mại giữa Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Nhà nước Pa-le-xtin [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1479-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/6b1e32b3-9318-4c7e-a3f8-c4d3aab5bbe2",
+      "path": "raw/dieuuoc/HB1479/HB1479-1.pdf",
+      "sha256": "f18a6a2e4d68a8095e1b7ce540a144e9946346281e9d1de406b7eb21bd7a413a",
+      "bytes": 4586349,
+      "content_type": "application/pdf"
+    }
+  ]
+}

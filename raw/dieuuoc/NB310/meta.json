@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB310",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB310/hiep-dinh-du-lich-asean-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:04:04.968144093Z",
+  "page_sha256": "29f833b0c884068392109a2d24b23189551fc9fef6953422443d96fec5fba1db",
+  "attrs": {
+    "Chủ đề": "Văn hóa, giáo dục, khoa học",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB310",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "04/11/2002",
+    "Ngày hiệu lực": "26/02/2007",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định du lịch ASEAN [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB310-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/0ce531eb-2aed-49f8-9f19-45709aef67fc",
+      "path": "raw/dieuuoc/NB310/NB310-1.pdf",
+      "sha256": "203c24d2dff54a6e7abcb9acfd2e6262b7bca6b3acc536538e299a6c98aba813",
+      "bytes": 355229,
+      "content_type": "application/pdf"
+    }
+  ]
+}

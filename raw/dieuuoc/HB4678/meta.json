@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4678",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4678/hiep-dinh-va-nghi-dinh-thu-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-nuoc-cong-hoa-bo-dao-nha",
+  "fetched_at": "2026-12-22T04:35:29.290497496Z",
+  "page_sha256": "443d865b77681b8b4f55feca587da8589cfa71e46a0583343109b8fb3c28edbe",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4678",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "03/06/2015",
+    "Ngày hiệu lực": "09/11/2016",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định và Nghị định thư giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước Cộng hòa Bồ Đào Nha về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4678-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/8be78b96-7537-4467-9880-349f4a45ae98",
+      "path": "raw/dieuuoc/HB4678/HB4678-1.pdf",
+      "sha256": "1ec12ffd61a64de6114bf06ef7244cbf3bf19a94003310cd14346c900279ef2c",
+      "bytes": 21873,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4678-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e4db550f-deb6-4c8e-8f8a-997a34e43577",
+      "path": "raw/dieuuoc/HB4678/HB4678-2.pdf",
+      "sha256": "0431a73920001f121d0c955adccb1ccc3a8a1e4d422dab2556150aafcffb18a7",
+      "bytes": 2488795,
+      "content_type": "application/pdf"
+    }
+  ]
+}

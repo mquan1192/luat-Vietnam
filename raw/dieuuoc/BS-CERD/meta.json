@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "BS-CERD",
+  "url": "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=IV-2&chapter=4&clang=_en",
+  "fetched_at": "2026-12-22T04:06:46.567719702Z",
+  "page_sha256": "7690cfd50c3bfd3c04ebffff7d82406c0f010f063a3daa2c4688a5be8a711fe9",
+  "attrs": {
+    "Bản dịch": "Bản dịch tiếng Việt tham khảo do cơ quan nhà nước tỉnh Đắk Lắk đăng, không phải bản dịch chính thức.",
+    "Chủ đề": "Quyền con người",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "BS-CERD",
+    "Nguồn": "Sở Nông nghiệp và Môi trường tỉnh Đắk Lắk",
+    "Ngày ban hành": "21/12/1965",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước quốc tế về xóa bỏ mọi hình thức phân biệt chủng tộc (CERD) (gia nhập 1982)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "BS-CERD-1.pdf",
+      "url": "https://trungtamnuoc.snnmt.daklak.gov.vn/V%C4%83n%20b%E1%BA%A3n%20tuy%C3%AAn%20truy%E1%BB%81n/Cong%20uoc%20quoc%20te%20ve%20xoa%20bo%20moi%20hinh%20thuc%20phan%20biet%20chung%20toc.pdf",
+      "path": "raw/dieuuoc/BS-CERD/BS-CERD-1.pdf",
+      "sha256": "36fca95f812516b8e1ea851037206a43ee945296613f41535797167c0e1edce6",
+      "bytes": 199211,
+      "content_type": "application/pdf"
+    }
+  ]
+}

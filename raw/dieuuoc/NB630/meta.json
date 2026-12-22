@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB630",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB630/tuyen-bo-xoa-bo-moi-bao-luc-chong-phu-nu-trong-khu-vuc-asean-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:57:20.361121195Z",
+  "page_sha256": "e10668d1d27c268bf1fc282d0afffdae3e6e1badb9cd1d35ecef64e53954baa5",
+  "attrs": {
+    "Chủ đề": "Quyền con người",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB630",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "30/06/2004",
+    "Ngày hiệu lực": "30/06/2004",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Tuyên bố xóa bỏ mọi bạo lực chống phụ nữ trong khu vực ASEAN [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB630-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/260b39cd-3bc7-403a-a0a1-82150cf79506",
+      "path": "raw/dieuuoc/NB630/NB630-1.pdf",
+      "sha256": "2789ba14253b0a0a86e90ac5923aaf1814fc24eb35b0c1ede6738ede6a837a00",
+      "bytes": 200823,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4404",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4404/hiep-dinh-khung-ve-thuong-mai-va-dau-tu-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va",
+  "fetched_at": "2026-12-22T04:41:27.648347315Z",
+  "page_sha256": "bbe5c67a673915bb270b35b98067d3022c09e4629c1903322573951898eb0269",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4404",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "09/12/2013",
+    "Ngày hiệu lực": "14/04/2016",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định khung về thương mại và đầu tư giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Đông U-ru-goay",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4404-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a6cd9392-607e-412c-a487-d3c5c31d3a9e",
+      "path": "raw/dieuuoc/HB4404/HB4404-1.pdf",
+      "sha256": "cdb570e0037e18953c1574d7ab071dc498dd949f413523d068415b1e7a2eba08",
+      "bytes": 23419,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4404-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/35ed8aa5-a46a-498a-83f3-d57f69230cd4",
+      "path": "raw/dieuuoc/HB4404/HB4404-2.pdf",
+      "sha256": "3f23e6ddd084ae0e1ea6f7a0b1d08c2c253a42e8c9b67f974ba57a742e6beb32",
+      "bytes": 10006689,
+      "content_type": "application/pdf"
+    }
+  ]
+}

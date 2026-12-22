@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3394",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3394/hiep-dinh-vay-giua-bo-tai-chinh-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-thay-mat-cho-chinh-phu-nuoc",
+  "fetched_at": "2026-12-22T05:07:05.813780723Z",
+  "page_sha256": "9cec30a5242c5ecfadce0952ea599c24c02a926e596e50349879ed985eb26d43",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3394",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "05/10/2007",
+    "Ngày hiệu lực": "26/10/2007",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định vay giữa Bộ Tài chính nước Cộng hòa xã hội chủ nghĩa Việt Nam thay mặt cho Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Ngân hàng Artigiancassa S.p.A trị giá 5,331,036.00 Euro cho dự án đầu tư trang thiết bị y tế cho bốn bệnh viện tỉnh Phú Thọ, Ninh Bình, Đà Nẵng và Cần Thơ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3394-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e3515c75-90cc-4a30-94ba-3a48a2ebce4a",
+      "path": "raw/dieuuoc/HB3394/HB3394-1.pdf",
+      "sha256": "1779768034ce358bd3a8296bcd83090b7aeac51ae5308310a4d70c143906ad31",
+      "bytes": 1680545,
+      "content_type": "application/pdf"
+    }
+  ]
+}

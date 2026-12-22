@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4725",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4725/hiep-dinh-tuong-tro-tu-phap-ve-hinh-su-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-vuong-quoc",
+  "fetched_at": "2026-12-22T04:35:03.882160155Z",
+  "page_sha256": "3e1ce154e019381fa892a8cec6e9e06a88003d3e8a9a4fe0510056b2b3565926",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4725",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "18/09/2015",
+    "Ngày hiệu lực": "08/07/2017",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định tương trợ tư pháp về hình sự giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Vương quốc Tây Ban Nha",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4725-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/0019d91f-e93e-48ce-83b0-128d0278701c",
+      "path": "raw/dieuuoc/HB4725/HB4725-1.pdf",
+      "sha256": "13a2f6238be303da9211db4cba14c9e75ec471470fcfa0e668ebed8d19d094e0",
+      "bytes": 229074,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4725-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/106bb610-5c10-4d18-bebd-67e4a7397b82",
+      "path": "raw/dieuuoc/HB4725/HB4725-2.pdf",
+      "sha256": "d0bb5ee047e88fe1c0e79e218142deb43e8bbcaa3122bd28d2103eb2cb5788c8",
+      "bytes": 2275067,
+      "content_type": "application/pdf"
+    }
+  ]
+}

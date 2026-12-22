@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3294",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3294/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-nam-phi",
+  "fetched_at": "2026-12-22T05:07:31.440760658Z",
+  "page_sha256": "817a3e77b533a9ce93eb9685fd138972a723f2253a0c0e78d6fd5327c6fe36e9",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3294",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/05/2007",
+    "Ngày hiệu lực": "23/06/2007",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Nam Phi về miễn thị thực cho người mang hộ chiếu ngoại giao và hộ chiếu công vụ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3294-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/46ea9e60-2642-4c1b-b75e-798e022f1210",
+      "path": "raw/dieuuoc/HB3294/HB3294-1.pdf",
+      "sha256": "a9e97871047093a5e35921f6353828e2239adcdd7a73c67ddfb2d2ac6dfda5d2",
+      "bytes": 189804,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1182",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1182/thoa-thuan-ve-viec-thanh-lap-uy-ban-hon-hop-ve-hop-tac-kinh-te-va-uy-ban-hon-hop-ve-thuong-mai-giua",
+  "fetched_at": "2026-12-22T05:31:03.218175106Z",
+  "page_sha256": "3d68b8847aeebe6fa3ded746aa20e50aec53796d7e4c4decf510382733074567",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1182",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "27/02/1992",
+    "Ngày hiệu lực": "27/02/1992",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thoả thuận về việc thành lập Ủy ban hỗn hợp về hợp tác kinh tế và Ủy ban hỗn hợp về thương mại giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước Cộng hòa Phi-líp-pin",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1182-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/3a2d71af-fd35-46f2-87ce-33b87b196679",
+      "path": "raw/dieuuoc/HB1182/HB1182-1.pdf",
+      "sha256": "eb2d60ca817b33db8245a3744647ff75f5573e12b13b9384c65d5c51b3c4e2a1",
+      "bytes": 125923,
+      "content_type": "application/pdf"
+    }
+  ]
+}

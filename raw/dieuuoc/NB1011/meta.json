@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB1011",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB1011/hiep-uoc-ve-tao-dieu-kien-cho-nguoi-khuyet-tat-nhin-nguoi-khuyet-tat-khong-co-kha-nang-doc-chu-in-va",
+  "fetched_at": "2026-12-22T03:35:10.331591419Z",
+  "page_sha256": "c0ae600b8485bbad4e923fb6679850e64a184d5b4d6ada8f4690cbcfbf84ffac",
+  "attrs": {
+    "Chủ đề": "Sở hữu trí tuệ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB1011",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "06/12/2022",
+    "Ngày hiệu lực": "06/03/2023",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp ước về tạo điều kiện cho người khuyết tật nhìn, người khuyết tật không có khả năng đọc chữ in và người khuyết tật khác không có khả năng tiếp cận tác phẩm để đọc theo cách thông thường của Tổ chức Sở hữu Trí tuệ Thế giới (Gia nhập 2022)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB1011-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1f17dabf-8f74-4f01-ac92-7c985987d991",
+      "path": "raw/dieuuoc/NB1011/NB1011-1.pdf",
+      "sha256": "9179bce853075d5245d62259af9b5fa0156ddd6f37c310d746fdec3d0db22696",
+      "bytes": 1946708,
+      "content_type": "application/pdf"
+    }
+  ]
+}

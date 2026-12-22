@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "NB1018",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB1018/cong-uoc-quoc-te-ve-kiem-soat-quan-ly-nuoc-dan-va-can-nuoc-dan-cua-tau-2004-gia-nhap-2024",
+  "fetched_at": "2026-12-22T03:34:40.883943826Z",
+  "page_sha256": "9552f11a4c05062ce77b5151b11c05f5ed06785b156e03e27b533783d3e524c2",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB1018",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/01/2024",
+    "Ngày hiệu lực": "24/04/2024",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước quốc tế về kiểm soát, quản lý nước dằn và cặn nước dằn của tàu 2004 (Gia nhập 2024)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB1018-1.doc",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d0461230-f94b-4cb4-9097-b65d2db53060",
+      "path": "raw/dieuuoc/NB1018/NB1018-1.doc",
+      "sha256": "17e6e14b7ee369a006341f803eb87d779b919ba82f16b0f29028b4c550388293",
+      "bytes": 236032,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "NB1018-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/5464c15a-e4bf-4b89-ba1c-e0e4536a9915",
+      "path": "raw/dieuuoc/NB1018/NB1018-2.pdf",
+      "sha256": "7b342df1c2548095f75d908ba66a8b64c0c39fceb708c4668ebbd13571e7429f",
+      "bytes": 211742,
+      "content_type": "application/pdf"
+    }
+  ]
+}

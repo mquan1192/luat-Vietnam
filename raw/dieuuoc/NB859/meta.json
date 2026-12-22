@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB859",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB859/thoa-thuan-ve-co-che-hop-tac-chung-asean-trong-chuan-bi-va-ung-pho-su-co-tran-dau",
+  "fetched_at": "2026-12-22T03:45:29.511724287Z",
+  "page_sha256": "a89a6c9ba4edc4ab43ff4958a5cfb2ecc1248c53ba14aecb68fd030f51166fbb",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB859",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "28/11/2014",
+    "Ngày hiệu lực": "28/11/2014",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Thỏa thuận về cơ chế hợp tác chung ASEAN trong chuẩn bị và ứng phó sự cố tràn dầu",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB859-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/cd645d9d-ae71-45e9-beca-19c68dd2db66",
+      "path": "raw/dieuuoc/NB859/NB859-1.pdf",
+      "sha256": "f66a8d9d188df456cbb26e31001437407c1336a6cae568e6dc04581d8bf27aad",
+      "bytes": 289492,
+      "content_type": "application/pdf"
+    }
+  ]
+}

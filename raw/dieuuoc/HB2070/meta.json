@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2070",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2070/hiep-dinh-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-hop-chung-quoc-hoa-ky-ve-quan-he-thuong-mai",
+  "fetched_at": "2026-12-22T05:16:06.110748620Z",
+  "page_sha256": "cf84f07aecfeb2975cb410f2518769d6a37fd4aa9717d99a262129b1e0be047e",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2070",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "13/07/2000",
+    "Ngày hiệu lực": "10/12/2001",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Cộng hoà xã hội chủ nghĩa Việt Nam và Hợp chủng quốc Hoa Kỳ về quan hệ thương mại",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2070-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/5d77fa44-7944-4932-94a9-61a23fb98325",
+      "path": "raw/dieuuoc/HB2070/HB2070-1.pdf",
+      "sha256": "c6f2b01a15d50425c82ca061a0db29f2a5dfdb06f712d3c78ba2c38cc44f0361",
+      "bytes": 10051007,
+      "content_type": "application/pdf"
+    }
+  ]
+}

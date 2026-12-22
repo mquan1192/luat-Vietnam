@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB760",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB760/ban-ghi-nho-ve-viec-tham-gia-cac-thoa-thuan-hang-khong-voi-cac-doi-tac-doi-thoai-cua-hiep-hoi-cac",
+  "fetched_at": "2026-12-22T03:49:32.044339679Z",
+  "page_sha256": "88f7892a70fec56cdeacd2d20607ca7936d7d240dafc90e3a8a95930b058885e",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB760",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "12/11/2010",
+    "Ngày hiệu lực": "24/03/2014",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Bản ghi nhớ về việc tham gia các Thỏa thuận hàng không với các đối tác đối thoại của Hiệp hội các quốc gia Đông Nam Á",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB760-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a62b2d53-bf6c-4e78-b897-3c374c3286bb",
+      "path": "raw/dieuuoc/NB760/NB760-1.pdf",
+      "sha256": "1976e3330ca47d02a251386e57a64720b66a3d382fa55ec17943c3cba273d89d",
+      "bytes": 307979,
+      "content_type": "application/pdf"
+    }
+  ]
+}

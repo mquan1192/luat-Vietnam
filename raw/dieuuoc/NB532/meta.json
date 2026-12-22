@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB532",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB532/ban-ghi-nho-ve-ket-noi-he-thong-dien-asean-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:52:57.329113871Z",
+  "page_sha256": "c802c62c722c8c5dd41998047b101a818defd9a5375b1e1cd6079d04ecb8da36",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB532",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "23/08/2007",
+    "Ngày hiệu lực": "19/03/2009",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Bản ghi nhớ về kết nối hệ thống điện ASEAN [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB532-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/7c6e6e46-1916-488c-82d9-79fe65079584",
+      "path": "raw/dieuuoc/NB532/NB532-1.pdf",
+      "sha256": "f60c38b0953d8e9396f5147905fe793e26d133a56f1814827a40d0c9d7612cb3",
+      "bytes": 473417,
+      "content_type": "application/pdf"
+    }
+  ]
+}

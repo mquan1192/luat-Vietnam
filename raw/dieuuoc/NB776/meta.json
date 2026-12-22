@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB776",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB776/nghi-dinh-thu-thuc-hien-goi-cam-ket-thu-5-ve-dich-vu-tai-chinh-trong-khuon-kho-hiep-dinh-khung-asean",
+  "fetched_at": "2026-12-22T03:49:18.817529885Z",
+  "page_sha256": "f18d2b5a4162990b1541cb45b31c924cef341fdaf006402a1818e6b5b6e3a057",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB776",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "04/05/2011",
+    "Ngày hiệu lực": "22/09/2011",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư thực hiện gói cam kết thứ 5 về dịch vụ tài chính trong khuôn khổ Hiệp định khung ASEAN về dịch vụ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB776-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/95c5dd89-3e35-4185-b6e3-2efd1720dbb1",
+      "path": "raw/dieuuoc/NB776/NB776-1.pdf",
+      "sha256": "a917433eb41e8c7af75efefe11356572b0632affc33a2d48d6e62f0f3caa0ce7",
+      "bytes": 7022894,
+      "content_type": "application/pdf"
+    }
+  ]
+}

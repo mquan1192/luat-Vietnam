@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4857",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4857/nghi-dinh-thu-sua-doi-hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu",
+  "fetched_at": "2026-12-22T04:33:49.860074184Z",
+  "page_sha256": "f1f705599a1eecdaa9bee745c9b73e92fbe9e6f8d5c93a770fee9431b6fd8454",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4857",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "03/09/2016",
+    "Ngày hiệu lực": "21/02/2017",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Nghị định thư sửa đổi Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Ấn Độ về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4857-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b17079dc-6f23-4623-9d91-2d43928b63aa",
+      "path": "raw/dieuuoc/HB4857/HB4857-1.pdf",
+      "sha256": "3be92087b29034ff7eeadc7bdaf573160f50c93089f51eb8797ad2ceb9813475",
+      "bytes": 543076,
+      "content_type": "application/pdf"
+    }
+  ]
+}

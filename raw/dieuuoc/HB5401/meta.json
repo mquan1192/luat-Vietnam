@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5401",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5401/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-dai-han-dan-quoc",
+  "fetched_at": "2026-12-22T04:16:55.704366036Z",
+  "page_sha256": "d7167b19ffa9ae92d4b3e08703d9114caf319a9ecb635b9851e44974e436abab",
+  "attrs": {
+    "Chủ đề": "Lao động, bảo hiểm xã hội",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5401",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "14/12/2021",
+    "Ngày hiệu lực": "01/01/2024",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Đại Hàn Dân quốc về bảo hiểm xã hội",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5401-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/c8226c81-4d43-4902-9c5c-21159688773b",
+      "path": "raw/dieuuoc/HB5401/HB5401-1.pdf",
+      "sha256": "4f13106e1698ff4356c4e5b001d0a29d21c27e3290f129ae73201460d8968764",
+      "bytes": 1648819,
+      "content_type": "application/pdf"
+    }
+  ]
+}

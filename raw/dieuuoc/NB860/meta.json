@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB860",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB860/nghi-dinh-thu-bo-sung-lan-thu-nhat-doi-voi-the-le-chung-cua-lien-minh-buu-chinh-the-gioi-2016-dich",
+  "fetched_at": "2026-12-22T03:42:00.215818453Z",
+  "page_sha256": "4f4fc606a0842a224f4ce14d7b46b09251b4f938f4f7aa24b696efef4a74c59b",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB860",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "06/10/2016",
+    "Ngày hiệu lực": "01/01/2018",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư Bổ sung lần thứ Nhất đối với Thể lệ chung của Liên minh Bưu chính Thế giới 2016 [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB860-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/c60ae5b5-6152-4fe2-b920-5d4ae2839475",
+      "path": "raw/dieuuoc/NB860/NB860-1.pdf",
+      "sha256": "3cfba4562315b781c8e79f20b644d3a4c982fb180917d99bc9995188e57162e0",
+      "bytes": 1380978,
+      "content_type": "application/pdf"
+    }
+  ]
+}

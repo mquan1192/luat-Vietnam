@@ -1,0 +1,44 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4937",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4937/hiep-dinh-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-nuoc-cong-hoa-ca-dac-xtan-ve-dan-do",
+  "fetched_at": "2026-12-22T04:32:17.430834968Z",
+  "page_sha256": "487f29cde5e86bc59b330bde55ba56dc01871cb75c2d96728b0b89aed0bb5a9f",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4937",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "15/06/2017",
+    "Ngày hiệu lực": "15/11/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước Cộng hòa Ca-dắc-xtan về dẫn độ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4937-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/ad7fb18e-f6da-43b5-b508-edc3baa4ba8f",
+      "path": "raw/dieuuoc/HB4937/HB4937-1.pdf",
+      "sha256": "8ff6c975c7b2da2924b4785a2e2c7aec955257ee6b6375f7168473eae0ecb315",
+      "bytes": 2852831,
+      "content_type": "application/x-zip-compressed"
+    },
+    {
+      "name": "HB4937-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/ad7fb18e-f6da-43b5-b508-edc3baa4ba8f",
+      "path": "raw/dieuuoc/HB4937/HB4937-2.pdf",
+      "sha256": "9c5766828b9924e887e80d506f1f9a8963a814ae5a15112c6c531ed34885a077",
+      "bytes": 2708293,
+      "content_type": "application/x-zip-compressed"
+    },
+    {
+      "name": "HB4937-3.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/ad7fb18e-f6da-43b5-b508-edc3baa4ba8f",
+      "path": "raw/dieuuoc/HB4937/HB4937-3.pdf",
+      "sha256": "f3c47f132591f34ebf94e0c1f8d91570a2b99517d99bfebaae4a8bc281a14d1c",
+      "bytes": 2672107,
+      "content_type": "application/x-zip-compressed"
+    }
+  ]
+}

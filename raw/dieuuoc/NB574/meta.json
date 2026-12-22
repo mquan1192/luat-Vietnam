@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB574",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB574/hiep-dinh-ve-viec-thanh-lap-quy-phat-trien-asean-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:54:31.489491158Z",
+  "page_sha256": "a92d204e4a4bdfa0e5f47a8e3377c31de175159adb779cc034bc45a3f9ee6a41",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB574",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "26/07/2005",
+    "Ngày hiệu lực": "26/07/2005",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định về việc thành lập Quỹ Phát triển ASEAN [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB574-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/70177eeb-e551-4016-886d-f937dc8d7d40",
+      "path": "raw/dieuuoc/NB574/NB574-1.pdf",
+      "sha256": "0e4db3021d1509f2595c0c4302c93825f97ecf51b1a400c1e9349bbe785f14b4",
+      "bytes": 347974,
+      "content_type": "application/pdf"
+    }
+  ]
+}

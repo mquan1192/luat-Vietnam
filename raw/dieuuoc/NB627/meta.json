@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB627",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB627/tuyen-bo-bac-kinh-cua-bo-truong-thanh-nien-cua-asean-va-cong-hoa-nhan-dan-trung-hoa-ve-hop-tac-thanh",
+  "fetched_at": "2026-12-22T03:57:16.472786262Z",
+  "page_sha256": "81405c690e505ef6f746a7be2ac94e250065353530d6a1ab829287d5e4349ade",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB627",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "29/09/2004",
+    "Ngày hiệu lực": "29/09/2004",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Tuyên bố Bắc Kinh của Bộ trưởng Thanh niên của ASEAN và Cộng hòa nhân dân Trung Hoa về Hợp tác Thanh niên ASEAN-Trung Quốc [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB627-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/c1cd444f-1292-462a-9a3b-7bef733e5465",
+      "path": "raw/dieuuoc/NB627/NB627-1.pdf",
+      "sha256": "bed7038fe7174c7952d90b8fa1738954859681b278c1799ce75dbed5f64e5030",
+      "bytes": 244919,
+      "content_type": "application/pdf"
+    }
+  ]
+}

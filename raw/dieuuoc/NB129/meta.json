@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB129",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB129/hiep-dinh-lien-chinh-phu-ve-mang-luoi-duong-bo-chau-a-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:03:46.768635959Z",
+  "page_sha256": "c5428e33677b5dfc9d88bf3398f64fff7acd8dccbdc43b95742a4dd23386f46a",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB129",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "26/04/2004",
+    "Ngày hiệu lực": "04/07/2005",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định liên Chính phủ về mạng lưới đường bộ châu Á [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB129-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/8e489ad2-b433-4ca5-9886-f992f4b8fd87",
+      "path": "raw/dieuuoc/NB129/NB129-1.pdf",
+      "sha256": "88d5143ab0aef43951c8f2f73ce27dfe677cf0637387e8876552af73c0258c11",
+      "bytes": 692122,
+      "content_type": "application/pdf"
+    }
+  ]
+}

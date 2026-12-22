@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1843",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1843/hiep-dinh-mien-thi-thuc-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc",
+  "fetched_at": "2026-12-22T05:19:48.247003358Z",
+  "page_sha256": "5b51038547a739a8a3832736cdb07acc9b17af5888a6e93e282f6b4285ec7800",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1843",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "11/06/1998",
+    "Ngày hiệu lực": "01/10/1998",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định miễn thị thực giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hoà Thổ Nhĩ Kỳ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1843-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/77b0bd5c-15cb-4d3d-858c-70de3c754343",
+      "path": "raw/dieuuoc/HB1843/HB1843-1.pdf",
+      "sha256": "ca877e7187111e0f745cd04aa1ed8b28a61703f61ad9fc8dd452dc8b2f664708",
+      "bytes": 226701,
+      "content_type": "application/pdf"
+    }
+  ]
+}

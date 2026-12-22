@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB632",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB632/tuyen-bo-chung-asean-lien-bang-nga-ve-hop-tac-chong-khung-bo-quoc-te-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:57:19.127628365Z",
+  "page_sha256": "7cc1bed431821fb7f95672fe3b1effcda6229de49ca94b717ac6144da0b849f7",
+  "attrs": {
+    "Chủ đề": "An ninh, quốc phòng, phòng chống tội phạm",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB632",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "02/07/2004",
+    "Ngày hiệu lực": "02/07/2004",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Tuyên bố chung ASEAN - Liên bang Nga về Hợp tác chống khủng bố quốc tế [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB632-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/dbe8c422-95c2-4bdd-9f61-80a8a1aec22e",
+      "path": "raw/dieuuoc/NB632/NB632-1.pdf",
+      "sha256": "6c6006ed521628dca73f84d7db298773973cad084806de11df1a40653d8cac05",
+      "bytes": 232833,
+      "content_type": "application/pdf"
+    }
+  ]
+}

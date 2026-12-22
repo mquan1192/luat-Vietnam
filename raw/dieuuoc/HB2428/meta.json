@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2428",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2428/hiep-dinh-tuong-tro-tu-phap-ve-hinh-su-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-dai-han-dan-quoc",
+  "fetched_at": "2026-12-22T05:12:11.446973674Z",
+  "page_sha256": "24c65777232f2b86343f2968fa2e60b013e07042beeb41595490a621fc98caf2",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2428",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "15/09/2003",
+    "Ngày hiệu lực": "19/04/2005",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định tương trợ tư pháp về hình sự giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Đại Hàn Dân Quốc",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2428-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/002cc0f9-5099-46df-bdbe-b0f742d668be",
+      "path": "raw/dieuuoc/HB2428/HB2428-1.pdf",
+      "sha256": "27a88679537eb817468188c807a1a9b41f1c185bbc02228d31aeb8ef34f1613b",
+      "bytes": 956693,
+      "content_type": "application/pdf"
+    }
+  ]
+}

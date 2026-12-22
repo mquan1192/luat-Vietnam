@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB818",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB818/van-kien-thong-nhat-gia-han-hieu-luc-ban-ghi-nho-asean-ve-du-an-duong-ong-dan-khi-xuyen-asean",
+  "fetched_at": "2026-12-22T03:47:15.471401640Z",
+  "page_sha256": "731bb30bc9bd56db9530907aeaf8c7c86044ad168c6cb8edb4733a49eefcb261",
+  "attrs": {
+    "Chủ đề": "Vay, viện trợ, hỗ trợ phát triển",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB818",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "25/09/2013",
+    "Ngày hiệu lực": "25/09/2013",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Văn kiện thống nhất gia hạn hiệu lực Bản ghi nhớ ASEAN về Dự án đường ống dẫn khí xuyên ASEAN",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB818-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/6646524b-c46e-48a4-97f9-8d88ca21e995",
+      "path": "raw/dieuuoc/NB818/NB818-1.pdf",
+      "sha256": "7a3db0d4e593ac05dc0d8e2dd4b1f3d4cf4f5aac324231c2f6feadc4b14ba30f",
+      "bytes": 96989,
+      "content_type": "application/pdf"
+    }
+  ]
+}

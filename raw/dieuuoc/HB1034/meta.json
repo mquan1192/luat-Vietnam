@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1034",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1034/nghi-dinh-thu-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-phi-lip-pin-bo",
+  "fetched_at": "2026-12-22T05:32:26.033511781Z",
+  "page_sha256": "d1a9a7e85baed228190c9d2fd8050a5cac1b3bbeb63ce64a996578f7f098f13c",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1034",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "07/03/1990",
+    "Ngày hiệu lực": "07/03/1990",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Nghị định thư giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa Phi-líp-pin bổ sung Danh sách hàng hóa theo Phụ lục A và B nêu tại Điều 5 của Hiệp định Thương mại giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa Phi-líp-pin ký ngày 09 tháng 01 năm 1978 [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1034-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a3a5e3ea-c394-4a59-9390-10042d818104",
+      "path": "raw/dieuuoc/HB1034/HB1034-1.pdf",
+      "sha256": "4828ca1168db13e2562d5aba09a8d6dbbbf21b74ecf29b43971fe36fd3a18ca5",
+      "bytes": 372394,
+      "content_type": "application/pdf"
+    }
+  ]
+}

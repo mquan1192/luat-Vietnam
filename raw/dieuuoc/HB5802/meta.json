@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5802",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5802/nghi-dinh-thu-sua-doi-hiep-dinh-hang-hai-thuong-mai-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia",
+  "fetched_at": "2026-12-22T03:30:56.680789348Z",
+  "page_sha256": "cf6ee1cbcf40656691be0edd8a849713477ed7544b1ececd10c03070e78fb99b",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5802",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "01/04/2026",
+    "Ngày hiệu lực": "03/08/2026",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Nghị định thư sửa đổi Hiệp định Hàng hải thương mại giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Liên bang Nga ký ngày 27 tháng 5 năm 1993",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5802-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/29e79053-7a49-4333-8f1f-d7e651c988c5",
+      "path": "raw/dieuuoc/HB5802/HB5802-1.pdf",
+      "sha256": "1da65e7002a5e238cf383e8b6011b0f3f8d7530d3e65f35c3046a3412ba39c2b",
+      "bytes": 1873805,
+      "content_type": "application/pdf"
+    }
+  ]
+}

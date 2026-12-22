@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1048",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1048/hiep-dinh-thuong-mai-va-hop-tac-kinh-te-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-o-xto-ray-li-a",
+  "fetched_at": "2026-12-22T05:32:20.264843487Z",
+  "page_sha256": "36143f3eff57bdf1c1085b928b482fc7b02a100866515d05187c2edb0557f967",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1048",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "14/06/1990",
+    "Ngày hiệu lực": "14/06/1990",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định Thương mại và hợp tác kinh tế giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Ô-xtơ-rây-li-a",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1048-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/669dc6bf-1d9d-4ea2-b834-46c12c074ac1",
+      "path": "raw/dieuuoc/HB1048/HB1048-1.pdf",
+      "sha256": "a712fb0db0a53bf29d97e81b520113d072a4afaef4a8c4d6f56001a7c1312d1a",
+      "bytes": 330302,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2282",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2282/hiep-dinh-hop-tac-kinh-te-thuong-mai-van-hoa-khoa-hoc-va-cong-nghe-giua-chinh-phu-cong-hoa-xa-hoi",
+  "fetched_at": "2026-12-22T05:13:30.358969092Z",
+  "page_sha256": "482cb0ef1d24edc3f1ea46603337313b89d124f230d71f37a6f02bb6c2fd8b8a",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2282",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "25/06/2002",
+    "Ngày hiệu lực": "25/06/2002",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định hợp tác kinh tế-thương mại, văn hóa, khoa học và công nghệ giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa Ru-an-đa",
+    "Trạng thái": "Hết hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2282-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b957015b-abf5-463b-b5a3-59be3d0baa10",
+      "path": "raw/dieuuoc/HB2282/HB2282-1.pdf",
+      "sha256": "03ab4265a08247e22339de3ddbf2b2c75bee65b66b5e1a3e679ba43d6110e33d",
+      "bytes": 272337,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB732",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB732/van-kien-cuoi-cung-hoi-nghi-vo-tuyen-the-gioi-2007-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:52:47.881074037Z",
+  "page_sha256": "9d3c21441080f39c468bc8a24a0a77206b39a03148a355fa4a307493e9a4496a",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB732",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "16/11/2007",
+    "Ngày hiệu lực": "01/01/2009",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Văn kiện cuối cùng Hội nghị Vô tuyến thế giới 2007 [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB732-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1d471723-6e24-41e1-a1da-98f851f457ca",
+      "path": "raw/dieuuoc/NB732/NB732-1.pdf",
+      "sha256": "4f49d9122a49686d04eaaca7f9bd4433b798975387eb28d379bbabaaf7739a23",
+      "bytes": 2352598,
+      "content_type": "application/pdf"
+    }
+  ]
+}

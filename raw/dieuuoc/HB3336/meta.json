@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3336",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3336/hiep-dinh-tuong-tro-tu-phap-ve-hinh-su-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-cong-hoa-an-do",
+  "fetched_at": "2026-12-22T05:07:01.265882409Z",
+  "page_sha256": "c8031d697fcffed74c9afe7bec538e85b4f76194b01ac2222948851fb9d35bd3",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3336",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/10/2007",
+    "Ngày hiệu lực": "17/11/2008",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định tương trợ tư pháp về hình sự giữa Cộng hoà xã hội chủ nghĩa Việt Nam và Cộng hoà Ấn Độ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3336-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/9e4f82a2-d1c4-4ac7-9f33-621be666256f",
+      "path": "raw/dieuuoc/HB3336/HB3336-1.pdf",
+      "sha256": "b3a2e6a5c9f88952d2d9f23b0126a1074fd2e61d172a82d1c0c98b6eb5751014",
+      "bytes": 3107911,
+      "content_type": "application/pdf"
+    }
+  ]
+}

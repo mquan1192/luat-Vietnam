@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB654",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB654/tuyen-bo-vieng-chan-ve-tang-cuong-hop-tac-trong-khu-vuc-tam-giac-phat-trien-cam-pu-chia-lao-viet-nam",
+  "fetched_at": "2026-12-22T03:51:10.373423925Z",
+  "page_sha256": "37ae322d71b207b7d48dd1687249eed020ef975f4f16c015ab53bc04703bf675",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB654",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "26/11/2008",
+    "Ngày hiệu lực": "26/11/2008",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Tuyên bố Viêng-chăn về tăng cường hợp tác trong khu vực tam giác phát triển Cam-pu-chia - Lào - Việt Nam [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB654-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/bcbda867-4767-4e0e-8076-6acbf6ec0183",
+      "path": "raw/dieuuoc/NB654/NB654-1.pdf",
+      "sha256": "473aa49ff2aa86d9cc915a9c20eb701287783addf0cb46f599b8e0d38fbdc903",
+      "bytes": 331081,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1622",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1622/hiep-dinh-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-vuong-quoc-bi-ve-tranh-danh-thue-hai-lan",
+  "fetched_at": "2026-12-22T05:25:01.911089606Z",
+  "page_sha256": "c62209b2157361c975d79dfe85a8138500427be3dc6525a000bce5954a21e2d7",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1622",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "28/02/1996",
+    "Ngày hiệu lực": "25/06/1999",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa nước Cộng hoà xã hội chủ nghĩa Việt Nam và Vương quốc Bỉ về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập và vào tài sản [Dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1622-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a3894156-109d-4470-9182-2377b9854f76",
+      "path": "raw/dieuuoc/HB1622/HB1622-1.pdf",
+      "sha256": "e5ef2e85841bcbc692926c29dcb6b35e073197c2437ce6ee154d03164ebcd7e0",
+      "bytes": 20186366,
+      "content_type": "application/pdf"
+    }
+  ]
+}

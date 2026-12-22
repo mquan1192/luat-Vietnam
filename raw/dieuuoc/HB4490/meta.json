@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4490",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4490/hiep-dinh-ve-chuyen-giao-nguoi-bi-ket-an-phat-tu-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-cong-hoa",
+  "fetched_at": "2026-12-22T04:39:59.650960899Z",
+  "page_sha256": "5df3af9c8e7dd3a51fff5e99e870ff68dec5bdf7fd291e29533fda019a263cbd",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4490",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "07/04/2014",
+    "Ngày hiệu lực": "01/05/2017",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về chuyển giao người bị kết án phạt tù giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Cộng hòa xã hội chủ nghĩa dân chủ Xri Lan-ca",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4490-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/4f8ac2e1-9200-4d13-9292-95d6f02d5eda",
+      "path": "raw/dieuuoc/HB4490/HB4490-1.pdf",
+      "sha256": "099ee648cadafe2dcb6ef7b92335727d5446e4a34fd8f07126613647176df9a2",
+      "bytes": 851423,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4490-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/33c86201-7166-442c-9bf9-961fc8a8869e",
+      "path": "raw/dieuuoc/HB4490/HB4490-2.pdf",
+      "sha256": "38ad3891737326c7e0e166f1a8a3ca06434c15a3887762fbd904c020785c961e",
+      "bytes": 59905,
+      "content_type": "application/pdf"
+    }
+  ]
+}

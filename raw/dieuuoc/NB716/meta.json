@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB716",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB716/hiep-dinh-cac-dich-vu-thanh-toan-qua-buu-chinh-cua-lien-minh-buu-chinh-the-gioi-2008-dai-hoi-lien",
+  "fetched_at": "2026-12-22T03:51:21.985268615Z",
+  "page_sha256": "73528d957cde3fef9f4d0fb1927dbad6400de36493cf4a77193da92b8fe55ce8",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB716",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "12/08/2008",
+    "Ngày hiệu lực": "01/01/2010",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định các dịch vụ thanh toán qua bưu chính của Liên minh bưu chính thế giới 2008 (Đại hội Liên minh Bưu chính Thế giới lần thứ 24) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB716-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/8205d0d8-d6a5-440f-ab0c-0110d917b72f",
+      "path": "raw/dieuuoc/NB716/NB716-1.pdf",
+      "sha256": "7e28d240d850d225e9ac18ddd35fa22d15252d3bbf57ee37901d5b5c2d07f19c",
+      "bytes": 1404088,
+      "content_type": "application/pdf"
+    }
+  ]
+}

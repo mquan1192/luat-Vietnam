@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1098",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1098/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-u-crai-na-ve-viec-thanh-lap",
+  "fetched_at": "2026-12-22T05:28:13.172688041Z",
+  "page_sha256": "b742a5f2591d9d3c8eeed78c52055f4d8181b4c52b48e44a57535fabaeaef40c",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1098",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "17/11/1993",
+    "Ngày hiệu lực": "17/11/1993",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ U-crai-na về việc thành lập Ủy ban Liên Chính phủ Việt Nam - U-crai-na về hợp tác kinh tế, thương mại và khoa học kỹ thuật",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1098-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/5755a08e-dec0-4df0-b434-72a421028960",
+      "path": "raw/dieuuoc/HB1098/HB1098-1.pdf",
+      "sha256": "453fdc6786541821c231ab047573b0443e49d82c873982347ca423086b740a47",
+      "bytes": 1217172,
+      "content_type": "application/pdf"
+    }
+  ]
+}

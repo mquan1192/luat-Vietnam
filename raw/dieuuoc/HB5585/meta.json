@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5585",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5585/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-ca-na-da-ve-cac",
+  "fetched_at": "2026-12-22T04:23:59.972079308Z",
+  "page_sha256": "40297f77aeca5800313bae66664ba7ef250c5a2b0a8f74f0b46b4cdfaf9988c5",
+  "attrs": {
+    "Chủ đề": "Sở hữu trí tuệ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5585",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Ca-na-đa về các hoạt động giáo dục và đào tạo hỗ trợ nhà sản xuất Việt Nam trong việc yêu cầu bảo hộ nhãn hiệu tại Ca-na-đa theo Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5585-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e34b7f48-f5a7-45c5-a52d-7a5534f99be3",
+      "path": "raw/dieuuoc/HB5585/HB5585-1.pdf",
+      "sha256": "ff83c202619e42f4e6c7d85e7d7f8495508fbc12640e6d5af7bf0f1279872f5c",
+      "bytes": 968624,
+      "content_type": "application/pdf"
+    }
+  ]
+}

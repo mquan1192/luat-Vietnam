@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB655",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB655/ban-ghi-nho-giua-chinh-phu-hoang-gia-cam-pu-chia-chinh-phu-nuoc-cong-hoa-dan-chu-nhan-dan-lao-chinh",
+  "fetched_at": "2026-12-22T03:51:13.506149314Z",
+  "page_sha256": "34d4714499cf8954abc2b59ba7dc0e20d6e9d31fb6be56b9748bafdafa42433f",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB655",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "26/11/2008",
+    "Ngày hiệu lực": "26/11/2008",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Bản ghi nhớ giữa Chính phủ Hoàng gia Cam-pu-chia, Chính phủ nước Cộng hòa dân chủ nhân dân Lào, Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam về việc xây dựng chính sách ưu đãi đặc biệt cho khu vực tam giác phát triển Cam-pu-chia - Lào - Việt Nam [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB655-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/ecc099e2-6de3-4b7a-9ff9-4a51f9606516",
+      "path": "raw/dieuuoc/NB655/NB655-1.pdf",
+      "sha256": "11c81c7c766d8fe96aa939c6fe17f458aa75974ca161b2da452502a666695b88",
+      "bytes": 880312,
+      "content_type": "application/pdf"
+    }
+  ]
+}

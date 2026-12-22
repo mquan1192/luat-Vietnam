@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB958",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB958/nghi-dinh-thu-thu-1-sua-doi-hiep-dinh-thuong-mai-hang-hoa-hiep-hoi-cac-quoc-gia-dong-nam-a-atiga",
+  "fetched_at": "2026-12-22T03:38:00.815510781Z",
+  "page_sha256": "9861640b103ae573b213091ab91609de9c5e530bbc776197f46daa3e44815fd2",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB958",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "22/01/2019",
+    "Ngày hiệu lực": "20/09/2020",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư thứ 1 sửa đổi Hiệp định Thương mại Hàng hóa Hiệp hội các quốc gia Đông Nam Á (ATIGA) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB958-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/8babab52-372e-4f40-bfea-8a9b2ecbe531",
+      "path": "raw/dieuuoc/NB958/NB958-1.pdf",
+      "sha256": "16d11a71e9cd6b25f8406923a654aee4257c4b70a0ef21411b4857fd6dae6a0b",
+      "bytes": 1257059,
+      "content_type": "application/pdf"
+    }
+  ]
+}

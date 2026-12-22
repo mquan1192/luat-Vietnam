@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3512",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3512/hiep-dinh-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-lien-hiep-vuong-quoc-anh-va-bac-ai-len-ve",
+  "fetched_at": "2026-12-22T05:03:56.025222775Z",
+  "page_sha256": "3dffad83386a9d6b75136bbb0ee8943da29605ba11e8ee7a2ef11362b5aff34e",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3512",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "12/09/2008",
+    "Ngày hiệu lực": "20/09/2009",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Liên hiệp Vương quốc Anh và Bắc Ai-len về chuyển giao người bị kết án phạt tù",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3512-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/9759c896-8604-452f-92ec-be560fb9df39",
+      "path": "raw/dieuuoc/HB3512/HB3512-1.pdf",
+      "sha256": "2dd79186153eff76f9824fb68411aad78e2c4bf2c5dc2ab4ec728779e2fe4766",
+      "bytes": 1533861,
+      "content_type": "application/pdf"
+    }
+  ]
+}

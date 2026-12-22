@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2038",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2038/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-vuong-quoc-thai-lan-ve",
+  "fetched_at": "2026-12-22T05:16:30.041146542Z",
+  "page_sha256": "af94506ba4844bd7eb17a46a2dd3c70be145a11dd097cf44a8c7dafa6aa10f64",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2038",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "09/05/2000",
+    "Ngày hiệu lực": "09/07/2000",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Thái Lan về miễn thị thực cho công dân mang hộ chiếu phổ thông",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2038-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/dedb3fc7-a77a-477d-b4bd-44bb87b85043",
+      "path": "raw/dieuuoc/HB2038/HB2038-1.pdf",
+      "sha256": "5d6bb0e207182a8836da5c4db50347c10045d1de64dd7b1db7203c7312c637cd",
+      "bytes": 467073,
+      "content_type": "application/pdf"
+    }
+  ]
+}

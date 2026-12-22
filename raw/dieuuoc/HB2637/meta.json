@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2637",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2637/cong-ham-mien-thi-thuc-cho-cong-dan-mang-ho-chieu-ngoai-giao-va-ho-chieu-cong-vu-giua-chinh-phu-nuoc",
+  "fetched_at": "2026-12-22T05:09:41.245917198Z",
+  "page_sha256": "0f6e730c49277ce8636a0083881582d807cf8ef144849bc43c3862e33ccb9911",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2637",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2005",
+    "Ngày hiệu lực": "01/05/2005",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Công hàm miễn thị thực cho công dân mang hộ chiếu ngoại giao và hộ chiếu công vụ giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Nhật Bản",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2637-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/cf4b13a8-5252-454f-ae7a-77a0a644b7e7",
+      "path": "raw/dieuuoc/HB2637/HB2637-1.pdf",
+      "sha256": "75344110be235cb042fb49e8a7596ab436b4c7bbd3ca7b9c609596b83efb10d4",
+      "bytes": 953477,
+      "content_type": "application/pdf"
+    }
+  ]
+}

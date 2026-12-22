@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2480",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2480/nghi-dinh-thu-sua-doi-hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu",
+  "fetched_at": "2026-12-22T05:10:47.089814697Z",
+  "page_sha256": "9637cbfeaba7e1ae323377850284bd5a7cc9363adf8c13d807e8538746fa514b",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2480",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "20/02/2004",
+    "Ngày hiệu lực": "20/02/2004",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Nghị định thư sửa đổi Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Thái Lan về miễn thị thực cho người mang hộ chiếu ngoại giao, hộ chiếu công vụ và tạo điều kiện cho người mang hộ chiếu phổ thông (Dịch không chính thức)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2480-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/cd40eb81-34de-44d3-91c1-fad76f37e417",
+      "path": "raw/dieuuoc/HB2480/HB2480-1.pdf",
+      "sha256": "cbded25b8b2dee470d214d654494f46e971a8dc36f3ca55849b7eb246732052b",
+      "bytes": 221166,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "source": "dieuuoc",
+  "id": "NB1013",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB1013/hiep-dinh-ca-phe-quoc-te-nam-2022-gia-nhap",
+  "fetched_at": "2026-12-22T03:34:16.853369291Z",
+  "page_sha256": "e82b5f92ef06c117cc2e4fb2ce6f4f9652f8c7509134782b9b8d8507a4c60e02",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB1013",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "09/04/2025",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định Cà phê quốc tế năm 2022 (gia nhập)",
+    "Trạng thái": "Chưa hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB1013-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/6c76d1fb-40f3-4026-a936-893526aff0fa",
+      "path": "raw/dieuuoc/NB1013/NB1013-1.pdf",
+      "sha256": "15261ec8ebc44e7a58f0e381d6de61b8cbd0026493ef260383784b2fc5bcafed",
+      "bytes": 506173,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB1013-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/8651dc4d-794a-44b4-b75e-f7ad3abe3c93",
+      "path": "raw/dieuuoc/NB1013/NB1013-2.pdf",
+      "sha256": "68754614aeea04405f72cfcb2a4edc4d6fdc06987739081e240e5cf2c52b90e7",
+      "bytes": 7858729,
+      "content_type": "application/pdf"
+    }
+  ]
+}

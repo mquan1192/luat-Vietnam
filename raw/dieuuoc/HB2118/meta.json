@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2118",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2118/hiep-dinh-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-nuoc-cong-hoa-nhan-dan-trung-hoa-ve-phan",
+  "fetched_at": "2026-12-22T05:15:17.563247298Z",
+  "page_sha256": "ce224e3845198e86a97bf0919c3fe9e0bd35072c9e1d4a57e27ac2b27db179dc",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2118",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "25/12/2000",
+    "Ngày hiệu lực": "30/06/2004",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa nước Cộng hoà xã hội chủ nghĩa Việt Nam và nước Cộng hoà nhân dân Trung Hoa về phân định lãnh hải, vùng đặc quyền kinh tế và thềm lục địa của hai nước trong Vịnh Bắc bộ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2118-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/02fa0b37-7477-4caa-a35a-8cfb052156c3",
+      "path": "raw/dieuuoc/HB2118/HB2118-1.pdf",
+      "sha256": "2d54d28a7e0c88551b335e6bc1a6b5ad9cce5aa137b2aef6b15d5c2cce0f1742",
+      "bytes": 16620979,
+      "content_type": "application/pdf"
+    }
+  ]
+}

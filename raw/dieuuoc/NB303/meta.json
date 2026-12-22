@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB303",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB303/hiep-dinh-ve-hop-tac-nang-luong-asean-gia-nhap-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:05:55.881930587Z",
+  "page_sha256": "56594e0bd94734ad8360cef6dde7635b449c5ab6330202fad0129cd2cb7c638c",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB303",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/06/1986",
+    "Ngày hiệu lực": "22/06/1996",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định về hợp tác năng lượng ASEAN (Gia nhập) [Dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB303-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/064f9e7c-8780-402e-a4d3-8fc1e185358f",
+      "path": "raw/dieuuoc/NB303/NB303-1.pdf",
+      "sha256": "6f4241fc3200f8d65c2f3d034f87195cf8917b622242ade3f0644a94ee76de59",
+      "bytes": 284103,
+      "content_type": "application/pdf"
+    }
+  ]
+}

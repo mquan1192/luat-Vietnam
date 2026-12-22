@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5617",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5617/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-niu-di-lan-ve-dieu",
+  "fetched_at": "2026-12-22T04:29:54.983693333Z",
+  "page_sha256": "4ab3fd773dae2dcc73e183527b17c7408ef4805e689f4006da6815014ad5b8a4",
+  "attrs": {
+    "Chủ đề": "Sở hữu trí tuệ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5617",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Niu Di-lân về Điều 18.47 (Bảo hộ dữ liệu thử nghiệm bí mật hoặc dữ liệu bí mật khác đối với nông hóa phẩm) của Chương 18 (Sở hữu trí tuệ) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5617-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/19eda188-3ca0-4303-a18c-5934847167e1",
+      "path": "raw/dieuuoc/HB5617/HB5617-1.pdf",
+      "sha256": "ab65cf25cc87c56379ead464aad964352dd5af386e653cee959e186fa67f6c1e",
+      "bytes": 1323995,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5617-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d6b200fc-eb26-484b-9f55-c1d17412693b",
+      "path": "raw/dieuuoc/HB5617/HB5617-2.pdf",
+      "sha256": "0d51752ceffba909cd99a3499efba8c83518c7528917c77d78a645b3de2f63ca",
+      "bytes": 626467,
+      "content_type": "application/pdf"
+    }
+  ]
+}

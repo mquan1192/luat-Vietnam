@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB888",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB888/tuyen-bo-chung-cua-cac-nha-lanh-dao-tai-cap-cao-ky-niem-asean-o-xtray-li-a-va-niu-di-lan-dich-khong",
+  "fetched_at": "2026-12-22T03:55:00.111102172Z",
+  "page_sha256": "2ccdf000f35ab62a8f2c18e7c1e28f5a414771ab396f802368faf8ed030a98ca",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB888",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "30/11/2004",
+    "Ngày hiệu lực": "30/11/2004",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Tuyên bố chung của các nhà lãnh đạo tại Cấp cao kỷ niệm ASEAN-Ô-xtrây-li-a và Niu Di-lân [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB888-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1411edb1-9af9-46fe-a52f-16ceb008a9a1",
+      "path": "raw/dieuuoc/NB888/NB888-1.pdf",
+      "sha256": "7ff25b0011f7e3d87ab7262a137c87bfd1a89fcd27a5299591cd5ab4d5454665",
+      "bytes": 450443,
+      "content_type": "application/pdf"
+    }
+  ]
+}

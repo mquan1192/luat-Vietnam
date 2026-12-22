@@ -2504,6 +2504,71 @@ fn giao_dien_en_ja() {
     );
 }
 
+/// Trang điều ước quốc tế: dùng danh mục thật trong repo, đủ ba thứ tiếng, lọc theo chủ đề và nước.
+#[test]
+fn trang_quoc_te() {
+    use luat::web::da_ngu::{dich_soat, Nn};
+    use luat::web::quoc_te::{trang, Loc};
+    let root = fixture("quoc-te");
+    for f in ["dieu-uoc.json", "dieu-uoc-bo-sung.json"] {
+        fs::copy(
+            std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+                .join("data")
+                .join(f),
+            root.join("data").join(f),
+        )
+        .unwrap();
+    }
+    let app = load_app(&root);
+    assert!(app.quoc_te.len() > 1900);
+    let rong = Loc::default();
+    let mut thieu = std::collections::BTreeSet::new();
+    for (l, p) in [
+        (rong, 0),
+        (rong, 5),
+        (
+            Loc {
+                cd: "Thuế",
+                nhom: "song_phuong",
+                ..rong
+            },
+            0,
+        ),
+        (
+            Loc {
+                q: "khong co cai nay",
+                ..rong
+            },
+            0,
+        ),
+    ] {
+        let h = trang(&app, l, p);
+        for nn in [Nn::En, Nn::Ja] {
+            for x in dich_soat(nn, "/luat", &h).1 {
+                thieu.insert(format!("{nn:?}: {x}"));
+            }
+        }
+    }
+    assert!(
+        thieu.is_empty(),
+        "câu chưa dịch:\n{}",
+        thieu.into_iter().collect::<Vec<_>>().join("\n")
+    );
+    let h = trang(
+        &app,
+        Loc {
+            q: "thue hai lan",
+            dt: "Nhật Bản",
+            ..rong
+        },
+        0,
+    );
+    assert!(
+        h.contains("Nhật Bản") && h.contains("treaty.mofa.gov.vn"),
+        "{h}"
+    );
+}
+
 /// Luật có bản dịch tham khảo: đoạn dịch đứng cạnh nguyên văn, bản tiếng Việt không đổi, nguyên
 /// văn đổi thì báo bản dịch cũ, và không còn câu giao diện thiếu bản dịch.
 #[test]

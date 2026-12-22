@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3833",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3833/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-vuong-quoc-tay-ban-nha",
+  "fetched_at": "2026-12-22T04:57:29.936984783Z",
+  "page_sha256": "3e163311b3c9003dda7d6746c8cad9b93145add5efd602ad7e07d1bd9b469bc8",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3833",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "15/12/2009",
+    "Ngày hiệu lực": "31/08/2010",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Tây Ban Nha về miễn thi thực cho người mang hộ chiếu ngoại giao",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3833-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/51517c3d-f5cd-419b-b03e-1882a7ad1984",
+      "path": "raw/dieuuoc/HB3833/HB3833-1.pdf",
+      "sha256": "6e3bc12930834f8e699e18b61821d2c87d5253cf31f0cf28dcd71210affbb726",
+      "bytes": 271922,
+      "content_type": "application/pdf"
+    }
+  ]
+}

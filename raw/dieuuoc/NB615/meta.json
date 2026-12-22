@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB615",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB615/ban-ghi-nho-giua-chinh-phu-cac-quoc-gia-thanh-vien-hiep-hoi-cac-quoc-gia-dong-nam-a-va-chinh-phu",
+  "fetched_at": "2026-12-22T03:54:24.573632106Z",
+  "page_sha256": "130ace34a543777f13e914ab6c1468821a94673e617384116954d131411d4cdd",
+  "attrs": {
+    "Chủ đề": "Văn hóa, giáo dục, khoa học",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB615",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "03/08/2005",
+    "Ngày hiệu lực": "03/08/2005",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Bản ghi nhớ giữa Chính phủ các Quốc gia thành viên Hiệp hội các quốc gia Đông Nam Á và Chính phủ Cộng hòa Nhân dân Trung Hoa về hợp tác văn hóa [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB615-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/46c90037-4d24-4169-bc99-6fdca08834c9",
+      "path": "raw/dieuuoc/NB615/NB615-1.pdf",
+      "sha256": "0ec1d7627ccb4ed34b8605685a8f8cc0641bd5ab924dc85b729fce2cbeeda068",
+      "bytes": 186963,
+      "content_type": "application/pdf"
+    }
+  ]
+}

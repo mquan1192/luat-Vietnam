@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2368",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2368/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-mon-do-va-ve-mien",
+  "fetched_at": "2026-12-22T05:12:42.135371852Z",
+  "page_sha256": "e925e2d12d86b6b8fbf0586d03ed6bd9e97222c1676b987ff09c8534e4827461",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2368",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "28/02/2003",
+    "Ngày hiệu lực": "23/05/2003",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa Môn-đô-va về miễn thị thực cho người mang hộ chiếu ngoại giao, hộ chiếu công vụ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2368-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/12f02639-64c7-4dda-bd6e-a280848fc748",
+      "path": "raw/dieuuoc/HB2368/HB2368-1.pdf",
+      "sha256": "f1643d8002f63ef8ec541129a29fdfb8df8a11ec7a5ee9bd6e14cddec9081cfb",
+      "bytes": 235904,
+      "content_type": "application/pdf"
+    }
+  ]
+}

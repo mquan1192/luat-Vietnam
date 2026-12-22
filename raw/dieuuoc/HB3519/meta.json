@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3519",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3519/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-vuong-quoc-o-man-ve",
+  "fetched_at": "2026-12-22T05:04:15.658514660Z",
+  "page_sha256": "4a7add9d03355182f58e627927f38d2a144a81dd0a60af7e496814d3db919f04",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3519",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "18/04/2008",
+    "Ngày hiệu lực": "01/01/2009",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Ô-man về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3519-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/4a7c73ad-d85a-4ba8-a426-20a59f9a3010",
+      "path": "raw/dieuuoc/HB3519/HB3519-1.pdf",
+      "sha256": "79592a12a2ada174e084204562b4dcfe4052d3f47f549b7db9f961c06779c22b",
+      "bytes": 4842834,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB3519-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/45d92082-d833-4017-b815-53b1b82c6e7a",
+      "path": "raw/dieuuoc/HB3519/HB3519-2.pdf",
+      "sha256": "efa2392822e8dec06731799dec5550d64b4bcf142aca95e6308a8003b74faedc",
+      "bytes": 33086,
+      "content_type": "application/pdf"
+    }
+  ]
+}

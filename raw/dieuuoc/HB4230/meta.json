@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4230",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4230/hiep-dinh-tuong-tro-tu-phap-ve-hinh-su-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-cong-hoa-in-do-ne",
+  "fetched_at": "2026-12-22T04:44:39.725339485Z",
+  "page_sha256": "eeebdbf5a47b08439f1cf568868d94c24dea9dbf8d50a00e78e603f1cfde89f8",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4230",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "27/06/2013",
+    "Ngày hiệu lực": "22/01/2016",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định tương trợ tư pháp về hình sự giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Cộng hòa In-đô-nê-xi-a",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4230-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a1427292-e075-4388-9ea3-29fe14186ccf",
+      "path": "raw/dieuuoc/HB4230/HB4230-1.pdf",
+      "sha256": "188ad5a7edc2cdd2ac7c01dd6ec76cd2e0470d0004727a4b52af7b431ed49090",
+      "bytes": 8484743,
+      "content_type": "application/pdf"
+    }
+  ]
+}

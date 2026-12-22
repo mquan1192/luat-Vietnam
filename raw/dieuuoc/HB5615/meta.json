@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5615",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5615/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-niu-di-lan-lien",
+  "fetched_at": "2026-12-22T04:29:45.060257267Z",
+  "page_sha256": "33979f5b268ac170010bba1ee5cef503772c6f57b4594596cee8e67520a82d9a",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5615",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Niu Di-lân liên quan đến Mục D (Dịch vụ thẻ thanh toán điện tử) của Phụ lục 11-B (Các cam kết cụ thể) tại Chương 11 (Dịch vụ tài chính) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5615-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/7f1d0d5a-95f5-40cc-ac53-503a0235382d",
+      "path": "raw/dieuuoc/HB5615/HB5615-1.pdf",
+      "sha256": "da2b6af4eb469b37d8720ce9f7b1293d91b06a2e677aa071506933454f16e319",
+      "bytes": 2097473,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5615-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/cb40533b-e374-4863-af79-f84517d927c1",
+      "path": "raw/dieuuoc/HB5615/HB5615-2.pdf",
+      "sha256": "d8da85654e815583630e1973dab9c4a2dab908e4aa7fb1bee5dd6bd7a3aa1d5d",
+      "bytes": 1077331,
+      "content_type": "application/pdf"
+    }
+  ]
+}

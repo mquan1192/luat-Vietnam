@@ -1,0 +1,27 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5767",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5767/cong-ham-tao-thanh-thoa-thuan-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu",
+  "fetched_at": "2026-12-22T04:09:57.289804211Z",
+  "page_sha256": "e822f38cb2988cb2b5409f4d27d1e41b1632b3f2527f6cecdf5977f87c4370de",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5767",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "23/10/2025",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Công hàm tạo thành Thỏa thuận giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa Bulgaria về việc sửa đổi, bổ sung Hiệp định ký ngày 07 tháng 7 năm 2010 giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa Bulgaria về miễn thị thực cho người mang hộ chiếu ngoại giao và hộ chiếu công vụ",
+    "Trạng thái": "Chưa hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5767-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/5b1d19ef-8a6b-4e97-824c-593e0ff7fcbf",
+      "path": "raw/dieuuoc/HB5767/HB5767-1.pdf",
+      "sha256": "070f039cf5fc03cce3717a946cd3d35bdad9c5f910d5688a5944e86b970e1141",
+      "bytes": 1135616,
+      "content_type": "application/pdf"
+    }
+  ]
+}

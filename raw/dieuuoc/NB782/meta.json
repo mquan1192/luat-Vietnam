@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB782",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB782/van-kien-sua-doi-hien-chuong-va-cong-uoc-cua-lien-minh-vien-thong-quoc-te-itu-2010",
+  "fetched_at": "2026-12-22T03:49:38.065409763Z",
+  "page_sha256": "2d0d8f485f82253cb46c46722dfb96c0ed343f0fd445b0fd0ec7022207256972",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB782",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "22/10/2010",
+    "Ngày hiệu lực": "01/01/2012",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Văn kiện sửa đổi Hiến chương và Công ước của Liên minh viễn thông quốc tế (ITU) 2010",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB782-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/8f22ed98-9333-49cb-a2cb-e62f7eef7cc4",
+      "path": "raw/dieuuoc/NB782/NB782-1.pdf",
+      "sha256": "7bc896e48572be5adde65a64baa5bf5b9e8ce968ae646ad5c873f5f1134f038b",
+      "bytes": 115657,
+      "content_type": "application/pdf"
+    }
+  ]
+}

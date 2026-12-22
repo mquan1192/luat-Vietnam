@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5658",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5658/cong-thu-trao-doi-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-lien-minh-kinh-te-a-au-ve-viec",
+  "fetched_at": "2026-12-22T04:12:49.836905796Z",
+  "page_sha256": "80124eebf467b7c175b8627d283b3388da3b95503ca473e5cf30ef96a129e317",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5658",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "29/09/2023",
+    "Ngày hiệu lực": "01/10/2023",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Công thư trao đổi giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Liên minh Kinh tế Á - Âu về việc thực hiện Quy tắc cụ thể mặt hàng (PSR) chuyển đổi từ Phiên bản HS 2017 sang Phiên bản HS 2022 để thay thế Phụ lục 3 (Quy tắc cụ thể mặt hàng) hiện hành (HS 2017) bằng một Phụ lục 3 mới (HS 2022) của Hiệp định Thương mại Tự do giữa một bên là nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam và Liên minh Kinh tế Á Âu và các nước thành viên ký 29 tháng 5 năm 2015",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5658-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/8717d059-5975-415f-b1f6-1c303f73e281",
+      "path": "raw/dieuuoc/HB5658/HB5658-1.pdf",
+      "sha256": "db20756263bcf0dded9a864be73b303c93e9202ef708227eb4c9c689cc597f58",
+      "bytes": 691536,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5658-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/519c78bb-1000-441c-9c0c-af02788d098f",
+      "path": "raw/dieuuoc/HB5658/HB5658-2.pdf",
+      "sha256": "e286e47d97b33c58473be2bb7e1751415913193eca65760cc52748d92e8f0d89",
+      "bytes": 4137384,
+      "content_type": "application/pdf"
+    }
+  ]
+}

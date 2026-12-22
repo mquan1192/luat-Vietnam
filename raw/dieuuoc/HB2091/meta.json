@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2091",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2091/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-mon-do-va-ve-hop",
+  "fetched_at": "2026-12-22T05:15:20.490082304Z",
+  "page_sha256": "3bf02e8809bda560f489c1b57c0c3d6c808baf1e8ad8a3ec3dea2fa0813d93f1",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2091",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "21/09/2000",
+    "Ngày hiệu lực": "27/02/2001",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hoà Môn-đô-va về hợp tác kinh tế - thương mại",
+    "Trạng thái": "Hết hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2091-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/da93e9ef-bdc1-4828-807c-894413bc83f3",
+      "path": "raw/dieuuoc/HB2091/HB2091-1.pdf",
+      "sha256": "4c19136edef186a8c0781504435b1772d0a614399fff87a7d544da4568e105e1",
+      "bytes": 800984,
+      "content_type": "application/pdf"
+    }
+  ]
+}

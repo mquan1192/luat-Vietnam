@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3829",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3829/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-xlo-va",
+  "fetched_at": "2026-12-22T04:57:27.558096019Z",
+  "page_sha256": "c6e8c036febed9f1b298e92233a1d273faef246202b60ae608ea8f49248b20dc",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3829",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "17/12/2009",
+    "Ngày hiệu lực": "18/08/2011",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Xlô-va-ki-a về khuyến khích và bảo hộ đầu tư lẫn nhau",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3829-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/063127d2-d2c0-4201-80a3-5d702422a373",
+      "path": "raw/dieuuoc/HB3829/HB3829-1.pdf",
+      "sha256": "fce115cf137007d625285dc18c1afe25f1e5cc4d504a14c4aad56ea4d57d5d40",
+      "bytes": 32308021,
+      "content_type": "application/pdf"
+    }
+  ]
+}

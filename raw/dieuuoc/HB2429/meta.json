@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2429",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2429/hiep-dinh-ve-dan-do-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-dai-han-dan-quoc",
+  "fetched_at": "2026-12-22T05:12:14.028081060Z",
+  "page_sha256": "602d2d3645c363a16933c381f14fcf1f7bd78f93c5ff311ec1f4a7b8f5175a80",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2429",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "15/09/2003",
+    "Ngày hiệu lực": "19/04/2005",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về dẫn độ giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Đại Hàn Dân Quốc",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2429-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/22e13544-5e25-4ea9-a4cc-b0839e623f20",
+      "path": "raw/dieuuoc/HB2429/HB2429-1.pdf",
+      "sha256": "8173566041c974fe5e0fc086f5b84d1cd80adf8cb0ab1fea8e19259c13d0d558",
+      "bytes": 619710,
+      "content_type": "application/pdf"
+    }
+  ]
+}

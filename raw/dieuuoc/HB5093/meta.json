@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5093",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5093/ban-ghi-nho-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-nhan",
+  "fetched_at": "2026-12-22T04:32:45.114072896Z",
+  "page_sha256": "c287b45169e9e4dbfdea6b6062c5b188e9b1136f8c10edf93afb19c9631466e3",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5093",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "23/05/2017",
+    "Ngày hiệu lực": "23/05/2017",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Bản ghi nhớ giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Nhân dân Băng-la-đét về Thương mại gạo",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5093-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/f3d6eab5-c559-4486-bd26-32a0bb3e8b86",
+      "path": "raw/dieuuoc/HB5093/HB5093-1.pdf",
+      "sha256": "08eb49e48392188fa8821667fa8242bfa4accce74716bd6dbec578974a652c94",
+      "bytes": 1704082,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4303",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4303/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-xec-bi-a",
+  "fetched_at": "2026-12-22T04:45:52.456630826Z",
+  "page_sha256": "fed2c3a75c6bea1a2c47a8c35e9e7c050bd489723951917add62edcf2b098a1c",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4303",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "01/03/2013",
+    "Ngày hiệu lực": "18/10/2013",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Xéc-bi-a về tránh đánh thuế hai lần đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4303-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/f1aca3dd-c707-4767-ae18-1ca92b8eff5e",
+      "path": "raw/dieuuoc/HB4303/HB4303-1.pdf",
+      "sha256": "338003c206a2a2dd76e6f0585a87fd878745f6ab48cf5854ca561826fa7ed20a",
+      "bytes": 32368264,
+      "content_type": "application/pdf"
+    }
+  ]
+}

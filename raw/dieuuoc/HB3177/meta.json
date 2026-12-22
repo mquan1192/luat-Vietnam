@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3177",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3177/hiep-dinh-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-vuong-quoc-thai-lan-ve-chuyen-giao-nguoi-bi-ket",
+  "fetched_at": "2026-12-22T04:55:40.088944215Z",
+  "page_sha256": "ef83a570d010464f86539bcbcff5b18808670fd8f9ba2a5af07c0477cd193617",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3177",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "03/03/2010",
+    "Ngày hiệu lực": "19/07/2010",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Cộng hoà xã hội chủ nghĩa Việt Nam và Vương quốc Thái Lan về chuyển giao người bị kết án phạt tù và hợp tác thi hành án hình sự",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3177-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/bc9037e6-4ba0-425b-a6ae-2a55c473bdf3",
+      "path": "raw/dieuuoc/HB3177/HB3177-1.pdf",
+      "sha256": "e77ebcd041a29ee46cc8022eccc64c92223e6088336511495e51a2136ad10088",
+      "bytes": 554978,
+      "content_type": "application/pdf"
+    }
+  ]
+}

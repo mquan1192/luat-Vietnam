@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3635",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3635/hiep-dinh-thuc-thi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nhat-ban-theo",
+  "fetched_at": "2026-12-22T05:01:43.359959861Z",
+  "page_sha256": "fdf1d71bf3525f2dda7bca3b93f2b5783673924145f3dd85d9fcf0f1abdd3db9",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3635",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "25/12/2008",
+    "Ngày hiệu lực": "01/10/2009",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định thực thi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Nhật Bản theo Điều 10 Hiệp định giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Nhật Bản về đối tác kinh tế [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3635-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/f62cabe5-2dbf-4c53-ba8a-7b4b5b3c0f1e",
+      "path": "raw/dieuuoc/HB3635/HB3635-1.pdf",
+      "sha256": "03f46e26cfb911c079aa0a555853a495189af7d0dbd73e8224a4d22376461683",
+      "bytes": 975028,
+      "content_type": "application/pdf"
+    }
+  ]
+}

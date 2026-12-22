@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5631",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5631/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-xinh-ga-po-lien",
+  "fetched_at": "2026-12-22T04:31:24.253423196Z",
+  "page_sha256": "8f4054327f20be24bbf939028a603f2dd680d1cbaa01aca22157c22e69567088",
+  "attrs": {
+    "Chủ đề": "Sở hữu trí tuệ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5631",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Xinh-ga-po liên quan đến Điều 18.53 (Các biện pháp liên quan đến việc lưu hành một số dược phẩm nhất định) trong Chương 18 (Sở hữu trí tuệ) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5631-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/4e431c7a-b0c8-44f2-9946-0f26a1f83b69",
+      "path": "raw/dieuuoc/HB5631/HB5631-1.pdf",
+      "sha256": "e335344d38caa4771828adbc5b057a830659b9f613df090cc69abec513bc6c0b",
+      "bytes": 708708,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5631-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/995ee0d4-a20a-4e10-b8c2-8c938b15b93e",
+      "path": "raw/dieuuoc/HB5631/HB5631-2.pdf",
+      "sha256": "b4079247bc7037de8ec40df59d59dbcc24af2261593b426a505ede5d42224a5d",
+      "bytes": 489162,
+      "content_type": "application/pdf"
+    }
+  ]
+}

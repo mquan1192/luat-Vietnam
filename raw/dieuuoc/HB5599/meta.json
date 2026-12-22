@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5599",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5599/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-ma-lai-xi-a-lien",
+  "fetched_at": "2026-12-22T04:26:14.007027051Z",
+  "page_sha256": "aa87fd62ecccb2cf3c58c46f6ac62d13f9557133c152cde05770f0a8b67afe26",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5599",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "29/11/2022",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Ma-lai-xi-a liên quan đến việc cung cấp các dịch vụ thanh toán điện tử qua biên giới vào Việt Nam theo Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5599-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/460e8ed0-31df-453e-bbc8-95e15c02c691",
+      "path": "raw/dieuuoc/HB5599/HB5599-1.pdf",
+      "sha256": "faab78e4a6711380764e6e06cfdcaf687cfe8536795b36b88b264b78c7eb0820",
+      "bytes": 1071719,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5599-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/369e3843-ccaa-41ff-b4d2-33493c28a5dd",
+      "path": "raw/dieuuoc/HB5599/HB5599-2.pdf",
+      "sha256": "55d4d766b9a493f3cc111ee6e71ae601091ff3b7ffc58d7e468d9a04adb274e6",
+      "bytes": 2557702,
+      "content_type": "application/pdf"
+    }
+  ]
+}

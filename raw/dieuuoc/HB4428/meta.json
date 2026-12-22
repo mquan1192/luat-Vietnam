@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4428",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4428/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-tho-nhi",
+  "fetched_at": "2026-12-22T04:40:06.738948392Z",
+  "page_sha256": "e5878bbfc9c4c58eef9f5157a1d7770a1bd2f16920aac09a49eb6c88626013d8",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4428",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "15/01/2014",
+    "Ngày hiệu lực": "19/06/2017",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Thổ Nhĩ Kỳ về khuyến khích và bảo hộ đầu tư lẫn nhau",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4428-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/78578c0f-3bd4-4b15-8aae-da1c82f035b6",
+      "path": "raw/dieuuoc/HB4428/HB4428-1.pdf",
+      "sha256": "331fa431a480f8e29638ce8c7e057f7456c5273e2a7e4884bc1d345b10b297a9",
+      "bytes": 1251616,
+      "content_type": "application/pdf"
+    }
+  ]
+}

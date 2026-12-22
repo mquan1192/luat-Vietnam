@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB717",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB717/cong-uoc-cua-lien-minh-buu-chinh-the-gioi-2008-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:51:29.958029842Z",
+  "page_sha256": "aba0bb4b6cd86678b8aa46e897299c56e59d12ccf2054f8511d437fa7bbb01f8",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB717",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "12/08/2008",
+    "Ngày hiệu lực": "01/01/2010",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Công ước của Liên minh bưu chính thế giới 2008 [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB717-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/8c4cc443-2294-4cf4-8413-340e27182469",
+      "path": "raw/dieuuoc/NB717/NB717-1.pdf",
+      "sha256": "339baf807b080a16b6c99878f10a987fa357474ee33b5c17ec413c8da701e9a2",
+      "bytes": 3372708,
+      "content_type": "application/pdf"
+    }
+  ]
+}

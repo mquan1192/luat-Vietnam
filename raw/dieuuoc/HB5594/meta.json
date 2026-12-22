@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5594",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5594/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nhat-ban-lien-quan",
+  "fetched_at": "2026-12-22T04:25:43.367292996Z",
+  "page_sha256": "1d4b0e34eacdb67c74b44b876466887f9e850bc6c337d941153b5477cf26bac5",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5594",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Nhật Bản liên quan đến Mục D (Dịch vụ thẻ thanh toán điện tử) của Phụ lục 11-B (Các Cam kết cụ thể) tại Chương 11 (Dịch vụ tài chính) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5594-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b41de849-f1b7-4d2b-83d5-c7501179ff98",
+      "path": "raw/dieuuoc/HB5594/HB5594-1.pdf",
+      "sha256": "b629d7b1d9e4fa7314e5e41a0ac3e9b6159e1bb15b41a28ce74702b0bfb8d740",
+      "bytes": 1520631,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5594-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/0e368ac0-ef9d-4827-a32a-dbf6f2301775",
+      "path": "raw/dieuuoc/HB5594/HB5594-2.pdf",
+      "sha256": "07f78efbfbcae8dbcd7a44ba9e374c7d86e049c27e29d4325909baceb2f4add7",
+      "bytes": 1063938,
+      "content_type": "application/pdf"
+    }
+  ]
+}

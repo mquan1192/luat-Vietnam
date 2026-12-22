@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2218",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2218/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-vuong-quoc-cam-pu-chia-ve",
+  "fetched_at": "2026-12-22T05:14:03.173313275Z",
+  "page_sha256": "31b9c47dd91aaa2f3305b9b6019e12fd6467e0f569070cc5c5602ff9e27c07fd",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2218",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "26/11/2001",
+    "Ngày hiệu lực": "01/04/2015",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Cam-pu-chia về khuyến khích và bảo hộ đầu tư",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2218-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d85a2ac9-b4c6-4f11-8c7c-aeddd94ddf45",
+      "path": "raw/dieuuoc/HB2218/HB2218-1.pdf",
+      "sha256": "10de109a6edf1e7e6b86ff806ea8e53d83ba962d29b9bffbdcd29411103f76e7",
+      "bytes": 441380,
+      "content_type": "application/pdf"
+    }
+  ]
+}

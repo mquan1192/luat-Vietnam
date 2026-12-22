@@ -706,6 +706,8 @@ fn he_so_goc(m: &DocMeta, t: TacDong) -> f32 {
         "Nghị định" => 1.12,
         "Văn bản hợp nhất" => 1.08,
         "Thông tư" | "Thông tư liên tịch" => 1.0,
+        // Câu hỏi luật trong nước không để điều ước chen lên đầu; câu có tên điều ước vẫn khớp rõ hơn.
+        crate::dieu_uoc::LOAI => 0.8,
         _ => 0.9,
     };
     // Luật đã hết hiệu lực thì văn bản quy định chi tiết nó phần lớn cũng không còn áp dụng, dù kho
@@ -716,6 +718,30 @@ fn he_so_goc(m: &DocMeta, t: TacDong) -> f32 {
         1.0
     };
     loai * (1.0 + 0.03 * t.so.min(10) as f32) * het
+}
+
+fn nhac_dieu_uoc(q: &str) -> bool {
+    let q = format!(
+        " {} ",
+        super::tu_dien::gap(q)
+            .split(|c: char| !c.is_alphanumeric())
+            .filter(|w| !w.is_empty())
+            .collect::<Vec<_>>()
+            .join(" ")
+    );
+    [
+        "cong uoc",
+        "hiep dinh",
+        "hiep uoc",
+        "dieu uoc",
+        "nghi dinh thu",
+        "cptpp",
+        "evfta",
+        "rcep",
+        "trips",
+    ]
+    .iter()
+    .any(|k| q.contains(&format!(" {k} ")))
 }
 
 fn schema() -> (Schema, Fields) {
@@ -1317,6 +1343,9 @@ impl Search {
         let (mo_rong, da_bo) = (pt.mo_rong.clone(), pt.da_bo.clone());
         let hoi = !pt.da_bo.is_empty() || !pt.tuy.is_empty();
 
+        // Câu nêu đích danh điều ước ("công ước Berne") thì điều ước lên ngang luật trong nước.
+        let hoi_dieu_uoc = nhac_dieu_uoc(&q);
+
         // Điểm từng mục sau khi cộng ưu tiên (luật trước, văn bản mới).
         let n_vb = self.meta.len();
         let diem = |vb: usize, s: Score| -> f32 {
@@ -1327,6 +1356,9 @@ impl Search {
                 s *= 0.6;
             }
             s *= self.goc[vb];
+            if hoi_dieu_uoc && m.loai == crate::dieu_uoc::LOAI {
+                s *= 1.7;
+            }
             if luat_truoc && LOAI_LUAT.contains(&m.loai.as_str()) {
                 s += 12.0;
             }

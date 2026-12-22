@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB234",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB234/tuyen-bo-ve-su-gia-nhap-cua-cam-pu-chia-vao-hiep-hoi-cac-quoc-gia-dong-nam-a-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:04:48.603882957Z",
+  "page_sha256": "1a6ac16e96c7cd2fd7264936eb6d5fc66ce481a0f6557e96e8e7625d87ce39ad",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB234",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "30/04/1999",
+    "Ngày hiệu lực": "30/04/1999",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Tuyên bố về sự gia nhập của Cam-pu-chia vào Hiệp hội các quốc gia Đông Nam Á [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB234-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/10412cce-eef2-4a27-85d5-0f658fcd2ba2",
+      "path": "raw/dieuuoc/NB234/NB234-1.pdf",
+      "sha256": "f0d09d39deb62592900f2001e4c646d948e99e2dadb00a23704bbe9b6bc6708d",
+      "bytes": 694945,
+      "content_type": "application/pdf"
+    }
+  ]
+}

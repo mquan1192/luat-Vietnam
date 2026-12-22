@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1755",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1755/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-vuong-quoc-na-uy-ve-thuong",
+  "fetched_at": "2026-12-22T05:21:33.806263772Z",
+  "page_sha256": "a88d92ee37c70f3f5a50a5c307e144bf3555e8e36042935a7bd6c815e6f62223",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1755",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "22/04/1997",
+    "Ngày hiệu lực": "01/08/1997",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Na Uy về thương mại và hợp tác kinh tế",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1755-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/75455b5d-a5f2-4e99-9eed-c653b4516ed8",
+      "path": "raw/dieuuoc/HB1755/HB1755-1.pdf",
+      "sha256": "d1179afe5c815e0095da9b7b187f4eb7afb8c622fadb9c29363d0d75198fa9fa",
+      "bytes": 3223017,
+      "content_type": "application/pdf"
+    }
+  ]
+}

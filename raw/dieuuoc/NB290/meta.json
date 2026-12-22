@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB290",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB290/tuyen-bo-vieng-chan-ve-hop-tac-song-me-cong-song-hang-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:04:36.172445660Z",
+  "page_sha256": "ff5a9e0a75272945d5efde9d8850bf014822ccd96e629a14bfb53b5439896087",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB290",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "10/11/2000",
+    "Ngày hiệu lực": "10/11/2000",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Tuyên bố Viêng-chăn về hợp tác sông Mê Công - sông Hằng [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB290-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/4464bb03-d450-4e2e-aeb8-cafcdea049e6",
+      "path": "raw/dieuuoc/NB290/NB290-1.pdf",
+      "sha256": "59abd2118447c71452243e0c36041c8c84b27aacac501b115b484a4ca11dadbc",
+      "bytes": 174115,
+      "content_type": "application/pdf"
+    }
+  ]
+}

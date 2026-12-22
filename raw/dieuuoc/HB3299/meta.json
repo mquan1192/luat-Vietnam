@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3299",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3299/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-cuba-ve",
+  "fetched_at": "2026-12-22T05:07:12.021457584Z",
+  "page_sha256": "9b186b5a56f8b44735f8579084ca318ea3371051089f91cf0f407d8b4a89ce46",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3299",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "28/09/2007",
+    "Ngày hiệu lực": "22/01/2009",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hoà Cuba về khuyến khích và bảo hộ đầu tư lẫn nhau và Nghị định thư kèm theo Hiệp định giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hoà Cuba về khuyến khích và bảo hộ đầu tư lẫn nhau",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3299-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/99421be4-1e89-4a14-9264-ce8e85fa8d47",
+      "path": "raw/dieuuoc/HB3299/HB3299-1.pdf",
+      "sha256": "0bd45da4fbaf5b2f4d0c0551c7f5f660969ea304d9b8107ede3436413847837b",
+      "bytes": 1568745,
+      "content_type": "application/pdf"
+    }
+  ]
+}

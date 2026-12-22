@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2266",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2266/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-ai-xo-len-ve-tranh",
+  "fetched_at": "2026-12-22T05:13:54.447585140Z",
+  "page_sha256": "a78088eda3d87dc77fa46f9a6982ed477e495dd05d91678edac93c5c5d47a9d9",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2266",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "03/04/2002",
+    "Ngày hiệu lực": "27/12/2002",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa Ai-xơ-len về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2266-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/62e426b7-17a3-4f05-bf00-ccde333ed8be",
+      "path": "raw/dieuuoc/HB2266/HB2266-1.pdf",
+      "sha256": "f5d21c08a2b8ca555a60b1e2cbabb95333174f83ddee9ff2365521a3e66f6499",
+      "bytes": 823379,
+      "content_type": "application/pdf"
+    }
+  ]
+}

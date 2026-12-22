@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB937",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB937/hiep-dinh-dau-tu-giua-chinh-phu-cac-quoc-gia-thanh-vien-cua-hiep-hoi-cac-quoc-gia-dong-nam-a-va",
+  "fetched_at": "2026-12-22T03:39:10.303739691Z",
+  "page_sha256": "3fe5a3cb6baaf9c477363ec38f13823ac63b85a92d500d7662343350bab596db",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB937",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "18/05/2018",
+    "Ngày hiệu lực": "17/06/2019",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định Đầu tư giữa Chính phủ các Quốc gia Thành viên của Hiệp hội các quốc gia Đông Nam Á và Chính quyền Đặc khu hành chính Hồng Công thuộc Cộng hòa nhân dân Trung Hoa (AHK-IA) [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB937-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1cec7c8a-53e9-4633-96ab-ee960df9b59a",
+      "path": "raw/dieuuoc/NB937/NB937-1.pdf",
+      "sha256": "5b48ddbe4984005d6c0652f22207fd3009e3c16edff859069f81838b286c8ba1",
+      "bytes": 1197252,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1529",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1529/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-nhan-dan",
+  "fetched_at": "2026-12-22T05:25:52.695725454Z",
+  "page_sha256": "7a4d59f188327f41d15c97100e97f8802c4a5c1bdeb9c46e786705c660f15f7f",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1529",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "17/05/1995",
+    "Ngày hiệu lực": "18/10/1996",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hoà Nhân dân Trung Hoa về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1529-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1a7d9d97-4bca-4050-a5e3-907bd4222ffc",
+      "path": "raw/dieuuoc/HB1529/HB1529-1.pdf",
+      "sha256": "3644cd5d841c67797777b490282aa2eef07ff986a7b482113fcb5390a8c812fb",
+      "bytes": 3290062,
+      "content_type": "application/pdf"
+    }
+  ]
+}

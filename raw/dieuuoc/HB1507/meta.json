@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1507",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1507/hiep-dinh-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-cong-hoa-ao-ve-khuyen-khich-va-bao-ho-dau-tu",
+  "fetched_at": "2026-12-22T05:25:59.594943422Z",
+  "page_sha256": "55ffaa428dabfa52788bda03b126837b2d524a82472a3eeea99d284c88ee8990",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1507",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "27/03/1995",
+    "Ngày hiệu lực": "01/12/1996",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Cộng hoà xã hội chủ nghĩa Việt Nam và Cộng hoà Áo về khuyến khích và bảo hộ đầu tư",
+    "Trạng thái": "Hết hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1507-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/03775ed7-92da-42e9-9b3a-df49225a6536",
+      "path": "raw/dieuuoc/HB1507/HB1507-1.pdf",
+      "sha256": "6ca7dbdbab21a47bda5a7d08b76fb479a5b8c821fd467b7302f57236da58164a",
+      "bytes": 1502432,
+      "content_type": "application/pdf"
+    }
+  ]
+}

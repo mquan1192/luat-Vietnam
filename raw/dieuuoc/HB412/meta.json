@@ -1,0 +1,27 @@
+{
+  "source": "dieuuoc",
+  "id": "HB412",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB412/hiep-dinh-thuong-mai-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong",
+  "fetched_at": "2026-12-22T05:33:08.513900334Z",
+  "page_sha256": "303a73e7d569cac2bd35eeead03289d661ae333c022c591a461051a2a781fa7e",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB412",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "09/01/1978",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định thương mại giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Phi-líp-pin",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB412-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/c1ece896-221a-4d0c-bf25-687233f1ea06",
+      "path": "raw/dieuuoc/HB412/HB412-1.pdf",
+      "sha256": "8c1806225d938545eaecfef1fdf3ee419a2fb13df9d77700e7e0b2e67c8b7428",
+      "bytes": 1559128,
+      "content_type": "application/pdf"
+    }
+  ]
+}

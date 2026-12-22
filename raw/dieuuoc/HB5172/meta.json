@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5172",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5172/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu",
+  "fetched_at": "2026-12-22T04:21:31.944170312Z",
+  "page_sha256": "50aa70b4131d46ddfff1fb61022ba3e093d7883ea965d7ad57ae60b550937ccb",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5172",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "23/08/2018",
+    "Ngày hiệu lực": "20/09/2026",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Dân chủ Liên bang Ê-ti-ô-pi-a về miễn thị thực cho người mang hộ chiếu ngoại giao hoặc hộ chiếu công vụ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5172-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/00c7fc64-96bd-4524-8802-fae42a5438ca",
+      "path": "raw/dieuuoc/HB5172/HB5172-1.pdf",
+      "sha256": "3b19f9bd78689a3fb9c99bac550337fbf3665ee154ca74aa2309096326c8ff0d",
+      "bytes": 991012,
+      "content_type": "application/pdf"
+    }
+  ]
+}

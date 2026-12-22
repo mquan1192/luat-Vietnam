@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB508",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB508/hiep-dinh-ve-thuong-mai-hang-hoa-thuoc-hiep-dinh-khung-ve-hop-tac-kinh-te-toan-dien-giua-chinh-phu",
+  "fetched_at": "2026-12-22T03:54:04.353406802Z",
+  "page_sha256": "188b37e294063d6612c7107fcd79814d7882af423ed7e600ef81875773619904",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB508",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/08/2006",
+    "Ngày hiệu lực": "01/06/2007",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định về Thương mại hàng hóa thuộc Hiệp định khung về hợp tác kinh tế toàn diện giữa Chính phủ các nước thành viên Hiệp hội các quốc gia Đông Nam Á và Chính phủ Đại Hàn Dân Quốc [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB508-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/34d18cce-c7b1-4718-846d-3591142428f3",
+      "path": "raw/dieuuoc/NB508/NB508-1.pdf",
+      "sha256": "52888c0149c959a287f3358cf78cf1d4d2d98f201c551d94b2e51dfddb085059",
+      "bytes": 746268,
+      "content_type": "application/pdf"
+    }
+  ]
+}

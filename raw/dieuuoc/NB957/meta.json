@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB957",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB957/nghi-dinh-thu-thu-nhat-sua-doi-hiep-dinh-doi-tac-kinh-te-toan-dien-giua-cac-quoc-gia-thanh-vien-hiep",
+  "fetched_at": "2026-12-22T03:37:39.873486902Z",
+  "page_sha256": "03e803488d51a7ac6fce6efc2c386db76474548612b90e2bc0ffc46d26220561",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB957",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/04/2019",
+    "Ngày hiệu lực": "01/08/2020",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư thứ nhất sửa đổi Hiệp định Đối tác kinh tế toàn diện giữa các quốc gia thành viên Hiệp hội các quốc gia Đông Nam Á và Nhật Bản",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB957-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e1f076b0-8601-486a-bc2c-d8e552a6dc87",
+      "path": "raw/dieuuoc/NB957/NB957-1.pdf",
+      "sha256": "7566ac762be4134ae1b16b3aa5d2c94ebe384ebf24456b04c476157ad75655be",
+      "bytes": 25248993,
+      "content_type": "application/pdf"
+    }
+  ]
+}

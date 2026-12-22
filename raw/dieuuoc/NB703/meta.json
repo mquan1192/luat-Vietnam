@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB703",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB703/nghi-dinh-thu-bo-sung-cong-uoc-buu-chinh-the-gioi-2018-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:38:18.938145104Z",
+  "page_sha256": "e1606dcef576cb25e7ec52b59635d110e1a0db396a0f3e90957e9f466645cee1",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB703",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "07/09/2018",
+    "Ngày hiệu lực": "05/09/2019",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư bổ sung Công ước Bưu chính Thế giới [2018] [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB703-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/ad9220f6-f4e6-4017-8f96-cc263fa61272",
+      "path": "raw/dieuuoc/NB703/NB703-1.pdf",
+      "sha256": "a647b27d971a80ccf903bc649209bd7e35f775d7bc878bbacb5a22e69bf81f3b",
+      "bytes": 115766,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1165",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1165/nghi-dinh-thu-sua-doi-hiep-dinh-hop-tac-kinh-te-thuong-mai-va-ky-thuat-giua-chinh-phu-cong-hoa-xa",
+  "fetched_at": "2026-12-22T05:31:25.086552608Z",
+  "page_sha256": "0b7bdadf966eb9d7c599bf4a381682cb06a647d5be4449e537aa1c928e66a2ac",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1165",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "16/01/1992",
+    "Ngày hiệu lực": "16/01/1992",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Nghị định thư sửa đổi Hiệp định hợp tác kinh tế thương mại và kỹ thuật giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Thái Lan [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1165-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/61e3d1f8-b8d0-4e03-9890-c0c46d0cdad8",
+      "path": "raw/dieuuoc/HB1165/HB1165-1.pdf",
+      "sha256": "3f9213375e3cf52f528ec0d82c8162bb65486473f5d2f52b3a5b36187b874719",
+      "bytes": 2603851,
+      "content_type": "application/pdf"
+    }
+  ]
+}

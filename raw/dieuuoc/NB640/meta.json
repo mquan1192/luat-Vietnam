@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB640",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB640/tuyen-bo-chung-cap-bo-truong-ve-hop-tac-kinh-te-afta-cer-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T04:04:08.190680741Z",
+  "page_sha256": "4eb8b256b109ac077dbf2367e08759fb3ee673f2e8186198f14eb0344bef9cec",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB640",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "14/09/2002",
+    "Ngày hiệu lực": "14/09/2002",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Tuyên bố chung cấp Bộ trưởng về Hợp tác kinh tế AFTA-CER [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB640-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/2da804ad-a91f-4bd1-81ea-716309d74e4a",
+      "path": "raw/dieuuoc/NB640/NB640-1.pdf",
+      "sha256": "4685bed92bbdcb01cc359bb2368556d4512e7d90d8e73078603484733a057a37",
+      "bytes": 342215,
+      "content_type": "application/pdf"
+    }
+  ]
+}

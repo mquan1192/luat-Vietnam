@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3629",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3629/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-lien",
+  "fetched_at": "2026-12-22T05:02:25.024364386Z",
+  "page_sha256": "d652ae90fc318e077dc97c15145e3c9e3571fb343baf731cb81ac61f040b2f03",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3629",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/11/2008",
+    "Ngày hiệu lực": "08/07/2009",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Liên bang Bra-xin về miễn thị thực cho người mang hộ chiếu công vụ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3629-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/854384f0-5240-4fda-92c6-dab54ef4cfd7",
+      "path": "raw/dieuuoc/HB3629/HB3629-1.pdf",
+      "sha256": "1a22557e4b38913d0a6b0b84ab59830713c5acb48ddf0d593b81c03ba54af449",
+      "bytes": 573623,
+      "content_type": "application/pdf"
+    }
+  ]
+}

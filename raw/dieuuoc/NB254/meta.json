@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB254",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB254/nghi-dinh-thu-hoi-nhap-nganh-det-may-asean-dich-khong-chinh-thuc",
+  "fetched_at": "2026-12-22T03:56:29.208720337Z",
+  "page_sha256": "1e4247286d815c765774a47054fc62c0fb01d629f036b76aa1f59c58f1b73928",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB254",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "29/11/2004",
+    "Ngày hiệu lực": "31/08/2005",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư Hội nhập ngành dệt may ASEAN [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB254-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/7b03d337-c8c2-4d8e-b80b-cc10b61bee0e",
+      "path": "raw/dieuuoc/NB254/NB254-1.pdf",
+      "sha256": "6ae3ea2271699375dbe13f427f465ada0d59c95a5adea0cd311fb691fe3c7dce",
+      "bytes": 3178714,
+      "content_type": "application/pdf"
+    }
+  ]
+}

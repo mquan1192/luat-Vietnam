@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3415",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3415/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nha-nuoc-ca-ta-ve-quy",
+  "fetched_at": "2026-12-22T05:06:42.724792550Z",
+  "page_sha256": "337577225c647333802a586e89dd832c39601ff5fc54f207738d0cae0101e838",
+  "attrs": {
+    "Chủ đề": "Lao động, bảo hiểm xã hội",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3415",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "11/01/2008",
+    "Ngày hiệu lực": "17/03/2009",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Nhà nước Ca-ta về quy định tuyển dụng lao động Việt Nam đi làm việc tại Ca-ta",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3415-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/19c5a7fc-35b5-4bd2-b86d-f5586e0e809f",
+      "path": "raw/dieuuoc/HB3415/HB3415-1.pdf",
+      "sha256": "de78819671d6c0f8a6493f0dd327de2f8bd9b6edf7b22c028f35347933674f26",
+      "bytes": 641189,
+      "content_type": "application/pdf"
+    }
+  ]
+}

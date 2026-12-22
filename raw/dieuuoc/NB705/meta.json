@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB705",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB705/nghi-dinh-thu-sua-doi-hiep-dinh-thanh-lap-va-dieu-le-ngan-hang-dau-tu-quoc-te",
+  "fetched_at": "2026-12-22T03:46:23.224327065Z",
+  "page_sha256": "eab8cb6b8008077ab547dbfa481289248648a78b487b5288776accd3c5da2b71",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB705",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "05/06/2014",
+    "Ngày hiệu lực": "18/08/2018",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư sửa đổi Hiệp định thành lập và Điều lệ Ngân hàng Đầu tư Quốc tế",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB705-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/40d1f9fa-28be-422a-bb4b-ed5a146b9d63",
+      "path": "raw/dieuuoc/NB705/NB705-1.pdf",
+      "sha256": "7e3f885a2f57b9126a07e976f53fbed7e0f57203458cc175dd24730a5b82459b",
+      "bytes": 2365466,
+      "content_type": "application/pdf"
+    }
+  ]
+}

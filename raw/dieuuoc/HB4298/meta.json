@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4298",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4298/hiep-dinh-tuong-tro-tu-phap-trong-linh-vuc-dan-su-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va",
+  "fetched_at": "2026-12-22T04:47:47.897258975Z",
+  "page_sha256": "5d11f2af565a90dffea8f68329192d3e5244e78f6daac392e35ac991b8a7afa7",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4298",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "21/01/2013",
+    "Ngày hiệu lực": "09/10/2014",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định tương trợ tư pháp trong lĩnh vực dân sự giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Vương quốc Cam-pu-chia",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4298-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/552c6ac4-6eec-40d8-a4e2-69ced548e4c4",
+      "path": "raw/dieuuoc/HB4298/HB4298-1.pdf",
+      "sha256": "75586a4ee9c976ffb7d2f18af8240093bbac5867199e1442ee06a272bc9b127d",
+      "bytes": 18478329,
+      "content_type": "application/pdf"
+    }
+  ]
+}

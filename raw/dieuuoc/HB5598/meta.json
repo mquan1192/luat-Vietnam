@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5598",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5598/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nhat-ban-lien-quan",
+  "fetched_at": "2026-12-22T04:26:04.826782522Z",
+  "page_sha256": "c24ae4f3987623b6ee816f76e00b2074540aa0361dba0a62c2102369a5fcd789",
+  "attrs": {
+    "Chủ đề": "Lao động, bảo hiểm xã hội",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5598",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Nhật Bản liên quan đến Chương 19 (Lao động) và Chương 28 (Giải quyết tranh chấp) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5598-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d9394613-32df-4d1b-a80e-4e695e59ce34",
+      "path": "raw/dieuuoc/HB5598/HB5598-1.pdf",
+      "sha256": "180894209fe5717b590abf4585bca266e86677c03cb943565f21b3a0d20d8b78",
+      "bytes": 1299891,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5598-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/7275a6c6-2ee3-4e44-a50e-643a941b0a04",
+      "path": "raw/dieuuoc/HB5598/HB5598-2.pdf",
+      "sha256": "e347fd37379ebc8bb8e413acfe5ca1ccc754e7d10577d985e457c133ae3efdad",
+      "bytes": 976119,
+      "content_type": "application/pdf"
+    }
+  ]
+}

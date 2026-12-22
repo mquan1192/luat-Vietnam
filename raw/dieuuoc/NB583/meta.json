@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB583",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB583/hiep-uoc-xac-dinh-giao-diem-duong-bien-gioi-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-vuong-quoc",
+  "fetched_at": "2026-12-22T03:51:17.031769703Z",
+  "page_sha256": "821099ff1a9632c28e7f2916ea3e243b7022bac353976a9df01134470a92917a",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB583",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "26/08/2008",
+    "Ngày hiệu lực": "16/12/2011",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp ước xác định giao điểm đường biên giới giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam, Vương quốc Cam-pu-chia và nước Cộng hòa dân chủ nhân dân Lào",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB583-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/2bedbe7f-57d5-4b67-b676-1484e5b98355",
+      "path": "raw/dieuuoc/NB583/NB583-1.pdf",
+      "sha256": "dafe53a77206177bb64c8e323e007fd65455a1d96cad96b69796af7e4432baea",
+      "bytes": 403088,
+      "content_type": "application/pdf"
+    }
+  ]
+}

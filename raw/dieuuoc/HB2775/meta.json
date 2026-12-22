@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2775",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2775/thoa-thuan-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-hoang-gia-cam-pu-chia",
+  "fetched_at": "2026-12-22T05:08:20.306978823Z",
+  "page_sha256": "bdfe3c42691efb3e8567767991592e7c680770652f02d464e12295d2482b5cf1",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2775",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "06/03/2006",
+    "Ngày hiệu lực": "06/03/2006",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thỏa thuận giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Hoàng gia Cam-pu-chia về việc Việt Nam giúp Cam-pu-chia sản xuãt mốc biên giới",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2775-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/d183552f-0f88-4d61-9e15-8faecd3ccc31",
+      "path": "raw/dieuuoc/HB2775/HB2775-1.pdf",
+      "sha256": "42cfb0584d22820d54407aa128dc763b7db8a815a139977487a4b03b91f7b808",
+      "bytes": 137714,
+      "content_type": "application/pdf"
+    }
+  ]
+}

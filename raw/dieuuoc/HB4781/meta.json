@@ -1,0 +1,44 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4781",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4781/hiep-dinh-tuong-tro-tu-phap-ve-hinh-su-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-nuoc-cong-hoa",
+  "fetched_at": "2026-12-22T04:22:45.741433520Z",
+  "page_sha256": "e2428d2b44e2ee5d66e5a8a1ad572fd71362280468a960efb68c9befb6f2615a",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4781",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "29/03/2018",
+    "Ngày hiệu lực": "29/09/2018",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định tương trợ tư pháp về hình sự giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước Cộng hòa Cu-ba",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4781-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/354fa1bb-ac50-413b-893a-80b1ad24c9ca",
+      "path": "raw/dieuuoc/HB4781/HB4781-1.pdf",
+      "sha256": "8b307ad123ff84dd6ca58f83c4fce23246af0ee74d63cd098ce793786faf616c",
+      "bytes": 633561,
+      "content_type": "application/x-zip-compressed"
+    },
+    {
+      "name": "HB4781-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/354fa1bb-ac50-413b-893a-80b1ad24c9ca",
+      "path": "raw/dieuuoc/HB4781/HB4781-2.pdf",
+      "sha256": "8f9fae08b1b1f7b50b1631fa811829b6bb3dfb5e85a1893f7482ddd431f4ca8b",
+      "bytes": 668126,
+      "content_type": "application/x-zip-compressed"
+    },
+    {
+      "name": "HB4781-3.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/354fa1bb-ac50-413b-893a-80b1ad24c9ca",
+      "path": "raw/dieuuoc/HB4781/HB4781-3.pdf",
+      "sha256": "0f8ce2f8772ec74fbff60f69515bf4e430fab9ff40c73536d20120c487689b30",
+      "bytes": 576700,
+      "content_type": "application/x-zip-compressed"
+    }
+  ]
+}

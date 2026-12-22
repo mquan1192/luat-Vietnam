@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB752",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB752/hiep-dinh-da-bien-asean-ve-tu-do-hoa-hoan-toan-dich-vu-van-chuyen-hanh-khach-duong-khong-va-02-nghi",
+  "fetched_at": "2026-12-22T03:49:25.510323109Z",
+  "page_sha256": "7b8cc9f1f046191aa5510c9f3ef46f0c3d786ebdbb1eefb6c2b5cc4e7c37d768",
+  "attrs": {
+    "Chủ đề": "Giao thông, bưu chính, viễn thông",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB752",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "12/11/2010",
+    "Ngày hiệu lực": "30/09/2011",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định đa biên ASEAN về tự do hóa hoàn toàn dịch vụ vận chuyển hành khách đường không và 02 Nghị định thư thực hiện",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB752-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/fab13537-4286-4361-b5ab-9894abb7476f",
+      "path": "raw/dieuuoc/NB752/NB752-1.pdf",
+      "sha256": "5390eea60329652e0d69816206da6549897ead4cd6eea487a000b19c1b7f88e1",
+      "bytes": 1725896,
+      "content_type": "application/pdf"
+    }
+  ]
+}

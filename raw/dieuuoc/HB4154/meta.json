@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4154",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4154/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-ca-dac",
+  "fetched_at": "2026-12-22T04:52:09.137287384Z",
+  "page_sha256": "d0e252a9e68d469a3641bfdfbb4c35fec2af66a33b983bf7110929ab75e4e8e4",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4154",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "31/10/2011",
+    "Ngày hiệu lực": "18/06/2015",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Ca-dắc-xtan về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4154-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/3a6149bd-58f9-4c71-b582-39e5b51aea08",
+      "path": "raw/dieuuoc/HB4154/HB4154-1.pdf",
+      "sha256": "9479722254fdec07cf85fb215f37bab6a8faa223980c6c396e98cecd646b42e6",
+      "bytes": 18444,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4154-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/7bb58d18-1bbe-451e-9654-6ebbca9af8d2",
+      "path": "raw/dieuuoc/HB4154/HB4154-2.pdf",
+      "sha256": "19aa1ef14bfefdf471924c42047f226337cf8908c3ebd780f5d8009e661652ae",
+      "bytes": 7468964,
+      "content_type": "application/pdf"
+    }
+  ]
+}

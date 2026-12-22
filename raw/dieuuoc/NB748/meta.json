@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "NB748",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB748/nghi-dinh-thu-sua-doi-nghi-dinh-thu-ve-doi-xu-dac-biet-voi-gao-va-duong",
+  "fetched_at": "2026-12-22T03:49:36.929820797Z",
+  "page_sha256": "862e544da6ebda519b2e687c1eca4fbeaaa39e6a554afee0efe1ca8e69ea7db2",
+  "attrs": {
+    "Chủ đề": "Khác",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB748",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "28/10/2010",
+    "Ngày hiệu lực": "28/10/2010",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Nghị định thư sửa đổi Nghị định thư về đối xử đặc biệt với gạo và đường",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB748-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/cda38030-ed14-4926-8bf9-f080310da0a8",
+      "path": "raw/dieuuoc/NB748/NB748-1.pdf",
+      "sha256": "0ed0b0b92e225326112f3439485d2a93e30a4354fe10096ee1552af71a380e61",
+      "bytes": 191064,
+      "content_type": "application/pdf"
+    }
+  ]
+}

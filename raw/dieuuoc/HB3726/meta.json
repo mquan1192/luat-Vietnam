@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3726",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3726/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-dong-u",
+  "fetched_at": "2026-12-22T04:59:31.665311110Z",
+  "page_sha256": "0a52cb5dc2e4a126c74a940898531109fb6b3493b5a134561972d3633af69634",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3726",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "12/05/2009",
+    "Ngày hiệu lực": "09/09/2011",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Đông U-ru-goay về khuyến khích và bảo hộ đầu tư",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3726-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a9d9d800-f385-4ff3-a7d1-035c6f0d74fd",
+      "path": "raw/dieuuoc/HB3726/HB3726-1.pdf",
+      "sha256": "f3795c70360643d281275b9d0f1429d1f1b632a9154b95ff354885042677292f",
+      "bytes": 23659892,
+      "content_type": "application/pdf"
+    }
+  ]
+}

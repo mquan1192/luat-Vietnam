@@ -1,0 +1,44 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4648",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4648/thoa-thuan-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-o-xto-ray-li-a-ve",
+  "fetched_at": "2026-12-22T04:37:59.273192445Z",
+  "page_sha256": "d726a4311f7c3bd689dbe8fa5547a67f5089a0e402c43bb1aaa91ce710a64aaa",
+  "attrs": {
+    "Chủ đề": "Lao động, bảo hiểm xã hội",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4648",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "18/03/2015",
+    "Ngày hiệu lực": "01/03/2017",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thỏa thuận giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Ô-xtơ-rây-li-a về chương trình lao động kết hợp kỳ nghỉ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4648-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b44abaa2-ccc9-470b-b362-19d2d37981f2",
+      "path": "raw/dieuuoc/HB4648/HB4648-1.pdf",
+      "sha256": "d0316bf2f16387539e3f98fcba6f49cbaffa5f413f7897757a1ea2472e661833",
+      "bytes": 2469130,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4648-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/02a60f78-71b4-427b-b3a0-b37b24d51f1e",
+      "path": "raw/dieuuoc/HB4648/HB4648-2.pdf",
+      "sha256": "cd83172650b98f49cb350da918a23850e627b84142ff555912637a0eb319cee3",
+      "bytes": 28475,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB4648-3.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/2d6130d3-fd23-43dd-aa28-df56432d126d",
+      "path": "raw/dieuuoc/HB4648/HB4648-3.pdf",
+      "sha256": "c9cd91bfa8d13f5b5e29f102e25910f44fc9399fa6d26804179de09b91f8645b",
+      "bytes": 21732,
+      "content_type": "application/pdf"
+    }
+  ]
+}

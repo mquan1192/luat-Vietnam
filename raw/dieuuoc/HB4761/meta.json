@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4761",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4761/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-ca-mo-run-ve-mien",
+  "fetched_at": "2026-12-22T04:31:36.411896526Z",
+  "page_sha256": "dbd051c0e69be3779dab75d6244101d9c8c61f6173f35246e8e6be9a8b996a18",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4761",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "27/12/2017",
+    "Ngày hiệu lực": "26/12/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa Ca-mơ-run về miễn thị thực cho người mang hộ chiếu ngoại giao hoặc hộ chiếu công vụ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4761-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e63334fc-053e-4da3-805d-4fac49f84366",
+      "path": "raw/dieuuoc/HB4761/HB4761-1.pdf",
+      "sha256": "a9a7208ee08aa29b8dd15fef8dce26ac728e43051240779b6a18a61002229958",
+      "bytes": 583124,
+      "content_type": "application/pdf"
+    }
+  ]
+}

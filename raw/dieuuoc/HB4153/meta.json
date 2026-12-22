@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4153",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4153/hiep-dinh-tuong-tro-tu-phap-trong-linh-vuc-dan-su-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va",
+  "fetched_at": "2026-12-22T04:51:52.045074132Z",
+  "page_sha256": "91a1a3156f2f7ac00913ebec01c604e8196ca5c8a70e60078b294653f1d2a25b",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4153",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "31/10/2011",
+    "Ngày hiệu lực": "28/06/2015",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định tương trợ tư pháp trong lĩnh vực dân sự giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước Cộng hòa Ca-dắc-xtan",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4153-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/19b7b85a-7cac-413d-abf2-a06d9473faf5",
+      "path": "raw/dieuuoc/HB4153/HB4153-1.pdf",
+      "sha256": "11f660f5215904fc4187487bdccf12cbd6457cc8f29eab0d3bcf4243a093aa01",
+      "bytes": 744305,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "NB961",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB961/hiep-dinh-da-phuong-thuc-hien-cac-bien-phap-lien-quan-den-hiep-dinh-thue-ve-ngan-ngua-xoi-mon-co-so",
+  "fetched_at": "2026-12-22T03:35:29.422716722Z",
+  "page_sha256": "72fecb61bda13a99edeef51bff2960ae1bcd5385b29ccfd4e1d6b0222cb15419",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "NB961",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "09/02/2022",
+    "Ngày hiệu lực": "01/09/2023",
+    "Nhóm": "da_phuong",
+    "Trích yếu": "Hiệp định đa phương thực hiện các biện pháp liên quan đến Hiệp định thuế về ngăn ngừa xói mòn cơ sở tính thuế và chuyển lợi nhuận",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "NB961-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e8581bbb-052a-441a-9552-acf687e4f1ef",
+      "path": "raw/dieuuoc/NB961/NB961-1.pdf",
+      "sha256": "f863f260005376b11f4677b60d6e5b51ac2947e582d2defc26170db42020c691",
+      "bytes": 282870,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "NB961-2.doc",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/9c484a44-42b1-46ef-b0e8-8054d6e218dc",
+      "path": "raw/dieuuoc/NB961/NB961-2.doc",
+      "sha256": "64f6dc699008b0199ebfc8ea92facc0a3902728ba0a931ff85ef1ff9596caa2b",
+      "bytes": 806400,
+      "content_type": "application/msword"
+    }
+  ]
+}

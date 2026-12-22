@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5630",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5630/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-xinh-ga-po-lien",
+  "fetched_at": "2026-12-22T04:31:19.299712673Z",
+  "page_sha256": "6a2cbb98ca2b47ed54e83765258f3d51a7fdf88e201eccb45c55aaeab958ad79",
+  "attrs": {
+    "Chủ đề": "Sở hữu trí tuệ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5630",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Xinh-ga-po liên quan đến Điều 18.47 (Bảo hộ dữ liệu thí nghiệm hoặc dữ liệu bí mật khác đối với nông hóa phẩm) tại Chương 18 (Sở hữu trí tuệ) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5630-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/3cf49b4f-9948-40f5-b339-4486e5aaf67c",
+      "path": "raw/dieuuoc/HB5630/HB5630-1.pdf",
+      "sha256": "6bdd3e8c77d1f5b63202c50becd0b4b7eed1ded962385f7c3496b735ec6912b2",
+      "bytes": 480025,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5630-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/50be190c-c25f-4386-ac69-5fe9530093c5",
+      "path": "raw/dieuuoc/HB5630/HB5630-2.pdf",
+      "sha256": "abbf9e44e6d2c28336e75e3d1dc5a87559c603ce219490aef546cba762d4ffdd",
+      "bytes": 720597,
+      "content_type": "application/pdf"
+    }
+  ]
+}

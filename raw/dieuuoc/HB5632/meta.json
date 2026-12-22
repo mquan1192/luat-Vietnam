@@ -1,0 +1,36 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5632",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5632/thu-trao-doi-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-xinh-ga-po-lien",
+  "fetched_at": "2026-12-22T04:31:33.307351169Z",
+  "page_sha256": "3eed52e158f2c8d0d56d72c7456a6ae981b5754fd42926e0b104880742c816ec",
+  "attrs": {
+    "Chủ đề": "Lao động, bảo hiểm xã hội",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5632",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Xinh-ga-po liên quan đến Chương 19 (Lao động) và Chương 28 (Giải quyết tranh chấp) của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5632-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/cda788c2-6c35-4147-97b6-8e8f51eb216b",
+      "path": "raw/dieuuoc/HB5632/HB5632-1.pdf",
+      "sha256": "cef7bb42892551b6d998abe3035df5076350e27d4ce0039e105f48e3f60a7abc",
+      "bytes": 1027401,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB5632-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/8c38b5bb-e8af-4671-8487-ac4a0b5b73a8",
+      "path": "raw/dieuuoc/HB5632/HB5632-2.pdf",
+      "sha256": "46d34c783911bc431cee82440182e6cd6b08477268a1b1a1b7ebb34d4de3a9ea",
+      "bytes": 1522611,
+      "content_type": "application/pdf"
+    }
+  ]
+}

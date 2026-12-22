@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2636",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2636/hiep-dinh-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-vuong-quoc-tay-ban-nha-ve-tranh-danh-thue",
+  "fetched_at": "2026-12-22T05:09:48.083557363Z",
+  "page_sha256": "f8218796e7cd0ab0a86dd0baaa7bf2ae45d9b9dac2e5472cbcae5aa0148060e8",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2636",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "07/03/2005",
+    "Ngày hiệu lực": "22/12/2005",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Vương quốc Tây Ban Nha về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2636-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/59456509-a095-4402-b9fe-e4364bac994b",
+      "path": "raw/dieuuoc/HB2636/HB2636-1.pdf",
+      "sha256": "6aa2bc54fdab9402c96bf51fe073a2ed77ca6d6d5f1cf922d271a6a0306bd7b4",
+      "bytes": 2448485,
+      "content_type": "application/pdf"
+    }
+  ]
+}

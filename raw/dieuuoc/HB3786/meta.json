@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3786",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3786/hiep-dinh-ve-quy-che-quan-ly-bien-gioi-tren-dat-lien-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia",
+  "fetched_at": "2026-12-22T04:57:40.951214906Z",
+  "page_sha256": "22713050470b372b397133245acb9b50f60a1c8cf44ea7b2ce851e0a91835a48",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3786",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "18/11/2009",
+    "Ngày hiệu lực": "14/07/2010",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về quy chế quản lý biên giới trên đất liền giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa nhân dân Trung Hoa",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3786-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/5bbd0030-e016-4ee7-a46b-b3e86394fdce",
+      "path": "raw/dieuuoc/HB3786/HB3786-1.pdf",
+      "sha256": "3922d7a9a6c50f43b621978d8defcb47ec3a59ecda279456432c674b3357547a",
+      "bytes": 5690640,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB4757",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB4757/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-hy-lap",
+  "fetched_at": "2026-12-22T04:21:43.143599439Z",
+  "page_sha256": "47ffee96e64ed6a137bdeedec45d26494cdc25980117b9ebd28a3c7ce5bcfd38",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB4757",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "02/07/2018",
+    "Ngày hiệu lực": "02/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Hy Lạp về miễn thị thực cho người mang hộ chiếu ngoại giao",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB4757-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/30d45e3d-c848-455b-aa75-fc04798311c1",
+      "path": "raw/dieuuoc/HB4757/HB4757-1.pdf",
+      "sha256": "18a63ab95804a5e50c75e16a31261490f15b55de0ef8ea773e1cc9f3ad1c8b94",
+      "bytes": 556098,
+      "content_type": "application/pdf"
+    }
+  ]
+}

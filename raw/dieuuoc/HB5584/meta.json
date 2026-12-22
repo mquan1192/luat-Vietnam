@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB5584",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB5584/thoa-thuan-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-ca-na-da-lien-quan",
+  "fetched_at": "2026-12-22T04:23:56.920477703Z",
+  "page_sha256": "e0162541890368dc4ff639c4bbb92f2a2cdd2e0a6ff9b644bab5d31d843a80e7",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB5584",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "14/01/2019",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thỏa thuận giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Ca-na-đa liên quan đến Phụ lục II - Biểu cam kết của Ca-na-đa - 16 và 17 - Mục Công nghiệp văn hóa của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB5584-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a5eeb8dd-cbe7-4e87-887b-a53b3b1344be",
+      "path": "raw/dieuuoc/HB5584/HB5584-1.pdf",
+      "sha256": "e29ae5e09929a362d3de30bb8813dfcc01cf199bc05a389a5d98bb541b791a5a",
+      "bytes": 793915,
+      "content_type": "application/pdf"
+    }
+  ]
+}
