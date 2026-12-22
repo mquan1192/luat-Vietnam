@@ -664,11 +664,18 @@ impl App {
                 .map(|(i, c)| (c.id.clone(), i))
                 .collect(),
             so_map: {
-                // Danh mục xếp mới trước: số hiệu trùng thì giữ bản đầu (mới nhất).
+                // Danh mục xếp mới trước: số hiệu trùng thì giữ bản đầu (mới nhất). Luật và nghị
+                // quyết của Quốc hội trùng số thì lấy Luật.
                 let mut m = HashMap::new();
-                for c in cat.van_ban.iter().filter(|c| c.so_ky_hieu.contains('/')) {
-                    m.entry(crate::thieu::norm(&c.so_ky_hieu))
-                        .or_insert_with(|| c.id.clone());
+                for nq in [false, true] {
+                    let ds = cat
+                        .van_ban
+                        .iter()
+                        .filter(|c| c.so_ky_hieu.contains('/') && (c.loai == "Nghị quyết") == nq);
+                    for c in ds {
+                        m.entry(crate::thieu::norm(&c.so_ky_hieu))
+                            .or_insert_with(|| c.id.clone());
+                    }
                 }
                 m
             },

@@ -27,12 +27,15 @@ pub enum Can {
     Word,
     /// Ảnh scan (.tif, .jpg, .png) hoặc trang HTML.
     Khac,
+    /// Chưa từng trích được file nào (vd. bản trước đây bị văn bản trùng số che): lấy mọi file.
+    MoiFile,
 }
 
 /// Ghi chú do `build::extract` viết khi thiếu bước OCR hoặc chuyển đổi.
 pub fn can_tai(ghi_chu: &str) -> Option<Can> {
-    if ghi_chu.contains("Chưa có file gốc") || ghi_chu.contains("bản ảnh scan, chưa nhận dạng")
-    {
+    if ghi_chu.contains("Chưa có file gốc") {
+        Some(Can::MoiFile)
+    } else if ghi_chu.contains("bản ảnh scan, chưa nhận dạng") {
         Some(Can::Khac)
     } else if ghi_chu.contains("chưa nhận dạng chữ") {
         Some(Can::Pdf)
@@ -46,6 +49,7 @@ pub fn can_tai(ghi_chu: &str) -> Option<Can> {
 fn hop_loai(name: &str, can: Can) -> bool {
     let l = name.to_lowercase();
     match can {
+        Can::MoiFile => !l.starts_with("noi-dung"),
         Can::Pdf => l.ends_with(".pdf"),
         Can::Word => l.ends_with(".doc") || l.ends_with(".rtf"),
         Can::Khac => {
@@ -115,7 +119,8 @@ pub fn run(
         let Some(can) = ghi_chu(store, &m).as_deref().and_then(can_tai) else {
             continue;
         };
-        if chi.is_some_and(|c| c != can) {
+        let nhom = if can == Can::MoiFile { Can::Khac } else { can };
+        if chi.is_some_and(|c| c != nhom) {
             continue;
         }
         let want: Vec<usize> = (0..m.files.len())
@@ -204,6 +209,11 @@ mod tests {
             can_tai("Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR."),
             None
         );
+        assert_eq!(
+            can_tai("Chưa có file gốc để trích toàn văn"),
+            Some(Can::MoiFile)
+        );
+        assert!(hop_loai("a.pdf", Can::MoiFile) && !hop_loai("a.pdf", Can::Khac));
         assert!(hop_loai("a.PDF", Can::Pdf));
         assert!(hop_loai("a.rtf", Can::Word));
         assert!(!hop_loai("a.docx", Can::Word));

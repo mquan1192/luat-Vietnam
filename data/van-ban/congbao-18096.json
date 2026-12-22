@@ -1,11 +1,11 @@
 {
   "id": "congbao-18096",
   "so_ky_hieu": "100/2015/QH13",
-  "loai": "Luật",
+  "loai": "Nghị quyết",
   "co_quan": "QUỐC HỘI",
   "ngay_ban_hanh": "2015-11-12",
   "ngay_hieu_luc": "2015-11-12",
-  "trich_yeu": "Bộ luật hình sự.",
+  "trich_yeu": "phê duyệt chủ trương đầu tư các Chương trình mục tiêu quốc gia giai đoạn 2016 - 2020.",
   "nguoi_ky": "NGUYỄN SINH HÙNG",
   "nguon": {
     "ten": "Công báo (congbao.chinhphu.vn)",
@@ -25,7 +25,7 @@
       }
     ]
   },
-  "kb_path": "kb/luat/van-ban/luat/100-2015-qh13.md",
+  "kb_path": "kb/luat/van-ban/nghi-quyet/100-2015-qh13.md",
   "so_dieu": 9,
   "cau_truc": [
     {
@@ -165,5 +165,14 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn."
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "117869"
+  }
 }

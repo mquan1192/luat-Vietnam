@@ -859,8 +859,10 @@ pub fn dien(
     // và nghị quyết của Quốc hội đánh số riêng nên trùng số: 97/2015/QH13 vừa là Luật Phí và lệ phí vừa
     // là nghị quyết về chất vấn.
     let tra_so = |so: &str, nam: Option<i32>, la_nq: Option<bool>| -> Option<String> {
-        let mut ds = so_map
-            .get(&crate::thieu::norm(so))?
+        let cung_so = so_map.get(&crate::thieu::norm(so))?;
+        // Câu không nói rõ mà có cả hai thì lấy Luật.
+        let la_nq = la_nq.or_else(|| cung_so.iter().any(|x| !x.2).then_some(false));
+        let mut ds = cung_so
             .iter()
             .filter(|x| !so.contains("/QH") || la_nq.is_none_or(|n| n == x.2));
         if re_co_nam().is_match(so) {

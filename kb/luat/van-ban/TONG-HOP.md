@@ -8,9 +8,9 @@ Nghĩa là: các loại văn bản liệt kê dưới đây đã được đối
 
 - Văn bản ban hành gần nhất trong kho: 16/12/2026
 - Văn bản ban hành sớm nhất trong kho: 01/10/1945
-- Tổng số văn bản: 10.026
-- Tổng số điều đã tách: 212.724
-- Văn bản chưa có toàn văn (chỉ có thuộc tính + nguồn): 156
+- Tổng số văn bản: 10.073
+- Tổng số điều đã tách: 212.866
+- Văn bản chưa có toàn văn (chỉ có thuộc tính + nguồn): 163
 
 ## Trạng thái theo nguồn và loại
 
@@ -20,8 +20,8 @@ Nghĩa là: các loại văn bản liệt kê dưới đây đã được đối
 | congbao | Chỉ thị | 19/12/2026 23:27 (giờ VN) | 19/12/2026 23:27 (giờ VN) | 1003 |
 | congbao | Hiến pháp | 20/12/2026 06:32 (giờ VN) | 20/12/2026 06:32 (giờ VN) | 2 |
 | congbao | Luật | 19/12/2026 23:21 (giờ VN) | 19/12/2026 23:21 (giờ VN) | 617 |
-| congbao | Nghị định | 19/12/2026 23:21 (giờ VN) | 19/12/2026 23:21 (giờ VN) | 4724 |
-| congbao | Nghị quyết | 19/12/2026 23:21 (giờ VN) | 19/12/2026 23:21 (giờ VN) | 2729 |
+| congbao | Nghị định | 19/12/2026 23:21 (giờ VN) | 19/12/2026 23:21 (giờ VN) | 4719 |
+| congbao | Nghị quyết | 19/12/2026 23:21 (giờ VN) | 19/12/2026 23:21 (giờ VN) | 2781 |
 | congbao | Nghị quyết liên tịch | 19/12/2026 23:21 (giờ VN) | 19/12/2026 23:21 (giờ VN) | 29 |
 | congbao | Pháp lệnh | 19/12/2026 23:21 (giờ VN) | 19/12/2026 23:21 (giờ VN) | 56 |
 | congbao | Thông tư | 19/12/2026 23:27 (giờ VN) | 19/12/2026 23:27 (giờ VN) | 9 |

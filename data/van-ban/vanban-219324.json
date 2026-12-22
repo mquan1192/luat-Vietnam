@@ -1,11 +1,11 @@
 {
   "id": "vanban-219324",
   "so_ky_hieu": "34/2026/QH16",
-  "loai": "Luật",
+  "loai": "Nghị quyết",
   "co_quan": "Quốc hội",
   "ngay_ban_hanh": "2026-08-24",
   "ngay_hieu_luc": "2027-01-01",
-  "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật Đầu tư",
+  "trich_yeu": "Về công tác phòng, chống tội phạm và vi phạm pháp luật, công tác của Viện kiểm sát nhân dân, của Tòa án nhân dân và công tác thi hành án",
   "nguoi_ky": "Trần Thanh Mẫn",
   "nguon": {
     "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
@@ -23,7 +23,7 @@
       }
     ]
   },
-  "kb_path": "kb/luat/van-ban/luat/34-2026-qh16.md",
+  "kb_path": "kb/luat/van-ban/nghi-quyet/34-2026-qh16.md",
   "so_dieu": 8,
   "cau_truc": [
     {
@@ -230,14 +230,9 @@
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn.",
   "linh_vuc": [
-    "Doanh nghiệp, đầu tư, thương mại"
+    "Dân sự, gia đình, tư pháp"
   ],
   "quan_he": [
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "143/2025/QH15",
-      "id": "congbao-468703"
-    },
     {
       "loai": "thay_the",
       "so_ky_hieu": "96/2019/QH14",

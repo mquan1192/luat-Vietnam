@@ -24,8 +24,54 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-quyet/30-2026-qh16.md",
-  "so_dieu": 0,
-  "cau_truc": [],
-  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "QUÓC HỘI CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "= Độc lập - Tự do - Hạnh phỳc Nghị quyết số: 30/2026/QH16 — TC h NGHỊQUYẾT Về việc thành lập thành phụ Đông Nai QUỂC HỘI Căn cứ Hiến phỏp nước Cộng hũa xó hội chủ nghĩa Việt Nam đã được sửa đổi, bố sung một số điều theo Nghị quyết số 203⁄2025⁄QHĂ5, Căn cứ Luật Tổ chức chỉnh quyờn địa phương số 72/2025%⁄⁄QHĂ5;",
+        "Xét Tờ trình số 213/TTr-CP ngày l6 tháng 4 năm 2026 của Chính phủ, Báo cáo thấm tra số 75/BC-UBPLTP16 ngày 17 tháng 4 năm 2026 của Ủy ban Pháp luật và Tư pháp của Quốc hội và ý kiến của các vị đại biểu Quốc hội, QUYÉT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Thành lập thành phố Đồng Nai",
+      "noi_dung": [
+        "Thành lập thành phố Đồng Nai trên cơ sở toàn bộ diện tích tự nhiên và quy mô dân sô của tỉnh Đông Nai.",
+        "Thành phố Đồng Nai giáp Thành phó Hồ Chí Minh, tỉnh Lâm Đồng, tỉnh Tây Ninh và Vương quôc Campuchia."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Hiệu lực thi hành",
+      "noi_dung": [
+        "Nghị quyết này có hiệu lực thi hành từ ngày 30 tháng 4 năm 2026."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Tổ chức thực hiện",
+      "noi_dung": [
+        "1. Chính phủ, Hội đồng nhân dân, Ủy ban nhân dân tỉnh Đồng Nai (Hội đồng nhân dân, Ủy ban nhân dân thành phố Đồng Nai kế từ ngày Nghị quyết này có hiệu lực thi hành) và các cơ quan, tô chức hữu quan có trách nhiệm tô chức thi hành Nghị quyết này; sắp xếp, kiện toàn tổ chức bộ máy các cơ quan, tô chức ở địa phương theo quy định; ôn định đời sống của Nhân dân địa phương, bảo đảm yêu câu phát triên kinh tê - xã hội, quộc phòng và an ninh trên địa bàn.",
+        "2. Các cơ quan, tổ chức, đơn vị có tên gọi gắn với địa danh tỉnh Đồng Nai được đôi tên đề hoạt động với tên gọi thành phố Đông Nai kê từ ngày Nghị quyêt này có hiệu lực thi hành.",
+        "3. Văn bản, giấy tờ đã được cơ quan, chức danh có thẩm quyên ban hành, cấp trước ngày Nghị quyết này có hiệu lực thi hành mà chưa hết hiệu lực hoặc chưa hệt thời hạn sử dụng thì tiêp tục được áp dụng, sử dụng theo quy định của ì 2 pháp luật cho đến khi hết thời hạn hoặc được sửa đổi, bổ sung, thay thế, bãi bỏ, hủy bỏ, thu hồi bởi cơ quan, người có thâm quyên.",
+        "4. Kế từ ngày Nghị quyết này có hiệu lực thi hành, ngoài các chế độ, chính sách đôi với thành phô trực thuộc trung ương, các cơ chê, chê độ, chính sách đặc thù đôi với tỉnh Đông Nai vẫn tiếp tục được thực hiện trên địa bàn thành phô Đông Nai cho đên hết giai đoạn áp dụng hoặc đên khi có quyêt định của cơ quan có thâm quyên.",
+        "=5\"... =>... ..,..........."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Nghị quyết này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XEI, kỳ họp thứ Nhất thông qua ngày 24 tháng 4 năm 2026. # „CHỦ ÓC HỌI ⁄Z : KU TỊCH QUỐC HỘ ⁄ \"5 ca V/V \"\\ ©3⁄2ì/ƒ C:",
+        "À C7 đt KŠ Z s.",
+        "ïSS<=\"\" Trần Thanh Mẫn"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Độ tin cậy máy báo: 93%. Đối chiếu bản PDF gốc trước khi trích dẫn.",
   "tinh_trang": "con_hieu_luc"
 }

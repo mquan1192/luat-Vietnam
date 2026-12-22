@@ -1,6 +1,6 @@
 {
   "id": "vanban-84687",
-  "so_ky_hieu": "27/2008/NĐ-CP",
+  "so_ky_hieu": "27/2009/NĐ-CP",
   "loai": "Nghị định",
   "co_quan": "Chính phủ",
   "ngay_ban_hanh": "2009-03-19",
@@ -22,7 +22,7 @@
       }
     ]
   },
-  "kb_path": "kb/luat/van-ban/nghi-dinh/27-2008-nd-cp.md",
+  "kb_path": "kb/luat/van-ban/nghi-dinh/27-2009-nd-cp.md",
   "so_dieu": 2,
   "cau_truc": [
     {
@@ -104,9 +104,15 @@
   "bi_tac_dong": [
     {
       "loai": "thay_the",
-      "so_ky_hieu": "78/2019/NĐ-CP",
-      "id": "congbao-29814"
+      "so_ky_hieu": "08/2016/NĐ-CP",
+      "id": "congbao-18961"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2016-03-10",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "12256"
+  }
 }

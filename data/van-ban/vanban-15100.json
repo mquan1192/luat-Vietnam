@@ -1,6 +1,6 @@
 {
   "id": "vanban-15100",
-  "so_ky_hieu": "03/2005/ND-CP",
+  "so_ky_hieu": "03/2006/NĐ-CP",
   "loai": "Nghị định",
   "co_quan": "Chính phủ",
   "ngay_ban_hanh": "2006-01-06",
@@ -22,7 +22,7 @@
       }
     ]
   },
-  "kb_path": "kb/luat/van-ban/nghi-dinh/03-2005-nd-cp-vanban-15100.md",
+  "kb_path": "kb/luat/van-ban/nghi-dinh/03-2006-nd-cp.md",
   "so_dieu": 5,
   "cau_truc": [
     {
@@ -116,5 +116,19 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Lao động, việc làm, an sinh xã hội"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "168/2007/NĐ-CP",
+      "id": "vanban-47339"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2008-01-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "16829"
+  }
 }

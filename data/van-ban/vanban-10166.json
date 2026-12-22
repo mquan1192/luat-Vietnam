@@ -1,6 +1,6 @@
 {
   "id": "vanban-10166",
-  "so_ky_hieu": "05/2001/NĐ-CP",
+  "so_ky_hieu": "05/2002/NĐ-CP",
   "loai": "Nghị định",
   "co_quan": "Chính phủ",
   "ngay_ban_hanh": "2002-01-11",
@@ -30,7 +30,7 @@
       }
     ]
   },
-  "kb_path": "kb/luat/van-ban/nghi-dinh/05-2001-nd-cp.md",
+  "kb_path": "kb/luat/van-ban/nghi-dinh/05-2002-nd-cp.md",
   "so_dieu": 4,
   "cau_truc": [
     {
@@ -133,12 +133,10 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
-  "bi_tac_dong": [
-    {
-      "loai": "thay_the",
-      "so_ky_hieu": "160/2006/NĐ-CP",
-      "id": "vanban-19098"
-    }
-  ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "22865"
+  }
 }

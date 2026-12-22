@@ -1,11 +1,11 @@
 {
   "id": "congbao-5425",
   "so_ky_hieu": "53/2010/QH12",
-  "loai": "Luật",
+  "loai": "Nghị quyết",
   "co_quan": "QUỐC HỘI",
   "ngay_ban_hanh": "2010-11-15",
   "ngay_hieu_luc": "2010-11-15",
-  "trich_yeu": "Luật Thi hành án hình sự.",
+  "trich_yeu": "về phân bổ ngân sách trung ương năm 2011.",
   "nguoi_ky": "NGUYỄN PHÚ TRỌNG",
   "nguon": {
     "ten": "Công báo (congbao.chinhphu.vn)",
@@ -25,7 +25,7 @@
       }
     ]
   },
-  "kb_path": "kb/luat/van-ban/luat/53-2010-qh12-congbao-5425.md",
+  "kb_path": "kb/luat/van-ban/nghi-quyet/53-2010-qh12.md",
   "so_dieu": 5,
   "cau_truc": [
     {
@@ -81,13 +81,13 @@
       "so": "5",
       "tieu_de": "Ủy ban thường vụ Quốc hội, Ủy ban Tài chính - Ngân sách, Hội đồng",
       "noi_dung": [
-        "Dân tộc và các Ủy ban khác của Quốc hội, các Đoàn đại biểu Quốc hội và các đại biểu Quốc hội theo chức năng, nhiệm vụ của mình, giám sát việc phân giao và chấp hành dự toán ngân sách nhà nước năm 2011 của các Bộ, cơ quan khác ở Trung ương và Hội đồng nhân dân, Ủy ban nhân dân các cấp theo quy định của pháp luật./.",
-        "_________________________________"
+        "Dân tộc và các Ủy ban khác của Quốc hội, các Đoàn đại biểu Quốc hội và các đại biểu Quốc hội theo chức năng, nhiệm vụ của mình, giám sát việc phân giao và chấp hành dự toán ngân sách nhà nước năm 2011 của các Bộ, cơ quan khác ở Trung ương và Hội đồng nhân dân, Ủy ban nhân dân các cấp theo quy định của pháp luật./."
       ]
     },
     {
       "kind": "cuoi",
       "noi_dung": [
+        "_________________________________",
         "Nghị quyết này đã được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XII, kỳ họp thứ tám thông qua ngày 15 tháng 11 năm 2010./.",
         "CHỦ TỊCH QUỐC HỘI",
         "Nguyễn Phú Trọng",
@@ -1299,5 +1299,9 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

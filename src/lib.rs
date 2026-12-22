@@ -6,6 +6,7 @@ pub mod build;
 pub mod congbao;
 pub mod dieu_hanh;
 pub mod dieu_uoc;
+pub mod dinh_chinh;
 pub mod docx;
 pub mod hop_nhat;
 pub mod http;
