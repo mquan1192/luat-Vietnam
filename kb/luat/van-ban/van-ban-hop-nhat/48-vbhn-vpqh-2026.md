@@ -6,7 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-03-17
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-48-vbhn-vpqh-469133.htm
 fetched_at: 2026-12-13T05:40:59.219828259+00:00
-linh_vuc: ["Hình sự, an ninh, quốc phòng", "Tài chính, thuế, ngân hàng"]
+linh_vuc: ["Hình sự, an ninh, quốc phòng", "Giáo dục, khoa học, thông tin"]
 ---
 
 # Văn bản hợp nhất số 48/VBHN-VPQH: hợp nhất Luật Giáo dục quốc phòng và an ninh
@@ -20,7 +20,7 @@ linh_vuc: ["Hình sự, an ninh, quốc phòng", "Tài chính, thuế, ngân hà
 | Ngày hiệu lực | không nêu |
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Giáo dục quốc phòng và an ninh |
-| Lĩnh vực (tự phân loại) | Hình sự, an ninh, quốc phòng; Tài chính, thuế, ngân hàng |
+| Lĩnh vực (tự phân loại) | Hình sự, an ninh, quốc phòng; Giáo dục, khoa học, thông tin |
 | Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn

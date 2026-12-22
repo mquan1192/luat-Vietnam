@@ -7,7 +7,7 @@ ngay_ban_hanh: 2006-04-21
 ngay_hieu_luc: 2006-05-16
 nguon: https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16238
 fetched_at: 2026-08-08T12:13:09+00:00
-linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Tài chính, thuế, ngân hàng"]
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
 tinh_trang: con_hieu_luc
 ---
 
@@ -22,7 +22,7 @@ tinh_trang: con_hieu_luc
 | Ngày hiệu lực | 16/05/2006 |
 | Người ký | Phan Văn Khải, Phạm Thế Duyệt |
 | Trích yếu | Về việc ban hành Quy chế "Mặt trận Tổ quốc Việt Nam giám sát cán bộ, công chức, đảng viên ở khu dân cư" |
-| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức; Tài chính, thuế, ngân hàng |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 | Tình trạng trên vbpl.vn (bản chụp 08/08/2026) | Còn hiệu lực |
 

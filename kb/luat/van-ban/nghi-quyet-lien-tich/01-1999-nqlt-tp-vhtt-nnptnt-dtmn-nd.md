@@ -7,7 +7,7 @@ ngay_ban_hanh: 1999-09-07
 ngay_hieu_luc: 1999-09-22
 nguon: https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=36508
 fetched_at: 2026-08-08T12:13:09+00:00
-linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Tài chính, thuế, ngân hàng"]
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Tài nguyên, môi trường, nông nghiệp"]
 tinh_trang: con_hieu_luc
 ---
 
@@ -22,7 +22,7 @@ tinh_trang: con_hieu_luc
 | Ngày hiệu lực | 22/09/1999 |
 | Người ký | Uông Chu Lưu, Nguyễn Văn Đẳng, Lù Văn Que, Lê Văn Nhẫn, Phan Khắc Hải |
 | Trích yếu | Về việc phối hợp phổ biến, giáo dục pháp luật cho cán bộ, nhân dân ở nông thôn, vùng cao, vùng sâu, vùng xa, vùng đồng bào dân tộc ít người |
-| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức; Tài chính, thuế, ngân hàng |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức; Tài nguyên, môi trường, nông nghiệp |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 | Tình trạng trên vbpl.vn (bản chụp 08/08/2026) | Còn hiệu lực |
 

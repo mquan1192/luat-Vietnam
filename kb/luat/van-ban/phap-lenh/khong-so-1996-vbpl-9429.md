@@ -7,7 +7,7 @@ ngay_ban_hanh: 1996-02-15
 ngay_hieu_luc: 1996-02-24
 nguon: https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9429
 fetched_at: 2026-08-08T12:13:09+00:00
-linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Tài chính, thuế, ngân hàng"]
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
 tinh_trang: con_hieu_luc
 ---
 
@@ -22,7 +22,7 @@ tinh_trang: con_hieu_luc
 | Ngày hiệu lực | 24/02/1996 |
 | Người ký | Nông Đức Mạnh |
 | Trích yếu | Về giám sát và hướng dẫn của Uỷ ban Thường vụ Quốc hội, hướng dẫn và kiểm tra của Chính phủ đối với Hội đồng nhân dân |
-| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức; Tài chính, thuế, ngân hàng |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 | Tình trạng trên vbpl.vn (bản chụp 08/08/2026) | Còn hiệu lực |
 
