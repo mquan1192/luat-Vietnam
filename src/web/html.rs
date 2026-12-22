@@ -545,6 +545,14 @@ fn tinh_huong(app: &App) -> String {
             esc(q)
         );
     }
+    if !super::tra_bang::cac_trang(app).is_empty() {
+        let _ = write!(
+            s,
+            r#"<a href="{}{}"><b>Tra bảng</b><small>lương tối thiểu, thuế suất, hóa chất</small></a>"#,
+            app.base,
+            super::tra_bang::DUONG
+        );
+    }
     s.push_str("</div></section>");
     s
 }
@@ -2523,6 +2531,12 @@ pub fn results_ex(
             app,
             r.them_dau.as_deref().unwrap_or(q),
         ));
+        s.push_str(&super::luong_vung::the_tim(
+            app,
+            r.them_dau.as_deref().unwrap_or(q),
+            today_vn(),
+        ));
+        s.push_str(&super::tra_bang::the_tim(app, q));
     }
     s.push_str(&ai_chon_khung(app, q, f, xem, page, r));
     if let Some(d) = &r.so_do {
@@ -3538,6 +3552,13 @@ pub fn huong_dan(app: &App) -> String {
             s,
             r#"<section class="hd-s"><h2><b class="num">+</b>Biển báo và vạch kẻ đường</h2><div><p>Trang <a href="{b}{}">Biển báo và vạch kẻ đường</a> hiện hình, mã, ý nghĩa và mục quy định của từng biển. Gõ tên (ví dụ "cấm rẽ trái"), mã (ví dụ "P.123") hoặc chọn nhóm. Ở ô tìm chung, gõ mã biển hoặc thêm chữ "biển báo" cũng ra hình. Hình và lời tách từ bản Công báo của quy chuẩn.</p></div></section>"#,
             super::bien_bao::DUONG
+        );
+    }
+    if !super::tra_bang::cac_trang(app).is_empty() {
+        let _ = write!(
+            s,
+            r#"<section class="hd-s"><h2><b class="num">+</b>Tra bảng</h2><div><p>Trang <a href="{b}{}">Tra bảng</a> gom các bảng hay tra: lương tối thiểu theo xã, phường; thuế xuất khẩu, nhập khẩu theo mã hàng; danh mục hóa chất; phòng cháy, chữa cháy. Mỗi bảng tìm cả trong văn bản gốc và văn bản sửa đổi còn hiệu lực, dòng tìm được kèm hàng tiêu đề và các dòng cấp trên. Văn bản khác có bảng dài cũng có ô "Tra trong bảng" ở đầu trang.</p></div></section>"#,
+            super::tra_bang::DUONG
         );
     }
     s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>Sơ đồ quan hệ</h2><div><p>Tìm đúng tên một văn bản (ví dụ "luật bảo hiểm xã hội") thì trang kết quả có thêm sơ đồ: bên trái là văn bản mà nó thay thế, sửa đổi hoặc hướng dẫn, bên phải là văn bản ra sau tác động tới nó. Viền nét đứt là văn bản đã hết hiệu lực; bấm vào ô để mở văn bản. Ở trang văn bản, sơ đồ nằm trong mục "Sơ đồ quan hệ" thu gọn đầu trang. Quan hệ do máy tự nhận từ điều khoản thi hành, nên có thể thiếu.</p></div></section>"#);
