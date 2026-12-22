@@ -13,7 +13,7 @@ can_cu: congbao-46568 3 | 8972148d0038
 can_cu: congbao-472055 3 | 3f5b0a2a1ca6
 da_xem: 53/2026/QH16, 52/2026/QH16, 424/2026/NĐ-CP, 399/2026/NĐ-CP
 kiem_ngay: 22/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 **Tiền đóng mỗi tháng = Tiền lương làm căn cứ đóng × Tỷ lệ**

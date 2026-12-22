@@ -9,7 +9,7 @@ can_cu: congbao-32732 66,67 | 473a1c0b2462
 can_cu: vanban-220665 1 | 462dde661045
 da_xem: 52/2026/QH16
 kiem_ngay: 22/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 | Nghỉ phép năm, hưởng nguyên lương | Số ngày (làm đủ 12 tháng) |

@@ -7,7 +7,7 @@ can_cu: congbao-45562 38,39 | 548559308c4a
 can_cu: congbao-46568 3 | 8972148d0038
 da_xem: 52/2026/QH16, 399/2026/NĐ-CP
 kiem_ngay: 22/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 **Mức hưởng mỗi tháng = 60% × Bình quân tiền lương đóng bảo hiểm thất nghiệp của 6 tháng gần nhất**

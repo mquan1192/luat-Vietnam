@@ -7,7 +7,7 @@ tru: bán nhà|nhà đất|chuyển nhượng|bất động sản|chứng khoán
 can_cu: congbao-468671 8,9,10,29 | 89b06db08cc9
 da_xem: 09/2026/QH16
 kiem_ngay: 22/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 **Thuế = Thu nhập tính thuế × Thuế suất lũy tiến**

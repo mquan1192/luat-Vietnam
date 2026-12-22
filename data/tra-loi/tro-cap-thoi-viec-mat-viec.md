@@ -8,7 +8,7 @@ can_cu: congbao-30232 34,46,47 | 9dea98d393e5
 can_cu: congbao-32732 8 | d3829df85c72
 da_xem: 52/2026/QH16
 kiem_ngay: 22/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 | Khoản | Công thức | Khi nào |

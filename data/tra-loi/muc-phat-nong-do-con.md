@@ -7,7 +7,7 @@ tru: trẻ em|bán rượu|quảng cáo|đường sắt|đường thủy|tàu|m�
 can_cu: congbao-43733 6,7,8,9 | 7e23ff36e7fc
 da_xem: 238/2026/NĐ-CP
 kiem_ngay: 22/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 | Nồng độ cồn | Xe máy | Ô tô |

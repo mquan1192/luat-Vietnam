@@ -6,7 +6,7 @@ tru: khen thưởng|thi đua|trúng thưởng|công chức|viên chức|cán b�
 can_cu: congbao-30232 104 | 27ea5fda5297
 da_xem: 52/2026/QH16
 kiem_ngay: 22/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 Bộ luật Lao động **không có công thức tính thưởng và không buộc doanh nghiệp phải thưởng Tết hay trả lương tháng 13**. Mức thưởng do người sử dụng lao động quyết định theo kết quả sản xuất, kinh doanh và mức độ hoàn thành công việc.

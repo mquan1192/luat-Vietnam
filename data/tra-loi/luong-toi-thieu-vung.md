@@ -7,7 +7,7 @@ can_cu: congbao-46568 3,4,5 | bf5621cebc08
 can_cu: congbao-470908 3,4,5 | 5d0794b7bc24
 da_xem: 399/2026/NĐ-CP
 kiem_ngay: 22/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 | Vùng | Đến hết 31/12/2026: tháng | Đến hết 31/12/2026: giờ | Từ 01/01/2027: tháng | Từ 01/01/2027: giờ |

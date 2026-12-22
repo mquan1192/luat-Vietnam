@@ -8,7 +8,7 @@ can_cu: congbao-43378 6,7,8,9 | 9dc8cc9647fb
 can_cu: congbao-42555 34 | fe3e44f5388e
 da_xem: 236/2026/NĐ-CP, 241/2026/NĐ-CP
 kiem_ngay: 22/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 Có biển báo tốc độ thì đi theo biển báo. Không có biển thì áp dụng mức tối đa dưới đây.
