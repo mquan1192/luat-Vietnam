@@ -1,6 +1,7 @@
 //! Web tra cứu: axum + Tantivy, HTML dựng ở máy chủ.
 
 pub mod ai_chon;
+pub mod bien_bao;
 pub mod co_quan;
 pub mod giao_thong;
 pub mod hang_cho;
@@ -146,6 +147,8 @@ pub struct App {
     pub tra_loi_nhap: bool,
     /// Bảng mức phạt giao thông và các lý do bảng có thể đã cũ; None = kho không có bảng.
     pub muc_phat: Option<(crate::muc_phat::Bang, Vec<String>)>,
+    /// Biển báo và vạch kẻ đường, tách từ quy chuẩn báo hiệu đường bộ.
+    pub bien_bao: Option<bien_bao::Bo>,
 }
 
 /// Một văn bản chỉ đạo điều hành kèm các từ đã tách sẵn để lọc theo từ khóa.
@@ -489,6 +492,13 @@ impl App {
         } else {
             None
         };
+        let bien_bao = if cfg.data_root.join(bien_bao::FILE).exists() {
+            bien_bao::nap(&cfg.data_root)
+                .map_err(|e| eprintln!("Biển báo giao thông: không đọc được ({e:#})."))
+                .ok()
+        } else {
+            None
+        };
         let base = cfg.base.trim_end_matches('/').to_string();
         let nhat_ky = if cfg.nhat_ky {
             nhat_ky::NhatKy::mo(&cfg.index_dir)
@@ -508,6 +518,7 @@ impl App {
             tra_loi,
             tra_loi_nhap: cfg.tra_loi_nhap,
             muc_phat,
+            bien_bao,
             data_root: cfg.data_root,
             base,
             goc_base: cfg.goc_base,
@@ -1286,6 +1297,12 @@ async fn sitemap(State(app): St) -> Response {
             ));
         }
     }
+    if let Some(b) = &app.bien_bao {
+        s.push_str(&format!("<url><loc>{u}{}</loc></url>\n", bien_bao::DUONG));
+        for d in b.trang_con() {
+            s.push_str(&format!("<url><loc>{u}{d}</loc></url>\n"));
+        }
+    }
     for c in &app.catalog {
         s.push_str(&format!(
             "<url><loc>{u}/van-ban/{}</loc></url>\n",
@@ -1423,6 +1440,42 @@ async fn muc_phat_trang(State(app): St, Query(p): Query<MucPhatQ>) -> Response {
     }
 }
 
+async fn bien_bao_trang(State(app): St, Query(p): Query<MucPhatQ>) -> Response {
+    match bien_bao::trang(&app, p.q.trim(), &p.nhom) {
+        Some(s) => Html(s).into_response(),
+        None => not_found(State(app)).await,
+    }
+}
+
+async fn bien_bao_muc(State(app): St, AxPath(k): AxPath<String>) -> Response {
+    match bien_bao::mot_muc(&app, &k) {
+        Some(s) => Html(s).into_response(),
+        None => not_found(State(app)).await,
+    }
+}
+
+/// Hình biển báo; tên phải có trong dữ liệu nên không đọc được file ngoài thư mục hình.
+async fn bien_bao_hinh(State(app): St, AxPath(ten): AxPath<String>) -> Response {
+    let f = app
+        .bien_bao
+        .as_ref()
+        .and_then(|b| b.hinh(&app.data_root, &ten));
+    let Some(f) = f else {
+        return StatusCode::NOT_FOUND.into_response();
+    };
+    match tokio::task::spawn_blocking(move || std::fs::read(f)).await {
+        Ok(Ok(d)) => (
+            [
+                (header::CONTENT_TYPE, "image/webp"),
+                (header::CACHE_CONTROL, "public, max-age=604800"),
+            ],
+            d,
+        )
+            .into_response(),
+        _ => StatusCode::NOT_FOUND.into_response(),
+    }
+}
+
 async fn tra_loi_trang(State(app): St) -> Response {
     Html(html::tra_loi(&app)).into_response()
 }
@@ -1477,6 +1530,9 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/huong-dan", get(huong_dan))
         .route("/tra-loi", get(tra_loi_trang))
         .route(giao_thong::DUONG, get(muc_phat_trang))
+        .route(bien_bao::DUONG, get(bien_bao_trang))
+        .route("/giao-thong/bien-bao/{khoa}", get(bien_bao_muc))
+        .route("/giao-thong/hinh/{ten}", get(bien_bao_hinh))
         .route("/van-ban/{id}", get(van_ban))
         .route("/static/style.css", get(style))
         .route("/static/app.js", get(app_js))
