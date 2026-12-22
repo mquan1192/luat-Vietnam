@@ -7,7 +7,6 @@ ngay_ban_hanh: 2017-06-15
 ngay_hieu_luc: 2017-06-15
 nguon: https://congbao.chinhphu.vn/van-ban/nghi-quyet-lien-tich-so-403-2017-nqlt-ubtvqh14-cp-dctubtwmttqvn-24072.htm
 fetched_at: 2026-12-14T00:15:59.968470637+00:00
-linh_vuc: ["Tài chính, thuế, ngân hàng"]
 tinh_trang: con_hieu_luc
 ---
 
@@ -22,7 +21,7 @@ tinh_trang: con_hieu_luc
 | Ngày hiệu lực | 15/06/2017 |
 | Người ký | NGUYỄN THIỆN NHÂN - NGUYỄN XUÂN PHÚC - NGUYỄN THỊ KIM NGÂN |
 | Trích yếu | quy định chi tiết các hình thức giám sát, phản biện xã hội của Mặt trận Tổ quốc Việt Nam. |
-| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng |
+| Lĩnh vực (tự phân loại) | chưa phân loại |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 | Tình trạng trên vbpl.vn (bản chụp 08/08/2026) | Còn hiệu lực |
 

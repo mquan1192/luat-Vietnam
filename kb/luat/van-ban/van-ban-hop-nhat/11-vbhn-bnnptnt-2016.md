@@ -6,7 +6,7 @@ co_quan: ""
 ngay_ban_hanh: 2016-10-20
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-11-vbhn-bnnptnt-21361.htm
 fetched_at: 2026-12-14T11:36:17.604422026+00:00
-linh_vuc: ["Tài chính, thuế, ngân hàng", "Tài nguyên, môi trường, nông nghiệp"]
+linh_vuc: ["Tài nguyên, môi trường, nông nghiệp"]
 ---
 
 # Văn bản hợp nhất số 11/VBHN-BNNPTNT: hợp nhất Thông tư quy định việc kiểm tra, giám sát và xử lý vi phạm các chất cấm thuộc nhóm Beta-agonist trong chăn nuôi.
@@ -20,7 +20,7 @@ linh_vuc: ["Tài chính, thuế, ngân hàng", "Tài nguyên, môi trường, n�
 | Ngày hiệu lực | không nêu |
 | Người ký | VŨ VĂN TÁM |
 | Trích yếu | hợp nhất Thông tư quy định việc kiểm tra, giám sát và xử lý vi phạm các chất cấm thuộc nhóm Beta-agonist trong chăn nuôi. |
-| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng; Tài nguyên, môi trường, nông nghiệp |
+| Lĩnh vực (tự phân loại) | Tài nguyên, môi trường, nông nghiệp |
 | Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
