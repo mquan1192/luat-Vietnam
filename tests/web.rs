@@ -2,6 +2,7 @@
 
 use luat::web::{html, App, Config};
 use std::fs;
+use std::sync::Arc;
 
 /// Mỗi test dùng một thư mục riêng (`ten`) vì các test chạy song song trong cùng tiến trình.
 fn fixture(ten: &str) -> std::path::PathBuf {
@@ -128,6 +129,8 @@ fn search_and_render() {
                 nam: "",
                 lv: "",
                 tt: "",
+                nhom: "",
+                tu: None,
                 q,
                 sx: "",
                 kieu,
@@ -700,6 +703,8 @@ fn lp<'a>(lv: &'a str, tt: &'a str, loai: &'a str) -> html::ListParams<'a> {
         nam: "",
         lv,
         tt,
+        nhom: "",
+        tu: None,
         q: "",
         sx: "",
         kieu: "",
@@ -1250,6 +1255,99 @@ fn nhat_ky_cau_tim_khong_ra() {
         .text()
         .unwrap();
     assert!(!trang.contains(r#"class="aichon""#));
+    let _ = fs::remove_dir_all(&root);
+}
+
+#[test]
+fn ai_chon_xep_hang_khong_chan_trang_khac() {
+    use luat::web::{ai_chon::AiChon, hang_cho::Cua};
+    use std::sync::{atomic::AtomicUsize, atomic::Ordering, mpsc, Mutex};
+    use std::time::Duration;
+    let root = fixture("ai-hang");
+    let mut app = load_app(&root);
+    // Mô hình giả: mỗi lượt chấm phải đợi một tín hiệu mới xong.
+    let (mo, doi) = mpsc::channel::<bool>();
+    let doi = Mutex::new(doi);
+    let so_cham = Arc::new(AtomicUsize::new(0));
+    let dem = so_cham.clone();
+    app.ai_chon = Some(
+        AiChon::voi(Box::new(move |_, van| {
+            dem.fetch_add(1, Ordering::SeqCst);
+            anyhow::ensure!(doi.lock().unwrap().recv()?, "mô hình lỗi (thử)");
+            Ok(vec![1.0; van.len()])
+        }))
+        .unwrap(),
+    );
+    app.cua_tim = Cua::moi(1, 0, Duration::from_millis(50));
+    let app = Arc::new(app);
+    let std_listener = std::net::TcpListener::bind("127.0.0.1:0").unwrap();
+    std_listener.set_nonblocking(true).unwrap();
+    let addr = std_listener.local_addr().unwrap();
+    let app2 = app.clone();
+    std::thread::spawn(move || {
+        tokio::runtime::Builder::new_current_thread()
+            .enable_all()
+            .build()
+            .unwrap()
+            .block_on(async {
+                let l = tokio::net::TcpListener::from_std(std_listener).unwrap();
+                axum::serve(l, luat::web::router(app2)).await.unwrap();
+            });
+    });
+    let c = reqwest::blocking::Client::builder()
+        .no_proxy()
+        .build()
+        .unwrap();
+    let goi = |duong: &str, q: &str| {
+        let r = c
+            .get(format!("http://{addr}/luat{duong}"))
+            .query(&[("q", q)])
+            .send()
+            .unwrap();
+        (r.status().as_u16(), r.text().unwrap())
+    };
+    let toi_xong = |q: &str| loop {
+        let r = goi("/tim/ai", q);
+        if r.0 != 202 {
+            return r;
+        }
+    };
+
+    let (ma, chu) = goi("/tim/ai", "thời hạn sử dụng đất");
+    assert_eq!(ma, 202);
+    assert!(chu.contains("đang đọc"), "{chu}");
+    let (ma, chu) = goi("/tim/ai", "đất nông nghiệp");
+    assert_eq!(ma, 202);
+    assert!(chu.contains("trước bạn còn 1 câu"), "{chu}");
+    // AI đang bận: trang tìm và trang văn bản vẫn trả lời.
+    let (ma, trang) = goi("/tim", "thời hạn sử dụng đất");
+    assert_eq!(ma, 200);
+    assert!(trang.contains(r#"class="aichon""#));
+    assert_eq!(goi("/van-ban/congbao-1", "").0, 200);
+
+    mo.send(true).unwrap();
+    // Cùng câu, khác chữ hoa và khoảng trắng: dùng lại kết quả.
+    let (ma, chu) = toi_xong("Thời hạn  sử dụng ĐẤT");
+    assert_eq!(ma, 200);
+    assert!(chu.contains(r#"class="aichon-ds""#), "{chu}");
+    mo.send(false).unwrap();
+    assert_eq!(toi_xong("đất nông nghiệp").0, 500);
+    assert_eq!(so_cham.load(Ordering::SeqCst), 2);
+
+    // Hết lượt tìm: trang báo đang đông, không treo.
+    let rt = tokio::runtime::Builder::new_current_thread()
+        .build()
+        .unwrap();
+    let phep = rt.block_on(app.cua_tim.vao()).unwrap();
+    let r = c
+        .get(format!("http://{addr}/luat/tim"))
+        .query(&[("q", "thời hạn sử dụng đất")])
+        .send()
+        .unwrap();
+    assert_eq!(r.status(), 503);
+    assert_eq!(r.headers()["retry-after"], "5");
+    drop(phep);
+    assert_eq!(goi("/tim", "thời hạn sử dụng đất").0, 200);
     let _ = fs::remove_dir_all(&root);
 }
 
@@ -1858,5 +1956,65 @@ fn muc_phat_giao_thong() {
     assert!(trang(&app, Loc::default(), nay)
         .unwrap()
         .contains("Bảng này có thể đã cũ"));
+    let _ = fs::remove_dir_all(&root);
+}
+
+/// Trang tổng quan: văn bản mới 3 tháng theo nhóm; liên kết "Xem tất cả" ra đúng danh mục đã lọc.
+#[test]
+fn van_ban_moi_ba_thang() {
+    let root = fixture("moi3t");
+    let vb = |id: &str, so: &str, ngay: &str, hl: serde_json::Value, ty: &str, lv: &[&str]| {
+        serde_json::json!({"id": id, "so_ky_hieu": so, "loai": "Nghị định", "co_quan": "Chính phủ",
+            "ngay_ban_hanh": ngay, "ngay_hieu_luc": hl, "trich_yeu": ty, "so_dieu": 1,
+            "nguon": "https://congbao.chinhphu.vn/x", "linh_vuc": lv})
+    };
+    let cat = serde_json::json!({"tong_hop_den": null, "so_van_ban": 4, "van_ban": [
+        vb("m-1", "9/2026/NĐ-CP", "2026-12-20", "2027-02-01".into(), "Quy định về thuế <b>", &[LV_TC]),
+        vb("m-2", "8/2026/NĐ-CP", "2026-09-22", serde_json::Value::Null, "Tên không có nhóm", &[]),
+        vb("m-3", "7/2026/NĐ-CP", "2026-09-21", serde_json::Value::Null, "Quy định cũ về thuế", &[LV_TC]),
+    ]});
+    let goc = fs::read_to_string(root.join("data/van-ban/congbao-1.json")).unwrap();
+    for id in ["m-1", "m-2", "m-3"] {
+        let mut d: serde_json::Value = serde_json::from_str(&goc).unwrap();
+        d["id"] = id.into();
+        d["quan_he"] = serde_json::json!([{"loai": "thay_the", "so_ky_hieu": "1/2020/NĐ-CP"}]);
+        fs::write(root.join(format!("data/van-ban/{id}.json")), d.to_string()).unwrap();
+    }
+    fs::write(root.join("data/catalog.json"), cat.to_string()).unwrap();
+    let app = load_app(&root);
+    let today = chrono::NaiveDate::from_ymd_opt(2026, 12, 22).unwrap();
+    let page = html::home_at(&app, today);
+    let khoi = page
+        .split(r#"id="vb-moi""#)
+        .nth(1)
+        .and_then(|s| s.split("</section>").next())
+        .expect("thiếu khối văn bản mới");
+    assert!(khoi.contains(r#"<b class="num">2</b> văn bản ban hành từ"#));
+    // Ngày 22/09 còn trong khung, 21/09 đã ra ngoài.
+    assert!(khoi.contains(r#"data-id="m-1""#) && khoi.contains(r#"data-id="m-2""#));
+    assert!(!khoi.contains(r#"data-id="m-3""#));
+    assert!(khoi.contains("Có hiệu lực từ 01/02/2027"));
+    assert!(khoi.contains(r#"<i class="nml nml-tt">Thay thế</i>"#));
+    assert!(khoi.contains("thuế &lt;b&gt;"));
+    // Văn bản chưa xếp nhóm vẫn hiện, nhưng không có nút lọc riêng; nhóm trống thì không hiện.
+    assert!(khoi.contains(r#"<article class="nmc" data-n="-" data-ids="m-2">"#));
+    assert!(!khoi.contains(r#"aria-pressed="false" data-n="-""#));
+    assert!(!khoi.contains(r#"data-n="nha-dat""#));
+    assert!(khoi.contains(r#"href="/luat/danh-muc?gan=3t&amp;nhom=tai-chinh""#));
+
+    let mut p = lp("", "", "");
+    p.nhom = "tai-chinh";
+    assert!(html::danh_muc(&app, &p).contains("<b>2</b><span>văn bản khớp bộ lọc"));
+    p.tu = Some(luat::web::moi::tu_ngay(today));
+    let dm = html::danh_muc(&app, &p);
+    assert!(dm.contains("<b>1</b><span>văn bản khớp bộ lọc"));
+    assert!(dm.contains("3 tháng gần đây (từ 22/09/2026)"));
+    // Ô tìm trong danh mục giữ hai bộ lọc này.
+    assert!(dm.contains(r#"<input type="hidden" name="gan" value="3t">"#));
+    assert!(dm.contains(r#"<input type="hidden" name="nhom" value="tai-chinh">"#));
+
+    // Kho cũ hơn 3 tháng: nói rõ, không để khối trống.
+    let sau = chrono::NaiveDate::from_ymd_opt(2027, 6, 1).unwrap();
+    assert!(html::home_at(&app, sau).contains("Kho chưa có văn bản nào ban hành từ 01/03/2027"));
     let _ = fs::remove_dir_all(&root);
 }

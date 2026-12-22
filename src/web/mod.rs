@@ -3,7 +3,9 @@
 pub mod ai_chon;
 pub mod co_quan;
 pub mod giao_thong;
+pub mod hang_cho;
 pub mod html;
+pub mod moi;
 pub mod nhat_ky;
 pub mod search;
 pub mod them_dau;
@@ -48,6 +50,12 @@ pub struct CatItem {
     /// het_hieu_luc | chua_co_hieu_luc | con_hieu_luc | "" (chưa rõ).
     #[serde(default)]
     pub tinh_trang: String,
+    /// Nhóm ở trang tổng quan (vị trí trong `moi::NHOM`), tính lúc nạp danh mục.
+    #[serde(skip)]
+    pub nhom: Vec<u8>,
+    /// Văn bản mới có làm hết hiệu lực văn bản khác; chỉ tính cho văn bản gần đây.
+    #[serde(skip)]
+    pub thay_the: bool,
 }
 
 impl CatItem {
@@ -91,6 +99,18 @@ fn bo_sung_linh_vuc(c: &mut CatItem) {
     }
 }
 
+/// Số lượt tìm chạy cùng lúc khi máy chủ không đặt khác (`cua_tim`).
+const LUOT_TIM: usize = 4;
+/// Số trang văn bản đọc cùng lúc.
+pub const LUOT_VAN_BAN: usize = 2;
+/// Chờ tới lượt lâu hơn mức này thì báo đang đông.
+const CHO_LUOT: std::time::Duration = std::time::Duration::from_secs(15);
+
+/// Cửa của trang tìm: `cung_luc` lượt chạy, tối đa 50 lượt đứng chờ.
+pub fn cua_tim(cung_luc: usize) -> hang_cho::Cua {
+    hang_cho::Cua::moi(cung_luc, 50, CHO_LUOT)
+}
+
 pub struct App {
     pub data_root: PathBuf,
     /// Tiền tố đường dẫn khi chạy sau reverse proxy, vd. "/luat".
@@ -116,6 +136,10 @@ pub struct App {
     pub dieu_hanh: Vec<DhMuc>,
     /// Khối "AI chọn" (mô hình xếp lại); None = không có mô hình hoặc đã tắt.
     pub ai_chon: Option<ai_chon::AiChon>,
+    /// Số lượt tìm chạy cùng lúc, số người đứng chờ.
+    pub cua_tim: hang_cho::Cua,
+    /// Như `cua_tim`, cho trang văn bản.
+    pub cua_van_ban: hang_cho::Cua,
     /// Trả lời soạn sẵn (`data/tra-loi`), gồm cả thẻ đang ẩn vì cần soát lại.
     pub tra_loi: Vec<tra_loi::The>,
     /// Hiện cả bản nháp chưa duyệt (máy thử).
@@ -287,6 +311,17 @@ impl App {
         }
         for c in cat.van_ban.iter_mut() {
             bo_sung_linh_vuc(c);
+            c.nhom = moi::xep_nhom(c);
+        }
+        // Khung "3 tháng gần đây" chỉ trôi tới theo ngày, nên lúc nạp đọc quan hệ của văn bản
+        // trong khung là đủ cho tới lần khởi động sau.
+        let nay = html::today_vn();
+        let moi_nhat = cat.van_ban.iter().filter_map(|c| c.ngay_ban_hanh).max();
+        let tu = moi::tu_ngay(moi_nhat.map_or(nay, |d| d.min(nay)));
+        for c in cat.van_ban.iter_mut() {
+            if c.ngay_ban_hanh.is_some_and(|d| d >= tu) {
+                c.thay_the = moi::doc_thay_the(&cfg.data_root, &c.id);
+            }
         }
         let mut counts: BTreeMap<String, usize> = BTreeMap::new();
         for c in &cat.van_ban {
@@ -468,6 +503,8 @@ impl App {
             nhat_ky,
             dieu_hanh,
             ai_chon,
+            cua_tim: cua_tim(LUOT_TIM),
+            cua_van_ban: hang_cho::Cua::moi(LUOT_VAN_BAN, 100, CHO_LUOT),
             tra_loi,
             tra_loi_nhap: cfg.tra_loi_nhap,
             muc_phat,
@@ -541,6 +578,12 @@ struct ListQ {
     /// "1" = tìm đúng từ đã gõ (không mở rộng đồng nghĩa).
     #[serde(default)]
     dung: String,
+    /// Danh mục: nhóm ở trang tổng quan (khóa trong `moi::NHOM`; "-" = chưa xếp nhóm).
+    #[serde(default)]
+    nhom: String,
+    /// Danh mục: "3t" = chỉ văn bản ban hành trong 3 tháng gần đây.
+    #[serde(default)]
+    gan: String,
     /// Kiểu hiển thị danh mục: "" thẻ, "bang".
     #[serde(default)]
     kieu: String,
@@ -566,6 +609,13 @@ async fn danh_muc(State(app): St, Query(q): Query<ListQ>) -> Html<String> {
             nam: &q.nam,
             lv: &q.lv,
             tt: &q.tt,
+            // Khóa nhóm lạ thì bỏ qua, coi như không lọc.
+            nhom: if moi::ten_nhom(&q.nhom).is_empty() {
+                ""
+            } else {
+                &q.nhom
+            },
+            tu: (q.gan == "3t").then(|| moi::tu_ngay(html::today_vn())),
             q: &q.q,
             sx: &q.sx,
             kieu: &q.kieu,
@@ -776,8 +826,12 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
     } else {
         search::Xem::VanBan
     };
-    // Tìm kiếm là việc tính toán: chạy ngoài luồng async.
+    // Tìm kiếm là việc tính toán: chạy ngoài luồng async, có giới hạn số lượt cùng lúc.
+    let Some(phep) = app.cua_tim.vao().await else {
+        return dang_dong(&app);
+    };
     let r = tokio::task::spawn_blocking(move || {
+        let _phep = phep;
         let fl = search::Filt {
             loai: &loai,
             nam: &nam,
@@ -862,90 +916,124 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
     }
 }
 
-/// Khối "AI chọn" của một lượt tìm (mảnh HTML, trang `/tim` gọi sau khi đã hiện kết quả nhanh).
-/// Không áp dụng (không có mô hình, câu một từ, có bộ sắp xếp khác...) thì trả 204.
+/// Trang báo đang đông: quá nhiều lượt cùng lúc, mời thử lại sau vài giây.
+fn dang_dong(app: &App) -> Response {
+    (
+        StatusCode::SERVICE_UNAVAILABLE,
+        [
+            (header::RETRY_AFTER, "5"),
+            (header::CACHE_CONTROL, "no-store"),
+        ],
+        Html(html::dang_dong(app)),
+    )
+        .into_response()
+}
+
+/// Khối "AI chọn" của một lượt tìm (trang `/tim` gọi sau khi đã hiện kết quả nhanh):
+/// - 200: mảnh HTML của khối;
+/// - 202: chưa xong, thân là câu trạng thái ("trước bạn còn 3 câu hỏi"); trình duyệt hỏi lại;
+/// - 204: không áp dụng (không có mô hình, câu một từ, có bộ sắp xếp khác...);
+/// - 503: hàng chờ đầy, thử lại sau; 500: mô hình lỗi.
 async fn tim_ai(State(app): St, Query(q): Query<ListQ>) -> Response {
     let query = q.q.trim().to_string();
     let td = q.td == "1";
     let dung = q.dung == "1";
-    let sx = q.sx.clone();
-    if app.ai_chon.is_none() || !html::ai_chon_ap_dung(&query, td, &sx) {
+    let Some(ai) = &app.ai_chon else {
+        return StatusCode::NO_CONTENT.into_response();
+    };
+    if !html::ai_chon_ap_dung(&query, td, &q.sx) {
         return StatusCode::NO_CONTENT.into_response();
     }
-    // Giữ giấy phép tới khi chấm xong (kể cả khi trình duyệt đã bỏ đi).
-    let phep = app
-        .ai_chon
-        .as_ref()
-        .map(|a| a.cho.clone().try_acquire_owned());
-    let Some(Ok(phep)) = phep else {
-        return StatusCode::SERVICE_UNAVAILABLE.into_response();
-    };
     let xem: &'static str = match q.xem.as_str() {
         "dieu" => "dieu",
         "luat" => "luat",
         _ => "",
     };
-    let app2 = app.clone();
-    let (loai, nam, lv, tt, cq) = (
-        q.loai.clone(),
-        q.nam.clone(),
-        q.lv.clone(),
-        q.tt.clone(),
-        q.cq.clone(),
-    );
-    let qq = query.clone();
-    let r = tokio::task::spawn_blocking(move || {
-        let _phep = phep;
-        let fl = search::Filt {
-            loai: &loai,
-            nam: &nam,
-            lv: &lv,
-            tt: &tt,
-            dung,
-            cq: &cq,
-            td,
-            sx: "",
-        };
-        let che_do = if xem == "dieu" {
-            search::Xem::Dieu
-        } else {
-            search::Xem::VanBan
-        };
-        let r = app2
-            .search
-            .search_ex(&qq, fl, 0, PER_PAGE, xem == "luat", che_do)?;
-        // Câu đã thêm dấu thì mô hình đọc câu có dấu.
-        let cau = r.them_dau.clone().unwrap_or_else(|| qq.clone());
-        let khoa = format!(
-            "{qq}\u{1f}{loai}\u{1f}{nam}\u{1f}{lv}\u{1f}{tt}\u{1f}{cq}\u{1f}{xem}\u{1f}{dung}"
+    // Khóa của lượt chờ: câu hỏi (không kể chữ hoa, khoảng trắng thừa) và bộ lọc.
+    let cau = query.split_whitespace().collect::<Vec<_>>().join(" ");
+    let khoa = [
+        &cau.to_lowercase(),
+        &q.loai,
+        &q.nam,
+        &q.lv,
+        &q.tt,
+        &q.cq,
+        xem,
+    ]
+    .map(|s: &str| s)
+    .join("\u{1f}")
+        + if dung { "\u{1f}dung" } else { "" };
+    let viec = || -> hang_cho::Viec<Arc<ai_chon::KetQua>> {
+        let app = app.clone();
+        let qq = cau.clone();
+        let (loai, nam, lv, tt, cq) = (
+            q.loai.clone(),
+            q.nam.clone(),
+            q.lv.clone(),
+            q.tt.clone(),
+            q.cq.clone(),
         );
-        let ai = app2.ai_chon.as_ref().expect("đã kiểm ở trên");
-        ai.chon(&app2.data_root, &khoa, &cau, &r)
-    })
-    .await;
-    match r {
-        Ok(Ok(kq)) => {
+        Box::new(move || {
+            let fl = search::Filt {
+                loai: &loai,
+                nam: &nam,
+                lv: &lv,
+                tt: &tt,
+                dung,
+                cq: &cq,
+                td,
+                sx: "",
+            };
+            let che_do = if xem == "dieu" {
+                search::Xem::Dieu
+            } else {
+                search::Xem::VanBan
+            };
+            let r = app
+                .search
+                .search_ex(&qq, fl, 0, PER_PAGE, xem == "luat", che_do)?;
+            // Câu đã thêm dấu thì mô hình đọc câu có dấu.
+            let cau = r.them_dau.as_deref().unwrap_or(&qq);
+            let ai = app.ai_chon.as_ref().context("AI chọn đã tắt")?;
+            Ok(Arc::new(ai.chon(&app.data_root, cau, &r)?))
+        })
+    };
+    let khong_luu = (header::CACHE_CONTROL, "no-store");
+    let cho = match ai
+        .hang
+        .doi(&khoa, ai_chon::GIU_KET_NOI, ai_chon::GIU_KHI_XEP, viec)
+        .await
+    {
+        hang_cho::TrangThai::Xong(kq) => {
             let co_loc = [&q.loai, &q.nam, &q.lv, &q.tt, &q.cq]
                 .iter()
                 .any(|v| !v.is_empty());
             if kq.kem && !co_loc && !dung {
                 app.nhat_ky.ghi(nhat_ky::Loai::Kem, &query);
             }
-            (
-                [(header::CACHE_CONTROL, "no-store")],
-                Html(html::ai_chon_khoi(&app, &query, &kq)),
+            return ([khong_luu], Html(html::ai_chon_khoi(&app, &query, &kq))).into_response();
+        }
+        hang_cho::TrangThai::Loi => {
+            return (StatusCode::INTERNAL_SERVER_ERROR, [khong_luu]).into_response()
+        }
+        hang_cho::TrangThai::Day => {
+            return (
+                StatusCode::SERVICE_UNAVAILABLE,
+                [khong_luu, (header::RETRY_AFTER, "5")],
             )
                 .into_response()
         }
-        Ok(Err(e)) => {
-            eprintln!("AI chọn lỗi ({query}): {e:#}");
-            StatusCode::SERVICE_UNAVAILABLE.into_response()
-        }
-        Err(e) => {
-            eprintln!("Lỗi luồng AI chọn: {e}");
-            StatusCode::SERVICE_UNAVAILABLE.into_response()
-        }
-    }
+        hang_cho::TrangThai::DangChay => 0,
+        hang_cho::TrangThai::Cho(n) => n,
+    };
+    // Còn đứng sau người khác thì 2 giây nữa hỏi lại là đủ.
+    let hoi_lai = if cho == 0 { "0" } else { "2" };
+    (
+        StatusCode::ACCEPTED,
+        [khong_luu, (header::RETRY_AFTER, hoi_lai)],
+        html::ai_chon_dang_cho(cho),
+    )
+        .into_response()
 }
 
 #[derive(Deserialize)]
@@ -969,7 +1057,14 @@ async fn van_ban(State(app): St, AxPath(id): AxPath<String>) -> Response {
         return (StatusCode::NOT_FOUND, Html(html::not_found(&app))).into_response();
     }
     let root = app.data_root.clone();
-    match tokio::task::spawn_blocking(move || search::load_doc(&root, &id)).await {
+    let Some(phep) = app.cua_van_ban.vao().await else {
+        return dang_dong(&app);
+    };
+    let doc = tokio::task::spawn_blocking(move || {
+        let _phep = phep;
+        search::load_doc(&root, &id)
+    });
+    match doc.await {
         Ok(Ok(d)) => Html(html::van_ban(&app, &d)).into_response(),
         r => {
             if let Ok(Err(e)) = r {
