@@ -5800,7 +5800,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [01/2021/NĐ-CP](nghi-dinh/01-2021-nd-cp.md) | 04/01/2021 | 04/01/2021 | CHÍNH PHỦ | về đăng ký doanh nghiệp. |
 | [153/2020/NĐ-CP](nghi-dinh/153-2020-nd-cp.md) | 31/12/2020 | 01/01/2021 | CHÍNH PHỦ | quy định về chào bán, giao dịch trái phiếu doanh nghiệp riêng lẻ tại thị trường trong nước và chào bán trái phiếu doanh nghiệp ra thị trường quốc tế. |
 | [154/2020/NĐ-CP](nghi-dinh/154-2020-nd-cp.md) | 31/12/2020 | 01/01/2021 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật. |
-| [155/2020/NĐ-CP](nghi-dinh/155-2020-nd-cp.md) | 31/12/2020 | 01/01/2021 | CHÍNH PHỦ | 31-12-2020 - Thông tư số 121/2020/TT-BTC quy định về hoạt động của công ty chứng khoán. |
+| [155/2020/NĐ-CP](nghi-dinh/155-2020-nd-cp.md) | 31/12/2020 | 01/01/2021 | CHÍNH PHỦ | Quy định chi tiết thi hành một số điều của Luật Chứng khoán |
 | [156/2020/NĐ-CP](nghi-dinh/156-2020-nd-cp.md) | 31/12/2020 | 01/01/2021 | CHÍNH PHỦ | quy định xử phạt vi phạm hành chính trong lĩnh vực chứng khoán và thị trường chứng khoán. |
 | [157/2020/NĐ-CP](nghi-dinh/157-2020-nd-cp.md) | 31/12/2020 | 01/01/2021 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 85/2013/NĐ-CP ngày 29 tháng 7 năm 2013 của Chính phủ quy định chi tiết và biện pháp thi hành Luật Giám định tư pháp. |
 | [158/2020/NĐ-CP](nghi-dinh/158-2020-nd-cp.md) | 31/12/2020 | 01/01/2021 | CHÍNH PHỦ | về chứng khoán phái sinh và thị trường chứng khoán phái sinh. |
@@ -5858,7 +5858,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [100/2020/NĐ-CP](nghi-dinh/100-2020-nd-cp.md) | 28/08/2020 | 15/10/2020 | CHÍNH PHỦ | về kinh doanh hàng miễn thuế. |
 | [101/2020/NĐ-CP](nghi-dinh/101-2020-nd-cp.md) | 28/08/2020 | 15/11/2020 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 123/2016/NĐ-CP ngày 01 tháng 9 năm 2016 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của bộ, cơ quan ngang bộ. |
 | [97/2020/NĐ-CP](nghi-dinh/97-2020-nd-cp.md) | 26/08/2020 | 15/10/2020 | CHÍNH PHỦ | về tăng mức giới hạn trách nhiệm bồi thường thiệt hại của người vận chuyển trong vận chuyển bằng đường hàng không. |
-| [98/2020/NĐ-CP](nghi-dinh/98-2020-nd-cp.md) | 26/08/2020 | 01/01/1900 | CHÍNH PHỦ | quy định xử phạt vi phạm hành chính trong hoạt động thương mại, sản xuất, buôn bán hàng giả, hàng cấm và bảo vệ quyền lợi người tiêu dùng. |
+| [98/2020/NĐ-CP](nghi-dinh/98-2020-nd-cp.md) | 26/08/2020 | 15/10/2020 | CHÍNH PHỦ | quy định xử phạt vi phạm hành chính trong hoạt động thương mại, sản xuất, buôn bán hàng giả, hàng cấm và bảo vệ quyền lợi người tiêu dùng. |
 | [99/2020/NĐ-CP](nghi-dinh/99-2020-nd-cp.md) | 26/08/2020 | 11/10/2020 | CHÍNH PHỦ | quy định xử phạt vi phạm hành chính trong lĩnh vực dầu khí, kinh doanh xăng dầu và khí. |
 | [95/2020/NĐ-CP](nghi-dinh/95-2020-nd-cp.md) | 24/08/2020 | 24/08/2020 | CHÍNH PHỦ | hướng dẫn thực hiện về đấu thầu mua sắm theo Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương. |
 | [96/2020/NĐ-CP](nghi-dinh/96-2020-nd-cp.md) | 24/08/2020 | 10/10/2020 | CHÍNH PHỦ | quy định xử phạt vi phạm hành chính trong lĩnh vực quản lý, bảo vệ biên giới quốc gia. |

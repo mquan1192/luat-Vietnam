@@ -32,6 +32,17 @@ linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Giáo dục, khoa
 
 > Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
 
+## Mục lục
+
+  - Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng
+  - Điều 2a. Định kỳ chuyển đổi vị trí công tác trong ngành giáo dục2
+  - Điều 2. Nguyên tắc, nội dung, hình thức và trách nhiệm thực hiện việc định kỳ chuyển đổi3
+  - Điều 3. Thời hạn định kỳ chuyển đổi vị trí công tác4
+  - Điều 4. Những trường hợp chưa hoặc không chuyển đổi
+  - Điều 5. Danh mục các vị trí công tác phải thực hiện định kỳ chuyển đổi
+  - Điều 6. Tổ chức thực hiện
+  - Điều 7. Hiệu lực và trách nhiệm thi hành7
+
 ## Toàn văn
 
 ### Phần mở đầu
@@ -60,17 +71,17 @@ Căn cứ Nghị định số 158/2007/NĐ-CP ngày 27 tháng 10 năm 2007 của
 
 Theo đề nghị của Vụ trưởng Vụ Tổ chức cán bộ, Bộ trưởng Bộ Giáo dục và Đào tạo ban hành Thông tư sửa đổi, bổ sung một số điều của Thông tư số 35/2010/TT-BGDĐT ngày 14 tháng 12 năm 2010 của Bộ trưởng Bộ Giáo dục và Đào tạo quy định danh mục các vị trí công tác phải thực hiện định kỳ chuyển đổi với công chức, viên chức không giữ chức vụ lãnh đạo, quản lý trong ngành giáo dục."
 
-Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng
+##### Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng
 
 1. Thông tư này quy định danh mục các vị trí công tác phải thực hiện định kỳ chuyển đổi đối với công chức, viên chức không giữ chức vụ lãnh đạo, quản lý ở phòng giáo dục và đào tạo, sở giáo dục và đào tạo, Bộ Giáo dục và Đào tạo, các tổ chức, đơn vị sự nghiệp thuộc ngành giáo dục.
 
 2. Công chức, viên chức được quy định tại khoản 1 Điều này đang làm công tác chuyên môn mà lĩnh vực chuyên môn đó thuộc thẩm quyền quản lý nhà nước của Bộ, cơ quan ngang Bộ khác thì thực hiện theo quy định về danh mục các vị trí công tác phải định kỳ chuyển đổi do Bộ, cơ quan ngang Bộ thực hiện quản lý nhà nước về lĩnh vực chuyên môn đó. Trong khi chưa có quy định của Bộ, cơ quan ngang Bộ đó, thì tạm thời thực hiện theo quy định tại Thông tư này.
 
-Điều 2a. Định kỳ chuyển đổi vị trí công tác trong ngành giáo dục2
+##### Điều 2a. Định kỳ chuyển đổi vị trí công tác trong ngành giáo dục2
 
 Định kỳ chuyển đổi vị trí công tác trong ngành giáo dục là việc người đứng đầu cơ quan, tổ chức, đơn vị có thẩm quyền quyết định điều động, bố trí, phân công lại vị trí công tác đối với công chức, viên chức có đủ thời hạn định kỳ chuyển đổi vị trí công tác tại các vị trí trong ngành giáo dục quy định tại Điều 5 của Thông tư số 35/2010/TT-BGDĐT.
 
-Điều 2. Nguyên tắc, nội dung, hình thức và trách nhiệm thực hiện việc định kỳ chuyển đổi3
+##### Điều 2. Nguyên tắc, nội dung, hình thức và trách nhiệm thực hiện việc định kỳ chuyển đổi3
 
 1. Nguyên tắc thực hiện định kỳ chuyển đổi vị trí công tác: thực hiện theo quy định tại khoản 1 Điều 4 Nghị định số 158/2007/NĐ-CP ngày 27 tháng 10 năm 2007 của Chính phủ quy định danh mục các vị trí công tác và thời hạn định kỳ chuyển đổi vị trí công tác đối với công chức, viên chức (sau đây gọi chung là Nghị định số 158/2007/NĐ-CP) và khoản 3 Điều 1 Nghị định số 150/2013/NĐ-CP ngày 01 tháng 11 năm 2013 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 158/2007/NĐ-CP ngày 27 tháng 10 năm 2007 của Chính phủ quy định danh mục các vị trí công tác và thời hạn định kỳ chuyển đổi vị trí công tác đối với công chức, viên chức (sau đây gọi chung là Nghị định số 150/2013/NĐ-CP).
 
@@ -88,7 +99,7 @@ Theo đề nghị của Vụ trưởng Vụ Tổ chức cán bộ, Bộ trưởn
 
 Đào tạo quy định danh mục các vị trí công tác phải thực hiện định kỳ chuyển đổi với công chức, viên chức không giữ chức vụ lãnh đạo, quản lý trong ngành giáo dục, có hiệu lực kể từ ngày 30 tháng 12 năm 2015.
 
-Điều 3. Thời hạn định kỳ chuyển đổi vị trí công tác4
+##### Điều 3. Thời hạn định kỳ chuyển đổi vị trí công tác4
 
 1. Thời hạn chuyển đổi vị trí công tác 05 năm (đủ 60 tháng) đối với công chức, viên chức đảm nhiệm các vị trí công tác quy định tại Điều 5 của Thông tư số 35/2010/TT-BGDĐT.
 
@@ -98,13 +109,13 @@ a) Sức khỏe, năng lực không đáp ứng yêu cầu công việc;
 
 b) Vi phạm phẩm chất đạo đức của công chức, viên chức; vi phạm quy chế làm việc của cơ quan, đơn vị nhưng chưa đến mức phải áp dụng hình thức kỷ luật.
 
-Điều 4. Những trường hợp chưa hoặc không chuyển đổi
+##### Điều 4. Những trường hợp chưa hoặc không chuyển đổi
 
 1. Những trường hợp chưa chuyển đổi được thực hiện theo quy định tại Điều 6 của Nghị định số 158/2007/NĐ-CP.
 
 2. Những trường hợp không chuyển đổi được thực hiện theo quy định tại khoản 2 Điều 11 của Nghị định số 158/2007/NĐ-CP.
 
-Điều 5. Danh mục các vị trí công tác phải thực hiện định kỳ chuyển đổi
+##### Điều 5. Danh mục các vị trí công tác phải thực hiện định kỳ chuyển đổi
 
 1. Quản lý, cấp phát các loại phôi và văn bằng chứng chỉ thuộc hệ thống giáo dục quốc dân, bao gồm:
 
@@ -176,7 +187,7 @@ c) Thẩm định việc cho phép thành lập, sáp nhập, chia tách hoặc 
 
 d) Thẩm định việc cho phép thực hiện chương trình liên kết đào tạo với nước ngoài.
 
-Điều 6. Tổ chức thực hiện
+##### Điều 6. Tổ chức thực hiện
 
 1. Hàng năm, người đứng đầu các cơ quan, đơn vị có trách nhiệm chủ trì, phối hợp với cấp ủy, công đoàn, đoàn thanh niên (nếu có) cùng cấp xây dựng kế hoạch, tổ chức thực hiện việc định kỳ chuyển đổi vị trí công tác đối với công chức, viên chức thuộc thẩm quyền quản lý theo phân công, phân cấp hiện hành về công tác tổ chức cán bộ và chịu trách nhiệm về quyết định của mình.
 
@@ -202,11 +213,13 @@ b) Chuyển đổi giữa các cơ quan, tổ chức và đơn vị
 
 3. Các cơ quan, tổ chức, đơn vị trong ngành giáo dục có trách nhiệm báo cáo kết quả thực hiện định kỳ chuyển đổi hàng năm trước ngày 01 tháng 11 hàng năm cho cơ quan quản lý cấp trên trực tiếp để tổng hợp báo cáo cơ quan có thẩm quyền.
 
-Điều 7. Hiệu lực và trách nhiệm thi hành7
+##### Điều 7. Hiệu lực và trách nhiệm thi hành7
 
 1. Thông tư này có hiệu lực thi hành kể từ ngày 28 tháng 01 năm 2011.
 
 2. Thủ trưởng các đơn vị thuộc Bộ Giáo dục và Đào tạo, Giám đốc sở giáo dục và đào tạo tỉnh, thành phố trực thuộc Trung ương, Thủ trưởng các tổ chức, đơn vị và công chức, viên chức ngành giáo dục chịu trách nhiệm thi hành Thông tư này./.
+
+### Phần cuối
 
 BỘ GIÁO DỤC VÀ ĐÀO TẠO
 

@@ -77,6 +77,186 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - **Chương III. THỦ TỤC THI HÀNH ÁN DÂN SỰ**
   - Điều 26. Hướng dẫn quyền yêu cầu thi hành án dân sự
   - Điều 27. Cấp bản án, quyết định
+  - Điều 28. Chuyển giao bản án, quyết định
+  - Điều 29. Thủ tục nhận bản án, quyết định
+  - Điều 30. Thời hiệu yêu cầu thi hành án
+  - Điều 31. Tiếp nhận, từ chối yêu cầu thi hành án
+  - Điều 32. (được bãi bỏ)
+  - Điều 33. (được bãi bỏ)
+  - Điều 34. (được bãi bỏ)
+  - Điều 35. Thẩm quyền thi hành án
+  - Điều 36. Ra quyết định thi hành án
+  - Điều 37. Thu hồi, sửa đổi, bổ sung, hủy quyết định về thi hành án
+  - Điều 38. Gửi quyết định về thi hành án
+  - Điều 39. Thông báo về thi hành án
+  - Điều 40. Thủ tục thông báo trực tiếp cho cá nhân
+  - Điều 41. Thủ tục thông báo trực tiếp cho cơ quan, tổ chức
+  - Điều 42. Niêm yết công khai
+  - Điều 43. Thông báo trên phương tiện thông tin đại chúng
+  - Điều 44. Xác minh điều kiện thi hành án
+  - Điều 44a. Xác định việc chưa có điều kiện thi hành án
+  - Điều 45. Thời hạn tự nguyện thi hành án
+  - Điều 46. Cưỡng chế thi hành án
+  - Điều 47. Thanh toán tiền, trả tài sản thi hành án
+  - Điều 48. Hoãn thi hành án
+  - Điều 49. Tạm đình chỉ thi hành án
+  - Điều 50. Đình chỉ thi hành án
+  - Điều 51. (được bãi bỏ)
+  - Điều 52. Kết thúc thi hành án
+  - Điều 53. Xác nhận kết quả thi hành án
+  - Điều 54. Chuyển giao quyền và nghĩa vụ thi hành án
+  - Điều 55. Ủy thác thi hành án và ủy thác xử lý tài sản
+  - Điều 56. Thẩm quyền ủy thác thi hành án, ủy thác xử lý tài sản
+  - Điều 57. Thủ tục ủy thác thi hành án và ủy thác xử lý tài sản
+  - Điều 58. Bảo quản tài sản thi hành án
+  - Điều 59. Việc thi hành án khi có thay đổi giá tài sản tại thời điểm thi hành án
+  - Điều 60. Phí thi hành án dân sự
+  - Điều 61. Điều kiện miễn, giảm nghĩa vụ thi hành án đối với khoản thu nộp ngân sách nhà nước
+  - Điều 62. Hồ sơ đề nghị xét miễn, giảm nghĩa vụ thi hành án đối với khoản thu nộp ngân sách nhà nước
+  - Điều 63. Thẩm quyền, thủ tục xét miễn, giảm nghĩa vụ thi hành án đối với khoản thu nộp ngân sách nhà nước
+  - Điều 64. Kháng nghị quyết định của Tòa án về miễn, giảm nghĩa vụ thi hành án đối với khoản thu nộp ngân sách nhà nước
+  - Điều 65. Bảo đảm tài chính từ ngân sách nhà nước để thi hành án
+- **Chương IV. BIỆN PHÁP BẢO ĐẢM VÀ CƯỠNG CHẾ THI HÀNH ÁN**
+- **Mục 1. BIỆN PHÁP BẢO ĐẢM THI HÀNH ÁN**
+  - Điều 66. Biện pháp bảo đảm thi hành án
+  - Điều 67. Phong tỏa tài khoản, tài sản ở nơi gửi giữ
+  - Điều 68. Tạm giữ tài sản, giấy tờ của đương sự
+  - Điều 69. Tạm dừng việc đăng ký, chuyển quyền sở hữu, sử dụng, thay đổi hiện trạng tài sản
+- **Mục 2. QUY ĐỊNH CHUNG VỀ CƯỠNG CHẾ THI HÀNH ÁN**
+  - Điều 70. Căn cứ cưỡng chế thi hành án
+  - Điều 71. Biện pháp cưỡng chế thi hành án
+  - Điều 72. Kế hoạch cưỡng chế thi hành án
+  - Điều 73. Chi phí cưỡng chế thi hành án
+  - Điều 74. Xác định, phân chia, xử lý tài sản chung để thi hành án
+  - Điều 75. Giải quyết tranh chấp, yêu cầu hủy giấy tờ, giao dịch liên quan đến tài sản thi hành án
+- **Mục 3. CƯỠNG CHẾ THI HÀNH ĐỐI VỚI TÀI SẢN LÀ TIỀN**
+  - Điều 76. Khấu trừ tiền trong tài khoản
+  - Điều 77. Chấm dứt phong tỏa tài khoản
+  - Điều 78. Trừ vào thu nhập của người phải thi hành án
+  - Điều 79. Thu tiền từ hoạt động kinh doanh của người phải thi hành án
+  - Điều 80. Thu tiền của người phải thi hành án đang giữ
+  - Điều 81. Thu tiền của người phải thi hành án đang do người thứ ba giữ
+- **Mục 4. CƯỠNG CHẾ ĐỐI VỚI TÀI SẢN LÀ GIẤY TỜ CÓ GIÁ**
+  - Điều 82. Thu giữ giấy tờ có giá
+  - Điều 83. Bán giấy tờ có giá
+- **Mục 5. CƯỠNG CHẾ ĐỐI VỚI TÀI SẢN LÀ QUYỀN SỞ HỮU TRÍ TUỆ**
+  - Điều 84. Kê biên, sử dụng, khai thác quyền sở hữu trí tuệ
+  - Điều 85. Định giá quyền sở hữu trí tuệ
+  - Điều 86. Bán đấu giá quyền sở hữu trí tuệ
+- **Mục 6. CƯỠNG CHẾ ĐỐI VỚI TÀI SẢN LÀ VẬT**
+  - Điều 87. Tài sản không được kê biên
+  - Điều 88. Thực hiện việc kê biên
+  - Điều 89. Kê biên tài sản là quyền sử dụng đất, tài sản phải đăng ký quyền sở hữu hoặc đăng ký giao dịch bảo đảm
+  - Điều 90. Kê biên, xử lý tài sản đang cầm cố, thế chấp
+  - Điều 91. Kê biên tài sản của người phải thi hành án đang do người thứ ba giữ
+  - Điều 92. Kê biên vốn góp
+  - Điều 93. Kê biên đồ vật bị khóa, đóng gói
+  - Điều 94. Kê biên tài sản gắn liền với đất
+  - Điều 95. Kê biên nhà ở
+  - Điều 96. Kê biên phương tiện giao thông
+  - Điều 97. Kê biên hoa lợi
+  - Điều 98. Định giá tài sản kê biên
+  - Điều 99. Định giá lại tài sản kê biên
+  - Điều 100. Giao tài sản để thi hành án
+  - Điều 101. Bán tài sản đã kê biên
+  - Điều 102. Hủy kết quả bán đấu giá tài sản
+  - Điều 103. Bảo vệ quyền của người mua tài sản bán đấu giá, người nhận tài sản để thi hành án
+  - Điều 104. Xử lý tài sản không có người tham gia đấu giá, bán đấu giá không thành
+  - Điều 105. Giải tỏa kê biên tài sản
+  - Điều 106. Đăng ký, chuyển quyền sở hữu, sử dụng tài sản
+- **Mục 7. CƯỠNG CHẾ KHAI THÁC ĐỐI VỚI TÀI SẢN**
+  - Điều 107. Cưỡng chế khai thác đối với tài sản để thi hành án
+  - Điều 108. Hình thức cưỡng chế khai thác tài sản để thi hành án
+  - Điều 109. Chấm dứt việc cưỡng chế khai thác tài sản
+- **Mục 8. CƯỠNG CHẾ ĐỐI VỚI TÀI SẢN LÀ QUYỀN SỬ DỤNG ĐẤT**
+  - Điều 110. Quyền sử dụng đất được kê biên, bán đấu giá để thi hành án
+  - Điều 111. Kê biên quyền sử dụng đất
+  - Điều 112. Tạm giao quản lý, khai thác, sử dụng diện tích đất đã kê biên
+  - Điều 113. Xử lý tài sản gắn liền với đất đã kê biên
+- **Mục 9. CƯỠNG CHẾ TRẢ VẬT, GIẤY TỜ, CHUYỂN QUYỀN SỬ DỤNG ĐẤT**
+  - Điều 114. Thủ tục cưỡng chế trả vật
+  - Điều 115. Cưỡng chế trả nhà, giao nhà
+  - Điều 116. Cưỡng chế giao, trả giấy tờ
+  - Điều 117. Cưỡng chế chuyển giao quyền sử dụng đất
+- **Mục 10. CƯỠNG CHẾ THI HÀNH NGHĨA VỤ BUỘC THỰC HIỆN HOẶC KHÔNG ĐƯỢC THỰC HIỆN CÔNG VIỆC NHẤT ĐỊNH**
+  - Điều 118. Cưỡng chế thi hành nghĩa vụ buộc thực hiện công việc nhất định
+  - Điều 119. Cưỡng chế thi hành nghĩa vụ không được thực hiện công việc nhất định
+  - Điều 120. Cưỡng chế giao người chưa thành niên cho người được giao nuôi dưỡng theo bản án, quyết định
+  - Điều 121. Cưỡng chế buộc nhận người lao động trở lại làm việc
+- **Chương V. THI HÀNH ÁN TRONG MỘT SỐ TRƯỜNG HỢP CỤ THỂ**
+- **Mục 1. THI HÀNH KHOẢN TỊCH THU SUNG QUỸ NHÀ NƯỚC;**
+  - Điều 122. Chuyển giao vật chứng, tài sản tạm giữ kèm theo bản án, quyết định
+  - Điều 123. Thủ tục tiếp nhận vật chứng, tài sản tạm giữ
+  - Điều 124. Xử lý vật chứng, tài sản tạm giữ bị tuyên tịch thu, sung quỹ nhà nước
+  - Điều 125. Tiêu hủy vật chứng, tài sản
+  - Điều 126. Trả lại tiền, tài sản tạm giữ cho đương sự
+  - Điều 127. Xử lý tài sản mà bản án, quyết định tuyên kê biên để bảo đảm thi hành án
+  - Điều 128. Thu án phí, tiền phạt và các khoản phải thu khác đối với người phải thi hành án đang chấp hành hình phạt tù
+  - Điều 129. Thủ tục trả lại tiền, tài sản cho người được thi hành án đang chấp hành hình phạt tù
+- **Mục 2. THI HÀNH QUYẾT ĐỊNH ÁP DỤNG BIỆN PHÁP KHẨN CẤP TẠM THỜI**
+  - Điều 130. Thủ tục thi hành quyết định áp dụng biện pháp khẩn cấp tạm thời
+  - Điều 131. Thi hành quyết định thay đổi, áp dụng bổ sung biện pháp khẩn cấp tạm thời
+  - Điều 132. Đình chỉ thi hành quyết định áp dụng biện pháp khẩn cấp tạm thời
+  - Điều 133. Chi phí thi hành quyết định áp dụng biện pháp khẩn cấp tạm thời của Tòa án
+- **Mục 3. THI HÀNH QUYẾT ĐỊNH GIÁM ĐỐC THẨM, TÁI THẨM**
+  - Điều 134. Thi hành quyết định giám đốc thẩm, tái thẩm tuyên giữ nguyên bản án, quyết định đã có hiệu lực pháp luật
+  - Điều 135. Thi hành quyết định giám đốc thẩm tuyên giữ nguyên bản án, quyết định đúng pháp luật của Tòa án cấp dưới đã bị hủy hoặc bị sửa
+  - Điều 136. Thi hành quyết định giám đốc thẩm, tái thẩm tuyên hủy bản án, quyết định đã có hiệu lực pháp luật
+- **Mục 4. THI HÀNH QUYẾT ĐỊNH VỀ PHÁ SẢN**
+  - Điều 137. Tạm đình chỉ, đình chỉ và khôi phục thi hành án đối với người phải thi hành án là doanh nghiệp, hợp tác xã bị lâm vào tình trạng phá sản
+  - Điều 138. (được bãi bỏ)
+  - Điều 139. (được bãi bỏ)
+- **Chương VI. KHIẾU NẠI, TỐ CÁO VÀ KHÁNG NGHỊ VỀ THI HÀNH ÁN DÂN SỰ**
+- **Mục 1. KHIẾU NẠI VÀ GIẢI QUYẾT KHIẾU NẠI VỀ THI HÀNH ÁN DÂN SỰ**
+  - Điều 140. Quyền khiếu nại về thi hành án
+  - Điều 141. Những trường hợp khiếu nại không được thụ lý giải quyết
+  - Điều 142. Thẩm quyền giải quyết khiếu nại về thi hành án
+  - Điều 143. Quyền và nghĩa vụ của người khiếu nại
+  - Điều 144. Quyền và nghĩa vụ của người bị khiếu nại
+  - Điều 145. Quyền và nghĩa vụ của người có thẩm quyền giải quyết khiếu nại
+  - Điều 146. Thời hạn giải quyết khiếu nại
+  - Điều 147. Hình thức khiếu nại
+  - Điều 148. Thụ lý đơn khiếu nại
+  - Điều 149. Hồ sơ giải quyết khiếu nại
+  - Điều 150. Trình tự giải quyết khiếu nại lần đầu
+  - Điều 151. Nội dung quyết định giải quyết khiếu nại lần đầu
+  - Điều 152. Thủ tục giải quyết khiếu nại lần hai
+  - Điều 153. Nội dung quyết định giải quyết khiếu nại lần hai
+- **Mục 2. TỐ CÁO VÀ GIẢI QUYẾT TỐ CÁO TRONG THI HÀNH ÁN DÂN SỰ**
+  - Điều 154. Người có quyền tố cáo
+  - Điều 155. Quyền và nghĩa vụ của người tố cáo
+  - Điều 156. Quyền và nghĩa vụ của người bị tố cáo
+  - Điều 157. Thẩm quyền, thời hạn và thủ tục giải quyết tố cáo
+  - Điều 158. Trách nhiệm của người có thẩm quyền giải quyết tố cáo
+  - Điều 159. Kiểm sát việc tuân theo pháp luật trong việc giải quyết khiếu nại, tố cáo về thi hành án dân sự
+- **Mục 3. KHÁNG NGHỊ VÀ GIẢI QUYẾT KHÁNG NGHỊ VỀ THI HÀNH ÁN DÂN SỰ**
+  - Điều 160. Quyền kháng nghị của Viện kiểm sát
+  - Điều 161. Trả lời kháng nghị của Viện kiểm sát
+- **Chương VII. XỬ LÝ VI PHẠM**
+  - Điều 162. Hành vi vi phạm hành chính trong thi hành án dân sự
+  - Điều 163. Thẩm quyền xử phạt vi phạm hành chính
+  - Điều 164. Xử phạt vi phạm và giải quyết khiếu nại, tố cáo về xử phạt vi phạm hành chính trong thi hành án dân sự
+  - Điều 165. Xử lý vi phạm
+- **Chương VIII. NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN, TỔ CHỨC TRONG THI HÀNH ÁN DÂN SỰ**
+  - Điều 166. Nhiệm vụ, quyền hạn của Chính phủ trong thi hành án dân sự
+  - Điều 167. Nhiệm vụ, quyền hạn của Bộ Tư pháp trong thi hành án dân sự
+  - Điều 168. Nhiệm vụ, quyền hạn của Bộ Quốc phòng trong thi hành án dân sự
+  - Điều 169. Nhiệm vụ, quyền hạn của Bộ Công an trong thi hành án dân sự
+  - Điều 170. Nhiệm vụ, quyền hạn của Tòa án trong thi hành án dân sự83
+  - Điều 171. Nhiệm vụ, quyền hạn của Viện kiểm sát nhân dân tối cao trong thi hành án dân sự
+  - Điều 172. Nhiệm vụ, quyền hạn của Tư lệnh quân khu và tương đương trong thi hành án dân sự
+  - Điều 173. Nhiệm vụ, quyền hạn của Ủy ban nhân dân cấp tỉnh trong thi hành án dân sự84
+  - Điều 174. Nhiệm vụ, quyền hạn của Ủy ban nhân dân cấp huyện trong thi hành án dân sự85
+  - Điều 175. Nhiệm vụ, quyền hạn của Ủy ban nhân dân cấp xã trong thi hành án dân sự
+  - Điều 176. Trách nhiệm của Kho bạc nhà nước, ngân hàng và tổ chức tín dụng khác trong thi hành án dân sự
+  - Điều 177. Trách nhiệm của Bảo hiểm xã hội trong thi hành án dân sự
+  - Điều 178. Trách nhiệm của cơ quan đăng ký tài sản, đăng ký giao dịch bảo đảm trong thi hành án dân sự
+  - Điều 179. Trách nhiệm của cơ quan ra bản án, quyết định trong thi hành án
+  - Điều 180. Nhiệm vụ, quyền hạn của cơ quan, tổ chức được giao theo dõi, quản lý người đang chấp hành án hình sự
+- **Chương IX. ĐIỀU KHOẢN THI HÀNH88**
+  - Điều 181. Tương trợ tư pháp về dân sự trong thi hành án
+  - Điều 182. Hiệu lực thi hành
+  - Điều 183. Quy định chi tiết và hướng dẫn thi hành
 
 ## Toàn văn
 
@@ -583,7 +763,9 @@ _02/VBHN-VPQH · Chương III_
 
 Tòa án, Chủ tịch Ủy ban Cạnh tranh Quốc gia, Hội đồng xử lý vụ việc hạn chế cạnh tranh, Hội đồng giải quyết khiếu nại quyết định xử lý vụ việc cạnh tranh, Trọng tài thương mại đã ra bản án, quyết định được quy định tại Điều 2 của Luật này phải cấp cho đương sự bản án, quyết định có ghi “Để thi hành".
 
-Điều 28. Chuyển giao bản án, quyết định
+##### Điều 28. Chuyển giao bản án, quyết định
+
+_02/VBHN-VPQH · Chương III_
 
 1. Tòa án đã ra bản án, quyết định quy định tại các điểm a, b, c, d và g khoản 1 Điều 2 của Luật này phải chuyển giao bản án, quyết định đó cho cơ quan thi hành án dân sự có thẩm quyền trong thời hạn 30 ngày, kể từ ngày bản án, quyết định có hiệu lực pháp luật.
 
@@ -593,7 +775,9 @@ Tòa án, Chủ tịch Ủy ban Cạnh tranh Quốc gia, Hội đồng xử lý 
 
 4. Trường hợp cơ quan có thẩm quyền đã kê biên tài sản, tạm giữ tài sản, thu giữ vật chứng hoặc thu giữ các tài liệu khác có liên quan đến việc thi hành án thì khi chuyển giao bản án, quyết định cho cơ quan thi hành án dân sự, Tòa án phải gửi kèm theo bản sao biên bản về việc kê biên, tạm giữ tài sản, thu giữ vật chứng hoặc tài liệu khác có liên quan.
 
-Điều 29. Thủ tục nhận bản án, quyết định
+##### Điều 29. Thủ tục nhận bản án, quyết định
+
+_02/VBHN-VPQH · Chương III_
 
 Khi nhận bản án, quyết định do Tòa án, Trọng tài thương mại chuyển giao, cơ quan thi hành án dân sự phải kiểm tra, vào sổ nhận bản án, quyết định.
 
@@ -601,7 +785,9 @@ Sổ nhận bản án, quyết định phải ghi rõ số thứ tự; ngày, th
 
 Việc giao, nhận trực tiếp bản án, quyết định phải có chữ ký của hai bên; trường hợp nhận được bản án, quyết định và tài liệu có liên quan bằng đường bưu điện thì cơ quan thi hành án dân sự phải thông báo bằng văn bản cho Tòa án, Trọng tài thương mại đã chuyển giao biết.
 
-Điều 30. Thời hiệu yêu cầu thi hành án
+##### Điều 30. Thời hiệu yêu cầu thi hành án
+
+_02/VBHN-VPQH · Chương III_
 
 1. Trong thời hạn 05 năm, kể từ ngày bản án, quyết định có hiệu lực pháp luật, người được thi hành án, người phải thi hành án có quyền yêu cầu cơ quan thi hành án dân sự có thẩm quyền ra quyết định thi hành án.
 
@@ -613,7 +799,9 @@ Trường hợp thời hạn thực hiện nghĩa vụ được ấn định tro
 
 3. Trường hợp người yêu cầu thi hành án chứng minh được do trở ngại khách quan hoặc do sự kiện bất khả kháng mà không thể yêu cầu thi hành án đúng thời hạn thì thời gian có trở ngại khách quan hoặc sự kiện bất khả kháng không tính vào thời hiệu yêu cầu thi hành án.
 
-Điều 31. Tiếp nhận, từ chối yêu cầu thi hành án
+##### Điều 31. Tiếp nhận, từ chối yêu cầu thi hành án
+
+_02/VBHN-VPQH · Chương III_
 
 1. Đương sự tự mình hoặc ủy quyền cho người khác yêu cầu thi hành án bằng hình thức trực tiếp nộp đơn hoặc trình bày bằng lời nói hoặc gửi đơn qua bưu điện. Người yêu cầu phải nộp bản án, quyết định, tài liệu khác có liên quan.
 
@@ -647,13 +835,21 @@ b) Cơ quan thi hành án dân sự được yêu cầu không có thẩm quyề
 
 c) Hết thời hiệu yêu cầu thi hành án.
 
-Điều 32. (được bãi bỏ)
+##### Điều 32. (được bãi bỏ)
 
-Điều 33. (được bãi bỏ)
+_02/VBHN-VPQH · Chương III_
 
-Điều 34. (được bãi bỏ)
+##### Điều 33. (được bãi bỏ)
 
-Điều 35. Thẩm quyền thi hành án
+_02/VBHN-VPQH · Chương III_
+
+##### Điều 34. (được bãi bỏ)
+
+_02/VBHN-VPQH · Chương III_
+
+##### Điều 35. Thẩm quyền thi hành án
+
+_02/VBHN-VPQH · Chương III_
 
 1. Cơ quan thi hành án dân sự cấp huyện có thẩm quyền thi hành các bản án, quyết định sau đây:
 
@@ -697,7 +893,9 @@ d) Quyết định dân sự của Tòa án nhân dân tối cao chuyển giao c
 
 đ) Bản án, quyết định do cơ quan thi hành án dân sự cấp tỉnh, cơ quan thi hành án dân sự cấp huyện, cơ quan thi hành án cấp quân khu khác ủy thác.
 
-Điều 36. Ra quyết định thi hành án
+##### Điều 36. Ra quyết định thi hành án
+
+_02/VBHN-VPQH · Chương III_
 
 1. Thủ trưởng cơ quan thi hành án dân sự ra quyết định thi hành án khi có yêu cầu thi hành án, trừ trường hợp quy định tại khoản 2 Điều này.
 
@@ -727,7 +925,9 @@ Trong thời hạn 05 ngày làm việc, kể từ ngày nhận được bản �
 
 4. Chính phủ quy định chi tiết Điều này.
 
-Điều 37. Thu hồi, sửa đổi, bổ sung, hủy quyết định về thi hành án
+##### Điều 37. Thu hồi, sửa đổi, bổ sung, hủy quyết định về thi hành án
+
+_02/VBHN-VPQH · Chương III_
 
 1. Người có thẩm quyền ra quyết định về thi hành án ra quyết định thu hồi quyết định về thi hành án trong các trường hợp sau đây:
 
@@ -749,13 +949,17 @@ b) Quyết định về thi hành án có vi phạm pháp luật theo kết lu�
 
 4. Quyết định thu hồi, sửa đổi, bổ sung, hủy bỏ quyết định về thi hành án phải ghi rõ căn cứ, nội dung và hậu quả pháp lý của việc thu hồi, sửa đổi, bổ sung, hủy bỏ.
 
-Điều 38. Gửi quyết định về thi hành án
+##### Điều 38. Gửi quyết định về thi hành án
+
+_02/VBHN-VPQH · Chương III_
 
 Trong thời hạn 03 ngày làm việc, kể từ ngày ra quyết định, các quyết định về thi hành án phải được gửi cho Viện kiểm sát nhân dân cùng cấp, trừ trường hợp Luật này có quy định khác.
 
 Quyết định cưỡng chế thi hành án phải được gửi cho Ủy ban nhân dân xã, phường, thị trấn (sau đây gọi chung là Ủy ban nhân dân cấp xã) nơi tổ chức cưỡng chế thi hành án, cơ quan, tổ chức, cá nhân có liên quan đến việc thực hiện quyết định cưỡng chế thi hành án.
 
-Điều 39. Thông báo về thi hành án
+##### Điều 39. Thông báo về thi hành án
+
+_02/VBHN-VPQH · Chương III_
 
 1. Quyết định về thi hành án, giấy báo, giấy triệu tập và văn bản khác có liên quan đến việc thi hành án phải thông báo cho đương sự, người có quyền, nghĩa vụ liên quan để họ thực hiện quyền, nghĩa vụ theo nội dung của văn bản đó.
 
@@ -771,7 +975,9 @@ c) Thông báo trên các phương tiện thông tin đại chúng.
 
 4. Chi phí thông báo do người phải thi hành án chịu, trừ trường hợp pháp luật quy định ngân sách nhà nước chi trả hoặc người được thi hành án chịu.
 
-Điều 40. Thủ tục thông báo trực tiếp cho cá nhân
+##### Điều 40. Thủ tục thông báo trực tiếp cho cá nhân
+
+_02/VBHN-VPQH · Chương III_
 
 1. Văn bản thông báo cho cá nhân phải được giao trực tiếp và yêu cầu người đó ký nhận hoặc điểm chỉ.
 
@@ -783,11 +989,15 @@ Trường hợp người được thông báo không có người thân thích c
 
 3. Trường hợp người được thông báo đã chuyển đến địa chỉ mới thì phải thông báo theo địa chỉ mới của người được thông báo.
 
-Điều 41. Thủ tục thông báo trực tiếp cho cơ quan, tổ chức
+##### Điều 41. Thủ tục thông báo trực tiếp cho cơ quan, tổ chức
+
+_02/VBHN-VPQH · Chương III_
 
 Trường hợp người được thông báo là cơ quan, tổ chức thì văn bản thông báo phải được giao trực tiếp cho người đại diện theo pháp luật hoặc người chịu trách nhiệm nhận văn bản của cơ quan, tổ chức đó và phải được những người này ký nhận. Trường hợp cơ quan, tổ chức được thông báo có người đại diện tham gia việc thi hành án hoặc cử người đại diện nhận văn bản thông báo thì những người này ký nhận văn bản thông báo. Ngày ký nhận là ngày được thông báo hợp lệ.
 
-Điều 42. Niêm yết công khai
+##### Điều 42. Niêm yết công khai
+
+_02/VBHN-VPQH · Chương III_
 
 1. Việc niêm yết công khai văn bản thông báo chỉ được thực hiện khi không rõ địa chỉ của người được thông báo hoặc không thể thực hiện được việc thông báo trực tiếp, trừ trường hợp pháp luật có quy định khác.
 
@@ -801,7 +1011,9 @@ b) Lập biên bản về việc niêm yết công khai, trong đó ghi rõ ngà
 
 3. Thời gian niêm yết công khai văn bản thông báo là 10 ngày, kể từ ngày niêm yết. Ngày niêm yết là ngày được thông báo hợp lệ.
 
-Điều 43. Thông báo trên phương tiện thông tin đại chúng
+##### Điều 43. Thông báo trên phương tiện thông tin đại chúng
+
+_02/VBHN-VPQH · Chương III_
 
 1. Thông báo trên phương tiện thông tin đại chúng chỉ được thực hiện khi pháp luật có quy định hoặc khi đương sự có yêu cầu.
 
@@ -811,7 +1023,9 @@ Trường hợp xác định đương sự không có mặt tại địa phươn
 
 3. Ngày thực hiện việc thông báo lần hai trên phương tiện thông tin đại chúng là ngày được thông báo hợp lệ.
 
-Điều 44. Xác minh điều kiện thi hành án
+##### Điều 44. Xác minh điều kiện thi hành án
+
+_02/VBHN-VPQH · Chương III_
 
 1. Trong thời hạn 10 ngày, kể từ ngày hết thời hạn tự nguyện thi hành án mà người phải thi hành án không tự nguyện thi hành thì Chấp hành viên tiến hành xác minh; trường hợp thi hành quyết định áp dụng biện pháp khẩn cấp tạm thời thì phải tiến hành xác minh ngay.
 
@@ -851,7 +1065,9 @@ c) Cơ quan, tổ chức, cá nhân đang nắm giữ thông tin hoặc quản l
 
 8. Chính phủ quy định chi tiết Điều này.
 
-Điều 44a. Xác định việc chưa có điều kiện thi hành án
+##### Điều 44a. Xác định việc chưa có điều kiện thi hành án
+
+_02/VBHN-VPQH · Chương III_
 
 1. Căn cứ kết quả xác minh điều kiện thi hành án, Thủ trưởng cơ quan thi hành án dân sự ra quyết định về việc chưa có điều kiện thi hành án khi thuộc một trong các trường hợp sau đây:
 
@@ -865,19 +1081,25 @@ c) Chưa xác định được địa chỉ, nơi cư trú của người phải
 
 Chính phủ quy định chi tiết khoản này.
 
-Điều 45. Thời hạn tự nguyện thi hành án
+##### Điều 45. Thời hạn tự nguyện thi hành án
+
+_02/VBHN-VPQH · Chương III_
 
 1. Thời hạn tự nguyện thi hành án là 10 ngày, kể từ ngày người phải thi hành án nhận được quyết định thi hành án hoặc được thông báo hợp lệ quyết định thi hành án.
 
 2. Trường hợp cần ngăn chặn người phải thi hành án có hành vi tẩu tán, hủy hoại tài sản hoặc hành vi khác nhằm trốn tránh việc thi hành án thì Chấp hành viên áp dụng ngay biện pháp quy định tại Chương IV của Luật này.
 
-Điều 46. Cưỡng chế thi hành án
+##### Điều 46. Cưỡng chế thi hành án
+
+_02/VBHN-VPQH · Chương III_
 
 1. Hết thời hạn quy định tại khoản 1 Điều 45 của Luật này, người phải thi hành án có điều kiện thi hành án mà không tự nguyện thi hành án thì bị cưỡng chế.
 
 2. Không tổ chức cưỡng chế thi hành án trong thời gian từ 22 giờ đến 06 giờ sáng ngày hôm sau, các ngày nghỉ, ngày lễ theo quy định của pháp luật và các trường hợp đặc biệt khác do Chính phủ quy định.
 
-Điều 47. Thanh toán tiền, trả tài sản thi hành án
+##### Điều 47. Thanh toán tiền, trả tài sản thi hành án
+
+_02/VBHN-VPQH · Chương III_
 
 1. Số tiền thi hành án, sau khi trừ các chi phí thi hành án và khoản tiền quy định tại khoản 5 Điều 115 của Luật này thì được thanh toán theo thứ tự sau đây:
 
@@ -905,7 +1127,9 @@ Trường hợp xử lý tài sản cầm cố, thế chấp mà bên nhận c�
 
 Trường hợp đương sự không đến nhận thì tiền, tài sản đó được xử lý theo quy định tại Điều 126 của Luật này.
 
-Điều 48. Hoãn thi hành án
+##### Điều 48. Hoãn thi hành án
+
+_02/VBHN-VPQH · Chương III_
 
 1. Thủ trưởng cơ quan thi hành án dân sự ra quyết định hoãn thi hành án trong trường hợp sau đây:
 
@@ -937,7 +1161,9 @@ Thời hạn hoãn thi hành án theo yêu cầu của người có thẩm quy�
 
 4. Trong thời hạn 05 ngày làm việc, kể từ khi căn cứ hoãn thi hành án quy định tại khoản 1 Điều này không còn, hết thời hạn hoãn thi hành án theo yêu cầu của người có thẩm quyền quy định tại khoản 2 Điều này hoặc khi nhận được văn bản trả lời của người có thẩm quyền kháng nghị về việc không có căn cứ kháng nghị thì Thủ trưởng cơ quan thi hành án dân sự phải ra quyết định tiếp tục thi hành án.
 
-Điều 49. Tạm đình chỉ thi hành án
+##### Điều 49. Tạm đình chỉ thi hành án
+
+_02/VBHN-VPQH · Chương III_
 
 1. Thủ trưởng cơ quan thi hành án dân sự thông báo về việc tạm đình chỉ thi hành án khi nhận được quyết định tạm đình chỉ thi hành án của người có thẩm quyền kháng nghị bản án, quyết định theo thủ tục giám đốc thẩm, tái thẩm.
 
@@ -957,7 +1183,9 @@ b) Quyết định giám đốc thẩm, tái thẩm của Tòa án giữ nguyên
 
 c) Quyết định của Tòa án về việc đình chỉ tiến hành thủ tục phá sản, đình chỉ thủ tục phục hồi hoạt động kinh doanh của doanh nghiệp, hợp tác xã lâm vào tình trạng phá sản.
 
-Điều 50. Đình chỉ thi hành án
+##### Điều 50. Đình chỉ thi hành án
+
+_02/VBHN-VPQH · Chương III_
 
 1. Thủ trưởng cơ quan thi hành án dân sự phải ra quyết định đình chỉ thi hành án trong trường hợp sau đây:
 
@@ -979,9 +1207,13 @@ h) Người chưa thành niên được giao nuôi dưỡng theo bản án, quy�
 
 2. Thời hạn ra quyết định đình chỉ thi hành án là 05 ngày làm việc, kể từ ngày có căn cứ đình chỉ thi hành án theo quy định tại khoản 1 Điều này.
 
-Điều 51. (được bãi bỏ)
+##### Điều 51. (được bãi bỏ)
 
-Điều 52. Kết thúc thi hành án
+_02/VBHN-VPQH · Chương III_
+
+##### Điều 52. Kết thúc thi hành án
+
+_02/VBHN-VPQH · Chương III_
 
 Việc thi hành án đương nhiên kết thúc trong trường hợp sau đây:
 
@@ -989,13 +1221,17 @@ Việc thi hành án đương nhiên kết thúc trong trường hợp sau đây
 
 2. Có quyết định đình chỉ thi hành án.
 
-Điều 53. Xác nhận kết quả thi hành án
+##### Điều 53. Xác nhận kết quả thi hành án
+
+_02/VBHN-VPQH · Chương III_
 
 Đương sự có quyền yêu cầu cơ quan thi hành án dân sự xác nhận kết quả thi hành án.
 
 Trong thời hạn 05 ngày làm việc, kể từ ngày nhận được yêu cầu của đương sự, Thủ trưởng cơ quan thi hành án dân sự cấp giấy xác nhận kết quả thi hành án.
 
-Điều 54. Chuyển giao quyền và nghĩa vụ thi hành án
+##### Điều 54. Chuyển giao quyền và nghĩa vụ thi hành án
+
+_02/VBHN-VPQH · Chương III_
 
 1. Việc chuyển giao quyền và nghĩa vụ thi hành án đối với tổ chức được thực hiện như sau:
 
@@ -1029,7 +1265,9 @@ Thủ trưởng cơ quan thi hành án dân sự ra quyết định thi hành á
 
 4. Trường hợp đương sự thỏa thuận về việc chuyển giao quyền, nghĩa vụ về thi hành án cho người thứ ba thì người thứ ba có quyền, nghĩa vụ của đương sự.
 
-Điều 55. Ủy thác thi hành án và ủy thác xử lý tài sản
+##### Điều 55. Ủy thác thi hành án và ủy thác xử lý tài sản
+
+_02/VBHN-VPQH · Chương III_
 
 1. Cơ quan thi hành án dân sự phải ủy thác thi hành án trong các trường hợp sau đây:
 
@@ -1043,7 +1281,9 @@ b) Ủy thác thi hành án đối với khoản phải thi hành án cụ thể
 
 2. Cơ quan thi hành án dân sự xử lý tài sản trên địa bàn, đồng thời có thể ủy thác xử lý tài sản cho cơ quan thi hành án dân sự nơi có tài sản được bản án, quyết định tuyên kê biên, phong tỏa hoặc xử lý tài sản để bảo đảm thi hành án mà tài sản ở nhiều địa phương khác nhau.
 
-Điều 56. Thẩm quyền ủy thác thi hành án, ủy thác xử lý tài sản
+##### Điều 56. Thẩm quyền ủy thác thi hành án, ủy thác xử lý tài sản
+
+_02/VBHN-VPQH · Chương III_
 
 1. Cơ quan thi hành án dân sự cấp tỉnh ủy thác thi hành án, ủy thác xử lý tài sản như sau:
 
@@ -1057,7 +1297,9 @@ c) Ủy thác cho cơ quan thi hành án dân sự cấp huyện đối với v�
 
 3. Cơ quan thi hành án cấp quân khu ủy thác thi hành án, ủy thác xử lý tài sản đối với vụ việc thuộc thẩm quyền thi hành án của mình cho cơ quan thi hành án cấp quân khu khác, cơ quan thi hành án dân sự cấp tỉnh hoặc cơ quan thi hành án dân sự cấp huyện.
 
-Điều 57. Thủ tục ủy thác thi hành án và ủy thác xử lý tài sản
+##### Điều 57. Thủ tục ủy thác thi hành án và ủy thác xử lý tài sản
+
+_02/VBHN-VPQH · Chương III_
 
 1. Thủ tục ủy thác thi hành án được quy định như sau:
 
@@ -1089,7 +1331,9 @@ Trường hợp đã thu đủ số tiền thi hành án và các chi phí liên
 
 3. Cơ quan thi hành án dân sự nhận ủy thác không được từ chối thực hiện quyết định ủy thác thi hành án, ủy thác xử lý tài sản, trừ trường hợp quyết định ủy thác có sự nhầm lẫn, sai sót về nội dung hoặc thẩm quyền của cơ quan thi hành án dân sự nhận ủy thác.
 
-Điều 58. Bảo quản tài sản thi hành án
+##### Điều 58. Bảo quản tài sản thi hành án
+
+_02/VBHN-VPQH · Chương III_
 
 1. Việc bảo quản tài sản thi hành án được thực hiện bằng một trong các hình thức sau đây:
 
@@ -1109,17 +1353,23 @@ Người được giao bảo quản tài sản quy định tại điểm b kho�
 
 5. Người được giao bảo quản tài sản vi phạm quy định của pháp luật trong việc bảo quản tài sản thì tùy theo tính chất, mức độ vi phạm mà bị xử phạt hành chính, xử lý kỷ luật hoặc bị truy cứu trách nhiệm hình sự, nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
 
-Điều 59. Việc thi hành án khi có thay đổi giá tài sản tại thời điểm thi hành án
+##### Điều 59. Việc thi hành án khi có thay đổi giá tài sản tại thời điểm thi hành án
+
+_02/VBHN-VPQH · Chương III_
 
 Trường hợp theo bản án, quyết định mà một bên được nhận tài sản và phải thanh toán cho người khác giá trị tài sản họ được nhận, nhưng tại thời điểm thi hành án, giá tài sản thay đổi và một trong các bên đương sự có yêu cầu định giá tài sản đó thì tài sản được định giá theo quy định tại Điều 98 của Luật này để thi hành án.
 
-Điều 60. Phí thi hành án dân sự
+##### Điều 60. Phí thi hành án dân sự
+
+_02/VBHN-VPQH · Chương III_
 
 Người được thi hành án phải nộp phí thi hành án dân sự.
 
 Chính phủ quy định mức phí thi hành án dân sự, thủ tục thu nộp, quản lý, sử dụng phí thi hành án dân sự.
 
-Điều 61. Điều kiện miễn, giảm nghĩa vụ thi hành án đối với khoản thu nộp ngân sách nhà nước
+##### Điều 61. Điều kiện miễn, giảm nghĩa vụ thi hành án đối với khoản thu nộp ngân sách nhà nước
+
+_02/VBHN-VPQH · Chương III_
 
 1. Người phải thi hành án được xét miễn nghĩa vụ thi hành án khi có đủ các điều kiện sau đây:
 
@@ -1147,7 +1397,9 @@ Quyết định thi hành án lần đầu là căn cứ để xác định th�
 
 6. Bộ Tư pháp chủ trì, phối hợp với Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao hướng dẫn Điều này.
 
-Điều 62. Hồ sơ đề nghị xét miễn, giảm nghĩa vụ thi hành án đối với khoản thu nộp ngân sách nhà nước
+##### Điều 62. Hồ sơ đề nghị xét miễn, giảm nghĩa vụ thi hành án đối với khoản thu nộp ngân sách nhà nước
+
+_02/VBHN-VPQH · Chương III_
 
 Cơ quan thi hành án dân sự lập hồ sơ đề nghị Tòa án có thẩm quyền xem xét miễn, giảm nghĩa vụ thi hành án. Hồ sơ bao gồm các tài liệu sau đây:
 
@@ -1161,7 +1413,9 @@ Cơ quan thi hành án dân sự lập hồ sơ đề nghị Tòa án có thẩm
 
 5. Ý kiến bằng văn bản của Viện kiểm sát cùng cấp trong trường hợp cơ quan thi hành án dân sự đề nghị xét miễn, giảm nghĩa vụ thi hành án.
 
-Điều 63. Thẩm quyền, thủ tục xét miễn, giảm nghĩa vụ thi hành án đối với khoản thu nộp ngân sách nhà nước
+##### Điều 63. Thẩm quyền, thủ tục xét miễn, giảm nghĩa vụ thi hành án đối với khoản thu nộp ngân sách nhà nước
+
+_02/VBHN-VPQH · Chương III_
 
 1. Việc xét miễn, giảm nghĩa vụ thi hành án đối với khoản thu nộp ngân sách nhà nước thuộc thẩm quyền của Tòa án nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh, Tòa án quân sự khu vực (sau đây gọi chung là Tòa án nhân dân quận, huyện, thị xã, thành phố thuộc tỉnh và tương đương) nơi cơ quan thi hành án dân sự đang tổ chức việc thi hành án có trụ sở.
 
@@ -1175,7 +1429,9 @@ Khi tiến hành xét miễn, giảm nghĩa vụ thi hành án, đại diện c�
 
 4. Trong thời hạn 05 ngày làm việc, kể từ ngày ra quyết định về việc miễn, giảm nghĩa vụ thi hành án, Tòa án phải gửi quyết định đó cho người được xét miễn, giảm thi hành án, Viện kiểm sát cùng cấp, Viện kiểm sát cấp trên trực tiếp, cơ quan thi hành án dân sự đã đề nghị xét miễn, giảm nghĩa vụ thi hành án, trại giam, trại tạm giam nơi người được xét miễn, giảm nghĩa vụ thi hành đối với khoản thu nộp ngân sách nhà nước đang chấp hành hình phạt tù.
 
-Điều 64. Kháng nghị quyết định của Tòa án về miễn, giảm nghĩa vụ thi hành án đối với khoản thu nộp ngân sách nhà nước
+##### Điều 64. Kháng nghị quyết định của Tòa án về miễn, giảm nghĩa vụ thi hành án đối với khoản thu nộp ngân sách nhà nước
+
+_02/VBHN-VPQH · Chương III_
 
 1. Quyết định miễn, giảm nghĩa vụ thi hành án của Tòa án có thể bị Viện kiểm sát kháng nghị theo thủ tục phúc thẩm. Thời hạn kháng nghị của Viện kiểm sát cùng cấp là 07 ngày, của Viện kiểm sát cấp trên trực tiếp là 15 ngày, kể từ ngày nhận được quyết định.
 
@@ -1193,21 +1449,21 @@ Quyết định của Tòa án về giải quyết kháng nghị việc miễn, 
 
 5. Trường hợp sau khi quyết định cho miễn, giảm thi hành án có hiệu lực mà phát hiện người phải thi hành án có hành vi cất giấu, tẩu tán tài sản để xin miễn, giảm, trốn tránh việc thi hành án thì cơ quan thi hành án dân sự, Viện kiểm sát đã đề nghị xét miễn, giảm có trách nhiệm đề nghị Chánh án Tòa án, Viện trưởng Viện kiểm sát có thẩm quyền theo quy định của pháp luật tố tụng hình sự và tố tụng dân sự xem xét việc kháng nghị quyết định miễn, giảm thi hành án theo thủ tục tái thẩm.
 
-Điều 65. Bảo đảm tài chính từ ngân sách nhà nước để thi hành án
+##### Điều 65. Bảo đảm tài chính từ ngân sách nhà nước để thi hành án
+
+_02/VBHN-VPQH · Chương III_
 
 Trường hợp cơ quan, tổ chức hoạt động hoàn toàn bằng kinh phí do ngân sách nhà nước cấp phải thi hành án đã áp dụng mọi biện pháp tài chính cần thiết mà vẫn không có khả năng thi hành án thì ngân sách nhà nước bảo đảm nghĩa vụ thi hành án. Việc xử lý trách nhiệm vật chất đối với người gây ra thiệt hại được thực hiện theo quy định của pháp luật.
 
 Chính phủ quy định thẩm quyền, điều kiện, đối tượng, thủ tục bảo đảm tài chính để thi hành án.
 
-Chương IV
+### Chương IV. BIỆN PHÁP BẢO ĐẢM VÀ CƯỠNG CHẾ THI HÀNH ÁN
 
-BIỆN PHÁP BẢO ĐẢM VÀ CƯỠNG CHẾ THI HÀNH ÁN
+#### Mục 1. BIỆN PHÁP BẢO ĐẢM THI HÀNH ÁN
 
-Mục 1
+##### Điều 66. Biện pháp bảo đảm thi hành án
 
-BIỆN PHÁP BẢO ĐẢM THI HÀNH ÁN
-
-Điều 66. Biện pháp bảo đảm thi hành án
+_02/VBHN-VPQH · Chương IV > Mục 1_
 
 1. Chấp hành viên có quyền tự mình hoặc theo yêu cầu bằng văn bản của đương sự áp dụng ngay biện pháp bảo đảm thi hành án nhằm ngăn chặn việc tẩu tán, hủy hoại tài sản, trốn tránh việc thi hành án. Khi áp dụng biện pháp bảo đảm thi hành án, Chấp hành viên không phải thông báo trước cho đương sự.
 
@@ -1221,7 +1477,9 @@ b) Tạm giữ tài sản, giấy tờ;
 
 c) Tạm dừng việc đăng ký, chuyển dịch, thay đổi hiện trạng về tài sản.
 
-Điều 67. Phong tỏa tài khoản, tài sản ở nơi gửi giữ
+##### Điều 67. Phong tỏa tài khoản, tài sản ở nơi gửi giữ
+
+_02/VBHN-VPQH · Chương IV > Mục 1_
 
 1. Việc phong tỏa tài khoản, tài sản ở nơi gửi giữ được thực hiện trong trường hợp người phải thi hành án có tài khoản, tài sản gửi giữ.
 
@@ -1233,7 +1491,9 @@ Cơ quan, tổ chức, cá nhân đang quản lý tài khoản, tài sản phả
 
 3. Trong thời hạn 10 ngày, kể từ ngày ra quyết định phong tỏa tài khoản, tài sản ở nơi gửi giữ, Chấp hành viên phải áp dụng biện pháp cưỡng chế hoặc ra quyết định chấm dứt việc phong tỏa theo quy định của Luật này.
 
-Điều 68. Tạm giữ tài sản, giấy tờ của đương sự
+##### Điều 68. Tạm giữ tài sản, giấy tờ của đương sự
+
+_02/VBHN-VPQH · Chương IV > Mục 1_
 
 1. Chấp hành viên đang thực hiện nhiệm vụ thi hành án có quyền tạm giữ tài sản, giấy tờ liên quan đến việc thi hành án mà đương sự, tổ chức, cá nhân khác đang quản lý, sử dụng. Cơ quan, tổ chức, cá nhân hữu quan có trách nhiệm phối hợp, hỗ trợ, thực hiện yêu cầu của Chấp hành viên trong việc tạm giữ tài sản, giấy tờ.
 
@@ -1251,7 +1511,9 @@ Trường hợp cần thiết, Chấp hành viên phải xác minh, làm rõ ho�
 
 5. Trong thời hạn 10 ngày, kể từ ngày có căn cứ xác định tài sản, giấy tờ tạm giữ thuộc quyền sở hữu, sử dụng của người phải thi hành án, Chấp hành viên phải ra quyết định áp dụng biện pháp cưỡng chế theo quy định tại Chương IV của Luật này; trường hợp có căn cứ xác định tài sản, giấy tờ tạm giữ không thuộc quyền sở hữu, sử dụng của người phải thi hành án hoặc thuộc quyền sở hữu, sử dụng của người phải thi hành án nhưng đã thực hiện xong nghĩa vụ của mình thì Chấp hành viên phải ra quyết định trả lại tài sản, giấy tờ cho người có quyền sở hữu, sử dụng.
 
-Điều 69. Tạm dừng việc đăng ký, chuyển quyền sở hữu, sử dụng, thay đổi hiện trạng tài sản
+##### Điều 69. Tạm dừng việc đăng ký, chuyển quyền sở hữu, sử dụng, thay đổi hiện trạng tài sản
+
+_02/VBHN-VPQH · Chương IV > Mục 1_
 
 1. Trường hợp cần ngăn chặn hoặc phát hiện đương sự có hành vi chuyển quyền sở hữu, sử dụng, tẩu tán, hủy hoại, thay đổi hiện trạng tài sản, trốn tránh việc thi hành án, Chấp hành viên ra quyết định tạm dừng việc đăng ký, chuyển quyền sở hữu, sử dụng, thay đổi hiện trạng tài sản của người phải thi hành án, tài sản chung của người phải thi hành án với người khác.
 
@@ -1263,11 +1525,11 @@ Trường hợp cần thiết, Chấp hành viên phải xác minh, làm rõ ho�
 
 4. Trong thời hạn 10 ngày, kể từ ngày có căn cứ xác định tài sản thuộc quyền sở hữu, sử dụng của người phải thi hành án, Chấp hành viên phải ra quyết định áp dụng biện pháp cưỡng chế theo quy định tại Chương IV của Luật này; trường hợp có căn cứ xác định tài sản không thuộc quyền sở hữu, sử dụng của người phải thi hành án thì Chấp hành viên phải ra quyết định chấm dứt việc tạm dừng đăng ký, chuyển quyền sở hữu, sử dụng, thay đổi hiện trạng tài sản.
 
-Mục 2
+#### Mục 2. QUY ĐỊNH CHUNG VỀ CƯỠNG CHẾ THI HÀNH ÁN
 
-QUY ĐỊNH CHUNG VỀ CƯỠNG CHẾ THI HÀNH ÁN
+##### Điều 70. Căn cứ cưỡng chế thi hành án
 
-Điều 70. Căn cứ cưỡng chế thi hành án
+_02/VBHN-VPQH · Chương IV > Mục 2_
 
 Căn cứ để cưỡng chế thi hành án bao gồm:
 
@@ -1277,7 +1539,9 @@ Căn cứ để cưỡng chế thi hành án bao gồm:
 
 3. Quyết định cưỡng chế thi hành án, trừ trường hợp bản án, quyết định đã tuyên kê biên, phong toả tài sản, tài khoản và trường hợp thi hành quyết định áp dụng biện pháp khẩn cấp tạm thời của Tòa án.
 
-Điều 71. Biện pháp cưỡng chế thi hành án
+##### Điều 71. Biện pháp cưỡng chế thi hành án
+
+_02/VBHN-VPQH · Chương IV > Mục 2_
 
 1. Khấu trừ tiền trong tài khoản; thu hồi, xử lý tiền, giấy tờ có giá của người phải thi hành án.
 
@@ -1291,7 +1555,9 @@ Căn cứ để cưỡng chế thi hành án bao gồm:
 
 6. Buộc người phải thi hành án thực hiện hoặc không được thực hiện công việc nhất định.
 
-Điều 72. Kế hoạch cưỡng chế thi hành án
+##### Điều 72. Kế hoạch cưỡng chế thi hành án
+
+_02/VBHN-VPQH · Chương IV > Mục 2_
 
 1. Chấp hành viên lập kế hoạch cưỡng chế thi hành án trong trường hợp cần huy động lực lượng.
 
@@ -1315,7 +1581,9 @@ e) Dự trù chi phí cưỡng chế.
 
 Cơ quan Công an có trách nhiệm bố trí lực lượng, phương tiện cần thiết để giữ gìn trật tự, bảo vệ hiện trường, kịp thời ngăn chặn, xử lý hành vi tẩu tán tài sản, cản trở, chống đối việc thi hành án, tạm giữ người chống đối, khởi tố vụ án hình sự khi có dấu hiệu phạm tội.
 
-Điều 73. Chi phí cưỡng chế thi hành án
+##### Điều 73. Chi phí cưỡng chế thi hành án
+
+_02/VBHN-VPQH · Chương IV > Mục 2_
 
 1. Người phải thi hành án chịu chi phí cưỡng chế thi hành án sau đây:
 
@@ -1357,7 +1625,9 @@ Thủ trưởng cơ quan thi hành án dân sự nơi tổ chức việc thi hà
 
 7. Chính phủ quy định mức bồi dưỡng cho người trực tiếp tham gia cưỡng chế và bảo vệ cưỡng chế thi hành án; thủ tục thu, nộp, miễn, giảm chi phí cưỡng chế thi hành án.
 
-Điều 74. Xác định, phân chia, xử lý tài sản chung để thi hành án
+##### Điều 74. Xác định, phân chia, xử lý tài sản chung để thi hành án
+
+_02/VBHN-VPQH · Chương IV > Mục 2_
 
 1. Trường hợp chưa xác định được phần quyền sở hữu tài sản, phần quyền sử dụng đất của người phải thi hành án trong khối tài sản chung để thi hành án thì Chấp hành viên phải thông báo cho người phải thi hành án và những người có quyền sở hữu chung đối với tài sản, quyền sử dụng đất biết để họ tự thỏa thuận phân chia tài sản chung hoặc yêu cầu Tòa án giải quyết theo thủ tục tố tụng dân sự.
 
@@ -1379,7 +1649,9 @@ Trước khi bán tài sản lần đầu đối với tài sản thuộc sở h
 
 Trong thời hạn 05 ngày làm việc, kể từ ngày hết thời hạn ưu tiên mà chủ sở hữu chung không mua tài sản thì tài sản được bán theo quy định tại Điều 101 của Luật này.
 
-Điều 75. Giải quyết tranh chấp, yêu cầu hủy giấy tờ, giao dịch liên quan đến tài sản thi hành án
+##### Điều 75. Giải quyết tranh chấp, yêu cầu hủy giấy tờ, giao dịch liên quan đến tài sản thi hành án
+
+_02/VBHN-VPQH · Chương IV > Mục 2_
 
 1. Trường hợp tài sản của người phải thi hành án bị cưỡng chế để thi hành án mà có người khác tranh chấp thì Chấp hành viên thông báo cho đương sự, người có tranh chấp về quyền của họ được khởi kiện tại Tòa án hoặc đề nghị cơ quan có thẩm quyền giải quyết.
 
@@ -1393,17 +1665,19 @@ Hết thời hạn 15 ngày, kể từ ngày được thông báo mà người �
 
 3. Trường hợp Chấp hành viên yêu cầu Tòa án giải quyết các việc quy định tại khoản 1 Điều 74 của Luật này và khoản 1, khoản 2 Điều này để thi hành án thì không phải chịu án phí, lệ phí Tòa án.
 
-Mục 3
+#### Mục 3. CƯỠNG CHẾ THI HÀNH ĐỐI VỚI TÀI SẢN LÀ TIỀN
 
-CƯỠNG CHẾ THI HÀNH ĐỐI VỚI TÀI SẢN LÀ TIỀN
+##### Điều 76. Khấu trừ tiền trong tài khoản
 
-Điều 76. Khấu trừ tiền trong tài khoản
+_02/VBHN-VPQH · Chương IV > Mục 3_
 
 1. Chấp hành viên ra quyết định khấu trừ tiền trong tài khoản của người phải thi hành án. Số tiền khấu trừ không được vượt quá nghĩa vụ thi hành án và chi phí cưỡng chế.
 
 2. Ngay sau khi nhận được quyết định về khấu trừ tiền trong tài khoản của người phải thi hành án, cơ quan, tổ chức đang quản lý tài khoản phải khấu trừ tiền để chuyển vào tài khoản của cơ quan thi hành án dân sự hoặc chuyển cho người được thi hành án theo quyết định khấu trừ.
 
-Điều 77. Chấm dứt phong tỏa tài khoản
+##### Điều 77. Chấm dứt phong tỏa tài khoản
+
+_02/VBHN-VPQH · Chương IV > Mục 3_
 
 1. Việc phong toả tài khoản được chấm dứt trong các trường hợp sau đây:
 
@@ -1415,7 +1689,9 @@ c) Có quyết định đình chỉ thi hành án theo quy định tại Điều
 
 2. Chấp hành viên ra quyết định chấm dứt việc phong toả tài khoản ngay sau khi có căn cứ quy định tại khoản 1 Điều này.
 
-Điều 78. Trừ vào thu nhập của người phải thi hành án
+##### Điều 78. Trừ vào thu nhập của người phải thi hành án
+
+_02/VBHN-VPQH · Chương IV > Mục 3_
 
 1. Thu nhập của người phải thi hành án gồm tiền lương, tiền công, tiền lương hưu, tiền trợ cấp mất sức lao động và thu nhập hợp pháp khác.
 
@@ -1431,7 +1707,9 @@ c) Thi hành án cấp dưỡng, thi hành án theo định kỳ, khoản tiền
 
 4. Cơ quan, tổ chức, người sử dụng lao động, Bảo hiểm xã hội nơi người phải thi hành án nhận tiền lương, tiền công, tiền lương hưu, tiền trợ cấp và các thu nhập hợp pháp khác có trách nhiệm thực hiện quy định tại khoản 2 và khoản 3 Điều này.
 
-Điều 79. Thu tiền từ hoạt động kinh doanh của người phải thi hành án
+##### Điều 79. Thu tiền từ hoạt động kinh doanh của người phải thi hành án
+
+_02/VBHN-VPQH · Chương IV > Mục 3_
 
 1. Trường hợp người phải thi hành án có thu nhập từ hoạt động kinh doanh thì Chấp hành viên ra quyết định thu tiền từ hoạt động kinh doanh của người đó để thi hành án.
 
@@ -1439,19 +1717,23 @@ Khi thu tiền, Chấp hành viên phải để lại số tiền tối thiểu 
 
 2. Chấp hành viên cấp biên lai thu tiền cho người phải thi hành án.
 
-Điều 80. Thu tiền của người phải thi hành án đang giữ
+##### Điều 80. Thu tiền của người phải thi hành án đang giữ
+
+_02/VBHN-VPQH · Chương IV > Mục 3_
 
 Trường hợp phát hiện người phải thi hành án đang giữ tiền mà có căn cứ xác định khoản tiền đó là của người phải thi hành án thì Chấp hành viên ra quyết định thu tiền để thi hành án. Chấp hành viên lập biên bản thu tiền và cấp biên lai cho người phải thi hành án. Trường hợp người phải thi hành án không ký vào biên bản thì phải có chữ ký của người làm chứng.
 
-Điều 81. Thu tiền của người phải thi hành án đang do người thứ ba giữ
+##### Điều 81. Thu tiền của người phải thi hành án đang do người thứ ba giữ
+
+_02/VBHN-VPQH · Chương IV > Mục 3_
 
 Trường hợp phát hiện người thứ ba đang giữ tiền của người phải thi hành án thì Chấp hành viên ra quyết định thu khoản tiền đó để thi hành án. Người thứ ba đang giữ tiền của người phải thi hành án có nghĩa vụ giao nộp tiền cho Chấp hành viên để thi hành án. Chấp hành viên lập biên bản thu tiền, cấp biên lai cho người thứ ba đang giữ tiền và thông báo cho người phải thi hành án. Trường hợp người thứ ba đang giữ tiền không ký vào biên bản thì phải có chữ ký của người làm chứng.
 
-Mục 4
+#### Mục 4. CƯỠNG CHẾ ĐỐI VỚI TÀI SẢN LÀ GIẤY TỜ CÓ GIÁ
 
-CƯỠNG CHẾ ĐỐI VỚI TÀI SẢN LÀ GIẤY TỜ CÓ GIÁ
+##### Điều 82. Thu giữ giấy tờ có giá
 
-Điều 82. Thu giữ giấy tờ có giá
+_02/VBHN-VPQH · Chương IV > Mục 4_
 
 1. Trường hợp phát hiện người phải thi hành án hoặc cơ quan, tổ chức, cá nhân đang giữ giấy tờ có giá của người phải thi hành án thì Chấp hành viên ra quyết định thu giữ giấy tờ đó để thi hành án.
 
@@ -1459,15 +1741,17 @@ CƯỠNG CHẾ ĐỐI VỚI TÀI SẢN LÀ GIẤY TỜ CÓ GIÁ
 
 Trường hợp người phải thi hành án hoặc cơ quan, tổ chức, cá nhân giữ giấy tờ có giá không giao giấy tờ cho cơ quan thi hành án dân sự thì Chấp hành viên yêu cầu cơ quan, tổ chức có thẩm quyền chuyển giao giá trị của giấy tờ đó để thi hành án.
 
-Điều 83. Bán giấy tờ có giá
+##### Điều 83. Bán giấy tờ có giá
+
+_02/VBHN-VPQH · Chương IV > Mục 4_
 
 Việc bán giấy tờ có giá được thực hiện theo quy định của pháp luật.
 
-Mục 5
+#### Mục 5. CƯỠNG CHẾ ĐỐI VỚI TÀI SẢN LÀ QUYỀN SỞ HỮU TRÍ TUỆ
 
-CƯỠNG CHẾ ĐỐI VỚI TÀI SẢN LÀ QUYỀN SỞ HỮU TRÍ TUỆ
+##### Điều 84. Kê biên, sử dụng, khai thác quyền sở hữu trí tuệ
 
-Điều 84. Kê biên, sử dụng, khai thác quyền sở hữu trí tuệ
+_02/VBHN-VPQH · Chương IV > Mục 5_
 
 1. Chấp hành viên ra quyết định kê biên quyền sở hữu trí tuệ thuộc quyền sở hữu của người phải thi hành án.
 
@@ -1483,23 +1767,27 @@ Trường hợp cần thiết, Chấp hành viên yêu cầu tổ chức chuyên
 
 5. Trường hợp người phải thi hành án đã chuyển giao quyền sở hữu trí tuệ cho cơ quan, tổ chức, cá nhân khác mà chưa được thanh toán hoặc mới được thanh toán một phần tiền thì Chấp hành viên ra quyết định buộc cơ quan, tổ chức, cá nhân nhận chuyển giao nộp khoản tiền chưa thanh toán để thi hành án.
 
-Điều 85. Định giá quyền sở hữu trí tuệ
+##### Điều 85. Định giá quyền sở hữu trí tuệ
+
+_02/VBHN-VPQH · Chương IV > Mục 5_
 
 1. Quyền sở hữu trí tuệ được định giá theo quy định tại Điều 98 và Điều 99 của Luật này và pháp luật về quyền sở hữu trí tuệ.
 
 2. Chính phủ quy định trình tự, thủ tục, phương pháp định giá và thẩm quyền định giá quyền sở hữu trí tuệ.
 
-Điều 86. Bán đấu giá quyền sở hữu trí tuệ
+##### Điều 86. Bán đấu giá quyền sở hữu trí tuệ
+
+_02/VBHN-VPQH · Chương IV > Mục 5_
 
 1. Quyền sở hữu trí tuệ được bán đấu giá theo quy định của pháp luật về bán đấu giá tài sản và pháp luật về quyền sở hữu trí tuệ.
 
 2. Chính phủ quy định trình tự, thủ tục bán đấu giá và thẩm quyền bán đấu giá quyền sở hữu trí tuệ.
 
-Mục 6
+#### Mục 6. CƯỠNG CHẾ ĐỐI VỚI TÀI SẢN LÀ VẬT
 
-CƯỠNG CHẾ ĐỐI VỚI TÀI SẢN LÀ VẬT
+##### Điều 87. Tài sản không được kê biên
 
-Điều 87. Tài sản không được kê biên
+_02/VBHN-VPQH · Chương IV > Mục 6_
 
 1. Tài sản bị cấm lưu thông theo quy định của pháp luật; tài sản phục vụ quốc phòng, an ninh, lợi ích công cộng; tài sản do ngân sách nhà nước cấp cho cơ quan, tổ chức.
 
@@ -1525,7 +1813,9 @@ b) Nhà trẻ, trường học, cơ sở y tế và thiết bị, phương tiệ
 
 c) Trang thiết bị, phương tiện, công cụ bảo đảm an toàn lao động, phòng, chống cháy nổ, phòng, chống ô nhiễm môi trường.
 
-Điều 88. Thực hiện việc kê biên
+##### Điều 88. Thực hiện việc kê biên
+
+_02/VBHN-VPQH · Chương IV > Mục 6_
 
 1. Trước khi kê biên tài sản là bất động sản ít nhất là 03 ngày làm việc, Chấp hành viên thông báo cho đại diện chính quyền cấp xã hoặc đại diện tổ dân phố nơi tổ chức cưỡng chế, đương sự, người có quyền lợi, nghĩa vụ liên quan về thời gian, địa điểm, tài sản kê biên, trừ trường hợp cần ngăn chặn đương sự tẩu tán, hủy hoại tài sản, trốn tránh việc thi hành án.
 
@@ -1537,31 +1827,41 @@ Khi kê biên đồ vật, nhà ở, công trình kiến trúc nếu vắng mặ
 
 Biên bản kê biên có chữ ký của đương sự hoặc người được ủy quyền, người làm chứng, đại diện chính quyền cấp xã hoặc đại diện tổ dân phố nơi tổ chức cưỡng chế, Chấp hành viên và người lập biên bản.
 
-Điều 89. Kê biên tài sản là quyền sử dụng đất, tài sản phải đăng ký quyền sở hữu hoặc đăng ký giao dịch bảo đảm
+##### Điều 89. Kê biên tài sản là quyền sử dụng đất, tài sản phải đăng ký quyền sở hữu hoặc đăng ký giao dịch bảo đảm
+
+_02/VBHN-VPQH · Chương IV > Mục 6_
 
 1. Trước khi kê biên tài sản là quyền sử dụng đất, tài sản phải đăng ký quyền sở hữu hoặc đăng ký giao dịch bảo đảm theo quy định của pháp luật, Chấp hành viên yêu cầu cơ quan đăng ký cung cấp thông tin về tài sản, giao dịch đã đăng ký.
 
 2. Sau khi kê biên, Chấp hành viên thông báo bằng văn bản cho cơ quan đăng ký về việc kê biên tài sản đó để xử lý theo quy định tại khoản 1 Điều 178 của Luật này.
 
-Điều 90. Kê biên, xử lý tài sản đang cầm cố, thế chấp
+##### Điều 90. Kê biên, xử lý tài sản đang cầm cố, thế chấp
+
+_02/VBHN-VPQH · Chương IV > Mục 6_
 
 1. Trường hợp người phải thi hành án không còn tài sản nào khác hoặc có tài sản nhưng không đủ để thi hành án, Chấp hành viên có quyền kê biên, xử lý tài sản của người phải thi hành án đang cầm cố, thế chấp nếu giá trị của tài sản đó lớn hơn nghĩa vụ được bảo đảm và chi phí cưỡng chế thi hành án.
 
 2. Khi kê biên tài sản đang cầm cố, thế chấp, Chấp hành viên phải thông báo ngay cho người nhận cầm cố, nhận thế chấp; khi xử lý tài sản kê biên, người nhận cầm cố, nhận thế chấp được ưu tiên thanh toán theo quy định tại khoản 3 Điều 47 của Luật này.
 
-Điều 91. Kê biên tài sản của người phải thi hành án đang do người thứ ba giữ
+##### Điều 91. Kê biên tài sản của người phải thi hành án đang do người thứ ba giữ
+
+_02/VBHN-VPQH · Chương IV > Mục 6_
 
 Trường hợp xác định người thứ ba đang giữ tài sản của người phải thi hành án, kể cả trường hợp tài sản được xác định bằng bản án, quyết định khác thì Chấp hành viên ra quyết định kê biên tài sản đó để thi hành án; trường hợp người thứ ba không tự nguyện giao tài sản thì Chấp hành viên cưỡng chế buộc họ phải giao tài sản để thi hành án.
 
 Trường hợp tài sản kê biên đang cho thuê thì người thuê được tiếp tục thuê theo hợp đồng đã giao kết.
 
-Điều 92. Kê biên vốn góp
+##### Điều 92. Kê biên vốn góp
+
+_02/VBHN-VPQH · Chương IV > Mục 6_
 
 1. Chấp hành viên yêu cầu cá nhân, cơ quan, tổ chức nơi người phải thi hành án có vốn góp cung cấp thông tin về phần vốn góp của người phải thi hành án để kê biên phần vốn góp đó. Trong trường hợp cần thiết, Chấp hành viên yêu cầu cơ quan có thẩm quyền xác định phần vốn góp của người phải thi hành án; trưng cầu tổ chức, cá nhân có chuyên môn xác định phần giá trị vốn góp của người phải thi hành án để cưỡng chế thi hành án.
 
 2. Đương sự có quyền yêu cầu Tòa án xác định phần vốn góp của người phải thi hành án.
 
-Điều 93. Kê biên đồ vật bị khóa, đóng gói
+##### Điều 93. Kê biên đồ vật bị khóa, đóng gói
+
+_02/VBHN-VPQH · Chương IV > Mục 6_
 
 Khi kê biên đồ vật đang bị khoá hoặc đóng gói thì Chấp hành viên yêu cầu người phải thi hành án, người đang sử dụng, quản lý đồ vật mở khoá, mở gói; nếu họ không mở hoặc cố tình vắng mặt thì Chấp hành viên tự mình hoặc có thể thuê cá nhân, tổ chức khác mở khoá, phá khoá hoặc mở gói, trong trường hợp này phải có người làm chứng. Người phải thi hành án phải chịu thiệt hại do việc mở khoá, phá khóa, mở gói.
 
@@ -1569,11 +1869,15 @@ Trường hợp cần thiết, sau khi mở khoá, phá khoá, mở gói, Chấp
 
 Việc mở khoá, phá khoá, mở gói hoặc niêm phong phải lập biên bản, có chữ ký của những người tham gia và người làm chứng.
 
-Điều 94. Kê biên tài sản gắn liền với đất
+##### Điều 94. Kê biên tài sản gắn liền với đất
+
+_02/VBHN-VPQH · Chương IV > Mục 6_
 
 Khi kê biên tài sản là công trình xây dựng gắn liền với đất phải kê biên cả quyền sử dụng đất, trừ trường hợp quyền sử dụng đất không được kê biên theo quy định của pháp luật hoặc việc tách rời tài sản kê biên và đất không làm giảm đáng kể giá trị tài sản đó.
 
-Điều 95. Kê biên nhà ở
+##### Điều 95. Kê biên nhà ở
+
+_02/VBHN-VPQH · Chương IV > Mục 6_
 
 1. Việc kê biên nhà ở là nơi ở duy nhất của người phải thi hành án và gia đình chỉ được thực hiện sau khi xác định người đó không có các tài sản khác hoặc có nhưng không đủ để thi hành án, trừ trường hợp người phải thi hành án đồng ý kê biên nhà ở để thi hành án.
 
@@ -1585,7 +1889,9 @@ Trường hợp tài sản kê biên là nhà ở, cửa hàng đang cho thuê �
 
 4. Việc kê biên nhà ở bị khoá được thực hiện theo quy định tại Điều 93 của Luật này.
 
-Điều 96. Kê biên phương tiện giao thông
+##### Điều 96. Kê biên phương tiện giao thông
+
+_02/VBHN-VPQH · Chương IV > Mục 6_
 
 1. Trường hợp kê biên phương tiện giao thông của người phải thi hành án, Chấp hành viên yêu cầu người phải thi hành án, người đang quản lý, sử dụng phương tiện đó phải giao giấy đăng ký phương tiện đó, nếu có.
 
@@ -1597,11 +1903,15 @@ Trường hợp giao cho người phải thi hành án, người đang quản l�
 
 4. Việc kê biên đối với tàu bay, tàu biển để thi hành án được thực hiện theo quy định của pháp luật về bắt giữ tàu bay, tàu biển.
 
-Điều 97. Kê biên hoa lợi
+##### Điều 97. Kê biên hoa lợi
+
+_02/VBHN-VPQH · Chương IV > Mục 6_
 
 Trường hợp người phải thi hành án có tài sản mang lại hoa lợi, Chấp hành viên kê biên hoa lợi đó để bảo đảm thi hành án. Đối với hoa lợi là lương thực, thực phẩm thì khi kê biên, Chấp hành viên phải để lại một phần để người phải thi hành án và gia đình họ sinh sống theo quy định tại điểm a khoản 2 Điều 87 của Luật này.
 
-Điều 98. Định giá tài sản kê biên
+##### Điều 98. Định giá tài sản kê biên
+
+_02/VBHN-VPQH · Chương IV > Mục 6_
 
 1. Ngay khi kê biên tài sản mà đương sự thỏa thuận được về giá tài sản hoặc về tổ chức thẩm định giá thì Chấp hành viên lập biên bản về thỏa thuận đó. Giá tài sản do đương sự thỏa thuận là giá khởi điểm để bán đấu giá. Trường hợp đương sự có thỏa thuận về tổ chức thẩm định giá thì Chấp hành viên ký hợp đồng dịch vụ với tổ chức thẩm định giá đó.
 
@@ -1619,7 +1929,9 @@ a) Không thực hiện được việc ký hợp đồng dịch vụ quy địn
 
 b) Tài sản kê biên thuộc loại tươi sống, mau hỏng hoặc có giá trị nhỏ mà đương sự không thỏa thuận được với nhau về giá. Chính phủ quy định về tài sản có giá trị nhỏ.
 
-Điều 99. Định giá lại tài sản kê biên
+##### Điều 99. Định giá lại tài sản kê biên
+
+_02/VBHN-VPQH · Chương IV > Mục 6_
 
 1. Việc định giá lại tài sản kê biên được thực hiện trong các trường hợp sau đây:
 
@@ -1631,7 +1943,9 @@ b) Đương sự có yêu cầu định giá lại trước khi có thông báo 
 
 3. Giá thẩm định lại được lấy làm giá khởi điểm để bán đấu giá theo quy định.
 
-Điều 100. Giao tài sản để thi hành án
+##### Điều 100. Giao tài sản để thi hành án
+
+_02/VBHN-VPQH · Chương IV > Mục 6_
 
 1. Trường hợp đương sự thỏa thuận để người được thi hành án nhận tài sản đã kê biên để trừ vào số tiền được thi hành án thì Chấp hành viên lập biên bản về việc thỏa thuận.
 
@@ -1639,7 +1953,9 @@ Trường hợp có nhiều người được thi hành án thì người nhận
 
 2. Việc giao tài sản để trừ vào số tiền được thi hành án được thực hiện trong thời hạn 05 ngày làm việc, kể từ ngày có thỏa thuận.
 
-Điều 101. Bán tài sản đã kê biên
+##### Điều 101. Bán tài sản đã kê biên
+
+_02/VBHN-VPQH · Chương IV > Mục 6_
 
 1. Tài sản đã kê biên được bán theo các hình thức sau đây:
 
@@ -1673,7 +1989,9 @@ Người phải thi hành án có trách nhiệm hoàn trả phí tổn thực t
 
 6. Thủ tục bán đấu giá được thực hiện theo quy định của pháp luật về bán đấu giá tài sản.
 
-Điều 102. Hủy kết quả bán đấu giá tài sản
+##### Điều 102. Hủy kết quả bán đấu giá tài sản
+
+_02/VBHN-VPQH · Chương IV > Mục 6_
 
 1. Việc hủy kết quả bán đấu giá tài sản được thực hiện theo quy định của pháp luật về bán đấu giá tài sản; trường hợp kết quả bán đấu giá tài sản bị hủy thì việc xử lý tài sản để thi hành án được thực hiện theo quy định của Luật này.
 
@@ -1681,7 +1999,9 @@ Người phải thi hành án có trách nhiệm hoàn trả phí tổn thực t
 
 3. Việc xử lý hậu quả và bồi thường thiệt hại do kết quả bán đấu giá tài sản bị hủy được giải quyết theo quy định của pháp luật.
 
-Điều 103. Bảo vệ quyền của người mua tài sản bán đấu giá, người nhận tài sản để thi hành án
+##### Điều 103. Bảo vệ quyền của người mua tài sản bán đấu giá, người nhận tài sản để thi hành án
+
+_02/VBHN-VPQH · Chương IV > Mục 6_
 
 1. Người mua được tài sản bán đấu giá, người nhận tài sản để thi hành án được bảo vệ quyền sở hữu, sử dụng đối với tài sản đó.
 
@@ -1689,7 +2009,9 @@ Người phải thi hành án có trách nhiệm hoàn trả phí tổn thực t
 
 3. Việc cưỡng chế giao tài sản cho người mua được tài sản bán đấu giá, người nhận tài sản để thi hành án thực hiện theo quy định tại các điều 114, 115, 116 và 117 của Luật này.
 
-Điều 104. Xử lý tài sản không có người tham gia đấu giá, bán đấu giá không thành
+##### Điều 104. Xử lý tài sản không có người tham gia đấu giá, bán đấu giá không thành
+
+_02/VBHN-VPQH · Chương IV > Mục 6_
 
 1. Trong thời hạn 05 ngày làm việc, kể từ ngày nhận được thông báo của tổ chức bán đấu giá về việc tài sản đưa ra bán đấu giá lần đầu nhưng không có người tham gia đấu giá, trả giá hoặc bán đấu giá không thành thì Chấp hành viên thông báo và yêu cầu đương sự thỏa thuận về mức giảm giá tài sản.
 
@@ -1707,7 +2029,9 @@ Trong thời hạn 30 ngày, kể từ ngày người phải thi hành án nhậ
 
 5. Mỗi lần giảm giá theo quy định tại các khoản 1, 3 và 4 Điều này không quá 10% giá khởi điểm của lần bán đấu giá liền kề trước đó.
 
-Điều 105. Giải tỏa kê biên tài sản
+##### Điều 105. Giải tỏa kê biên tài sản
+
+_02/VBHN-VPQH · Chương IV > Mục 6_
 
 1. Việc giải tỏa kê biên tài sản được thực hiện trong các trường hợp sau đây:
 
@@ -1721,7 +2045,9 @@ d) Có quyết định đình chỉ thi hành án theo quy định tại Điều
 
 2. Chấp hành viên ra quyết định giải toả kê biên và trả lại tài sản cho người phải thi hành án trong thời hạn 05 ngày làm việc, kể từ ngày có căn cứ quy định tại khoản 1 Điều này.
 
-Điều 106. Đăng ký, chuyển quyền sở hữu, sử dụng tài sản
+##### Điều 106. Đăng ký, chuyển quyền sở hữu, sử dụng tài sản
+
+_02/VBHN-VPQH · Chương IV > Mục 6_
 
 1. Người mua được tài sản thi hành án, người nhận tài sản để trừ vào số tiền được thi hành án được pháp luật công nhận và bảo vệ quyền sở hữu, sử dụng đối với tài sản đó.
 
@@ -1749,11 +2075,11 @@ Trường hợp tài sản là quyền sử dụng đất, tài sản gắn li�
 
 6. Giấy tờ được cấp mới thay thế cho giấy tờ không thu hồi được. Giấy tờ không thu hồi được không còn giá trị.
 
-Mục 7
+#### Mục 7. CƯỠNG CHẾ KHAI THÁC ĐỐI VỚI TÀI SẢN
 
-CƯỠNG CHẾ KHAI THÁC ĐỐI VỚI TÀI SẢN
+##### Điều 107. Cưỡng chế khai thác đối với tài sản để thi hành án
 
-Điều 107. Cưỡng chế khai thác đối với tài sản để thi hành án
+_02/VBHN-VPQH · Chương IV > Mục 7_
 
 1. Chấp hành viên cưỡng chế khai thác tài sản của người phải thi hành án trong các trường hợp sau đây:
 
@@ -1767,7 +2093,9 @@ Quyết định cưỡng chế khai thác tài sản phải được gửi ngay 
 
 Việc thực hiện giao dịch, chuyển giao quyền sở hữu tài sản đối với tài sản đang khai thác phải được sự đồng ý của Chấp hành viên.
 
-Điều 108. Hình thức cưỡng chế khai thác tài sản để thi hành án
+##### Điều 108. Hình thức cưỡng chế khai thác tài sản để thi hành án
+
+_02/VBHN-VPQH · Chương IV > Mục 7_
 
 Tài sản của người phải thi hành án bị cưỡng chế khai thác để thi hành án theo các hình thức sau đây:
 
@@ -1779,7 +2107,9 @@ Trường hợp tài sản, bao gồm cả quyền sử dụng đất mà chưa 
 
 3. Trong thời hạn 30 ngày, kể từ ngày yêu cầu mà người phải thi hành án không ký hợp đồng khai thác với người khác thì Chấp hành viên kê biên, xử lý tài sản đó để thi hành án.
 
-Điều 109. Chấm dứt việc cưỡng chế khai thác tài sản
+##### Điều 109. Chấm dứt việc cưỡng chế khai thác tài sản
+
+_02/VBHN-VPQH · Chương IV > Mục 7_
 
 1. Chấp hành viên ra quyết định chấm dứt việc cưỡng chế khai thác tài sản trong các trường hợp sau đây:
 
@@ -1795,17 +2125,19 @@ d) Có quyết định đình chỉ thi hành án.
 
 Trường hợp việc cưỡng chế khai thác tài sản chấm dứt theo quy định tại điểm c và điểm d khoản 1 Điều này thì trong thời hạn 05 ngày làm việc, kể từ ngày có quyết định, Chấp hành viên ra quyết định giải toả việc cưỡng chế khai thác tài sản và trả lại tài sản cho người phải thi hành án.
 
-Mục 8
+#### Mục 8. CƯỠNG CHẾ ĐỐI VỚI TÀI SẢN LÀ QUYỀN SỬ DỤNG ĐẤT
 
-CƯỠNG CHẾ ĐỐI VỚI TÀI SẢN LÀ QUYỀN SỬ DỤNG ĐẤT
+##### Điều 110. Quyền sử dụng đất được kê biên, bán đấu giá để thi hành án
 
-Điều 110. Quyền sử dụng đất được kê biên, bán đấu giá để thi hành án
+_02/VBHN-VPQH · Chương IV > Mục 8_
 
 1. Chấp hành viên chỉ kê biên quyền sử dụng đất của người phải thi hành án thuộc trường hợp được chuyển quyền sử dụng theo quy định của pháp luật về đất đai.
 
 2. Người phải thi hành án chưa được cấp giấy chứng nhận quyền sử dụng đất mà thuộc trường hợp được cấp giấy chứng nhận quyền sử dụng đất theo quy định của pháp luật về đất đai hoặc thuộc diện quy hoạch phải thu hồi đất, nhưng chưa có quyết định thu hồi đất thì vẫn được kê biên, xử lý quyền sử dụng đất đó.
 
-Điều 111. Kê biên quyền sử dụng đất
+##### Điều 111. Kê biên quyền sử dụng đất
+
+_02/VBHN-VPQH · Chương IV > Mục 8_
 
 1. Khi kê biên quyền sử dụng đất, Chấp hành viên yêu cầu người phải thi hành án, người đang quản lý giấy tờ về quyền sử dụng đất phải nộp các giấy tờ đó cho cơ quan thi hành án dân sự.
 
@@ -1815,7 +2147,9 @@ Trường hợp đất của người phải thi hành án có tài sản gắn 
 
 3. Việc kê biên quyền sử dụng đất phải lập biên bản ghi rõ vị trí, diện tích, ranh giới thửa đất được kê biên, có chữ ký của những người tham gia kê biên.
 
-Điều 112. Tạm giao quản lý, khai thác, sử dụng diện tích đất đã kê biên
+##### Điều 112. Tạm giao quản lý, khai thác, sử dụng diện tích đất đã kê biên
+
+_02/VBHN-VPQH · Chương IV > Mục 8_
 
 1. Trường hợp diện tích đất đã kê biên đang do người phải thi hành án quản lý, khai thác, sử dụng thì Chấp hành viên tạm giao diện tích đất đã kê biên cho người đó.
 
@@ -1835,7 +2169,9 @@ d) Quyền và nghĩa vụ cụ thể của người được tạm giao quản 
 
 4. Trong thời hạn tạm giao quản lý, khai thác, sử dụng đất đã kê biên, người được tạm giao không được chuyển đổi, chuyển nhượng, cho thuê, cho thuê lại, tặng cho, để thừa kế, thế chấp, hoặc góp vốn bằng quyền sử dụng đất; không được làm thay đổi hiện trạng sử dụng đất; không được sử dụng đất trái mục đích.
 
-Điều 113. Xử lý tài sản gắn liền với đất đã kê biên
+##### Điều 113. Xử lý tài sản gắn liền với đất đã kê biên
+
+_02/VBHN-VPQH · Chương IV > Mục 8_
 
 1. Trường hợp tài sản gắn liền với đất đã kê biên thuộc sở hữu của người khác thì xử lý như sau:
 
@@ -1853,11 +2189,11 @@ c) Người có tài sản gắn liền với đất của người phải thi h
 
 3. Đối với tài sản là cây trồng, vật nuôi ngắn ngày chưa đến mùa thu hoạch hoặc tài sản đang trong quy trình sản xuất khép kín chưa kết thúc thì sau khi kê biên, Chấp hành viên chỉ tiến hành xử lý khi đến mùa thu hoạch hoặc khi kết thúc quy trình sản xuất khép kín.
 
-Mục 9
+#### Mục 9. CƯỠNG CHẾ TRẢ VẬT, GIẤY TỜ, CHUYỂN QUYỀN SỬ DỤNG ĐẤT
 
-CƯỠNG CHẾ TRẢ VẬT, GIẤY TỜ, CHUYỂN QUYỀN SỬ DỤNG ĐẤT
+##### Điều 114. Thủ tục cưỡng chế trả vật
 
-Điều 114. Thủ tục cưỡng chế trả vật
+_02/VBHN-VPQH · Chương IV > Mục 9_
 
 1. Đối với vật đặc định, việc cưỡng chế được thực hiện như sau:
 
@@ -1877,7 +2213,9 @@ Trường hợp vật phải trả không còn hoặc hư hỏng, giảm giá tr
 
 3. Trường hợp người phải thi hành án, người đang quản lý, sử dụng vật phải trả có thể tẩu tán, hủy hoại vật đó thì Chấp hành viên có quyền áp dụng ngay biện pháp bảo đảm thi hành án quy định tại Điều 68 của Luật này.
 
-Điều 115. Cưỡng chế trả nhà, giao nhà
+##### Điều 115. Cưỡng chế trả nhà, giao nhà
+
+_02/VBHN-VPQH · Chương IV > Mục 9_
 
 1. Trường hợp người phải thi hành án có nghĩa vụ trả nhà thì Chấp hành viên buộc người phải thi hành án và những người khác có mặt trong nhà ra khỏi nhà, đồng thời yêu cầu họ tự chuyển tài sản ra khỏi nhà; nếu họ không tự nguyện thực hiện thì Chấp hành viên yêu cầu lực lượng cưỡng chế đưa họ cùng tài sản ra khỏi nhà.
 
@@ -1891,7 +2229,9 @@ Trường hợp họ từ chối nhận tài sản, Chấp hành viên phải l�
 
 5. Trường hợp cưỡng chế giao nhà là nhà ở duy nhất của người phải thi hành án cho người mua được tài sản bán đấu giá, nếu xét thấy sau khi thanh toán các khoản nghĩa vụ thi hành án mà người phải thi hành án không còn đủ tiền để thuê nhà hoặc tạo lập nơi ở mới thì trước khi làm thủ tục chi trả cho người được thi hành án, Chấp hành viên trích lại từ số tiền bán tài sản một khoản tiền để người phải thi hành án thuê nhà phù hợp với giá thuê nhà trung bình tại địa phương trong thời hạn 01 năm. Nghĩa vụ thi hành án còn lại được tiếp tục thực hiện theo quy định của Luật này.
 
-Điều 116. Cưỡng chế giao, trả giấy tờ
+##### Điều 116. Cưỡng chế giao, trả giấy tờ
+
+_02/VBHN-VPQH · Chương IV > Mục 9_
 
 1. Trường hợp người phải thi hành án không giao, trả giấy tờ cho người được thi hành án theo nội dung bản án, quyết định thì Chấp hành viên cưỡng chế buộc người phải thi hành án giao, trả giấy tờ đó.
 
@@ -1903,7 +2243,9 @@ Trường hợp xác định người thứ ba đang giữ giấy tờ phải gi
 
 4. Trường hợp giấy tờ không thể thu hồi và cũng không thể cấp lại thì việc thi hành án được xử lý theo quy định tại Điều 44a của Luật này.
 
-Điều 117. Cưỡng chế chuyển giao quyền sử dụng đất
+##### Điều 117. Cưỡng chế chuyển giao quyền sử dụng đất
+
+_02/VBHN-VPQH · Chương IV > Mục 9_
 
 1. Trường hợp bản án, quyết định tuyên nghĩa vụ chuyển giao quyền sử dụng đất thì Chấp hành viên tổ chức giao diện tích đất cho người được thi hành án.
 
@@ -1921,13 +2263,11 @@ b) Trường hợp tài sản gắn liền với đất có trước khi có b�
 
 3. Việc cưỡng chế giao quyền sử dụng đất cho người trúng đấu giá hoặc cho người nhận quyền sử dụng đất để trừ vào số tiền được thi hành án được thực hiện theo quy định tại khoản 2 Điều này.
 
-Mục 10
+#### Mục 10. CƯỠNG CHẾ THI HÀNH NGHĨA VỤ BUỘC THỰC HIỆN HOẶC KHÔNG ĐƯỢC THỰC HIỆN CÔNG VIỆC NHẤT ĐỊNH
 
-CƯỠNG CHẾ THI HÀNH NGHĨA VỤ BUỘC THỰC HIỆN
+##### Điều 118. Cưỡng chế thi hành nghĩa vụ buộc thực hiện công việc nhất định
 
-HOẶC KHÔNG ĐƯỢC THỰC HIỆN CÔNG VIỆC NHẤT ĐỊNH
-
-Điều 118. Cưỡng chế thi hành nghĩa vụ buộc thực hiện công việc nhất định
+_02/VBHN-VPQH · Chương IV > Mục 10_
 
 1. Trường hợp thi hành nghĩa vụ phải thực hiện công việc nhất định theo bản án, quyết định mà người phải thi hành án không thực hiện thì Chấp hành viên quyết định phạt tiền và ấn định thời hạn 05 ngày làm việc, kể từ ngày ra quyết định phạt tiền để người đó thực hiện nghĩa vụ thi hành án.
 
@@ -1937,17 +2277,23 @@ a) Trường hợp công việc đó có thể giao cho người khác thực hi
 
 b) Trường hợp công việc đó phải do chính người phải thi hành án thực hiện thì Chấp hành viên đề nghị cơ quan có thẩm quyền truy cứu trách nhiệm hình sự về tội không chấp hành án.
 
-Điều 119. Cưỡng chế thi hành nghĩa vụ không được thực hiện công việc nhất định
+##### Điều 119. Cưỡng chế thi hành nghĩa vụ không được thực hiện công việc nhất định
+
+_02/VBHN-VPQH · Chương IV > Mục 10_
 
 Người phải thi hành án không tự nguyện chấm dứt việc thực hiện công việc mà theo bản án, quyết định không được thực hiện thì Chấp hành viên ra quyết định phạt tiền đối với người đó, trong trường hợp cần thiết có thể yêu cầu họ khôi phục hiện trạng ban đầu. Trường hợp người đó vẫn không chấm dứt công việc không được làm, không khôi phục lại hiện trạng ban đầu thì Chấp hành viên đề nghị cơ quan có thẩm quyền truy cứu trách nhiệm hình sự về tội không chấp hành án.
 
-Điều 120. Cưỡng chế giao người chưa thành niên cho người được giao nuôi dưỡng theo bản án, quyết định
+##### Điều 120. Cưỡng chế giao người chưa thành niên cho người được giao nuôi dưỡng theo bản án, quyết định
+
+_02/VBHN-VPQH · Chương IV > Mục 10_
 
 1. Chấp hành viên ra quyết định buộc giao người chưa thành niên cho người được giao nuôi dưỡng theo bản án, quyết định. Trước khi cưỡng chế giao người chưa thành niên cho người được giao nuôi dưỡng, Chấp hành viên phối hợp với chính quyền địa phương, tổ chức chính trị - xã hội tại địa phương đó thuyết phục đương sự tự nguyện thi hành án.
 
 2. Trường hợp người phải thi hành án hoặc người đang trông giữ người chưa thành niên không giao người chưa thành niên cho người được giao nuôi dưỡng thì Chấp hành viên ra quyết định phạt tiền, ấn định thời hạn 05 ngày làm việc, kể từ ngày ra quyết định phạt tiền để người đó giao người chưa thành niên cho người được giao nuôi dưỡng. Hết thời hạn đã ấn định mà người đó không thực hiện thì Chấp hành viên tiến hành cưỡng chế buộc giao người chưa thành niên hoặc đề nghị cơ quan có thẩm quyền truy cứu trách nhiệm hình sự về tội không chấp hành án.
 
-Điều 121. Cưỡng chế buộc nhận người lao động trở lại làm việc
+##### Điều 121. Cưỡng chế buộc nhận người lao động trở lại làm việc
+
+_02/VBHN-VPQH · Chương IV > Mục 10_
 
 1. Trường hợp người sử dụng lao động không nhận người lao động trở lại làm việc theo bản án, quyết định thì Chấp hành viên ra quyết định phạt tiền đối với người sử dụng lao động là cá nhân hoặc người đứng đầu cơ quan, tổ chức sử dụng lao động, đồng thời ấn định thời hạn 10 ngày, kể từ ngày ra quyết định phạt tiền để người sử dụng lao động thực hiện việc nhận người lao động trở lại làm việc. Hết thời hạn đã ấn định mà người sử dụng lao động không thực hiện thì Chấp hành viên đề nghị cơ quan có thẩm quyền xử lý kỷ luật hoặc truy cứu trách nhiệm hình sự về tội không chấp hành án.
 
@@ -1957,19 +2303,17 @@ Trường hợp người lao động không chấp nhận công việc được 
 
 3. Người sử dụng lao động phải thanh toán cho người lao động khoản tiền lương trong thời gian chưa bố trí được công việc theo bản án, quyết định, kể từ ngày có đơn yêu cầu thi hành án cho đến khi người lao động được nhận trở lại làm việc hoặc được giải quyết theo quy định tại khoản 2 Điều này.
 
-Chương V
+### Chương V. THI HÀNH ÁN TRONG MỘT SỐ TRƯỜNG HỢP CỤ THỂ
 
-THI HÀNH ÁN TRONG MỘT SỐ TRƯỜNG HỢP CỤ THỂ
-
-Mục 1
-
-THI HÀNH KHOẢN TỊCH THU SUNG QUỸ NHÀ NƯỚC;
+#### Mục 1. THI HÀNH KHOẢN TỊCH THU SUNG QUỸ NHÀ NƯỚC;
 
 TIẤU HUỶ TÀI SẢN; HOÀN TRẢ TIỀN, TÀI SẢN Kấ BIẤN,
 
 TẠM GIỮ TRONG BẢN ÁN, QUYẾT ĐỊNH HÌNH SỰ
 
-Điều 122. Chuyển giao vật chứng, tài sản tạm giữ kèm theo bản án, quyết định
+##### Điều 122. Chuyển giao vật chứng, tài sản tạm giữ kèm theo bản án, quyết định
+
+_02/VBHN-VPQH · Chương V > Mục 1_
 
 1. Vật chứng, tài sản tạm giữ trong bản án, quyết định hình sự do yêu cầu phục vụ việc xét xử mà chưa được chuyển cho cơ quan thi hành án dân sự trong giai đoạn truy tố, xét xử theo quy định của Bộ luật Tố tụng hình sự thì phải chuyển giao cho cơ quan thi hành án dân sự tại thời điểm Tòa án chuyển giao bản án, quyết định.
 
@@ -1979,7 +2323,9 @@ TẠM GIỮ TRONG BẢN ÁN, QUYẾT ĐỊNH HÌNH SỰ
 
 3. Việc tiếp nhận tài sản phải có sự tham gia đầy đủ của Thủ trưởng cơ quan thi hành án dân sự hoặc người được Thủ trưởng cơ quan thi hành án dân sự uỷ quyền, thủ kho, kế toán.
 
-Điều 123. Thủ tục tiếp nhận vật chứng, tài sản tạm giữ
+##### Điều 123. Thủ tục tiếp nhận vật chứng, tài sản tạm giữ
+
+_02/VBHN-VPQH · Chương V > Mục 1_
 
 Việc tiếp nhận vật chứng, tài sản tạm giữ được tiến hành theo thủ tục sau đây:
 
@@ -1991,7 +2337,9 @@ Biên bản giao, nhận vật chứng, tài sản tạm giữ phải có chữ 
 
 Khi giao, nhận phải lập biên bản ghi rõ hiện trạng của vật chứng, tài sản được niêm phong, có chữ ký của bên giao, bên nhận. Trường hợp niêm phong bị rách hoặc có dấu hiệu khả nghi trên đó thì cơ quan thi hành án dân sự chỉ tiếp nhận khi có kết luận giám định của cơ quan có thẩm quyền.
 
-Điều 124. Xử lý vật chứng, tài sản tạm giữ bị tuyên tịch thu, sung quỹ nhà nước
+##### Điều 124. Xử lý vật chứng, tài sản tạm giữ bị tuyên tịch thu, sung quỹ nhà nước
+
+_02/VBHN-VPQH · Chương V > Mục 1_
 
 1. Đối với vật chứng, tài sản tạm giữ mà bản án, quyết định tuyên tịch thu, sung quỹ nhà nước thì trong thời hạn 10 ngày, kể từ ngày ra quyết định thi hành án, cơ quan thi hành án dân sự phải thông báo bằng văn bản và tiến hành giao vật chứng, tài sản tạm giữ đó cho cơ quan tài chính cùng cấp. Đối với tài sản tịch thu, sung quỹ nhà nước do cơ quan thi hành án cấp quân khu thi hành thì chuyển cho cơ quan tài chính cấp tỉnh nơi cơ quan thi hành án cấp quân khu có trụ sở.
 
@@ -2003,7 +2351,9 @@ Chi phí xử lý vật chứng, tài sản tạm giữ bị tuyên tịch thu, 
 
 4. Trường hợp quyết định tịch thu vật chứng, tài sản tạm giữ đã được thi hành nhưng sau đó phát hiện có sai lầm và đã được cơ quan có thẩm quyền ra quyết định hủy bỏ quyết định tịch thu thì cơ quan thi hành án dân sự phối hợp với cơ quan tài chính cùng cấp hoặc cơ quan tài chính cấp tỉnh nơi cơ quan thi hành án cấp quân khu có trụ sở để làm thủ tục hoàn trả lại số tiền đã nộp vào ngân sách nhà nước theo quy định của pháp luật.
 
-Điều 125. Tiêu hủy vật chứng, tài sản
+##### Điều 125. Tiêu hủy vật chứng, tài sản
+
+_02/VBHN-VPQH · Chương V > Mục 1_
 
 1. Trong thời hạn 01 tháng, kể từ ngày ra quyết định thi hành án, Thủ trưởng cơ quan thi hành án dân sự phải ra quyết định thành lập Hội đồng tiêu hủy vật chứng, tài sản thuộc diện tiêu hủy theo bản án, quyết định, trừ trường hợp pháp luật quy định phải tiêu hủy ngay.
 
@@ -2011,7 +2361,9 @@ Chi phí xử lý vật chứng, tài sản tạm giữ bị tuyên tịch thu, 
 
 3. Viện kiểm sát cùng cấp kiểm sát việc tuân theo pháp luật trong việc tiêu hủy vật chứng, tài sản.
 
-Điều 126. Trả lại tiền, tài sản tạm giữ cho đương sự
+##### Điều 126. Trả lại tiền, tài sản tạm giữ cho đương sự
+
+_02/VBHN-VPQH · Chương V > Mục 1_
 
 1. Thủ trưởng cơ quan thi hành án dân sự ra quyết định trả lại tiền, tài sản tạm giữ trong trường hợp bản án, quyết định tuyên trả lại tài sản cho đương sự.
 
@@ -2035,17 +2387,23 @@ Hết thời hạn 05 năm, kể từ ngày bản án, quyết định có hiệ
 
 5. Việc trả lại tiền tạm ứng án phí theo bản án, quyết định được thực hiện theo quy định tại các khoản 1, 2, 3 và 4 Điều này.
 
-Điều 127. Xử lý tài sản mà bản án, quyết định tuyên kê biên để bảo đảm thi hành án
+##### Điều 127. Xử lý tài sản mà bản án, quyết định tuyên kê biên để bảo đảm thi hành án
+
+_02/VBHN-VPQH · Chương V > Mục 1_
 
 Chấp hành viên xử lý theo quy định tại các điều 98, 99, 100 và 101 của Luật này đối với tài sản mà bản án, quyết định tuyên kê biên để bảo đảm thi hành án trong trường hợp người phải thi hành án không tự nguyện thi hành án.
 
-Điều 128. Thu án phí, tiền phạt và các khoản phải thu khác đối với người phải thi hành án đang chấp hành hình phạt tù
+##### Điều 128. Thu án phí, tiền phạt và các khoản phải thu khác đối với người phải thi hành án đang chấp hành hình phạt tù
+
+_02/VBHN-VPQH · Chương V > Mục 1_
 
 1. Giám thị trại giam, trại tạm giam nơi người phải thi hành án đang chấp hành hình phạt tù thu các khoản tiền, tài sản mà người phải thi hành án, thân nhân của người phải thi hành án nộp để thi hành án và chuyển cho cơ quan thi hành án dân sự xử lý theo quy định của pháp luật.
 
 2. Trường hợp người phải thi hành án chuyển trại giam, trại tạm giam hoặc được đặc xá, được miễn chấp hành hình phạt tù hoặc chết thì Giám thị trại giam, trại tạm giam nơi người đó chấp hành hình phạt tù phải thông báo bằng văn bản cho cơ quan thi hành án dân sự.
 
-Điều 129. Thủ tục trả lại tiền, tài sản cho người được thi hành án đang chấp hành hình phạt tù
+##### Điều 129. Thủ tục trả lại tiền, tài sản cho người được thi hành án đang chấp hành hình phạt tù
+
+_02/VBHN-VPQH · Chương V > Mục 1_
 
 1. Chấp hành viên gửi thông báo, quyết định về việc nhận lại tiền, tài sản cho người được thi hành án đang chấp hành hình phạt tù thông qua Giám thị trại giam, trại tạm giam.
 
@@ -2055,13 +2413,11 @@ Trường hợp người được thi hành án uỷ quyền cho người khác 
 
 3. Trường hợp người được thi hành án đang chấp hành hình phạt tù từ chối nhận lại tiền, tài sản bằng văn bản có xác nhận của Giám thị trại giam, trại tạm giam thì Chấp hành viên xử lý tiền, tài sản để sung quỹ nhà nước hoặc tiêu hủy theo quy định của Luật này.
 
-Mục 2
+#### Mục 2. THI HÀNH QUYẾT ĐỊNH ÁP DỤNG BIỆN PHÁP KHẨN CẤP TẠM THỜI
 
-THI HÀNH QUYẾT ĐỊNH ÁP DỤNG
+##### Điều 130. Thủ tục thi hành quyết định áp dụng biện pháp khẩn cấp tạm thời
 
-BIỆN PHÁP KHẨN CẤP TẠM THỜI
-
-Điều 130. Thủ tục thi hành quyết định áp dụng biện pháp khẩn cấp tạm thời
+_02/VBHN-VPQH · Chương V > Mục 2_
 
 1. Trong thời hạn 24 giờ, kể từ khi nhận được quyết định thi hành án, Chấp hành viên phải áp dụng ngay các biện pháp bảo đảm, biện pháp cưỡng chế sau đây:
 
@@ -2077,13 +2433,17 @@ d) Biện pháp bảo đảm quy định tại các điều 66, 67, 68 và 69 c�
 
 2. Trường hợp người phải thi hành án cư trú hoặc có tài sản ở địa phương khác thì tùy từng trường hợp cụ thể, Thủ trưởng cơ quan thi hành án dân sự ra quyết định uỷ thác cho cơ quan thi hành án dân sự nơi người đó cư trú hoặc nơi có tài sản tổ chức thi hành quyết định áp dụng biện pháp khẩn cấp tạm thời.
 
-Điều 131. Thi hành quyết định thay đổi, áp dụng bổ sung biện pháp khẩn cấp tạm thời
+##### Điều 131. Thi hành quyết định thay đổi, áp dụng bổ sung biện pháp khẩn cấp tạm thời
+
+_02/VBHN-VPQH · Chương V > Mục 2_
 
 1. Trường hợp nhận được quyết định thay đổi hoặc áp dụng bổ sung quyết định áp dụng biện pháp khẩn cấp tạm thời của Tòa án, Thủ trưởng cơ quan thi hành án dân sự ra ngay quyết định thi hành án, đồng thời thu hồi quyết định thi hành án đối với quyết định áp dụng biện pháp khẩn cấp tạm thời đã bị thay đổi.
 
 2. Trường hợp quyết định áp dụng biện pháp khẩn cấp tạm thời bị thay đổi đã thi hành được một phần hoặc đã thi hành xong thì Thủ trưởng cơ quan thi hành án dân sự thông báo cho Tòa án và giải thích cho đương sự quyền yêu cầu Tòa án giải quyết.
 
-Điều 132. Đình chỉ thi hành quyết định áp dụng biện pháp khẩn cấp tạm thời
+##### Điều 132. Đình chỉ thi hành quyết định áp dụng biện pháp khẩn cấp tạm thời
+
+_02/VBHN-VPQH · Chương V > Mục 2_
 
 1. Trường hợp Tòa án hủy bỏ quyết định áp dụng biện pháp khẩn cấp tạm thời thì ngay sau khi nhận được quyết định của Tòa án, Thủ trưởng cơ quan thi hành án dân sự ra quyết định đình chỉ thi hành quyết định áp dụng biện pháp khẩn cấp tạm thời.
 
@@ -2091,7 +2451,9 @@ Trong thời hạn 24 giờ, kể từ khi có quyết định đình chỉ thi 
 
 2. Trường hợp quyết định áp dụng biện pháp khẩn cấp tạm thời bị Tòa án hủy bỏ, nhưng cơ quan thi hành án dân sự đã thi hành được một phần hoặc thi hành xong thì việc giải quyết quyền lợi của đương sự được thực hiện theo quy định tại khoản 2 Điều 131 của Luật này.
 
-Điều 133. Chi phí thi hành quyết định áp dụng biện pháp khẩn cấp tạm thời của Tòa án
+##### Điều 133. Chi phí thi hành quyết định áp dụng biện pháp khẩn cấp tạm thời của Tòa án
+
+_02/VBHN-VPQH · Chương V > Mục 2_
 
 1. Chí phí thi hành quyết định áp dụng biện pháp khẩn cấp tạm thời của Tòa án được tạm ứng từ ngân sách nhà nước và thực hiện theo quy định tại Điều 73 của Luật này.
 
@@ -2099,15 +2461,17 @@ Trường hợp người yêu cầu Tòa án ra quyết định áp dụng biệ
 
 2. Trường hợp Tòa án tự mình áp dụng biện pháp khẩn cấp tạm thời thì chi phí thi hành án được thanh toán từ ngân sách nhà nước.
 
-Mục 3
+#### Mục 3. THI HÀNH QUYẾT ĐỊNH GIÁM ĐỐC THẨM, TÁI THẨM
 
-THI HÀNH QUYẾT ĐỊNH GIÁM ĐỐC THẨM, TÁI THẨM
+##### Điều 134. Thi hành quyết định giám đốc thẩm, tái thẩm tuyên giữ nguyên bản án, quyết định đã có hiệu lực pháp luật
 
-Điều 134. Thi hành quyết định giám đốc thẩm, tái thẩm tuyên giữ nguyên bản án, quyết định đã có hiệu lực pháp luật
+_02/VBHN-VPQH · Chương V > Mục 3_
 
 Trường hợp quyết định giám đốc thẩm, tái thẩm tuyên giữ nguyên bản án, quyết định đã có hiệu lực pháp luật mà bản án, quyết định đó chưa thi hành hoặc đã thi hành được một phần thì Thủ trưởng cơ quan thi hành án dân sự ra quyết định tiếp tục thi hành án. Trường hợp bản án, quyết định đó đã thi hành xong thì Thủ trưởng cơ quan thi hành án dân sự thông báo cho Tòa án đã ra quyết định giám đốc thẩm, tái thẩm, Viện kiểm sát cùng cấp và đương sự.
 
-Điều 135. Thi hành quyết định giám đốc thẩm tuyên giữ nguyên bản án, quyết định đúng pháp luật của Tòa án cấp dưới đã bị hủy hoặc bị sửa
+##### Điều 135. Thi hành quyết định giám đốc thẩm tuyên giữ nguyên bản án, quyết định đúng pháp luật của Tòa án cấp dưới đã bị hủy hoặc bị sửa
+
+_02/VBHN-VPQH · Chương V > Mục 3_
 
 1. Trường hợp quyết định giám đốc thẩm tuyên giữ nguyên bản án, quyết định đúng pháp luật của Tòa án cấp dưới đã bị hủy hoặc bị sửa thì việc thi hành được thực hiện theo quyết định giám đốc thẩm và bản án, quyết định đúng pháp luật của Tòa án cấp dưới đã bị hủy hoặc bị sửa.
 
@@ -2121,17 +2485,19 @@ Trường hợp tài sản đã được chuyển dịch hợp pháp cho ngườ
 
 Trường hợp có yêu cầu về bồi thường thiệt hại thì cơ quan ra bản án, quyết định bị hủy, sửa giải quyết theo quy định của pháp luật.
 
-Điều 136. Thi hành quyết định giám đốc thẩm, tái thẩm tuyên hủy bản án, quyết định đã có hiệu lực pháp luật
+##### Điều 136. Thi hành quyết định giám đốc thẩm, tái thẩm tuyên hủy bản án, quyết định đã có hiệu lực pháp luật
+
+_02/VBHN-VPQH · Chương V > Mục 3_
 
 1. Trường hợp quyết định giám đốc thẩm, tái thẩm tuyên hủy bản án, quyết định đã có hiệu lực pháp luật để xét xử sơ thẩm lại hoặc xét xử phúc thẩm lại thì việc thi hành án được thực hiện theo bản án, quyết định sơ thẩm mới có hiệu lực pháp luật hoặc bản án phúc thẩm mới.
 
 2. Trường hợp quyết định giám đốc thẩm, tái thẩm tuyên hủy bản án, quyết định đã có hiệu lực pháp luật của Tòa án đã xét xử vụ án và đình chỉ giải quyết vụ án mà phần tài sản trong bản án, quyết định bị hủy đã thi hành được một phần hoặc đã thi hành xong thì thực hiện theo quy định tại khoản 3 Điều 135 của Luật này.
 
-Mục 4
+#### Mục 4. THI HÀNH QUYẾT ĐỊNH VỀ PHÁ SẢN
 
-THI HÀNH QUYẾT ĐỊNH VỀ PHÁ SẢN
+##### Điều 137. Tạm đình chỉ, đình chỉ và khôi phục thi hành án đối với người phải thi hành án là doanh nghiệp, hợp tác xã bị lâm vào tình trạng phá sản
 
-Điều 137. Tạm đình chỉ, đình chỉ và khôi phục thi hành án đối với người phải thi hành án là doanh nghiệp, hợp tác xã bị lâm vào tình trạng phá sản
+_02/VBHN-VPQH · Chương V > Mục 4_
 
 1. Sau khi nhận được văn bản của Tòa án thông báo về việc thụ lý đơn yêu cầu mở thủ tục phá sản, Thủ trưởng cơ quan thi hành án dân sự ra quyết định tạm đình chỉ đối với các trường hợp thi hành về tài sản mà doanh nghiệp, hợp tác xã là người phải thi hành án theo quy định tại khoản 2 Điều 49 của Luật này.
 
@@ -2145,9 +2511,13 @@ Việc tiếp tục thi hành nghĩa vụ về tài sản đối với doanh ngh
 
 Trong thời hạn 05 ngày làm việc, kể từ ngày nhận được quyết định đình chỉ tiến hành thủ tục phá sản hoặc đình chỉ thủ tục phục hồi kinh doanh, Thủ trưởng cơ quan thi hành án dân sự ra quyết định thu hồi quyết định đình chỉ thi hành án và tiếp tục thi hành án đối với phần nghĩa vụ về tài sản còn phải thi hành đã đình chỉ đối với doanh nghiệp, hợp tác xã và phân công Chấp hành viên tổ chức thi hành vụ việc theo quy định của Luật này.
 
-Điều 138. (được bãi bỏ)
+##### Điều 138. (được bãi bỏ)
 
-Điều 139. (được bãi bỏ)
+_02/VBHN-VPQH · Chương V > Mục 4_
+
+##### Điều 139. (được bãi bỏ)
+
+_02/VBHN-VPQH · Chương V > Mục 4_
 
 VĂN BẢN PHÁP LUẬT KHÁC
 
@@ -2157,19 +2527,13 @@ Văn bản hợp nhất số 02/VBHN-VPQH ngày 16 tháng 9 năm 2024
 
 hợp nhất Luật Thi hành án dân sự
 
-Chương VI
+### Chương VI. KHIẾU NẠI, TỐ CÁO VÀ KHÁNG NGHỊ VỀ THI HÀNH ÁN DÂN SỰ
 
-KHIẾU NẠI, TỐ CÁO VÀ KHÁNG NGHỊ
+#### Mục 1. KHIẾU NẠI VÀ GIẢI QUYẾT KHIẾU NẠI VỀ THI HÀNH ÁN DÂN SỰ
 
-VỀ THI HÀNH ÁN DÂN SỰ
+##### Điều 140. Quyền khiếu nại về thi hành án
 
-Mục 1
-
-KHIẾU NẠI VÀ GIẢI QUYẾT KHIẾU NẠI
-
-VỀ THI HÀNH ÁN DÂN SỰ
-
-Điều 140. Quyền khiếu nại về thi hành án
+_02/VBHN-VPQH · Chương VI > Mục 1_
 
 1. Đương sự, người có quyền lợi, nghĩa vụ liên quan có quyền khiếu nại đối với quyết định, hành vi của Thủ trưởng cơ quan thi hành án dân sự, Chấp hành viên nếu có căn cứ cho rằng quyết định, hành vi đó là trái pháp luật, xâm phạm quyền, lợi ích hợp pháp của mình.
 
@@ -2189,7 +2553,9 @@ Trường hợp do trở ngại khách quan hoặc do sự kiện bất khả kh
 
 Lần khiếu nại tiếp theo, thời hiệu là 15 ngày, kể từ ngày nhận được quyết định giải quyết khiếu nại của người có thẩm quyền.
 
-Điều 141. Những trường hợp khiếu nại không được thụ lý giải quyết
+##### Điều 141. Những trường hợp khiếu nại không được thụ lý giải quyết
+
+_02/VBHN-VPQH · Chương VI > Mục 1_
 
 1. Quyết định, hành vi bị khiếu nại không liên quan trực tiếp đến quyền, lợi ích hợp pháp của người khiếu nại.
 
@@ -2201,7 +2567,9 @@ Lần khiếu nại tiếp theo, thời hiệu là 15 ngày, kể từ ngày nh�
 
 5. Việc khiếu nại đã có quyết định giải quyết khiếu nại có hiệu lực thi hành, trừ trường hợp quy định tại điểm b khoản 4 và điểm b khoản 7 Điều 142 của Luật này.
 
-Điều 142. Thẩm quyền giải quyết khiếu nại về thi hành án
+##### Điều 142. Thẩm quyền giải quyết khiếu nại về thi hành án
+
+_02/VBHN-VPQH · Chương VI > Mục 1_
 
 1. Thủ trưởng cơ quan thi hành án dân sự cấp huyện giải quyết khiếu nại đối với quyết định, hành vi trái pháp luật của Chấp hành viên thuộc quyền quản lý của cơ quan thi hành án dân sự cấp huyện.
 
@@ -2239,7 +2607,9 @@ a) Khiếu nại đối với quyết định giải quyết khiếu nại của
 
 b) Trường hợp cần thiết, Bộ trưởng Bộ Quốc phòng có quyền xem xét lại quyết định giải quyết khiếu nại của Thủ trưởng cơ quan quản lý thi hành án thuộc Bộ Quốc phòng được quy định tại điểm b khoản 6 Điều này.
 
-Điều 143. Quyền và nghĩa vụ của người khiếu nại
+##### Điều 143. Quyền và nghĩa vụ của người khiếu nại
+
+_02/VBHN-VPQH · Chương VI > Mục 1_
 
 1. Người khiếu nại có các quyền sau đây:
 
@@ -2265,7 +2635,9 @@ b) Trình bày trung thực sự việc, cung cấp thông tin, tài liệu cho 
 
 c) Chấp hành nghiêm chỉnh quyết định giải quyết khiếu nại có hiệu lực thi hành và quyết định của Bộ trưởng Bộ Tư pháp, Bộ trưởng Bộ Quốc phòng quy định tại điểm b khoản 4 và điểm b khoản 7 Điều 142 của Luật này.
 
-Điều 144. Quyền và nghĩa vụ của người bị khiếu nại
+##### Điều 144. Quyền và nghĩa vụ của người bị khiếu nại
+
+_02/VBHN-VPQH · Chương VI > Mục 1_
 
 1. Người bị khiếu nại có các quyền sau đây:
 
@@ -2281,7 +2653,9 @@ b) Chấp hành nghiêm chỉnh quyết định giải quyết khiếu nại đ�
 
 c) Bồi thường, bồi hoàn, khắc phục hậu quả do quyết định, hành vi trái pháp luật của mình gây ra theo quy định của pháp luật.
 
-Điều 145. Quyền và nghĩa vụ của người có thẩm quyền giải quyết khiếu nại
+##### Điều 145. Quyền và nghĩa vụ của người có thẩm quyền giải quyết khiếu nại
+
+_02/VBHN-VPQH · Chương VI > Mục 1_
 
 1. Người có thẩm quyền giải quyết khiếu nại có các quyền sau đây:
 
@@ -2297,7 +2671,9 @@ b) Thông báo bằng văn bản về việc thụ lý để giải quyết, g�
 
 c) Chịu trách nhiệm trước pháp luật về việc giải quyết khiếu nại của mình.
 
-Điều 146. Thời hạn giải quyết khiếu nại
+##### Điều 146. Thời hạn giải quyết khiếu nại
+
+_02/VBHN-VPQH · Chương VI > Mục 1_
 
 1. Đối với quyết định, hành vi quy định tại điểm a khoản 2 Điều 140 của Luật này thì thời hạn giải quyết khiếu nại lần đầu là 15 ngày, lần hai là 30 ngày, kể từ ngày thụ lý đơn khiếu nại.
 
@@ -2311,7 +2687,9 @@ Trường hợp cần thiết, đối với những vụ việc có tính chất
 
 5.75Trường hợp ở vùng sâu, vùng xa, đường sá xa xôi, đi lại khó khăn, vụ việc có tính chất phức tạp thì thời hạn giải quyết khiếu nại có thể kéo dài nhưng không quá 30 ngày, kể từ ngày hết thời hạn giải quyết khiếu nại.
 
-Điều 147. Hình thức khiếu nại
+##### Điều 147. Hình thức khiếu nại
+
+_02/VBHN-VPQH · Chương VI > Mục 1_
 
 Người khiếu nại thực hiện việc khiếu nại bằng một trong các hình thức sau đây:
 
@@ -2321,11 +2699,15 @@ Người khiếu nại thực hiện việc khiếu nại bằng một trong cá
 
 3. Khiếu nại thông qua người đại diện. Người đại diện phải có giấy tờ chứng minh tính hợp pháp của việc đại diện và việc khiếu nại phải thực hiện theo đúng thủ tục quy định tại khoản 1 và khoản 2 Điều này.
 
-Điều 148. Thụ lý đơn khiếu nại
+##### Điều 148. Thụ lý đơn khiếu nại
+
+_02/VBHN-VPQH · Chương VI > Mục 1_
 
 Trong thời hạn 05 ngày làm việc, kể từ ngày nhận được đơn khiếu nại thuộc thẩm quyền giải quyết và không thuộc trường hợp quy định tại Điều 141 của Luật này, người có thẩm quyền giải quyết khiếu nại lần đầu phải thụ lý để giải quyết và thông báo bằng văn bản cho người khiếu nại biết. Trường hợp người có thẩm quyền không thụ lý đơn khiếu nại để giải quyết thì phải thông báo và nêu rõ lý do.
 
-Điều 149. Hồ sơ giải quyết khiếu nại
+##### Điều 149. Hồ sơ giải quyết khiếu nại
+
+_02/VBHN-VPQH · Chương VI > Mục 1_
 
 1. Việc giải quyết khiếu nại phải được lập thành hồ sơ. Hồ sơ giải quyết khiếu nại gồm có:
 
@@ -2341,13 +2723,17 @@ d) Quyết định giải quyết khiếu nại;
 
 2. Hồ sơ giải quyết khiếu nại phải được đánh số bút lục và được lưu giữ theo quy định của pháp luật.
 
-Điều 150. Trình tự giải quyết khiếu nại lần đầu
+##### Điều 150. Trình tự giải quyết khiếu nại lần đầu
+
+_02/VBHN-VPQH · Chương VI > Mục 1_
 
 Sau khi thụ lý đơn khiếu nại, người có thẩm quyền giải quyết khiếu nại tiến hành xác minh, yêu cầu người bị khiếu nại giải trình, trong trường hợp cần thiết, có thể trưng cầu giám định hoặc tổ chức đối thoại để làm rõ nội dung khiếu nại, yêu cầu của người khiếu nại và hướng giải quyết khiếu nại.
 
 Người có thẩm quyền giải quyết khiếu nại phải ra quyết định giải quyết khiếu nại đối với khiếu nại thuộc thẩm quyền.
 
-Điều 151. Nội dung quyết định giải quyết khiếu nại lần đầu
+##### Điều 151. Nội dung quyết định giải quyết khiếu nại lần đầu
+
+_02/VBHN-VPQH · Chương VI > Mục 1_
 
 1. Ngày, tháng, năm ra quyết định.
 
@@ -2367,7 +2753,9 @@ Người có thẩm quyền giải quyết khiếu nại phải ra quyết đị
 
 9. Hướng dẫn quyền khiếu nại lần hai của đương sự.
 
-Điều 152. Thủ tục giải quyết khiếu nại lần hai
+##### Điều 152. Thủ tục giải quyết khiếu nại lần hai
+
+_02/VBHN-VPQH · Chương VI > Mục 1_
 
 1. Trường hợp tiếp tục khiếu nại thì người khiếu nại phải gửi đơn kèm theo bản sao quyết định giải quyết khiếu nại lần đầu và tài liệu liên quan cho người có thẩm quyền giải quyết khiếu nại lần hai.
 
@@ -2375,7 +2763,9 @@ Người có thẩm quyền giải quyết khiếu nại phải ra quyết đị
 
 Người có thẩm quyền giải quyết khiếu nại lần hai phải ra quyết định giải quyết khiếu nại.
 
-Điều 153. Nội dung quyết định giải quyết khiếu nại lần hai
+##### Điều 153. Nội dung quyết định giải quyết khiếu nại lần hai
+
+_02/VBHN-VPQH · Chương VI > Mục 1_
 
 1. Ngày, tháng, năm ra quyết định.
 
@@ -2393,17 +2783,17 @@ Người có thẩm quyền giải quyết khiếu nại lần hai phải ra quy
 
 8. Việc bồi thường thiệt hại, khắc phục hậu quả do quyết định, hành vi trái pháp luật gây ra.
 
-Mục 2
+#### Mục 2. TỐ CÁO VÀ GIẢI QUYẾT TỐ CÁO TRONG THI HÀNH ÁN DÂN SỰ
 
-TỐ CÁO VÀ GIẢI QUYẾT TỐ CÁO
+##### Điều 154. Người có quyền tố cáo
 
-TRONG THI HÀNH ÁN DÂN SỰ
-
-Điều 154. Người có quyền tố cáo
+_02/VBHN-VPQH · Chương VI > Mục 2_
 
 Công dân có quyền tố cáo với cơ quan, tổ chức, cá nhân có thẩm quyền về hành vi vi phạm pháp luật của Thủ trưởng cơ quan thi hành án dân sự, Chấp hành viên và công chức khác làm công tác thi hành án dân sự gây thiệt hại hoặc đe dọa gây thiệt hại đến lợi ích của Nhà nước, quyền, lợi ích hợp pháp của công dân, cơ quan, tổ chức.
 
-Điều 155. Quyền và nghĩa vụ của người tố cáo
+##### Điều 155. Quyền và nghĩa vụ của người tố cáo
+
+_02/VBHN-VPQH · Chương VI > Mục 2_
 
 1. Người tố cáo có các quyền sau đây:
 
@@ -2423,7 +2813,9 @@ b) Nêu rõ họ, tên, địa chỉ của mình;
 
 c) Chịu trách nhiệm trước pháp luật về việc tố cáo sai sự thật.
 
-Điều 156. Quyền và nghĩa vụ của người bị tố cáo
+##### Điều 156. Quyền và nghĩa vụ của người bị tố cáo
+
+_02/VBHN-VPQH · Chương VI > Mục 2_
 
 1. Người bị tố cáo có các quyền sau đây:
 
@@ -2443,7 +2835,9 @@ b) Chấp hành nghiêm chỉnh quyết định xử lý của cơ quan, tổ ch
 
 c) Bồi thường thiệt hại, khắc phục hậu quả do hành vi trái pháp luật của mình gây ra theo quy định của pháp luật.
 
-Điều 157. Thẩm quyền, thời hạn và thủ tục giải quyết tố cáo
+##### Điều 157. Thẩm quyền, thời hạn và thủ tục giải quyết tố cáo
+
+_02/VBHN-VPQH · Chương VI > Mục 2_
 
 1. Tố cáo hành vi vi phạm pháp luật mà người bị tố cáo thuộc thẩm quyền quản lý của cơ quan, tổ chức nào thì người đứng đầu cơ quan, tổ chức đó có trách nhiệm giải quyết.
 
@@ -2457,29 +2851,33 @@ Thời hạn giải quyết tố cáo là 60 ngày, kể từ ngày thụ lý; �
 
 4. Thủ tục giải quyết tố cáo được thực hiện theo quy định của pháp luật về khiếu nại, tố cáo.
 
-Điều 158. Trách nhiệm của người có thẩm quyền giải quyết tố cáo
+##### Điều 158. Trách nhiệm của người có thẩm quyền giải quyết tố cáo
+
+_02/VBHN-VPQH · Chương VI > Mục 2_
 
 1. Cơ quan, tổ chức, cá nhân có thẩm quyền trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm tiếp nhận và giải quyết kịp thời, đúng pháp luật; xử lý nghiêm minh người vi phạm; áp dụng biện pháp cần thiết nhằm ngăn chặn thiệt hại có thể xảy ra; bảo đảm cho quyết định giải quyết được thi hành nghiêm chỉnh và chịu trách nhiệm trước pháp luật về quyết định của mình.
 
 2. Người có thẩm quyền giải quyết tố cáo mà không giải quyết, thiếu trách nhiệm trong việc giải quyết, giải quyết trái pháp luật thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật hoặc truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
 
-Điều 159. Kiểm sát việc tuân theo pháp luật trong việc giải quyết khiếu nại, tố cáo về thi hành án dân sự
+##### Điều 159. Kiểm sát việc tuân theo pháp luật trong việc giải quyết khiếu nại, tố cáo về thi hành án dân sự
+
+_02/VBHN-VPQH · Chương VI > Mục 2_
 
 Viện kiểm sát kiểm sát việc tuân theo pháp luật trong việc giải quyết khiếu nại, tố cáo về thi hành án dân sự theo quy định của pháp luật. Viện kiểm sát có quyền yêu cầu, kiến nghị đối với cơ quan thi hành án dân sự cùng cấp và cấp dưới, cơ quan, tổ chức và cá nhân có trách nhiệm để bảo đảm việc giải quyết khiếu nại, tố cáo có căn cứ, đúng pháp luật.
 
-Mục 3
+#### Mục 3. KHÁNG NGHỊ VÀ GIẢI QUYẾT KHÁNG NGHỊ VỀ THI HÀNH ÁN DÂN SỰ
 
-KHÁNG NGHỊ VÀ GIẢI QUYẾT KHÁNG NGHỊ
+##### Điều 160. Quyền kháng nghị của Viện kiểm sát
 
-VỀ THI HÀNH ÁN DÂN SỰ
-
-Điều 160. Quyền kháng nghị của Viện kiểm sát
+_02/VBHN-VPQH · Chương VI > Mục 3_
 
 1. Viện kiểm sát kháng nghị đối với quyết định, hành vi của Thủ trưởng cơ quan thi hành án dân sự, Chấp hành viên cơ quan thi hành án dân sự cùng cấp và cấp dưới theo quy định của Luật Tổ chức Viện kiểm sát nhân dân.
 
 2. Thời hạn kháng nghị của Viện kiểm sát cùng cấp là 15 ngày, của Viện kiểm sát cấp trên trực tiếp là 30 ngày, kể từ ngày nhận được quyết định hoặc phát hiện hành vi vi phạm.
 
-Điều 161. Trả lời kháng nghị của Viện kiểm sát
+##### Điều 161. Trả lời kháng nghị của Viện kiểm sát
+
+_02/VBHN-VPQH · Chương VI > Mục 3_
 
 1.76Thủ trưởng cơ quan thi hành án dân sự có trách nhiệm trả lời kháng nghị của Viện kiểm sát nhân dân đối với quyết định, hành vi về thi hành án của mình hoặc của Chấp hành viên thuộc quyền quản lý trong thời hạn 15 ngày, kể từ ngày nhận được kháng nghị.
 
@@ -2495,11 +2893,11 @@ c) Thủ trưởng cơ quan thi hành án cấp quân khu có quyết định, h
 
 3.78Trường hợp xét thấy văn bản trả lời kháng nghị được quy định tại khoản 2 Điều này không có căn cứ thì Viện trưởng Viện kiểm sát nhân dân tối cao yêu cầu Bộ trưởng Bộ Tư pháp xem xét lại văn bản trả lời đã có hiệu lực thi hành của Thủ trưởng cơ quan thi hành án dân sự cấp tỉnh, Thủ trưởng cơ quan quản lý thi hành án dân sự thuộc Bộ Tư pháp; Bộ trưởng Bộ Quốc phòng xem xét lại văn bản trả lời đã có hiệu lực thi hành của Thủ trưởng cơ quan thi hành án cấp quân khu, Thủ trưởng cơ quan quản lý thi hành án thuộc Bộ Quốc phòng. Bộ trưởng Bộ Tư pháp, Bộ trưởng Bộ Quốc phòng có trách nhiệm xem xét và trả lời bằng văn bản cho Viện trưởng Viện kiểm sát nhân dân tối cao trong thời hạn 30 ngày, kể từ ngày nhận được yêu cầu.
 
-Chương VII
+### Chương VII. XỬ LÝ VI PHẠM
 
-XỬ LÝ VI PHẠM
+##### Điều 162. Hành vi vi phạm hành chính trong thi hành án dân sự
 
-Điều 162. Hành vi vi phạm hành chính trong thi hành án dân sự
+_02/VBHN-VPQH · Chương VII_
 
 1. Đã nhận giấy báo, giấy triệu tập lần thứ hai nhưng không có mặt để thực hiện việc thi hành án mà không có lý do chính đáng.
 
@@ -2521,7 +2919,9 @@ XỬ LÝ VI PHẠM
 
 10. Không chấp hành quyết định của Chấp hành viên về việc khấu trừ tài khoản, trừ vào thu nhập, thu hồi giấy tờ có giá của người phải thi hành án.
 
-Điều 163. Thẩm quyền xử phạt vi phạm hành chính
+##### Điều 163. Thẩm quyền xử phạt vi phạm hành chính
+
+_02/VBHN-VPQH · Chương VII_
 
 1. Những người sau đây có quyền xử phạt vi phạm hành chính trong thi hành án dân sự:
 
@@ -2537,13 +2937,17 @@ d) Thủ trưởng cơ quan thi hành án dân sự cấp tỉnh, Thủ trưởn
 
 2. Mức xử phạt vi phạm hành chính trong thi hành án dân sự theo quy định của pháp luật về xử lý vi phạm hành chính.
 
-Điều 164. Xử phạt vi phạm và giải quyết khiếu nại, tố cáo về xử phạt vi phạm hành chính trong thi hành án dân sự
+##### Điều 164. Xử phạt vi phạm và giải quyết khiếu nại, tố cáo về xử phạt vi phạm hành chính trong thi hành án dân sự
+
+_02/VBHN-VPQH · Chương VII_
 
 1. Nguyên tắc xử phạt, thời hiệu xử phạt, tình tiết tăng nặng, giảm nhẹ và trình tự, thủ tục xử phạt cụ thể thực hiện theo quy định của pháp luật về xử lý vi phạm hành chính.
 
 2. Việc khiếu nại, tố cáo và giải quyết khiếu nại, tố cáo trong xử phạt vi phạm hành chính về thi hành án dân sự thực hiện theo quy định của Luật này và quy định khác của pháp luật có liên quan.
 
-Điều 165. Xử lý vi phạm
+##### Điều 165. Xử lý vi phạm
+
+_02/VBHN-VPQH · Chương VII_
 
 1. Người phải thi hành án cố ý không chấp hành bản án, quyết định; không tự nguyện thi hành các quyết định về thi hành án thì tùy theo tính chất và mức độ vi phạm mà bị xử phạt vi phạm hành chính hoặc bị truy cứu trách nhiệm hình sự theo quy định của pháp luật.
 
@@ -2553,13 +2957,11 @@ d) Thủ trưởng cơ quan thi hành án dân sự cấp tỉnh, Thủ trưởn
 
 4. Thủ trưởng cơ quan thi hành án dân sự cố ý không ra quyết định thi hành án hoặc ra quyết định về thi hành án trái pháp luật; Chấp hành viên không thi hành đúng bản án, quyết định, trì hoãn việc thi hành án, áp dụng biện pháp cưỡng chế thi hành án trái pháp luật; vi phạm quy chế đạo đức của Chấp hành viên thì bị xử lý kỷ luật hoặc bị truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
 
-Chương VIII
+### Chương VIII. NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN, TỔ CHỨC TRONG THI HÀNH ÁN DÂN SỰ
 
-NHIỆM VỤ, QUYỀN HẠN CỦA CƠ QUAN, TỔ CHỨC
+##### Điều 166. Nhiệm vụ, quyền hạn của Chính phủ trong thi hành án dân sự
 
-TRONG THI HÀNH ÁN DÂN SỰ
-
-Điều 166. Nhiệm vụ, quyền hạn của Chính phủ trong thi hành án dân sự
+_02/VBHN-VPQH · Chương VIII_
 
 1. Thống nhất quản lý nhà nước về thi hành án dân sự trong phạm vi cả nước.
 
@@ -2569,7 +2971,9 @@ TRONG THI HÀNH ÁN DÂN SỰ
 
 4. Định kỳ hàng năm báo cáo Quốc hội về công tác thi hành án dân sự.
 
-Điều 167. Nhiệm vụ, quyền hạn của Bộ Tư pháp trong thi hành án dân sự
+##### Điều 167. Nhiệm vụ, quyền hạn của Bộ Tư pháp trong thi hành án dân sự
+
+_02/VBHN-VPQH · Chương VIII_
 
 1. Bộ Tư pháp chịu trách nhiệm trước Chính phủ thực hiện quản lý nhà nước về thi hành án dân sự, có các nhiệm vụ, quyền hạn sau đây:
 
@@ -2597,7 +3001,9 @@ l) Báo cáo Chính phủ về công tác thi hành án dân sự.
 
 2. Cơ quan quản lý thi hành án dân sự thuộc Bộ Tư pháp giúp Bộ trưởng Bộ Tư pháp quản lý nhà nước về công tác thi hành án dân sự và thực hiện quản lý chuyên ngành về thi hành án dân sự theo quy định của Chính phủ.
 
-Điều 168. Nhiệm vụ, quyền hạn của Bộ Quốc phòng trong thi hành án dân sự
+##### Điều 168. Nhiệm vụ, quyền hạn của Bộ Quốc phòng trong thi hành án dân sự
+
+_02/VBHN-VPQH · Chương VIII_
 
 1. Phối hợp với Bộ Tư pháp quản lý nhà nước về thi hành án dân sự trong quân đội:
 
@@ -2619,7 +3025,9 @@ d) Quản lý, lập kế hoạch phân bổ kinh phí, bảo đảm cơ sở v�
 
 3. Cơ quan quản lý thi hành án thuộc Bộ Quốc phòng giúp Bộ trưởng Bộ Quốc phòng thực hiện nhiệm vụ, quyền hạn quy định tại Điều này theo quy định của Chính phủ.
 
-Điều 169. Nhiệm vụ, quyền hạn của Bộ Công an trong thi hành án dân sự
+##### Điều 169. Nhiệm vụ, quyền hạn của Bộ Công an trong thi hành án dân sự
+
+_02/VBHN-VPQH · Chương VIII_
 
 1. Phối hợp với Bộ Tư pháp trong việc ban hành văn bản quy phạm pháp luật về thi hành án dân sự.
 
@@ -2631,7 +3039,9 @@ d) Quản lý, lập kế hoạch phân bổ kinh phí, bảo đảm cơ sở v�
 
 5. Phối hợp với Bộ Tư pháp trong việc tổng kết công tác thi hành án dân sự.
 
-Điều 170. Nhiệm vụ, quyền hạn của Tòa án trong thi hành án dân sự83
+##### Điều 170. Nhiệm vụ, quyền hạn của Tòa án trong thi hành án dân sự83
+
+_02/VBHN-VPQH · Chương VIII_
 
 1. Nhiệm vụ, quyền hạn của Tòa án nhân dân tối cao:
 
@@ -2665,7 +3075,9 @@ d) Giải quyết kiến nghị, yêu cầu của cơ quan thi hành án dân s�
 
 4. Khi xét xử lại vụ án mà bản án, quyết định đã bị hủy một phần hoặc toàn bộ theo quyết định giám đốc thẩm, tái thẩm, Tòa án phải giải quyết vấn đề tài sản, nghĩa vụ đã được thi hành theo bản án, quyết định có hiệu lực pháp luật nhưng bị hủy.
 
-Điều 171. Nhiệm vụ, quyền hạn của Viện kiểm sát nhân dân tối cao trong thi hành án dân sự
+##### Điều 171. Nhiệm vụ, quyền hạn của Viện kiểm sát nhân dân tối cao trong thi hành án dân sự
+
+_02/VBHN-VPQH · Chương VIII_
 
 1. Phối hợp với Bộ Tư pháp trong việc ban hành văn bản quy phạm pháp luật về thi hành án dân sự.
 
@@ -2673,7 +3085,9 @@ d) Giải quyết kiến nghị, yêu cầu của cơ quan thi hành án dân s�
 
 3. Phối hợp với Bộ Tư pháp trong việc tổng kết công tác thi hành án dân sự.
 
-Điều 172. Nhiệm vụ, quyền hạn của Tư lệnh quân khu và tương đương trong thi hành án dân sự
+##### Điều 172. Nhiệm vụ, quyền hạn của Tư lệnh quân khu và tương đương trong thi hành án dân sự
+
+_02/VBHN-VPQH · Chương VIII_
 
 1. Chỉ đạo việc tổ chức phối hợp với các cơ quan có liên quan trong việc thi hành các vụ án lớn, phức tạp, có ảnh hưởng đến an ninh chính trị, trật tự an toàn xã hội trên địa bàn quân khu và tương đương theo đề nghị của Thủ trưởng cơ quan thi hành án cấp quân khu.
 
@@ -2683,7 +3097,9 @@ d) Giải quyết kiến nghị, yêu cầu của cơ quan thi hành án dân s�
 
 4. Quyết định khen thưởng hoặc đề nghị cấp có thẩm quyền khen thưởng tập thể, cá nhân có thành tích trong công tác thi hành án dân sự.
 
-Điều 173. Nhiệm vụ, quyền hạn của Ủy ban nhân dân cấp tỉnh trong thi hành án dân sự84
+##### Điều 173. Nhiệm vụ, quyền hạn của Ủy ban nhân dân cấp tỉnh trong thi hành án dân sự84
+
+_02/VBHN-VPQH · Chương VIII_
 
 1. Chỉ đạo việc tổ chức phối hợp các cơ quan có liên quan trong thi hành án dân sự trên địa bàn; giải quyết kịp thời những vướng mắc, khó khăn phát sinh trong việc phối hợp giữa các cơ quan có liên quan trong thi hành án dân sự.
 
@@ -2699,7 +3115,9 @@ d) Giải quyết kiến nghị, yêu cầu của cơ quan thi hành án dân s�
 
 7. Kiến nghị cơ quan, tổ chức, cá nhân có thẩm quyền xử lý kịp thời vi phạm pháp luật về thi hành án dân sự.
 
-Điều 174. Nhiệm vụ, quyền hạn của Ủy ban nhân dân cấp huyện trong thi hành án dân sự85
+##### Điều 174. Nhiệm vụ, quyền hạn của Ủy ban nhân dân cấp huyện trong thi hành án dân sự85
+
+_02/VBHN-VPQH · Chương VIII_
 
 1. Chỉ đạo việc tổ chức phối hợp các cơ quan có liên quan trong thi hành án dân sự trên địa bàn; giải quyết kịp thời những vướng mắc, khó khăn phát sinh trong việc phối hợp giữa các cơ quan có liên quan trong thi hành án dân sự.
 
@@ -2715,11 +3133,15 @@ d) Giải quyết kiến nghị, yêu cầu của cơ quan thi hành án dân s�
 
 7. Kiến nghị cơ quan, tổ chức, cá nhân có thẩm quyền xử lý kịp thời vi phạm pháp luật về thi hành án dân sự.
 
-Điều 175. Nhiệm vụ, quyền hạn của Ủy ban nhân dân cấp xã trong thi hành án dân sự
+##### Điều 175. Nhiệm vụ, quyền hạn của Ủy ban nhân dân cấp xã trong thi hành án dân sự
+
+_02/VBHN-VPQH · Chương VIII_
 
 Chủ tịch Ủy ban nhân dân cấp xã trong phạm vi nhiệm vụ, quyền hạn của mình phối hợp với Chấp hành viên và cơ quan thi hành án dân sự trong việc thông báo thi hành án, xác minh điều kiện thi hành án, áp dụng biện pháp bảo đảm, biện pháp cưỡng chế thi hành án và các nhiệm vụ khác về thi hành án dân sự trên địa bàn.
 
-Điều 176. Trách nhiệm của Kho bạc nhà nước, ngân hàng và tổ chức tín dụng khác trong thi hành án dân sự
+##### Điều 176. Trách nhiệm của Kho bạc nhà nước, ngân hàng và tổ chức tín dụng khác trong thi hành án dân sự
+
+_02/VBHN-VPQH · Chương VIII_
 
 1. Cung cấp đúng, đầy đủ, kịp thời thông tin, số liệu về tài khoản của người phải thi hành án theo yêu cầu của Chấp hành viên, cơ quan thi hành án dân sự.
 
@@ -2727,7 +3149,9 @@ Chủ tịch Ủy ban nhân dân cấp xã trong phạm vi nhiệm vụ, quyền
 
 3. Thực hiện đầy đủ yêu cầu khác của Chấp hành viên, cơ quan thi hành án dân sự theo quy định của Luật này.
 
-Điều 177. Trách nhiệm của Bảo hiểm xã hội trong thi hành án dân sự
+##### Điều 177. Trách nhiệm của Bảo hiểm xã hội trong thi hành án dân sự
+
+_02/VBHN-VPQH · Chương VIII_
 
 1. Cung cấp đúng, đầy đủ, kịp thời thông tin, số liệu về các khoản thu nhập của người phải thi hành án đang được chi trả qua Bảo hiểm xã hội theo yêu cầu của Chấp hành viên, cơ quan thi hành án dân sự.
 
@@ -2735,7 +3159,9 @@ Chủ tịch Ủy ban nhân dân cấp xã trong phạm vi nhiệm vụ, quyền
 
 3. Thực hiện đầy đủ yêu cầu khác của Chấp hành viên, cơ quan thi hành án dân sự theo quy định của Luật này.
 
-Điều 178. Trách nhiệm của cơ quan đăng ký tài sản, đăng ký giao dịch bảo đảm trong thi hành án dân sự
+##### Điều 178. Trách nhiệm của cơ quan đăng ký tài sản, đăng ký giao dịch bảo đảm trong thi hành án dân sự
+
+_02/VBHN-VPQH · Chương VIII_
 
 1. Tạm dừng hoặc dừng việc thực hiện các yêu cầu liên quan đến các giao dịch đối với tài sản của người phải thi hành án đăng ký tại cơ quan đăng ký tài sản, đăng ký giao dịch bảo đảm ngay sau khi nhận được yêu cầu của Chấp hành viên, cơ quan thi hành án dân sự.
 
@@ -2743,7 +3169,9 @@ Chủ tịch Ủy ban nhân dân cấp xã trong phạm vi nhiệm vụ, quyền
 
 3. Thu hồi, sửa đổi, hủy các giấy tờ chứng nhận quyền sở hữu, quyền sử dụng đất, giấy tờ đăng ký giao dịch bảo đảm đã cấp cho người phải thi hành án; thực hiện việc cấp mới các giấy tờ theo quy định của pháp luật.
 
-Điều 179. Trách nhiệm của cơ quan ra bản án, quyết định trong thi hành án
+##### Điều 179. Trách nhiệm của cơ quan ra bản án, quyết định trong thi hành án
+
+_02/VBHN-VPQH · Chương VIII_
 
 1. Bảo đảm bản án, quyết định đã tuyên chính xác, rõ ràng, cụ thể, phù hợp với thực tế.
 
@@ -2755,7 +3183,9 @@ Trường hợp vụ việc phức tạp thì thời hạn trả lời không qu
 
 4.87(được bãi bỏ)
 
-Điều 180. Nhiệm vụ, quyền hạn của cơ quan, tổ chức được giao theo dõi, quản lý người đang chấp hành án hình sự
+##### Điều 180. Nhiệm vụ, quyền hạn của cơ quan, tổ chức được giao theo dõi, quản lý người đang chấp hành án hình sự
+
+_02/VBHN-VPQH · Chương VIII_
 
 Cơ quan, tổ chức được giao theo dõi, quản lý người đang chấp hành án hình sự theo quy định của Bộ luật Tố tụng hình sự trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm phối hợp với cơ quan thi hành án dân sự về các việc sau đây:
 
@@ -2767,23 +3197,27 @@ Cơ quan, tổ chức được giao theo dõi, quản lý người đang chấp 
 
 4. Kịp thời thông báo cho cơ quan thi hành án dân sự về nơi cư trú của người bị kết án đã chấp hành xong hình phạt tù, được đặc xá, được miễn chấp hành hình phạt tù.
 
-Chương IX
+### Chương IX. ĐIỀU KHOẢN THI HÀNH88
 
-ĐIỀU KHOẢN THI HÀNH88
+##### Điều 181. Tương trợ tư pháp về dân sự trong thi hành án
 
-Điều 181. Tương trợ tư pháp về dân sự trong thi hành án
+_02/VBHN-VPQH · Chương IX_
 
 1. Việc yêu cầu nước ngoài tương trợ tư pháp về dân sự trong thi hành án, việc tiếp nhận và xử lý ủy thác tư pháp về thi hành án của nước ngoài trong quá trình thi hành án được thực hiện theo quy định của pháp luật về tương trợ tư pháp.
 
 2. Cơ quan thi hành án dân sự có yêu cầu nước ngoài tương trợ tư pháp về dân sự trong thi hành án phải lập hồ sơ uỷ thác tư pháp theo quy định của pháp luật về tương trợ tư pháp.
 
-Điều 182. Hiệu lực thi hành
+##### Điều 182. Hiệu lực thi hành
+
+_02/VBHN-VPQH · Chương IX_
 
 Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2009.
 
 Pháp lệnh Thi hành án dân sự năm 2004 hết hiệu lực kể từ ngày Luật này có hiệu lực.
 
-Điều 183. Quy định chi tiết và hướng dẫn thi hành
+##### Điều 183. Quy định chi tiết và hướng dẫn thi hành
+
+_02/VBHN-VPQH · Chương IX_
 
 Chính phủ, Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao trong phạm vi nhiệm vụ, quyền hạn của mình quy định chi tiết, hướng dẫn thi hành các điều, khoản được giao trong Luật; hướng dẫn những nội dung cần thiết khác của Luật này để đáp ứng yêu cầu quản lý nhà nước./.
 

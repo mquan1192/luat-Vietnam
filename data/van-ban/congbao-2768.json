@@ -34,7 +34,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/171-2013-nd-cp.md",
-  "so_dieu": 38,
+  "so_dieu": 78,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -1165,17 +1165,40 @@
         "đ) Thực hiện kiểm định khi tình trạng thiết bị, dụng cụ kiểm định chưa được xác nhận hoặc xác nhận không còn hiệu lực để bảo đảm tính chính xác theo quy định;",
         "e) Thực hiện kiểm định khi tình trạng thiết bị, dụng cụ kiểm định đã bị hư hỏng không bảo đảm tính chính xác theo quy định;",
         "g) Không thực hiện việc kiểm tra, kiểm soát quá trình kiểm định, kết quả kiểm định theo quy định.",
-        "3. Ngoài việc bị phạt tiền, Trung tâm đăng kiểm thực hiện hành vi vi phạm quy định tại Điểm c, Điểm d, Điểm đ, Điểm e Khoản 2 Điều này còn bị áp dụng hình thức xử phạt bổ sung tước quyền sử dụng “Giấy chứng nhận hoạt động kiểm định xe cơ giới\" 02 tháng.",
-        "Chương III HÀNH VI VI PHẠM, HÌNH THỨC, MỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ VI PHẠM HÀNH CHÍNH TRONG LĨNH VỰC GIAO THÔNG ĐƯỜNG SẮT",
-        "Mục 1 VI PHẠM QUY ĐỊNH VỀ TÍN HIỆU, QUY TẮC GIAO THÔNG ĐƯỜNG SẮT VÀ BẢO ĐẢM TRẬT TỰ, AN TOÀN GIAO THÔNG VẬN TẢI ĐƯỜNG SẮT",
-        "Điều 39. Xử phạt các hành vi vi phạm quy định về tín hiệu giao thông đường sắt",
+        "3. Ngoài việc bị phạt tiền, Trung tâm đăng kiểm thực hiện hành vi vi phạm quy định tại Điểm c, Điểm d, Điểm đ, Điểm e Khoản 2 Điều này còn bị áp dụng hình thức xử phạt bổ sung tước quyền sử dụng “Giấy chứng nhận hoạt động kiểm định xe cơ giới\" 02 tháng."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "III",
+      "tieu_de": "HÀNH VI VI PHẠM, HÌNH THỨC, MỨC XỬ PHẠT VÀ BIỆN PHÁP KHẮC PHỤC HẬU QUẢ VI PHẠM HÀNH CHÍNH TRONG LĨNH VỰC GIAO THÔNG ĐƯỜNG SẮT"
+    },
+    {
+      "kind": "muc",
+      "so": "1",
+      "tieu_de": "VI PHẠM QUY ĐỊNH VỀ TÍN HIỆU, QUY TẮC GIAO THÔNG ĐƯỜNG SẮT VÀ BẢO ĐẢM TRẬT TỰ, AN TOÀN GIAO THÔNG VẬN TẢI ĐƯỜNG SẮT",
+      "vi_tri": "Chương III"
+    },
+    {
+      "kind": "dieu",
+      "so": "39",
+      "tieu_de": "Xử phạt các hành vi vi phạm quy định về tín hiệu giao thông đường sắt",
+      "vi_tri": "Chương III > Mục 1",
+      "noi_dung": [
         "1. Phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng đối với doanh nghiệp kinh doanh kết cấu hạ tầng đường sắt thực hiện một trong các hành vi vi phạm sau đây:",
         "a) Không đặt, đặt không đúng, không duy trì biển báo hiệu theo quy định;",
         "b) Không có đủ tín hiệu hoặc tín hiệu không hoạt động theo quy định.",
         "2. Ngoài việc bị áp dụng hình thức xử phạt, doanh nghiệp thực hiện hành vi vi phạm còn bị áp dụng các biện pháp khắc phục hậu quả sau đây:",
         "a) Thực hiện hành vi quy định tại Điểm a Khoản 1 Điều này bị buộc phải lắp đặt biển báo hiệu đúng quy định;",
-        "b) Thực hiện hành vi quy định tại Điểm b Khoản 1 Điều này bị buộc phải bổ sung đủ tín hiệu và bảo đảm tín hiệu hoạt động đúng quy định.",
-        "Điều 40. Xử phạt các hành vi vi phạm quy định về lập tàu, thử hãm",
+        "b) Thực hiện hành vi quy định tại Điểm b Khoản 1 Điều này bị buộc phải bổ sung đủ tín hiệu và bảo đảm tín hiệu hoạt động đúng quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "40",
+      "tieu_de": "Xử phạt các hành vi vi phạm quy định về lập tàu, thử hãm",
+      "vi_tri": "Chương III > Mục 1",
+      "noi_dung": [
         "1. Phạt tiền từ 300.000 đồng đến 500.000 đồng đối với nhân viên khám xe không thực hiện khám chữa đoàn tàu đi, đến theo quy định.",
         "2. Phạt tiền từ 500.000 đồng đến 1.000.000 đồng đối với nhân viên điều độ chạy tàu, trực ban chạy tàu ga thực hiện một trong các hành vi vi phạm sau đây:",
         "a) Lập tàu không đúng quy chuẩn kỹ thuật quốc gia về khai thác đường sắt;",
@@ -1183,8 +1206,15 @@
         "c) Lập tàu có ghép nối toa xe vận tải động vật, hàng hóa có mùi hôi thối, chất dễ cháy, dễ nổ, độc hại, hàng nguy hiểm khác vào tàu khách.",
         "3. Phạt tiền từ 1.000.000 đồng đến 1.500.000 đồng đối với trực ban chạy tàu ga, trưởng tàu thực hiện một trong các hành vi vi phạm sau đây:",
         "a) Cho tàu chạy từ ga lập tàu hoặc các ga có quy định về thử hãm đoàn tàu mà không đủ áp lực hãm theo quy định;",
-        "b) Cho tàu chạy mà không thử hãm theo quy định.",
-        "Điều 41. Xử phạt các hành vi vi phạm quy định về dồn tàu",
+        "b) Cho tàu chạy mà không thử hãm theo quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "41",
+      "tieu_de": "Xử phạt các hành vi vi phạm quy định về dồn tàu",
+      "vi_tri": "Chương III > Mục 1",
+      "noi_dung": [
         "1. Phạt tiền từ 500.000 đồng đến 1.000.000 đồng đối với lái tàu điều khiển máy dồn, trưởng dồn, nhân viên ghép nối đầu máy, toa xe thực hiện một trong các hành vi vi phạm sau đây:",
         "a) Cho đầu máy dịch chuyển khi chưa nhận được kế hoạch dồn hoặc tín hiệu của người chỉ huy dồn cho phép;",
         "b) Vượt quá tốc độ dồn cho phép;",
@@ -1192,8 +1222,15 @@
         "d) Dồn phóng vào đường có toa xe đang tác nghiệp kỹ thuật, đang sửa chữa, đang xếp, dỡ hàng; dồn phóng vào đường nhánh trong khu gian, vào đường chưa được chiếu sáng đầy đủ hoặc khi có sương mù, mưa to, gió lớn;",
         "đ) Để toa xe vượt khỏi mốc tránh va chạm sau mỗi cú dồn, trừ các trường hợp đặc biệt theo quy định;",
         "e) Để đầu máy, toa xe đỗ trên đường an toàn, đường lánh nạn khi không có lệnh của người có thẩm quyền.",
-        "2. Phạt tiền từ 1.000.000 đồng đến 1.500.000 đồng đối với lái tàu, trưởng dồn thực hiện hành vi dồn tàu ra khỏi giới hạn ga khi chưa có chứng vật chạy tàu cho đoàn dồn chiếm dụng khu gian.",
-        "Điều 42. Xử phạt các hành vi vi phạm quy định về chạy tàu",
+        "2. Phạt tiền từ 1.000.000 đồng đến 1.500.000 đồng đối với lái tàu, trưởng dồn thực hiện hành vi dồn tàu ra khỏi giới hạn ga khi chưa có chứng vật chạy tàu cho đoàn dồn chiếm dụng khu gian."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "42",
+      "tieu_de": "Xử phạt các hành vi vi phạm quy định về chạy tàu",
+      "vi_tri": "Chương III > Mục 1",
+      "noi_dung": [
         "1. Phạt tiền từ 200.000 đồng đến 400.000 đồng đối với lái tàu, trưởng tàu, trực ban chạy tàu ga thực hiện hành vi không ký xác nhận trong tồn căn cảnh báo.",
         "2. Phạt tiền từ 1.000.000 đồng đến 2.000.000 đồng đối với lái tàu thực hiện một trong các hành vi vi phạm sau đây:",
         "a) Điều khiển tàu chạy lùi khi sương mù, mưa to, gió lớn mà không xác nhận được tín hiệu;",
@@ -1202,8 +1239,15 @@
         "d) Điều khiển tàu chạy lùi trong trường hợp tàu đã xin cứu viện;",
         "đ) Điều khiển tàu chạy lùi trong trường hợp tàu có đầu máy đẩy vào khu gian rồi trở về.",
         "3. Phạt tiền từ 2.000.000 đồng đến 4.000.000 đồng đối với trực ban chạy tàu ga, lái tàu, trưởng tàu thực hiện hành vi cho tàu chạy vào khu gian mà chưa có chứng vật chạy tàu.",
-        "4. Ngoài việc bị phạt tiền, người lái tàu, phụ lái tàu thực hiện hành vi vi phạm quy định tại Khoản 2, Khoản 3 Điều này còn bị áp dụng hình thức xử phạt bổ sung tước quyền sử dụng Giấy phép lái tàu 01 tháng.",
-        "Điều 43. Xử phạt các hành vi vi phạm quy định về đón, gửi tàu",
+        "4. Ngoài việc bị phạt tiền, người lái tàu, phụ lái tàu thực hiện hành vi vi phạm quy định tại Khoản 2, Khoản 3 Điều này còn bị áp dụng hình thức xử phạt bổ sung tước quyền sử dụng Giấy phép lái tàu 01 tháng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "43",
+      "tieu_de": "Xử phạt các hành vi vi phạm quy định về đón, gửi tàu",
+      "vi_tri": "Chương III > Mục 1",
+      "noi_dung": [
         "1. Phạt tiền từ 200.000 đồng đến 400.000 đồng đối với nhân viên gác ghi, gác chắn đường ngang, cầu chung thực hiện một trong các hành vi vi phạm sau đây:",
         "a) Không đón, tiễn tàu hoặc tác nghiệp đón, tiễn tàu không đúng quy định;",
         "b) Không ghi chép đầy đủ thông tin về báo tàu qua chắn.",
@@ -1211,8 +1255,15 @@
         "3. Phạt tiền từ 2.000.000 đồng đến 4.000.000 đồng đối với trực ban chạy tàu ga thực hiện một trong các hành vi vi phạm sau đây:",
         "a) Tổ chức đón tàu vào đường không thanh thoát mà không áp dụng các biện pháp an toàn theo quy định;",
         "b) Đón, gửi nhầm tàu;",
-        "c) Gửi tàu mà không thu chìa khóa ghi hoặc không áp dụng các biện pháp khống chế ghi.",
-        "Điều 44. Xử phạt các hành vi vi phạm quy định về chấp hành tín hiệu giao thông đường sắt",
+        "c) Gửi tàu mà không thu chìa khóa ghi hoặc không áp dụng các biện pháp khống chế ghi."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "44",
+      "tieu_de": "Xử phạt các hành vi vi phạm quy định về chấp hành tín hiệu giao thông đường sắt",
+      "vi_tri": "Chương III > Mục 1",
+      "noi_dung": [
         "1. Phạt tiền từ 300.000 đồng đến 500.000 đồng đối với lái tàu, trưởng dồn, nhân viên ghép nối đầu máy toa xe thực hiện một trong các hành vi vi phạm sau đây:",
         "a) Đã xác nhận được các tín hiệu dồn nhưng không kéo còi làm tín hiệu hô đáp;",
         "b) Khi dồn tàu không thực hiện đúng các tín hiệu dồn quy định.",
@@ -1221,15 +1272,29 @@
         "a) Điều khiển tàu chạy vượt qua tín hiệu vào ga, ra ga đang ở trạng thái đóng khi chưa được phép của người chỉ huy chạy tàu ở ga;",
         "b) Không dừng tàu khi tàu đã đè lên pháo phòng vệ và pháo phòng vệ đã nổ bình thường;",
         "c) Tiếp tục cho tàu chạy khi nhận được tín hiệu ngừng tàu.",
-        "4. Ngoài việc bị phạt tiền, người lái tàu thực hiện hành vi vi phạm quy định tại Khoản 3 Điều này còn bị áp dụng hình thức xử phạt bổ sung tước quyền sử dụng Giấy phép lái tàu 01 tháng.",
-        "Điều 45. Xử phạt các hành vi vi phạm quy định về điều độ chạy tàu",
+        "4. Ngoài việc bị phạt tiền, người lái tàu thực hiện hành vi vi phạm quy định tại Khoản 3 Điều này còn bị áp dụng hình thức xử phạt bổ sung tước quyền sử dụng Giấy phép lái tàu 01 tháng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "45",
+      "tieu_de": "Xử phạt các hành vi vi phạm quy định về điều độ chạy tàu",
+      "vi_tri": "Chương III > Mục 1",
+      "noi_dung": [
         "1. Phạt tiền từ 200.000 đồng đến 400.000 đồng đối với nhân viên điều độ chạy tàu không kiểm tra các ga về việc thi hành biểu đồ chạy tàu và kế hoạch lập tàu.",
         "2. Phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng đối với nhân viên điều độ chạy tàu thực hiện một trong các hành vi vi phạm sau đây:",
         "a) Phát mệnh lệnh liên quan đến chạy tàu không đúng thẩm quyền;",
         "b) Không phát lệnh cho trực ban chạy tàu ga cấp cảnh báo kịp thời cho lái tàu;",
         "c) Không phát lệnh phong tỏa khu gian theo quy định để: Tổ chức thi công, sửa chữa kết cấu hạ tầng đường sắt; tổ chức chạy tàu cứu viện, tàu công trình vào khu gian cần phải phong tỏa;",
-        "d) Không kịp thời phát các mệnh lệnh thuộc thẩm quyền quy định gây chậm tàu, ách tắc giao thông.",
-        "Điều 46. Xử phạt các hành vi vi phạm quy định về quy tắc giao thông tại đường ngang, cầu chung, hầm",
+        "d) Không kịp thời phát các mệnh lệnh thuộc thẩm quyền quy định gây chậm tàu, ách tắc giao thông."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "46",
+      "tieu_de": "Xử phạt các hành vi vi phạm quy định về quy tắc giao thông tại đường ngang, cầu chung, hầm",
+      "vi_tri": "Chương III > Mục 1",
+      "noi_dung": [
         "1. Phạt tiền từ 50.000 đồng đến 60.000 đồng đối với một trong các hành vi vi phạm sau đây:",
         "a) Người đi bộ vượt rào chắn đường ngang, cầu chung khi đèn đỏ đã bật sáng;",
         "không chấp hành hiệu lệnh, chỉ dẫn của biển báo hiệu, vạch kẻ đường hoặc hướng dẫn của nhân viên gác đường ngang, cầu chung, hầm khi đi qua đường ngang, cầu chung, hầm;",
@@ -1246,8 +1311,15 @@
         "8. Phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng đối với người điều khiển phương tiện giao thông đường bộ vi phạm một trong các hành vi sau đây:",
         "a) Điều khiển phương tiện giao thông cơ giới đường bộ làm hỏng cần chắn, giàn chắn;",
         "b) Điều khiển xe bánh xích, xe lu bánh sắt, các phương tiện vận chuyển hàng siêu trường, siêu trọng, quá khổ giới hạn đi qua đường ngang mà không thông báo cho đơn vị quản lý đường ngang, không thực hiện các biện pháp bảo đảm an toàn theo hướng dẫn của đơn vị quản lý đường ngang.",
-        "9. Ngoài việc bị áp dụng hình thức xử phạt, cá nhân thực hiện hành vi vi phạm quy định tại Khoản 8 Điều này còn bị áp dụng biện pháp khắc phục hậu quả, buộc khôi phục lại tình trạng ban đầu đã bị thay đổi do vi phạm hành chính gây ra.",
-        "Điều 47. Xử phạt các hành vi vi phạm quy định về phòng ngừa, khắc phục và giải quyết sự cố, thiên tai, tai nạn giao thông đường sắt",
+        "9. Ngoài việc bị áp dụng hình thức xử phạt, cá nhân thực hiện hành vi vi phạm quy định tại Khoản 8 Điều này còn bị áp dụng biện pháp khắc phục hậu quả, buộc khôi phục lại tình trạng ban đầu đã bị thay đổi do vi phạm hành chính gây ra."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "47",
+      "tieu_de": "Xử phạt các hành vi vi phạm quy định về phòng ngừa, khắc phục và giải quyết sự cố, thiên tai, tai nạn giao thông đường sắt",
+      "vi_tri": "Chương III > Mục 1",
+      "noi_dung": [
         "1. Cảnh cáo hoặc phạt tiền từ 100.000 đồng đến 200.000 đồng đối với cá nhân biết tai nạn giao thông xảy ra trên đường sắt mà không thông báo hoặc thông báo không kịp thời cho nhà ga, đơn vị đường sắt, chính quyền địa phương hoặc cơ quan công an nơi gần nhất.",
         "2. Phạt tiền từ 1.000.000 đồng đến 2.000.000 đồng đối với cá nhân có trách nhiệm mà không phát hiện kịp thời chướng ngại vật trên đường sắt có ảnh hưởng đến an toàn giao thông hoặc đã phát hiện mà không thông báo kịp thời, không phòng vệ hoặc phòng vệ không đúng quy định.",
         "3. Phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng đối với cá nhân có trách nhiệm không thực hiện thông tin, báo cáo kịp thời về sự cố, tai nạn giao thông đường sắt cho các tổ chức, cá nhân có liên quan theo quy định.",
@@ -1267,8 +1339,15 @@
         "a) Không tổ chức phòng, chống và khắc phục kịp thời hậu quả do sự cố, thiên tai, tai nạn giao thông đường sắt để bảo đảm giao thông đường sắt an toàn, thông suốt;",
         "b) Không tuân thủ sự chỉ đạo, điều phối lực lượng của tổ chức phòng, chống sự cố, thiên tai, xử lý tai nạn giao thông đường sắt theo quy định;",
         "c) Không thông báo kịp thời sự cố đe dọa an toàn chạy tàu và việc tạm đình chỉ chạy tàu cho trực ban chạy tàu ga ở hai đầu khu gian nơi xảy ra sự cố hoặc nhân viên điều hành giao thông vận tải đường sắt;",
-        "d) Không đình chỉ chạy tàu khi thấy kết cấu hạ tầng đường sắt có nguy cơ gây mất an toàn chạy tàu.",
-        "Điều 48. Xử phạt các hành vi vi phạm quy định về bảo đảm an toàn giao thông đường sắt",
+        "d) Không đình chỉ chạy tàu khi thấy kết cấu hạ tầng đường sắt có nguy cơ gây mất an toàn chạy tàu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "48",
+      "tieu_de": "Xử phạt các hành vi vi phạm quy định về bảo đảm an toàn giao thông đường sắt",
+      "vi_tri": "Chương III > Mục 1",
+      "noi_dung": [
         "1. Phạt tiền từ 300.000 đồng đến 500.000 đồng đối với cá nhân thực hiện một trong các hành vi vi phạm sau đây:",
         "a) Đi, đứng, nằm, ngồi trong cầu, hầm dành riêng cho đường sắt trừ người đang làm nhiệm vụ;",
         "b) Vượt rào ngăn giữa đường sắt với khu vực xung quanh;",
@@ -1289,9 +1368,21 @@
         "b) Thực hiện hành vi quy định tại Điểm a Khoản 2 Điều này bị buộc phải đưa phương tiện vận tải thủy, bè, mảng ra khỏi phạm vi bảo vệ cầu đường sắt;",
         "c) Thực hiện hành vi quy định tại Điểm b Khoản 2 Điều này bị buộc phải đưa phương tiện giao thông đường bộ, thiết bị, vật liệu, hàng hóa ra khỏi giới hạn tiếp giáp kiến trúc đường sắt;",
         "d) Thực hiện hành vi quy định tại Điểm đ Khoản 1 Điều này bị buộc phải đưa rơm, rạ, nông sản, các vật phẩm khác ra khỏi đường sắt hoặc các công trình đường sắt khác;",
-        "đ) Thực hiện hành vi quy định tại Điểm e Khoản 1, Điểm b Khoản 3 Điều này bị buộc phải đưa đất, cát, vật chướng ngại, các loại vật tư, vật liệu khác ra khỏi đường sắt.",
-        "Mục 2 VI PHẠM QUY ĐỊNH VỀ KẾT CẤU HẠ TẦNG ĐƯỜNG SẮT",
-        "Điều 49. Xử phạt các hành vi vi phạm quy định về bảo vệ công trình đường sắt",
+        "đ) Thực hiện hành vi quy định tại Điểm e Khoản 1, Điểm b Khoản 3 Điều này bị buộc phải đưa đất, cát, vật chướng ngại, các loại vật tư, vật liệu khác ra khỏi đường sắt."
+      ]
+    },
+    {
+      "kind": "muc",
+      "so": "2",
+      "tieu_de": "VI PHẠM QUY ĐỊNH VỀ KẾT CẤU HẠ TẦNG ĐƯỜNG SẮT",
+      "vi_tri": "Chương III"
+    },
+    {
+      "kind": "dieu",
+      "so": "49",
+      "tieu_de": "Xử phạt các hành vi vi phạm quy định về bảo vệ công trình đường sắt",
+      "vi_tri": "Chương III > Mục 2",
+      "noi_dung": [
         "1. Cảnh cáo hoặc phạt tiền từ 100.000 đồng đến 200.000 đồng đối với cá nhân thực hiện hành vi đổ, để rác thải, phế thải sinh hoạt lên đường sắt, trừ các hành vi vi phạm quy định tại Điểm a Khoản 2 Điều này.",
         "2. Phạt tiền từ 3.000.000 đồng đến 5.000.000 đồng đối với cá nhân, từ 6.000.000 đồng đến 10.000.000 đồng đối với tổ chức thực hiện một trong các hành vi vi phạm sau đây:",
         "a) Đổ, để chất độc hại, chất phế thải lên đường sắt;",
@@ -1315,15 +1406,29 @@
         "a) Thực hiện hành vi quy định tại Khoản 1; Điểm a, Điểm b Khoản 2 Điều này bị buộc phải đưa đất, đá, chất độc hại, chất phế thải và các vật liệu khác ra khỏi đường sắt;",
         "b) Thực hiện hành vi quy định tại Điểm c Khoản 2 Điều này bị buộc phải đưa chất dễ cháy, dễ nổ ra khỏi phạm vi đất dành cho đường sắt;",
         "c) Thực hiện hành vi quy định tại Điểm d, Điểm đ, Điểm e Khoản 2; Khoản 3;",
-        "Khoản 4; Khoản 5 Điều này bị buộc phải tự dỡ bỏ công trình trái phép, khôi phục lại tình trạng ban đầu đã bị thay đổi do vi phạm hành chính gây ra.",
-        "Điều 50. Xử phạt các hành vi vi phạm quy định về xây dựng công trình, khai thác tài nguyên và các hoạt động khác ở vùng lân cận phạm vi bảo vệ công trình đường sắt",
+        "Khoản 4; Khoản 5 Điều này bị buộc phải tự dỡ bỏ công trình trái phép, khôi phục lại tình trạng ban đầu đã bị thay đổi do vi phạm hành chính gây ra."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "50",
+      "tieu_de": "Xử phạt các hành vi vi phạm quy định về xây dựng công trình, khai thác tài nguyên và các hoạt động khác ở vùng lân cận phạm vi bảo vệ công trình đường sắt",
+      "vi_tri": "Chương III > Mục 2",
+      "noi_dung": [
         "1. Phạt tiền từ 1.000.000 đồng đến 3.000.000 đồng đối với cá nhân, từ 2.000.000 đồng đến 6.000.000 đồng đối với tổ chức không thực hiện biện pháp bảo đảm an toàn công trình đường sắt và an toàn giao thông đường sắt.",
         "2. Phạt tiền từ 3.000.000 đồng đến 6.000.000 đồng đối với cá nhân, từ 6.000.000 đồng đến 12.000.000 đồng đối với tổ chức làm hư hỏng công trình đường sắt.",
         "3. Phạt tiền từ 10.000.000 đồng đến 20.000.000 đồng đối với cá nhân, từ 20.000.000 đồng đến 40.000.000 đồng đối với tổ chức thực hiện hành vi vi phạm quy định tại Khoản 1, Khoản 2 Điều này mà gây tai nạn giao thông đường sắt.",
         "4. Ngoài việc bị áp dụng hình thức xử phạt, cá nhân, tổ chức thực hiện hành vi vi phạm còn bị áp dụng các biện pháp khắc phục hậu quả sau đây:",
         "a) Thực hiện hành vi quy định tại Khoản 1 Điều này bị buộc phải thực hiện ngay các biện pháp bảo đảm an toàn công trình đường sắt và an toàn giao thông đường sắt;",
-        "b) Thực hiện hành vi quy định tại Khoản 2 Điều này bị buộc phải khôi phục lại trạng thái ban đầu của công trình đường sắt đã bị thay đổi do vi phạm hành chính gây ra.",
-        "Điều 51. Xử phạt các hành vi vi phạm quy định về sử dụng, khai thác trong phạm vi đất dành cho đường sắt",
+        "b) Thực hiện hành vi quy định tại Khoản 2 Điều này bị buộc phải khôi phục lại trạng thái ban đầu của công trình đường sắt đã bị thay đổi do vi phạm hành chính gây ra."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "51",
+      "tieu_de": "Xử phạt các hành vi vi phạm quy định về sử dụng, khai thác trong phạm vi đất dành cho đường sắt",
+      "vi_tri": "Chương III > Mục 2",
+      "noi_dung": [
         "1. Cảnh cáo hoặc phạt tiền từ 300.000 đồng đến 500.000 đồng đối với cá nhân, từ 600.000 đồng đến 1.000.000 đồng đối với tổ chức thực hiện một trong các hành vi vi phạm sau đây:",
         "a) Sử dụng đất trong phạm vi bảo vệ công trình đường sắt, hành lang an toàn giao thông đường sắt vào mục đích canh tác nông nghiệp làm sạt lở, lún, nứt, hư hỏng công trình đường sắt, cản trở giao thông đường sắt;",
         "b) Trong hành lang an toàn giao thông đường sắt, trồng cây cao trên 1,5 m, trồng cây trong khoảng 02 m tính từ chân nền đường đắp, 05 m tính từ mép đỉnh mái đường đào hoặc 03 m tính từ mép ngoài rãnh thoát nước dọc, rãnh thoát nước đỉnh của đường;",
@@ -1342,8 +1447,15 @@
         "b) Thực hiện hành vi quy định tại Điểm a Khoản 2 Điều này bị buộc đưa chất phế thải ra khỏi phạm vi bảo vệ công trình đường sắt, hành lang an toàn giao thông đường sắt;",
         "c) Thực hiện hành vi quy định tại Điểm b Khoản 2 Điều này bị buộc phải tự dỡ bỏ và di chuyển lều quán, nhà tạm, công trình tạm thời khác trái phép ra khỏi phạm vi đất dành cho đường sắt;",
         "d) Thực hiện hành vi quy định tại Điểm c Khoản 2 Điều này bị buộc phải tự dỡ bỏ và di chuyển biển quảng cáo, các vật che chắn khác ra khỏi phạm vi đất dành cho đường sắt;",
-        "đ) Thực hiện hành vi quy định tại Khoản 3 Điều này bị buộc phải tự dỡ bỏ và di chuyển biển quảng cáo, nhà, công trình kiên cố khác trái phép ra khỏi phạm vi đất dành cho đường sắt.",
-        "Điều 52. Xử phạt các hành vi vi phạm quy định quản lý kết cấu hạ tầng đường sắt",
+        "đ) Thực hiện hành vi quy định tại Khoản 3 Điều này bị buộc phải tự dỡ bỏ và di chuyển biển quảng cáo, nhà, công trình kiên cố khác trái phép ra khỏi phạm vi đất dành cho đường sắt."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "52",
+      "tieu_de": "Xử phạt các hành vi vi phạm quy định quản lý kết cấu hạ tầng đường sắt",
+      "vi_tri": "Chương III > Mục 2",
+      "noi_dung": [
         "1. Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với doanh nghiệp kinh doanh kết cấu hạ tầng đường sắt thực hiện một trong các hành vi vi phạm sau đây:",
         "a) Không lập hồ sơ theo dõi các vị trí xung yếu có khả năng ảnh hưởng đến an toàn giao thông đường sắt;",
         "b) Không thực hiện chế độ kiểm tra theo quy định;",
@@ -1352,8 +1464,15 @@
         "đ) Không kịp thời tổ chức sửa chữa, bổ sung, gia cố, thay thế các hư hỏng kết cấu hạ tầng đường sắt để bảo đảm chất lượng theo công lệnh tốc độ, công lệnh tải trọng đã công bố.",
         "2. Ngoài việc bị áp dụng hình thức xử phạt, doanh nghiệp thực hiện hành vi vi phạm còn bị áp dụng các biện pháp khắc phục hậu quả sau đây:",
         "a) Thực hiện hành vi quy định tại Điểm a Khoản 1 Điều này bị buộc phải lập hồ sơ theo dõi các vị trí xung yếu có khả năng ảnh hưởng đến an toàn giao thông đường sắt;",
-        "b) Thực hiện hành vi quy định tại Điểm b, Điểm c, Điểm d, Điểm đ Khoản 1 Điều này bị buộc phải thực hiện ngay các biện pháp bảo đảm an toàn giao thông vận tải đường sắt theo đúng quy định.",
-        "Điều 53. Xử phạt các hành vi vi phạm quy định về thi công công trình đường sắt",
+        "b) Thực hiện hành vi quy định tại Điểm b, Điểm c, Điểm d, Điểm đ Khoản 1 Điều này bị buộc phải thực hiện ngay các biện pháp bảo đảm an toàn giao thông vận tải đường sắt theo đúng quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "53",
+      "tieu_de": "Xử phạt các hành vi vi phạm quy định về thi công công trình đường sắt",
+      "vi_tri": "Chương III > Mục 2",
+      "noi_dung": [
         "1. Phạt tiền từ 1.000.000 đồng đến 3.000.000 đồng đối với cá nhân, từ 2.000.000 đồng đến 6.000.000 đồng đối với tổ chức thực hiện một trong các hành vi vi phạm sau đây:",
         "a) Thi công công trình có giấy phép nhưng không thông báo bằng văn bản cho đơn vị trực tiếp quản lý công trình đường sắt biết trước khi thi công;",
         "b) Không bố trí đủ thiết bị an toàn và tín hiệu theo quy định đối với phương tiện, thiết bị thi công;",
@@ -1369,20 +1488,46 @@
         "b) Không kịp thời có biện pháp xử lý, biện pháp ngăn ngừa tai nạn khi phát hiện công trình đường sắt đang thi công đe dọa an toàn chạy tàu.",
         "3. Phạt tiền từ 10.000.000 đồng đến 15.000.000 đồng đối với cá nhân, từ 20.000.000 đồng đến 30.000.000 đồng đối với tổ chức thi công trên đường sắt đang khai thác không thực hiện đầy đủ các biện pháp bảo đảm an toàn giao thông theo quy định để xảy ra tai nạn giao thông đường sắt.",
         "4. Ngoài việc bị phạt tiền, cá nhân, tổ chức thực hiện hành vi vi phạm quy định tại Điểm e Khoản 1, Điểm a Khoản 2, Khoản 3 Điều này còn bị áp dụng hình thức xử phạt bổ sung đình chỉ thi công 01 tháng hoặc tước quyền sử dụng Giấy phép thi công (nếu có) 01 tháng.",
-        "5. Ngoài việc bị áp dụng hình thức xử phạt, cá nhân, tổ chức thực hiện hành vi vi phạm quy định tại Khoản 1, Khoản 2, Khoản 3 Điều này còn bị áp dụng biện pháp khắc phục hậu quả, buộc phải thực hiện ngay các biện pháp để bảo đảm an toàn giao thông vận tải đường sắt theo quy định.",
-        "Mục 3 VI PHẠM QUY ĐỊNH VỀ PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG SẮT",
-        "Điều 54. Xử phạt các hành vi vi phạm quy định về điều kiện lưu hành của phương tiện giao thông đường sắt",
+        "5. Ngoài việc bị áp dụng hình thức xử phạt, cá nhân, tổ chức thực hiện hành vi vi phạm quy định tại Khoản 1, Khoản 2, Khoản 3 Điều này còn bị áp dụng biện pháp khắc phục hậu quả, buộc phải thực hiện ngay các biện pháp để bảo đảm an toàn giao thông vận tải đường sắt theo quy định."
+      ]
+    },
+    {
+      "kind": "muc",
+      "so": "3",
+      "tieu_de": "VI PHẠM QUY ĐỊNH VỀ PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG SẮT",
+      "vi_tri": "Chương III"
+    },
+    {
+      "kind": "dieu",
+      "so": "54",
+      "tieu_de": "Xử phạt các hành vi vi phạm quy định về điều kiện lưu hành của phương tiện giao thông đường sắt",
+      "vi_tri": "Chương III > Mục 3",
+      "noi_dung": [
         "1. Phạt tiền từ 500.000 đồng đến 1.000.000 đồng đối với cá nhân, từ 1.000.000 đồng đến 2.000.000 đồng đối với tổ chức đưa phương tiện tự tạo chạy trên đường sắt.",
         "2. Phạt tiền từ 3.000.000 đồng đến 5.000.000 đồng đối với cá nhân, từ 6.000.000 đồng đến 10.000.000 đồng đối với tổ chức trực tiếp quản lý, khai thác phương tiện giao thông đường sắt đưa phương tiện không có giấy chứng nhận đăng ký, phương tiện không có giấy chứng nhận chất lượng, an toàn kỹ thuật và bảo vệ môi trường theo đúng quy định ra chạy trên đường sắt; trừ việc di chuyển phương tiện mới nhập khẩu, phương tiện chạy thử nghiệm, phương tiện hư hỏng đưa về cơ sở sửa chữa.",
-        "3. Ngoài việc bị phạt tiền, cá nhân, tổ chức thực hiện hành vi vi phạm quy định tại Khoản 1 Điều này còn bị áp dụng hình thức xử phạt bổ sung tịch thu phương tiện tự tạo.",
-        "Điều 55. Xử phạt các hành vi vi phạm quy định về thông tin, chỉ dẫn cần thiết đối với phương tiện giao thông đường sắt",
+        "3. Ngoài việc bị phạt tiền, cá nhân, tổ chức thực hiện hành vi vi phạm quy định tại Khoản 1 Điều này còn bị áp dụng hình thức xử phạt bổ sung tịch thu phương tiện tự tạo."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "55",
+      "tieu_de": "Xử phạt các hành vi vi phạm quy định về thông tin, chỉ dẫn cần thiết đối với phương tiện giao thông đường sắt",
+      "vi_tri": "Chương III > Mục 3",
+      "noi_dung": [
         "1. Phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng đối với tổ chức trực tiếp quản lý, khai thác phương tiện giao thông đường sắt thực hiện một trong các hành vi vi phạm sau đây:",
         "a) Không kẻ, kẻ không đủ, không đúng số hiệu, số đăng ký và các ký hiệu khác theo quy định đối với phương tiện giao thông đường sắt;",
         "b) Trên toa xe khách không có bảng niêm yết và không thông báo bằng phương tiện thông tin khác cho hành khách về nội quy đi tàu, hành trình của tàu, tên ga dừng, đỗ trên tuyến đường, cách xử lý tình huống khi xảy ra hỏa hoạn, sự cố.",
         "2. Ngoài việc bị áp dụng hình thức xử phạt, tổ chức thực hiện hành vi vi phạm còn bị áp dụng các biện pháp khắc phục hậu quả sau đây:",
         "a) Thực hiện hành vi quy định tại Điểm a Khoản 1 Điều này bị buộc phải kẻ đúng, kẻ đủ số hiệu, số đăng ký và các ký hiệu khác theo quy định;",
-        "b) Thực hiện hành vi quy định tại Điểm b Khoản 1 Điều này bị buộc phải niêm yết hoặc thông báo bằng phương tiện thông tin khác cho hành khách về nội quy đi tàu, hành trình của tàu, tên ga dừng, đỗ trên tuyến đường, cách xử lý tình huống khi xảy ra hỏa hoạn, sự cố.",
-        "Điều 56. Xử phạt các hành vi vi phạm quy định về thiết bị phanh, hãm, ghép nối đầu máy, toa xe",
+        "b) Thực hiện hành vi quy định tại Điểm b Khoản 1 Điều này bị buộc phải niêm yết hoặc thông báo bằng phương tiện thông tin khác cho hành khách về nội quy đi tàu, hành trình của tàu, tên ga dừng, đỗ trên tuyến đường, cách xử lý tình huống khi xảy ra hỏa hoạn, sự cố."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "56",
+      "tieu_de": "Xử phạt các hành vi vi phạm quy định về thiết bị phanh, hãm, ghép nối đầu máy, toa xe",
+      "vi_tri": "Chương III > Mục 3",
+      "noi_dung": [
         "1. Phạt tiền từ 3.000.000 đồng đến 5.000.000 đồng đối với tổ chức trực tiếp quản lý, khai thác phương tiện giao thông đường sắt thực hiện một trong các hành vi vi phạm sau đây:",
         "a) Trên phương tiện giao thông đường sắt không lắp thiết bị phanh hãm tự động, phanh hãm bằng tay hoặc có lắp thiết bị này nhưng thiết bị không hoạt động theo quy định;",
         "b) Không lắp van hãm khẩn cấp trên toa xe khách, tại vị trí làm việc của trưởng tàu hoặc có lắp thiết bị này nhưng thiết bị không hoạt động theo quy định;",
@@ -1392,8 +1537,15 @@
         "2. Ngoài việc bị áp dụng hình thức xử phạt, tổ chức thực hiện hành vi vi phạm còn bị áp dụng các biện pháp khắc phục hậu quả sau đây:",
         "a) Thực hiện hành vi quy định tại Điểm a Khoản 1 Điều này bị buộc phải lắp thiết bị phanh hãm tự động, phanh hãm bằng tay theo đúng quy định;",
         "b) Thực hiện hành vi quy định tại Điểm b, Điểm d Khoản 1 Điều này bị buộc phải lắp van hãm khẩn cấp, đồng hồ áp suất tại vị trí làm việc của trưởng tàu và trên toa xe khách theo đúng quy định;",
-        "c) Thực hiện hành vi quy định tại Điểm đ Khoản 1 Điều này bị buộc phải lắp thiết bị ghép nối đầu máy, toa xe theo đúng quy định.",
-        "Điều 57. Xử phạt các hành vi vi phạm quy định về trang thiết bị trên phương tiện giao thông đường sắt",
+        "c) Thực hiện hành vi quy định tại Điểm đ Khoản 1 Điều này bị buộc phải lắp thiết bị ghép nối đầu máy, toa xe theo đúng quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "57",
+      "tieu_de": "Xử phạt các hành vi vi phạm quy định về trang thiết bị trên phương tiện giao thông đường sắt",
+      "vi_tri": "Chương III > Mục 3",
+      "noi_dung": [
         "1. Phạt tiền từ 1.000.000 đồng đến 2.000.000 đồng đối với trưởng tàu khách, trưởng tàu hàng thực hiện một trong các hành vi vi phạm sau đây:",
         "a) Không có thiết bị, dụng cụ và vật liệu chữa cháy, thuốc sơ, cấp cứu, dụng cụ chèn tàu, tín hiệu cầm tay trên tàu hàng;",
         "b) Không có dụng cụ thoát hiểm, thiết bị, dụng cụ và vật liệu chữa cháy, thuốc sơ, cấp cứu, dụng cụ chèn tàu, dụng cụ và vật liệu để sửa chữa đơn giản, tín hiệu cầm tay trên tàu khách.",
@@ -1405,19 +1557,45 @@
         "a) Thực hiện hành vi quy định tại Điểm a Khoản 1 Điều này bị buộc phải bổ sung thiết bị, dụng cụ và vật liệu chữa cháy, thuốc sơ, cấp cứu, dụng cụ chèn tàu, tín hiệu cầm tay trên tàu hàng;",
         "b) Thực hiện hành vi quy định tại Điểm b Khoản 1 Điều này bị buộc phải bổ sung dụng cụ thoát hiểm, thiết bị, dụng cụ và vật liệu chữa cháy, thuốc sơ, cấp cứu, dụng cụ chèn tàu, dụng cụ và vật liệu để sửa chữa đơn giản, tín hiệu cầm tay trên tàu khách;",
         "c) Thực hiện hành vi quy định tại Điểm a Khoản 3 Điều này bị buộc phải lắp đồng hồ báo tốc độ, thiết bị ghi tốc độ và các thông tin liên quan đến việc điều hành chạy tàu (hộp đen), thiết bị cảnh báo để lái tàu tỉnh táo trong khi lái tàu trên đầu máy, phương tiện động lực chuyên dùng;",
-        "d) Thực hiện hành vi quy định tại Điểm b Khoản 3 Điều này bị buộc phải lắp thiết bị đo tốc độ tàu, thiết bị thông tin liên lạc giữa trưởng tàu và lái tàu tại vị trí làm việc của trưởng tàu theo đúng quy định.",
-        "Mục 4 VI PHẠM QUY ĐỊNH ĐỐI VỚI NHÂN VIÊN ĐƯỜNG SẮT",
-        "Điều 58. Xử phạt nhân viên đường sắt trực tiếp phục vụ chạy tàu vi phạm quy định về Giấy phép lái tàu, bằng, chứng chỉ chuyên môn",
+        "d) Thực hiện hành vi quy định tại Điểm b Khoản 3 Điều này bị buộc phải lắp thiết bị đo tốc độ tàu, thiết bị thông tin liên lạc giữa trưởng tàu và lái tàu tại vị trí làm việc của trưởng tàu theo đúng quy định."
+      ]
+    },
+    {
+      "kind": "muc",
+      "so": "4",
+      "tieu_de": "VI PHẠM QUY ĐỊNH ĐỐI VỚI NHÂN VIÊN ĐƯỜNG SẮT",
+      "vi_tri": "Chương III"
+    },
+    {
+      "kind": "dieu",
+      "so": "58",
+      "tieu_de": "Xử phạt nhân viên đường sắt trực tiếp phục vụ chạy tàu vi phạm quy định về Giấy phép lái tàu, bằng, chứng chỉ chuyên môn",
+      "vi_tri": "Chương III > Mục 4",
+      "noi_dung": [
         "1. Phạt tiền từ 1.000.000 đồng đến 2.000.000 đồng đối với lái tàu thực hiện hành vi điều khiển phương tiện giao thông đường sắt mà không mang theo Giấy phép lái tàu hoặc sử dụng Giấy phép lái tàu quá hạn hoặc Giấy phép lái tàu không phù hợp với phương tiện điều khiển.",
         "2. Phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng đối với hành vi sử dụng bằng, chứng chỉ chuyên môn giả, Giấy phép lái tàu giả hoặc không có Giấy phép lái tàu.",
-        "3. Ngoài việc bị phạt tiền, cá nhân thực hiện hành vi vi phạm quy định tại Khoản 2 Điều này còn bị áp dụng hình thức xử phạt bổ sung tịch thu bằng, chứng chỉ chuyên môn giả, Giấy phép lái tàu giả.",
-        "Điều 59. Xử phạt nhân viên điều độ chạy tàu; trưởng tàu; trực ban chạy tàu ga, trưởng dồn; nhân viên gác ghi; nhân viên ghép nối đầu máy toa xe;",
+        "3. Ngoài việc bị phạt tiền, cá nhân thực hiện hành vi vi phạm quy định tại Khoản 2 Điều này còn bị áp dụng hình thức xử phạt bổ sung tịch thu bằng, chứng chỉ chuyên môn giả, Giấy phép lái tàu giả."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "59",
+      "vi_tri": "Chương III > Mục 4",
+      "noi_dung": [
+        "Xử phạt nhân viên điều độ chạy tàu; trưởng tàu; trực ban chạy tàu ga, trưởng dồn; nhân viên gác ghi; nhân viên ghép nối đầu máy toa xe;",
         "nhân viên tuần đường, cầu, hầm; nhân viên gác hầm, đường ngang, cầu chung vi phạm quy định về nồng độ cồn",
         "1. Phạt tiền từ 500.000 đồng đến 1.000.000 đồng đối với hành vi khi lên ban mà trong máu hoặc hơi thở có nồng độ cồn nhưng chưa tới mức quy định tại Điểm a Khoản 2 Điều này.",
         "2. Phạt từ 2.000.000 đồng đến 3.000.000 đồng đối với một trong các hành vi vi phạm sau đây:",
         "a) Khi lên ban mà trong máu hoặc hơi thở có nồng độ cồn vượt quá 80miligam/ 100 mililít máu hoặc vượt quá 0,4 miligam/1 lít khí thở;",
-        "b) Không chấp hành yêu cầu kiểm tra về nồng độ cồn của người thi hành công vụ.",
-        "Điều 60. Xử phạt đối với nhân viên đường sắt làm nhiệm vụ trên tàu, dưới ga, quản lý kết cấu hạ tầng đường sắt vi phạm quy định về bảo đảm an toàn giao thông đường sắt",
+        "b) Không chấp hành yêu cầu kiểm tra về nồng độ cồn của người thi hành công vụ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "60",
+      "tieu_de": "Xử phạt đối với nhân viên đường sắt làm nhiệm vụ trên tàu, dưới ga, quản lý kết cấu hạ tầng đường sắt vi phạm quy định về bảo đảm an toàn giao thông đường sắt",
+      "vi_tri": "Chương III > Mục 4",
+      "noi_dung": [
         "1. Phạt tiền từ 500.000 đồng đến 1.000.000 đồng đối với một trong các hành vi vi phạm sau đây:",
         "a) Trưởng tàu để người đi, đứng, nằm, ngồi trên nóc toa xe, đu bám ngoài thành toa xe, đầu máy, chỗ nối hai đầu toa xe;",
         "b) Trưởng tàu để người đi trên tàu hàng trái quy định;",
@@ -1428,8 +1606,15 @@
         "3. Phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng đối với Trưởng ga vi phạm hành vi để hàng hóa trên toa xe quá tải trọng quy định.",
         "4. Ngoài việc bị áp dụng hình thức xử phạt, cá nhân thực hiện hành vi vi phạm còn bị áp dụng các biện pháp khắc phục hậu quả sau đây:",
         "a) Thực hiện hành vi quy định tại Điểm a Khoản 1 Điều này bị buộc phải hướng dẫn người vi phạm về vị trí quy định;",
-        "b) Thực hiện hành vi quy định tại Khoản 3 Điều này bị buộc phải đưa xuống khỏi phương tiện số hàng hóa chở quá tải trọng theo quy định.",
-        "Điều 61. Xử phạt đối với lái tàu, phụ lái tàu",
+        "b) Thực hiện hành vi quy định tại Khoản 3 Điều này bị buộc phải đưa xuống khỏi phương tiện số hàng hóa chở quá tải trọng theo quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "61",
+      "tieu_de": "Xử phạt đối với lái tàu, phụ lái tàu",
+      "vi_tri": "Chương III > Mục 4",
+      "noi_dung": [
         "1. Phạt tiền từ 300.000 đồng đến 500.000 đồng đối với phụ lái tàu không thực hiện đúng chế độ hô đáp, không giám sát tốc độ chạy tàu, không quan sát tín hiệu, biển báo, biển hiệu để báo cho lái tàu theo quy định.",
         "2. Phạt tiền từ 500.000 đồng đến 1.000.000 đồng đối với lái tàu thực hiện một trong các hành vi vi phạm sau đây:",
         "a) Rời vị trí lái máy khi đầu máy đang hoạt động;",
@@ -1452,18 +1637,44 @@
         "8. Ngoài việc bị phạt tiền, cá nhân thực hiện hành vi vi phạm còn bị áp dụng các hình thức xử phạt bổ sung sau đây:",
         "a) Thực hiện hành vi quy định tại Khoản 3, Khoản 4 Điều này bị tước quyền sử dụng Giấy phép lái tàu 01 tháng;",
         "b) Thực hiện hành vi quy định tại Khoản 5, Khoản 6, Khoản 7 Điều này bị tước quyền sử dụng Giấy phép lái tàu 02 tháng.",
-        "9. Ngoài việc bị áp dụng hình thức xử phạt, cá nhân thực hiện hành vi vi phạm quy định tại Điểm b Khoản 2 Điều này còn bị áp dụng biện pháp khắc phục hậu quả buộc phải đưa người, hàng hóa ra khỏi đầu máy.",
-        "Điều 62. Xử phạt các hành vi vi phạm quy định về sử dụng nhân viên đường sắt trực tiếp phục vụ chạy tàu",
-        "Phạt tiền từ 4.000.000 đồng đến 8.000.000 đồng đối với tổ chức sử dụng lao động thực hiện một trong các hành vi vi phạm sau đây: Sử dụng nhân viên không có bằng, chứng chỉ chuyên môn hoặc giấy phép phù hợp với chức danh mà nhân viên đó đang đảm nhận; sử dụng nhân viên không đủ tiêu chuẩn sức khỏe theo quy định.",
-        "Điều 63. Xử phạt cơ sở đào tạo các chức danh nhân viên đường sắt trực tiếp phục vụ chạy tàu vi phạm quy định về đào tạo, cấp bằng, chứng chỉ chuyên môn",
+        "9. Ngoài việc bị áp dụng hình thức xử phạt, cá nhân thực hiện hành vi vi phạm quy định tại Điểm b Khoản 2 Điều này còn bị áp dụng biện pháp khắc phục hậu quả buộc phải đưa người, hàng hóa ra khỏi đầu máy."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "62",
+      "tieu_de": "Xử phạt các hành vi vi phạm quy định về sử dụng nhân viên đường sắt trực tiếp phục vụ chạy tàu",
+      "vi_tri": "Chương III > Mục 4",
+      "noi_dung": [
+        "Phạt tiền từ 4.000.000 đồng đến 8.000.000 đồng đối với tổ chức sử dụng lao động thực hiện một trong các hành vi vi phạm sau đây: Sử dụng nhân viên không có bằng, chứng chỉ chuyên môn hoặc giấy phép phù hợp với chức danh mà nhân viên đó đang đảm nhận; sử dụng nhân viên không đủ tiêu chuẩn sức khỏe theo quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "63",
+      "tieu_de": "Xử phạt cơ sở đào tạo các chức danh nhân viên đường sắt trực tiếp phục vụ chạy tàu vi phạm quy định về đào tạo, cấp bằng, chứng chỉ chuyên môn",
+      "vi_tri": "Chương III > Mục 4",
+      "noi_dung": [
         "1. Phạt tiền từ 3.000.000 đồng đến 5.000.000 đồng đối với một trong các hành vi vi phạm sau đây:",
         "a) Không bảo đảm điều kiện, tiêu chuẩn đối với cơ sở đào tạo các chức danh nhân viên đường sắt trực tiếp phục vụ chạy tàu theo quy định;",
         "b) Không thực hiện đúng, đầy đủ quy chế tuyển sinh, nội dung, chương trình đào tạo, quy chế thi, cấp, đổi bằng, chứng chỉ chuyên môn theo quy định.",
         "2. Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với hành vi đào tạo, cấp bằng, chứng chỉ chuyên môn khi chưa được phép của cơ quan nhà nước có thẩm quyền.",
         "3. Ngoài việc bị phạt tiền, tổ chức thực hiện hành vi vi phạm quy định tại Khoản 1 Điều này còn bị áp dụng hình thức xử phạt bổ sung đình chỉ tuyển sinh 02 tháng.",
-        "4. Ngoài việc bị áp dụng hình thức xử phạt, tổ chức thực hiện hành vi vi phạm quy định tại Khoản 2 Điều này còn bị áp dụng biện pháp khắc phục hậu quả, buộc phải thu hồi bằng, chứng chỉ chuyên môn đã cấp trái phép.",
-        "Mục 5 VI PHẠM QUY ĐỊNH VỀ KINH DOANH ĐƯỜNG SẮT",
-        "Điều 64. Xử phạt các hành vi vi phạm quy định về điều kiện kinh doanh đường sắt",
+        "4. Ngoài việc bị áp dụng hình thức xử phạt, tổ chức thực hiện hành vi vi phạm quy định tại Khoản 2 Điều này còn bị áp dụng biện pháp khắc phục hậu quả, buộc phải thu hồi bằng, chứng chỉ chuyên môn đã cấp trái phép."
+      ]
+    },
+    {
+      "kind": "muc",
+      "so": "5",
+      "tieu_de": "VI PHẠM QUY ĐỊNH VỀ KINH DOANH ĐƯỜNG SẮT",
+      "vi_tri": "Chương III"
+    },
+    {
+      "kind": "dieu",
+      "so": "64",
+      "tieu_de": "Xử phạt các hành vi vi phạm quy định về điều kiện kinh doanh đường sắt",
+      "vi_tri": "Chương III > Mục 5",
+      "noi_dung": [
         "1. Phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng đối với doanh nghiệp kinh doanh xếp, dỡ hàng hóa tại ga, bãi hàng đường sắt; doanh nghiệp kinh doanh lưu kho, bảo quản hàng hóa tại ga đường sắt; doanh nghiệp kinh doanh sản xuất, lắp ráp, hoán cải, phục hồi phương tiện giao thông; doanh nghiệp kinh doanh vận tải đường sắt; doanh nghiệp kinh doanh kết cấu hạ tầng đường sắt thực hiện một trong các hành vi vi phạm sau đây:",
         "a) Không có đăng ký kinh doanh phù hợp với ngành nghề kinh doanh;",
         "b) Doanh nghiệp kinh doanh xếp, dỡ hàng hóa sử dụng thiết bị xếp, dỡ hàng hóa không bảo đảm tiêu chuẩn an toàn kỹ thuật theo quy định; sử dụng người điều khiển thiết bị xếp, dỡ hàng hóa không có giấy phép, bằng, chứng chỉ chuyên môn theo quy định;",
@@ -1472,8 +1683,15 @@
         "đ) Doanh nghiệp kinh doanh vận tải đường sắt, doanh nghiệp kinh doanh kết cấu hạ tầng đường sắt không có chứng chỉ an toàn, sử dụng chứng chỉ an toàn giả hoặc chứng chỉ an toàn đã hết hạn sử dụng;",
         "e) Doanh nghiệp kinh doanh vận tải đường sắt không có hợp đồng bảo hiểm theo quy định (đối với doanh nghiệp kinh doanh vận chuyển hành khách và kinh doanh vận tải hàng nguy hiểm bằng đường sắt); sử dụng người được giao trách nhiệm chính về quản lý kỹ thuật khai thác vận tải không có trình độ đại học về khai thác vận tải đường sắt hoặc có nhưng chưa đủ 03 năm kinh nghiệm về khai thác vận tải;",
         "g) Doanh nghiệp kinh doanh kết cấu hạ tầng đường sắt sử dụng người được giao trách nhiệm chính về quản lý kỹ thuật kết cấu hạ tầng đường sắt không có trình độ đại học về kết cấu hạ tầng đường sắt hoặc có nhưng chưa đủ 03 năm kinh nghiệm về quản lý, khai thác kết cấu hạ tầng đường sắt.",
-        "2. Ngoài việc bị phạt tiền, tổ chức thực hiện hành vi vi phạm quy định tại Điểm đ Khoản 1 Điều này còn bị áp dụng hình thức xử phạt bổ sung tịch thu chứng chỉ giả, chứng chỉ đã hết hạn sử dụng.",
-        "Điều 65. Xử phạt các hành vi vi phạm quy định về kinh doanh vận tải đường sắt",
+        "2. Ngoài việc bị phạt tiền, tổ chức thực hiện hành vi vi phạm quy định tại Điểm đ Khoản 1 Điều này còn bị áp dụng hình thức xử phạt bổ sung tịch thu chứng chỉ giả, chứng chỉ đã hết hạn sử dụng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "65",
+      "tieu_de": "Xử phạt các hành vi vi phạm quy định về kinh doanh vận tải đường sắt",
+      "vi_tri": "Chương III > Mục 5",
+      "noi_dung": [
         "1. Phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng đối với doanh nghiệp kinh doanh vận tải đường sắt thực hiện một trong các hành vi vi phạm sau đây:",
         "a) Vận chuyển tử thi, hài cốt trái quy định;",
         "b) Vận chuyển động vật sống, động vật hoang dã trái quy định.",
@@ -1482,8 +1700,15 @@
         "b) Không thực hiện đúng quy định về vận tải hàng siêu trường, siêu trọng;",
         "c) Không thực hiện đúng các quy định về xếp, dỡ, vận chuyển hàng nguy hiểm;",
         "d) Không bảo đảm các điều kiện sinh hoạt tối thiểu của hành khách trong trường hợp vận tải bị gián đoạn do tai nạn giao thông hoặc thiên tai, địch họa.",
-        "3. Ngoài việc bị áp dụng hình thức xử phạt, doanh nghiệp thực hiện hành vi vi phạm quy định tại Khoản 1, Điểm c Khoản 2 Điều này còn bị áp dụng các biện pháp khắc phục hậu quả, buộc đưa tử thi, hài cốt, động vật sống, động vật hoang dã, hàng nguy hiểm xuống tàu, ra ga để xử lý theo quy định.",
-        "Điều 66. Xử phạt các hành vi vi phạm về làm, sử dụng vé tàu giả và bán vé tàu trái quy định",
+        "3. Ngoài việc bị áp dụng hình thức xử phạt, doanh nghiệp thực hiện hành vi vi phạm quy định tại Khoản 1, Điểm c Khoản 2 Điều này còn bị áp dụng các biện pháp khắc phục hậu quả, buộc đưa tử thi, hài cốt, động vật sống, động vật hoang dã, hàng nguy hiểm xuống tàu, ra ga để xử lý theo quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "66",
+      "tieu_de": "Xử phạt các hành vi vi phạm về làm, sử dụng vé tàu giả và bán vé tàu trái quy định",
+      "vi_tri": "Chương III > Mục 5",
+      "noi_dung": [
         "1. Cảnh cáo hoặc phạt tiền từ 100.000 đồng đến 200.000 đồng đối với hành vi sử dụng vé tàu giả để đi tàu.",
         "2. Phạt tiền từ 2.000.000 đồng đến 4.000.000 đồng đối với cá nhân thực hiện một trong các hành vi vi phạm sau đây:",
         "a) Nhân viên bán vé của nhà ga, nhân viên bán vé của đại lý bán vé tàu, nhân viên bán vé trên tàu bán vé tàu trái quy định;",
@@ -1497,9 +1722,21 @@
         "a) Thực hiện hành vi quy định tại Khoản 1 Điều này bị tịch thu vé tàu giả;",
         "b) Thực hiện hành vi quy định tại Điểm b Khoản 2 Điều này bị tịch thu toàn bộ số vé tàu hiện có;",
         "c) Thực hiện hành vi quy định tại Khoản 3 Điều này bị tịch thu toàn bộ vé tàu giả, dụng cụ, trang thiết bị, phương tiện dùng để làm, vận chuyển vé tàu giả;",
-        "d) Thực hiện hành vi quy định tại Khoản 2, Điểm c Khoản 3 Điều này bị tịch thu toàn bộ số tiền thu lợi bất hợp pháp.",
-        "Mục 6 VI PHẠM KHÁC Cể LIẤN QUAN ĐẾN GIAO THỄNG VẬN TẢI ĐƯỜNG SẮT",
-        "Điều 67. Xử phạt các hành vi vi phạm quy định khác có liên quan đến an ninh, trật tự, an toàn giao thông vận tải đường sắt",
+        "d) Thực hiện hành vi quy định tại Khoản 2, Điểm c Khoản 3 Điều này bị tịch thu toàn bộ số tiền thu lợi bất hợp pháp."
+      ]
+    },
+    {
+      "kind": "muc",
+      "so": "6",
+      "tieu_de": "VI PHẠM KHÁC Cể LIẤN QUAN ĐẾN GIAO THỄNG VẬN TẢI ĐƯỜNG SẮT",
+      "vi_tri": "Chương III"
+    },
+    {
+      "kind": "dieu",
+      "so": "67",
+      "tieu_de": "Xử phạt các hành vi vi phạm quy định khác có liên quan đến an ninh, trật tự, an toàn giao thông vận tải đường sắt",
+      "vi_tri": "Chương III > Mục 6",
+      "noi_dung": [
         "1. Phạt tiền từ 100.000 đồng đến 200.000 đồng đối với cá nhân thực hiện một trong các hành vi vi phạm sau đây:",
         "a) Bán hàng rong trên tàu, dưới ga;",
         "b) Không chấp hành nội quy đi tàu;",
@@ -1509,10 +1746,26 @@
         "b) Đe dọa, xâm phạm sức khỏe, tài sản của hành khách và nhân viên đường sắt đang thi hành nhiệm vụ;",
         "c) Mang theo động vật có dịch bệnh, động vật hoang dã vào ga, lên tàu;",
         "d) Mang theo tử thi, hài cốt, chất dễ cháy, dễ nổ, vũ khí vào ga, lên tàu trái quy định.",
-        "3. Ngoài việc bị áp dụng hình thức xử phạt, cá nhân thực hiện hành vi vi phạm quy định tại Điểm c, Điểm d Khoản 2 Điều này còn bị áp dụng các biện pháp khắc phục hậu quả: Buộc đưa tử thi, hài cốt, động vật có dịch bệnh, động vật hoang dã, chất dễ cháy, dễ nổ, vũ khí xuống tàu, ra ga để xử lý theo quy định.",
-        "Chương IV THẨM QUYỀN, THỦ TỤC XỬ PHẠT",
-        "Mục 1 THẨM QUYỀN XỬ PHẠT",
-        "Điều 68. Phân định thẩm quyền xử phạt hành chính trong lĩnh vực giao thông đường bộ, đường sắt",
+        "3. Ngoài việc bị áp dụng hình thức xử phạt, cá nhân thực hiện hành vi vi phạm quy định tại Điểm c, Điểm d Khoản 2 Điều này còn bị áp dụng các biện pháp khắc phục hậu quả: Buộc đưa tử thi, hài cốt, động vật có dịch bệnh, động vật hoang dã, chất dễ cháy, dễ nổ, vũ khí xuống tàu, ra ga để xử lý theo quy định."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "IV",
+      "tieu_de": "THẨM QUYỀN, THỦ TỤC XỬ PHẠT"
+    },
+    {
+      "kind": "muc",
+      "so": "1",
+      "tieu_de": "THẨM QUYỀN XỬ PHẠT",
+      "vi_tri": "Chương IV"
+    },
+    {
+      "kind": "dieu",
+      "so": "68",
+      "tieu_de": "Phân định thẩm quyền xử phạt hành chính trong lĩnh vực giao thông đường bộ, đường sắt",
+      "vi_tri": "Chương IV > Mục 1",
+      "noi_dung": [
         "1. Chủ tịch Ủy ban nhân dân các cấp có thẩm quyền xử phạt đối với các hành vi vi phạm quy định tại Nghị định này trong phạm vi quản lý của địa phương mình.",
         "2. Cảnh sát giao thông đường bộ có thẩm quyền xử phạt đối với các hành vi vi phạm được quy định trong Nghị định này như sau:",
         "a) Các hành vi vi phạm trong lĩnh vực giao thông đường bộ của người và phương tiện tham gia giao thông trên đường bộ được quy định tại Nghị định này;",
@@ -1571,8 +1824,15 @@
         "p) Khoản 1, Khoản 2, Khoản 3, Khoản 4, Khoản 5, Khoản 6, Khoản 7 Điều 46;",
         "Điểm b Khoản 2, Điểm b Khoản 3 Điều 48 trong trường hợp vi phạm xảy ra tại khu vực đường ngang, cầu chung.",
         "7. Thanh tra giao thông vận tải, người được giao thực hiện nhiệm vụ thanh tra chuyên ngành đường sắt trong phạm vi chức năng, nhiệm vụ được giao có thẩm quyền xử phạt đối với các hành vi vi phạm quy định tại Chương III của Nghị định này, trừ các hành vi vi phạm quy định tại Điểm c Khoản 5 Điều 47, Khoản 3 Điều 50, Khoản 3",
-        "Điều 53 của Nghị định này.",
-        "Điều 69. Thẩm quyền xử phạt của Chủ tịch Ủy ban nhân dân các cấp",
+        "Điều 53 của Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "69",
+      "tieu_de": "Thẩm quyền xử phạt của Chủ tịch Ủy ban nhân dân các cấp",
+      "vi_tri": "Chương IV > Mục 1",
+      "noi_dung": [
         "1. Chủ tịch Ủy ban nhân dân cấp xã có quyền:",
         "a) Phạt cảnh cáo;",
         "b) Phạt tiền đến 4.000.000 đồng đối với hành vi vi phạm trong lĩnh vực giao thông đường bộ và 5.000.000 đồng đối với hành vi vi phạm trong lĩnh vực giao thông đường sắt;",
@@ -1590,8 +1850,15 @@
         "b) Phạt tiền đến 40.000.000 đồng đối với hành vi vi phạm trong lĩnh vực giao thông đường bộ và 75.000.000 đồng đối với hành vi vi phạm trong lĩnh vực giao thông đường sắt;",
         "c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;",
         "d) Tịch thu tang vật, phương tiện được sử dụng để vi phạm hành chính;",
-        "đ) Áp dụng biện pháp khắc phục hậu quả quy định tại Khoản 1 Điều 4 Nghị định này.",
-        "Điều 70. Thẩm quyền xử phạt của Công an nhân dân",
+        "đ) Áp dụng biện pháp khắc phục hậu quả quy định tại Khoản 1 Điều 4 Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "70",
+      "tieu_de": "Thẩm quyền xử phạt của Công an nhân dân",
+      "vi_tri": "Chương IV > Mục 1",
+      "noi_dung": [
         "1. Chiến sĩ Công an nhân dân đang thi hành công vụ có quyền:",
         "a) Phạt cảnh cáo;",
         "b) Phạt tiền đến 400.000 đồng đối với hành vi vi phạm trong lĩnh vực giao thông đường bộ và 500.000 đồng đối với hành vi vi phạm trong lĩnh vực giao thông đường sắt.",
@@ -1621,8 +1888,15 @@
         "b) Phạt tiền đến 40.000.000 đồng đối với hành vi vi phạm trong lĩnh vực giao thông đường bộ và 75.000.000 đồng đối với hành vi vi phạm trong lĩnh vực giao thông đường sắt;",
         "c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;",
         "d) Tịch thu tang vật, phương tiện được sử dụng để vi phạm hành chính;",
-        "đ) Áp dụng các biện pháp khắc phục hậu quả quy định tại các Điểm a, c, đ và e Khoản 1 Điều 4 Nghị định này.",
-        "Điều 71. Thẩm quyền xử phạt của Thanh tra giao thông vận tải",
+        "đ) Áp dụng các biện pháp khắc phục hậu quả quy định tại các Điểm a, c, đ và e Khoản 1 Điều 4 Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "71",
+      "tieu_de": "Thẩm quyền xử phạt của Thanh tra giao thông vận tải",
+      "vi_tri": "Chương IV > Mục 1",
+      "noi_dung": [
         "1. Thanh tra viên, người được giao thực hiện nhiệm vụ thanh tra chuyên ngành đang thi hành công vụ có quyền:",
         "a) Phạt cảnh cáo;",
         "b) Phạt tiền đến 400.000 đồng đối với hành vi vi phạm trong lĩnh vực giao thông đường bộ và 500.000 đồng đối với hành vi vi phạm trong lĩnh vực giao thông đường sắt;",
@@ -1646,12 +1920,26 @@
         "b) Phạt tiền đến 40.000.000 đồng đối với hành vi vi phạm trong lĩnh vực giao thông đường bộ và 75.000.000 đồng đối với hành vi vi phạm trong lĩnh vực giao thông đường sắt;",
         "c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn;",
         "d) Tịch thu tang vật, phương tiện được sử dụng để vi phạm hành chính;",
-        "đ) Áp dụng các biện pháp khắc phục hậu quả quy định tại Khoản 1 Điều 4 Nghị định này.",
-        "Điều 72. Nguyên tắc xác định thẩm quyền xử phạt vi phạm hành chính và áp dụng biện pháp khắc phục hậu quả",
+        "đ) Áp dụng các biện pháp khắc phục hậu quả quy định tại Khoản 1 Điều 4 Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "72",
+      "tieu_de": "Nguyên tắc xác định thẩm quyền xử phạt vi phạm hành chính và áp dụng biện pháp khắc phục hậu quả",
+      "vi_tri": "Chương IV > Mục 1",
+      "noi_dung": [
         "1. Nguyên tắc xác định thẩm quyền xử phạt vi phạm hành chính và áp dụng biện pháp khắc phục hậu quả trong lĩnh vực giao thông đường bộ, đường sắt thực hiện theo quy định tại Điều 52 của Luật xử lý vi phạm hành chính.",
         "2. Thẩm quyền xử phạt vi phạm hành chính của những chức danh được quy định tại các Điều 69, 70 và 71 của Nghị định này là thẩm quyền áp dụng đối với một hành vi vi phạm hành chính của cá nhân; trong trường hợp phạt tiền, thẩm quyền xử phạt tổ chức gấp 02 lần thẩm quyền xử phạt cá nhân tương ứng với từng lĩnh vực.",
-        "3. Đối với những hành vi vi phạm có quy định áp dụng hình thức xử phạt bổ sung tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn thì trong các chức danh quy định tại Khoản 2, Khoản 3 Điều 69; Khoản 4, Khoản 5, Khoản 6 Điều 70; Khoản 2, Khoản 3, Khoản 4 Điều 71 của Nghị định này, chức danh nào có thẩm quyền xử phạt vi phạm hành chính đối với hành vi đó cũng có quyền xử phạt tước quyền sử dụng giấy phép hoặc chứng chỉ hành nghề đối với người vi phạm.",
-        "Điều 73. Thẩm quyền lập biên bản vi phạm hành chính",
+        "3. Đối với những hành vi vi phạm có quy định áp dụng hình thức xử phạt bổ sung tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn thì trong các chức danh quy định tại Khoản 2, Khoản 3 Điều 69; Khoản 4, Khoản 5, Khoản 6 Điều 70; Khoản 2, Khoản 3, Khoản 4 Điều 71 của Nghị định này, chức danh nào có thẩm quyền xử phạt vi phạm hành chính đối với hành vi đó cũng có quyền xử phạt tước quyền sử dụng giấy phép hoặc chứng chỉ hành nghề đối với người vi phạm."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "73",
+      "tieu_de": "Thẩm quyền lập biên bản vi phạm hành chính",
+      "vi_tri": "Chương IV > Mục 1",
+      "noi_dung": [
         "1. Thẩm quyền lập biên bản vi phạm hành chính trong lĩnh vực giao thông đường bộ bao gồm:",
         "a) Các chức danh có thẩm quyền xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ được quy định tại các Điều 69, 70 và 71 của Nghị định này;",
         "b) Công chức, viên chức được giao nhiệm vụ tuần kiểm có quyền lập biên bản đối với các hành vi xâm phạm kết cấu hạ tầng giao thông đường bộ; lấn chiếm, sử dụng trái phép đất của đường bộ và hành lang an toàn giao thông đường bộ;",
@@ -1659,15 +1947,34 @@
         "2. Thẩm quyền lập biên bản vi phạm hành chính trong lĩnh vực giao thông đường sắt bao gồm:",
         "a) Các chức danh có thẩm quyền xử phạt vi phạm hành chính trong lĩnh vực giao thông đường sắt được quy định tại các Điều 69, 70 và 71 của Nghị định này;",
         "b) Trưởng tàu có thẩm quyền lập biên bản đối với các hành vi vi phạm xảy ra trên tàu;",
-        "c) Công an viên có thẩm quyền lập biên bản đối với các hành vi vi phạm xảy ra trong phạm vi quản lý của địa phương.",
-        "Mục 2 THỦ TỤC XỬ PHẠT",
-        "Điều 74. Thủ tục xử phạt đối với chủ phương tiện vi phạm quy định liên quan đến giao thông đường bộ",
+        "c) Công an viên có thẩm quyền lập biên bản đối với các hành vi vi phạm xảy ra trong phạm vi quản lý của địa phương."
+      ]
+    },
+    {
+      "kind": "muc",
+      "so": "2",
+      "tieu_de": "THỦ TỤC XỬ PHẠT",
+      "vi_tri": "Chương IV"
+    },
+    {
+      "kind": "dieu",
+      "so": "74",
+      "tieu_de": "Thủ tục xử phạt đối với chủ phương tiện vi phạm quy định liên quan đến giao thông đường bộ",
+      "vi_tri": "Chương IV > Mục 2",
+      "noi_dung": [
         "1. Trong trường hợp chủ phương tiện vi phạm có mặt tại nơi xảy ra vi phạm, thì người có thẩm quyền xử phạt lập biên bản vi phạm hành chính và ra quyết định xử phạt hành vi vi phạm hành chính theo các điểm, khoản tương ứng của Điều 30 Nghị định này.",
         "2. Trong trường hợp chủ phương tiện vi phạm không có mặt tại nơi xảy ra vi phạm, thì người có thẩm quyền xử phạt căn cứ vào hành vi vi phạm để lập biên bản vi phạm hành chính đối với chủ phương tiện và tiến hành xử phạt theo quy định của pháp luật, người điều khiển phương tiện phải ký vào biên bản vi phạm hành chính với tư cách là người chứng kiến và được chấp hành quyết định xử phạt thay cho chủ phương tiện.",
         "Trường hợp người điều khiển phương tiện không chấp hành quyết định xử phạt thay cho chủ phương tiện thì người có thẩm quyền xử phạt tiến hành tạm giữ phương tiện để bảo đảm cho việc xử phạt đối với chủ phương tiện.",
         "3. Đối với những hành vi vi phạm quy định tại Chương II của Nghị định này mà có đối tượng bị xử phạt là cả chủ phương tiện và người điều khiển phương tiện hoặc nhân viên phục vụ trên xe vi phạm, trong trường hợp chủ phương tiện là người trực tiếp điều khiển phương tiện hoặc chủ phương tiện là nhân viên phục vụ trên xe vi phạm, thì bị xử phạt theo quy định đối với chủ phương tiện vi phạm.",
-        "4. Việc xác minh để phát hiện hành vi vi phạm quy định tại Điểm b Khoản 1, Khoản 4 Điều 30 Nghị định này chỉ được thực hiện thông qua công tác điều tra, giải quyết vụ tai nạn giao thông gây hậu quả từ mức nghiêm trọng trở lên; qua công tác đăng ký xe.",
-        "Điều 75. Tạm giữ phương tiện, giấy tờ có liên quan đến người điều khiển và phương tiện vi phạm",
+        "4. Việc xác minh để phát hiện hành vi vi phạm quy định tại Điểm b Khoản 1, Khoản 4 Điều 30 Nghị định này chỉ được thực hiện thông qua công tác điều tra, giải quyết vụ tai nạn giao thông gây hậu quả từ mức nghiêm trọng trở lên; qua công tác đăng ký xe."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "75",
+      "tieu_de": "Tạm giữ phương tiện, giấy tờ có liên quan đến người điều khiển và phương tiện vi phạm",
+      "vi_tri": "Chương IV > Mục 2",
+      "noi_dung": [
         "1. Để ngăn chặn ngay vi phạm hành chính, người có thẩm quyền xử phạt được phép tạm giữ phương tiện đến 07 (bảy) ngày trước khi ra quyết định xử phạt đối với những hành vi vi phạm được quy định tại các Điều, Khoản, Điểm sau đây của Nghị định này:",
         "a) Điểm b Khoản 5; Điểm b, Điểm d Khoản 7; Khoản 8; Khoản 10 Điều 5;",
         "b) Điểm b Khoản 5; Điểm b, Điểm e Khoản 6; Khoản 7; Khoản 8; Khoản 9 Điều 6;",
@@ -1678,9 +1985,20 @@
         "g) Điểm a, Điểm đ Khoản 1 Điều 19;",
         "h) Khoản 1; Điểm a, Điểm c Khoản 4; Khoản 5; Khoản 6; Khoản 7 Điều 21.",
         "2. Để bảo đảm thi hành quyết định xử phạt vi phạm hành chính hoặc để xác minh tình tiết làm căn cứ ra quyết định xử phạt, người có thẩm quyền xử phạt còn có thể quyết định tạm giữ phương tiện, giấy tờ có liên quan đến người điều khiển và phương tiện vi phạm một trong các hành vi quy định tại Nghị định này theo quy định tại Khoản 6, Khoản 8 Điều 125 của Luật xử lý vi phạm hành chính. Khi bị tạm giữ giấy tờ theo quy định tại Khoản 6 Điều 125 của Luật xử lý vi phạm hành chính, nếu quá thời hạn hẹn đến giải quyết vụ việc vi phạm ghi trong biên bản vi phạm hành chính, người vi phạm chưa đến trụ sở của người có thẩm quyền xử phạt để giải quyết vụ việc vi phạm mà vẫn tiếp tục điều khiển phương tiện hoặc đưa phương tiện ra tham gia giao thông, sẽ bị áp dụng xử phạt như hành vi không có giấy tờ.",
-        "3. Khi phương tiện bị tạm giữ theo quy định tại Khoản 1, Khoản 2 Điều này, chủ phương tiện phải chịu mọi chi phí (nếu có) cho việc sử dụng phương tiện khác thay thế để vận chuyển người, hàng hóa được chở trên phương tiện bị tạm giữ.",
-        "Chương V ĐIỀU KHOẢN THI HÀNH",
-        "Điều 76. Hiệu lực thi hành",
+        "3. Khi phương tiện bị tạm giữ theo quy định tại Khoản 1, Khoản 2 Điều này, chủ phương tiện phải chịu mọi chi phí (nếu có) cho việc sử dụng phương tiện khác thay thế để vận chuyển người, hàng hóa được chở trên phương tiện bị tạm giữ."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "V",
+      "tieu_de": "ĐIỀU KHOẢN THI HÀNH"
+    },
+    {
+      "kind": "dieu",
+      "so": "76",
+      "tieu_de": "Hiệu lực thi hành",
+      "vi_tri": "Chương V",
+      "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2014.",
         "2. Nghị định này thay thế các Nghị định sau đây:",
         "a) Nghị định số 34/2010/NĐ-CP ngày 02 tháng 4 năm 2010 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ;",
@@ -1690,11 +2008,25 @@
         "3. Đối với người điều khiển phương tiện thực hiện hành vi vi phạm quy định tại Điểm đ Khoản 1 Điều 5, Điểm h Khoản 2 Điều 7 Nghị định này, trong trường hợp có đặt báo hiệu nguy hiểm nhưng không phải là biển báo hiệu nguy hiểm “Chú ý xe đỗ” bị xử phạt kể từ ngày 01 tháng 7 năm 2014.",
         "4. Việc áp dụng quy định tại Điểm b Khoản 1 Điều 30 Nghị định này để xử phạt cá nhân, tổ chức vi phạm được thực hiện kể từ ngày 01 tháng 01 năm 2017.",
         "5. Việc áp dụng quy định tại Khoản 4 Điều 30 Nghị định này để xử phạt cá nhân, tổ chức vi phạm được thực hiện kể từ ngày 01 tháng 01 năm 2015.",
-        "6. Việc áp dụng quy định tại Khoản 1 Điều 28 Nghị định này để xử phạt cá nhân, tổ chức vi phạm được thực hiện kể từ ngày 01 tháng 7 năm 2014.",
-        "Điều 77. Điều khoản chuyển tiếp",
+        "6. Việc áp dụng quy định tại Khoản 1 Điều 28 Nghị định này để xử phạt cá nhân, tổ chức vi phạm được thực hiện kể từ ngày 01 tháng 7 năm 2014."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "77",
+      "tieu_de": "Điều khoản chuyển tiếp",
+      "vi_tri": "Chương V",
+      "noi_dung": [
         "1. Đối với các hành vi vi phạm hành chính trong lĩnh vực giao thông đường bộ, đường sắt xảy ra trước ngày Nghị định này có hiệu lực thi hành mà sau đó mới bị phát hiện hoặc đang xem xét giải quyết thì áp dụng các quy định có lợi cho tổ chức, cá nhân vi phạm.",
-        "2. Đối với quyết định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ, đường sắt đã được ban hành hoặc đã được thi hành xong trước thời điểm Nghị định này có hiệu lực thi hành thì áp dụng quy định của các Nghị định tại Khoản 2 Điều 76 của Nghị định này để giải quyết.",
-        "Điều 78. Trách nhiệm thi hành",
+        "2. Đối với quyết định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ, đường sắt đã được ban hành hoặc đã được thi hành xong trước thời điểm Nghị định này có hiệu lực thi hành thì áp dụng quy định của các Nghị định tại Khoản 2 Điều 76 của Nghị định này để giải quyết."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "78",
+      "tieu_de": "Trách nhiệm thi hành",
+      "vi_tri": "Chương V",
+      "noi_dung": [
         "1. Bộ Công an, Bộ Tài chính khẩn trương sửa đổi các quy định liên quan đến thủ tục chuyển tên chủ phương tiện theo hướng đơn giản hóa các thủ tục hành chính, bao gồm cả thủ tục đăng ký sang tên xe tại cơ quan công an và thủ tục nộp lệ phí trước bạ tại cơ quan tài chính, quy định rõ đối tượng có trách nhiệm phải làm thủ tục đăng ký sang tên xe.",
         "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
       ]
@@ -1710,6 +2042,28 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "156/2007/NĐ-CP",
+      "id": "vanban-44003"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "34/2010/NĐ-CP",
+      "id": "vanban-94320"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "44/2006/NĐ-CP",
+      "id": "vanban-15219"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "71/2012/NĐ-CP",
+      "id": "congbao-3343"
+    }
   ],
   "bi_tac_dong": [
     {

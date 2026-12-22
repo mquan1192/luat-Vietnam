@@ -30,7 +30,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/80-2018-nd-cp.md",
-  "so_dieu": 1,
+  "so_dieu": 3,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -76,8 +76,14 @@
         "4. Bổ sung Điều 2b sau Điều 2 và Điều 2a Nghị định số 147/2003/NĐ-CP như sau:",
         "“Điều 2b. Thời gian cai nghiện ma túy tự nguyện",
         "a) Thời gian cai nghiện ma túy tự nguyện tối thiểu là 6 tháng, gồm: Điều trị cắt cơn, giải độc và phục hồi sức khỏe; giáo dục, phục hồi hành vi, nhân cách; lao động trị liệu, tư vấn hướng nghiệp, dạy nghề, chuẩn bị tái hòa nhập cộng đồng; phòng, chống tái nghiện;",
-        "b) Thời gian điều trị cắt cơn, giải độc, điều trị rối loạn tâm thần và phục hồi sức khỏe tối thiểu là 20 ngày.”",
-        "Điều 2. Sửa đổi, bổ sung một số điều của Nghị định số 135/2004/NĐ-CP",
+        "b) Thời gian điều trị cắt cơn, giải độc, điều trị rối loạn tâm thần và phục hồi sức khỏe tối thiểu là 20 ngày.”"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Sửa đổi, bổ sung một số điều của Nghị định số 135/2004/NĐ-CP",
+      "noi_dung": [
         "1. Điều 28 được sửa đổi như sau:",
         "“Điều 28. Hợp đồng cung cấp dịch vụ cai nghiện ma túy tự nguyện",
         "Hợp đồng cung cấp dịch vụ cai nghiện ma túy tự nguyện được thực hiện theo quy định tại Điều 21 Nghị định số 147/2003/NĐ-CP.”",
@@ -103,8 +109,14 @@
         "c) Mức hỗ trợ chỗ ở cho người nghiện ma túy tham gia cai nghiện ma túy tự nguyện tại cơ sở cai nghiện ma túy tự nguyện.”",
         "5. Bổ sung Điều 48b sau Điều 48 và Điều 48a Nghị định số 135/2004/NĐ-CP như sau:",
         "“Điều 48b. Nguồn kinh phí thực hiện chế độ cai nghiện ma túy tự nguyện",
-        "Nguồn kinh phí thực hiện chế độ, chính sách đối với người cai nghiện ma túy tự nguyện do ngân sách địa phương bảo đảm theo phân cấp của Luật ngân sách nhà nước.”",
-        "Điều 3. Điều khoản thi hành",
+        "Nguồn kinh phí thực hiện chế độ, chính sách đối với người cai nghiện ma túy tự nguyện do ngân sách địa phương bảo đảm theo phân cấp của Luật ngân sách nhà nước.”"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Điều khoản thi hành",
+      "noi_dung": [
         "1. Nghị định này có hiệu lực thi hành kể từ ngày 05 tháng 7 năm 2018.",
         "2. Bãi bỏ Điều 19, Điều 20 và Điều 22 Nghị định số 147/2003/NĐ-CP.",
         "3. Bãi bỏ Điều 26, Điều 27 và Điều 49 Nghị định số 135/2004/NĐ-CP.",
@@ -208,6 +220,16 @@
     "Hình sự, an ninh, quốc phòng"
   ],
   "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "135/2004/NĐ-CP",
+      "id": "vanban-13006"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "147/2003/NĐ-CP",
+      "id": "vanban-12385"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "135/2004/NĐ-CP",
