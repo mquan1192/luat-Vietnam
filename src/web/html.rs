@@ -3181,6 +3181,23 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
     let mut toc = String::new();
     let mut body = String::new();
     let mut so_bang = 0;
+    let la_ocr = super::anh_bang::la_ocr(d);
+    let xa_bang = |body: &mut String, ngu: &mut Ngu, bang: &mut Vec<Vec<&str>>, so: &mut usize| {
+        if bang.is_empty() {
+            return;
+        }
+        if la_ocr {
+            let (doan, vo) = super::anh_bang::doan(app, d, bang);
+            for l in &doan {
+                ngu.dong(body, l);
+            }
+            body.push_str(&vo);
+        } else {
+            *so += 1;
+            body.push_str(&super::bang::html(bang, &format!("b{so}")));
+        }
+        bang.clear();
+    };
     let mut in_art = false;
     let mut ngu = Ngu {
         app,
@@ -3292,25 +3309,24 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         ngu.trong_diem = false;
         let mut bang: Vec<Vec<&str>> = vec![];
         for line in &n.noi_dung {
-            if let Some(o) = super::bang::o_dong(line) {
+            let o = if la_ocr {
+                super::anh_bang::o_vo(line)
+            } else {
+                super::bang::o_dong(line)
+            };
+            if let Some(o) = o {
                 bang.push(o);
                 continue;
             }
-            if !bang.is_empty() {
-                so_bang += 1;
-                body.push_str(&super::bang::html(&bang, &format!("b{so_bang}")));
-                bang.clear();
-            }
+            xa_bang(&mut body, &mut ngu, &mut bang, &mut so_bang);
             ngu.dong(&mut body, line);
         }
-        if !bang.is_empty() {
-            so_bang += 1;
-            body.push_str(&super::bang::html(&bang, &format!("b{so_bang}")));
-        }
+        xa_bang(&mut body, &mut ngu, &mut bang, &mut so_bang);
     }
     if in_art {
         body.push_str("</section>");
     }
+    body.push_str(&super::anh_bang::muc(app, d));
     // Nguồn ghi 01/01/1900 khi không có ngày: coi như không nêu.
     let opt = |x: &Option<chrono::NaiveDate>| {
         x.as_ref()
@@ -3411,11 +3427,11 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         );
     }
     // Ghi chú về cách trích. Bản nhận dạng chữ (OCR) có thể sai chữ nên cảnh báo nổi bật ngay đầu trang.
-    let ocr = d.ghi_chu.as_deref().is_some_and(|g| g.contains("OCR"));
     let note = match d.ghi_chu.as_deref() {
-        Some(g) if ocr => format!(
-            r#"<p class="warn ocr" role="note">{ICON_WARN}<span><b>Nội dung nhận dạng từ bản scan, có thể sai chữ</b>{}</span></p>"#,
-            esc(g)
+        Some(g) if la_ocr => format!(
+            r#"<p class="warn ocr" role="note">{ICON_WARN}<span><b>Nội dung nhận dạng từ bản scan, có thể sai chữ</b>{}{}</span></p>"#,
+            esc(g),
+            super::anh_bang::dan(app, d)
         ),
         Some(g) => format!(
             r#"<p class="warn" role="note">{ICON_WARN}<span>{}</span></p>"#,
