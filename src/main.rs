@@ -20,6 +20,12 @@ struct Cli {
 
 #[derive(Subcommand)]
 enum Cmd {
+    /// Soát các trả lời soạn sẵn (data/tra-loi) với văn bản trong kho; có thẻ cần soát lại thì mã thoát 2.
+    TraLoi {
+        /// Ghi băm hiện tại của căn cứ vào file (chỉ chạy sau khi đã đọc lại căn cứ).
+        #[arg(long)]
+        ghi: bool,
+    },
     /// Thu thập văn bản mới từ Công báo (congbao.chinhphu.vn), rồi dựng lại KB.
     Crawl {
         /// Loại văn bản, cách nhau dấu phẩy (vd. luat,nghi-dinh,van-ban-hop-nhat) hoặc "all".
@@ -524,6 +530,29 @@ fn main() -> Result<()> {
             }
             run_build(&store)?;
             if loi > 0 {
+                std::process::exit(2);
+            }
+        }
+        Cmd::TraLoi { ghi } => {
+            if ghi {
+                let n = luat::web::tra_loi::ghi_bam(&cli.root)?;
+                eprintln!("Đã ghi băm căn cứ vào {n} file.");
+            }
+            let mut soat = 0;
+            for t in luat::web::tra_loi::nap(&cli.root) {
+                let tt = if t.duyet {
+                    "đã duyệt"
+                } else {
+                    "bản nháp"
+                };
+                if t.can_soat.is_empty() {
+                    println!("{:<28} {tt}, còn khớp căn cứ", t.id);
+                } else {
+                    soat += 1;
+                    println!("{:<28} {tt}, CẦN SOÁT: {}", t.id, t.can_soat.join("; "));
+                }
+            }
+            if soat > 0 {
                 std::process::exit(2);
             }
         }

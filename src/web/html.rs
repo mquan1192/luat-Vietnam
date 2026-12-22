@@ -2035,6 +2035,165 @@ fn cach_tim_line(app: &App, r: &super::search::Results) -> String {
     format!(r#"<p class="aitag aitag-{lop}"><b>{nhan}</b><span>{cau}</span></p>"#)
 }
 
+/// Chữ trong thẻ soạn sẵn: **đậm** và [chữ](mã văn bản#dieu-N) (chỉ dẫn tới văn bản trong kho).
+fn md_dong(app: &App, t: &str) -> String {
+    static LK: std::sync::OnceLock<regex::Regex> = std::sync::OnceLock::new();
+    static DAM: std::sync::OnceLock<regex::Regex> = std::sync::OnceLock::new();
+    let lk = LK.get_or_init(|| {
+        regex::Regex::new(r"\[([^\]]+)\]\(([a-z0-9-]+)(#dieu-[0-9a-z]+)\)").unwrap()
+    });
+    let dam = DAM.get_or_init(|| regex::Regex::new(r"\*\*([^*]+)\*\*").unwrap());
+    let t = esc(t);
+    let t = lk.replace_all(&t, |c: &regex::Captures| {
+        format!(
+            r#"<a href="{}/van-ban/{}{}">{}</a>"#,
+            app.base, &c[2], &c[3], &c[1]
+        )
+    });
+    dam.replace_all(&t, "<b>$1</b>").into_owned()
+}
+
+/// Nội dung thẻ soạn sẵn: đoạn văn, gạch đầu dòng, bảng (dòng đầu là tiêu đề cột).
+fn md(app: &App, src: &str) -> String {
+    let o = |l: &str| -> Vec<String> {
+        l.trim()
+            .trim_start_matches('|')
+            .trim_end_matches('|')
+            .split('|')
+            .map(|c| md_dong(app, c.trim()))
+            .collect()
+    };
+    let mut s = String::new();
+    for khoi in src.split("\n\n").map(str::trim).filter(|k| !k.is_empty()) {
+        let dong: Vec<&str> = khoi.lines().collect();
+        if dong.len() >= 2 && dong[0].starts_with('|') && dong[1].starts_with("|--") {
+            let dau = o(dong[0]);
+            s.push_str(r#"<div class="tblw"><table class="soan-b"><thead><tr>"#);
+            for c in &dau {
+                let _ = write!(s, r#"<th scope="col">{c}</th>"#);
+            }
+            s.push_str("</tr></thead><tbody>");
+            for l in &dong[2..] {
+                s.push_str("<tr>");
+                for (i, c) in o(l).iter().enumerate() {
+                    // Màn hẹp: mỗi ô mang tên cột của nó (CSS dùng data-c).
+                    let _ = write!(
+                        s,
+                        r#"<td data-c="{}">{c}</td>"#,
+                        dau.get(i).map(|x| bo_the(x)).unwrap_or_default()
+                    );
+                }
+                s.push_str("</tr>");
+            }
+            s.push_str("</tbody></table></div>");
+        } else if dong.iter().all(|l| l.starts_with("- ")) {
+            s.push_str("<ul>");
+            for l in &dong {
+                let _ = write!(s, "<li>{}</li>", md_dong(app, &l[2..]));
+            }
+            s.push_str("</ul>");
+        } else {
+            let _ = write!(s, "<p>{}</p>", md_dong(app, &dong.join(" ")));
+        }
+    }
+    s
+}
+
+/// Bỏ thẻ HTML, giữ chữ (đã thoát sẵn).
+fn bo_the(s: &str) -> String {
+    let mut trong = false;
+    s.chars()
+        .filter(|&c| match c {
+            '<' => {
+                trong = true;
+                false
+            }
+            '>' if trong => {
+                trong = false;
+                false
+            }
+            _ => !trong,
+        })
+        .collect()
+}
+
+/// Một thẻ soạn sẵn. `mo` = mở sẵn phần gập (trang liệt kê mọi thẻ).
+fn soan_the(app: &App, t: &super::tra_loi::The, mo: bool) -> String {
+    let mut s = format!(
+        r#"<section class="soan" id="{}"><p class="soan-k"><b>Trả lời nhanh</b>{}</p><h2>{}</h2><div class="soan-n">{}</div>"#,
+        esc(&t.id),
+        if t.duyet {
+            ""
+        } else {
+            r#"<span class="soan-nhap">Bản nháp, chưa duyệt</span>"#
+        },
+        esc(&t.tieu_de),
+        md(app, &t.than)
+    );
+    if !t.them.is_empty() {
+        let _ = write!(
+            s,
+            r#"<details{}><summary>Xem ví dụ và trường hợp khác</summary><div class="soan-n">{}</div></details>"#,
+            if mo { " open" } else { "" },
+            md(app, &t.them)
+        );
+    }
+    let _ = write!(
+        s,
+        r#"<p class="soan-ft">QLaw soạn từ các điều dẫn ở trên, đối chiếu ngày {}. Đây là bản tóm tắt, không thay cho văn bản gốc.</p></section>"#,
+        esc(&t.kiem_ngay)
+    );
+    s
+}
+
+/// Thẻ trả lời soạn sẵn hợp câu hỏi (trống nếu không có).
+fn soan_san(app: &App, q: &str) -> String {
+    super::tra_loi::tim(&app.tra_loi, q, app.tra_loi_nhap)
+        .map(|t| soan_the(app, t, false))
+        .unwrap_or_default()
+}
+
+/// Trang liệt kê các thẻ trả lời soạn sẵn đang dùng.
+pub fn tra_loi(app: &App) -> String {
+    let ds: Vec<_> = app
+        .tra_loi
+        .iter()
+        .filter(|t| (t.duyet || app.tra_loi_nhap) && t.can_soat.is_empty())
+        .collect();
+    let mut s = String::from("<h1>Trả lời nhanh</h1>");
+    if ds.is_empty() {
+        s.push_str(r#"<p class="lede">Chưa có câu trả lời soạn sẵn nào.</p>"#);
+    } else {
+        s.push_str(r#"<p class="lede">Công thức và bảng tổng hợp cho các câu hay hỏi, soạn từ văn bản trong kho và dẫn tới từng điều.</p><ul class="soan-ml">"#);
+        for t in &ds {
+            let _ = write!(
+                s,
+                r##"<li><a href="#{}">{}</a></li>"##,
+                esc(&t.id),
+                esc(&t.tieu_de)
+            );
+        }
+        s.push_str("</ul>");
+        for t in ds {
+            s.push_str(&soan_the(app, t, true));
+        }
+    }
+    layout(
+        app,
+        Page {
+            title: "Trả lời nhanh",
+            q: "",
+            cur: "",
+            hero: None,
+            body: s,
+            desc:
+                "Công thức và bảng tổng hợp cho các câu hỏi pháp luật hay gặp, dẫn tới từng điều."
+                    .into(),
+            canon: (!app.tra_loi_nhap).then(|| "/tra-loi".into()),
+        },
+    )
+}
+
 /// Khối "AI chọn" có áp dụng cho lượt tìm này không: câu từ hai từ, không tìm trong tên văn bản,
 /// xếp theo độ khớp, không có ngoặc kép (người dùng muốn đúng cụm đã gõ).
 pub fn ai_chon_ap_dung(q: &str, td: bool, sx: &str) -> bool {
@@ -2258,6 +2417,9 @@ pub fn results_ex(
         }
     );
     // Phần nạp sau đứng trên cùng (người đọc đi từ trên xuống); kết quả tìm nhanh ở dưới.
+    if page == 0 && !f.td && f.sx.is_empty() {
+        s.push_str(&soan_san(app, r.them_dau.as_deref().unwrap_or(q)));
+    }
     s.push_str(&ai_chon_khung(app, q, f, xem, page, r));
     s.push_str(&cach_tim_line(app, r));
     s.push_str(&mo_rong_line(app, q, f, xem, r));

@@ -6,6 +6,7 @@ pub mod html;
 pub mod nhat_ky;
 pub mod search;
 pub mod them_dau;
+pub mod tra_loi;
 pub mod tu_dien;
 
 use crate::store::Manifest;
@@ -114,6 +115,10 @@ pub struct App {
     pub dieu_hanh: Vec<DhMuc>,
     /// Khối "AI chọn" (mô hình xếp lại); None = không có mô hình hoặc đã tắt.
     pub ai_chon: Option<ai_chon::AiChon>,
+    /// Trả lời soạn sẵn (`data/tra-loi`), gồm cả thẻ đang ẩn vì cần soát lại.
+    pub tra_loi: Vec<tra_loi::The>,
+    /// Hiện cả bản nháp chưa duyệt (máy thử).
+    pub tra_loi_nhap: bool,
 }
 
 /// Một văn bản chỉ đạo điều hành kèm các từ đã tách sẵn để lọc theo từ khóa.
@@ -199,6 +204,8 @@ pub struct Config {
     pub nhung_xa: Option<crate::nghia_xa::CauHinh>,
     /// Số luồng cho mô hình xếp lại của khối "AI chọn" (`<mô hình>/xep-lai`); 0 = tắt.
     pub ai_chon_luong: usize,
+    /// Hiện cả trả lời soạn sẵn chưa duyệt (chỉ dùng ở máy thử).
+    pub tra_loi_nhap: bool,
 }
 
 /// Hàm nhúng câu hỏi qua dịch vụ dùng chung, có đường lui. Dịch vụ lỗi (quá hạn chờ, đang nghỉ sau
@@ -420,6 +427,14 @@ impl App {
             }
             _ => None,
         };
+        let tra_loi = tra_loi::nap(&cfg.data_root);
+        for t in tra_loi.iter().filter(|t| !t.can_soat.is_empty()) {
+            eprintln!(
+                "Trả lời soạn sẵn {}: ẩn, cần soát lại ({}).",
+                t.id,
+                t.can_soat.join("; ")
+            );
+        }
         let base = cfg.base.trim_end_matches('/').to_string();
         let nhat_ky = if cfg.nhat_ky {
             nhat_ky::NhatKy::mo(&cfg.index_dir)
@@ -434,6 +449,8 @@ impl App {
             nhat_ky,
             dieu_hanh,
             ai_chon,
+            tra_loi,
+            tra_loi_nhap: cfg.tra_loi_nhap,
             data_root: cfg.data_root,
             base,
             goc_base: cfg.goc_base,
@@ -1253,6 +1270,10 @@ async fn huong_dan(State(app): St) -> Response {
     Html(html::huong_dan(&app)).into_response()
 }
 
+async fn tra_loi_trang(State(app): St) -> Response {
+    Html(html::tra_loi(&app)).into_response()
+}
+
 async fn not_found(State(app): St) -> Response {
     (StatusCode::NOT_FOUND, Html(html::not_found(&app))).into_response()
 }
@@ -1301,6 +1322,7 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/tong-hop", get(tong_hop))
         .route("/dieu-hanh", get(dieu_hanh))
         .route("/huong-dan", get(huong_dan))
+        .route("/tra-loi", get(tra_loi_trang))
         .route("/van-ban/{id}", get(van_ban))
         .route("/static/style.css", get(style))
         .route("/static/app.js", get(app_js))

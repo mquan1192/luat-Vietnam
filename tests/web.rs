@@ -43,6 +43,7 @@ fn search_and_render() {
         mo_hinh_dir: None,
         nhung_xa: None,
         ai_chon_luong: 0,
+        tra_loi_nhap: false,
     })
     .unwrap();
 
@@ -207,6 +208,7 @@ fn search_and_render() {
         mo_hinh_dir: None,
         nhung_xa: None,
         ai_chon_luong: 0,
+        tra_loi_nhap: false,
     })
     .unwrap();
     assert_eq!(
@@ -251,6 +253,7 @@ fn rebuild_keeps_index_dir() {
         mo_hinh_dir: None,
         nhung_xa: None,
         ai_chon_luong: 0,
+        tra_loi_nhap: false,
     })
     .unwrap();
     let r = app
@@ -310,6 +313,7 @@ fn get_site(base: &str, path: &str, site_url: Option<&str>) -> reqwest::blocking
             mo_hinh_dir: None,
             nhung_xa: None,
             ai_chon_luong: 0,
+            tra_loi_nhap: false,
         })
         .unwrap(),
     );
@@ -558,6 +562,7 @@ fn ngay_khong_ro_va_cap_tieu_de() {
         mo_hinh_dir: None,
         nhung_xa: None,
         ai_chon_luong: 0,
+        tra_loi_nhap: false,
     })
     .unwrap();
     let mut d = luat::web::search::load_doc(&root, "congbao-1").unwrap();
@@ -596,6 +601,7 @@ fn bu_loai_trong() {
         mo_hinh_dir: None,
         nhung_xa: None,
         ai_chon_luong: 0,
+        tra_loi_nhap: false,
     })
     .unwrap();
     assert_eq!(app.loai_counts, vec![("Nghị định".to_string(), 1)]);
@@ -683,6 +689,7 @@ fn load_app(root: &std::path::Path) -> App {
         mo_hinh_dir: None,
         nhung_xa: None,
         ai_chon_luong: 0,
+        tra_loi_nhap: false,
     })
     .unwrap()
 }
@@ -1169,6 +1176,7 @@ fn nhat_ky_cau_tim_khong_ra() {
             mo_hinh_dir: None,
             nhung_xa: None,
             ai_chon_luong: 0,
+            tra_loi_nhap: false,
         })
         .unwrap(),
     );
@@ -1747,6 +1755,7 @@ fn trang_tim_khong_in_ten_may_dich_vu_ai() {
         mo_hinh_dir: Some(mo_hinh),
         nhung_xa: luat::nghia_xa::CauHinh::tu(Some(dia_chi.into()), Some("t".into())),
         ai_chon_luong: 0,
+        tra_loi_nhap: false,
     })
     .unwrap();
     assert!(app.search.co_dich_vu());
