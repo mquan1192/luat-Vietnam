@@ -26,6 +26,7 @@ jobs:
       - run: cargo fmt --check
       - run: cargo clippy --all-targets -- -D warnings
       - run: cargo test
+      - run: python3 -m unittest discover -s tools
       - name: KB khớp với raw/
         run: |
           cargo run --release --quiet -- build

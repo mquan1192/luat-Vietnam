@@ -49,6 +49,16 @@ fn search_and_render() {
     })
     .unwrap();
 
+    // Tình trạng cho việc canh lỗi: chưa có mô hình thì các phần AI đều "tat".
+    assert_eq!(
+        luat::web::trang_thai::bao_cao(&app),
+        serde_json::json!({
+            "tong_hop_den": null,
+            "so_van_ban": 1,
+            "ai": {"tim_nghia": "tat", "nhung": "tat", "doc_ky": "tat"},
+        })
+    );
+
     // Có dấu: trúng Điều 2, có tô sáng.
     let r = app
         .search
