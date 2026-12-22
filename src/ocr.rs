@@ -118,6 +118,20 @@ fn so_chu(s: &str) -> usize {
     s.chars().filter(|c| c.is_alphabetic()).count()
 }
 
+/// Lớp chữ chỉ là dấu chìm in chéo trên ảnh chụp (vd. "Vụ Luật pháp và Điều ước quốc tế" trên bản
+/// scan của Bộ Ngoại giao): chữ chéo bị trích thành từng mẩu một đến ba chữ cái.
+fn chi_co_dau_chim(t: &str) -> bool {
+    let (mut tu, mut dai) = (0usize, 0usize);
+    for w in t
+        .split(|c: char| !c.is_alphabetic())
+        .filter(|w| !w.is_empty())
+    {
+        tu += 1;
+        dai += usize::from(w.chars().count() >= 4);
+    }
+    tu >= 20 && dai * 20 < tu
+}
+
 /// Các trang có ảnh rộng từ 800 điểm trở lên (ảnh chụp cả trang, không phải quốc huy, chữ ký).
 fn trang_co_anh(pdf: &Path) -> Vec<usize> {
     let Ok(out) = Command::new("pdfimages").arg("-list").arg(pdf).output() else {
@@ -135,20 +149,23 @@ fn trang_co_anh(pdf: &Path) -> Vec<usize> {
         .collect()
 }
 
-/// Trang (từ 1) cần nhận dạng. File scan: mọi trang. File có lớp chữ: chỉ trang trống chữ mà có ảnh lớn.
+/// Trang (từ 1) cần nhận dạng. File scan: mọi trang. File có lớp chữ: trang trống chữ mà có ảnh
+/// lớn, và trang có lớp chữ chỉ là dấu chìm.
 fn trang_can(pdf: &Path) -> Result<Vec<usize>> {
     if is_scanned(pdf)? {
         return Ok((1..=pages(pdf)?).collect());
     }
     let chu = chu_tung_trang(pdf)?;
-    if chu.iter().all(|t| so_chu(t) >= IT_CHU) {
+    let can = |t: &str| so_chu(t) < IT_CHU || chi_co_dau_chim(t);
+    if !chu.iter().any(|t| can(t)) {
         return Ok(vec![]);
     }
     let anh = trang_co_anh(pdf);
     Ok(chu
         .iter()
         .enumerate()
-        .filter(|(i, t)| so_chu(t) < IT_CHU && anh.contains(&(i + 1)))
+        // Bản scan có dấu chìm hay cắt ảnh thành dải hẹp, không tính cỡ ảnh.
+        .filter(|(i, t)| chi_co_dau_chim(t) || (can(t) && anh.contains(&(i + 1))))
         .map(|(i, _)| i + 1)
         .collect())
 }
@@ -470,6 +487,16 @@ pub fn clean(text: &str) -> String {
 
 #[cfg(test)]
 mod tests {
+    #[test]
+    fn dau_chim() {
+        let chim = "Vụ Lu ậ tp há Bộ p và Ng Điề oạ u ư ig iao ớc q uố ct ế ".repeat(3);
+        assert!(super::chi_co_dau_chim(&chim));
+        let that = "Hiệp định này có hiệu lực kể từ ngày hai Bên thông báo cho nhau bằng văn bản \
+                    về việc hoàn thành các thủ tục pháp lý trong nước.";
+        assert!(!super::chi_co_dau_chim(that));
+        assert!(!super::chi_co_dau_chim("Số: 12"));
+    }
+
     #[test]
     fn tin_cay() {
         let t = "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n\

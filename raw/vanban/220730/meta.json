@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220730",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220730&classid=1",
+  "fetched_at": "2026-12-22T01:47:27.329016372Z",
+  "page_sha256": "cffce2a74e0eedf9a72722e40c46f398ea1503919b4e3336b4fa6d82bd140387",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/12/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "447/2026/NĐ-CP",
+    "Trích yếu": "Về quản lý cán cân thanh toán quốc tế và trạng thái đầu tư quốc tế của Việt Nam"
+  },
+  "files": [
+    {
+      "name": "447_2026_ndcp_18122026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/447_2026_ndcp_18122026-signed.signed.pdf",
+      "path": "raw/vanban/220730/447_2026_ndcp_18122026-signed.signed.pdf",
+      "sha256": "4158994fc3b2a76b2ab64542e6c90eed990bfd81bee82313fd7e999f5c3bf7ce",
+      "bytes": 12825924,
+      "content_type": "application/pdf"
+    }
+  ]
+}

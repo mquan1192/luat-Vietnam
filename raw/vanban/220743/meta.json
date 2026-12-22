@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220743",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220743&classid=1",
+  "fetched_at": "2026-12-22T01:48:10.138932554Z",
+  "page_sha256": "3bdc1fb4f9fc0bac0e931486fac588136edb46f2d2603d60927107e674187f9e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/12/2026",
+    "Ngày hiệu lực": "10/02/2027",
+    "Người ký": "Nguyễn Thị Bích Ngọc",
+    "Số, ký hiệu": "181/2026/TT-BTC",
+    "Trích yếu": "Quy định hệ thống chỉ tiêu thống kê ngành Thống kê"
+  },
+  "files": [
+    {
+      "name": "181-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/181-btc.signed.pdf",
+      "path": "raw/vanban/220743/181-btc.signed.pdf",
+      "sha256": "c73490f7b038ec139c82d18b489bc8727ca5cb41e230c427ebbf5eeb7b2da1d0",
+      "bytes": 2288736,
+      "content_type": "application/pdf"
+    }
+  ]
+}

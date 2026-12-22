@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220731",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220731&classid=1",
+  "fetched_at": "2026-12-22T01:47:31.471168369Z",
+  "page_sha256": "6ddd7b6930f73b6e64dae2fa5d28d0e00680d6f2e4fbcf0fa3249ddc78d10531",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/12/2026",
+    "Ngày hiệu lực": "01/02/2027",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "445/2026/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 110/2024/NĐ-CP ngày 30 tháng 8 năm 2024 của Chính phủ về công tác xã hội và Nghị định số 162/2025/NĐ-CP ngày 29 tháng 6 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Phòng, chống mua bán người"
+  },
+  "files": [
+    {
+      "name": "445_2026_ndcp_18122026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/445_2026_ndcp_18122026-signed.signed.pdf",
+      "path": "raw/vanban/220731/445_2026_ndcp_18122026-signed.signed.pdf",
+      "sha256": "3c1befd8c731fcf22ec660bef26824ebebe4e7ace97088240a55b061b1ed9579",
+      "bytes": 14529036,
+      "content_type": "application/pdf"
+    }
+  ]
+}

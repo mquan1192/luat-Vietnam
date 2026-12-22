@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "472096",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-172-2026-tt-btc-472096.htm",
+  "fetched_at": "2026-12-22T01:46:13.821485371Z",
+  "page_sha256": "50387534e0910af38307b7f7f25923d957a5d7a41912745c8523eff4ee671573",
+  "attrs": {
+    "Công báo": "650",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2026",
+    "Ngày hiệu lực": "01/02/2027",
+    "Người ký": "Nguyễn Thị Ngọc Bích",
+    "Số, ký hiệu": "172/2026/TT-BTC",
+    "Trích yếu": "Hướng dẫn đăng ký, cấp và sử dụng mã số đơn vị có quan hệ với ngân sách"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/650-47681.htm",
+  "cong_bao_title": "Công báo số 650 ngày 2026-12-21",
+  "files": [
+    {
+      "name": "2026_650_172/2026/TT-BTC.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwumk-bfMHHhri0oY-PQaWc7yVolTYTtWN0-CG3i8L5MvYTEvY6dnx6HFJWIJbOQv_2m-Mf8gJsywxnTxCpDMREg~~&file_name=2026_650_172%2f2026%2fTT-BTC.docx",
+      "path": "raw/congbao/472096/2026_650_172-2026-TT-BTC.docx",
+      "sha256": "51a1113f9c5084a9cc9d8c23c5d61e6789eee556bc8ce9f9af72cd214713f906",
+      "bytes": 214591,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_650_172/2026/TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwumk-bfMHHhri0oY-PQaWc6UKNrCWPntQ1DyyuedIvjAJMDGVt8ErOADd5k18lkWOJHjDqrwFpyMikm_0tBNeiw~~&file_name=2026_650_172%2f2026%2fTT-BTC.pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220740",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220740&classid=1",
+  "fetched_at": "2026-12-22T01:48:15.114815002Z",
+  "page_sha256": "a8c0430719adb176c2a1c367980c054e5715f5ae1958591326cdaa4afd8c5bf8",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/12/2026",
+    "Ngày hiệu lực": "05/02/2027",
+    "Người ký": "Đoàn Thái Sơn",
+    "Số, ký hiệu": "60/2026/TT-NHNN",
+    "Trích yếu": "Quy định về điều kiện, hồ sơ, thủ tục chấp thuận việc tổ chức lại tổ chức tài chính vi mô"
+  },
+  "files": [
+    {
+      "name": "60-nhnn.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/60-nhnn.signed.pdf",
+      "path": "raw/vanban/220740/60-nhnn.signed.pdf",
+      "sha256": "1304c7bad3ab7539fa5a62963cc478c06904c157acfd8a2e4c59025a0733af64",
+      "bytes": 8155768,
+      "content_type": "application/pdf"
+    }
+  ]
+}
