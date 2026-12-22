@@ -11,6 +11,7 @@ Trang này ghi tính năng nào đã phát hành, tính năng nào mới gộp v
 | Thêm dấu cho câu gõ không dấu | | ✅ |
 | Khối "AI chọn", hàng chờ cho nhiều người dùng | | ✅ |
 | 11 thẻ trả lời soạn sẵn (công thức, bảng tổng hợp) | | ✅ |
+| AI đọc kỹ bằng mô hình lớn; hỏi bằng tiếng Anh, tiếng Nhật | | ✅ |
 | Sơ đồ quan hệ giữa các văn bản | | ✅ |
 | Văn bản mới 3 tháng theo tám nhóm | | ✅ |
 | Án lệ, tình trạng hiệu lực và văn bản thiếu từ bản sao vbpl.vn | | ✅ |
@@ -44,12 +45,15 @@ Lần dựng kho trong [PR 25](https://github.com/mquan1192/luat-Vietnam/pull/25
 | Văn bản đúng trong 3 kết quả đầu, tắt tìm theo nghĩa (`LUAT_NGHIA=0`) | 77/115 câu |
 | Câu không dấu: điều đúng trong 3 điều đầu, có bảng thêm dấu | 56/111 câu |
 | Câu không dấu: điều đúng trong 3 điều đầu, chưa có bảng thêm dấu | 6/111 câu |
-| Khối "AI chọn" có điều đúng | 73/115 câu, trung vị 1,3 giây mỗi câu |
+| Khối "AI chọn" có điều đúng, mô hình nhỏ | 73/115 câu, trung vị 1,3 giây mỗi câu |
 
-Số đo 40 người dùng cùng lúc lấy từ [PR 27](https://github.com/mquan1192/luat-Vietnam/pull/27), đo cùng ngày với `LUAT_THREADS=2`: mở văn bản trung vị 1.793 ms trước khi có hàng chờ và 6 ms sau đó; khối AI chờ trung vị 34 giây.
+Với mô hình lớn, khối "AI chọn" có điều đúng ở 87/115 câu; hỏi bằng tiếng Anh thì 18/30 câu, tiếng Nhật 17/30 câu. Thông số trộn được chọn trên chính 115 câu này nên với câu mới mức tăng có thể thấp hơn. Các số này lấy từ [PR 40](https://github.com/mquan1192/luat-Vietnam/pull/40).
+
+Số đo 40 người dùng cùng lúc lấy từ [PR 27](https://github.com/mquan1192/luat-Vietnam/pull/27), đo cùng ngày với `LUAT_THREADS=2`: mở văn bản trung vị 1.793 ms trước khi có hàng chờ và 6 ms sau đó; khối AI (mô hình nhỏ) chờ trung vị 34 giây. Với mô hình lớn, PR 40 đo 40 người hỏi liên tục: mở văn bản trung vị 7 ms, AI trung vị 28 giây.
 
 ## Việc phải làm trước khi phát hành bản sau
 
 - Chạy workflow `cap-nhat` đợt `tuan` để gói `du-lieu` có văn bản mới từ bản sao vbpl.vn.
 - Tính lại kho vectơ rồi ghim hai file dữ liệu mới trong [`deploy/goi-nen.txt`](../deploy/goi-nen.txt); file này còn ghim gói và kho vectơ của v0.1.8.
+- Đưa gói mô hình đọc kỹ `luat-doc-ky.tar` lên R2 và ghim trong `deploy/goi-nen.txt`; cài dịch vụ bằng `deploy/cai-doc-ky.sh`.
 - Chạy lại `deploy/tai-mo-hinh.sh` trên máy chủ để có mô hình của khối "AI chọn".

@@ -34,12 +34,12 @@
 |---|---|---|---|
 | 💬 **Người hỏi dùng chữ khác luật** | So nghĩa câu hỏi với từng điều bằng mô hình nhỏ chạy trên CPU, rồi trộn với hạng tìm theo từ | Văn bản đúng nằm trong 3 kết quả đầu ở 95/115 câu mẫu; chỉ tìm theo từ thì 77/115 | [`nghia.rs`](src/nghia.rs) |
 | ⌨️ **Gõ không dấu** 🔜 | Khôi phục dấu theo thống kê cặp âm tiết của chính kho, không cần mô hình | Điều đúng trong 3 điều đầu ở 56/111 câu; không thêm dấu thì 6/111 | [`them_dau.rs`](src/web/them_dau.rs) |
-| 🤖 **Chọn điều hợp nhất** 🔜 | Kết quả nhanh hiện trước; mô hình thứ hai đọc 20 điều đầu rồi chọn 3 | Có điều đúng ở 73/115 câu | [`ai_chon.rs`](src/web/ai_chon.rs) |
-| 🚦 **Nhiều người hỏi AI cùng lúc** 🔜 | AI chạy ở hàng chờ riêng, câu trùng chỉ tính một lần | 40 người cùng lúc: mở văn bản trung vị 6 ms (trước là 1.793 ms); đổi lại, khối AI chờ trung vị 34 giây | [`hang_cho.rs`](src/web/hang_cho.rs) |
+| 🤖 **Chọn điều hợp nhất** 🔜 | Kết quả nhanh hiện trước; mô hình lớn đọc khoảng 30 điều rồi chọn 3, máy đông thì dùng mô hình nhỏ | Có điều đúng ở 87/115 câu; chỉ dùng mô hình nhỏ thì 73/115 | [`ai_chon.rs`](src/web/ai_chon.rs) |
+| 🚦 **Nhiều người hỏi AI cùng lúc** 🔜 | AI chạy ở hàng chờ riêng, câu trùng chỉ tính một lần | 40 người cùng lúc: mở văn bản trung vị 7 ms (trước là 1.793 ms); đổi lại, khối AI chờ trung vị 28 giây | [`hang_cho.rs`](src/web/hang_cho.rs) |
 | 📜 **File cũ, nhiều định dạng** | Ghép văn bản đăng rải nhiều số Công báo, đổi phông TCVN3 sang Unicode, nhận dạng chữ bản scan | Mỗi lần dựng kho đều kiểm; CI không cho qua khi văn bản thiếu phần hoặc không tách được điều | [`kiem.rs`](src/kiem.rs) |
 | 🛡️ **Trang gọn và kín** | HTML dựng ở máy chủ, chữ nhúng sẵn, CSP chỉ cho tài nguyên cùng nguồn | Tắt JavaScript vẫn tìm, lọc và đọc được | [`mod.rs`](src/web/mod.rs) |
 
-<sub>🔜: đã có trên <code>main</code>, chưa phát hành. Đo ngày 22/12/2026 trên nhánh <code>main</code>, máy thử 4 nhân, kho 21.924 văn bản; riêng số 40 người cùng lúc đo ở <a href="https://github.com/mquan1192/luat-Vietnam/pull/27">PR 27</a>. Bộ câu hỏi và cách đo: <a href="tests/do-tim/README.md">tests/do-tim</a>; chi tiết: <a href="docs/TRANG_THAI.md">docs/TRANG_THAI.md</a>.</sub>
+<sub>🔜: đã có trên <code>main</code>, chưa phát hành. Đo ngày 22/12/2026 trên nhánh <code>main</code>, máy thử 4 nhân, kho 21.924 văn bản; riêng số 40 người cùng lúc và số của mô hình lớn lấy từ <a href="https://github.com/mquan1192/luat-Vietnam/pull/27">PR 27</a>, <a href="https://github.com/mquan1192/luat-Vietnam/pull/40">PR 40</a>. Bộ câu hỏi và cách đo: <a href="tests/do-tim/README.md">tests/do-tim</a>; chi tiết: <a href="docs/TRANG_THAI.md">docs/TRANG_THAI.md</a>.</sub>
 
 ```mermaid
 flowchart LR
@@ -61,7 +61,7 @@ Repo này đi trước trang đang mở: tính năng gộp vào `main` rồi m�
 | Giai đoạn | Đang chạy, đang làm đợt nâng cấp lớn |
 | Trang đang mở | 18.515 văn bản, 315.705 điều, dữ liệu đến 13/12/2026 |
 | Bản phát hành v0.1.9 | 20.105 văn bản, 341.331 điều, dữ liệu đến 19/12/2026 |
-| Đã gộp, chưa phát hành | Thêm dấu, AI chọn, trả lời soạn sẵn, sơ đồ quan hệ, văn bản mới 3 tháng, so sánh điều cũ và mới, luật Nhật, tra mức phạt và biển báo giao thông, tra bảng, án lệ; trong git có 10.026 văn bản (v0.1.9: 8.214) |
+| Đã gộp, chưa phát hành | Thêm dấu, AI chọn, hỏi bằng tiếng Anh và tiếng Nhật, trả lời soạn sẵn, sơ đồ quan hệ, văn bản mới 3 tháng, so sánh điều cũ và mới, luật Nhật, tra mức phạt và biển báo giao thông, tra bảng, án lệ; trong git có 10.026 văn bản (v0.1.9: 8.214) |
 | Chưa có | Toàn văn điều ước quốc tế |
 
 Từng tính năng nằm ở bản nào và cách đếm: [`docs/TRANG_THAI.md`](docs/TRANG_THAI.md).

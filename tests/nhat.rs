@@ -59,6 +59,7 @@ mod trang {
             nhat_ky: false,
             mo_hinh_dir: None,
             nhung_xa: None,
+            doc_ky_xa: None,
             ai_chon_luong: 0,
             tra_loi_nhap: false,
         })

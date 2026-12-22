@@ -1,0 +1,27 @@
+[Unit]
+Description=QLaw: dịch vụ đọc kỹ cho khối AI chọn (luat-web --dich-vu-xep-lai)
+After=network.target
+
+[Service]
+# Chạy ở máy AI, chỉ nghe 127.0.0.1: Caddy của máy này kiểm token rồi chuyển /rerank/* sang đây
+# (bỏ tiền tố /rerank, nên trang gọi http://<máy AI>:8100/rerank/v1). Không cần kho văn bản.
+# Cài bằng deploy/cai-doc-ky.sh.
+User=luat
+Environment=LUAT_MO_HINH=/var/lib/qlaw/mo-hinh
+# Số luồng CPU: 4 luồng khoảng 2,5 giây một câu, 2 luồng khoảng gấp đôi.
+Environment=LUAT_AI_CHON_LUONG=4
+# Có QHOME_AI_TOKEN trong file này thì dịch vụ tự kiểm token thêm một lần.
+EnvironmentFile=-/etc/qhome/qlaw-doc-ky.env
+ExecStart=/opt/qlaw/current/luat-web --dich-vu-xep-lai 127.0.0.1:8102
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=30
+MemoryMax=2G
+CPUWeight=80
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

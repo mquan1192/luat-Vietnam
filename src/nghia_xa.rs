@@ -74,14 +74,66 @@ impl CauHinh {
     }
 }
 
+/// Ngắt mạch của một dịch vụ: lỗi `LOI_LIEN` lần liền thì nghỉ một lúc rồi mới gọi lại.
+pub(crate) struct NgatMach {
+    ten: &'static str,
+    nghi: Duration,
+    loi_lien: AtomicU32,
+    nghi_den: Mutex<Option<Instant>>,
+}
+
+impl NgatMach {
+    pub(crate) fn moi(ten: &'static str, nghi: Duration) -> Self {
+        NgatMach {
+            ten,
+            nghi,
+            loi_lien: AtomicU32::new(0),
+            nghi_den: Mutex::new(None),
+        }
+    }
+
+    /// Đang trong thời gian nghỉ sau khi ngắt mạch?
+    pub(crate) fn dang_nghi(&self) -> bool {
+        let Ok(mut den) = self.nghi_den.lock() else {
+            return false;
+        };
+        match *den {
+            Some(t) if Instant::now() < t => true,
+            Some(_) => {
+                *den = None;
+                false
+            }
+            None => false,
+        }
+    }
+
+    pub(crate) fn ghi_tot(&self) {
+        self.loi_lien.store(0, Ordering::Relaxed);
+    }
+
+    pub(crate) fn ghi_loi(&self) {
+        let n = self.loi_lien.fetch_add(1, Ordering::Relaxed) + 1;
+        if n >= LOI_LIEN {
+            if let Ok(mut den) = self.nghi_den.lock() {
+                if den.is_none() {
+                    eprintln!(
+                        "{}: lỗi {n} lần liền, nghỉ {} giây rồi thử lại.",
+                        self.ten,
+                        self.nghi.as_secs()
+                    );
+                }
+                *den = Some(Instant::now() + self.nghi);
+            }
+        }
+    }
+}
+
 /// Máy khách của qai-embed, dùng chung giữa các luồng tìm kiếm.
 pub struct NhungXa {
     cfg: CauHinh,
     http: reqwest::blocking::Client,
-    nghi: Duration,
     khop: AtomicU8,
-    loi_lien: AtomicU32,
-    nghi_den: Mutex<Option<Instant>>,
+    mach: NgatMach,
 }
 
 impl NhungXa {
@@ -100,10 +152,8 @@ impl NhungXa {
         Ok(NhungXa {
             cfg,
             http,
-            nghi,
             khop: AtomicU8::new(CHUA_KIEM),
-            loi_lien: AtomicU32::new(0),
-            nghi_den: Mutex::new(None),
+            mach: NgatMach::moi("qai-embed", nghi),
         })
     }
 
@@ -160,54 +210,24 @@ impl NhungXa {
         }
     }
 
-    /// Đang trong thời gian nghỉ sau khi ngắt mạch?
-    fn dang_nghi(&self) -> bool {
-        let Ok(mut den) = self.nghi_den.lock() else {
-            return false;
-        };
-        match *den {
-            Some(t) if Instant::now() < t => true,
-            Some(_) => {
-                *den = None;
-                false
-            }
-            None => false,
-        }
-    }
-
-    fn ghi_loi(&self) {
-        let n = self.loi_lien.fetch_add(1, Ordering::Relaxed) + 1;
-        if n >= LOI_LIEN {
-            if let Ok(mut den) = self.nghi_den.lock() {
-                if den.is_none() {
-                    eprintln!(
-                        "qai-embed: lỗi {n} lần liền, nghỉ {} giây rồi thử lại.",
-                        self.nghi.as_secs()
-                    );
-                }
-                *den = Some(Instant::now() + self.nghi);
-            }
-        }
-    }
-
     /// Vectơ đơn vị `CHIEU` chiều của câu hỏi. Lỗi khi dịch vụ lệch mô hình, đang nghỉ sau ngắt
     /// mạch, quá hạn chờ hoặc trả lời sai khuôn.
     pub fn nhung_cau_hoi(&self, q: &str) -> Result<Vec<f32>> {
         if self.khop() == Khop::Lech {
             bail!("qai-embed lệch mô hình với kho vectơ");
         }
-        if self.dang_nghi() {
+        if self.mach.dang_nghi() {
             bail!("qai-embed đang nghỉ sau khi lỗi liên tiếp");
         }
         match self.goi(q) {
             Ok(v) => {
-                self.loi_lien.store(0, Ordering::Relaxed);
+                self.mach.ghi_tot();
                 Ok(v)
             }
             Err(e) => {
                 // Lệch mô hình là lỗi cấu hình, không phải dịch vụ chập chờn: không tính ngắt mạch.
                 if self.khop() != Khop::Lech {
-                    self.ghi_loi();
+                    self.mach.ghi_loi();
                 }
                 Err(e)
             }
