@@ -22,3 +22,4 @@ pub mod thieu;
 pub mod vanban;
 pub mod vbpl;
 pub mod web;
+pub mod xep_xa;

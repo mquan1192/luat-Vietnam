@@ -5,6 +5,7 @@ pub mod co_quan;
 pub mod hang_cho;
 pub mod html;
 pub mod moi;
+pub mod ngon_ngu;
 pub mod nhat_ky;
 pub mod search;
 pub mod them_dau;
@@ -226,10 +227,69 @@ pub struct Config {
     pub mo_hinh_dir: Option<PathBuf>,
     /// Dịch vụ embedding dùng chung (xem `crate::nghia_xa`); None = nhúng câu hỏi tại chỗ.
     pub nhung_xa: Option<crate::nghia_xa::CauHinh>,
-    /// Số luồng cho mô hình xếp lại của khối "AI chọn" (`<mô hình>/xep-lai`); 0 = tắt.
+    /// Dịch vụ đọc kỹ cho khối "AI chọn" (xem `crate::xep_xa`); None = dùng mô hình ở
+    /// `<mô hình>/doc-ky` nếu có, không thì chỉ mô hình nhỏ.
+    pub doc_ky_xa: Option<crate::nghia_xa::CauHinh>,
+    /// Số luồng cho mô hình chạy tại chỗ của khối "AI chọn"; 0 = tắt khối này.
     pub ai_chon_luong: usize,
     /// Hiện cả trả lời soạn sẵn chưa duyệt (chỉ dùng ở máy thử).
     pub tra_loi_nhap: bool,
+}
+
+/// Nạp khối "AI chọn". Mô hình lớn (đọc kỹ) lấy ở dịch vụ nếu đã cấu hình, không thì ở
+/// `<mô hình>/doc-ky`; mô hình nhỏ ở `<mô hình>/xep-lai` làm dự phòng, hoặc làm chính khi không có
+/// mô hình lớn. Đây là phần thêm: không có mô hình nào thì trang không có khối này.
+fn nap_ai_chon(cfg: &Config) -> Option<ai_chon::AiChon> {
+    use crate::nghia::{co_doc_ky, co_xep_lai, XepLai, DOC_KY_TEN, XEP_LAI_TEN};
+    let dir = cfg.mo_hinh_dir.as_ref().filter(|_| cfg.ai_chon_luong > 0)?;
+    let luong = cfg.ai_chon_luong;
+    let bao_loi = |ten: &str, e: anyhow::Error| {
+        eprintln!("AI chọn: không nạp được mô hình {ten} ({e:#}).");
+    };
+    let mut mo_ta: Vec<String> = Vec::new();
+    let mut ky: Option<ai_chon::Cham> = None;
+    if let Some(c) = &cfg.doc_ky_xa {
+        match crate::xep_xa::XepXa::mo(c.clone()) {
+            Ok(x) => {
+                // Trang kết quả không ghi địa chỉ; chỉ nhật ký của máy chủ có.
+                mo_ta.push(format!("đọc kỹ {DOC_KY_TEN} qua {}", x.url()));
+                ky = Some(Box::new(move |q, d| x.cham(q, d)));
+            }
+            Err(e) => bao_loi(DOC_KY_TEN, e),
+        }
+    } else if co_doc_ky(dir) {
+        match XepLai::mo_doc_ky(dir, luong) {
+            Ok(m) => {
+                mo_ta.push(format!("đọc kỹ {DOC_KY_TEN} tại chỗ"));
+                ky = Some(Box::new(move |q, d| m.cham(q, d)));
+            }
+            Err(e) => bao_loi(DOC_KY_TEN, e),
+        }
+    }
+    let mut nhanh: Option<ai_chon::Cham> = None;
+    if co_xep_lai(dir) {
+        match XepLai::mo(dir, luong) {
+            Ok(m) => {
+                mo_ta.push(format!("đọc nhanh {XEP_LAI_TEN}"));
+                nhanh = Some(Box::new(move |q, d| m.cham(q, d)));
+            }
+            Err(e) => bao_loi(XEP_LAI_TEN, e),
+        }
+    }
+    if nhanh.is_none() && ky.is_none() {
+        eprintln!("AI chọn: tắt (chưa có mô hình ở {}).", dir.display());
+        return None;
+    }
+    match ai_chon::AiChon::voi(nhanh, ky) {
+        Ok(a) => {
+            eprintln!("AI chọn: bật, {} ({luong} luồng).", mo_ta.join(", "));
+            Some(a)
+        }
+        Err(e) => {
+            eprintln!("AI chọn: tắt ({e:#}).");
+            None
+        }
+    }
 }
 
 /// Hàm nhúng câu hỏi qua dịch vụ dùng chung, có đường lui. Dịch vụ lỗi (quá hạn chờ, đang nghỉ sau
@@ -434,34 +494,7 @@ impl App {
                 }
             }
         }
-        // Khối "AI chọn" cũng là phần thêm: thiếu mô hình xếp lại thì trang không có khối này.
-        let ai_chon = match &cfg.mo_hinh_dir {
-            Some(dir) if cfg.ai_chon_luong > 0 && crate::nghia::co_xep_lai(dir) => {
-                match ai_chon::AiChon::mo(dir, cfg.ai_chon_luong) {
-                    Ok(a) => {
-                        eprintln!(
-                            "AI chọn: bật, mô hình {} ({} luồng).",
-                            crate::nghia::XEP_LAI_TEN,
-                            cfg.ai_chon_luong
-                        );
-                        Some(a)
-                    }
-                    Err(e) => {
-                        eprintln!("AI chọn: tắt (không nạp được mô hình xếp lại: {e:#}).");
-                        None
-                    }
-                }
-            }
-            Some(dir) if cfg.ai_chon_luong > 0 => {
-                eprintln!(
-                    "AI chọn: tắt (chưa có mô hình ở {}/{}).",
-                    dir.display(),
-                    crate::nghia::THU_MUC_XEP_LAI
-                );
-                None
-            }
-            _ => None,
-        };
+        let ai_chon = nap_ai_chon(&cfg);
         let tra_loi = tra_loi::nap(&cfg.data_root);
         for t in tra_loi.iter().filter(|t| !t.can_soat.is_empty()) {
             eprintln!(
@@ -850,7 +883,8 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
             .any(|v| !v.is_empty());
         if page == 0 && !co_loc && !td && !dung {
             // Kết quả chỉ nhờ tìm theo nghĩa vẫn tính là "không văn bản nào chứa từ đã gõ".
-            if res.total == res.gan_nghia {
+            // Câu tiếng Anh, tiếng Nhật thì luôn vậy, nên chỉ ghi khi không có gì.
+            if res.total == res.gan_nghia && (res.tieng.is_none() || res.total == 0) {
                 app.nhat_ky.ghi(nhat_ky::Loai::Khong, &query);
             } else if res.noi {
                 app.nhat_ky.ghi(nhat_ky::Loai::Noi, &query);
@@ -975,7 +1009,13 @@ async fn tim_ai(State(app): St, Query(q): Query<ListQ>) -> Response {
             // Câu đã thêm dấu thì mô hình đọc câu có dấu.
             let cau = r.them_dau.as_deref().unwrap_or(&qq);
             let ai = app.ai_chon.as_ref().context("AI chọn đã tắt")?;
-            Ok(Arc::new(ai.chon(&app.data_root, cau, &r)?))
+            Ok(Arc::new(ai.chon(
+                &app.data_root,
+                &app.search,
+                cau,
+                &fl,
+                &r,
+            )?))
         })
     };
     let khong_luu = (header::CACHE_CONTROL, "no-store");
@@ -988,7 +1028,7 @@ async fn tim_ai(State(app): St, Query(q): Query<ListQ>) -> Response {
             let co_loc = [&q.loai, &q.nam, &q.lv, &q.tt, &q.cq]
                 .iter()
                 .any(|v| !v.is_empty());
-            if kq.kem && !co_loc && !dung {
+            if kq.chac == ai_chon::Chac::Kem && !co_loc && !dung {
                 app.nhat_ky.ghi(nhat_ky::Loai::Kem, &query);
             }
             return ([khong_luu], Html(html::ai_chon_khoi(&app, &query, &kq))).into_response();
@@ -1011,7 +1051,7 @@ async fn tim_ai(State(app): St, Query(q): Query<ListQ>) -> Response {
     (
         StatusCode::ACCEPTED,
         [khong_luu, (header::RETRY_AFTER, hoi_lai)],
-        html::ai_chon_dang_cho(cho),
+        html::ai_chon_dang_cho(cho, ai.doc_ky()),
     )
         .into_response()
 }

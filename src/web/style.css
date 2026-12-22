@@ -688,11 +688,15 @@ h2.sec .tag{margin-left:6px;padding:3px 8px;border:1.5px solid var(--pri);border
  .soan-b td:first-child{display:block;font-weight:600;text-align:left}.soan-b td:first-child::before,.soan-b td:has(>span:empty){display:none}
 }
 /* Khối "AI chọn": khung giữ chỗ cao cố định, nội dung về sau không đẩy phần bên dưới */
-.aichon{box-sizing:border-box;height:492px;overflow:auto;margin:0 0 16px;padding:16px 20px;border:1px solid color-mix(in srgb,var(--pri) 35%,var(--line));border-left:4px solid var(--pri);border-radius:12px;background:var(--paper)}
+.aichon{box-sizing:border-box;height:508px;overflow:auto;margin:0 0 16px;padding:16px 20px;border:1px solid color-mix(in srgb,var(--pri) 35%,var(--line));border-left:4px solid var(--pri);border-radius:12px;background:var(--paper)}
 .aichon-loi{height:auto}
 .aichon-k{display:flex;gap:4px 10px;flex-wrap:wrap;align-items:baseline;margin:0 0 10px;font-size:14px;line-height:1.5;color:var(--mute)}
 .aichon-loi .aichon-k{margin:0}
 .aichon-k b{flex:none;padding:1px 10px;border-radius:999px;background:var(--pri);color:var(--onpri);font:700 12px/1.7 var(--sans);letter-spacing:.04em}
+.aichon-k em{font-style:normal;flex:none;padding:1px 10px;border-radius:999px;border:1px solid currentColor;font:600 12px/1.7 var(--sans)}
+.aichon-k .aichon-cao{color:var(--gold)}
+.aichon-k .aichon-kem{color:var(--mute)}
+.tieng{margin:0 0 12px;color:var(--mute);font-size:14.5px;line-height:1.6}
 .aichon-ds{list-style:none;margin:0;padding:0}
 .aichon-ds li{padding:10px 0;border-top:1px solid var(--line)}
 .aichon-ds h3{margin:0 0 2px;font:700 17px/1.4 var(--sans);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
