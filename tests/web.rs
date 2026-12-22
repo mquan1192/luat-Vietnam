@@ -2549,6 +2549,22 @@ fn giao_dien_en_ja() {
     // Nội dung chưa dịch nên bản tiếng Việt là bản chính của trang này.
     assert!(en.contains(r#"<link rel="canonical" href="https://vd.test/van-ban/congbao-1">"#));
 
+    // Số phiên bản đang chạy ở chân trang, đủ ba ngôn ngữ.
+    for (p, nhan) in [
+        ("/luat/", "Phiên bản"),
+        ("/luat/en/", "Version"),
+        ("/luat/ja/", "バージョン"),
+    ] {
+        let h = doc(p);
+        let chan = &h[h.find("<footer><div").unwrap()..];
+        let chan = &chan[..chan.find("</footer>").unwrap()];
+        let dong = format!(
+            r#"<span class="ver">{nhan} {}</span>"#,
+            env!("CARGO_PKG_VERSION")
+        );
+        assert!(chan.contains(&dong), "{p}: {chan}");
+    }
+
     let ja = doc("/luat/ja/");
     assert!(
         ja.contains(r#"hreflang="en" href="https://vd.test/en/""#),

@@ -226,6 +226,8 @@ pub fn layout(app: &App, p: Page) -> String {
             qv = esc(p.q)
         )
     };
+    // Lấy từ Cargo.toml để chân trang luôn khớp với bản đang chạy.
+    let ban = env!("CARGO_PKG_VERSION");
     format!(
         r#"<!doctype html>
 <html lang="vi"><head><meta charset="utf-8">
@@ -256,7 +258,7 @@ pub fn layout(app: &App, p: Page) -> String {
 <button class="modebtn" id="modeBtn" type="button" hidden>{ICON_MODE}<span id="modeTxt">Theo giờ</span></button>
 </div></header>
 <main>{hero}<div class="wrap page">{body}</div></main>
-<footer><div class="wrap"><span class="fmark">{ICON_CAN}</span><div><p>Dữ liệu tổng hợp đến ngày {asof}. Nguồn và bản gốc của từng văn bản ghi ở Phiếu nguồn trên trang văn bản đó.</p><p>Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Nội dung trích tự động; khi cần căn cứ pháp lý, hãy đối chiếu bản gốc. <a href="{b}/huong-dan">Hướng dẫn sử dụng</a><a class="gh" href="{REPO}" rel="noopener" title="Mã nguồn trên GitHub">{ICON_GH}<span>Mã nguồn</span></a></p></div></div></footer>
+<footer><div class="wrap"><span class="fmark">{ICON_CAN}</span><div><p>Dữ liệu tổng hợp đến ngày {asof}. Nguồn và bản gốc của từng văn bản ghi ở Phiếu nguồn trên trang văn bản đó.</p><p>Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Nội dung trích tự động; khi cần căn cứ pháp lý, hãy đối chiếu bản gốc. <a href="{b}/huong-dan">Hướng dẫn sử dụng</a><a class="gh" href="{REPO}" rel="noopener" title="Mã nguồn trên GitHub">{ICON_GH}<span>Mã nguồn</span></a><span class="ver">Phiên bản {ban}</span></p></div></div></footer>
 <datalist id="gy"></datalist>
 <button class="totop lg" type="button" aria-label="Lên đầu trang" hidden><span class="lg__lens" aria-hidden="true"></span>{ICON_LEN}</button>
 <dialog id="helpDlg" aria-labelledby="helpT"><header><h2 id="helpT">Hướng dẫn nhanh</h2><button class="tbtn" type="button" id="helpClose">Đóng</button></header>
