@@ -1,0 +1,182 @@
+// Luật Bảo hiểm việc làm (雇用保険法). Bản dịch tham khảo, xem docs/LUAT_NHAT.md.
+~ 第一章　総則 = Chương I. Quy định chung
+~ 第二章　適用事業等 = Chương II. Doanh nghiệp thuộc diện áp dụng
+~ 第三章　失業等給付 = Chương III. Trợ cấp thất nghiệp và các trợ cấp liên quan
+~ 第一節　通則 = Mục 1. Quy tắc chung
+~ 第二節　一般被保険者の求職者給付 = Mục 2. Trợ cấp cho người tìm việc là người tham gia bảo hiểm thông thường
+~ 第一款　基本手当 = Tiểu mục 1. Trợ cấp cơ bản
+~ 第三章の二　育児休業等給付 = Chương III-2. Trợ cấp nghỉ chăm con và các trợ cấp liên quan
+~ 第二節　育児休業給付 = Mục 2. Trợ cấp nghỉ chăm con
+~ 第六章　不服申立て及び訴訟 = Chương VI. Khiếu nại và khởi kiện
+~ 第七章　雑則 = Chương VII. Quy định khác
+
+@ 4 93af718f9c10
+# Định nghĩa
+1: Trong Luật này, "người tham gia bảo hiểm" là người lao động được doanh nghiệp thuộc diện áp dụng thuê và không phải là người nêu tại các điểm của Điều 6.
+2: Trong Luật này, "rời việc" là việc quan hệ lao động giữa người tham gia bảo hiểm và chủ doanh nghiệp chấm dứt.
+3: Trong Luật này, "thất nghiệp" là tình trạng người tham gia bảo hiểm đã rời việc, có ý muốn và khả năng lao động nhưng không thể có việc làm.
+4: Trong Luật này, "tiền lương" là những gì chủ doanh nghiệp trả cho người lao động để đổi lấy lao động, dù gọi là tiền công, tiền lương, phụ cấp, tiền thưởng hay tên khác (trừ phần trả bằng thứ khác tiền mặt nằm ngoài phạm vi do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định).
+5: Những việc cần thiết về đánh giá phần tiền lương được trả bằng thứ khác tiền mặt do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định.
+
+@ 5 e9ec3346642b
+# Doanh nghiệp thuộc diện áp dụng
+1: Trong Luật này, doanh nghiệp có thuê người lao động là doanh nghiệp thuộc diện áp dụng.
+2: Việc phát sinh và chấm dứt quan hệ bảo hiểm của doanh nghiệp thuộc diện áp dụng thực hiện theo Luật Thu phí bảo hiểm lao động (Luật số 84 năm Chiêu Hòa 44, tức năm 1969; sau đây gọi là "Luật Thu phí").
+
+@ 6 5a5bb9c84fa5
+# Người không thuộc diện áp dụng
+1: Luật này không áp dụng đối với những người sau đây:
+1.1: Người có thời giờ làm việc quy định trong 1 tuần dưới 20 giờ (trừ người trở thành người tham gia bảo hiểm cao tuổi do đã đề nghị theo khoản 1 Điều 37-5, và người sẽ thuộc diện người lao động công nhật tham gia bảo hiểm quy định tại khoản 1 Điều 43 nếu áp dụng Luật này)
+1.2: Người không được dự kiến làm việc liên tục từ 31 ngày trở lên tại doanh nghiệp thuộc diện áp dụng của cùng một chủ doanh nghiệp (trừ người đã làm việc từ 18 ngày trở lên trong mỗi tháng của 2 tháng trước đó tại doanh nghiệp thuộc diện áp dụng của cùng một chủ doanh nghiệp, và người là lao động công nhật quy định tại Điều 42 sẽ thuộc một trong các điểm của khoản 1 Điều 43 nếu áp dụng Luật này)
+1.3: Người được thuê theo mùa vụ thuộc một trong các điểm của khoản 1 Điều 38
+1.4: Học sinh, sinh viên của trường nêu tại Điều 1, Điều 124 hoặc khoản 1 Điều 134 Luật Giáo dục trường học (Luật số 26 năm Chiêu Hòa 22, tức năm 1947), do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định là tương tự người nêu tại ba điểm trước
+1.5: Thuyền viên quy định tại Điều 1 Luật Thuyền viên (Luật số 100 năm Chiêu Hòa 22, tức năm 1947) (gồm cả người được coi là thuyền viên dự bị quy định tại khoản 2 Điều 2 Luật Thuyền viên theo khoản 1 Điều 92 Luật Ổn định việc làm thuyền viên (Luật số 130 năm Chiêu Hòa 23, tức năm 1948), và người được coi là thuyền viên dự bị quy định tại khoản 2 Điều 2 Luật Thuyền viên theo khoản 1 Điều 14 Luật về biện pháp đặc biệt thúc đẩy việc làm của thuyền viên (Luật số 96 năm Chiêu Hòa 52, tức năm 1977); sau đây gọi là "thuyền viên") được thuê để làm việc trên tàu cá (chỉ loại do chính lệnh quy định) (trừ trường hợp được doanh nghiệp thuộc diện áp dụng thuê làm thuyền viên suốt cả năm)
+1.6: Người làm việc cho nhà nước, tỉnh, thành phố, thị trấn, làng và những nơi tương tự, được thừa nhận là khi rời việc sẽ nhận các khoản theo pháp luật, điều lệ, quy tắc khác có nội dung vượt trợ cấp cho người tìm việc và trợ cấp thúc đẩy có việc làm, do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định
+
+@ 8 0459d407cb47
+# Tự yêu cầu xác nhận việc tham gia bảo hiểm
+1: Người đang hoặc đã tham gia bảo hiểm có thể yêu cầu xác nhận theo Điều sau vào bất cứ lúc nào.
+
+@ 11 a05af7993560
+# Bảo vệ quyền hưởng trợ cấp
+1: Quyền hưởng trợ cấp thất nghiệp và các trợ cấp liên quan không được chuyển nhượng, dùng làm bảo đảm hoặc bị kê biên.
+
+@ 12 f4461a6f127f
+# Trợ cấp không bị đánh thuế
+1: Không được đánh thuế và các khoản thu công khác dựa trên số tiền nhận được từ trợ cấp thất nghiệp và các trợ cấp liên quan.
+
+@ 13 5fbddfc66054
+# Điều kiện hưởng trợ cấp thất nghiệp (trợ cấp cơ bản)
+1: Trợ cấp cơ bản được trả theo quy định của tiểu mục này khi người tham gia bảo hiểm thất nghiệp và trong 2 năm trước ngày rời việc (với người tham gia bảo hiểm mà trong khoảng thời gian này không được trả lương liên tục từ 30 ngày trở lên do bệnh, thương tích hoặc lý do khác do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định thì là 2 năm cộng thêm số ngày không được trả lương do lý do đó (nếu vượt 4 năm thì là 4 năm); tại khoản 1 Điều 17 gọi là "khoảng thời gian xét tính") có tổng thời gian tham gia bảo hiểm theo Điều sau từ 12 tháng trở lên.
+2: Khi áp dụng khoản trước đối với người rời việc vì lý do đặc định và người thuộc một trong các điểm của khoản 2 Điều 23 (trừ người có tư cách được hưởng trợ cấp cơ bản theo khoản trước), tại khoản đó cụm từ "2 năm" được đọc là "1 năm", cụm từ "2 năm cộng thêm" được đọc là "1 năm cộng thêm" và cụm từ "12 tháng" được đọc là "6 tháng".
+3: Người rời việc vì lý do đặc định ở khoản trước là người đã rời việc, không thuộc các điểm của khoản 2 Điều 23, do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định là đã rời việc vì hợp đồng lao động có thời hạn hết hạn và không được gia hạn (chỉ khi người đó mong muốn gia hạn nhưng không đạt được thỏa thuận về việc gia hạn) hoặc vì lý do bất khả kháng khác.
+
+@ 15 31c5e7c1d77e
+# Xác nhận thất nghiệp tại Hello Work
+1: Trợ cấp cơ bản được trả cho người có tư cách hưởng (trừ từ mục sau đến Mục 4, sau đây gọi là "người đủ điều kiện hưởng") cho những ngày đang thất nghiệp (chỉ những ngày được xác nhận là đang thất nghiệp; sau đây trong tiểu mục này cũng vậy).
+2: Người đủ điều kiện hưởng muốn được xác nhận là đang thất nghiệp theo khoản trước (sau đây trong tiểu mục này gọi là "xác nhận thất nghiệp") thì sau khi rời việc phải đến cơ quan ổn định việc làm công (Hello Work) và nộp đơn tìm việc, theo bộ lệnh của Bộ Y tế, Lao động và Phúc lợi.
+3: Việc xác nhận thất nghiệp được thực hiện tại cơ quan ổn định việc làm công đã nhận đơn tìm việc, cứ 4 tuần một lần tính từ ngày người đủ điều kiện hưởng đến lần đầu sau khi rời việc, cho từng ngày trong 28 ngày ngay trước đó. Tuy nhiên, Bộ trưởng Bộ Y tế, Lao động và Phúc lợi có thể quy định khác về việc xác nhận thất nghiệp của người đủ điều kiện hưởng đang theo học nghề công và các chương trình tương tự do trưởng cơ quan ổn định việc làm công chỉ định (là việc học nghề do cơ sở phát triển năng lực nghề nghiệp công được nhà nước, tỉnh, thành phố, thị trấn, làng và Tổ chức hỗ trợ việc làm cho người cao tuổi, người khuyết tật và người tìm việc thành lập thực hiện (gồm cả việc học nghề do Đại học Tổng hợp phát triển năng lực nghề nghiệp thực hiện), việc học nghề được công nhận quy định tại khoản 2 Điều 4 Luật Hỗ trợ người tìm việc đặc định có việc làm thông qua thực hiện học nghề (Luật số 47 năm Bình Thành 23, tức năm 2011) (trừ loại do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định), và việc đào tạo hoặc khóa học khác được thực hiện theo pháp luật để giúp người thất nghiệp dễ thích nghi với môi trường làm việc hoặc có được kiến thức, kỹ năng cần cho việc làm, do chính lệnh quy định; sau đây cũng vậy) và người đủ điều kiện hưởng khác do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định.
+4: Bất kể quy định tại hai khoản trước, người đủ điều kiện hưởng có thể được xác nhận thất nghiệp bằng cách nộp giấy chứng nhận ghi lý do không thể đến cơ quan ổn định việc làm công, theo bộ lệnh của Bộ Y tế, Lao động và Phúc lợi, khi thuộc một trong các trường hợp sau:
+4.1: Không thể đến cơ quan ổn định việc làm công vì bệnh hoặc thương tích và thời gian đó kéo dài liên tục dưới 15 ngày.
+4.2: Không thể đến cơ quan ổn định việc làm công vì đi phỏng vấn với nơi tuyển người theo giới thiệu của cơ quan ổn định việc làm công.
+4.3: Không thể đến cơ quan ổn định việc làm công vì theo học nghề công và các chương trình tương tự do trưởng cơ quan ổn định việc làm công chỉ định.
+4.4: Không thể đến cơ quan ổn định việc làm công vì thiên tai hoặc lý do bất khả kháng khác.
+5: Việc xác nhận thất nghiệp được thực hiện sau khi xác nhận người đủ điều kiện hưởng đã có hoạt động tìm việc như phỏng vấn với nơi tuyển người, được cơ quan ổn định việc làm công, cơ quan ổn định việc làm khác hoặc tổ chức giới thiệu việc làm giới thiệu việc hay hướng nghiệp, theo bộ lệnh của Bộ Y tế, Lao động và Phúc lợi.
+
+@ 16 c3b89562054a
+# Mức trợ cấp cơ bản mỗi ngày
+1: Mức trợ cấp cơ bản mỗi ngày bằng tiền lương ngày nhân với 50% (với tiền lương ngày từ 2.460 yên đến dưới 4.920 yên (nếu các mức này đã được thay đổi theo Điều 18 thì là mức sau thay đổi) là 80%; với tiền lương ngày từ 4.920 yên đến 12.090 yên (nếu các mức này đã được thay đổi theo Điều đó thì là mức sau thay đổi) là tỷ lệ do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định trong khoảng từ 80% đến 50%, giảm dần khi tiền lương ngày tăng dần).
+2: Khi áp dụng khoản trước đối với người đủ điều kiện hưởng từ 60 tuổi đến dưới 65 tuổi vào ngày rời việc làm phát sinh tư cách hưởng, tại khoản đó cụm từ "50%" được đọc là "45%", và cụm từ "từ 4.920 yên đến 12.090 yên" được đọc là "từ 4.920 yên đến 10.880 yên".
+
+@ 20 04109b20dd15
+# Thời hạn hưởng: trong vòng 1 năm sau khi rời việc
+1: Trừ khi Luật này có quy định khác, trợ cấp cơ bản được trả cho những ngày thất nghiệp nằm trong khoảng thời gian quy định tại từng điểm sau đây tùy theo loại người đủ điều kiện hưởng (nếu trong khoảng thời gian đó người không thể đi làm liên tục từ 30 ngày trở lên do mang thai, sinh con, chăm con hoặc lý do khác do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định đã báo việc đó cho trưởng cơ quan ổn định việc làm công (Hello Work) theo bộ lệnh của Bộ Y tế, Lao động và Phúc lợi thì được cộng thêm số ngày không thể đi làm do lý do đó; nếu khoảng thời gian sau khi cộng vượt 4 năm thì là 4 năm), nhiều nhất bằng số ngày hưởng quy định tại khoản 1 Điều 22:
+1.1: Người đủ điều kiện hưởng không thuộc điểm sau và điểm 3: 1 năm tính từ ngày tiếp theo của ngày rời việc làm phát sinh tư cách hưởng trợ cấp cơ bản đó (sau đây trong tiểu mục này gọi là "ngày chuẩn")
+1.2: Người đủ điều kiện hưởng thuộc điểm 1 khoản 2 Điều 22 vào ngày chuẩn: khoảng thời gian 1 năm cộng 60 ngày tính từ ngày tiếp theo của ngày chuẩn
+1.3: Người đủ điều kiện hưởng đặc định quy định tại khoản 2 Điều 23 thuộc điểm con thứ nhất của điểm 2 khoản 1 Điều đó vào ngày chuẩn: khoảng thời gian 1 năm cộng 30 ngày tính từ ngày tiếp theo của ngày chuẩn
+2: Đối với người đủ điều kiện hưởng đã rời việc do đến tuổi nghỉ hưu (chỉ tuổi nghỉ hưu từ độ tuổi do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định trở lên) hoặc lý do khác do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định, nếu người đó mong muốn chưa nộp đơn tìm việc theo khoản 2 Điều 15 trong một khoảng thời gian nhất định sau khi rời việc và đã báo việc đó cho trưởng cơ quan ổn định việc làm công theo bộ lệnh của Bộ Y tế, Lao động và Phúc lợi, thì tại khoản trước cụm từ "khoảng thời gian quy định tại từng điểm sau đây tùy theo loại người đủ điều kiện hưởng" được đọc là "khoảng thời gian gộp của khoảng thời gian quy định tại từng điểm sau đây tùy theo loại người đủ điều kiện hưởng và khoảng thời gian tương ứng với khoảng thời gian nhất định mong muốn chưa nộp đơn tìm việc quy định tại khoản sau (tối đa 1 năm) (nếu đã nộp đơn tìm việc theo khoản 2 Điều 15 trong khoảng thời gian nhất định mong muốn chưa nộp đơn tìm việc đó thì là khoảng thời gian quy định tại từng điểm đó cộng thêm khoảng thời gian tương ứng từ ngày tiếp theo của ngày rời việc làm phát sinh tư cách hưởng trợ cấp cơ bản đó (sau đây trong tiểu mục này gọi là "ngày chuẩn") đến ngày trước ngày nộp đơn tìm việc)", cụm từ "trong khoảng thời gian đó" được đọc là "trong khoảng thời gian gộp đó", và tại điểm 1 khoản đó cụm từ "ngày rời việc làm phát sinh tư cách hưởng trợ cấp cơ bản đó (sau đây trong tiểu mục này gọi là "ngày chuẩn")" được đọc là "ngày chuẩn".
+3: Trong trường hợp của hai khoản trước, khi người có tư cách hưởng ở khoản 1 (sau đây trong khoản này gọi là "tư cách hưởng trước") có được tư cách hưởng mới, tư cách hưởng của người cao tuổi quy định tại khoản 2 Điều 37-3 hoặc tư cách hưởng đặc biệt quy định tại khoản 2 Điều 39 trong khoảng thời gian theo hai khoản trước, thì từ ngày có được tư cách đó, trợ cấp cơ bản dựa trên tư cách hưởng trước không được trả nữa.
+
+@ 21 2d212446fa25
+# Thời gian chờ 7 ngày
+1: Trợ cấp cơ bản không được trả trong thời gian mà số ngày thất nghiệp (gồm cả những ngày không thể đi làm vì bệnh hoặc thương tích), kể từ ngày người đủ điều kiện hưởng nộp đơn tìm việc lần đầu tại cơ quan ổn định việc làm công (Hello Work) sau khi rời việc làm phát sinh tư cách hưởng trợ cấp cơ bản đó, cộng lại chưa đủ 7 ngày.
+
+@ 22 36c3d85db97c
+# Số ngày hưởng khi tự thôi việc
+1: Số ngày được trả trợ cấp cơ bản dựa trên một tư cách hưởng (sau đây gọi là "số ngày hưởng quy định") là số ngày quy định tại từng điểm sau đây tùy theo loại người đủ điều kiện hưởng:
+1.1: Người đủ điều kiện hưởng có thời gian làm cơ sở tính từ 20 năm trở lên: 150 ngày
+1.2: Người đủ điều kiện hưởng có thời gian làm cơ sở tính từ 10 năm đến dưới 20 năm: 120 ngày
+1.3: Người đủ điều kiện hưởng có thời gian làm cơ sở tính dưới 10 năm: 90 ngày
+2: Bất kể quy định tại khoản trước, số ngày hưởng quy định của người đủ điều kiện hưởng ở khoản trước khó tìm được việc vì lý do do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định là số ngày quy định tại từng điểm sau đây tùy theo loại, nếu thời gian làm cơ sở tính từ 1 năm trở lên; là 150 ngày nếu thời gian làm cơ sở tính dưới 1 năm:
+2.1: Người đủ điều kiện hưởng từ 45 tuổi đến dưới 65 tuổi vào ngày chuẩn: 360 ngày
+2.2: Người đủ điều kiện hưởng dưới 45 tuổi vào ngày chuẩn: 300 ngày
+3: Thời gian làm cơ sở tính ở hai khoản trước là khoảng thời gian người đủ điều kiện hưởng quy định tại hai khoản đó được thuê liên tục đến ngày chuẩn với tư cách người tham gia bảo hiểm tại doanh nghiệp thuộc diện áp dụng của cùng một chủ doanh nghiệp (với người đã từng tham gia bảo hiểm trước ngày trở thành người tham gia bảo hiểm của khoảng thời gian được thuê đó thì là tổng của khoảng thời gian được thuê đó và khoảng thời gian đã tham gia bảo hiểm trước đây). Tuy nhiên, nếu trong đó có khoảng thời gian nêu tại các điểm sau thì tính sau khi trừ toàn bộ khoảng thời gian thuộc các điểm đó:
+3.1: Khi ngày gần nhất không còn là người tham gia bảo hiểm, trước ngày trở thành người tham gia bảo hiểm của khoảng thời gian được thuê đó hoặc khoảng thời gian đã tham gia bảo hiểm trước đây, không nằm trong khoảng 1 năm trước ngày trở thành người tham gia bảo hiểm: khoảng thời gian đã tham gia bảo hiểm trước ngày gần nhất không còn là người tham gia bảo hiểm đó
+3.2: Với người đã từng nhận trợ cấp cơ bản hoặc trợ cấp một lần đặc biệt trước ngày trở thành người tham gia bảo hiểm của khoảng thời gian được thuê đó: khoảng thời gian đã tham gia bảo hiểm trước ngày rời việc làm phát sinh tư cách hưởng các trợ cấp đó hoặc tư cách hưởng đặc biệt quy định tại khoản 2 Điều 39
+3.3: Với người đã từng nhận trợ cấp nghỉ để học tập, đào tạo: khoảng thời gian đã tham gia bảo hiểm trước ngày bắt đầu nghỉ quy định tại khoản 1 Điều 60-3 và khoảng thời gian nghỉ được trả trợ cấp đó
+3.4: Với người đã từng nhận trợ cấp nghỉ chăm con hoặc trợ cấp nghỉ chăm con khi mới sinh: khoảng thời gian nghỉ được trả các trợ cấp đó
+4: Đối với một khoảng thời gian đã tham gia bảo hiểm, nếu ngày trở thành người tham gia bảo hiểm sớm hơn ngày cách 2 năm trước ngày có xác nhận theo Điều 9 về việc đã trở thành người tham gia bảo hiểm, thì khi tính theo khoản trước, người đó được coi là đã trở thành người tham gia bảo hiểm vào ngày cách 2 năm trước ngày có xác nhận đó.
+5: Khi áp dụng khoản trước đối với người đáp ứng cả hai yêu cầu sau (trừ người đã biết việc quy định tại điểm 1), tại khoản đó cụm từ "ngày cách 2 năm trước ngày có xác nhận đó" được đọc là "ngày do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định là thời điểm sớm nhất trong những thời kỳ rõ ràng đã có việc trừ vào tiền lương trả cho người đó số tiền tương đương phần người tham gia bảo hiểm phải chịu quy định tại điểm 2 khoản sau":
+5.1: Việc khai báo theo Điều 7 đối với người đó đã không được thực hiện.
+5.2: Căn cứ giấy tờ do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định, có thời kỳ trước ngày cách 2 năm trước ngày có xác nhận theo Điều 9 về việc đã trở thành người tham gia bảo hiểm mà rõ ràng đã có việc trừ vào tiền lương trả cho người đó số tiền tương đương phần người tham gia bảo hiểm phải chịu theo khoản 1 Điều 32 Luật Thu phí.
+
+@ 23 e7b3a4ded59a
+# Số ngày hưởng khi bị sa thải hoặc công ty phá sản
+1: Bất kể quy định tại khoản 1 Điều trước, số ngày hưởng quy định của người đủ điều kiện hưởng đặc định (chỉ người có thời gian làm cơ sở tính quy định tại khoản 3 Điều trước (sau đây trong Điều này gọi là "thời gian làm cơ sở tính") từ 1 năm trở lên, với người nêu tại điểm 5 thì từ 5 năm trở lên) là số ngày quy định tại từng điểm sau đây tùy theo loại người đủ điều kiện hưởng đặc định:
+1.1: Người đủ điều kiện hưởng đặc định từ 60 tuổi đến dưới 65 tuổi vào ngày chuẩn: số ngày quy định tại các điểm con sau đây tùy theo thời gian làm cơ sở tính
+1.1.1: Từ 20 năm trở lên: 240 ngày
+1.1.2: Từ 10 năm đến dưới 20 năm: 210 ngày
+1.1.3: Từ 5 năm đến dưới 10 năm: 180 ngày
+1.1.4: Từ 1 năm đến dưới 5 năm: 150 ngày
+1.2: Người đủ điều kiện hưởng đặc định từ 45 tuổi đến dưới 60 tuổi vào ngày chuẩn: số ngày quy định tại các điểm con sau đây tùy theo thời gian làm cơ sở tính
+1.2.1: Từ 20 năm trở lên: 330 ngày
+1.2.2: Từ 10 năm đến dưới 20 năm: 270 ngày
+1.2.3: Từ 5 năm đến dưới 10 năm: 240 ngày
+1.2.4: Từ 1 năm đến dưới 5 năm: 180 ngày
+1.3: Người đủ điều kiện hưởng đặc định từ 35 tuổi đến dưới 45 tuổi vào ngày chuẩn: số ngày quy định tại các điểm con sau đây tùy theo thời gian làm cơ sở tính
+1.3.1: Từ 20 năm trở lên: 270 ngày
+1.3.2: Từ 10 năm đến dưới 20 năm: 240 ngày
+1.3.3: Từ 5 năm đến dưới 10 năm: 180 ngày
+1.3.4: Từ 1 năm đến dưới 5 năm: 150 ngày
+1.4: Người đủ điều kiện hưởng đặc định từ 30 tuổi đến dưới 35 tuổi vào ngày chuẩn: số ngày quy định tại các điểm con sau đây tùy theo thời gian làm cơ sở tính
+1.4.1: Từ 20 năm trở lên: 240 ngày
+1.4.2: Từ 10 năm đến dưới 20 năm: 210 ngày
+1.4.3: Từ 5 năm đến dưới 10 năm: 180 ngày
+1.4.4: Từ 1 năm đến dưới 5 năm: 120 ngày
+1.5: Người đủ điều kiện hưởng đặc định dưới 30 tuổi vào ngày chuẩn: số ngày quy định tại điểm con sau đây tùy theo thời gian làm cơ sở tính
+1.5.1: Từ 10 năm trở lên: 180 ngày
+1.5.2: Từ 5 năm đến dưới 10 năm: 120 ngày
+2: Người đủ điều kiện hưởng đặc định ở khoản trước là người đủ điều kiện hưởng (trừ người đủ điều kiện hưởng quy định tại khoản 2 Điều trước) thuộc một trong các điểm sau:
+2.1: Người có việc rời việc làm phát sinh tư cách hưởng trợ cấp cơ bản đó đi kèm với việc doanh nghiệp của chủ doanh nghiệp đã thuê người đó bị phá sản (là việc có yêu cầu mở thủ tục phá sản, mở thủ tục phục hồi dân sự, mở thủ tục tái tổ chức công ty, mở thanh lý đặc biệt, hoặc tình huống thuộc lý do khác do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định; tại điểm 1 khoản 2 Điều 57 và điểm 1 khoản 2 Điều 60-4 cũng vậy), hoặc với việc thu hẹp hay bãi bỏ doanh nghiệp thuộc diện áp dụng của chủ doanh nghiệp đó, do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định
+2.2: Ngoài người nêu tại điểm trước, người đã rời việc do bị sa thải (trừ trường hợp do lý do nghiêm trọng thuộc trách nhiệm của bản thân; tại điểm 2 khoản 2 Điều 57 và điểm 2 khoản 2 Điều 60-4 cũng vậy) hoặc lý do khác do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định
+
+@ 32 43cd5e8a95c9
+# Tạm ngừng trả khi từ chối việc được giới thiệu
+1: Khi người đủ điều kiện hưởng (trừ người đang nhận trợ cấp kéo dài để học nghề, trợ cấp kéo dài cá nhân, trợ cấp kéo dài theo vùng rộng hoặc trợ cấp kéo dài toàn quốc; sau đây trong Điều này cũng vậy) từ chối làm công việc do cơ quan ổn định việc làm công (Hello Work) giới thiệu hoặc từ chối theo học nghề công và các chương trình tương tự do trưởng cơ quan đó chỉ định thì không được trả trợ cấp cơ bản trong 1 tháng tính từ ngày từ chối. Tuy nhiên, quy định này không áp dụng khi thuộc một trong các trường hợp sau:
+1.1: Công việc được giới thiệu, hoặc nghề được chỉ định theo học nghề công và các chương trình tương tự, được thừa nhận là không phù hợp xét theo khả năng của người đủ điều kiện hưởng.
+1.2: Để đi làm hoặc để theo học nghề công và các chương trình tương tự cần phải đổi nơi cư trú hoặc nơi ở hiện tại mà việc đổi đó được thừa nhận là khó khăn.
+1.3: Tiền lương của nơi làm việc thấp một cách bất hợp lý so với mức lương chung của công việc cùng loại và kỹ năng cùng mức độ trong cùng khu vực.
+1.4: Được giới thiệu đến cơ sở thuộc trường hợp quy định tại Điều 20 Luật Ổn định việc làm (trừ phần ngoại lệ của khoản 2).
+1.5: Có lý do chính đáng khác.
+2: Khi người đủ điều kiện hưởng, không có lý do chính đáng, từ chối nhận hướng nghiệp cần thiết để thúc đẩy việc đi làm lại do cơ quan ổn định việc làm công thực hiện theo tiêu chuẩn của Bộ trưởng Bộ Y tế, Lao động và Phúc lợi, thì không được trả trợ cấp cơ bản trong khoảng thời gian do trưởng cơ quan ổn định việc làm công quyết định, trong phạm vi không quá 1 tháng tính từ ngày từ chối.
+3: Việc xác định người đủ điều kiện hưởng có thuộc một trong các điểm của khoản 1 hay không và có lý do chính đáng quy định tại khoản trước hay không do trưởng cơ quan ổn định việc làm công thực hiện theo tiêu chuẩn của Bộ trưởng Bộ Y tế, Lao động và Phúc lợi.
+
+@ 33 a4772683b007
+# Tạm ngừng trả khi tự ý thôi việc hoặc bị sa thải do lỗi nặng
+1: Khi người tham gia bảo hiểm bị sa thải vì lý do nghiêm trọng thuộc trách nhiệm của bản thân hoặc thôi việc vì lý do cá nhân mà không có lý do chính đáng, thì không được trả trợ cấp cơ bản trong khoảng thời gian do trưởng cơ quan ổn định việc làm công (Hello Work) quyết định, từ 1 tháng đến 3 tháng sau khi hết khoảng thời gian theo Điều 21. Tuy nhiên, quy định này không áp dụng đối với người đủ điều kiện hưởng sau đây (với người nêu tại điểm 1 thì chỉ trong thời gian theo học nghề công và các chương trình tương tự do trưởng cơ quan ổn định việc làm công chỉ định và thời gian sau ngày học xong; với người nêu tại điểm 3 thì chỉ trong thời gian theo đào tạo quy định tại điểm 2 và thời gian sau ngày học xong):
+1.1: Người đủ điều kiện hưởng theo học nghề công và các chương trình tương tự do trưởng cơ quan ổn định việc làm công chỉ định (trừ người thuộc điểm sau)
+1.2: Người đủ điều kiện hưởng đã theo học tập, đào tạo quy định tại khoản 1 Điều 60-2 hoặc đào tạo khác do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định trong vòng 1 năm trước ngày chuẩn (chỉ người đã thôi việc vì lý do cá nhân mà không có lý do chính đáng; tại điểm sau cũng vậy)
+1.3: Người đủ điều kiện hưởng theo đào tạo quy định tại điểm trước từ ngày chuẩn trở đi (trừ người thuộc điểm đó)
+2: Việc xác định người đủ điều kiện hưởng có thuộc trường hợp ở khoản trước hay không do trưởng cơ quan ổn định việc làm công thực hiện theo tiêu chuẩn của Bộ trưởng Bộ Y tế, Lao động và Phúc lợi.
+3: Khi trợ cấp cơ bản không được trả theo khoản 1 do việc rời việc làm phát sinh tư cách hưởng trợ cấp cơ bản, nếu khoảng thời gian không được trả đó cộng với số ngày do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định trong phạm vi trên 7 ngày đến 30 ngày và số ngày tương ứng số ngày hưởng quy định của tư cách hưởng đó vượt 1 năm (với người đủ điều kiện hưởng thuộc điểm 1 khoản 2 Điều 22 vào ngày rời việc làm phát sinh tư cách hưởng trợ cấp cơ bản đó thì là khoảng thời gian 1 năm cộng 60 ngày), thì bất kể quy định tại khoản 1 và khoản 2 Điều 20, thời hạn hưởng của người đó là khoảng thời gian theo hai khoản đó cộng thêm phần vượt.
+4: Đối với người đủ điều kiện hưởng thuộc khoản trước, tại khoản 1 Điều 24 cụm từ "khoản 1 và khoản 2 Điều 20" được đọc là "khoản 3 Điều 33".
+5: Những việc cần thiết về điều chỉnh thời hạn hưởng khi người đủ điều kiện hưởng thuộc khoản 3 nhận trợ cấp kéo dài cá nhân, trợ cấp kéo dài theo vùng rộng, trợ cấp kéo dài toàn quốc hoặc trợ cấp kéo dài để học nghề do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định.
+
+@ 61-7 d912e450bb1c
+# Trợ cấp nghỉ chăm con
+1: Trợ cấp nghỉ chăm con được trả theo từng đơn vị kỳ trả khi người tham gia bảo hiểm (trừ người tham gia bảo hiểm đặc biệt được thuê ngắn hạn và người lao động công nhật tham gia bảo hiểm; sau đây trong chương này cũng vậy) nghỉ để nuôi con dưới 1 tuổi của mình (gồm cả người mà người tham gia bảo hiểm đã yêu cầu tòa án gia đình cho xác lập quan hệ nhận con nuôi đặc biệt quy định tại khoản 1 Điều 817-2 Bộ luật Dân sự (Luật số 89 năm Minh Trị 29, tức năm 1896) giữa mình và người đó theo khoản đó (chỉ khi vụ việc xét xử gia đình về yêu cầu này đang được tòa án thụ lý) và đang được người tham gia bảo hiểm thực tế trông nom; trẻ em được giao cho người tham gia bảo hiểm là cha mẹ nuôi tạm thời để nhận con nuôi quy định tại điểm 2 Điều 6-4 Luật Phúc lợi trẻ em (Luật số 164 năm Chiêu Hòa 22, tức năm 1947) theo khoản 1 Điều 27 Luật đó (chỉ phần liên quan đến điểm 3); và người được giao, theo bộ lệnh của Bộ Y tế, Lao động và Phúc lợi, cho người tham gia bảo hiểm do bộ lệnh đó quy định là tương tự những người trên; sau đây trong chương này cũng vậy) (nếu thuộc trường hợp do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định là việc nghỉ trong thời gian sau ngày con đủ 1 tuổi đặc biệt cần thiết để tiếp tục việc làm thì là con dưới 1 tuổi 6 tháng (nếu thuộc trường hợp do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định là việc nghỉ trong thời gian sau ngày con đủ 1 tuổi 6 tháng đặc biệt cần thiết để tiếp tục việc làm thì là con dưới 2 tuổi)), theo bộ lệnh của Bộ Y tế, Lao động và Phúc lợi (sau đây trong mục này, khoản 1 và điểm 1 khoản 6 Điều 61-12 gọi là "nghỉ chăm con"), và trong 2 năm trước ngày bắt đầu lần nghỉ chăm con đó (nếu đã nghỉ chăm con từ 2 lần trở lên cho người con đó thì là lần nghỉ đầu tiên; sau đây trong khoản này và khoản 3 cũng vậy) (với người tham gia bảo hiểm mà trong 2 năm trước ngày bắt đầu nghỉ chăm con không được trả lương liên tục từ 30 ngày trở lên do bệnh, thương tích hoặc lý do khác do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định thì là 2 năm cộng thêm số ngày không được trả lương do lý do đó (nếu vượt 4 năm thì là 4 năm)) có tổng thời gian được coi là tham gia bảo hiểm từ 12 tháng trở lên.
+2: Khi người tham gia bảo hiểm đã từng nhận trợ cấp nghỉ chăm con theo mục này mà nghỉ chăm con từ 3 lần trở lên cho cùng một người con (trừ trường hợp do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định) thì, bất kể quy định tại khoản trước, không được trả trợ cấp nghỉ chăm con cho lần nghỉ thứ 3 trở đi.
+3: "Thời gian được coi là tham gia bảo hiểm" ở khoản 1 là khoảng thời gian tương ứng với thời gian tham gia bảo hiểm tính được khi coi ngày bắt đầu nghỉ chăm con là ngày không còn là người tham gia bảo hiểm và áp dụng Điều 14 (trừ điểm 3 khoản 2).
+4: Khi áp dụng khoản 1 và khoản trước đối với người tham gia bảo hiểm đã nghỉ theo khoản 2 Điều 65 Luật Tiêu chuẩn lao động mà thời gian được coi là tham gia bảo hiểm quy định tại khoản trước chưa đủ 12 tháng, thì tại khoản 1 cụm từ "ngày bắt đầu lần nghỉ chăm con đó (nếu đã nghỉ chăm con từ 2 lần trở lên cho người con đó thì là lần nghỉ đầu tiên; sau đây trong khoản này và khoản 3 cũng vậy)" được đọc là "ngày chuẩn đặc biệt (là ngày bắt đầu nghỉ theo khoản 1 Điều 65 Luật Tiêu chuẩn lao động cho người con đó (nếu thấy việc lấy ngày đó là không thích hợp vì lý do do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định thì là ngày do bộ lệnh đó quy định tương ứng với lý do); sau đây trong khoản này và khoản 3 cũng vậy)", cụm từ "ngày bắt đầu nghỉ chăm con" được đọc là "ngày chuẩn đặc biệt", và tại khoản trước cụm từ "ngày bắt đầu nghỉ chăm con" được đọc là "ngày chuẩn đặc biệt".
+5: Trong Điều này, "đơn vị kỳ trả" là một khoảng thời gian khi chia thời gian đã nghỉ chăm con thành từng khoảng, từ ngày bắt đầu nghỉ chăm con, hoặc từ ngày tương ứng với ngày đó trong mỗi tháng và nằm trong thời gian đã nghỉ chăm con (tháng không có ngày tương ứng thì là ngày cuối tháng; sau đây trong khoản này và khoản sau gọi là "ngày tương ứng ngày bắt đầu nghỉ"), đến ngày trước ngày tương ứng ngày bắt đầu nghỉ của tháng tiếp theo (với tháng có ngày kết thúc nghỉ chăm con thì đến ngày kết thúc nghỉ chăm con).
+6: Mức trợ cấp nghỉ chăm con cho một đơn vị kỳ trả bằng 50% (chỉ trong khoảng tính từ ngày bắt đầu nghỉ chăm con đó (nếu đã nghỉ chăm con từ 2 lần trở lên cho cùng một người con thì là lần nghỉ đầu tiên) đến khi số ngày nghỉ được trả trợ cấp nghỉ chăm con cộng lại đủ 180 ngày thì là 67%) của số tiền có được khi lấy số tiền tương đương tiền lương ngày tính theo Điều 17, coi người tham gia bảo hiểm có thể nhận trợ cấp nghỉ chăm con là người đủ điều kiện hưởng và coi ngày trước ngày người đó bắt đầu nghỉ chăm con được trả trợ cấp (nếu đã nghỉ chăm con từ 2 lần trở lên cho cùng một người con thì là lần nghỉ đầu tiên) là ngày rời việc làm phát sinh tư cách hưởng (sau đây trong khoản này và khoản sau gọi là "tiền lương ngày lúc bắt đầu nghỉ"), nhân với số ngày quy định tại từng điểm sau đây tùy theo loại đơn vị kỳ trả (tại khoản sau gọi là "số ngày được trả") (nếu ngày thứ 180 của số ngày nghỉ được trả trợ cấp nghỉ chăm con nằm trong đơn vị kỳ trả thì mức trợ cấp là tổng của: 67% số tiền bằng tiền lương ngày lúc bắt đầu nghỉ nhân với số ngày từ ngày tương ứng ngày bắt đầu nghỉ đến ngày thứ 180 của số ngày nghỉ đó; và 50% số tiền bằng tiền lương ngày lúc bắt đầu nghỉ nhân với số ngày từ ngày thứ 181 của số ngày nghỉ đó đến ngày sớm hơn trong hai ngày là ngày kết thúc nghỉ chăm con và ngày trước ngày tương ứng ngày bắt đầu nghỉ của tháng sau). Khi áp dụng Điều đó trong trường hợp này, tại khoản 1 Điều đó cụm từ "phần ngoại lệ của khoản 1" được đọc là "phần ngoại lệ của khoản 1 và điểm 3 khoản 2", và tại khoản 4 Điều đó cụm từ "số tiền nêu tại điểm 2" được đọc là "số tiền quy định tại điểm con thứ ba của điểm 2":
+6.1: Đơn vị kỳ trả không phải là đơn vị kỳ trả nêu tại điểm sau: 30 ngày
+6.2: Đơn vị kỳ trả có ngày kết thúc nghỉ chăm con: số ngày từ ngày bắt đầu nghỉ chăm con hoặc ngày tương ứng ngày bắt đầu nghỉ trong đơn vị kỳ trả đó đến ngày kết thúc nghỉ chăm con
+7: Bất kể quy định tại khoản trước, khi người tham gia bảo hiểm đã nghỉ chăm con được chủ doanh nghiệp đang thuê mình trả lương trong đơn vị kỳ trả, nếu tiền lương đó cộng với mức trợ cấp nghỉ chăm con của đơn vị kỳ trả đó từ 80% số tiền bằng tiền lương ngày lúc bắt đầu nghỉ nhân với số ngày được trả trở lên, thì mức trợ cấp nghỉ chăm con của đơn vị kỳ trả đó là 80% số tiền bằng tiền lương ngày lúc bắt đầu nghỉ nhân với số ngày được trả, trừ đi tiền lương đó. Trong trường hợp này, nếu tiền lương đó từ 80% số tiền bằng tiền lương ngày lúc bắt đầu nghỉ nhân với số ngày được trả trở lên thì, bất kể quy định tại khoản 1, không được trả trợ cấp nghỉ chăm con cho đơn vị kỳ trả có trả tiền lương đó.
+8: Đối với người con do người tham gia bảo hiểm nuôi, khi vợ hoặc chồng của người đó (gồm cả người chưa đăng ký kết hôn nhưng thực tế ở trong hoàn cảnh giống như quan hệ hôn nhân; tại điểm 3 khoản 1 và khoản 2 Điều 61-10 cũng vậy) nghỉ để nuôi người con đó vào bất kỳ ngày nào từ ngày con đủ 1 tuổi trở về trước, thì khi áp dụng khoản 1, tại khoản đó cụm từ "dưới 1 tuổi của mình" được đọc là "dưới 1 tuổi 2 tháng của mình".
+
+@ 69 641d08266a2a
+# Khiếu nại
+1: Người không đồng ý với quyết định xử lý về xác nhận theo Điều 9, về trợ cấp thất nghiệp và các trợ cấp liên quan cùng trợ cấp nghỉ chăm con và các trợ cấp liên quan (sau đây gọi là "các trợ cấp thất nghiệp và trợ cấp khác"), hoặc với quyết định xử lý theo khoản 1 hoặc khoản 2 Điều 10-4 (gồm cả trường hợp áp dụng tương tự các quy định này tại khoản 5 Điều 61-6) có thể yêu cầu thẩm tra với thẩm tra viên bảo hiểm việc làm; người không đồng ý với quyết định của thẩm tra viên có thể yêu cầu tái thẩm tra với Hội đồng thẩm tra bảo hiểm lao động.
+2: Người đã yêu cầu thẩm tra theo khoản trước, nếu quá 3 tháng tính từ ngày tiếp theo của ngày yêu cầu mà chưa có quyết định về yêu cầu đó thì có thể coi như thẩm tra viên bảo hiểm việc làm đã bác yêu cầu.
+3: Về việc tạm hoãn hoàn thành thời hiệu và tính lại thời hiệu, yêu cầu thẩm tra và yêu cầu tái thẩm tra ở khoản 1 được coi là yêu cầu trước tòa án.
+4: Đối với yêu cầu thẩm tra và yêu cầu tái thẩm tra ở khoản 1, Chương II (trừ Điều 22) và Chương IV Luật Thẩm tra khiếu nại hành chính (Luật số 68 năm Bình Thành 26, tức năm 2014) không áp dụng.
+
+@ 73 3ab530bced56
+# Cấm đối xử bất lợi
+1: Chủ doanh nghiệp không được sa thải hoặc đối xử bất lợi khác với người lao động vì lý do người đó đã yêu cầu xác nhận theo Điều 8 hoặc đã đề nghị theo khoản 1 Điều 37-5.
+
+@ 74 c7019caddb25
+# Thời hiệu 2 năm
+1: Quyền nhận hoặc quyền được hoàn trả các trợ cấp thất nghiệp và trợ cấp khác, cùng quyền thu số tiền đã bị lệnh phải nộp theo khoản 1 hoặc khoản 2 Điều 10-4 (gồm cả trường hợp áp dụng tương tự các quy định này tại khoản 5 Điều 61-6), bị mất theo thời hiệu khi đã qua 2 năm kể từ lúc có thể thực hiện các quyền đó.
+2: Khi mức lương bình quân theo năm tài chính được sửa làm cho Bộ trưởng Bộ Y tế, Lao động và Phúc lợi thay đổi số tiền thuộc diện tự động thay đổi quy định tại khoản 4 Điều 18, số tiền khấu trừ quy định tại điểm 1 khoản 1 Điều 19, hoặc mức giới hạn trợ cấp quy định tại điểm 2 khoản 1 Điều 61 hay khoản 2 Điều 61-12, mà có các trợ cấp thất nghiệp và trợ cấp khác được tính lại số tiền do thay đổi đó, thì khoản 1 Điều 31 Luật Kế toán (Luật số 35 năm Chiêu Hòa 22, tức năm 1947) không áp dụng đối với quyền nhận phần các trợ cấp thất nghiệp và trợ cấp khác chưa trả theo Điều 10-3 (gồm cả trường hợp áp dụng tương tự tại khoản 5 Điều 61-6) liên quan đến các trợ cấp đó.

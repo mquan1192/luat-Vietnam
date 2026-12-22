@@ -1865,7 +1865,7 @@ fn hit_li(app: &App, h: &super::search::Hit, q: &str, in_group: bool) -> String 
 }
 
 /// "Nghị định 47/2017/NĐ-CP" (bỏ phần trống).
-fn loai_so(c: &CatItem) -> String {
+pub(super) fn loai_so(c: &CatItem) -> String {
     [c.loai.as_str(), c.so_ky_hieu.as_str()]
         .iter()
         .filter(|x| !x.is_empty())
@@ -3183,6 +3183,7 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
     // Cấp tiêu đề cho trình đọc màn hình: h1 là tên văn bản; Phần / Chương cấp 2, Mục cấp 3,
     // Điều nằm ngay dưới cấp đang mở (không nhảy cấp khi chương không có mục).
     let (mut sec_open, mut muc_open) = (false, false);
+    let dau = super::doi::dau(app, d);
     for (i, n) in d.cau_truc.iter().enumerate() {
         let (tag, lv) = match n.kind {
             Kind::MoDau | Kind::Cuoi => ("h3", 0),
@@ -3240,6 +3241,12 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
                 ten = esc(&n.tieu_de),
             );
             in_art = true;
+            if let Some(x) = dau.dieu.get(&a) {
+                let _ = write!(
+                    body,
+                    r#"<p class="dasua">Đã được sửa, xem thay đổi: {x}</p>"#
+                );
+            }
             let _ = write!(
                 toc,
                 r##"<a class="lv3" href="#{}">{}</a>"##,
@@ -3469,7 +3476,7 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         (String::new(), "doc notoc")
     };
     let s = format!(
-        r##"<div class="{cls}">{toc_html}<article data-cite="{cite}"><div class="khead"><p class="kind">{loai}, {cq}</p><div class="vbt"><a class="tonguon" href="#nguon">{ICON_KHIEN}Phiếu nguồn</a><span class="cochu" role="group" aria-label="Cỡ chữ" hidden><button type="button" data-c="-1" aria-label="Chữ nhỏ hơn" title="Chữ nhỏ hơn">A−</button><button type="button" data-c="1" aria-label="Chữ lớn hơn" title="Chữ lớn hơn">A+</button></span><button class="inb inall" type="button" hidden title="In văn bản kèm nguồn">{ICON_IN}<span>In</span></button></div></div><h1 class="title">{t}{tt}</h1><p class="sub">{ty}</p>{facts}{lvs}{het}{note}{sodo}{nhanh}<div class="body">{body}</div></article><aside class="side{hasrel}" aria-label="Nguồn của văn bản"><div class="box" id="nguon">{stamp}<h2>{ICON_KHIEN}Phiếu nguồn</h2>{src}</div>{rel}<p class="legal">Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Khi cần căn cứ pháp lý, hãy dùng bản gốc ở nguồn ghi trên.</p></aside></div>"##,
+        r##"<div class="{cls}">{toc_html}<article data-cite="{cite}"><div class="khead"><p class="kind">{loai}, {cq}</p><div class="vbt"><a class="tonguon" href="#nguon">{ICON_KHIEN}Phiếu nguồn</a><span class="cochu" role="group" aria-label="Cỡ chữ" hidden><button type="button" data-c="-1" aria-label="Chữ nhỏ hơn" title="Chữ nhỏ hơn">A−</button><button type="button" data-c="1" aria-label="Chữ lớn hơn" title="Chữ lớn hơn">A+</button></span><button class="inb inall" type="button" hidden title="In văn bản kèm nguồn">{ICON_IN}<span>In</span></button></div></div><h1 class="title">{t}{tt}</h1><p class="sub">{ty}</p>{facts}{lvs}{het}{note}{doi}{sodo}{nhanh}<div class="body">{body}</div></article><aside class="side{hasrel}" aria-label="Nguồn của văn bản"><div class="box" id="nguon">{stamp}<h2>{ICON_KHIEN}Phiếu nguồn</h2>{src}</div>{rel}<p class="legal">Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Khi cần căn cứ pháp lý, hãy dùng bản gốc ở nguồn ghi trên.</p></aside></div>"##,
         cite = esc(&cite),
         loai = esc(&d.loai),
         cq = esc(&or_none(&d.co_quan)),
@@ -3477,6 +3484,7 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         ty = esc(d.trich_yeu.trim().trim_end_matches('.')),
         tt = tt_badge(&d.tinh_trang),
         hasrel = if rel.is_empty() { "" } else { " hasrel" },
+        doi = dau.dau_trang,
         sodo = so_do(app, d, false),
     );
     layout(
@@ -3533,6 +3541,10 @@ pub fn huong_dan(app: &App) -> String {
         );
     }
     s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>Sơ đồ quan hệ</h2><div><p>Tìm đúng tên một văn bản (ví dụ "luật bảo hiểm xã hội") thì trang kết quả có thêm sơ đồ: bên trái là văn bản mà nó thay thế, sửa đổi hoặc hướng dẫn, bên phải là văn bản ra sau tác động tới nó. Viền nét đứt là văn bản đã hết hiệu lực; bấm vào ô để mở văn bản. Ở trang văn bản, sơ đồ nằm trong mục "Sơ đồ quan hệ" thu gọn đầu trang. Quan hệ do máy tự nhận từ điều khoản thi hành, nên có thể thiếu.</p></div></section>"#);
+    let _ = write!(
+        s,
+        r#"<section class="hd-s"><h2><b class="num">+</b>Thay đổi gì?</h2><div><p>Với luật sửa đổi, trang <a href="{b}/thay-doi">Thay đổi gì?</a> đặt chữ trước khi sửa cạnh chữ sau khi sửa: chữ bỏ đi gạch ngang, chữ thêm vào gạch chân. Cột bên trái là chữ ngay trước lần sửa đó, đã gồm các lần sửa trước. Ở trang của luật gốc, điều nào đã bị sửa có ghi chú ngay dưới tên điều. Máy tự ghép nên có thể sót hoặc nhầm; câu lệnh chưa ghép được liệt kê ở cuối mỗi luật kèm lý do. Hiện mới có luật, bộ luật, pháp lệnh, chưa có nghị định.</p></div></section>"#
+    );
     sec(
         &mut s,
         2,
@@ -3769,6 +3781,11 @@ pub fn tong_hop(app: &App) -> String {
         );
     }
     s.push_str("</div>");
+    let _ = write!(
+        s,
+        r#"<h2 class="sec">{ICON_VB}Thay đổi gì?</h2><p class="lede"><a href="{}/thay-doi">Xem điều cũ cạnh điều mới</a> của từng luật sửa đổi, bổ sung.</p>"#,
+        app.base
+    );
     if !app.dieu_hanh.is_empty() {
         let _ = write!(
             s,
