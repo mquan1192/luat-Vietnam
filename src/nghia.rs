@@ -44,6 +44,14 @@ pub const FILE_XEP_LAI: &str = "model.onnx";
 pub const XEP_LAI_TOKEN: usize = 256;
 /// Câu hỏi dài hơn chừng này token thì cắt bớt khi xếp lại.
 const XEP_LAI_TOKEN_HOI: usize = 64;
+/// Mô hình đọc kỹ (cross-encoder lớn, chuyên tiếng Việt) nằm trong thư mục con này của thư mục mô
+/// hình, có bộ tách từ riêng: AITeamVN/Vietnamese_Reranker (Apache-2.0), bản ONNX 8 bit tự chuyển.
+pub const THU_MUC_DOC_KY: &str = "doc-ky";
+pub const DOC_KY_TEN: &str = "Vietnamese_Reranker";
+/// 16 ký tự đầu mã SHA-256 của `doc-ky/model.onnx` mà ngưỡng điểm trong `web::ai_chon` đã đo.
+pub const DOC_KY_REVISION: &str = "1e09ffa0d383ba15";
+/// Mỗi cặp (câu hỏi, điều) đưa vào mô hình đọc kỹ tối đa chừng này token.
+pub const DOC_KY_TOKEN: usize = 512;
 /// Số đoạn mô hình xếp lại chấm trong một lần chạy.
 const XEP_LAI_LO: usize = 4;
 
@@ -253,6 +261,12 @@ pub fn co_xep_lai(dir: &Path) -> bool {
     dir.join(THU_MUC_XEP_LAI).join(FILE_XEP_LAI).is_file() && dir.join(FILE_TACH_TU).is_file()
 }
 
+/// Thư mục mô hình có đủ file của mô hình đọc kỹ không.
+pub fn co_doc_ky(dir: &Path) -> bool {
+    let d = dir.join(THU_MUC_DOC_KY);
+    d.join(FILE_XEP_LAI).is_file() && d.join(FILE_TACH_TU).is_file()
+}
+
 /// Đường dẫn `libonnxruntime.so`: biến môi trường `ORT_DYLIB_PATH`, hoặc file trong thư mục mô hình.
 pub fn thu_vien(dir: &Path) -> PathBuf {
     std::env::var_os("ORT_DYLIB_PATH")
@@ -435,6 +449,8 @@ mod xep {
     /// Mô hình xếp lại (cross-encoder): chấm mức hợp giữa câu hỏi và từng điều.
     pub struct XepLai {
         mh: chay::MoHinhTho,
+        /// Số token tối đa của một cặp (câu hỏi, đoạn).
+        token: usize,
     }
 
     impl XepLai {
@@ -448,6 +464,21 @@ mod xep {
                     &dir.join(FILE_TACH_TU),
                     luong,
                 )?,
+                token: XEP_LAI_TOKEN,
+            })
+        }
+
+        /// Nạp mô hình đọc kỹ ở `<dir>/doc-ky`, chạy `luong` luồng.
+        pub fn mo_doc_ky(dir: &Path, luong: usize) -> Result<Self> {
+            let d = dir.join(THU_MUC_DOC_KY);
+            Ok(XepLai {
+                mh: chay::MoHinhTho::mo(
+                    &thu_vien(dir),
+                    &d.join(FILE_XEP_LAI),
+                    &d.join(FILE_TACH_TU),
+                    luong,
+                )?,
+                token: DOC_KY_TOKEN,
             })
         }
 
@@ -458,7 +489,7 @@ mod xep {
             }
             let mut hoi = self.mh.ma(q);
             hoi.truncate(XEP_LAI_TOKEN_HOI);
-            let con = XEP_LAI_TOKEN.saturating_sub(hoi.len() + 4).max(16);
+            let con = self.token.saturating_sub(hoi.len() + 4).max(16);
             // Cặp của XLM-RoBERTa: <s> câu hỏi </s></s> đoạn </s>.
             let cap: Vec<Vec<i64>> = doan
                 .iter()
@@ -521,6 +552,10 @@ mod xep {
     impl XepLai {
         pub fn mo(_dir: &Path, _luong: usize) -> Result<Self> {
             bail!("bản build này không có mô hình xếp lại (thiếu tính năng `nghia`)")
+        }
+
+        pub fn mo_doc_ky(_dir: &Path, _luong: usize) -> Result<Self> {
+            bail!("bản build này không có mô hình đọc kỹ (thiếu tính năng `nghia`)")
         }
 
         pub fn cham(&self, _q: &str, _doan: &[String]) -> Result<Vec<f32>> {

@@ -1,6 +1,6 @@
 //! Máy chủ web tra cứu luật. Ví dụ: `luat-web --data . --listen 127.0.0.1:8090 --base /luat`
 
-use anyhow::Result;
+use anyhow::{Context, Result};
 use clap::Parser;
 use luat::web::{cua_tim, router, search, App, Config, LUOT_VAN_BAN};
 use std::path::PathBuf;
@@ -71,8 +71,21 @@ struct Cli {
     /// nạp được ONNX Runtime).
     #[arg(long)]
     nhung: bool,
-    /// Số luồng cho khối "AI chọn" (mô hình xếp lại ở <mô hình>/xep-lai, tải bằng
-    /// deploy/tai-mo-hinh.sh). 0 = tắt khối này.
+    /// Gốc API của dịch vụ đọc kỹ cho khối "AI chọn", vd. http://ai.lan:8100/rerank/v1. Không đặt
+    /// thì lấy QHOME_AI_RERANK_URL. Chỉ gọi khi có token trong QHOME_AI_TOKEN. Không có dịch vụ
+    /// thì dùng mô hình ở <mô hình>/doc-ky nếu có, không thì chỉ mô hình nhỏ.
+    #[arg(long, env = "LUAT_DOC_KY_URL")]
+    doc_ky_url: Option<String>,
+    /// Đặt 0 hoặc false để không gọi dịch vụ đọc kỹ dù đã cấu hình.
+    #[arg(long, default_value = "1", env = "LUAT_DOC_KY_XA")]
+    doc_ky_xa: String,
+    /// Không chạy trang web: chạy dịch vụ đọc kỹ ở địa chỉ này (vd. 127.0.0.1:8102) với mô hình ở
+    /// <mô hình>/doc-ky, dùng LUAT_AI_CHON_LUONG luồng. Chạy ở máy AI, đứng sau proxy kiểm token;
+    /// đặt QHOME_AI_TOKEN thì dịch vụ tự kiểm token, bắt buộc khi địa chỉ không phải 127.0.0.1.
+    #[arg(long)]
+    dich_vu_xep_lai: Option<String>,
+    /// Số luồng cho các mô hình của khối "AI chọn" chạy tại chỗ (<mô hình>/xep-lai và doc-ky, tải
+    /// bằng deploy/tai-mo-hinh.sh). 0 = tắt khối này.
     #[arg(long, default_value_t = 2, env = "LUAT_AI_CHON_LUONG")]
     ai_chon_luong: usize,
     /// Hiện cả trả lời soạn sẵn chưa duyệt (trang_thai: ban-nhap). Chỉ bật ở máy thử.
@@ -104,6 +117,9 @@ fn main() -> Result<()> {
             cli.luong,
         );
     }
+    if let Some(dia_chi) = &cli.dich_vu_xep_lai {
+        return dich_vu_xep_lai(&cli, dia_chi);
+    }
     let index_dir = cli
         .index
         .clone()
@@ -130,6 +146,18 @@ fn main() -> Result<()> {
                     .clone()
                     .filter(co)
                     .or(std::env::var(luat::nghia_xa::BIEN_URL).ok()),
+                std::env::var(luat::nghia_xa::BIEN_TOKEN).ok(),
+            )
+        },
+        doc_ky_xa: if tat(&cli.doc_ky_xa) {
+            None
+        } else {
+            let co = |s: &String| !s.trim().is_empty();
+            luat::nghia_xa::CauHinh::tu(
+                cli.doc_ky_url
+                    .clone()
+                    .filter(co)
+                    .or(std::env::var(luat::xep_xa::BIEN_URL).ok()),
                 std::env::var(luat::nghia_xa::BIEN_TOKEN).ok(),
             )
         },
@@ -180,6 +208,49 @@ fn main() -> Result<()> {
     }
     rt.shutdown_timeout(Duration::from_secs(5));
     r
+}
+
+/// Dịch vụ đọc kỹ (`--dich-vu-xep-lai`): chỉ nạp mô hình lớn, không đụng tới kho văn bản.
+fn dich_vu_xep_lai(cli: &Cli, dia_chi: &str) -> Result<()> {
+    use luat::nghia::{XepLai, DOC_KY_REVISION, DOC_KY_TEN, FILE_XEP_LAI, THU_MUC_DOC_KY};
+    let dia_chi: std::net::SocketAddr = dia_chi
+        .parse()
+        .with_context(|| format!("địa chỉ {dia_chi} phải có dạng 127.0.0.1:8102"))?;
+    let token = std::env::var(luat::nghia_xa::BIEN_TOKEN)
+        .ok()
+        .filter(|t| !t.trim().is_empty());
+    anyhow::ensure!(
+        token.is_some() || dia_chi.ip().is_loopback(),
+        "nghe ở {dia_chi} thì phải đặt {}",
+        luat::nghia_xa::BIEN_TOKEN
+    );
+    let dir = cli
+        .mo_hinh
+        .clone()
+        .unwrap_or_else(|| cli.data.join(luat::nghia::THU_MUC_MO_HINH));
+    let file = dir.join(THU_MUC_DOC_KY).join(FILE_XEP_LAI);
+    anyhow::ensure!(
+        luat::xep_xa::dung_ban(&file)?,
+        "{} không phải bản {DOC_KY_REVISION} của {DOC_KY_TEN}",
+        file.display()
+    );
+    let luong = cli.ai_chon_luong.max(1);
+    let mh = XepLai::mo_doc_ky(&dir, luong)?;
+    // Chạy thử một lượt: lỗi mô hình lộ ngay lúc khởi động, và câu hỏi đầu tiên không bị chậm.
+    mh.cham("thử", &["Điều 1. Phạm vi điều chỉnh".to_string()])?;
+    let r = luat::xep_xa::router(Box::new(move |q, d| mh.cham(q, d)), token.as_deref());
+    tokio::runtime::Builder::new_multi_thread()
+        .worker_threads(1)
+        .enable_all()
+        .build()?
+        .block_on(async move {
+            let l = tokio::net::TcpListener::bind(dia_chi).await?;
+            eprintln!("Dịch vụ đọc kỹ: {DOC_KY_TEN}, {luong} luồng, nghe {dia_chi}.");
+            axum::serve(l, r)
+                .with_graceful_shutdown(tin_hieu_dung())
+                .await?;
+            Ok(())
+        })
 }
 
 /// Chờ tối đa khi dừng (systemd mặc định chờ 90 giây rồi mới buộc dừng).

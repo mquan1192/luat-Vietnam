@@ -43,6 +43,7 @@ fn search_and_render() {
         nhat_ky: false,
         mo_hinh_dir: None,
         nhung_xa: None,
+        doc_ky_xa: None,
         ai_chon_luong: 0,
         tra_loi_nhap: false,
     })
@@ -210,6 +211,7 @@ fn search_and_render() {
         nhat_ky: false,
         mo_hinh_dir: None,
         nhung_xa: None,
+        doc_ky_xa: None,
         ai_chon_luong: 0,
         tra_loi_nhap: false,
     })
@@ -255,6 +257,7 @@ fn rebuild_keeps_index_dir() {
         nhat_ky: false,
         mo_hinh_dir: None,
         nhung_xa: None,
+        doc_ky_xa: None,
         ai_chon_luong: 0,
         tra_loi_nhap: false,
     })
@@ -315,6 +318,7 @@ fn get_site(base: &str, path: &str, site_url: Option<&str>) -> reqwest::blocking
             nhat_ky: false,
             mo_hinh_dir: None,
             nhung_xa: None,
+            doc_ky_xa: None,
             ai_chon_luong: 0,
             tra_loi_nhap: false,
         })
@@ -564,6 +568,7 @@ fn ngay_khong_ro_va_cap_tieu_de() {
         nhat_ky: false,
         mo_hinh_dir: None,
         nhung_xa: None,
+        doc_ky_xa: None,
         ai_chon_luong: 0,
         tra_loi_nhap: false,
     })
@@ -603,6 +608,7 @@ fn bu_loai_trong() {
         nhat_ky: false,
         mo_hinh_dir: None,
         nhung_xa: None,
+        doc_ky_xa: None,
         ai_chon_luong: 0,
         tra_loi_nhap: false,
     })
@@ -691,6 +697,7 @@ fn load_app(root: &std::path::Path) -> App {
         nhat_ky: false,
         mo_hinh_dir: None,
         nhung_xa: None,
+        doc_ky_xa: None,
         ai_chon_luong: 0,
         tra_loi_nhap: false,
     })
@@ -1182,6 +1189,7 @@ fn nhat_ky_cau_tim_khong_ra() {
             nhat_ky: true,
             mo_hinh_dir: None,
             nhung_xa: None,
+            doc_ky_xa: None,
             ai_chon_luong: 0,
             tra_loi_nhap: false,
         })
@@ -1271,11 +1279,14 @@ fn ai_chon_xep_hang_khong_chan_trang_khac() {
     let so_cham = Arc::new(AtomicUsize::new(0));
     let dem = so_cham.clone();
     app.ai_chon = Some(
-        AiChon::voi(Box::new(move |_, van| {
-            dem.fetch_add(1, Ordering::SeqCst);
-            anyhow::ensure!(doi.lock().unwrap().recv()?, "mô hình lỗi (thử)");
-            Ok(vec![1.0; van.len()])
-        }))
+        AiChon::voi(
+            Some(Box::new(move |_, van| {
+                dem.fetch_add(1, Ordering::SeqCst);
+                anyhow::ensure!(doi.lock().unwrap().recv()?, "mô hình lỗi (thử)");
+                Ok(vec![1.0; van.len()])
+            })),
+            None,
+        )
         .unwrap(),
     );
     app.cua_tim = Cua::moi(1, 0, Duration::from_millis(50));
@@ -1348,6 +1359,51 @@ fn ai_chon_xep_hang_khong_chan_trang_khac() {
     assert_eq!(r.headers()["retry-after"], "5");
     drop(phep);
     assert_eq!(goi("/tim", "thời hạn sử dụng đất").0, 200);
+    let _ = fs::remove_dir_all(&root);
+}
+
+#[test]
+fn ai_chon_doc_ky_loi_thi_lui_ve_mo_hinh_nho() {
+    use luat::web::{
+        ai_chon::{AiChon, Cach, Chac},
+        search::{Filt, Xem},
+    };
+    use std::sync::atomic::{AtomicBool, Ordering};
+    let root = fixture("ai-ky");
+    let app = load_app(&root);
+    let hong = Arc::new(AtomicBool::new(true));
+    let h2 = hong.clone();
+    let ai = AiChon::voi(
+        Some(Box::new(|_, d| Ok(vec![1.0; d.len()]))),
+        Some(Box::new(move |_, d| {
+            anyhow::ensure!(!h2.load(Ordering::SeqCst), "dịch vụ lỗi (thử)");
+            // Đoạn đưa cho mô hình lớn có tên văn bản đứng trước.
+            assert!(d.iter().all(|x| x.contains(". Điều ")), "{d:?}");
+            Ok(vec![4.0; d.len()])
+        })),
+    )
+    .unwrap();
+    let q = "thời hạn sử dụng đất";
+    let fl = Filt::default();
+    let r = app
+        .search
+        .search_ex(q, fl, 0, 20, false, Xem::VanBan)
+        .unwrap();
+    let kq = ai.chon(&app.data_root, &app.search, q, &fl, &r).unwrap();
+    assert_eq!((kq.cach, kq.chac), (Cach::DuPhong, Chac::Thuong));
+    let khoi = luat::web::html::ai_chon_khoi(&app, q, &kq);
+    assert!(khoi.contains("dùng mô hình nhỏ hơn"), "{khoi}");
+    hong.store(false, Ordering::SeqCst);
+    let kq = ai.chon(&app.data_root, &app.search, q, &fl, &r).unwrap();
+    assert_eq!((kq.cach, kq.chac), (Cach::Ky, Chac::Cao));
+    assert!(!kq.chon.is_empty());
+    let khoi = luat::web::html::ai_chon_khoi(&app, q, &kq);
+    assert!(khoi.contains("Khớp cao") && !khoi.contains("mô hình nhỏ hơn"));
+
+    // Chỉ có mô hình lớn mà nó lỗi: báo lỗi, không trả khối rỗng.
+    let ai = AiChon::voi(None, Some(Box::new(|_, _| anyhow::bail!("hỏng")))).unwrap();
+    assert!(ai.chon(&app.data_root, &app.search, q, &fl, &r).is_err());
+    assert!(AiChon::voi(None, None).is_err());
     let _ = fs::remove_dir_all(&root);
 }
 
@@ -1854,6 +1910,7 @@ fn trang_tim_khong_in_ten_may_dich_vu_ai() {
         nhat_ky: false,
         mo_hinh_dir: Some(mo_hinh),
         nhung_xa: luat::nghia_xa::CauHinh::tu(Some(dia_chi.into()), Some("t".into())),
+        doc_ky_xa: None,
         ai_chon_luong: 0,
         tra_loi_nhap: false,
     })

@@ -1,8 +1,10 @@
 #!/usr/bin/env bash
-# Bảo đảm bản phát hành <tag> có đủ hai file dữ liệu không nằm trong git, để một máy mới cài được
+# Bảo đảm bản phát hành <tag> có đủ các file dữ liệu không nằm trong git, để một máy mới cài được
 # chỉ bằng deploy/cai-lan-dau.sh và deploy/cai-ban-phat-hanh.sh <tag>:
 #   luat-du-lieu-goi.tar.gz   gói Thông tư, Quyết định (goi/)
 #   luat-kho-vecto.tar        kho vectơ tìm theo nghĩa tính sẵn (<chỉ mục>/nghia)
+# và mô hình đọc kỹ của khối "AI chọn" cho máy AI (deploy/cai-doc-ky.sh), khi goi-nen.txt có ghim:
+#   luat-doc-ky.tar           doc-ky/model.onnx, doc-ky/tokenizer.json, libonnxruntime.so
 # Workflow release gọi script này sau khi đưa file chạy lên. Cần gh đã đăng nhập (GH_TOKEN).
 #
 #   deploy/phat-hanh-du-lieu.sh v0.3.0
@@ -113,7 +115,9 @@ GHIM=""
 THIEU=""
 [ "$(ke ban)" = "$TAG" ] && GHIM=1
 
-for ten in luat-du-lieu-goi.tar.gz luat-kho-vecto.tar; do
+TEN=(luat-du-lieu-goi.tar.gz luat-kho-vecto.tar)
+[ -z "$(ke luat-doc-ky.tar)" ] || TEN+=(luat-doc-ky.tar)
+for ten in "${TEN[@]}"; do
   ma=""
   [ -z "$GHIM" ] || ma="$(ke "$ten")"
   if [ -n "$ma" ]; then

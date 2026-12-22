@@ -28,6 +28,9 @@ pub struct Muc {
     pub nho_loi: Duration,
 }
 
+/// Kết quả này chỉ là tạm (nhớ như một việc lỗi: hết `Muc::nho_loi` thì hỏi lại sẽ làm lại).
+pub type LaTam<T> = fn(&T) -> bool;
+
 /// Trạng thái của một khóa.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum TrangThai<T> {
@@ -64,6 +67,7 @@ struct Trong<T> {
 
 struct Chung<T> {
     muc: Muc,
+    la_tam: LaTam<T>,
     trong: Mutex<Trong<T>>,
     co_viec: Condvar,
     vua_xong: Notify,
@@ -89,8 +93,14 @@ pub struct HangCho<T> {
 impl<T: Clone + Send + 'static> HangCho<T> {
     /// Tạo hàng chờ và luồng làm việc của nó (`ten` = tên luồng).
     pub fn mo(ten: &str, muc: Muc) -> std::io::Result<Self> {
+        Self::mo_voi(ten, muc, |_| false)
+    }
+
+    /// Như `mo`; kết quả mà `la_tam` nhận là tạm thì chỉ nhớ `Muc::nho_loi`.
+    pub fn mo_voi(ten: &str, muc: Muc, la_tam: LaTam<T>) -> std::io::Result<Self> {
         let chung = Arc::new(Chung {
             muc,
+            la_tam,
             trong: Mutex::new(Trong {
                 cho: VecDeque::new(),
                 chay: None,
@@ -116,12 +126,12 @@ impl<T: Clone + Send + 'static> HangCho<T> {
         let dem = t.dem;
         if let Some(x) = t.xong.get_mut(khoa) {
             match &x.kq {
-                Some(kq) => {
+                Some(kq) if !(self.chung.la_tam)(kq) || x.luc.elapsed() <= muc.nho_loi => {
                     x.dung = dem;
                     return TrangThai::Xong(kq.clone());
                 }
                 None if x.luc.elapsed() <= muc.nho_loi => return TrangThai::Loi,
-                None => {
+                _ => {
                     t.xong.remove(khoa);
                 }
             }
@@ -176,6 +186,11 @@ impl<T: Clone + Send + 'static> HangCho<T> {
                 return self.hoi(khoa, &tao);
             }
         }
+    }
+
+    /// Số việc đang đứng chờ, không tính việc đang chạy.
+    pub fn so_cho(&self) -> usize {
+        self.chung.khoa().cho.len()
     }
 
     /// Ngừng nhận việc, bỏ các việc đang chờ, đợi việc đang chạy xong (tối đa `lau`).
@@ -317,6 +332,23 @@ mod tests {
             bo_sau: LAU,
             nho_loi: LAU,
         }
+    }
+
+    #[test]
+    fn ket_qua_tam_chi_nho_mot_luc() {
+        let muc = Muc {
+            nho_loi: Duration::from_millis(40),
+            ..muc()
+        };
+        let h = HangCho::mo_voi("thu", muc, |x: &i32| *x < 0).unwrap();
+        h.hoi("tam", || Box::new(|| Ok(-1)));
+        h.hoi("that", || Box::new(|| Ok(1)));
+        assert_eq!(toi_xong(&h, "that"), TrangThai::Xong(1));
+        std::thread::sleep(Duration::from_millis(60));
+        assert_eq!(toi_xong(&h, "that"), TrangThai::Xong(1));
+        // Kết quả tạm đã quá hạn: làm lại.
+        h.hoi("tam", || Box::new(|| Ok(2)));
+        assert_eq!(toi_xong(&h, "tam"), TrangThai::Xong(2));
     }
 
     /// Hỏi tới khi xong hoặc lỗi.
