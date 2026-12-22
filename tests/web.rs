@@ -1959,6 +1959,47 @@ fn muc_phat_giao_thong() {
     let _ = fs::remove_dir_all(&root);
 }
 
+/// Trang biển báo đọc dữ liệu trong repo; chữ người gõ được thoát HTML; quy chuẩn hết hiệu lực thì
+/// cảnh báo và ẩn thẻ ở trang tìm.
+#[test]
+fn bien_bao_giao_thong() {
+    use luat::web::bien_bao::{mot_muc, the_tim, trang, FILE};
+    let root = fixture("bien-bao");
+    let app = load_app(&root);
+    assert!(trang(&app, "", "").is_none() && the_tim(&app, "P.123a").is_empty());
+    fs::create_dir_all(root.join("data/giao-thong")).unwrap();
+    let repo = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    fs::copy(repo.join(FILE), root.join(FILE)).unwrap();
+    let mut app = load_app(&root);
+
+    let p = trang(&app, "cấm rẽ trái", "").unwrap();
+    assert!(p.contains(r#"src="/luat/giao-thong/hinh/P-123a.webp""#));
+    let p = trang(&app, "<script>x", "").unwrap();
+    assert!(!p.contains("<script>x") && p.contains("Không có biển báo"));
+    let m = mot_muc(&app, "b-23").unwrap();
+    assert!(m.contains(r#"id="p-123b""#) && m.contains("Mục B.23 Phụ lục B"));
+    assert!(mot_muc(&app, "khong-co").is_none());
+
+    assert!(the_tim(&app, "biển 102 là gì").contains("P-102.webp"));
+    for q in [
+        "biển đông",
+        "biển số xe máy",
+        "luật biển việt nam",
+        "đường cao tốc",
+    ] {
+        assert!(the_tim(&app, q).is_empty(), "{q}");
+    }
+
+    let mut c = app.catalog[0].clone();
+    c.id = "congbao-43387".into();
+    c.tinh_trang = "het_hieu_luc".into();
+    app.by_id.insert(c.id.clone(), app.catalog.len());
+    app.catalog.push(c);
+    assert!(the_tim(&app, "P.123a").is_empty());
+    assert!(trang(&app, "", "").unwrap().contains("đã hết hiệu lực"));
+    let _ = fs::remove_dir_all(&root);
+}
+
 /// Trang tổng quan: văn bản mới 3 tháng theo nhóm; liên kết "Xem tất cả" ra đúng danh mục đã lọc.
 #[test]
 fn van_ban_moi_ba_thang() {
