@@ -1,6 +1,6 @@
 """Đo khối AI chọn: điều đúng trong 3 điều chọn, điểm cao nhất, thời gian. Mỗi server một lượt, chạy song song.
 Dùng: python3 -I do_ai.py <web>[,<web 2>] <nhãn điều> <bộ câu.tsv>... [--ra kq.tsv]"""
-import sys,re,html,urllib.parse,urllib.request,unicodedata,time,os
+import sys,re,html,urllib.parse,urllib.request,urllib.error,unicodedata,time,os
 from concurrent.futures import ThreadPoolExecutor
 def gap(s):
     s=unicodedata.normalize('NFD',html.unescape(s).lower()).replace('đ','d')
@@ -23,9 +23,19 @@ def mot(x):
     b=web.get()
     try: return mot_(b,x)
     finally: web.put(b)
+def tai(u):  # 202 (còn chờ) và 503 (máy đông): hỏi lại sau Retry-After giây, tối đa 60 lần
+    for _ in range(60):
+        try: r=urllib.request.urlopen(u)
+        except urllib.error.HTTPError as e:
+            if e.code!=503: raise
+            r=e
+        s=r.read().decode()
+        if r.status==200: return s
+        time.sleep(min(float(r.headers.get('Retry-After') or 1),2))
+    raise SystemExit('Khối AI không trả lời: '+u)
 def mot_(b,x):
     f,q,exp=x; t=time.perf_counter()
-    s=urllib.request.urlopen(b+'/tim/ai?q='+urllib.parse.quote(q)).read().decode(); t=time.perf_counter()-t
+    s=tai(b+'/tim/ai?q='+urllib.parse.quote(q)); t=time.perf_counter()-t
     m=re.search(r'data-diem="([^"]*)"',s); hang=None
     for k,li in enumerate(re.findall(r'<li>(.*?)</li>',s,re.S)):
         h=re.sub('<[^>]+>','',re.search(r'<h3>(.*?)</h3>',li,re.S).group(1)); h=gap(re.sub(r'^Điều [^.]*\.\s*','',h))
