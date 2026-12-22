@@ -27,6 +27,9 @@ pub struct HieuLuc {
     pub ngay_chup: NaiveDate,
     /// Mã văn bản trên vbpl.vn.
     pub vbpl: String,
+    /// vbpl.vn ghi hết hiệu lực nhưng văn bản này sửa đổi nó sau ngày đó: kho không theo vbpl.vn.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub trai_voi: Option<String>,
 }
 
 impl HieuLuc {
@@ -96,6 +99,7 @@ impl Bang {
                     het_tu: het.parse().ok(),
                     ngay_chup,
                     vbpl: id.into(),
+                    trai_voi: None,
                 },
             );
         }
@@ -115,12 +119,35 @@ impl Bang {
     /// trong kho hoặc chỉ bãi bỏ chung chung. vbpl.vn ghi hết toàn bộ thì theo vbpl.vn: hết hiệu lực
     /// không đảo ngược, bản chụp cũ vẫn đúng. Chiều ngược lại (kho thấy hết, vbpl.vn còn) thì giữ kết
     /// quả của kho, vì văn bản thay thế có thể ra sau bản chụp.
-    pub fn ap_dung(&self, docs: &mut [VanBan], moc: Option<NaiveDate>) {
+    ///
+    /// vbpl.vn cũng có chỗ sai: Luật Bảo hiểm xã hội 41/2024/QH15 bị ghi hết hiệu lực từ 01/01/2026 trong
+    /// khi Quốc hội còn sửa đổi luật này tháng 11/2026. Văn bản được sửa đổi sau ngày "hết hiệu lực" thì
+    /// không theo vbpl.vn.
+    pub fn ap_dung(&self, docs: &mut [VanBan], ngoai: &[VanBan], moc: Option<NaiveDate>) {
+        let ngay: HashMap<String, (String, NaiveDate)> = docs
+            .iter()
+            .chain(ngoai)
+            .filter_map(|d| Some((d.id.clone(), (d.so_ky_hieu.clone(), d.ngay_ban_hanh?))))
+            .collect();
         for d in docs {
-            let Some(h) = self.tra(d).cloned() else {
+            let Some(mut h) = self.tra(d).cloned() else {
                 d.hieu_luc_vbpl = None;
                 continue;
             };
+            if let (true, Some(het)) = (h.ma == "het", h.het_tu) {
+                h.trai_voi = d
+                    .bi_tac_dong
+                    .iter()
+                    .filter(|q| q.loai == "sua_doi")
+                    .filter_map(|q| ngay.get(q.id.as_deref()?))
+                    .filter(|(_, n)| *n > het)
+                    .max_by_key(|(so, n)| (*n, so.clone()))
+                    .map(|(so, _)| so.clone());
+            }
+            if h.trai_voi.is_some() {
+                d.hieu_luc_vbpl = Some(h);
+                continue;
+            }
             let da_het = h.ma == "het" && h.het_tu.is_none_or(|t| moc.is_none_or(|m| t <= m));
             if da_het {
                 d.tinh_trang = "het_hieu_luc".into();
@@ -253,5 +280,38 @@ mod tests {
         assert_eq!(h.het_tu, Some(ngay("2018-01-01")));
         assert_eq!(h.nhan(), "Hết hiệu lực toàn bộ");
         assert_eq!(chuan_so("007/CP"), "7/CP");
+    }
+
+    #[test]
+    fn khong_theo_vbpl_khi_van_ban_con_duoc_sua() {
+        let vb = |id: &str, so: &str, ngay: &str| -> VanBan {
+            serde_json::from_value(serde_json::json!({
+                "id": id, "so_ky_hieu": so, "loai": "Luật", "co_quan": "Quốc hội",
+                "ngay_ban_hanh": ngay, "trich_yeu": "", "kb_path": "", "so_dieu": 1, "cau_truc": [],
+                "tinh_trang": "con_hieu_luc",
+                "nguon": {"ten": "", "url": "", "fetched_at": "2026-12-01T00:00:00Z", "page_sha256": "", "files": []}
+            }))
+            .unwrap()
+        };
+        let mut a = vb("a", "41/2024/QH15", "2024-06-29");
+        a.bi_tac_dong = serde_json::from_value(serde_json::json!([
+            {"loai": "sua_doi", "so_ky_hieu": "53/2026/QH16", "id": "c"}
+        ]))
+        .unwrap();
+        let mut docs = vec![
+            a,
+            vb("b", "1/2020/QH14", "2020-06-01"),
+            vb("c", "53/2026/QH16", "2026-11-21"),
+        ];
+        let b = Bang::tu_tsv(
+            "41/2024/QH15\t2024-06-29\thet\t2026-01-01\t1\n1/2020/QH14\t2020-06-01\thet\t2025-01-01\t2\n",
+            "2026-08-08".parse().unwrap(),
+        );
+        b.ap_dung(&mut docs, &[], None);
+        assert_eq!(docs[0].tinh_trang, "con_hieu_luc");
+        let h = docs[0].hieu_luc_vbpl.as_ref().unwrap();
+        assert_eq!(h.trai_voi.as_deref(), Some("53/2026/QH16"));
+        assert_eq!(docs[1].tinh_trang, "het_hieu_luc");
+        assert!(docs[2].hieu_luc_vbpl.is_none());
     }
 }

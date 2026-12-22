@@ -1088,7 +1088,7 @@ fn build_set(
     let as_of = as_of(&manifest);
     let moc = as_of.map(|t| t.with_timezone(&vn_tz()).date_naive());
     crate::quan_he::dien(&mut docs, ngoai, moc);
-    crate::vbpl::Bang::doc(&store.root)?.ap_dung(&mut docs, moc);
+    crate::vbpl::Bang::doc(&store.root)?.ap_dung(&mut docs, ngoai, moc);
     for d in docs.iter_mut().filter(|d| an_le_het.contains(&d.id)) {
         d.tinh_trang = "het_hieu_luc".into();
     }
@@ -1259,9 +1259,13 @@ pub fn render_doc(d: &VanBan) -> String {
             .unwrap_or_default();
         let _ = writeln!(
             s,
-            "| Tình trạng trên vbpl.vn (bản chụp {}) | {}{tu} |",
+            "| Tình trạng trên vbpl.vn (bản chụp {}) | {}{tu}{} |",
             vn_date(&h.ngay_chup),
-            h.nhan()
+            h.nhan(),
+            h.trai_voi
+                .as_ref()
+                .map(|s| format!("; kho không theo vì {s} còn sửa đổi văn bản này sau ngày đó"))
+                .unwrap_or_default()
         );
     }
     s.push('\n');

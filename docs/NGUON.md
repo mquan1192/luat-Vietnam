@@ -43,7 +43,7 @@ Nhóm ngắt kết nối có thể chỉ chặn địa chỉ ngoài Việt Nam. 
 
 Bộ dữ liệu do Thịnh Ngô tổng hợp từ vbpl.vn, giấy phép CC BY 4.0, bản đang dùng ghi trong `data/vbpl/nguon.json`. `tools/vbpl_nap.py` tải các tệp parquet đã công bố, không truy cập vbpl.vn.
 
-- **Tình trạng hiệu lực** (`data/vbpl/tinh-trang.tsv`): khớp với kho theo số hiệu và ngày ban hành. vbpl.vn ghi "Hết hiệu lực toàn bộ" thì `luat build` ghi văn bản là hết hiệu lực. Nếu kho thấy văn bản đã bị thay thế mà vbpl.vn còn ghi "Còn hiệu lực" thì giữ kết quả của kho, vì văn bản thay thế có thể ra sau ngày chụp. Trang KB ghi riêng tình trạng của vbpl.vn kèm ngày chụp.
+- **Tình trạng hiệu lực** (`data/vbpl/tinh-trang.tsv`): khớp với kho theo số hiệu và ngày ban hành. vbpl.vn ghi "Hết hiệu lực toàn bộ" thì `luat build` ghi văn bản là hết hiệu lực. Nếu kho thấy văn bản đã bị thay thế mà vbpl.vn còn ghi "Còn hiệu lực" thì giữ kết quả của kho, vì văn bản thay thế có thể ra sau ngày chụp. vbpl.vn cũng có chỗ ghi sai, ví dụ Luật Bảo hiểm xã hội 41/2024/QH15 bị ghi hết hiệu lực từ 01/01/2026 dù còn được sửa đổi cuối năm 2026; văn bản được sửa đổi sau ngày "hết hiệu lực" thì kho không theo vbpl.vn. Trang KB ghi riêng tình trạng của vbpl.vn kèm ngày chụp.
 - **Toàn văn** (`raw/vbpl/`): chỉ nạp văn bản trung ương còn hiệu lực mà kho chưa có, hoặc kho có số hiệu nhưng chưa có nội dung. Bỏ văn bản quá ngắn, sai bảng mã hoặc nhảy số điều. Nhiều văn bản thiếu phụ lục đính kèm, nên trang KB có ghi chú đối chiếu bản gốc.
 - **Quyết định** còn hiệu lực (khoảng 4.800 văn bản) chưa nạp để giữ bộ nhớ của máy nhà trong hạn mức. Cần thì chạy `python3 tools/vbpl_nap.py --ep --loai "Quyết định"`.
 
