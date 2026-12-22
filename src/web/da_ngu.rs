@@ -658,8 +658,7 @@ fn het_phan_tu(s: &str, ten: &str, mo: usize) -> usize {
             Some(x) => (true, x),
             None => (false, r),
         };
-        let la = r.starts_with(ten)
-            && r[ten.len()..].starts_with(|c: char| c == '>' || c == ' ' || c == '\n');
+        let la = r.starts_with(ten) && r[ten.len()..].starts_with(['>', ' ', '\n']);
         let e = p + s[p..].find('>').map_or(s.len() - p, |x| x + 1);
         if la {
             sau = if dong { sau - 1 } else { sau + 1 };
@@ -1503,5 +1502,20 @@ mod tests {
         assert_eq!(tach("/ja/tim"), (Nn::Ja, "/tim"));
         assert_eq!(tach("/english"), (Nn::Vi, "/english"));
         assert_eq!(tach("/"), (Nn::Vi, "/"));
+    }
+
+    /// Câu chỉ hiện khi máy có mô hình AI hoặc bản scan có bảng, test trang web không dựng được.
+    #[test]
+    fn cau_hiem_du_ban_dich() {
+        let html = r##"<p><b>AI chọn</b><em>Khớp cao</em><span>Mô hình ViRanker đọc 31 điều đầu trang và gần nghĩa nhất trong <span class="num">4,2</span> giây, chọn 3 điều hợp câu hỏi nhất.</span></p>
+<p><b>AI chọn</b><em>AI chưa chắc</em><span>Mô hình mMiniLM đọc 20 điều đầu của kết quả trong <span class="num">0,8</span> giây, chọn 3 điều hợp câu hỏi nhất. Mô hình đọc kỹ đang bận nên lượt này dùng mô hình nhỏ hơn.</span></p>
+<p>Đang chờ tới lượt, trước bạn còn 2 câu hỏi. Kết quả bên dưới đã đủ để đọc trước.</p>
+<p>AI đang đọc kỹ khoảng 30 điều để chọn điều hợp câu hỏi nhất, mất vài giây…</p>
+<h2>Ảnh trang gốc có bảng</h2><p>Bảng trong bản scan bị máy đọc sai số và vỡ cột. 5 trang dưới đây là ảnh chụp từ file gốc; bấm vào ảnh để xem to.</p>
+<img alt="Trang 3 của bản gốc, có bảng"><figcaption>Trang 3, <a href="#">mở file gốc</a></figcaption>
+<summary>Chữ máy đọc từ một bảng, có thể sai số; <a href="#anh-bang">xem ảnh gốc</a></summary>"##;
+        for nn in [Nn::En, Nn::Ja] {
+            assert_eq!(dich_soat(nn, "", html).1, Vec::<String>::new(), "{nn:?}");
+        }
     }
 }

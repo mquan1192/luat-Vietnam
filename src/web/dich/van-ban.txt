@@ -299,3 +299,47 @@ ja: 出典にはスキャンPDFしかなく、文字認識は未実施です。
 Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).
 en: The source has only a .doc/.rtf file that has not been converted yet.
 ja: 出典には.doc/.rtfしかなく、変換は未実施です。
+
+Nội dung nhận dạng từ bản scan, có thể sai chữ
+en: Text recognised from a scan; it may contain errors
+ja: スキャンから文字認識した本文のため、誤字の可能性があります
+
+<a>Xem ảnh gốc {1} trang có bảng</a>.
+en: <a>View original images of {1} pages with tables</a>.
+ja: <a>表のある{1}ページの原本画像を見る</a>。
+
+Ảnh trang gốc có bảng
+en: Original pages with tables
+ja: 表のある原本ページ
+
+Bảng trong bản scan bị máy đọc sai số và vỡ cột.
+en: In the scan, the machine misread figures and broke up the columns of the tables.
+ja: スキャンの表は、機械による読み取りで数値の誤りや列の崩れが生じています。
+
+{1} trang dưới đây là ảnh chụp từ file gốc; bấm vào ảnh để xem to.
+en: The {1} pages below are images from the original file; press an image to enlarge it.
+ja: 以下の{1}ページは原本ファイルの画像です。画像を押すと拡大します。
+
+Trang {1} của bản gốc, có bảng
+en: Page {1} of the original, with a table
+ja: 原本の{1}ページ(表あり)
+
+File {1}, trang {2} của bản gốc, có bảng
+en: File {1}, page {2} of the original, with a table
+ja: 原本ファイル{1}の{2}ページ(表あり)
+
+File {1}, trang {2}
+en: File {1}, page {2}
+ja: ファイル{1}、{2}ページ
+
+Trang {1}, <a>mở file gốc</a>
+en: Page {1}, <a>open the original file</a>
+ja: {1}ページ、<a>原本ファイルを開く</a>
+
+File {1}, trang {2}, <a>mở file gốc</a>
+en: File {1}, page {2}, <a>open the original file</a>
+ja: ファイル{1}、{2}ページ、<a>原本ファイルを開く</a>
+
+Chữ máy đọc từ một bảng, có thể sai số; <a>xem ảnh gốc</a>
+en: Text read by machine from a table; figures may be wrong; <a>see the original image</a>
+ja: 表から機械で読み取った文字のため、数値に誤りの可能性があります。<a>原本画像を見る</a>

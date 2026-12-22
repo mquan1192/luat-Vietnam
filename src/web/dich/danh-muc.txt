@@ -334,10 +334,6 @@ Trang kết quả hiện ngay danh sách tìm nhanh.
 en: The results page shows the quick search list right away.
 ja: 結果ページには、まず通常の検索結果がすぐに表示されます。
 
-Trong lúc đó một mô hình AI đọc {=1} điều đầu, rồi điền ba điều hợp câu hỏi nhất vào khối "AI chọn" ở trên cùng sau khoảng một đến hai giây; cần gấp thì kéo xuống đọc danh sách bên dưới, thứ tự ở đó không đổi.
-en: Meanwhile an AI model reads the first {=1} articles and, after about one to two seconds, fills "AI picks" at the top with the three that best fit the question; if you are in a hurry, scroll down to the list below, whose order does not change.
-ja: その間にAIモデルが上位{=1}か条を読み、約1~2秒後に質問に最も合う3か条を一番上の「AIの選択」に表示します。お急ぎの場合は下の一覧をご覧ください。一覧の順序は変わりません。
-
 Khi nhiều người cùng hỏi, khối này ghi còn bao nhiêu câu phía trước và tự điền khi tới lượt; tải lại trang vẫn giữ chỗ.
 en: When many people ask at once, the block shows how many questions are ahead and fills in when your turn comes; reloading keeps your place.
 ja: 質問が集中しているときは、前にある質問の数を表示し、順番が来ると自動で表示します。再読み込みしても順番は保たれます。
@@ -357,3 +353,19 @@ ja: 本サイトはアカウント不要で、利用者を追跡しません。
 Câu tìm không có kết quả được ghi lại để bổ sung từ điển và văn bản còn thiếu: chỉ ghi ngày và câu tìm, không ghi địa chỉ IP hay thông tin về người gõ; câu có thư điện tử hoặc dãy số dài thì không ghi.
 en: Queries with no results are recorded to add missing words and documents: only the date and query, not the IP address or anything about the person; queries containing an email address or a long number are not recorded.
 ja: 結果のなかった検索語は、辞書や不足文書を補うために記録します。記録するのは日付と検索語だけで、IPアドレスや入力者の情報は記録しません。メールアドレスや長い数字を含む検索語は記録しません。
+
+Trong lúc đó một mô hình AI đọc 20 điều đầu, rồi điền ba điều hợp câu hỏi nhất vào khối "AI chọn" ở trên cùng sau khoảng một đến hai giây; cần gấp thì kéo xuống đọc danh sách bên dưới, thứ tự ở đó không đổi.
+en: Meanwhile an AI model reads the first 20 articles and, after about one to two seconds, fills "AI picks" at the top with the three that best fit the question; if you are in a hurry, scroll down to the list below, whose order does not change.
+ja: その間にAIモデルが上位20か条を読み、約1~2秒後に質問に最も合う3か条を一番上の「AIの選択」に表示します。お急ぎの場合は下の一覧をご覧ください。一覧の順序は変わりません。
+
+Trong lúc đó một mô hình AI chuyên tiếng Việt đọc 20 điều đầu cùng các điều gần nghĩa nhất trong cả kho, rồi điền ba điều hợp câu hỏi nhất vào khối "AI chọn" ở trên cùng sau vài giây.
+en: Meanwhile an AI model specialised in Vietnamese reads the first 20 articles together with the articles closest in meaning across the whole collection and, after a few seconds, fills "AI picks" at the top with the three that best fit the question.
+ja: その間にベトナム語に特化したAIモデルが、上位20か条と全収録文書の中で意味が最も近い条を読み、数秒後に質問に最も合う3か条を一番上の「AIの選択」に表示します。
+
+Nhãn "Khớp cao" nghĩa là mô hình rất chắc (khi đo thử, khoảng 8 trên 10 câu có nhãn này được chọn đúng điều); nhãn "AI chưa chắc" nghĩa là chưa thấy điều nào hợp hẳn.
+en: "Strong match" means the model is very confident (in our tests, about 8 in 10 questions with this label got the right article); "AI not sure" means no article fits well.
+ja: 「一致度が高い」はモデルの確信度が高いことを示します(試験では、この表示が付いた質問の約10問中8問で正しい条が選ばれました)。「AIの確信度が低い」は、十分に合う条が見つからなかったことを示します。
+
+Khi mô hình này bận, một mô hình nhỏ hơn làm thay và khối có ghi rõ; cần gấp thì kéo xuống đọc danh sách bên dưới, thứ tự ở đó không đổi.
+en: When this model is busy, a smaller one takes over and the block says so; if you are in a hurry, scroll down to the list below, whose order does not change.
+ja: このモデルが混雑しているときは、より小さいモデルが代わり、その旨を表示します。お急ぎの場合は下の一覧をご覧ください。一覧の順序は変わりません。

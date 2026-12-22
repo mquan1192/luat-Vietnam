@@ -542,10 +542,6 @@ AI chưa thấy điều nào hợp câu hỏi trong các kết quả đầu.
 en: AI found no article fitting the question among the top results.
 ja: 上位の結果の中に、質問に合う条は見つかりませんでした。
 
-Mô hình {=1} đọc {2} điều đầu của kết quả trong <span>{3}</span> ms, chọn {4} điều hợp câu hỏi nhất.
-en: The {=1} model read the first {2} articles of the results in <span>{3}</span> ms and picked the {4} that best fit the question.
-ja: {=1}モデルが結果の上位{2}か条を<span>{3}</span>ミリ秒で読み、質問に最も合う{4}か条を選びました。
-
 Điểm của mô hình thấp: có thể kho chưa có điều trả lời câu hỏi này.
 en: The model's score is low: the collection may not have an article that answers this question.
 ja: モデルの評価点が低く、この質問に答える条が未収録の可能性があります。
@@ -639,3 +635,31 @@ ja: リクエストの処理中にサーバーでエラーが発生しました�
 Hãy thử lại sau ít phút, hoặc về <a>trang tìm kiếm</a>.
 en: Try again in a few minutes, or go back to the <a>search page</a>.
 ja: 数分後にもう一度お試しになるか、<a>検索ページ</a>にお戻りください。
+
+AI đang đọc kỹ khoảng 30 điều để chọn điều hợp câu hỏi nhất, mất vài giây…
+en: AI is reading about 30 articles closely to pick the ones that best fit your question; this takes a few seconds…
+ja: AIが約30か条を精読し、質問に最も合う条を選んでいます。数秒かかります…
+
+Mô hình {=1} đọc {2} điều đầu của kết quả trong <span>{3}</span> giây, chọn {4} điều hợp câu hỏi nhất.
+en: The {=1} model read the first {2} articles of the results in <span>{3}</span> seconds and picked the {4} that best fit the question.
+ja: {=1}モデルが結果の上位{2}か条を<span>{3}</span>秒で読み、質問に最も合う{4}か条を選びました。
+
+Mô hình {=1} đọc {2} điều đầu trang và gần nghĩa nhất trong <span>{3}</span> giây, chọn {4} điều hợp câu hỏi nhất.
+en: The {=1} model read {2} articles, those at the top of the page and those closest in meaning, in <span>{3}</span> seconds and picked the {4} that best fit the question.
+ja: {=1}モデルが上位の条と意味が最も近い条の計{2}か条を<span>{3}</span>秒で読み、質問に最も合う{4}か条を選びました。
+
+Mô hình đọc kỹ đang bận nên lượt này dùng mô hình nhỏ hơn.
+en: The close-reading model is busy, so a smaller model was used this time.
+ja: 精読モデルが混雑しているため、今回はより小さいモデルを使いました。
+
+Khớp cao
+en: Strong match
+ja: 一致度が高い
+
+AI chưa chắc
+en: AI not sure
+ja: AIの確信度が低い
+
+Có thể kho chưa có điều trả lời câu hỏi này, nên xem thêm các kết quả bên dưới.
+en: The collection may not have an article that answers this question, so check the results below as well.
+ja: この質問に答える条が未収録の可能性があるため、下の結果もご確認ください。

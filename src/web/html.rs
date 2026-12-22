@@ -2289,10 +2289,24 @@ pub fn tra_loi(app: &App) -> String {
     )
 }
 
-/// Khối "AI chọn" có áp dụng cho lượt tìm này không: câu từ hai từ, không tìm trong tên văn bản,
+/// Dòng báo cho người hỏi bằng tiếng Anh, tiếng Nhật, viết bằng tiếng của họ.
+fn tieng_line(r: &super::search::Results) -> &'static str {
+    use super::ngon_ngu::Tieng;
+    match r.tieng {
+        Some(Tieng::Anh) => {
+            r#"<p class="tieng" lang="en">Your question was matched by meaning against Vietnamese legal texts. The articles below are in Vietnamese.</p>"#
+        }
+        Some(Tieng::Nhat) => {
+            r#"<p class="tieng" lang="ja">ご質問の意味に近いベトナム法の条文を表示しています。条文はベトナム語です。</p>"#
+        }
+        None => "",
+    }
+}
+
+/// Khối "AI chọn" có áp dụng cho lượt tìm này không: câu từ hai từ (hoặc bốn chữ Nhật), không tìm trong tên văn bản,
 /// xếp theo độ khớp, không có ngoặc kép (người dùng muốn đúng cụm đã gõ).
 pub fn ai_chon_ap_dung(q: &str, td: bool, sx: &str) -> bool {
-    !td && sx.is_empty() && !q.contains('"') && q.split_whitespace().count() >= 2
+    !td && sx.is_empty() && !q.contains('"') && super::ngon_ngu::du_dai(q)
 }
 
 /// Khung giữ chỗ của khối "AI chọn" (trang đầu): chiều cao cố định để khi kết quả AI về, phần
@@ -2305,19 +2319,25 @@ fn ai_chon_khung(
     page: usize,
     r: &super::search::Results,
 ) -> String {
-    if app.ai_chon.is_none() || page > 0 || r.so_muc == 0 || !ai_chon_ap_dung(q, f.td, f.sx) {
+    let Some(ky) = app.ai_chon.as_ref().map(|a| a.doc_ky()) else {
+        return String::new();
+    };
+    if page > 0 || r.so_muc == 0 || !ai_chon_ap_dung(q, f.td, f.sx) {
         return String::new();
     }
     let url = tim_url(app, q, f, xem, 0).replacen("/tim?", "/tim/ai?", 1);
     format!(
         r#"<section class="aichon" data-ai="{url}" aria-label="AI chọn" aria-busy="true"><p class="aichon-k"><b>AI chọn</b><span class="aichon-cho" role="status">{}</span></p><div class="aichon-sk" aria-hidden="true"><i></i><i></i><i></i></div></section><noscript><style>.aichon{{display:none}}</style></noscript>"#,
-        ai_chon_dang_cho(0)
+        ai_chon_dang_cho(0, ky)
     )
 }
 
-/// Câu trạng thái trong khung chờ; `truoc` = số câu hỏi phải xong trước câu này.
-pub fn ai_chon_dang_cho(truoc: usize) -> String {
-    if truoc == 0 {
+/// Câu trạng thái trong khung chờ; `truoc` = số câu hỏi phải xong trước câu này; `ky` = có
+/// mô hình lớn (đọc nhiều điều hơn, lâu hơn).
+pub fn ai_chon_dang_cho(truoc: usize, ky: bool) -> String {
+    if truoc == 0 && ky {
+        "AI đang đọc kỹ khoảng 30 điều để chọn điều hợp câu hỏi nhất, mất vài giây…".into()
+    } else if truoc == 0 {
         "AI đang đọc các điều đầu để chọn điều hợp câu hỏi nhất…".into()
     } else {
         format!("Đang chờ tới lượt, trước bạn còn {truoc} câu hỏi. Kết quả bên dưới đã đủ để đọc trước.")
@@ -2326,6 +2346,7 @@ pub fn ai_chon_dang_cho(truoc: usize) -> String {
 
 /// Nội dung khối "AI chọn" (mảnh HTML trả cho `/tim/ai`).
 pub fn ai_chon_khoi(app: &App, q: &str, kq: &super::ai_chon::KetQua) -> String {
+    use super::ai_chon::{Cach, Chac};
     let mut s = String::from(r#"<p class="aichon-k"><b>AI chọn</b>"#);
     if kq.chon.is_empty() {
         s.push_str("<span>AI chưa thấy điều nào hợp câu hỏi trong các kết quả đầu.</span></p>");
@@ -2333,11 +2354,30 @@ pub fn ai_chon_khoi(app: &App, q: &str, kq: &super::ai_chon::KetQua) -> String {
     }
     let _ = write!(
         s,
-        r#"<span>Mô hình {} đọc {} điều đầu của kết quả trong <span class="num">{}</span> ms, chọn {} điều hợp câu hỏi nhất.</span></p><ol class="aichon-ds" data-diem="{:.2}">"#,
-        crate::nghia::XEP_LAI_TEN,
+        r#"{}<span>Mô hình {} đọc {} điều {} trong <span class="num">{}</span> giây, chọn {} điều hợp câu hỏi nhất.{}</span></p><ol class="aichon-ds" data-diem="{:.2}">"#,
+        match kq.chac {
+            Chac::Cao => r#"<em class="aichon-cao">Khớp cao</em>"#,
+            Chac::Kem => r#"<em class="aichon-kem">AI chưa chắc</em>"#,
+            Chac::Thuong => "",
+        },
+        if kq.cach == Cach::Ky {
+            crate::nghia::DOC_KY_TEN
+        } else {
+            crate::nghia::XEP_LAI_TEN
+        },
         kq.so_cham,
-        fmt_num(kq.ms as usize),
+        if kq.cach == Cach::Ky {
+            "đầu trang và gần nghĩa nhất"
+        } else {
+            "đầu của kết quả"
+        },
+        format!("{:.1}", kq.ms as f32 / 1000.0).replace('.', ","),
         kq.chon.len(),
+        if kq.cach == Cach::DuPhong {
+            " Mô hình đọc kỹ đang bận nên lượt này dùng mô hình nhỏ hơn."
+        } else {
+            ""
+        },
         kq.diem_cao
     );
     for c in &kq.chon {
@@ -2366,8 +2406,8 @@ pub fn ai_chon_khoi(app: &App, q: &str, kq: &super::ai_chon::KetQua) -> String {
     let _ = write!(
         s,
         r#"</ol><p class="aichon-ft"><span>{}AI chỉ sắp xếp lại điều có sẵn trong kho, không tự viết câu trả lời. Cần đọc cả điều và đối chiếu hiệu lực.</span><button type="button" class="aichon-sai" data-q="{}">Kết quả này sai?</button></p>"#,
-        if kq.kem {
-            "Điểm của mô hình thấp: có thể kho chưa có điều trả lời câu hỏi này. "
+        if kq.chac == Chac::Kem {
+            "Có thể kho chưa có điều trả lời câu hỏi này, nên xem thêm các kết quả bên dưới. "
         } else {
             ""
         },
@@ -2545,6 +2585,7 @@ pub fn results_ex(
     if let Some(d) = &r.so_do {
         s.push_str(&so_do(app, d, true));
     }
+    s.push_str(tieng_line(r));
     s.push_str(&cach_tim_line(app, r));
     s.push_str(&mo_rong_line(app, q, f, xem, r));
     s.push_str(&dieu_dau_card(app, q, r));
@@ -3188,6 +3229,23 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
     let mut toc = String::new();
     let mut body = String::new();
     let mut so_bang = 0;
+    let la_ocr = super::anh_bang::la_ocr(d);
+    let xa_bang = |body: &mut String, ngu: &mut Ngu, bang: &mut Vec<Vec<&str>>, so: &mut usize| {
+        if bang.is_empty() {
+            return;
+        }
+        if la_ocr {
+            let (doan, vo) = super::anh_bang::doan(app, d, bang);
+            for l in &doan {
+                ngu.dong(body, l);
+            }
+            body.push_str(&vo);
+        } else {
+            *so += 1;
+            body.push_str(&super::bang::html(bang, &format!("b{so}")));
+        }
+        bang.clear();
+    };
     let mut in_art = false;
     let mut ngu = Ngu {
         app,
@@ -3299,25 +3357,24 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         ngu.trong_diem = false;
         let mut bang: Vec<Vec<&str>> = vec![];
         for line in &n.noi_dung {
-            if let Some(o) = super::bang::o_dong(line) {
+            let o = if la_ocr {
+                super::anh_bang::o_vo(line)
+            } else {
+                super::bang::o_dong(line)
+            };
+            if let Some(o) = o {
                 bang.push(o);
                 continue;
             }
-            if !bang.is_empty() {
-                so_bang += 1;
-                body.push_str(&super::bang::html(&bang, &format!("b{so_bang}")));
-                bang.clear();
-            }
+            xa_bang(&mut body, &mut ngu, &mut bang, &mut so_bang);
             ngu.dong(&mut body, line);
         }
-        if !bang.is_empty() {
-            so_bang += 1;
-            body.push_str(&super::bang::html(&bang, &format!("b{so_bang}")));
-        }
+        xa_bang(&mut body, &mut ngu, &mut bang, &mut so_bang);
     }
     if in_art {
         body.push_str("</section>");
     }
+    body.push_str(&super::anh_bang::muc(app, d));
     // Nguồn ghi 01/01/1900 khi không có ngày: coi như không nêu.
     let opt = |x: &Option<chrono::NaiveDate>| {
         x.as_ref()
@@ -3424,11 +3481,11 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         );
     }
     // Ghi chú về cách trích. Bản nhận dạng chữ (OCR) có thể sai chữ nên cảnh báo nổi bật ngay đầu trang.
-    let ocr = d.ghi_chu.as_deref().is_some_and(|g| g.contains("OCR"));
     let note = match d.ghi_chu.as_deref() {
-        Some(g) if ocr => format!(
-            r#"<p class="warn ocr" role="note">{ICON_WARN}<span><b>Nội dung nhận dạng từ bản scan, có thể sai chữ</b>{}</span></p>"#,
-            esc(g)
+        Some(g) if la_ocr => format!(
+            r#"<p class="warn ocr" role="note">{ICON_WARN}<span><b>Nội dung nhận dạng từ bản scan, có thể sai chữ</b>{}{}</span></p>"#,
+            esc(g),
+            super::anh_bang::dan(app, d)
         ),
         Some(g) => format!(
             r#"<p class="warn" role="note">{ICON_WARN}<span>{}</span></p>"#,
@@ -3546,8 +3603,14 @@ pub fn huong_dan(app: &App) -> String {
     if app.search.so_dieu_nghia().is_some() {
         s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>Hỏi bằng lời thường</h2><div><p>Câu hỏi từ hai từ trở lên còn được so theo nghĩa với từng điều của các văn bản trong kho. Nhờ vậy câu nói đời thường (ví dụ "bị công ty đuổi việc vô cớ", "hàng xóm lấn đất") vẫn ra điều luật viết bằng chữ khác. Văn bản có mặt nhờ cách này ghi "gần nghĩa câu hỏi, không chứa đủ từ đã gõ"; thẻ đầu trang ghi "Điều gần nghĩa câu hỏi nhất" khi điều được chọn theo nghĩa. Máy so nghĩa có thể chọn nhầm điều nói về việc gần giống, nên hãy đọc cả điều. Bấm "Tìm đúng từ đã gõ", đặt cụm từ trong ngoặc kép, xem từng điều hoặc sắp theo ngày thì chỉ còn kết quả khớp từ. Đầu trang kết quả có một dòng nhãn: "AI" khi câu hỏi được so nghĩa (ghi tên mô hình, mô hình chạy ở dịch vụ AI dùng chung hay trên máy chủ này, hiểu câu hỏi mất bao lâu), "AI dự phòng" khi dịch vụ AI dùng chung không trả lời và mô hình trên máy chủ này làm thay, "Chỉ theo từ" khi không so nghĩa được, "Theo từ" khi kiểu tìm đó không dùng AI. Văn bản hoặc điều do AI đưa lên có nhãn "AI" cạnh tên.</p></div></section>"#);
     }
-    if app.ai_chon.is_some() {
-        s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>AI chọn</h2><div><p>Trang kết quả hiện ngay danh sách tìm nhanh. Trong lúc đó một mô hình AI đọc 20 điều đầu, rồi điền ba điều hợp câu hỏi nhất vào khối "AI chọn" ở trên cùng sau khoảng một đến hai giây; cần gấp thì kéo xuống đọc danh sách bên dưới, thứ tự ở đó không đổi. Khi nhiều người cùng hỏi, khối này ghi còn bao nhiêu câu phía trước và tự điền khi tới lượt; tải lại trang vẫn giữ chỗ. AI chỉ chọn trong các điều có sẵn, không tự viết câu trả lời. Khi khối này chọn sai, bấm "Kết quả này sai?": trang chỉ ghi lại câu tìm và ngày, không ghi địa chỉ IP hay trình duyệt, để sửa máy tìm.</p></div></section>"#);
+    if let Some(ai) = &app.ai_chon {
+        s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>AI chọn</h2><div><p>Trang kết quả hiện ngay danh sách tìm nhanh. Trong lúc đó "#);
+        s.push_str(if ai.doc_ky() {
+            r#"một mô hình AI chuyên tiếng Việt đọc 20 điều đầu cùng các điều gần nghĩa nhất trong cả kho, rồi điền ba điều hợp câu hỏi nhất vào khối "AI chọn" ở trên cùng sau vài giây. Nhãn "Khớp cao" nghĩa là mô hình rất chắc (khi đo thử, khoảng 8 trên 10 câu có nhãn này được chọn đúng điều); nhãn "AI chưa chắc" nghĩa là chưa thấy điều nào hợp hẳn. Khi mô hình này bận, một mô hình nhỏ hơn làm thay và khối có ghi rõ"#
+        } else {
+            r#"một mô hình AI đọc 20 điều đầu, rồi điền ba điều hợp câu hỏi nhất vào khối "AI chọn" ở trên cùng sau khoảng một đến hai giây"#
+        });
+        s.push_str(r#"; cần gấp thì kéo xuống đọc danh sách bên dưới, thứ tự ở đó không đổi. Khi nhiều người cùng hỏi, khối này ghi còn bao nhiêu câu phía trước và tự điền khi tới lượt; tải lại trang vẫn giữ chỗ. AI chỉ chọn trong các điều có sẵn, không tự viết câu trả lời. Khi khối này chọn sai, bấm "Kết quả này sai?": trang chỉ ghi lại câu tìm và ngày, không ghi địa chỉ IP hay trình duyệt, để sửa máy tìm.</p></div></section>"#);
     }
     if app.muc_phat.is_some() {
         let _ = write!(
