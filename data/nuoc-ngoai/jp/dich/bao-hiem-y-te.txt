@@ -1,0 +1,112 @@
+// Luật Bảo hiểm y tế (健康保険法). Bản dịch tham khảo, xem docs/LUAT_NHAT.md.
+~ 第三章　被保険者 = Chương III. Người tham gia bảo hiểm
+~ 第一節　資格 = Mục 1. Tư cách tham gia
+~ 第四章　保険給付 = Chương IV. Trợ cấp bảo hiểm
+~ 第一節　通則 = Mục 1. Quy tắc chung
+~ 第二節　療養の給付及び入院時食事療養費等の支給 = Mục 2. Cung cấp điều trị, trả chi phí ăn khi nằm viện và khoản khác
+~ 第一款　療養の給付並びに入院時食事療養費、入院時生活療養費、保険外併用療養費及び療養費の支給 = Tiểu mục 1. Cung cấp điều trị; trả chi phí ăn, chi phí sinh hoạt khi nằm viện, chi phí điều trị kết hợp ngoài bảo hiểm và chi phí điều trị
+~ 第三節　傷病手当金、埋葬料、出産育児一時金及び出産手当金の支給 = Mục 3. Trợ cấp ốm đau, tiền mai táng, trợ cấp một lần khi sinh con và trợ cấp thai sản
+~ 第四節　家族療養費、家族訪問看護療養費、家族移送費、家族埋葬料及び家族出産育児一時金の支給 = Mục 4. Các khoản trả cho người phụ thuộc
+~ 第五節　高額療養費及び高額介護合算療養費の支給 = Mục 5. Hỗ trợ chi phí điều trị cao
+~ 第七章　費用の負担 = Chương VII. Chi phí
+~ 第十章　雑則 = Chương X. Quy định khác
+
+@ 35 bbfa1afc52f0
+# Khi nào bắt đầu được bảo hiểm
+1: Người tham gia bảo hiểm (trừ người tham gia bảo hiểm tự nguyện tiếp tục; sau đây từ Điều này đến Điều 38 cũng vậy) có tư cách tham gia bảo hiểm từ ngày bắt đầu được cơ sở thuộc diện áp dụng sử dụng, ngày cơ sở sử dụng mình trở thành cơ sở thuộc diện áp dụng, hoặc ngày không còn thuộc phần ngoại lệ của khoản 1 Điều 3.
+
+@ 36 87c1e94e7a09
+# Khi nào hết được bảo hiểm
+1: Người tham gia bảo hiểm mất tư cách tham gia bảo hiểm từ ngày tiếp theo của ngày thuộc một trong các trường hợp sau (nếu trong chính ngày có việc đó lại thuộc trường hợp ở Điều trước thì từ ngày đó):
+1.1: Khi mất.
+1.2: Khi không còn được cơ sở đó sử dụng.
+1.3: Khi thuộc phần ngoại lệ của khoản 1 Điều 3.
+1.4: Khi có cho phép ở khoản 1 Điều 33.
+
+@ 37 7fca5c2270be
+# Tự nguyện tiếp tục bảo hiểm sau khi nghỉ việc: đề nghị trong 20 ngày
+1: Đề nghị ở khoản 4 Điều 3 phải được thực hiện trong vòng 20 ngày kể từ ngày mất tư cách tham gia bảo hiểm. Tuy nhiên, khi thấy có lý do chính đáng, tổ chức bảo hiểm có thể nhận đề nghị cả sau khi hết khoảng thời gian này.
+2: Khi người đã đề nghị ở khoản 4 Điều 3 không nộp phí bảo hiểm phải nộp lần đầu đúng hạn nộp thì, bất kể quy định tại khoản đó, người đó được coi là đã không trở thành người tham gia bảo hiểm tự nguyện tiếp tục. Tuy nhiên, quy định này không áp dụng khi tổ chức bảo hiểm thấy việc nộp chậm có lý do chính đáng.
+
+@ 52 c4383a02b69c
+# Các loại trợ cấp
+1: Trợ cấp bảo hiểm theo Luật này cho người tham gia bảo hiểm gồm các loại sau:
+1.1: Cung cấp điều trị; trả chi phí ăn khi nằm viện, chi phí sinh hoạt khi nằm viện, chi phí điều trị kết hợp ngoài bảo hiểm, chi phí điều trị, chi phí điều dưỡng tại nhà và chi phí vận chuyển
+1.2: Trả trợ cấp ốm đau
+1.3: Trả tiền mai táng
+1.4: Trả trợ cấp một lần khi sinh con
+1.5: Trả trợ cấp thai sản
+1.6: Trả chi phí điều trị, chi phí điều dưỡng tại nhà và chi phí vận chuyển cho người phụ thuộc
+1.7: Trả tiền mai táng người phụ thuộc
+1.8: Trả trợ cấp một lần khi người phụ thuộc sinh con
+1.9: Trả hỗ trợ chi phí điều trị cao và hỗ trợ chi phí cao gộp điều trị với chăm sóc
+
+@ 61 e37c10f04779
+# Bảo vệ quyền hưởng
+1: Quyền hưởng trợ cấp bảo hiểm không được chuyển nhượng, dùng làm bảo đảm hoặc bị kê biên.
+
+@ 74 83de8d05291e
+# Phần tự trả khi khám bệnh: 30%
+1: Người được cung cấp điều trị từ cơ sở y tế bảo hiểm hoặc nhà thuốc bảo hiểm theo khoản 3 Điều 63, khi được cung cấp, phải trả cho cơ sở y tế bảo hiểm hoặc nhà thuốc bảo hiểm đó phần tự trả là số tiền tính theo khoản 2 hoặc khoản 3 Điều 76 cho việc cung cấp đó nhân với tỷ lệ quy định tại từng điểm sau tùy theo trường hợp:
+1.1: Khi từ tháng có ngày đủ 70 tuổi trở về trước: 30%
+1.2: Khi từ tháng tiếp theo của tháng có ngày đủ 70 tuổi trở đi (trừ trường hợp nêu tại điểm sau): 20%
+1.3: Khi từ tháng tiếp theo của tháng có ngày đủ 70 tuổi trở đi và mức thù lao tính theo chính lệnh từ mức do chính lệnh quy định trở lên: 30%
+2: Cơ sở y tế bảo hiểm hoặc nhà thuốc bảo hiểm phải nhận phần tự trả ở khoản trước (nếu đã có biện pháp ở điểm 1 khoản 1 Điều 75-2 thì là phần tự trả đã giảm); khi cơ sở y tế bảo hiểm hoặc nhà thuốc bảo hiểm đã cố gắng nhận khoản trả đó với sự chú ý như người quản lý cẩn trọng mà người được cung cấp điều trị vẫn không trả toàn bộ hoặc một phần phần tự trả đó, tổ chức bảo hiểm có thể xử lý khoản này như khoản thu theo Luật này, theo yêu cầu của cơ sở y tế bảo hiểm hoặc nhà thuốc bảo hiểm đó.
+
+@ 99 9eb0c9e0f8a8
+# Trợ cấp ốm đau: 2/3 lương, tối đa 1 năm 6 tháng
+1: Khi người tham gia bảo hiểm (trừ người tham gia bảo hiểm tự nguyện tiếp tục; tại khoản 1 Điều 102 cũng vậy) không thể làm việc vì điều trị, trợ cấp ốm đau được trả trong thời gian không thể làm việc, kể từ ngày đã qua 3 ngày tính từ ngày bắt đầu không thể làm việc.
+2: Mức trợ cấp ốm đau mỗi ngày là số tiền bằng 2/3 (nếu có phần lẻ dưới 50 sen thì bỏ, nếu có phần lẻ từ 50 sen đến dưới 1 yên thì làm tròn lên 1 yên) của 1/30 mức bình quân thù lao chuẩn tháng (chỉ mức do tổ chức bảo hiểm và tổ chức tương đương mà người tham gia bảo hiểm hiện đang thuộc về quyết định; sau đây trong khoản này cũng vậy) của từng tháng trong 12 tháng liên tục gần nhất tính đến tháng có ngày bắt đầu trả trợ cấp ốm đau (nếu 1/30 đó có phần lẻ dưới 5 yên thì bỏ, nếu có phần lẻ từ 5 yên đến dưới 10 yên thì làm tròn lên 10 yên). Tuy nhiên, nếu trong khoảng thời gian liên tục gần nhất tính đến tháng có ngày đó, số tháng có quyết định thù lao chuẩn tháng chưa đủ 12 tháng thì mức trợ cấp là số tiền bằng 2/3 (nếu có phần lẻ dưới 50 sen thì bỏ, nếu có phần lẻ từ 50 sen đến dưới 1 yên thì làm tròn lên 1 yên) của mức thấp hơn trong các mức sau:
+2.1: 1/30 mức bình quân thù lao chuẩn tháng của từng tháng liên tục gần nhất tính đến tháng có ngày bắt đầu trả trợ cấp ốm đau (nếu có phần lẻ dưới 5 yên thì bỏ, nếu có phần lẻ từ 5 yên đến dưới 10 yên thì làm tròn lên 10 yên)
+2.2: 1/30 thù lao chuẩn tháng khi coi mức bình quân thù lao chuẩn tháng của tất cả người tham gia bảo hiểm vào ngày 30 tháng 9 của năm tài chính trước năm tài chính có ngày bắt đầu trả trợ cấp ốm đau là thù lao tháng làm cơ sở tính thù lao chuẩn tháng (nếu có phần lẻ dưới 5 yên thì bỏ, nếu có phần lẻ từ 5 yên đến dưới 10 yên thì làm tròn lên 10 yên)
+3: Ngoài quy định tại khoản trước, những việc cần thiết về tính mức trợ cấp ốm đau do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định.
+4: Đối với cùng một bệnh hoặc thương tích và bệnh do chúng gây ra, thời gian trả trợ cấp ốm đau là tổng cộng 1 năm 6 tháng kể từ ngày bắt đầu trả.
+
+@ 100 f64ac23d5bf2
+# Tiền mai táng
+1: Khi người tham gia bảo hiểm mất, người đã sống nhờ vào người đó và lo việc mai táng được trả tiền mai táng theo mức do chính lệnh quy định.
+2: Nếu không có người được nhận tiền mai táng theo khoản trước thì người đã lo việc mai táng được trả số tiền bằng chi phí mai táng, trong phạm vi mức ở khoản đó.
+
+@ 101 9a990613041f
+# Trợ cấp một lần khi sinh con
+1: Khi người tham gia bảo hiểm sinh con, người đó được trả trợ cấp một lần khi sinh con theo mức do chính lệnh quy định.
+
+@ 102 5fd7e0a244ae
+# Trợ cấp thai sản: 42 ngày trước và 56 ngày sau khi sinh
+1: Khi người tham gia bảo hiểm sinh con, trợ cấp thai sản được trả cho thời gian không làm việc trong khoảng từ 42 ngày (98 ngày nếu mang đa thai) trước ngày sinh (nếu ngày sinh sau ngày dự sinh thì là ngày dự sinh) đến 56 ngày sau ngày sinh.
+2: Khoản 2 và khoản 3 Điều 99 được áp dụng tương tự đối với việc trả trợ cấp thai sản.
+
+@ 104 9e7f4e2c0131
+# Tiếp tục nhận trợ cấp ốm đau, thai sản sau khi nghỉ việc
+1: Người đã tham gia bảo hiểm liên tục từ 1 năm trở lên (trừ người tham gia bảo hiểm tự nguyện tiếp tục hoặc người tham gia bảo hiểm là thành viên hội tương trợ) đến ngày trước ngày mất tư cách tham gia bảo hiểm (với người mất tư cách tham gia bảo hiểm tự nguyện tiếp tục thì là ngày có tư cách đó) (tại Điều 106 gọi là "người đã tham gia bảo hiểm từ 1 năm trở lên") và đang nhận trợ cấp ốm đau hoặc trợ cấp thai sản lúc mất tư cách đó thì có thể tiếp tục nhận trợ cấp đó từ cùng tổ chức bảo hiểm trong khoảng thời gian đáng lẽ được nhận với tư cách người tham gia bảo hiểm.
+
+@ 106 4e33bb028e13
+# Trợ cấp sinh con khi sinh trong 6 tháng sau khi nghỉ việc
+1: Khi người đã tham gia bảo hiểm từ 1 năm trở lên sinh con trong vòng 6 tháng sau ngày mất tư cách tham gia bảo hiểm, người đó có thể nhận từ tổ chức bảo hiểm cuối cùng trợ cấp một lần khi sinh con đáng lẽ được nhận với tư cách người tham gia bảo hiểm.
+
+@ 114 0a1c2af4d84e
+# Trợ cấp khi vợ hoặc người phụ thuộc sinh con
+1: Khi người phụ thuộc của người tham gia bảo hiểm sinh con, người tham gia bảo hiểm được trả trợ cấp một lần khi người phụ thuộc sinh con theo mức do chính lệnh quy định tại Điều 101.
+
+@ 115 df87c1513afb
+# Hỗ trợ chi phí điều trị cao
+1: Khi số tiền phần tự trả đã trả cho việc cung cấp điều trị, hoặc số tiền còn lại sau khi lấy chi phí điều trị (trừ điều trị kèm ăn uống và điều trị kèm sinh hoạt; tại khoản sau cũng vậy) trừ đi số tiền tương đương phần được trả cho chi phí đó dưới dạng chi phí điều trị kết hợp ngoài bảo hiểm, chi phí điều trị, chi phí điều dưỡng tại nhà, chi phí điều trị cho người phụ thuộc hoặc chi phí điều dưỡng tại nhà cho người phụ thuộc (tại khoản 1 Điều sau gọi là "số tiền phần tự trả và khoản tương đương") quá cao, hỗ trợ chi phí điều trị cao được trả cho người đã được cung cấp điều trị hoặc đã được trả các chi phí nói trên.
+2: Điều kiện trả, mức trả và những việc cần thiết khác về trả hỗ trợ chi phí điều trị cao do chính lệnh quy định, có xét đến ảnh hưởng của gánh nặng chi phí cần cho điều trị đối với kinh tế gia đình, nhất là của người điều trị liên tục lâu dài, và số tiền chi phí điều trị.
+
+@ 161 6e70c82b7a3a
+# Công ty và người lao động mỗi bên chịu một nửa phí
+1: Người tham gia bảo hiểm và chủ doanh nghiệp sử dụng người đó mỗi bên chịu 1/2 mức phí bảo hiểm. Tuy nhiên, người tham gia bảo hiểm tự nguyện tiếp tục chịu toàn bộ.
+2: Chủ doanh nghiệp có nghĩa vụ nộp phần phí bảo hiểm của người tham gia bảo hiểm mà mình sử dụng và phần của mình.
+3: Người tham gia bảo hiểm tự nguyện tiếp tục có nghĩa vụ nộp phí bảo hiểm mà mình chịu.
+4: Khi người tham gia bảo hiểm được từ hai cơ sở trở lên sử dụng cùng lúc, mức phí bảo hiểm từng chủ doanh nghiệp phải chịu và nghĩa vụ nộp phí theo chính lệnh.
+
+@ 167 2a728c201df6
+# Công ty trừ phí bảo hiểm vào lương
+1: Khi trả thù lao bằng tiền mặt cho người tham gia bảo hiểm, chủ doanh nghiệp có thể trừ vào thù lao phần phí bảo hiểm người đó phải chịu theo thù lao chuẩn tháng của tháng trước (nếu người đó không còn được cơ sở đó sử dụng thì là phí bảo hiểm theo thù lao chuẩn tháng của tháng trước và tháng đó).
+2: Khi trả tiền thưởng bằng tiền mặt cho người tham gia bảo hiểm, chủ doanh nghiệp có thể trừ vào tiền thưởng số tiền tương đương phần phí bảo hiểm người đó phải chịu theo mức tiền thưởng chuẩn.
+3: Khi đã trừ phí bảo hiểm theo hai khoản trước, chủ doanh nghiệp phải lập bản tính về việc trừ phí bảo hiểm và thông báo số tiền đã trừ cho người tham gia bảo hiểm.
+
+@ 193 d966c027ac5a
+# Thời hiệu 2 năm
+1: Quyền thu phí bảo hiểm và khoản tương tự, quyền được hoàn trả các khoản đó và quyền hưởng trợ cấp bảo hiểm bị mất theo thời hiệu khi đã qua 2 năm kể từ lúc có thể thực hiện các quyền đó.
+2: Việc thông báo nộp hoặc đốc thúc phí bảo hiểm và khoản tương tự có hiệu lực làm thời hiệu được tính lại.

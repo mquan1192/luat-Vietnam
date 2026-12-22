@@ -24,7 +24,7 @@ const LUU_Y: &str = "Bản tiếng Việt là bản dịch tham khảo do QLaw s
 const E_GOV: &str = "https://laws.e-gov.go.jp";
 
 /// Cách nói quen dùng của người Việt ở Nhật → chữ dùng trong bản dịch. Cột trái không dấu, chữ thường.
-const DONG_NGHIA: [(&str, &str); 50] = [
+const DONG_NGHIA: [(&str, &str); 58] = [
     ("nghi viec", "thôi việc"),
     ("phat tien", "tiền phạt vi phạm bồi thường"),
     ("thai san", "trước và sau khi sinh"),
@@ -74,6 +74,14 @@ const DONG_NGHIA: [(&str, &str); 50] = [
     ("ginou jisshu", "thực tập kỹ năng"),
     ("tokutei", "kỹ năng đặc định"),
     ("ikusei", "đào tạo lao động"),
+    ("nghiep doan", "đoàn thể quản lý"),
+    ("giu ho chieu", "giữ hộ chiếu thẻ cư trú"),
+    ("chuyen cong ty", "đổi nơi tiếp nhận"),
+    ("chuyen viec", "đổi nơi tiếp nhận"),
+    ("om dau", "trợ cấp ốm đau"),
+    ("vien phi", "chi phí điều trị cao"),
+    ("nguoi phu thuoc", "khấu trừ người phụ thuộc"),
+    ("bi danh", "bạo lực đe dọa"),
     ("nhap tich", "nhập quốc tịch"),
 ];
 
