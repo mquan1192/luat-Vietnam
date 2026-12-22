@@ -487,7 +487,10 @@ fn mot_luat(
             esc(&s.thieu_lan.join(", "))
         );
     }
-    let mut toc = format!(r##"<a class="lv1" href="#l{k}" data-ten>{}</a>"##, esc(&ten));
+    let mut toc = format!(
+        r##"<a class="lv1" href="#l{k}" data-ten>{}</a>"##,
+        esc(&ten)
+    );
     for ((_, _), ts) in &dieu {
         let t0 = ts[0];
         let so = &t0.lenh.vi_tri.dieu;
@@ -706,8 +709,16 @@ pub fn trang_thay(app: &App, d: &VanBan, id_cu: &str) -> Option<String> {
     let mut ch = chuong.iter().enumerate().peekable();
     for (j, m) in moi.dieu.iter().enumerate() {
         while let Some((k, (_, t))) = ch.next_if(|(_, c)| c.0 <= j) {
-            let _ = write!(than, r#"<h2 class="dt-ch" id="ch{k}" data-ten>{}</h2>"#, esc(t));
-            let _ = write!(toc, r##"<a class="lv1" href="#ch{k}" data-ten>{}</a>"##, esc(t));
+            let _ = write!(
+                than,
+                r#"<h2 class="dt-ch" id="ch{k}" data-ten>{}</h2>"#,
+                esc(t)
+            );
+            let _ = write!(
+                toc,
+                r##"<a class="lv1" href="#ch{k}" data-ten>{}</a>"##,
+                esc(t)
+            );
         }
         let neo = format!("m-{}", super::search::anchor_of(&m.so));
         let Doi::Cap(i) = g.moi[j] else {

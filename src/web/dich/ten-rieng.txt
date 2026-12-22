@@ -1,1 +1,519 @@
-# Từ điển giao diện: ten-rieng. Cách viết: docs/NGON_NGU.md
+# Từ điển giao diện, phần "ten-rieng". Cách viết: docs/NGON_NGU.md.
+
+# Cơ quan. Bản viết hoa cả ("QUỐC HỘI") tự khớp với bản viết thường ở đây.
+
+Quốc hội
+en: National Assembly
+ja: 国会
+
+Ủy ban Thường vụ Quốc hội
+en: National Assembly Standing Committee
+ja: 国会常務委員会
+
+Uỷ ban Thường vụ Quốc hội
+en: National Assembly Standing Committee
+ja: 国会常務委員会
+
+Văn phòng Quốc hội
+en: Office of the National Assembly
+ja: 国会事務局
+
+Văn bản hợp nhất - Văn phòng Quốc hội
+en: Consolidated Document - Office of the National Assembly
+ja: 統合文書 - 国会事務局
+
+Chủ tịch nước
+en: State President
+ja: 国家主席
+
+Chủ tịch nước - Quốc hội
+en: State President - National Assembly
+ja: 国家主席 - 国会
+
+Chính phủ
+en: Government
+ja: 政府
+
+Thủ tướng Chính phủ
+en: Prime Minister
+ja: 首相
+
+Văn phòng Chính phủ
+en: Government Office
+ja: 政府官房
+
+Tòa án nhân dân tối cao
+en: Supreme People's Court
+ja: 最高人民裁判所
+
+Viện kiểm sát nhân dân tối cao
+en: Supreme People's Procuracy
+ja: 最高人民検察院
+
+Kiểm toán nhà nước
+en: State Audit Office
+ja: 国家会計検査院
+
+Hội đồng bầu cử quốc gia
+en: National Election Council
+ja: 国家選挙評議会
+
+Uỷ ban Trung ương Mặt trận Tổ quốc Việt Nam
+en: Central Committee of the Vietnam Fatherland Front
+ja: ベトナム祖国戦線中央委員会
+
+Chính phủ, Uỷ ban Thường vụ Quốc hội, Uỷ ban Trung ương Mặt trận Tổ quốc Việt Nam
+en: Government, National Assembly Standing Committee, Central Committee of the Vietnam Fatherland Front
+ja: 政府、国会常務委員会、ベトナム祖国戦線中央委員会
+
+Ngân hàng Nhà nước
+en: State Bank of Vietnam
+ja: ベトナム国家銀行
+
+Ngân hàng Nhà nước Việt Nam
+en: State Bank of Vietnam
+ja: ベトナム国家銀行
+
+Thanh tra Chính phủ
+en: Government Inspectorate
+ja: 政府監察院
+
+Bộ Công an
+en: Ministry of Public Security
+ja: 公安省
+
+Bộ Công Thương
+en: Ministry of Industry and Trade
+ja: 商工省
+
+Bộ Dân tộc và Tôn giáo
+en: Ministry of Ethnic and Religious Affairs
+ja: 民族宗教省
+
+Bộ Giao thông vận tải
+en: Ministry of Transport
+ja: 交通運輸省
+
+Bộ Giáo dục và Đào tạo
+en: Ministry of Education and Training
+ja: 教育訓練省
+
+Bộ Khoa học và Công nghệ
+en: Ministry of Science and Technology
+ja: 科学技術省
+
+Bộ Kế hoạch và Đầu tư
+en: Ministry of Planning and Investment
+ja: 計画投資省
+
+Bộ Lao động - Thương binh và Xã hội
+en: Ministry of Labour, Invalids and Social Affairs
+ja: 労働・傷病兵・社会問題省
+
+Bộ Ngoại giao
+en: Ministry of Foreign Affairs
+ja: 外務省
+
+Bộ Nông nghiệp và Môi trường
+en: Ministry of Agriculture and Environment
+ja: 農業環境省
+
+Bộ Nông nghiệp và Phát triển nông thôn
+en: Ministry of Agriculture and Rural Development
+ja: 農業農村開発省
+
+Bộ Nội vụ
+en: Ministry of Home Affairs
+ja: 内務省
+
+Bộ Quốc phòng
+en: Ministry of National Defence
+ja: 国防省
+
+Bộ Thông tin và Truyền thông
+en: Ministry of Information and Communications
+ja: 情報通信省
+
+Bộ Tài chính
+en: Ministry of Finance
+ja: 財政省
+
+Bộ Tài nguyên và Môi trường
+en: Ministry of Natural Resources and Environment
+ja: 天然資源環境省
+
+Bộ Tư pháp
+en: Ministry of Justice
+ja: 司法省
+
+Bộ Văn hóa, Thể thao và Du lịch
+en: Ministry of Culture, Sports and Tourism
+ja: 文化・スポーツ・観光省
+
+Bộ Xây dựng
+en: Ministry of Construction
+ja: 建設省
+
+Bộ Y tế
+en: Ministry of Health
+ja: 保健省
+
+Cơ quan khác
+en: Other bodies
+ja: その他の機関
+
+Liên ngành ở trung ương
+en: Joint central agencies
+ja: 中央省庁共同
+
+# Tên các luật hay tra
+
+Bộ luật Dân sự
+en: Civil Code
+ja: 民法典
+
+Bộ luật Hình sự
+en: Penal Code
+ja: 刑法典
+
+Bộ luật Lao động
+en: Labour Code
+ja: 労働法典
+
+Bộ luật Tố tụng dân sự
+en: Civil Procedure Code
+ja: 民事訴訟法典
+
+Bộ luật Tố tụng hình sự
+en: Criminal Procedure Code
+ja: 刑事訴訟法典
+
+Bộ luật Hàng hải Việt Nam
+en: Vietnam Maritime Code
+ja: ベトナム海事法典
+
+Luật An ninh mạng
+en: Law on Cybersecurity
+ja: サイバーセキュリティ法
+
+Luật An toàn thực phẩm
+en: Law on Food Safety
+ja: 食品安全法
+
+Luật An toàn, vệ sinh lao động
+en: Law on Occupational Safety and Health
+ja: 労働安全衛生法
+
+Luật Ban hành văn bản quy phạm pháp luật
+en: Law on Promulgation of Legal Documents
+ja: 法規範文書公布法
+
+Luật Bảo hiểm xã hội
+en: Law on Social Insurance
+ja: 社会保険法
+
+Luật Bảo hiểm y tế
+en: Law on Health Insurance
+ja: 健康保険法
+
+Luật Bảo vệ môi trường
+en: Law on Environmental Protection
+ja: 環境保護法
+
+Luật Bảo vệ quyền lợi người tiêu dùng
+en: Law on Protection of Consumer Rights
+ja: 消費者権利保護法
+
+Luật Bảo vệ dữ liệu cá nhân
+en: Law on Personal Data Protection
+ja: 個人データ保護法
+
+Luật Các tổ chức tín dụng
+en: Law on Credit Institutions
+ja: 信用機関法
+
+Luật Chuyển giao công nghệ
+en: Law on Technology Transfer
+ja: 技術移転法
+
+Luật Chứng khoán
+en: Law on Securities
+ja: 証券法
+
+Luật Cư trú
+en: Law on Residence
+ja: 居住法
+
+Luật Cạnh tranh
+en: Law on Competition
+ja: 競争法
+
+Luật Doanh nghiệp
+en: Law on Enterprises
+ja: 企業法
+
+Luật Giao dịch điện tử
+en: Law on Electronic Transactions
+ja: 電子取引法
+
+Luật Hôn nhân và gia đình
+en: Law on Marriage and Family
+ja: 婚姻家族法
+
+Luật Hải quan
+en: Law on Customs
+ja: 税関法
+
+Luật Hộ tịch
+en: Law on Civil Status
+ja: 戸籍法
+
+Luật Khám bệnh, chữa bệnh
+en: Law on Medical Examination and Treatment
+ja: 診察治療法
+
+Luật Kinh doanh bất động sản
+en: Law on Real Estate Business
+ja: 不動産事業法
+
+Luật Kiểm toán độc lập
+en: Law on Independent Audit
+ja: 独立監査法
+
+Luật Kế toán
+en: Law on Accounting
+ja: 会計法
+
+Luật Nhà ở
+en: Law on Housing
+ja: 住宅法
+
+Luật Nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam
+en: Law on Entry, Exit, Transit and Residence of Foreigners in Vietnam
+ja: 外国人のベトナムにおける入国・出国・通過・居住に関する法律
+
+Luật Phá sản
+en: Law on Bankruptcy
+ja: 破産法
+
+Luật Phòng, chống tham nhũng
+en: Law on Anti-Corruption
+ja: 汚職防止法
+
+Luật Quản lý ngoại thương
+en: Law on Foreign Trade Management
+ja: 対外貿易管理法
+
+Luật Quản lý thuế
+en: Law on Tax Administration
+ja: 租税管理法
+
+Luật Quốc tịch Việt Nam
+en: Law on Vietnamese Nationality
+ja: ベトナム国籍法
+
+Luật Sở hữu trí tuệ
+en: Law on Intellectual Property
+ja: 知的財産法
+
+Luật Thuế giá trị gia tăng
+en: Law on Value-Added Tax
+ja: 付加価値税法
+
+Luật Thuế thu nhập cá nhân
+en: Law on Personal Income Tax
+ja: 個人所得税法
+
+Luật Thuế thu nhập doanh nghiệp
+en: Law on Corporate Income Tax
+ja: 法人所得税法
+
+Luật Thuế tiêu thụ đặc biệt
+en: Law on Special Consumption Tax
+ja: 特別消費税法
+
+Luật Thuế xuất khẩu, thuế nhập khẩu
+en: Law on Export and Import Duties
+ja: 輸出入税法
+
+Luật Thương mại
+en: Commercial Law
+ja: 商法
+
+Luật Trật tự, an toàn giao thông đường bộ
+en: Law on Road Traffic Order and Safety
+ja: 道路交通秩序安全法
+
+Luật Việc làm
+en: Law on Employment
+ja: 雇用法
+
+Luật Xây dựng
+en: Construction Law
+ja: 建設法
+
+Luật Xử lý vi phạm hành chính
+en: Law on Handling Administrative Violations
+ja: 行政違反処理法
+
+Luật Đất đai
+en: Land Law
+ja: 土地法
+
+Luật Đấu thầu
+en: Law on Bidding
+ja: 入札法
+
+Luật Đầu tư
+en: Law on Investment
+ja: 投資法
+
+Luật Đầu tư công
+en: Law on Public Investment
+ja: 公共投資法
+
+Luật Đường bộ
+en: Law on Roads
+ja: 道路法
+
+Luật Công đoàn
+en: Law on Trade Unions
+ja: 労働組合法
+
+Luật Căn cước
+en: Law on Identification
+ja: 身分証明法
+
+Luật Dược
+en: Law on Pharmacy
+ja: 薬事法
+
+Luật Dẫn độ
+en: Law on Extradition
+ja: 犯罪人引渡法
+
+Luật Tố cáo
+en: Law on Denunciation
+ja: 告発法
+
+Luật Khiếu nại
+en: Law on Complaints
+ja: 不服申立法
+
+Luật Công chứng
+en: Law on Notarisation
+ja: 公証法
+
+Luật Viên chức
+en: Law on Public Employees
+ja: 公務職員法
+
+Luật Cán bộ, công chức
+en: Law on Officials and Civil Servants
+ja: 幹部公務員法
+
+# Tên điều gặp ở hầu hết các luật
+
+Phạm vi điều chỉnh
+en: Scope of regulation
+ja: 適用範囲
+
+Đối tượng áp dụng
+en: Subjects of application
+ja: 適用対象
+
+Phạm vi điều chỉnh và đối tượng áp dụng
+en: Scope and subjects of application
+ja: 適用範囲および適用対象
+
+Giải thích từ ngữ
+en: Definitions
+ja: 用語の定義
+
+Hiệu lực thi hành
+en: Entry into force
+ja: 施行の効力
+
+Điều khoản thi hành
+en: Implementation provisions
+ja: 施行規定
+
+Điều khoản chuyển tiếp
+en: Transitional provisions
+ja: 経過規定
+
+Quy định chuyển tiếp
+en: Transitional provisions
+ja: 経過規定
+
+Chuyển tiếp
+en: Transition
+ja: 経過措置
+
+Tổ chức thực hiện
+en: Organisation of implementation
+ja: 施行体制
+
+Trách nhiệm thi hành
+en: Responsibility for implementation
+ja: 施行の責任
+
+Các hành vi bị nghiêm cấm
+en: Prohibited acts
+ja: 禁止行為
+
+Hành vi bị nghiêm cấm
+en: Prohibited acts
+ja: 禁止行為
+
+Hội đồng Chính phủ
+en: Council of Government
+ja: 政府評議会
+
+Hội đồng Bộ trưởng
+en: Council of Ministers
+ja: 閣僚評議会
+
+Bộ Thương mại
+en: Ministry of Trade
+ja: 商業省
+
+Bộ Công nghiệp
+en: Ministry of Industry
+ja: 工業省
+
+Bộ Bưu chính, Viễn thông
+en: Ministry of Posts and Telematics
+ja: 郵政通信省
+
+Bộ Lao động, Thương binh và Xã hội
+en: Ministry of Labour, Invalids and Social Affairs
+ja: 労働・傷病兵・社会問題省
+
+Bộ Văn hoá, Thể thao và Du lịch
+en: Ministry of Culture, Sports and Tourism
+ja: 文化・スポーツ・観光省
+
+Bộ Văn hóa - Thông tin
+en: Ministry of Culture and Information
+ja: 文化情報省
+
+Ủy ban Dân tộc
+en: Committee for Ethnic Affairs
+ja: 民族委員会
+
+Uỷ ban Dân tộc
+en: Committee for Ethnic Affairs
+ja: 民族委員会
+
+Toà án nhân dân tối cao
+en: Supreme People's Court
+ja: 最高人民裁判所
+
+Bảo hiểm xã hội Việt Nam
+en: Vietnam Social Security
+ja: ベトナム社会保険機関
+
+Tổng Liên đoàn Lao động Việt Nam
+en: Vietnam General Confederation of Labour
+ja: ベトナム労働総同盟

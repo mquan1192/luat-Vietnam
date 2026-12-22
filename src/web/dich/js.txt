@@ -1,1 +1,227 @@
-# Từ điển giao diện: js. Cách viết: docs/NGON_NGU.md
+# Từ điển giao diện, phần "js". Cách viết: docs/NGON_NGU.md.
+
+# Câu trong app.js, gọi bằng T('câu tiếng Việt', giá trị của {1}, {2}...).
+
+Theo giờ
+en: By time of day
+ja: 時刻に合わせる
+
+Sáng
+en: Light
+ja: ライト
+
+Tối
+en: Dark
+ja: ダーク
+
+Chế độ màu: {1}. Bấm để đổi.
+en: Colour mode: {1}. Press to change.
+ja: 配色: {1}。押すと切り替わります。
+
+Máy chủ đang đông, trang sẽ tự thử lại…
+en: The server is busy; the page will try again…
+ja: サーバーが混み合っています。自動で再試行します…
+
+Mất kết nối, trang đang tự nối lại…
+en: Connection lost; reconnecting…
+ja: 接続が切れました。再接続しています…
+
+AI chọn
+en: AI picks
+ja: AIの選択
+
+AI chưa trả lời được câu này. Các kết quả bên dưới vẫn đủ.
+en: AI could not answer this one. The results below are still complete.
+ja: AIはこの質問に回答できませんでした。下の検索結果はすべて表示されています。
+
+Đã ghi, cảm ơn bạn
+en: Recorded, thank you
+ja: 記録しました。ありがとうございます
+
+Chưa gửi được, bấm lại
+en: Not sent, press again
+ja: 送信できませんでした。もう一度押してください
+
+Đã chép
+en: Copied
+ja: コピーしました
+
+Đã chép {1} kèm nguồn
+en: Copied {1} with its source
+ja: {1}を出典付きでコピーしました
+
+Trình duyệt không cho chép. Hãy bôi đen để chép tay.
+en: The browser blocked copying. Select the text and copy it by hand.
+ja: ブラウザがコピーを許可していません。選択して手動でコピーしてください。
+
+Điều {1}
+en: Article {1}
+ja: 第{1}条
+
+khoản {1} {2}
+en: {2}, Clause {1}
+ja: {2}第{1}項
+
+điểm {1} {2}
+en: {2}, Point {1}
+ja: {2}{1}号
+
+điểm {1} khoản {2} {3}
+en: {3}, Clause {2}, Point {1}
+ja: {3}第{2}項{1}号
+
+{1} điều khớp. Enter hoặc ↓ để tới điều kế tiếp.
+en: {1} matching articles. Enter or ↓ for the next.
+ja: {1}か条が一致。Enterまたは↓で次へ。
+
+Không có điều nào chứa đủ các từ này.
+en: No article contains all these words.
+ja: これらの語をすべて含む条はありません。
+
+Điều khớp {1}/{2} ({3}).
+en: Match {1}/{2} ({3}).
+ja: 一致 {1}/{2}({3})。
+
+Văn bản
+en: Document
+ja: 文書
+
+Tìm bằng
+en: Searched for
+ja: 検索語
+
+Trích
+en: Excerpt
+ja: 抜粋
+
+Đường dẫn
+en: Link
+ja: リンク
+
+Ghi chú của tôi
+en: My note
+ja: 自分のメモ
+
+Bạn là trợ lý pháp lý. Chỉ dựa vào các điều luật tôi cung cấp dưới đây, không tự thêm điều luật khác. Nếu thông tin chưa đủ để kết luận, hãy nói rõ còn thiếu gì. Khi trả lời, dẫn số điều và số hiệu văn bản.
+en: You are a legal assistant. Rely only on the Vietnamese legal provisions I give below; do not add others. If the information is not enough to conclude, say what is missing. In your answer, cite the article and document numbers. Answer in English.
+ja: あなたは法律アシスタントです。以下に示すベトナムの条文だけを根拠とし、ほかの条文を加えないでください。結論を出すには情報が足りない場合は、何が不足しているかを明示してください。回答では条番号と文書番号を示し、日本語で答えてください。
+
+Câu hỏi của tôi: [viết câu hỏi vào đây]
+en: My question: [write your question here]
+ja: 質問: [ここに質問を書く]
+
+Các điều luật tôi đã tra ({1}):
+en: Provisions I looked up ({1}):
+ja: 調べた条文({1}):
+
+Thêm vào sổ
+en: Add to notebook
+ja: ノートに追加
+
+Đã trong sổ
+en: In notebook
+ja: ノートに追加済み
+
+{1} mục
+en: {1} items
+ja: {1}件
+
+Chưa có gì để xuất.
+en: Nothing to export yet.
+ja: 書き出す項目がありません。
+
+Bỏ
+en: Remove
+ja: 外す
+
+Bỏ khỏi sổ: {1}
+en: Remove from notebook: {1}
+ja: ノートから外す: {1}
+
+Ghi chú riêng cho mục này
+en: Your note for this item
+ja: この項目のメモ
+
+Ghi chú cho {1}
+en: Note for {1}
+ja: {1}のメモ
+
+tìm bằng "{1}"
+en: searched for "{1}"
+ja: 検索語「{1}」
+
+Sổ đang trống. Bấm "Thêm vào sổ" ở các điều cần giữ lại.
+en: The notebook is empty. Press "Add to notebook" on articles you want to keep.
+ja: ノートは空です。残したい条の「ノートに追加」を押してください。
+
+Đã chép {1} mục
+en: Copied {1} items
+ja: {1}件をコピーしました
+
+Đã bôi đen, bấm Ctrl+C để chép
+en: Selected; press Ctrl+C to copy
+ja: 選択しました。Ctrl+Cでコピーしてください
+
+Đã thêm vào sổ
+en: Added to notebook
+ja: ノートに追加しました
+
+Đã thêm vào sổ: {1}
+en: Added to notebook: {1}
+ja: ノートに追加しました: {1}
+
+Năm {1}
+en: {1}
+ja: {1}年
+
+{1} văn bản ban hành trong năm
+en: {1} documents issued that year
+ja: この年に公布された文書{1}件
+
+{1} văn bản mới có thêm từ lần xem trước ({2}).
+en: {1} new documents since your last visit ({2}).
+ja: 前回の閲覧({2})以降に追加された文書: {1}件。
+
+Chưa có văn bản nào thêm từ lần xem trước ({1}).
+en: No new documents since your last visit ({1}).
+ja: 前回の閲覧({1})以降に追加された文書はありません。
+
+{1} mới thêm
+en: {1} new
+ja: 新着{1}件
+
+Mới thêm
+en: New
+ja: 新着
+
+Đã đánh dấu xem hết.
+en: All marked as seen.
+ja: すべて既読にしました。
+
+Tác vụ nhanh
+en: Quick actions
+ja: クイック操作
+
+Tìm
+en: Search
+ja: 検索
+
+Bộ lọc
+en: Filters
+ja: 絞り込み
+
+Mục lục
+en: Contents
+ja: 目次
+
+Sổ ghi
+en: Notebook
+ja: ノート
+
+Đầu trang
+en: Top
+ja: 先頭へ
+
+Chép trích dẫn
+en: Copy citation
+ja: 引用をコピー

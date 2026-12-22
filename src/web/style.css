@@ -28,6 +28,9 @@
 --slab:#2B0A0E;--slab2:#120506;--onslab:#F8EEE4;--slabmute:#D9BDB8;--star:#E8C15A;
 --glass:rgb(255 240 235/.05);--glass2:rgb(255 240 235/.09);--rim:rgb(255 235 225/.14);--gline:rgb(255 225 215/.12);--gshadow:0 16px 36px -22px rgb(0 0 0/.8);--glow1:rgb(242 88 96/.13);--glow2:rgb(232 193 90/.08)}
 
+/* Tiếng Nhật: phông tự lưu không có chữ Nhật, dùng phông có sẵn trên máy người xem */
+:root:lang(ja){--sans:"Be Vietnam Pro","Hiragino Sans","Yu Gothic UI","Noto Sans JP","Noto Sans CJK JP",system-ui,sans-serif;--serif:"Source Serif 4","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP","Noto Serif CJK JP",serif}
+
 /* ---------- 2. Khung trang ---------- */
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:calc(var(--topH) + 16px)}
@@ -52,6 +55,11 @@ h2.sec{margin:44px 0 0;padding-bottom:12px;border-bottom:2px solid var(--ink);fo
 .top .wrap{display:flex;align-items:center;gap:8px 24px;min-height:64px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:18px;color:var(--ink);text-decoration:none;letter-spacing:-.01em;white-space:nowrap}
 .an{display:grid;place-items:center;width:36px;height:36px;border:2.5px solid var(--pri);border-radius:5px;outline:1px solid var(--pri);outline-offset:-6px;color:var(--pri);font:800 11px/1 var(--serif);transform:rotate(-6deg);transition:transform var(--t2) var(--snap)}
+/* Màn vừa: nhường chỗ cho ô tìm, nút sổ ghi và chế độ màu chỉ còn hình */
+@media(min-width:761px) and (max-width:1700px){
+ .top .sobtn,.top .modebtn{padding:0 10px}
+ .top .sobtn>span,.top .modebtn>span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+}
 @media(hover:hover){.brand:hover .an{transform:rotate(0)}}
 .brand .logo{width:40px;height:40px;filter:drop-shadow(0 4px 8px rgb(110 10 18/.35));transition:transform var(--t2) var(--snap)}
 @media(hover:hover){.brand:hover .logo{transform:rotate(-4deg) scale(1.06)}}
@@ -814,6 +822,16 @@ h4 .so-add{margin-left:auto;color:var(--mute);border-color:var(--line)}
 h4 .so-add+.copy{margin-left:8px}
 .sobtn{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 12px;border:1px solid var(--gline);border-radius:8px;background:var(--glass2);color:var(--ink);font:inherit;cursor:pointer;white-space:nowrap}
 .sobtn[hidden]{display:none}
+/* Nút chọn ngôn ngữ */
+.nn{position:relative}
+.nn summary{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 12px;border:1px solid var(--gline);border-radius:8px;background:var(--glass2);color:var(--ink);cursor:pointer;list-style:none;white-space:nowrap}
+.nn summary::-webkit-details-marker{display:none}
+.nn summary:hover{border-color:var(--pri);background:var(--wash)}
+.nn summary svg{width:16px;height:16px}
+.nn>div{position:absolute;right:0;top:calc(100% + 6px);z-index:60;display:grid;min-width:150px;padding:6px;border:1px solid var(--edge);border-radius:10px;background:var(--paper);box-shadow:0 12px 30px rgb(0 0 0/.18)}
+.nn>div a{display:flex;align-items:center;min-height:40px;padding:0 12px;border-radius:6px;color:var(--ink);text-decoration:none}
+.nn>div a:hover{background:var(--wash)}
+.nn>div a[aria-current]{color:var(--pri);font-weight:700}
 .sobtn:hover{border-color:var(--pri);background:var(--wash)}
 .sobtn svg{width:16px;height:16px}
 .sobtn b{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:11px;background:var(--pri);color:var(--onpri);font:700 12px/1 var(--sans)}
@@ -1027,7 +1045,7 @@ footer .gh:hover{color:var(--pri)}
 @media(max-width:760px){
  .top .wrap{gap:8px 10px}
  .brand{margin-right:auto}
- .sobtn,.modebtn{padding:0 10px;margin-left:0}
+ .sobtn,.modebtn,.nn summary{padding:0 10px;margin-left:0}
  .sobtn>span,.modebtn>span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
  .top nav{flex-basis:100%}
 }
@@ -1079,7 +1097,7 @@ footer .gh:hover{color:var(--pri)}
 .kinh label{display:inline-flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}
 .kinh input{width:20px;height:20px;accent-color:var(--pri)}
 @media print{
- .top,.toc,.bar,.toast,.acts,.so-add,.sobtn,.drawer,.fac,footer,.totop,body::before,.tvb,.dnhanh,.vbt,.hb,.rel,.legal,.stamp,.views,.pager,.art h4 .p{display:none!important}
+ .nn,.top,.toc,.bar,.toast,.acts,.so-add,.sobtn,.drawer,.fac,footer,.totop,body::before,.tvb,.dnhanh,.vbt,.hb,.rel,.legal,.stamp,.views,.pager,.art h4 .p{display:none!important}
  body{background:#fff;color:#000}
  .doc{display:block}
  .side{position:static;margin-top:24px}

@@ -10,7 +10,7 @@ pub mod hang_cho;
 pub mod html;
 pub mod luong_vung;
 pub mod moi;
-pub mod ngon_ngu;
+pub mod da_ngu;
 pub mod nhat;
 pub mod nhat_ky;
 pub mod search;
@@ -1366,13 +1366,13 @@ async fn app_js() -> Response {
 }
 
 /// Từ điển của app.js cho bản tiếng Anh, tiếng Nhật.
-async fn dich_js(nn: ngon_ngu::Nn) -> Response {
+async fn dich_js(nn: da_ngu::Nn) -> Response {
     (
         [
             (header::CONTENT_TYPE, "text/javascript; charset=utf-8"),
             (header::CACHE_CONTROL, CACHE_LONG),
         ],
-        ngon_ngu::js(nn),
+        da_ngu::js(nn),
     )
         .into_response()
 }
@@ -1397,7 +1397,7 @@ async fn font(AxPath(name): AxPath<String>) -> Response {
 async fn robots(State(app): St) -> Response {
     let b = &app.base;
     let mut s = format!("User-agent: *\nAllow: {b}/\n");
-    for nn in ngon_ngu::Nn::HET {
+    for nn in da_ngu::Nn::HET {
         for d in ["/tim", "/goi-y", "/luat-nhat/tim"] {
             s.push_str(&format!("Disallow: {b}{}{d}\n", nn.tien_to()));
         }
@@ -1427,7 +1427,7 @@ async fn sitemap(State(app): St) -> Response {
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 "#,
     );
-    for nn in ngon_ngu::Nn::HET {
+    for nn in da_ngu::Nn::HET {
         for p in ["/", "/danh-muc", "/tong-hop", "/thay-doi", "/huong-dan"] {
             s.push_str(&format!("<url><loc>{u}{}{p}</loc></url>\n", nn.tien_to()));
         }
@@ -1757,14 +1757,8 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/thay-doi/{moi}/{cu}", get(thay_the))
         .route("/static/style.css", get(style))
         .route("/static/app.js", get(app_js))
-        .route(
-            "/static/dich-en.js",
-            get(|| dich_js(ngon_ngu::Nn::En)),
-        )
-        .route(
-            "/static/dich-ja.js",
-            get(|| dich_js(ngon_ngu::Nn::Ja)),
-        )
+        .route("/static/dich-en.js", get(|| dich_js(da_ngu::Nn::En)))
+        .route("/static/dich-ja.js", get(|| dich_js(da_ngu::Nn::Ja)))
         .route("/static/logo.svg", get(logo))
         .route("/static/icons/{name}", get(icon))
         .route("/favicon.ico", get(favicon))
@@ -1787,7 +1781,7 @@ pub fn router(app: Arc<App>) -> Router {
     // Lớp ngôn ngữ đổi đường dẫn (/en/tim → /tim) nên phải nằm ngoài bộ định tuyến.
     Router::new()
         .fallback_service(r)
-        .layer(axum::middleware::from_fn_with_state(app, ngon_ngu::lop))
+        .layer(axum::middleware::from_fn_with_state(app, da_ngu::lop))
         .layer(tower_http::compression::CompressionLayer::new())
         .layer(SetResponseHeaderLayer::if_not_present(
             header::CONTENT_SECURITY_POLICY,

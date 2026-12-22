@@ -85,12 +85,22 @@ tu_dien!(
     "js.txt",
 );
 
+/// Cách xử lý phần khớp vào chỗ trống.
+#[derive(Debug, Clone, Copy, PartialEq)]
+enum Kieu {
+    /// `{1}`: phải dịch được, hoặc là số, mã; không thì cả mẫu không khớp.
+    Dich,
+    /// `{?1}`: dịch được thì dịch, không thì giữ nguyên (tên văn bản).
+    Thu,
+    /// `{=1}`: giữ nguyên.
+    Giu,
+}
+
 /// Một mẩu của mẫu câu.
 #[derive(Debug, Clone, PartialEq)]
 enum Mau {
     Chu(String),
-    /// `{1}`: chỗ trống, phần khớp được dịch tiếp; `{=1}`: giữ nguyên.
-    Trong(usize, bool),
+    Trong(usize, Kieu),
 }
 
 /// Tách "Năm {1}: {2} văn bản" thành các mẩu.
@@ -100,9 +110,10 @@ fn tach_mau(s: &str) -> Vec<Mau> {
     let mut r = s;
     while let Some(i) = r.find('{') {
         let sau = &r[i + 1..];
-        let (giu, so) = match sau.strip_prefix('=') {
-            Some(x) => (true, x),
-            None => (false, sau),
+        let (kieu, so) = match sau.as_bytes().first() {
+            Some(b'=') => (Kieu::Giu, &sau[1..]),
+            Some(b'?') => (Kieu::Thu, &sau[1..]),
+            _ => (Kieu::Dich, sau),
         };
         let n = so.bytes().take_while(u8::is_ascii_digit).count();
         if n > 0 && so[n..].starts_with('}') {
@@ -110,7 +121,7 @@ fn tach_mau(s: &str) -> Vec<Mau> {
             if !chu.is_empty() {
                 out.push(Mau::Chu(std::mem::take(&mut chu)));
             }
-            out.push(Mau::Trong(so[..n].parse().unwrap_or(0), giu));
+            out.push(Mau::Trong(so[..n].parse().unwrap_or(0), kieu));
             r = &so[n + 1..];
         } else {
             chu.push_str(&r[..=i]);
@@ -148,7 +159,9 @@ fn doc_file(ten: &str, s: &str) -> Result<Vec<[String; 3]>, String> {
             return Ok(());
         }
         if m.iter().any(String::is_empty) {
-            return Err(format!("{ten}:{dong}: mục thiếu dòng vi, en hoặc ja: {m:?}"));
+            return Err(format!(
+                "{ten}:{dong}: mục thiếu dòng vi, en hoặc ja: {m:?}"
+            ));
         }
         for i in 1..3 {
             if m[i] == "=" {
@@ -172,7 +185,9 @@ fn doc_file(ten: &str, s: &str) -> Result<Vec<[String; 3]>, String> {
         } else if m[0].is_empty() {
             m[0] = l.into();
         } else {
-            return Err(format!("{ten}:{cuoi}: thừa dòng, cần dòng trống giữa hai mục: {l}"));
+            return Err(format!(
+                "{ten}:{cuoi}: thừa dòng, cần dòng trống giữa hai mục: {l}"
+            ));
         }
     }
     dat(&mut m, cuoi)?;
@@ -200,7 +215,8 @@ fn tu_dien() -> &'static TuDien {
                 eprintln!("Từ điển giao diện: {e}");
                 Vec::new()
             });
-            for [vi, en, ja] in muc {
+            // js.txt chỉ dành cho app.js.
+            for [vi, en, ja] in muc.into_iter().filter(|_| *ten != "js.txt") {
                 let v = tach_mau(&vi);
                 if v.iter().any(|m| matches!(m, Mau::Trong(..))) {
                     t.mau.entry(dau_mau(&v)).or_default().push(Cau {
@@ -256,7 +272,8 @@ fn khop<'a>(mau: &[Mau], s: &'a str) -> Option<Vec<(usize, &'a str)>> {
                     Some(Mau::Trong(..)) => return None,
                 };
                 let g = &r[..het];
-                if g.is_empty() || g.contains('<') {
+                // Chỗ trống giữa câu không nuốt sang câu sau.
+                if g.is_empty() || g.contains('<') || (het < r.len() && g.contains(". ")) {
                     return None;
                 }
                 o.push((*n, g));
@@ -322,13 +339,15 @@ fn so_dieu(nn: Nn, s: &str) -> Option<String> {
     static R: OnceLock<regex::Regex> = OnceLock::new();
     let r = R.get_or_init(|| {
         regex::Regex::new(
-            r"^(?:[Đđ]iểm ([a-zđ]{1,2}) )?(?:[Kk]hoản (\d+[a-zđ]?) )?[Đđ]iều (\d+(?:-\d+)*[a-zđ]?)(?:\. ([^<]+))?$",
+            r"^(?:[Đđ]iểm ([a-zđ]{1,2}\d?) )?(?:[Kk]hoản (\d+[a-zđ]?) )?[Đđ]iều (\d+(?:-\d+)*[a-zđ]?)(?:\.(?: ([^<]+))?)?$",
         )
         .expect("regex cố định")
     });
     let c = r.captures(s)?;
     let (diem, khoan, dieu) = (c.get(1), c.get(2), &c[3]);
-    let ten = c.get(4).map(|x| tra(nn, x.as_str(), 1).unwrap_or(x.as_str().into()));
+    let ten = c
+        .get(4)
+        .map(|x| tra(nn, x.as_str(), 0).unwrap_or(x.as_str().into()));
     let mut o = String::new();
     if nn == Nn::Ja {
         let _ = write!(o, "第{dieu}条");
@@ -357,25 +376,28 @@ fn so_dieu(nn: Nn, s: &str) -> Option<String> {
 }
 
 /// "Luật 31/2024/QH15", "Nghị định 168/2024/NĐ-CP (2024)", "Luật 31/2024/QH15: Luật Đất đai".
-fn so_hieu(nn: Nn, s: &str, sau: u8) -> Option<String> {
+fn so_hieu(nn: Nn, s: &str) -> Option<String> {
     static R: OnceLock<regex::Regex> = OnceLock::new();
     let r = R.get_or_init(|| {
-        regex::Regex::new(r"^([\p{Lu}][\p{L} ]+?) (\d+[^\s:<]*/[^\s:<]+)( \(\d{4}\))?(?:: ([^<]+))?$")
-            .expect("regex cố định")
+        regex::Regex::new(
+            r"^([\p{Lu}][\p{L} ]+?) (\d+[^\s:<]*/[^\s:<]+)( \(\d{4}\))?(?:: ([^<]+))?$",
+        )
+        .expect("regex cố định")
     });
     let c = r.captures(s)?;
     let loai = tra(nn, &c[1], 0)?;
     let mut o = format!("{loai} {}{}", &c[2], c.get(3).map_or("", |x| x.as_str()));
     if let Some(t) = c.get(4) {
         let t = t.as_str();
-        let _ = write!(o, ": {}", tra(nn, t, sau - 1).unwrap_or(t.into()));
+        let _ = write!(o, ": {}", tra(nn, t, 0).unwrap_or(t.into()));
     }
     Some(o)
 }
 
 /// Mã, số hiệu, tên miền: không có gì để dịch.
 fn la_ma(s: &str) -> bool {
-    !s.contains(char::is_whitespace) && s.contains(|c: char| c.is_ascii_digit() || c == '/' || c == '.')
+    !s.contains(char::is_whitespace)
+        && s.contains(|c: char| c.is_ascii_digit() || c == '/' || c == '.')
 }
 
 /// Dịch một chuỗi (chữ thường, thẻ viết trần `<b>`). None = từ điển không có.
@@ -396,7 +418,7 @@ fn tra(nn: Nn, s: &str, sau: u8) -> Option<String> {
         return Some(x);
     }
     if sau > 0 {
-        if let Some(x) = so_hieu(nn, s, sau) {
+        if let Some(x) = so_hieu(nn, s) {
             return Some(x);
         }
     }
@@ -410,28 +432,128 @@ fn tra(nn: Nn, s: &str, sau: u8) -> Option<String> {
     for nhom in [Some(dau), None] {
         for c in t.mau.get(&nhom).into_iter().flatten() {
             let Some(g) = khop(&c.vi, s) else { continue };
-            let mut o = String::new();
-            for m in &c.dich[k] {
-                match m {
-                    Mau::Chu(x) => o.push_str(x),
-                    Mau::Trong(n, giu) => {
-                        let v = g.iter().find(|(i, _)| i == n).map_or("", |(_, v)| *v);
-                        if *giu {
-                            o.push_str(v);
-                        } else {
-                            o.push_str(&tra(nn, v.trim(), sau - 1).map_or(v.to_string(), |d| {
-                                let a = v.len() - v.trim_start().len();
-                                let b = v.trim_end().len();
-                                format!("{}{d}{}", &v[..a], &v[b.max(a)..])
-                            }));
-                        }
-                    }
-                }
+            if let Some(o) = dien(nn, &c.dich[k], &g, sau) {
+                return Some(o);
             }
-            return Some(o);
         }
     }
-    None
+    luat_nhat(nn, s, sau)
+        .or_else(|| ghep(nn, s, ". ", sau))
+        .or_else(|| ghep(nn, s, ", ", sau))
+}
+
+/// "vượt đèn đỏ" giữa câu: tra theo mục viết hoa chữ đầu "Vượt đèn đỏ".
+fn dau_thuong(nn: Nn, s: &str) -> Option<String> {
+    let c = s.chars().next().filter(|c| c.is_lowercase())?;
+    let hoa: String = c.to_uppercase().chain(s.chars().skip(1)).collect();
+    let d = tra(nn, &hoa, 1)?;
+    let mut x = d.chars();
+    Some(match (x.next(), x.clone().next()) {
+        (Some(a), Some(b)) if b.is_lowercase() => a.to_lowercase().chain(x).collect(),
+        _ => d,
+    })
+}
+
+/// Điền các phần khớp `g` vào mẫu của ngôn ngữ đích.
+fn dien(nn: Nn, mau: &[Mau], g: &[(usize, &str)], sau: u8) -> Option<String> {
+    let mut o = String::new();
+    for m in mau {
+        match m {
+            Mau::Chu(x) => match nn == Nn::En && (o == "1" || o.ends_with(" 1")) {
+                true => o.push_str(&so_it(x)),
+                false => o.push_str(x),
+            },
+            Mau::Trong(n, kieu) => {
+                let v = g.iter().find(|(i, _)| i == n).map_or("", |(_, v)| *v);
+                let t = v.trim();
+                let d = match kieu {
+                    Kieu::Giu => None,
+                    _ => tra(nn, t, sau - 1).or_else(|| dau_thuong(nn, t)),
+                };
+                if *kieu == Kieu::Dich && d.is_none() && co_chu(t) && !la_ma(t) {
+                    return None;
+                }
+                let dau = v.len() - v.trim_start().len();
+                let _ = write!(
+                    o,
+                    "{}{}{}",
+                    &v[..dau],
+                    d.as_deref().unwrap_or(t),
+                    &v[dau + t.len()..]
+                );
+            }
+        }
+    }
+    Some(o)
+}
+
+/// " articles changed" sau số 1 thành " article changed".
+fn so_it(x: &str) -> String {
+    let n = x.len() - x.trim_start().len();
+    let e = x[n..]
+        .find(|c: char| !c.is_ascii_alphabetic())
+        .map_or(x.len(), |i| n + i);
+    // Từ thứ hai mới là danh từ: " matching articles".
+    let (a, b) = match &x[n..e] {
+        "matching" | "new" | "more" | "unchanged" => match x[e..].strip_prefix(' ') {
+            Some(r) => {
+                let d = r
+                    .find(|c: char| !c.is_ascii_alphabetic())
+                    .unwrap_or(r.len());
+                (e + 1, e + 1 + d)
+            }
+            None => (n, e),
+        },
+        _ => (n, e),
+    };
+    match x[a..b].strip_suffix('s') {
+        Some(t) if n > 0 && t.len() > 2 && !t.ends_with('s') => {
+            format!("{}{t}{}", &x[..a], &x[b..])
+        }
+        _ => x.to_string(),
+    }
+}
+
+/// "Luật Bảo hiểm việc làm (雇用保険法)": tên luật Nhật kèm tên gốc.
+fn luat_nhat(nn: Nn, s: &str, sau: u8) -> Option<String> {
+    let (ten, goc) = s.strip_suffix(')')?.split_once(" (")?;
+    if !goc.contains(|c: char| ('\u{3400}'..='\u{9fff}').contains(&c)) {
+        return None;
+    }
+    match nn {
+        Nn::Ja => Some(goc.to_string()),
+        _ => Some(format!("{} ({goc})", tra(nn, ten, sau - 1)?)),
+    }
+}
+
+/// Nhiều câu, hoặc nhiều mục ("Nghị định, CHÍNH PHỦ"; "Điều 5, Luật Việc làm"): mọi phần đều có trong
+/// từ điển thì ghép bản dịch, thiếu một phần thì thôi.
+fn ghep(nn: Nn, s: &str, noi: &str, sau: u8) -> Option<String> {
+    let v: Vec<&str> = s.split_inclusive(noi).collect();
+    if v.len() < 2 {
+        return None;
+    }
+    let cau = noi == ". ";
+    let d: Option<Vec<String>> = v
+        .iter()
+        .map(|x| {
+            tra(
+                nn,
+                if cau {
+                    x.trim()
+                } else {
+                    x.strip_suffix(noi).unwrap_or(x)
+                },
+                sau - 1,
+            )
+        })
+        .collect();
+    Some(d?.join(match (nn, cau) {
+        (Nn::Ja, true) => "",
+        (_, true) => " ",
+        (Nn::Ja, false) => "、",
+        _ => ", ",
+    }))
 }
 
 /// Dịch một câu trạng thái dạng chữ thường (không có thẻ); không có trong từ điển thì giữ nguyên.
@@ -589,10 +711,8 @@ impl Dich<'_> {
             }
             // `lang` trên thẻ <html> là ngôn ngữ của cả trang; ở các thẻ khác là "đừng dịch".
             if ten == "html" {
-                self.ra.push_str(&the.replace(
-                    r#"lang="vi""#,
-                    &format!(r#"lang="{}""#, self.nn.ma()),
-                ));
+                self.ra
+                    .push_str(&the.replace(r#"lang="vi""#, &format!(r#"lang="{}""#, self.nn.ma())));
                 continue;
             }
             let giu = the.contains(r#" lang=""#) || the.contains(r#" translate="no""#);
@@ -638,7 +758,10 @@ impl Dich<'_> {
     fn ten(&self, the: &str, s: &str) -> String {
         let (chu, dong) = s.split_at(s.rfind("</").unwrap_or(s.len()));
         let k = mo_ma(chu);
-        match (!chu.contains('<')).then(|| tra(self.nn, k.trim(), 2)).flatten() {
+        match (!chu.contains('<'))
+            .then(|| tra(self.nn, k.trim(), 2))
+            .flatten()
+        {
             Some(d) => format!("{}{}{dong}", the.replacen(" data-ten", "", 1), dong_ma(&d)),
             None => format!("{}{s}", the.replacen(" data-ten", r#" lang="vi""#, 1)),
         }
@@ -765,12 +888,11 @@ impl Dich<'_> {
         {
             return format!("{d}{}", html::DUOI_TIEU_DE);
         }
-        // Nhiều câu ghép lại: dịch được mọi câu thì ghép bản dịch.
-        let cau: Vec<&str> = t.split_inclusive(". ").collect();
-        if cau.len() > 1 {
-            let d: Option<Vec<String>> = cau.iter().map(|x| tra(self.nn, x.trim(), 3)).collect();
-            if let Some(d) = d {
-                return s.replacen(t, &d.join(if self.nn == Nn::Ja { "" } else { " " }), 1);
+        // Mô tả trang bị cắt ngắn: dịch tới chỗ còn trọn câu.
+        if let Some(x) = t.strip_suffix('…') {
+            let het = x.rfind(". ").map_or(x, |i| &x[..=i]);
+            if let Some(d) = tra(self.nn, x.trim(), 3).or_else(|| tra(self.nn, het, 3)) {
+                return d;
             }
         }
         self.thieu.push(t.to_string());
@@ -954,7 +1076,11 @@ impl Dich<'_> {
             let e = p + r[p..].find('>')? + 1;
             let ten = &r[p + 1..e - 1];
             if ten.starts_with('/') {
-                let _ = write!(o, "<{}>", ten.trim_end_matches(|c: char| c.is_ascii_digit()));
+                let _ = write!(
+                    o,
+                    "<{}>",
+                    ten.trim_end_matches(|c: char| c.is_ascii_digit())
+                );
             } else {
                 let t = ten.trim_end_matches(|c: char| c.is_ascii_digit());
                 let n = match ten[t.len()..].parse::<usize>() {
@@ -1069,7 +1195,11 @@ fn nut(nn: Nn, base: &str, duong: &str) -> String {
             html::esc(duong),
             x.ma(),
             x.ma(),
-            if x == nn { r#" aria-current="true""# } else { "" },
+            if x == nn {
+                r#" aria-current="true""#
+            } else {
+                ""
+            },
             x.ten()
         );
     }
@@ -1245,12 +1375,15 @@ mod tests {
 
     /// Chỗ trống và thẻ của một câu, để so câu gốc với câu dịch.
     fn khung(s: &str) -> Vec<String> {
-        let re = regex::Regex::new(r"\{=?(\d+)\}|</?([a-z]+)\d*>").unwrap();
+        let re = regex::Regex::new(r"\{[=?]?(\d+)\}|</?([a-z]+)\d*>").unwrap();
         let mut v: Vec<String> = re
             .captures_iter(s)
             .map(|c| {
                 c.get(1).map_or_else(
-                    || c[0].trim_end_matches(|x: char| x == '>' || x.is_ascii_digit()).into(),
+                    || {
+                        c[0].trim_end_matches(|x: char| x == '>' || x.is_ascii_digit())
+                            .into()
+                    },
                     |x| x.as_str().to_string(),
                 )
             })
@@ -1265,7 +1398,11 @@ mod tests {
         for (ten, s) in FILES {
             for m in doc_file(ten, s).unwrap() {
                 for k in 1..3 {
-                    assert_eq!(khung(&m[0]), khung(&m[k]), "{ten}: thẻ hoặc chỗ trống lệch: {m:?}");
+                    assert_eq!(
+                        khung(&m[0]),
+                        khung(&m[k]),
+                        "{ten}: thẻ hoặc chỗ trống lệch: {m:?}"
+                    );
                 }
                 // js.txt là từ điển riêng của app.js nên được phép lặp lại câu ở file khác.
                 if *ten != "js.txt" {
@@ -1290,7 +1427,10 @@ mod tests {
         assert_eq!(doi_so(Nn::En, "12,5").as_deref(), Some("12.5"));
         assert_eq!(doi_so(Nn::En, "2024"), None);
         assert_eq!(doi_so(Nn::En, "01/07/2025").as_deref(), Some("1 Jul 2025"));
-        assert_eq!(doi_so(Nn::Ja, "01/07/2025").as_deref(), Some("2025年7月1日"));
+        assert_eq!(
+            doi_so(Nn::Ja, "01/07/2025").as_deref(),
+            Some("2025年7月1日")
+        );
         assert_eq!(doi_so(Nn::En, "31/2024/QH"), None);
     }
 
@@ -1299,11 +1439,62 @@ mod tests {
         let s = r##"<p>Đóng</p><div lang="vi"><p>Đóng <a href="/luat/van-ban/x">Đóng</a></p><div>Đóng</div><button title="Đóng">Đóng</button></div><a href="/luat/tim?q=a">Đóng</a><a href="/luat/static/x.css">Đóng</a><a href="https://a.vn/">a &lt; b</a><a href="#d">x</a>"##;
         let o = dich(Nn::En, "/luat", s);
         assert!(o.starts_with("<p>Close</p>"), "{o}");
-        assert!(o.contains(r#"<p>Đóng <a href="/luat/en/van-ban/x">Đóng</a></p><div>Đóng</div>"#), "{o}");
+        assert!(
+            o.contains(r#"<p>Đóng <a href="/luat/en/van-ban/x">Đóng</a></p><div>Đóng</div>"#),
+            "{o}"
+        );
         assert!(o.contains(r#"<button title="Close">Close</button>"#), "{o}");
         assert!(o.contains(r#"<a href="/luat/en/tim?q=a">Close</a>"#), "{o}");
-        assert!(o.contains(r#"href="/luat/static/x.css""#) && o.contains(r#"href="https://a.vn/""#));
+        assert!(
+            o.contains(r#"href="/luat/static/x.css""#) && o.contains(r#"href="https://a.vn/""#)
+        );
         assert!(o.contains("a &lt; b") && o.contains(r##"href="#d""##));
+    }
+
+    #[test]
+    fn khong_dich_lam_ten_ngoai_tu_dien() {
+        // Tên chưa có bản dịch giữ nguyên cả câu, không bị thay từng mẩu.
+        for t in [
+            "Điều kiện cấp chứng chỉ",
+            "Số ngày hưởng trợ cấp",
+            "Xây dựng, thẩm định, ban hành quy chuẩn",
+            "Trách nhiệm đối với gia đình đến 18 tuổi",
+        ] {
+            assert_eq!(tra(Nn::En, t, 3), None, "{t}");
+        }
+        assert_eq!(
+            tra(Nn::En, "Điều 12. Điều kiện cấp chứng chỉ", 3).as_deref(),
+            Some("Article 12. Điều kiện cấp chứng chỉ")
+        );
+        assert_eq!(
+            tra(Nn::Ja, "điểm đ khoản 2 Điều 5a", 3).as_deref(),
+            Some("第5a条第2項đ号")
+        );
+        assert_eq!(
+            tra(Nn::En, "Nghị định, CHÍNH PHỦ", 3).as_deref(),
+            Some("Decree, Government")
+        );
+        assert_eq!(
+            tra(Nn::En, "1 văn bản, 1 điều khớp.", 3).as_deref(),
+            Some("1 document, 1 matching article.")
+        );
+    }
+
+    /// Mọi câu app.js đưa qua T() phải có trong js.txt.
+    #[test]
+    fn app_js_du_tu() {
+        let s = FILES.iter().find(|f| f.0 == "js.txt").unwrap().1;
+        let co: Vec<String> = doc_file("js.txt", s)
+            .unwrap()
+            .into_iter()
+            .map(|m| m[0].clone())
+            .collect();
+        let re = regex::Regex::new(r"\bT\('([^']+)'").unwrap();
+        let js = include_str!("app.js");
+        assert!(re.captures_iter(js).count() > 40);
+        for c in re.captures_iter(js) {
+            assert!(co.iter().any(|x| *x == c[1]), "js.txt thiếu: {}", &c[1]);
+        }
     }
 
     #[test]

@@ -595,7 +595,11 @@ pub fn trang_tim(app: &App, kho: &Kho, q: &str) -> String {
                 s,
                 r#"<li class="hit"><div class="dieu">{cot}</div><div><h3><a href="{u}"{lt}>{ten}</a></h3><p class="vb"><span class="tag">Nhật Bản</span>{vi} <span lang="ja">{ja_ten}</span></p><p class="snip"{ls}>{doan}</p><div class="hact">{btn}</div></div></li>"#,
                 u = esc(&url),
-                lt = if dd.is_none() { r#" lang="ja""# } else { " data-ten" },
+                lt = if dd.is_none() {
+                    r#" lang="ja""#
+                } else {
+                    " data-ten"
+                },
                 ls = if ja { r#" lang="ja""# } else { r#" lang="vi""# },
                 ten = esc(ten),
                 vi = esc(&m.m.ten_vi),
@@ -649,7 +653,11 @@ pub fn trang_luat(app: &App, m: &Muc, het: bool) -> String {
                         body,
                         r#"<div class="jm"><h{h}{l1}>{t}</h{h}>{ja}</div>"#,
                         h = lv + 1,
-                        l1 = if vi.is_none() { r#" lang="ja""# } else { " data-ten" },
+                        l1 = if vi.is_none() {
+                            r#" lang="ja""#
+                        } else {
+                            " data-ten"
+                        },
                         t = esc(vi.unwrap_or(ten)),
                         ja = vi.map_or(String::new(), |_| format!(
                             r#"<span lang="ja">{}</span>"#,
@@ -675,7 +683,11 @@ pub fn trang_luat(app: &App, m: &Muc, het: bool) -> String {
                     r##"<section class="art jart{cls}" id="d-{k}"><h4><span>{so}.</span> <span class="t"{lt}>{ten}</span> <a class="p" href="#d-{k}" title="Liên kết tới điều này" aria-label="Liên kết tới {so}">§</a><span class="hb">{btn}</span></h4><p class="jso" lang="ja">{jso}{jten}</p>"##,
                     cls = if dd.is_none() { " jchua" } else { "" },
                     k = esc(&d.khoa),
-                    lt = if dd.is_none() { r#" lang="ja""# } else { " data-ten" },
+                    lt = if dd.is_none() {
+                        r#" lang="ja""#
+                    } else {
+                        " data-ten"
+                    },
                     ten = esc(ten),
                     btn = so_btn("ic", &so, ten, &vb, &url, &doan, ""),
                     jso = esc(&d.so),
@@ -696,7 +708,11 @@ pub fn trang_luat(app: &App, m: &Muc, het: bool) -> String {
                     toc,
                     r##"<a class="lv3" href="#d-{k}"{lt}>{so}. {ten}</a>"##,
                     k = esc(&d.khoa),
-                    lt = if dd.is_none() { r#" lang="ja""# } else { " data-ten" },
+                    lt = if dd.is_none() {
+                        r#" lang="ja""#
+                    } else {
+                        " data-ten"
+                    },
                     ten = esc(ten)
                 );
             }

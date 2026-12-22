@@ -1,1 +1,285 @@
-# Từ điển giao diện: trang-chu. Cách viết: docs/NGON_NGU.md
+# Từ điển giao diện, phần "trang-chu". Cách viết: docs/NGON_NGU.md.
+
+Tra đúng điều luật.
+en: Find the exact article.
+ja: 条文まで正確に。
+
+Tìm tới từng điều.
+en: Search down to the article.
+ja: 条単位で探せる。
+
+Thấy rõ nguồn gốc.
+en: See where it comes from.
+ja: 出典がはっきり。
+
+Tra cứu {1} văn bản pháp luật Việt Nam tới từng điều, gõ có dấu hoặc không dấu. Mỗi văn bản ghi nguồn, ngày tải và mã đối chiếu với bản gốc.
+en: Search {1} Vietnamese legal documents down to the article, with or without accents. Each document records its source, download date and a checksum for comparing with the original.
+ja: ベトナムの法令文書{1}件を条単位で検索できます。声調記号の有無は問いません。各文書に出典、取得日、原本照合用のコードを記載しています。
+
+Thử nhanh <a>{=1}</a><a>{=2}</a><a>{=3}</a>
+en: Try <a>{=1}</a><a>{=2}</a><a>{=3}</a>
+ja: 検索例 <a>{=1}</a><a>{=2}</a><a>{=3}</a>
+
+<b>{1}</b> văn bản ban hành từ <span>{2}</span> đến nay.
+en: <b>{1}</b> documents issued since <span>{2}</span>.
+ja: <span>{2}</span>以降に公布された<b>{1}</b>件。
+
+Bắt đầu từ đâu
+en: Where to start
+ja: はじめに
+
+Gõ từ khóa hoặc số hiệu, ra tới từng điều
+en: Type a keyword or number, get the article
+ja: キーワードや番号から条文へ
+
+tìm ra cả <mark>{=1}</mark>
+en: also finds <mark>{=1}</mark>
+ja: <mark>{=1}</mark>も見つかります
+
+Danh mục văn bản
+en: Document catalogue
+ja: 文書一覧
+
+Lọc theo lĩnh vực, tình trạng hiệu lực
+en: Filter by field and validity
+ja: 分野・効力で絞り込み
+
+Mới ban hành trước
+en: Newest first
+ja: 新しい順
+
+Mức phạt giao thông
+en: Traffic fines
+ja: 交通違反の罰金
+
+theo lỗi và loại xe
+en: by offence and vehicle
+ja: 違反と車種から
+
+Thang văn bản pháp luật
+en: Hierarchy of legal documents
+ja: 法令の階層
+
+Văn bản ở bậc trên có hiệu lực cao hơn bậc dưới.
+en: Documents on a higher step prevail over those below.
+ja: 上の段の文書は下の段より効力が優先します。
+
+Hiến pháp, luật, nghị định, thông tư
+en: Constitution, laws, decrees, circulars
+ja: 憲法、法律、政令、通達
+
+Bộ luật, luật, nghị quyết của Quốc hội
+en: Codes, laws, resolutions of the National Assembly
+ja: 国会の法典・法律・決議
+
+Pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội
+en: Ordinances, resolutions of the National Assembly Standing Committee
+ja: 国会常務委員会の令・決議
+
+Lệnh, quyết định của Chủ tịch nước
+en: Orders, decisions of the State President
+ja: 国家主席の命令・決定
+
+Nghị định, nghị quyết của Chính phủ
+en: Decrees, resolutions of the Government
+ja: 政府の政令・決議
+
+Quyết định của Thủ tướng Chính phủ
+en: Decisions of the Prime Minister
+ja: 首相の決定
+
+Nghị quyết của Hội đồng Thẩm phán Tòa án nhân dân tối cao
+en: Resolutions of the Judicial Council of the Supreme People's Court
+ja: 最高人民裁判所裁判官評議会の決議
+
+Bộ trưởng, Chánh án, Viện trưởng, Tổng Kiểm toán nhà nước
+en: Ministers, Chief Justice, Procurator General, State Auditor General
+ja: 大臣、最高裁長官、最高検察院長官、国家会計検査院長
+
+Thứ tự theo {1} Luật Ban hành văn bản quy phạm pháp luật (bản hợp nhất {=2}); từ bậc {=3} trở xuống là văn bản của địa phương, kho chưa thu thập.
+en: Order according to {1} of the Law on Promulgation of Legal Documents (consolidated version {=2}); from step {=3} down are local documents, not yet collected here.
+ja: 順序は法規範文書公布法(統合版{=2}){1}によります。{=3}段目以下は地方の文書で、本サイトには未収録です。
+
+Ngoài ra kho có <a><b>{1}</b> văn bản hợp nhất</a>: bản gộp luật gốc với các lần sửa đổi để tiện tra cứu, không phải một bậc riêng.
+en: There are also <a><b>{1}</b> consolidated documents</a>: the original law merged with its amendments for convenience, not a step of their own.
+ja: このほか<a><b>{1}</b>件の統合文書</a>があります。元の法律に改正を反映した参照用の版で、独立した段ではありません。
+
+Theo lĩnh vực
+en: By field
+ja: 分野別
+
+Mười hai nhóm, xếp tự động theo từ khóa trong trích yếu.
+en: Twelve groups, sorted automatically by keywords in the abstract.
+ja: 要旨のキーワードで自動分類した12グループです。
+
+Một văn bản có thể thuộc nhiều nhóm.
+en: A document may belong to several groups.
+ja: 1つの文書が複数のグループに属することがあります。
+
+Một văn bản có thể thuộc hai nhóm.
+en: A document may belong to two groups.
+ja: 1つの文書が2つのグループに属することがあります。
+
+Văn bản mới {1} tháng gần đây
+en: New documents in the last {1} months
+ja: 直近{1}か月の新しい文書
+
+Ngoài văn bản quy phạm, kho có danh sách <a>{1} văn bản chỉ đạo điều hành</a> (quyết định cá biệt, thông báo, công điện, công văn) với số hiệu, ngày, trích yếu và liên kết về nguồn.
+en: Besides legal documents, there is a list of <a>{1} administrative documents</a> (individual decisions, notices, dispatches, official letters) with number, date, abstract and a link to the source.
+ja: 法規範文書のほか、<a>行政運営文書{1}件</a>(個別決定、通知、公電、公文書)の番号、日付、要旨、出典リンクを一覧にしています。
+
+Xem tất cả {1} văn bản<span> nhóm {2}</span>
+en: See all {1} documents<span> in {2}</span>
+ja: {1}件すべてを見る<span>({2})</span>
+
+Xem tất cả {1} văn bản mới
+en: See all {1} new documents
+ja: 新しい文書{1}件をすべて見る
+
+Đánh dấu đã xem
+en: Mark as seen
+ja: 既読にする
+
+Chọn nhóm
+en: Choose a group
+ja: グループを選ぶ
+
+Nhóm văn bản
+en: Document groups
+ja: 文書グループ
+
+Danh sách văn bản
+en: Document list
+ja: 文書リスト
+
+Văn bản vừa được công bố, mới nhất xếp trước
+en: Just published, newest first
+ja: 公布されたばかりの文書(新しい順)
+
+Văn bản sắp có hiệu lực, còn bao nhiêu ngày
+en: Taking effect soon, with days remaining
+ja: まもなく施行される文書と残り日数
+
+Bộ luật lớn
+en: Major codes
+ja: 主要法典
+
+Dân sự, Hình sự, Lao động, Tố tụng, Hàng hải
+en: Civil, Penal, Labour, Procedure, Maritime
+ja: 民法、刑法、労働、訴訟、海事
+
+ngày nữa
+en: days left
+ja: 日後
+
+Có hiệu lực từ {1}
+en: In force from {1}
+ja: {1}施行
+
+Dòng thời gian ban hành
+en: Issue timeline
+ja: 公布の年表
+
+Dòng thời gian ban hành qua từng năm
+en: Documents issued year by year
+ja: 年ごとの公布件数
+
+{1} văn bản trong kho, bấm vào một cột để xem văn bản của năm đó
+en: {1} documents in total; press a column to see that year's documents
+ja: 全{1}件。棒を押すとその年の文書を表示します
+
+Năm {=1}: {2} văn bản
+en: {=1}: {2} documents
+ja: {=1}年: {2}件
+
+<span>{=1}</span>: {2} văn bản bắt đầu có hiệu lực
+en: <span>{=1}</span>: {2} documents take effect
+ja: <span>{=1}</span>: {2}件が施行
+
+Xem các năm trước
+en: Earlier years
+ja: 前の年を見る
+
+Xem các năm sau
+en: Later years
+ja: 後の年を見る
+
+Xem toàn bộ {1} văn bản
+en: See all {1} documents
+ja: 全{1}件を見る
+
+Luật Nhật cho người Việt
+en: Japanese law for Vietnamese people
+ja: ベトナム人のための日本の法律
+
+Bản xem trước
+en: Preview
+ja: プレビュー
+
+Sửa đổi
+en: Amendment
+ja: 改正
+
+Thay thế
+en: Replacement
+ja: 代替
+
+Ban hành mới
+en: New
+ja: 新規
+
+Từ lần ghé thứ hai, mục này đánh dấu văn bản mới có thêm từ lần xem trước; danh sách đã xem chỉ lưu trong trình duyệt này.
+en: From your second visit, this section marks documents added since you last looked; the list of what you have seen is kept only in this browser.
+ja: 2回目の訪問から、前回以降に追加された文書に印が付きます。閲覧済みリストはこのブラウザだけに保存されます。
+
+{1}, ban hành {2}, {3} điều
+en: {1}, issued {2}, {3} articles
+ja: {1}、{2}公布、{3}か条
+
+{1}, ban hành {2}
+en: {1}, issued {2}
+ja: {1}、{2}公布
+
+, ban hành {1}, {2} điều
+en: , issued {1}, {2} articles
+ja: 、{1}公布、{2}か条
+
+, ban hành {1}
+en: , issued {1}
+ja: 、{1}公布
+
+điều đã tách
+en: articles split out
+ja: か条に分割済み
+
+loại văn bản
+en: document types
+ja: 種類の文書
+
+dữ liệu tổng hợp đến ngày
+en: data compiled up to
+ja: データの集計時点
+
+bấm số khoản, điểm để chép đúng chỗ
+en: press a clause or point number to copy that part
+ja: 項・号の番号を押すとその部分をコピー
+
+lương tối thiểu, thuế suất, hóa chất
+en: minimum wage, duty rates, chemicals
+ja: 最低賃金、税率、化学物質
+
+{1} văn bản năm {=2}
+en: {1} documents in {=2}
+ja: {=2}年に{1}件
+
+Hiện kho không có văn bản nào đang chờ ngày có hiệu lực.
+en: No document in the collection is waiting to take effect.
+ja: 現在、施行待ちの文書はありません。
+
+Kho chưa có văn bản nào ban hành từ {1} đến nay.
+en: No document issued since {1} is in the collection yet.
+ja: {1}以降に公布された文書はまだ収録されていません。
+
+<a>Xem các văn bản mới nhất trong Danh mục</a>.
+en: <a>See the newest documents in the Catalogue</a>.
+ja: <a>一覧で最新の文書を見る</a>。

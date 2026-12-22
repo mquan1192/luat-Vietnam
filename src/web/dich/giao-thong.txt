@@ -1,1 +1,937 @@
-# Từ điển giao diện: giao-thong. Cách viết: docs/NGON_NGU.md
+# Từ điển giao diện, phần "giao-thong". Cách viết: docs/NGON_NGU.md.
+
+Tra cứu giao thông
+en: Traffic lookup
+ja: 交通関連の検索
+
+Tra mức phạt
+en: Look up fines
+ja: 罰金を調べる
+
+Tra biển báo
+en: Look up signs
+ja: 標識を調べる
+
+Tra biển báo, vạch kẻ
+en: Look up signs and markings
+ja: 標識・標示を調べる
+
+Mở trang tra mức phạt
+en: Open the fines page
+ja: 罰金ページを開く
+
+Mức phạt
+en: Fines
+ja: 罰金
+
+Mức phạt tiền
+en: Fine
+ja: 罰金額
+
+Hành vi
+en: Offence
+ja: 違反行為
+
+Loại xe
+en: Vehicle type
+ja: 車種
+
+Mọi loại xe
+en: All vehicles
+ja: すべての車種
+
+Ô tô
+en: Car
+ja: 自動車
+
+Xe máy
+en: Motorbike
+ja: バイク
+
+Xe máy chuyên dùng
+en: Specialised machinery
+ja: 特殊車両
+
+Xe đạp, xe thô sơ
+en: Bicycle, non-motorised vehicle
+ja: 自転車・軽車両
+
+Người đi bộ
+en: Pedestrian
+ja: 歩行者
+
+Người đi bộ, người khác
+en: Pedestrians, others
+ja: 歩行者・その他
+
+Chủ xe
+en: Vehicle owner
+ja: 車両所有者
+
+Đơn vị vận tải
+en: Transport operator
+ja: 運送事業者
+
+Đào tạo, đăng kiểm, sản xuất biển số
+en: Training, inspection, plate making
+ja: 教習・検査・ナンバープレート製造
+
+Điểm, bằng lái
+en: Points, licence
+ja: 点数・免許
+
+Trừ {1} điểm
+en: {1} points deducted
+ja: {1}点減点
+
+{1} đến {2} đồng
+en: {1} to {2} VND
+ja: {1}~{2}ドン
+
+Lỗi vi phạm, loại xe
+en: Offence, vehicle type
+ja: 違反内容、車種
+
+Nhóm lỗi
+en: Offence groups
+ja: 違反グループ
+
+Chọn nhóm lỗi
+en: Choose an offence group
+ja: 違反グループを選ぶ
+
+Chọn nhóm lỗi khác
+en: Choose another offence group
+ja: 別の違反グループを選ぶ
+
+Lọc theo nhóm
+en: Filter by group
+ja: グループで絞り込む
+
+Cách đọc bảng
+en: How to read the table
+ja: 表の見方
+
+Ví dụ: vượt đèn đỏ xe máy
+en: E.g. vượt đèn đỏ xe máy
+ja: 例: vượt đèn đỏ xe máy
+
+Mức phạt giao thông: số tiền, trừ điểm bằng lái và điều khoản theo {1}.
+en: Traffic fines: amounts, licence points and provisions under {1}.
+ja: 交通違反の罰金: {1}に基づく金額、免許の減点、根拠条文。
+
+Mức phạt {1}: số tiền, trừ điểm bằng lái và điều khoản theo {2}.
+en: Fines for {1}: amounts, licence points and provisions under {2}.
+ja: {1}の罰金: {2}に基づく金額、免許の減点、根拠条文。
+
+Mức phạt vượt đèn đỏ, đèn vàng, xe máy
+en: Fines for running red or yellow lights, motorbike
+ja: 信号無視の罰金(バイク)
+
+Vượt đèn đỏ, đèn vàng: xe máy
+en: Running red or yellow lights: motorbike
+ja: 信号無視: バイク
+
+{1}: xe máy
+en: {1}: motorbike
+ja: {1}: バイク
+
+{1}: ô tô
+en: {1}: car
+ja: {1}: 自動車
+
+Mức phạt {1}, xe máy
+en: Fines: {1}, motorbike
+ja: 罰金: {1}(バイク)
+
+Mức phạt {1}, ô tô
+en: Fines: {1}, car
+ja: 罰金: {1}(自動車)
+
+<b>{1}</b> hành vi nhóm "{2}"
+en: <b>{1}</b> offences in "{2}"
+ja: 「{2}」の違反行為<b>{1}</b>件
+
+Tra {1} hành vi vi phạm giao thông đường bộ theo lỗi và loại xe, kèm trừ điểm bằng lái và điều khoản làm căn cứ.
+en: Look up {1} road traffic offences by type and vehicle, with licence points and the legal basis.
+ja: 道路交通違反{1}件を違反内容と車種で検索できます。免許の減点と根拠条文も示します。
+
+Gõ lỗi và loại xe (ví dụ "vượt đèn đỏ xe máy", "quá tốc độ {=1} km/h ô tô"), hoặc chọn nhóm lỗi.
+en: Type the offence and vehicle in Vietnamese (e.g. "vượt đèn đỏ xe máy", "quá tốc độ {=1} km/h ô tô"), or choose a group.
+ja: 違反と車種をベトナム語で入力するか(例: 「vượt đèn đỏ xe máy」「quá tốc độ {=1} km/h ô tô」)、グループを選んでください。
+
+Tách từ <a>{1}</a> (hiệu lực {2}), đã gộp sửa đổi của <a>{3}</a> (hiệu lực {4}).
+en: Taken from <a>{1}</a> (in force {2}), with amendments of <a>{3}</a> (in force {4}).
+ja: <a>{1}</a>({2}施行)から抽出し、<a>{3}</a>({4}施行)の改正を反映しています。
+
+Bảng tách từ <a>{1}</a> (hiệu lực {2}), đã gộp sửa đổi của <a>{3}</a> (hiệu lực {4}).
+en: Table taken from <a>{1}</a> (in force {2}), with amendments of <a>{3}</a> (in force {4}).
+ja: 表は<a>{1}</a>({2}施行)から抽出し、<a>{3}</a>({4}施行)の改正を反映しています。
+
+Bảng tách tự động từ nghị định trong kho; khi nghị định đổi mà bảng chưa lập lại, trang sẽ cảnh báo và ô tìm chung ngừng hiện bảng.
+en: The table is extracted automatically from decrees in the collection; if a decree changes before the table is rebuilt, the page shows a warning and the main search stops showing the table.
+ja: 表は収録政令から自動抽出しています。政令が変わって表が未更新の場合は警告を表示し、通常の検索には表を出しません。
+
+Mức tiền ghi cho cá nhân; nghị định đặt mức riêng cho tổ chức thì ghi thêm dòng "Tổ chức".
+en: Amounts are for individuals; where the decree sets a separate level for organisations, an "Organisation" line is added.
+ja: 金額は個人に対するものです。政令が組織に別の額を定めている場合は「組織」の行を加えています。
+
+Tổ chức
+en: Organisation
+ja: 組織
+
+"Bị áp dụng thêm" gồm tịch thu, tước phù hiệu, buộc khắc phục hậu quả.
+en: "Additional measures" include confiscation, removal of badges and compulsory remedial action.
+ja: 「追加措置」には、没収、標章の取り上げ、原状回復の命令が含まれます。
+
+Bị áp dụng thêm
+en: Additional measures
+ja: 追加措置
+
+Hành vi kết thúc trước ngày nghị định sửa đổi có hiệu lực áp dụng quy định tại thời điểm vi phạm, nên số tiền có thể khác bảng này.
+en: Offences that ended before the amending decree took effect follow the rules in force at the time, so the amount may differ from this table.
+ja: 改正政令の施行前に終わった違反には違反時の規定が適用されるため、金額がこの表と異なる場合があります。
+
+Nhóm lỗi do trang tự xếp để dễ tìm.
+en: Offence groups are this site's own, to make searching easier.
+ja: 違反グループは探しやすくするために本サイトが独自に分類したものです。
+
+Khi cần căn cứ pháp lý, hãy mở điều khoản ở cột "Căn cứ".
+en: If you need a legal basis, open the provision in the "Legal basis" column.
+ja: 法的根拠として用いる場合は、「根拠」列の条文を開いてください。
+
+Hãy đối chiếu điều khoản gốc trước khi dùng làm căn cứ.
+en: Check the original provision before relying on it.
+ja: 根拠として用いる前に元の条文と照合してください。
+
+Không có hành vi nào khớp.
+en: No matching offence.
+ja: 一致する違反行為はありません。
+
+Thử bỏ bớt từ, chọn nhóm lỗi ở trên hoặc <a>tìm "{=1}" trong toàn bộ văn bản</a>.
+en: Try fewer words, choose a group above, or <a>search "{=1}" in all documents</a>.
+ja: 語を減らすか、上のグループを選ぶか、<a>「{=1}」を全文書で検索</a>してください。
+
+# Nhóm lỗi
+
+Vượt đèn đỏ, đèn vàng
+en: Running red or yellow lights
+ja: 信号無視
+
+Chạy quá tốc độ
+en: Speeding
+ja: 速度超過
+
+Nồng độ cồn
+en: Drink-driving
+ja: 飲酒運転
+
+Ma túy, chất kích thích
+en: Drugs, stimulants
+ja: 薬物・興奮剤
+
+Không có, không mang bằng lái
+en: No licence, licence not carried
+ja: 無免許・免許不携帯
+
+Chưa đủ tuổi lái xe
+en: Under driving age
+ja: 運転年齢未満
+
+Không đội mũ bảo hiểm
+en: No helmet
+ja: ヘルメット不着用
+
+Không thắt dây an toàn
+en: No seat belt
+ja: シートベルト不着用
+
+Dùng điện thoại khi lái xe
+en: Using a phone while driving
+ja: 運転中の携帯電話使用
+
+Dừng xe, đỗ xe sai quy định
+en: Illegal stopping or parking
+ja: 駐停車違反
+
+Đi ngược chiều
+en: Driving the wrong way
+ja: 逆走
+
+Đi vào đường cấm
+en: Entering a prohibited road
+ja: 通行禁止違反
+
+Đi xe trên vỉa hè
+en: Riding on the pavement
+ja: 歩道走行
+
+Sai làn, chuyển làn
+en: Wrong lane, lane changing
+ja: 車線違反・車線変更
+
+Không nhường đường
+en: Failing to give way
+ja: 進路を譲らない
+
+Không xi-nhan khi chuyển hướng
+en: Turning without signalling
+ja: 合図なしの方向転換
+
+Quay đầu, rẽ nơi bị cấm
+en: Prohibited U-turn or turn
+ja: 転回・右左折禁止違反
+
+Vượt xe sai quy định
+en: Illegal overtaking
+ja: 追い越し違反
+
+Không bật đèn, đèn chiếu xa
+en: No lights, high beam
+ja: 無灯火・ハイビーム
+
+Chở quá số người
+en: Too many passengers
+ja: 定員超過
+
+Chở quá tải, quá khổ
+en: Overloaded or oversized
+ja: 過積載・寸法超過
+
+Chở trẻ em
+en: Carrying children
+ja: 子どもの同乗
+
+Lạng lách, đánh võng, đua xe
+en: Weaving, racing
+ja: 蛇行運転・競走
+
+Gây tai nạn, bỏ chạy
+en: Causing an accident, fleeing
+ja: 事故・ひき逃げ
+
+Không chấp hành kiểm tra, hiệu lệnh cảnh sát
+en: Disobeying police checks or signals
+ja: 警察の検査・指示に従わない
+
+Biển số xe
+en: Number plates
+ja: ナンバープレート
+
+Đăng ký xe, cà vẹt
+en: Vehicle registration
+ja: 車両登録証
+
+Đăng kiểm, khí thải
+en: Inspection, emissions
+ja: 車検・排出ガス
+
+Bảo hiểm bắt buộc của chủ xe
+en: Compulsory owner's insurance
+ja: 自動車所有者の強制保険
+
+Không sang tên, xe không chính chủ
+en: Ownership not transferred
+ja: 名義変更をしていない車
+
+Độ xe, đổi màu sơn, đổi kết cấu
+en: Modified vehicle, colour or structure changed
+ja: 改造・塗装変更・構造変更
+
+Vi phạm trên đường cao tốc
+en: Motorway offences
+ja: 高速道路での違反
+
+# Biển báo
+
+Biển báo, vạch kẻ
+en: Signs, markings
+ja: 標識・標示
+
+Biển báo, vạch kẻ đường
+en: Road signs and markings
+ja: 道路標識・路面標示
+
+Biển báo và vạch kẻ đường
+en: Road signs and markings
+ja: 道路標識と路面標示
+
+Biển báo và vạch kẻ đường theo {=1}: hình, mã, ý nghĩa và mục quy định.
+en: Road signs and markings under {=1}: images, codes, meanings and governing sections.
+ja: {=1}に基づく道路標識と路面標示: 図、記号、意味、規定箇所。
+
+Nhóm biển báo
+en: Sign groups
+ja: 標識グループ
+
+Biển báo cấm
+en: Prohibitory signs
+ja: 禁止標識
+
+Biển báo nguy hiểm
+en: Warning signs
+ja: 警戒標識
+
+Biển hiệu lệnh
+en: Mandatory signs
+ja: 指示標識
+
+Biển chỉ dẫn
+en: Information signs
+ja: 案内標識
+
+Biển phụ
+en: Supplementary plates
+ja: 補助標識
+
+Biển trên đường cao tốc
+en: Motorway signs
+ja: 高速道路の標識
+
+Vạch kẻ đường
+en: Road markings
+ja: 路面標示
+
+Điều không được làm.
+en: What you must not do.
+ja: してはならないこと。
+
+Cảnh báo phía trước.
+en: Warnings of what lies ahead.
+ja: 前方の危険の予告。
+
+Điều phải làm theo.
+en: What you must follow.
+ja: 従うべきこと。
+
+Hướng đi, địa điểm.
+en: Directions and places.
+ja: 方向と地点。
+
+Ghi thêm dưới biển chính.
+en: Extra details below the main sign.
+ja: 本標識の下の補足。
+
+Lối vào, lối ra, trạm dừng.
+en: Entrances, exits, rest areas.
+ja: 入口、出口、休憩所。
+
+Vạch trên mặt đường, cọc, hàng rào.
+en: Lines on the road, posts, barriers.
+ja: 路面の線、標柱、防護柵。
+
+Mã {=1}, <span>{2}</span> biển
+en: Code {=1}, <span>{2}</span> signs
+ja: 記号{=1}、<span>{2}</span>件
+
+<span>{1}</span> mục
+en: <span>{1}</span> items
+ja: <span>{1}</span>件
+
+biển, vạch
+en: signs and markings
+ja: 件の標識・標示
+
+Vạch {1}
+en: Marking {1}
+ja: 標示{1}
+
+Biển {1}
+en: Sign {1}
+ja: 標識{1}
+
+Tra {1} biển báo và {2} mục về vạch kẻ bằng hình, theo tên hoặc mã.
+en: Look up {1} signs and {2} marking entries by image, name or code.
+ja: 標識{1}件と路面標示{2}件を、図、名称、記号で検索できます。
+
+Tên hoặc mã biển báo, vạch kẻ
+en: Name or code of a sign or marking
+ja: 標識・標示の名称または記号
+
+Ví dụ: cấm rẽ trái, {=1}
+en: E.g. cấm rẽ trái, {=1}
+ja: 例: cấm rẽ trái、{=1}
+
+Gõ tên (ví dụ "cấm rẽ trái"), mã (ví dụ "{=1}") hoặc chọn nhóm.
+en: Type a Vietnamese name (e.g. "cấm rẽ trái"), a code (e.g. "{=1}") or choose a group.
+ja: ベトナム語の名称(例: 「cấm rẽ trái」)か記号(例: 「{=1}」)を入力するか、グループを選んでください。
+
+Hình và tên theo <a>{=1}</a> ({2}).
+en: Images and names from <a>{=1}</a> ({2}).
+ja: 図と名称は<a>{=1}</a>({2})によります。
+
+Hình và ý nghĩa lấy từ <a>{=1}</a> ({2}).
+en: Images and meanings from <a>{=1}</a> ({2}).
+ja: 図と意味は<a>{=1}</a>({2})によります。
+
+Hình và lời tách từ bản Công báo của quy chuẩn.
+en: Images and text extracted from the Official Gazette version of the regulation.
+ja: 図と文は規準の官報掲載版から抽出しました。
+
+Không có biển báo hay vạch kẻ nào khớp.
+en: No matching sign or marking.
+ja: 一致する標識・標示はありません。
+
+Chưa thấy điều nào khớp "{=1}".
+en: No article matches "{=1}".
+ja: 「{=1}」に一致する条はありません。
+
+Thử bỏ bớt từ, xem theo nhóm ở trên hoặc <a>tìm "{=1}" trong toàn bộ văn bản</a>.
+en: Try fewer words, browse the groups above, or <a>search "{=1}" in all documents</a>.
+ja: 語を減らすか、上のグループから探すか、<a>「{=1}」を全文書で検索</a>してください。
+
+# Tra bảng
+
+Các bảng hay tra trong văn bản pháp luật: gõ tên hoặc mã là tới đúng dòng, kèm văn bản gốc để đối chiếu.
+en: Frequently used tables in legal documents: type a name or code to reach the right row, with the original document for checking.
+ja: 法令文書でよく調べる表です。名称やコードを入力すると該当行へ進み、原本と照合できます。
+
+Tra lương tối thiểu theo xã phường, thuế suất theo mã hàng, danh mục hóa chất, phòng cháy chữa cháy.
+en: Look up minimum wages by commune and ward, duty rates by HS code, chemical lists and fire safety.
+ja: 社・坊別の最低賃金、品目コード別の税率、化学物質リスト、消防を調べられます。
+
+Lương tối thiểu
+en: Minimum wage
+ja: 最低賃金
+
+Theo xã, phường nơi làm việc
+en: By commune or ward of work
+ja: 勤務地の社・坊から
+
+Theo lỗi và loại xe
+en: By offence and vehicle
+ja: 違反と車種から
+
+Theo hình, tên hoặc mã
+en: By image, name or code
+ja: 図・名称・記号から
+
+Thuế xuất khẩu, nhập khẩu ưu đãi
+en: Preferential export and import duties
+ja: 輸出税・優遇輸入税
+
+Theo mã hàng (HS) hoặc tên hàng
+en: By HS code or product name
+ja: HSコードまたは品名から
+
+Cùng một mã có ở nhiều văn bản thì đọc văn bản sửa đổi có hiệu lực sau cùng trước. Nhập khẩu theo hiệp định thương mại có biểu thuế riêng, xem cuối trang.
+en: If a code appears in several documents, read the most recent amending document first. Imports under trade agreements have their own tariffs; see the end of the page.
+ja: 同じコードが複数の文書にある場合は、施行日が最も新しい改正文書を先に確認してください。貿易協定に基づく輸入には別の税率表があります(ページ末尾)。
+
+Danh mục hóa chất
+en: Chemical lists
+ja: 化学物質リスト
+
+Theo tên chất, công thức hoặc mã CAS
+en: By substance, formula or CAS number
+ja: 物質名・化学式・CAS番号から
+
+Một chất có thể nằm trong nhiều phụ lục, mỗi phụ lục kèm nghĩa vụ khác nhau: đọc tên phụ lục phía trên mỗi bảng.
+en: A substance may appear in several appendices, each with different obligations: read the appendix title above each table.
+ja: 1つの物質が複数の付録に載ることがあり、付録ごとに義務が異なります。各表の上の付録名を確認してください。
+
+Phòng cháy, chữa cháy
+en: Fire safety
+ja: 消防
+
+Nhóm nguy hiểm, phí bảo hiểm theo loại cơ sở
+en: Hazard group and insurance fee by type of premises
+ja: 施設の種類別の危険区分と保険料
+
+Ô này tra các phụ lục dạng bảng: cơ sở có nguy hiểm về cháy, nổ (Phụ lục II) và phí bảo hiểm cháy, nổ bắt buộc (Phụ lục VI). Công trình phải thẩm định thiết kế (Phụ lục III) viết bằng lời, hãy mở văn bản sửa đổi mới nhất để đọc.
+en: This box searches the appendices in table form: premises with fire or explosion hazards (Appendix II) and compulsory fire insurance fees (Appendix VI). Works requiring design appraisal (Appendix III) are described in prose; open the latest amending document to read them.
+ja: この欄では表形式の付録を検索します。火災・爆発の危険がある施設(付録II)と強制火災保険料(付録VI)です。設計審査が必要な工事(付録III)は文章で書かれているため、最新の改正文書を開いてご覧ください。
+
+Văn bản khác có bảng dài cũng có ô "Tra trong bảng" ở đầu trang văn bản.
+en: Other documents with long tables also have a "Search in tables" box at the top of the page.
+ja: 長い表のあるほかの文書にも、ページ上部に「表内を検索」欄があります。
+
+Tra trong <a>{1}</a> và các văn bản sửa đổi còn hiệu lực trong kho.
+en: Search <a>{1}</a> and its amending documents in force in the collection.
+ja: <a>{1}</a>と、収録済みで有効な改正文書を検索します。
+
+<b>Văn bản gốc của bảng này đã hết hiệu lực.</b> Hãy tìm văn bản thay thế trước khi dùng số liệu.
+en: <b>The original document of this table is no longer in force.</b> Find its replacement before using the figures.
+ja: <b>この表の元の文書は失効しています。</b>数値を使う前に代わりの文書を確認してください。
+
+<b>Văn bản này đã hết hiệu lực.</b> Hãy tìm văn bản thay thế trước khi dùng số liệu.
+en: <b>This document is no longer in force.</b> Find its replacement before using the figures.
+ja: <b>この文書は失効しています。</b>数値を使う前に代わりの文書を確認してください。
+
+Ví dụ: {=1}
+en: E.g. {=1}
+ja: 例: {=1}
+
+Ví dụ
+en: Examples
+ja: 例
+
+Văn bản sửa đổi được tra cùng
+en: Amending documents also searched
+ja: あわせて検索する改正文書
+
+văn bản gốc
+en: original document
+ja: 元の文書
+
+văn bản sửa đổi
+en: amending document
+ja: 改正文書
+
+{1}{=2} dòng khớp
+en: {1}{=2} matching rows
+ja: {1}{=2}行が一致
+
+văn bản gốc, {1} dòng khớp
+en: original document, {1} matching rows
+ja: 元の文書、{1}行が一致
+
+văn bản gốc, hiệu lực từ {1}, {2} dòng khớp
+en: original document, in force from {1}, {2} matching rows
+ja: 元の文書、{1}施行、{2}行が一致
+
+văn bản sửa đổi, {1} dòng khớp
+en: amending document, {1} matching rows
+ja: 改正文書、{1}行が一致
+
+văn bản sửa đổi, hiệu lực từ {1}, {2} dòng khớp
+en: amending document, in force from {1}, {2} matching rows
+ja: 改正文書、{1}施行、{2}行が一致
+
+Xem đủ {1} dòng
+en: See all {1} rows
+ja: {1}行すべてを見る
+
+Không có dòng nào chứa đủ các từ này. Thử bỏ bớt từ, gõ mã ngắn hơn hoặc <a>tìm "{=1}" trong toàn bộ văn bản</a>.
+en: No row contains all these words. Try fewer words, a shorter code, or <a>search "{=1}" in all documents</a>.
+ja: これらの語をすべて含む行はありません。語を減らすか、短いコードを入力するか、<a>「{=1}」を全文書で検索</a>してください。
+
+Không có dòng nào chứa đủ các từ này. Thử bỏ bớt từ hoặc gõ mã số ngắn hơn.
+en: No row contains all these words. Try fewer words or a shorter code.
+ja: これらの語をすべて含む行はありません。語を減らすか、短いコードを入力してください。
+
+Các văn bản này có thể sửa bằng lời ở phần điều khoản.
+en: These documents may amend in prose, in their articles.
+ja: これらの文書は条文の文章で改正している場合があります。
+
+Bảng tách tự động từ file gốc, có thể lệch cột ở ô gộp.
+en: Tables are extracted automatically from the original file; columns may shift where cells are merged.
+ja: 表は元ファイルから自動抽出したもので、結合セルでは列がずれる場合があります。
+
+Khi cần căn cứ pháp lý, hãy mở văn bản và đối chiếu bản gốc.
+en: If you need a legal basis, open the document and check the original.
+ja: 法的根拠として用いる場合は、文書を開いて原本と照合してください。
+
+Khi cần căn cứ pháp lý, hãy đối chiếu <a>bản gốc</a>.
+en: If you need a legal basis, check the <a>original</a>.
+ja: 法的根拠として用いる場合は、<a>原本</a>と照合してください。
+
+Biểu thuế theo hiệp định thương mại ({1})
+en: Tariffs under trade agreements ({1})
+ja: 貿易協定に基づく税率表({1})
+
+Tra trong bảng ({1} dòng)
+en: Search in tables ({1} rows)
+ja: 表内を検索({1}行)
+
+Tra trong bảng
+en: Search in tables
+ja: 表内を検索
+
+Tra trong bảng, {?1}
+en: Search in tables, {?1}
+ja: 表内を検索: {?1}
+
+Tra từng dòng trong bảng của {?1}.
+en: Search the tables of {?1} row by row.
+ja: {?1}の表を行単位で検索します。
+
+Tên hàng, mã số, địa danh
+en: Product, code, place name
+ja: 品名、コード、地名
+
+Từ cần tìm
+en: Search words
+ja: 検索語
+
+Gõ tên hoặc mã số. Mỗi kết quả là một dòng của bảng, kèm hàng tiêu đề và các dòng cấp trên của nó.
+en: Type a name or code. Each result is one table row, with its header and parent rows.
+ja: 名称またはコードを入力します。結果は表の1行で、見出し行と上位の行も示します。
+
+<b>{1}</b> dòng khớp
+en: <b>{1}</b> matching rows
+ja: <b>{1}</b>行が一致
+
+<b>{1}</b> dòng khớp, trang {2} trên {3}
+en: <b>{1}</b> matching rows, page {2} of {3}
+ja: <b>{1}</b>行が一致、{3}ページ中{2}ページ目
+
+Trang kết quả
+en: Result pages
+ja: 結果のページ
+
+<a>{1}</a>: {?2}. {3} bảng, {4} dòng.
+en: <a>{1}</a>: {?2}. {3} tables, {4} rows.
+ja: <a>{1}</a>: {?2}。{3}表、{4}行。
+
+{1} bảng, {2} dòng.
+en: {1} tables, {2} rows.
+ja: {1}表、{2}行。
+
+Bảng {1}
+en: Table {1}
+ja: 表{1}
+
+# Lương tối thiểu
+
+Lương tối thiểu theo địa bàn
+en: Minimum wage by area
+ja: 地域別の最低賃金
+
+Lương tối thiểu theo xã, phường
+en: Minimum wage by commune and ward
+ja: 社・坊別の最低賃金
+
+Tra lương tối thiểu
+en: Look up the minimum wage
+ja: 最低賃金を調べる
+
+Tra lương tối thiểu theo xã, phường
+en: Look up the minimum wage by commune or ward
+ja: 社・坊別に最低賃金を調べる
+
+Tra lương tối thiểu theo xã, phường ở {=1}
+en: Look up the minimum wage by commune or ward in {=1}
+ja: {=1}の社・坊別に最低賃金を調べる
+
+Tra vùng lương tối thiểu và mức lương thấp nhất theo xã, phường, đặc khu.
+en: Look up the minimum wage region and lowest pay by commune, ward or special zone.
+ja: 社・坊・特区別に最低賃金の地域区分と最低額を調べられます。
+
+Gõ tên xã, phường, đặc khu nơi doanh nghiệp hoặc chi nhánh hoạt động để biết thuộc vùng nào và mức lương thấp nhất.
+en: Type the commune, ward or special zone where the company or branch operates to see its region and the lowest pay.
+ja: 企業または支店が活動する社・坊・特区の名前を入力すると、地域区分と最低賃金が分かります。
+
+Ví dụ: Thủ Dầu Một, Gia Lâm
+en: E.g. Thủ Dầu Một, Gia Lâm
+ja: 例: Thủ Dầu Một、Gia Lâm
+
+Tên xã, phường, đặc khu
+en: Commune, ward or special zone
+ja: 社・坊・特区の名前
+
+Tỉnh, thành phố
+en: Province or city
+ja: 省・市
+
+Mọi tỉnh, thành phố
+en: All provinces and cities
+ja: すべての省・市
+
+Tra mức lương
+en: Look up pay
+ja: 賃金を調べる
+
+Tra xã, phường khác
+en: Look up another commune or ward
+ja: 別の社・坊を調べる
+
+Mức theo địa bàn
+en: Level by area
+ja: 地域別の額
+
+Mức lương theo vùng
+en: Pay by region
+ja: 地域区分別の賃金
+
+Địa bàn
+en: Area
+ja: 地域
+
+Vùng
+en: Region
+ja: 地域区分
+
+Vùng I
+en: Region I
+ja: 第1地域
+
+Vùng II
+en: Region II
+ja: 第2地域
+
+Vùng III
+en: Region III
+ja: 第3地域
+
+Vùng IV
+en: Region IV
+ja: 第4地域
+
+Từ {1}
+en: From {1}
+ja: {1}から
+
+Đến hết {1}
+en: Until {1}
+ja: {1}まで
+
+Đang áp dụng
+en: In use now
+ja: 適用中
+
+Phụ lục không nêu tỉnh này
+en: The appendix does not list this province
+ja: 付録にこの省の記載なし
+
+{1} đồng/tháng
+en: {1} VND/month
+ja: 月{1}ドン
+
+{1} đồng/giờ
+en: {1} VND/hour
+ja: 時給{1}ドン
+
+{1} đồng/giờ, {2} (nhóm xã, phường còn lại)
+en: {1} VND/hour, {2} (remaining communes and wards)
+ja: 時給{1}ドン、{2}(その他の社・坊)
+
+{1} đồng/giờ, {2}
+en: {1} VND/hour, {2}
+ja: 時給{1}ドン、{2}
+
+{1}: {2} đồng/tháng, {3} đồng/giờ
+en: {1}: {2} VND/month, {3} VND/hour
+ja: {1}: 月{2}ドン、時給{3}ドン
+
+{=1}, theo {2}
+en: {=1}, under {2}
+ja: {=1}({2}による)
+
+Áp dụng từ {1}. <a>Mở nghị định</a>
+en: Applies from {1}. <a>Open the decree</a>
+ja: {1}から適用。<a>政令を開く</a>
+
+các xã, phường, đặc khu còn lại
+en: remaining communes, wards and special zones
+ja: その他の社・坊・特区
+
+Nhóm còn lại<small>{=1}</small>
+en: Remaining group<small>{=1}</small>
+ja: その他<small>{=1}</small>
+
+Xem cả tỉnh, thành phố {=1}
+en: See all of {=1}
+ja: {=1}全体を見る
+
+Phụ lục không nêu tên "{=1}" ở {=2}. Nếu đây đúng là tên xã, phường hiện nay của {=3} thì áp dụng mức của nhóm "các xã, phường còn lại" dưới đây. Tên cũ trước khi sáp nhập không có trong phụ lục.
+en: The appendix does not list "{=1}" in {=2}. If this is a current commune or ward of {=3}, the level for "remaining communes and wards" below applies. Names from before the mergers are not in the appendix.
+ja: 付録には{=2}の「{=1}」の記載がありません。現在の{=3}の社・坊名であれば、下の「その他の社・坊」の額が適用されます。合併前の旧名は付録にありません。
+
+Phụ lục không nêu tên "{=1}". Hãy chọn thêm tỉnh, thành phố: nhiều xã không được nêu tên mà nằm trong nhóm "các xã, phường còn lại" của tỉnh. Tên cũ trước khi sáp nhập không có trong phụ lục.
+en: The appendix does not list "{=1}". Choose a province or city as well: many communes are not named but fall under the province's "remaining communes and wards". Names from before the mergers are not in the appendix.
+ja: 付録に「{=1}」の記載がありません。省・市も選んでください。名前の記載がなく、省の「その他の社・坊」に含まれる社が多くあります。合併前の旧名は付録にありません。
+
+Địa bàn tính theo nơi doanh nghiệp hoặc chi nhánh hoạt động. Khu công nghiệp nằm trên nhiều vùng thì áp dụng mức cao nhất; nơi mới đổi tên, chia hoặc nhập có quy định riêng: xem <a>{1}</a>. Bảng tách tự động từ Phụ lục nghị định.
+en: The area is where the company or branch operates. An industrial park spanning several regions uses the highest level; places recently renamed, split or merged have separate rules: see <a>{1}</a>. The table is extracted automatically from the decree's appendix.
+ja: 地域は企業または支店が活動する場所で判断します。複数の地域にまたがる工業団地には最も高い額を適用します。名称変更・分割・合併した場所には別の規定があります(<a>{1}</a>を参照)。表は政令の付録から自動抽出しています。
+
+Mỗi bảng tìm cả trong văn bản gốc và văn bản sửa đổi còn hiệu lực, dòng tìm được kèm hàng tiêu đề và các dòng cấp trên.
+en: Each table is searched in the original document and in amending documents in force; matching rows come with their header and parent rows.
+ja: 各表は元の文書と有効な改正文書の両方を検索し、該当行を見出し行と上位の行とともに表示します。
+
+Trang <a>Tra bảng</a> gom các bảng hay tra: lương tối thiểu theo xã, phường; thuế xuất khẩu, nhập khẩu theo mã hàng; danh mục hóa chất; phòng cháy, chữa cháy.
+en: The <a>Tables</a> page gathers frequently used tables: minimum wage by commune and ward; export and import duties by HS code; chemical lists; fire safety.
+ja: <a>表を調べる</a>ページには、社・坊別の最低賃金、品目コード別の輸出入税、化学物質リスト、消防など、よく調べる表をまとめています。
+
+Văn bản khác có bảng dài cũng có ô "Tra trong bảng" ở đầu trang.
+en: Other documents with long tables also have a "Search in tables" box at the top of the page.
+ja: 長い表のあるほかの文書にも、ページ上部に「表内を検索」欄があります。
+
+{1}, xe máy
+en: {1}, motorbike
+ja: {1}(バイク)
+
+{1}, ô tô
+en: {1}, car
+ja: {1}(自動車)
+
+Mức phạt {1}
+en: Fines: {1}
+ja: 罰金: {1}
+
+Cảnh cáo
+en: Warning
+ja: 警告
+
+Tịch thu phương tiện
+en: Vehicle confiscated
+ja: 車両没収
+
+trên mỗi người vượt quá, tổng không quá {1} đồng
+en: per person over the limit, no more than {1} VND in total
+ja: 超過1人につき(合計{1}ドンまで)
+
+Tổ chức: {1} đến {2} đồng
+en: Organisation: {1} to {2} VND
+ja: 組織: {1}~{2}ドン
+
+Tước bằng lái {1} đến {2} tháng
+en: Licence suspended {1} to {2} months
+ja: 免許停止{1}~{2}か月
+
+Chưa áp dụng: {=1}
+en: Not yet applicable: {=1}
+ja: 未適用: {=1}
+
+Theo sửa đổi tại <a>{1}</a>
+en: As amended by <a>{1}</a>
+ja: <a>{1}</a>による改正後
+
+<b>Bảng này có thể đã cũ.</b> {=1}. Hãy đọc văn bản mới nhất trước khi dùng số liệu bên dưới.
+en: <b>This table may be out of date.</b> {=1}. Read the latest document before using the figures below.
+ja: <b>この表は古い可能性があります。</b>{=1}。以下の数値を使う前に最新の文書をご確認ください。
+
+<b>{1}</b> hành vi
+en: <b>{1}</b> offences
+ja: 違反行為<b>{1}</b>件
+
+Dòng tô vàng là mức áp dụng khi chạy vượt quá tốc độ quy định {1} km/h.
+en: The highlighted row applies when exceeding the speed limit by {1} km/h.
+ja: 黄色の行は、制限速度を{1} km/h超過した場合に適用される額です。
+
+<b>Quy chuẩn này đã hết hiệu lực.</b> Hình và ý nghĩa bên dưới theo {=1}, có thể khác quy chuẩn đang áp dụng.
+en: <b>This regulation is no longer in force.</b> The images and meanings below follow {=1} and may differ from the regulation now in use.
+ja: <b>この規準は失効しています。</b>以下の図と意味は{=1}によるもので、現行の規準と異なる場合があります。
+
+{1} biển, vạch khớp câu tìm
+en: {1} signs and markings match
+ja: 一致する標識・標示{1}件
+
+biển, vạch có nhắc các từ này trong phần giải thích, không có trong tên
+en: signs and markings mention these words in the explanation, not in the name
+ja: 件の標識・標示が、名称ではなく説明にこれらの語を含みます
+
+{1}: hình và ý nghĩa
+en: {1}: images and meanings
+ja: {1}: 図と意味
+
+Bộ biển {=1}
+en: Sign set {=1}
+ja: 標識セット{=1}
+
+Quy định trong quy chuẩn
+en: Text of the regulation
+ja: 規準の規定
+
+Mục này còn có bảng số liệu trong bản gốc, trang chưa chép lại.
+en: The original also has a data table for this section, not yet copied here.
+ja: この項目には原本に数値表がありますが、本サイトには未掲載です。
+
+Chữ và hình tách tự động từ bản Công báo; khi cần căn cứ pháp lý, hãy đối chiếu bản gốc.
+en: Text and images extracted automatically from the Official Gazette; if you need a legal basis, check the original.
+ja: 文と図は官報から自動抽出したものです。法的根拠として用いる場合は原本と照合してください。
+
+Mức phạt nhóm "{1}"
+en: Fines for "{1}"
+ja: 「{1}」の罰金

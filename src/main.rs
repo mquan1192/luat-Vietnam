@@ -497,7 +497,7 @@ fn main() -> Result<()> {
             let mut dem: std::collections::BTreeMap<String, (usize, String)> = Default::default();
             for f in &file {
                 let s = std::fs::read_to_string(f)?;
-                for x in luat::web::ngon_ngu::dich_soat(luat::web::ngon_ngu::Nn::En, "", &s).1 {
+                for x in luat::web::da_ngu::dich_soat(luat::web::da_ngu::Nn::En, "", &s).1 {
                     let ten = f.file_stem().unwrap_or_default().to_string_lossy();
                     dem.entry(x).or_insert((0, ten.into_owned())).0 += 1;
                 }

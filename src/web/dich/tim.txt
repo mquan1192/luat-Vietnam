@@ -1,1 +1,641 @@
-# Từ điển giao diện: tim. Cách viết: docs/NGON_NGU.md
+# Từ điển giao diện, phần "tim". Cách viết: docs/NGON_NGU.md.
+
+Tìm: {=1}
+en: Search: {=1}
+ja: 検索: {=1}
+
+Kết quả tìm “{=1}” trong kho văn bản pháp luật Việt Nam.
+en: Results for “{=1}” in the collection of Vietnamese legal documents.
+ja: ベトナム法令文書から「{=1}」を検索した結果。
+
+Kết quả cho
+en: Results for
+ja: 検索結果:
+
+kết quả.
+en: results.
+ja: 件の結果。
+
+điều khớp.
+en: matching articles.
+ja: か条が一致。
+
+Lọc kết quả
+en: Filter results
+ja: 結果を絞り込む
+
+Bộ lọc <b>{1} đang bật</b>
+en: Filters <b>{1} on</b>
+ja: 絞り込み<b>{1}件適用中</b>
+
+Đang lọc
+en: Active filters
+ja: 適用中の条件
+
+Bỏ điều kiện này
+en: Remove this filter
+ja: この条件を外す
+
+Bỏ mọi bộ lọc
+en: Clear all filters
+ja: 絞り込みをすべて外す
+
+Xóa hết bộ lọc
+en: Clear all filters
+ja: 絞り込みをすべて外す
+
+Bấm một dòng để lọc, bấm lại để bỏ lọc.
+en: Press a line to filter, press again to clear.
+ja: 行を押すと絞り込み、もう一度押すと解除します。
+
+Lĩnh vực<small>Tự phân loại, nên đối chiếu văn bản gốc.</small>
+en: Field<small>Classified automatically; check against the original.</small>
+ja: 分野<small>自動分類です。原本と照合してください。</small>
+
+Chỉ văn bản còn hiệu lực
+en: Only documents in force
+ja: 有効な文書のみ
+
+Thêm {1} loại
+en: {1} more types
+ja: ほか{1}種類
+
+Lĩnh vực, tình trạng và quan hệ đều do máy tự phân loại, nên đối chiếu văn bản gốc.
+en: Field, status and relations are all classified by machine; check against the original document.
+ja: 分野、状態、文書間の関係はすべて機械による分類です。原本と照合してください。
+
+Lĩnh vực và tình trạng do máy tự phân loại, nên đối chiếu văn bản gốc.
+en: Field and status are classified by machine; check against the original document.
+ja: 分野と状態は機械による分類です。原本と照合してください。
+
+Cách xem kết quả
+en: How to view results
+ja: 結果の表示方法
+
+Gom theo văn bản
+en: By document
+ja: 文書ごと
+
+Từng điều
+en: By article
+ja: 条ごと
+
+Ưu tiên luật trước
+en: Laws first
+ja: 法律を優先
+
+Sắp theo
+en: Sort by
+ja: 並べ替え
+
+Khớp nhất
+en: Best match
+ja: 関連度順
+
+Mới nhất
+en: Newest
+ja: 新しい順
+
+Cũ nhất
+en: Oldest
+ja: 古い順
+
+Cũ trước
+en: Oldest first
+ja: 古い順
+
+Theo tên A–Z
+en: Title A–Z
+ja: 名称順(A–Z)
+
+Thứ tự
+en: Order
+ja: 順序
+
+Tìm trong
+en: Search in
+ja: 検索範囲
+
+Toàn văn
+en: Full text
+ja: 全文
+
+Phạm vi
+en: Scope
+ja: 範囲
+
+Phạm vi tìm
+en: Search scope
+ja: 検索範囲
+
+Thứ tự và phạm vi tìm
+en: Order and scope
+ja: 順序と検索範囲
+
+{1} văn bản, {2} điều khớp.
+en: {1} documents, {2} matching articles.
+ja: {1}文書、{2}か条が一致。
+
+{1} văn bản, {2} điều khớp; gộp văn bản cùng chủ đề còn {3} kết quả.
+en: {1} documents, {2} matching articles; {3} results after grouping documents on the same subject.
+ja: {1}文書、{2}か条が一致。同じ主題の文書をまとめて{3}件の結果。
+
+{1} văn bản có tên khớp; đang sắp theo ngày trong {2} kết quả khớp nhất, {3} mục khớp yếu hơn không hiện (chọn “Khớp nhất” để xem đủ).
+en: {1} documents with a matching title; sorted by date within the {2} best matches, {3} weaker matches hidden (choose “Best match” to see all).
+ja: 名称が一致する文書{1}件。関連度の高い{2}件を日付順に表示中で、一致度の低い{3}件は非表示です(「関連度順」ですべて表示)。
+
+{1} văn bản có tên khớp.
+en: {1} documents with a matching title.
+ja: 名称が一致する文書{1}件。
+
+{1} điều khớp
+en: {1} matching articles
+ja: {1}か条が一致
+
+{1} điều khớp, {2} đoạn ngoài điều
+en: {1} matching articles, {2} passages outside articles
+ja: {1}か条が一致、条以外の箇所{2}件
+
+{1} đoạn khớp ngoài các điều
+en: {1} matching passages outside articles
+ja: 条以外で{1}か所が一致
+
+đoạn khớp ngoài các điều
+en: matching passages outside articles
+ja: 条以外の一致箇所
+
+Mở văn bản, còn {1} điều khớp khác
+en: Open the document, {1} more matching articles
+ja: 文書を開く(ほかに{1}か条が一致)
+
+khớp tên văn bản
+en: title match
+ja: 文書名が一致
+
+Mở đầu
+en: Preamble
+ja: 前文
+
+Phụ lục
+en: Appendix
+ja: 付録
+
+Thêm vào sổ
+en: Add to notebook
+ja: ノートに追加
+
+Đã trong sổ
+en: In notebook
+ja: ノートに追加済み
+
+Đọc toàn văn
+en: Read in full
+ja: 全文を読む
+
+Đã thêm dấu: {=1}.
+en: Accents added: {=1}.
+ja: 声調記号を補いました: {=1}。
+
+Đã tìm thêm theo cách viết trong văn bản: {=1}.
+en: Also searched the wording used in documents: {=1}.
+ja: 文書での表記でも検索しました: {=1}。
+
+Đã tìm thêm theo cách viết trong văn bản: {=1}; {=2}.
+en: Also searched the wording used in documents: {=1}; {=2}.
+ja: 文書での表記でも検索しました: {=1}; {=2}。
+
+Không bắt buộc từ hỏi: {=1} (văn bản pháp luật không viết các từ này).
+en: Question words not required: {=1} (legal documents do not use them).
+ja: 次の疑問語は必須としていません: {=1}(法令文書では使われない語です)。
+
+Đang tìm đúng từ đã gõ.
+en: Searching exactly what you typed.
+ja: 入力した語のとおりに検索しています。
+
+Tìm đúng từ đã gõ
+en: Search exactly what I typed
+ja: 入力した語のとおりに検索
+
+Tìm cả cách viết trong văn bản
+en: Also search the wording used in documents
+ja: 文書での表記でも検索
+
+Ít điều khớp đủ mọi từ, nên kết quả gồm cả điều thiếu một từ của câu hỏi.
+en: Few articles match every word, so the results include articles missing one word of the query.
+ja: すべての語に一致する条が少ないため、1語欠ける条も結果に含めています。
+
+Văn bản đã hết hiệu lực xếp sau văn bản đang áp dụng.
+en: Documents no longer in force are listed after those that apply.
+ja: 失効した文書は適用中の文書の後に表示します。
+
+Các từ đứng liền nhau đúng thứ tự được xếp trên; đặt cụm từ trong ngoặc kép để chỉ tìm đúng cụm.
+en: Words found together in the same order rank higher; put a phrase in quotation marks to search only that phrase.
+ja: 語順どおりに連続する箇所を上位に表示します。引用符で囲むとその語句だけを検索します。
+
+Thu hẹp bằng <a>bộ lọc</a>, <a>tìm đúng cụm {=1}</a>, hoặc <a>xem gom theo văn bản</a>.
+en: Narrow down with <a>filters</a>, <a>search the exact phrase {=1}</a>, or <a>view by document</a>.
+ja: <a>絞り込み</a>、<a>語句{=1}の完全一致検索</a>、または<a>文書ごとの表示</a>で絞れます。
+
+Thu hẹp bằng <a>bộ lọc</a>, hoặc <a>tìm đúng cụm {=1}</a>.
+en: Narrow down with <a>filters</a>, or <a>search the exact phrase {=1}</a>.
+ja: <a>絞り込み</a>または<a>語句{=1}の完全一致検索</a>で絞れます。
+
+Thu hẹp bằng <a>bộ lọc</a>, hoặc <a>xem gom theo văn bản</a>.
+en: Narrow down with <a>filters</a>, or <a>view by document</a>.
+ja: <a>絞り込み</a>または<a>文書ごとの表示</a>で絞れます。
+
+Thu hẹp bằng <a>bộ lọc</a>.
+en: Narrow down with <a>filters</a>.
+ja: <a>絞り込み</a>で絞れます。
+
+Bản cùng chủ đề ban hành trước ({1}):
+en: Earlier documents on the same subject ({1}):
+ja: 同じ主題の以前の文書({1}):
+
+Bản cùng chủ đề ban hành trước
+en: Earlier documents on the same subject
+ja: 同じ主題の以前の文書
+
+<b>Không tìm thấy điều nào khớp.</b> Anh chị có thể thử:
+en: <b>No matching article found.</b> You can try:
+ja: <b>一致する条が見つかりませんでした。</b>次の方法をお試しください。
+
+Bỏ bớt từ, hoặc dùng từ trong văn bản luật.
+en: Use fewer words, or words found in legal documents.
+ja: 語を減らすか、法令で使われる語を使う。
+
+Gõ số hiệu nếu đã biết (ví dụ {=1}), hoặc <a>tìm trong tên văn bản ở Danh mục</a>.
+en: Type the number if you know it (e.g. {=1}), or <a>search titles in the Catalogue</a>.
+ja: 番号が分かる場合は入力する(例: {=1})か、<a>「一覧」で文書名から探す</a>。
+
+Hãy thử từ khác, hoặc chọn loại, năm khác.
+en: Try another word, or choose another type or year.
+ja: 別の語を試すか、種類や年を変えてください。
+
+Ngoài văn bản quy phạm, nhóm chỉ đạo điều hành (công điện, thông báo, quyết định cá biệt) có <a>{1} văn bản có số hiệu hoặc trích yếu khớp</a>.
+en: Besides legal documents, the administrative group (dispatches, notices, individual decisions) has <a>{1} documents with a matching number or abstract</a>.
+ja: 法規範文書のほか、行政運営文書(公電、通知、個別決定)に<a>番号または要旨が一致する文書が{1}件</a>あります。
+
+Tìm trong kho văn bản
+en: Search the collection
+ja: 文書を検索
+
+Tìm trong luật Việt Nam
+en: Search Vietnamese law
+ja: ベトナム法を検索
+
+Tìm trong luật Nhật
+en: Search Japanese law
+ja: 日本法を検索
+
+Tìm câu này trong luật Việt Nam
+en: Search this in Vietnamese law
+ja: この語句をベトナム法で検索
+
+Gần giống nghĩa
+en: Similar meaning
+ja: 意味が近い
+
+# Trả lời nhanh, sơ đồ
+
+QLaw soạn từ các điều dẫn ở trên, đối chiếu ngày {1}.
+en: Written by QLaw from the articles cited above, checked on {1}.
+ja: 上記の条文をもとにQLawが作成し、{1}に照合しました。
+
+Đây là bản tóm tắt, không thay cho văn bản gốc.
+en: This is a summary and does not replace the original document.
+ja: これは要約であり、原本に代わるものではありません。
+
+Công thức và bảng tổng hợp cho các câu hay hỏi, soạn từ văn bản trong kho và dẫn tới từng điều.
+en: Formulas and summary tables for common questions, written from documents in the collection and linked to each article.
+ja: よくある質問の計算式と一覧表です。収録文書をもとに作成し、各条へリンクしています。
+
+Công thức và bảng tổng hợp cho các câu hỏi pháp luật hay gặp, dẫn tới từng điều.
+en: Formulas and summary tables for common legal questions, linked to each article.
+ja: よくある法律の質問の計算式と一覧表。各条へリンクしています。
+
+Sơ đồ quan hệ
+en: Relation map
+ja: 関係図
+
+Sơ đồ quan hệ văn bản
+en: Document relation map
+ja: 文書の関係図
+
+Sơ đồ quan hệ <span>({1} văn bản)</span>
+en: Relation map <span>({1} documents)</span>
+ja: 関係図<span>({1}件)</span>
+
+Sơ đồ quan hệ: {?1}
+en: Relation map: {?1}
+ja: 関係図: {?1}
+
+Viền nét đứt là văn bản đã hết hiệu lực; bấm vào ô để mở văn bản.
+en: A dashed border means the document is no longer in force; press a box to open the document.
+ja: 破線の枠は失効した文書です。枠を押すと文書が開きます。
+
+và {1} văn bản khác
+en: and {1} more documents
+ja: ほか{1}件
+
+Bảo hiểm xã hội
+en: Social insurance
+ja: 社会保険
+
+Hợp đồng lao động
+en: Labour contracts
+ja: 労働契約
+
+Nghỉ việc, trợ cấp thôi việc
+en: Leaving a job, severance pay
+ja: 退職・退職手当
+
+Thuế thu nhập cá nhân
+en: Personal income tax
+ja: 個人所得税
+
+Thành lập doanh nghiệp
+en: Setting up a business
+ja: 会社設立
+
+Hóa đơn điện tử
+en: E-invoices
+ja: 電子インボイス
+
+Sổ đỏ, giấy chứng nhận đất
+en: Land title certificates
+ja: 土地使用権証明書
+
+Chế độ thai sản
+en: Maternity benefits
+ja: 出産給付
+
+Đăng kiểm ô tô
+en: Vehicle inspection
+ja: 車検
+
+Phạt lỗi giao thông
+en: Traffic fines
+ja: 交通違反の罰金
+
+# Không có kết quả
+
+<a>Bỏ bộ lọc</a> và tìm lại trong toàn kho.
+en: <a>Clear the filters</a> and search the whole collection again.
+ja: <a>絞り込みを外して</a>全文書から検索し直す。
+
+Bỏ ngoặc kép: <a>{=1}</a>.
+en: Remove the quotation marks: <a>{=1}</a>.
+ja: 引用符を外す: <a>{=1}</a>。
+
+Gõ ít từ hơn, chỉ giữ từ chính, ví dụ <a>{=1}</a>.
+en: Use fewer words, keeping the main ones, e.g. <a>{=1}</a>.
+ja: 主な語だけに減らす(例: <a>{=1}</a>)。
+
+Cách gõ gần giống: <a>{=1}</a>.
+en: Similar spellings: <a>{=1}</a>.
+ja: 似た表記: <a>{=1}</a>。
+
+Cách gõ gần giống: <a>{=1}</a>, <a>{=2}</a>.
+en: Similar spellings: <a>{=1}</a>, <a>{=2}</a>.
+ja: 似た表記: <a>{=1}</a>、<a>{=2}</a>。
+
+Cách gõ gần giống: <a>{=1}</a>, <a>{=2}</a>, <a>{=3}</a>.
+en: Similar spellings: <a>{=1}</a>, <a>{=2}</a>, <a>{=3}</a>.
+ja: 似た表記: <a>{=1}</a>、<a>{=2}</a>、<a>{=3}</a>。
+
+Cách gõ gần giống: <a>{=1}</a>, <a>{=2}</a>, <a>{=3}</a>, <a>{=4}</a>.
+en: Similar spellings: <a>{=1}</a>, <a>{=2}</a>, <a>{=3}</a>, <a>{=4}</a>.
+ja: 似た表記: <a>{=1}</a>、<a>{=2}</a>、<a>{=3}</a>、<a>{=4}</a>。
+
+# Tìm theo nghĩa, AI
+
+gần nghĩa câu hỏi, không chứa đủ từ đã gõ
+en: similar in meaning; does not contain every word typed
+ja: 質問と意味が近い(入力した語をすべては含まない)
+
+Kết quả gồm cả văn bản gần nghĩa câu hỏi dù không chứa đủ từ đã gõ.
+en: Results include documents similar in meaning to the question even if they lack some of the words typed.
+ja: 入力した語をすべて含まなくても、質問と意味が近い文書を結果に含めています。
+
+Không văn bản nào chứa đủ các từ đã gõ. Dưới đây là {1} văn bản có điều gần nghĩa câu hỏi.
+en: No document contains all the words typed. Below are {1} documents with articles similar in meaning.
+ja: 入力した語をすべて含む文書はありません。以下は質問と意味が近い条のある文書{1}件です。
+
+Dưới đây là {1} văn bản có điều gần nghĩa câu hỏi.
+en: Below are {1} documents with articles similar in meaning.
+ja: 以下は質問と意味が近い条のある文書{1}件です。
+
+Dưới đây là {1} văn bản có điều gần nghĩa câu hỏi; gộp văn bản cùng chủ đề còn {2} kết quả.
+en: Below are {1} documents with articles similar in meaning; {2} results after grouping documents on the same subject.
+ja: 以下は質問と意味が近い条のある文書{1}件です。同じ主題の文書をまとめて{2}件の結果。
+
+Không văn bản nào chứa đủ các từ đã gõ.
+en: No document contains all the words typed.
+ja: 入力した語をすべて含む文書はありません。
+
+{1} văn bản, {2} điều khớp; thêm {3} văn bản gần nghĩa câu hỏi.
+en: {1} documents, {2} matching articles; plus {3} documents similar in meaning.
+ja: {1}文書、{2}か条が一致。ほかに質問と意味が近い文書{3}件。
+
+{1} văn bản, {2} điều khớp; thêm {3} văn bản gần nghĩa câu hỏi; gộp văn bản cùng chủ đề còn {4} kết quả.
+en: {1} documents, {2} matching articles; plus {3} documents similar in meaning; {4} results after grouping documents on the same subject.
+ja: {1}文書、{2}か条が一致。ほかに質問と意味が近い文書{3}件。同じ主題の文書をまとめて{4}件の結果。
+
+{1} văn bản có tên khớp; gộp văn bản cùng chủ đề còn {2} kết quả.
+en: {1} documents with a matching title; {2} results after grouping documents on the same subject.
+ja: 名称が一致する文書{1}件。同じ主題の文書をまとめて{2}件の結果。
+
+Theo từ
+en: By words
+ja: 語句検索
+
+Chỉ theo từ
+en: Words only
+ja: 語句検索のみ
+
+AI
+en: =
+ja: =
+
+AI dự phòng
+en: Backup AI
+ja: 予備AI
+
+Lượt này chỉ tìm theo từ đã gõ.
+en: This search used only the words typed.
+ja: 今回は入力した語だけで検索しました。
+
+AI so nghĩa dùng cho câu từ hai từ trở lên, khi xem gom theo văn bản và xếp theo độ khớp.
+en: AI meaning search applies to queries of two or more words, viewed by document and sorted by best match.
+ja: AIによる意味検索は、2語以上の検索で、文書ごと・関連度順の表示のときに使います。
+
+Dịch vụ AI dùng chung không trả lời, nên lượt này chỉ tìm theo từ đã gõ.
+en: The shared AI service did not respond, so this search used only the words typed.
+ja: 共用AIサービスが応答しなかったため、今回は入力した語だけで検索しました。
+
+Mô hình so nghĩa gặp lỗi, nên lượt này chỉ tìm theo từ đã gõ.
+en: The meaning model failed, so this search used only the words typed.
+ja: 意味検索のモデルでエラーが発生したため、今回は入力した語だけで検索しました。
+
+Dịch vụ AI dùng chung không trả lời.
+en: The shared AI service did not respond.
+ja: 共用AIサービスが応答しませんでした。
+
+Sử dụng mô hình {=1} để hiểu câu hỏi trong <span>{=2} ms</span>.
+en: Used the {=1} model to understand the question in <span>{=2} ms</span>.
+ja: {=1}モデルで質問を<span>{=2}ミリ秒</span>で解釈しました。
+
+Sử dụng mô hình {=1} để hiểu câu hỏi (dùng lại lần tìm trước).
+en: Used the {=1} model to understand the question (reused from an earlier search).
+ja: {=1}モデルで質問を解釈しました(前回の検索を再利用)。
+
+Sử dụng mô hình {=1} trên máy chủ này để hiểu câu hỏi trong <span>{=2} ms</span>.
+en: Used the {=1} model on this server to understand the question in <span>{=2} ms</span>.
+ja: このサーバー上の{=1}モデルで質問を<span>{=2}ミリ秒</span>で解釈しました。
+
+Sử dụng mô hình {=1} trên máy chủ này để hiểu câu hỏi (dùng lại lần tìm trước).
+en: Used the {=1} model on this server to understand the question (reused from an earlier search).
+ja: このサーバー上の{=1}モデルで質問を解釈しました(前回の検索を再利用)。
+
+Sử dụng mô hình {=1} dự phòng trên máy chủ này để hiểu câu hỏi trong <span>{=2} ms</span>.
+en: Used the backup {=1} model on this server to understand the question in <span>{=2} ms</span>.
+ja: このサーバー上の予備{=1}モデルで質問を<span>{=2}ミリ秒</span>で解釈しました。
+
+Sử dụng mô hình {=1} dự phòng trên máy chủ này để hiểu câu hỏi (dùng lại lần tìm trước).
+en: Used the backup {=1} model on this server to understand the question (reused from an earlier search).
+ja: このサーバー上の予備{=1}モデルで質問を解釈しました(前回の検索を再利用)。
+
+So nghĩa với <span>{1}</span> điều trong bộ dữ liệu.
+en: Compared its meaning with <span>{1}</span> articles in the data set.
+ja: データ内の<span>{1}</span>か条と意味を比較しました。
+
+Văn bản có mặt nhờ AI so nghĩa câu hỏi
+en: Included because AI compared the meaning of the question
+ja: AIが質問の意味を比較して加えた文書
+
+Điều đứng đầu được AI chọn theo nghĩa câu hỏi
+en: The first article was chosen by AI from the meaning of the question
+ja: 先頭の条は質問の意味をもとにAIが選びました
+
+AI chọn
+en: AI picks
+ja: AIの選択
+
+AI đang đọc các điều đầu để chọn điều hợp câu hỏi nhất…
+en: AI is reading the top articles to pick the ones that best fit your question…
+ja: AIが上位の条を読み、質問に最も合う条を選んでいます…
+
+Đang chờ tới lượt, trước bạn còn {1} câu hỏi. Kết quả bên dưới đã đủ để đọc trước.
+en: Waiting for your turn, {1} questions ahead of you. You can already read the results below.
+ja: 順番を待っています。前に{1}件の質問があります。下の結果は先にご覧いただけます。
+
+Kết quả bên dưới đã đủ để đọc trước.
+en: You can already read the results below.
+ja: 下の結果は先にご覧いただけます。
+
+Đang chờ tới lượt, trước bạn còn {1} câu hỏi.
+en: Waiting for your turn, {1} questions ahead of you.
+ja: 順番を待っています。前に{1}件の質問があります。
+
+AI chưa thấy điều nào hợp câu hỏi trong các kết quả đầu.
+en: AI found no article fitting the question among the top results.
+ja: 上位の結果の中に、質問に合う条は見つかりませんでした。
+
+Mô hình {=1} đọc {2} điều đầu của kết quả trong <span>{3}</span> ms, chọn {4} điều hợp câu hỏi nhất.
+en: The {=1} model read the first {2} articles of the results in <span>{3}</span> ms and picked the {4} that best fit the question.
+ja: {=1}モデルが結果の上位{2}か条を<span>{3}</span>ミリ秒で読み、質問に最も合う{4}か条を選びました。
+
+Điểm của mô hình thấp: có thể kho chưa có điều trả lời câu hỏi này.
+en: The model's score is low: the collection may not have an article that answers this question.
+ja: モデルの評価点が低く、この質問に答える条が未収録の可能性があります。
+
+AI chỉ sắp xếp lại điều có sẵn trong kho, không tự viết câu trả lời.
+en: AI only reorders existing articles; it does not write answers.
+ja: AIは収録済みの条を並べ替えるだけで、回答は作成しません。
+
+Cần đọc cả điều và đối chiếu hiệu lực.
+en: Read the whole article and check whether it is in force.
+ja: 条全体を読み、効力を確認してください。
+
+Kết quả này sai?
+en: Is this wrong?
+ja: 結果が違いますか?
+
+Bản nháp, chưa duyệt
+en: Draft, not reviewed
+ja: 下書き・未承認
+
+Chưa có câu trả lời soạn sẵn nào.
+en: No prepared answers yet.
+ja: 用意された回答はまだありません。
+
+Điều khớp nhất
+en: Best matching article
+ja: 最も一致する条
+
+Điều khớp nhất với câu hỏi
+en: Article that best matches the question
+ja: 質問に最も一致する条
+
+Điều gần nghĩa câu hỏi nhất
+en: Article closest in meaning to the question
+ja: 質問と意味が最も近い条
+
+Đọc tiếp cả điều
+en: Read the whole article
+ja: 条の続きを読む
+
+Mở điều này trong văn bản
+en: Open this article in the document
+ja: 文書内でこの条を開く
+
+Trích nguyên văn.
+en: Quoted verbatim.
+ja: 原文どおりの引用です。
+
+Máy chọn điều theo nghĩa của câu hỏi, cần đọc cả điều và đối chiếu hiệu lực trước khi áp dụng.
+en: The machine chose this article by the meaning of the question; read the whole article and check it is in force before relying on it.
+ja: 質問の意味をもとに機械が選んだ条です。適用する前に条全体を読み、効力を確認してください。
+
+Máy chọn điều theo từ khóa của câu hỏi, cần đọc cả điều và đối chiếu hiệu lực trước khi áp dụng.
+en: The machine chose this article by the keywords of the question; read the whole article and check it is in force before relying on it.
+ja: 質問のキーワードをもとに機械が選んだ条です。適用する前に条全体を読み、効力を確認してください。
+
+# Máy chủ bận, lỗi
+
+Đang đông
+en: Busy
+ja: 混雑中
+
+Đang có nhiều người tìm cùng lúc
+en: Many people are searching right now
+ja: 検索が集中しています
+
+Hãy tải lại trang này sau vài giây.
+en: Reload this page in a few seconds.
+ja: 数秒後にこのページを再読み込みしてください。
+
+Câu tìm nằm trong địa chỉ trang nên không bị mất.
+en: Your query is in the page address, so it will not be lost.
+ja: 検索語はページのアドレスに含まれるため失われません。
+
+Máy chủ đang có nhiều lượt tìm cùng lúc.
+en: The server is handling many searches at once.
+ja: サーバーに検索が集中しています。
+
+Chưa mở được trang này
+en: This page could not be opened
+ja: このページを開けませんでした
+
+Lỗi máy chủ
+en: Server error
+ja: サーバーエラー
+
+Máy chủ gặp lỗi khi xử lý yêu cầu.
+en: The server had an error while handling the request.
+ja: リクエストの処理中にサーバーでエラーが発生しました。
+
+Hãy thử lại sau ít phút, hoặc về <a>trang tìm kiếm</a>.
+en: Try again in a few minutes, or go back to the <a>search page</a>.
+ja: 数分後にもう一度お試しになるか、<a>検索ページ</a>にお戻りください。

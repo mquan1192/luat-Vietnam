@@ -124,7 +124,7 @@ pub fn asset_v() -> &'static str {
             .bytes()
             .chain(super::APP_JS.bytes())
             .chain(super::LOGO_SVG.bytes())
-            .chain(super::ngon_ngu::moi_file())
+            .chain(super::da_ngu::moi_file())
         {
             h = (h ^ b as u64).wrapping_mul(0x100000001b3);
         }
@@ -272,8 +272,8 @@ pub fn layout(app: &App, p: Page) -> String {
 <footer><div class="row"><button class="pill" type="button" id="soMd" aria-pressed="true">Markdown</button><button class="pill" type="button" id="soPr" aria-pressed="false">Prompt cho AI</button><button class="pill clr" type="button" id="soClear">Xóa hết</button></div><pre id="soOut" tabindex="0" aria-label="Bản xem trước"></pre><button class="pbtn" type="button" id="soCopy">Chép vào bộ nhớ tạm</button></footer></aside>
 </body></html>"#,
         mau = "#7C0B13",
-        cho_dau = super::ngon_ngu::CHO_DAU,
-        cho_nut = super::ngon_ngu::CHO_NUT,
+        cho_dau = super::da_ngu::CHO_DAU,
+        cho_nut = super::da_ngu::CHO_NUT,
         title = esc(p.title),
         seo = seo_head(app, &p),
         v = asset_v(),
@@ -545,7 +545,7 @@ fn tinh_huong(app: &App) -> String {
         }
         let _ = write!(
             s,
-            r#"<a href="{}/tim?q={}"><b>{}</b><small>{}</small></a>"#,
+            r#"<a href="{}/tim?q={}"><b>{}</b><small lang="vi">{}</small></a>"#,
             app.base,
             qs(q),
             esc(nhan),

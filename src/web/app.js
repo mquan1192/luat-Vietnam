@@ -1,5 +1,9 @@
 // Phần tăng cường cho trang tra cứu. Không có file này trang vẫn dùng được:
 // tìm, lọc, mục lục, liên kết nguồn đều là HTML thuần.
+// Chữ hiện ra đi qua T(): bản tiếng Anh, tiếng Nhật nạp /static/dich-*.js trước file này. Câu mới thì
+// thêm một mục vào src/web/dich/js.txt.
+const T = (s, ...a) => ((window.QLAW_DICH || {})[s] || s).replace(/\{(\d)\}/g, (_, i) => a[i - 1]);
+const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-VN';
 (() => {
   const d = document.documentElement;
   const $ = (s, r = document) => r.querySelector(s);
@@ -8,7 +12,7 @@
   d.classList.add('js');
 
   /* Sáng tối theo giờ máy người xem: sáng từ 06:00, tối từ 18:00. Nút đổi vòng: theo giờ, sáng, tối. */
-  const MODE = { auto: 'Theo giờ', light: 'Sáng', dark: 'Tối' };
+  const MODE = { auto: T('Theo giờ'), light: T('Sáng'), dark: T('Tối') };
   const byHour = () => { const h = new Date().getHours(); return h >= 6 && h < 18 ? 'light' : 'dark'; };
   let pref = d.dataset.pref in MODE ? d.dataset.pref : 'auto';
   const btn = $('#modeBtn'), txt = $('#modeTxt');
@@ -20,7 +24,7 @@
       document.startViewTransition(set).finished.finally(() => d.classList.remove('wipe'));
     } else set();
     if (txt) txt.textContent = MODE[pref];
-    if (btn) btn.title = 'Chế độ màu: ' + MODE[pref] + '. Bấm để đổi.';
+    if (btn) btn.title = T('Chế độ màu: {1}. Bấm để đổi.', MODE[pref]);
   }
   if (btn) {
     btn.hidden = false;
@@ -94,12 +98,12 @@
       } catch (e) { ma = 0; }
       if (ma === 200) { xong(chu); box.classList.add('aichon-co'); return; }
       if (Date.now() < het && [0, 202, 429, 502, 503, 504].includes(ma)) {
-        bao(ma === 202 ? chu : ma ? 'Máy chủ đang đông, trang sẽ tự thử lại…' : 'Mất kết nối, trang đang tự nối lại…');
+        bao(ma === 202 ? chu : ma ? T('Máy chủ đang đông, trang sẽ tự thử lại…') : T('Mất kết nối, trang đang tự nối lại…'));
         setTimeout(hoi, ma === 202 ? Math.max(400, lai * 1000) : 3000 + Math.random() * 2000);
         return;
       }
       box.classList.add('aichon-loi');
-      xong('<p class="aichon-k"><b>AI chọn</b><span>AI chưa trả lời được câu này. Các kết quả bên dưới vẫn đủ.</span></p>');
+      xong(`<p class="aichon-k"><b>${T('AI chọn')}</b><span>${T('AI chưa trả lời được câu này. Các kết quả bên dưới vẫn đủ.')}</span></p>`);
     };
     hoi();
     box.addEventListener('click', e => {
@@ -107,8 +111,8 @@
       if (!nut || nut.disabled) return;
       nut.disabled = true;
       fetch(box.dataset.ai.split('/tim/ai?')[0] + '/phan-hoi', { method: 'POST', body: new URLSearchParams({ q: nut.dataset.q }) })
-        .then(r => { if (!r.ok) throw r.status; nut.textContent = 'Đã ghi, cảm ơn bạn'; })
-        .catch(() => { nut.disabled = false; nut.textContent = 'Chưa gửi được, bấm lại'; });
+        .then(r => { if (!r.ok) throw r.status; nut.textContent = T('Đã ghi, cảm ơn bạn'); })
+        .catch(() => { nut.disabled = false; nut.textContent = T('Chưa gửi được, bấm lại'); });
     });
   });
 
@@ -184,8 +188,8 @@
       const text = head.trim() + '\n' + body + '\n\n' + head.trim() + ', ' + (cite ? cite.dataset.cite : '');
       try {
         await navigator.clipboard.writeText(text);
-        c.classList.add('done'); label.textContent = 'Đã chép'; toast('Đã chép ' + $('h4', art).firstChild.textContent.replace(/\.$/, '') + ' kèm nguồn');
-      } catch (e) { toast('Trình duyệt không cho chép. Hãy bôi đen để chép tay.'); }
+        c.classList.add('done'); label.textContent = T('Đã chép'); toast(T('Đã chép {1} kèm nguồn', $('h4', art).firstChild.textContent.replace(/\.$/, '')));
+      } catch (e) { toast(T('Trình duyệt không cho chép. Hãy bôi đen để chép tay.')); }
       setTimeout(() => { c.classList.remove('done'); label.textContent = idle; }, 1800);
     });
   }
@@ -254,14 +258,14 @@
     const m = p.id.match(/-k(\d+)(?:-(.+))?$|-([a-zđ])$/) || [];
     const ps = [p]; let ten = dieu, n = p.nextElementSibling;
     if (p.classList.contains('k')) {
-      ten = 'khoản ' + m[1] + ' ' + dieu;
+      ten = T('khoản {1} {2}', m[1], dieu);
       while (n && n.matches('p.d,p.g')) { ps.push(n); n = n.nextElementSibling; }
     } else {
-      ten = 'điểm ' + (m[2] || m[3]) + (m[1] ? ' khoản ' + m[1] : '') + ' ' + dieu;
+      ten = m[1] ? T('điểm {1} khoản {2} {3}', m[2] || m[3], m[1], dieu) : T('điểm {1} {2}', m[2] || m[3], dieu);
       while (n && n.matches('p.gd')) { ps.push(n); n = n.nextElementSibling; }
     }
     const text = ps.map(x => x.innerText).join('\n') + '\n\n' + ten + ', ' + (cite ? cite.dataset.cite : '') + '\n' + location.origin + location.pathname + '#' + p.id;
-    try { await navigator.clipboard.writeText(text); toast('Đã chép ' + ten + ' kèm nguồn'); } catch (_) { /* trình duyệt chặn: vẫn nhảy tới neo */ }
+    try { await navigator.clipboard.writeText(text); toast(T('Đã chép {1} kèm nguồn', ten)); } catch (_) { /* trình duyệt chặn: vẫn nhảy tới neo */ }
   });
 
   /* Cuộn cửa sổ để `el` nằm cách mép trên `off` px. Nội dung dài dùng content-visibility: các khối
@@ -283,7 +287,7 @@
   const peek = e => {
     const a = e.target.closest && e.target.closest('a.xr[href^="#"]'); if (!a || a.title) return;
     const el = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1))); if (!el) return;
-    const t = el.innerText.replace(/\s*(Thêm vào sổ|Chép trích dẫn|§)\s*/g, ' ').replace(/\s+/g, ' ').trim();
+    const t = [T('Thêm vào sổ'), T('Chép trích dẫn'), '§'].reduce((x, c) => x.replaceAll(c, ' '), el.innerText).replace(/\s+/g, ' ').trim();
     a.title = t.length > 420 ? t.slice(0, 420) + '…' : t;
   };
   document.addEventListener('mouseover', peek);
@@ -356,7 +360,7 @@
       if (toc) toc.classList.toggle('loc', w.length > 0);
       for (const h of hits) h.classList.add('tvb-on');
       at = -1;
-      out.textContent = !w.length ? '' : hits.length ? hits.length + ' điều khớp. Enter hoặc ↓ để tới điều kế tiếp.' : 'Không có điều nào chứa đủ các từ này.';
+      out.textContent = !w.length ? '' : hits.length ? T('{1} điều khớp. Enter hoặc ↓ để tới điều kế tiếp.', hits.length) : T('Không có điều nào chứa đủ các từ này.');
     };
     const go = d => {
       if (!hits.length) return;
@@ -366,7 +370,7 @@
       // và ô tìm đang dính; lặp vài nhịp vì content-visibility đổi chiều cao các khối phía trên.
       den(el, pad());
       el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash');
-      out.textContent = 'Điều khớp ' + (at + 1) + '/' + hits.length + ' (' + $('h4', el).firstChild.textContent.replace(/\.$/, '') + ').';
+      out.textContent = T('Điều khớp {1}/{2} ({3}).', at + 1, hits.length, $('h4', el).firstChild.textContent.replace(/\.$/, ''));
     };
     inp.addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(run, 180); });
     inp.addEventListener('keydown', e => {
@@ -406,41 +410,43 @@
   const soBtn = $('#soBtn'), drawer = $('#soDrawer');
   const abs = u => location.origin + u;
   const cut = m => (m.snip || '').replace(/\s+/g, ' ').trim();
-  const head = (m, i) => '### ' + (i + 1) + '. ' + (m.dieu ? 'Điều ' + m.dieu + '. ' : '') + m.title;
+  const ten = m => (m.dieu ? T('Điều {1}', m.dieu) + '. ' : '') + m.title;
+  const head = (m, i) => '### ' + (i + 1) + '. ' + ten(m);
   const out = () => {
     if (!memo.length) return '';
-    const items = memo.map((m, i) => [head(m, i), '- Văn bản: ' + m.vb]
-      .concat(m.q ? ['- Tìm bằng: "' + m.q + '"'] : [], cut(m) ? ['- Trích: "' + cut(m) + '"'] : [],
-        ['- Đường dẫn: ' + abs(m.url)], m.note ? ['- Ghi chú của tôi: ' + m.note.replace(/\n+/g, ' ')] : []).join('\n')).join('\n\n');
+    const items = memo.map((m, i) => [head(m, i), '- ' + T('Văn bản') + ': ' + m.vb]
+      .concat(m.q ? ['- ' + T('Tìm bằng') + ': "' + m.q + '"'] : [], cut(m) ? ['- ' + T('Trích') + ': "' + cut(m) + '"'] : [],
+        ['- ' + T('Đường dẫn') + ': ' + abs(m.url)], m.note ? ['- ' + T('Ghi chú của tôi') + ': ' + m.note.replace(/\n+/g, ' ')] : []).join('\n')).join('\n\n');
     if (kieu === 'md') return items;
-    const day = new Date().toLocaleDateString('vi-VN');
-    return 'Bạn là trợ lý pháp lý. Chỉ dựa vào các điều luật tôi cung cấp dưới đây, không tự thêm điều luật khác. Nếu thông tin chưa đủ để kết luận, hãy nói rõ còn thiếu gì. Khi trả lời, dẫn số điều và số hiệu văn bản.\n\nCâu hỏi của tôi: [viết câu hỏi vào đây]\n\nCác điều luật tôi đã tra (' + day + '):\n\n' + items;
+    const day = new Date().toLocaleDateString(LOC);
+    return T('Bạn là trợ lý pháp lý. Chỉ dựa vào các điều luật tôi cung cấp dưới đây, không tự thêm điều luật khác. Nếu thông tin chưa đủ để kết luận, hãy nói rõ còn thiếu gì. Khi trả lời, dẫn số điều và số hiệu văn bản.')
+      + '\n\n' + T('Câu hỏi của tôi: [viết câu hỏi vào đây]') + '\n\n' + T('Các điều luật tôi đã tra ({1}):', day) + '\n\n' + items;
   };
   const el = (tag, props, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
   function paintBtns() {
     for (const b of $$('button.so-add')) {
       const on = memo.some(m => m.url === b.dataset.url);
       b.setAttribute('aria-pressed', on);
-      $('span', b).textContent = on ? 'Đã trong sổ' : 'Thêm vào sổ';
+      $('span', b).textContent = on ? T('Đã trong sổ') : T('Thêm vào sổ');
     }
   }
   function paint(list) {
     const n = memo.length, c = $('#soN');
     if (c) { c.textContent = n; c.dataset.n = n; }
-    $('#soCount').textContent = n ? n + ' mục' : '';
-    $('#soOut').textContent = out() || 'Chưa có gì để xuất.';
+    $('#soCount').textContent = n ? T('{1} mục', n) : '';
+    $('#soOut').textContent = out() || T('Chưa có gì để xuất.');
     $('#soCopy').disabled = !n; $('#soClear').disabled = !n;
     if (list === false) return;
     $('#soList').replaceChildren(...(n ? memo.map((m, i) => {
-      const x = el('button', { className: 'x', type: 'button', textContent: 'Bỏ' });
-      x.setAttribute('aria-label', 'Bỏ khỏi sổ: ' + head(m, i).replace(/^### /, ''));
+      const x = el('button', { className: 'x', type: 'button', textContent: T('Bỏ') });
+      x.setAttribute('aria-label', T('Bỏ khỏi sổ: {1}', head(m, i).replace(/^### /, '')));
       x.addEventListener('click', () => { memo.splice(i, 1); store(); paintBtns(); paint(); });
-      const ta = el('textarea', { placeholder: 'Ghi chú riêng cho mục này', value: m.note || '' });
-      ta.setAttribute('aria-label', 'Ghi chú cho ' + (m.dieu ? 'Điều ' + m.dieu : m.title));
+      const ta = el('textarea', { placeholder: T('Ghi chú riêng cho mục này'), value: m.note || '' });
+      ta.setAttribute('aria-label', T('Ghi chú cho {1}', m.dieu ? T('Điều {1}', m.dieu) : m.title));
       ta.addEventListener('input', () => { m.note = ta.value; store(); paint(false); });
-      return el('div', { className: 'mi' }, x, el('h3', { textContent: (m.dieu ? 'Điều ' + m.dieu + '. ' : '') + m.title }),
-        el('small', { textContent: m.vb + (m.q ? ' · tìm bằng "' + m.q + '"' : '') }), ta);
-    }) : [el('p', { className: 'empty', textContent: 'Sổ đang trống. Bấm "Thêm vào sổ" ở các điều cần giữ lại.' })]));
+      return el('div', { className: 'mi' }, x, el('h3', { textContent: ten(m) }),
+        el('small', { textContent: m.vb + (m.q ? ' · ' + T('tìm bằng "{1}"', m.q) : '') }), ta);
+    }) : [el('p', { className: 'empty', textContent: T('Sổ đang trống. Bấm "Thêm vào sổ" ở các điều cần giữ lại.') })]));
   }
   if (soBtn && drawer) {
     soBtn.hidden = false; drawer.hidden = false;
@@ -458,10 +464,10 @@
     $('#soPr').addEventListener('click', () => setFmt('pr'));
     $('#soClear').addEventListener('click', () => { memo = []; store(); paintBtns(); paint(); });
     $('#soCopy').addEventListener('click', async () => {
-      try { await navigator.clipboard.writeText(out()); toast('Đã chép ' + memo.length + ' mục'); }
+      try { await navigator.clipboard.writeText(out()); toast(T('Đã chép {1} mục', memo.length)); }
       catch (e) {
         const r = document.createRange(); r.selectNodeContents($('#soOut')); const s = getSelection(); s.removeAllRanges(); s.addRange(r);
-        toast('Đã bôi đen, bấm Ctrl+C để chép');
+        toast(T('Đã bôi đen, bấm Ctrl+C để chép'));
       }
     });
     for (const b of $$('button.so-add')) {
@@ -473,7 +479,7 @@
           const dd = b.dataset, n = $('#soN');
           memo.push({ url: dd.url, dieu: dd.dieu || '', title: dd.title, vb: dd.vb, q: dd.q || '', snip: (dd.snip || '').slice(0, 300), note: '' });
           n.classList.remove('pop'); void n.offsetWidth; n.classList.add('pop');
-          toast('Đã thêm vào sổ' + (dd.dieu ? ': Điều ' + dd.dieu : ''));
+          toast(dd.dieu ? T('Đã thêm vào sổ: {1}', T('Điều {1}', dd.dieu)) : T('Đã thêm vào sổ'));
         }
         store(); paintBtns(); paint();
       });
@@ -489,7 +495,7 @@
   if (!ov) return;
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const fmt = n => n.toLocaleString('vi-VN');
+  const fmt = n => n.toLocaleString(LOC);
   const count = (el, to, ms = 900) => {
     if (calm) return;
     const s = performance.now();
@@ -515,7 +521,7 @@
   } else $$('.blk', ov).forEach(b => b.classList.add('seen'));
   for (const b of $$('.asof b')) {
     const raw = b.textContent.trim();
-    if (/^[\d.]+$/.test(raw)) count(b, +raw.replace(/\./g, ''), 1200);
+    if (/^[\d.,]+$/.test(raw)) count(b, +raw.replace(/[.,]/g, ''), 1200);
   }
 
   /* Ô lối vào nghiêng nhẹ theo con trỏ; ô "Tìm điều luật" đưa con trỏ vào ô tìm */
@@ -572,7 +578,7 @@
     for (const a of $$('a', nam)) {
       const on = () => {
         $$('a.on', nam).forEach(x => x.classList.remove('on')); a.classList.add('on');
-        ny.textContent = 'Năm ' + a.dataset.y; nn.textContent = fmt(+a.dataset.n) + ' văn bản ban hành trong năm';
+        ny.textContent = T('Năm {1}', a.dataset.y); nn.textContent = T('{1} văn bản ban hành trong năm', fmt(+a.dataset.n));
       };
       a.addEventListener('pointerenter', on); a.addEventListener('focus', on); a.addEventListener('blur', off);
     }
@@ -640,21 +646,21 @@
     if (!v.truoc) return;
     const cu = new Set(v.cu), moi = new Set(nay.filter(x => !cu.has(x)));
     const o = khoi.querySelector('.nmm'), p = o.querySelector('p'), nut = o.querySelector('button');
-    const ngay = new Date(v.truoc).toLocaleDateString('vi-VN', { day: '2-digit', month: '2-digit', year: 'numeric' });
+    const ngay = new Date(v.truoc).toLocaleDateString(LOC, { day: '2-digit', month: '2-digit', year: 'numeric' });
     o.hidden = false;
     nut.hidden = !moi.size;
     p.textContent = moi.size
-      ? `${moi.size.toLocaleString('vi-VN')} văn bản mới có thêm từ lần xem trước (${ngay}).`
-      : `Chưa có văn bản nào thêm từ lần xem trước (${ngay}).`;
+      ? T('{1} văn bản mới có thêm từ lần xem trước ({2}).', moi.size.toLocaleString(LOC), ngay)
+      : T('Chưa có văn bản nào thêm từ lần xem trước ({1}).', ngay);
     for (const c of the) {
       const n = c.dataset.ids.split(' ').filter(x => moi.has(x)).length;
-      if (n) c.querySelector('h3 b').before(dau(`${n} mới thêm`));
-      for (const li of c.querySelectorAll('li[data-id]')) if (moi.has(li.dataset.id)) li.querySelector('.nmt').append(dau('Mới thêm'));
+      if (n) c.querySelector('h3 b').before(dau(T('{1} mới thêm', n)));
+      for (const li of c.querySelectorAll('li[data-id]')) if (moi.has(li.dataset.id)) li.querySelector('.nmt').append(dau(T('Mới thêm')));
     }
     nut.addEventListener('click', () => {
       ghi({ cu: nay, nay, luc: Date.now(), truoc: Date.now() });
       khoi.querySelectorAll('.nml-moi').forEach(x => x.remove());
-      p.textContent = 'Đã đánh dấu xem hết.';
+      p.textContent = T('Đã đánh dấu xem hết.');
       p.tabIndex = -1; p.focus(); nut.hidden = true;
     });
     return;
@@ -666,7 +672,7 @@
   if (!v || !v.truoc) return;
   const cu = new Set(v.cu);
   for (const a of document.querySelectorAll('.res h3>a[href*="/van-ban/"],.tbl td>a[href*="/van-ban/"]')) {
-    if (!cu.has(decodeURIComponent(a.pathname.split('/').pop()))) a.after(dau('Mới thêm'));
+    if (!cu.has(decodeURIComponent(a.pathname.split('/').pop()))) a.after(dau(T('Mới thêm')));
   }
 })();
 
@@ -812,7 +818,7 @@
   const svg = k => '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICO[k] + '</svg>';
   const nav = document.createElement('nav');
   nav.className = 'mbar lg';
-  nav.setAttribute('aria-label', 'Tác vụ nhanh');
+  nav.setAttribute('aria-label', T('Tác vụ nhanh'));
   nav.innerHTML = '<span class="lg__lens" aria-hidden="true"></span>';
   const item = (k, label, act) => {
     const b = document.createElement('button');
@@ -823,7 +829,7 @@
     return b;
   };
   const go = el => el.scrollIntoView({ behavior: still.matches ? 'auto' : 'smooth', block: 'start' });
-  item('tim', 'Tìm', () => {
+  item('tim', T('Tìm'), () => {
     const i = $('.hq input[type=search]') || $('form.q input[type=search], form.q input[name=q]');
     if (!i) return;
     scrollTo({ top: 0, behavior: still.matches ? 'auto' : 'smooth' });
@@ -832,14 +838,14 @@
   const loc = $('#loc'), toc = $('details.toc');
   if (loc) {
     const n = document.querySelector('.tolo b');
-    const b = item('loc', 'Bộ lọc', () => { go(loc); const a = loc.querySelector('a'); if (a) a.focus({ preventScroll: true }); });
+    const b = item('loc', T('Bộ lọc'), () => { go(loc); const a = loc.querySelector('a'); if (a) a.focus({ preventScroll: true }); });
     if (n) { const c = document.createElement('b'); c.className = 'num'; c.textContent = n.textContent.replace(/\D+/g, ''); b.appendChild(c); }
   } else if (toc) {
-    item('toc', 'Mục lục', () => { toc.open = true; go(toc); });
+    item('toc', T('Mục lục'), () => { toc.open = true; go(toc); });
   }
   const soBtn = $('#soBtn'), soN = $('#soN');
   if (soBtn && !soBtn.hidden) {
-    const b = item('so', 'Sổ ghi', () => soBtn.click());
+    const b = item('so', T('Sổ ghi'), () => soBtn.click());
     if (soN) {
       const c = document.createElement('b'); c.className = 'num';
       const sync = () => { c.textContent = soN.textContent; c.hidden = soN.textContent === '0'; };
@@ -847,7 +853,7 @@
       b.appendChild(c);
     }
   }
-  item('len', 'Đầu trang', () => scrollTo({ top: 0, behavior: still.matches ? 'auto' : 'smooth' }));
+  item('len', T('Đầu trang'), () => scrollTo({ top: 0, behavior: still.matches ? 'auto' : 'smooth' }));
   document.body.appendChild(nav);
   d.classList.add('has-mbar');
 
