@@ -8,10 +8,9 @@
 #   model_quantized.onnx  mô hình multilingual-e5-small, bản ONNX lượng tử hóa 8 bit (118 MB)
 #   tokenizer.json        bộ tách từ của mô hình (17 MB)
 #   libonnxruntime.so     ONNX Runtime 1.29.0 cho Linux x86_64 (28 MB), lấy từ gói wheel trên PyPI
-# và hai file của mô hình xếp lại (khối "AI chọn") vào thư mục con xep-lai/:
+# và mô hình xếp lại (khối "AI chọn") vào thư mục con xep-lai/, dùng chung tokenizer.json ở trên:
 #   model.onnx            mô hình mmarco-mMiniLMv2-L12-H384-v1, bản ONNX 8 bit (119 MB)
-#   tokenizer.json        bộ tách từ của mô hình đó
-# Thiếu hai file này thì trang chạy như cũ, không có khối "AI chọn".
+# Thiếu file này thì trang chạy như cũ, không có khối "AI chọn".
 # Mô hình gốc intfloat/multilingual-e5-small phát hành theo giấy phép MIT; bản ONNX do Xenova
 # chuyển đổi. Mô hình xếp lại của cross-encoder theo giấy phép Apache-2.0. ONNX Runtime theo giấy phép MIT. Địa chỉ ghim theo phiên bản và mã SHA-256 bên dưới:
 # đổi phiên bản thì đổi cả hai, rồi chạy lại `luat nhung` (kho vectơ phải tính bằng đúng mô hình
@@ -64,8 +63,6 @@ tai tokenizer.json "$HF/tokenizer.json" \
 
 tai xep-lai/model.onnx "$XL/onnx/model_quint8_avx2.onnx" \
   6c2513767fb63d008a4377bef7a7a3555433d9436342bb53e35a3a72ffc52d4b
-tai xep-lai/tokenizer.json "$XL/tokenizer.json" \
-  62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626
 
 SO_SHA="8902e52a04bf6bf26f1613746811d6194f9c97ce7a6a7a28452b48522d3bd8d0"
 if dung_sha "$DICH/libonnxruntime.so" "$SO_SHA"; then
@@ -91,7 +88,7 @@ PY
   mv -f "$TMP/libonnxruntime.so" "$DICH/libonnxruntime.so"
 fi
 
-chmod 644 "$DICH/model_quantized.onnx" "$DICH/tokenizer.json" "$DICH/xep-lai/model.onnx" "$DICH/xep-lai/tokenizer.json"
+chmod 644 "$DICH/model_quantized.onnx" "$DICH/tokenizer.json" "$DICH/xep-lai/model.onnx"
 chmod 755 "$DICH/xep-lai"
 chmod 755 "$DICH/libonnxruntime.so"
 # Thư mục thuộc cùng chủ với thư mục chứa nó; quyền 644/755 ở trên để dịch vụ (người dùng luat)

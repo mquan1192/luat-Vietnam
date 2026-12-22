@@ -44,6 +44,8 @@ pub const FILE_XEP_LAI: &str = "model.onnx";
 pub const XEP_LAI_TOKEN: usize = 256;
 /// Câu hỏi dài hơn chừng này token thì cắt bớt khi xếp lại.
 const XEP_LAI_TOKEN_HOI: usize = 64;
+/// Số đoạn mô hình xếp lại chấm trong một lần chạy.
+const XEP_LAI_LO: usize = 4;
 
 /// Loại văn bản gốc của một vấn đề. Mặc định kho vectơ chứa mọi văn bản; `luat nhung --chi-goc`
 /// chỉ nhúng các loại này (kho nhỏ hơn, thông tư và quyết định khi đó chỉ tìm được theo từ).
@@ -245,10 +247,10 @@ pub fn co_mo_hinh(dir: &Path) -> bool {
     dir.join(FILE_MO_HINH).is_file() && dir.join(FILE_TACH_TU).is_file()
 }
 
-/// Thư mục mô hình xếp lại có đủ file không.
+/// Thư mục mô hình xếp lại có đủ file không. Mô hình này dùng chung bộ tách từ với mô hình nhúng
+/// (hai bên cùng bảng từ của XLM-RoBERTa).
 pub fn co_xep_lai(dir: &Path) -> bool {
-    let d = dir.join(THU_MUC_XEP_LAI);
-    d.join(FILE_XEP_LAI).is_file() && d.join(FILE_TACH_TU).is_file()
+    dir.join(THU_MUC_XEP_LAI).join(FILE_XEP_LAI).is_file() && dir.join(FILE_TACH_TU).is_file()
 }
 
 /// Đường dẫn `libonnxruntime.so`: biến môi trường `ORT_DYLIB_PATH`, hoặc file trong thư mục mô hình.
@@ -265,7 +267,7 @@ pub(crate) mod chay {
     use ort::environment::Environment;
     use ort::session::Session;
     use ort::value::Tensor;
-    use std::sync::{Mutex, OnceLock};
+    use std::sync::{Arc, Mutex, OnceLock, Weak};
 
     /// Mã token kết câu `</s>` của XLM-RoBERTa.
     const KET: i64 = 2;
@@ -287,17 +289,37 @@ pub(crate) mod chay {
         .map_err(|e| anyhow::anyhow!("{e}"))
     }
 
+    /// Bộ tách từ (chiếm hơn 100 MB khi nạp): các mô hình đang dùng cùng một file thì chung một bản.
+    fn bo_tach(p: &Path) -> Result<Arc<tokenizers::Tokenizer>> {
+        static DA_NAP: Mutex<Vec<(PathBuf, Weak<tokenizers::Tokenizer>)>> = Mutex::new(Vec::new());
+        let mut ds = DA_NAP
+            .lock()
+            .map_err(|_| anyhow::anyhow!("khóa bộ tách từ hỏng"))?;
+        ds.retain(|(_, t)| t.strong_count() > 0);
+        if let Some(t) = ds
+            .iter()
+            .find(|(d, _)| d == p)
+            .and_then(|(_, t)| t.upgrade())
+        {
+            return Ok(t);
+        }
+        let t = Arc::new(
+            tokenizers::from_file(p).map_err(|e| anyhow::anyhow!("đọc {}: {e}", p.display()))?,
+        );
+        ds.push((p.to_path_buf(), Arc::downgrade(&t)));
+        Ok(t)
+    }
+
     /// Một mô hình ONNX bất kỳ cùng bộ tách từ của nó (dùng cho mô hình xếp lại).
     pub struct MoHinhTho {
-        tach: tokenizers::Tokenizer,
+        tach: Arc<tokenizers::Tokenizer>,
         pub phien: Mutex<Session>,
     }
 
     impl MoHinhTho {
         pub fn mo(lib: &Path, mo_hinh: &Path, tach: &Path, luong: usize) -> Result<Self> {
             let mt = moi_truong(lib)?;
-            let tach = tokenizers::from_file(tach)
-                .map_err(|e| anyhow::anyhow!("đọc {}: {e}", tach.display()))?;
+            let tach = bo_tach(tach)?;
             let phien = Session::builder(mt)?
                 .with_intra_threads(luong.max(1))
                 .map_err(|e| anyhow::anyhow!("đặt số luồng: {e}"))?
@@ -325,7 +347,7 @@ pub(crate) mod chay {
 
     /// Mô hình nhúng: bộ tách từ và một phiên ONNX Runtime.
     pub struct MoHinh {
-        tach: tokenizers::Tokenizer,
+        tach: Arc<tokenizers::Tokenizer>,
         phien: Mutex<Session>,
     }
 
@@ -333,8 +355,7 @@ pub(crate) mod chay {
         /// Nạp mô hình ở `dir` (xem `FILE_*`), chạy `luong` luồng cho một lần nhúng.
         pub fn mo(dir: &Path, luong: usize) -> Result<Self> {
             let mt = moi_truong(&thu_vien(dir))?;
-            let tach = tokenizers::from_file(dir.join(FILE_TACH_TU))
-                .map_err(|e| anyhow::anyhow!("đọc {FILE_TACH_TU}: {e}"))?;
+            let tach = bo_tach(&dir.join(FILE_TACH_TU))?;
             let phien = Session::builder(mt)?
                 .with_intra_threads(luong.max(1))
                 .map_err(|e| anyhow::anyhow!("đặt số luồng: {e}"))?
@@ -424,7 +445,7 @@ mod xep {
                 mh: chay::MoHinhTho::mo(
                     &thu_vien(dir),
                     &d.join(FILE_XEP_LAI),
-                    &d.join(FILE_TACH_TU),
+                    &dir.join(FILE_TACH_TU),
                     luong,
                 )?,
             })
@@ -453,31 +474,40 @@ mod xep {
                     v
                 })
                 .collect();
-            let dai = cap.iter().map(Vec::len).max().unwrap_or(0);
-            let n = cap.len();
-            let mut ids = Vec::with_capacity(n * dai);
-            let mut mask = Vec::with_capacity(n * dai);
-            for v in &cap {
-                ids.extend_from_slice(v);
-                mask.extend(std::iter::repeat_n(1i64, v.len()));
-                // Đệm bằng <pad> (mã 1).
-                ids.extend(std::iter::repeat_n(1i64, dai - v.len()));
-                mask.extend(std::iter::repeat_n(0i64, dai - v.len()));
-            }
+            // Chấm từng lô nhỏ các đoạn dài gần bằng nhau: ít đệm, bộ nhớ tạm của ONNX Runtime
+            // chỉ bằng một lô (ONNX Runtime giữ lại vùng nhớ này tới khi thoát).
+            let mut thu_tu: Vec<usize> = (0..cap.len()).collect();
+            thu_tu.sort_by_key(|&i| std::cmp::Reverse(cap[i].len()));
+            let mut kq = vec![0f32; cap.len()];
             let mut phien = self
                 .mh
                 .phien
                 .lock()
                 .map_err(|_| anyhow::anyhow!("khóa phiên xếp lại hỏng"))?;
-            let ra = phien.run(ort::inputs! {
-                "input_ids" => Tensor::from_array(([n, dai], ids))?,
-                "attention_mask" => Tensor::from_array(([n, dai], mask))?,
-            })?;
-            let (_, diem) = ra[0].try_extract_tensor::<f32>()?;
-            if diem.len() != n {
-                bail!("mô hình xếp lại trả {} số, chờ {n}", diem.len());
+            for lo in thu_tu.chunks(XEP_LAI_LO) {
+                let (n, dai) = (lo.len(), cap[lo[0]].len());
+                let mut ids = Vec::with_capacity(n * dai);
+                let mut mask = Vec::with_capacity(n * dai);
+                for v in lo.iter().map(|&i| &cap[i]) {
+                    ids.extend_from_slice(v);
+                    mask.extend(std::iter::repeat_n(1i64, v.len()));
+                    // Đệm bằng <pad> (mã 1).
+                    ids.extend(std::iter::repeat_n(1i64, dai - v.len()));
+                    mask.extend(std::iter::repeat_n(0i64, dai - v.len()));
+                }
+                let ra = phien.run(ort::inputs! {
+                    "input_ids" => Tensor::from_array(([n, dai], ids))?,
+                    "attention_mask" => Tensor::from_array(([n, dai], mask))?,
+                })?;
+                let (_, diem) = ra[0].try_extract_tensor::<f32>()?;
+                if diem.len() != n {
+                    bail!("mô hình xếp lại trả {} số, chờ {n}", diem.len());
+                }
+                for (&i, &d) in lo.iter().zip(diem) {
+                    kq[i] = d;
+                }
             }
-            Ok(diem.to_vec())
+            Ok(kq)
         }
     }
 }

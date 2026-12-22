@@ -106,6 +106,7 @@ fn van_dieu(
                 n.tieu_de.trim(),
                 n.noi_dung.join(" ")
             );
+            let s = s.split_whitespace().collect::<Vec<_>>().join(" ");
             s.chars().take(KY_TU).collect()
         })
         .unwrap_or_default()
