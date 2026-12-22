@@ -1,0 +1,49 @@
+
+/* ---------- Luật Nhật: bản dịch cạnh nguyên văn (src/web/nhat.rs) ---------- */
+[lang=ja]{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic","Noto Sans CJK JP","Noto Sans JP",Meiryo,sans-serif;line-break:strict}
+.jtim{display:flex;gap:10px;max-width:800px;margin:14px 0 20px}
+.jtim input{flex:1;min-height:50px;padding:0 16px;border:1px solid var(--edge);border-radius:6px;background:var(--paper);color:var(--ink);font-size:16px}
+.jtim button{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 20px;border:1px solid var(--pri);border-radius:6px;background:var(--pri);color:var(--onpri);font-weight:600;cursor:pointer;white-space:nowrap}
+.jtim button:hover{background:color-mix(in srgb,var(--pri) 86%,var(--ink))}
+.jcd>.lede{margin:12px 0 0}
+.jh{margin:22px 0 0;font:700 16px/1.3 var(--sans)}
+.jth{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:4px 32px}
+.jth li{padding:10px 0;border-bottom:1px solid var(--line)}
+.jth b{display:block;font-weight:600}
+.jth span{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:14px}
+.jth a{padding:4px 0}
+.jluat{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:12px}
+.jluat a{display:flex;flex-direction:column;gap:4px;height:100%;padding:16px;border:1px solid var(--gline);border-radius:10px;background:var(--glass2);color:var(--ink);text-decoration:none;transition:border-color var(--t1)}
+.jluat a:hover,.jluat a:focus-visible{border-color:var(--pri)}
+.jluat strong{font:700 18px/1.3 var(--serif)}
+.jluat span{font-size:14px;color:var(--mute)}
+.jluat small{font-size:14px;line-height:1.5}
+.jluat em{margin-top:auto;padding-top:6px;font-style:normal;font-size:13px;font-weight:600;color:var(--gold)}
+.jten{margin:0 0 20px;font-size:17px;color:var(--mute)}
+.jdoc h1{margin:4px 0 4px;font-size:clamp(26px,3vw,36px);line-height:1.15}
+.jchon{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.jm{margin:32px 0 6px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.jm h2,.jm h3{margin:0;font-size:22px;line-height:1.25}
+.jm h3{font-size:18px}
+.jm span{font-size:14px;color:var(--mute)}
+.jart{padding-bottom:18px;border-bottom:1px solid var(--line)}
+.jart h4{margin-bottom:2px}
+.jbody .jso{margin:0 0 10px;font-size:14px;color:var(--mute)}
+.jbody .jnote{margin:0 0 10px;font-size:14px;color:var(--mute)}
+.jbody .jnote.cu{padding:8px 12px;border-left:4px solid var(--gold);background:var(--wash);color:var(--ink)}
+.jr{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:4px 28px;padding:7px 0}
+.jchua .jr{grid-template-columns:minmax(0,1fr)}
+.jbody .jr p{margin:0;max-width:none}
+.jr .jv{font:17px/1.7 var(--serif)}
+.jr .jj{font-size:15px;line-height:1.85;color:var(--mute)}
+.jchua .jj{color:var(--ink)}
+.jr i{font-style:normal;font-weight:600;color:var(--pri)}
+.jr.c1 p{padding-left:22px}.jr.c2 p{padding-left:44px}.jr.c3 p{padding-left:60px}
+@media(max-width:760px){
+ .jtim{flex-direction:column}.jtim button{justify-content:center}
+ .jr{grid-template-columns:minmax(0,1fr);padding:10px 0}
+ .jr .jj{padding-top:6px;border-top:1px dashed var(--line)}
+ .jr.c1 p{padding-left:14px}.jr.c2 p,.jr.c3 p{padding-left:26px}
+ .top nav{gap:16px}
+}
+@media print{.jtim,.jchon{display:none}.jr{break-inside:avoid}}

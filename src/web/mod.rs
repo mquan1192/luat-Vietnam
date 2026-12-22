@@ -3,6 +3,7 @@
 pub mod ai_chon;
 pub mod co_quan;
 pub mod html;
+pub mod nhat;
 pub mod nhat_ky;
 pub mod search;
 pub mod them_dau;
@@ -119,6 +120,8 @@ pub struct App {
     pub tra_loi: Vec<tra_loi::The>,
     /// Hiện cả bản nháp chưa duyệt (máy thử).
     pub tra_loi_nhap: bool,
+    /// Luật Nhật Bản cho người Việt (`data/nuoc-ngoai/jp`), tách khỏi luật Việt Nam; None = không có dữ liệu.
+    pub nhat: Option<nhat::Kho>,
 }
 
 /// Một văn bản chỉ đạo điều hành kèm các từ đã tách sẵn để lọc theo từ khóa.
@@ -445,7 +448,13 @@ impl App {
             .into_iter()
             .map(DhMuc::moi)
             .collect();
+        // Phần thêm: dữ liệu luật Nhật lỗi thì trang luật Việt Nam vẫn chạy.
+        let nhat = nhat::Kho::nap(&cfg.data_root).unwrap_or_else(|e| {
+            eprintln!("Luật Nhật: tắt ({e:#}).");
+            None
+        });
         Ok(App {
+            nhat,
             nhat_ky,
             dieu_hanh,
             ai_chon,
@@ -964,7 +973,7 @@ async fn van_ban(State(app): St, AxPath(id): AxPath<String>) -> Response {
     }
 }
 
-pub(crate) const STYLE_CSS: &str = include_str!("style.css");
+pub(crate) const STYLE_CSS: &str = concat!(include_str!("style.css"), include_str!("nhat.css"));
 pub(crate) const APP_JS: &str = include_str!("app.js");
 /// Logo động (SVG tự chạy khi nhúng bằng thẻ ảnh); trang nhà cũng lấy file này cho thẻ dẫn.
 /// Phát ở /static/logo.svg, không kèm mã phiên bản nên chỉ cache 1 ngày (không dùng CACHE_LONG).
@@ -1132,7 +1141,7 @@ async fn font(AxPath(name): AxPath<String>) -> Response {
 /// trang nhà phải thêm các dòng này (xem README, mục "Máy tìm kiếm").
 async fn robots(State(app): St) -> Response {
     let b = &app.base;
-    let mut s = format!("User-agent: *\nAllow: {b}/\nDisallow: {b}/tim\nDisallow: {b}/goi-y\n");
+    let mut s = format!("User-agent: *\nAllow: {b}/\nDisallow: {b}/tim\nDisallow: {b}/goi-y\nDisallow: {b}/luat-nhat/tim\n");
     if let Some(u) = &app.site_url {
         s.push_str(&format!("Sitemap: {u}/sitemap.xml\n"));
     }
@@ -1160,6 +1169,15 @@ async fn sitemap(State(app): St) -> Response {
     );
     for p in ["/", "/danh-muc", "/tong-hop", "/huong-dan"] {
         s.push_str(&format!("<url><loc>{u}{p}</loc></url>\n"));
+    }
+    if let Some(k) = &app.nhat {
+        s.push_str(&format!("<url><loc>{u}/luat-nhat</loc></url>\n"));
+        for m in &k.muc {
+            s.push_str(&format!(
+                "<url><loc>{u}/luat-nhat/{}</loc></url>\n",
+                m.m.khoa
+            ));
+        }
     }
     for c in &app.catalog {
         s.push_str(&format!(
@@ -1329,6 +1347,9 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/dieu-hanh", get(dieu_hanh))
         .route("/huong-dan", get(huong_dan))
         .route("/tra-loi", get(tra_loi_trang))
+        .route("/luat-nhat", get(nhat::chinh))
+        .route("/luat-nhat/tim", get(nhat::tim))
+        .route("/luat-nhat/{khoa}", get(nhat::luat))
         .route("/van-ban/{id}", get(van_ban))
         .route("/static/style.css", get(style))
         .route("/static/app.js", get(app_js))
