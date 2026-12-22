@@ -3,6 +3,7 @@
 pub mod ai_chon;
 pub mod bien_bao;
 pub mod co_quan;
+pub mod doi;
 pub mod giao_thong;
 pub mod hang_cho;
 pub mod html;
@@ -150,6 +151,8 @@ pub struct App {
     pub muc_phat: Option<(crate::muc_phat::Bang, Vec<String>)>,
     /// Biển báo và vạch kẻ đường, tách từ quy chuẩn báo hiệu đường bộ.
     pub bien_bao: Option<bien_bao::Bo>,
+    /// Các lần luật sửa luật, cho trang "Thay đổi gì?" (đọc ở luồng nền sau khi mở).
+    pub thay_doi: Arc<doi::KhoLuoi>,
     /// Luật Nhật Bản cho người Việt (`data/nuoc-ngoai/jp`), tách khỏi luật Việt Nam; None = không có dữ liệu.
     pub nhat: Option<nhat::Kho>,
 }
@@ -512,12 +515,25 @@ impl App {
             .into_iter()
             .map(DhMuc::moi)
             .collect();
+        let thay_doi = Arc::new(doi::KhoLuoi::moi(cfg.data_root.clone()));
+        {
+            let k = thay_doi.clone();
+            std::thread::spawn(move || {
+                let t = std::time::Instant::now();
+                let n = k.lay().lan_sua().len();
+                eprintln!(
+                    "Thay đổi gì: {n} luật sửa đổi, đọc {:.1}s.",
+                    t.elapsed().as_secs_f32()
+                );
+            });
+        }
         // Phần thêm: dữ liệu luật Nhật lỗi thì trang luật Việt Nam vẫn chạy.
         let nhat = nhat::Kho::nap(&cfg.data_root).unwrap_or_else(|e| {
             eprintln!("Luật Nhật: tắt ({e:#}).");
             None
         });
         Ok(App {
+            thay_doi,
             nhat,
             nhat_ky,
             dieu_hanh,
@@ -1099,6 +1115,45 @@ async fn van_ban(State(app): St, AxPath(id): AxPath<String>) -> Response {
     }
 }
 
+/// Danh sách luật sửa đổi có trang so sánh.
+async fn thay_doi_ds(State(app): St) -> Response {
+    let a = app.clone();
+    match tokio::task::spawn_blocking(move || doi::danh_sach(&a)).await {
+        Ok(h) => Html(h).into_response(),
+        Err(_) => (
+            StatusCode::INTERNAL_SERVER_ERROR,
+            Html(html::server_error(&app)),
+        )
+            .into_response(),
+    }
+}
+
+/// "Thay đổi gì?" của một luật sửa đổi.
+async fn thay_doi(State(app): St, AxPath(id): AxPath<String>) -> Response {
+    if !app.ids.contains(&id) {
+        return (StatusCode::NOT_FOUND, Html(html::not_found(&app))).into_response();
+    }
+    let a = app.clone();
+    let r = tokio::task::spawn_blocking(move || {
+        search::load_doc(&a.data_root, &id).map(|d| doi::trang(&a, &d))
+    })
+    .await;
+    match r {
+        Ok(Ok(Some(h))) => Html(h).into_response(),
+        Ok(Ok(None)) => (StatusCode::NOT_FOUND, Html(html::not_found(&app))).into_response(),
+        r => {
+            if let Ok(Err(e)) = r {
+                eprintln!("Không đọc được văn bản: {e:#}");
+            }
+            (
+                StatusCode::INTERNAL_SERVER_ERROR,
+                Html(html::server_error(&app)),
+            )
+                .into_response()
+        }
+    }
+}
+
 pub(crate) const STYLE_CSS: &str = concat!(include_str!("style.css"), include_str!("nhat.css"));
 pub(crate) const APP_JS: &str = include_str!("app.js");
 /// Logo động (SVG tự chạy khi nhúng bằng thẻ ảnh); trang nhà cũng lấy file này cho thẻ dẫn.
@@ -1293,7 +1348,7 @@ async fn sitemap(State(app): St) -> Response {
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 "#,
     );
-    for p in ["/", "/danh-muc", "/tong-hop", "/huong-dan"] {
+    for p in ["/", "/danh-muc", "/tong-hop", "/thay-doi", "/huong-dan"] {
         s.push_str(&format!("<url><loc>{u}{p}</loc></url>\n"));
     }
     if app.muc_phat.is_some() {
@@ -1555,6 +1610,8 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/luat-nhat/tim", get(nhat::tim))
         .route("/luat-nhat/{khoa}", get(nhat::luat))
         .route("/van-ban/{id}", get(van_ban))
+        .route("/thay-doi", get(thay_doi_ds))
+        .route("/thay-doi/{id}", get(thay_doi))
         .route("/static/style.css", get(style))
         .route("/static/app.js", get(app_js))
         .route("/static/logo.svg", get(logo))

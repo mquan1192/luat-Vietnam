@@ -1202,3 +1202,77 @@ footer .gh:hover{color:var(--pri)}
 .nml-moi{border-color:var(--pri);background:var(--pri);color:var(--onpri)}
 .nmc h3 .nml-moi{flex:none;margin-left:auto;align-self:center}
 h3 .nml-moi,.tbl .nml-moi{display:inline-block;margin-left:8px;font-style:normal;vertical-align:3px}
+
+/* ---------- Thay đổi gì?: điều cũ cạnh điều mới ---------- */
+:root{--moi:#17643A;--nmoi:#DDF1E3;--ncu:#F9DEDC}
+:root[data-mode=dark]{--moi:#8BDCAB;--nmoi:#173A26;--ncu:#4A1B20}
+.td{display:grid;grid-template-columns:clamp(240px,17vw,360px) minmax(0,1fr);gap:clamp(32px,3vw,72px);align-items:start}
+.td .toc .lv1{font-weight:700}
+.td .title{margin-top:4px}
+.td .kind a{color:inherit}
+.luat{margin-top:40px}
+.luat>h2{margin:0;font-size:clamp(22px,2vw,28px);line-height:1.2}
+.luat>.sub{margin:4px 0 16px}
+.dd{margin:0 0 28px;padding:18px 0 0;border-top:1px solid var(--line);scroll-margin-top:calc(var(--topH) + 12px)}
+.dd h3{margin:0 0 6px;font:600 19px/1.35 var(--sans)}
+.dd h3 span{font:800 19px/1.35 var(--serif);color:var(--pri)}
+.dd .fnote,.luat .fnote{margin:0 0 8px}
+.fnote.can{display:flex;gap:8px;color:var(--ink)}
+.fnote.can svg{flex:none;width:16px;height:16px;margin-top:3px;color:var(--pri)}
+.lenh{margin:12px 0 0}
+.lenh h4{margin:0 0 8px;font:500 15px/1.5 var(--sans);color:var(--mute)}
+.lenh h4 b{margin-right:6px;color:var(--ink)}
+.lenh.them h4 b{color:var(--moi)}
+.lenh.bo h4 b{color:var(--pri)}
+.hai,.mot{font:17px/1.65 var(--serif);border:1px solid var(--line);border-radius:6px;background:var(--paper);overflow:hidden}
+.mot{padding:12px 18px}
+.lenh.them .mot{border-left:4px solid var(--moi)}
+.lenh.bo .mot{border-left:4px solid var(--pri)}
+.mot p{margin:0 0 8px;max-width:90ch;overflow-wrap:anywhere}
+.mot p:last-child{margin-bottom:0}
+.hg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.hg p{margin:0;padding:6px 18px;overflow-wrap:anywhere}
+.hg .mo{border-left:1px solid var(--line)}
+.hg .trong{background:repeating-linear-gradient(135deg,transparent 0 6px,color-mix(in srgb,var(--line) 45%,transparent) 6px 7px)}
+.hg.dau{border-bottom:1px solid var(--line);background:var(--wash);font:600 13.5px/1.5 var(--sans)}
+.hg.vl .cu{background:color-mix(in srgb,var(--ncu) 60%,transparent)}
+.hg.vl .mo{background:color-mix(in srgb,var(--nmoi) 60%,transparent)}
+.hg.giu{color:var(--mute)}
+.hg .d,.mot .d{padding-left:38px}
+.mot .d{padding-left:20px}
+.hai del,.hai ins{border-radius:3px;padding:1px 2px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hai del{background:var(--ncu);color:var(--ink);text-decoration:line-through;text-decoration-color:var(--pri);text-decoration-thickness:1.5px}
+.hai ins{background:var(--nmoi);color:var(--ink);text-decoration:underline;text-decoration-color:var(--moi);text-decoration-thickness:1.5px;text-underline-offset:3px}
+.hg-gap summary{padding:8px 18px;cursor:pointer;font:500 14px/1.5 var(--sans);color:var(--mute);background:color-mix(in srgb,var(--wash) 45%,transparent)}
+.hg-gap summary:hover{color:var(--pri)}
+.hong{margin:8px 0 0;padding:14px 18px;border:1px dashed var(--edge);border-radius:6px}
+.hong summary{cursor:pointer;font-weight:600}
+.hong ul{margin:8px 0 0;padding-left:20px;display:grid;gap:10px}
+.hong li{overflow-wrap:anywhere}
+.hong small{display:block;color:var(--mute);font-size:14px}
+.td-vao{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:0 0 20px}
+.td-vao span{color:var(--mute);font-size:15px}
+.td-vao a{text-decoration:none}
+.warn.sua{border:1.5px solid var(--gold);border-left-width:6px;font-size:15px}
+.dasua{margin:0 0 10px;font-size:14px;color:var(--mute)}
+.td-nam{margin:0 0 20px}
+.td-nam summary{cursor:pointer;padding:8px 0;font:800 22px/1.3 var(--serif);border-bottom:2px solid var(--ink)}
+.td-nam summary small{font:400 14px var(--sans);color:var(--mute)}
+.td-ds{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));column-gap:clamp(24px,3vw,56px)}
+.td-ds li{padding:14px 0;border-bottom:1px solid var(--line)}
+.td-ds a{display:block;color:var(--ink);text-decoration:none}
+.td-ds a b{display:block;color:var(--pri)}
+.td-ds a:hover span{text-decoration:underline;text-underline-offset:3px}
+.td-ds small{display:block;margin-top:4px;color:var(--mute);font-size:14px}
+@media(max-width:1080px){.td{grid-template-columns:minmax(0,1fr);gap:20px}}
+/* Màn hẹp: cũ trên, mới dưới; đoạn không đổi chỉ hiện một lần. */
+@media(max-width:760px){
+ .hg{grid-template-columns:minmax(0,1fr)}
+ .hg.dau,.hg .trong,.hg.giu .cu{display:none}
+ .hg p{padding:6px 14px}
+ .hg .d{padding-left:26px}
+ .hg .mo{border-left:0}
+ .hg:not(.giu) .cu{border-left:4px solid var(--pri)}
+ .hg:not(.giu) .mo{border-left:4px solid var(--moi)}
+ .hg:not(.giu)+.hg:not(.giu){margin-top:6px}
+}

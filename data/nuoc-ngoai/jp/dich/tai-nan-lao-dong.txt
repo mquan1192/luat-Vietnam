@@ -1,0 +1,138 @@
+// Luật Bảo hiểm bồi thường tai nạn lao động (労働者災害補償保険法). Bản dịch tham khảo, xem docs/LUAT_NHAT.md.
+~ 第一章　総則 = Chương I. Quy định chung
+~ 第三章　保険給付 = Chương III. Trợ cấp bảo hiểm
+~ 第一節　通則 = Mục 1. Quy tắc chung
+~ 第二節　業務災害に関する保険給付 = Mục 2. Trợ cấp bảo hiểm về tai nạn do công việc
+~ 第三節　通勤災害に関する保険給付 = Mục 3. Trợ cấp bảo hiểm về tai nạn trên đường đi làm
+~ 第五章　不服申立て及び訴訟 = Chương V. Khiếu nại và khởi kiện
+~ 第六章　雑則 = Chương VI. Quy định khác
+
+@ 1 a59714fe8937
+# Mục đích
+1: Bảo hiểm bồi thường tai nạn lao động nhằm bảo vệ nhanh chóng và công bằng khi người lao động bị thương, mắc bệnh, bị khuyết tật, tử vong do công việc, do nguyên nhân là công việc của từ hai doanh nghiệp trở lên đối với người được từ hai doanh nghiệp trở lên không cùng một chủ doanh nghiệp sử dụng (sau đây gọi là "người lao động làm nhiều nơi"), hoặc do việc đi làm; vì vậy bảo hiểm này thực hiện các trợ cấp bảo hiểm cần thiết, đồng thời thúc đẩy việc trở lại xã hội của người lao động bị thương hoặc mắc bệnh do công việc, do nguyên nhân là công việc của từ hai doanh nghiệp trở lên đối với người lao động làm nhiều nơi, hoặc do việc đi làm, giúp đỡ người lao động đó và thân nhân của người đã mất, bảo đảm an toàn và vệ sinh cho người lao động, qua đó góp phần nâng cao phúc lợi của người lao động.
+
+@ 3 7805b9a792a8
+# Doanh nghiệp thuộc diện áp dụng
+1: Trong Luật này, doanh nghiệp có sử dụng người lao động là doanh nghiệp thuộc diện áp dụng.
+2: Bất kể quy định tại khoản trước, Luật này không áp dụng đối với doanh nghiệp do nhà nước trực tiếp điều hành và hoạt động của cơ quan nhà nước (trừ các hoạt động nêu tại Bảng phụ lục 1 Luật Tiêu chuẩn lao động (Luật số 49 năm Chiêu Hòa 22, tức năm 1947)).
+
+@ 7 7ca091a0a049
+# Các loại trợ cấp bảo hiểm; thế nào là đi làm
+1: Trợ cấp bảo hiểm theo Luật này gồm các loại sau:
+1.1: Trợ cấp bảo hiểm khi người lao động bị thương, mắc bệnh, bị khuyết tật hoặc tử vong do công việc (sau đây gọi là "tai nạn do công việc")
+1.2: Trợ cấp bảo hiểm khi người lao động làm nhiều nơi (gồm cả người tương tự do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định; sau đây cũng vậy) bị thương, mắc bệnh, bị khuyết tật hoặc tử vong với nguyên nhân là công việc của từ hai doanh nghiệp trở lên (sau đây gọi là "tai nạn do nhiều công việc") (trừ loại nêu tại điểm trước; sau đây cũng vậy)
+1.3: Trợ cấp bảo hiểm khi người lao động bị thương, mắc bệnh, bị khuyết tật hoặc tử vong do việc đi làm (sau đây gọi là "tai nạn trên đường đi làm")
+1.4: Trợ cấp khám sức khỏe lần hai và các việc liên quan
+2: Đi làm nêu tại điểm 3 khoản trước là việc người lao động thực hiện các di chuyển sau đây để làm việc, theo tuyến đường và phương thức hợp lý, trừ việc di chuyển có tính chất công việc:
+2.1: Đi và về giữa nơi ở và nơi làm việc
+2.2: Di chuyển từ nơi làm việc do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định đến nơi làm việc khác
+2.3: Di chuyển giữa các nơi ở trước hoặc sau việc đi và về nêu tại điểm 1 (chỉ khi đáp ứng yêu cầu do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định)
+3: Khi người lao động đi chệch khỏi tuyến đường của các di chuyển nêu tại các điểm của khoản trước hoặc làm gián đoạn các di chuyển đó, thì khoảng thời gian đi chệch hoặc gián đoạn đó và phần di chuyển sau đó không được coi là đi làm nêu tại điểm 3 khoản 1. Tuy nhiên, nếu việc đi chệch hoặc gián đoạn đó ở mức tối thiểu, để làm việc cần thiết cho đời sống hằng ngày do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định vì lý do bất khả kháng, thì quy định này không áp dụng, trừ khoảng thời gian đi chệch hoặc gián đoạn đó.
+
+@ 8 aa42172b810b
+# Mức tiền ngày làm cơ sở tính trợ cấp
+1: Mức tiền ngày làm cơ sở tính trợ cấp là số tiền tương đương tiền lương bình quân theo Điều 12 Luật Tiêu chuẩn lao động. Trong trường hợp này, ngày phát sinh lý do phải tính tiền lương bình quân nêu tại khoản 1 Điều đó là ngày xảy ra tai nạn gây ra thương tích hoặc tử vong nêu tại các điểm từ điểm 1 đến điểm 3 khoản 1 Điều trước, hoặc ngày việc mắc bệnh nêu tại các điểm từ điểm 1 đến điểm 3 khoản đó được xác định qua chẩn đoán (sau đây gọi là "ngày phát sinh lý do tính").
+2: Khi thấy việc lấy số tiền tương đương tiền lương bình quân theo Điều 12 Luật Tiêu chuẩn lao động làm mức tiền ngày làm cơ sở tính trợ cấp là không thích hợp thì, bất kể quy định tại khoản trước, số tiền do chính phủ tính theo bộ lệnh của Bộ Y tế, Lao động và Phúc lợi là mức tiền ngày làm cơ sở tính trợ cấp.
+3: Bất kể quy định tại hai khoản trước, khi trả trợ cấp bảo hiểm cho người lao động làm nhiều nơi, thân nhân của người đó hoặc người khác do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định, vì người lao động làm nhiều nơi bị thương, mắc bệnh, bị khuyết tật hoặc tử vong do công việc, do nguyên nhân là công việc của từ hai doanh nghiệp trở lên hoặc do việc đi làm, thì mức tiền ngày làm cơ sở tính trợ cấp là số tiền do chính phủ tính theo bộ lệnh của Bộ Y tế, Lao động và Phúc lợi, dựa trên tổng các số tiền tương đương mức tiền ngày làm cơ sở tính trợ cấp đã tính theo hai khoản trước cho từng doanh nghiệp sử dụng người lao động đó.
+
+@ 12-2-2 2f0c79904725
+# Trường hợp không trả hoặc giảm trợ cấp
+1: Khi người lao động cố ý gây ra thương tích, bệnh, khuyết tật, tử vong hoặc tai nạn là nguyên nhân trực tiếp của những việc đó thì chính phủ không trả trợ cấp bảo hiểm.
+2: Khi người lao động, do hành vi phạm tội cố ý hoặc lỗi vô ý nghiêm trọng, hoặc do không tuân theo chỉ dẫn điều trị mà không có lý do chính đáng, gây ra thương tích, bệnh, khuyết tật, tử vong hoặc tai nạn là nguyên nhân của những việc đó, làm nặng thêm mức độ thương tích, bệnh, khuyết tật hoặc cản trở việc hồi phục, thì chính phủ có thể không trả toàn bộ hoặc một phần trợ cấp bảo hiểm.
+
+@ 12-5 d64ade4f3dd2
+# Bảo vệ quyền hưởng trợ cấp, kể cả sau khi thôi việc
+1: Quyền hưởng trợ cấp bảo hiểm không bị thay đổi do người lao động thôi việc.
+2: Quyền hưởng trợ cấp bảo hiểm không được chuyển nhượng, dùng làm bảo đảm hoặc bị kê biên.
+
+@ 12-8 f973fd585b0f
+# Các loại trợ cấp khi bị tai nạn do công việc
+1: Trợ cấp bảo hiểm về tai nạn do công việc nêu tại điểm 1 khoản 1 Điều 7 gồm các loại sau:
+1.1: Trợ cấp bồi thường điều trị
+1.2: Trợ cấp bồi thường nghỉ việc
+1.3: Trợ cấp bồi thường khuyết tật
+1.4: Trợ cấp bồi thường cho thân nhân
+1.5: Tiền mai táng
+1.6: Trợ cấp hằng năm bồi thường thương tật, bệnh tật
+1.7: Trợ cấp bồi thường chăm sóc
+2: Trợ cấp bảo hiểm ở khoản trước (trừ trợ cấp hằng năm bồi thường thương tật, bệnh tật và trợ cấp bồi thường chăm sóc) được trả cho người lao động hoặc thân nhân phải được bồi thường, hoặc người lo mai táng, theo yêu cầu của người đó, khi phát sinh lý do bồi thường tai nạn quy định tại các điều từ Điều 75 đến Điều 77, Điều 79 và Điều 80 Luật Tiêu chuẩn lao động, hoặc lý do bồi thường tai nạn quy định tại khoản 1 Điều 89, khoản 1 Điều 91, phần chính của Điều 92, Điều 93 và Điều 94 Luật Thuyền viên (Luật số 100 năm Chiêu Hòa 22, tức năm 1947) (với khoản 1 Điều 91 Luật đó thì chỉ phần tương ứng với lý do bồi thường tai nạn quy định tại khoản 1 Điều 76 Luật Tiêu chuẩn lao động).
+3: Trợ cấp hằng năm bồi thường thương tật, bệnh tật được trả cho người lao động bị thương hoặc mắc bệnh do công việc, trong thời gian tình trạng đó còn tiếp diễn, khi vào ngày đã qua 1 năm 6 tháng kể từ lúc bắt đầu điều trị thương tích hoặc bệnh đó người lao động thuộc cả hai trường hợp sau đây, hoặc sau ngày đó trở thành thuộc cả hai trường hợp sau đây:
+3.1: Thương tích hoặc bệnh đó chưa khỏi.
+3.2: Mức độ khuyết tật do thương tích hoặc bệnh đó thuộc hạng thương tật, bệnh tật do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định.
+4: Trợ cấp bồi thường chăm sóc được trả theo yêu cầu của người lao động có quyền hưởng trợ cấp hằng năm bồi thường khuyết tật hoặc trợ cấp hằng năm bồi thường thương tật, bệnh tật, khi người đó ở trong tình trạng thường xuyên hoặc đôi lúc cần được chăm sóc do khuyết tật là lý do trả các trợ cấp hằng năm đó và ở mức do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định, đồng thời đang thường xuyên hoặc đôi lúc được chăm sóc, trong khoảng thời gian được chăm sóc đó (trừ các khoảng thời gian sau):
+4.1: Khoảng thời gian vào ở cơ sở hỗ trợ người khuyết tật quy định tại khoản 11 Điều 5 Luật Hỗ trợ toàn diện đời sống hằng ngày và đời sống xã hội của người khuyết tật (Luật số 123 năm Bình Thành 17, tức năm 2005) (sau đây gọi là "cơ sở hỗ trợ người khuyết tật") (chỉ khi được chăm sóc sinh hoạt quy định tại khoản 7 Điều đó (sau đây gọi là "chăm sóc sinh hoạt"))
+4.2: Khoảng thời gian vào ở cơ sở do Bộ trưởng Bộ Y tế, Lao động và Phúc lợi quy định là tương đương cơ sở hỗ trợ người khuyết tật (chỉ loại có chăm sóc sinh hoạt)
+4.3: Khoảng thời gian nằm viện tại bệnh viện hoặc phòng khám
+
+@ 13 64db9430867f
+# Trợ cấp bồi thường điều trị
+1: Trợ cấp bồi thường điều trị là việc cung cấp điều trị.
+2: Phạm vi cung cấp điều trị ở khoản trước gồm các việc sau (chỉ những việc chính phủ thấy cần thiết):
+2.1: Khám bệnh
+2.2: Cấp thuốc hoặc vật liệu điều trị
+2.3: Xử trí, phẫu thuật và điều trị khác
+2.4: Quản lý việc điều trị tại nhà, cùng việc chăm sóc kèm theo và điều dưỡng khác
+2.5: Nhập viện tại bệnh viện hoặc phòng khám, cùng việc chăm sóc kèm theo và điều dưỡng khác
+2.6: Vận chuyển người bệnh
+3: Khi khó cung cấp điều trị theo khoản 1 và trong các trường hợp khác do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định, chính phủ có thể trả chi phí điều trị thay cho việc cung cấp điều trị.
+
+@ 14 aefa36f1c2d7
+# Trợ cấp bồi thường nghỉ việc
+1: Trợ cấp bồi thường nghỉ việc được trả từ ngày thứ 4 trong số những ngày người lao động không được nhận lương do không thể làm việc vì điều trị thương tích hoặc bệnh do công việc; mức trợ cấp mỗi ngày bằng 60% mức tiền ngày làm cơ sở tính trợ cấp. Tuy nhiên, đối với ngày mà người lao động chỉ làm việc một phần giờ làm việc quy định do điều trị thương tích hoặc bệnh do công việc, hoặc ngày nghỉ được trả lương (sau đây trong khoản này gọi là "ngày tính một phần"), hoặc đối với ngày tính một phần của người lao động làm nhiều nơi, thì mức trợ cấp bồi thường nghỉ việc bằng 60% số tiền còn lại sau khi lấy mức tiền ngày làm cơ sở tính trợ cấp (nếu mức quy định tại điểm 2 khoản 2 Điều 8-2 (sau đây trong khoản này gọi là "mức tối đa") được lấy làm mức tiền ngày làm cơ sở tính trợ cấp thì dùng mức tiền ngày làm cơ sở tính trợ cấp trong trường hợp không áp dụng điểm đó) trừ đi tiền lương được trả cho ngày tính một phần (nếu số tiền còn lại này vượt mức tối đa thì lấy số tiền bằng mức tối đa).
+2: Khi người lao động nhận trợ cấp bồi thường nghỉ việc có thể nhận lương hưu phúc lợi khuyết tật theo Luật Bảo hiểm lương hưu phúc lợi (Luật số 115 năm Chiêu Hòa 29, tức năm 1954) hoặc lương hưu cơ bản khuyết tật theo Luật Lương hưu quốc dân (Luật số 141 năm Chiêu Hòa 34, tức năm 1959) vì cùng một lý do thì, bất kể quy định tại khoản trước, mức trợ cấp bồi thường nghỉ việc trả cho người đó là số tiền ở khoản trước nhân với tỷ lệ quy định cho trợ cấp hằng năm bồi thường thương tật, bệnh tật trong các tỷ lệ do chính lệnh quy định tại điểm 1 đến điểm 3 Bảng phụ lục 1, tương ứng với trường hợp nêu tại điểm 1 đến điểm 3 Bảng phụ lục 1 (nếu số tiền đó thấp hơn mức do chính lệnh quy định thì lấy mức do chính lệnh quy định).
+
+@ 15 4ab50cad9663
+# Trợ cấp bồi thường khuyết tật
+1: Trợ cấp bồi thường khuyết tật là trợ cấp hằng năm bồi thường khuyết tật hoặc trợ cấp một lần bồi thường khuyết tật, tùy theo hạng khuyết tật do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định.
+2: Mức trợ cấp hằng năm bồi thường khuyết tật và mức trợ cấp một lần bồi thường khuyết tật lần lượt là mức quy định tại Bảng phụ lục 1 và Bảng phụ lục 2.
+
+@ 16 087360afb9b9
+# Trợ cấp bồi thường cho thân nhân
+1: Trợ cấp bồi thường cho thân nhân là trợ cấp hằng năm bồi thường cho thân nhân hoặc trợ cấp một lần bồi thường cho thân nhân.
+
+@ 16-2 75715a31e93d
+# Thân nhân được hưởng trợ cấp hằng năm
+1: Thân nhân có thể hưởng trợ cấp hằng năm bồi thường cho thân nhân là vợ hoặc chồng, con, cha mẹ, cháu, ông bà và anh chị em của người lao động, đã sống nhờ vào thu nhập của người lao động vào lúc người lao động tử vong. Tuy nhiên, đối với người không phải là vợ (gồm cả người chưa đăng ký kết hôn nhưng thực tế ở trong hoàn cảnh giống như quan hệ hôn nhân; sau đây cũng vậy), chỉ được hưởng khi vào lúc người lao động tử vong đáp ứng yêu cầu sau đây:
+1.1: Đối với chồng (gồm cả người chưa đăng ký kết hôn nhưng thực tế ở trong hoàn cảnh giống như quan hệ hôn nhân; sau đây cũng vậy), cha mẹ hoặc ông bà: từ 60 tuổi trở lên.
+1.2: Đối với con hoặc cháu: đang trong khoảng thời gian đến ngày 31 tháng 3 đầu tiên sau ngày đủ 18 tuổi.
+1.3: Đối với anh chị em: đang trong khoảng thời gian đến ngày 31 tháng 3 đầu tiên sau ngày đủ 18 tuổi, hoặc từ 60 tuổi trở lên.
+1.4: Đối với chồng, con, cha mẹ, cháu, ông bà hoặc anh chị em không đáp ứng yêu cầu của ba điểm trước: ở trong tình trạng khuyết tật do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định.
+2: Khi người con còn là thai nhi vào lúc người lao động tử vong được sinh ra thì, để áp dụng khoản trước, kể từ đó về sau người con đó được coi là người con đã sống nhờ vào thu nhập của người lao động vào lúc người lao động tử vong.
+3: Thứ tự thân nhân được hưởng trợ cấp hằng năm bồi thường cho thân nhân là: vợ hoặc chồng, con, cha mẹ, cháu, ông bà và anh chị em.
+
+@ 17 9f866f5f2099
+# Tiền mai táng
+1: Tiền mai táng là số tiền do Bộ trưởng Bộ Y tế, Lao động và Phúc lợi quy định, có xét đến chi phí thông thường cho việc mai táng.
+
+@ 21 dc06be08b114
+# Các loại trợ cấp khi bị tai nạn trên đường đi làm
+1: Trợ cấp bảo hiểm về tai nạn trên đường đi làm nêu tại điểm 3 khoản 1 Điều 7 gồm các loại sau:
+1.1: Trợ cấp điều trị
+1.2: Trợ cấp nghỉ việc
+1.3: Trợ cấp khuyết tật
+1.4: Trợ cấp cho thân nhân
+1.5: Trợ cấp mai táng
+1.6: Trợ cấp hằng năm về thương tật, bệnh tật
+1.7: Trợ cấp chăm sóc
+
+@ 22 2bf16581131c
+# Trợ cấp điều trị khi bị tai nạn trên đường đi làm
+1: Trợ cấp điều trị được thực hiện theo yêu cầu của người lao động khi người đó bị thương hoặc mắc bệnh (chỉ những bệnh do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định; sau đây trong mục này cũng vậy) do việc đi làm (là việc đi làm nêu tại điểm 3 khoản 1 Điều 7; sau đây cũng vậy).
+2: Quy định tại Điều 13 được áp dụng tương tự đối với trợ cấp điều trị.
+
+@ 22-2 4c692263084e
+# Trợ cấp nghỉ việc khi bị tai nạn trên đường đi làm
+1: Trợ cấp nghỉ việc được trả theo yêu cầu của người lao động khi người đó không được nhận lương do không thể làm việc vì điều trị thương tích hoặc bệnh do việc đi làm.
+2: Quy định tại Điều 14 và Điều 14-2 được áp dụng tương tự đối với trợ cấp nghỉ việc. Trong trường hợp này, tại khoản 1 Điều 14, cụm từ "do công việc" được đọc là "do việc đi làm"; tại khoản 2 Điều đó, cụm từ "tỷ lệ quy định cho trợ cấp hằng năm bồi thường thương tật, bệnh tật trong các tỷ lệ do chính lệnh quy định tại điểm 1 đến điểm 3 Bảng phụ lục 1, tương ứng với trường hợp nêu tại điểm 1 đến điểm 3 Bảng phụ lục 1" được đọc là "tỷ lệ quy định cho trợ cấp hằng năm về thương tật, bệnh tật trong các tỷ lệ do chính lệnh quy định tại điểm 1 đến điểm 3 Bảng phụ lục 1, tương ứng với trường hợp nêu tại điểm 1 đến điểm 3 Bảng phụ lục 1 được áp dụng tương tự theo khoản 2 Điều 23".
+3: Đối với người lao động nhận trợ cấp điều trị (trừ người do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định tại khoản 2 Điều 31), mức trợ cấp nghỉ việc của ngày đầu tiên phát sinh lý do phải trả là số tiền theo khoản 1 Điều 14 được áp dụng tương tự theo khoản trước, trừ đi số tiền tương đương mức do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định tại khoản 2 Điều 31, bất kể quy định tại khoản 1 Điều 14 đó.
+
+@ 38 e19fc9ff68ed
+# Khiếu nại quyết định về trợ cấp
+1: Người không đồng ý với quyết định về trợ cấp bảo hiểm có thể yêu cầu thẩm tra với thẩm tra viên bảo hiểm bồi thường tai nạn lao động; người không đồng ý với quyết định của thẩm tra viên có thể yêu cầu tái thẩm tra với Hội đồng thẩm tra bảo hiểm lao động.
+2: Người đã yêu cầu thẩm tra theo khoản trước, nếu quá 3 tháng kể từ ngày yêu cầu mà chưa có quyết định về yêu cầu đó thì có thể coi như thẩm tra viên bảo hiểm bồi thường tai nạn lao động đã bác yêu cầu.
+3: Về việc tạm hoãn hoàn thành thời hiệu và tính lại thời hiệu, yêu cầu thẩm tra và yêu cầu tái thẩm tra ở khoản 1 được coi là yêu cầu trước tòa án.
+
+@ 42 467bc3579561
+# Thời hiệu xin trợ cấp: 2 năm hoặc 5 năm
+1: Quyền hưởng trợ cấp bồi thường điều trị, trợ cấp bồi thường nghỉ việc, tiền mai táng, trợ cấp bồi thường chăm sóc, trợ cấp điều trị cho người lao động làm nhiều nơi, trợ cấp nghỉ việc cho người lao động làm nhiều nơi, trợ cấp mai táng cho người lao động làm nhiều nơi, trợ cấp chăm sóc cho người lao động làm nhiều nơi, trợ cấp điều trị, trợ cấp nghỉ việc, trợ cấp mai táng, trợ cấp chăm sóc, cùng trợ cấp khám sức khỏe lần hai và các việc liên quan, bị mất theo thời hiệu khi đã qua 2 năm kể từ lúc có thể thực hiện các quyền đó; quyền hưởng trợ cấp bồi thường khuyết tật, trợ cấp bồi thường cho thân nhân, trợ cấp khuyết tật cho người lao động làm nhiều nơi, trợ cấp cho thân nhân của người lao động làm nhiều nơi, trợ cấp khuyết tật và trợ cấp cho thân nhân bị mất theo thời hiệu khi đã qua 5 năm kể từ lúc có thể thực hiện các quyền đó.
+2: Khi mức lương bình quân theo quý quy định tại điểm 2 khoản 1 Điều 8-2 hoặc mức lương bình quân theo năm tài chính quy định tại điểm 2 khoản 1 Điều 8-3 được sửa, làm cho Bộ trưởng Bộ Y tế, Lao động và Phúc lợi thay đổi tỷ lệ do Bộ trưởng quy định tại điểm 2 khoản 1 Điều 8-2, điểm 2 khoản 1 Điều 8-3 hoặc khoản 2 Điều 16-6 (gồm cả trường hợp áp dụng tương tự tại khoản 3 Điều 20-6 hoặc khoản 3 Điều 22-4, và trường hợp phải theo quy định đó theo khoản 1 Điều 58, khoản 1 Điều 60-2 hoặc khoản 1 Điều 61), hoặc làm cho chính phủ thay đổi số tiền do chính phủ tính quy định tại khoản 2 Điều 8, mà có trợ cấp bảo hiểm được tính lại số tiền do thay đổi đó, thì khoản 1 Điều 31 Luật Kế toán (Luật số 35 năm Chiêu Hòa 22, tức năm 1947) không áp dụng đối với quyền nhận phần trợ cấp bảo hiểm chưa trả theo Điều 11 liên quan đến trợ cấp bảo hiểm đó.
