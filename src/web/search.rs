@@ -174,6 +174,9 @@ pub struct Search {
     cq: Vec<Vec<&'static str>>,
     /// Tìm theo nghĩa (kho vectơ + mô hình); không có thì chỉ tìm theo từ.
     nghia: Option<Nghia>,
+    /// Bảng thêm dấu cho câu gõ không dấu. Chưa có file thì dựng ở luồng nền (khoảng 2 phút);
+    /// trong lúc đó, hoặc khi dựng lỗi, câu không dấu tìm như cũ.
+    them_dau: std::sync::Arc<std::sync::OnceLock<super::them_dau::ThemDau>>,
 }
 
 /// Số dòng gần nghĩa nhất lấy từ kho vectơ cho mỗi câu hỏi.
@@ -406,12 +409,16 @@ pub struct Results {
     pub mo_rong: Vec<super::tu_dien::MoRong>,
     /// Cụm hỏi, từ đệm đã bỏ khi tìm ("cách", "bao nhiêu"), đúng như gõ.
     pub da_bo: Vec<String>,
+    /// Câu đã thêm dấu (khi câu gõ toàn không dấu), để trang cho biết máy đã hiểu thế nào.
+    pub them_dau: Option<String>,
     /// true = ít văn bản khớp đủ mọi từ, kết quả gồm cả mục thiếu một từ của câu hỏi.
     pub noi: bool,
     /// true = câu tìm là một câu hỏi (có cụm hỏi đã bỏ hoặc từ chỉ ý hỏi như "điều kiện", "mức").
     pub hoi: bool,
     /// Điều khớp nhất, trích nguyên văn (trang tìm điền bằng `dieu_dau` khi `hoi`).
     pub dieu_dau: Option<DieuDau>,
+    /// Văn bản mà câu tìm gọi tên, để vẽ sơ đồ quan hệ (trang tìm điền bằng `van_ban_duoc_goi`).
+    pub so_do: Option<Box<VanBan>>,
     /// Số văn bản (trong `total`) không khớp từ đã gõ, có mặt nhờ tìm theo nghĩa.
     pub gan_nghia: usize,
     /// Lượt tìm này có so nghĩa không, câu hỏi được đổi thành vectơ ở đâu.
@@ -478,6 +485,57 @@ pub fn dieu_dau<'a>(
         con_nua,
         nghia: v.dieu_nghia,
     })
+}
+
+/// Từ còn lại của tên văn bản hoặc câu tìm sau khi bỏ tên loại, từ chỉ thời điểm và số.
+fn tu_noi_dung(s: &str) -> Vec<String> {
+    const BO: [&str; 18] = [
+        "luật", "bộ", "nghị", "định", "thông", "tư", "pháp", "lệnh", "số", "năm", "mới", "nhất",
+        "hiện", "hành", "của", "về", "và", "việt",
+    ];
+    let s: String = s.nfc().collect::<String>().to_lowercase();
+    let mut v: Vec<String> = s
+        .split(|c: char| !c.is_alphanumeric())
+        .filter(|t| !t.is_empty() && !BO.contains(t) && !t.chars().all(|c| c.is_ascii_digit()))
+        .map(String::from)
+        .collect();
+    v.sort();
+    v.dedup();
+    v
+}
+
+/// Câu tìm có gọi tên văn bản có trích yếu này không: có từ chỉ loại ("luật", "nghị định"...), mọi
+/// từ nội dung đều nằm trong tên và phủ ít nhất 70% tên. "luật bảo hiểm xã hội" gọi tên Luật Bảo
+/// hiểm xã hội; "mức đóng bảo hiểm xã hội" thì không.
+fn goi_ten(cau: &str, trich_yeu: &str) -> bool {
+    let thuong: String = cau.nfc().collect::<String>().to_lowercase();
+    if !["luật", "nghị định", "thông tư", "pháp lệnh", "nghị quyết"]
+        .iter()
+        .any(|l| thuong.contains(l))
+    {
+        return false;
+    }
+    let (c, t) = (tu_noi_dung(cau), tu_noi_dung(trich_yeu));
+    !c.is_empty() && c.iter().all(|x| t.contains(x)) && c.len() * 10 >= t.len() * 7
+}
+
+/// Văn bản mà câu tìm gọi tên, lấy trong ba họ văn bản đầu: còn hiệu lực trước, rồi mới nhất. Văn
+/// bản hợp nhất không có quan hệ riêng nên không tính.
+pub fn van_ban_duoc_goi<'a>(
+    data_root: &Path,
+    cau: &str,
+    r: &Results,
+    muc: impl Fn(&str) -> Option<&'a super::CatItem>,
+) -> Option<Box<VanBan>> {
+    let c = r
+        .nhom
+        .iter()
+        .take(3)
+        .flat_map(|g| std::iter::once(&g.dau).chain(&g.ban_khac))
+        .filter_map(|v| muc(&v.id))
+        .filter(|c| c.loai != "Văn bản hợp nhất" && goi_ten(cau, &c.trich_yeu))
+        .max_by_key(|c| (c.tinh_trang == "con_hieu_luc", c.ngay_ban_hanh))?;
+    load_doc(data_root, &c.id).ok().map(Box::new)
 }
 
 /// Bộ thu mọi mục khớp kèm điểm: (giá trị `vbn`, điểm, địa chỉ).
@@ -804,6 +862,32 @@ impl Search {
             .iter()
             .map(|m| super::co_quan::chuan(&m.co_quan))
             .collect();
+        let them_dau = std::sync::Arc::new(std::sync::OnceLock::new());
+        match super::them_dau::ThemDau::doc(&index_dir.join(super::them_dau::FILE)) {
+            Ok(b) => {
+                let _ = them_dau.set(b);
+            }
+            Err(_) => {
+                let (dich, data_root, index_dir) = (
+                    them_dau.clone(),
+                    data_root.to_path_buf(),
+                    index_dir.to_path_buf(),
+                );
+                let ids: Vec<String> = meta.iter().map(|m| m.id.clone()).collect();
+                std::thread::spawn(move || {
+                    match super::them_dau::ThemDau::mo_hoac_dung(&index_dir, ids.len(), |i| {
+                        load_doc(&data_root, &ids[i]).map(|d| super::them_dau::van_cua(&d))
+                    }) {
+                        Ok(b) => {
+                            let _ = dich.set(b);
+                        }
+                        Err(e) => {
+                            eprintln!("Không dựng được bảng thêm dấu, tìm không dấu như cũ: {e:#}")
+                        }
+                    }
+                });
+            }
+        }
         Ok(Search {
             index,
             reader,
@@ -814,6 +898,7 @@ impl Search {
             goc,
             cq,
             nghia: None,
+            them_dau,
         })
     }
 
@@ -1012,6 +1097,14 @@ impl Search {
     ) -> Result<Results> {
         let f = self.f;
         let q: String = super::tu_dien::la_tinh(&q.nfc().collect::<String>()).into_owned();
+        // Câu gõ toàn không dấu: thêm dấu theo thống kê của kho rồi tìm như câu có dấu (trường
+        // không dấu vẫn khớp nên thêm sai một âm tiết không làm mất kết quả đúng).
+        let them_dau = if fl.dung {
+            None
+        } else {
+            self.them_dau.get().and_then(|t| t.them(&q))
+        };
+        let q = them_dau.clone().unwrap_or(q);
         let mut qp = QueryParser::for_index(
             &self.index,
             if fl.td {
@@ -1438,9 +1531,11 @@ impl Search {
                 cq: cq_v,
                 mo_rong,
                 da_bo,
+                them_dau: them_dau.clone(),
                 noi,
                 hoi,
                 dieu_dau: None,
+                so_do: None,
                 gan_nghia,
                 cach,
             });
@@ -1638,9 +1733,11 @@ impl Search {
             cq: cq_v,
             mo_rong,
             da_bo,
+            them_dau: them_dau.clone(),
             noi,
             hoi,
             dieu_dau: None,
+            so_do: None,
             gan_nghia,
             cach,
         })
@@ -1718,6 +1815,18 @@ mod tests {
             trich_yeu: ty.into(),
             ..Default::default()
         }
+    }
+
+    #[test]
+    fn cau_goi_ten_van_ban() {
+        let bhxh = "Luật Bảo hiểm xã hội";
+        assert!(goi_ten("luật bảo hiểm xã hội", bhxh));
+        assert!(goi_ten("Luật bảo hiểm xã hội mới nhất 2024", bhxh));
+        assert!(goi_ten("luật đất đai", "Đất đai"));
+        assert!(!goi_ten("mức đóng bảo hiểm xã hội", bhxh));
+        assert!(!goi_ten("bảo hiểm xã hội", bhxh));
+        assert!(!goi_ten("luật bảo hiểm", bhxh));
+        assert!(!goi_ten("luật", bhxh));
     }
 
     #[test]

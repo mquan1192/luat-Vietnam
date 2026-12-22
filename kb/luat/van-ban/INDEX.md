@@ -370,7 +370,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [32/2026/QH16](luat/32-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật Văn bản quy phạm pháp luật |
 | [37/2026/QH16](luat/37-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật Thỏa thuận quốc tế |
 | [39/2026/QH16](luat/39-2026-qh16.md) | 20/11/2026 | 01/07/2027 | Quốc hội | Luật An ninh dữ liệu |
-| [40/2026/QH16](luat/40-2026-qh16.md) | 20/11/2026 |  | Quốc hội | Luật Xử lý vi phạm hành chính |
+| [40/2026/QH16](luat/40-2026-qh16.md) | 20/11/2026 | 01/01/2028 | Quốc hội | Luật Xử lý vi phạm hành chính |
 | [41/2026/QH16](luat/41-2026-qh16.md) | 20/11/2026 | 01/07/2027 | Quốc hội | Luật Bảo vệ công trình quan trọng liên quan đến an ninh quốc gia |
 | [42/2026/QH16](luat/42-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ, Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ |
 | [43/2026/QH16](luat/43-2026-qh16.md) | 20/11/2026 | 01/07/2027 | Quốc hội | Luật Định danh và xác thực điện tử |
@@ -487,9 +487,9 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [69/2025/QH15](luat/69-2025-qh15.md) | 14/06/2025 | 01/01/2026 | Quốc hội | Luật Hóa chất |
 | [70/2025/QH15](luat/70-2025-qh15.md) | 14/06/2025 | 01/01/2026 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Tiêu chuẩn và quy chuẩn kỹ thuật. |
 | [71/2025/QH15](luat/71-2025-qh15.md) | 14/06/2025 | 01/01/2026 | QUỐC HỘI | luật Công nghiệp công nghệ số. |
-| [64/2025/QH15](luat/64-2025-qh15.md) | 19/02/2025 | 19/02/2025 | QUỐC HỘI | ban hành văn bản quy phạm pháp luật. |
-| [65/2025/QH15](luat/65-2025-qh15.md) | 19/02/2025 | 19/02/2025 | QUỐC HỘI | luật Tổ chức chính quyền địa phương. |
-| [63/2025/QH15](luat/63-2025-qh15.md) | 18/02/2025 | 18/02/2025 | QUỐC HỘI | luật Tổ chức Chính phủ. |
+| [64/2025/QH15](luat/64-2025-qh15.md) | 19/02/2025 | 01/04/2025 | QUỐC HỘI | ban hành văn bản quy phạm pháp luật. |
+| [65/2025/QH15](luat/65-2025-qh15.md) | 19/02/2025 | 01/03/2025 | QUỐC HỘI | luật Tổ chức chính quyền địa phương. |
+| [63/2025/QH15](luat/63-2025-qh15.md) | 18/02/2025 | 01/03/2025 | QUỐC HỘI | luật Tổ chức Chính phủ. |
 | [62/2025/QH15](luat/62-2025-qh15.md) | 17/02/2025 | 17/02/2025 | QUỐC HỘI | luật Sửa đổi, bổ sung một số điều của Luật Tổ chức Quốc hội. |
 | [59/2024/QH15](luat/59-2024-qh15.md) | 30/11/2024 | 01/01/2026 | QUỐC HỘI | luật Tư pháp người chưa thành niên. |
 | [60/2024/QH15](luat/60-2024-qh15.md) | 30/11/2024 | 01/07/2025 | QUỐC HỘI | luật Dữ liệu. |
@@ -511,9 +511,9 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [44/2024/QH15](luat/44-2024-qh15.md) | 21/11/2024 | 01/07/2025 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Dược. |
 | [31/2024/QH15](luat/31-2024-qh15.md) | 31/07/2024 | 01/08/2024 | QUỐC HỘI | Luật Đất đai |
 | [32/2024/QH15](luat/32-2024-qh15.md) | 01/07/2024 | 01/07/2024 | QUỐC HỘI | luật Các tổ chức tín dụng. |
-| [41/2024/QH15](luat/41-2024-qh15.md) | 29/06/2024 | 29/06/2024 | QUỐC HỘI | luật Bảo hiểm xã hội. |
+| [41/2024/QH15](luat/41-2024-qh15.md) | 29/06/2024 | 01/07/2025 | QUỐC HỘI | luật Bảo hiểm xã hội. |
 | [42/2024/QH15](luat/42-2024-qh15.md) | 29/06/2024 | 01/01/2025 | QUỐC HỘI | luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ. |
-| [43/2024/QH15](luat/43-2024-qh15.md) | 29/06/2024 | 29/06/2024 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Đất đai số 31/2024/QH15, Luật Nhà ở số 27/2023/QH15, Luật kinh doanh bất động sản số 29/2023/QH15 và Luật Các tổ chức tín dụng số 32/2024/QH15. |
+| [43/2024/QH15](luat/43-2024-qh15.md) | 29/06/2024 | 01/08/2024 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Đất đai số 31/2024/QH15, Luật Nhà ở số 27/2023/QH15, Luật kinh doanh bất động sản số 29/2023/QH15 và Luật Các tổ chức tín dụng số 32/2024/QH15. |
 | [39/2024/QH15](luat/39-2024-qh15.md) | 28/06/2024 | 01/01/2025 | QUỐC HỘI | luật Thủ đô. |
 | [40/2024/QH15](luat/40-2024-qh15.md) | 28/06/2024 | 01/01/2025 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Cảnh vệ. |
 | [35/2024/QH15](luat/35-2024-qh15.md) | 27/06/2024 | 01/01/2025 | QUỐC HỘI | luật Đường bộ. |
@@ -531,7 +531,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [25/2023/QH15](luat/25-2023-qh15.md) | 24/11/2023 | 01/01/2025 | QUỐC HỘI | luật Quản lý, bảo vệ công trình quốc phòng và khu quân sự. |
 | [23/2023/QH15](luat/23-2023-qh15.md) | 24/06/2023 | 15/08/2023 | QUỐC HỘI | sửa đổi, bổ sung một số điều của Luật Xuất cảnh, nhập cảnh của công dân Việt Nam và Luật Nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam. |
 | [22/2023/QH15](luat/22-2023-qh15.md) | 23/06/2023 | 01/01/2024 | QUỐC HỘI | luật Đấu thầu. |
-| [20/2023/QH15](luat/20-2023-qh15.md) | 22/06/2023 | 22/06/2023 | QUỐC HỘI | luật Giao dịch điện tử. |
+| [20/2023/QH15](luat/20-2023-qh15.md) | 22/06/2023 | 01/07/2024 | QUỐC HỘI | luật Giao dịch điện tử. |
 | [21/2023/QH15](luat/21-2023-qh15.md) | 22/06/2023 | 15/08/2023 | QUỐC HỘI | luật sửa đổi, bổ sung một số Điều của Luật Công an nhân dân. |
 | [17/2023/QH15](luat/17-2023-qh15.md) | 20/06/2023 | 01/07/2024 | QUỐC HỘI | luật Hợp tác xã. |
 | [18/2023/QH15](luat/18-2023-qh15.md) | 20/06/2023 | 01/07/2024 | QUỐC HỘI | luật Phòng thủ dân sự. |
@@ -563,7 +563,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [65/2020/QH14](luat/65-2020-qh14.md) | 19/06/2020 | 01/01/2021 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Quốc hội |
 | [63/2020/QH14](luat/63-2020-qh14.md) | 18/06/2020 | 01/01/2021 | QUỐC HỘI | sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật. |
 | [64/2020/QH14](luat/64-2020-qh14.md) | 18/06/2020 | 01/01/2021 | QUỐC HỘI | luật Đầu tư theo phương thức đối tác công tư. |
-| [59/2020/QH14](luat/59-2020-qh14.md) | 17/06/2020 | 01/01/1900 | QUỐC HỘI | luật Doanh nghiệp. |
+| [59/2020/QH14](luat/59-2020-qh14.md) | 17/06/2020 | 01/01/2021 | QUỐC HỘI | luật Doanh nghiệp. |
 | [60/2020/QH14](luat/60-2020-qh14.md) | 17/06/2020 | 01/07/2021 | QUỐC HỘI | sửa đổi, bổ sung một số điều của Luật Phòng, chống thiên tai và Luật Đê điều. |
 | [61/2020/QH14](luat/61-2020-qh14.md) | 17/06/2020 | 01/01/2021 | QUỐC HỘI | luật Đầu tư. |
 | [62/2020/QH14](luat/62-2020-qh14.md) | 17/06/2020 | 01/01/2021 | QUỐC HỘI | sửa đổi, bổ sung một số điều của Luật Xây dựng. |
@@ -571,7 +571,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [58/2020/QH14](luat/58-2020-qh14.md) | 16/06/2020 | 01/01/2021 | QUỐC HỘI | luật Hòa giải, đối thoại tại Tòa án. |
 | [56/2020/QH14](luat/56-2020-qh14.md) | 10/06/2020 | 01/01/2021 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Giám định tư pháp. |
 | [53/2019/QH14](luat/53-2019-qh14.md) | 26/11/2019 | 01/07/2020 | QUỐC HỘI | Luật Lực lượng dự bị động viên |
-| [54/2019/QH14](luat/54-2019-qh14.md) | 26/11/2019 | 01/01/1900 | QUỐC HỘI | Luật Chứng khoán |
+| [54/2019/QH14](luat/54-2019-qh14.md) | 26/11/2019 | 01/01/2021 | QUỐC HỘI | Luật Chứng khoán |
 | [55/2019/QH14](luat/55-2019-qh14.md) | 26/11/2019 | 01/07/2020 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Kiểm toán nhà nước |
 | [50/2019/QH14](luat/50-2019-qh14.md) | 25/11/2019 | 10/01/2020 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của luật quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ |
 | [51/2019/QH14](luat/51-2019-qh14.md) | 25/11/2019 | 01/07/2020 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của luật nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam |
@@ -581,7 +581,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [49/2019/QH14](luat/49-2019-qh14.md) | 22/11/2019 | 01/07/2020 | QUỐC HỘI | Luật Xuất cảnh, nhập cảnh của công dân Việt Nam |
 | [46/2019/QH14](luat/46-2019-qh14.md) | 21/11/2019 | 01/07/2020 | QUỐC HỘI | Luật Thư viện |
 | [45/2019/QH14](luat/45-2019-qh14.md) | 20/11/2019 | 01/01/2021 | QUỐC HỘI | Bộ luật Lao động |
-| [41/2019/QH14](luat/41-2019-qh14.md) | 14/06/2019 | 01/01/1900 | QUỐC HỘI | luật Thi hành án hình sự. |
+| [41/2019/QH14](luat/41-2019-qh14.md) | 14/06/2019 | 01/01/2020 | QUỐC HỘI | luật Thi hành án hình sự. |
 | [42/2019/QH14](luat/42-2019-qh14.md) | 14/06/2019 | 01/11/2019 | QUỐC HỘI | luật Sửa đổi, bổ sung một số điều của Luật Kinh doanh bảo hiểm, Luật Sở hữu trí tuệ. |
 | [43/2019/QH14](luat/43-2019-qh14.md) | 14/06/2019 | 01/07/2020 | QUỐC HỘI | luật Giáo dục. |
 | [44/2019/QH14](luat/44-2019-qh14.md) | 14/06/2019 | 01/01/2020 | QUỐC HỘI | luật Phòng, chống tác hại của rượu, bia. |
@@ -633,7 +633,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [102/2016/QH13](luat/102-2016-qh13.md) | 05/04/2016 | 01/06/2017 | CHỦ TỊCH NƯỚC - QUỐC HỘI | Luật trẻ em. |
 | [103/2016/QH13](luat/103-2016-qh13.md) | 05/04/2016 | 01/01/2017 | CHỦ TỊCH NƯỚC - QUỐC HỘI | Luật báo chí. |
 | [100/2015/QH13](luat/100-2015-qh13.md) | 27/11/2015 | 01/07/2016 | CHỦ TỊCH NƯỚC - QUỐC HỘI | Bộ luật hình sự. |
-| [101/2015/QH13](luat/101-2015-qh13.md) | 27/11/2015 | 27/11/2015 | CHỦ TỊCH NƯỚC - QUỐC HỘI | Bộ luật tố tụng hình sự. |
+| [101/2015/QH13](luat/101-2015-qh13.md) | 27/11/2015 | 01/07/2016 | CHỦ TỊCH NƯỚC - QUỐC HỘI | Bộ luật tố tụng hình sự. |
 | [98/2015/QH13](luat/98-2015-qh13.md) | 26/11/2015 | 01/07/2016 | CHỦ TỊCH NƯỚC - QUỐC HỘI | Luật quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng. |
 | [99/2015/QH13](luat/99-2015-qh13.md) | 26/11/2015 | 01/07/2016 | CHỦ TỊCH NƯỚC - QUỐC HỘI | Luật tổ chức cơ quan điều tra hình sự. |
 | [92/2015/QH13](luat/92-2015-qh13.md) | 25/11/2015 | 01/07/2016 | CHỦ TỊCH NƯỚC - QUỐC HỘI | Bộ luật tố tụng dân sự. |
@@ -663,7 +663,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [73/2014/QH13](luat/73-2014-qh13.md) | 27/11/2014 | 01/07/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật Công an nhân dân. |
 | [74/2014/QH13](luat/74-2014-qh13.md) | 27/11/2014 | 01/07/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật giáo dục nghề nghiệp. |
 | [67/2014/QH13](luat/67-2014-qh13.md) | 26/11/2014 | 01/07/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật đầu tư |
-| [68/2014/QH13](luat/68-2014-qh13.md) | 26/11/2014 | 26/11/2014 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật doanh nghiệp |
+| [68/2014/QH13](luat/68-2014-qh13.md) | 26/11/2014 | 01/07/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật doanh nghiệp |
 | [69/2014/QH13](luat/69-2014-qh13.md) | 26/11/2014 | 01/07/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật quản lý, sử dụng vốn nhà nước đầu tư vào sản xuất, kinh doanh tại doanh nghiệp. |
 | [64/2014/QH13](luat/64-2014-qh13.md) | 25/11/2014 | 01/07/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật sửa đổi, bổ sung một số điều của Luật thi hành án dân sự. |
 | [65/2014/QH13](luat/65-2014-qh13.md) | 25/11/2014 | 01/07/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật nhà ở. |
@@ -720,7 +720,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [12/2012/QH13](luat/12-2012-qh13.md) | 20/06/2012 | 01/01/2013 | CHỦ TỊCH NƯỚC - QUỐC HỘI | Luật Công đoàn |
 | [13/2012/QH13](luat/13-2012-qh13.md) | 20/06/2012 | 01/01/2013 | CHỦ TỊCH NƯỚC | Giám định tư pháp. |
 | [14/2012/QH13](luat/14-2012-qh13.md) | 20/06/2012 | 01/01/2013 | QUỐC HỘI | luật phổ biến, giáo dục pháp luật. |
-| [15/2012/QH13](luat/15-2012-qh13.md) | 20/06/2012 | 20/06/2012 | QUỐC HỘI | luật xử lý vi phạm hành chính. |
+| [15/2012/QH13](luat/15-2012-qh13.md) | 20/06/2012 | 01/07/2013 | QUỐC HỘI | luật xử lý vi phạm hành chính. |
 | [24/2012/QH13](luat/24-2012-qh13.md) | 20/06/2012 | 20/06/2012 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Điện lực. |
 | [06/2012/QH13](luat/06-2012-qh13.md) | 18/06/2012 | 01/01/2013 | CHỦ TỊCH NƯỚC | bảo hiểm tiền gửi. |
 | [07/2012/QH13](luat/07-2012-qh13.md) | 18/06/2012 | 01/01/2013 | CHỦ TỊCH NƯỚC | phòng, chống rửa tiền. |
@@ -1672,7 +1672,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [141/2024/QH15](nghi-quyet/141-2024-qh15.md) | 29/06/2024 | 29/06/2024 | QUỐC HỘI | về hoạt động chất vấn tại Kỳ họp thứ 7, Quốc hội khóa XV. |
 | [142/2024/QH15](nghi-quyet/142-2024-qh15.md) | 29/06/2024 | 29/06/2024 | QUỐC HỘI | kỳ họp thứ 7, Quốc hội khóa XV. |
 | [138/2024/QH15](nghi-quyet/138-2024-qh15.md) | 28/06/2024 | 28/06/2024 | QUỐC HỘI | về chủ trương đầu tư Dự án đầu tư xây dựng đường cao tốc Bắc - Nam phía Tây đoạn Gia Nghĩa (Đắk Nông) - Chơn Thành (Bình Phước). |
-| [136/2024/QH15](nghi-quyet/136-2024-qh15.md) | 26/06/2024 | 26/06/2024 | QUỐC HỘI | về tổ chức chính quyền đô thị và thí điểm một số cơ chế, chính sách đặc thù phát triển thành phố Đà Nẵng. |
+| [136/2024/QH15](nghi-quyet/136-2024-qh15.md) | 26/06/2024 | 01/01/2025 | QUỐC HỘI | về tổ chức chính quyền đô thị và thí điểm một số cơ chế, chính sách đặc thù phát triển thành phố Đà Nẵng. |
 | [137/2024/QH15](nghi-quyet/137-2024-qh15.md) | 26/06/2024 | 01/01/2025 | QUỐC HỘI | về bổ sung thí điểm một số cơ chế, chính sách đặc thù phát triển tỉnh Nghệ An. |
 | [1075/NQ-UBTVQH15](nghi-quyet/1075-nq-ubtvqh15-2024.md) | 25/06/2024 | 25/06/2024 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về việc bổ nhiệm chức vụ Trưởng Ban Công tác đại biểu thuộc Ủy ban Thường vụ Quốc hội khóa XV. |
 | [133/2024/QH15](nghi-quyet/133-2024-qh15.md) | 25/06/2024 | 25/06/2024 | QUỐC HỘI | phê chuẩn Văn kiện gia nhập Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương của Liên hiệp Vương quốc Anh và Bắc Ai-len. |
@@ -1698,8 +1698,8 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [44/NQ-CP](nghi-quyet/44-nq-cp-2024.md) | 05/04/2024 | 05/04/2024 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 3 năm 2024 và Hội nghị trực tuyến Chính phủ với địa phương. |
 | [38/NQ-CP](nghi-quyet/38-nq-cp-2024.md) | 02/04/2024 | 02/04/2024 | CHÍNH PHỦ | ban hành Chương trình hành động của Chính phủ thực hiện Kết luận số 62-KL/TW ngày 02 tháng 10 năm 2023 của Bộ Chính trị về việc thực hiện Nghị quyết số 19-NQ/TW ngày 25 tháng 10 năm 2017 của Ban Chấp hành Trung ương Đảng khóa XII về tiếp tục đổi mới hệ thống tổ chức và quản lý, nâng cao chất lượng và hiệu quả hoạt động của các đơn vị sự nghiệp công lập. |
 | [37/NQ-CP](nghi-quyet/37-nq-cp-2024.md) | 30/03/2024 | 30/03/2024 | CHÍNH PHỦ | về Đề nghị xây dựng Nghị quyết sửa đổi, bổ sung Nghị quyết số 119/2020/QH14 ngày 19 tháng 6 năm 2020 của Quốc hội về thí điểm tổ chức mô hình chính quyền đô thị và một số cơ chế, chính sách đặc thù phát triển thành phố Đà Nẵng. |
-| [1012/NQ-UBTVQH15](nghi-quyet/1012-nq-ubtvqh15-2024.md) | 19/03/2024 | 19/03/2024 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về việc thành lập phường An Điền, phường An Tây thuộc thị xã Bến Cát và thành lập thành phố Bến Cát, tỉnh Bình Dương. |
-| [1013/NQ-UBTVQH15](nghi-quyet/1013-nq-ubtvqh15-2024.md) | 19/03/2024 | 19/03/2024 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về việc sắp xếp, thành lập các phường thuộc thị xã Gò Công và thành lập thành phố Gò Công, tỉnh Tiền Giang. |
+| [1012/NQ-UBTVQH15](nghi-quyet/1012-nq-ubtvqh15-2024.md) | 19/03/2024 | 01/05/2024 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về việc thành lập phường An Điền, phường An Tây thuộc thị xã Bến Cát và thành lập thành phố Bến Cát, tỉnh Bình Dương. |
+| [1013/NQ-UBTVQH15](nghi-quyet/1013-nq-ubtvqh15-2024.md) | 19/03/2024 | 01/05/2024 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về việc sắp xếp, thành lập các phường thuộc thị xã Gò Công và thành lập thành phố Gò Công, tỉnh Tiền Giang. |
 | [29/NQ-CP](nghi-quyet/29-nq-cp-2024.md) | 08/03/2024 | 08/03/2024 | CHÍNH PHỦ | ban hành Chương trình hành động thực hiện Kết luận số 61-KL/TW ngày 17 tháng 8 năm 2023 của Ban Bí thư về tiếp tục thực hiện Chỉ thị số 13-CT/TW ngày 12 tháng 01 năm 2017 của Ban Bí thư về tăng cường sự lãnh đạo của Đảng đối với công tác quản lý, bảo vệ và phát triển rừng. |
 | [28/NQ-CP](nghi-quyet/28-nq-cp-2024.md) | 05/03/2024 | 05/03/2024 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 02 năm 2024. |
 | [20/NQ-CP](nghi-quyet/20-nq-cp-2024.md) | 05/02/2024 | 05/02/2024 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 01 năm 2024. |
@@ -1757,7 +1757,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [100/2023/QH15](nghi-quyet/100-2023-qh15.md) | 24/06/2023 | 24/06/2023 | QUỐC HỘI | về hoạt động chất vấn tại Kỳ họp thứ 5, Quốc hội khóa XV. |
 | [101/2023/QH15](nghi-quyet/101-2023-qh15.md) | 24/06/2023 | 24/06/2023 | QUỐC HỘI | kỳ họp thứ 5, Quốc hội khóa XV. |
 | [97/2023/QH15](nghi-quyet/97-2023-qh15.md) | 24/06/2023 | 24/06/2023 | QUỐC HỘI | phê chuẩn đề nghị của Chánh án Tòa án nhân dân tối cao về việc bổ nhiệm Thẩm phán Tòa án nhân dân tối cao. |
-| [98/2023/QH15](nghi-quyet/98-2023-qh15.md) | 24/06/2023 | 24/06/2023 | QUỐC HỘI | về thí điểm một số cơ chế, chính sách đặc thù phát triển Thành phố Hồ Chí Minh. |
+| [98/2023/QH15](nghi-quyet/98-2023-qh15.md) | 24/06/2023 | 01/08/2023 | QUỐC HỘI | về thí điểm một số cơ chế, chính sách đặc thù phát triển Thành phố Hồ Chí Minh. |
 | [99/2023/QH15](nghi-quyet/99-2023-qh15.md) | 24/06/2023 | 24/06/2023 | QUỐC HỘI | giám sát chuyên đề về việc huy động, quản lý và sử dụng các nguồn lực phục vụ công tác phòng, chống dịch COVID-19; việc thực hiện chính sách, pháp luật về y tế cơ sở, y tế dự phòng. |
 | [96/2023/QH15](nghi-quyet/96-2023-qh15.md) | 23/06/2023 | 01/07/2023 | QUỐC HỘI | về việc lấy phiếu tín nhiệm, bỏ phiếu tín nhiệm đối với người giữ chức vụ do Quốc hội, Hội đồng nhân dân bầu hoặc phê chuẩn. |
 | [93/2023/QH15](nghi-quyet/93-2023-qh15.md) | 22/06/2023 | 22/06/2023 | QUỐC HỘI | về phân bổ vốn Chương trình phục hồi và phát triển kinh tế - xã hội; phân bổ, điều chỉnh kế hoạch đầu tư công trung hạn vốn ngân sách trung ương giai đoạn 2021 - 2025 và phân bổ kế hoạch đầu tư vốn ngân sách trung ương năm 2023 của các Chương trình mục tiêu quốc gia. |
@@ -2252,7 +2252,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [116/2020/QH14](nghi-quyet/116-2020-qh14.md) | 19/06/2020 | 01/01/1900 | QUỐC HỘI | về giảm thuế thu nhập doanh nghiệp phải nộp của năm 2020 đối với doanh nghiệp, hợp tác xã, đơn vị sự nghiệp và tổ chức khác. |
 | [117/2020/QH14](nghi-quyet/117-2020-qh14.md) | 19/06/2020 | 01/01/1900 | QUỐC HỘI | về việc chuyển đổi phương thức đầu tư một số dự án thành phần tại Nghị quyết số 52/2017/QH14 về chủ trương đầu tư Dự án xây dựng một số đoạn đường bộ cao tốc trên tuyến Bắc - Nam phía Đông giai đoạn 2017 - 2020. |
 | [118/2020/QH14](nghi-quyet/118-2020-qh14.md) | 19/06/2020 | 01/01/1900 | QUỐC HỘI | về việc thành lập Hội đồng bầu cử quốc gia. |
-| [119/2020/QH14](nghi-quyet/119-2020-qh14.md) | 19/06/2020 | 01/01/1900 | QUỐC HỘI | về thí điểm tổ chức mô hình chính quyền đô thị và một số cơ chế, chính sách đặc thù phát triển thành phố Đà Nẵng. |
+| [119/2020/QH14](nghi-quyet/119-2020-qh14.md) | 19/06/2020 | 01/01/2021 | QUỐC HỘI | về thí điểm tổ chức mô hình chính quyền đô thị và một số cơ chế, chính sách đặc thù phát triển thành phố Đà Nẵng. |
 | [120/2020/QH14](nghi-quyet/120-2020-qh14.md) | 19/06/2020 | 01/01/1900 | QUỐC HỘI | phê duyệt chủ trương đầu tư Chương trình mục tiêu quốc gia phát triển kinh tế - xã hội vùng đồng bào dân tộc thiểu số và miền núi giai đoạn 2021 - 2030. |
 | [121/2020/QH14](nghi-quyet/121-2020-qh14.md) | 19/06/2020 | 19/06/2020 | QUỐC HỘI | về tiếp tục tăng cường hiệu lực, hiệu quả việc thực hiện chính sách, pháp luật về phòng, chống xâm hại trẻ em. |
 | [122/2020/QH14](nghi-quyet/122-2020-qh14.md) | 19/06/2020 | 01/01/1900 | QUỐC HỘI | kỳ họp thứ 9, Quốc hội khóa XIV. |
@@ -2680,7 +2680,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [124/NQ-CP](nghi-quyet/124-nq-cp-2017.md) | 29/11/2017 | 29/11/2017 | CHÍNH PHỦ | về việc bổ sung danh sách các nước có công dân được thí điểm cấp thị thực điện tử. |
 | [125/NQ-CP](nghi-quyet/125-nq-cp-2017.md) | 29/11/2017 | 29/11/2017 | CHÍNH PHỦ | về việc đơn giản hóa thủ tục hành chính, giấy tờ công dân liên quan đến quản lý dân cư thuộc phạm vi chức năng quản lý của Bảo hiểm xã hội Việt Nam. |
 | [53/2017/QH14](nghi-quyet/53-2017-qh14.md) | 24/11/2017 | 24/11/2017 | QUỐC HỘI | về Báo cáo nghiên cứu khả thi Dự án thu hồi đất, bồi thường, hỗ trợ, tái định cư Cảng hàng không quốc tế Long Thành. |
-| [54/2017/QH14](nghi-quyet/54-2017-qh14.md) | 24/11/2017 | 01/01/1900 | QUỐC HỘI | về thí điểm cơ chế, chính sách đặc thù phát triển Thành phố Hồ Chí Minh. |
+| [54/2017/QH14](nghi-quyet/54-2017-qh14.md) | 24/11/2017 | 15/01/2018 | QUỐC HỘI | về thí điểm cơ chế, chính sách đặc thù phát triển Thành phố Hồ Chí Minh. |
 | [55/2017/QH14](nghi-quyet/55-2017-qh14.md) | 24/11/2017 | 01/01/1900 | QUỐC HỘI | về hoạt động chất vấn tại kỳ họp thứ 4, Quốc hội khóa XIV. |
 | [56/2017/QH14](nghi-quyet/56-2017-qh14.md) | 24/11/2017 | 01/01/1900 | QUỐC HỘI | về việc tiếp tục cải cách tổ chức bộ máy hành chính nhà nước tinh gọn, hoạt động hiệu lực, hiệu quả. |
 | [122/NQ-CP](nghi-quyet/122-nq-cp-2017.md) | 23/11/2017 | 23/11/2017 | CHÍNH PHỦ | về việc đơn giản hóa thủ tục hành chính, giấy tờ công dân liên quan đến quản lý dân cư thuộc phạm vi chức năng quản lý nhà nước của Bộ Quốc phòng. |
@@ -3309,7 +3309,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [414/2026/NĐ-CP](nghi-dinh/414-2026-nd-cp.md) | 17/11/2026 | 01/01/2027 | CHÍNH PHỦ | Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Tín ngưỡng, tôn giáo |
 | [413/2026/NĐ-CP](nghi-dinh/413-2026-nd-cp.md) | 16/11/2026 | 01/01/2027 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 104/2025/NĐ-CP ngày 15 tháng 5 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Công chứng |
 | [412/2026/NĐ-CP](nghi-dinh/412-2026-nd-cp.md) | 14/11/2026 | 14/11/2026 | CHÍNH PHỦ | Quy định về xử phạt vi phạm hành chính trong lĩnh vực bảo vệ môi trường |
-| [411/2026/NĐ-CP](nghi-dinh/411-2026-nd-cp.md) | 13/11/2026 | 13/11/2026 | CHÍNH PHỦ | Quy định người nước ngoài làm quản lý, giảng dạy, nghiên cứu khoa học và trao đổi học thuật tại các cơ sở giáo dục tại Việt Nam |
+| [411/2026/NĐ-CP](nghi-dinh/411-2026-nd-cp.md) | 13/11/2026 | 15/01/2027 | CHÍNH PHỦ | Quy định người nước ngoài làm quản lý, giảng dạy, nghiên cứu khoa học và trao đổi học thuật tại các cơ sở giáo dục tại Việt Nam |
 | [407/2026/NĐ-CP](nghi-dinh/407-2026-nd-cp.md) | 12/11/2026 | 28/12/2026 | CHÍNH PHỦ | Quy định cơ chế hoạt động, cơ chế quản lý tài chính đặc thù đối với Tập đoàn Điện lực Việt Nam |
 | [409/2026/NĐ-CP](nghi-dinh/409-2026-nd-cp.md) | 12/11/2026 | 01/01/2027 | CHÍNH PHỦ | Quy định chi tiết một số điều và biện pháp thi hành Luật Trợ giúp pháp lý |
 | [410/2026/NĐ-CP](nghi-dinh/410-2026-nd-cp.md) | 12/11/2026 | 31/12/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 113/2013/NĐ-CP ngày 02 tháng 10 năm 2013 của Chính phủ về hoạt động mỹ thuật |
@@ -3579,7 +3579,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [139/2026/NĐ-CP](nghi-dinh/139-2026-nd-cp.md) | 07/04/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định chi tiết nội dung chế độ báo cáo thống kê cấp quốc gia |
 | [125/2026/NĐ-CP](nghi-dinh/125-2026-nd-cp.md) | 06/04/2026 | 06/04/2026 | CHÍNH PHỦ | Quy định về hoạt động khoa học, công nghệ và đổi mới sáng tạo trong cơ sở giáo dục đại học |
 | [127/2026/NĐ-CP](nghi-dinh/127-2026-nd-cp.md) | 06/04/2026 | 01/06/2026 | CHÍNH PHỦ | Quy định về quản lý chất lượng và chính sách phát triển sản phẩm, dịch vụ Halal |
-| [128/2026/NĐ-CP](nghi-dinh/128-2026-nd-cp.md) | 06/04/2026 | 06/04/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định 85/2024/NĐ-CP ngày 10 tháng 7 năm 2024 của Chính phủ quy định chi tiết một số điều của Luật Giá số 16/2023/QH15 được sửa đổi, bổ sung bởi Luật số 44/2024/QH15, Luật số 61/2024/QH15, Luật số 95/2025/QH15 và Luật số 140/2025/QH15 |
+| [128/2026/NĐ-CP](nghi-dinh/128-2026-nd-cp.md) | 06/04/2026 | 01/07/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định 85/2024/NĐ-CP ngày 10 tháng 7 năm 2024 của Chính phủ quy định chi tiết một số điều của Luật Giá số 16/2023/QH15 được sửa đổi, bổ sung bởi Luật số 44/2024/QH15, Luật số 61/2024/QH15, Luật số 95/2025/QH15 và Luật số 140/2025/QH15 |
 | [129/2026/NĐ-CP](nghi-dinh/129-2026-nd-cp.md) | 06/04/2026 | 06/04/2026 | CHÍNH PHỦ | Quy định về quản lý, sử dụng ngân sách nhà nước đối với một số hoạt động đối ngoại |
 | [131/2026/NĐ-CP](nghi-dinh/131-2026-nd-cp.md) | 06/04/2026 | 25/05/2026 | CHÍNH PHỦ | Quy định chi tiết khoản 3 Điều 160 Luật Tư pháp người chưa thành niên về việc sử dụng kinh phí từ Quỹ Bảo trợ trẻ em cho người chưa thành niên là bị hại |
 | [132/2026/NĐ-CP](nghi-dinh/132-2026-nd-cp.md) | 06/04/2026 | 21/05/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 41/2018/NĐ-CP ngày 12 tháng 3 năm 2018 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực kế toán, kiểm toán độc lập |
@@ -3611,8 +3611,8 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [93/2026/NĐ-CP](nghi-dinh/93-2026-nd-cp.md) | 31/03/2026 | 31/03/2026 | CHÍNH PHỦ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Nhà giáo |
 | [94/2026/NĐ-CP](nghi-dinh/94-2026-nd-cp.md) | 31/03/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định về hoạt động đào tạo và sát hạch lái xe |
 | [95/2026/NĐ-CP](nghi-dinh/95-2026-nd-cp.md) | 31/03/2026 | 31/03/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều của Luật Giáo dục nghề nghiệp |
-| [96/2026/NĐ-CP](nghi-dinh/96-2026-nd-cp.md) | 31/03/2026 | 31/03/2026 | CHÍNH PHỦ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đầu tư |
-| [97/2026/NĐ-CP](nghi-dinh/97-2026-nd-cp.md) | 31/03/2026 | 31/03/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 46/2023/NĐ-CP ngày 01 tháng 7 năm 2023 của Chính phủ quy định chi tiết thi hành một số điều của Luật Kinh doanh bảo hiểm |
+| [96/2026/NĐ-CP](nghi-dinh/96-2026-nd-cp.md) | 31/03/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đầu tư |
+| [97/2026/NĐ-CP](nghi-dinh/97-2026-nd-cp.md) | 31/03/2026 | 01/07/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 46/2023/NĐ-CP ngày 01 tháng 7 năm 2023 của Chính phủ quy định chi tiết thi hành một số điều của Luật Kinh doanh bảo hiểm |
 | [98/2026/NĐ-CP](nghi-dinh/98-2026-nd-cp.md) | 31/03/2026 | 16/05/2026 | CHÍNH PHỦ | Quy định xử phạt vi phạm hành chính trong lĩnh vực bảo trợ, trợ giúp xã hội và trẻ em |
 | [99/2026/NĐ-CP](nghi-dinh/99-2026-nd-cp.md) | 31/03/2026 | 31/03/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của các Nghị định quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng giao thông |
 | [89/2026/NĐ-CP](nghi-dinh/89-2026-nd-cp.md) | 30/03/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định về điều kiện kinh doanh dịch vụ kiểm định xe cơ giới; tổ chức, hoạt động của cơ sở đăng kiểm; niên hạn sử dụng của xe cơ giới |
@@ -3645,7 +3645,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [64/2026/NĐ-CP](nghi-dinh/64-2026-nd-cp.md) | 28/02/2026 | 01/03/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều và biện pháp thi hành Luật Phục hồi, phá sản về thi hành quyết định tuyên bố doanh nghiệp, hợp tác xã phá sản |
 | [65/2026/NĐ-CP](nghi-dinh/65-2026-nd-cp.md) | 28/02/2026 | 01/03/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều và biện pháp thi hành Luật Phục hồi, phá sản về Quản tài viên và hành nghề quản lý, thanh lý tài sản |
 | [58/2026/NĐ-CP](nghi-dinh/58-2026-nd-cp.md) | 13/02/2026 | 15/03/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của các nghị định liên quan đến quy định điều kiện về an ninh, trật tự đối với một số ngành, nghề đầu tư kinh doanh có điều kiện; quản lý và sử dụng con dấu; quản lý, sử dụng pháo; quy định chi tiết một số điều và biện pháp thi hành Luật Cư trú, Luật Căn cước |
-| [59/2026/NĐ-CP](nghi-dinh/59-2026-nd-cp.md) | 13/02/2026 | 13/02/2026 | CHÍNH PHỦ | Quy định hình thức xử phạt trục xuất, biện pháp tạm giữ người, áp giải người vi phạm theo thủ tục hành chính và quản lý người nước ngoài vi phạm pháp luật Việt Nam trong thời gian làm thủ tục trục xuất |
+| [59/2026/NĐ-CP](nghi-dinh/59-2026-nd-cp.md) | 13/02/2026 | 01/04/2026 | CHÍNH PHỦ | Quy định hình thức xử phạt trục xuất, biện pháp tạm giữ người, áp giải người vi phạm theo thủ tục hành chính và quản lý người nước ngoài vi phạm pháp luật Việt Nam trong thời gian làm thủ tục trục xuất |
 | [60/2026/NĐ-CP](nghi-dinh/60-2026-nd-cp.md) | 13/02/2026 | 13/02/2026 | CHÍNH PHỦ | Quy định về tổ hợp công nghiệp an ninh quốc gia |
 | [61/2026/NĐ-CP](nghi-dinh/61-2026-nd-cp.md) | 13/02/2026 | 01/04/2026 | CHÍNH PHỦ | Quy định về danh mục, việc quản lý, sử dụng phương tiện, thiết bị kỹ thuật nghiệp vụ và quy trình thu nhập, sử dụng dữ liệu thu được từ phương tiện, thiết bị kỹ thuật do cá nhân, tổ chức cung cấp để phát hiện vi phạm hành chính |
 | [62/2026/NĐ-CP](nghi-dinh/62-2026-nd-cp.md) | 13/02/2026 | 01/03/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 06/2005/NĐ-CP ngày 19 tháng 01 năm 2005 của Chính phủ về việc lập và hoạt động của Văn phòng đại diện của các tổ chức hợp tác, nghiên cứu của nước ngoài tại Việt Nam |
@@ -3683,7 +3683,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [23/2026/NĐ-CP](nghi-dinh/23-2026-nd-cp.md) | 17/01/2026 | 17/01/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của các nghị định trong lĩnh vực tài nguyên nước |
 | [24/2026/NĐ-CP](nghi-dinh/24-2026-nd-cp.md) | 17/01/2026 | 17/01/2026 | CHÍNH PHỦ | Quy định các danh mục hoá chất thuộc phạm vi điều chỉnh của Luật Hoá chất |
 | [25/2026/NĐ-CP](nghi-dinh/25-2026-nd-cp.md) | 17/01/2026 | 17/01/2026 | CHÍNH PHỦ | Quy định chi tiết và biện pháp để tổ chức, hướng dẫn thi hành một số điều của Luật Hóa chất về phát triển ngành công nghiệp hóa chất và an toàn, an ninh hóa chất |
-| [26/2026/NĐ-CP](nghi-dinh/26-2026-nd-cp.md) | 17/01/2026 | 17/01/2026 | CHÍNH PHỦ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Hóa chất về quản lý hoạt động hóa chất và hóa chất nguy hiểm trong sản phẩm, hàng hóa |
+| [26/2026/NĐ-CP](nghi-dinh/26-2026-nd-cp.md) | 17/01/2026 | 01/07/2026 | CHÍNH PHỦ | Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Hóa chất về quản lý hoạt động hóa chất và hóa chất nguy hiểm trong sản phẩm, hàng hóa |
 | [21/2026/NĐ-CP](nghi-dinh/21-2026-nd-cp.md) | 16/01/2026 | 16/01/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 193/2025/NĐ-CP ngày 02 tháng 7 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Địa chất và khoáng sản và quy định chi tiết Luật sửa đổi, bổ sung một số điều của Luật Địa chất và khoáng sản |
 | [22/2026/NĐ-CP](nghi-dinh/22-2026-nd-cp.md) | 16/01/2026 | 16/01/2026 | CHÍNH PHỦ | Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Tiêu chuẩn và quy chuẩn kỹ thuật |
 | [20/2026/NĐ-CP](nghi-dinh/20-2026-nd-cp.md) | 15/01/2026 | 15/01/2026 | CHÍNH PHỦ | Quy định chi tiết và hướng dẫn thi hành một số điều của Nghị quyết số 198/2025/QH15 ngày 17 tháng 5 năm 2025 của Quốc hội về một số cơ chế, chính sách đặc biệt phát triển kinh tế tư nhân |
@@ -3828,7 +3828,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [248/2025/NĐ-CP](nghi-dinh/248-2025-nd-cp.md) | 15/09/2025 | 15/09/2025 | CHÍNH PHỦ | quy định chế độ tiền lương, thù lao, tiền thưởng của người đại diện chủ sở hữu trực tiếp, người đại diện phần vốn nhà nước và Kiểm soát viên trong doanh nghiệp nhà nước. |
 | [243/2025/NĐ-CP](nghi-dinh/243-2025-nd-cp.md) | 11/09/2025 | 11/09/2025 | CHÍNH PHỦ | quy định chi tiết một số điều của Luật Đầu tư theo phương thức đối tác công tư. |
 | [245/2025/NĐ-CP](nghi-dinh/245-2025-nd-cp.md) | 11/09/2025 | 11/09/2025 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 155/2020/NĐ-CP ngày 31 tháng 12 năm 2020 của Chính phủ quy định chi tiết thi hành một số điều của Luật Chứng khoán. |
-| [241/2025/NĐ-CP](nghi-dinh/241-2025-nd-cp.md) | 10/09/2025 | 10/09/2025 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 33/2022/NĐ-CP ngày 27 tháng 5 năm 2022 của Chính phủ quy định chi tiết một số điều của Pháp lệnh Quản lý thị trường. |
+| [241/2025/NĐ-CP](nghi-dinh/241-2025-nd-cp.md) | 10/09/2025 | 01/01/2026 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 33/2022/NĐ-CP ngày 27 tháng 5 năm 2022 của Chính phủ quy định chi tiết một số điều của Pháp lệnh Quản lý thị trường. |
 | [242/2025/NĐ-CP](nghi-dinh/242-2025-nd-cp.md) | 10/09/2025 | 10/09/2025 | CHÍNH PHỦ | về quản lý và sử dụng vốn hỗ trợ phát triển chính thức (ODA) và vốn vay ưu đãi nước ngoài. |
 | [238/2025/NĐ-CP](nghi-dinh/238-2025-nd-cp.md) | 03/09/2025 | 03/09/2025 | CHÍNH PHỦ | quy định về chính sách học phí, miễn, giảm, hỗ trợ học phí, hỗ trợ chi phí học tập và giá dịch vụ trong lĩnh vực giáo dục, đào tạo. |
 | [239/2025/NĐ-CP](nghi-dinh/239-2025-nd-cp.md) | 03/09/2025 | 03/09/2025 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 31/2021/NĐ-CP ngày 26 tháng 3 năm 2021 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đầu tư. |
@@ -4310,7 +4310,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [21/2023/NĐ-CP](nghi-dinh/21-2023-nd-cp.md) | 05/05/2023 | 05/05/2023 | CHÍNH PHỦ | quy định về bảo hiểm vi mô. |
 | [20/2023/NĐ-CP](nghi-dinh/20-2023-nd-cp.md) | 04/05/2023 | 01/03/2022 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 114/2021/NĐ-CP ngày 16 tháng 12 năm 2021 về quản lý và sử dụng vốn hỗ trợ phát triển chính thức (ODA) và vốn vay ưu đãi của nhà tài trợ nước ngoài. |
 | [18/2023/NĐ-CP](nghi-dinh/18-2023-nd-cp.md) | 28/04/2023 | 20/06/2023 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 40/2018/NĐ-CP ngày 12 tháng 3 năm 2018 của Chính phủ về quản lý hoạt động kinh doanh theo phương thức đa cấp. |
-| [19/2023/NĐ-CP](nghi-dinh/19-2023-nd-cp.md) | 28/04/2023 | 28/04/2023 | CHÍNH PHỦ | quy định chi tiết một số điều của Luật Phòng, chống rửa tiền. |
+| [19/2023/NĐ-CP](nghi-dinh/19-2023-nd-cp.md) | 28/04/2023 | 01/12/2023 | CHÍNH PHỦ | quy định chi tiết một số điều của Luật Phòng, chống rửa tiền. |
 | [17/2023/NĐ-CP](nghi-dinh/17-2023-nd-cp.md) | 26/04/2023 | 26/04/2023 | CHÍNH PHỦ | quy định chi tiết một số điều và biện pháp thi hành Luật Sở hữu trí tuệ về quyền tác giả, quyền liên quan. |
 | [15/2023/NĐ-CP](nghi-dinh/15-2023-nd-cp.md) | 25/04/2023 | 25/04/2023 | CHÍNH PHỦ | quy định về thí điểm thưởng hợp đồng đối với gói thầu xây lắp thuộc các dự án giao thông trong Chương trình phục hồi và phát triển kinh tế -xã hội. |
 | [16/2023/NĐ-CP](nghi-dinh/16-2023-nd-cp.md) | 25/04/2023 | 25/04/2023 | CHÍNH PHỦ | về tổ chức quản lý và hoạt động của doanh nghiệp trực tiếp phục vụ quốc phòng, an ninh và doanh nghiệp kết hợp kinh tế với quốc phòng, an ninh; sửa đổi quy định tại điểm g khoản 1 Điều 23 Nghị định số 47/2021/NĐ-CP ngày 01 tháng 4 năm 2021 của Chính phủ quy định chi tiết một số điều của Luật Doanh nghiệp. |
@@ -4618,7 +4618,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [130/2020/NĐ-CP](nghi-dinh/130-2020-nd-cp.md) | 30/10/2020 | 20/12/2020 | CHÍNH PHỦ | về kiểm soát tài sản, thu nhập của người có chức vụ, quyền hạn trong cơ quan, tổ chức, đơn vị. |
 | [129/2020/NĐ-CP](nghi-dinh/129-2020-nd-cp.md) | 27/10/2020 | 10/12/2020 | CHÍNH PHỦ | về chức năng, nhiệm vụ và cơ chế hoạt động của Công ty trách nhiệm hữu hạn một thành viên Mua bán nợ Việt Nam. |
 | [123/2020/NĐ-CP](nghi-dinh/123-2020-nd-cp.md) | 19/10/2020 | 01/07/2022 | CHÍNH PHỦ | quy định về hóa đơn, chứng từ. |
-| [124/2020/NĐ-CP](nghi-dinh/124-2020-nd-cp.md) | 19/10/2020 | 01/01/1900 | CHÍNH PHỦ | quy định chi tiết một số điều và biện pháp thi hành Luật Khiếu nại. |
+| [124/2020/NĐ-CP](nghi-dinh/124-2020-nd-cp.md) | 19/10/2020 | 10/12/2020 | CHÍNH PHỦ | quy định chi tiết một số điều và biện pháp thi hành Luật Khiếu nại. |
 | [125/2020/NĐ-CP](nghi-dinh/125-2020-nd-cp.md) | 19/10/2020 | 05/12/2020 | CHÍNH PHỦ | quy định xử phạt vi phạm hành chính về thuế, hóa đơn. |
 | [126/2020/NĐ-CP](nghi-dinh/126-2020-nd-cp.md) | 19/10/2020 | 05/12/2020 | CHÍNH PHỦ | quy định chi tiết một số điều của Luật Quản lý thuế. |
 | [128/2020/NĐ-CP](nghi-dinh/128-2020-nd-cp.md) | 19/10/2020 | 10/12/2020 | CHÍNH PHỦ | quy định xử phạt vi phạm hành chính trong lĩnh vực hải quan. |
@@ -4735,7 +4735,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [12/2020/NĐ-CP](nghi-dinh/12-2020-nd-cp.md) | 20/01/2020 | 20/01/2020 | CHÍNH PHỦ | về ngưng hiệu lực thi hành Điều 63, điểm c khoản 1 Điều 64, điểm b khoản 2 và khoản 3 Điều 65 Nghị định số 26/2019/NĐ-CP ngày 08 tháng 3 năm 2019 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật thủy sản. |
 | [10/2020/NĐ-CP](nghi-dinh/10-2020-nd-cp.md) | 17/01/2020 | 01/04/2020 | CHÍNH PHỦ | quy định về kinh doanh và điều kiện kinh doanh vận tải bằng xe ô tô. |
 | [09/2020/NĐ-CP](nghi-dinh/09-2020-nd-cp.md) | 13/01/2020 | 01/03/2020 | CHÍNH PHỦ | bãi bỏ một số văn bản quy phạm pháp luật về Quỹ bảo trì đường bộ. |
-| [08/2020/NĐ-CP](nghi-dinh/08-2020-nd-cp.md) | 08/01/2020 | 08/01/2020 | CHÍNH PHỦ | về tổ chức và hoạt động của Thừa phát lại. |
+| [08/2020/NĐ-CP](nghi-dinh/08-2020-nd-cp.md) | 08/01/2020 | 24/02/2020 | CHÍNH PHỦ | về tổ chức và hoạt động của Thừa phát lại. |
 | [07/2020/NĐ-CP](nghi-dinh/07-2020-nd-cp.md) | 05/01/2020 | 20/02/2020 | CHÍNH PHỦ | biểu thuế nhập khẩu ưu đãi đặc biệt của Việt Nam để thực hiện Hiệp định Thương mại Tự do ASEAN - Hồng Kông, Trung Quốc giai đoạn 2019 - 2022. |
 | [04/2020/NĐ-CP](nghi-dinh/04-2020-nd-cp.md) | 03/01/2020 | 18/02/2020 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 31/2016/NĐ-CP ngày 06 tháng 5 năm 2016 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực giống cây trồng, bảo vệ và kiểm dịch thực vật; Nghị định số 90/2017/NĐ-CP ngày 31 tháng 7 năm 2017 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực thú y. |
 | [05/2020/NĐ-CP](nghi-dinh/05-2020-nd-cp.md) | 03/01/2020 | 03/01/2020 | CHÍNH PHỦ | bãi bỏ một số văn bản quy phạm pháp luật do Chính phủ ban hành. |
@@ -5613,7 +5613,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [171/2013/NĐ-CP](nghi-dinh/171-2013-nd-cp.md) | 13/11/2013 | 01/01/2014 | CHÍNH PHỦ | quy định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ và đường sắt. |
 | [172/2013/NĐ-CP](nghi-dinh/172-2013-nd-cp.md) | 13/11/2013 | 01/01/2014 | CHÍNH PHỦ | về thành lập, tổ chức lại, giải thể công ty trách nhiệm hữu hạn một thành viên do Nhà nước làm chủ sở hữu và công ty trách nhiệm hữu hạn một thành viên là công ty con của công ty trách nhiệm hữu hạn một thành viên do Nhà nước làm chủ sở hữu. |
 | [173/2013/NĐ-CP](nghi-dinh/173-2013-nd-cp.md) | 13/11/2013 | 01/01/2014 | CHÍNH PHỦ | quy định xử phạt vi phạm hành chính trong lĩnh vực khí tượng thủy văn, đo đạc và bản đồ |
-| [174/2013/NĐ-CP](nghi-dinh/174-2013-nd-cp.md) | 13/11/2013 | 13/11/2013 | CHÍNH PHỦ | quy định xử phạt vi phạm hành chính trong lĩnh vực bưu chính, viễn thông, công nghệ thông tin và tần số vô tuyến điện. |
+| [174/2013/NĐ-CP](nghi-dinh/174-2013-nd-cp.md) | 13/11/2013 | 15/01/2014 | CHÍNH PHỦ | quy định xử phạt vi phạm hành chính trong lĩnh vực bưu chính, viễn thông, công nghệ thông tin và tần số vô tuyến điện. |
 | [175/2013/NĐ-CP](nghi-dinh/175-2013-nd-cp.md) | 13/11/2013 | 30/12/2013 | CHÍNH PHỦ | về Điều lệ tổ chức và hoạt động của Tổng công ty Đường sắt Việt Nam. |
 | [158/2013/NĐ-CP](nghi-dinh/158-2013-nd-cp.md) | 12/11/2013 | 01/01/2014 | CHÍNH PHỦ | quy định xử phạt vi phạm hành chính trong lĩnh vực văn hóa, thể thao, du lịch và quảng cáo. |
 | [159/2013/NĐ-CP](nghi-dinh/159-2013-nd-cp.md) | 12/11/2013 | 01/01/2014 | CHÍNH PHỦ | quy định xử phạt vi phạm hành chính trong hoạt động báo chí, xuất bản. |
@@ -5911,7 +5911,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [95/2011/NĐ-CP](nghi-dinh/95-2011-nd-cp.md) | 20/10/2011 | 20/10/2011 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 202/2004/NĐ-CP ngày 10 tháng 12 năm 2004 của Chính phủ về xử phạt vi phạm hành chính trong lĩnh vực tiền tệ và hoạt động ngân hàng. |
 | [93/2011/NĐ-CP](nghi-dinh/93-2011-nd-cp.md) | 18/10/2011 | 15/12/2011 | CHÍNH PHỦ | quy định về xử phạt vi phạm hành chính về thuốc, mỹ phẩm và trang thiết bị y tế. |
 | [94/2011/NĐ-CP](nghi-dinh/94-2011-nd-cp.md) | 18/10/2011 | 02/12/2011 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 147/2003/NĐ-CP ngày 02 tháng 12 năm 2003 của Chính phủ quy định về điều kiện, thủ tục cấp giấy phép và quản lý hoạt động của các cơ sở cai nghiện ma túy tự nguyện. |
-| [91/2011/NĐ-CP](nghi-dinh/91-2011-nd-cp.md) | 17/10/2011 | 17/10/2011 | CHÍNH PHỦ | quy định xử phạt vi phạm hành chính về bảo vệ, chăm sóc và giáo dục trẻ em. |
+| [91/2011/NĐ-CP](nghi-dinh/91-2011-nd-cp.md) | 17/10/2011 | 02/12/2011 | CHÍNH PHỦ | quy định xử phạt vi phạm hành chính về bảo vệ, chăm sóc và giáo dục trẻ em. |
 | [92/2011/NĐ-CP](nghi-dinh/92-2011-nd-cp.md) | 17/10/2011 | 01/12/2011 | CHÍNH PHỦ | về việc quy định về xử phạt vi phạm hành chính trong lĩnh vực bảo hiểm y tế. |
 | [90/2011/NĐ-CP](nghi-dinh/90-2011-nd-cp.md) | 14/10/2011 | 01/12/2011 | CHÍNH PHỦ | về phát hành trái phiếu doanh nghiệp. |
 | [89/2011/NĐ-CP](nghi-dinh/89-2011-nd-cp.md) | 10/10/2011 | 25/11/2011 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 87/2009/NĐ-CP ngày 19 tháng 10 năm 2009 của Chính phủ về vận tải đa phương thức. |
@@ -7560,7 +7560,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 
 | Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |
 |---|---|---|---|---|
-| [73/2026/TT-BKHCN](thong-tu/73-2026-tt-bkhcn.md) | 30/11/2026 |  |  | Bãi bỏ một số văn bản quy phạm pháp luật thuộc thẩm quyền của Bộ trưởng Bộ Khoa học và Công nghệ |
+| [73/2026/TT-BKHCN](thong-tu/73-2026-tt-bkhcn.md) | 30/11/2026 | 20/01/2027 |  | Bãi bỏ một số văn bản quy phạm pháp luật thuộc thẩm quyền của Bộ trưởng Bộ Khoa học và Công nghệ |
 | [55/2012/TT-BNNPTNT](thong-tu/55-2012-tt-bnnptnt.md) | 31/10/2012 |  |  | Hướng dẫn thủ tục chỉ định tổ chức chứng nhận hợp quy và công bố hợp quy thuộc phạm vi quản lý của Bộ Nông nghiệp và Phát triển nông thôn |
 | [181/2012/TT-BTC](thong-tu/181-2012-tt-btc.md) | 24/10/2012 |  |  | Sửa đổi, bổ sung một số điều của Thông tư số 143/2007/TT-BTC ngày 03/12/2007 hướng dẫn thực hiện Nghị định số 196/2004/NĐ-CP ngày 02/12/2004 của Chính phủ quy định chi tiết thi hành Pháp lệnh Dự trữ quốc gia |
 | [49/2012/TT-BNNPTNT](thong-tu/49-2012-tt-bnnptnt.md) | 26/09/2012 |  |  | Ban hành “Danh mục bổ sung giống vật nuôi được phép sản xuất, kinh doanh” |

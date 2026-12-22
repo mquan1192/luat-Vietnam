@@ -70,6 +70,13 @@ struct Cli {
     /// nạp được ONNX Runtime).
     #[arg(long)]
     nhung: bool,
+    /// Số luồng cho khối "AI chọn" (mô hình xếp lại ở <mô hình>/xep-lai, tải bằng
+    /// deploy/tai-mo-hinh.sh). 0 = tắt khối này.
+    #[arg(long, default_value_t = 2, env = "LUAT_AI_CHON_LUONG")]
+    ai_chon_luong: usize,
+    /// Hiện cả trả lời soạn sẵn chưa duyệt (trang_thai: ban-nhap). Chỉ bật ở máy thử.
+    #[arg(long, default_value = "0", env = "LUAT_TRA_LOI_NHAP")]
+    tra_loi_nhap: String,
     /// Với --nhung: chỉ tính luật, pháp lệnh, nghị định, nghị quyết, văn bản hợp nhất.
     #[arg(long, requires = "nhung")]
     chi_goc: bool,
@@ -124,6 +131,12 @@ fn main() -> Result<()> {
                 std::env::var(luat::nghia_xa::BIEN_TOKEN).ok(),
             )
         },
+        ai_chon_luong: if tat(&cli.nghia) {
+            0
+        } else {
+            cli.ai_chon_luong
+        },
+        tra_loi_nhap: !tat(&cli.tra_loi_nhap),
     })?);
     let rt = tokio::runtime::Builder::new_multi_thread()
         .worker_threads(cli.threads.max(1))

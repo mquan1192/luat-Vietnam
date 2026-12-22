@@ -4,6 +4,7 @@
   "loai": "Thông tư",
   "co_quan": "",
   "ngay_ban_hanh": "2026-11-30",
+  "ngay_hieu_luc": "2027-01-20",
   "trich_yeu": "Bãi bỏ một số văn bản quy phạm pháp luật thuộc thẩm quyền của Bộ trưởng Bộ Khoa học và Công nghệ",
   "nguon": {
     "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
@@ -128,5 +129,6 @@
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin",
     "Bộ máy nhà nước, cán bộ, công chức"
-  ]
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
 }
