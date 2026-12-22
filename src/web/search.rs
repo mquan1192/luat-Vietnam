@@ -417,6 +417,8 @@ pub struct Results {
     pub hoi: bool,
     /// Điều khớp nhất, trích nguyên văn (trang tìm điền bằng `dieu_dau` khi `hoi`).
     pub dieu_dau: Option<DieuDau>,
+    /// Văn bản mà câu tìm gọi tên, để vẽ sơ đồ quan hệ (trang tìm điền bằng `van_ban_duoc_goi`).
+    pub so_do: Option<Box<VanBan>>,
     /// Số văn bản (trong `total`) không khớp từ đã gõ, có mặt nhờ tìm theo nghĩa.
     pub gan_nghia: usize,
     /// Lượt tìm này có so nghĩa không, câu hỏi được đổi thành vectơ ở đâu.
@@ -483,6 +485,57 @@ pub fn dieu_dau<'a>(
         con_nua,
         nghia: v.dieu_nghia,
     })
+}
+
+/// Từ còn lại của tên văn bản hoặc câu tìm sau khi bỏ tên loại, từ chỉ thời điểm và số.
+fn tu_noi_dung(s: &str) -> Vec<String> {
+    const BO: [&str; 18] = [
+        "luật", "bộ", "nghị", "định", "thông", "tư", "pháp", "lệnh", "số", "năm", "mới", "nhất",
+        "hiện", "hành", "của", "về", "và", "việt",
+    ];
+    let s: String = s.nfc().collect::<String>().to_lowercase();
+    let mut v: Vec<String> = s
+        .split(|c: char| !c.is_alphanumeric())
+        .filter(|t| !t.is_empty() && !BO.contains(t) && !t.chars().all(|c| c.is_ascii_digit()))
+        .map(String::from)
+        .collect();
+    v.sort();
+    v.dedup();
+    v
+}
+
+/// Câu tìm có gọi tên văn bản có trích yếu này không: có từ chỉ loại ("luật", "nghị định"...), mọi
+/// từ nội dung đều nằm trong tên và phủ ít nhất 70% tên. "luật bảo hiểm xã hội" gọi tên Luật Bảo
+/// hiểm xã hội; "mức đóng bảo hiểm xã hội" thì không.
+fn goi_ten(cau: &str, trich_yeu: &str) -> bool {
+    let thuong: String = cau.nfc().collect::<String>().to_lowercase();
+    if !["luật", "nghị định", "thông tư", "pháp lệnh", "nghị quyết"]
+        .iter()
+        .any(|l| thuong.contains(l))
+    {
+        return false;
+    }
+    let (c, t) = (tu_noi_dung(cau), tu_noi_dung(trich_yeu));
+    !c.is_empty() && c.iter().all(|x| t.contains(x)) && c.len() * 10 >= t.len() * 7
+}
+
+/// Văn bản mà câu tìm gọi tên, lấy trong ba họ văn bản đầu: còn hiệu lực trước, rồi mới nhất. Văn
+/// bản hợp nhất không có quan hệ riêng nên không tính.
+pub fn van_ban_duoc_goi<'a>(
+    data_root: &Path,
+    cau: &str,
+    r: &Results,
+    muc: impl Fn(&str) -> Option<&'a super::CatItem>,
+) -> Option<Box<VanBan>> {
+    let c = r
+        .nhom
+        .iter()
+        .take(3)
+        .flat_map(|g| std::iter::once(&g.dau).chain(&g.ban_khac))
+        .filter_map(|v| muc(&v.id))
+        .filter(|c| c.loai != "Văn bản hợp nhất" && goi_ten(cau, &c.trich_yeu))
+        .max_by_key(|c| (c.tinh_trang == "con_hieu_luc", c.ngay_ban_hanh))?;
+    load_doc(data_root, &c.id).ok().map(Box::new)
 }
 
 /// Bộ thu mọi mục khớp kèm điểm: (giá trị `vbn`, điểm, địa chỉ).
@@ -1482,6 +1535,7 @@ impl Search {
                 noi,
                 hoi,
                 dieu_dau: None,
+                so_do: None,
                 gan_nghia,
                 cach,
             });
@@ -1683,6 +1737,7 @@ impl Search {
             noi,
             hoi,
             dieu_dau: None,
+            so_do: None,
             gan_nghia,
             cach,
         })
@@ -1760,6 +1815,18 @@ mod tests {
             trich_yeu: ty.into(),
             ..Default::default()
         }
+    }
+
+    #[test]
+    fn cau_goi_ten_van_ban() {
+        let bhxh = "Luật Bảo hiểm xã hội";
+        assert!(goi_ten("luật bảo hiểm xã hội", bhxh));
+        assert!(goi_ten("Luật bảo hiểm xã hội mới nhất 2024", bhxh));
+        assert!(goi_ten("luật đất đai", "Đất đai"));
+        assert!(!goi_ten("mức đóng bảo hiểm xã hội", bhxh));
+        assert!(!goi_ten("bảo hiểm xã hội", bhxh));
+        assert!(!goi_ten("luật bảo hiểm", bhxh));
+        assert!(!goi_ten("luật", bhxh));
     }
 
     #[test]

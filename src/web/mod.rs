@@ -771,6 +771,12 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
         let mut r = app2
             .search
             .search_ex(&qq, fl, page * PER_PAGE, PER_PAGE, luat, che_do)?;
+        if page == 0 && !td && sx.is_empty() {
+            let cau = r.them_dau.as_deref().unwrap_or(&qq);
+            r.so_do = search::van_ban_duoc_goi(&app2.data_root, cau, &r, |id| {
+                app2.by_id.get(id).map(|&i| &app2.catalog[i])
+            });
+        }
         // Câu hỏi, trang đầu, xếp theo độ khớp và khớp đủ mọi từ: trích điều đứng đầu.
         if page == 0 && r.hoi && !r.noi && che_do == search::Xem::VanBan && !td && sx.is_empty() {
             r.dieu_dau = search::dieu_dau(&app2.data_root, &r, |id| {

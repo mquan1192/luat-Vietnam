@@ -2421,6 +2421,9 @@ pub fn results_ex(
         s.push_str(&soan_san(app, r.them_dau.as_deref().unwrap_or(q)));
     }
     s.push_str(&ai_chon_khung(app, q, f, xem, page, r));
+    if let Some(d) = &r.so_do {
+        s.push_str(&so_do(app, d, true));
+    }
     s.push_str(&cach_tim_line(app, r));
     s.push_str(&mo_rong_line(app, q, f, xem, r));
     s.push_str(&dieu_dau_card(app, q, r));
@@ -2934,6 +2937,129 @@ fn rel_list(app: &App, list: &[crate::quan_he::QuanHe], ve: bool) -> String {
     s
 }
 
+/// Số quan hệ ít nhất để vẽ sơ đồ; ít hơn thì danh sách ở cột bên đã đủ.
+const SO_DO_IT_NHAT: usize = 2;
+
+/// Sơ đồ quan hệ của một văn bản: văn bản có trước ở bên trái, văn bản đang xem ở giữa, văn bản ra
+/// sau tác động tới nó ở bên phải; màn hẹp thì xếp dọc. Vẽ bằng danh sách HTML và đường kẻ CSS nên
+/// chữ tự xuống dòng, bấm được, máy đọc màn hình đọc được và không cần JavaScript. `trang_tim`:
+/// sơ đồ nằm ở trang tìm (có tên văn bản, dẫn sang trang văn bản). Rỗng khi có quá ít quan hệ.
+pub fn so_do(app: &App, d: &VanBan, trang_tim: bool) -> String {
+    // Mỗi loại quan hệ hiện tối đa chừng này văn bản.
+    let cap = if trang_tim { 3 } else { 6 };
+    let tong = d.quan_he.len() + d.bi_tac_dong.len();
+    if tong < SO_DO_IT_NHAT {
+        return String::new();
+    }
+    let url = format!("{}/van-ban/{}", app.base, esc(&d.id));
+    let het_ds = format!("{}#lien-quan", if trang_tim { url.as_str() } else { "" });
+    let o_vb = |q: &crate::quan_he::QuanHe| {
+        let cat =
+            q.id.as_deref()
+                .and_then(|id| app.by_id.get(id))
+                .map(|&i| &app.catalog[i]);
+        match cat {
+            Some(c) => format!(
+                r#"<li><a href="{}/van-ban/{}"{}><b class="num">{}</b><span>{}</span>{}</a></li>"#,
+                app.base,
+                esc(&c.id),
+                if c.tinh_trang == "het_hieu_luc" {
+                    r#" class="het""#
+                } else {
+                    ""
+                },
+                esc(&loai_so(c)),
+                esc(&ten_gon(c)),
+                if c.tinh_trang == "het_hieu_luc" {
+                    "<i>Hết hiệu lực</i>"
+                } else {
+                    ""
+                },
+            ),
+            None => format!(
+                r#"<li><p><b class="num">{}</b><span>Chưa có trong kho</span></p></li>"#,
+                esc(if q.so_ky_hieu.is_empty() {
+                    "Chưa rõ số hiệu"
+                } else {
+                    &q.so_ky_hieu
+                })
+            ),
+        }
+    };
+    let cot = |ds: &[crate::quan_he::QuanHe], ve: bool| {
+        let mut loai: Vec<&str> = KIND_ORDER.iter().map(|x| x.0).collect();
+        for q in ds {
+            if !loai.contains(&q.loai.as_str()) {
+                loai.push(&q.loai);
+            }
+        }
+        let mut o = String::new();
+        for l in loai {
+            let nhom: Vec<_> = ds.iter().filter(|q| q.loai == l).collect();
+            if nhom.is_empty() {
+                continue;
+            }
+            let nh = crate::quan_he::nhan(l);
+            let _ = write!(
+                o,
+                r#"<div class="sodo-n"><h3>{} <span class="num">({})</span></h3><ul>"#,
+                if ve { nh.1 } else { nh.0 },
+                nhom.len()
+            );
+            nhom.iter().take(cap).for_each(|q| o.push_str(&o_vb(q)));
+            if nhom.len() > cap {
+                let _ = write!(
+                    o,
+                    r#"<li class="them"><a href="{het_ds}">và {} văn bản khác</a></li>"#,
+                    nhom.len() - cap
+                );
+            }
+            o.push_str("</ul></div>");
+        }
+        o
+    };
+    let (truoc, sau) = (cot(&d.quan_he, false), cot(&d.bi_tac_dong, true));
+    let ten = [d.loai.as_str(), d.so_ky_hieu.as_str()]
+        .into_iter()
+        .filter(|x| !x.is_empty())
+        .collect::<Vec<_>>()
+        .join(" ");
+    // Trang văn bản: thu gọn, để không đẩy nội dung văn bản xuống.
+    let mut s = if trang_tim {
+        format!(
+            r#"<section class="sodo" aria-label="Sơ đồ quan hệ văn bản"><h2>Sơ đồ quan hệ: {}</h2>"#,
+            esc(&ten)
+        )
+    } else {
+        format!(
+            r#"<details class="sodo"><summary>Sơ đồ quan hệ <span class="num">({tong} văn bản)</span></summary>"#
+        )
+    };
+    s.push_str(r#"<div class="sodo-l">"#);
+    if !truoc.is_empty() {
+        let _ = write!(s, r#"<div class="sodo-c truoc">{truoc}</div>"#);
+    }
+    let giua = format!(
+        r#"<b class="num">{}</b><span>{}</span>"#,
+        esc(&ten),
+        esc(d.trich_yeu.trim().trim_end_matches('.'))
+    );
+    let _ = if trang_tim {
+        write!(s, r#"<p class="sodo-g"><a href="{url}">{giua}</a></p>"#)
+    } else {
+        write!(s, r#"<p class="sodo-g"><span>{giua}</span></p>"#)
+    };
+    if !sau.is_empty() {
+        let _ = write!(s, r#"<div class="sodo-c sau">{sau}</div>"#);
+    }
+    let _ = write!(
+        s,
+        r#"</div><p class="fnote">{LV_NOTE}</p></{}>"#,
+        if trang_tim { "section" } else { "details" }
+    );
+    s
+}
+
 /// Khối "Văn bản liên quan" ở cột bên; rỗng khi văn bản không có quan hệ nào.
 fn rel_block(app: &App, d: &VanBan) -> String {
     if d.quan_he.is_empty() && d.bi_tac_dong.is_empty() {
@@ -3255,7 +3381,7 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         (String::new(), "doc notoc")
     };
     let s = format!(
-        r##"<div class="{cls}">{toc_html}<article data-cite="{cite}"><div class="khead"><p class="kind">{loai}, {cq}</p><div class="vbt"><a class="tonguon" href="#nguon">{ICON_KHIEN}Phiếu nguồn</a><span class="cochu" role="group" aria-label="Cỡ chữ" hidden><button type="button" data-c="-1" aria-label="Chữ nhỏ hơn" title="Chữ nhỏ hơn">A−</button><button type="button" data-c="1" aria-label="Chữ lớn hơn" title="Chữ lớn hơn">A+</button></span><button class="inb inall" type="button" hidden title="In văn bản kèm nguồn">{ICON_IN}<span>In</span></button></div></div><h1 class="title">{t}{tt}</h1><p class="sub">{ty}</p>{facts}{lvs}{het}{note}{nhanh}<div class="body">{body}</div></article><aside class="side{hasrel}" aria-label="Nguồn của văn bản"><div class="box" id="nguon">{stamp}<h2>{ICON_KHIEN}Phiếu nguồn</h2>{src}</div>{rel}<p class="legal">Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Khi cần căn cứ pháp lý, hãy dùng bản gốc ở nguồn ghi trên.</p></aside></div>"##,
+        r##"<div class="{cls}">{toc_html}<article data-cite="{cite}"><div class="khead"><p class="kind">{loai}, {cq}</p><div class="vbt"><a class="tonguon" href="#nguon">{ICON_KHIEN}Phiếu nguồn</a><span class="cochu" role="group" aria-label="Cỡ chữ" hidden><button type="button" data-c="-1" aria-label="Chữ nhỏ hơn" title="Chữ nhỏ hơn">A−</button><button type="button" data-c="1" aria-label="Chữ lớn hơn" title="Chữ lớn hơn">A+</button></span><button class="inb inall" type="button" hidden title="In văn bản kèm nguồn">{ICON_IN}<span>In</span></button></div></div><h1 class="title">{t}{tt}</h1><p class="sub">{ty}</p>{facts}{lvs}{het}{note}{sodo}{nhanh}<div class="body">{body}</div></article><aside class="side{hasrel}" aria-label="Nguồn của văn bản"><div class="box" id="nguon">{stamp}<h2>{ICON_KHIEN}Phiếu nguồn</h2>{src}</div>{rel}<p class="legal">Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Khi cần căn cứ pháp lý, hãy dùng bản gốc ở nguồn ghi trên.</p></aside></div>"##,
         cite = esc(&cite),
         loai = esc(&d.loai),
         cq = esc(&or_none(&d.co_quan)),
@@ -3263,6 +3389,7 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         ty = esc(d.trich_yeu.trim().trim_end_matches('.')),
         tt = tt_badge(&d.tinh_trang),
         hasrel = if rel.is_empty() { "" } else { " hasrel" },
+        sodo = so_do(app, d, false),
     );
     layout(
         app,
@@ -3300,6 +3427,10 @@ pub fn huong_dan(app: &App) -> String {
     if app.search.so_dieu_nghia().is_some() {
         s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>Hỏi bằng lời thường</h2><div><p>Câu hỏi từ hai từ trở lên còn được so theo nghĩa với từng điều của các văn bản trong kho. Nhờ vậy câu nói đời thường (ví dụ "bị công ty đuổi việc vô cớ", "hàng xóm lấn đất") vẫn ra điều luật viết bằng chữ khác. Văn bản có mặt nhờ cách này ghi "gần nghĩa câu hỏi, không chứa đủ từ đã gõ"; thẻ đầu trang ghi "Điều gần nghĩa câu hỏi nhất" khi điều được chọn theo nghĩa. Máy so nghĩa có thể chọn nhầm điều nói về việc gần giống, nên hãy đọc cả điều. Bấm "Tìm đúng từ đã gõ", đặt cụm từ trong ngoặc kép, xem từng điều hoặc sắp theo ngày thì chỉ còn kết quả khớp từ. Đầu trang kết quả có một dòng nhãn: "AI" khi câu hỏi được so nghĩa (ghi tên mô hình, mô hình chạy ở dịch vụ AI dùng chung hay trên máy chủ này, hiểu câu hỏi mất bao lâu), "AI dự phòng" khi dịch vụ AI dùng chung không trả lời và mô hình trên máy chủ này làm thay, "Chỉ theo từ" khi không so nghĩa được, "Theo từ" khi kiểu tìm đó không dùng AI. Văn bản hoặc điều do AI đưa lên có nhãn "AI" cạnh tên.</p></div></section>"#);
     }
+    if app.ai_chon.is_some() {
+        s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>AI chọn</h2><div><p>Trang kết quả hiện ngay danh sách tìm nhanh. Trong lúc đó một mô hình AI đọc 20 điều đầu, rồi điền ba điều hợp câu hỏi nhất vào khối "AI chọn" ở trên cùng sau khoảng một đến hai giây; cần gấp thì kéo xuống đọc danh sách bên dưới, thứ tự ở đó không đổi. AI chỉ chọn trong các điều có sẵn, không tự viết câu trả lời. Khi khối này chọn sai, bấm "Kết quả này sai?": trang chỉ ghi lại câu tìm và ngày, không ghi địa chỉ IP hay trình duyệt, để sửa máy tìm.</p></div></section>"#);
+    }
+    s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>Sơ đồ quan hệ</h2><div><p>Tìm đúng tên một văn bản (ví dụ "luật bảo hiểm xã hội") thì trang kết quả có thêm sơ đồ: bên trái là văn bản mà nó thay thế, sửa đổi hoặc hướng dẫn, bên phải là văn bản ra sau tác động tới nó. Viền nét đứt là văn bản đã hết hiệu lực; bấm vào ô để mở văn bản. Ở trang văn bản, sơ đồ nằm trong mục "Sơ đồ quan hệ" thu gọn đầu trang. Quan hệ do máy tự nhận từ điều khoản thi hành, nên có thể thiếu.</p></div></section>"#);
     sec(
         &mut s,
         2,

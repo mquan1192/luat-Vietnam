@@ -821,8 +821,10 @@ fn van_ban_lien_quan_va_het_hieu_luc() {
     assert!(page.contains("Sửa đổi, bổ sung") && page.contains("Bị làm hết hiệu lực bởi"));
     // Cắt ở 12 mục, phần còn lại trong "Xem thêm".
     assert!(page.contains("Xem thêm 4 văn bản"));
-    // Sơ đồ văn bản đã bỏ (16/12/2026): không còn vòng tròn chương hay nút quan hệ.
-    assert!(!page.contains("sodo") && !page.contains(r#"class="sr""#));
+    // Sơ đồ vòng tròn chương đã bỏ (16/12/2026) không quay lại; sơ đồ quan hệ giữa các văn bản là
+    // phần khác, thu gọn sẵn.
+    assert!(!page.contains(r#"class="sr""#));
+    assert!(page.contains(r#"<details class="sodo"><summary>Sơ đồ quan hệ"#));
     // Văn bản không quan hệ, còn hiệu lực: không có khối, không có cảnh báo, không có nút ngoài.
     let d1 = luat::web::search::load_doc(&root, "congbao-1").unwrap();
     let p1 = html::van_ban(&app, &d1);
@@ -1773,4 +1775,36 @@ fn trang_tim_khong_in_ten_may_dich_vu_ai() {
     );
     assert!(!page.contains(&host), "trang kết quả lộ tên máy {host}");
     assert!(!html::huong_dan(&app).contains(&host));
+}
+
+/// Sơ đồ quan hệ: hiện từ hai quan hệ trở lên, chia văn bản có trước và ra sau, văn bản không có
+/// trong kho thì không có liên kết.
+#[test]
+fn so_do_quan_he() {
+    use luat::quan_he::QuanHe;
+    let root = fixture("so-do");
+    let app = load_app(&root);
+    let mut d = luat::web::search::load_doc(&root, "congbao-1").unwrap();
+    let qh = |loai: &str, so: &str, id: Option<&str>| QuanHe {
+        loai: loai.into(),
+        so_ky_hieu: so.into(),
+        id: id.map(String::from),
+    };
+    d.quan_he = vec![qh("thay_the", "1/2000/QH10", None)];
+    d.bi_tac_dong = vec![];
+    assert_eq!(html::so_do(&app, &d, true), "");
+    d.bi_tac_dong = vec![qh("huong_dan", "2/2025/NĐ-CP<", Some("congbao-1"))];
+    d.bi_tac_dong
+        .extend((0..5).map(|i| qh("sua_doi", &format!("{i}/2026/QH16<"), None)));
+    let s = html::so_do(&app, &d, true);
+    let (truoc, giua, sau) = (
+        s.find(r#"class="sodo-c truoc""#).unwrap(),
+        s.find(r#"class="sodo-g""#).unwrap(),
+        s.find(r#"class="sodo-c sau""#).unwrap(),
+    );
+    assert!(truoc < giua && giua < sau);
+    assert!(s.contains("Chưa có trong kho") && s.contains("và 2 văn bản khác"));
+    assert!(s.contains("/van-ban/congbao-1#lien-quan"));
+    assert!(s.contains("0/2026/QH16&lt;") && !s.contains("QH16<<"));
+    assert!(html::so_do(&app, &d, false).starts_with(r#"<details class="sodo""#));
 }
