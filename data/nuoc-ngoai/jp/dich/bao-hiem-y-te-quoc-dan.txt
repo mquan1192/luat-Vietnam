@@ -1,0 +1,63 @@
+// Luật Bảo hiểm y tế quốc dân (国民健康保険法). Bản dịch tham khảo, xem docs/LUAT_NHAT.md.
+~ 第二章　都道府県及び市町村 = Chương II. Tỉnh và thành phố, thị trấn, làng
+~ 第四章　保険給付 = Chương IV. Trợ cấp bảo hiểm
+~ 第一節　療養の給付等 = Mục 1. Cung cấp điều trị và khoản khác
+~ 第五章　費用の負担 = Chương V. Chi phí
+~ 第十一章　雑則 = Chương XI. Quy định khác
+
+@ 5 7a6b67effea8
+# Người tham gia bảo hiểm
+1: Người có nơi cư trú trong địa bàn tỉnh là người tham gia bảo hiểm y tế quốc dân do tỉnh đó cùng các thành phố, thị trấn, làng trong tỉnh thực hiện.
+
+@ 6 78bfa93a0cd9
+# Người không thuộc bảo hiểm y tế quốc dân
+1: Bất kể quy định tại Điều trước, người thuộc một trong các điểm sau không phải là người tham gia bảo hiểm y tế quốc dân do tỉnh cùng các thành phố, thị trấn, làng trong tỉnh thực hiện (sau đây gọi là "bảo hiểm y tế quốc dân do tỉnh và địa phương thực hiện"):
+1.1: Người tham gia bảo hiểm theo Luật Bảo hiểm y tế (Luật số 70 năm Đại Chính 11, tức năm 1922). Tuy nhiên, trừ người lao động công nhật tham gia bảo hiểm đặc biệt theo khoản 2 Điều 3 Luật đó.
+1.2: Người tham gia bảo hiểm theo Luật Bảo hiểm thuyền viên (Luật số 73 năm Chiêu Hòa 14, tức năm 1939)
+1.3: Thành viên hội tương trợ theo Luật Hội tương trợ công chức nhà nước (Luật số 128 năm Chiêu Hòa 33, tức năm 1958) hoặc Luật Hội tương trợ công chức địa phương và người tương đương (Luật số 152 năm Chiêu Hòa 37, tức năm 1962)
+1.4: Người tham gia chế độ tương trợ giáo viên, nhân viên trường tư theo Luật Tương trợ giáo viên, nhân viên trường tư (Luật số 245 năm Chiêu Hòa 28, tức năm 1953)
+1.5: Người phụ thuộc theo Luật Bảo hiểm y tế. Tuy nhiên, trừ người phụ thuộc theo Luật đó của người lao động công nhật tham gia bảo hiểm đặc biệt theo khoản 2 Điều 3 Luật đó.
+1.6: Người phụ thuộc theo Luật Bảo hiểm thuyền viên, Luật Hội tương trợ công chức nhà nước (gồm cả trường hợp áp dụng tương tự tại luật khác) hoặc Luật Hội tương trợ công chức địa phương và người tương đương
+1.7: Người đã được cấp sổ người lao động công nhật tham gia bảo hiểm đặc biệt theo Điều 126 Luật Bảo hiểm y tế, trong khoảng thời gian đến khi sổ đó không còn chỗ trống để dán tem bảo hiểm y tế, và người phụ thuộc của người đó theo Luật đó. Tuy nhiên, trừ người đang trong thời gian không là người lao động công nhật tham gia bảo hiểm đặc biệt theo khoản 2 Điều 3 Luật đó do được chấp thuận theo phần ngoại lệ của khoản đó, người đã trả lại sổ người lao động công nhật tham gia bảo hiểm đặc biệt theo khoản 3 Điều 126 Luật đó, và người phụ thuộc của những người này theo Luật đó.
+1.8: Người tham gia bảo hiểm theo Luật Bảo đảm y tế cho người cao tuổi (Luật số 80 năm Chiêu Hòa 57, tức năm 1982)
+1.9: Người thuộc hộ đang nhận trợ giúp theo Luật Trợ giúp đời sống (Luật số 144 năm Chiêu Hòa 25, tức năm 1950) (trừ hộ đang bị ngừng trợ giúp)
+1.10: Người tham gia bảo hiểm của hội bảo hiểm y tế quốc dân
+1.11: Người khác có lý do đặc biệt do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định
+
+@ 7 9edc58ae4860
+# Khi nào bắt đầu được bảo hiểm
+1: Người tham gia bảo hiểm y tế quốc dân do tỉnh và địa phương thực hiện có tư cách đó từ ngày bắt đầu có nơi cư trú trong địa bàn tỉnh hoặc từ ngày không còn thuộc điểm nào của Điều trước.
+
+@ 8 f0b5d88458a1
+# Khi nào hết được bảo hiểm
+1: Người tham gia bảo hiểm y tế quốc dân do tỉnh và địa phương thực hiện mất tư cách đó từ ngày tiếp theo của ngày không còn nơi cư trú trong địa bàn tỉnh hoặc ngày tiếp theo của ngày thuộc một trong các điểm của Điều 6 (trừ điểm 9 và điểm 10). Tuy nhiên, nếu trong ngày không còn nơi cư trú trong địa bàn tỉnh mà bắt đầu có nơi cư trú trong địa bàn tỉnh khác thì mất tư cách đó từ ngày đó.
+2: Người tham gia bảo hiểm y tế quốc dân do tỉnh và địa phương thực hiện mất tư cách đó từ ngày thuộc điểm 9 hoặc điểm 10 Điều 6.
+
+@ 42 f1ae2ecbb782
+# Phần tự trả khi khám bệnh: 30%, trẻ chưa đi học 20%
+1: Người được cung cấp điều trị tại cơ sở y tế bảo hiểm và nơi tương đương theo khoản 3 Điều 36, khi được cung cấp, phải trả cho cơ sở đó phần tự trả là số tiền tính theo khoản 2 hoặc khoản 3 Điều 45 cho việc cung cấp đó nhân với tỷ lệ nêu tại từng điểm sau tùy theo trường hợp:
+1.1: Khi từ ngày tiếp theo của ngày 31 tháng 3 đầu tiên sau ngày đủ 6 tuổi đến tháng có ngày đủ 70 tuổi: 3/10
+1.2: Khi từ ngày 31 tháng 3 đầu tiên sau ngày đủ 6 tuổi trở về trước: 2/10
+1.3: Khi từ tháng tiếp theo của tháng có ngày đủ 70 tuổi trở đi (trừ trường hợp nêu tại điểm sau): 2/10
+1.4: Khi từ tháng tiếp theo của tháng có ngày đủ 70 tuổi trở đi và mức thu nhập tính theo chính lệnh của những người tham gia bảo hiểm thuộc hộ của người được cung cấp điều trị (chỉ người thuộc trường hợp từ tháng tiếp theo của tháng có ngày đủ 70 tuổi trở đi và người khác do chính lệnh quy định) từ mức do chính lệnh quy định trở lên: 3/10
+2: Cơ sở y tế bảo hiểm và nơi tương đương phải nhận phần tự trả ở khoản trước (nếu tỷ lệ phần tự trả đã được giảm theo khoản 1 Điều 43 thì với cơ sở quy định tại khoản 2 Điều đó là phần tự trả theo tỷ lệ đã giảm; nếu đã có biện pháp ở điểm 1 khoản 1 Điều 44 thì là phần tự trả đã giảm); khi cơ sở đó đã cố gắng nhận khoản trả đó với sự chú ý như người quản lý cẩn trọng mà người tham gia bảo hiểm vẫn không trả toàn bộ hoặc một phần phần tự trả đó, thành phố, thị trấn, làng và hội bảo hiểm có thể xử lý khoản này như khoản thu theo Luật này, theo yêu cầu của cơ sở đó.
+
+@ 57-2 4d44dbde2d3c
+# Hỗ trợ chi phí điều trị cao
+1: Khi số tiền phần tự trả đã trả cho việc cung cấp điều trị, hoặc số tiền còn lại sau khi lấy chi phí điều trị (trừ điều trị kèm ăn uống và điều trị kèm sinh hoạt; tại khoản sau cũng vậy) trừ đi số tiền tương đương phần được trả cho chi phí đó dưới dạng chi phí điều trị kết hợp ngoài bảo hiểm, chi phí điều trị, chi phí điều dưỡng tại nhà hoặc chi phí điều trị đặc biệt, hoặc khoản chênh lệch được trả theo khoản 2 Điều 56 (tại khoản 1 Điều sau gọi là "số tiền phần tự trả và khoản tương đương") quá cao, thành phố, thị trấn, làng và hội bảo hiểm trả hỗ trợ chi phí điều trị cao cho chủ hộ hoặc hội viên. Tuy nhiên, quy định này không áp dụng khi đối với việc điều trị đó đã không được cung cấp điều trị, trả chi phí điều trị kết hợp ngoài bảo hiểm, chi phí điều trị, chi phí điều dưỡng tại nhà, chi phí điều trị đặc biệt hoặc khoản chênh lệch theo khoản 2 Điều 56.
+2: Điều kiện trả, mức trả và những việc cần thiết khác về trả hỗ trợ chi phí điều trị cao do chính lệnh quy định, có xét đến ảnh hưởng của gánh nặng chi phí cần cho điều trị đối với kinh tế gia đình, nhất là của người điều trị liên tục lâu dài, và số tiền chi phí điều trị.
+
+@ 76 bd83f1b6cbb6
+# Phí bảo hiểm do chủ hộ nộp
+1: Thành phố, thị trấn, làng phải thu phí bảo hiểm từ chủ hộ của hộ có người tham gia bảo hiểm (chỉ chủ hộ có nơi cư trú trong địa bàn thành phố, thị trấn, làng đó) để chi cho chi phí nộp khoản đóng góp cho bảo hiểm y tế quốc dân do tài khoản đặc biệt về bảo hiểm y tế quốc dân của mình chịu (gồm cả chi phí nộp khoản đóng góp cho người cao tuổi giai đoạn đầu và khoản tương tự, tiền hỗ trợ người cao tuổi giai đoạn sau và khoản tương tự, khoản đóng góp cho chăm sóc, khoản đóng góp bảo đảm y tế ban đầu khi có dịch và khoản tương tự, khoản đóng góp hỗ trợ trẻ em và nuôi con do tài khoản đặc biệt về bảo hiểm y tế quốc dân của tỉnh có thành phố, thị trấn, làng đó chịu; sau đây cũng vậy), chi phí nộp khoản đóng góp quỹ ổn định tài chính và chi phí khác cần cho bảo hiểm y tế quốc dân. Tuy nhiên, quy định này không áp dụng khi đánh thuế bảo hiểm y tế quốc dân theo Luật Thuế địa phương.
+2: Hội bảo hiểm phải thu phí bảo hiểm từ hội viên để chi cho chi phí cung cấp điều trị và chi phí khác cần cho bảo hiểm y tế quốc dân (gồm cả chi phí nộp khoản đóng góp cho người cao tuổi giai đoạn đầu và khoản tương tự, tiền hỗ trợ người cao tuổi giai đoạn sau và khoản tương tự, khoản đóng góp cho chăm sóc, khoản đóng góp bảo đảm y tế ban đầu khi có dịch và khoản tương tự, khoản đóng góp hỗ trợ trẻ em và nuôi con; với hội quy định tại Điều 179 Luật Bảo hiểm y tế thì gồm cả chi phí nộp khoản đóng góp cho lao động công nhật theo Luật đó).
+3: Trong phí bảo hiểm theo hai khoản trước, phí để chi cho chi phí nộp khoản đóng góp cho chăm sóc được tính cho người tham gia bảo hiểm là người tham gia bảo hiểm quy định tại điểm 2 Điều 9 Luật Bảo hiểm chăm sóc.
+
+@ 77 d0589074470f
+# Giảm, miễn hoặc hoãn phí bảo hiểm
+1: Thành phố, thị trấn, làng và hội bảo hiểm có thể giảm, miễn hoặc hoãn thu phí bảo hiểm đối với người có lý do đặc biệt, theo điều lệ hoặc quy ước.
+
+@ 110 3a1862f68790
+# Thời hiệu 2 năm
+1: Quyền thu phí bảo hiểm và khoản thu khác theo Luật này, quyền được hoàn trả các khoản đó và quyền hưởng trợ cấp bảo hiểm bị mất theo thời hiệu khi đã qua 2 năm kể từ lúc có thể thực hiện các quyền đó.
+2: Việc thông báo thu hoặc đốc thúc phí bảo hiểm và khoản thu khác theo Luật này có hiệu lực làm thời hiệu được tính lại.

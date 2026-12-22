@@ -1,0 +1,56 @@
+// Luật Bảo hiểm lương hưu phúc lợi (厚生年金保険法). Bản dịch tham khảo, xem docs/LUAT_NHAT.md.
+~ 第二章　被保険者 = Chương II. Người tham gia bảo hiểm
+~ 第一節　資格 = Mục 1. Tư cách tham gia
+~ 第三章　保険給付 = Chương III. Trợ cấp bảo hiểm
+~ 第二節　老齢厚生年金 = Mục 2. Lương hưu phúc lợi tuổi già
+~ 第三節　障害厚生年金及び障害手当金 = Mục 3. Lương hưu phúc lợi khuyết tật và trợ cấp khuyết tật
+~ 第四節　遺族厚生年金 = Mục 4. Lương hưu phúc lợi cho thân nhân
+~ 第五章　費用の負担 = Chương V. Chi phí
+~ 附　則 = Phụ tắc
+
+@ 9 7b3f4137c0e7
+# Người tham gia bảo hiểm
+1: Người dưới 70 tuổi được cơ sở thuộc diện áp dụng sử dụng là người tham gia bảo hiểm lương hưu phúc lợi.
+
+@ 42 1bd82aeaa09a
+# Người được hưởng lương hưu phúc lợi tuổi già
+1: Lương hưu phúc lợi tuổi già được trả cho người có thời gian tham gia bảo hiểm khi người đó đáp ứng cả hai điều kiện sau:
+1.1: Từ 65 tuổi trở lên.
+1.2: Tổng thời gian đã đóng phí bảo hiểm và thời gian được miễn phí bảo hiểm từ 10 năm trở lên.
+
+@ 47 1b4b5187f9e8
+# Người được hưởng lương hưu phúc lợi khuyết tật
+1: Lương hưu phúc lợi khuyết tật được trả, theo mức độ khuyết tật, cho người bị bệnh hoặc bị thương mà vào ngày lần đầu được bác sĩ hoặc nha sĩ khám về bệnh, thương tích đó và các bệnh do chúng gây ra (sau đây gọi là "thương tật, bệnh tật") (sau đây gọi là "ngày khám đầu tiên") là người tham gia bảo hiểm, nếu vào ngày tròn 1 năm 6 tháng tính từ ngày khám đầu tiên đó (nếu trong khoảng thời gian này có ngày thương tật, bệnh tật đó khỏi (gồm cả ngày triệu chứng cố định và đến tình trạng không thể mong đợi hiệu quả điều trị; sau đây cũng vậy) thì là ngày đó; sau đây gọi là "ngày xác định khuyết tật") người đó ở trong tình trạng khuyết tật ở mức thuộc hạng khuyết tật quy định tại khoản sau do thương tật, bệnh tật đó. Tuy nhiên, quy định này không áp dụng khi vào ngày trước ngày khám đầu tiên của thương tật, bệnh tật đó, người đó có thời gian tham gia lương hưu quốc dân tính đến tháng trước nữa của tháng có ngày khám đầu tiên, và tổng thời gian đã đóng phí bảo hiểm và thời gian được miễn phí bảo hiểm trong thời gian tham gia đó chưa đủ 2/3 thời gian tham gia đó.
+2: Hạng khuyết tật gồm hạng 1, hạng 2 và hạng 3, từ nặng xuống nhẹ tùy theo mức độ khuyết tật; tình trạng khuyết tật của từng hạng do chính lệnh quy định.
+
+@ 58 ae0e455a444b
+# Thân nhân được hưởng lương hưu phúc lợi
+1: Lương hưu phúc lợi cho thân nhân được trả cho thân nhân của người đang hoặc đã tham gia bảo hiểm khi người đó thuộc một trong các trường hợp sau. Tuy nhiên, với trường hợp ở điểm 1 hoặc điểm 2, quy định này không áp dụng khi vào ngày trước ngày mất, người đã mất có thời gian tham gia lương hưu quốc dân tính đến tháng trước nữa của tháng có ngày mất, và tổng thời gian đã đóng phí bảo hiểm và thời gian được miễn phí bảo hiểm trong thời gian tham gia đó chưa đủ 2/3 thời gian tham gia đó:
+1.1: Người tham gia bảo hiểm mất (gồm cả người đã tham gia bảo hiểm bị tuyên bố mất tích mà vào lúc mất tung tích là người tham gia bảo hiểm).
+1.2: Người đã tham gia bảo hiểm mất sau khi mất tư cách tham gia bảo hiểm, do thương tật, bệnh tật có ngày khám đầu tiên trong thời gian tham gia bảo hiểm, trước ngày tròn 5 năm tính từ ngày khám đầu tiên đó.
+1.3: Người được hưởng lương hưu phúc lợi khuyết tật ở trong tình trạng khuyết tật hạng 1 hoặc hạng 2 mất.
+1.4: Người có tổng thời gian đã đóng phí bảo hiểm và thời gian được miễn phí bảo hiểm từ 25 năm trở lên mất.
+2: Trong trường hợp ở khoản trước, khi người đang hoặc đã tham gia bảo hiểm đã mất thuộc một trong các điểm từ điểm 1 đến điểm 3 khoản đó và đồng thời thuộc điểm 4 khoản đó thì được coi là chỉ thuộc một trong các điểm từ điểm 1 đến điểm 3 và không thuộc điểm 4, trừ khi thân nhân có đề nghị khác lúc yêu cầu lương hưu phúc lợi cho thân nhân.
+
+@ 82 b9cc18facf7e
+# Công ty và người lao động mỗi bên chịu một nửa phí
+1: Người tham gia bảo hiểm và chủ doanh nghiệp sử dụng người đó mỗi bên chịu một nửa phí bảo hiểm.
+2: Chủ doanh nghiệp có nghĩa vụ nộp phần phí bảo hiểm của người tham gia bảo hiểm mà mình sử dụng và phần của mình.
+3: Khi người tham gia bảo hiểm được từ hai cơ sở hoặc tàu trở lên sử dụng cùng lúc, mức phí bảo hiểm từng chủ doanh nghiệp phải chịu và nghĩa vụ nộp phí theo chính lệnh.
+4: Khi áp dụng khoản 1 đối với người tham gia bảo hiểm lương hưu phúc lợi loại 2, tại khoản đó cụm từ "chủ doanh nghiệp" được đọc là "chủ doanh nghiệp (gồm cả đoàn thể công chức quy định tại khoản 6 Điều 99 Luật Hội tương trợ công chức nhà nước và người khác do chính lệnh quy định), theo chính lệnh,".
+5: Khi áp dụng khoản 1 đối với người tham gia bảo hiểm lương hưu phúc lợi loại 3, tại khoản đó cụm từ "chủ doanh nghiệp" được đọc là "chủ doanh nghiệp (gồm cả tỉnh chịu tiền lương theo Điều 1 hoặc Điều 2 Luật chịu tiền lương nhân viên trường do thành phố, thị trấn, làng lập (Luật số 135 năm Chiêu Hòa 23, tức năm 1948) và người khác do chính lệnh quy định), theo chính lệnh,".
+
+@ f29 deae0be3f38f
+# Trợ cấp rút một lần cho người không có quốc tịch Nhật (rút nenkin)
+1: Trước mắt, người không có quốc tịch Nhật Bản có thời gian tham gia bảo hiểm từ 6 tháng trở lên (chỉ người không phải là người tham gia lương hưu quốc dân), không thuộc điểm 2 Điều 42, và người khác do chính lệnh quy định là tương tự, có thể yêu cầu trả trợ cấp rút một lần. Tuy nhiên, quy định này không áp dụng khi người đó thuộc một trong các trường hợp sau:
+1.1: Có nơi cư trú tại Nhật Bản.
+1.2: Đã từng có quyền hưởng lương hưu phúc lợi khuyết tật hoặc trợ cấp bảo hiểm khác do chính lệnh quy định.
+1.3: Đã qua 2 năm tính từ ngày mất tư cách tham gia lương hưu quốc dân lần cuối (với người có nơi cư trú tại Nhật Bản vào ngày đó thì là ngày đầu tiên không còn nơi cư trú tại Nhật Bản sau ngày đó).
+2: Khi có yêu cầu ở khoản trước, trợ cấp rút một lần được trả cho người yêu cầu.
+3: Mức trợ cấp rút một lần, tùy theo thời gian đã tham gia bảo hiểm, bằng mức thù lao chuẩn bình quân của thời gian đó (là số tiền có được khi lấy tổng thù lao chuẩn tháng và tiền thưởng chuẩn của từng tháng làm cơ sở tính thời gian tham gia bảo hiểm chia cho số tháng của thời gian tham gia đó) nhân với tỷ lệ trả.
+4: Tỷ lệ trả ở khoản trước là tỷ lệ phí bảo hiểm của tháng 10 năm trước của năm có tháng cuối cùng (là tháng trước của tháng có ngày mất tư cách tham gia bảo hiểm lần cuối; sau đây trong khoản này cũng vậy) (nếu tháng cuối cùng là từ tháng 1 đến tháng 8 thì là tỷ lệ phí bảo hiểm của tháng 10 năm trước nữa) nhân với 1/2, rồi nhân với con số do chính lệnh quy định tùy theo thời gian đã tham gia bảo hiểm; nếu tỷ lệ đó có phần lẻ nhỏ hơn 1 chữ số thập phân thì làm tròn theo quy tắc 4 xuống 5 lên.
+5: Khi đã nhận trợ cấp rút một lần, thời gian đã tham gia bảo hiểm làm cơ sở tính mức trợ cấp đó được coi là người nhận không tham gia bảo hiểm.
+6: Người không đồng ý với quyết định xử lý của Bộ trưởng Bộ Y tế, Lao động và Phúc lợi về trợ cấp rút một lần có thể yêu cầu thẩm tra với Hội đồng thẩm tra bảo hiểm xã hội.
+7: Người không đồng ý với quyết định xử lý về trợ cấp rút một lần của người nêu tại các điểm của khoản 2 Điều 90 có thể yêu cầu thẩm tra với người quy định tại điểm tương ứng.
+8: Khoản 4 và khoản 5 Điều 90, Điều 91-2 và Điều 91-3 được áp dụng tương tự đối với yêu cầu thẩm tra ở hai khoản trước. Trong trường hợp này, những thay đổi câu chữ cần thiết về kỹ thuật của các quy định này do chính lệnh quy định.
+9: Điều 2-5, Điều 33, Điều 35, khoản 1, khoản 4 và khoản 5 Điều 37, Điều 40-2, khoản 1 Điều 41, Điều 75, Điều 96, khoản 4 Điều 98 và Điều 100 được áp dụng tương tự đối với trợ cấp rút một lần. Trong trường hợp này, những thay đổi câu chữ cần thiết về kỹ thuật của các quy định này do chính lệnh quy định.
