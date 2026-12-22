@@ -2,11 +2,21 @@
   "hooks": {
     "SessionStart": [
       {
-        "matcher": "startup|clear|compact",
+        "matcher": "startup|resume|clear|compact",
         "hooks": [
           {
             "type": "command",
-            "command": "bash \"$CLAUDE_PROJECT_DIR/.qkb/engine/hooks/run-hook.sh\" kb_session.py",
+            "command": "sh \"$CLAUDE_PROJECT_DIR/.claude/qkit/boot/q-boot.sh\" --hook; exit 0",
+            "timeout": 60
+          }
+        ]
+      },
+      {
+        "matcher": "startup|clear|compact|fork",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo \\' ' <#' >/dev/null; f=\"${CLAUDE_PROJECT_DIR}/.claude/qkit/bin\"; case \"${OSTYPE:-}\" in msys*|cygwin*) f=\"$f/q.exe\" ;; darwin*) exit 0 ;; *) f=\"$f/linux-x64/q\" ;; esac; [ -x \"$f\" ] || exit 0; exec \"$f\" hook kb-session #> | Out-Null; $f = \"$env:CLAUDE_PROJECT_DIR\\.claude\\qkit\\bin\\q.exe\"; if (Test-Path -LiteralPath $f) { & $f hook kb-session }; exit 0",
             "timeout": 10
           }
         ]
@@ -17,11 +27,24 @@
         "hooks": [
           {
             "type": "command",
-            "command": "bash \"$CLAUDE_PROJECT_DIR/.qkb/engine/hooks/run-hook.sh\" kb_route.py",
+            "command": "echo \\' ' <#' >/dev/null; f=\"${CLAUDE_PROJECT_DIR}/.claude/qkit/bin\"; case \"${OSTYPE:-}\" in msys*|cygwin*) f=\"$f/q.exe\" ;; darwin*) exit 0 ;; *) f=\"$f/linux-x64/q\" ;; esac; [ -x \"$f\" ] || exit 0; exec \"$f\" hook kb-route #> | Out-Null; $f = \"$env:CLAUDE_PROJECT_DIR\\.claude\\qkit\\bin\\q.exe\"; if (Test-Path -LiteralPath $f) { & $f hook kb-route }; exit 0",
             "timeout": 10
           }
         ]
       }
+    ]
+  },
+  "permissions": {
+    "allow": [
+      "Bash(q kb status *)",
+      "Bash(q kb query *)",
+      "Bash(q kb search *)",
+      "Bash(q kb read *)",
+      "Bash(q kb explore *)",
+      "Bash(q kb related *)",
+      "Bash(q kb path *)",
+      "Bash(q kb impact *)",
+      "Bash(q kb verify *)"
     ]
   }
 }

@@ -1,288 +1,108 @@
 {
   "schema": 1,
   "package": "q-kb",
-  "version": "3.1.0",
-  "installed_at": "2026-12-16T09:19:54",
+  "version": "4.0.0",
+  "installed_at": "2026-12-22T23:51:07",
   "files": [
     {
+      "dest": ".claude/qkit/bin/SHA256SUMS",
+      "sha256": "7518412efa799c587f73ca5457e7bb27df309eb4aeec2d80e5e56206f7321bb6"
+    },
+    {
+      "dest": ".claude/qkit/bin/SOURCE",
+      "sha256": "e12ae45d418cafb73dac222b522c7613e5ffb41f409554334033157d8999c90a"
+    },
+    {
+      "dest": ".claude/qkit/bin/linux-x64/q",
+      "sha256": "1921fa897f722c0267e2f6ff4e94cd5399ac3cea39034b49bbf06972ec503bdb"
+    },
+    {
+      "dest": ".claude/qkit/bin/q",
+      "sha256": "8adb7ff7c16f10e1c746a6f3c1b1c87d42c0cfe613379ee935cccd6b42797c7a"
+    },
+    {
       "dest": ".claude/skills/kb-index/README.en.md",
-      "sha256": "f5f747e33f2d561a9fda88bb516b6fe6e63f5225249d8e27182129f428e76a10"
+      "sha256": "e1bfae64d807a7be0e2209afe7185e865ad6d7ea967294bde647015561b26bbc"
     },
     {
       "dest": ".claude/skills/kb-index/README.md",
-      "sha256": "2dbdb656bf8cea8b814675cfdd63e28b83be3155e53d86c8b056a78930df1734"
+      "sha256": "b03f57a18784e85e81a07d0d59a5d778d629b3510b76c8695ef1101c4c2c25f4"
     },
     {
       "dest": ".claude/skills/kb-index/SKILL.md",
-      "sha256": "abaabd1a852233850d9b0975feb3a332ac8959038facc9124e591e9df1d46f2a"
+      "sha256": "89c16ec0c0a083b0baf54f020bba4108da0654f8b8641ac43ce3f77b1fac165f"
+    },
+    {
+      "dest": ".claude/skills/kb-index/references/benchmark.md",
+      "sha256": "cd2c838a3a21f9f783e83780d0175ceda7f3a082aa583ff1a63aa5c009b3638c"
     },
     {
       "dest": ".claude/skills/kb-index/references/commands.md",
-      "sha256": "4dae7843c3e0bf135682c40c20538ea961922984273fa6aa70b74ce6c98257d0"
+      "sha256": "a023a97703d7d3906c50bb0404cfe9d68301a172ae317fc37d5dd16b284b2c8c"
     },
     {
       "dest": ".claude/skills/kb-index/references/trust.md",
-      "sha256": "5e1b506bb6a796fbbc97728c91dab2df2f5462e8a46a8cd7c954275077bae164"
+      "sha256": "99c3a2a0494178c90c864b9d321609484a1c18598d13fbacdbd340ecc9e3dfc1"
     },
     {
       "dest": ".claude/skills/kb-search/README.en.md",
-      "sha256": "381a2444e342851d087dbefe8c4f891fb45314affac9a9bf43f567a95435b268"
+      "sha256": "0a1c6786eac1b9f7dc77e34a55c88440af29bbbb5ee79c5bb1fe9f6cd4dc7c8c"
     },
     {
       "dest": ".claude/skills/kb-search/README.md",
-      "sha256": "ab8e55f42318757947de58c4d7ae2f57878aced9ad479c5084654e65a59ca28e"
+      "sha256": "be67e4779a7d72b1a954b139f4140f7538b987f63c884604f206ec74388d91a1"
     },
     {
       "dest": ".claude/skills/kb-search/SKILL.md",
-      "sha256": "001d3cacb11e588896a46712858514036ad1f282615f78a0e8ed20b0c5508176"
+      "sha256": "77f397c965513bbbb87340f040ca9c85bbae6388e863012869f0309f82d42f18"
     },
     {
       "dest": ".claude/skills/kb-update/README.en.md",
-      "sha256": "7f3321730459128b47fb1cfed5244632f64ffe06df26370964692056c2e8dbc7"
+      "sha256": "339218d64b325e9838ecd90b4cf88a62a04c1e168e582b127efdfa73f54988f9"
     },
     {
       "dest": ".claude/skills/kb-update/README.md",
-      "sha256": "be81869def6be46b06bc0a59f3bd9005a0224f2bc665b305f9d114de3482fddc"
+      "sha256": "a2961e490bbdf2e92e38e18bb4981f96d6d6f17a220594ef86b186524bd14b6e"
     },
     {
       "dest": ".claude/skills/kb-update/SKILL.md",
-      "sha256": "6e4f6564e1b53d3127616de042de94d5b90f4a3057426eaa33b2273919a371ac"
+      "sha256": "c9a1602b0c9c315ea3bad887f4fd7e411ac2f3f136a9a8250b8b7aadb07719ea"
     },
     {
       "dest": ".claude/skills/kb-update/references/add.md",
-      "sha256": "733c07dc9c3b68aca8db360bc917e8b4e6b602e153a6168e5eafe0aaf8eb00cd"
+      "sha256": "1055e40151c2b3b971130389d504a5e5cc6eb69d0545a57b7fee1ecc1cb576da"
     },
     {
       "dest": ".claude/skills/kb-update/references/codemap.md",
-      "sha256": "15465926c7f4f5459b4174365194ae97972ed0a9b81ef5b92362a33c31a2826a"
+      "sha256": "7a04cb5fefe9d0da772d951d2ccae296876ff8c0512765dbaf539fa2693b8eb3"
     },
     {
       "dest": ".claude/skills/kb-update/references/conventions.md",
-      "sha256": "6628f0dd01a42abfeff0c0a103766e01633346435c64a4c6f6e58eaec571d799"
+      "sha256": "261bee896ec16781bcb1f521d1f96dab3001edf3910d04ebedcf5cba1d7e15a3"
     },
     {
       "dest": ".claude/skills/kb-update/references/ingest.md",
-      "sha256": "1738e7cfc9049f7bf9b09d696f29bc19d5b5025870f108e2390c500a154510c9"
+      "sha256": "d4074df897bbafb1eb4185ec019992062176d73fbfd6a1efa8b1bcd6017ae2e8"
     },
     {
       "dest": ".claude/skills/kb-update/references/page-templates.md",
-      "sha256": "1cf19b8d77639dcd9075fd94b93e0ad0b6dc40941d12e49edc298e8f95730e7b"
+      "sha256": "543003c26322fa2b956f73d17b30b0484a3294fd09cd1b574b50f431c75c5677"
     },
     {
       "dest": ".claude/skills/kb-update/references/publish.md",
-      "sha256": "f0c8811f19198721fbb05cf9f5080b44869a8cee9e0f0a504d58b7dfdc04d0bd"
+      "sha256": "bb4bfa1506c288652b23df5cd809114a6374839446ee90db6c618a4806d79add"
     },
     {
       "dest": ".claude/skills/kb-update/references/team.md",
-      "sha256": "1747d2a4fc109b2602568a14770ce5ceb0e80827b6072515ae22662b9b956dc5"
+      "sha256": "603a701ebad733c405b913db615996d40238e65ad00b9b216d2472265f13762b"
     },
     {
       "dest": ".qkb/.gitignore",
       "sha256": "5ec5c03ee2f0968ae7a8fc4d382e8b1ff36bab80a986dec42a043a6a65fbe914"
     },
     {
-      "dest": ".qkb/engine/hooks/kb_common.py",
-      "sha256": "0f9026cb1b795e8735d40609f77808d21c13a5cd540e06e11def0e0a0a6ee60d"
-    },
-    {
-      "dest": ".qkb/engine/hooks/kb_guard.py",
-      "sha256": "e721fe5838e2a4e42def8eadc68d3a7ebf7e177b296f75e1f7b3bc3fee3ead23"
-    },
-    {
-      "dest": ".qkb/engine/hooks/kb_route.py",
-      "sha256": "cdba56c478f9983823847f09beef8857f5475529b2af66f24a4cbc19186383f4"
-    },
-    {
-      "dest": ".qkb/engine/hooks/kb_session.py",
-      "sha256": "62ab55e070126124de677c4c343f68bbd916416e84b0c0242b1e3fdd0ef1ecfd"
-    },
-    {
-      "dest": ".qkb/engine/hooks/run-hook.sh",
-      "sha256": "8f47a966c6047ba5c5e242f53590081cb38a6e989269627f21b176e3aee699b8"
-    },
-    {
-      "dest": ".qkb/engine/i18n/en.json",
-      "sha256": "b1167e1cae04cb4de940d4d394e50ab9b2cd52d595bc3176de64d7c1ebb11032"
-    },
-    {
-      "dest": ".qkb/engine/i18n/ja.json",
-      "sha256": "6f9b1cae4b1eb0f4ee5f54e269011b5857756168ee6c384ac795ce6671092c29"
-    },
-    {
-      "dest": ".qkb/engine/i18n/vi.json",
-      "sha256": "a98c5e022a8aea3e7d84211e876438b19ce102cd15ee41cd8ae10761d41d9560"
-    },
-    {
-      "dest": ".qkb/engine/lib/aiskills/__init__.py",
-      "sha256": "aaa8e2945932aeb4ca1604cc6d60d8c7918baa1bac7d38b3a2e604250f9ca590"
-    },
-    {
-      "dest": ".qkb/engine/lib/aiskills/auto.chain.json",
-      "sha256": "8a7edc98d664d03f8866b6598c8caf2939f49a5a1cba2cef066463405dab3842"
-    },
-    {
-      "dest": ".qkb/engine/lib/aiskills/auto.py",
-      "sha256": "a1396721e8a6c6d31217ba6f7d184a99beda0bec5de2b3a97992788b9cafcccb"
-    },
-    {
-      "dest": ".qkb/engine/lib/aiskills/auto.rules.json",
-      "sha256": "83be1bd68afff021aa3fcfec2be6f2f50016268fd88573bd96393209cef9d098"
-    },
-    {
-      "dest": ".qkb/engine/lib/aiskills/auto_chain.py",
-      "sha256": "394ee55a5e1b943f8279fa5b1cbcba9033959a30b2cbb09bc296e7e168e1b561"
-    },
-    {
-      "dest": ".qkb/engine/lib/aiskills/config.py",
-      "sha256": "0e4a2a9fbfd17f682d3f669af44e1b9ca8c3a4fa36e5a454226dfd4a9dd1b4ee"
-    },
-    {
-      "dest": ".qkb/engine/lib/aiskills/couplings.json",
-      "sha256": "ad4e4d8c8ee0aaf6d792a2b9b43b54a4316ecfaa138c3773717065d2dc446b2a"
-    },
-    {
-      "dest": ".qkb/engine/lib/aiskills/doctor.py",
-      "sha256": "450f05aaf47359bb0c21c77cfb5ffcaf202dfe103bc30c28ccfc530a083d87b9"
-    },
-    {
-      "dest": ".qkb/engine/lib/aiskills/gorouter.py",
-      "sha256": "9984c895332c08402c9aa33af13c31c85908c5858ccc1483d66567527a67e8f4"
-    },
-    {
-      "dest": ".qkb/engine/lib/aiskills/i18n.py",
-      "sha256": "66e3a8290ed9e5b86fc1b08f1fec05a64f5c6d87ebbb65537f721855e61246c3"
-    },
-    {
-      "dest": ".qkb/engine/lib/aiskills/i18n/en.json",
-      "sha256": "4a255f3396b34f90f26303e0a917ec3eb4b867868f3a65eaa8e1e23e5bef07aa"
-    },
-    {
-      "dest": ".qkb/engine/lib/aiskills/i18n/ja.json",
-      "sha256": "e339ccafe7920a195141302e9597cfc9b1aa9c6f2c205a43764320a5fe731a32"
-    },
-    {
-      "dest": ".qkb/engine/lib/aiskills/i18n/vi.json",
-      "sha256": "bbd86ef23424c92fd67fc403ac0ea448b88ae9f40f9afa1ec6363724b5e44ebd"
-    },
-    {
-      "dest": ".qkb/engine/lib/aiskills/installer_core.py",
-      "sha256": "add611ed07cc53f6d773d2d6388ab469fddf17dd6e76bdd57914d8ffc3bea70c"
-    },
-    {
       "dest": ".qkb/engine/references/glossary-common.md",
       "sha256": "c5a2a7d58a9f512421b60ced858fa4b28e22d3dff63a703c53b04a9650ecaae6"
-    },
-    {
-      "dest": ".qkb/engine/scripts/benchmark.py",
-      "sha256": "56b59d590f953decb0d4f409daf47dc3212139f202d9f724da86e1adaecfa586"
-    },
-    {
-      "dest": ".qkb/engine/scripts/chunking.py",
-      "sha256": "b0714108a5eb07b64a30e28e0fbc35229dacb68994752d406a08003c7618a7cb"
-    },
-    {
-      "dest": ".qkb/engine/scripts/codelinks.py",
-      "sha256": "78666ff858838dc74f59854e6b478eaf7b4a5118091cfd995981fa709417cc07"
-    },
-    {
-      "dest": ".qkb/engine/scripts/codemap.py",
-      "sha256": "5d889a13e7cfd549403dca117e39d4110a1e8a13543121062341e188bf2ae016"
-    },
-    {
-      "dest": ".qkb/engine/scripts/context.py",
-      "sha256": "03cb08d0de10533fea9d3acaf54dbe198b1899252b0ee37312ac747c5c076394"
-    },
-    {
-      "dest": ".qkb/engine/scripts/core.py",
-      "sha256": "6b3672925fd3fce4898f3a94c9f0a0c168882bb289b6c0a6dd1acf8c15cec38e"
-    },
-    {
-      "dest": ".qkb/engine/scripts/engine.py",
-      "sha256": "ecc26d20aae49478fddc936ef46fad3069acd56f6bb144c6756a87c9b25b5b86"
-    },
-    {
-      "dest": ".qkb/engine/scripts/exports.py",
-      "sha256": "f0a2f4d4159b43d7533185d33bd1608dd595771570836110cab07dd453693038"
-    },
-    {
-      "dest": ".qkb/engine/scripts/gist.py",
-      "sha256": "73bc6b3fc813d12a3e4bad0807ab634d9343d2c23b6629147cc6b460dc3cf7a8"
-    },
-    {
-      "dest": ".qkb/engine/scripts/idlinks.py",
-      "sha256": "37186ac0a2b85f3d5e32d2a4adf3ef43049d157b8660d8131dcc24bd32d78fec"
-    },
-    {
-      "dest": ".qkb/engine/scripts/kb_scaffold.py",
-      "sha256": "9f7617cd5d3b97ad0f2df784b1f37bb8e24213fece52662ddcc1e1b9ab7270b5"
-    },
-    {
-      "dest": ".qkb/engine/scripts/kb_scope.py",
-      "sha256": "a1eaa3e096cc694754883b0333fc2b72525a43f619ef8a559d1c460475e08e86"
-    },
-    {
-      "dest": ".qkb/engine/scripts/kbchecks.py",
-      "sha256": "a6fd96a5ac54b57855b7ac78d6f1ed395d5a3c3ae58b748fa569062f83bc0ec3"
-    },
-    {
-      "dest": ".qkb/engine/scripts/migrate.py",
-      "sha256": "77b50b277a576730759f68e481963d33e17ba5631584109ed8f59797370f3f1f"
-    },
-    {
-      "dest": ".qkb/engine/scripts/ops.py",
-      "sha256": "42d37983e4fccdc7dc9d7a861de988500f49a88244f508772e5ddc6dfbc13f65"
-    },
-    {
-      "dest": ".qkb/engine/scripts/packs.py",
-      "sha256": "e4a4f705bd7af5464023d6f56fb5456b83ffbeb0c6745d580426801032f3febe"
-    },
-    {
-      "dest": ".qkb/engine/scripts/parser_cpp.py",
-      "sha256": "bb036fe60a55eae9b25ba6b13cf5d175596b22df0914cfcf7a0fc55349f882c5"
-    },
-    {
-      "dest": ".qkb/engine/scripts/parser_python.py",
-      "sha256": "6eed7dbc983e20e7c0c28756cf26efee96e5dcfd0e91e88490b3759b82fa0a1c"
-    },
-    {
-      "dest": ".qkb/engine/scripts/parsers.py",
-      "sha256": "538e04d14af9d2f61bf5aaa8291caec9815a6fa6e76676e7ae021cc60f932ff7"
-    },
-    {
-      "dest": ".qkb/engine/scripts/qkb.py",
-      "sha256": "17eb07f4cf076469eff320dcdc9269e6e630a0caa6fc72cc49f0afcceacda148"
-    },
-    {
-      "dest": ".qkb/engine/scripts/reports.py",
-      "sha256": "231bb6ccd046e2274cb256c5afd510b180e6725d4e4a2cb7c92fc98e05b923ad"
-    },
-    {
-      "dest": ".qkb/engine/scripts/retrieval.py",
-      "sha256": "32236892fcb5dbf2a2364be69648d9e2b7a82eab457ae52610c05859504da08e"
-    },
-    {
-      "dest": ".qkb/engine/scripts/router.py",
-      "sha256": "db38c6f011ad0b583914daff4968828e14954b8136ff493d7afa001db9724b8f"
-    },
-    {
-      "dest": ".qkb/engine/scripts/semantic.py",
-      "sha256": "f867ab05ce1bf9313c3abe7582a63e60aae9192247aea9b9a0b3e0d2302f1e1f"
-    },
-    {
-      "dest": ".qkb/engine/scripts/textformats.py",
-      "sha256": "037655d1df75a7f1662f9e98dbb34beaca35532647931442ffbabe298b6094ec"
-    },
-    {
-      "dest": ".qkb/engine/scripts/usage.py",
-      "sha256": "c15ea02621adc6169b2c06edd5b0badd62a4eaa94496b285369186e99bff5528"
-    },
-    {
-      "dest": ".qkb/engine/scripts/vectors.py",
-      "sha256": "66dbb9aab16cece38e63580d768c2904561dd56164fca02f7a6ce2b1a93a5bf8"
-    },
-    {
-      "dest": ".qkb/engine/scripts/vntext.py",
-      "sha256": "a9128b2d680e45d332017cb925fc2765a7c224aa53c3e4abf6f3459e882428a8"
     },
     {
       "dest": ".qkb/engine/templates/kb-policy.default.md",
@@ -305,12 +125,16 @@
       "sha256": "afc1a2b0da1df5f0d08f309787d37fb59ea00bf8cb5a0b4b8c13a9a55e8f4ad7"
     },
     {
+      "dest": ".qkb/engine/templates/pages/decision.md",
+      "sha256": "8bc0dd351e0d1e18546d1509ebec1b45fec10c391d4e5343edc16426b2933a99"
+    },
+    {
       "dest": ".qkb/engine/templates/pages/document.md",
-      "sha256": "fad3ba8787a5e88d3f558a94de3b5538aa0464192a1d820901675f492055df6e"
+      "sha256": "4f7db8577d554194b9fc3bf216ac929ce126d8a7a4bfbe5b600084a12919f628"
     },
     {
       "dest": ".qkb/engine/templates/pages/module.md",
-      "sha256": "54aa8f2b5e2835a2120647e82fcc0587c9091c9b0c7783c98e0a8f3658c68469"
+      "sha256": "c8739774989551b66cad20f98ddab6ae19208d7f7355218494a5ff45def7c0cc"
     },
     {
       "dest": ".qkb/engine/templates/pages/notes.md",
@@ -322,7 +146,7 @@
     },
     {
       "dest": ".qkb/engine/templates/pages/topic.md",
-      "sha256": "711f475dc415dd81b2fb1bd7b67abcc0ecf874ac39a77b863a70210e442f4247"
+      "sha256": "ad869d46bde30ff1129ce938432ec31d7f629226478b1ce0c5af2f3b9a3ab5d7"
     },
     {
       "dest": ".qkb/engine/templates/request.md",
@@ -330,19 +154,32 @@
     },
     {
       "dest": "kb.config.json",
-      "sha256": "acadf4ab478fb10da847cc96dcee687c79faaaa08012507843e3e938093835a7"
+      "sha256": "8c522c628fd75614be40c32a4c4c6f654a9191efe52f268bf0f64f7fc60aa6ec"
     }
   ],
   "settings": {
     "entries": {
-      "SessionStart|startup|clear|compact|kb_session.py|": "33b39690a565ccfa46ee2b5977a0d016f1a13c35a043351e44cb489cb33135f2",
-      "UserPromptSubmit||kb_route.py|": "e63557d45806fb2e9206058ed7e9c386502b22c130e9c556a462cfb4a1fd79b2"
+      "SessionStart|startup|clear|compact|fork|kb_session.py|": "59a9b6b4d58bcb3e21cb8d306ea44ed80553c0a7b6021b79e38cfb507f3274d4",
+      "UserPromptSubmit||kb_route.py|": "31395883fe21d7ce6e92a5cf70500c1d50779a0c2a698f1629adf0558fb02c6e"
     },
-    "allow_added": []
+    "allow_added": [
+      "Bash(q kb status *)",
+      "Bash(q kb query *)",
+      "Bash(q kb search *)",
+      "Bash(q kb read *)",
+      "Bash(q kb explore *)",
+      "Bash(q kb related *)",
+      "Bash(q kb path *)",
+      "Bash(q kb impact *)",
+      "Bash(q kb verify *)"
+    ],
+    "permissions_created": true,
+    "allow_created": true
   },
   "blocks": [],
   "history": [
     "20261213-052425",
-    "20261216-091954"
+    "20261216-091954",
+    "20261222-235107"
   ]
 }

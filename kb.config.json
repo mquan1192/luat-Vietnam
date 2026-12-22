@@ -4,7 +4,7 @@
   "approver": "user",
   "kb_root": "kb",
   "projects_root": "projects",
-  "qkb_command": "python -E -s -B .qkb/engine/scripts/qkb.py",
+  "qkb_command": "q kb",
   "work_folder": ".qkb/work",
   "requests_folder": ".qkb/work/requests",
   "locks_folder": ".qkb/work/locks",
@@ -64,5 +64,6 @@
     ],
     "route_id_patterns": [],
     "guard": false
-  }
+  },
+  "manager_folder": ""
 }

@@ -17,3 +17,9 @@
 /dist/
 
 __pycache__/
+
+# Q Kit: chương trình q do hook mở phiên tải về và kiểm SHA-256 (.claude/qkit/boot/); sao lưu là của từng máy.
+/.claude/qkit/bin/
+/.qkit-backup/
+/.design/backup/
+/.design/pending/
