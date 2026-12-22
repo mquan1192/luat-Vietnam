@@ -982,7 +982,20 @@ fn doc_dieu(
         None
     };
     let mut luat = luat_dieu.clone();
-    let mut pv = PhamVi::default();
+    // "Điều 2. Sửa đổi, bổ sung một số điểm, khoản của Điều 6": các dòng con nói về Điều 6.
+    let pv_dieu = if ten_lenh {
+        let g = gap(&bo_lich_su(x.ten));
+        let (cho, _) = cac_cho(&g, &tach_tu(&g));
+        let mut v = PhamVi::default();
+        if let [c] = cho.iter().filter(|c| c.moc.is_none()).collect::<Vec<_>>()[..] {
+            v.dieu.clone_from(&c.vi_tri.dieu);
+            v.khoan.clone_from(&c.vi_tri.khoan);
+        }
+        v
+    } else {
+        PhamVi::default()
+    };
+    let mut pv = pv_dieu.clone();
     let mut dua = |dich: &Option<String>, l: Vec<Lenh>| {
         let Some(dich) = dich else { return };
         match nhom.iter_mut().find(|n| n.dich == *dich) {
@@ -1017,7 +1030,7 @@ fn doc_dieu(
         let g = gap(&che);
         let la_lenh = mo_dau_lenh(&g);
         if bac == 1 {
-            pv = PhamVi::default();
+            pv = pv_dieu.clone();
             luat.clone_from(&luat_dieu);
         }
         if la_lenh {
@@ -1043,7 +1056,7 @@ fn doc_dieu(
                     moi.dieu.clone_from(&c.vi_tri.dieu);
                     moi.khoan.clone_from(&c.vi_tri.khoan);
                 }
-                if moi.dieu.is_empty() && bac != 1 {
+                if moi.dieu.is_empty() {
                     moi.dieu.clone_from(&pv.dieu);
                     if moi.khoan.is_empty() {
                         moi.khoan.clone_from(&pv.khoan);
@@ -1646,6 +1659,20 @@ mod tests {
         assert_eq!(r[0].loi, None);
         assert_eq!(b.dieu[0].dong[1], "2. Chính phủ có trách nhiệm:");
         assert_eq!(b.dieu[0].dong[2], "a) Lập quy hoạch;");
+    }
+
+    /// "Điều 2. Sửa đổi một số điểm của khoản 2 Điều 5": dòng con không nhắc lại điều, khoản.
+    #[test]
+    fn ten_dieu_neu_pham_vi() {
+        let x = DieuSua {
+            so: "2",
+            ten: "Sửa đổi, bổ sung một số điểm của khoản 2 Điều 5",
+            dong: dong(&["1. Sửa đổi, bổ sung điểm b như sau:", "“b) Thanh tra.”."]),
+        };
+        let mut nhom = Vec::new();
+        doc_dieu(&x, Some("goc"), true, &|_| None, &mut nhom);
+        assert_eq!(nhom[0].lenh[0].vi_tri.nhan(), "điểm b khoản 2 Điều 5");
+        assert_eq!(nhom[0].lenh[0].moi, ["b) Thanh tra."]);
     }
 
     #[test]
