@@ -82,6 +82,7 @@ tu_dien!(
     "thay-doi.txt",
     "giao-thong.txt",
     "luat-nhat.txt",
+    "tinh.txt",
     "quoc-te.txt",
     "ten-rieng.txt",
     "js.txt",
@@ -291,8 +292,16 @@ fn co_chu(s: &str) -> bool {
     s.chars().any(|c| c.is_alphabetic() && !la_giu(c))
 }
 
+/// Tên tháng tiếng Anh viết tắt.
+const TEN_THANG: [&str; 12] = [
+    "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
+];
+
 /// Ngày và số viết kiểu Việt Nam đổi sang cách viết của ngôn ngữ đích.
 fn doi_so(nn: Nn, s: &str) -> Option<String> {
+    if let Some(x) = s.strip_suffix('%') {
+        return doi_so(nn, x).map(|d| d + "%");
+    }
     let b = s.as_bytes();
     let so = |x: &str| !x.is_empty() && x.bytes().all(|c| c.is_ascii_digit());
     if b.len() == 10 && b[2] == b'/' && b[5] == b'/' {
@@ -301,12 +310,22 @@ fn doi_so(nn: Nn, s: &str) -> Option<String> {
             return None;
         }
         let (d, m): (usize, usize) = (d.parse().ok()?, m.parse().ok()?);
-        const T: [&str; 12] = [
-            "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
-        ];
         return Some(match nn {
             Nn::Ja => format!("{y}年{m}月{d}日"),
-            _ => format!("{d} {} {y}", T.get(m.checked_sub(1)?)?),
+            _ => format!("{d} {} {y}", TEN_THANG.get(m.checked_sub(1)?)?),
+        });
+    }
+    // "05/2027": tháng, năm.
+    if b.len() == 7 && b[2] == b'/' {
+        let (m, y) = (s.get(..2)?, s.get(3..)?);
+        if !(so(m) && so(y)) {
+            return None;
+        }
+        let m: usize = m.parse().ok()?;
+        let ten = TEN_THANG.get(m.checked_sub(1)?)?;
+        return Some(match nn {
+            Nn::Ja => format!("{y}年{m}月"),
+            _ => format!("{ten} {y}"),
         });
     }
     let (nguyen, le) = match s.split_once(',') {
@@ -851,6 +870,7 @@ impl Dich<'_> {
                 " placeholder=\"",
                 " alt=\"",
                 " label=\"",
+                " data-c=\"",
             ]
         };
         for t in ds {

@@ -576,6 +576,12 @@ fn tinh_huong(app: &App) -> String {
             super::tra_bang::DUONG
         );
     }
+    let _ = write!(
+        s,
+        r#"<a href="{}{}"><b>Công cụ tính</b><small>lương hưu, thuế tiền lương, trợ cấp thôi việc</small></a>"#,
+        app.base,
+        super::tinh::DUONG
+    );
     s.push_str("</div></section>");
     s
 }
@@ -2258,6 +2264,7 @@ fn soan_the(app: &App, t: &super::tra_loi::The, mo: bool) -> String {
             md(app, &t.them)
         );
     }
+    s.push_str(&super::tinh::nut_cho_the(app, &t.id));
     let _ = write!(
         s,
         r#"<p class="soan-ft">QLaw soạn từ các điều dẫn ở trên, đối chiếu ngày {}. Đây là bản tóm tắt, không thay cho văn bản gốc.</p></section>"#,
@@ -2592,6 +2599,9 @@ pub fn results_ex(
         s.push_str(&super::luong_vung::the_tim(app, cau, today_vn()));
         let the = soan_san(app, cau);
         s.push_str(&the);
+        if the.is_empty() {
+            s.push_str(&super::tinh::the_tim(app, cau));
+        }
         s.push_str(&super::giao_thong::the_tim(
             app,
             cau,
@@ -3739,6 +3749,11 @@ pub fn huong_dan(app: &App) -> String {
             super::tra_bang::DUONG
         );
     }
+    let _ = write!(
+        s,
+        r#"<section class="hd-s"><h2><b class="num">+</b>Công cụ tính</h2><div><p>Trang <a href="{b}{}">Công cụ tính</a> tính lương hưu, thuế thu nhập cá nhân từ tiền lương, trợ cấp thôi việc và mất việc làm từ số anh chị nhập. Mỗi bước ghi kết quả, cách tính và điều luật để mở ra đối chiếu. Số tiền ghi như 15.000.000 hoặc 15,5 triệu đều được. Khi điều luật làm căn cứ thay đổi mà công thức chưa được soát lại, trang hiện cảnh báo.</p></div></section>"#,
+        super::tinh::DUONG
+    );
     s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>Sơ đồ quan hệ</h2><div><p>Tìm đúng tên một văn bản (ví dụ "luật bảo hiểm xã hội") thì trang kết quả có thêm sơ đồ: bên trái là văn bản mà nó thay thế, sửa đổi hoặc hướng dẫn, bên phải là văn bản ra sau tác động tới nó. Viền nét đứt là văn bản đã hết hiệu lực; bấm vào ô để mở văn bản. Ở trang văn bản, sơ đồ nằm trong mục "Sơ đồ quan hệ" thu gọn đầu trang. Quan hệ do máy tự nhận từ điều khoản thi hành, nên có thể thiếu.</p></div></section>"#);
     let _ = write!(
         s,

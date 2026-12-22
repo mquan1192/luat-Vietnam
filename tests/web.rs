@@ -311,6 +311,16 @@ fn get(base: &str, path: &str) -> reqwest::blocking::Response {
 }
 
 fn get_site(base: &str, path: &str, site_url: Option<&str>) -> reqwest::blocking::Response {
+    gui(base, path, site_url, None)
+}
+
+/// `than` có thì gửi POST dạng biểu mẫu, không thì GET.
+fn gui(
+    base: &str,
+    path: &str,
+    site_url: Option<&str>,
+    than: Option<&'static str>,
+) -> reqwest::blocking::Response {
     let ten = format!(
         "http{}{}{}",
         base.len(),
@@ -347,13 +357,20 @@ fn get_site(base: &str, path: &str, site_url: Option<&str>) -> reqwest::blocking
                 axum::serve(l, luat::web::router(app)).await.unwrap();
             });
     });
-    reqwest::blocking::Client::builder()
+    let c = reqwest::blocking::Client::builder()
         .no_proxy()
         .build()
-        .unwrap()
-        .get(format!("http://{addr}{path}"))
-        .send()
-        .unwrap()
+        .unwrap();
+    let url = format!("http://{addr}{path}");
+    match than {
+        Some(t) => c
+            .post(url)
+            .header("content-type", "application/x-www-form-urlencoded")
+            .body(t),
+        None => c.get(url),
+    }
+    .send()
+    .unwrap()
 }
 
 #[test]
@@ -2449,6 +2466,7 @@ fn giao_dien_en_ja() {
         "/luat/tra-loi",
         "/luat/thay-doi",
         "/luat/tra-bang",
+        "/luat/tinh",
         "/luat/van-ban/congbao-1",
         "/luat/khong-co-trang-nay",
     ] {
@@ -2620,4 +2638,178 @@ fn ban_dich_tham_khao() {
     let en = html::van_ban_nn(&app, &d, Nn::En);
     assert!(en.contains("Nguyên văn đã đổi sau khi dịch"));
     let _ = fs::remove_dir_all(&root);
+}
+
+/// Công cụ tính chạy trên đúng các văn bản làm căn cứ trong repo: kết quả, lỗi nhập, liên kết căn
+/// cứ mở đúng khoản và nằm trong `can_cu` đã soát, bản Anh, Nhật không còn câu tiếng Việt.
+#[test]
+fn cong_cu_tinh_theo_van_ban_trong_repo() {
+    use luat::web::da_ngu::{dich_soat, Nn};
+    use luat::web::tinh;
+    use std::collections::{BTreeSet, HashMap};
+
+    let repo = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    let root = fixture("tinh");
+    fs::create_dir_all(root.join("data/tinh")).unwrap();
+    // Nghị định lương tối thiểu không ghi trong can_cu vì trang tự tìm bản đang áp dụng.
+    let mut ma = BTreeSet::from(["congbao-46568".to_string()]);
+    let mut can_cu: HashMap<String, BTreeSet<(String, String)>> = HashMap::new();
+    for khoa in ["luong-huu", "thue-tncn", "thoi-viec"] {
+        let f = format!("data/tinh/{khoa}.md");
+        let s = fs::read_to_string(repo.join(&f)).unwrap();
+        for l in s.lines().filter_map(|l| l.strip_prefix("can_cu: ")) {
+            let (id, dieu) = l.split('|').next().unwrap().trim().split_once(' ').unwrap();
+            ma.insert(id.into());
+            for d in dieu.split(',') {
+                can_cu
+                    .entry(khoa.into())
+                    .or_default()
+                    .insert((id.into(), d.trim().into()));
+            }
+        }
+        fs::write(root.join(&f), s).unwrap();
+    }
+    for id in &ma {
+        let f = format!("data/van-ban/{id}.json");
+        fs::copy(repo.join(&f), root.join(&f)).unwrap();
+    }
+    let mut cat: serde_json::Value =
+        serde_json::from_slice(&fs::read(repo.join("data/catalog.json")).unwrap()).unwrap();
+    cat["van_ban"]
+        .as_array_mut()
+        .unwrap()
+        .retain(|v| v["id"].as_str().is_some_and(|x| ma.contains(x)));
+    fs::write(root.join("data/catalog.json"), cat.to_string()).unwrap();
+    let app = load_app(&root);
+
+    let nay = chrono::NaiveDate::from_ymd_opt(2026, 12, 22).unwrap();
+    // (công cụ, số nhập, các chữ phải có)
+    let ca: [(&str, &str, &[&str]); 11] = [
+        ("luong-huu", "", &["Điền các ô rồi bấm Tính."]),
+        (
+            "luong-huu",
+            "gioi=nam&ts=3&ns=1966&dn=32&dt=4&bq=10.000.000&dien=thuong",
+            &["7.000.000 đồng", "Nhận từ tháng 01/2028"],
+        ),
+        (
+            "luong-huu",
+            "gioi=nam&ts=3&ns=1966&dn=37&dt=3&bq=10tr&dien=thuong&nt=12&nn=2028",
+            &["7.500.000 đồng", "35.000.000 đồng"],
+        ),
+        (
+            "luong-huu",
+            "gioi=nam&ts=13&ns=1920&dn=70&bq=10",
+            &["Chưa tính được", "Năm sinh từ 1940", "Số tiền quá nhỏ."],
+        ),
+        ("thue-tncn", "", &["Tiền lương đóng bảo hiểm"]),
+        (
+            "thue-tncn",
+            "tn=250.000.000&pt=2&vung=4&hn=5.000.000",
+            &[
+                "60.243.550 đồng",
+                "trần 74.000.000 đồng",
+                "184.209.450 đồng",
+            ],
+        ),
+        (
+            "thue-tncn",
+            "ky=nam&tn=600.000.000&bh=55.000.000&pt=12&yt=28.000.000&gd=20.000.000&hn=50tr",
+            &["14.560.000 đồng", "tối đa 36.000.000 đồng"],
+        ),
+        (
+            "thoi-viec",
+            "ly=thoi&ln=16&lt=4&bn=10&luong=12.000.000",
+            &["39.000.000 đồng"],
+        ),
+        (
+            "thoi-viec",
+            "ly=mat&ln=1&lt=4&tt=3&luong=12.000.000",
+            &["24.000.000 đồng", "ít nhất bằng 2 tháng lương"],
+        ),
+        (
+            "thoi-viec",
+            "ly=khong&ln=6&luong=12.000.000",
+            &["Không có trợ cấp thôi việc"],
+        ),
+        (
+            "thoi-viec",
+            "luong=<script>x</script>",
+            &["Chưa tính được", "&lt;script&gt;x&lt;/script&gt;"],
+        ),
+    ];
+    let mut dan: BTreeSet<(String, String)> = BTreeSet::new();
+    let mut thieu = Vec::new();
+    for (khoa, q, co) in ca {
+        let p: HashMap<String, String> = q
+            .split('&')
+            .filter_map(|x| x.split_once('='))
+            .map(|(k, v)| (k.to_string(), v.to_string()))
+            .collect();
+        let h = tinh::trang(&app, khoa, &p, nay).unwrap();
+        for c in co {
+            assert!(h.contains(c), "{khoa}?{q}: thiếu {c:?}\n{h}");
+        }
+        assert!(!h.contains("có thể đã đổi"), "{khoa}: căn cứ cần soát lại");
+        for x in h.split("/luat/van-ban/").skip(1) {
+            let Some((id, neo)) = x.split('"').next().and_then(|u| u.split_once('#')) else {
+                continue;
+            };
+            let so = neo.trim_start_matches("dieu-").split('-').next().unwrap();
+            assert!(
+                can_cu[khoa].contains(&(id.into(), so.into())),
+                "{khoa}: dẫn {id}#{neo} nhưng không có trong data/tinh/{khoa}.md"
+            );
+            dan.insert((id.into(), neo.into()));
+        }
+        for nn in [Nn::En, Nn::Ja] {
+            for x in dich_soat(nn, "/luat", &h).1 {
+                thieu.push(format!("{khoa}?{q} {nn:?}: {x}"));
+            }
+        }
+    }
+    assert!(thieu.is_empty(), "câu chưa dịch:\n{}", thieu.join("\n"));
+    assert!(dan.len() > 20, "{dan:?}");
+    for id in dan.iter().map(|x| &x.0).collect::<BTreeSet<_>>() {
+        let d = luat::web::search::load_doc(&root, id).unwrap();
+        let h = html::van_ban(&app, &d);
+        for (_, neo) in dan.iter().filter(|x| &x.0 == id) {
+            assert!(
+                h.contains(&format!("id=\"{neo}\"")),
+                "{id}: không có chỗ #{neo}"
+            );
+        }
+    }
+    assert!(tinh::trang(&app, "khong-co", &HashMap::new(), nay).is_none());
+
+    // Căn cứ đổi mà công thức chưa soát lại: trang phải cảnh báo.
+    let f = root.join("data/tinh/thoi-viec.md");
+    let s = fs::read_to_string(&f).unwrap().replace("| ", "| 0");
+    fs::write(&f, s).unwrap();
+    let h = tinh::trang(&load_app(&root), "thoi-viec", &HashMap::new(), nay).unwrap();
+    assert!(h.contains("có thể đã đổi"));
+    let _ = fs::remove_dir_all(&root);
+}
+
+/// Lương, thu nhập gửi trong thân POST: không có trong địa chỉ trang, không vào bộ đệm.
+#[test]
+fn cong_cu_tinh_khong_de_so_o_dia_chi() {
+    let r = gui(
+        "/luat",
+        "/luat/en/tinh/thue-tncn?ky=nam",
+        None,
+        Some("tn=600.000.000&bh=55.000.000&pt=12"),
+    );
+    assert_eq!(r.status(), 200);
+    assert_eq!(r.headers()["cache-control"], "no-store");
+    assert!(r.url().as_str().ends_with("/luat/en/tinh/thue-tncn?ky=nam"));
+    let h = r.text().unwrap();
+    assert!(h.contains("Personal income tax for the year"), "{h}");
+    assert!(h.contains(r#"action="/luat/en/tinh/thue-tncn?ky=nam#kq" method="post""#));
+    // Số đã nhập chỉ nằm trong ô nhập, không nằm trong liên kết nào của trang.
+    assert!(h.contains(r#"value="600.000.000""#));
+    assert!(!h.contains("tn=600"));
+
+    let dai: &'static str = Box::leak("tn=1&".repeat(4000).into_boxed_str());
+    let r = gui("/luat", "/luat/tinh/thue-tncn", None, Some(dai));
+    assert_eq!(r.status(), 413);
 }

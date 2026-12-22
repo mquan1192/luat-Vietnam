@@ -19,6 +19,7 @@ pub mod nhat_ky;
 pub mod quoc_te;
 pub mod search;
 pub mod them_dau;
+pub mod tinh;
 pub mod tra_bang;
 pub mod tra_loi;
 pub mod trang_thai;
@@ -167,6 +168,8 @@ pub struct App {
     pub bien_bao: Option<bien_bao::Bo>,
     /// Nghị định lương tối thiểu đã tách Phụ lục địa bàn, cũ trước.
     pub luong_vung: Vec<luong_vung::Nd>,
+    /// Căn cứ của công cụ tính (`data/tinh`), đã soát với kho.
+    pub tinh: Vec<tra_loi::The>,
     /// Ảnh trang gốc của bảng trong bản scan, theo mã văn bản.
     pub anh_bang: anh_bang::Bo,
     /// Các lần luật sửa luật, cho trang "Thay đổi gì?" (đọc ở luồng nền sau khi mở).
@@ -552,10 +555,18 @@ impl App {
         }
         let (ai_chon, do_doc_ky) = nap_ai_chon(&cfg);
         let do_ai = trang_thai::DoAi::moi(do_nhung, do_doc_ky);
-        let tra_loi = tra_loi::nap(&cfg.data_root);
+        let tra_loi = tra_loi::nap(&cfg.data_root, tra_loi::THU_MUC);
         for t in tra_loi.iter().filter(|t| !t.can_soat.is_empty()) {
             eprintln!(
                 "Trả lời soạn sẵn {}: ẩn, cần soát lại ({}).",
+                t.id,
+                t.can_soat.join("; ")
+            );
+        }
+        let tinh = tra_loi::nap(&cfg.data_root, tra_loi::THU_MUC_TINH);
+        for t in tinh.iter().filter(|t| !t.can_soat.is_empty()) {
+            eprintln!(
+                "Công cụ tính {}: hiện cảnh báo, cần soát lại ({}).",
                 t.id,
                 t.can_soat.join("; ")
             );
@@ -635,6 +646,7 @@ impl App {
             muc_phat,
             bien_bao,
             luong_vung,
+            tinh,
             anh_bang,
             data_root: cfg.data_root,
             base,
@@ -1585,6 +1597,9 @@ async fn sitemap(State(app): St) -> Response {
             s.push_str(&format!("<url><loc>{u}{d}</loc></url>\n"));
         }
     }
+    for d in tinh::cac_trang() {
+        s.push_str(&format!("<url><loc>{u}{d}</loc></url>\n"));
+    }
     for d in tra_bang::cac_trang(&app) {
         s.push_str(&format!("<url><loc>{u}{d}</loc></url>\n"));
     }
@@ -1786,6 +1801,37 @@ async fn luong_vung_trang(State(app): St, Query(p): Query<LuongQ>) -> Response {
     }
 }
 
+async fn tinh_chinh(State(app): St) -> Html<String> {
+    Html(tinh::chinh(&app))
+}
+
+/// Công cụ tính: trang trống, số ví dụ, kỳ tính thuế.
+async fn tinh_cong_cu(
+    State(app): St,
+    AxPath(k): AxPath<String>,
+    Query(p): Query<HashMap<String, String>>,
+) -> Response {
+    tinh_ra(app, &k, &p).await
+}
+
+/// Số người dùng nhập gửi trong thân POST để không vào địa chỉ trang và nhật ký truy cập.
+async fn tinh_cong_cu_gui(
+    State(app): St,
+    AxPath(k): AxPath<String>,
+    Query(mut p): Query<HashMap<String, String>>,
+    axum::Form(nhap): axum::Form<HashMap<String, String>>,
+) -> Response {
+    p.extend(nhap);
+    tinh_ra(app, &k, &p).await
+}
+
+async fn tinh_ra(app: Arc<App>, k: &str, p: &HashMap<String, String>) -> Response {
+    match tinh::trang(&app, k, p, html::today_vn()) {
+        Some(s) => ([(header::CACHE_CONTROL, "no-store")], Html(s)).into_response(),
+        None => not_found(State(app)).await,
+    }
+}
+
 /// Tra một nhóm bảng (thuế, hóa chất, phòng cháy): đọc cả văn bản gốc và các văn bản sửa đổi.
 async fn tra_bang_nhom(
     State(app): St,
@@ -1910,6 +1956,13 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/anh-bang/{id}/{ten}", get(anh_bang_hinh))
         .route(tra_bang::DUONG, get(tra_bang_chinh))
         .route(luong_vung::DUONG, get(luong_vung_trang))
+        .route(tinh::DUONG, get(tinh_chinh))
+        .route(
+            "/tinh/{khoa}",
+            get(tinh_cong_cu)
+                .post(tinh_cong_cu_gui)
+                .layer(axum::extract::DefaultBodyLimit::max(8 * 1024)),
+        )
         .route("/tra-bang/{khoa}", get(tra_bang_nhom))
         .route(ban_dich::DUONG, get(trang_ban_dich))
         .route("/luat-nhat", get(nhat::chinh))

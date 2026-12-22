@@ -16,6 +16,8 @@ use crate::structure::Kind;
 
 /// Thư mục thẻ, tính từ thư mục dữ liệu.
 pub const THU_MUC: &str = "data/tra-loi";
+/// Căn cứ của công cụ tính (`src/tinh.rs`), cùng dạng file; nội dung là ghi chú cho người soạn.
+pub const THU_MUC_TINH: &str = "data/tinh";
 /// Dòng ngăn phần hiện ngay với phần gập lại ("Xem đủ").
 const NGAN: &str = "+++";
 
@@ -172,8 +174,8 @@ fn soat(t: &The, data_root: &Path) -> Vec<String> {
     ra
 }
 
-fn cac_file(data_root: &Path) -> Vec<PathBuf> {
-    let mut v: Vec<PathBuf> = fs::read_dir(data_root.join(THU_MUC))
+fn cac_file(data_root: &Path, thu_muc: &str) -> Vec<PathBuf> {
+    let mut v: Vec<PathBuf> = fs::read_dir(data_root.join(thu_muc))
         .map(|r| {
             r.flatten()
                 .map(|e| e.path())
@@ -185,10 +187,10 @@ fn cac_file(data_root: &Path) -> Vec<PathBuf> {
     v
 }
 
-/// Đọc và soát mọi thẻ. File hỏng thì bỏ qua và báo ra log, không làm hỏng trang.
-pub fn nap(data_root: &Path) -> Vec<The> {
+/// Đọc và soát mọi thẻ của một thư mục ([`THU_MUC`] hoặc [`THU_MUC_TINH`]). File hỏng thì bỏ qua và báo ra log, không làm hỏng trang.
+pub fn nap(data_root: &Path, thu_muc: &str) -> Vec<The> {
     let mut ra = Vec::new();
-    for p in cac_file(data_root) {
+    for p in cac_file(data_root, thu_muc) {
         match fs::read_to_string(&p)
             .map_err(anyhow::Error::from)
             .and_then(|s| doc(&s))
@@ -197,16 +199,16 @@ pub fn nap(data_root: &Path) -> Vec<The> {
                 t.can_soat = soat(&t, data_root);
                 ra.push(t);
             }
-            Err(e) => eprintln!("Trả lời soạn sẵn: bỏ qua {}: {e:#}", p.display()),
+            Err(e) => eprintln!("{thu_muc}: bỏ qua {}: {e:#}", p.display()),
         }
     }
     ra
 }
 
 /// Ghi băm hiện tại của căn cứ vào các file thẻ (chạy sau khi đã đọc lại căn cứ). Trả số file đổi.
-pub fn ghi_bam(data_root: &Path) -> Result<usize> {
+pub fn ghi_bam(data_root: &Path, thu_muc: &str) -> Result<usize> {
     let mut so = 0;
-    for p in cac_file(data_root) {
+    for p in cac_file(data_root, thu_muc) {
         let s = fs::read_to_string(&p)?;
         let t = doc(&s).with_context(|| p.display().to_string())?;
         let mut cc = t.can_cu.iter();
@@ -310,7 +312,10 @@ mod tests {
         let goc = Path::new(env!("CARGO_MANIFEST_DIR"));
         let re = regex::Regex::new(r"\]\(([a-z0-9-]+)#dieu-([0-9a-z]+)\)").unwrap();
         let mut so = 0;
-        for p in cac_file(goc) {
+        for p in cac_file(goc, THU_MUC)
+            .into_iter()
+            .chain(cac_file(goc, THU_MUC_TINH))
+        {
             let t = doc(&fs::read_to_string(&p).unwrap())
                 .unwrap_or_else(|e| panic!("{}: {e:#}", p.display()));
             assert_eq!(
