@@ -213,7 +213,17 @@ h2.sec+.res{margin-top:0;border-top:0}
 .body a.xr:hover{color:var(--pri)}
 mark.hl{padding:0 1px;border-radius:2px;background:color-mix(in srgb,var(--goldf) 45%,transparent);color:inherit}
 .body table{display:block;max-width:100%;overflow-x:auto;margin:12px 0;border-collapse:collapse;font-size:calc(15px * var(--co,1))}
-.body td{padding:6px 10px;border:1px solid var(--line);vertical-align:top}
+.body td,.body th{padding:6px 10px;border:1px solid var(--line);vertical-align:top}
+.body th{background:var(--wash);font-weight:600;text-align:left}
+.body td,.body th{overflow-wrap:normal;word-break:normal}
+.body td.so,.body td.ma{font-variant-numeric:tabular-nums;white-space:nowrap}.body td.so{text-align:right}
+.bg-f{max-width:720px;margin:0 0 18px}.bg-f label{display:block;margin:0 0 6px;font-weight:600}
+.bg-f div{display:flex;gap:8px}
+.bg-f input{flex:1;min-width:0;min-height:44px;padding:0 14px;border:1px solid var(--edge);border-radius:10px;background:var(--paper);color:var(--ink);font-size:16px}
+.bg-f button{min-height:44px;padding:0 16px;border:0;border-radius:10px;background:var(--pri);color:var(--onpri);font-weight:600;cursor:pointer}
+.bg-noi{margin:18px 0 0}.bg-noi a{color:var(--pri);text-underline-offset:3px}
+.body .bg-tren td{border-bottom:0;color:var(--mute);font-size:13px}.body .bg-tren+tr td{border-top:0}
+.bg-tr{display:flex;gap:8px;margin:14px 0}
 .copy{margin-left:auto;display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 10px;border:1px solid var(--line);border-radius:4px;background:var(--paper);color:var(--mute);font:500 13px var(--sans);cursor:pointer;transition:color var(--t1),border-color var(--t1),transform var(--t1)}
 .copy[hidden]{display:none}
 .copy:hover{color:var(--pri);border-color:var(--pri)}

@@ -2814,16 +2814,8 @@ impl Ngu<'_> {
         out
     }
 
-    /// Một dòng nội dung: bảng giữ như cũ; trong điều thì tách khoản, điểm, gạch đầu dòng.
-    fn dong(&mut self, s: &mut String, line: &str, in_table: &mut bool) {
-        if line.starts_with("| ") && line.ends_with(" |") {
-            render_line(s, line, in_table);
-            return;
-        }
-        if *in_table {
-            s.push_str("</table>");
-            *in_table = false;
-        }
+    /// Một dòng nội dung ngoài bảng; trong điều thì tách khoản, điểm, gạch đầu dòng.
+    fn dong(&mut self, s: &mut String, line: &str) {
         if self.art.is_empty() {
             let _ = write!(s, "<p>{}</p>", self.lien_ket(&esc(line)));
             return;
@@ -2896,26 +2888,6 @@ fn neo_van_ban(d: &VanBan) -> std::collections::HashSet<String> {
         out.insert(a);
     }
     out
-}
-
-fn render_line(s: &mut String, line: &str, in_table: &mut bool) {
-    if let Some(inner) = line.strip_prefix("| ").and_then(|l| l.strip_suffix(" |")) {
-        if !*in_table {
-            s.push_str("<table>");
-            *in_table = true;
-        }
-        s.push_str("<tr>");
-        for c in inner.split(" | ") {
-            let _ = write!(s, "<td>{}</td>", esc(c));
-        }
-        s.push_str("</tr>");
-        return;
-    }
-    if *in_table {
-        s.push_str("</table>");
-        *in_table = false;
-    }
-    let _ = write!(s, "<p>{}</p>", esc(line));
 }
 
 /// Thẻ "Đọc nhanh": lối tắt tới các điều người đọc thường tìm trước (phạm vi, đối tượng, giải thích
@@ -3198,7 +3170,7 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
     };
     let mut toc = String::new();
     let mut body = String::new();
-    let mut in_table = false;
+    let mut so_bang = 0;
     let mut in_art = false;
     let mut ngu = Ngu {
         app,
@@ -3218,10 +3190,6 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
             Kind::Muc => ("h3", 2),
             Kind::Dieu => ("h4", 3),
         };
-        if in_table {
-            body.push_str("</table>");
-            in_table = false;
-        }
         if in_art {
             body.push_str("</section>");
             in_art = false;
@@ -3305,12 +3273,23 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         };
         ngu.khoan = None;
         ngu.trong_diem = false;
+        let mut bang: Vec<Vec<&str>> = vec![];
         for line in &n.noi_dung {
-            ngu.dong(&mut body, line, &mut in_table);
+            if let Some(o) = super::bang::o_dong(line) {
+                bang.push(o);
+                continue;
+            }
+            if !bang.is_empty() {
+                so_bang += 1;
+                body.push_str(&super::bang::html(&bang, &format!("b{so_bang}")));
+                bang.clear();
+            }
+            ngu.dong(&mut body, line);
         }
-    }
-    if in_table {
-        body.push_str("</table>");
+        if !bang.is_empty() {
+            so_bang += 1;
+            body.push_str(&super::bang::html(&bang, &format!("b{so_bang}")));
+        }
     }
     if in_art {
         body.push_str("</section>");
@@ -3442,7 +3421,12 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         },
         ngay_tai.split(' ').next().unwrap_or(""),
     );
-    let nhanh = format!("{}{}", doc_nhanh(d), tim_trong(d));
+    let nhanh = format!(
+        "{}{}{}",
+        doc_nhanh(d),
+        tim_trong(d),
+        super::bang::o_tim(app, d)
+    );
     // Văn bản hết hiệu lực: cảnh báo đầu phần nội dung.
     let het = if d.tinh_trang == "het_hieu_luc" {
         let goi = if d.quan_he.is_empty() && d.bi_tac_dong.is_empty() {

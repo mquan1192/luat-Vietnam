@@ -23,6 +23,54 @@ fn read_part(zip: &mut zip::ZipArchive<Cursor<&[u8]>>, part: &str) -> Result<Opt
     Ok(Some(s))
 }
 
+/// Ký hiệu chèn bằng phông Symbol (`w:sym`), theo hai số cuối của mã. Bỏ qua thì "V ≤ 60" thành "V 60".
+fn ky_hieu(ma: &str) -> Option<char> {
+    let n = u32::from_str_radix(ma, 16).ok()? & 0xff;
+    Some(match n {
+        0x20..=0x21 | 0x23 | 0x25..=0x26 | 0x28..=0x29 | 0x2b..=0x2c | 0x2e..=0x3f => {
+            char::from_u32(n)?
+        }
+        0x2d => '−',
+        0x44 => 'Δ',
+        0x53 => 'Σ',
+        0x57 => 'Ω',
+        0x61 => 'α',
+        0x62 => 'β',
+        0x64 => 'δ',
+        0x65 => 'ε',
+        0x66 => 'φ',
+        0x67 => 'γ',
+        0x68 => 'η',
+        0x6c => 'λ',
+        0x6d => 'μ',
+        0x70 => 'π',
+        0x71 => 'θ',
+        0x72 => 'ρ',
+        0x73 => 'σ',
+        0x74 => 'τ',
+        0x77 => 'ω',
+        0xa3 => '≤',
+        0xa5 => '∞',
+        0xae => '→',
+        0xb0 => '°',
+        0xb1 => '±',
+        0xb3 => '≥',
+        0xb4 => '×',
+        0xb7 => '•',
+        0xb8 => '÷',
+        0xb9 => '≠',
+        0xba => '≡',
+        0xbb => '≈',
+        0xc6 => 'Ø',
+        0xd0 => '∠',
+        0xd6 => '√',
+        0xd7 => '⋅',
+        0xde => '⇒',
+        0xe5 => '∑',
+        _ => return None,
+    })
+}
+
 fn clean(s: &str) -> String {
     let s = s.replace(['\u{a0}', '\t'], " ");
     let parts: Vec<String> = s
@@ -285,6 +333,8 @@ fn parse_with_numbering(xml: &str, mut num: Numbering) -> Result<Vec<Block>> {
     let (mut p_num, mut p_lvl, mut p_style): (Option<String>, Option<u32>, Option<String>) =
         (None, None, None);
     let mut in_ppr = false;
+    // Công thức Word: phân số in thành "tử/mẫu", nếu không "V²W" và "155" dính liền nhau.
+    let mut trong_math = 0u32;
 
     loop {
         match reader.read_event().context("XML docx lỗi")? {
@@ -295,6 +345,9 @@ fn parse_with_numbering(xml: &str, mut num: Numbering) -> Result<Vec<Block>> {
                     (p_num, p_lvl, p_style) = (None, None, None);
                 }
                 b"pPr" => in_ppr = true,
+                b"oMath" => trong_math += 1,
+                b"den" if trong_math > 0 => para.push_str("/("),
+                b"num" if trong_math > 0 => para.push('('),
                 b"tbl" => tbl_depth += 1,
                 b"tr" if tbl_depth == 1 => row.clear(),
                 b"tc" if tbl_depth == 1 => cell.clear(),
@@ -308,6 +361,9 @@ fn parse_with_numbering(xml: &str, mut num: Numbering) -> Result<Vec<Block>> {
                 // Gạch nối mềm: giữ lại dạng U+00AD; phông TCVN3 dùng mã này cho chữ "ư".
                 b"softHyphen" => para.push('\u{ad}'),
                 b"br" | b"cr" => para.push('\n'),
+                b"sym" if attr(&e, b"font").is_some_and(|f| f.eq_ignore_ascii_case("symbol")) => {
+                    para.extend(attr(&e, b"char").and_then(|m| ky_hieu(&m)));
+                }
                 _ => {}
             },
             Event::Text(t) if in_t => {
@@ -317,6 +373,8 @@ fn parse_with_numbering(xml: &str, mut num: Numbering) -> Result<Vec<Block>> {
             Event::End(e) => match e.local_name().as_ref() {
                 b"t" => in_t = false,
                 b"pPr" => in_ppr = false,
+                b"oMath" => trong_math = trong_math.saturating_sub(1),
+                b"num" | b"den" if trong_math > 0 => para.push(')'),
                 b"p" => {
                     let style_num = p_style.as_ref().and_then(|s| num.styles.get(s).cloned());
                     let (nid, lvl) = match (&p_num, style_num) {
@@ -419,6 +477,23 @@ mod tests {
                 Block::Para("Độc lập - Tự do".into()),
                 Block::Para("Điều 1. Phạm vi".into()),
                 Block::Row(vec!["1".into(), "Ngành A".into()]),
+            ]
+        );
+    }
+
+    #[test]
+    fn ky_hieu_va_phan_so() {
+        let xml = r#"<w:document xmlns:w="x" xmlns:m="y"><w:body>
+          <w:p><w:r><w:t xml:space="preserve">V </w:t></w:r><w:r><w:sym w:font="Symbol" w:char="F0A3"/></w:r><w:r><w:t xml:space="preserve"> 60</w:t></w:r></w:p>
+          <w:p><m:oMath><m:r><m:t>L=</m:t></m:r><m:f><m:num><m:r><m:t>VW</m:t></m:r></m:num><m:den><m:r><m:t>155</m:t></m:r></m:den></m:f></m:oMath></w:p>
+          <w:p><w:r><w:t>a</w:t><w:sym w:font="Wingdings" w:char="F0A8"/></w:r></w:p>
+        </w:body></w:document>"#;
+        assert_eq!(
+            parse_document_xml(xml).unwrap(),
+            vec![
+                Block::Para("V ≤ 60".into()),
+                Block::Para("L=(VW)/(155)".into()),
+                Block::Para("a".into()),
             ]
         );
     }

@@ -1,6 +1,7 @@
 //! Web tra cứu: axum + Tantivy, HTML dựng ở máy chủ.
 
 pub mod ai_chon;
+pub mod bang;
 pub mod bien_bao;
 pub mod co_quan;
 pub mod giao_thong;
@@ -1099,6 +1100,46 @@ async fn van_ban(State(app): St, AxPath(id): AxPath<String>) -> Response {
     }
 }
 
+#[derive(Deserialize, Default)]
+struct BangQ {
+    #[serde(default)]
+    q: String,
+    #[serde(default)]
+    trang: usize,
+}
+
+/// Tra từng dòng trong bảng của một văn bản.
+async fn van_ban_bang(
+    State(app): St,
+    AxPath(id): AxPath<String>,
+    Query(p): Query<BangQ>,
+) -> Response {
+    if !app.ids.contains(&id) {
+        return (StatusCode::NOT_FOUND, Html(html::not_found(&app))).into_response();
+    }
+    let Some(phep) = app.cua_van_ban.vao().await else {
+        return dang_dong(&app);
+    };
+    let app2 = app.clone();
+    let r = tokio::task::spawn_blocking(move || {
+        let _phep = phep;
+        search::load_doc(&app2.data_root, &id).map(|d| bang::trang(&app2, &d, p.q.trim(), p.trang))
+    });
+    match r.await {
+        Ok(Ok(s)) => Html(s).into_response(),
+        r => {
+            if let Ok(Err(e)) = r {
+                eprintln!("Không đọc được văn bản: {e:#}");
+            }
+            (
+                StatusCode::INTERNAL_SERVER_ERROR,
+                Html(html::server_error(&app)),
+            )
+                .into_response()
+        }
+    }
+}
+
 pub(crate) const STYLE_CSS: &str = concat!(include_str!("style.css"), include_str!("nhat.css"));
 pub(crate) const APP_JS: &str = include_str!("app.js");
 /// Logo động (SVG tự chạy khi nhúng bằng thẻ ảnh); trang nhà cũng lấy file này cho thẻ dẫn.
@@ -1555,6 +1596,7 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/luat-nhat/tim", get(nhat::tim))
         .route("/luat-nhat/{khoa}", get(nhat::luat))
         .route("/van-ban/{id}", get(van_ban))
+        .route("/van-ban/{id}/bang", get(van_ban_bang))
         .route("/static/style.css", get(style))
         .route("/static/app.js", get(app_js))
         .route("/static/logo.svg", get(logo))
