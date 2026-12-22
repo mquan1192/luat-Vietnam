@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1400",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1400/thoa-thuan-ve-viec-thanh-lap-uy-ban-hon-hop-ve-hop-tac-kinh-te-van-hoa-khoa-hoc-ky-thuat-va-thuong",
+  "fetched_at": "2026-12-22T05:27:29.206710427Z",
+  "page_sha256": "d792a4337624121a88d885a3c330ef80098bad8987356ccca8955359ee50ebe3",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1400",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "02/05/1994",
+    "Ngày hiệu lực": "02/05/1994",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thoả thuận về việc thành lập Ủy ban hỗn hợp về hợp tác kinh tế, văn hoá, khoa học kỹ thuật và thương mại giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa Hồi giáo I-ran [Dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1400-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/8cee3855-25ff-42ca-ba90-c7d0effc6a0b",
+      "path": "raw/dieuuoc/HB1400/HB1400-1.pdf",
+      "sha256": "9f94b5a2cb7aaf9633abc978337964df620a255e1d91c605426e9b0ad45af1a9",
+      "bytes": 120788,
+      "content_type": "application/pdf"
+    }
+  ]
+}

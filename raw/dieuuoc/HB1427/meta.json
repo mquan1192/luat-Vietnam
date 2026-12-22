@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1427",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1427/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-lien-bang-nga-ve-khuyen",
+  "fetched_at": "2026-12-22T05:26:46.642046737Z",
+  "page_sha256": "ddd7a24778908db67a18ba2b936a17246af8eeef383e8efa054b2f98b01085b9",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1427",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "16/06/1994",
+    "Ngày hiệu lực": "03/07/1996",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Liên bang Nga về khuyến khích và bảo hộ đầu tư",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1427-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/19eaa3bc-28ff-4073-be26-dd9d75411e97",
+      "path": "raw/dieuuoc/HB1427/HB1427-1.pdf",
+      "sha256": "35a2da3ff6d40b40121de73a265c98c093f90979814807c5ea39852f8235745e",
+      "bytes": 704962,
+      "content_type": "application/pdf"
+    }
+  ]
+}

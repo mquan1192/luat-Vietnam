@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1251",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1251/hiep-dinh-giua-chinh-phu-chxchn-viet-nam-va-chinh-phu-cong-hoa-xinh-ga-po-ve-khuyen-khich-va-bao-ho",
+  "fetched_at": "2026-12-22T05:30:48.052623349Z",
+  "page_sha256": "1e2ae237eea601726082da97dffb62a6a5af88b724d3983dd666297a6cb827c2",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1251",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "29/10/1992",
+    "Ngày hiệu lực": "25/12/1992",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ CHXCHN Việt Nam và Chính phủ Cộng hòa Xinh-ga-po về khuyến khích và bảo hộ đầu tư",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1251-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/653f5e81-308d-4cc7-b9b0-52bc6330cdbe",
+      "path": "raw/dieuuoc/HB1251/HB1251-1.pdf",
+      "sha256": "fe02d6e2b011b1e467188d8e4497838d57208cef66b36f4eb3056d6b052cbe2f",
+      "bytes": 982707,
+      "content_type": "application/pdf"
+    }
+  ]
+}

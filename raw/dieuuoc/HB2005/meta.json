@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2005",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2005/hiep-uoc-bien-gioi-tren-dat-lien-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-nuoc-cong-hoa-nhan",
+  "fetched_at": "2026-12-22T05:18:03.244124188Z",
+  "page_sha256": "9bdad44e4da8c81b96080b17375feb82413c909d981dc58fce8a1d93dcab9d47",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2005",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "30/12/1999",
+    "Ngày hiệu lực": "06/07/2000",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp ước biên giới trên đất liền giữa nước Cộng hoà xã hội chủ nghĩa Việt Nam và nước Cộng hoà Nhân dân Trung Hoa",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2005-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/da1dbc9b-b0a2-4af1-89d8-5b25c4c7dd2c",
+      "path": "raw/dieuuoc/HB2005/HB2005-1.pdf",
+      "sha256": "d7e1fce8a732f1b979fcb9f37dc47ec15314388c5db56a1b4583b7873cca4a0e",
+      "bytes": 9663262,
+      "content_type": "application/pdf"
+    }
+  ]
+}

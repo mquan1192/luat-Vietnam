@@ -334,15 +334,17 @@ pub fn trang(app: &App, l: Loc, page: usize) -> String {
             };
             let _ = write!(
                 s,
-                r#"<tr><td class="num">{}</td><td>{}<br><small>{}{}</small></td><td class="num">{}{}</td><td>{}<a href="{}" rel="noopener nofollow">Trang nguồn</a></td></tr>"#,
+                r#"<tr><td class="num">{}</td><td>{}<br><small><span>{}</span>{}</small></td><td class="num">{}{}</td><td>{}<a href="{}" rel="noopener nofollow">Trang nguồn</a></td></tr>"#,
                 ngay(&m.d.ngay_ky),
                 match &vb {
-                    Some(id) => format!(r#"<a href="{b}/van-ban/{id}">{}</a>"#, esc(&ten)),
-                    None => esc(&ten),
+                    Some(id) => {
+                        format!(r#"<a href="{b}/van-ban/{id}" data-ten>{}</a>"#, esc(&ten))
+                    }
+                    None => format!("<span data-ten>{}</span>", esc(&ten)),
                 },
                 esc(m.chu_de),
                 if dich {
-                    " · bản dịch không chính thức"
+                    "<br><span>bản dịch không chính thức</span>"
                 } else {
                     ""
                 },
@@ -350,7 +352,7 @@ pub fn trang(app: &App, l: Loc, page: usize) -> String {
                 if m.d.ngay_hieu_luc.is_empty() {
                     String::new()
                 } else {
-                    format!(" từ {}", ngay(&m.d.ngay_hieu_luc))
+                    format!("<br>từ {}", ngay(&m.d.ngay_hieu_luc))
                 },
                 match &vb {
                     Some(id) => format!(r#"<a href="{b}/van-ban/{id}">Đọc</a> · "#),

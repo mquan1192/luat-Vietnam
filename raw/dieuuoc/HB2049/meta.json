@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2049",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2049/hiep-dinh-tai-tro-du-an-dau-tu-nang-cap-chat-luong-cong-truong-xu-ly-rac-go-cat-tp-ho-chi-minh-giua",
+  "fetched_at": "2026-12-22T05:16:20.059432031Z",
+  "page_sha256": "ad12e3f14dd7c4f0060352daaca35cb98ef64feb6ea6ef9aa8d5990d0b443eb3",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2049",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/05/2000",
+    "Ngày hiệu lực": "24/05/2000",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định tài trợ Dự án đầu tư nâng cấp chất lượng công trường xử lý rác Gò Cát - TP. Hồ Chí Minh giữa Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Hà Lan [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2049-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/df669bd6-447e-4bcd-a326-7c9a4bd95256",
+      "path": "raw/dieuuoc/HB2049/HB2049-1.pdf",
+      "sha256": "1df00df6c280f69273355d306002b91854a295ee49958fc5425734c8001fb561",
+      "bytes": 4398446,
+      "content_type": "application/pdf"
+    }
+  ]
+}

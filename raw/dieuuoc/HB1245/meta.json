@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1245",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1245/hiep-dinh-thuong-mai-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong",
+  "fetched_at": "2026-12-22T05:30:49.843514362Z",
+  "page_sha256": "9d1eb03ee274c1416bb8284b34fb5e29018a059440d774f66ea7c478fcf4cdb8",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1245",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/09/1992",
+    "Ngày hiệu lực": "31/05/1993",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định thương mại giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Xinh-ga-po",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1245-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b3ec8dbf-f2c2-485a-9f2d-d1d6885bb071",
+      "path": "raw/dieuuoc/HB1245/HB1245-1.pdf",
+      "sha256": "445e520e38e43f821fe170e18510c88f3c30bcf403c15f201dfbc6fa2adc4d83",
+      "bytes": 306453,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1440",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1440/hiep-dinh-thuong-mai-va-hop-tac-kinh-te-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-niu-di-lan",
+  "fetched_at": "2026-12-22T05:26:42.120613022Z",
+  "page_sha256": "1bca8b0e872acfc91d7c6f7fea92edc573645c29e97a867882d386e8ae945658",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1440",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "18/07/1994",
+    "Ngày hiệu lực": "18/07/1994",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định thương mại và hợp tác kinh tế giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Niu Di-lân",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1440-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/03100d05-25e9-4043-af14-ff90e9293f33",
+      "path": "raw/dieuuoc/HB1440/HB1440-1.pdf",
+      "sha256": "1d9383a5f027a203b1f639ee056ccf11a6ce3ed39057c8bd00ae3cca38862b93",
+      "bytes": 381643,
+      "content_type": "application/pdf"
+    }
+  ]
+}

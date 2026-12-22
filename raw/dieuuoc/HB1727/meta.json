@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1727",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1727/hiep-dinh-lanh-su-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-vuong-quoc-cam-pu-chia",
+  "fetched_at": "2026-12-22T05:21:52.245087316Z",
+  "page_sha256": "38f2d6955123402bb74bd5a28258ea33f6d1b868cfe25291eea9346e5298e639",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1727",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "27/02/1997",
+    "Ngày hiệu lực": "26/05/2006",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định Lãnh sự giữa nước Cộng hoà xã hội chủ nghĩa Việt Nam và Vương quốc Cam-pu-chia",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1727-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/bef9e19e-7b9e-4f53-9bff-6f2dfaecc8bb",
+      "path": "raw/dieuuoc/HB1727/HB1727-1.pdf",
+      "sha256": "73cb641ab1e4e579fd5b4dc78236b67d2c21bccf39c6cede8dd4fb7e97260b8d",
+      "bytes": 4937796,
+      "content_type": "application/pdf"
+    }
+  ]
+}

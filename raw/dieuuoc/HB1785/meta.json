@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1785",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1785/nghi-dinh-thu-sua-doi-va-bo-sung-hiep-dinh-ve-quy-che-bien-gioi-quoc-gia-giua-cong-hoa-xa-hoi-chu",
+  "fetched_at": "2026-12-22T05:21:11.958733606Z",
+  "page_sha256": "aa25fd2d886b9b7f1266b5e0fb68c014dd30dead7a4d3a043e17dd41cd360046",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1785",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "31/08/1997",
+    "Ngày hiệu lực": "02/07/1998",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Nghị định thư sửa đổi và bổ sung Hiệp định về quy chế biên giới quốc gia giữa Cộng hoà xã hội chủ nghĩa Việt Nam và Cộng hoà Dân chủ Nhân dân Lào ký ngày 1/3/1990",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1785-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/9f6e79ac-e1e0-49bc-a373-4fdc8b046836",
+      "path": "raw/dieuuoc/HB1785/HB1785-1.pdf",
+      "sha256": "a15c82bc2f8dc71d08834b20fb91b102accb430ea5797b3f1689b793fd27c5b5",
+      "bytes": 331061,
+      "content_type": "application/pdf"
+    }
+  ]
+}

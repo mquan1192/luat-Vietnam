@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1114",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1114/hiep-dinh-thuong-mai-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-hoi",
+  "fetched_at": "2026-12-22T05:14:40.166043056Z",
+  "page_sha256": "c095df55c8ffa773b2e560d4a571b8ac406b398fe96b8b0ec7b3c12096fe4080",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1114",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "03/05/2001",
+    "Ngày hiệu lực": "29/10/2001",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định thương mại giữa Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hoà Hồi giáo Pa-ki-xtan",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1114-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/9c03239a-7fc1-4c58-aff2-b8bec3da6464",
+      "path": "raw/dieuuoc/HB1114/HB1114-1.pdf",
+      "sha256": "9ef49d4efaa4d54d8eb57f9544aa37c34deaa83c087dcf8603c327ed4cc006cd",
+      "bytes": 5967600,
+      "content_type": "application/pdf"
+    }
+  ]
+}

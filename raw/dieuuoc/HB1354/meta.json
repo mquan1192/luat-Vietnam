@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1354",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1354/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-u-do-be",
+  "fetched_at": "2026-12-22T05:28:02.688463949Z",
+  "page_sha256": "aeb1ada8c3f1d3fc4efe7ee74236a8f917d33d730ee18d1dda67488720a3c654",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1354",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "03/02/1994",
+    "Ngày hiệu lực": "17/01/1996",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hoà U-dơ-bê-ki-xtan về hợp tác kinh tế - thương mại",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1354-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/51ea4b6c-fee6-4bfb-a66f-4f95a5377eed",
+      "path": "raw/dieuuoc/HB1354/HB1354-1.pdf",
+      "sha256": "49e01ae44ea895d6da730a5eb65b73bf298da317073b972eed9696377ed69ee4",
+      "bytes": 398741,
+      "content_type": "application/pdf"
+    }
+  ]
+}

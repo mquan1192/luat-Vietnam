@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1127",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1127/hiep-dinh-hop-tac-kinh-te-van-hoa-khoa-hoc-ky-thuat-va-thuong-mai-giua-chinh-phu-nuoc-cong-hoa-xa",
+  "fetched_at": "2026-12-22T05:32:14.776014062Z",
+  "page_sha256": "4eb86429d5176a98a1d3d9c849dc82360caf8826b3e331f300c72ab62e22f149",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1127",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "10/06/1991",
+    "Ngày hiệu lực": "10/06/1991",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định hợp tác kinh tế, văn hoá, khoa học kỹ thuật và thương mại giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Y-ê-men",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1127-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/0d699ddc-c21f-40d2-856e-de87baa6ddbc",
+      "path": "raw/dieuuoc/HB1127/HB1127-1.pdf",
+      "sha256": "fb18c22d1a6a231a46feba9efdc15dee146212383b2ac7789c33d5f01730b748",
+      "bytes": 1145237,
+      "content_type": "application/pdf"
+    }
+  ]
+}

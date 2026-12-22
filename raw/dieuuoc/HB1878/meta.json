@@ -1,0 +1,44 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1878",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1878/hiep-dinh-tuong-tro-tu-phap-ve-cac-van-de-dan-su-va-hinh-su-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam",
+  "fetched_at": "2026-12-22T05:19:17.242116418Z",
+  "page_sha256": "13096363a9a270794007da3ef44f7bf5f908808e9bf6a935aa51bf7bf8e53f9f",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1878",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "19/10/1998",
+    "Ngày hiệu lực": "25/12/1999",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định Tương trợ tư pháp về các vấn đề dân sự và hình sự giữa Cộng hoà xã hội chủ nghĩa Việt Nam và Cộng hoà Nhân dân Trung Hoa",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1878-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/bd5e72f2-916a-401f-b9b5-172343fbbb3b",
+      "path": "raw/dieuuoc/HB1878/HB1878-1.pdf",
+      "sha256": "274a7a83e18906aedbde776cf4487004265db410053ec8a4903a807721219414",
+      "bytes": 15657528,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB1878-2.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/27f47c52-48db-47d4-b940-67982320cbb5",
+      "path": "raw/dieuuoc/HB1878/HB1878-2.pdf",
+      "sha256": "abdf1a2687b3890c18c3422ad7423844f681fd266a2b391174952290b32b8dd2",
+      "bytes": 512996,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "HB1878-3.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/6fabb5a7-cc78-422b-bef4-c737460c9f7b",
+      "path": "raw/dieuuoc/HB1878/HB1878-3.pdf",
+      "sha256": "cfafe4068af5bfca57bc9ed0da8b85e2dc05943f452adc077e7bb739ead61c99",
+      "bytes": 41106,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -5,6 +5,7 @@ pub mod anh_bang;
 pub mod bang;
 pub mod bien_bao;
 pub mod co_quan;
+pub mod da_ngu;
 pub mod doi;
 pub mod giao_thong;
 pub mod hang_cho;
@@ -1446,6 +1447,18 @@ async fn app_js() -> Response {
         .into_response()
 }
 
+/// Từ điển của app.js cho bản tiếng Anh, tiếng Nhật.
+async fn dich_js(nn: da_ngu::Nn) -> Response {
+    (
+        [
+            (header::CONTENT_TYPE, "text/javascript; charset=utf-8"),
+            (header::CACHE_CONTROL, CACHE_LONG),
+        ],
+        da_ngu::js(nn),
+    )
+        .into_response()
+}
+
 async fn font(AxPath(name): AxPath<String>) -> Response {
     match FONTS.iter().find(|(n, _)| *n == name) {
         Some((_, bytes)) => (
@@ -1465,7 +1478,12 @@ async fn font(AxPath(name): AxPath<String>) -> Response {
 /// trang nhà phải thêm các dòng này (xem README, mục "Máy tìm kiếm").
 async fn robots(State(app): St) -> Response {
     let b = &app.base;
-    let mut s = format!("User-agent: *\nAllow: {b}/\nDisallow: {b}/tim\nDisallow: {b}/goi-y\nDisallow: {b}/luat-nhat/tim\n");
+    let mut s = format!("User-agent: *\nAllow: {b}/\n");
+    for nn in da_ngu::Nn::HET {
+        for d in ["/tim", "/goi-y", "/luat-nhat/tim"] {
+            s.push_str(&format!("Disallow: {b}{}{d}\n", nn.tien_to()));
+        }
+    }
     if let Some(u) = &app.site_url {
         s.push_str(&format!("Sitemap: {u}/sitemap.xml\n"));
     }
@@ -1491,15 +1509,17 @@ async fn sitemap(State(app): St) -> Response {
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 "#,
     );
-    for p in [
-        "/",
-        "/danh-muc",
-        "/tong-hop",
-        "/thay-doi",
-        "/quoc-te",
-        "/huong-dan",
-    ] {
-        s.push_str(&format!("<url><loc>{u}{p}</loc></url>\n"));
+    for nn in da_ngu::Nn::HET {
+        for p in [
+            "/",
+            "/danh-muc",
+            "/tong-hop",
+            "/thay-doi",
+            "/quoc-te",
+            "/huong-dan",
+        ] {
+            s.push_str(&format!("<url><loc>{u}{}{p}</loc></url>\n", nn.tien_to()));
+        }
     }
     if app.muc_phat.is_some() {
         s.push_str(&format!("<url><loc>{u}{}</loc></url>\n", giao_thong::DUONG));
@@ -1837,6 +1857,8 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/thay-doi/{moi}/{cu}", get(thay_the))
         .route("/static/style.css", get(style))
         .route("/static/app.js", get(app_js))
+        .route("/static/dich-en.js", get(|| dich_js(da_ngu::Nn::En)))
+        .route("/static/dich-ja.js", get(|| dich_js(da_ngu::Nn::Ja)))
         .route("/static/logo.svg", get(logo))
         .route("/static/icons/{name}", get(icon))
         .route("/favicon.ico", get(favicon))
@@ -1856,7 +1878,11 @@ pub fn router(app: Arc<App>) -> Router {
             .route(&format!("{}/", app.base), get(home).with_state(app.clone()))
             .nest(&app.base, inner)
     };
-    r.layer(tower_http::compression::CompressionLayer::new())
+    // Lớp ngôn ngữ đổi đường dẫn (/en/tim → /tim) nên phải nằm ngoài bộ định tuyến.
+    Router::new()
+        .fallback_service(r)
+        .layer(axum::middleware::from_fn_with_state(app, da_ngu::lop))
+        .layer(tower_http::compression::CompressionLayer::new())
         .layer(SetResponseHeaderLayer::if_not_present(
             header::CONTENT_SECURITY_POLICY,
             HeaderValue::from_static(csp()),

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2275",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2275/hiep-dinh-thuong-mai-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong",
+  "fetched_at": "2026-12-22T05:13:52.054908277Z",
+  "page_sha256": "353e5ba1c90c710d8f93ba8707e381083e35e1bc9470e7809d57ba2d89c7a29b",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2275",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "03/05/2002",
+    "Ngày hiệu lực": "03/07/2002",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định Thương mại giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa dân chủ nhân dân Triều Tiên",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2275-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/165eaf6f-9034-41f4-aadc-68207d1a69a9",
+      "path": "raw/dieuuoc/HB2275/HB2275-1.pdf",
+      "sha256": "a250d8b40c5ff4872dd00e53b1e5468a99b095da422d28dfc04d6652d3668222",
+      "bytes": 9770098,
+      "content_type": "application/pdf"
+    }
+  ]
+}

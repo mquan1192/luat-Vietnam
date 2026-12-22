@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1180",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1180/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-phi-lip",
+  "fetched_at": "2026-12-22T05:31:02.115846434Z",
+  "page_sha256": "e3c133e8c3e1863a469fd048690ff1215048559139b01f661d0255431b035877",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1180",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "27/02/1992",
+    "Ngày hiệu lực": "14/02/1993",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Phi-líp-pin về khuyến khích và bảo hộ đầu tư [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1180-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/a468c418-5443-4af6-8db9-cc656a2713ff",
+      "path": "raw/dieuuoc/HB1180/HB1180-1.pdf",
+      "sha256": "583075c7c03456b738a60c03922031b1bd8ce5aee5d3b66c13e30bcf4a7b56b9",
+      "bytes": 460960,
+      "content_type": "application/pdf"
+    }
+  ]
+}

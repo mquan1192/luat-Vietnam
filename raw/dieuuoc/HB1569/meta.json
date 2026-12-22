@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1569",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1569/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-lit-va",
+  "fetched_at": "2026-12-22T05:25:12.970594529Z",
+  "page_sha256": "45be74f8bb58c253506238635131a4075c7ab1ee6fcc085c1beafb211d12db80",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1569",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "27/09/1995",
+    "Ngày hiệu lực": "24/04/2003",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hoà Lít-va về khuyến khích và bảo hộ đầu tư",
+    "Trạng thái": "Hết hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1569-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/3de8dfc9-ebbe-461d-a9b2-29b7fc01ba2f",
+      "path": "raw/dieuuoc/HB1569/HB1569-1.pdf",
+      "sha256": "2ec1aefddc515c2e4e154e87c137200569d5d5dac1ca9af94ec40d4a394e1685",
+      "bytes": 948721,
+      "content_type": "application/pdf"
+    }
+  ]
+}

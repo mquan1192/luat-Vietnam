@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1132",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1132/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-xa-hoi-chu-nghia",
+  "fetched_at": "2026-12-22T05:32:10.718733466Z",
+  "page_sha256": "51f4a83fdd4b357aec003f7f89500f1ff2e96d93a4410a5d65d8ab08ca9d639a",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1132",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "15/08/1991",
+    "Ngày hiệu lực": "15/08/1991",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa xã hội chủ nghĩa Xô Viết Liên bang Nga (về củng cố và phát triển hợp tác kinh tế - thương mại giữa hai nước)",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1132-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/5cc88d74-5887-4854-8567-e5352ecd4387",
+      "path": "raw/dieuuoc/HB1132/HB1132-1.pdf",
+      "sha256": "8b043d3a84928d0aabae7671548ad5f6b62d3b5baf2e8d987840b2a8ae876a8d",
+      "bytes": 772916,
+      "content_type": "application/pdf"
+    }
+  ]
+}

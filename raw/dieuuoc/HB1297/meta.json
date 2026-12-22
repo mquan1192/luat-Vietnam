@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1297",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1297/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-hung-ga",
+  "fetched_at": "2026-12-22T05:29:53.231567501Z",
+  "page_sha256": "e8b338b8c9bf0d7786a7ebe3fa1487b376e1858ec9c15da273937a8112cf9e93",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1297",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "04/05/1993",
+    "Ngày hiệu lực": "01/08/1993",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Hung-ga-ri về việc miến thị thực cho công dân hai nước mang hộ chiếu ngoại giao và hộ chiếu công vụ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1297-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/1ce532aa-8e48-4546-b8b5-a12d04213242",
+      "path": "raw/dieuuoc/HB1297/HB1297-1.pdf",
+      "sha256": "497a67cee263bcafce3d1fffddeb63b7007af2768b9df43dd73c9944e3697034",
+      "bytes": 135584,
+      "content_type": "application/pdf"
+    }
+  ]
+}

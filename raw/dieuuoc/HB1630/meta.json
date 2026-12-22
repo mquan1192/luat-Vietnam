@@ -1,0 +1,27 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1630",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1630/hiep-dinh-thuong-mai-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-y-e-men",
+  "fetched_at": "2026-12-22T05:24:17.395543654Z",
+  "page_sha256": "859905359592c0467c7db46302195acd7d1f48fb5c663bc39a4479795290e2b4",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1630",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "22/03/1996",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định thương mại giữa Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hoà Y-ê-men [dịch không chính thức]",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1630-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/af2146d2-365e-4aee-bc75-3c54a3969b2c",
+      "path": "raw/dieuuoc/HB1630/HB1630-1.pdf",
+      "sha256": "041291860319698053e8a019f2afec8a45b2740c797a3b5eb7dacde052050ef9",
+      "bytes": 194697,
+      "content_type": "application/pdf"
+    }
+  ]
+}

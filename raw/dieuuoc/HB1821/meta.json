@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1821",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1821/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-in-do-ne",
+  "fetched_at": "2026-12-22T05:21:03.853989120Z",
+  "page_sha256": "17f73b902b713b018c52d7c4d8bb59ca915462ab0e4f0abbf3ed503534030130",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1821",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "22/12/1997",
+    "Ngày hiệu lực": "10/02/1999",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hoà In-đô-nê-xi-a về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1821-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e3ff0922-8877-4f72-a87d-3fe1cbb3c789",
+      "path": "raw/dieuuoc/HB1821/HB1821-1.pdf",
+      "sha256": "d953323b97daa4b726ab98e57493a9c28929acca864811f5a6c78d9205894825",
+      "bytes": 39095148,
+      "content_type": "application/pdf"
+    }
+  ]
+}

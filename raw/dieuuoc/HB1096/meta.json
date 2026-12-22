@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1096",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1096/hiep-dinh-kinh-te-thuong-mai-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu",
+  "fetched_at": "2026-12-22T05:28:35.348606367Z",
+  "page_sha256": "866cc6e21dc1a6443419c7a4f678130a8862cd78f697ef14eb25d690116808ba",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1096",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "15/11/1993",
+    "Ngày hiệu lực": "25/02/1995",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định kinh tế thương mại giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hoà Chi-lê",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1096-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/78f0cf5c-2c20-4fdc-8b72-9890b9b37847",
+      "path": "raw/dieuuoc/HB1096/HB1096-1.pdf",
+      "sha256": "9d690e35f1740d9e0babf17b25c167ff20d086172bb4046bb8fb28bf5ca60322",
+      "bytes": 7229870,
+      "content_type": "application/pdf"
+    }
+  ]
+}

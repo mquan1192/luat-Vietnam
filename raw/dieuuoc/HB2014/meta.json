@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2014",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2014/hiep-dinh-hop-tac-ve-nuoi-con-nuoi-giua-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-cong-hoa-phap",
+  "fetched_at": "2026-12-22T05:17:41.122535035Z",
+  "page_sha256": "562bc0c71e247059efe0e635851fb49e3a0ac01f40b26f0bdeab0ec9cb79a515",
+  "attrs": {
+    "Chủ đề": "Quyền con người",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2014",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "01/02/2000",
+    "Ngày hiệu lực": "01/11/2000",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định hợp tác về nuôi con nuôi giữa Cộng hoà xã hội chủ nghĩa Việt Nam và Cộng hoà Pháp",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2014-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/3e28a68a-db22-4501-b32f-400d8eac433a",
+      "path": "raw/dieuuoc/HB2014/HB2014-1.pdf",
+      "sha256": "e20eaf51058525e0c6de268d363dbca8eb6111b76d296d626da20452efdfa27b",
+      "bytes": 2516901,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1810",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1810/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-ca-na-da-ve-tranh-danh-thue",
+  "fetched_at": "2026-12-22T05:21:10.298153476Z",
+  "page_sha256": "9b4e88af3357cf0013458e9f9735cb737c2585cb34ba64fdd378813aa4a85bca",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1810",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "14/11/1997",
+    "Ngày hiệu lực": "16/12/1998",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hoà Xã hội chủ nghĩa Việt Nam và Chính phủ Ca-na-đa về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1810-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/b8f2fbaf-0adf-4fd8-a414-186443650a93",
+      "path": "raw/dieuuoc/HB1810/HB1810-1.pdf",
+      "sha256": "6f74dead6a66225ce3d190cbe3ebfbd6519c7ff6fafbb120eb175ee9b6a09c31",
+      "bytes": 3303507,
+      "content_type": "application/pdf"
+    }
+  ]
+}

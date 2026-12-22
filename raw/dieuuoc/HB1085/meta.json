@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1085",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1085/thoa-thuan-ve-nhung-nguyen-tac-co-ban-giai-quyet-van-de-bien-gioi-lanh-tho-giua-cong-hoa-xa-hoi-chu",
+  "fetched_at": "2026-12-22T05:29:00.189152719Z",
+  "page_sha256": "4f61ade7d7fdb330a6207dd6c8cdf56948ea594bfe67184b428c5371c79c840c",
+  "attrs": {
+    "Chủ đề": "Biển, biên giới, lãnh thổ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1085",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "19/10/1993",
+    "Ngày hiệu lực": "19/10/1993",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thoả thuận về những nguyên tắc cơ bản giải quyết vấn đề biên giới lãnh thổ giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Cộng hòa nhân dân Trung Hoa",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1085-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/586128d8-0528-43ae-a49a-26ccb6ed6c52",
+      "path": "raw/dieuuoc/HB1085/HB1085-1.pdf",
+      "sha256": "5cae73a17f342bbbdf015371d13a09a29463f35d6c9c4395472c8240367b35b2",
+      "bytes": 4480359,
+      "content_type": "application/pdf"
+    }
+  ]
+}

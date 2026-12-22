@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1434",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1434/thoa-thuan-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-an-gie",
+  "fetched_at": "2026-12-22T05:26:43.744542744Z",
+  "page_sha256": "12c56468bde37bbebe224fca2b4c23f3759b0fb88837c5b3e694b0098eb34dc9",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1434",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "30/06/1994",
+    "Ngày hiệu lực": "02/01/1995",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thoả thuận giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hoà An-giê-ri Dân chủ và Nhân dân về việc miễn thị thực cho công dân hai nước mang hộ chiếu ngoại giao và hộ chiếu công vụ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1434-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/7bb5a7ed-b29a-4a2c-9467-ccad6094b658",
+      "path": "raw/dieuuoc/HB1434/HB1434-1.pdf",
+      "sha256": "b5832937423fb8eb99aaf0c4baf3a43ca6ea2ec1ccb1ae0ac1e7f8ef7d511e7e",
+      "bytes": 316617,
+      "content_type": "application/pdf"
+    }
+  ]
+}

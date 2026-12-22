@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2086",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2086/hiep-dinh-tuong-tro-tu-phap-va-phap-ly-ve-cac-van-de-dan-su-gia-dinh-lao-dong-va-hinh-su-giua-cong",
+  "fetched_at": "2026-12-22T05:15:43.660295839Z",
+  "page_sha256": "ab73e518831c9d61abf5cd01fae0bdbadd52bef8ef6faf3ea8d4d01741ae3b45",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2086",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "14/09/2000",
+    "Ngày hiệu lực": "17/10/2001",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định tương trợ tư pháp và pháp lý về các vấn đề dân sự, gia đình, lao động và hình sự giữa Cộng hoà xã hội chủ nghĩa Việt Nam và Cộng hoà Bê-la-rút",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2086-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e6be7f96-ea51-4be6-ae8c-c3a41e2c453b",
+      "path": "raw/dieuuoc/HB2086/HB2086-1.pdf",
+      "sha256": "7648f3bdd12e6c9cf74de94995964a6ad8be9d5427314850ba8eada823bb61c1",
+      "bytes": 11635413,
+      "content_type": "application/pdf"
+    }
+  ]
+}

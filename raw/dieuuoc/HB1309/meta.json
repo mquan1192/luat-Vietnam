@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1309",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1309/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-lien-bang-nga-ve-tranh",
+  "fetched_at": "2026-12-22T05:29:52.081911724Z",
+  "page_sha256": "7de15e4c833239be47855b9d14d1c2893d5b7b9cfbf1ade81eeffd150080bb48",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1309",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "27/05/1993",
+    "Ngày hiệu lực": "21/03/1996",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Liên bang Nga về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1309-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/dd2e3fa2-d400-4501-a4fb-796686437970",
+      "path": "raw/dieuuoc/HB1309/HB1309-1.pdf",
+      "sha256": "d1100f549d32d9984a6277c7f476f12f28b2ad9d844bb61e87037ba23267e481",
+      "bytes": 2166958,
+      "content_type": "application/pdf"
+    }
+  ]
+}

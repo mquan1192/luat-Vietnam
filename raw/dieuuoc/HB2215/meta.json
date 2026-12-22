@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2215",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2215/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-phan-lan",
+  "fetched_at": "2026-12-22T05:14:08.323367481Z",
+  "page_sha256": "df50c48b9351ebb3b8ec050c244ca163a0f0da59f79e6aeb8669184e6457946e",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2215",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "21/11/2001",
+    "Ngày hiệu lực": "26/11/2002",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hoà Phần Lan về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với thuế đánh vào thu nhập",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2215-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e7dc41e2-139f-40e2-aa7f-2269a775f0b6",
+      "path": "raw/dieuuoc/HB2215/HB2215-1.pdf",
+      "sha256": "f3824737ba58130cd165a1a09ffbd0ff1cb96c5f860dce1326d8798a7e211078",
+      "bytes": 793654,
+      "content_type": "application/pdf"
+    }
+  ]
+}

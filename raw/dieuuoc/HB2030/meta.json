@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB2030",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB2030/hiep-dinh-tuong-tro-tu-phap-ve-cac-van-de-dan-su-gia-dinh-va-hinh-su-giua-cong-hoa-xa-hoi-chu-nghia",
+  "fetched_at": "2026-12-22T05:17:29.475265152Z",
+  "page_sha256": "7aa29359f731be8584ccba8d6070d2b26e6193810188b27024a3582e4a028e15",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB2030",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "17/04/2000",
+    "Ngày hiệu lực": "13/06/2002",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định tương trợ tư pháp về các vấn đề dân sự, gia đình và hình sự giữa Cộng hoà xã hội chủ nghĩa Việt Nam và Mông Cổ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB2030-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/59205300-f5b4-425f-998a-ab3665f1c411",
+      "path": "raw/dieuuoc/HB2030/HB2030-1.pdf",
+      "sha256": "6f6f1fccf806f07748fd010e02a6954f31b8a699c8257ac26ab14e594cb6f957",
+      "bytes": 1448445,
+      "content_type": "application/pdf"
+    }
+  ]
+}

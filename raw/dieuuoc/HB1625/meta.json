@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1625",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1625/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-dai-cong-quoc-luc-xam-bua",
+  "fetched_at": "2026-12-22T05:24:23.792872402Z",
+  "page_sha256": "c2bc06bb7c4998a09e7b099079cd3aba5fbd8ac533db78dda94e42823425aea3",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1625",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "04/03/1996",
+    "Ngày hiệu lực": "19/05/1998",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hoà Xã hội chủ nghĩa Việt Nam và Chính phủ Đại Công quốc Lúc-xăm-bua về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập và vào tài sản",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1625-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/7a5f8ef3-4d1e-4780-ba21-c7208593cf49",
+      "path": "raw/dieuuoc/HB1625/HB1625-1.pdf",
+      "sha256": "73300912e3ef8089abc28aa7359d89aeac85f43d96440d294861ad0a17a43fb0",
+      "bytes": 2345881,
+      "content_type": "application/pdf"
+    }
+  ]
+}

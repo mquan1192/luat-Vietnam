@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1731",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1731/hiep-dinh-thuong-mai-va-hop-tac-kinh-te-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh",
+  "fetched_at": "2026-12-22T05:21:40.823056856Z",
+  "page_sha256": "6234a8d9f313e37de6259403dd9fb5d5ef8db70c9112d3d4fd12787fd7455fe3",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1731",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/03/1997",
+    "Ngày hiệu lực": "05/08/1997",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định thương mại và hợp tác kinh tế giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa Ấn Độ",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1731-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/19756557-0b57-40d7-a1d5-bb7da0a57b84",
+      "path": "raw/dieuuoc/HB1731/HB1731-1.pdf",
+      "sha256": "f1f1bcc500d987daf4f997da35cbf29697c057d202a12a3064e0f3aa9874237f",
+      "bytes": 502076,
+      "content_type": "application/pdf"
+    }
+  ]
+}

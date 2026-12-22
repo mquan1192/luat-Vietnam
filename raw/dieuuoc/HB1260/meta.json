@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1260",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1260/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-ac-me-ni-a-ve",
+  "fetched_at": "2026-12-22T05:30:38.831672342Z",
+  "page_sha256": "15f0edf1d3d6cc9e472b4a228f63cb012a05e862a0e7c069a85f1eba9fded9f3",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1260",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "13/12/1992",
+    "Ngày hiệu lực": "28/04/1993",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa Ác-mê-ni-a về khuyến khích và bảo hộ đầu tư",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1260-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/3e451d65-210e-40e2-b4c8-e47acf6ee1e6",
+      "path": "raw/dieuuoc/HB1260/HB1260-1.pdf",
+      "sha256": "9c558bd30b2bdeeb041a37a38e6f45e72414d128c6017e1d63d2fec72b77ee48",
+      "bytes": 18571669,
+      "content_type": "application/pdf"
+    }
+  ]
+}

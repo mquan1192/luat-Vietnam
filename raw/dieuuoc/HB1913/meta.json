@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1913",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1913/hiep-dinh-tuong-tro-tu-phap-ve-cac-van-de-dan-su-giua-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va",
+  "fetched_at": "2026-12-22T05:18:22.650122951Z",
+  "page_sha256": "bafe7938bc22b4452f1f4423948f52279e6fd89741e8f052e1ba9dbb980d60f3",
+  "attrs": {
+    "Chủ đề": "Tương trợ tư pháp, dẫn độ",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1913",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/02/1999",
+    "Ngày hiệu lực": "01/05/2001",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định Tương trợ tư pháp về các vấn đề dân sự giữa nước Cộng hoà xã hội chủ nghĩa Việt Nam và nước Cộng hoà Pháp",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1913-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/0ded0adc-665c-4885-8388-828d55e41f4d",
+      "path": "raw/dieuuoc/HB1913/HB1913-1.pdf",
+      "sha256": "b6cc570cc5ab955b881dace41fe97068d5f4d84ef5670ae264552efd0404fac2",
+      "bytes": 226419,
+      "content_type": "application/pdf"
+    }
+  ]
+}

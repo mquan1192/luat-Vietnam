@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1856",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1856/thu-trao-doi-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-in-do-ne-xi-a",
+  "fetched_at": "2026-12-22T05:19:19.340064321Z",
+  "page_sha256": "5abf77ffd04f540be7b2df950d481bc94b74dfef4e17d221caf516f0df0ea318",
+  "attrs": {
+    "Chủ đề": "Thị thực, lãnh sự",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1856",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "19/08/1998",
+    "Ngày hiệu lực": "18/09/1998",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Thư trao đổi giữa Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hoà In-đô-nê-xi-a về miễn thị thực cho những người mang hộ chiếu ngoại giao, hộ chiếu công vụ và cấp nhanh visa cho những người mang hộ chiếu phổ thông",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1856-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/304e08ee-a616-4777-8b30-41fbb4277cf5",
+      "path": "raw/dieuuoc/HB1856/HB1856-1.pdf",
+      "sha256": "72b5cdbcb96c1a49fed139c9cde5e61ca716a61794f9ba23faea687e1e75c3a1",
+      "bytes": 163591,
+      "content_type": "application/pdf"
+    }
+  ]
+}

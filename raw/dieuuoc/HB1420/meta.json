@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1420",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1420/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-u-crai-na-ve-khuyen-khich",
+  "fetched_at": "2026-12-22T05:26:49.344277039Z",
+  "page_sha256": "62802945c215935ed3946822b22d3a6e00334d3c71a8642e7b0403e22480097a",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1420",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/06/1994",
+    "Ngày hiệu lực": "08/12/1994",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp đinh giữa Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ U-crai-na về khuyến khích và bảo hộ đầu tư",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1420-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/17375637-016b-43cd-be22-e85f860253f6",
+      "path": "raw/dieuuoc/HB1420/HB1420-1.pdf",
+      "sha256": "59910b860b937dab1bc77d5d21f391b318b8138eb22d59c0394779b992491b15",
+      "bytes": 947110,
+      "content_type": "application/pdf"
+    }
+  ]
+}

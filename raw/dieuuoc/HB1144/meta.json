@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1144",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1144/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-vuong-quoc-thai-lan-ve",
+  "fetched_at": "2026-12-22T05:32:07.666199544Z",
+  "page_sha256": "f3ed6cb9c53051b48ed03244f72f192562992591fd5c837da7a947034253abdc",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1144",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "30/10/1991",
+    "Ngày hiệu lực": "07/02/1992",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hòa xã hội Chủ nghĩa Việt Nam và Chính phủ Vương quốc Thái Lan về khuyến khích và bảo hộ đầu tư",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1144-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/4ffb8f9a-21b1-4556-8b8d-a2f7a4864194",
+      "path": "raw/dieuuoc/HB1144/HB1144-1.pdf",
+      "sha256": "c3f6ec8539a0fa79f36efca7a6b86b5cff90ac4162352a412c1beebf309be64c",
+      "bytes": 19531278,
+      "content_type": "application/pdf"
+    }
+  ]
+}

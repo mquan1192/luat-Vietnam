@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1909",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1909/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-tad-gi",
+  "fetched_at": "2026-12-22T05:18:35.557279743Z",
+  "page_sha256": "031c92f7cae386b1455d9b1dda8ffed3de2611546e52290fe842b313b7484d54",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1909",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "19/01/1999",
+    "Ngày hiệu lực": "20/05/1999",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hoà Tad-gi-ki-stan về hợp tác kinh tế - thương mại",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1909-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e7c84517-4f0e-49bd-b612-2aa13a439bbf",
+      "path": "raw/dieuuoc/HB1909/HB1909-1.pdf",
+      "sha256": "e7b5d897c760a232df363020e45ea109067d07d0edbeb8eae55df5d3432ad32a",
+      "bytes": 5208248,
+      "content_type": "application/pdf"
+    }
+  ]
+}

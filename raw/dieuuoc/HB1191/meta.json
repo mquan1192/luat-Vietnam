@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1191",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1191/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-be-la-rut-ve-hop",
+  "fetched_at": "2026-12-22T05:31:00.152984364Z",
+  "page_sha256": "f862fa66c52dd8cd0299bfed3d017c8a5d670646ffbbdf7320dcdd11c595ecf2",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1191",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "19/03/1992",
+    "Ngày hiệu lực": "19/04/1997",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hoà Xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa Bê-la-rút về hợp tác kinh tế - thương mại",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1191-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e360616d-68c2-45ec-84ad-336e51e668d9",
+      "path": "raw/dieuuoc/HB1191/HB1191-1.pdf",
+      "sha256": "e44b8c1cc575dbafca159f5b130f0e1c14258191a2e46d6ba8e59b429203af12",
+      "bytes": 471868,
+      "content_type": "application/pdf"
+    }
+  ]
+}

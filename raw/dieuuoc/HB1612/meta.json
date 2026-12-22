@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1612",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1612/hiep-dinh-ve-hop-tac-kinh-te-khoa-hoc-ky-thuat-nong-nghiep-va-thuong-mai-giua-chinh-phu-cong-hoa-xa",
+  "fetched_at": "2026-12-22T05:25:03.742997309Z",
+  "page_sha256": "5cea5e84cbf14612f3307cb810cd4847665fb0c9f804a113c20e471a12e60541",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1612",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "24/01/1996",
+    "Ngày hiệu lực": "16/09/1996",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định về hợp tác kinh tế, khoa học, kỹ thuật, nông nghiệp và thương mại giữa Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Nhà nước I-xra-en",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1612-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/df30130d-bf4f-4261-8098-82003956fb97",
+      "path": "raw/dieuuoc/HB1612/HB1612-1.pdf",
+      "sha256": "7604683fbf418d28128611633ff2520c10d76e2824b4adf12781aeffe676444b",
+      "bytes": 324639,
+      "content_type": "application/pdf"
+    }
+  ]
+}

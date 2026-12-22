@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1213",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1213/hiep-dinh-giua-chinh-phu-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-cong-hoa-phap-ve-khuyen",
+  "fetched_at": "2026-12-22T05:30:58.066788929Z",
+  "page_sha256": "86b1f35a33ffdad64eb827bb8f9ae404023cc5c40160671a2183a61f7d5a1503",
+  "attrs": {
+    "Chủ đề": "Đầu tư",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1213",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "26/05/1992",
+    "Ngày hiệu lực": "16/06/1994",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Cộng hòa Pháp về khuyến khích và bảo hộ đầu tư",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1213-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e99c5c81-d58d-4050-8cdc-54ebc1d17a98",
+      "path": "raw/dieuuoc/HB1213/HB1213-1.pdf",
+      "sha256": "b1a55819f95715b0bf6b889239a1fb7fee6b4fdf707089731dfba55a5913df9c",
+      "bytes": 627332,
+      "content_type": "application/pdf"
+    }
+  ]
+}
