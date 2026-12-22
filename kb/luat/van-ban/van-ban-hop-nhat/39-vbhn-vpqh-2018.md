@@ -7,7 +7,7 @@ ngay_ban_hanh: 2018-12-10
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-39-vbhn-vpqh-28589.htm
 fetched_at: 2026-12-13T06:01:38.330279866+00:00
-linh_vuc: ["Hình sự, an ninh, quốc phòng", "Tài chính, thuế, ngân hàng"]
+linh_vuc: ["Hình sự, an ninh, quốc phòng", "Giáo dục, khoa học, thông tin"]
 tinh_trang: con_hieu_luc
 ---
 
@@ -22,7 +22,7 @@ tinh_trang: con_hieu_luc
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Giáo dục quốc phòng và an ninh. |
-| Lĩnh vực (tự phân loại) | Hình sự, an ninh, quốc phòng; Tài chính, thuế, ngân hàng |
+| Lĩnh vực (tự phân loại) | Hình sự, an ninh, quốc phòng; Giáo dục, khoa học, thông tin |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn

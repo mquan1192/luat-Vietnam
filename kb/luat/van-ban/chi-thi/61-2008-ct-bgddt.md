@@ -7,7 +7,7 @@ ngay_ban_hanh: 2008-11-12
 ngay_hieu_luc: 2008-12-11
 nguon: https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=117191
 fetched_at: 2026-08-08T12:13:09+00:00
-linh_vuc: ["Tài chính, thuế, ngân hàng", "Giáo dục, khoa học, thông tin"]
+linh_vuc: ["Giáo dục, khoa học, thông tin"]
 tinh_trang: con_hieu_luc
 ---
 
@@ -22,7 +22,7 @@ tinh_trang: con_hieu_luc
 | Ngày hiệu lực | 11/12/2008 |
 | Người ký | Phạm Vũ Luận |
 | Trích yếu | Về tăng cường công tác phòng, chống HIV/AIDS trong ngành giáo dục |
-| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng; Giáo dục, khoa học, thông tin |
+| Lĩnh vực (tự phân loại) | Giáo dục, khoa học, thông tin |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 | Tình trạng trên vbpl.vn (bản chụp 08/08/2026) | Còn hiệu lực |
 
