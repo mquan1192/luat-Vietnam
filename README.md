@@ -128,6 +128,8 @@ Nguồn chính thống thứ hai, Hệ thống văn bản Chính phủ (vanban.c
 ./target/release/luat dieu-hanh --tu-nam 2025   # danh sách văn bản chỉ đạo điều hành (--moi-nhat: chỉ 500 văn bản mới nhất mỗi năm)
 ./target/release/luat an-le                  # án lệ của Tòa án nhân dân tối cao, cập nhật trạng thái áp dụng
 ./target/release/luat dieu-uoc               # danh mục điều ước quốc tế (Bộ Ngoại giao): thuộc tính và liên kết
+./target/release/luat nhat                   # nguyên văn luật Nhật Bản từ e-Gov (docs/LUAT_NHAT.md)
+./target/release/luat nhat --soat            # soát bản dịch tiếng Việt với nguyên văn đang có
 python3 tools/vbpl_nap.py                    # tình trạng hiệu lực và văn bản thiếu, từ bản sao công khai của vbpl.vn (pip install duckdb)
 ./target/release/luat ocr                    # nhận dạng chữ cho PDF scan, trang scan lẫn trong PDF, ảnh scan (cần tesseract-ocr, tesseract-ocr-vie)
 ./target/release/luat nhung --mo-hinh mo-hinh   # kho vectơ cho tìm theo nghĩa (cần mô hình, xem mục Web tra cứu)
@@ -237,6 +239,7 @@ File chạy (`luat`, `luat-web`) do GitHub Actions build, máy nhà chỉ tải 
 - Logo: `/static/logo.svg` (`image/svg+xml`, cache 1 ngày, URL cố định không kèm mã phiên bản) để trang nhà nhúng bằng thẻ ảnh.
 - Chỉ mục ở `/var/lib/qlaw/index` (`LUAT_INDEX`, nằm trong `ReadWritePaths`). Khi dữ liệu đổi, `luat-web` chỉ dọn nội dung bên trong thư mục này rồi dựng lại, không xóa chính thư mục, nên chạy được với `ProtectSystem=strict`.
 - Trả lời soạn sẵn: `data/tra-loi/<mã>.md`, mỗi file một thẻ (công thức, bảng tổng hợp) hiện trên cùng trang kết quả khi câu tìm khớp dòng `khop`. Mỗi thẻ ghi điều luật làm căn cứ kèm băm nội dung điều; điều đổi, văn bản hết hiệu lực hoặc có văn bản mới sửa đổi thì thẻ tự ẩn. `luat tra-loi` liệt kê thẻ cần soát (mã thoát 2 khi có); đọc lại căn cứ xong thì `luat tra-loi --ghi` để ghi băm mới. Thẻ `trang_thai: ban-nhap` không hiện, trừ khi đặt `LUAT_TRA_LOI_NHAP=1` để duyệt; xem mọi thẻ ở `/tra-loi`.
+- Văn bản mới 3 tháng ở trang tổng quan (`src/web/moi.rs`): tám nhóm, xếp theo trích yếu, không gợi ra nhóm nào thì theo bộ ban hành; `/danh-muc?gan=3t&nhom=<khóa>` là danh sách đầy đủ. Dấu "Mới thêm" so với danh sách mã lưu trong `localStorage` (`luat-da-xem`) của trình duyệt, máy chủ không ghi gì.
 - Sơ đồ quan hệ: câu tìm gọi đúng tên một văn bản có từ hai quan hệ trở lên thì trang kết quả có sơ đồ văn bản có trước, văn bản đó, văn bản ra sau; trang văn bản có cùng sơ đồ, thu gọn. Vẽ ngay phía máy chủ bằng HTML và CSS, không cần JavaScript.
 - Câu tìm không có kết quả (hoặc phải bỏ bớt một từ mới có kết quả) ghi vào `<LUAT_INDEX>/nhat-ky/tim-khong-ra.tsv`, ba cột: ngày, loại, câu tìm. Loại là `khong` (không có kết quả), `noi` (phải bỏ bớt từ), `kem` (AI chọn cho điểm thấp mọi điều đầu) hoặc `sai` (người dùng bấm "Kết quả này sai?"). Không ghi địa chỉ IP, giờ hay trình duyệt; câu có thư điện tử hoặc dãy 9 chữ số trở lên thì bỏ qua. File quá 1 MB thì đổi tên thành `.tsv.cu` (đè bản cũ) và ghi file mới; thư mục này được giữ khi dựng lại chỉ mục. Xem câu hay gặp: `cut -f3 /opt/luat/index/nhat-ky/tim-khong-ra.tsv | sort | uniq -c | sort -rn | head -30`. Tắt bằng `LUAT_NHAT_KY=0`.
 - Nếu bản phát hành đã được tạo tay trên trang Releases trước khi workflow chạy, workflow chỉ đưa file lên (`gh release upload --clobber`).
