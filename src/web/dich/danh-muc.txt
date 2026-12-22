@@ -246,17 +246,17 @@ ja: 改正、細則、代替、一部廃止の文書を検出すると、右の�
 en: On the document page, the map is in the collapsed "Relation map" section at the top.
 ja: 文書ページでは、上部の折りたたみ「関係図」にあります。
 
-Với luật sửa đổi, trang <a>Thay đổi gì?</a> đặt chữ trước khi sửa cạnh chữ sau khi sửa: chữ bỏ đi gạch ngang, chữ thêm vào gạch chân.
-en: For amending laws, the <a>What changed?</a> page puts the text before and after side by side: removed words are struck through, added words underlined.
-ja: 改正法については、<a>改正内容</a>ページで改正前と改正後の文を並べます。削除は取り消し線、追加は下線で示します。
+Với luật, nghị định sửa đổi, trang <a>Thay đổi gì?</a> đặt chữ trước khi sửa cạnh chữ sau khi sửa: chữ bỏ đi gạch ngang, chữ thêm vào gạch chân.
+en: For amending laws and decrees, the <a>What changed?</a> page puts the text before and after side by side: removed words are struck through, added words underlined.
+ja: 改正法と改正政令については、<a>改正内容</a>ページで改正前と改正後の文を並べます。削除は取り消し線、追加は下線で示します。
 
-Với luật mới thay cả luật cũ, trang ghép từng điều mới với điều cũ gần giống nhất theo tên và nội dung; "chưa thấy" chỉ có nghĩa là máy không tìm được điều tương ứng.
-en: For a new law replacing an old one, each new article is matched with the most similar old article by title and content; "not found" only means the machine found no counterpart.
-ja: 旧法全体に代わる新法では、条名と内容から最も近い旧条を対応させます。「見当たらない」は、機械が対応する条を見つけられなかったという意味にすぎません。
+Với văn bản mới thay cả văn bản cũ, trang ghép từng điều mới với điều cũ gần giống nhất theo tên và nội dung; "chưa thấy" chỉ có nghĩa là máy không tìm được điều tương ứng.
+en: For a new document replacing an old one, each new article is matched with the most similar old article by title and content; "not found" only means the machine found no counterpart.
+ja: 旧文書全体に代わる新文書では、条名と内容から最も近い旧条を対応させます。「見当たらない」は、機械が対応する条を見つけられなかったという意味にすぎません。
 
-Ở trang của luật gốc, điều nào đã bị sửa có ghi chú ngay dưới tên điều.
-en: On the original law's page, amended articles carry a note under their title.
-ja: 元の法律のページでは、改正された条の条名の下に注記があります。
+Ở trang của văn bản gốc, điều nào đã bị sửa có ghi chú ngay dưới tên điều.
+en: On the original document's page, amended articles carry a note under their title.
+ja: 元の文書のページでは、改正された条の条名の下に注記があります。
 
 Nút A−/A+ ở đầu văn bản đổi cỡ chữ (trình duyệt nhớ lựa chọn); nút In in cả văn bản kèm Phiếu nguồn.
 en: The A−/A+ buttons at the top change the text size (the browser remembers it); Print prints the whole document with its Source record.
@@ -290,9 +290,9 @@ Công điện, thông báo, quyết định cá biệt của Chính phủ, Thủ
 en: Dispatches, notices and individual decisions of the Government, the Prime Minister and the Government Office are on a separate page, <a>Administrative documents</a>: only number, date and abstract are kept; read the text at the source.
 ja: 政府、首相、政府官房の公電、通知、個別決定は別ページ<a>行政運営文書</a>にあります。番号、日付、要旨のみを収録し、本文は出典でご覧ください。
 
-<a>Xem điều cũ cạnh điều mới</a> của từng luật sửa đổi, và luật mới so với luật cũ mà nó thay.
-en: <a>See old and new articles side by side</a> for each amending law, and each new law against the one it replaces.
-ja: 改正法ごとに<a>旧条文と新条文を並べて表示</a>し、新法はそれが置き換える旧法と比較できます。
+<a>Xem điều cũ cạnh điều mới</a> của từng luật, nghị định sửa đổi, và văn bản mới so với văn bản cũ mà nó thay.
+en: <a>See old and new articles side by side</a> for each amending law or decree, and each new document against the one it replaces.
+ja: 改正法・改正政令ごとに<a>旧条文と新条文を並べて表示</a>し、新文書はそれが置き換える旧文書と比較できます。
 
 Kho chưa thu nhóm văn bản này.
 en: This group of documents has not been collected yet.

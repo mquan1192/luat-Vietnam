@@ -175,7 +175,7 @@ fn closes_quote(line: &str, last: Option<u32>, r: &Re) -> bool {
     let next = matches!((last, leading_int(&c[1])), (Some(l), Some(n)) if n == l + 1);
     let rest = c.get(2).map_or("", |m| m.as_str()).to_lowercase();
     // "Điều 8. Sửa đổi, bổ sung Điều 22 như sau:" ngay sau Điều 7 là điều kế tiếp của văn bản sửa đổi.
-    let lenh = ["sửa đổi", "bổ sung", "bãi bỏ", "thay thế"]
+    let lenh = ["sửa đổi", "sửa tên", "bổ sung", "bãi bỏ", "thay thế"]
         .iter()
         .any(|k| rest.starts_with(k))
         && [
@@ -184,6 +184,8 @@ fn closes_quote(line: &str, last: Option<u32>, r: &Re) -> bool {
             "điểm",
             "biểu mẫu",
             "phụ lục",
+            "chương",
+            "mục",
             "cụm từ",
             "nghị định",
             "luật",
@@ -1067,6 +1069,23 @@ mod tests {
         assert_eq!(n[2].tieu_de, "XỬ PHẠT");
         assert_eq!(n[4].kind, Kind::Cuoi);
         assert!(!tach_sot(&mut n), "đã tách thì không đổi nữa");
+    }
+
+    /// Nguồn mất dấu ” đóng: "Điều 2. Sửa tên ..." vẫn là điều kế tiếp của văn bản sửa đổi.
+    #[test]
+    fn dieu_sua_ten_dong_ngoac() {
+        let r = re();
+        assert!(closes_quote(
+            "Điều 2. Sửa tên gọi của Chương III như sau:",
+            Some(1),
+            r
+        ));
+        assert!(!closes_quote(
+            "Điều 9. Sửa tên gọi của Chương III như sau:",
+            Some(1),
+            r
+        ));
+        assert!(!closes_quote("Điều 2. Hồ sơ đăng ký", Some(1), r));
     }
 
     #[test]
