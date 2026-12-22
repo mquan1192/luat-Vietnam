@@ -865,7 +865,7 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
   }
 })();
 
-/* ---------- Công cụ tính: thêm dấu ngăn hàng nghìn khi rời ô số tiền; đưa con trỏ tới ô sai đầu tiên ---------- */
+/* ---------- Công cụ tính: thêm dấu ngăn hàng nghìn khi rời ô số tiền ---------- */
 (() => {
   for (const o of document.querySelectorAll('[data-tien]')) {
     o.addEventListener('blur', () => {
@@ -873,5 +873,4 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
       if (/^[1-9]\d{3,14}$/.test(s)) o.value = (+s).toLocaleString('vi-VN');
     });
   }
-  document.querySelector('.ct-f [aria-invalid]')?.focus();
 })();

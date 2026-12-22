@@ -1,7 +1,8 @@
 //! Trang `/tinh`: công cụ tính lương hưu, thuế thu nhập cá nhân từ tiền lương, trợ cấp thôi việc.
 //!
-//! Biểu mẫu GET, máy chủ tính và dựng kết quả nên tắt JavaScript vẫn dùng được. Phép tính nằm ở
-//! `src/tinh.rs`; mỗi dòng kết quả dẫn tới điều luật, các điều đó phải có trong `data/tinh/*.md`.
+//! Biểu mẫu gửi bằng POST để lương, thu nhập không nằm trong địa chỉ trang, nhật ký máy chủ hay bộ
+//! đệm trung gian. Máy chủ tính và dựng kết quả nên tắt JavaScript vẫn dùng được. Query chỉ dùng cho
+//! số ví dụ và tab "Cả năm". Phép tính nằm ở `src/tinh.rs`; mỗi dòng kết quả dẫn tới điều luật, các điều đó phải có trong `data/tinh/*.md`.
 
 use std::collections::HashMap;
 use std::fmt::Write;
@@ -532,6 +533,8 @@ struct Khung {
     lede: &'static str,
     /// Dãy nút trên biểu mẫu (tháng, năm).
     tab: String,
+    /// Query giữ lại khi gửi biểu mẫu (kỳ tính thuế).
+    ky: &'static str,
     form: String,
     /// Kết quả; `None` khi chưa nhập.
     kq: Option<String>,
@@ -563,8 +566,8 @@ pub fn trang(app: &App, khoa: &str, p: &HashMap<String, String>, nay: NaiveDate)
     }
     let _ = write!(
         s,
-        r##"{}<div class="ct"><form class="ct-f" action="{b}{DUONG}/{khoa}#kq" method="get" aria-label="{}">{}<button class="pbtn">Tính</button></form><section class="ct-k" id="kq" aria-labelledby="kq-h">"##,
-        k.tab, c.ten, k.form
+        r##"{}<div class="ct"><form class="ct-f" action="{b}{DUONG}/{khoa}{}#kq" method="post" aria-label="{}">{}<button class="pbtn">Tính</button></form><section class="ct-k" id="kq" tabindex="-1" aria-labelledby="kq-h">"##,
+        k.tab, k.ky, c.ten, k.form
     );
     if !n.loi.is_empty() {
         s.push_str(r#"<div role="alert"><h2 id="kq-h">Chưa tính được</h2><p class="ct-duoi">Sửa các ô sau rồi bấm lại nút Tính:</p><ul class="ct-luu">"#);
@@ -574,7 +577,9 @@ pub fn trang(app: &App, khoa: &str, p: &HashMap<String, String>, nay: NaiveDate)
         s.push_str("</ul></div>");
     } else if let Some(kq) = &k.kq {
         s.push_str(kq);
-        s.push_str(r#"<p class="soan-ft">Các số đã nhập nằm trong địa chỉ trang: gửi liên kết này là gửi cả các số đó.</p>"#);
+        s.push_str(
+            r#"<p class="soan-ft">Số anh chị nhập chỉ dùng để tính, trang không lưu lại.</p>"#,
+        );
     } else {
         let _ = write!(
             s,
@@ -767,6 +772,7 @@ fn trang_huu(app: &App, n: &mut Nhap, nay: NaiveDate) -> Khung {
     Khung {
         lede: "Tính tuổi nghỉ hưu, tháng bắt đầu nhận lương hưu, tỷ lệ hưởng và số tiền mỗi tháng theo Luật Bảo hiểm xã hội 2024.",
         tab: String::new(),
+        ky: "",
         form: f,
         kq,
         vi_du: "gioi=nam&ts=3&ns=1966&dn=32&dt=4&bq=10.000.000&dien=thuong",
@@ -1043,7 +1049,6 @@ fn trang_thue(app: &App, n: &mut Nhap, nay: NaiveDate) -> Khung {
 
     let mut f = String::new();
     if ky == Ky::Nam {
-        f.push_str(r#"<input type="hidden" name="ky" value="nam">"#);
         f.push_str(&n.o_tien(
             "tn",
             TN,
@@ -1119,6 +1124,7 @@ fn trang_thue(app: &App, n: &mut Nhap, nay: NaiveDate) -> Khung {
             nay_la(Ky::Thang),
             nay_la(Ky::Nam)
         ),
+        ky: if ky == Ky::Nam { "?ky=nam" } else { "" },
         form: f,
         kq,
         vi_du: if ky == Ky::Nam {
@@ -1425,6 +1431,7 @@ fn trang_thoi(app: &App, n: &mut Nhap) -> Khung {
     Khung {
         lede: "Tính số tiền người sử dụng lao động phải trả khi hợp đồng lao động chấm dứt, theo Bộ luật Lao động 2019.",
         tab: String::new(),
+        ky: "",
         form: f,
         kq,
         vi_du: "ly=thoi&ln=16&lt=4&bn=10&bt=0&luong=12.000.000",

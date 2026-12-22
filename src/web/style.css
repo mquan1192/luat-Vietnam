@@ -1346,6 +1346,7 @@ h3 .nml-moi,.tbl .nml-moi{display:inline-block;margin-left:8px;font-style:normal
 .ct-dv{display:flex;align-items:center;gap:10px}.ct-dv>span{color:var(--mute);font-size:15px;white-space:nowrap}
 .ct-dv input,.ct-dv select{flex:1;width:100%;min-height:48px;padding:0 14px;border:1px solid var(--edge);border-radius:10px;background:var(--paper);color:var(--ink);font-size:16px;font-variant-numeric:tabular-nums}
 .ct-dv.ngan{flex:0 1 auto}.ct-dv.ngan input,.ct-dv.ngan select{flex:0 1 auto;width:84px}.ct-hai{display:flex;flex-wrap:wrap;gap:10px 22px}
+.ct-k:focus{outline:none}
 .ct-dv [aria-invalid]{border:2px solid var(--pri)}
 .ct-g{margin:6px 0 0;color:var(--mute);font-size:14px;line-height:1.5}.ct-g.ct-sau{margin:-12px 0 20px}.ct-loi{margin:6px 0 0;color:var(--pri);font-size:14px;font-weight:600;line-height:1.5}
 .ct-ch{display:grid;gap:2px}.ct-ch label{display:flex;gap:10px;align-items:flex-start;min-height:44px;padding:9px 0;margin:0;font-weight:400;line-height:1.5;cursor:pointer}

@@ -1768,14 +1768,29 @@ async fn tinh_chinh(State(app): St) -> Html<String> {
     Html(tinh::chinh(&app))
 }
 
-/// Công cụ tính; số nhập nằm ở query nên tắt JavaScript vẫn dùng được.
+/// Công cụ tính: trang trống, số ví dụ, kỳ tính thuế.
 async fn tinh_cong_cu(
     State(app): St,
     AxPath(k): AxPath<String>,
     Query(p): Query<HashMap<String, String>>,
 ) -> Response {
-    match tinh::trang(&app, &k, &p, html::today_vn()) {
-        Some(s) => Html(s).into_response(),
+    tinh_ra(app, &k, &p).await
+}
+
+/// Số người dùng nhập gửi trong thân POST để không vào địa chỉ trang và nhật ký truy cập.
+async fn tinh_cong_cu_gui(
+    State(app): St,
+    AxPath(k): AxPath<String>,
+    Query(mut p): Query<HashMap<String, String>>,
+    axum::Form(nhap): axum::Form<HashMap<String, String>>,
+) -> Response {
+    p.extend(nhap);
+    tinh_ra(app, &k, &p).await
+}
+
+async fn tinh_ra(app: Arc<App>, k: &str, p: &HashMap<String, String>) -> Response {
+    match tinh::trang(&app, k, p, html::today_vn()) {
+        Some(s) => ([(header::CACHE_CONTROL, "no-store")], Html(s)).into_response(),
         None => not_found(State(app)).await,
     }
 }
@@ -1904,7 +1919,12 @@ pub fn router(app: Arc<App>) -> Router {
         .route(tra_bang::DUONG, get(tra_bang_chinh))
         .route(luong_vung::DUONG, get(luong_vung_trang))
         .route(tinh::DUONG, get(tinh_chinh))
-        .route("/tinh/{khoa}", get(tinh_cong_cu))
+        .route(
+            "/tinh/{khoa}",
+            get(tinh_cong_cu)
+                .post(tinh_cong_cu_gui)
+                .layer(axum::extract::DefaultBodyLimit::max(8 * 1024)),
+        )
         .route("/tra-bang/{khoa}", get(tra_bang_nhom))
         .route(ban_dich::DUONG, get(trang_ban_dich))
         .route("/luat-nhat", get(nhat::chinh))

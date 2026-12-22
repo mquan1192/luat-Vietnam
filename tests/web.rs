@@ -311,6 +311,16 @@ fn get(base: &str, path: &str) -> reqwest::blocking::Response {
 }
 
 fn get_site(base: &str, path: &str, site_url: Option<&str>) -> reqwest::blocking::Response {
+    gui(base, path, site_url, None)
+}
+
+/// `than` có thì gửi POST dạng biểu mẫu, không thì GET.
+fn gui(
+    base: &str,
+    path: &str,
+    site_url: Option<&str>,
+    than: Option<&'static str>,
+) -> reqwest::blocking::Response {
     let ten = format!(
         "http{}{}{}",
         base.len(),
@@ -347,13 +357,20 @@ fn get_site(base: &str, path: &str, site_url: Option<&str>) -> reqwest::blocking
                 axum::serve(l, luat::web::router(app)).await.unwrap();
             });
     });
-    reqwest::blocking::Client::builder()
+    let c = reqwest::blocking::Client::builder()
         .no_proxy()
         .build()
-        .unwrap()
-        .get(format!("http://{addr}{path}"))
-        .send()
-        .unwrap()
+        .unwrap();
+    let url = format!("http://{addr}{path}");
+    match than {
+        Some(t) => c
+            .post(url)
+            .header("content-type", "application/x-www-form-urlencoded")
+            .body(t),
+        None => c.get(url),
+    }
+    .send()
+    .unwrap()
 }
 
 #[test]
@@ -2706,4 +2723,28 @@ fn cong_cu_tinh_theo_van_ban_trong_repo() {
     let h = tinh::trang(&load_app(&root), "thoi-viec", &HashMap::new(), nay).unwrap();
     assert!(h.contains("có thể đã đổi"));
     let _ = fs::remove_dir_all(&root);
+}
+
+/// Lương, thu nhập gửi trong thân POST: không có trong địa chỉ trang, không vào bộ đệm.
+#[test]
+fn cong_cu_tinh_khong_de_so_o_dia_chi() {
+    let r = gui(
+        "/luat",
+        "/luat/en/tinh/thue-tncn?ky=nam",
+        None,
+        Some("tn=600.000.000&bh=55.000.000&pt=12"),
+    );
+    assert_eq!(r.status(), 200);
+    assert_eq!(r.headers()["cache-control"], "no-store");
+    assert!(r.url().as_str().ends_with("/luat/en/tinh/thue-tncn?ky=nam"));
+    let h = r.text().unwrap();
+    assert!(h.contains("Personal income tax for the year"), "{h}");
+    assert!(h.contains(r#"action="/luat/en/tinh/thue-tncn?ky=nam#kq" method="post""#));
+    // Số đã nhập chỉ nằm trong ô nhập, không nằm trong liên kết nào của trang.
+    assert!(h.contains(r#"value="600.000.000""#));
+    assert!(!h.contains("tn=600"));
+
+    let dai: &'static str = Box::leak("tn=1&".repeat(4000).into_boxed_str());
+    let r = gui("/luat", "/luat/tinh/thue-tncn", None, Some(dai));
+    assert_eq!(r.status(), 413);
 }
