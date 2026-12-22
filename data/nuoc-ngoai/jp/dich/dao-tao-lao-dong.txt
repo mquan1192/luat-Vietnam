@@ -1,0 +1,99 @@
+// Luật Đào tạo lao động (育成就労法), phần trích. Bản dịch tham khảo, xem docs/LUAT_NHAT.md.
+// 単独型 = "kiểu tự tiếp nhận"; 監理型 = "kiểu có quản lý"; 育成就労実施者 = "nơi tiếp nhận đào tạo lao động";
+// 監理支援機関 = "cơ quan hỗ trợ quản lý"; 機構 = "Tổ chức Đào tạo lao động người nước ngoài".
+~ 第一章　総則 = Chương I. Quy định chung
+~ 第二章　育成就労 = Chương II. Đào tạo lao động
+~ 第一節　育成就労計画 = Mục 1. Kế hoạch đào tạo lao động
+~ 第二節　監理支援機関 = Mục 2. Cơ quan hỗ trợ quản lý
+~ 第三節　育成就労外国人の保護 = Mục 3. Bảo vệ người nước ngoài đào tạo lao động
+~ 第四節　補則 = Mục 4. Quy định bổ sung
+~ 第五章　罰則 = Chương V. Quy định xử phạt
+
+@ 1 3c7e7c58a59b
+# Mục đích
+1: Luật này quy định nguyên tắc cơ bản về đào tạo lao động, làm rõ trách nhiệm của nhà nước và các bên, lập chế độ công nhận kế hoạch đào tạo lao động và cấp phép cơ quan hỗ trợ quản lý, cùng với Luật Quản lý xuất nhập cảnh và công nhận người tị nạn (Chính lệnh số 319 năm Chiêu Hòa 26, tức năm 1951; sau đây gọi là "Luật Quản lý nhập cảnh") và pháp luật khác về xuất nhập cảnh, Luật Tiêu chuẩn lao động (Luật số 49 năm Chiêu Hòa 22, tức năm 1947), Luật An toàn vệ sinh lao động (Luật số 57 năm Chiêu Hòa 47, tức năm 1972) và pháp luật khác về lao động, bảo đảm đào tạo lao động được thực hiện đúng và bảo vệ người nước ngoài đào tạo lao động, qua đó đào tạo nhân lực có kỹ năng đòi hỏi kiến thức hoặc kinh nghiệm ở mức tương đối thuộc các ngành đào tạo lao động, đồng thời bảo đảm nhân lực cho các ngành đó.
+
+@ 3 31e06606ea18
+# Nguyên tắc cơ bản
+1: Đào tạo lao động phải được thực hiện trong môi trường giúp tiếp thu đúng đắn kỹ năng đòi hỏi kiến thức hoặc kinh nghiệm ở mức tương đối thuộc các ngành đào tạo lao động, và có thể chế bảo vệ người nước ngoài đào tạo lao động để người đó chuyên tâm vào việc đào tạo lao động.
+
+@ 6 1285b1931602
+# Trách nhiệm của người nước ngoài đào tạo lao động
+1: Người nước ngoài đào tạo lao động phải chuyên tâm vào việc đào tạo lao động và cố gắng tiếp thu kỹ năng đòi hỏi kiến thức hoặc kinh nghiệm ở mức tương đối thuộc các ngành đào tạo lao động.
+
+@ 8-2 12319fb7c5a2
+# Xin đổi nơi tiếp nhận (chuyển chỗ làm)
+1: Khi muốn đổi nơi tiếp nhận đào tạo lao động, người nước ngoài đào tạo lao động có thể đề đạt bằng văn bản nguyện vọng đó, theo bộ lệnh của bộ chủ quản, với một trong những nơi quy định tại từng điểm sau tùy theo loại người:
+1.1: Người nước ngoài đào tạo lao động kiểu tự tiếp nhận: nơi tiếp nhận kiểu tự tiếp nhận đang đào tạo lao động cho người đó, hoặc Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú và Bộ trưởng Bộ Y tế, Lao động và Phúc lợi
+1.2: Người nước ngoài đào tạo lao động kiểu có quản lý: nơi tiếp nhận kiểu có quản lý đang đào tạo lao động cho người đó, cơ quan hỗ trợ quản lý đang hỗ trợ quản lý nơi tiếp nhận đó, hoặc Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú và Bộ trưởng Bộ Y tế, Lao động và Phúc lợi
+2: Khi nhận đề đạt theo khoản trước, nơi tiếp nhận kiểu tự tiếp nhận phải báo không chậm trễ cho Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú và Bộ trưởng Bộ Y tế, Lao động và Phúc lợi, theo bộ lệnh của bộ chủ quản, họ tên của người đã đề đạt và những nội dung khác do bộ lệnh đó quy định.
+3: Khi nhận đề đạt theo khoản 1, nơi tiếp nhận kiểu có quản lý phải thông báo không chậm trễ cho cơ quan hỗ trợ quản lý đang hỗ trợ quản lý mình, theo bộ lệnh của bộ chủ quản, họ tên của người đã đề đạt và những nội dung khác do bộ lệnh đó quy định.
+4: Trường hợp việc đào tạo lao động do nơi tiếp nhận đã nhận đề đạt theo khoản 1 thực hiện là đào tạo lao động do nhiều pháp nhân tại Nhật Bản có quan hệ công ty mẹ và công ty con hoặc quan hệ mật thiết khác do bộ lệnh của bộ chủ quản tại khoản 1 Điều trước quy định cùng thực hiện (sau đây gọi là "đào tạo lao động của các pháp nhân có quan hệ mật thiết"), nơi tiếp nhận đó phải thông báo cho các nơi tiếp nhận khác cùng thực hiện việc đào tạo lao động đó, theo bộ lệnh của bộ chủ quản, họ tên của người đã đề đạt và những nội dung khác do bộ lệnh đó quy định.
+5: Trường hợp việc đào tạo lao động kiểu có quản lý do nơi tiếp nhận đã nhận đề đạt theo khoản 1 thực hiện là đào tạo lao động kiểu có quản lý theo hình thức phái cử, nơi tiếp nhận đó phải thông báo cho các nơi tiếp nhận khác cùng thực hiện việc đào tạo lao động đó, theo bộ lệnh của bộ chủ quản, họ tên của người đã đề đạt và những nội dung khác do bộ lệnh đó quy định. Trong trường hợp này, nếu nơi tiếp nhận đã nhận đề đạt là nơi nhận phái cử tại Nhật Bản thì thông báo theo khoản 3 phải do chủ doanh nghiệp phái cử tại Nhật Bản đã nhận thông báo theo câu trước của khoản này thực hiện.
+6: Khi nhận đề đạt theo khoản 1, cơ quan hỗ trợ quản lý phải, theo bộ lệnh của bộ chủ quản, báo không chậm trễ cho Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú và Bộ trưởng Bộ Y tế, Lao động và Phúc lợi họ tên của người đã đề đạt và những nội dung khác do bộ lệnh đó quy định, đồng thời thông báo cho nơi tiếp nhận kiểu có quản lý đang đào tạo lao động cho người đó.
+7: Khi nhận thông báo theo khoản 3, cơ quan hỗ trợ quản lý phải báo không chậm trễ cho Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú và Bộ trưởng Bộ Y tế, Lao động và Phúc lợi, theo bộ lệnh của bộ chủ quản, họ tên của người đã đề đạt theo khoản 1 và những nội dung khác do bộ lệnh đó quy định.
+
+@ 8-4 5dd14378e28d
+# Hỗ trợ khi người lao động xin đổi nơi tiếp nhận
+1: Khi tiếp nhận đề đạt theo khoản 1 Điều 8-2, Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú và Bộ trưởng Bộ Y tế, Lao động và Phúc lợi thông báo việc đó, theo bộ lệnh của bộ chủ quản, cho nơi quy định tại từng điểm sau tùy theo trường hợp:
+1.1: Khi tiếp nhận đề đạt của người nước ngoài đào tạo lao động kiểu tự tiếp nhận: nơi tiếp nhận kiểu tự tiếp nhận đang đào tạo lao động cho người đó
+1.2: Khi tiếp nhận đề đạt của người nước ngoài đào tạo lao động kiểu có quản lý: nơi tiếp nhận kiểu có quản lý đang đào tạo lao động cho người đó và cơ quan hỗ trợ quản lý đang hỗ trợ quản lý nơi tiếp nhận đó
+2: Khi tiếp nhận đề đạt theo khoản 1 Điều 8-2 hoặc báo cáo theo khoản 2, khoản 6 hay khoản 7 Điều đó, Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú và Bộ trưởng Bộ Y tế, Lao động và Phúc lợi thông báo việc đó, theo bộ lệnh của bộ chủ quản, cho Tổ chức Đào tạo lao động người nước ngoài. Tuy nhiên, quy định này không áp dụng khi đã giao cho Tổ chức này làm công việc tiếp nhận đề đạt và báo cáo đó theo khoản 1 Điều trước.
+3: Khi nhận thông báo theo khoản trước, Tổ chức Đào tạo lao động người nước ngoài phải tiếp nhận tư vấn từ người nước ngoài liên quan đến đề đạt hoặc báo cáo đó, cung cấp thông tin cần thiết, cho lời khuyên, giới thiệu việc làm và hỗ trợ khác để người đó có thể tiếp tục đào tạo lao động, chẳng hạn bằng việc được nơi tiếp nhận khác nhận đào tạo lao động.
+4: Khi áp dụng khoản 1 và khoản trước trong trường hợp Tổ chức Đào tạo lao động người nước ngoài làm công việc tiếp nhận đề đạt theo khoản 1 Điều 8-2 và báo cáo theo khoản 2, khoản 6 và khoản 7 Điều đó, tại khoản 1 cụm từ "Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú và Bộ trưởng Bộ Y tế, Lao động và Phúc lợi" được đọc là "Tổ chức Đào tạo lao động người nước ngoài", và tại khoản trước cụm từ "Khi nhận thông báo theo khoản trước" được đọc là "Khi tiếp nhận đề đạt theo khoản 1 Điều 8-2 hoặc báo cáo theo khoản 2, khoản 6 hay khoản 7 Điều đó".
+5: Khi nhận đề đạt theo khoản 1 Điều 8-2, hoặc thông báo theo khoản 3 Điều đó hay khoản 1 Điều này (gồm cả trường hợp áp dụng theo cách đọc tại khoản trước), cơ quan hỗ trợ quản lý phải liên lạc, điều phối với nơi tiếp nhận khác, cơ quan hỗ trợ quản lý khác và người liên quan khác, giới thiệu việc làm và thực hiện biện pháp cần thiết khác để người nước ngoài đào tạo lao động kiểu có quản lý liên quan có thể tiếp tục đào tạo lao động, chẳng hạn bằng việc được nơi tiếp nhận khác nhận đào tạo lao động.
+
+@ 9-2 bee19d2e2496
+# Điều kiện để được chuyển sang nơi tiếp nhận mới
+1: Khi có đơn xin công nhận theo khoản 1 Điều 8-5, nếu thấy kế hoạch đào tạo lao động đó phù hợp với tất cả các điểm sau thì Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú và Bộ trưởng Bộ Y tế, Lao động và Phúc lợi công nhận kế hoạch đó:
+1.1: Đáp ứng tất cả các điểm của khoản 1 Điều trước (trừ điểm 3 và điểm 11) (trong trường hợp khoản 2 Điều 8 được áp dụng tương tự tại khoản 1 Điều 8-5 thì là các điểm của khoản 2 Điều trước (với điểm 1 thì trừ phần liên quan đến điểm 3 và điểm 11 khoản 1 Điều đó)).
+1.2: Thời gian đào tạo lao động cộng với thời gian ở điểm 5 khoản 2 Điều 8-5 không quá 3 năm (không quá 4 năm nếu thời gian đào tạo lao động đã được kéo dài theo khoản 1 Điều 11).
+1.3: Kỹ năng cần cho công việc được giao và ngành đào tạo lao động của kỹ năng đó lần lượt giống với nội dung trong kế hoạch đào tạo lao động đã được công nhận trước đây.
+1.4: Phù hợp với tất cả các điểm con từ thứ nhất đến thứ ba sau đây. Tuy nhiên, quy định này không áp dụng khi được thừa nhận là có hoàn cảnh bất khả kháng do bộ lệnh của bộ chủ quản quy định đối với việc nhận đào tạo lao động mới cho người nước ngoài liên quan đến đơn đó.
+1.4.1: Thời gian ở điểm 4 khoản 2 Điều 8-5 vượt khoảng thời gian do bộ lệnh của bộ chủ quản quy định trong phạm vi từ 1 năm đến 2 năm, có tính đến nội dung công việc giao cho người nước ngoài đào tạo lao động và yếu tố khác.
+1.4.2: Phù hợp với tiêu chuẩn do bộ lệnh của bộ chủ quản quy định về kỹ năng người nước ngoài đó đã tiếp thu, năng lực tiếng Nhật và mức độ đào tạo khác của người đó.
+1.4.3: Bên muốn nhận đào tạo lao động phù hợp với tiêu chuẩn do bộ lệnh của bộ chủ quản quy định về thành tích thực hiện đào tạo lao động, khả năng chịu chi phí đào tạo người nước ngoài và những việc khác cần để thực hiện đúng việc đào tạo lao động.
+
+@ 28 90edaaa8cd1e
+# Phí hỗ trợ quản lý
+1: Đối với hoạt động hỗ trợ quản lý, cơ quan hỗ trợ quản lý không được nhận phí hoặc thù lao dưới bất kỳ danh nghĩa nào từ nơi tiếp nhận kiểu có quản lý hoặc bên muốn tiếp nhận, người nước ngoài đào tạo lao động kiểu có quản lý hoặc người muốn tham gia và những người liên quan khác.
+2: Bất kể quy định tại khoản trước, cơ quan hỗ trợ quản lý có thể thu của nơi tiếp nhận kiểu có quản lý hoặc bên muốn tiếp nhận phí hỗ trợ quản lý có loại và mức hợp lý do bộ lệnh của bộ chủ quản quy định, có tính đến chi phí thông thường cần cho hoạt động hỗ trợ quản lý, sau khi đã nêu rõ mục đích sử dụng và số tiền.
+
+@ 46 99b9941c6733
+# Cấm cưỡng ép đào tạo lao động
+1: Cơ quan hỗ trợ quản lý và người khác thực hiện hỗ trợ quản lý (tại khoản 1 Điều 48 gọi là "người hỗ trợ quản lý"), người quản lý hoặc nhân viên của họ (tại Điều sau gọi là "người hỗ trợ quản lý và người liên quan") không được dùng bạo lực, đe dọa, giam giữ hoặc cách khác hạn chế trái phép tự do tinh thần hay thân thể để cưỡng ép người nước ngoài đào tạo lao động làm việc theo chế độ này trái với ý muốn của người đó.
+
+@ 47 b4c6fb0d4835
+# Cấm phạt vi phạm hợp đồng và giữ tiền tiết kiệm
+1: Người hỗ trợ quản lý và người liên quan không được giao kết với người nước ngoài đào tạo lao động hoặc người nước ngoài muốn tham gia đào tạo lao động (sau đây gọi là "người nước ngoài đào tạo lao động hoặc muốn tham gia"), vợ hoặc chồng, người thân trực hệ hoặc người thân sống cùng của người đó, hay người khác có quan hệ gần gũi với người đó trong đời sống xã hội, hợp đồng định trước tiền phạt vi phạm hoặc ấn định trước số tiền bồi thường thiệt hại đối với việc không thực hiện hợp đồng liên quan đến đào tạo lao động.
+2: Người hỗ trợ quản lý và người liên quan không được buộc người nước ngoài đào tạo lao động hoặc muốn tham gia giao kết hợp đồng tiết kiệm kèm theo hợp đồng liên quan đến đào tạo lao động, hoặc giao kết với người đó hợp đồng quản lý tiền tiết kiệm.
+
+@ 48 bb970be90788
+# Cấm giữ hộ chiếu, thẻ cư trú và cấm đoán việc ra ngoài
+1: Nơi tiếp nhận đào tạo lao động và người khác muốn cho đào tạo lao động, người hỗ trợ quản lý, hoặc người quản lý hay nhân viên của họ (tại khoản sau gọi là "người liên quan đến đào tạo lao động") không được giữ hộ chiếu (là hộ chiếu quy định tại điểm 5 Điều 2 Luật Quản lý nhập cảnh; tại điểm 5 Điều 111 cũng vậy) hoặc thẻ cư trú (là thẻ cư trú quy định tại Điều 19-3 Luật Quản lý nhập cảnh; tại điểm đó cũng vậy) của người nước ngoài đào tạo lao động hoặc muốn tham gia.
+2: Người liên quan đến đào tạo lao động không được hạn chế trái phép việc ra ngoài và tự do khác trong đời sống riêng của người nước ngoài đào tạo lao động hoặc muốn tham gia.
+
+@ 49 55850bf66359
+# Quyền tố cáo của người nước ngoài đào tạo lao động
+1: Khi có việc nơi tiếp nhận đào tạo lao động, cơ quan hỗ trợ quản lý, hoặc người quản lý hay nhân viên của họ (tại khoản sau gọi là "nơi tiếp nhận và người liên quan") vi phạm Luật này hoặc mệnh lệnh ban hành theo Luật này, người nước ngoài đào tạo lao động có thể tố cáo việc đó với Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú và Bộ trưởng Bộ Y tế, Lao động và Phúc lợi.
+2: Nơi tiếp nhận và người liên quan không được chấm dứt việc đào tạo lao động hoặc đối xử bất lợi khác với người nước ngoài đào tạo lao động vì lý do đã tố cáo theo khoản trước.
+
+@ 50 97e3ec42d4f2
+# Hướng dẫn, tư vấn và hỗ trợ
+1: Khi thấy cần cho việc thi hành chương này, Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú và Bộ trưởng Bộ Y tế, Lao động và Phúc lợi có thể hướng dẫn và tư vấn cho nơi tiếp nhận đào tạo lao động, bộ trưởng chủ quản có thể hướng dẫn và tư vấn cho cơ quan hỗ trợ quản lý, trong phạm vi cần thiết để đào tạo lao động được thực hiện đúng và để bảo vệ người nước ngoài đào tạo lao động.
+2: Để đào tạo lao động được thực hiện đúng và để bảo vệ người nước ngoài đào tạo lao động, Cục trưởng Cục Quản lý xuất nhập cảnh và lưu trú và Bộ trưởng Bộ Y tế, Lao động và Phúc lợi tiếp nhận tư vấn từ người nước ngoài đào tạo lao động, cung cấp thông tin cần thiết, cho lời khuyên và hỗ trợ khác.
+
+@ 108 68b81588bc69
+# Hình phạt khi cưỡng ép đào tạo lao động
+1: Khi vi phạm Điều 46, người đã thực hiện hành vi vi phạm bị phạt tù từ 1 năm đến 10 năm hoặc phạt tiền từ 200.000 yên đến 3.000.000 yên.
+
+@ 111 4db24c8f5bd6
+# Hình phạt khi giữ giấy tờ, thu phí trái phép, trả đũa người tố cáo
+1: Trong các trường hợp sau, người đã thực hiện hành vi vi phạm bị phạt tù đến 6 tháng hoặc phạt tiền đến 300.000 yên:
+1.1: Khi vi phạm mệnh lệnh theo khoản 1 Điều 15
+1.2: Khi vi phạm khoản 1 Điều 28
+1.3: Khi vi phạm mệnh lệnh theo khoản 1 Điều 36
+1.4: Khi vi phạm Điều 47
+1.5: Khi vi phạm khoản 1 Điều 48, giữ hộ chiếu hoặc thẻ cư trú của người nước ngoài đào tạo lao động hoặc muốn tham gia trái với ý muốn của người đó
+1.6: Khi vi phạm khoản 2 Điều 48, báo cho người nước ngoài đào tạo lao động hoặc muốn tham gia biết là cấm toàn bộ hoặc một phần việc liên lạc, gặp gỡ người khác hoặc ra ngoài vào lúc không phải giờ đào tạo lao động, kèm theo việc nêu ra sa thải hoặc bất lợi khác trong quan hệ lao động, thu tiền phạt hoặc bất lợi khác về tài sản
+1.7: Khi vi phạm khoản 2 Điều 49

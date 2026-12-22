@@ -133,11 +133,6 @@
   ],
   "quan_he": [
     {
-      "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "99/2015/QH13",
-      "id": "congbao-18445"
-    },
-    {
       "loai": "sua_doi",
       "so_ky_hieu": "100/2015/QH13",
       "id": "congbao-18442"
@@ -164,16 +159,6 @@
     },
     {
       "loai": "thay_the",
-      "so_ky_hieu": "100/2015/QH13",
-      "id": "congbao-18442"
-    },
-    {
-      "loai": "thay_the",
-      "so_ky_hieu": "101/2015/QH13",
-      "id": "congbao-18457"
-    },
-    {
-      "loai": "thay_the",
       "so_ky_hieu": "109/2015/QH13",
       "id": "congbao-18452"
     },
@@ -181,11 +166,6 @@
       "loai": "thay_the",
       "so_ky_hieu": "144/2016/QH13",
       "id": "vbpl-112004"
-    },
-    {
-      "loai": "thay_the",
-      "so_ky_hieu": "94/2015/QH13",
-      "id": "congbao-18437"
     }
   ],
   "tinh_trang": "con_hieu_luc",

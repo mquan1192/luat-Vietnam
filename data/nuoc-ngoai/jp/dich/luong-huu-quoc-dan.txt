@@ -1,0 +1,85 @@
+// Luật Lương hưu quốc dân (国民年金法). Bản dịch tham khảo, xem docs/LUAT_NHAT.md.
+~ 第二章　被保険者 = Chương II. Người tham gia bảo hiểm
+~ 第三章　給付 = Chương III. Trợ cấp
+~ 第一節　通則 = Mục 1. Quy tắc chung
+~ 第二節　老齢基礎年金 = Mục 2. Lương hưu cơ bản tuổi già
+~ 第六章　費用 = Chương VI. Chi phí
+~ 第八章　雑則 = Chương VIII. Quy định khác
+~ 附　則 = Phụ tắc
+
+@ 7 8f674e9890a6
+# Ai phải tham gia lương hưu quốc dân
+1: Người thuộc một trong các điểm sau là người tham gia lương hưu quốc dân:
+1.1: Người có nơi cư trú tại Nhật Bản, từ 20 tuổi đến dưới 60 tuổi, không thuộc điểm sau và điểm 3 (trừ người có thể nhận trợ cấp bảo hiểm dạng lương hưu vì lý do tuổi già theo Luật Bảo hiểm lương hưu phúc lợi (Luật số 115 năm Chiêu Hòa 29, tức năm 1954) hoặc trợ cấp khác vì lý do tuổi già hay thôi việc do chính lệnh quy định (sau đây gọi là "trợ cấp tuổi già theo Luật Bảo hiểm lương hưu phúc lợi và khoản tương tự"), và người khác do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định là có lý do đặc biệt để không áp dụng Luật này; sau đây gọi là "người tham gia bảo hiểm loại 1")
+1.2: Người tham gia bảo hiểm lương hưu phúc lợi (sau đây gọi là "người tham gia bảo hiểm loại 2")
+1.3: Người từ 20 tuổi đến dưới 60 tuổi (sau đây gọi là "người tham gia bảo hiểm loại 3") trong số vợ hoặc chồng của người tham gia bảo hiểm loại 2 (chỉ người có nơi cư trú tại Nhật Bản, hoặc học sinh, sinh viên du học ở nước ngoài và người khác không có nơi cư trú tại Nhật Bản nhưng do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định là được công nhận có nền tảng đời sống tại Nhật Bản, có xét đến mục đích ra nước ngoài và hoàn cảnh khác) chủ yếu sống nhờ thu nhập của người tham gia bảo hiểm loại 2 (trừ người là người tham gia bảo hiểm loại 2 và người khác do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định là có lý do đặc biệt để không áp dụng Luật này; sau đây gọi là "vợ hoặc chồng được cấp dưỡng")
+2: Để áp dụng điểm 3 khoản trước, những việc cần thiết về xác nhận việc chủ yếu sống nhờ thu nhập của người tham gia bảo hiểm loại 2 do chính lệnh quy định.
+3: Chương III (trừ Điều 12 và Điều 14) Luật Thủ tục hành chính (Luật số 88 năm Bình Thành 5, tức năm 1993) không áp dụng đối với việc xác nhận ở khoản trước.
+
+@ 15 d0c4081d1f31
+# Các loại trợ cấp
+1: Trợ cấp theo Luật này (sau đây gọi đơn giản là "trợ cấp") gồm các loại sau:
+1.1: Lương hưu cơ bản tuổi già
+1.2: Lương hưu cơ bản khuyết tật
+1.3: Lương hưu cơ bản cho thân nhân
+1.4: Lương hưu bổ sung, lương hưu cho người góa chồng và trợ cấp một lần khi mất
+
+@ 26 914c4db2333f
+# Điều kiện hưởng lương hưu cơ bản: đủ 10 năm, từ 65 tuổi
+1: Lương hưu cơ bản tuổi già được trả cho người có thời gian đã đóng phí bảo hiểm hoặc thời gian được miễn phí bảo hiểm (trừ thời gian liên quan đến phí bảo hiểm được cho không phải đóng theo khoản 1 Điều 90-3) khi người đó đủ 65 tuổi. Tuy nhiên, quy định này không áp dụng khi tổng thời gian đã đóng phí bảo hiểm và thời gian được miễn phí bảo hiểm của người đó chưa đủ 10 năm.
+
+@ 88 1c96a24fca58
+# Nghĩa vụ đóng phí
+1: Người tham gia bảo hiểm phải đóng phí bảo hiểm.
+2: Chủ hộ có nghĩa vụ liên đới đóng phí bảo hiểm của người tham gia bảo hiểm thuộc hộ của mình.
+3: Mỗi người trong hai vợ chồng có nghĩa vụ liên đới đóng phí bảo hiểm của người kia là người tham gia bảo hiểm.
+
+@ 90 935d9ace4305
+# Xin miễn đóng phí khi thu nhập thấp
+1: Khi người tham gia bảo hiểm và người tương đương thuộc một trong các điểm sau nộp đơn, đối với phí bảo hiểm của khoảng thời gian do mình chỉ định (trừ khoảng thời gian áp dụng từ khoản 1 đến khoản 3 Điều sau, và khoảng thời gian đang hoặc đã là học sinh trường trung học phổ thông quy định tại Điều 50 Luật Giáo dục trường học (Luật số 26 năm Chiêu Hòa 22, tức năm 1947), sinh viên đại học quy định tại Điều 83 Luật đó và học sinh, sinh viên khác do chính lệnh quy định (sau đây gọi là "học sinh, sinh viên")), trừ phí đã đóng, Bộ trưởng Bộ Y tế, Lao động và Phúc lợi có thể cho không phải đóng phí đó và, từ ngày có đơn, tính khoảng thời gian của phí đó vào thời gian được miễn toàn bộ phí bảo hiểm quy định tại khoản 3 Điều 5 (nếu đã đóng bù theo khoản 1 Điều 94 thì trừ khoảng thời gian đã đóng bù). Tuy nhiên, quy định này không áp dụng khi chủ hộ hoặc vợ hay chồng không thuộc điểm nào sau đây:
+1.1: Thu nhập năm trước của năm có tháng được cho không phải đóng phí (với phí của các tháng từ tháng 1 đến tháng do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định thì là thu nhập năm trước nữa; sau đây trong chương này cũng vậy) không quá mức do chính lệnh quy định, tùy theo có hay không và số lượng người phụ thuộc của người đó.
+1.2: Người tham gia bảo hiểm hoặc thành viên khác trong hộ của người đó đang nhận trợ giúp không phải trợ giúp sinh hoạt theo Luật Trợ giúp đời sống hoặc sự giúp đỡ khác do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định.
+1.3: Là người khuyết tật, người góa chồng quy định tại Luật Thuế địa phương (Luật số 226 năm Chiêu Hòa 25, tức năm 1950) và người khác do chính lệnh quy định là không bị đánh thuế cư trú của thành phố, thị trấn, làng theo Luật đó, có thu nhập năm trước của năm có tháng được cho không phải đóng phí không quá mức do chính lệnh quy định.
+1.4: Có thiên tai hoặc lý do khác do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định là việc đóng phí bảo hiểm đặc biệt khó khăn.
+2: Khi có quyết định xử lý theo khoản trước, để áp dụng quy định về điều kiện trả và mức lương hưu, quyết định đó được coi là đã ra vào ngày có đơn.
+3: Khi người tham gia bảo hiểm đã được quyết định xử lý theo khoản 1 nộp đơn xin hủy quyết định đó, Bộ trưởng Bộ Y tế, Lao động và Phúc lợi có thể hủy quyết định đó đối với phí bảo hiểm của các tháng từ tháng trước của tháng có ngày nộp đơn trở đi.
+4: Phạm vi thu nhập và cách tính thu nhập quy định tại điểm 1 và điểm 3 khoản 1 do chính lệnh quy định.
+
+@ 90-3 67f7c64309d3
+# Hoãn đóng phí dành cho học sinh, sinh viên
+1: Khi người tham gia bảo hiểm là học sinh, sinh viên hoặc người tham gia bảo hiểm và người tương đương đã từng là học sinh, sinh viên thuộc một trong các điểm sau nộp đơn, đối với phí bảo hiểm của khoảng thời gian do mình chỉ định (chỉ khoảng thời gian đang hoặc đã là học sinh, sinh viên), trừ phí đã đóng, Bộ trưởng Bộ Y tế, Lao động và Phúc lợi có thể cho không phải đóng phí đó và, từ ngày có đơn, tính khoảng thời gian của phí đó vào thời gian được miễn toàn bộ phí bảo hiểm quy định tại khoản 3 Điều 5 (nếu đã đóng bù theo khoản 1 Điều 94 thì trừ khoảng thời gian đã đóng bù):
+1.1: Thu nhập năm trước của năm có tháng được cho không phải đóng phí không quá mức do chính lệnh quy định, tùy theo có hay không và số lượng người phụ thuộc của người đó.
+1.2: Thuộc điểm 2 và điểm 3 khoản 1 Điều 90.
+1.3: Có thiên tai hoặc lý do khác do bộ lệnh của Bộ Y tế, Lao động và Phúc lợi quy định là việc đóng phí bảo hiểm đặc biệt khó khăn.
+2: Khoản 2 Điều 90 được áp dụng tương tự trong trường hợp ở khoản trước.
+3: Phạm vi thu nhập và cách tính thu nhập quy định tại điểm 1 khoản 1 do chính lệnh quy định.
+
+@ 94 f6fc278b61e3
+# Đóng bù phí đã được miễn, trong 10 năm
+1: Người đang hoặc đã tham gia bảo hiểm (trừ người được hưởng lương hưu cơ bản tuổi già) có thể, khi được Bộ trưởng Bộ Y tế, Lao động và Phúc lợi chấp thuận, đóng bù toàn bộ hoặc một phần phí bảo hiểm được cho không phải đóng theo khoản 1 Điều 89, khoản 1 Điều 90 hoặc khoản 1 Điều 90-3 và phí bảo hiểm được cho không phải đóng một phần theo từ khoản 1 đến khoản 3 Điều 90-2 (chỉ phí của khoảng thời gian trong vòng 10 năm trước tháng có ngày được chấp thuận). Tuy nhiên, với phí bảo hiểm được cho không phải đóng một phần theo từ khoản 1 đến khoản 3 Điều 90-2, chỉ được đóng bù khi đã đóng phần còn lại.
+2: Trong trường hợp ở khoản trước, khi đóng bù một phần, việc đóng bù thực hiện trước cho phí được cho không phải đóng theo khoản 1 Điều 90-3, sau đó cho phí được cho không phải đóng theo khoản 1 Điều 89 hay khoản 1 Điều 90 hoặc phí được cho không phải đóng một phần theo từ khoản 1 đến khoản 3 Điều 90-2; trong các phí này, đóng lần lượt từ phần của tháng đã qua trước. Tuy nhiên, nếu có phí được cho không phải đóng theo khoản 1 Điều 89 hay khoản 1 Điều 90 hoặc phí được cho không phải đóng một phần theo từ khoản 1 đến khoản 3 Điều 90-2 mà nghĩa vụ đóng phát sinh trước phí được cho không phải đóng theo khoản 1 Điều 90-3, thì có thể đóng bù phí đó từ phần của tháng đã qua trước.
+3: Số tiền phải đóng bù trong trường hợp ở khoản 1 là mức phí bảo hiểm của từng tháng trong khoảng thời gian đóng bù cộng với số tiền do chính lệnh quy định.
+4: Khi đã đóng bù theo khoản 1, phí bảo hiểm của tháng được đóng bù được coi là đã đóng vào ngày đóng bù.
+5: Ngoài quy định tại các khoản trước, thủ tục đóng bù và những việc cần thiết khác về đóng bù phí bảo hiểm do chính lệnh quy định.
+
+@ 102 7218a571feb7
+# Thời hiệu: lương hưu 5 năm, phí bảo hiểm 2 năm
+1: Quyền hưởng lương hưu bị mất theo thời hiệu khi đã qua 5 năm kể từ ngày phát sinh lý do phải trả; quyền nhận phần lương hưu phải trả theo từng tháng trả dựa trên quyền đó bị mất theo thời hiệu khi đã qua 5 năm kể từ ngày đầu của tháng tiếp theo tháng trả quy định tại phần chính của khoản 3 Điều 18, đến từ tháng tiếp theo của tháng có ngày đó trở đi.
+2: Thời hiệu của quyền hưởng lương hưu quy định tại khoản trước không chạy trong thời gian lương hưu đó bị ngừng trả toàn bộ.
+3: Điều 31 Luật Kế toán (Luật số 35 năm Chiêu Hòa 22, tức năm 1947) không áp dụng đối với quyền hưởng lương hưu quy định tại khoản 1 và quyền nhận phần lương hưu phải trả theo từng tháng trả dựa trên quyền đó.
+4: Quyền thu phí bảo hiểm và khoản thu khác theo Luật này, quyền được hoàn trả các khoản đó và quyền nhận trợ cấp một lần khi mất bị mất theo thời hiệu khi đã qua 2 năm kể từ lúc có thể thực hiện các quyền đó.
+5: Việc đốc thúc theo khoản 1 Điều 96 về phí bảo hiểm và khoản thu khác theo Luật này có hiệu lực làm thời hiệu được tính lại.
+6: Điều 32 Luật Kế toán không áp dụng đối với phí bảo hiểm và khoản thu khác theo Luật này.
+
+@ f9-3-2 257c7013fc85
+# Trợ cấp rút một lần cho người không có quốc tịch Nhật (rút nenkin)
+1: Trước mắt, người không có quốc tịch Nhật Bản (chỉ người không phải là người tham gia bảo hiểm) có số tháng của thời gian đã đóng phí bảo hiểm và thời gian tương đương (là tổng, tính vào ngày trước ngày yêu cầu, trong thời gian tham gia bảo hiểm với tư cách người tham gia bảo hiểm loại 1 đến tháng trước của tháng có ngày yêu cầu, của: số tháng đã đóng phí bảo hiểm, 3/4 số tháng được miễn 1/4 phí bảo hiểm, 1/2 số tháng được miễn một nửa phí bảo hiểm và 1/4 số tháng được miễn 3/4 phí bảo hiểm; tại khoản 3 cũng vậy) từ 6 tháng trở lên, thuộc phần ngoại lệ của Điều 26, và người khác do chính lệnh quy định là tương tự, có thể yêu cầu trả trợ cấp rút một lần. Tuy nhiên, quy định này không áp dụng khi người đó thuộc một trong các trường hợp sau:
+1.1: Có nơi cư trú tại Nhật Bản.
+1.2: Đã từng có quyền hưởng lương hưu cơ bản khuyết tật hoặc trợ cấp khác do chính lệnh quy định.
+1.3: Đã qua 2 năm tính từ ngày mất tư cách tham gia bảo hiểm lần cuối (với người có nơi cư trú tại Nhật Bản vào ngày đó thì là ngày đầu tiên không còn nơi cư trú tại Nhật Bản sau ngày đó).
+2: Khi có yêu cầu ở khoản trước, trợ cấp rút một lần được trả cho người yêu cầu.
+3: Mức trợ cấp rút một lần bằng mức phí bảo hiểm của năm tài chính có tháng chuẩn (là tháng gần nhất tính vào ngày trước ngày yêu cầu, trong các tháng thuộc thời gian tham gia bảo hiểm với tư cách người tham gia bảo hiểm loại 1 (chỉ thời gian đã đóng phí bảo hiểm, thời gian được miễn 1/4, được miễn một nửa hoặc được miễn 3/4 phí bảo hiểm) đến tháng trước của tháng có ngày yêu cầu) nhân với 1/2, rồi nhân với con số do chính lệnh quy định tùy theo số tháng của thời gian đã đóng phí bảo hiểm và thời gian tương đương.
+4: Khi đã nhận trợ cấp rút một lần, thời gian đã tham gia bảo hiểm với tư cách người tham gia bảo hiểm loại 1 làm cơ sở tính mức trợ cấp đó được coi là người nhận không tham gia bảo hiểm.
+5: Người không đồng ý với quyết định xử lý về trợ cấp rút một lần có thể yêu cầu thẩm tra với Hội đồng thẩm tra bảo hiểm xã hội.
+6: Các khoản từ khoản 3 đến khoản 5 Điều 101 và Điều 101-2 được áp dụng tương tự đối với yêu cầu thẩm tra ở khoản trước. Trong trường hợp này, những thay đổi câu chữ cần thiết về kỹ thuật của các quy định này do chính lệnh quy định.
+7: Điều 16, khoản 1, khoản 4 và khoản 5 Điều 19, Điều 23, Điều 24, khoản 4 Điều 105, khoản 1 Điều 107 và Điều 111 được áp dụng tương tự đối với trợ cấp rút một lần. Trong trường hợp này, những thay đổi câu chữ cần thiết về kỹ thuật của các quy định này do chính lệnh quy định.

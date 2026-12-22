@@ -7,7 +7,7 @@ ngay_ban_hanh: 2025-08-15
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-74-vbhn-vpqh-45870.htm
 fetched_at: 2026-12-13T05:46:51.628849640+00:00
-linh_vuc: ["Văn hóa, thể thao, du lịch, dân tộc, tôn giáo", "Tài chính, thuế, ngân hàng"]
+linh_vuc: ["Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"]
 tinh_trang: con_hieu_luc
 ---
 
@@ -22,7 +22,7 @@ tinh_trang: con_hieu_luc
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Tín ngưỡng, tôn giáo. |
-| Lĩnh vực (tự phân loại) | Văn hóa, thể thao, du lịch, dân tộc, tôn giáo; Tài chính, thuế, ngân hàng |
+| Lĩnh vực (tự phân loại) | Văn hóa, thể thao, du lịch, dân tộc, tôn giáo |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn

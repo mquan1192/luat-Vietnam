@@ -7,7 +7,6 @@ ngay_ban_hanh: 1981-05-20
 ngay_hieu_luc: 1981-06-04
 nguon: https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=4095
 fetched_at: 2026-08-08T12:13:09+00:00
-linh_vuc: ["Tài nguyên, môi trường, nông nghiệp"]
 tinh_trang: con_hieu_luc
 ---
 
@@ -22,7 +21,7 @@ tinh_trang: con_hieu_luc
 | Ngày hiệu lực | 04/06/1981 |
 | Người ký | Trường Chinh |
 | Trích yếu | Trừng trị tội hối lộ |
-| Lĩnh vực (tự phân loại) | Tài nguyên, môi trường, nông nghiệp |
+| Lĩnh vực (tự phân loại) | chưa phân loại |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 | Tình trạng trên vbpl.vn (bản chụp 08/08/2026) | Còn hiệu lực |
 

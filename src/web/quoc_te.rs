@@ -186,7 +186,8 @@ fn ten_gon(ten: &str) -> (String, bool) {
 pub fn trang(app: &App, l: Loc, page: usize) -> String {
     let b = &app.base;
     let kho = &app.quoc_te;
-    let mut s = String::from("<h1>Điều ước quốc tế</h1>");
+    let mut s = html::tab_quoc_te(app, "quoc-te");
+    s.push_str("<h1>Điều ước quốc tế</h1>");
     let co = kho.ds.iter().filter(|m| van_ban(app, m).is_some()).count();
     let _ = write!(
         s,

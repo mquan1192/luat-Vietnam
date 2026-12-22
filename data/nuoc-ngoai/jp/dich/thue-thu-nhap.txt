@@ -1,0 +1,83 @@
+// Luật Thuế thu nhập (所得税法), phần trích. Bản dịch tham khảo, xem docs/LUAT_NHAT.md.
+~ 第一編　総則 = Phần I. Quy định chung
+~ 第一章　通則 = Chương I. Quy tắc chung
+~ 第二章　納税義務 = Chương II. Nghĩa vụ nộp thuế
+~ 第三章　課税所得の範囲 = Chương III. Phạm vi thu nhập chịu thuế
+~ 第二編　居住者の納税義務 = Phần II. Nghĩa vụ nộp thuế của người cư trú
+~ 第二章　課税標準及びその計算並びに所得控除 = Chương II. Căn cứ tính thuế, cách tính và khấu trừ thu nhập
+~ 第四節　所得控除 = Mục 4. Khấu trừ thu nhập
+~ 第三編　非居住者及び法人の納税義務 = Phần III. Nghĩa vụ nộp thuế của người không cư trú và pháp nhân
+~ 第二章　非居住者の納税義務 = Chương II. Nghĩa vụ nộp thuế của người không cư trú
+~ 第三節　非居住者に対する所得税の分離課税 = Mục 3. Đánh thuế thu nhập riêng đối với người không cư trú
+~ 第四編　源泉徴収 = Phần IV. Khấu trừ tại nguồn
+~ 第二章　給与所得に係る源泉徴収 = Chương II. Khấu trừ tại nguồn đối với thu nhập từ tiền lương
+~ 第一節　源泉徴収義務及び徴収税額 = Mục 1. Nghĩa vụ khấu trừ tại nguồn và số thuế khấu trừ
+~ 第五章　非居住者又は法人の所得に係る源泉徴収 = Chương V. Khấu trừ tại nguồn đối với thu nhập của người không cư trú hoặc pháp nhân
+
+@ 3 e4cddd1997fc
+# Phân biệt người cư trú và người không cư trú
+1: Công chức nhà nước hoặc công chức địa phương (trừ người không có quốc tịch Nhật Bản và người khác do chính lệnh quy định) được coi là có nơi cư trú trong nước cả trong thời gian không có nơi cư trú trong nước để áp dụng Luật này (trừ Điều 10 (không đánh thuế đối với thu nhập từ lãi tiền gửi nhỏ của người khuyết tật và người tương đương), Điều 15 (nơi nộp thuế) và Điều 16 (trường hợp đặc biệt về nơi nộp thuế)).
+2: Ngoài quy định tại khoản trước, về việc phân biệt người cư trú và người không cư trú, những việc cần thiết để xác định cá nhân có nơi cư trú trong nước hay không do chính lệnh quy định.
+
+@ 5 8d4ac678f66d
+# Người nộp thuế
+1: Người cư trú có nghĩa vụ nộp thuế thu nhập theo Luật này.
+2: Người không cư trú có nghĩa vụ nộp thuế thu nhập theo Luật này trong các trường hợp sau:
+2.1: Khi có thu nhập phát sinh trong nước quy định tại khoản 1 Điều 161 (thu nhập phát sinh trong nước) (tại điểm sau gọi là "thu nhập phát sinh trong nước") (trừ trường hợp nêu tại điểm đó).
+2.2: Khi nhận tại Nhật Bản thu nhập chịu thuế của pháp nhân trong nước (là tiền lãi và khoản tương tự, cổ tức và khoản tương tự, tiền bù trợ cấp, tiền lời, lợi ích, lãi chênh lệch, phần chia lợi nhuận hoặc tiền thưởng nêu tại các điểm của Điều 174 (căn cứ tính thuế thu nhập đối với pháp nhân trong nước); sau đây trong Điều này cũng vậy) thuộc về tài sản tín thác của tín thác chịu thuế pháp nhân mà mình nhận, hoặc khi nhận thu nhập chịu thuế của pháp nhân nước ngoài (là khoản nêu từ điểm 4 đến điểm 11 hoặc từ điểm 13 đến điểm 16 khoản 1 Điều 161 trong thu nhập phát sinh trong nước; sau đây trong Điều này cũng vậy) thuộc về tài sản tín thác đó.
+3: Pháp nhân trong nước có nghĩa vụ nộp thuế thu nhập theo Luật này khi nhận tại Nhật Bản thu nhập chịu thuế của pháp nhân trong nước, hoặc khi nhận thu nhập chịu thuế của pháp nhân nước ngoài thuộc về tài sản tín thác của tín thác chịu thuế pháp nhân mà mình nhận.
+4: Pháp nhân nước ngoài có nghĩa vụ nộp thuế thu nhập theo Luật này khi nhận thu nhập chịu thuế của pháp nhân nước ngoài, hoặc khi nhận tại Nhật Bản thu nhập chịu thuế của pháp nhân trong nước thuộc về tài sản tín thác của tín thác chịu thuế pháp nhân mà mình nhận.
+
+@ 7 29042e4d2280
+# Phạm vi thu nhập chịu thuế
+1: Thuế thu nhập được đánh đối với thu nhập quy định tại từng điểm sau tùy theo loại người:
+1.1: Người cư trú không phải là người không thường trú: toàn bộ thu nhập
+1.2: Người không thường trú: thu nhập không phải là thu nhập phát sinh ngoài nước quy định tại khoản 1 Điều 95 (khấu trừ thuế nước ngoài) (gồm cả thu nhập do chính lệnh quy định là phát sinh từ việc chuyển nhượng chứng khoán ở nước ngoài; sau đây trong điểm này gọi là "thu nhập phát sinh ngoài nước"), và thu nhập phát sinh ngoài nước được trả trong nước hoặc được chuyển tiền từ nước ngoài về
+1.3: Người không cư trú: thu nhập phát sinh trong nước quy định tại từng điểm của khoản 1 và từng điểm của khoản 2 Điều 164, tương ứng với loại người không cư trú nêu tại từng điểm của khoản 1 Điều đó (phương pháp đánh thuế đối với người không cư trú)
+1.4: Pháp nhân trong nước: tiền lãi và khoản tương tự, cổ tức và khoản tương tự, tiền bù trợ cấp, tiền lời, lợi ích, lãi chênh lệch, phần chia lợi nhuận và tiền thưởng nêu tại các điểm của Điều 174 (căn cứ tính thuế thu nhập đối với pháp nhân trong nước) được trả trong nước
+1.5: Pháp nhân nước ngoài: khoản nêu từ điểm 4 đến điểm 11 và từ điểm 13 đến điểm 16 khoản 1 Điều 161 trong thu nhập phát sinh trong nước quy định tại khoản đó (thu nhập phát sinh trong nước)
+2: Những việc cần thiết về phạm vi thu nhập nêu tại điểm 2 khoản trước do chính lệnh quy định.
+
+@ 84 617e8978ba73
+# Khấu trừ người phụ thuộc
+1: Khi người cư trú có người phụ thuộc được khấu trừ thì tổng thu nhập, thu nhập từ thôi việc hoặc thu nhập từ rừng của năm đó của người cư trú được trừ 380.000 yên cho mỗi người phụ thuộc được khấu trừ (630.000 yên nếu là người phụ thuộc đặc định, 480.000 yên nếu là người phụ thuộc cao tuổi).
+2: Khoản khấu trừ theo khoản trước gọi là khấu trừ người phụ thuộc.
+
+@ 170 0a25aab606d9
+# Thuế suất 20% đối với người không cư trú
+1: Số thuế thu nhập quy định tại Điều trước là số tiền tính bằng cách lấy thu nhập phát sinh trong nước quy định tại Điều đó nhân với thuế suất 20% (với phần thu nhập phát sinh trong nước nêu tại điểm 8 và điểm 15 khoản 1 Điều 161 (thu nhập phát sinh trong nước) trong số đó thì là 15%).
+
+@ 171 641ecd203eb3
+# Được chọn cách tính thuế như người cư trú đối với tiền thôi việc
+1: Khi người không cư trú quy định tại Điều 169 (căn cứ tính thuế) nhận tiền thôi việc và khoản tương tự (là tiền thôi việc và khoản tương tự quy định tại khoản 1 Điều 30 (thu nhập từ thôi việc); sau đây trong mục này cũng vậy) thuộc điểm con thứ ba của điểm 12 khoản 1 Điều 161 (thu nhập phát sinh trong nước), bất kể quy định tại Điều trước, người đó có thể chọn chịu thuế thu nhập đối với tiền thôi việc và khoản tương tự đó theo số tiền bằng số thuế trong trường hợp coi tổng số tiền thôi việc và khoản tương tự nhận trong năm đó do việc thôi việc là căn cứ trả (nếu nhận từ hai khoản trở lên trong năm đó thì là từng việc thôi việc là căn cứ trả của mỗi khoản) như là người cư trú nhận, và áp dụng Điều 30 và Điều 89 (thuế suất) đối với tổng số tiền đó.
+
+@ 173 96aea0c4baf3
+# Xin hoàn thuế khi đã chọn cách tính như người cư trú
+1: Khi người không cư trú quy định tại Điều 169 (căn cứ tính thuế) thuộc diện áp dụng Chương V phần sau (khấu trừ tại nguồn đối với thu nhập của người không cư trú hoặc pháp nhân) đối với tiền thôi việc và khoản tương tự quy định tại Điều 171 (chọn cách đánh thuế thu nhập từ thôi việc) mà mình nhận, và chọn theo Điều đó đối với tiền thôi việc và khoản tương tự đó, thì để được hoàn thuế thu nhập liên quan, người đó có thể nộp cho trưởng cơ quan thuế tờ khai ghi các nội dung sau từ ngày 1 tháng 1 năm sau (nếu trước ngày đó tổng số tiền thôi việc và khoản tương tự quy định tại Điều đó đã được xác định thì là ngày được xác định) trở đi:
+1.1: Tổng số tiền thôi việc và khoản tương tự cùng số thuế thu nhập nêu tại điểm 1 khoản 2 Điều trước
+1.2: Số thuế thu nhập nêu tại điểm 2 khoản 2 Điều trước
+1.3: Số tiền có được khi lấy số thuế thu nhập nêu tại điểm trước trừ đi số thuế thu nhập nêu tại điểm 1
+1.4: Nội dung nêu tại điểm 4 và điểm 5 khoản 2 Điều trước và nội dung khác do bộ lệnh của Bộ Tài chính quy định
+2: Khi có tờ khai nộp theo khoản trước, trưởng cơ quan thuế hoàn số thuế thu nhập tương đương số tiền nêu tại điểm 3 khoản đó.
+3: Trong trường hợp ở khoản trước, nếu trong số thuế thu nhập nêu tại điểm 2 khoản 1 ghi trên tờ khai ở khoản đó (chỉ phần phải khấu trừ theo Chương V phần sau) có phần chưa nộp thì phần tiền hoàn theo khoản trước tương đương số chưa nộp đó không được hoàn cho đến khi phần đó được nộp.
+4: Khi tính tiền cộng thêm khi hoàn đối với tiền hoàn theo khoản 2, khoảng thời gian ở khoản 1 Điều 58 Luật Quy tắc chung về thuế quốc gia (tiền cộng thêm khi hoàn) làm cơ sở tính là khoảng thời gian từ ngày tiếp theo của ngày nộp tờ khai theo khoản 1 (với tiền hoàn liên quan đến số thuế thu nhập quy định tại khoản trước được nộp sau ngày đó thì là ngày nộp) đến ngày quyết định chi trả để hoàn hoặc ngày bù trừ tiền hoàn đó (nếu trước ngày này có ngày đủ điều kiện để bù trừ thì là ngày đủ điều kiện đó).
+5: Ngoài quy định tại hai khoản trước, thủ tục hoàn ở khoản 2 và những việc cần thiết khác để áp dụng khoản đó do chính lệnh quy định.
+
+@ 183 2040dfd5edbe
+# Công ty khấu trừ thuế thu nhập khi trả lương
+1: Người trả cho người cư trú, tại Nhật Bản, tiền lương và khoản tương tự quy định tại khoản 1 Điều 28 (thu nhập từ tiền lương) (sau đây trong chương này gọi là "tiền lương và khoản tương tự") phải khấu trừ thuế thu nhập đối với tiền lương và khoản tương tự đó khi trả và nộp cho nhà nước chậm nhất vào ngày 10 của tháng tiếp theo tháng có ngày khấu trừ.
+2: Đối với tiền thưởng cho người quản lý quy định tại điểm 15 Điều 2 Luật Thuế pháp nhân (định nghĩa) của pháp nhân, nếu đến ngày tròn 1 năm kể từ ngày việc trả được xác định mà vẫn chưa trả thì coi như đã trả vào ngày tròn 1 năm đó để áp dụng khoản trước.
+
+@ 213 0b32b7840885
+# Số thuế khấu trừ tại nguồn đối với người không cư trú
+1: Số thuế thu nhập phải khấu trừ theo khoản 1 Điều trước là số tiền quy định tại từng điểm sau tùy theo loại:
+1.1: Thu nhập phát sinh trong nước quy định tại khoản 1 Điều trước (trừ khoản nêu tại điểm sau và điểm 3): số tiền tính bằng cách lấy số tiền đó (với thu nhập phát sinh trong nước nêu sau đây thì là số tiền quy định tương ứng) nhân với thuế suất 20%
+1.1.1: Lương hưu nêu tại điểm con thứ hai của điểm 12 khoản 1 Điều 161 (thu nhập phát sinh trong nước): số tiền còn lại khi lấy số lương hưu được trả trừ đi số tiền tính bằng 50.000 yên nhân với số tháng của số lương hưu được trả đó
+1.1.2: Tiền thưởng nêu tại điểm 13 khoản 1 Điều 161: số tiền còn lại khi lấy số tiền đó (nếu trả bằng thứ khác tiền thì là giá trị vào lúc trả tính theo chính lệnh) trừ đi 500.000 yên
+1.1.3: Khoản trả hằng năm nêu tại điểm 14 khoản 1 Điều 161: số tiền còn lại khi lấy khoản trả hằng năm được trả theo hợp đồng quy định tại điểm đó trừ đi số tiền tính theo chính lệnh là phần tương ứng với khoản được trả đó trong phí bảo hiểm hoặc tiền đóng góp đã đóng theo hợp đồng
+1.2: Thu nhập phát sinh trong nước nêu tại điểm 5 khoản 1 Điều 161: số tiền tính bằng cách lấy số tiền đó nhân với thuế suất 10%
+1.3: Thu nhập phát sinh trong nước nêu tại điểm 8 và điểm 15 khoản 1 Điều 161: số tiền tính bằng cách lấy số tiền đó nhân với thuế suất 15%
+2: Số thuế thu nhập phải khấu trừ theo khoản 3 Điều trước là số tiền quy định tại từng điểm sau tùy theo loại:
+2.1: Tiền lãi và khoản tương tự, tiền bù trợ cấp, tiền lời, lợi ích hoặc lãi chênh lệch quy định tại khoản 3 Điều trước: số tiền tính bằng cách lấy số tiền đó nhân với thuế suất 15%
+2.2: Cổ tức và khoản tương tự hoặc phần chia lợi nhuận quy định tại khoản 3 Điều trước: số tiền tính bằng cách lấy số tiền đó nhân với thuế suất 20%
+2.3: Tiền thưởng quy định tại khoản 3 Điều trước: số tiền tính bằng cách lấy số tiền đó (nếu trả bằng thứ khác tiền thì là giá trị vào lúc trả tính theo chính lệnh) trừ đi số tiền do chính lệnh quy định, rồi nhân phần còn lại với thuế suất 10%

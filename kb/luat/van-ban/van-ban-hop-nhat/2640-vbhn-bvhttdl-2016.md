@@ -6,7 +6,6 @@ co_quan: "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH"
 ngay_ban_hanh: 2016-07-08
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-2640-vbhn-bvhttdl-20833.htm
 fetched_at: 2026-12-14T13:37:42.684933435+00:00
-linh_vuc: ["Tài chính, thuế, ngân hàng"]
 ---
 
 # Văn bản hợp nhất số 2640/VBHN-BVHTTDL: hợp nhất Thông tư hướng dẫn hoạt động giám định quyền tác giả, quyền liên quan.
@@ -20,7 +19,7 @@ linh_vuc: ["Tài chính, thuế, ngân hàng"]
 | Ngày hiệu lực | không nêu |
 | Người ký | NGUYỄN NGỌC THIỆN |
 | Trích yếu | hợp nhất Thông tư hướng dẫn hoạt động giám định quyền tác giả, quyền liên quan. |
-| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng |
+| Lĩnh vực (tự phân loại) | chưa phân loại |
 | Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn

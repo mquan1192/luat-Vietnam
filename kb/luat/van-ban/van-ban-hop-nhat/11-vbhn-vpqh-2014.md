@@ -6,7 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2014-12-11
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-11-vbhn-vpqh-2986.htm
 fetched_at: 2026-12-13T06:05:44.372777007+00:00
-linh_vuc: ["Giáo dục, khoa học, thông tin", "Tài chính, thuế, ngân hàng"]
+linh_vuc: ["Giáo dục, khoa học, thông tin"]
 ---
 
 # Văn bản hợp nhất số 11/VBHN-VPQH: hợp nhất Luật giáo dục đại học.
@@ -20,7 +20,7 @@ linh_vuc: ["Giáo dục, khoa học, thông tin", "Tài chính, thuế, ngân h�
 | Ngày hiệu lực | không nêu |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật giáo dục đại học. |
-| Lĩnh vực (tự phân loại) | Giáo dục, khoa học, thông tin; Tài chính, thuế, ngân hàng |
+| Lĩnh vực (tự phân loại) | Giáo dục, khoa học, thông tin |
 | Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
