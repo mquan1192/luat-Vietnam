@@ -7,6 +7,7 @@ ngay_ban_hanh: 2016-12-05
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-05-vbhn-vpqh-21843.htm
 fetched_at: 2026-12-13T06:04:51.258489868+00:00
 linh_vuc: ["Doanh nghiệp, đầu tư, thương mại"]
+tinh_trang: het_hieu_luc
 ---
 
 # Văn bản hợp nhất số 05/VBHN-VPQH: hợp nhất Luật đầu tư.
@@ -21,7 +22,13 @@ linh_vuc: ["Doanh nghiệp, đầu tư, thương mại"]
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật đầu tư. |
 | Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Hết hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 67/2014/QH13
 
 ## Nguồn
 

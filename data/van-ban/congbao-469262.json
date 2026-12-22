@@ -682,5 +682,13 @@
         "| VĂN PHÒNG QUỐC HỘI Số: 87/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 27 tháng 3 năm 2026 CHỦ NHIỆM Lê Quang Mạnh |"
       ]
     }
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "73/2025/QH15",
+      "id": "congbao-45564"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

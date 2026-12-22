@@ -557,5 +557,12 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "04/2007/QH12",
+      "id": "vanban-51258"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

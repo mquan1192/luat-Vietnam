@@ -2734,5 +2734,12 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "65/2014/QH13",
+      "id": "congbao-15594"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

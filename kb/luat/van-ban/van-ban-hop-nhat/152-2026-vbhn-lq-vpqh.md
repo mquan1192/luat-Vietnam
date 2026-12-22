@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-09-25
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-152-2026-vbhn-lq-vpqh-470649.htm
 fetched_at: 2026-12-16T06:20:09.021281754+00:00
 linh_vuc: ["Tài nguyên, môi trường, nông nghiệp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 152/2026/VBHN-LQ-VPQH: Hợp nhất Luật Trồng trọt
@@ -21,7 +22,13 @@ linh_vuc: ["Tài nguyên, môi trường, nông nghiệp"]
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | Hợp nhất Luật Trồng trọt |
 | Lĩnh vực (tự phân loại) | Tài nguyên, môi trường, nông nghiệp |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 31/2018/QH14
 
 ## Nguồn
 

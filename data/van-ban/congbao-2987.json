@@ -594,5 +594,13 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "21/2008/QH12",
+      "id": "vanban-81138"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

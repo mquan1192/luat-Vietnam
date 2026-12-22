@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-02-12
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-20-vbhn-vpqh-468973.htm
 fetched_at: 2026-12-13T05:41:58.222281071+00:00
 linh_vuc: ["Doanh nghiệp, đầu tư, thương mại", "Giáo dục, khoa học, thông tin"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 20/VBHN-VPQH: hợp nhất Luật Công nghiệp công nghệ số
@@ -21,7 +22,13 @@ linh_vuc: ["Doanh nghiệp, đầu tư, thương mại", "Giáo dục, khoa họ
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Công nghiệp công nghệ số |
 | Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại; Giáo dục, khoa học, thông tin |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 71/2025/QH15
 
 ## Nguồn
 

@@ -1232,5 +1232,12 @@
   "linh_vuc": [
     "Y tế, dược, thực phẩm"
   ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "55/2010/QH12",
+      "id": "congbao-562"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

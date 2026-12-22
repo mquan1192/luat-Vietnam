@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-02-26
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-26-vbhn-vpqh-469053.htm
 fetched_at: 2026-12-13T05:41:45.221237215+00:00
 linh_vuc: ["Y tế, dược, thực phẩm"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 26/VBHN-VPQH: hợp nhất Luật Khám bệnh, chữa bệnh
@@ -21,7 +22,13 @@ linh_vuc: ["Y tế, dược, thực phẩm"]
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Khám bệnh, chữa bệnh |
 | Lĩnh vực (tự phân loại) | Y tế, dược, thực phẩm |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 15/2023/QH15
 
 ## Nguồn
 

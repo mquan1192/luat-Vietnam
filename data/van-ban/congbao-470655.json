@@ -679,5 +679,13 @@
   ],
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "40/2019/QH14",
+      "id": "congbao-29249"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

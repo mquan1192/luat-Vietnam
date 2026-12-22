@@ -7,6 +7,7 @@ ngay_ban_hanh: 2013-12-18
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-27-vbhn-vpqh-1468.htm
 fetched_at: 2026-12-13T06:06:19.402135973+00:00
 linh_vuc: ["Tài chính, thuế, ngân hàng"]
+tinh_trang: het_hieu_luc
 ---
 
 # Văn bản hợp nhất số 27/VBHN-VPQH: hợp nhất Luật chứng khoán.
@@ -21,7 +22,13 @@ linh_vuc: ["Tài chính, thuế, ngân hàng"]
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật chứng khoán. |
 | Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Hết hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 70/2006/QH11
 
 ## Nguồn
 

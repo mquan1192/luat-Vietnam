@@ -8,7 +8,7 @@ ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-07-vbhn-vpqh-25806.htm
 fetched_at: 2026-12-13T06:04:15.019635251+00:00
 linh_vuc: ["Tài chính, thuế, ngân hàng"]
-tinh_trang: con_hieu_luc
+tinh_trang: het_hieu_luc
 ---
 
 # Văn bản hợp nhất số 07/VBHN-VPQH: hợp nhất Luật Các tổ chức tín dụng.
@@ -23,7 +23,13 @@ tinh_trang: con_hieu_luc
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Các tổ chức tín dụng. |
 | Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng |
-| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+| Tình trạng (theo dữ liệu trong kho) | Hết hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 47/2010/QH12
 
 ## Nguồn
 

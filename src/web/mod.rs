@@ -2,9 +2,11 @@
 
 pub mod ai_chon;
 pub mod anh_bang;
+pub mod ban_dich;
 pub mod bang;
 pub mod bien_bao;
 pub mod co_quan;
+pub mod da_ngu;
 pub mod doi;
 pub mod giao_thong;
 pub mod hang_cho;
@@ -26,6 +28,7 @@ use axum::extract::{Path as AxPath, Query, State};
 use axum::http::{header, HeaderValue, StatusCode};
 use axum::response::{Html, IntoResponse, Response};
 use axum::routing::get;
+use axum::Extension;
 use axum::Router;
 use chrono::{DateTime, NaiveDate, Utc};
 use serde::Deserialize;
@@ -164,6 +167,8 @@ pub struct App {
     pub thay_doi: Arc<doi::KhoLuoi>,
     /// Luật Nhật Bản cho người Việt (`data/nuoc-ngoai/jp`), tách khỏi luật Việt Nam; None = không có dữ liệu.
     pub nhat: Option<nhat::Kho>,
+    /// Bản dịch tham khảo tiếng Anh, tiếng Nhật theo mã văn bản (`data/ban-dich`).
+    pub ban_dich: ban_dich::Kho,
 }
 
 /// Một văn bản chỉ đạo điều hành kèm các từ đã tách sẵn để lọc theo từ khóa.
@@ -585,6 +590,7 @@ impl App {
         Ok(App {
             thay_doi,
             nhat,
+            ban_dich: ban_dich::nap(&cfg.data_root),
             nhat_ky,
             dieu_hanh,
             ai_chon,
@@ -1146,7 +1152,20 @@ async fn phan_hoi(State(app): St, axum::Form(f): axum::Form<PhanHoiQ>) -> Status
     StatusCode::NO_CONTENT
 }
 
-async fn van_ban(State(app): St, AxPath(id): AxPath<String>) -> Response {
+async fn trang_ban_dich(State(app): St, nn: Option<Extension<da_ngu::Nn>>) -> Response {
+    if app.ban_dich.is_empty() {
+        return (StatusCode::NOT_FOUND, Html(html::not_found(&app))).into_response();
+    }
+    let nn = nn.map_or(da_ngu::Nn::Vi, |x| x.0);
+    Html(ban_dich::trang(&app, nn)).into_response()
+}
+
+async fn van_ban(
+    State(app): St,
+    AxPath(id): AxPath<String>,
+    nn: Option<Extension<da_ngu::Nn>>,
+) -> Response {
+    let nn = nn.map_or(da_ngu::Nn::Vi, |x| x.0);
     // Chỉ nhận mã có trong danh mục: chặn đọc file ngoài data/.
     if !app.ids.contains(&id) {
         return (StatusCode::NOT_FOUND, Html(html::not_found(&app))).into_response();
@@ -1160,7 +1179,7 @@ async fn van_ban(State(app): St, AxPath(id): AxPath<String>) -> Response {
         search::load_doc(&root, &id)
     });
     match doc.await {
-        Ok(Ok(d)) => Html(html::van_ban(&app, &d)).into_response(),
+        Ok(Ok(d)) => Html(html::van_ban_nn(&app, &d, nn)).into_response(),
         r => {
             if let Ok(Err(e)) = r {
                 eprintln!("Không đọc được văn bản: {e:#}");
@@ -1416,6 +1435,18 @@ async fn app_js() -> Response {
         .into_response()
 }
 
+/// Từ điển của app.js cho bản tiếng Anh, tiếng Nhật.
+async fn dich_js(nn: da_ngu::Nn) -> Response {
+    (
+        [
+            (header::CONTENT_TYPE, "text/javascript; charset=utf-8"),
+            (header::CACHE_CONTROL, CACHE_LONG),
+        ],
+        da_ngu::js(nn),
+    )
+        .into_response()
+}
+
 async fn font(AxPath(name): AxPath<String>) -> Response {
     match FONTS.iter().find(|(n, _)| *n == name) {
         Some((_, bytes)) => (
@@ -1435,7 +1466,12 @@ async fn font(AxPath(name): AxPath<String>) -> Response {
 /// trang nhà phải thêm các dòng này (xem docs/WEB.md, mục "Máy tìm kiếm và bảo mật").
 async fn robots(State(app): St) -> Response {
     let b = &app.base;
-    let mut s = format!("User-agent: *\nAllow: {b}/\nDisallow: {b}/tim\nDisallow: {b}/goi-y\nDisallow: {b}/luat-nhat/tim\n");
+    let mut s = format!("User-agent: *\nAllow: {b}/\n");
+    for nn in da_ngu::Nn::HET {
+        for d in ["/tim", "/goi-y", "/luat-nhat/tim"] {
+            s.push_str(&format!("Disallow: {b}{}{d}\n", nn.tien_to()));
+        }
+    }
     if let Some(u) = &app.site_url {
         s.push_str(&format!("Sitemap: {u}/sitemap.xml\n"));
     }
@@ -1461,8 +1497,10 @@ async fn sitemap(State(app): St) -> Response {
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 "#,
     );
-    for p in ["/", "/danh-muc", "/tong-hop", "/thay-doi", "/huong-dan"] {
-        s.push_str(&format!("<url><loc>{u}{p}</loc></url>\n"));
+    for nn in da_ngu::Nn::HET {
+        for p in ["/", "/danh-muc", "/tong-hop", "/thay-doi", "/huong-dan"] {
+            s.push_str(&format!("<url><loc>{u}{}{p}</loc></url>\n", nn.tien_to()));
+        }
     }
     if app.muc_phat.is_some() {
         s.push_str(&format!("<url><loc>{u}{}</loc></url>\n", giao_thong::DUONG));
@@ -1482,6 +1520,22 @@ async fn sitemap(State(app): St) -> Response {
     }
     for d in tra_bang::cac_trang(&app) {
         s.push_str(&format!("<url><loc>{u}{d}</loc></url>\n"));
+    }
+    if !app.ban_dich.is_empty() {
+        for nn in da_ngu::Nn::HET {
+            let t = nn.tien_to();
+            s.push_str(&format!(
+                "<url><loc>{u}{t}{}</loc></url>\n",
+                ban_dich::DUONG
+            ));
+            if nn != da_ngu::Nn::Vi {
+                let mut ds: Vec<&String> = app.ban_dich.keys().collect();
+                ds.sort();
+                for id in ds {
+                    s.push_str(&format!("<url><loc>{u}{t}/van-ban/{id}</loc></url>\n"));
+                }
+            }
+        }
     }
     if let Some(k) = &app.nhat {
         s.push_str(&format!("<url><loc>{u}/luat-nhat</loc></url>\n"));
@@ -1789,6 +1843,7 @@ pub fn router(app: Arc<App>) -> Router {
         .route(tra_bang::DUONG, get(tra_bang_chinh))
         .route(luong_vung::DUONG, get(luong_vung_trang))
         .route("/tra-bang/{khoa}", get(tra_bang_nhom))
+        .route(ban_dich::DUONG, get(trang_ban_dich))
         .route("/luat-nhat", get(nhat::chinh))
         .route("/luat-nhat/tim", get(nhat::tim))
         .route("/luat-nhat/{khoa}", get(nhat::luat))
@@ -1799,6 +1854,8 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/thay-doi/{moi}/{cu}", get(thay_the))
         .route("/static/style.css", get(style))
         .route("/static/app.js", get(app_js))
+        .route("/static/dich-en.js", get(|| dich_js(da_ngu::Nn::En)))
+        .route("/static/dich-ja.js", get(|| dich_js(da_ngu::Nn::Ja)))
         .route("/static/logo.svg", get(logo))
         .route("/static/icons/{name}", get(icon))
         .route("/favicon.ico", get(favicon))
@@ -1818,7 +1875,11 @@ pub fn router(app: Arc<App>) -> Router {
             .route(&format!("{}/", app.base), get(home).with_state(app.clone()))
             .nest(&app.base, inner)
     };
-    r.layer(tower_http::compression::CompressionLayer::new())
+    // Lớp ngôn ngữ đổi đường dẫn (/en/tim → /tim) nên phải nằm ngoài bộ định tuyến.
+    Router::new()
+        .fallback_service(r)
+        .layer(axum::middleware::from_fn_with_state(app, da_ngu::lop))
+        .layer(tower_http::compression::CompressionLayer::new())
         .layer(SetResponseHeaderLayer::if_not_present(
             header::CONTENT_SECURITY_POLICY,
             HeaderValue::from_static(csp()),

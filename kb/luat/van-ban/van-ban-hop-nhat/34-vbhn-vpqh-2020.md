@@ -8,7 +8,7 @@ ngay_hieu_luc: 2019-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-34-vbhn-vpqh-33463.htm
 fetched_at: 2026-12-13T05:57:27.966026870+00:00
 linh_vuc: ["Tài nguyên, môi trường, nông nghiệp"]
-tinh_trang: con_hieu_luc
+tinh_trang: het_hieu_luc
 ---
 
 # Văn bản hợp nhất số 34/VBHN-VPQH: hợp nhất Luật Tài nguyên nước.
@@ -23,7 +23,13 @@ tinh_trang: con_hieu_luc
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Tài nguyên nước. |
 | Lĩnh vực (tự phân loại) | Tài nguyên, môi trường, nông nghiệp |
-| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+| Tình trạng (theo dữ liệu trong kho) | Hết hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 17/2012/QH13
 
 ## Nguồn
 

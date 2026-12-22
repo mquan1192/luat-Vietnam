@@ -25,6 +25,12 @@ tinh_trang: con_hieu_luc
 | Lĩnh vực (tự phân loại) | Giáo dục, khoa học, thông tin |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 07/2017/QH14
+
 ## Nguồn
 
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-13-vbhn-vpqh-40460.htm> (tải lúc 13/12/2026 12:54 (giờ VN))

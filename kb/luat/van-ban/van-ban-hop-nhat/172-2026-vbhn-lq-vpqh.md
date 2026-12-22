@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-10-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-172-2026-vbhn-lq-vpqh-470669.htm
 fetched_at: 2026-12-16T06:16:23.204171178+00:00
 linh_vuc: ["Dân sự, gia đình, tư pháp", "Hình sự, an ninh, quốc phòng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 172/2026/VBHN-LQ-VPQH: Hợp nhất Bộ luật Tố tụng hình sự
@@ -21,7 +22,13 @@ linh_vuc: ["Dân sự, gia đình, tư pháp", "Hình sự, an ninh, quốc phò
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | Hợp nhất Bộ luật Tố tụng hình sự |
 | Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp; Hình sự, an ninh, quốc phòng |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 101/2015/QH13
 
 ## Nguồn
 

@@ -367,5 +367,12 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "42/2017/QH14",
+      "id": "congbao-24127"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

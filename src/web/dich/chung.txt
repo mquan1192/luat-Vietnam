@@ -1,0 +1,723 @@
+# Từ điển giao diện, phần "chung". Cách viết: docs/NGON_NGU.md.
+
+# Loại văn bản
+
+Hiến pháp
+en: Constitution
+ja: 憲法
+
+Bộ luật
+en: Code
+ja: 法典
+
+Luật
+en: Law
+ja: 法律
+
+Pháp lệnh
+en: Ordinance
+ja: 国会常務委員会令
+
+Nghị quyết
+en: Resolution
+ja: 決議
+
+Nghị quyết liên tịch
+en: Joint Resolution
+ja: 合同決議
+
+Nghị định
+en: Decree
+ja: 政令
+
+Quyết định
+en: Decision
+ja: 決定
+
+Thông tư
+en: Circular
+ja: 通達
+
+Thông tư liên tịch
+en: Joint Circular
+ja: 合同通達
+
+Lệnh
+en: Order
+ja: 命令
+
+Chỉ thị
+en: Directive
+ja: 指示
+
+Công văn
+en: Official Letter
+ja: 公文書
+
+Công điện
+en: Official Dispatch
+ja: 公電
+
+Thông báo
+en: Notice
+ja: 通知
+
+Đính chính
+en: Correction
+ja: 正誤
+
+Án lệ
+en: Case Law
+ja: 判例
+
+Văn bản hợp nhất
+en: Consolidated Document
+ja: 統合文書
+
+Hướng dẫn
+en: Guide
+ja: ガイド
+
+Điều ước quốc tế
+en: Treaty
+ja: 条約
+
+Luật và điều có thay đổi
+en: Laws and articles changed
+ja: 変更のある法律と条
+
+# Tình trạng
+
+Còn hiệu lực
+en: In force
+ja: 有効
+
+Hết hiệu lực
+en: No longer in force
+ja: 失効
+
+Chưa có hiệu lực
+en: Not yet in force
+ja: 未施行
+
+Sắp có hiệu lực
+en: Taking effect soon
+ja: まもなく施行
+
+Mới ban hành
+en: Recently issued
+ja: 新規公布
+
+Không rõ
+en: Unknown
+ja: 不明
+
+Chú ý
+en: Note
+ja: 注意
+
+# Lĩnh vực
+
+Lao động, việc làm, an sinh xã hội
+en: Labour, employment, social security
+ja: 労働・雇用・社会保障
+
+Lao động, bảo hiểm
+en: Labour, insurance
+ja: 労働・保険
+
+Tài chính, thuế, ngân hàng
+en: Finance, tax, banking
+ja: 財政・税務・銀行
+
+Doanh nghiệp, đầu tư, thương mại
+en: Business, investment, trade
+ja: 企業・投資・商業
+
+Đất đai, xây dựng, giao thông
+en: Land, construction, transport
+ja: 土地・建設・交通
+
+Dân sự, gia đình, tư pháp
+en: Civil, family, justice
+ja: 民事・家族・司法
+
+Hình sự, an ninh, quốc phòng
+en: Criminal, security, defence
+ja: 刑事・治安・国防
+
+Giáo dục, khoa học, thông tin
+en: Education, science, information
+ja: 教育・科学・情報
+
+Văn hóa, thể thao, du lịch, dân tộc, tôn giáo
+en: Culture, sport, tourism, ethnic affairs, religion
+ja: 文化・スポーツ・観光・民族・宗教
+
+Y tế, dược, thực phẩm
+en: Health, pharmaceuticals, food
+ja: 医療・薬事・食品
+
+Tài nguyên, môi trường, nông nghiệp
+en: Natural resources, environment, agriculture
+ja: 資源・環境・農業
+
+Bộ máy nhà nước, cán bộ, công chức
+en: State apparatus, officials, civil servants
+ja: 国家機構・公務員
+
+Đối ngoại, hội nhập
+en: Foreign affairs, integration
+ja: 外交・国際統合
+
+Chưa xếp loại
+en: Unclassified
+ja: 未分類
+
+Lương, bảo hiểm, việc làm
+en: Pay, insurance, jobs
+ja: 賃金・保険・雇用
+
+Thuế, tài chính, ngân hàng
+en: Tax, finance, banking
+ja: 税務・財政・銀行
+
+Nhà đất, xây dựng, giao thông
+en: Housing, land, construction, transport
+ja: 不動産・建設・交通
+
+Y tế, giáo dục, văn hóa, công nghệ
+en: Health, education, culture, technology
+ja: 医療・教育・文化・技術
+
+Môi trường, nông nghiệp
+en: Environment, agriculture
+ja: 環境・農業
+
+Dân sự, hình sự, an ninh
+en: Civil, criminal, security
+ja: 民事・刑事・治安
+
+Bộ máy nhà nước, đối ngoại
+en: State apparatus, foreign affairs
+ja: 国家機構・外交
+
+Chưa xếp nhóm
+en: Not grouped
+ja: 未分類
+
+# Đầu trang, chân trang, nút chung
+
+Đóng
+en: Close
+ja: 閉じる
+
+Tìm
+en: Search
+ja: 検索
+
+Tìm kiếm
+en: Search
+ja: 検索
+
+Trang chủ
+en: Home
+ja: ホーム
+
+Danh mục
+en: Catalogue
+ja: 一覧
+
+Tổng hợp
+en: Overview
+ja: 概況
+
+Giao thông
+en: Traffic
+ja: 交通
+
+Tra bảng
+en: Tables
+ja: 表を調べる
+
+Luật Nhật
+en: Japanese law
+ja: 日本法
+
+Thay đổi gì?
+en: What changed?
+ja: 改正内容
+
+Trả lời nhanh
+en: Quick answers
+ja: 早わかり
+
+Sổ ghi
+en: Notebook
+ja: ノート
+
+Đóng sổ ghi
+en: Close notebook
+ja: ノートを閉じる
+
+Lối vào chính
+en: Main navigation
+ja: メインメニュー
+
+Mã nguồn
+en: Source code
+ja: ソースコード
+
+Mã nguồn trên GitHub
+en: Source code on GitHub
+ja: GitHubのソースコード
+
+Hướng dẫn sử dụng
+en: How to use
+ja: 使い方
+
+Hướng dẫn nhanh
+en: Quick guide
+ja: クイックガイド
+
+Xem hướng dẫn đầy đủ
+en: See the full guide
+ja: ガイド全文を見る
+
+Lên đầu trang
+en: Back to top
+ja: ページの先頭へ
+
+Theo giờ
+en: By time of day
+ja: 時刻に合わせる
+
+Phân trang
+en: Pagination
+ja: ページ送り
+
+Trang
+en: Page
+ja: ページ
+
+Trang trước
+en: Previous page
+ja: 前のページ
+
+Trang sau
+en: Next page
+ja: 次のページ
+
+Tới trang
+en: Go to page
+ja: ページへ移動
+
+Mỗi trang
+en: Per page
+ja: 1ページの件数
+
+Đi
+en: Go
+ja: 移動
+
+Đang xem <b>{=1}</b> trên <b>{2}</b>
+en: Showing <b>{=1}</b> of <b>{2}</b>
+ja: <b2>{2}</b>件中<b>{=1}</b>件目を表示
+
+Xuất ra
+en: Export
+ja: 書き出し
+
+Chép vào bộ nhớ tạm
+en: Copy to clipboard
+ja: クリップボードにコピー
+
+Prompt cho AI
+en: Prompt for AI
+ja: AI用プロンプト
+
+Xóa hết
+en: Clear all
+ja: すべて削除
+
+Tất cả
+en: All
+ja: すべて
+
+Lọc
+en: Filter
+ja: 絞り込む
+
+Bộ lọc
+en: Filters
+ja: 絞り込み
+
+Loại
+en: Type
+ja: 種類
+
+Loại văn bản
+en: Document type
+ja: 文書の種類
+
+Năm ban hành
+en: Year of issue
+ja: 公布年
+
+Lĩnh vực
+en: Field
+ja: 分野
+
+Tình trạng
+en: Status
+ja: 状態
+
+Tình trạng hiệu lực
+en: Validity status
+ja: 効力の状態
+
+Cơ quan ban hành
+en: Issuing body
+ja: 公布機関
+
+Số hiệu
+en: Number
+ja: 文書番号
+
+Số, ký hiệu
+en: Number
+ja: 文書番号
+
+Tên văn bản
+en: Document title
+ja: 文書名
+
+Trích yếu
+en: Abstract
+ja: 要旨
+
+Ngày ban hành
+en: Date of issue
+ja: 公布日
+
+Ngày hiệu lực
+en: Effective date
+ja: 施行日
+
+Ban hành
+en: Issued
+ja: 公布
+
+Số điều
+en: Articles
+ja: 条数
+
+Người ký
+en: Signed by
+ja: 署名者
+
+Nguồn
+en: Source
+ja: 出典
+
+Văn bản
+en: Document
+ja: 文書
+
+văn bản
+en: documents
+ja: 件
+
+VB
+en: docs
+ja: 件
+
+Mọi năm
+en: All years
+ja: すべての年
+
+Căn cứ
+en: Legal basis
+ja: 根拠
+
+In
+en: Print
+ja: 印刷
+
+Tự phân loại, nên đối chiếu văn bản gốc.
+en: Classified automatically; check against the original document.
+ja: 自動分類です。原本と照合してください。
+
+không nêu
+en: not stated
+ja: 記載なし
+
+{1} văn bản
+en: {1} documents
+ja: {1}件
+
+{1} văn bản.
+en: {1} documents.
+ja: {1}件。
+
+{1} điều
+en: {1} articles
+ja: {1}か条
+
+{1} loại
+en: {1} types
+ja: {1}種類
+
+{1} luật
+en: {1} laws
+ja: {1}法律
+
+Năm {1}
+en: Year {1}
+ja: {1}年
+
+Số {1}
+en: No. {1}
+ja: {1}
+
+Luật số: {=1}
+en: Law No. {=1}
+ja: 法律 {=1}
+
+Luật Luật số: {=1}
+en: Law No. {=1}
+ja: 法律 {=1}
+
+Luật Luật số: {=1}: {?2}
+en: Law No. {=1}: {?2}
+ja: 法律 {=1}: {?2}
+
+{1}, không nêu
+en: {1}, issuing body not stated
+ja: {1}、公布機関の記載なし
+
+Đây là trang tra cứu cá nhân, không phải cổng thông tin nhà nước.
+en: This is a personal lookup site, not a government portal.
+ja: 本サイトは個人が運営する検索サイトで、政府のポータルではありません。
+
+Trang tra cứu cá nhân, không phải cổng thông tin nhà nước.
+en: A personal lookup site, not a government portal.
+ja: 個人が運営する検索サイトで、政府のポータルではありません。
+
+Dữ liệu tổng hợp đến ngày <b>{1}</b>.
+en: Data compiled up to <b>{1}</b>.
+ja: データは<b>{1}</b>時点のものです。
+
+Dữ liệu tổng hợp đến ngày {1}.
+en: Data compiled up to {1}.
+ja: データは{1}時点のものです。
+
+Dữ liệu tổng hợp đến {1} {=2} (giờ VN).
+en: Data compiled up to {1} {=2} (Vietnam time).
+ja: データは{1} {=2}(ベトナム時間)時点のものです。
+
+{1} {=2} (giờ VN)
+en: {1} {=2} (Vietnam time)
+ja: {1} {=2}(ベトナム時間)
+
+Tổng hợp đến {1}
+en: Compiled up to {1}
+ja: {1}時点
+
+Khi cần căn cứ pháp lý, hãy đối chiếu văn bản gốc.
+en: If you need a legal basis, check the original document.
+ja: 法的根拠として用いる場合は、原本と照合してください。
+
+Nội dung trích tự động; khi cần căn cứ pháp lý, hãy đối chiếu bản gốc.
+en: Text extracted automatically; if you need a legal basis, check the original.
+ja: 本文は自動抽出したものです。法的根拠として用いる場合は、原本と照合してください。
+
+Khi cần căn cứ pháp lý, hãy đối chiếu bản gốc.
+en: If you need a legal basis, check the original.
+ja: 法的根拠として用いる場合は、原本と照合してください。
+
+QLaw là tên mới của Luật Việt Nam (trước đây là trang Tra cứu luật).
+en: QLaw is the new name of Luật Việt Nam (formerly Tra cứu luật).
+ja: QLawは「Luật Việt Nam」(旧「Tra cứu luật」)の新しい名称です。
+
+Phác họa bản đồ Việt Nam, có quần đảo Hoàng Sa và quần đảo Trường Sa, bên cạnh là cán cân
+en: Outline map of Vietnam with the Hoang Sa and Truong Sa archipelagos, next to a pair of scales
+ja: ベトナムの略地図(ホアンサ諸島とチュオンサ諸島を含む)と天秤
+
+Tắt hiệu ứng kính (nền đặc, dễ đọc hơn)
+en: Turn off the glass effect (solid background, easier to read)
+ja: ガラス効果をオフにする(背景が不透明になり読みやすくなります)
+
+Từ khóa hoặc số hiệu
+en: Keyword or document number
+ja: キーワードまたは文書番号
+
+Từ khóa, số hiệu hoặc tên văn bản
+en: Keyword, number or title
+ja: キーワード、文書番号、文書名
+
+Gõ từ cần tìm, phím / để mở nhanh
+en: Type what to find; press / to jump here
+ja: 検索語を入力(/ キーで移動)
+
+Gõ từ khóa, số hiệu (ví dụ {=1}) hoặc tên văn bản, có dấu hay không dấu.
+en: Type a Vietnamese keyword, a document number (e.g. {=1}) or a title, with or without accents.
+ja: ベトナム語のキーワード、文書番号(例: {=1})、文書名を入力します。声調記号はなくてもかまいません。
+
+Tìm điều luật
+en: Find an article
+ja: 条文を探す
+
+Mở trang nguồn
+en: Open source page
+ja: 出典ページを開く
+
+Trang nguồn
+en: Source page
+ja: 出典ページ
+
+Không có trang này
+en: Page not found
+ja: ページが見つかりません
+
+Không tìm thấy
+en: Not found
+ja: 見つかりません
+
+Đường dẫn không khớp trang nào.
+en: The address matches no page.
+ja: このアドレスに一致するページはありません。
+
+Hãy về <a>trang tìm kiếm</a> hoặc mở <a>danh mục văn bản</a>.
+en: Go back to the <a>search page</a> or open the <a>catalogue</a>.
+ja: <a>検索ページ</a>に戻るか、<a>文書一覧</a>を開いてください。
+
+Thu hẹp
+en: Narrow down
+ja: 絞り込む
+
+Bấm "Thêm vào sổ" ở kết quả tìm hoặc ở từng điều trong trang văn bản.
+en: Press "Add to notebook" on a search result or on any article in a document.
+ja: 検索結果または文書ページの各条にある「ノートに追加」を押します。
+
+Bấm "Thêm vào sổ" ở điều cần giữ.
+en: Press "Add to notebook" on the articles you want to keep.
+ja: 残したい条の「ノートに追加」を押します。
+
+Sổ nằm trong trình duyệt này, đổi máy sẽ không thấy.
+en: The notebook stays in this browser; you will not see it on another device.
+ja: ノートはこのブラウザ内に保存され、別の端末では表示されません。
+
+Sổ chỉ lưu trong trình duyệt này, không cần tài khoản; đổi máy hoặc xóa dữ liệu trình duyệt thì sẽ không còn.
+en: The notebook is saved only in this browser and needs no account; it is lost if you change device or clear browser data.
+ja: ノートはこのブラウザだけに保存され、アカウントは不要です。端末を変えたりブラウザのデータを消去したりすると失われます。
+
+Trong Sổ ghi, chọn Markdown hoặc Prompt cho AI rồi chép.
+en: In the notebook, choose Markdown or Prompt for AI, then copy.
+ja: ノートで「Markdown」または「AI用プロンプト」を選んでコピーします。
+
+Ghi vào sổ
+en: Save to notebook
+ja: ノートに残す
+
+Đọc và kiểm nguồn
+en: Read and check the source
+ja: 読んで出典を確かめる
+
+Kết quả nhiều thì chọn loại văn bản, năm ở bộ lọc, hoặc đổi cách xem: gom theo văn bản, từng điều.
+en: With many results, choose a document type or year in the filters, or switch view: by document or by article.
+ja: 結果が多いときは、絞り込みで文書の種類や年を選ぶか、表示を「文書ごと」「条ごと」に切り替えます。
+
+Dùng mục lục, thẻ Đọc nhanh và ô tìm trong văn bản để tới đúng điều.
+en: Use the table of contents, the Quick read card and the in-document search to reach the right article.
+ja: 目次、「早読み」カード、文書内検索を使って目的の条へ移動します。
+
+Mỗi văn bản ghi rõ lấy từ đâu, tải ngày nào và mã đối chiếu với bản gốc.
+en: Each document states where it came from, when it was downloaded and a checksum for comparing with the original.
+ja: 各文書に、出典、取得日、原本と照合するためのコードを記載しています。
+
+Gõ từ khóa, số hiệu hoặc tên văn bản vào ô tìm, có dấu hay không dấu đều được.
+en: Type a Vietnamese keyword, a number or a title in the search box, with or without accents.
+ja: ベトナム語のキーワード、文書番号、文書名を検索欄に入力します。声調記号はなくてもかまいません。
+
+Gõ đúng số hiệu sẽ mở thẳng văn bản; khi đang gõ, ô tìm gợi ý số hiệu và tên luật.
+en: An exact number opens the document directly; as you type, the box suggests numbers and law titles.
+ja: 正確な文書番号を入力すると文書が直接開きます。入力中は番号や法律名の候補が表示されます。
+
+# Nguồn
+
+CSDL quốc gia về pháp luật
+en: National Database of Legal Documents
+ja: 国家法令データベース
+
+CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face
+en: National Database of Legal Documents (vbpl.vn), via a public copy on Hugging Face
+ja: 国家法令データベース(vbpl.vn)、Hugging Face上の公開コピー経由
+
+Công báo
+en: Official Gazette
+ja: 官報
+
+Công báo (congbao.chinhphu.vn)
+en: Official Gazette (congbao.chinhphu.vn)
+ja: 官報(congbao.chinhphu.vn)
+
+Hệ thống văn bản Chính phủ
+en: Government Document System
+ja: 政府文書システム
+
+Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)
+en: Government Document System (vanban.chinhphu.vn)
+ja: 政府文書システム(vanban.chinhphu.vn)
+
+Trang tin điện tử về án lệ, Tòa án nhân dân tối cao
+en: Case law website, Supreme People's Court
+ja: 最高人民裁判所 判例サイト
+
+Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)
+en: Case law website, Supreme People's Court (anle.toaan.gov.vn)
+ja: 最高人民裁判所 判例サイト(anle.toaan.gov.vn)
+
+Chính
+en: Main
+ja: メイン
+
+vbpl.vn), qua bản sao công khai trên Hugging Face
+en: vbpl.vn), via a public copy on Hugging Face
+ja: vbpl.vn)、Hugging Face上の公開コピー経由
+
+A+
+en: =
+ja: =
+
+A−
+en: =
+ja: =
+
+Markdown
+en: =
+ja: =
+
+PDF
+en: =
+ja: =
+
+QLaw
+en: =
+ja: =
+
+e-Gov 法令検索
+en: =
+ja: =
+
+thoi han su dung dat
+en: =
+ja: =
+
+chưa xác định
+en: not determined
+ja: 未確定
+
+Dữ liệu tổng hợp đến chưa xác định.
+en: Data compiled up to: not determined.
+ja: データの集計日: 未確定。

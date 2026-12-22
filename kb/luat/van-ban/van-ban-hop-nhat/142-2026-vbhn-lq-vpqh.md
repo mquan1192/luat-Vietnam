@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-09-23
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-142-2026-vbhn-lq-vpqh-470555.htm
 fetched_at: 2026-12-16T06:20:32.868997599+00:00
 linh_vuc: ["Doanh nghiệp, đầu tư, thương mại"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 142/2026/VBHN-LQ-VPQH: Hợp nhất Luật Đầu tư
@@ -21,7 +22,13 @@ linh_vuc: ["Doanh nghiệp, đầu tư, thương mại"]
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | Hợp nhất Luật Đầu tư |
 | Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 143/2025/QH15
 
 ## Nguồn
 

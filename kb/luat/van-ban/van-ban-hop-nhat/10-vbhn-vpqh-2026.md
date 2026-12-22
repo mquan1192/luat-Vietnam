@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-02-06
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-10-vbhn-vpqh-468954.htm
 fetched_at: 2026-12-13T05:42:20.232453686+00:00
 linh_vuc: ["Đối ngoại, hội nhập"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 10/VBHN-VPQH: hợp nhất Luật Điều ước quốc tế
@@ -21,7 +22,13 @@ linh_vuc: ["Đối ngoại, hội nhập"]
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Điều ước quốc tế |
 | Lĩnh vực (tự phân loại) | Đối ngoại, hội nhập |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 108/2016/QH13
 
 ## Nguồn
 

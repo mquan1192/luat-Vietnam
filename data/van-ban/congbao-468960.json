@@ -289,5 +289,13 @@
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng",
     "Tài nguyên, môi trường, nông nghiệp"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "10/2014/UBTVQH13",
+      "id": "congbao-3662"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

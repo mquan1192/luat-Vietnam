@@ -7,6 +7,7 @@ ngay_ban_hanh: 2013-07-23
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-12-vbhn-vpqh-7180.htm
 fetched_at: 2026-12-13T06:06:46.406288665+00:00
 linh_vuc: ["Doanh nghiệp, đầu tư, thương mại", "Tài chính, thuế, ngân hàng"]
+tinh_trang: het_hieu_luc
 ---
 
 # Văn bản hợp nhất số 12/VBHN-VPQH: hợp nhất Luật kinh doanh bảo hiểm.
@@ -21,7 +22,13 @@ linh_vuc: ["Doanh nghiệp, đầu tư, thương mại", "Tài chính, thuế, n
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật kinh doanh bảo hiểm. |
 | Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại; Tài chính, thuế, ngân hàng |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Hết hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 24/2000/QH10
 
 ## Nguồn
 

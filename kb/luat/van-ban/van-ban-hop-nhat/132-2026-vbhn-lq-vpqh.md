@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-09-18
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-132-2026-vbhn-lq-vpqh-470535.htm
 fetched_at: 2026-12-16T06:21:11.600889099+00:00
 linh_vuc: ["Dân sự, gia đình, tư pháp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 132/2026/VBHN-LQ-VPQH: Hợp nhất Luật Phòng thủ dân sự
@@ -21,7 +22,13 @@ linh_vuc: ["Dân sự, gia đình, tư pháp"]
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | Hợp nhất Luật Phòng thủ dân sự |
 | Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 18/2023/QH15
 
 ## Nguồn
 

@@ -20,6 +20,15 @@ struct Cli {
 
 #[derive(Subcommand)]
 enum Cmd {
+    /// Soát bản dịch tham khảo tiếng Anh, tiếng Nhật (data/ban-dich) với nguyên văn: đủ dòng, đủ số, nguyên văn chưa đổi. Có lỗi thì mã thoát 2
+    BanDich {
+        /// Ghi dấu nguyên văn cho các điều vừa dịch (dòng "@" chưa có dấu) trước khi soát
+        #[arg(long)]
+        ghi_dau: bool,
+    },
+    /// Liệt kê chữ giao diện chưa có trong từ điển tiếng Anh, tiếng Nhật (src/web/dich), từ các
+    /// trang tiếng Việt đã lưu thành file HTML.
+    SoatDich { file: Vec<PathBuf> },
     /// Soát các trả lời soạn sẵn (data/tra-loi) với văn bản trong kho; có thẻ cần soát lại thì mã thoát 2.
     TraLoi {
         /// Ghi băm hiện tại của căn cứ vào file (chỉ chạy sau khi đã đọc lại căn cứ).
@@ -489,6 +498,50 @@ fn main() -> Result<()> {
                 "Điều ước quốc tế: {} điều ước, {} mới, {} đổi thuộc tính, {} yêu cầu HTTP.",
                 st.tong, st.moi, st.doi, f.requests
             );
+        }
+        Cmd::SoatDich { file } => {
+            let mut dem: std::collections::BTreeMap<String, (usize, String)> = Default::default();
+            for f in &file {
+                let s = std::fs::read_to_string(f)?;
+                for x in luat::web::da_ngu::dich_soat(luat::web::da_ngu::Nn::En, "", &s).1 {
+                    let ten = f.file_stem().unwrap_or_default().to_string_lossy();
+                    dem.entry(x).or_insert((0, ten.into_owned())).0 += 1;
+                }
+            }
+            for (x, (n, f)) in &dem {
+                // Phần giữ nguyên (hình, nội dung luật) hiện thành ◆.
+                let x: String = x
+                    .chars()
+                    .map(|c| if c as u32 >= 0xF0000 { '◆' } else { c })
+                    .collect();
+                println!("{n}\t{f}\t{x}");
+            }
+            eprintln!("{} chuỗi chưa dịch.", dem.len());
+        }
+        Cmd::BanDich { ghi_dau } => {
+            if ghi_dau {
+                println!(
+                    "Đã ghi dấu cho {} điều.",
+                    luat::ban_dich::ghi_dau(&cli.root)?
+                );
+            }
+            let k = luat::ban_dich::soat(&cli.root)?;
+            for x in &k.loi {
+                println!("  lỗi: {x}");
+            }
+            for x in &k.cu {
+                println!("  nguyên văn đã đổi, cần dịch lại: {x}");
+            }
+            println!(
+                "Bản dịch: {} văn bản, {} điều, {} lỗi, {} điều cần dịch lại.",
+                k.van_ban,
+                k.dieu,
+                k.loi.len(),
+                k.cu.len()
+            );
+            if !k.loi.is_empty() {
+                std::process::exit(2);
+            }
         }
         Cmd::Nhat {
             luat,

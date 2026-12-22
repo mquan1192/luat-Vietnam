@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-03-25
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-75-vbhn-vpqh-469205.htm
 fetched_at: 2026-12-13T05:40:00.203295785+00:00
 linh_vuc: ["Đất đai, xây dựng, giao thông"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 75/VBHN-VPQH: hợp nhất Luật Đường sắt
@@ -21,7 +22,13 @@ linh_vuc: ["Đất đai, xây dựng, giao thông"]
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Đường sắt |
 | Lĩnh vực (tự phân loại) | Đất đai, xây dựng, giao thông |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 95/2025/QH15
 
 ## Nguồn
 

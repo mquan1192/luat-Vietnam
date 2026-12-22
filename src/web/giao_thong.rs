@@ -445,12 +445,12 @@ fn o_diem(l: &Loi) -> String {
 }
 
 fn hang(app: &App, b: &Bang, l: &Loi, neo: bool, noi: bool, nay: NaiveDate) -> String {
-    let mut hv = esc(&l.hanh_vi);
+    let mut hv = format!("<span data-ten>{}</span>", esc(&l.hanh_vi));
     if l.hanh_vi.chars().count() > 500 {
         let dau: String = l.hanh_vi.chars().take(400).collect();
         let dau = dau.rsplit_once(' ').map_or(dau.as_str(), |x| x.0);
         hv = format!(
-            "<details><summary>{}…</summary>{}</details>",
+            "<details><summary data-ten>{}…</summary><span data-ten>{}</span></details>",
             esc(dau),
             esc(&l.hanh_vi)
         );
@@ -463,7 +463,7 @@ fn hang(app: &App, b: &Bang, l: &Loi, neo: bool, noi: bool, nay: NaiveDate) -> S
     if !khac.is_empty() {
         hv.push_str("<details><summary>Bị áp dụng thêm</summary><ul>");
         for k in khac {
-            let _ = write!(hv, "<li>{} ({})</li>", esc(&k.chu), esc(&k.can_cu));
+            let _ = write!(hv, "<li data-ten>{} ({})</li>", esc(&k.chu), esc(&k.can_cu));
         }
         hv.push_str("</ul></details>");
     }

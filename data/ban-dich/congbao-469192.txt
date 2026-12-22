@@ -1,0 +1,278 @@
+// Văn bản hợp nhất 62/VBHN-VPQH (2026): Luật Nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam.
+= nhom cu-tru
+= e Law on Entry, Exit, Transit and Residence of Foreigners in Viet Nam (consolidated)
+= j 外国人のベトナムにおける入国、出国、通過及び居住に関する法律(統合版)
+
+@ 8 9ac67af36881
+#e Visa symbols
+#j 査証の記号
+1e NG1 - Issued to members of delegations invited by the General Secretary of the Central Committee of the Communist Party of Viet Nam, the State President, the Chairperson of the National Assembly or the Prime Minister.
+1j NG1 - ベトナム共産党中央執行委員会書記長、国家主席、国会議長又は首相の招待客団の構成員に発給する。
+2e NG2 - Issued to members of delegations invited by the Standing Member of the Secretariat of the Central Committee of the Communist Party of Viet Nam, the Vice State President, a Vice Chairperson of the National Assembly, a Deputy Prime Minister, the Chairperson of the Central Committee of the Viet Nam Fatherland Front, the Chief Justice of the Supreme People's Court, the Prosecutor General of the Supreme People's Procuracy or the State Auditor General; and to members of delegations of the same rank invited by ministers and equivalents, secretaries of provincial or municipal Party committees, and chairpersons of People's Councils or People's Committees of provinces and centrally run cities.
+2j NG2 - ベトナム共産党中央書記局常務、国家副主席、国会副議長、副首相、ベトナム祖国戦線中央委員会議長、最高人民裁判所長官、最高人民検察院院長又は国家会計検査院院長の招待客団の構成員、並びに大臣及びこれに相当する者、省・市党委員会書記、省・中央直轄市の人民評議会議長又は人民委員会委員長の同格の招待客団の構成員に発給する。
+3e NG3 - Issued to members of diplomatic missions, consular offices, representative offices of international organisations of the United Nations and representative offices of intergovernmental organisations, and to spouses, children under 18 years old and domestic helpers accompanying them during their term of office.
+3j NG3 - 外交代表機関、領事機関、国際連合に属する国際機関の代表機関及び政府間機関の代表機関の構成員並びに任期中同行する配偶者、18歳未満の子及び家事使用人に発給する。
+4e NG4 - Issued to persons who come to work with diplomatic missions, consular offices, representative offices of international organisations of the United Nations and representative offices of intergovernmental organisations, and to accompanying spouses and children under 18 years old; and to persons who come to visit members of those missions and offices.
+4j NG4 - 外交代表機関、領事機関、国際連合に属する国際機関の代表機関及び政府間機関の代表機関と業務を行うために入国する者並びに同行する配偶者及び18歳未満の子、並びにこれらの機関の構成員を訪問するために入国する者に発給する。
+5e LV1 - Issued to persons who come to work with commissions, agencies and units under the Central Committee of the Communist Party of Viet Nam; the National Assembly, the Government, the Central Committee of the Viet Nam Fatherland Front, the Supreme People's Court, the Supreme People's Procuracy, the State Audit Office, ministries, ministerial-level agencies and government-attached agencies; and Party committees, People's Councils and People's Committees of provinces and centrally run cities.
+5j LV1 - ベトナム共産党中央に直属する委員会、機関及び単位、国会、政府、ベトナム祖国戦線中央委員会、最高人民裁判所、最高人民検察院、国家会計検査院、各省、省同格機関及び政府直属機関並びに省・中央直轄市の党委員会、人民評議会及び人民委員会と業務を行うために入国する者に発給する。
+6e LV2 - Issued to persons who come to work with socio-political organisations, social organisations and the Viet Nam Chamber of Commerce and Industry.
+6j LV2 - 政治社会組織、社会組織及びベトナム商工連盟と業務を行うために入国する者に発給する。
+7e LS - Issued to foreign lawyers practising in Viet Nam.
+7j LS - ベトナムで業務を行う外国人弁護士に発給する。
+8e 7a. ĐT1 - Issued to foreign investors in Viet Nam and representatives of foreign organisations investing in Viet Nam with contributed capital of VND 100 billion or more, or investing in sectors, occupations or areas eligible for investment incentives as decided by the Government.
+8j 7a. ĐT1 - 出資額が1,000億ドン以上である、又は政府が決定する投資優遇の業種・職業若しくは投資優遇地域に投資する、ベトナムにおける外国投資家及びベトナムに投資する外国組織の代表者に発給する。
+9e 7b. ĐT2 - Issued to foreign investors in Viet Nam and representatives of foreign organisations investing in Viet Nam with contributed capital from VND 50 billion to under VND 100 billion, or investing in sectors and occupations in which investment is encouraged as decided by the Government.
+9j 7b. ĐT2 - 出資額が500億ドン以上1,000億ドン未満である、又は政府が決定する投資奨励の業種・職業に投資する、ベトナムにおける外国投資家及びベトナムに投資する外国組織の代表者に発給する。
+10e 7c. ĐT3 - Issued to foreign investors in Viet Nam and representatives of foreign organisations investing in Viet Nam with contributed capital from VND 3 billion to under VND 50 billion.
+10j 7c. ĐT3 - 出資額が30億ドン以上500億ドン未満である、ベトナムにおける外国投資家及びベトナムに投資する外国組織の代表者に発給する。
+11e 7d. ĐT4 - Issued to foreign investors in Viet Nam and representatives of foreign organisations investing in Viet Nam with contributed capital of under VND 3 billion.
+11j 7d. ĐT4 - 出資額が30億ドン未満である、ベトナムにおける外国投資家及びベトナムに投資する外国組織の代表者に発給する。
+12e DN1 - Issued to foreigners working with enterprises and other organisations that have legal person status under Vietnamese law.
+12j DN1 - ベトナムの法令により法人格を有する企業及びその他の組織と業務を行う外国人に発給する。
+13e 8a. DN2 - Issued to foreigners who come to offer services for sale, establish a commercial presence or carry out other activities under international treaties to which Viet Nam is a party.
+13j 8a. DN2 - サービスの販売の申出、商業拠点の設立又はベトナムが加盟する条約に基づくその他の活動を行うために入国する外国人に発給する。
+14e NN1 - Issued to heads of representative offices or projects of international organisations and foreign non-governmental organisations in Viet Nam.
+14j NN1 - ベトナムにおける国際機関及び外国の非政府組織の駐在員事務所又はプロジェクトの長に発給する。
+15e NN2 - Issued to heads of representative offices and branches of foreign traders, and heads of representative offices of foreign economic, cultural and other professional organisations in Viet Nam.
+15j NN2 - ベトナムにおける外国商人の駐在員事務所及び支店並びに外国の経済、文化その他の専門組織の駐在員事務所の長に発給する。
+16e NN3 - Issued to persons who come to work with foreign non-governmental organisations, representative offices and branches of foreign traders, and representative offices of foreign economic, cultural and other professional organisations in Viet Nam.
+16j NN3 - ベトナムにおける外国の非政府組織、外国商人の駐在員事務所及び支店並びに外国の経済、文化その他の専門組織の駐在員事務所と業務を行うために入国する者に発給する。
+17e DH - Issued to persons who come for internships or study.
+17j DH - 実習又は学習のために入国する者に発給する。
+18e HN - Issued to persons who come to attend conferences or seminars.
+18j HN - 会議又はセミナーに出席するために入国する者に発給する。
+19e PV1 - Issued to journalists and press staff permanently based in Viet Nam.
+19j PV1 - ベトナムに常駐する記者及び報道関係者に発給する。
+20e PV2 - Issued to journalists and press staff who come for short-term activities in Viet Nam.
+20j PV2 - ベトナムで短期間の活動を行うために入国する記者及び報道関係者に発給する。
+21e LĐ1 - Issued to foreigners working in Viet Nam who have confirmation that they are not subject to a work permit, unless otherwise provided by an international treaty to which Viet Nam is a party.
+21j LĐ1 - 労働許可証の対象とならない旨の確認を有し、ベトナムで就労する外国人に発給する。ただし、ベトナムが加盟する条約に別段の定めがある場合を除く。
+22e 16a. LĐ2 - Issued to foreigners working in Viet Nam who are required to have a work permit.
+22j 16a. LĐ2 - 労働許可証を必要とする、ベトナムで就労する外国人に発給する。
+23e DL - Issued to persons who come for tourism.
+23j DL - 観光のために入国する者に発給する。
+24e TT - Issued to foreigners who are spouses or children under 18 years old of foreigners issued visas with symbols LV1, LV2, LS, ĐT1, ĐT2, ĐT3, NN1, NN2, DH, PV1, LĐ1 or LĐ2, or foreigners who are parents, spouses or children of Vietnamese citizens.
+24j TT - 記号LV1、LV2、LS、ĐT1、ĐT2、ĐT3、NN1、NN2、DH、PV1、LĐ1又はLĐ2の査証を発給された外国人の配偶者又は18歳未満の子である外国人、及びベトナム国民の父、母、配偶者又は子である外国人に発給する。
+25e VR - Issued to persons who come to visit relatives or for other purposes.
+25j VR - 親族訪問又はその他の目的で入国する者に発給する。
+26e SQ - Issued in the cases provided for in clause 3 of Article 17 of this Law.
+26j SQ - 本法第17条第3項に定める場合に発給する。
+27e EV - Electronic visa.
+27j EV - 電子査証。
+28e UĐ1 - Issued to foreigners who are high-quality human resources in the digital technology industry and in cases eligible for preferential treatment under laws, resolutions of the National Assembly and resolutions of the National Assembly Standing Committee.
+28j UĐ1 - デジタル技術産業の高度人材である外国人並びに法律、国会決議及び国会常務委員会決議の規定により優遇を受ける場合に発給する。
+29e UĐ2 - Issued to foreigners who are spouses or children under 18 years old of foreigners issued visas with symbol UĐ1.
+29j UĐ2 - 記号UĐ1の査証を発給された外国人の配偶者又は18歳未満の子である外国人に発給する。
+
+@ 9 d371bd4e062f
+#e Term of visas
+#j 査証の期間
+1e Visas with symbol SQ have a term of no more than 30 days.
+1j 記号SQの査証の期間は30日以内とする。
+2e Visas with symbols HN, DL and EV have a term of no more than 90 days.
+2j 記号HN、DL及びEVの査証の期間は90日以内とする。
+3e Visas with symbol VR have a term of no more than 180 days.
+3j 記号VRの査証の期間は180日以内とする。
+4e Visas with symbols NG1, NG2, NG3, NG4, LV1, LV2, ĐT4, DN1, DN2, NN1, NN2, NN3, DH, PV1, PV2 and TT have a term of no more than 1 year.
+4j 記号NG1、NG2、NG3、NG4、LV1、LV2、ĐT4、DN1、DN2、NN1、NN2、NN3、DH、PV1、PV2及びTTの査証の期間は1年以内とする。
+5e Visas with symbols LĐ1 and LĐ2 have a term of no more than 2 years.
+5j 記号LĐ1及びLĐ2の査証の期間は2年以内とする。
+6e 5a. Visas with symbol ĐT3 have a term of no more than 3 years.
+6j 5a. 記号ĐT3の査証の期間は3年以内とする。
+7e Visas with symbols LS, ĐT1, ĐT2, UĐ1 and UĐ2 have a term of no more than 5 years.
+7j 記号LS、ĐT1、ĐT2、UĐ1及びUĐ2の査証の期間は5年以内とする。
+8e When a visa expires, the issue of a new visa may be considered.
+8j 査証の期間が満了したときは、新たな査証の発給を検討する。
+9e The term of a visa is at least 30 days shorter than the term of the passport or document valid for international travel.
+9j 査証の期間は、旅券又は国際渡航に有効な書類の期間より30日以上短いものとする。
+10e Where an international treaty to which Viet Nam is a party provides otherwise, the term of the visa follows the international treaty.
+10j ベトナムが加盟する条約に別段の定めがある場合、査証の期間は条約による。
+
+@ 10 1d225eec252b
+#e Conditions for the issue of a visa
+#j 査証発給の条件
+1e The person has a passport or document valid for international travel.
+1j 旅券又は国際渡航に有効な書類を有すること。
+2e The person is invited or sponsored by an agency, organisation or individual in Viet Nam, except in the cases provided for in Article 16a, Article 16b and clause 3 of Article 17 of this Law.
+2j ベトナムの機関、組織又は個人による招へい又は保証があること。ただし、本法第16a条、第16b条及び第17条第3項に定める場合を除く。
+3e The person does not fall into the cases of entry not yet being permitted provided for in Article 21 of this Law.
+3j 本法第21条に定める、入国をまだ許可しない場合に該当しないこと。
+4e In the following cases, the visa application must include documents proving the purpose of entry:
+4j 次の場合、査証の申請には入国目的を証明する書類を要する。
+5e A foreigner who enters to invest must have documents proving investment in Viet Nam as provided for in the Law on Investment;
+5j 投資のために入国する外国人は、投資法の規定によるベトナムへの投資を証明する書類を有しなければならない。
+6e A foreigner who practises as a lawyer in Viet Nam must have a practising licence as provided for in the Law on Lawyers;
+6j ベトナムで弁護士業務を行う外国人は、弁護士法の規定による業務許可証を有しなければならない。
+7e A foreigner who enters to work must have a work permit as provided for in the Labour Code;
+7j 就労のために入国する外国人は、労働法典の規定による労働許可証を有しなければならない。
+8e A foreigner who enters to study must have a written acceptance from a Vietnamese school or educational institution.
+8j 学習のために入国する外国人は、ベトナムの学校又は教育機関の受入文書を有しなければならない。
+9e A foreigner referred to in clause 22 of Article 8 of this Law must have documents proving that they are high-quality human resources in the digital technology industry as provided for in the Law on Digital Technology Industry, or documents proving eligibility for preferential treatment.
+9j 本法第8条第22項に定める外国人は、デジタル技術産業法の規定によるデジタル技術産業の高度人材であることを証明する書類又は優遇の対象であることを証明する書類を有しなければならない。
+10e Electronic visas are issued to foreigners who have passports and do not fall under clauses 1, 2, 3 and 4 of Article 8 of this Law.
+10j 電子査証は、旅券を有し、かつ、本法第8条第1項、第2項、第3項及び第4項の対象でない外国人に発給する。
+
+@ 12 43b60f5d2d56
+#e Cases of visa exemption
+#j 査証が免除される場合
+1e Under an international treaty to which Viet Nam is a party.
+1j ベトナムが加盟する条約による場合。
+2e Using a permanent residence card or temporary residence card as provided for in this Law.
+2j 本法の規定による永住カード又は一時滞在カードを使用する場合。
+3e Entering a border-gate economic zone or a special administrative-economic unit.
+3j 国境ゲート経済区又は特別行政経済単位に入る場合。
+4e 3a. Entering a coastal economic zone decided by the Government when it meets all of the following conditions: it has an international airport; it has a separate space; it has defined geographical boundaries and is separated from the mainland; and it is consistent with socio-economic development policy and does not harm the national defence, national security, or social order and safety of Viet Nam.
+4j 3a. 政府が決定する沿岸経済区に入る場合で、次の条件をすべて満たすとき。国際空港があること、独立した空間を有すること、地理的境界が定まり本土から隔てられていること、経済社会の発展政策に適合し、ベトナムの国防、国家安全保障及び社会の秩序・安全を害さないこと。
+5e As provided for in Article 13 of this Law.
+5j 本法第13条の規定による場合。
+6e Vietnamese people residing abroad who have passports or documents valid for international travel issued by competent foreign authorities, and foreigners who are their spouses or children; and foreigners who are spouses or children of Vietnamese citizens, are exempt from visas as provided for by the Government.
+6j 外国の権限を有する機関が発給した旅券又は国際渡航に有効な書類を有する在外ベトナム人及びその配偶者又は子である外国人、並びにベトナム国民の配偶者又は子である外国人は、政府の規定により査証を免除される。
+7e Foreigners who are special persons in need of preferential treatment for socio-economic development are exempt from visas for a limited period, on the basis of ensuring national defence, national security, and social order and safety, as provided for by the Government.
+7j 経済社会の発展のために優遇を必要とする特別な対象者である外国人は、国防、国家安全保障及び社会の秩序・安全の確保を前提に、政府の規定により期限付きで査証を免除される。
+
+@ 20 8dcb4659ef59
+#e Conditions for entry
+#j 入国の条件
+1e A foreigner may enter when all of the following conditions are met:
+1j 外国人は、次の条件をすべて満たすときに入国することができる。
+2e Having a passport or document valid for international travel and a visa, except where exempt from a visa as provided for in this Law.
+2j 旅券又は国際渡航に有効な書類及び査証を有すること。ただし、本法の規定により査証が免除される場合を除く。
+3e For a foreigner entering under a unilateral visa exemption, the passport must be valid for at least 6 more months;
+3j 一方的査証免除により入国する外国人の旅券は、残存有効期間が6か月以上でなければならない。
+4e Not falling into the cases of entry not yet being permitted provided for in Article 21 of this Law.
+4j 本法第21条に定める、入国をまだ許可しない場合に該当しないこと。
+5e A foreigner using an electronic visa to enter must meet all the conditions provided for in clause 1 of this Article and enter through the international border gates decided by the Government.
+5j 電子査証を使用して入国する外国人は、本条第1項に定める条件をすべて満たし、政府が決定する国際国境ゲートから入国しなければならない。
+
+@ 27 f8d218720ddd
+#e Conditions for exit
+#j 出国の条件
+1e A foreigner may exit when all of the following conditions are met:
+1j 外国人は、次の条件をすべて満たすときに出国することができる。
+2e Having a passport or document valid for international travel;
+2j 旅券又は国際渡航に有効な書類を有すること。
+3e Having a valid temporary residence certification, temporary residence card or permanent residence card;
+3j 有効な一時滞在証明、一時滞在カード又は永住カードを有すること。
+4e Not falling into the cases of exit suspension provided for in Article 28 of this Law.
+4j 本法第28条に定める出国の一時停止の場合に該当しないこと。
+5e A foreigner using an electronic visa to exit must meet all the conditions provided for in clause 1 of this Article and exit through the international border gates decided by the Government.
+5j 電子査証を使用して出国する外国人は、本条第1項に定める条件をすべて満たし、政府が決定する国際国境ゲートから出国しなければならない。
+
+@ 31 c6dc42cf4bd9
+#e Temporary residence certification
+#j 一時滞在証明
+1e A foreigner who enters without a valid permanent residence card or temporary residence card is granted a temporary residence certification at the border gate for the following periods:
+1j 有効な永住カード又は一時滞在カードを有さずに入国する外国人には、国境ゲートにおいて、次の期間の一時滞在証明を付与する。
+2e The period of temporary residence equals the term of the visa; where a visa with symbol DL has a term of over 30 days, temporary residence of 30 days is granted and extension may be considered as provided for in Article 35 of this Law;
+2j 一時滞在の期間は査証の期間と同じとする。記号DLの査証の期間が30日を超える場合は、30日の一時滞在を付与し、本法第35条の規定により延長を検討する。
+3e For persons exempt from visas under an international treaty to which Viet Nam is a party, the period of temporary residence follows the international treaty; if the treaty does not provide for a period, temporary residence of 30 days is granted;
+3j ベトナムが加盟する条約により査証を免除される者については、一時滞在の期間は条約の規定による。条約に一時滞在の期間の定めがない場合は、30日の一時滞在を付与する。
+4e For citizens of countries for which Viet Nam unilaterally waives visas, temporary residence of 45 days is granted, and the issue of a visa or extension of temporary residence may be considered as provided for in this Law;
+4j ベトナムが一方的に査証を免除する国の国民には、45日の一時滞在を付与し、本法の規定により査証の発給又は一時滞在の延長を検討する。
+5e Persons who do not fall under points a, b and c of this clause are granted temporary residence of 15 days when entering a border-gate economic zone, and 30 days when entering a special administrative-economic unit or a coastal economic zone provided for in clause 3a of Article 12 of this Law.
+5j 本項a号、b号及びc号に該当しない者には、国境ゲート経済区に入る場合は15日、特別行政経済単位又は本法第12条第3a項に定める沿岸経済区に入る場合は30日の一時滞在を付与する。
+6e Where an international treaty to which Viet Nam is a party provides otherwise, the period of temporary residence follows the international treaty.
+6j ベトナムが加盟する条約に別段の定めがある場合、一時滞在の期間は条約による。
+7e A foreigner may stay temporarily in Viet Nam within the period of the temporary residence certification granted.
+7j 外国人は、付与された一時滞在証明の期間内、ベトナムに一時滞在することができる。
+8e The period of temporary residence may be cancelled or shortened by the immigration authority where the foreigner violates Vietnamese law.
+8j 外国人がベトナムの法令に違反した場合、出入国管理機関は一時滞在の期間を取り消し、又は短縮することができる。
+
+@ 33 e8f78201a29e
+#e Declaration of temporary residence
+#j 一時滞在の申告
+1e A foreigner staying temporarily in Viet Nam must declare temporary residence, through the person directly managing or running the accommodation establishment, to the police of the commune, ward or special zone, or the police post or station, where the accommodation establishment is located. The accommodation establishment is responsible for asking the foreigner to present a passport or document valid for international travel and papers relating to residence in Viet Nam in order to declare temporary residence before agreeing to let the foreigner stay. Where a Border Guard post or station receives a foreigner's declaration of temporary residence under an international treaty to which Viet Nam is a party, it is responsible for immediately notifying the police of the commune, ward or special zone, or the police post or station, where the foreigner is staying.
+1j ベトナムに一時滞在する外国人は、宿泊施設の活動を直接管理又は運営する者を通じて、当該宿泊施設の所在地の村・街区・特区の公安又は公安の詰所若しくは駐在所に一時滞在を申告しなければならない。宿泊施設は、外国人の一時滞在に同意する前に、申告のため、旅券又は国際渡航に有効な書類及びベトナムにおける居住に関する書類の提示を外国人に求める責任を負う。ベトナムが加盟する条約の規定により国境警備隊の詰所又は駐在所が外国人の一時滞在の申告を受け付けた場合、当該詰所又は駐在所は、外国人の一時滞在地の村・街区・特区の公安又は公安の詰所若しくは駐在所に直ちに通知する責任を負う。
+2e Temporary residence of foreigners is declared electronically or by a temporary residence declaration form.
+2j 外国人の一時滞在の申告は、電子的方法又は一時滞在申告票により行う。
+3e Where the declaration is made by form, the person directly managing or running the accommodation establishment is responsible for fully completing the form and sending it to the police of the commune, ward or special zone, or the police post or station, where the accommodation establishment is located within 12 hours, or within 24 hours in remote areas, from the time the foreigner arrives at the establishment.
+3j 申告票により申告する場合、宿泊施設の活動を直接管理又は運営する者は、外国人が宿泊施設に到着した時から12時間以内、僻地・遠隔地では24時間以内に、申告票に情報をすべて記入し、宿泊施設の所在地の村・街区・特区の公安又は公安の詰所若しくは駐在所に送付する責任を負う。
+4e A foreigner who changes the place of temporary residence, stays temporarily outside the address stated in the permanent residence card, or has a change in passport information must declare temporary residence as provided for in clause 1 of this Article.
+4j 一時滞在地を変更し、若しくは永住カードに記載された住所以外に一時滞在する外国人又は旅券の情報に変更があった外国人は、本条第1項の規定により一時滞在を申告しなければならない。
+
+@ 35 c16ba9ed0c6b
+#e Extension of temporary residence
+#j 一時滞在の延長
+1e A foreigner staying temporarily in Viet Nam who wishes to extend temporary residence must ask the inviting or sponsoring agency, organisation or individual to carry out the procedures at the immigration authority or the competent agency of the Ministry of Foreign Affairs.
+1j ベトナムに一時滞在中で、その延長を希望する外国人は、招へい又は保証を行う機関、組織又は個人に対し、出入国管理機関又は外務省の権限を有する機関で手続を行うよう依頼しなければならない。
+2e The inviting or sponsoring agency, organisation or individual referred to in clause 1 of this Article directly submits a written request for extension, together with the foreigner's passport or document valid for international travel, to the competent agency of the Ministry of Foreign Affairs in the cases provided for in clauses 1, 2, 3 and 4 of Article 8 of this Law, or to the immigration authority in the cases provided for in clause 1 of Article 16 of this Law.
+2j 本条第1項に定める招へい又は保証を行う機関、組織又は個人は、外国人の旅券又は国際渡航に有効な書類を添えて、一時滞在の延長の申請書を、本法第8条第1項、第2項、第3項及び第4項に定める場合は外務省の権限を有する機関に、本法第16条第1項に定める場合は出入国管理機関に直接提出する。
+3e Within 5 working days from the date of receipt of a complete dossier, the immigration authority or the competent agency of the Ministry of Foreign Affairs considers the extension of temporary residence.
+3j 書類がすべて受理された日から5営業日以内に、出入国管理機関又は外務省の権限を有する機関は、一時滞在の延長を審査する。
+
+@ 36 07d547dd1f38
+#e Cases in which a temporary residence card is issued and symbols of temporary residence cards
+#j 一時滞在カードが発給される場合及び一時滞在カードの記号
+1e Temporary residence cards are issued in the following cases:
+1j 一時滞在カードは、次の場合に発給する。
+2e Foreigners who are members of diplomatic missions, consular offices, representative offices of international organisations of the United Nations or intergovernmental organisations in Viet Nam, and spouses, children under 18 years old and domestic helpers accompanying them during their term of office;
+2j ベトナムにおける外交代表機関、領事機関、国際連合に属する国際機関の代表機関又は政府間機関の構成員である外国人並びに任期中同行する配偶者、18歳未満の子及び家事使用人。
+3e Foreigners staying temporarily in Viet Nam who are eligible for visas with symbols LV1, LV2, LS, ĐT1, ĐT2, ĐT3, NN1, NN2, DH, PV1, LĐ1, LĐ2, TT, UĐ1 and UĐ2.
+3j ベトナムに一時滞在中で、記号LV1、LV2、LS、ĐT1、ĐT2、ĐT3、NN1、NN2、DH、PV1、LĐ1、LĐ2、TT、UĐ1又はUĐ2の査証の発給対象となる外国人。
+4e The symbols of temporary residence cards are as follows:
+4j 一時滞在カードの記号は、次のとおりとする。
+5e Temporary residence cards provided for in point a, clause 1 of this Article have the symbol NG3;
+5j 本条第1項a号に定める一時滞在カードの記号はNG3とする。
+6e Temporary residence cards provided for in point b, clause 1 of this Article have the same symbols as the visas.
+6j 本条第1項b号に定める一時滞在カードの記号は、査証の記号と同様とする。
+
+@ 37 27c5742d0b9a
+#e Procedures for issuing temporary residence cards
+#j 一時滞在カードの発給手続
+1e The dossier for a temporary residence card comprises:
+1j 一時滞在カードの発給申請書類は、次のとおりとする。
+2e A written request from the agency, organisation or individual carrying out the invitation or sponsorship procedures;
+2j 招へい又は保証の手続を行う機関、組織又は個人の申請書。
+3e An application form for a temporary residence card with a photo;
+3j 写真を貼付した一時滞在カード発給申請票。
+4e The passport;
+4j 旅券。
+5e Documents proving that the person falls under clause 1 of Article 36 of this Law.
+5j 本法第36条第1項に定める場合に該当することを証明する書類。
+6e Temporary residence cards are issued as follows:
+6j 一時滞在カードの発給は、次のとおり行う。
+7e Diplomatic missions, consular offices and other authorised foreign agencies in Viet Nam submit dossiers for temporary residence cards with symbol NG3 to the competent agency of the Ministry of Foreign Affairs;
+7j ベトナムにおける外国の外交代表機関、領事機関又は委任を受けたその他の機関は、記号NG3の一時滞在カードの発給申請書類を外務省の権限を有する機関に提出する。
+8e The inviting or sponsoring agency, organisation or individual directly submits the dossier for a foreigner who falls under point b, clause 1 of Article 36 of this Law to the immigration authority where the inviting or sponsoring agency or organisation has its head office or where the inviting or sponsoring individual resides;
+8j 招へい又は保証を行う機関、組織又は個人は、本法第36条第1項b号に定める場合に該当する外国人の一時滞在カードの発給申請書類を、当該機関若しくは組織の本部所在地又は当該個人の居住地の出入国管理機関に直接提出する。
+9e Within 5 working days from the date of receipt of a complete dossier, the immigration authority or the competent agency of the Ministry of Foreign Affairs considers issuing the temporary residence card.
+9j 書類がすべて受理された日から5営業日以内に、出入国管理機関又は外務省の権限を有する機関は、一時滞在カードの発給を審査する。
+
+@ 38 9687cfcebe6a
+#e Term of temporary residence cards
+#j 一時滞在カードの期間
+1e The term of a temporary residence card is at least 30 days shorter than the remaining term of the passport.
+1j 一時滞在カードの期間は、旅券の残存期間より30日以上短いものとする。
+2e Temporary residence cards with symbols ĐT1, UĐ1 and UĐ2 have a term of no more than 10 years.
+2j 記号ĐT1、UĐ1及びUĐ2の一時滞在カードの期間は10年以内とする。
+3e Temporary residence cards with symbols NG3, LV1, LV2, LS, ĐT2 and DH have a term of no more than 5 years.
+3j 記号NG3、LV1、LV2、LS、ĐT2及びDHの一時滞在カードの期間は5年以内とする。
+4e Temporary residence cards with symbols NN1, NN2, ĐT3 and TT have a term of no more than 3 years.
+4j 記号NN1、NN2、ĐT3及びTTの一時滞在カードの期間は3年以内とする。
+5e Temporary residence cards with symbols LĐ1, LĐ2 and PV1 have a term of no more than 2 years.
+5j 記号LĐ1、LĐ2及びPV1の一時滞在カードの期間は2年以内とする。
+6e When a temporary residence card expires, the issue of a new card may be considered.
+6j 一時滞在カードの期間が満了したときは、新たなカードの発給を検討する。
+
+@ 39 50830e1609b1
+#e Cases considered for permanent residence
+#j 永住の許可を検討する場合
+1e Foreigners who have rendered meritorious service and contributed to the building and defence of Viet Nam and have been awarded orders or State honorary titles by the State of Viet Nam.
+1j ベトナム祖国の建設及び防衛に功労と貢献があり、ベトナム国家から勲章又は国家名誉称号を授与された外国人。
+2e Foreigners who are scientists or experts staying temporarily in Viet Nam.
+2j ベトナムに一時滞在中の科学者又は専門家である外国人。
+3e Foreigners sponsored by a parent, spouse or child who is a Vietnamese citizen permanently residing in Viet Nam.
+3j ベトナムに常住するベトナム国民である父、母、配偶者又は子の保証を受けた外国人。
+4e Stateless persons who have stayed temporarily and continuously in Viet Nam since 2000 or earlier.
+4j 2000年以前から継続してベトナムに一時滞在している無国籍者。
+
+@ 40 845e5ebafab9
+#e Conditions for consideration for permanent residence
+#j 永住の許可を検討する条件
+1e A foreigner provided for in Article 39 of this Law is considered for permanent residence if they have lawful accommodation and a stable income sufficient to live in Viet Nam.
+1j 本法第39条に定める外国人は、適法な住居を有し、ベトナムでの生活を確保する安定した収入がある場合に、永住の許可を検討される。
+2e A foreigner provided for in clause 2 of Article 39 of this Law must be recommended by the minister, or the head of the ministerial-level agency or government-attached agency, in charge of state management of that person's professional field.
+2j 本法第39条第2項に定める外国人は、その専門分野の国家管理を担当する大臣、省同格機関の長又は政府直属機関の長の推薦を受けなければならない。
+3e A foreigner provided for in clause 3 of Article 39 of this Law must have stayed temporarily in Viet Nam continuously for 3 years or more.
+3j 本法第39条第3項に定める外国人は、ベトナムに継続して3年以上一時滞在していなければならない。

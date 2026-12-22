@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-03-17
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-47-vbhn-vpqh-469132.htm
 fetched_at: 2026-12-13T05:41:01.213690680+00:00
 linh_vuc: ["Doanh nghiệp, đầu tư, thương mại"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 47/VBHN-VPQH: hợp nhất Luật Bảo vệ quyền lợi người tiêu dùng
@@ -21,7 +22,13 @@ linh_vuc: ["Doanh nghiệp, đầu tư, thương mại"]
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Bảo vệ quyền lợi người tiêu dùng |
 | Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 19/2023/QH15
 
 ## Nguồn
 

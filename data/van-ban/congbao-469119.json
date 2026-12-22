@@ -1111,5 +1111,13 @@
         "| VĂN PHÒNG QUỐC HỘI Số: 34/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 13 tháng 3 năm 2026 CHỦ NHIỆM Lê Quang Mạnh |"
       ]
     }
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "33/2024/QH15",
+      "id": "congbao-42548"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

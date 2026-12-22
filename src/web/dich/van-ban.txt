@@ -1,0 +1,349 @@
+# Từ điển giao diện, phần "van-ban". Cách viết: docs/NGON_NGU.md.
+
+Phiếu nguồn
+en: Source record
+ja: 出典票
+
+Nguồn của văn bản
+en: Document source
+ja: 文書の出典
+
+Đăng trên
+en: Published in
+ja: 掲載
+
+Lấy từ
+en: Taken from
+ja: 取得元
+
+Ngày tải
+en: Downloaded
+ja: 取得日
+
+Ngày lấy
+en: Retrieved
+ja: 取得日
+
+Bản gốc
+en: Original
+ja: 原本
+
+Mã SHA-256 của file gốc: {=1}
+en: SHA-256 of the original file: {=1}
+ja: 原本ファイルのSHA-256: {=1}
+
+SHA-256 {=1}
+en: =
+ja: =
+
+Công báo số {=1} ngày {2}
+en: Official Gazette No. {=1}, {2}
+ja: 官報 第{=1}号({2})
+
+Mục lục
+en: Contents
+ja: 目次
+
+Đọc nhanh
+en: Quick read
+ja: 早読み
+
+Cỡ chữ
+en: Text size
+ja: 文字サイズ
+
+Chữ lớn hơn
+en: Larger text
+ja: 文字を大きく
+
+Chữ nhỏ hơn
+en: Smaller text
+ja: 文字を小さく
+
+In văn bản kèm nguồn
+en: Print the document with its source
+ja: 出典付きで文書を印刷
+
+In điều này
+en: Print this article
+ja: この条を印刷
+
+Chép trích dẫn
+en: Copy citation
+ja: 引用をコピー
+
+Liên kết tới điều này
+en: Link to this article
+ja: この条へのリンク
+
+Liên kết tới {1}
+en: Link to {1}
+ja: {1}へのリンク
+
+Tìm trong văn bản này
+en: Search in this document
+ja: この文書内を検索
+
+Điều khớp trước
+en: Previous match
+ja: 前の一致
+
+Điều khớp sau
+en: Next match
+ja: 次の一致
+
+Văn bản liên quan
+en: Related documents
+ja: 関連文書
+
+Văn bản này tác động tới
+en: This document affects
+ja: この文書が影響する文書
+
+Bị tác động bởi
+en: Affected by
+ja: 影響を受ける元の文書
+
+Sửa đổi, bổ sung
+en: Amends and supplements
+ja: 改正・補足
+
+Được sửa đổi, bổ sung bởi
+en: Amended and supplemented by
+ja: 次の文書により改正・補足
+
+Làm hết hiệu lực
+en: Repeals
+ja: 失効させる文書
+
+Bị làm hết hiệu lực bởi
+en: Repealed by
+ja: 次の文書により失効
+
+Được hướng dẫn bởi
+en: Guided by
+ja: 次の文書が細則を規定
+
+Bãi bỏ
+en: Repealed
+ja: 廃止
+
+Hợp nhất từ
+en: Consolidates
+ja: 統合元の法令
+
+Bãi bỏ một phần
+en: Partly repeals
+ja: 一部廃止
+
+Bị bãi bỏ một phần bởi
+en: Partly repealed by
+ja: 次の文書により一部廃止
+
+Hợp nhất
+en: Consolidates
+ja: 統合
+
+Được hợp nhất ở
+en: Consolidated in
+ja: 次の文書に統合
+
+Quan hệ do máy tự nhận từ điều khoản thi hành, nên có thể thiếu.
+en: Relations are detected by machine from the implementation provisions, so some may be missing.
+ja: 関係は施行規定から機械が判定したもので、漏れがある場合があります。
+
+chưa có trong kho
+en: not in the collection
+ja: 未収録
+
+Chưa có trong kho
+en: Not in the collection
+ja: 未収録
+
+Văn bản này được ghi nhận đã hết hiệu lực (tự phân loại).
+en: This document is recorded as no longer in force (classified automatically).
+ja: この文書は失効済みと記録されています(自動分類)。
+
+Hãy kiểm tra văn bản thay thế ở mục <a>Văn bản liên quan</a>.
+en: Check for the replacement under <a>Related documents</a>.
+ja: <a>関連文書</a>で代わりの文書を確認してください。
+
+<b>Đây là bản ban hành ban đầu, đã có {1} luật sửa.</b> Điều nào máy nhận ra đã sửa thì có ghi chú ngay dưới tên điều; có thể còn sót.
+en: <b>This is the text as first issued; {1} amending laws exist.</b> Articles the machine recognises as amended carry a note under their title; some may be missed.
+ja: <b>これは当初公布時の版で、{1}件の改正法があります。</b>機械が改正を検出した条には条名の下に注記がありますが、漏れがある場合があります。
+
+Đã được sửa, xem thay đổi:
+en: Amended, see the changes:
+ja: 改正済み。変更内容:
+
+Xem thay đổi:
+en: See the changes:
+ja: 変更内容:
+
+Văn bản này sửa {1} điều của {2} luật.
+en: This document amends {1} articles of {2} laws.
+ja: この文書は{2}法律の{1}か条を改正します。
+
+Văn bản này thay {1}.
+en: This document replaces {1}.
+ja: この文書は{1}に代わるものです。
+
+Văn bản này đã được thay bằng {1}.
+en: This document has been replaced by {1}.
+ja: この文書は{1}に置き換えられました。
+
+So với luật cũ
+en: Compare with the old law
+ja: 旧法と比較
+
+So với luật mới
+en: Compare with the new law
+ja: 新法と比較
+
+Xem điều cũ cạnh điều mới
+en: See old and new articles side by side
+ja: 旧条文と新条文を並べて見る
+
+Nội dung được trích tự động; khi cần căn cứ pháp lý, hãy dùng bản gốc ở nguồn ghi trong Phiếu nguồn.
+en: The text was extracted automatically; if you need a legal basis, use the original at the source given in the Source record.
+ja: 本文は自動抽出したものです。法的根拠として用いる場合は、出典票に記載の原本を使用してください。
+
+Khi cần căn cứ pháp lý, hãy dùng bản gốc ở nguồn ghi trên.
+en: If you need a legal basis, use the original at the source above.
+ja: 法的根拠として用いる場合は、上記の出典の原本を使用してください。
+
+<b>Nội dung nhận dạng từ bản scan, có thể sai chữ</b>Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số.
+en: <b>Text recognised from a scan, may contain errors</b>The source has only a scanned PDF; the text was read by OCR (tesseract), so letters and numbers may be wrong.
+ja: <b>スキャンから文字認識した本文のため、誤字の可能性があります</b>出典にはスキャンPDFしかなく、OCR(tesseract)で読み取ったため、文字や数字に誤りがある場合があります。
+
+Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số.
+en: The source has only a scanned PDF; the text was read by OCR (tesseract), so letters and numbers may be wrong.
+ja: 出典にはスキャンPDFしかなく、OCR(tesseract)で読み取ったため、文字や数字に誤りがある場合があります。
+
+Độ tin cậy máy báo: {=1}%.
+en: Confidence reported by the tool: {=1}%.
+ja: ツールが示す信頼度: {=1}%。
+
+Đối chiếu bản PDF gốc trước khi trích dẫn.
+en: Check the original PDF before citing.
+ja: 引用する前に原本PDFと照合してください。
+
+Đối chiếu bản gốc trước khi trích dẫn.
+en: Check the original before citing.
+ja: 引用する前に原本と照合してください。
+
+Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
+en: The source has only a PDF; the text was extracted with pdftotext, so line breaks or tables may be off.
+ja: 出典にはPDFしかなく、pdftotextで抽出したため、改行や表がずれている場合があります。
+
+Nguồn chỉ có bản .doc (Word {=1}); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+en: The source has only a .doc file (Word {=1}); the text comes from a .docx converted with LibreOffice.
+ja: 出典には.doc(Word {=1})しかなく、LibreOfficeで.docxに変換して抽出しました。
+
+Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm.
+en: The text comes from a public copy of the National Database of Legal Documents (vbpl.vn), not the original in the Official Gazette; attached appendices may be missing.
+ja: 本文は国家法令データベース(vbpl.vn)の公開コピーによるもので、官報掲載の原本ではありません。添付の付録が欠けている場合があります。
+
+File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.
+en: The source file does not contain the full text (only the first page or the promulgation order); check the PDF at the source.
+ja: 出典のファイルには全文がなく(最初のページまたは公布令のみ)、出典のPDFと照合してください。
+
+Bảng
+en: Table
+ja: 表
+
+Điều<b>{1}</b>
+en: Article <b>{1}</b>
+ja: 第<b>{1}</b>条
+
+Phiếu nguồn cho biết văn bản lấy từ đâu, ngày tải và mã SHA-256 của bản gốc.
+en: The Source record shows where the document came from, when it was downloaded and the SHA-256 of the original.
+ja: 出典票には、文書の取得元、取得日、原本のSHA-256を記載しています。
+
+Mỗi văn bản có Phiếu nguồn ở cột bên phải: lấy từ đâu, ngày tải, liên kết về trang nguồn và về các bản gốc đã lưu, kèm mã SHA-256 của từng bản gốc để đối chiếu.
+en: Each document has a Source record in the right column: where it came from, download date, links to the source page and the stored originals, and the SHA-256 of each original for checking.
+ja: 各文書の右の列に出典票があります。取得元、取得日、出典ページと保存済み原本へのリンク、照合用に各原本のSHA-256を記載しています。
+
+Ấn "Đã đối chiếu nguồn" xuất hiện khi nội dung được trích thẳng từ bản gốc có mã SHA-256.
+en: The "Đã đối chiếu nguồn" (source checked) stamp appears when the text was taken directly from an original with a SHA-256.
+ja: 「Đã đối chiếu nguồn」(出典照合済み)の印は、SHA-256のある原本から直接抽出した本文に付きます。
+
+Đã đối chiếu nguồn: nội dung trích thẳng từ bản gốc có mã SHA-256
+en: Source checked: text taken directly from an original with a SHA-256
+ja: 出典照合済み: SHA-256のある原本から直接抽出した本文
+
+Phần mở đầu
+en: Preamble
+ja: 前文
+
+Liên kết tới khoản {=1}
+en: Link to clause {=1}
+ja: 第{=1}項へのリンク
+
+Liên kết tới điểm {=1}
+en: Link to point {=1}
+ja: {=1}号へのリンク
+
+Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
+en: The source has only an .rtf file; the text comes from a .docx converted with LibreOffice.
+ja: 出典には.rtfしかなく、LibreOfficeで.docxに変換して抽出しました。
+
+File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.
+en: The original was typed in the TCVN3 font (.VnTime) and converted to Unicode.
+ja: 原本はTCVN3フォント(.VnTime)で入力されており、Unicodeに変換しました。
+
+Nguồn chỉ có bản HTML.
+en: The source has only an HTML version.
+ja: 出典にはHTML版しかありません。
+
+Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).
+en: The source has only a scanned PDF whose text has not been recognised yet.
+ja: 出典にはスキャンPDFしかなく、文字認識は未実施です。
+
+Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).
+en: The source has only a .doc/.rtf file that has not been converted yet.
+ja: 出典には.doc/.rtfしかなく、変換は未実施です。
+
+Nội dung nhận dạng từ bản scan, có thể sai chữ
+en: Text recognised from a scan; it may contain errors
+ja: スキャンから文字認識した本文のため、誤字の可能性があります
+
+<a>Xem ảnh gốc {1} trang có bảng</a>.
+en: <a>View original images of {1} pages with tables</a>.
+ja: <a>表のある{1}ページの原本画像を見る</a>。
+
+Ảnh trang gốc có bảng
+en: Original pages with tables
+ja: 表のある原本ページ
+
+Bảng trong bản scan bị máy đọc sai số và vỡ cột.
+en: In the scan, the machine misread figures and broke up the columns of the tables.
+ja: スキャンの表は、機械による読み取りで数値の誤りや列の崩れが生じています。
+
+{1} trang dưới đây là ảnh chụp từ file gốc; bấm vào ảnh để xem to.
+en: The {1} pages below are images from the original file; press an image to enlarge it.
+ja: 以下の{1}ページは原本ファイルの画像です。画像を押すと拡大します。
+
+Trang {1} của bản gốc, có bảng
+en: Page {1} of the original, with a table
+ja: 原本の{1}ページ(表あり)
+
+File {1}, trang {2} của bản gốc, có bảng
+en: File {1}, page {2} of the original, with a table
+ja: 原本ファイル{1}の{2}ページ(表あり)
+
+File {1}, trang {2}
+en: File {1}, page {2}
+ja: ファイル{1}、{2}ページ
+
+Trang {1}, <a>mở file gốc</a>
+en: Page {1}, <a>open the original file</a>
+ja: {1}ページ、<a>原本ファイルを開く</a>
+
+File {1}, trang {2}, <a>mở file gốc</a>
+en: File {1}, page {2}, <a>open the original file</a>
+ja: ファイル{1}、{2}ページ、<a>原本ファイルを開く</a>
+
+Chữ máy đọc từ một bảng, có thể sai số; <a>xem ảnh gốc</a>
+en: Text read by machine from a table; figures may be wrong; <a>see the original image</a>
+ja: 表から機械で読み取った文字のため、数値に誤りの可能性があります。<a>原本画像を見る</a>

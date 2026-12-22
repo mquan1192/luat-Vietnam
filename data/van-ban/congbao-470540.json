@@ -420,5 +420,13 @@
         "|  | VĂN PHÒNG QUỐC HỘI XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 21 tháng 9 năm 2026 CHỦ NHIỆM Lê Quang Mạnh |"
       ]
     }
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "98/2023/QH15",
+      "id": "congbao-39889"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

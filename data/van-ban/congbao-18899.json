@@ -1395,5 +1395,13 @@
   "linh_vuc": [
     "Lao động, việc làm, an sinh xã hội",
     "Giáo dục, khoa học, thông tin"
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "hop_nhat",
+      "so_ky_hieu": "74/2014/QH13",
+      "id": "congbao-6256"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

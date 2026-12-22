@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-09-28
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-159-2026-vbhn-lq-vpqh-470656.htm
 fetched_at: 2026-12-16T06:19:37.348214695+00:00
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 159/2026/VBHN-LQ-VPQH: Hợp nhất Luật Phòng, chống rửa tiền
@@ -20,7 +21,13 @@ fetched_at: 2026-12-16T06:19:37.348214695+00:00
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | Hợp nhất Luật Phòng, chống rửa tiền |
 | Lĩnh vực (tự phân loại) | chưa phân loại |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 14/2022/QH15
 
 ## Nguồn
 

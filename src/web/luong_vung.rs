@@ -369,7 +369,7 @@ fn o_muc(n: &Nd, v: Option<(usize, bool)>, khi: &str) -> String {
 
 fn dong(ds: &[Nd], x: &Noi, nay: NaiveDate) -> String {
     let mut s = format!(
-        "<tr><td><b>{} {}</b><small>{}</small></td>",
+        r#"<tr><td><b translate="no">{} {}</b><small translate="no">{}</small></td>"#,
         super::giao_thong::hoa_dau(x.loai),
         esc(x.ten),
         esc(x.tinh)
@@ -440,16 +440,23 @@ fn bang_tinh(app: &App, ds: &[Nd], tinh: &str) -> String {
                     y.push(format!("{loai} {}", v.join(", ")));
                 }
             }
-            if t.con_lai == Some(i) {
-                y.push("các xã, phường, đặc khu còn lại".into());
-            }
-            if !y.is_empty() {
+            // Tên địa bàn giữ nguyên ở mọi ngôn ngữ, chỉ dịch nhóm còn lại.
+            let ten = format!(
+                r#"<span translate="no">{}</span>"#,
+                super::giao_thong::hoa_dau(&y.join("; "))
+            );
+            let ke = match (y.is_empty(), t.con_lai == Some(i)) {
+                (true, true) => "Các xã, phường, đặc khu còn lại".to_string(),
+                (false, true) => format!("{ten}; các xã, phường, đặc khu còn lại"),
+                (false, false) => ten,
+                (true, false) => String::new(),
+            };
+            if !ke.is_empty() {
                 let _ = write!(
                     s,
-                    "<dt>{ten_vung}: {} đồng/tháng, {} đồng/giờ</dt><dd>{}.</dd>",
+                    "<dt>{ten_vung}: {} đồng/tháng, {} đồng/giờ</dt><dd>{ke}.</dd>",
                     esc(&n.muc[i].0),
-                    esc(&n.muc[i].1),
-                    super::giao_thong::hoa_dau(&y.join("; "))
+                    esc(&n.muc[i].1)
                 );
             }
         }
@@ -492,7 +499,7 @@ pub fn trang(app: &App, q: &str, tinh: &str, nay: NaiveDate) -> Option<String> {
     for t in &ten {
         let _ = write!(
             s,
-            "<option{}>{}</option>",
+            r#"<option translate="no"{}>{}</option>"#,
             if *t == tinh { " selected" } else { "" },
             esc(t)
         );
@@ -562,7 +569,7 @@ pub fn trang(app: &App, q: &str, tinh: &str, nay: NaiveDate) -> Option<String> {
     }
     let _ = write!(
         s,
-        r#"<p class="soan-ft">Địa bàn tính theo nơi doanh nghiệp hoặc chi nhánh hoạt động. Khu công nghiệp nằm trên nhiều vùng thì áp dụng mức cao nhất; nơi mới đổi tên, chia hoặc nhập có quy định riêng: xem <a href="{}/van-ban/{}#dieu-3">Điều 3 {}</a>. Bảng tách tự động từ Phụ lục nghị định.</p>"#,
+        r#"<p class="soan-ft">Địa bàn tính theo nơi doanh nghiệp hoặc chi nhánh hoạt động. Khu công nghiệp nằm trên nhiều vùng thì áp dụng mức cao nhất; nơi mới đổi tên, chia hoặc nhập có quy định riêng: xem <a href="{}/van-ban/{}#dieu-3">Điều 3, Nghị định {}</a>. Bảng tách tự động từ Phụ lục nghị định.</p>"#,
         app.base,
         esc(&moi.id),
         esc(&moi.so)
