@@ -1,6 +1,7 @@
 //! Kho tra cứu văn bản pháp luật Việt Nam: thu thập từ nguồn chính thống và dựng KB.
 
 pub mod an_le;
+pub mod ban_dich;
 pub mod build;
 pub mod congbao;
 pub mod dieu_hanh;

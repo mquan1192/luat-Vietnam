@@ -1,0 +1,70 @@
+// Luật Thuế thu nhập cá nhân 109/2025/QH15. Điều 7 (thu nhập kinh doanh) chưa dịch vì khoản 1 đã sửa theo Luật 09/2026/QH16.
+= nhom thue
+= e Law on Personal Income Tax
+= j 個人所得税法
+
+@ 2 dfac7f5b6ac4
+#e Taxpayers
+#j 納税者
+1e Payers of personal income tax are resident individuals who have taxable income provided for in Article 3 of this Law arising inside or outside the territory of Viet Nam, and non-resident individuals who have taxable income provided for in Article 3 of this Law arising inside the territory of Viet Nam.
+1j 個人所得税の納税者は、ベトナム領土の内外で生じた本法第3条に定める課税所得を有する居住者である個人及びベトナム領土内で生じた本法第3条に定める課税所得を有する非居住者である個人とする。
+2e A resident individual is a person who meets one of the following conditions:
+2j 居住者とは、次のいずれかの条件を満たす者をいう。
+3e Being present in Viet Nam for 183 days or more in 1 calendar year or in 12 consecutive months from the first day of presence in Viet Nam;
+3j 暦年1年間に、又はベトナムに最初に滞在した日から連続する12か月間に、183日以上ベトナムに滞在すること。
+4e Having a regular place of residence in Viet Nam, including a registered place of permanent residence or a rented house to live in Viet Nam under a rental contract with a definite term.
+4j ベトナムに恒常的な住居を有すること。常住登録をした住居を有する場合又は期間の定めのある賃貸借契約により居住用の住宅をベトナムで賃借している場合を含む。
+5e A non-resident individual is a person who does not meet the conditions provided for in clause 2 of this Article.
+5j 非居住者とは、本条第2項に定める条件を満たさない者をいう。
+6e The Government shall detail this Article.
+6j 本条の詳細は政府が定める。
+
+@ 8 875291e8face
+#e Personal income tax on income from salaries and wages
+#j 給与・賃金所得に対する個人所得税
+1e Personal income tax on income from salaries and wages of a resident individual is determined by the assessable income provided for in clause 2 of this Article, regardless of where the income is paid, multiplied (x) by the tax rate in the Progressive Tax Table provided for in Article 9 of this Law.
+1j 居住者の給与・賃金所得に対する個人所得税は、所得の支払地を問わず、本条第2項に定める課税標準所得に、本法第9条に定める累進税率表の税率を乗じて(x)算定する。
+2e The assessable income for income from salaries and wages is the total taxable income provided for in clause 2 of Article 3 of this Law that the taxpayer receives in the tax period, minus (-) contributions to social insurance, health insurance, unemployment insurance and professional liability insurance for certain sectors and occupations in which insurance is compulsory; contributions to supplementary pension insurance under the Law on Social Insurance, and purchases of voluntary pension insurance and life insurance, up to the level prescribed by the Government; and the deductions provided for in Articles 10 and 11 of this Law.
+2j 給与・賃金所得に対する課税標準所得は、納税者が課税期間に受け取った本法第3条第2項に定める課税所得の総額から、社会保険、医療保険、失業保険及び加入が義務付けられる一部の業種・職業の職業賠償責任保険の保険料、社会保険法の規定による補足年金保険への拠出金並びに任意年金保険及び生命保険の購入費で政府が定める額を超えない部分、並びに本法第10条及び第11条に定める控除額を差し引いた(-)額とする。
+3e The time for determining assessable income from salaries and wages is the time the organisation or individual pays the income to the taxpayer or the time the taxpayer receives the income.
+3j 給与・賃金に係る課税標準所得の確定時点は、組織又は個人が納税者に所得を支払った時点又は納税者が所得を受け取った時点とする。
+
+@ 9 182d05973e60
+#e Progressive tax table
+#j 累進税率表
+1e The progressive tax table applies to the assessable income provided for in clause 2 of Article 8 of this Law.
+1j 累進税率表は、本法第8条第2項に定める課税標準所得に適用する。
+2e The progressive tax table is as follows:
+2j 累進税率表は、次のとおりとする。
+3e | Tax bracket | Assessable income per year (million VND) | Assessable income per month (million VND) | Tax rate (%) |
+3j | 税率区分 | 年間の課税標準所得(百万ドン) | 月間の課税標準所得(百万ドン) | 税率(%) |
+4e | 1 | Up to 120 | Up to 10 | 5 |
+4j | 1 | 120以下 | 10以下 | 5 |
+5e | 2 | Over 120 to 360 | Over 10 to 30 | 10 |
+5j | 2 | 120超360以下 | 10超30以下 | 10 |
+6e | 3 | Over 360 to 720 | Over 30 to 60 | 20 |
+6j | 3 | 360超720以下 | 30超60以下 | 20 |
+7e | 4 | Over 720 to 1,200 | Over 60 to 100 | 30 |
+7j | 4 | 720超1,200以下 | 60超100以下 | 30 |
+8e | 5 | Over 1,200 | Over 100 | 35 |
+8j | 5 | 1,200超 | 100超 | 35 |
+
+@ 10 63e77613de98
+#e Personal and dependant deductions
+#j 人的控除
+1e Personal and dependant deductions are amounts subtracted from taxable income before tax is calculated on income from salaries and wages of a taxpayer who is a resident individual. They comprise:
+1j 人的控除とは、居住者である納税者の給与・賃金所得について、税額の計算前に課税所得から控除される金額をいう。人的控除は次のとおりとする。
+2e The deduction for the taxpayer is VND 15.5 million per month (VND 186 million per year);
+2j 納税者本人の控除額は月額1,550万ドン(年額18,600万ドン)とする。
+3e The deduction for each dependant is VND 6.2 million per month.
+3j 扶養親族1人当たりの控除額は月額620万ドンとする。
+4e Based on changes in prices and incomes, the Government submits to the National Assembly Standing Committee for prescription the levels of the deductions provided for in clause 1 of this Article in line with the socio-economic situation in each period.
+4j 政府は、物価及び所得の変動に基づき、各時期の経済社会の状況に応じて、本条第1項に定める控除額を定めるよう国会常務委員会に提案する。
+5e The deduction for dependants is determined on the principle that each dependant may be counted only once, for one taxpayer.
+5j 扶養親族に係る控除は、扶養親族1人につき、1人の納税者について一度に限り適用する。
+6e A dependant is a person whom the taxpayer is responsible for supporting, comprising:
+6j 扶養親族とは、納税者が扶養する責任を負う次の者をいう。
+7e Minor children; children who have lost civil act capacity, have disabilities or are unable to work;
+7j 未成年の子並びに民事行為能力を喪失し、障害があり、又は労働能力のない子。
+8e Individuals who have no income or whose income does not exceed the level prescribed by the Minister of Finance, including adult children studying at university, college, professional secondary school or vocational training; a spouse who is unable to work; parents who are past working age or unable to work; and other persons without support whom the taxpayer must directly support.
+8j 収入がない、又は収入が財務大臣の定める額を超えない次の個人。大学、短期大学、中等専門学校に在学し又は職業訓練を受けている成年の子、労働能力のない配偶者、労働年齢を過ぎ又は労働能力のない父母及び身寄りがなく納税者が直接扶養しなければならないその他の者を含む。
