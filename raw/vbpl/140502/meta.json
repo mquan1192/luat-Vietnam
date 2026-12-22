@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "140502",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=140502",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2bb3285823e72b2a2b6f7f1d9a1efaded6e338279284e208fe9992172af0a0b4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/01/2020",
+    "Ngày hiệu lực": "24/02/2020",
+    "Số, ký hiệu": "02/2020/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện việc sử dụng các khoản kinh phí liên quan đến hoạt động nạo vét vùng nước cảng biển do Bộ Giao thông vận tải quản lý kết hợp thu hồi sản phẩm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/140502/noi-dung.html",
+      "sha256": "2bb3285823e72b2a2b6f7f1d9a1efaded6e338279284e208fe9992172af0a0b4",
+      "bytes": 13331,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6726",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6726",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "607e8330e24b649c9efd3baa46e70210eb7c58cc35473a9f87c4bd6eba7ef226",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/01/1999",
+    "Ngày hiệu lực": "01/01/1998",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "07/1999/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ quản lý tài chính tạm thời đối với ngân hàng phát triển nhà đồng bằng sông Cửu Long"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6726/noi-dung.html",
+      "sha256": "607e8330e24b649c9efd3baa46e70210eb7c58cc35473a9f87c4bd6eba7ef226",
+      "bytes": 28378,
+      "content_type": "text/html"
+    }
+  ]
+}

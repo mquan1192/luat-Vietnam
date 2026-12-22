@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108620",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108620",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ae21487ab5d785f54d9973613358d799e9a393385f5b583e643204111134b305",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/03/1998",
+    "Ngày hiệu lực": "14/05/1997",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "38/1998/TT-BTC",
+    "Trích yếu": "hướng dẫn việc lập dự toán, sử dụng và quyết toán ngân sách Nhà nước cho bồi thường thiệt hại do công chức, viên chức Nhà nước, người có thẩm quyền của cơ quan Nhà nước, cơ quan tiến hành tố tụng gây ra"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108620/noi-dung.html",
+      "sha256": "ae21487ab5d785f54d9973613358d799e9a393385f5b583e643204111134b305",
+      "bytes": 6837,
+      "content_type": "text/html"
+    }
+  ]
+}

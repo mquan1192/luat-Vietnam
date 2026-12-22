@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "180541",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=180541",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1d288a2bc8510961aede199d14253eecadda746704277b484b7106cb777a7523",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/10/2007",
+    "Ngày hiệu lực": "03/11/2007",
+    "Người ký": "Trần Văn Tuấn",
+    "Số, ký hiệu": "01/2007/CT-BNV",
+    "Trích yếu": "thực hiện Quy chế văn hóa công sở tại các cơ quan hành chính nhà nước kèm theo Quyết định 129/2007/QĐ-TTg trong các cơ quan, tổ chức thuộc Bộ Nội Vụ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/180541/noi-dung.html",
+      "sha256": "1d288a2bc8510961aede199d14253eecadda746704277b484b7106cb777a7523",
+      "bytes": 7275,
+      "content_type": "text/html"
+    }
+  ]
+}

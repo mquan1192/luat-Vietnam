@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15841",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15841",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0f3029c71bac15e42c2571f5efd67d81a7f69075045451eb51f27226ce460cc8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/06/2006",
+    "Ngày hiệu lực": "09/07/2006",
+    "Người ký": "Trần Thị Trung Chiến",
+    "Số, ký hiệu": "08/2006/TT-BYT",
+    "Trích yếu": "Hướng dẫn nhập khẩu vắc xin, sinh phẩm y tế; hoá chất, chế phẩm diệt côn trùng, diệt khuẩn dùng trong lĩnh vực gia dụng và y tế và trang thiết bị y tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15841/noi-dung.html",
+      "sha256": "0f3029c71bac15e42c2571f5efd67d81a7f69075045451eb51f27226ce460cc8",
+      "bytes": 53096,
+      "content_type": "text/html"
+    }
+  ]
+}

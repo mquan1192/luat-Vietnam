@@ -775,8 +775,20 @@
     },
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "141/2005/NĐ-CP",
+      "id": "vbpl-17168"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "141/CP",
       "id": "vanban-14986"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2010-06-25",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "17693"
+  }
 }

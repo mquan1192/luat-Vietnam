@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11276",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11276",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1765220b64c8206c132bd5ac9b39d1e2545eba905a424bae466399f1da169d0a",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/05/1991",
+    "Ngày hiệu lực": "01/01/1991",
+    "Người ký": "Lê Văn Châu",
+    "Số, ký hiệu": "56-NHNN/TT",
+    "Trích yếu": "Hướng dẫn thi hành QĐ 112/CT ngày 12/4/1991 của Chủ tịch HĐBT về việc thanh toán hàng xuất nhập khẩu và cung ứng dịch vụ của các tổ chức kinh tế thực hiện Hiệp định thanh toán bù trừ (Clearing) ký kết giữa Chính phủ ta với Chính phủ và nước khác"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11276/noi-dung.html",
+      "sha256": "1765220b64c8206c132bd5ac9b39d1e2545eba905a424bae466399f1da169d0a",
+      "bytes": 27751,
+      "content_type": "text/html"
+    }
+  ]
+}

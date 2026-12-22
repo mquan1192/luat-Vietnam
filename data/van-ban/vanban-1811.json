@@ -481,5 +481,12 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng",
     "Đất đai, xây dựng, giao thông"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "74/CP",
+      "id": "vbpl-10646"
+    }
   ]
 }

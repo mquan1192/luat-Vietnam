@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND292159",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND292159",
+  "fetched_at": "2026-12-22T01:10:19.880287786Z",
+  "page_sha256": "f8f557dd2da4f573b875b870da15f613d862ea5cfbcffee3dc8515c090e4dc8b",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "01/02/2023",
+    "Ngày công bố": "24/02/2023",
+    "Ngày hiệu lực": "27/03/2023",
+    "Số, ký hiệu": "60/2023/AL",
+    "Trích yếu": "Về thời hạn trả thưởng xổ số kiến thiết",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "60-2023-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND292159",
+      "path": "raw/anle/TAND292159/60-2023-AL.pdf",
+      "sha256": "f8f557dd2da4f573b875b870da15f613d862ea5cfbcffee3dc8515c090e4dc8b",
+      "bytes": 282406,
+      "content_type": "application/pdf"
+    }
+  ]
+}

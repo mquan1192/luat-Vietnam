@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "132901",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=132901",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bea5d9bf2f37a10e9da6a205c89b6516602f04d72565556224465e3b0e5bf2b9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/10/2018",
+    "Ngày hiệu lực": "14/12/2018",
+    "Người ký": "Võ Tuấn Nhân",
+    "Số, ký hiệu": "16/2018/TT-BTNMT",
+    "Trích yếu": "Quy định tiêu chí, chỉ số đánh giá chất lượng dịch vụ sự nghiệp công xây dựng tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia thuộc trách nhiệm của Bộ Tài nguyên và Môi trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/132901/noi-dung.html",
+      "sha256": "bea5d9bf2f37a10e9da6a205c89b6516602f04d72565556224465e3b0e5bf2b9",
+      "bytes": 32563,
+      "content_type": "text/html"
+    }
+  ]
+}

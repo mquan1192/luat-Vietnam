@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "110310",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110310",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fce7662b745fb141b97e6cf999f585db3e1c54b0af114dc88f5298c8b2c6f4d7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/06/2010",
+    "Người ký": "Nguyễn Tiến Dĩnh, Phạm Sĩ Danh",
+    "Số, ký hiệu": "04/2010/TTLT/BNV-BTC",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện một số điều của Nghị định số 01/2009/NĐ-CP ngày 02 tháng 01 năm 2009 của Chính phủ quy định tiêu chuẩn vật chất hậu cần đối với người đang làm công tác cơ yếu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110310/noi-dung.html",
+      "sha256": "fce7662b745fb141b97e6cf999f585db3e1c54b0af114dc88f5298c8b2c6f4d7",
+      "bytes": 50700,
+      "content_type": "text/html"
+    }
+  ]
+}

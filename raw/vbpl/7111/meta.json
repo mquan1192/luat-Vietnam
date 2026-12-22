@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7111",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7111",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "35eef9539d8c37ffc542198912c2801580ef5dda205b51ef1d8b81c3d30e2063",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/04/1999",
+    "Ngày hiệu lực": "06/05/1999",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "28/1999/NĐ-CP",
+    "Trích yếu": "Về việc đổi tên huyện Hà Tiên thành huyện Kiên Lương, tỉnh Kiên Giang"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7111/noi-dung.html",
+      "sha256": "35eef9539d8c37ffc542198912c2801580ef5dda205b51ef1d8b81c3d30e2063",
+      "bytes": 5221,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78481",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78481",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5205ff33ac6540b5a5516c3baeb4c288303052238d6d19f07f99be3adbc6dfb4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/12/1981",
+    "Ngày hiệu lực": "05/12/1981",
+    "Người ký": "Hoàng Anh",
+    "Số, ký hiệu": "35-TC/HCVX",
+    "Trích yếu": "Về việc điều chỉnh suất miễn thu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78481/noi-dung.html",
+      "sha256": "5205ff33ac6540b5a5516c3baeb4c288303052238d6d19f07f99be3adbc6dfb4",
+      "bytes": 10501,
+      "content_type": "text/html"
+    }
+  ]
+}

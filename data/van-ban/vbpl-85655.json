@@ -1,0 +1,117 @@
+{
+  "id": "vbpl-85655",
+  "so_ky_hieu": "299-TTg",
+  "loai": "Nghị định",
+  "co_quan": "Thủ tướng Chính phủ",
+  "ngay_ban_hanh": "1958-06-13",
+  "ngay_hieu_luc": "1958-05-01",
+  "trich_yeu": "Quy định chế độ tiền lương của quân đội nhân dân Việt Nam áp dụng đối với cán bộ từ trung đội trưởng trở lên",
+  "nguoi_ky": "Phạm Văn Đồng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=85655",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "9a83eca716120911babc81ec5e268a7f085d7dcae0295b69b40745c908a348e5",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/85655/noi-dung.html",
+        "sha256": "9a83eca716120911babc81ec5e268a7f085d7dcae0295b69b40745c908a348e5",
+        "bytes": 9841,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/299-ttg-1958.md",
+  "so_dieu": 6,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 299-TTg",
+        "Hà Nội, ngày 13 tháng 6 năm 1958",
+        "NGHỊ ĐỊNH",
+        "Quy định chế độ tiền lương của quân đội nhân dân Việt Nam áp dụng đối với cán bộ từ trung đội trưởng trở lên",
+        "________________________",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "Căn cứ nghị quyết Hội đồng Bộ Quốc phòng. Chính phủ họp ngày 17 và 18 tháng 03 năm 1958 ấn định các nguyên tắc, yêu cầu và phương châm cải tiến chế độ tiền lương và tăng lương trong năm 1958 cho cán bộ quân đội;",
+        "Theo đề nghị của ông Bộ trưởng",
+        "NGHỊ ĐỊNH"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Để cải thiện một phần đời sống cho cán bộ quân đội, khuyến khích mọi người ra sức học tập và công tác nhằm thúc đẩy mạnh việc xây dựng quân đội nhân dân Việt Nam tiến lên chính quy và hiện đại, nay quy định chế độ tiền lương thay thế cho chế độ cung cấp, áp dụng đối với cán bộ từ trung đội trưởng trở lên."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Căn cứ vào biên chế tổ chức của quân đội hiện nay, lương hàng tháng của cán bộ quân đội ấn định như sau:",
+        "| Tổng tham mưu trưởng, Chủ nhiệm Tổng Cục chính trị, Chủ nhiệm các Tổng cục Tổng Thanh tra quân đội | 156.000 đ |",
+        "| Phó tổng tham mưu trưởng, Phó chủ nhiệm các Tổng cục, Phó tổng thanh tra | 143.000 đ |",
+        "| Quận khu trưởng | 136.000 đ |",
+        "| Sư đoàn trưởng | 129.000 đ |",
+        "| Sư đoàn phó | 117.000 đ |",
+        "| Trung đoàn trưởng | 105.000 đ |",
+        "| Trung đoàn phó | 93.000 đ |",
+        "| Tiểu đoàn trưởng | 81.000 đ |",
+        "| Tiểu đoàn phó | 71.000 đ |",
+        "| Đại đội trưởng | 61.000 đ |",
+        "| Đại đội phó | 53.000 đ |",
+        "| Trung đội trưởng | 45.000 đ |"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "- Để khuyến khích cán bộ phục vụ lâu dài trong quân đội, ngoài lương chính, cán bộ quân đội có từ 5 tuổi quân trở lên, được hưởng một khoản phụ cấp thâm niên.",
+        "Phụ cấp thâm niên lấy lương chính làm cơ sở và tùy theo tuổi quân của mỗi cán bộ mà định tỷ lệ: - Cán bộ có 5 tuổi quân: phụ cấp bằng 5% lương chính - Cán bộ có trên 5 tuổi quân: cứ thêm mỗi năm thì được phụ cấp thêm 1% lương chính, nhưng tất cả không được quá 25%."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "- Căn cứ vào phương châm cải tiến chế độ tiền lương và tăng lương của Chính phủ, vào yêu cầu quân đội, ông Bộ trưởng Bộ Quốc phòng sẽ quy định các khoản phụ cấp và trợ cấp khác như phụ cấp khu vực, trợ cấp đông con… và các khoản bán cung cấp khác."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "- Nghị định này thi hành kể từ ngày 01 tháng 05 năm 1958."
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "tieu_de": "- Ông Bộ trưởng Bộ Quốc phòng chịu trách nhiệm thi hành nghị định này."
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Phạm Văn Đồng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "85655"
+  }
+}

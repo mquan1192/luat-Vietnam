@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "31992",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=31992",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8624611fda8917a853f1b5732994d487c7b2e816eb3637413313c1fd128f69d5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/09/2003",
+    "Ngày hiệu lực": "30/09/2003",
+    "Người ký": "Trương Văn Đoan",
+    "Số, ký hiệu": "07/2003/TT-BKH",
+    "Trích yếu": "Hướng dẫn lập các dự án quy hoạch phát triển và đầu tư xây dựng chợ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/31992/noi-dung.html",
+      "sha256": "8624611fda8917a853f1b5732994d487c7b2e816eb3637413313c1fd128f69d5",
+      "bytes": 18828,
+      "content_type": "text/html"
+    }
+  ]
+}

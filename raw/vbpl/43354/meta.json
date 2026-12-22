@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "43354",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=43354",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bb9af963969ec6831b157b674e5a0c314f53efc7a9978b63d26da9f966d83f42",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/10/2000",
+    "Ngày hiệu lực": "17/10/2000",
+    "Người ký": "Trần Thị Trung Chiến",
+    "Số, ký hiệu": "18/2000/TTBYT",
+    "Trích yếu": "Hướng dẫn về hồ sơ và quy trình giám định y khoa cho người lao động tham gia bảo hiểm xã hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/43354/noi-dung.html",
+      "sha256": "bb9af963969ec6831b157b674e5a0c314f53efc7a9978b63d26da9f966d83f42",
+      "bytes": 35713,
+      "content_type": "text/html"
+    }
+  ]
+}

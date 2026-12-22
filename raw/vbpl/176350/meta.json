@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "176350",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=176350",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "12925d6e0c4d6badb9b225407968aceca5bb06556d6b6dfb90f5a445dc26b030",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/11/2024",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Trần Văn Thuấn",
+    "Số, ký hiệu": "Thông tư 38/2024/TT-BYT",
+    "Trích yếu": "quy định xây dựng, quản lý, khai thác, sử dụng Hệ thống thông tin về quản lý hoạt động khám bệnh, chữa bệnh do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/176350/noi-dung.html",
+      "sha256": "12925d6e0c4d6badb9b225407968aceca5bb06556d6b6dfb90f5a445dc26b030",
+      "bytes": 52227,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7299",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7299",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fc227e9051c7eeb2a57d0974cda4956e04d9d0a4f059f3c9930349ed3e4bb706",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư, Bộ Nông nghiệp và Phát triển nông thôn, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/03/1999",
+    "Ngày hiệu lực": "02/03/1999",
+    "Người ký": "Nguyễn Nhạc, Nguyễn Văn Đẳng, Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "28/1999/TTLT/BKH-BNN-BTC",
+    "Trích yếu": "Hướng dẫn việc thực hiện Quyết định 661/QĐ-TTg ngày 29/7/1998 của Thủ tướng Chính phủ về mục tiêu, nhiệm vụ, chính sách và tổ chức thực hiện dự án trồng mới 5 triệu ha rừng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7299/noi-dung.html",
+      "sha256": "fc227e9051c7eeb2a57d0974cda4956e04d9d0a4f059f3c9930349ed3e4bb706",
+      "bytes": 53465,
+      "content_type": "text/html"
+    }
+  ]
+}

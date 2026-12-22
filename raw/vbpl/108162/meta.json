@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108162",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108162",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b1a7dc0d471b7eadd0ff8a1a518721a7cd29b0cce22512588e9e77f2207e5ba7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Tòa án nhân dân tối cao, Bộ Tư pháp",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/12/2001",
+    "Ngày hiệu lực": "01/01/2002",
+    "Người ký": "Hoàng Khang, Lê Thị Thu Ba, Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "09/2001/TTLT/BTC-BTP-TANDTC",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ trang phục đối với hội thẩm toà án nhân dân các cấp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108162/noi-dung.html",
+      "sha256": "b1a7dc0d471b7eadd0ff8a1a518721a7cd29b0cce22512588e9e77f2207e5ba7",
+      "bytes": 7662,
+      "content_type": "text/html"
+    }
+  ]
+}

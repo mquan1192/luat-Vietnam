@@ -1,0 +1,177 @@
+{
+  "id": "vbpl-32969",
+  "so_ky_hieu": "07/2011/QH13",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2011-08-06",
+  "ngay_hieu_luc": "2011-08-06",
+  "trich_yeu": "Về Chương trình xây dựng Luật, Pháp lệnh năm 2012 và điều chỉnh chương trình xây dựng Luật, Pháp lệnh 2011",
+  "nguoi_ky": "Nguyễn Sinh Hùng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=32969",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "9f65eab01609941f18a1b5f84172332d35ab892b0bb4a83066939c169da1ad4e",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/32969/noi-dung.html",
+        "sha256": "9f65eab01609941f18a1b5f84172332d35ab892b0bb4a83066939c169da1ad4e",
+        "bytes": 34268,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/07-2011-qh13.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "QUỐC HỘI",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 07/2011/QH13",
+        "Hà Nội, ngày 6 tháng 8 năm 2011",
+        "NGHỊ QUYẾT",
+        "Về Chương trình xây dựng Luật, Pháp lệnh năm 2012 và",
+        "điều chỉnh chương trình xây dựng Luật, Pháp lệnh 2011",
+        "__________________",
+        "QUỐC HỘI",
+        "NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Căn cứ Hiến pháp nước Cộng hoà xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;",
+        "Căn cứ Luật Tổ chức Quốc hội số 30/2001/QH10 đã được sửa đổi, bổ sung một số điều theo Luật số 83/2007/QH11;",
+        "Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 17/2008/QH12;",
+        "Sau khi xem xét Tờ trình số 08/TTr-UBTVQH13 ngày 29 tháng 7 năm 2011 của Uỷ ban thường vụ Quốc hội về dự kiến Chương trình xây dựng luật, pháp lệnh năm 2012 và điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2011 và ý kiến của các vị đại biểu Quốc hội;",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2011 như sau:",
+        "1. Bổ sung dự thảo Nghị quyết về việc sửa đổi, bổ sung Hiến pháp năm 1992 và thành lập Ủy ban dự thảo sửa đổi Hiến pháp năm 1992 vào Chương trình thông qua tại kỳ họp thứ nhất;",
+        "2. Chuyển dự án Luật tài nguyên nước (sửa đổi), Luật giáo dục đại học từ Chương trình cho ý kiến tại kỳ họp thứ nhất sang Chương trình cho ý kiến tại kỳ họp thứ 2;",
+        "3. Bổ sung dự án Luật cơ yếu, Luật biển Việt Nam vào Chương trình thông qua tại kỳ họp 2;",
+        "4. Chuyển dự án Luật hợp tác xã (sửa đổi) từ Chương trình thông qua tại kỳ họp thứ 2, sang Chương trình xây dựng luật, pháp lệnh năm 2012;",
+        "5. Bổ sung dự án Luật sửa đổi, bổ sung một số điều của Luật quản lý thuế, Luật phòng, chống rửa tiền vào Chương trình cho ý kiến tại kỳ họp thứ 2;",
+        "6. Bổ sung dự thảo Nghị quyết của Ủy ban thường vụ Quốc hội về biểu thuế bảo vệ môi trường vào Chương trình xây dựng luật, pháp lệnh năm 2011."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Thông qua Chương trình xây dựng luật, pháp lệnh năm 2012 như sau:",
+        "A- CHƯƠNG TRÌNH CHÍNH THỨC",
+        "I. CÁC DỰ ÁN LUẬT",
+        "1. Tại kỳ họp thứ 3, Quốc hội khoá XIII",
+        "a) Trình Quốc hội thông qua: 14 dự án",
+        "1. Luật quản lý giá",
+        "2. Luật bảo hiểm tiền gửi",
+        "3. Luật sửa đổi, bổ sung một số điều của Luật quản lý thuế",
+        "4. Luật phòng, chống rửa tiền",
+        "5. Luật giám định tư pháp",
+        "6. Luật xử lý vi phạm hành chính",
+        "7. Luật giáo dục đại học",
+        "8. Luật phổ biến, giáo dục pháp luật",
+        "9. Bộ luật lao động (sửa đổi)",
+        "10. Luật công đoàn (sửa đổi)",
+        "11. Luật phòng, chống tác hại của thuốc lá",
+        "12. Luật quảng cáo",
+        "13. Luật tài nguyên nước (sửa đổi)",
+        "14. Nghị quyết về Chương trình xây dựng luật, pháp lệnh năm 2013",
+        "b) Trình Quốc hội cho ý kiến: 07 dự án",
+        "1. Luật dự trữ quốc gia",
+        "2. Luật hợp tác xã (sửa đổi)",
+        "3. Luật đô thị",
+        "4. Luật sửa đổi, bổ sung một số điều của Luật luật sư",
+        "5. Luật xuất bản (sửa đổi)",
+        "6. Luật thư viện",
+        "7. Luật sửa đổi, bổ sung một số điều của Luật điện lực",
+        "2. Tại kỳ họp thứ 4, Quốc hội khoá XIII",
+        "a) Trình Quốc hội thông qua: 09 dự án",
+        "1. Luật dự trữ quốc gia",
+        "2. Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập cá nhân",
+        "3. Luật hợp tác xã (sửa đổi)",
+        "4. Luật đô thị",
+        "5. Luật Thủ đô",
+        "6. Luật sửa đổi, bổ sung một số điều của Luật luật sư",
+        "7. Luật xuất bản (sửa đổi)",
+        "8. Luật thư viện",
+        "9. Luật sửa đổi, bổ sung một số điều của Luật điện lực",
+        "b) Trình Quốc hội cho ý kiến: 09 dự án",
+        "1. Luật đất đai (sửa đổi)",
+        "2. Luật đầu tư công, mua sắm công",
+        "3. Luật quy hoạch",
+        "4. Luật hộ tịch",
+        "5. Luật hòa giải cơ sở",
+        "6. Luật phòng, tránh và giảm nhẹ thiên tai",
+        "7. Luật phòng, chống khủng bố",
+        "8. Luật giáo dục quốc phòng - an ninh",
+        "9. Luật hoặc Nghị quyết sửa đổi, bổ sung Hiến pháp năm 1992",
+        "II. CÁC DỰ ÁN PHÁP LỆNH: 02 dự án mới và các dự án thuộc Chương trình xây dựng luật, pháp lệnh năm 2011 nhưng chưa được thông qua",
+        "1. Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh ngoại hối",
+        "2. Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh ưu đãi người có công với cách mạng",
+        "B. CHƯƠNG TRÌNH CHUẨN BỊ: 25 dự án",
+        "1. Luật ngân sách nhà nước (sửa đổi)",
+        "2. Luật tổ chức Quốc hội (sửa đổi)",
+        "3. Luật tổ chức Chính phủ (sửa đổi)",
+        "4. Luật tổ chức Viện kiểm sát nhân dân (sửa đổi)",
+        "5. Luật tổ chức Tòa án nhân dân (sửa đổi)",
+        "6. Luật tổ chức Hội đồng nhân dân và Ủy ban nhân dân (sửa đổi)",
+        "7. Luật hoạt động giám sát của Quốc hội (sửa đổi)",
+        "8. Luật tổ chức cơ quan điều tra hình sự",
+        "9. Luật Công an nhân dân (sửa đổi)",
+        "10. Bộ luật dân sự (sửa đổi)",
+        "11. Bộ luật hình sự (sửa đổi)",
+        "12. Bộ luật tố tụng hình sự (sửa đổi)",
+        "13. Luật tạm giữ, tạm giam",
+        "14. Luật sửa đổi, bổ sung một số điều của Luật công chứng",
+        "15. Luật phòng, chống tham nhũng (sửa đổi)",
+        "16. Luật ban hành văn bản quy phạm pháp luật",
+        "17. Luật sửa đổi, bổ sung một số điều của Luật bảo vệ, chăm sóc và giáo dục trẻ em",
+        "18. Luật việc làm",
+        "19. Luật sửa đổi, bổ sung một số điều của Luật phòng cháy, chữa cháy",
+        "20. Luật khí tượng thủy văn",
+        "21. Luật tài nguyên, môi trường biển và hải đảo",
+        "22. Luật Quân đội nhân dân Việt Nam",
+        "23. Luật bảo đảm trật tự, an toàn xã hội",
+        "24. Pháp lệnh Cảnh sát cơ động",
+        "25. Pháp lệnh đào tạo nghề một số chức danh tư pháp"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "1. Uỷ ban thường vụ Quốc hội, Chính phủ tập trung chỉ đạo việc triển khai Chương trình xây dựng luật, pháp lệnh ngay sau khi Chương trình được thông qua; việc tổ chức thực hiện Chương trình cần được đổi mới với cách làm tập trung hơn, hiệu quả hơn; bảo đảm tính ổn định của Chương trình, chỉ điều chỉnh trong trường hợp thật cần thiết.",
+        "2. Chính phủ sớm phân công cơ quan soạn thảo các dự án mới được đưa vào Chương trình, củng cố các Ban soạn thảo đã được thành lập; bảo đảm kinh phí và các điều kiện cần thiết khác để thực hiện Chương trình; kịp thời ban hành văn bản hướng dẫn thi hành luật, pháp lệnh.",
+        "3. Cơ quan trình dự án, cơ quan chủ trì soạn thảo, cơ quan tham gia soạn thảo thực hiện nghiêm chỉnh các quy định của pháp luật trong quá trình chuẩn bị dự án; bảo đảm dự án được chuẩn bị kỹ về nội dung và kỹ thuật văn bản, hạn chế tối đa những quy định chung chung; bảo đảm tiến độ chuẩn bị, thời hạn gửi dự án và các tài liệu liên quan đến cơ quan thẩm tra, Uỷ ban thường vụ Quốc hội, Quốc hội; tham gia chỉnh lý, hoàn thiện dự thảo luật, pháp lệnh.",
+        "4. Hội đồng dân tộc và các Uỷ ban của Quốc hội chủ động phối hợp với cơ quan soạn thảo, cơ quan trình dự án trong quá trình soạn thảo, thẩm tra và nghiên cứu, tiếp thu chỉnh lý dự thảo trình Quốc hội, Ủy ban thường vụ Quốc hội xem xét, thông qua.",
+        "5. Các Đoàn đại biểu Quốc hội và các vị đại biểu Quốc hội tổ chức nghiên cứu, tham khảo ý kiến chuyên gia và các ngành có liên quan; dành thời gian thảo luận, cho ý kiến góp phần hoàn thiện dự thảo luật, pháp lệnh. Nghị quyết này đã được Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam khoá XIII, kỳ họp thứ nhất thông qua ngày 06 tháng 8 năm 2011."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Nghị quyết này đã được Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam khoá XIII, kỳ họp thứ nhất thông qua ngày 06 tháng 8 năm 2011.",
+        "CHỦ TỊCH QUỐC HỘI",
+        "(Đã ký)",
+        "Nguyễn Sinh Hùng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "32969"
+  }
+}

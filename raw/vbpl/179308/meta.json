@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "179308",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=179308",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "90fa0325e5ff25c5e737f0f2d866a999193f0b721586a287f7b3d4b0b8d8f814",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/09/2016",
+    "Ngày hiệu lực": "15/11/2016",
+    "Người ký": "Phạm Lê Tuấn",
+    "Số, ký hiệu": "36/2016/TT-BYT",
+    "Trích yếu": "quy định việc thực hiện cơ chế giao nhiệm vụ cung cấp dịch vụ khám, chữa bệnh, chăm sóc và nuôi dưỡng người bệnh phong, tâm thần tại cơ sở khám, chữa bệnh chuyên khoa phong, tâm thần của Nhà nước do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/179308/noi-dung.html",
+      "sha256": "90fa0325e5ff25c5e737f0f2d866a999193f0b721586a287f7b3d4b0b8d8f814",
+      "bytes": 17714,
+      "content_type": "text/html"
+    }
+  ]
+}

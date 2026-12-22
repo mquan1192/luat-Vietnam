@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78662",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78662",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "df4c75e9de2069331e65c72fcddf65c9c1c7838bdc5a4f9d1943f9fbc681d485",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/07/1984",
+    "Ngày hiệu lực": "01/07/1984",
+    "Người ký": "Lý Tài Luận",
+    "Số, ký hiệu": "27 TC/NLTL",
+    "Trích yếu": "Hướng dẫn một số vấn đề quản lý vốn đầu tư hỗ trợ cho công tác đón dân, khai hoang xây dựng vùng kinh tế mới theo nghị định số 76/HÐBT ngày 19-5/1984 của Hội đồng Bộ trưởng."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78662/noi-dung.html",
+      "sha256": "df4c75e9de2069331e65c72fcddf65c9c1c7838bdc5a4f9d1943f9fbc681d485",
+      "bytes": 19282,
+      "content_type": "text/html"
+    }
+  ]
+}

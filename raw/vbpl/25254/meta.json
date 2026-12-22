@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25254",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25254",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7d93564aa3de552bef7569a9a59e4000833626d5e5cd26e483f06a2edb21b4a5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/05/2010",
+    "Ngày hiệu lực": "25/06/2010",
+    "Người ký": "Phùng Quang Thanh",
+    "Số, ký hiệu": "38/2010/TT-BQP",
+    "Trích yếu": "Ban hành Danh mục mua sắm, sản xuất vật tư, phương tiện, trang thiết bị cho Quân đội nhân dân và Dân quân tự vệ thực hiện nhiệm vụ phòng thủ dân sự"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25254/noi-dung.html",
+      "sha256": "7d93564aa3de552bef7569a9a59e4000833626d5e5cd26e483f06a2edb21b4a5",
+      "bytes": 40219,
+      "content_type": "text/html"
+    }
+  ]
+}

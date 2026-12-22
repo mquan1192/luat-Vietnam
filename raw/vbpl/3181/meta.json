@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "3181",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3181",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "82414908a3035565d054bd5bec20d65d2edb6e87f50c88b55767d2aa2fbb7cc1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hoá",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/10/1985",
+    "Ngày hiệu lực": "12/11/1985",
+    "Người ký": "Nguyễn Văn Hiếu",
+    "Số, ký hiệu": "3011-VH/TT",
+    "Trích yếu": "Về phân cấp quản lý bảo quản và tu bổ di tích lịch sử và văn hoá"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/3181/noi-dung.html",
+      "sha256": "82414908a3035565d054bd5bec20d65d2edb6e87f50c88b55767d2aa2fbb7cc1",
+      "bytes": 10004,
+      "content_type": "text/html"
+    }
+  ]
+}

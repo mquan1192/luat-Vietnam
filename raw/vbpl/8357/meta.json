@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8357",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8357",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "19d1567d087a2aaa82be48fc0aff0287342443ef8641aef0dcc4775fc0a7bff7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/07/1997",
+    "Ngày hiệu lực": "15/08/1997",
+    "Người ký": "Vũ Mộng Giao",
+    "Số, ký hiệu": "50/A-TC-TCT",
+    "Trích yếu": "Quy định thực hiện tạm thời về thuế suất thuế nhập khẩu đối với linh kiện, chi tiết nhập khẩu để sản xuất, lắp ráp các sản phẩm chưa có quy định tiêu chuẩn dạng lắp ráp SKD,CKD, IKD"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8357/noi-dung.html",
+      "sha256": "19d1567d087a2aaa82be48fc0aff0287342443ef8641aef0dcc4775fc0a7bff7",
+      "bytes": 10015,
+      "content_type": "text/html"
+    }
+  ]
+}

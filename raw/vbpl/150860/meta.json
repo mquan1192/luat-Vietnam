@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "150860",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=150860",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f0bf275a256e073c80af5a9e524d02946754fe2107ab1409edde5eebaf0ae2ef",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/11/2021",
+    "Ngày hiệu lực": "08/01/2022",
+    "Người ký": "Đào Minh Tú",
+    "Số, ký hiệu": "19/2021/TT-NHNN",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 01/2014/TT-NHNN ngày 06/01/2014 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về giao nhận, bảo quản, vận chuyển tiền mặt, tài sản quý, giấy tờ có giá"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/150860/noi-dung.html",
+      "sha256": "f0bf275a256e073c80af5a9e524d02946754fe2107ab1409edde5eebaf0ae2ef",
+      "bytes": 14092,
+      "content_type": "text/html"
+    }
+  ]
+}

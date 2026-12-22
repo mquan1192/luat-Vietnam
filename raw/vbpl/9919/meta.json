@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9919",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9919",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bbe5901c5c0345fa02ba7a333afa1e5804dc374d5572dbc443940e9b74bf16db",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng, Uỷ ban Kế hoạch Nhà nước, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/01/1995",
+    "Ngày hiệu lực": "25/01/1995",
+    "Người ký": "Ngô Xuân Lộc, Đỗ Quốc Sam, Hồ Tế",
+    "Số, ký hiệu": "3/TT-LB",
+    "Trích yếu": "Hướng dẫn thi hành Điều lệ Quản lý đầu tư và xây dựng ban hành kèm theo Nghị định số 177-CP ngày 20-10-1994 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9919/noi-dung.html",
+      "sha256": "bbe5901c5c0345fa02ba7a333afa1e5804dc374d5572dbc443940e9b74bf16db",
+      "bytes": 44136,
+      "content_type": "text/html"
+    }
+  ]
+}

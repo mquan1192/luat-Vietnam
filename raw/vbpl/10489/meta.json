@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10489",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10489",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a8b71340af74d71b83eaeff3b8e7b2815f045e4d694c1ac9884d87fb69aed99c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/05/1993",
+    "Ngày hiệu lực": "11/05/1993",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "38/TC-CĐTC",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ quản lý tài chính đối với các công ty xổ số kiến thiết"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10489/noi-dung.html",
+      "sha256": "a8b71340af74d71b83eaeff3b8e7b2815f045e4d694c1ac9884d87fb69aed99c",
+      "bytes": 28666,
+      "content_type": "text/html"
+    }
+  ]
+}

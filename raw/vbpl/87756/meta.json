@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "87756",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=87756",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8d9d5845d416098c9e6a4aa79e30f415e2b81029c2765c7e4d560bdaee4eeb83",
+  "attrs": {
+    "Cơ quan ban hành": "Thanh tra Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/04/2007",
+    "Ngày hiệu lực": "25/04/2007",
+    "Người ký": "Trần Văn Truyền",
+    "Số, ký hiệu": "823/2007/CT-TTCP",
+    "Trích yếu": "Về việc chấn chỉnh và thực hiện quy định chế độ thông tin báo cáo về thanh tra"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/87756/noi-dung.html",
+      "sha256": "8d9d5845d416098c9e6a4aa79e30f415e2b81029c2765c7e4d560bdaee4eeb83",
+      "bytes": 7861,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8169",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8169",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "83e3de3cd5b4de472df016feaa68924d0ddbd67e5b86d60e0c539f49af47b008",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/11/1997",
+    "Ngày hiệu lực": "28/11/1997",
+    "Người ký": "Vũ Mộng Giao",
+    "Số, ký hiệu": "84/1997/TT-BTC",
+    "Trích yếu": "Hướng dẫn sửa đổi, bổ sung một số điểm trong các Thông tư số 72A-TC/CT ngày 30/8/93, số 107-TC/TCT ngày 30/12/93 và số 53-TC/TCT ngày 13/7/95 của Bộ Tài chính về thuế xuất khẩu, thuế nhập khẩu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8169/noi-dung.html",
+      "sha256": "83e3de3cd5b4de472df016feaa68924d0ddbd67e5b86d60e0c539f49af47b008",
+      "bytes": 59449,
+      "content_type": "text/html"
+    }
+  ]
+}

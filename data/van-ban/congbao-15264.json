@@ -926,6 +926,11 @@
     },
     {
       "loai": "sua_doi",
+      "so_ky_hieu": "190-CP",
+      "id": "vbpl-10200"
+    },
+    {
+      "loai": "sua_doi",
       "so_ky_hieu": "190/CP",
       "id": "vanban-2154"
     },
@@ -935,5 +940,10 @@
       "id": "vanban-14764"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het_mot_phan",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "70817"
+  }
 }

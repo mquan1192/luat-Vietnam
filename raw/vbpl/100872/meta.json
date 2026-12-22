@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "100872",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=100872",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b2cb82e92b341f95e67358dad355137d2a641a7e030e8cd6281af478172cf378",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/05/2015",
+    "Ngày hiệu lực": "01/06/2015",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "953/NQ-UBTVQH13",
+    "Trích yếu": "THÀNH LẬP VIỆN KIỂM SÁT NHÂN DÂN CẤP CAO"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/100872/noi-dung.html",
+      "sha256": "b2cb82e92b341f95e67358dad355137d2a641a7e030e8cd6281af478172cf378",
+      "bytes": 11435,
+      "content_type": "text/html"
+    }
+  ]
+}

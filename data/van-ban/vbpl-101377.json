@@ -1,0 +1,86 @@
+{
+  "id": "vbpl-101377",
+  "so_ky_hieu": "27/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2016-04-05",
+  "ngay_hieu_luc": "2016-04-05",
+  "trich_yeu": "Ban hành Chương trình hành động của Chính phủ tiếp tục đẩy mạnh thực hiện Nghị quyết số 36-NQ/TW của Bộ Chính trị khóa IX về công tác đối với người Việt Nam ở nước ngoài giai đoạn 2016 - 2020",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=101377",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "d459e4941e08adff445b87ef86f53103b3abbc718548136c0a1de7de5cd99897",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/101377/noi-dung.html",
+        "sha256": "d459e4941e08adff445b87ef86f53103b3abbc718548136c0a1de7de5cd99897",
+        "bytes": 4055,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/27-nq-cp-2016.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 27/NQ-CP",
+        "Hà Nội, ngày 05 tháng 4 năm 2016",
+        "NGHỊ QUYẾT",
+        "Ban hành Chương trình hành động của Chính phủ tiếp tục đẩy mạnh thực hiện Nghị quyết số 36-NQ/TW của Bộ Chính trị khóa IX về công tác đối với người Việt Nam ở nước ngoài giai đoạn 2016 - 2020",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015;",
+        "Căn cứ Nghị định số 08/2012/NĐ-CP ngày 16 tháng 02 năm 2012 của Chính phủ ban hành Quy chế làm việc của Chính phủ;",
+        "Xét đề nghị của Bộ trưởng Bộ Ngoại giao,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Ban hành kèm theo Nghị quyết này Chương trình hành động của Chính phủ tiếp tục đẩy mạnh thực hiện Nghị quyết số 36-NQ/TW của Bộ Chính trị khóa IX về công tác đối với người Việt Nam ở nước ngoài giai đoạn 2016 - 2020."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Đối ngoại, hội nhập"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "101377"
+  }
+}

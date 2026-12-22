@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "187272",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=187272",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "04993ccf9d4175d82c563984f1f04c7adae4d59654baf76c46656ae771aff933",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/12/2025",
+    "Ngày hiệu lực": "17/01/2026",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "327/2025/NĐ-CP",
+    "Trích yếu": "Quy định về chính sách nhập cảnh, xuất cảnh, cư trú đối với người nước ngoài tại Trung tâm tài chính quốc tế tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/187272/noi-dung.html",
+      "sha256": "04993ccf9d4175d82c563984f1f04c7adae4d59654baf76c46656ae771aff933",
+      "bytes": 36499,
+      "content_type": "text/html"
+    }
+  ]
+}

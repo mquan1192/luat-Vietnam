@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108465",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108465",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "154a13842d27a67ed838c551a92e0249d50e2835440a3c3f228e2519a851e3b9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/04/1996",
+    "Ngày hiệu lực": "25/04/1996",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "23TC/TCT",
+    "Trích yếu": "hướng dẫn thủ tục miễn thuế đối với cơ sở sản xuất kinh doanh dành riêng cho lao động là người tàn tật"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108465/noi-dung.html",
+      "sha256": "154a13842d27a67ed838c551a92e0249d50e2835440a3c3f228e2519a851e3b9",
+      "bytes": 17526,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "96111",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=96111",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "acf37b4a2a8e1c558b3ef100e7251923532c9ba4b0ad485845ae3754a95fd005",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/09/2014",
+    "Ngày hiệu lực": "28/10/2014",
+    "Người ký": "Thượng tướng Đặng Văn Hiếu",
+    "Số, ký hiệu": "39/2014/TT-BCA",
+    "Trích yếu": "Quy định về biểu mẫu sử dụng khi áp dụng biện pháp xử lý hành chính đưa vào cơ sở giáo dục bắt buộc"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/96111/noi-dung.html",
+      "sha256": "acf37b4a2a8e1c558b3ef100e7251923532c9ba4b0ad485845ae3754a95fd005",
+      "bytes": 21608,
+      "content_type": "text/html"
+    }
+  ]
+}

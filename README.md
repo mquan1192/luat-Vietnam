@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:7a0c12,55:b91c1c,100:d9a520&amp;height=190&amp;section=header&amp;text=QLaw&amp;fontSize=46&amp;fontColor=ffffff&amp;fontAlignY=36&amp;desc=Lu%E1%BA%ADt%20Vi%E1%BB%87t%20Nam%20%C2%B7%20Tra%20%C4%91%C3%BAng%20%C4%91i%E1%BB%81u%20lu%E1%BA%ADt%20%C2%B7%20Th%E1%BA%A5y%20r%C3%B5%20ngu%E1%BB%93n%20g%E1%BB%91c&amp;descSize=18&amp;descAlignY=58&amp;animation=fadeIn" width="100%" alt="QLaw · Luật Việt Nam · Tra đúng điều luật · Thấy rõ nguồn gốc" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Be+Vietnam+Pro&amp;weight=600&amp;size=21&amp;pause=1300&amp;color=B91C1C&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=H%C6%A1n+18.000+v%C4%83n+b%E1%BA%A3n%2C+h%C6%A1n+310.000+%C4%91i%E1%BB%81u;G%C3%B5+%22%C4%91%C4%83ng+ki%E1%BB%83m+b%C3%A1n+t%E1%BA%A3i%22+v%E1%BA%ABn+ra+%C4%91%C3%BAng+th%C3%B4ng+t%C6%B0;M%E1%BB%97i+v%C4%83n+b%E1%BA%A3n+ghi+ngu%E1%BB%93n+v%C3%A0+m%C3%A3+%C4%91%E1%BB%91i+chi%E1%BA%BFu+b%E1%BA%A3n+g%E1%BB%91c" alt="Hơn 18.000 văn bản; gõ đời thường vẫn ra đúng văn bản; mỗi văn bản ghi nguồn" />
+<img src="https://readme-typing-svg.demolab.com?font=Be+Vietnam+Pro&amp;weight=600&amp;size=21&amp;pause=1300&amp;color=B91C1C&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=H%C6%A1n+26.000+v%C4%83n+b%E1%BA%A3n%2C+h%C6%A1n+369.000+%C4%91i%E1%BB%81u;G%C3%B5+%22%C4%91%C4%83ng+ki%E1%BB%83m+b%C3%A1n+t%E1%BA%A3i%22+v%E1%BA%ABn+ra+%C4%91%C3%BAng+th%C3%B4ng+t%C6%B0;M%E1%BB%97i+v%C4%83n+b%E1%BA%A3n+ghi+ngu%E1%BB%93n+v%C3%A0+m%C3%A3+%C4%91%E1%BB%91i+chi%E1%BA%BFu+b%E1%BA%A3n+g%E1%BB%91c" alt="Hơn 26.000 văn bản; gõ đời thường vẫn ra đúng văn bản; mỗi văn bản ghi nguồn" />
 
 QLaw (tên cũ Luật Việt Nam) là web tra cứu văn bản pháp luật Việt Nam tới từng điều, khoản, điểm. Viết bằng Rust, chạy trên máy chủ nhà.
 
@@ -43,7 +43,7 @@ QLaw (tên cũ Luật Việt Nam) là web tra cứu văn bản pháp luật Vi�
 
 | Văn bản | Điều đã tách | Loại văn bản | Nguồn |
 |:---:|:---:|:---:|:---:|
-| **hơn 18.000** | **hơn 310.000** | **17** | Công báo, vanban.chinhphu.vn |
+| **hơn 26.000** | **hơn 369.000** | **18** | Công báo, vanban.chinhphu.vn, bản sao vbpl.vn, anle.toaan.gov.vn, treaty.mofa.gov.vn |
 
 Ngày tổng hợp dữ liệu: xem [`kb/luat/van-ban/TONG-HOP.md`](kb/luat/van-ban/TONG-HOP.md) (dữ liệu đã đối chiếu với nguồn đến ngày nào, theo từng loại văn bản).
 
@@ -126,7 +126,10 @@ Nguồn chính thống thứ hai, Hệ thống văn bản Chính phủ (vanban.c
 ./target/release/luat vanban --co-quan moi-co-quan --tu-nam 2026 --tat-ca   # mọi cơ quan trung ương (cả bộ, ngành), bỏ văn bản UBND, HĐND
 ./target/release/luat vanban-bu --limit 20   # tra theo số hiệu các văn bản thiếu toàn văn (--nam 2026 để lọc năm), chỉ tải raw, không dựng KB
 ./target/release/luat dieu-hanh --tu-nam 2025   # danh sách văn bản chỉ đạo điều hành (--moi-nhat: chỉ 500 văn bản mới nhất mỗi năm)
-./target/release/luat ocr                    # nhận dạng chữ cho PDF scan (cần tesseract-ocr, tesseract-ocr-vie)
+./target/release/luat an-le                  # án lệ của Tòa án nhân dân tối cao, cập nhật trạng thái áp dụng
+./target/release/luat dieu-uoc               # danh mục điều ước quốc tế (Bộ Ngoại giao): thuộc tính và liên kết
+python3 tools/vbpl_nap.py                    # tình trạng hiệu lực và văn bản thiếu, từ bản sao công khai của vbpl.vn (pip install duckdb)
+./target/release/luat ocr                    # nhận dạng chữ cho PDF scan, trang scan lẫn trong PDF, ảnh scan (cần tesseract-ocr, tesseract-ocr-vie)
 ./target/release/luat nhung --mo-hinh mo-hinh   # kho vectơ cho tìm theo nghĩa (cần mô hình, xem mục Web tra cứu)
 ```
 
@@ -138,12 +141,23 @@ Máy mới clone không có file gốc, nên văn bản còn ghi chú "chưa nh�
 ./target/release/luat ocr                    # OCR xong thì dựng lại KB
 ```
 
-`deploy/luat-cap-nhat.sh` làm đủ chuỗi: Công báo mọi loại, vanban.chinhphu.vn năm hiện tại, chuyển .doc, OCR, rồi dựng KB một lần. Có hai cách chạy hằng ngày, chọn một:
+`deploy/luat-cap-nhat.sh` làm đủ chuỗi: Công báo mọi loại, vanban.chinhphu.vn năm hiện tại, chuyển .doc, OCR, rồi dựng KB một lần. Biến `LUAT_DOT` chọn đợt chạy:
 
-- GitHub Actions (workflow `cap-nhat`, 02:30 giờ Việt Nam hoặc bấm "Run workflow"): chạy script trên máy của GitHub, đẩy lên nhánh `du-lieu/cap-nhat-<ngày>` và mở một PR dữ liệu; PR còn mở thì các ngày sau cộng dồn vào PR đó. Gói Thông tư, Quyết định đưa lên bản phát hành `du-lieu`. Lần chạy đầu lấy gói nền `luat-du-lieu-goi.tar.gz` ở bản phát hành chính thức mới nhất, nên bản đó phải có gói của đúng bản đang dùng; gói nền ít văn bản hơn `GOI_TOI_THIEU` trong workflow thì workflow dừng. Máy nhà chỉ cần `deploy/luat-keo-du-lieu.timer` (05:30) để kéo `main` và gói về rồi khởi động lại `luat-web`. Để workflow tự mở PR, bật "Allow GitHub Actions to create and approve pull requests" trong Settings, Actions, General; chưa bật thì nhánh vẫn được đẩy và mở PR bằng tay. CI không tự chạy trên PR do Actions mở, nên workflow tự chạy `luat build` và `luat kiem-tra` trước khi đẩy.
+| `LUAT_DOT` | Làm gì |
+|---|---|
+| `ngay` (mặc định) | Công báo, vanban.chinhphu.vn, chỉ đạo điều hành, chuyển .doc, OCR bản mới |
+| `tuan` | Như `ngay`, thêm án lệ, điều ước quốc tế, bản sao vbpl.vn, tra lại văn bản chưa có toàn văn, OCR phần tồn |
+| `an-le`, `dieu-uoc`, `vbpl`, `ocr` | Chỉ một việc đó |
+| `tu-dong` | `tuan` vào Chủ nhật, các ngày khác `ngay` |
+
+OCR ghi độ tin cậy vào ghi chú của văn bản. Trang có độ tin cậy dưới 80% được nhận dạng lại ở 400 dpi, dưới 60% thì dò thêm hướng trang. Danh sách nguồn đã thử nằm ở [docs/NGUON.md](docs/NGUON.md).
+
+Có hai cách chạy hằng ngày, chọn một:
+
+- GitHub Actions (workflow `cap-nhat`, đặt lịch 01:47 giờ Việt Nam, GitHub có thể trễ vài giờ; hoặc bấm "Run workflow" rồi chọn đợt): chạy script trên máy của GitHub, đẩy lên nhánh `du-lieu/cap-nhat-<ngày>` và mở một PR dữ liệu; PR còn mở thì các ngày sau cộng dồn vào PR đó. Gói Thông tư, Quyết định đưa lên bản phát hành `du-lieu`. Lần chạy đầu lấy gói nền `luat-du-lieu-goi.tar.gz` ở bản phát hành chính thức mới nhất, nên bản đó phải có gói của đúng bản đang dùng; gói nền ít văn bản hơn `GOI_TOI_THIEU` trong workflow thì workflow dừng. Máy nhà chỉ cần `deploy/luat-keo-du-lieu.timer` (05:30) để kéo `main` và gói về rồi khởi động lại `luat-web`. Để workflow tự mở PR, bật "Allow GitHub Actions to create and approve pull requests" trong Settings, Actions, General; chưa bật thì nhánh vẫn được đẩy, các ngày sau cộng dồn vào nhánh đó, và mở PR bằng tay. Muốn PR dữ liệu tự gộp thì đặt biến `LUAT_TU_GOP` = `1` (Settings, Secrets and variables, Actions, Variables): workflow chỉ gộp khi thu thập không lỗi, thay đổi chỉ nằm ở phần dữ liệu và số văn bản không giảm. CI không tự chạy trên PR do Actions mở, nên workflow tự chạy `luat build` và `luat kiem-tra` trước khi đẩy.
 - Máy nhà (`deploy/luat-cap-nhat.timer`): thu thập và OCR tại chỗ, cần tesseract, LibreOffice và quyền push.
 
-File của nguồn này là PDF, .doc hoặc .rtf; bản .doc / .rtf chuyển bằng `luat chuyen-doc`, bản PDF scan nhận dạng bằng OCR và trang KB ghi rõ "có thể sai chữ, số, đối chiếu bản PDF gốc". Khi một số hiệu có ở nhiều nguồn, kho giữ một bản theo thứ tự Công báo, vanban.chinhphu.vn, nhập tay.
+File của nguồn này là PDF, .doc hoặc .rtf; bản .doc / .rtf chuyển bằng `luat chuyen-doc`, bản PDF scan nhận dạng bằng OCR và trang KB ghi rõ "có thể sai chữ, số, đối chiếu bản PDF gốc". Khi một số hiệu có ở nhiều nguồn, kho giữ một bản theo thứ tự Công báo, vanban.chinhphu.vn, rồi các nguồn còn lại.
 
 Văn bản được viện dẫn mà kho chưa có:
 

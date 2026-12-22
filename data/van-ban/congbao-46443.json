@@ -93,5 +93,11 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2025-12-31",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "9be6d9a0-6000-11f1-a8de-c73b82e10d89"
+  }
 }

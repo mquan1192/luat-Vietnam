@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6437",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6437",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b5c0f59dcfa49f98ed0937f043194cbd26f214611745bc107136a74a93cc3cf9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/04/1999",
+    "Ngày hiệu lực": "27/04/1999",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "38/1999/TT-BTC",
+    "Trích yếu": "hướng dẫn cơ chế quản lý tài chính đối với quỹ đền ơn đáp nghĩa"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6437/noi-dung.html",
+      "sha256": "b5c0f59dcfa49f98ed0937f043194cbd26f214611745bc107136a74a93cc3cf9",
+      "bytes": 22148,
+      "content_type": "text/html"
+    }
+  ]
+}

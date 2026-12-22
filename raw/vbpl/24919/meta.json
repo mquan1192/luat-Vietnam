@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24919",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24919",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f6c00d40dcfa175517c16afe3d97d34b4d155c86ec75280a143e5a4479ca794f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/12/2009",
+    "Ngày hiệu lực": "13/02/2010",
+    "Người ký": "Trần Văn Hiếu",
+    "Số, ký hiệu": "242/2009/TT-BTC",
+    "Trích yếu": "Hướng dẫn thi hành một số điều của Quy chế quản lý tài chính của công ty nhà nước và quản lý vốn nhà nước đầu tư vào doanh nghiệp khác ban hành kèm theo Nghị định số 09/2009/NĐ-CP ngày 05 tháng 02 năm 2009 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24919/noi-dung.html",
+      "sha256": "f6c00d40dcfa175517c16afe3d97d34b4d155c86ec75280a143e5a4479ca794f",
+      "bytes": 86577,
+      "content_type": "text/html"
+    }
+  ]
+}

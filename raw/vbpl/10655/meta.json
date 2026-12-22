@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10655",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10655",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ecc6f99cc764d6aa37a676e1c10554dabe77651c8a6edec2005aa90810475aff",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/09/1993",
+    "Ngày hiệu lực": "17/09/1993",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "61-CP",
+    "Trích yếu": "Về án phí, lệ phí Toà án"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10655/noi-dung.html",
+      "sha256": "ecc6f99cc764d6aa37a676e1c10554dabe77651c8a6edec2005aa90810475aff",
+      "bytes": 22660,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "144827",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=144827",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a0f9e1c10d49c9a05d6ea2d3a999cb17f0975ca81ca5b69d6a4a91eab03d136f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Tài nguyên và Môi trường, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/10/2009",
+    "Ngày hiệu lực": "01/12/2009",
+    "Người ký": "Nguyễn Mạnh Hiển, Nguyễn Duy Thăng, Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "18/2009/TTLT- BTNMT-BNV-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 78/2009/QĐ-TTg ngày 15 tháng 5 năm 2009 của Thủ tướng Chính phủ về chế độ phụ cấp đặc thù đối với cán bộ, viên chức khí tượng thủy văn thuộc ngành tài nguyên và môi trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/144827/noi-dung.html",
+      "sha256": "a0f9e1c10d49c9a05d6ea2d3a999cb17f0975ca81ca5b69d6a4a91eab03d136f",
+      "bytes": 25413,
+      "content_type": "text/html"
+    }
+  ]
+}

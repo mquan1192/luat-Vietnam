@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23818",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23818",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "dbbedc07ff9e3467868a332797026b1929c4f21aac81a459e6a23c14f4ec3e7b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/11/2009",
+    "Ngày hiệu lực": "21/12/2009",
+    "Người ký": "Trần Xuân Hà",
+    "Số, ký hiệu": "210/2009/TT-BTC",
+    "Trích yếu": "Hướng dẫn áp dụng Chuẩn mực kế toán quốc tế về trình bày báo cáo tài chính và thuyết minh thông tin đối với công cụ tài chính"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23818/noi-dung.html",
+      "sha256": "dbbedc07ff9e3467868a332797026b1929c4f21aac81a459e6a23c14f4ec3e7b",
+      "bytes": 74421,
+      "content_type": "text/html"
+    }
+  ]
+}

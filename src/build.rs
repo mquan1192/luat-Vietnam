@@ -38,7 +38,8 @@ pub fn convert_docs(store: &Store) -> Result<usize> {
             let src = store.root.join(p);
             let dst = store.root.join(format!("{p}{CONVERTED_SUFFIX}"));
             // File gốc không có trên máy này (kho chỉ commit meta.json): bỏ qua, không gọi LibreOffice.
-            if dst.exists() || !src.exists() {
+            let chu = store.root.join(format!("{p}{CHU_SUFFIX}"));
+            if dst.exists() || chu.exists() || !src.exists() {
                 continue;
             }
             fs::create_dir_all(&tmp)?;
@@ -54,6 +55,12 @@ pub fn convert_docs(store: &Store) -> Result<usize> {
             };
             let st = chay_co_han(
                 Command::new(soffice)
+                    // Hồ sơ riêng cho mỗi lần chạy: LibreOffice khác đang mở hay bị treo thì lệnh
+                    // dùng chung hồ sơ sẽ thoát ngay mà không chuyển gì.
+                    .arg(format!(
+                        "-env:UserInstallation=file://{}",
+                        tmp.join("ho-so").display()
+                    ))
                     .args(["--headless", "--convert-to", "docx", "--outdir"])
                     .arg(&tmp)
                     .arg(&input),
@@ -62,12 +69,14 @@ pub fn convert_docs(store: &Store) -> Result<usize> {
             .context("chạy LibreOffice")?;
             let produced = tmp.join(src.with_extension("docx").file_name().unwrap());
             let Some(st) = st else {
-                eprintln!("  x quá {} giây, bỏ qua {p}", HAN_CHUYEN_DOC.as_secs());
+                eprintln!("  x LibreOffice quá {} giây: {p}", HAN_CHUYEN_DOC.as_secs());
                 let _ = fs::remove_file(&produced);
+                n += usize::from(doc_bang_antiword(&src, &chu)?);
                 continue;
             };
             if !st.success() || !produced.exists() {
-                eprintln!("  x không chuyển được {p}");
+                eprintln!("  x LibreOffice không chuyển được {p}");
+                n += usize::from(doc_bang_antiword(&src, &chu)?);
                 continue;
             }
             fs::copy(&produced, &dst)?;
@@ -80,8 +89,30 @@ pub fn convert_docs(store: &Store) -> Result<usize> {
     Ok(n)
 }
 
+/// Chữ trích bằng antiword khi LibreOffice chịu thua, mỗi dòng một đoạn.
+const CHU_SUFFIX: &str = ".chu.txt";
+
+/// Đường lui cho .doc làm LibreOffice treo: antiword chỉ lấy chữ và bảng đơn giản, không dựng trang nên
+/// không treo. Máy không có antiword, hoặc file không ra đủ chữ, thì trả về false.
+fn doc_bang_antiword(src: &std::path::Path, dst: &std::path::Path) -> Result<bool> {
+    let Ok(out) = std::process::Command::new("antiword")
+        .args(["-m", "UTF-8.txt", "-w", "0"])
+        .arg(src)
+        .output()
+    else {
+        return Ok(false);
+    };
+    let s = String::from_utf8_lossy(&out.stdout);
+    if !out.status.success() || s.split_whitespace().count() < 200 {
+        return Ok(false);
+    }
+    fs::write(dst, s.as_bytes())?;
+    eprintln!("  ~ đọc bằng antiword: {}", src.display());
+    Ok(true)
+}
+
 /// Thời hạn cho một lần LibreOffice chuyển file: có file .doc hỏng làm LibreOffice treo vô hạn.
-const HAN_CHUYEN_DOC: std::time::Duration = std::time::Duration::from_secs(180);
+const HAN_CHUYEN_DOC: std::time::Duration = std::time::Duration::from_secs(90);
 
 /// Chạy lệnh với thời hạn. Quá hạn thì dừng cả nhóm tiến trình (LibreOffice chạy qua tiến trình
 /// con) và trả về None.
@@ -190,9 +221,12 @@ pub struct VanBan {
     /// het_hieu_luc | chua_co_hieu_luc | con_hieu_luc | "" (chưa rõ); tính theo dữ liệu trong kho.
     #[serde(default, skip_serializing_if = "String::is_empty")]
     pub tinh_trang: String,
+    /// Tình trạng do CSDL quốc gia về pháp luật (vbpl.vn) ghi, theo bản chụp trong data/vbpl/.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub hieu_luc_vbpl: Option<crate::vbpl::HieuLuc>,
 }
 
-fn nfc(s: &str) -> String {
+pub(crate) fn nfc(s: &str) -> String {
     s.nfc().collect()
 }
 
@@ -334,6 +368,16 @@ pub fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)
         }
     };
 
+    // Án lệ không chia điều: dòng "Điều 193. ..." trong đó là trích luật khác, không phải điều của
+    // chính án lệ, nên giữ toàn văn thành một khối.
+    let tach = |blocks: Vec<docx::Block>| -> Vec<Node> {
+        if m.source == crate::an_le::SOURCE {
+            structure::mot_khoi(&prepare(blocks))
+        } else {
+            structure::split(&prepare(blocks))
+        }
+    };
+
     // Thiếu phần Word (file hỏng ở nguồn) mà có đủ mọi phần PDF thì dùng PDF.
     let pdf_all = parts(&[".pdf"]);
     let pdf_complete = !pdf_all.is_empty() && pdf_all.iter().all(|f| local(f).is_some());
@@ -355,7 +399,7 @@ pub fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)
             );
         }
         let note = missing_note(&docx_parts, docx_local.len());
-        return Ok(finish(structure::split(&prepare(blocks)), note));
+        return Ok(finish(tach(blocks), note));
     }
 
     let doc_parts = parts(&[".doc", ".rtf"]);
@@ -366,11 +410,25 @@ pub fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)
     if !doc_local.is_empty() && !skip_word {
         let mut blocks = Vec::new();
         let mut converted = 0;
+        let mut co_antiword = false;
         for (_, p) in &doc_local {
             let conv = std::path::PathBuf::from(format!("{}{CONVERTED_SUFFIX}", p.display()));
             if conv.exists() {
                 blocks.extend(docx::extract_blocks(&fs::read(&conv)?)?);
                 converted += 1;
+                continue;
+            }
+            let chu = std::path::PathBuf::from(format!("{}{CHU_SUFFIX}", p.display()));
+            if chu.exists() {
+                blocks.extend(
+                    fs::read_to_string(&chu)?
+                        .lines()
+                        .map(|l| l.split_whitespace().collect::<Vec<_>>().join(" "))
+                        .filter(|l| !l.is_empty())
+                        .map(docx::Block::Para),
+                );
+                converted += 1;
+                co_antiword = true;
             }
         }
         if converted == doc_local.len() {
@@ -384,11 +442,14 @@ pub fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)
             } else {
                 "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.".to_string()
             };
+            if co_antiword {
+                base.push_str(" LibreOffice không mở được file nên phần này lấy chữ bằng antiword: mất số thứ tự tự động và khung bảng, cần đối chiếu bản gốc.");
+            }
             if tcvn {
                 base.push_str(" File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.");
             }
             let note = join_notes(missing_note(&doc_parts, doc_local.len()), Some(&base));
-            return Ok(finish(structure::split(&prepare(blocks)), note));
+            return Ok(finish(tach(blocks), note));
         }
         return Ok((
             vec![],
@@ -401,6 +462,7 @@ pub fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)
     if !pdf_local.is_empty() {
         let mut blocks = Vec::new();
         let (mut ocr_used, mut scanned_missing) = (false, false);
+        let mut doc_ocr = Vec::new();
         for p in &pdf_local {
             let ocr = crate::ocr::ocr_path(p);
             if ocr.exists() {
@@ -410,6 +472,7 @@ pub fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)
                         .into_iter()
                         .map(docx::Block::Para),
                 );
+                doc_ocr.push(p.clone());
             } else if crate::ocr::is_scanned(p).unwrap_or(false) {
                 scanned_missing = true;
             } else {
@@ -428,12 +491,66 @@ pub fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)
             ));
         }
         let base = if ocr_used {
-            "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn."
+            format!(
+                "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số.{} Đối chiếu bản PDF gốc trước khi trích dẫn.",
+                crate::ocr::cau_chat_luong(&doc_ocr)
+            )
         } else {
             "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+                .to_string()
         };
-        let note = join_notes(missing_note(&pdf_parts, pdf_local.len()), Some(base));
-        return Ok(finish(structure::split(&prepare(blocks)), note));
+        let note = join_notes(missing_note(&pdf_parts, pdf_local.len()), Some(&base));
+        return Ok(finish(tach(blocks), note));
+    }
+
+    // Vài văn bản cũ nguồn chỉ có ảnh scan (.tif) hoặc trang HTML.
+    let anh_parts = parts(crate::ocr::DUOI_ANH);
+    let anh_local: Vec<_> = anh_parts.iter().filter_map(|f| local(f)).collect();
+    if !anh_local.is_empty() {
+        let mut blocks = Vec::new();
+        for p in &anh_local {
+            let ocr = crate::ocr::ocr_path(p);
+            if !ocr.exists() {
+                return Ok((
+                    vec![],
+                    Some("Nguồn chỉ có bản ảnh scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).".into()),
+                ));
+            }
+            blocks.extend(
+                join_pdf_lines(&crate::ocr::clean(&fs::read_to_string(&ocr)?))
+                    .into_iter()
+                    .map(docx::Block::Para),
+            );
+        }
+        let base = format!(
+            "Nguồn chỉ có bản ảnh scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số.{} Đối chiếu bản gốc trước khi trích dẫn.",
+            crate::ocr::cau_chat_luong(&anh_local)
+        );
+        let note = join_notes(missing_note(&anh_parts, anh_local.len()), Some(&base));
+        return Ok(finish(tach(blocks), note));
+    }
+    let html_parts = parts(&[".html", ".htm"]);
+    let html_local: Vec<_> = html_parts.iter().filter_map(|f| local(f)).collect();
+    if !html_local.is_empty() {
+        let mut blocks = Vec::new();
+        for p in &html_local {
+            blocks.extend(crate::vbpl::khoi_html(&crate::vbpl::giai_ma_html(
+                &fs::read(p)?,
+            )));
+        }
+        let base = if m.source == crate::vbpl::SOURCE {
+            crate::vbpl::GHI_CHU
+        } else {
+            "Nguồn chỉ có bản HTML."
+        };
+        let note = join_notes(missing_note(&html_parts, html_local.len()), Some(base));
+        if m.source == crate::vbpl::SOURCE {
+            // Độ đầy đủ đã xét lúc nạp (tools/vbpl_nap.py): chỉ thị, thông tư ngắn vẫn là toàn văn.
+            let mut nodes = tach(blocks);
+            structure::tach_cuoi(&mut nodes);
+            return Ok((nodes, note));
+        }
+        return Ok(finish(tach(blocks), note));
     }
     let note = if !doc_parts.is_empty() {
         "Nguồn chỉ có bản .doc (Word 97), chưa tải hoặc chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice)."
@@ -757,6 +874,7 @@ fn to_van_ban(store: &Store, m: &RawMeta) -> Result<VanBan> {
         quan_he: vec![],
         bi_tac_dong: vec![],
         tinh_trang: String::new(),
+        hieu_luc_vbpl: None,
     })
 }
 
@@ -826,6 +944,16 @@ fn build_set(
     ngoai: &[VanBan],
 ) -> Result<(BuildStats, Vec<VanBan>)> {
     let manifest = store.load_manifest()?;
+    let an_le_het: std::collections::HashSet<String> = metas
+        .iter()
+        .filter(|m| m.source == crate::an_le::SOURCE)
+        .filter(|m| {
+            m.attrs
+                .get("Trạng thái")
+                .is_some_and(|t| crate::an_le::da_bai_bo(&nfc(t)))
+        })
+        .map(|m| format!("{}-{}", m.source, m.id))
+        .collect();
     let meta_ids: std::collections::HashSet<String> = metas
         .iter()
         .map(|m| format!("{}-{}.json", m.source, m.id))
@@ -958,11 +1086,12 @@ fn build_set(
     });
 
     let as_of = as_of(&manifest);
-    crate::quan_he::dien(
-        &mut docs,
-        ngoai,
-        as_of.map(|t| t.with_timezone(&vn_tz()).date_naive()),
-    );
+    let moc = as_of.map(|t| t.with_timezone(&vn_tz()).date_naive());
+    crate::quan_he::dien(&mut docs, ngoai, moc);
+    crate::vbpl::Bang::doc(&store.root)?.ap_dung(&mut docs, ngoai, moc);
+    for d in docs.iter_mut().filter(|d| an_le_het.contains(&d.id)) {
+        d.tinh_trang = "het_hieu_luc".into();
+    }
     let mut expected = std::collections::HashSet::new();
     for d in &docs {
         write_json(
@@ -1122,6 +1251,22 @@ pub fn render_doc(d: &VanBan) -> String {
     ];
     for (k, v) in rows {
         let _ = writeln!(s, "| {k} | {} |", md_escape_cell(&v));
+    }
+    if let Some(h) = &d.hieu_luc_vbpl {
+        let tu = h
+            .het_tu
+            .map(|t| format!(" từ {}", vn_date(&t)))
+            .unwrap_or_default();
+        let _ = writeln!(
+            s,
+            "| Tình trạng trên vbpl.vn (bản chụp {}) | {}{tu}{} |",
+            vn_date(&h.ngay_chup),
+            h.nhan(),
+            h.trai_voi
+                .as_ref()
+                .map(|s| format!("; kho không theo vì {s} còn sửa đổi văn bản này sau ngày đó"))
+                .unwrap_or_default()
+        );
     }
     s.push('\n');
     if !d.quan_he.is_empty() || !d.bi_tac_dong.is_empty() {
@@ -1366,7 +1511,7 @@ fn write_tong_hop(
             );
         }
     }
-    s.push_str("\n## Nguồn dữ liệu\n\n- Công báo nước CHXHCN Việt Nam: <https://congbao.chinhphu.vn> (văn bản đăng công báo, kèm bản .docx/.pdf).\n- Hệ thống văn bản Chính phủ: <https://vanban.chinhphu.vn> (bổ sung luật Công báo không có; file PDF, bản scan được nhận dạng chữ bằng OCR).\n- Bản gốc lưu trong `raw/`, mỗi văn bản có `meta.json` ghi URL, thời điểm tải và sha256.\n");
+    s.push_str("\n## Nguồn dữ liệu\n\n- Công báo nước CHXHCN Việt Nam: <https://congbao.chinhphu.vn> (văn bản đăng công báo, kèm bản .docx/.pdf).\n- Hệ thống văn bản Chính phủ: <https://vanban.chinhphu.vn> (bổ sung luật Công báo không có; file PDF, bản scan được nhận dạng chữ bằng OCR).\n- Cơ sở dữ liệu quốc gia về pháp luật (vbpl.vn), qua bản sao công khai `th1nhng0/vietnamese-legal-documents` trên Hugging Face (CC BY 4.0): tình trạng hiệu lực và toàn văn của văn bản hai nguồn trên không có.\n- Trang tin điện tử về án lệ, Tòa án nhân dân tối cao: <https://anle.toaan.gov.vn>.\n- Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao: <https://treaty.mofa.gov.vn> (danh mục ở [dieu-uoc/INDEX.md](dieu-uoc/INDEX.md)).\n- Bản gốc lưu trong `raw/`, mỗi văn bản có `meta.json` ghi URL, thời điểm tải và sha256.\n");
     write_if_changed(&store.root.join(KB_PART).join("TONG-HOP.md"), s.as_bytes())
 }
 

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "124008",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=124008",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "060a66c77909002cdb9d22a50a8ffae1b5cd4698a3095727c2a441a8146bec57",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/05/2017",
+    "Ngày hiệu lực": "11/07/2017",
+    "Người ký": "Thượng tướng Bế Xuân Trường",
+    "Số, ký hiệu": "136/2017/TT-BQP",
+    "Trích yếu": "Quy định danh mục, tiêu chuẩn bậc trình độ kỹ năng nghề của công nhân quốc phòng tương ứng với nghề đặc thù chuyên ngành kỹ thuật xe máy"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/124008/noi-dung.html",
+      "sha256": "060a66c77909002cdb9d22a50a8ffae1b5cd4698a3095727c2a441a8146bec57",
+      "bytes": 411915,
+      "content_type": "text/html"
+    }
+  ]
+}

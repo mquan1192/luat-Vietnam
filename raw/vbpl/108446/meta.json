@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108446",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108446",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8857ad1e2573072b59d493958c49eb14069ca5bc37ae0486c5c0988dca53cd51",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động, Uỷ ban Kế hoạch Nhà nước, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/05/1993",
+    "Người ký": "Ðỗ Quốc Sam, Trần Ðình Hoan, Hồ Tế",
+    "Số, ký hiệu": "9/TTLB",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện quyết định số 15-ttg ngày 20 tháng 10 năm 1992 của thủ tướng chính phủ về chính sách đối với cơ sở sản xuất đối với kinh doanh của thương bệnh binh, người tàn tật"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108446/noi-dung.html",
+      "sha256": "8857ad1e2573072b59d493958c49eb14069ca5bc37ae0486c5c0988dca53cd51",
+      "bytes": 17351,
+      "content_type": "text/html"
+    }
+  ]
+}

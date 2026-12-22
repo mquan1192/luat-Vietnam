@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21663",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21663",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ee966847a7ab4f9342b47809b6a86dad36fdc483d1aa56e061ae0670130fdd7c",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/03/2003",
+    "Ngày hiệu lực": "18/04/2003",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "04/2003/CT-TTg",
+    "Trích yếu": "Triển khai thực hiện Chỉ thị số 22-CT/TW ngày 24 tháng 02 năm 2003 của Ban Bí thư Trung ương Đảng về tăng cường sự lãnh đạo của Đảng đối với công tác bảo đảm trật tự an toàn giao thông, tiếp tục thực hiện Nghị quyết số 13/2002/NQ-CP ngày 19 tháng 11 năm 2002 của Chính phủ về các giải pháp kiềm chế gia tăng, tiến tới giảm dần tai nạn giao thông và ùn tắc giao thông"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21663/noi-dung.html",
+      "sha256": "ee966847a7ab4f9342b47809b6a86dad36fdc483d1aa56e061ae0670130fdd7c",
+      "bytes": 22561,
+      "content_type": "text/html"
+    }
+  ]
+}

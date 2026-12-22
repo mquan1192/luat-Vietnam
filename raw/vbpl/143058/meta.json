@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "143058",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=143058",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0611ef79e9d7fad54f135f2126339657e7a1ae80f679318924a1ca4bea12560f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/03/2019",
+    "Ngày hiệu lực": "22/04/2019",
+    "Người ký": "Nguyễn Xuân Phúc",
+    "Số, ký hiệu": "25/2019/NĐ-CP.",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 13/2011/NĐ-CP ngày 11 tháng 02 năm 2011 của Chính phủ về an toàn công trình dầu khí trên đất liền"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/143058/noi-dung.html",
+      "sha256": "0611ef79e9d7fad54f135f2126339657e7a1ae80f679318924a1ca4bea12560f",
+      "bytes": 109231,
+      "content_type": "text/html"
+    }
+  ]
+}

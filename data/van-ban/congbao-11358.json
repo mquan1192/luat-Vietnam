@@ -803,7 +803,8 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "102/2008/NĐ-CP"
+      "so_ky_hieu": "102/2008/NĐ-CP",
+      "id": "vbpl-12676"
     },
     {
       "loai": "thay_the",
@@ -818,5 +819,10 @@
       "id": "congbao-28662"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "64704"
+  }
 }

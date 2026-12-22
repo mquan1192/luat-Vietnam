@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25712",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25712",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3aa483fa6d00b800b07ca4bea8c96431e917c1e719667524d4530b7521f856bb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/08/2007",
+    "Ngày hiệu lực": "16/09/2007",
+    "Người ký": "Trần Văn Tá, Trần Hữu Thắng, Đàm Hữu Đắc",
+    "Số, ký hiệu": "13/2007/TTLT-BLĐTBXH-BNV-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ phụ cấp đối với cán bộ, viên chức làm việc tại các cơ sở quản lý người nghiện ma tuý, người bns dâm và người sau cai nghiện ma tuý"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25712/noi-dung.html",
+      "sha256": "3aa483fa6d00b800b07ca4bea8c96431e917c1e719667524d4530b7521f856bb",
+      "bytes": 25311,
+      "content_type": "text/html"
+    }
+  ]
+}

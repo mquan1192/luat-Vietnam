@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9803",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9803",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3c9ffe47bab1d46616321aaeeea6b7ff540c7a19970d6a0ed07de98d092e1199",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/09/1995",
+    "Ngày hiệu lực": "05/09/1995",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "540-TTg",
+    "Trích yếu": "Về công tác quản lý đo lường và chất lượng hàng hóa lưu thông trên thị trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9803/noi-dung.html",
+      "sha256": "3c9ffe47bab1d46616321aaeeea6b7ff540c7a19970d6a0ed07de98d092e1199",
+      "bytes": 16927,
+      "content_type": "text/html"
+    }
+  ]
+}

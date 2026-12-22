@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "109379",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109379",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e37264025d836e5c0f7861aa406c0d28e7f78eb73b88bbe81a6358228019498b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/06/2001",
+    "Ngày hiệu lực": "01/09/2001",
+    "Người ký": "Lê Vũ Hùng, Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "46/2001/TTLT/BTC-BGD&ÐT",
+    "Trích yếu": "hướng dẫn quản lý thu phí, chi học phí đối với hoạt động đào tạo theo phương thức không chính quy trong các trường và cơ sở đào tạo công lập"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109379/noi-dung.html",
+      "sha256": "e37264025d836e5c0f7861aa406c0d28e7f78eb73b88bbe81a6358228019498b",
+      "bytes": 13174,
+      "content_type": "text/html"
+    }
+  ]
+}

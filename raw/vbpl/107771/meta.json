@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107771",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107771",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3aa6d1cd91c7f06c529d5f6fe25dd5a3cc2cfb3dc6e66279139403d35d193bab",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/03/1999",
+    "Ngày hiệu lực": "08/04/1999",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "31/1999/TT-BTC",
+    "Trích yếu": "về việc hướng dẫn cơ chế tài chính cho Chương trình vay vốn Cơ quan phát triển Pháp phát cà phê, chè"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107771/noi-dung.html",
+      "sha256": "3aa6d1cd91c7f06c529d5f6fe25dd5a3cc2cfb3dc6e66279139403d35d193bab",
+      "bytes": 30684,
+      "content_type": "text/html"
+    }
+  ]
+}

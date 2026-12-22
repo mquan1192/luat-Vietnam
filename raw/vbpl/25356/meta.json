@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25356",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25356",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d7b83ae9202f4fc5d5acd3da68c397084969fe04aba02b2e5f5733541c47c322",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/07/2008",
+    "Ngày hiệu lực": "04/08/2008",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "59/2008/TT-BTC",
+    "Trích yếu": "Hướng dẫn việc quản lý, sử dụng nguồn thu từ xử lý vi phạm pháp luật trong lĩnh vực chống buôn lậu, gian lận thương mại, hàng giả"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25356/noi-dung.html",
+      "sha256": "d7b83ae9202f4fc5d5acd3da68c397084969fe04aba02b2e5f5733541c47c322",
+      "bytes": 31565,
+      "content_type": "text/html"
+    }
+  ]
+}

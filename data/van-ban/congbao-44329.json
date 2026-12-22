@@ -871,5 +871,17 @@
       "so_ky_hieu": "753/2005/UBTVQH11"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "100/2025/NQLT/UBTVQH15-CP- ĐCTUBTWMTTQVN",
+      "id": "vbpl-183684"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "176310"
+  }
 }

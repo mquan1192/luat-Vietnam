@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21746",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21746",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "550e507cc532b503b871c13f205c6135817853aef7235146575defcd0b3a9ee6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/02/2003",
+    "Ngày hiệu lực": "30/03/2003",
+    "Người ký": "Nguyễn Thị Hằng",
+    "Số, ký hiệu": "06/2003/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn thực hiện điều chỉnh mức lương hưu và trợ cấp bảo hiểm xã hội theo Nghị định số 03/2003/NĐ-CP ngày 15 tháng 01 năm 2003 của Chính phủ."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21746/noi-dung.html",
+      "sha256": "550e507cc532b503b871c13f205c6135817853aef7235146575defcd0b3a9ee6",
+      "bytes": 17438,
+      "content_type": "text/html"
+    }
+  ]
+}

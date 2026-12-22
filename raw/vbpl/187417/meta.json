@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "187417",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=187417",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "18b68e8489839407a94355e79787ad787756223ab8faa76ad811b19ade3301f9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an, Bộ Quốc phòng, Bộ Tài chính, Bộ Tư pháp, Viện trưởng Viện kiểm sát nhân dân tối cao, Tòa án nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2025",
+    "Ngày hiệu lực": "31/12/2025",
+    "Người ký": "Nguyễn Thanh Ngọc, Lê Quốc Hùng, Võ Minh Lương, Đỗ Thành Trung., Nguyễn Văn Tiến, Hồ Đức Anh",
+    "Số, ký hiệu": "29/2025/TTLT-BTP-BCA-BQP-BTC-TANDTC-VKSNDTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư liên tịch số 10/2018/TTLT-BTP-BCA-BQP-BTC-TANDTC-VKSNDTC ngày 29 tháng 6 năm 2018 quy định về phối hợp thực hiện trợ giúp pháp lý trong hoạt động tố tụng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/187417/noi-dung.html",
+      "sha256": "18b68e8489839407a94355e79787ad787756223ab8faa76ad811b19ade3301f9",
+      "bytes": 216794,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "167907",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=167907",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3bcac949c8006076fbe14eade9b4daf216f86499d879d145de7ecb91505cb976",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2023",
+    "Ngày hiệu lực": "01/01/2024",
+    "Người ký": "Trần Văn Thuấn",
+    "Số, ký hiệu": "32/2023/TT-BYT",
+    "Trích yếu": "hướng dẫn Luật Khám bệnh, chữa bệnh do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/167907/noi-dung.html",
+      "sha256": "3bcac949c8006076fbe14eade9b4daf216f86499d879d145de7ecb91505cb976",
+      "bytes": 238165,
+      "content_type": "text/html"
+    }
+  ]
+}

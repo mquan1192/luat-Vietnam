@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6953",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6953",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "87117e8cbbc42b881b647edb5fc69d80e64162c33d85fe589d4abb43ab3a48ba",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/09/1999",
+    "Ngày hiệu lực": "02/10/1999",
+    "Người ký": "Trần Minh Tuấn",
+    "Số, ký hiệu": "06/1999/CT-NHNN15",
+    "Trích yếu": "Về việc thực hiện Quyết định số 188/1999/QĐ-TTg ngày 17/9/1999 trong ngành Ngân hàng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6953/noi-dung.html",
+      "sha256": "87117e8cbbc42b881b647edb5fc69d80e64162c33d85fe589d4abb43ab3a48ba",
+      "bytes": 12299,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "anle",
+  "id": "TAND057541",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND057541",
+  "fetched_at": "2026-12-22T01:11:50.484547214Z",
+  "page_sha256": "ab9da143e8423cc76363a0b194cbe660b3bd13f10f94269dfb75fe77c3745dd0",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "17/10/2018",
+    "Ngày hiệu lực": "03/12/2018",
+    "Số, ký hiệu": "20/2018/AL",
+    "Trích yếu": "Án lệ số 20/2018/AL về xác lập quan hệ hợp đồng lao động sau khi hết thời gian thử việc",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "20-2018-AL.docx",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND057541",
+      "path": "raw/anle/TAND057541/20-2018-AL.docx",
+      "sha256": "ab9da143e8423cc76363a0b194cbe660b3bd13f10f94269dfb75fe77c3745dd0",
+      "bytes": 16079,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    }
+  ]
+}

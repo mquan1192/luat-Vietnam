@@ -167,5 +167,24 @@
       "so_ky_hieu": "12/2001/NĐ-CP",
       "id": "vanban-8771"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "545/2007/NQ-UBTVQH12",
+      "id": "vbpl-51422"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "545/2007/UBTVQH12",
+      "id": "vbpl-13014"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2008-01-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "19673"
+  }
 }

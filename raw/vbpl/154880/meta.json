@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "154880",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=154880",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d19f7325a857162ce131b06596ac50ec03014b56192c38f03c75b1f87ccdba6f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/07/2022",
+    "Ngày hiệu lực": "02/09/2022",
+    "Người ký": "Thượng tướng Vũ Hải Sản",
+    "Số, ký hiệu": "53/2022/TT-BQP",
+    "Trích yếu": "sửa đổi, bổ sung khoản 8 Điều 4 và thay thế Phụ lục I của Thông tư số 164/2019/TT-BQP ngày 03 tháng 11 năm 2019 của Bộ trưởng Bộ Quốc phòng quy định tiêu chuẩn, định lượng, mức tiền ăn, tiền thuốc bổ thường xuyên đối với huấn luyện viên, vận động viên và giáo viên thể dục, thể thao trong Quân đội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/154880/noi-dung.html",
+      "sha256": "d19f7325a857162ce131b06596ac50ec03014b56192c38f03c75b1f87ccdba6f",
+      "bytes": 6586,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6709",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6709",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "32166dde42618ea6762f766cfb204c8cc44d25d7e0ca30841405ba83ad573c64",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/07/1999",
+    "Ngày hiệu lực": "15/08/1999",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "94/1999/TT-BTC",
+    "Trích yếu": "Hướng dẫn việc sử dụng nguồn thu thuế sử dụng đất nông nghiệp, thuỷ lợi phí và các nguồn khác để thực hiện kiên cố hoá kênh mương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6709/noi-dung.html",
+      "sha256": "32166dde42618ea6762f766cfb204c8cc44d25d7e0ca30841405ba83ad573c64",
+      "bytes": 17540,
+      "content_type": "text/html"
+    }
+  ]
+}

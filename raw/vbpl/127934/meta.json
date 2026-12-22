@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "127934",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=127934",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ee769ecc94b03242ad0f474826e201a8f6dbcdae065410787218948307eadaab",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/12/2015",
+    "Ngày hiệu lực": "01/02/2016",
+    "Người ký": "Huỳnh Văn Tí",
+    "Số, ký hiệu": "11/2015/TTLT- BVHTTDL-BTC- BGDĐT-BLĐTBXH",
+    "Trích yếu": "hướng dẫn thực hiện một số Điều của Quyết định số 41/2014/QĐ-TTg ngày 21 tháng 7 năm 2014 của Thủ tướng Chính phủ về chế độ ưu đãi đối với học sinh, sinh viên các ngành nghệ thuật truyền thống và đặc thù trong các trường văn hóa - nghệ thuật."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/127934/noi-dung.html",
+      "sha256": "ee769ecc94b03242ad0f474826e201a8f6dbcdae065410787218948307eadaab",
+      "bytes": 54111,
+      "content_type": "text/html"
+    }
+  ]
+}

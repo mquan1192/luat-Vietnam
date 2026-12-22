@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "3080",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3080",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2ffc2664c0a013ff1043270761fe87dc673344e3cf791b502c0dfb4a9e9e1293",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thương binh và xã hội, Viện Huân chương",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/04/1985",
+    "Ngày hiệu lực": "23/04/1985",
+    "Người ký": "Trần Hiếu, Trần Thái",
+    "Số, ký hiệu": "44-TBXH/VHC/LB",
+    "Trích yếu": "Hướng dẫn thực hiện chủ trương của Hội đồng Nhà nước về việc tặng thưởng huân chương độc lập cho các gia đình có nhiều liệt sĩ hy sinh vì độc lập, tự do của Tổ quốc"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/3080/noi-dung.html",
+      "sha256": "2ffc2664c0a013ff1043270761fe87dc673344e3cf791b502c0dfb4a9e9e1293",
+      "bytes": 26245,
+      "content_type": "text/html"
+    }
+  ]
+}

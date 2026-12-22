@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "39866",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=39866",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8df26bdbed36c909c6990f6889d09488fa352b0d1b5df934343aafadb4794c13",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/12/2013",
+    "Ngày hiệu lực": "04/02/2014",
+    "Người ký": "Thượng tướng Lê Hữu Đức",
+    "Số, ký hiệu": "219/2013/TT-BQP",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ, chính sách đối với người bị tạm đình chỉ công tác, người bị tạm giữ, tạm giam thuộc Bộ Quốc phòng quản lý để phục vụ công tác điều tra, truy tố, xét xử"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/39866/noi-dung.html",
+      "sha256": "8df26bdbed36c909c6990f6889d09488fa352b0d1b5df934343aafadb4794c13",
+      "bytes": 15756,
+      "content_type": "text/html"
+    }
+  ]
+}

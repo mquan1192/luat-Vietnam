@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "168498",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=168498",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8b307213b450859900b52deabfb16966e3b68fdbc14af99eaba6cb47713ddc01",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/07/2024",
+    "Ngày hiệu lực": "28/08/2024",
+    "Người ký": "Cao Anh Tuấn",
+    "Số, ký hiệu": "46/2024/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 19/2021/TT-BTC ngày 18/3/2021 của Bộ trưởng Bộ Tài chính hướng dẫn giao dịch điện tử trong lĩnh vực thuế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/168498/noi-dung.html",
+      "sha256": "8b307213b450859900b52deabfb16966e3b68fdbc14af99eaba6cb47713ddc01",
+      "bytes": 14701,
+      "content_type": "text/html"
+    }
+  ]
+}

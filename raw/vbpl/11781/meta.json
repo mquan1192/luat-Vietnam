@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11781",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11781",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e561d897bcc91effd0073da785422b63640e6570c5e9281dfc9ec4d115ed157a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/07/2009",
+    "Ngày hiệu lực": "28/08/2009",
+    "Người ký": "Phạm Sỹ Danh",
+    "Số, ký hiệu": "142/2009/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung Thông tư số 23/2007/TT-BTC ngày 21/3/2007 của Bộ Tài chính quy định chế độ công tác phí, chế độ chi tổ chức các cuộc hội nghị đối với cơ quan nhà nước và đơn vị sự nghiệp công lập và sửa đổi, bổ sung Thông tư số 91/2005/TT-BTC ngày 18/10/2005 của Bộ Tài chính quy định chế độ công tác phí cho cán bộ, công chức nhà nước đi công tác ngắn hạn ở nước ngoài do ngân sách nhà nước bảo đảm kinh phí"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11781/noi-dung.html",
+      "sha256": "e561d897bcc91effd0073da785422b63640e6570c5e9281dfc9ec4d115ed157a",
+      "bytes": 12461,
+      "content_type": "text/html"
+    }
+  ]
+}

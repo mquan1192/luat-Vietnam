@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12154",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12154",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b2df89727d49891d4629cc88c811f7c4890be4667164e68c805e74d5efea9359",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/03/2009",
+    "Ngày hiệu lực": "04/05/2009",
+    "Người ký": "Nguyễn Cẩm Tú",
+    "Số, ký hiệu": "06/2009/TT-BCT",
+    "Trích yếu": "Hướng dẫn theo dõi, đánh giá kết quả thực hiện Chương trình hành động của Chính phủ thực hiện Nghị quyết số 16/2007/NQ-CP của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12154/noi-dung.html",
+      "sha256": "b2df89727d49891d4629cc88c811f7c4890be4667164e68c805e74d5efea9359",
+      "bytes": 11878,
+      "content_type": "text/html"
+    }
+  ]
+}

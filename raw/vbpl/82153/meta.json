@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "82153",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82153",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "31fa46d10f6ca92eadc2340523a21285bd91c7062de515c788ccacd2f4ce1b48",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/09/1992",
+    "Ngày hiệu lực": "21/09/1992",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "45-TC/GTBĐ",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 199/CT ngày 21/6/1991 của Chủ tịch Hội đồng Bộ trưởng về việc xử lý những hàng hoá vật tư tiếp tục phát sinh tồn đọng tại các cảng biển"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/82153/noi-dung.html",
+      "sha256": "31fa46d10f6ca92eadc2340523a21285bd91c7062de515c788ccacd2f4ce1b48",
+      "bytes": 20891,
+      "content_type": "text/html"
+    }
+  ]
+}

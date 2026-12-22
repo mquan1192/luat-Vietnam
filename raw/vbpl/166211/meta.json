@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "166211",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=166211",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e94f832698f8dcf252bab148785bdeae778d50acdbaa4dee32a7a129f942cb24",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/11/2021",
+    "Người ký": "Nguyễn Trường Sơn",
+    "Số, ký hiệu": "20/2021/TT-BYT",
+    "Trích yếu": "QUY ĐỊNH VỀ QUẢN LÝ CHẤT THẢI Y TẾ TRONG PHẠM VI KHUÔN VIÊN CƠ SỞ Y TẾ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/166211/noi-dung.html",
+      "sha256": "e94f832698f8dcf252bab148785bdeae778d50acdbaa4dee32a7a129f942cb24",
+      "bytes": 306415,
+      "content_type": "text/html"
+    }
+  ]
+}

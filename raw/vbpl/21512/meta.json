@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21512",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21512",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3745f0d8055a2cb55fdfe813de4808d95fbab098655aef6e5fbc8a8143d55654",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/02/2003",
+    "Ngày hiệu lực": "24/02/2003",
+    "Người ký": "Lê Đức Thuý",
+    "Số, ký hiệu": "05/2003/TT-NHNN",
+    "Trích yếu": "Hướng dẫn xử lý nợ tồn đọng của doanh nghiệp nhà nước tại các ngân hàng thương mại nhà nước theo Nghị định số 69/2002/NĐ-CP ngày 12/07/2002 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21512/noi-dung.html",
+      "sha256": "3745f0d8055a2cb55fdfe813de4808d95fbab098655aef6e5fbc8a8143d55654",
+      "bytes": 20731,
+      "content_type": "text/html"
+    }
+  ]
+}

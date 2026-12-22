@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8374",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8374",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "77713102663652edd2b3b76d388b9ded96b8d5e91a456dbd7310227caf909775",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/08/1997",
+    "Ngày hiệu lực": "21/08/1997",
+    "Người ký": "Tào Hữu Phùng",
+    "Số, ký hiệu": "56/TC-NSNN",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 100-QĐ/TW ngày 3/6/1995 của Ban Bí thư Trung ương về kinh phí hoạt động của Trung tâm bồi dưỡng chính trị cấp huyện"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8374/noi-dung.html",
+      "sha256": "77713102663652edd2b3b76d388b9ded96b8d5e91a456dbd7310227caf909775",
+      "bytes": 14569,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "110483",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110483",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2258aa95257725678e1ecf6cd1814e2033a743e7cf248b8c4a6b2485bd7e48da",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/09/2003",
+    "Người ký": "Nguyễn Văn Được, Trương Chí Trung",
+    "Số, ký hiệu": "233/2003/TTLT/BQP-BTC",
+    "Trích yếu": "Thông tư hướng dẫn phối hợp thực hiện quản lý nhà nước giữa BQP và BTC về hoạt động của lực lượng Cảnh sát biển và việc phối hợp hoạt động giữa lực lượng Cảnh sát biển với lực lượng Hải quan trên các vùng biển và thềm lục địa của nước CHXHCNVN"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110483/noi-dung.html",
+      "sha256": "2258aa95257725678e1ecf6cd1814e2033a743e7cf248b8c4a6b2485bd7e48da",
+      "bytes": 15620,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "146173",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=146173",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e39b33a395e84a2a59d857b3d26542e1785a2834deb9547ca27c3291c05c78a1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/11/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Số, ký hiệu": "97/2020/TT-BTC",
+    "Trích yếu": "Hướng dẫn hoạt động của văn phòng đại diện, chi nhánh công ty chứng khoán, công ty quản lý quỹ nước ngoài tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/146173/noi-dung.html",
+      "sha256": "e39b33a395e84a2a59d857b3d26542e1785a2834deb9547ca27c3291c05c78a1",
+      "bytes": 63968,
+      "content_type": "text/html"
+    }
+  ]
+}

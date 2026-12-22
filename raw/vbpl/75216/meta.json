@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75216",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75216",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "aed259eaeeb31c6c81a126146c66e89a0ac9078b0700144740ff2cbac5b19818",
+  "attrs": {
+    "Cơ quan ban hành": "Tổng cục Bưu điện và Truyền thanh, Bộ Tài chính, Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/08/1962",
+    "Ngày hiệu lực": "08/08/1962",
+    "Người ký": "Ngô Huy Văn, Nguyễn Thanh Sơn, Tạ Hoàng Cơ",
+    "Số, ký hiệu": "20-TT-LB",
+    "Trích yếu": "Về việc quy định thể thức thanh toán tiền mua báo chí của cơ quan, xí nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75216/noi-dung.html",
+      "sha256": "aed259eaeeb31c6c81a126146c66e89a0ac9078b0700144740ff2cbac5b19818",
+      "bytes": 8434,
+      "content_type": "text/html"
+    }
+  ]
+}

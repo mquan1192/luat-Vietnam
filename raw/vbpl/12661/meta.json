@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12661",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12661",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "616a5fcd7cf65a4dcc7e2c0500da5b30ef686eb56837fd9f0dcea00575eb0a36",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Pháp lệnh",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/12/2008",
+    "Ngày hiệu lực": "01/02/2009",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "08/2008/PL-UBTVQH12",
+    "Trích yếu": "Sửa đổi điều 10 của Pháp lệnh Dân số"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12661/noi-dung.html",
+      "sha256": "616a5fcd7cf65a4dcc7e2c0500da5b30ef686eb56837fd9f0dcea00575eb0a36",
+      "bytes": 6493,
+      "content_type": "text/html"
+    }
+  ]
+}

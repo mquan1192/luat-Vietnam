@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10328",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10328",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6fca1f1f0e4e2c5d5954e3428e57f7cbb097ea298e68c2ba3ec8dd326e03627a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/05/1994",
+    "Ngày hiệu lực": "28/05/1994",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "43/CP",
+    "Trích yếu": "Về việc thành lập xã Tân Hà, xã Tân Hoà thuộc huyện Tân Châu, tỉnh Tây Ninh."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10328/noi-dung.html",
+      "sha256": "6fca1f1f0e4e2c5d5954e3428e57f7cbb097ea298e68c2ba3ec8dd326e03627a",
+      "bytes": 7627,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "vbpl-7031",
+  "so_ky_hieu": "65/1999/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1999-08-05",
+  "ngay_hieu_luc": "1999-08-20",
+  "trich_yeu": "Về việc điều chỉnh địa giới hành chính để thành lập xã, thị trấn thuộc các huyện Quan Sơn, Mường Lát, Như Xuân và Thọ Xuân, tỉnh Thanh Hóa",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7031",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "74e375b939e78786a78ab797d90acdc5c705fd9a73c57f1b9fde17c2a85ab376",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/7031/noi-dung.html",
+        "sha256": "74e375b939e78786a78ab797d90acdc5c705fd9a73c57f1b9fde17c2a85ab376",
+        "bytes": 14100,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/65-1999-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "| Số: 65/1999/NĐ-CP | Hà Nội, ngày 05 tháng 08 năm 1999 |",
+        "NGHỊ ĐỊNH",
+        "Về việc điều chỉnh địa giới hành chính để thành lập xã, thị trấn",
+        "thuộc các huyện Quan Sơn, Mường Lát, Như Xuân và Thọ Xuân, tỉnh Thanh Hóa",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch ủy ban nhân dân tỉnh Thanh Hóa và Bộ trưởng, Trưởng Ban Tổ chức - Cán bộ Chính phủ.",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay thành lập xã, thị trấn thuộc các huyện Quan Sơn, Mường Lát, Như Xuân và Thọ Xuân, tỉnh Thanh Hóa như sau :",
+        "1. Thành lập xã Na Mèo thuộc huyện Quan Sơn trên cơ sở 12.195 ha diện tích tự nhiên và 2.605 nhân khẩu của xã Sơn Thủy.",
+        "Địa giới hành chính xã Na Mèo : Đông giáp xã Sơn Thủy và xã Sơn Điện, Tây giáp Cộng hòa dân chủ nhân dân Lào, Nam giáp xã Sơn Điện, Bắc giáp xã Sơn Thủy.",
+        "Sau khi điều chỉnh địa giới hành chính xã Sơn Thủy có 13.175 ha diện tích tự nhiên và 2.981 nhân khẩu.",
+        "2. Thành lập xã Mường Mìn thuộc huyện Quan Sơn trên cơ sở 8.190 ha diện tích tự nhiên và 2.115 nhân khẩu của xã Sơn Điện.",
+        "Địa giới hành chính xã Mường Mìn : Đông giáp xã Sơn Điện, Tây giáp xã Sơn Thủy, Nam giáp Nước Cộng hòa dân chủ nhân dân Lào, Bắc giáp xã Sơn Thủy.",
+        "Sau khi điều chỉnh địa giới hành chính xã Sơn Điện có 10.355 ha diện tích tự nhiên và 4.287 nhân khẩu.",
+        "3. Thành lập xã Mường Lý thuộc huyện Mường Lát trên cơ sở 12.009 ha diện tích tự nhiên và 3.874 nhân khẩu của xã Trung Lý.",
+        "Địa giới hành chính xã Mường Lý : Đông giáp xã Trung Lý, Tây giáp xã Tam Chung, Nam giáp xã Trung Lý, Bắc giáp tỉnh Sơn La.",
+        "Sau khi điều chỉnh địa giới hành chính xã Trung Lý có 16.230 ha diện tích tự nhiên và 4.263 nhân khẩu.",
+        "4. Thành lập xã Thanh Hòa thuộc huyện Như Xuân trên cơ sở 9.187 ha diện tích tự nhiên và 1.813 nhân khẩu của xã Thanh Phong.",
+        "Địa giới hành chính xã Thanh Hòa : Đông giáp xã Thanh Lâm và xã Xuân Quỳ, Tây giáp tỉnh Nghệ An, Nam giáp xã Xuân Bình, Bắc giáp xã Thanh Phong.",
+        "Sau khi điều chỉnh địa giới hành chính xã Thanh Phong có 2.788 ha diện tích tự nhiên và 2.525 nhân khẩu.",
+        "5. Giải thể thị trấn nông trường Sao Vàng thuộc huyện Thọ Xuân và thành lập thị trấn Sao Vàng trên cơ sở 4.950 nhân khẩu của thị trấn nông trường Sao Vàng đang quản lý, 102,5 ha diện tích tự nhiên của xã Thọ Lâm, 186,5 ha diện tích tự nhiên của xã Xuân Thắng.",
+        "Thị trấn Sao Vàng có 289 ha diện tích tự nhiên và 4.950 nhân khẩu.",
+        "Địa giới hành chính thị trấn Sao Vàng : Đông giáp xã Xuân Hưng, Tây giáp xã Thọ Lâm, Nam giáp xã Xuân Thắng, Bắc giáp xã Thọ Lâm.",
+        "Sau khi điều chỉnh địa giới hành chính :",
+        "- Xã Thọ Lâm có 2.150,5 ha diện tích tự nhiên và 7.797 nhân khẩu.",
+        "- Xã Xuân Thắng có 1.547,5 ha diện tích tự nhiên và 4.126 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày kể từ ngày ký. Các quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch ủy ban nhân dân tỉnh Thanh Hóa, Bộ trưởng, Trưởng Ban Tổ chức - Cán bộ Chính phủ và Thủ trưởng các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "| Nơi nhận: - Ủy ban nhân dân tỉnh Thanh Hóa, - Ban Tổ chức Trung ương, - Ban Tổ chức - Cán bộ Chính phủ, - Các Bộ : Công an, Quốc phòng, - Các Tổng cục : Thống kê, Địa chính, - Cục Lưu trữ Nhà nước, - Công báo, - VPCP : BTCN, các PCN, các Vụ : ĐP1, TCCB, TH, - Lưu : NC (3b), Văn thư. | TM. CHÍNH PHỦ THỦ TƯỚNG (Đã ký) Phan Văn Khải |"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "7031"
+  }
+}

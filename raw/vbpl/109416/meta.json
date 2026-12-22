@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "109416",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109416",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bd0e097545d98e313109f35893a42ff7fdbbf773d815b5478efea763ec95234f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công nghiệp, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/09/1999",
+    "Ngày hiệu lực": "30/09/1999",
+    "Người ký": "Lê Huy Côn, Lê Văn Tân",
+    "Số, ký hiệu": "05/1999/TTLT/BVGCP-BCN",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện giá bán điện"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109416/noi-dung.html",
+      "sha256": "bd0e097545d98e313109f35893a42ff7fdbbf773d815b5478efea763ec95234f",
+      "bytes": 160448,
+      "content_type": "text/html"
+    }
+  ]
+}

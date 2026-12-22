@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "173187",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=173187",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ca14ea657d0ec78c77619ca7b5d659dfbd46aefa3551a75fc2a47e769dea4b3f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/12/2024",
+    "Ngày hiệu lực": "01/02/2025",
+    "Người ký": "Nguyễn Quốc Trị",
+    "Số, ký hiệu": "23/2024/TT-BNNPTNT",
+    "Trích yếu": "Quy định về định mức kinh tế - kỹ thuật phân định ranh giới rừng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/173187/noi-dung.html",
+      "sha256": "ca14ea657d0ec78c77619ca7b5d659dfbd46aefa3551a75fc2a47e769dea4b3f",
+      "bytes": 18186,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "61973760-8038-11f1-928b-d7c51d7d74f2",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ea7c91766ca110197ad5e62fe80e5c893c5559e39e7eb6211aea6a18110b1fe5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/07/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Cao Anh Tuấn",
+    "Số, ký hiệu": "95/2026/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện các Hiệp định tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập và tài sản giữa Việt Nam với các nước và vùng lãnh thổ có hiệu lực thi hành tại Việt Nam; hướng dẫn thực hiện thủ tục thỏa thuận song phương; hướng dẫn áp dụng cơ chế thỏa thuận trước về phương pháp xác định giá tính thuế trong quản lý thuế đối với doanh nghiệp có giao dịch liên kết"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/61973760-8038-11f1-928b-d7c51d7d74f2/noi-dung.html",
+      "sha256": "ea7c91766ca110197ad5e62fe80e5c893c5559e39e7eb6211aea6a18110b1fe5",
+      "bytes": 435889,
+      "content_type": "text/html"
+    }
+  ]
+}

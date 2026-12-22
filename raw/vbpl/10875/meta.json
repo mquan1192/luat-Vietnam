@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10875",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10875",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "eca8c98efd570be74b860125fb2003ea283651a197e6715ac743c56c4d2c9929",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/09/1992",
+    "Ngày hiệu lực": "23/09/1992",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "46/TC-ĐT",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 314-CT ngày 24/8/1992 của Chủ tịch HĐBT về việc đền bù thiệt hại về đất đai và tài sản, hoa màu cho các đối tượng sử dụng đất có đường dây tải điện 500KV đi qua"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10875/noi-dung.html",
+      "sha256": "eca8c98efd570be74b860125fb2003ea283651a197e6715ac743c56c4d2c9929",
+      "bytes": 6752,
+      "content_type": "text/html"
+    }
+  ]
+}

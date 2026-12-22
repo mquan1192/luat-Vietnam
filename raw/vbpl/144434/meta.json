@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "144434",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=144434",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2224b176aac3ea6cb75bcf35d8b6995f588816f735b6433b38fda1cfe34c0468",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/08/2015",
+    "Ngày hiệu lực": "16/10/2015",
+    "Người ký": "Thượng tướng Đỗ Bá Tỵ",
+    "Số, ký hiệu": "96/2015/TT-BQP",
+    "Trích yếu": "Ban hành Chương trình đào tạo trung cấp chuyên nghiệp ngành quân sự cơ sở"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/144434/noi-dung.html",
+      "sha256": "2224b176aac3ea6cb75bcf35d8b6995f588816f735b6433b38fda1cfe34c0468",
+      "bytes": 458293,
+      "content_type": "text/html"
+    }
+  ]
+}

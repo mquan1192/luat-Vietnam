@@ -139,5 +139,10 @@
       "so_ky_hieu": "269/2005/QĐ-TT"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "610cf490-6564-11f1-9176-c9d3ad7ca57f"
+  }
 }

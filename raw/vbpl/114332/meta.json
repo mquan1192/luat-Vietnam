@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "114332",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=114332",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4908983ca5f5833e3583064670452cf23f65f6fc47c69530671f9c5e8259c2e6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2014",
+    "Ngày hiệu lực": "15/02/2015",
+    "Người ký": "Thượng tướng Lê Hữu Đức",
+    "Số, ký hiệu": "199 /2014/TT-BQP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn công tác quản lý giá trong lĩnh vực quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/114332/noi-dung.html",
+      "sha256": "4908983ca5f5833e3583064670452cf23f65f6fc47c69530671f9c5e8259c2e6",
+      "bytes": 98266,
+      "content_type": "text/html"
+    }
+  ]
+}

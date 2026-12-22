@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "34811",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=34811",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "38f40bb632f97bd264c1be42a87da8d3b8ba29846506c0331154a556abb62572",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/12/2008",
+    "Ngày hiệu lực": "16/01/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "130/2008/NĐ-CP",
+    "Trích yếu": "Về giấy chứng minh sĩ quan Quân đội nhân dân Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/34811/noi-dung.html",
+      "sha256": "38f40bb632f97bd264c1be42a87da8d3b8ba29846506c0331154a556abb62572",
+      "bytes": 13625,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6773",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6773",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a470f6ba64aba77c1535ef9e83e26e7c21d882dc5f257bb42e856cfb43db4b4b",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Pháp lệnh",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/04/1999",
+    "Ngày hiệu lực": "08/05/1999",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "12/1999/PL-UBTVQH10",
+    "Trích yếu": "Phát hành công trái xây dựng Tổ quốc"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6773/noi-dung.html",
+      "sha256": "a470f6ba64aba77c1535ef9e83e26e7c21d882dc5f257bb42e856cfb43db4b4b",
+      "bytes": 21090,
+      "content_type": "text/html"
+    }
+  ]
+}

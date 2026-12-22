@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND315862",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND315862",
+  "fetched_at": "2026-12-22T01:10:10.323362773Z",
+  "page_sha256": "8abc2435ff57f1246b34bb7884f28676b1366bf03403e0c545880db697613d35",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Hình sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "18/08/2023",
+    "Ngày công bố": "01/10/2023",
+    "Ngày hiệu lực": "01/11/2023",
+    "Số, ký hiệu": "65/2023/AL",
+    "Trích yếu": "Về truy cứu trách nhiệm hình sự tội “Mua bán người”",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "65-2023-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND315862",
+      "path": "raw/anle/TAND315862/65-2023-AL.pdf",
+      "sha256": "8abc2435ff57f1246b34bb7884f28676b1366bf03403e0c545880db697613d35",
+      "bytes": 471567,
+      "content_type": "application/pdf"
+    }
+  ]
+}

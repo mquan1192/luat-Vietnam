@@ -2513,7 +2513,8 @@
   "quan_he": [
     {
       "loai": "thay_the",
-      "so_ky_hieu": "24/2000/QH10"
+      "so_ky_hieu": "24/2000/QH10",
+      "id": "vbpl-5748"
     }
   ],
   "bi_tac_dong": [
@@ -2573,5 +2574,10 @@
       "id": "congbao-469313"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het_mot_phan",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "163515"
+  }
 }

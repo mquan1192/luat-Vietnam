@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24899",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24899",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c2513424932e726548cb538f858c56ba60de61e6bf384b9ccbd0054401a8c560",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/01/2010",
+    "Ngày hiệu lực": "28/02/2010",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "07/2010/TT-BTC",
+    "Trích yếu": "Hướng dẫn sửa đổi, bổ sung Thông tư số 45/2008/TT-BTC ngày 05/6/2008 của Bộ Tài chính hướng dẫn Chế độ tài chính và thủ tục hải quan áp dụng đối với khu kinh tế cửa khẩu quốc tế Cầu Treo tỉnh Hà Tĩnh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24899/noi-dung.html",
+      "sha256": "c2513424932e726548cb538f858c56ba60de61e6bf384b9ccbd0054401a8c560",
+      "bytes": 11890,
+      "content_type": "text/html"
+    }
+  ]
+}

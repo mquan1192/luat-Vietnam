@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77898",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77898",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4f9920c9d0775df1cb385a3bb516ae8369b975989b361b2f0617224b75ffdbe2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/10/1973",
+    "Ngày hiệu lực": "25/10/1973",
+    "Người ký": "Hoàng Văn Diệm",
+    "Số, ký hiệu": "14-TC/NLTL",
+    "Trích yếu": "Hướng dẫn thi hành Chỉ thị số 139-CP về việc giải quyết chính sách đối với vùng phân lũ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77898/noi-dung.html",
+      "sha256": "4f9920c9d0775df1cb385a3bb516ae8369b975989b361b2f0617224b75ffdbe2",
+      "bytes": 21949,
+      "content_type": "text/html"
+    }
+  ]
+}

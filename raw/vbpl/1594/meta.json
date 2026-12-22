@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1594",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1594",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "069e1855ca8a869aa2a73c84a2fbec844d5bf9da43512a1c4540dc8c24a6d3b5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/09/1976",
+    "Ngày hiệu lực": "20/09/1976",
+    "Người ký": "Nguyễn Cảnh Toàn",
+    "Số, ký hiệu": "26/TT",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ sinh hoạt phí cho giáo viên và cán bộ quản lý giáo dục đi bồi dướng tập trung"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1594/noi-dung.html",
+      "sha256": "069e1855ca8a869aa2a73c84a2fbec844d5bf9da43512a1c4540dc8c24a6d3b5",
+      "bytes": 14791,
+      "content_type": "text/html"
+    }
+  ]
+}

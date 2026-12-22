@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "180279",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=180279",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d0f02064818669f016f9544cb3bcfd703286a48adfe68d900220243fb67eb4fd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/07/2024",
+    "Ngày hiệu lực": "16/09/2025",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "14/2025/TT-BNV",
+    "Trích yếu": "Quy định tiêu chí phân loại, điều kiện thành lập, tổ chức lại, giải thể đơn vị sự nghiệp công lập thuộc lĩnh vực lưu trữ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/180279/noi-dung.html",
+      "sha256": "d0f02064818669f016f9544cb3bcfd703286a48adfe68d900220243fb67eb4fd",
+      "bytes": 17789,
+      "content_type": "text/html"
+    }
+  ]
+}

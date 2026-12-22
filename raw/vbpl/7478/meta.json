@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7478",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7478",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1c94200240378c201b4a603fed860ddd9ab007d9d637c62354b9ba8a95242e4c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/09/1998",
+    "Ngày hiệu lực": "15/10/1998",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "80/1998/NĐ-CP",
+    "Trích yếu": "Về việc thành lập thị trấn và xã thuộc huyện Châu Thành, tỉnh Tây Ninh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7478/noi-dung.html",
+      "sha256": "1c94200240378c201b4a603fed860ddd9ab007d9d637c62354b9ba8a95242e4c",
+      "bytes": 5999,
+      "content_type": "text/html"
+    }
+  ]
+}

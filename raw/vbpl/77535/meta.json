@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77535",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77535",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "eaf53f4f965e182dbd4176ad15ea8cb664f2d34fabedd3cc064598d257d3d2ac",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/12/1970",
+    "Ngày hiệu lực": "20/12/1970",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "444-TC/GTTN",
+    "Trích yếu": "Quy định thủ tục cấp bù lỗ và các biện pháp giải quyết số chênh lệch tăng, giảm vốn các khoản lỗ lãi phát sinh trong các trường hợp tăng, giảm giá và thừa, thiếu chiết khấu, đối với các xí nghiệp thương nghiệp quốc doanh ngành nội thương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77535/noi-dung.html",
+      "sha256": "eaf53f4f965e182dbd4176ad15ea8cb664f2d34fabedd3cc064598d257d3d2ac",
+      "bytes": 28245,
+      "content_type": "text/html"
+    }
+  ]
+}

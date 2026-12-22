@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24702",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24702",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7ba15eaed7f67dc013b09edb2d1ea3e2e1ac183058e573536a01e93324d47ffa",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/11/2006",
+    "Ngày hiệu lực": "20/12/2006",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "107/2006/TT-BTC",
+    "Trích yếu": "Hướng dẫn một số điểm về tổ chức thực hiện dự toán ngân sách nhà nước năm 2007"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24702/noi-dung.html",
+      "sha256": "7ba15eaed7f67dc013b09edb2d1ea3e2e1ac183058e573536a01e93324d47ffa",
+      "bytes": 88889,
+      "content_type": "text/html"
+    }
+  ]
+}

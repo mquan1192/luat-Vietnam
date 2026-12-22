@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "83850",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=83850",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7ce276e35628886df6860c2654b4ebe2c5a5870b1a64dc6c30422b45ec96b0bc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/06/1994",
+    "Ngày hiệu lực": "22/06/1994",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "53 TC/ĐT",
+    "Trích yếu": "Hướng dẫn bổ sung về đền bù tài sản, đất đai để cải tạo mặt bằng, nâng cấp quốc lộ 5 (đoạn km47 đến km62)"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/83850/noi-dung.html",
+      "sha256": "7ce276e35628886df6860c2654b4ebe2c5a5870b1a64dc6c30422b45ec96b0bc",
+      "bytes": 15198,
+      "content_type": "text/html"
+    }
+  ]
+}

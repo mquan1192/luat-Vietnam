@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107619",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107619",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b64f8d8d0d48ff19bb0bdc4b60e223b6ceec6afdd9eec7fca52d87e0bc89c76d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/08/2007",
+    "Ngày hiệu lực": "29/09/2007",
+    "Người ký": "Trần Chiến Thắng, Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "104/2007/TTLT/BTC-BVHTTDL",
+    "Trích yếu": "Hướng dẫn một số nội dung chi, mức chi cho công tác thăm dò, khai quật khảo cổ từ nguồn ngân sách Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107619/noi-dung.html",
+      "sha256": "b64f8d8d0d48ff19bb0bdc4b60e223b6ceec6afdd9eec7fca52d87e0bc89c76d",
+      "bytes": 23932,
+      "content_type": "text/html"
+    }
+  ]
+}

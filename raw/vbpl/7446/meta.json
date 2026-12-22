@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7446",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7446",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5924ac2756b9b7199586c331f36a78c9aad635bebae3ae3177df69e4a4d122f4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học, Công nghệ và Môi trường",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/09/1998",
+    "Ngày hiệu lực": "28/09/1998",
+    "Người ký": "Chu Tuấn Nhạ",
+    "Số, ký hiệu": "1435/1998/CT-BKHCNMT",
+    "Trích yếu": "Về việc quán triệt và thực hiện Nghị định 61/1998/NĐ-CP của Chính phủ ngày 15/08/1998 về công tác thanh tra, kiểm tra đối với các doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7446/noi-dung.html",
+      "sha256": "5924ac2756b9b7199586c331f36a78c9aad635bebae3ae3177df69e4a4d122f4",
+      "bytes": 15506,
+      "content_type": "text/html"
+    }
+  ]
+}

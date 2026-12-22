@@ -1,0 +1,61 @@
+{
+  "id": "vbpl-13381",
+  "so_ky_hieu": "68/2007/CT-BNN",
+  "loai": "Chỉ thị",
+  "co_quan": "Bộ Nông nghiệp và Phát triển nông thôn",
+  "ngay_ban_hanh": "2007-07-11",
+  "ngay_hieu_luc": "2007-08-12",
+  "trich_yeu": "Về tăng cường quản lý khai thác và tiêu thụ gỗ sưa",
+  "nguoi_ky": "Hứa Đức Nhị",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13381",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "b5b02e2ed25dbbdda4e6f76af0f47ea96699f5c5320bab2459e062f875439986",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/13381/noi-dung.html",
+        "sha256": "b5b02e2ed25dbbdda4e6f76af0f47ea96699f5c5320bab2459e062f875439986",
+        "bytes": 7008,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/chi-thi/68-2007-ct-bnn.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| BỘ NỄNG NGHIỆP VÀ PHÁT TRIỂN NỄNG THỄN ****** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 68/2007/CT-BNN | Hà Nội,, ngày 11 tháng 07 năm 2007 |",
+        "CHỈ THỊ",
+        "VỀ TĂNG CƯỜNG QUẢN LÝ KHAI THÁC VÀ TIÊU THỤ GỖ SƯA",
+        "Gỗ sưa (tên địa phương: Trắc thối, Huỳnh đàn, Huê mộc vàng), tên khoa học là Dalbrgia tonkinensis Prain thuộc loài quý, hiếm nhóm IA quy định tại Nghị định số 32/2006/NĐ-CP ngày 30/3/2006 của Chính phủ về quản lý thực vật rừng, động vật rừng nguy cấp, quý, hiếm; loại gỗ này nhà nước nghiêm cấm khai thác, sử dụng vì mục đích thương mại.",
+        "Thời gian gần đây, ở một số địa phương như: Gia Lai, Kon Tum, Quảng Ngãi, Quảng Nam, Quảng Bình…tình hình khai thác trái phép loại gỗ nêu trên (kể cả gốc, rễ, cành ngọn, các loại mảnh vụn) từ rừng tự nhiên diễn ra rất phức tạp; tình hình vận chuyển trái phép gỗ sưa diễn ra khó kiểm soát; một số địa phương khác, người dân tự gây trồng được loài gỗ quý, hiếm này, khi biết gỗ có giá trị cao đã xin khai thác khi cây chưa đủ tuổi khai thác.",
+        "Để chấn chỉnh và khắc phục tình trạng trên, đồng thời để bảo tồn loài cây gỗ sưa đã được gây trồng trong nhân dân, Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn yêu cầu Giám đốc Sở Nông nghiệp và Phát triển nông thôn các tỉnh, thành phố trực thuộc Trung ương thực hiện ngay những nội dung sau:",
+        "1. Việc quản lý đối với gỗ sưa có nguồn gốc từ rừng tự nhiên",
+        "- Thực hiện nghiêm túc các quy định và nghiêm cấm việc khai thác, khai thác tận dụng, tận thu gốc, rễ, cành ngọn, mảnh vụn của gỗ sưa có nguồn gốc từ rừng tự nhiên với mọi hình thức.",
+        "- Báo cáo Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương (sau đây gọi là UBND tỉnh) để triển khai một số công việc sau:",
+        "+ Tổ chức đánh giá tình trạng thực vật rừng nguy cấp, quý, hiếm tại địa phương để có phương án quản lý, bảo vệ theo quy định tại Nghị định số 32/2006/NĐ-CP của Chính phủ. Phối hợp với cơ quan chức năng địa phương và Uỷ ban nhân dân các cấp tổ chức thực hiện tốt việc quản lý, bảo vệ những khu rừng có loài cây gỗ sưa.",
+        "+ Chỉ đạo Chi cục Kiểm lâm phối hợp với Công an tỉnh tập trung điều tra làm rõ những đối tượng chuyên khai thác, mua, bán, vận chuyển trái phép gỗ sưa, kiên quyết xử lý nghiêm những tổ chức, cá nhân vi phạm, trường hợp nghiêm trọng phải truy cứu trách nhiệm hình sự theo quy định của pháp luật. Thống kê khối lượng gỗ sưa các loại là tang vật của những vụ vi phạm hành chính và vụ án hình sự (tính đến thời điểm hiện nay) trên địa bàn, báo cáo Uỷ ban nhân dân tỉnh và Bộ Nông nghiệp và Phát triển nông thôn.",
+        "+ Đề nghị tạm thời dừng việc xuất bán, tiêu thụ loại gỗ sưa là tang vật của những vụ vi phạm hành chính và vụ án hình sự cho đến khi lập lại được trật tự trong quản lý, bảo vệ rừng gỗ sưa.",
+        "2. Việc quản lý gỗ sưa có nguồn gốc từ rừng trồng",
+        "Chỉ đạo Chi cục Kiểm lâm tỉnh thực hiện ngay việc thống kê về loài cây và diện tích trồng (đối với rừng trồng tập trung) các loài cây thực vật rừng nguy cấp, quý, hiếm nhóm IA (trong đó có loài cây gỗ sưa) của các tổ chức, cá nhân, hộ gia đình được trồng qua các năm tại địa phương, lập sổ theo dõi, tổng hợp báo cáo Uỷ ban nhân dân tỉnh và Bộ Nông nghiệp và Phát triển nông thôn. Việc đăng ký cơ sở trồng cấy nhân tạo thực vật rừng nguy cấp, quý, hiếm thực hiện theo quy định hiện hành của nhà nước. Trước mắt tạm dừng việc khai thác loài cây gỗ sưa có nguồn gốc do tự gây trồng đến khi có hướng dẫn của Bộ Nông nghiệp và Phát triển nông thôn.",
+        "3. Giao Cục Kiểm lâm chủ trì phối hợp với cơ quan chức năng của Bộ tham mưu cho Bộ trưởng ban hành những quy định cụ thể về quản lý việc khai thác, tiêu thụ đối với loài thực vật rừng quý, hiếm nhóm IA do các tổ chức, cá nhân, hộ gia đình gây trồng; theo dõi việc thực hiện Chỉ thị này, tổng hợp báo cáo Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn để chỉ đạo, giải quyết./.",
+        "KT. BỘ TRƯỞNG",
+        "THỨ TRƯỞNG",
+        "Hứa Đức Nhị"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "13381"
+  }
+}

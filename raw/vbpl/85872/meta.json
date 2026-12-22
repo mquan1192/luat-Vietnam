@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "85872",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=85872",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c40c6f8ca2b63a82aebc5773f02e75a7f9ef7c67a1c6373b5b963503469f1472",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/05/2000",
+    "Ngày hiệu lực": "18/05/2000",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "36/2000/TT-BTC",
+    "Trích yếu": "Bổ sung một số điểm quy định tại Thông tư số 42/99/TT-BTC ngày 20/4 của Bộ Tài chính hướng dẫn việc thực hiện chế độ tài chính, kế toán, thuế đối với các cửa hàng kinh doanh hàng miễn thuế tại việt nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/85872/noi-dung.html",
+      "sha256": "c40c6f8ca2b63a82aebc5773f02e75a7f9ef7c67a1c6373b5b963503469f1472",
+      "bytes": 8109,
+      "content_type": "text/html"
+    }
+  ]
+}

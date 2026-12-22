@@ -1,0 +1,94 @@
+{
+  "id": "vbpl-87473",
+  "so_ky_hieu": "06/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2010-02-05",
+  "ngay_hieu_luc": "2010-02-05",
+  "trich_yeu": "Về việc thành lập các phường: Vân Dương, Vạn An, Hạp Lĩnh thuộc thành phố Bắc Ninh, tỉnh Bắc Ninh",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=87473",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "5265c9e63443435cc5b239bfc36633caf39788ef0bf44584223a6169a2898131",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/87473/noi-dung.html",
+        "sha256": "5265c9e63443435cc5b239bfc36633caf39788ef0bf44584223a6169a2898131",
+        "bytes": 6446,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/06-nq-cp-2010.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "_____",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "__________",
+        "Số: 06/NQ-CP",
+        "Hà Nội, ngày 5 tháng 2 năm 2010",
+        "NGHỊ QUYẾT",
+        "Về việc thành lập các phường: Vân Dương, Vạn An, Hạp Lĩnh thuộc thành phố Bắc Ninh,",
+        "tỉnh Bắc Ninh",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ và Chủ tịch Ủy ban nhân dân tỉnh Bắc Ninh,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Thành lập các phường: Vân Dương, Vạn An, Hạp Lĩnh thuộc thành phố Bắc Ninh, tỉnh Bắc Ninh như sau:",
+        "1. Thành lập phường Vân Dương thuộc thành phố Bắc Ninh trên cơ sở toàn bộ 660,39 ha diện tích tự nhiên và 10.122 nhân khẩu của xã Vân Dương.",
+        "Phường Vân Dương có 660,39 ha diện tích tự nhiên và 10.122 nhân khẩu.",
+        "Địa giới hành chính phường Vân Dương: Đông và Nam giáp xã Nam Sơn; Tây giáp xã Khắc Niệm, thành phố Bắc Ninh; Bắc giáp phường Đại Phúc, thành phố Bắc Ninh và xã Phương Liễu, huyện Quế Võ, tỉnh Bắc Ninh.",
+        "2. Thành lập phường Vạn An thuộc thành phố Bắc Ninh trên cơ sở toàn bộ 376,03 ha diện tích tự nhiên và 7.827 nhân khẩu của xã Vạn An.",
+        "Phường Vạn An có 376,03 ha diện tích tự nhiên và 7.827 nhân khẩu.",
+        "Địa giới hành chính phường Vạn An: Đông giáp phường Kinh Bắc; Tây giáp xã Tam Đa và xã Đông Phong, huyện Yên Phong, tỉnh Bắc Ninh; Nam giáp xã Khúc Xuyên; Bắc giáp xã Hòa Long, thành phố Bắc Ninh.",
+        "3. Thành lập phường Hạp Lĩnh thuộc thành phố Bắc Ninh trên cơ sở toàn bộ 525,56 ha diện tích tự nhiên và 8.465 nhân khẩu của xã Hạp Lĩnh.",
+        "Phường Hạp Lĩnh có 525,56 ha diện tích tự nhiên và 8.465 nhân khẩu.",
+        "Địa giới hành chính phường Hạp Lĩnh: Đông giáp xã Nam Sơn, thành phố Bắc Ninh; Tây giáp xã Hiên Vân, huyện Tiên Du, tỉnh Bắc Ninh; Nam giáp xã Lạc Vệ, huyện Tiên Du, Bắc giáp xã Khắc Niệm và xã Vân Dương, thành phố Bắc Ninh.",
+        "Sau khi thành lập các phường, thành phố Bắc Ninh có 8.260,88 ha diện tích tự nhiên và 153.530 nhân khẩu; có 19 đơn vị hành chính trực thuộc gồm các phường: Tiền An, Ninh Xá, Võ Cường, Suối Hoa, Vũ Ninh, Đại Phúc, Đáp Cầu, Thị Cầu, Kinh Bắc, Vệ An, Vân Dương, Vạn An, Hạp Lĩnh và các xã: Nam Sơn, Kim Chân, Khắc Niệm, Hòa Long, Khúc Xuyên, Phong Khê."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Bộ trưởng Bộ Nội vụ, Chủ tịch Ủy ban nhân dân tỉnh Bắc Ninh và Thủ trưởng các cơ quan liên quan chịu trách nhiệm thi hành Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "87473"
+  }
+}

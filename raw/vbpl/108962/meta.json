@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108962",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108962",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8c4cf4a1a06b7e2f29432a17cca7befecca6ac8b6f5b73a7f3d8b4925366820b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/12/2001",
+    "Ngày hiệu lực": "01/01/2002",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "108/2001/TT-BTC",
+    "Trích yếu": "hướng dẫn kế toán hoạt động kinh doanh xuất nhập khẩu uỷ thác"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108962/noi-dung.html",
+      "sha256": "8c4cf4a1a06b7e2f29432a17cca7befecca6ac8b6f5b73a7f3d8b4925366820b",
+      "bytes": 37678,
+      "content_type": "text/html"
+    }
+  ]
+}

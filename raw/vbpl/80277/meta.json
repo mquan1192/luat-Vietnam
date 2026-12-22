@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80277",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80277",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "500ec2320f0faf8ee7df2c146286e709db693ba40489242ff9805e75fe66dff9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/12/1989",
+    "Ngày hiệu lực": "18/12/1989",
+    "Người ký": "Nguyễn Văn Ðạm",
+    "Số, ký hiệu": "59 TT/LB",
+    "Trích yếu": "Bổ sung, sửa đổi một số điểm về thực hiện thu phí giao thông đường bộ, đường sông."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80277/noi-dung.html",
+      "sha256": "500ec2320f0faf8ee7df2c146286e709db693ba40489242ff9805e75fe66dff9",
+      "bytes": 15287,
+      "content_type": "text/html"
+    }
+  ]
+}

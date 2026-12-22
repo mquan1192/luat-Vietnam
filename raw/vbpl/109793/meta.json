@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "109793",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109793",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0939323e87dc085e345469ccb5d5f9d8a91ac724e086c4f81cb2d4aa69a92f73",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp, Bộ Tài chính, Ban Tổ chức - Cán bộ Chính phủ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/04/1996",
+    "Người ký": "Nguyễn Ngọc Hiến, Tào Hữu Phùng, Ðỗ Quang Trung",
+    "Số, ký hiệu": "148/1996/TTLT/BTCCBCP-BTC-BTP",
+    "Trích yếu": "của Ban Tổ chức - Tổ chức cán bộ Chính phủ - Bộ Tài chính - Bộ Tư pháp hướng dẫn chế độ bồi dưỡng phiên toà"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109793/noi-dung.html",
+      "sha256": "0939323e87dc085e345469ccb5d5f9d8a91ac724e086c4f81cb2d4aa69a92f73",
+      "bytes": 8823,
+      "content_type": "text/html"
+    }
+  ]
+}

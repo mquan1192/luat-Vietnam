@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "4816",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=4816",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "be571ef33d4fdbd5a7304f5a075c7e4c823730914280810326f69c59139c5c82",
+  "attrs": {
+    "Cơ quan ban hành": "Ban Tổ chức - Cán bộ Chính phủ, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/12/2000",
+    "Ngày hiệu lực": "01/01/2001",
+    "Người ký": "Đỗ Quang Trung, Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "72/2000/TTLT/BTCCBCP-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện điều chỉnh mức tiền lương tối thiểu, mức trợ cấp và sinh hoạt phí đối với các đối tượng hưởng lương, phụ cấp, trợ cấp và sinh hoạt phí từ nguồn kinh phí thuộc ngân sách nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/4816/noi-dung.html",
+      "sha256": "be571ef33d4fdbd5a7304f5a075c7e4c823730914280810326f69c59139c5c82",
+      "bytes": 45028,
+      "content_type": "text/html"
+    }
+  ]
+}

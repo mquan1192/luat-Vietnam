@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7757",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7757",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fba9531ac8115f840ed18a5beca39d5e4996a68bf1066b6a5881f610480759c0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/04/1998",
+    "Ngày hiệu lực": "09/05/1998",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "23/1998/NĐ-CP",
+    "Trích yếu": "Về việc thành lập xã Tiền Phong thuộc huyện Yên Hưng, tỉnh Quảng Ninh."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7757/noi-dung.html",
+      "sha256": "fba9531ac8115f840ed18a5beca39d5e4996a68bf1066b6a5881f610480759c0",
+      "bytes": 6325,
+      "content_type": "text/html"
+    }
+  ]
+}

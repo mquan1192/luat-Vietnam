@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "13073",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13073",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7a1218542dd595ad08f9922fc167369f5ddea40ac7b36355c0b698426f661362",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/11/2007",
+    "Ngày hiệu lực": "18/12/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "26/2007/CT-TTg",
+    "Trích yếu": "Về việc theo dõi, giám sát và đánh giá tình hình thực hiện các chỉ tiêu kế hoạch về tài nguyên - môi trường và phát triển bền vững"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/13073/noi-dung.html",
+      "sha256": "7a1218542dd595ad08f9922fc167369f5ddea40ac7b36355c0b698426f661362",
+      "bytes": 13893,
+      "content_type": "text/html"
+    }
+  ]
+}

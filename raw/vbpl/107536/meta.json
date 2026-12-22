@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107536",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107536",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e5c6c9c043fc432bc21ccd3150a88a6fe517439e1f5c590d501c3258ac22b668",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp, Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội, Ban Tổ chức của Chính phủ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/01/1998",
+    "Ngày hiệu lực": "28/01/1998",
+    "Người ký": "Tào Hữu Phùng, Tô Tử Hạ, Nguyễn Ngọc Hiến, Nguyễn Thị Hằng",
+    "Số, ký hiệu": "52/TTLT/TP-TC-TCCP-LÐTBXH",
+    "Trích yếu": "hướng dẫn thi hành Quyết định số 734/TTg ngày 06/09/1997 của Thủ tướng Chính phủ về việc thành lập tổ chức trợ giúp pháp lý cho người nghèo và đối tượng chính sách."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107536/noi-dung.html",
+      "sha256": "e5c6c9c043fc432bc21ccd3150a88a6fe517439e1f5c590d501c3258ac22b668",
+      "bytes": 20374,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9633",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9633",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ba377852bde3f2d55eaac15ea7cfa5c37fc4d32579afecc4b9bbf3018004a896",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/11/1995",
+    "Ngày hiệu lực": "10/11/1995",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "78/CP",
+    "Trích yếu": "Về tổ chức Uỷ ban Thanh niên Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9633/noi-dung.html",
+      "sha256": "ba377852bde3f2d55eaac15ea7cfa5c37fc4d32579afecc4b9bbf3018004a896",
+      "bytes": 6409,
+      "content_type": "text/html"
+    }
+  ]
+}

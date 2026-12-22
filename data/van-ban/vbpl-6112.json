@@ -1,0 +1,102 @@
+{
+  "id": "vbpl-6112",
+  "so_ky_hieu": "37/2000/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2000-08-18",
+  "ngay_hieu_luc": "2000-09-02",
+  "trich_yeu": "Về việc đổi tên xã, thị trấn, thành lập xã thuộc huyện Mang Yang, tỉnh Gia Lai và chia huyện Mang Yang thành hai huyện Đak Đoa và Mang Yang",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6112",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "7218e303fa0de538b662a38f84f3d820dbba14043b0cdf61960f1f8c03986f63",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/6112/noi-dung.html",
+        "sha256": "7218e303fa0de538b662a38f84f3d820dbba14043b0cdf61960f1f8c03986f63",
+        "bytes": 7987,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/37-2000-nd-cp.md",
+  "so_dieu": 4,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 37/2000/NĐ-CP",
+        "Hà Nội, ngày 18 tháng 8 năm 2000",
+        "NGHỊ ĐỊNH CỦA CHÍNH PHỦ",
+        "Về việc đổi tên xã, thị trấn, thành lập xã thuộc huyện Mang Yang, tỉnh Gia Lai",
+        "và chia huyện Mang Yang thành hai huyện Đak Đoa và MangYang.",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Uỷ ban nhân dân tỉnh Gia Lai và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Nay đổi tên xã, thị trấn và thành lập xã thuộc huyện Mang Yang như sau:",
+      "noi_dung": [
+        "1. Đổi tên xã Đak Đoa thuộc huyện Mang Yang thành xã Đak Sơmei.",
+        "2. Đổi tên thị trấn Mang Yang thuộc huyện Mang Yang thành thị trấn Đak Đoa.",
+        "3. Thành lập xã Đak Djrăng trên cơ sở 1.564 ha diện tích tự nhiên và 1.083 nhân khẩu của xã KDang; 3.158,7 ha diện tích tự nhiên và 1.824 nhân khẩu của xã ĐăkYă.",
+        "XãĐak Djrăng có 4.722,7 ha diện tích tự nhiên và 2.907 nhân khẩu.",
+        "Địa giới hành chính xã Đak Djrăng: Đông giáp thị trấn Kon Dơng và xã Đăk Yă; Tâygiáp xã KDang; Nam giáp xã Lơ Pang; Bắc giáp xã KDang và thị trấn Kon Dơng.",
+        "Sau khi điều chỉnh địa giới hành chính:",
+        "Xã KDang có 7.501,6 ha diện tích tự nhiên và 6.810 nhân khẩu.",
+        "Xã Đăk Yă có 3.896 ha diện tích tự nhiên và 3.461 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Chia huyện Mang Yang thành hai huyện Đak Đoa và Mang Yang",
+      "noi_dung": [
+        "Huyện Đak Doa có 98.041,3 ha diện tích tự nhiên và 74.394 nhân khẩu gồm 15 đơn vị hành chính trực thuộc là các xã: Hà Đông, Đak Sơmei, Hà Bầu, Nam Yang, KonGang, Hải Yang, Hneng, Tân Bình, KDang, GLar, Trang, A Dơk, Ia Pết, Ia Băng và thị trấn Đak Đoa.",
+        "Địa giới hành chính huyện Đak Đoa: Đông giáp huyện Kbang và huyện Mang Yang (mới);Tây giáp huyện Chư Păh, thành phố Plei Ku và huyện Chư Prông; Nam giáp huyện Chư Sê và huyện Mang Yang (mới); Bắc giáp tỉnh Kon Tum.",
+        "Huyện Mang Yang (mới) có 112.606,7 ha diện tích tự nhiên và 36.746 nhân khẩu, gồm 10 đơn vị hành chính trực thuộc là các xã: Ayun, Đăk Yă, Hra, Lơ Pang, Kon Thụp,Đê Ar, Đăk Trôi, Kon Chiêng, Đak Djrăng và thị trấn Kon Dơng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày kể từ ngày ký. Mọi quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "Chủ tich Uỷ ban nhân dân tỉnh Gia Lai, Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "6112"
+  }
+}

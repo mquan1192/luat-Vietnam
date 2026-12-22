@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108819",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108819",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7e9da39f277affb0821a7798d56dd1939f98ab239e663222a61b6180f8cb3d89",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/07/1976",
+    "Ngày hiệu lực": "01/07/1976",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "12 TC/ HCVX",
+    "Trích yếu": "Hướng dẫn thực hiện chỉ thị số 400-TC về việc tiếp nhận, trả lương, sinh hoạt phí hoặc trợ cấp cho cán bộ, học sinh, quân nhân chuyển ngành được chuyển từ miền Nam ra miền Bắc."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108819/noi-dung.html",
+      "sha256": "7e9da39f277affb0821a7798d56dd1939f98ab239e663222a61b6180f8cb3d89",
+      "bytes": 13302,
+      "content_type": "text/html"
+    }
+  ]
+}

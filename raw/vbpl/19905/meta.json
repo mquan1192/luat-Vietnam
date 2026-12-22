@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19905",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19905",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c042912fe07992c43939f0ba22cd58bbcb556df4d38d1d332ad3b11fa6440d27",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn, Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/01/2003",
+    "Ngày hiệu lực": "18/01/2003",
+    "Người ký": "Lê Huy Ngọ, Phạm Văn Trà",
+    "Số, ký hiệu": "09/2003/TTLT/BNN-BQP",
+    "Trích yếu": "Hướng dẫn thực hiện công tác bố trí, sắp xếp, ổn định và tiếp nhận dân cư ở vùng dự án phát triển kinh tế - xã hội do Bộ Quốc phòng quản lý"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19905/noi-dung.html",
+      "sha256": "c042912fe07992c43939f0ba22cd58bbcb556df4d38d1d332ad3b11fa6440d27",
+      "bytes": 31615,
+      "content_type": "text/html"
+    }
+  ]
+}

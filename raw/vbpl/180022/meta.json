@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "180022",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=180022",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ffcc229f5fa32534534e91c0b520d7186f5a75488c5a8ad7e29113c4246d355b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/07/2017",
+    "Ngày hiệu lực": "15/09/2017",
+    "Người ký": "Nguyễn Viết Tiến",
+    "Số, ký hiệu": "32/2017/TT-BYT",
+    "Trích yếu": "quy định về tủ thuốc, trang thiết bị y tế, tài liệu hướng dẫn y tế trên tàu biển và biểu mẫu báo cáo y tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/180022/noi-dung.html",
+      "sha256": "ffcc229f5fa32534534e91c0b520d7186f5a75488c5a8ad7e29113c4246d355b",
+      "bytes": 854768,
+      "content_type": "text/html"
+    }
+  ]
+}

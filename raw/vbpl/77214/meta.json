@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77214",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77214",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8bc4b39efb0f70a1ff4c0a3edb0e597f272c765b93a5e479d367472097d689bf",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nội vụ, Ngân hàng Nhà nước Việt Nam, Tổng Công đoàn Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/06/1964",
+    "Ngày hiệu lực": "06/06/1964",
+    "Người ký": "Nguyễn Minh, Đào Thiện Thi, Nguyễn Văn Ngọc, Trần Dương",
+    "Số, ký hiệu": "16-TT-LB",
+    "Trích yếu": "Về việc nộp kinh phí bảo hiểm xã hội và trả các khoản trợ cấp hưu trí, trợ cấp thôi việc vì tai nạn lao động, vì mất sức lao động, trợ cấp chôn cất và tiền tuất"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77214/noi-dung.html",
+      "sha256": "8bc4b39efb0f70a1ff4c0a3edb0e597f272c765b93a5e479d367472097d689bf",
+      "bytes": 27259,
+      "content_type": "text/html"
+    }
+  ]
+}

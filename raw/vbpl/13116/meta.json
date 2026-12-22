@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "13116",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13116",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e7be8059c0d5d0e4e91f48af938c39e3ff25f3aaf038635fbe7d7b170d2c9b6e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/11/2007",
+    "Ngày hiệu lực": "07/12/2007",
+    "Người ký": "Trịnh Quân Huấn",
+    "Số, ký hiệu": "04/2007/CT-BYT",
+    "Trích yếu": "Về việc triển khai thực hiện nghị quyết 32/2007/NQ-CP ngày 29/06/2007 của Chính phủ về một số giải pháp cấp bách nhằm kiềm chế tai nạn giao thông và ùn tắc giao thông"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/13116/noi-dung.html",
+      "sha256": "e7be8059c0d5d0e4e91f48af938c39e3ff25f3aaf038635fbe7d7b170d2c9b6e",
+      "bytes": 13403,
+      "content_type": "text/html"
+    }
+  ]
+}

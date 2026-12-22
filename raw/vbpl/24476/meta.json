@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24476",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24476",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5a8c293cd1a17de6bb9a3602d450a91ae44e7f13d2ccef85837de266ce6fb4b0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/01/2008",
+    "Ngày hiệu lực": "06/03/2008",
+    "Người ký": "Đỗ Hoàng Anh Tuấn, Trần Thế Ngọc",
+    "Số, ký hiệu": "14/2008/TTLT-BTC-BTNMT",
+    "Trích yếu": "Hướng dẫn thực hiện một số điều của Nghị định số 84/2007/NĐ-CP ngày 25 tháng 5 năm 2007 của Chính phủ quy định bổ sung về việc cấp Giấy chứng nhận quyền sử dụng đất, thu hồi đất, thực hiện quyền sử dụng đất, trình tự, thủ tục bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất và giải quyết khiếu nại về đất đai"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24476/noi-dung.html",
+      "sha256": "5a8c293cd1a17de6bb9a3602d450a91ae44e7f13d2ccef85837de266ce6fb4b0",
+      "bytes": 54860,
+      "content_type": "text/html"
+    }
+  ]
+}

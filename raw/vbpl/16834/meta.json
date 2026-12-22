@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16834",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16834",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e7082bf8ca5d84ba3f5b428ca4c15c8d1574495dcb21d16e167dfaa7f0e9f880",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/01/2006",
+    "Ngày hiệu lực": "31/01/2006",
+    "Người ký": "Phạm Gia Khiêm",
+    "Số, ký hiệu": "01/2006/CT-TTg",
+    "Trích yếu": "Về việc đẩy mạnh thực hiện các chính sách trợ giúp người tàn tật trong tình hình phát triển kinh tế - xã hội hiện nay"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16834/noi-dung.html",
+      "sha256": "e7082bf8ca5d84ba3f5b428ca4c15c8d1574495dcb21d16e167dfaa7f0e9f880",
+      "bytes": 15801,
+      "content_type": "text/html"
+    }
+  ]
+}

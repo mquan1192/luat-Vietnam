@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "13876",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13876",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8cf88a676ef7f929135ec194f956dcf392a2a8390b0bfc855a24d2442bde8d28",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/07/2007",
+    "Ngày hiệu lực": "08/08/2007",
+    "Người ký": "Hồ Nghĩa Dũng",
+    "Số, ký hiệu": "08/2007/CT-BGTVT",
+    "Trích yếu": "Về việc tăng cường công tác thanh tra, kiểm tra, xử lý sau thanh tra về quản lý đầu tư xây dựng trong ngành Giao thông vận tải"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/13876/noi-dung.html",
+      "sha256": "8cf88a676ef7f929135ec194f956dcf392a2a8390b0bfc855a24d2442bde8d28",
+      "bytes": 13569,
+      "content_type": "text/html"
+    }
+  ]
+}

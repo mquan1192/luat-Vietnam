@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "147482",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=147482",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "72fcf167e6d9c2179b8360c169a82b79d66c7e847a658263451c49a7f6c6441c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/02/2015",
+    "Ngày hiệu lực": "24/01/2016",
+    "Người ký": "Trần Anh Tuấn",
+    "Số, ký hiệu": "07/2015/TT-BN",
+    "Trích yếu": "Quy định chức danh, mã số ngạch, tiêu chuẩn nghiệp vụ chuyên môn các ngạch công chức chuyên ngành nông nghiệp và phát triển nông thôn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/147482/noi-dung.html",
+      "sha256": "72fcf167e6d9c2179b8360c169a82b79d66c7e847a658263451c49a7f6c6441c",
+      "bytes": 172892,
+      "content_type": "text/html"
+    }
+  ]
+}

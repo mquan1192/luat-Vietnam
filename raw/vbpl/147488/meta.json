@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "147488",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=147488",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8930223072aed7ccca9ddd6e9bed872252a1164da2559e8845912c9c5bd89bf8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/04/2021",
+    "Ngày hiệu lực": "22/05/2021",
+    "Người ký": "Nguyễn Hữu Độ",
+    "Số, ký hiệu": "10/2021/TT-BGDĐT",
+    "Trích yếu": "Ban hành Quy chế tổ chức và hoạt động của Trung tâm giáo dục thường xuyên"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/147488/noi-dung.html",
+      "sha256": "8930223072aed7ccca9ddd6e9bed872252a1164da2559e8845912c9c5bd89bf8",
+      "bytes": 6179,
+      "content_type": "text/html"
+    }
+  ]
+}

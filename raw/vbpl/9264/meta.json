@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9264",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9264",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "20c9ba73590d177f20c1af5da0d7624787abd83edbd713a217778a3abeeac249",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải, Bộ Khoa học, Công nghệ và Môi trường",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/06/1996",
+    "Ngày hiệu lực": "12/06/1996",
+    "Người ký": "Chu Tuấn Nhạ, Lã Ngọc Khuê",
+    "Số, ký hiệu": "1192/KCM-GTVT",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định 86/CP ngày 8/12/1995 về phân công quản lý Nhà nước về chất lượng hàng hóa"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9264/noi-dung.html",
+      "sha256": "20c9ba73590d177f20c1af5da0d7624787abd83edbd713a217778a3abeeac249",
+      "bytes": 18211,
+      "content_type": "text/html"
+    }
+  ]
+}

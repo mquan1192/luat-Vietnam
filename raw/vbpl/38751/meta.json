@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "38751",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=38751",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "faecf8a0a3f87cd1eb17999813be3ad50f18fab7fa1c96165a96fe4c8ecf7ac1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/02/2014",
+    "Ngày hiệu lực": "01/05/2014",
+    "Người ký": "Lê Quang Cường",
+    "Số, ký hiệu": "08/2014/TT-BYT",
+    "Trích yếu": "Quy định hoạt động hỗ trợ nghiên cứu thử nghiệm lâm sàng tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/38751/noi-dung.html",
+      "sha256": "faecf8a0a3f87cd1eb17999813be3ad50f18fab7fa1c96165a96fe4c8ecf7ac1",
+      "bytes": 72535,
+      "content_type": "text/html"
+    }
+  ]
+}

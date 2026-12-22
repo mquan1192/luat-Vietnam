@@ -226,7 +226,18 @@
       "loai": "huong_dan",
       "so_ky_hieu": "33/2021/NĐ-CP",
       "id": "congbao-33537"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "33/2021/NĐ-CP",
+      "id": "vbpl-147119"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2025-06-16",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "147123"
+  }
 }

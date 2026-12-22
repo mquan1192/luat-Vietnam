@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77902",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77902",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d63755ab6b7b87d0409ff52cf9af6882d7bcd0a51a05bf2f0db5b3a01109a9b7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/12/1973",
+    "Ngày hiệu lực": "12/12/1973",
+    "Người ký": "Đào Thiện Thi, Lê Đức",
+    "Số, ký hiệu": "16-TT/LB",
+    "Trích yếu": "Quy định chế độ khóa sổ thu, chi ngân sách nhà nước cuối năm tại các cơ quan ngân hàng nhà nước các cấp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77902/noi-dung.html",
+      "sha256": "d63755ab6b7b87d0409ff52cf9af6882d7bcd0a51a05bf2f0db5b3a01109a9b7",
+      "bytes": 44630,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "153145",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=153145",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e225ff61de46b7c8383c01fb0fa293af4af41b9917d148ab45353f1f01a6c08f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/10/2019",
+    "Ngày hiệu lực": "02/12/2019",
+    "Người ký": "Đại tướng Tô Lâm",
+    "Số, ký hiệu": "46/2019/TT-BCA",
+    "Trích yếu": "Quy định trách nhiệm của lực lượng Công an nhân dân trong việc thực hiện các quy định của Bộ luật Tố tụng hình sự năm 2015 liên quan đến bảo đảm quyền bào chữa của người bị giữ trong trường hợp khẩn cấp, người bị bắt trong trường hợp phạm tội quả tang hoặc theo quyết định truy nã, người bị tạm giữ, bị can; bảo vệ quyền và lợi ích hợp pháp của bị hại, đương sự, người bị tố giác, người bị kiến nghị khởi tố"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/153145/noi-dung.html",
+      "sha256": "e225ff61de46b7c8383c01fb0fa293af4af41b9917d148ab45353f1f01a6c08f",
+      "bytes": 79027,
+      "content_type": "text/html"
+    }
+  ]
+}

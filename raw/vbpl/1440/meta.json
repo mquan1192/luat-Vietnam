@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1440",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1440",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "dc94b260a017e64e155d3bd68dd9594f1b88563a2894bb9dd44c85f1d56e4952",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/01/1980",
+    "Ngày hiệu lực": "21/01/1980",
+    "Người ký": "Lê Thanh Nghị",
+    "Số, ký hiệu": "29/TTg",
+    "Trích yếu": "Về việc tổ chức tốt công tác cung ứng vật tư, hàng hoá gắn liền với việc thu mua nông sản, lâm sản, hải sản, đẩy mạnh việc thi hành chế độ hợp đồng kinh tế hai chiều"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1440/noi-dung.html",
+      "sha256": "dc94b260a017e64e155d3bd68dd9594f1b88563a2894bb9dd44c85f1d56e4952",
+      "bytes": 34040,
+      "content_type": "text/html"
+    }
+  ]
+}

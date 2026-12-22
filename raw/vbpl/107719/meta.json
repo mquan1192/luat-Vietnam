@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107719",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107719",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b6b7af90dedd6578f12c24f9b91955f1913b14705b9cca3d0104a5aea5f9f535",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ, Bộ Tài chính, Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/09/2008",
+    "Ngày hiệu lực": "21/10/2008",
+    "Người ký": "Nguyễn Duy Thăng, Đỗ Hoàng Anh Tuấn, Phạm Vũ Luận",
+    "Số, ký hiệu": "50/2008/TTLT- BGDĐT- BNV-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ trả lương dạy thêm giờ đối với nhà giáo trong các cơ sở giáo dục công lập"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107719/noi-dung.html",
+      "sha256": "b6b7af90dedd6578f12c24f9b91955f1913b14705b9cca3d0104a5aea5f9f535",
+      "bytes": 24100,
+      "content_type": "text/html"
+    }
+  ]
+}

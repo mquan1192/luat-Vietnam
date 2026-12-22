@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17707",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17707",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8310f31459f7ec5e9bfd8a1ad8f0234ce3c0306829ff1a10783f52ec539a5585",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thuỷ sản",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/08/2005",
+    "Ngày hiệu lực": "01/09/2005",
+    "Người ký": "Tạ Quang Ngọc",
+    "Số, ký hiệu": "07/2005/CT-BTS",
+    "Trích yếu": "Về việc nâng cao hiệu quả và chống lãng phí, thất thoát trong đầu tư xây dựng sử dụng vốn nhà nước thuộc Bộ Thủy sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17707/noi-dung.html",
+      "sha256": "8310f31459f7ec5e9bfd8a1ad8f0234ce3c0306829ff1a10783f52ec539a5585",
+      "bytes": 20566,
+      "content_type": "text/html"
+    }
+  ]
+}

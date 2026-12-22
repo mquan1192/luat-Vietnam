@@ -1,0 +1,96 @@
+{
+  "id": "vbpl-11715",
+  "so_ky_hieu": "63/2009/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2009-07-29",
+  "ngay_hieu_luc": "2009-09-20",
+  "trich_yeu": "Bãi bỏ Nghị định số 30/2003/NĐ-CP ngày 01 tháng 4 năm 2003 quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của cơ quan thuộc Chính phủ",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11715",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "72998709f13e5c30d3d025a4dfb310ab7aeb00173b9c29e844c6aaf5ad46c79c",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/11715/noi-dung.html",
+        "sha256": "72998709f13e5c30d3d025a4dfb310ab7aeb00173b9c29e844c6aaf5ad46c79c",
+        "bytes": 6654,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/63-2009-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 63/2009/NĐ-CP",
+        "Hà Nội, ngày 29 tháng 7 năm 2009",
+        "NGHỊ ĐỊNH",
+        "Bãi bỏ Nghị định số 30/2003/NĐ-CP ngày 01 tháng 4 năm 2003 quy định",
+        "chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của cơ quan thuộc Chính phủ",
+        "_______________________________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Bãi bỏ Nghị định số 30/2003/NĐ-CP ngày 01 tháng 4 năm 2003 quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của cơ quan thuộc Chính phủ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Các cơ quan thuộc Chính phủ thực hiện chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của mình theo quy định tại nghị định của Chính phủ đối với từng cơ quan đó; chịu sự quản lý nhà nước của các Bộ, cơ quan ngang Bộ tương ứng về ngành, lĩnh vực theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Nghị định này có hiệu lực thi hành kể từ ngày 20 tháng 9 năm 2009.",
+      "noi_dung": [
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "30/2003/NĐ-CP",
+      "id": "vanban-11744"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "11715"
+  }
+}

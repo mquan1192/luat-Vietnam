@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12200",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12200",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "053afd2e88d888d1a04cd31e9ebe7f00f971822bc1e14d22d9e85934bf8ced42",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/04/2009",
+    "Ngày hiệu lực": "06/06/2009",
+    "Người ký": "Phạm Minh Huân",
+    "Số, ký hiệu": "09/2009/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn chuyển xếp lương và thực hiện chế độ thưởng an toàn đối với Trung tâm Lưu ký Chứng khoán Việt Nam và Sở Giao dịch Chứng khoán Hà Nội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12200/noi-dung.html",
+      "sha256": "053afd2e88d888d1a04cd31e9ebe7f00f971822bc1e14d22d9e85934bf8ced42",
+      "bytes": 18108,
+      "content_type": "text/html"
+    }
+  ]
+}

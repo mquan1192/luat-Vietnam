@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7017",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7017",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4e9ff0f1280a54a11866b4005b8f744c6531bf01dec21af23d9a4eeefcb36258",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/08/1999",
+    "Ngày hiệu lực": "24/08/1999",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "80/1999/NĐ-CP",
+    "Trích yếu": "Về việc thành lập xã thuộc các huyện Thốt Nốt và Phụng Hiệp, tỉnh Cần Thơ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7017/noi-dung.html",
+      "sha256": "4e9ff0f1280a54a11866b4005b8f744c6531bf01dec21af23d9a4eeefcb36258",
+      "bytes": 6175,
+      "content_type": "text/html"
+    }
+  ]
+}

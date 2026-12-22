@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "42014",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=42014",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1116f6aa97a1a43e0e90c659cdb242ce4e252ba1757b8ced59b5a3e8d444c8de",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/08/2009",
+    "Ngày hiệu lực": "10/10/2009",
+    "Người ký": "Phạm Khôi Nguyên",
+    "Số, ký hiệu": "13/2009/TT-BTNMT",
+    "Trích yếu": "Quy định về tổ chức và hoạt động của hội đồng thẩm định báo cáo đánh giá môi trường chiến lược, hội đồng thẩm định báo cáo đánh giá tác động môi trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/42014/noi-dung.html",
+      "sha256": "1116f6aa97a1a43e0e90c659cdb242ce4e252ba1757b8ced59b5a3e8d444c8de",
+      "bytes": 87430,
+      "content_type": "text/html"
+    }
+  ]
+}

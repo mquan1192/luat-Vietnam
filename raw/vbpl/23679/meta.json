@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23679",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23679",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e337740eff22626d44f1fc3c79d18a067c4c8060dccc9c1ea69e51692f41b150",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/10/2009",
+    "Ngày hiệu lực": "14/12/2009",
+    "Người ký": "Trương Văn Đoan",
+    "Số, ký hiệu": "09/2009/TT-BKH",
+    "Trích yếu": "Hướng dẫn thực hiện Chương trình tín dụng chuyên ngành thuộc nguồn vốn vay Cơ quan hợp tác quốc tế Nhật Bản (JICA)"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23679/noi-dung.html",
+      "sha256": "e337740eff22626d44f1fc3c79d18a067c4c8060dccc9c1ea69e51692f41b150",
+      "bytes": 55921,
+      "content_type": "text/html"
+    }
+  ]
+}

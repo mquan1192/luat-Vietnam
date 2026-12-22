@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "92460",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=92460",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0583bcc756505096f179d2d389c0af496498db1342eed4cfd6c8118066b5c19e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/10/2015",
+    "Ngày hiệu lực": "29/11/2015",
+    "Người ký": "Bùi Văn Ga",
+    "Số, ký hiệu": "25/2015/TT-BGDĐT",
+    "Trích yếu": "Quy định về chương trình môn học Giáo dục thể chất thuộc các chương trình đào tạo trình độ đại học"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/92460/noi-dung.html",
+      "sha256": "0583bcc756505096f179d2d389c0af496498db1342eed4cfd6c8118066b5c19e",
+      "bytes": 26973,
+      "content_type": "text/html"
+    }
+  ]
+}

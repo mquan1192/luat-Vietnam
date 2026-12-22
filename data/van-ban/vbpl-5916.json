@@ -1,0 +1,148 @@
+{
+  "id": "vbpl-5916",
+  "so_ky_hieu": "71/2000/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2000-11-23",
+  "ngay_hieu_luc": "2000-12-08",
+  "trich_yeu": "Quy định việc kéo dài thời gian công tác của cán bộ, công chức đến độ tuổi nghỉ hưu",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5916",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "db2299d16cf4275739fa868b5398041cd8f8fdd4bd59efe4be77452735a22e0f",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/5916/noi-dung.html",
+        "sha256": "db2299d16cf4275739fa868b5398041cd8f8fdd4bd59efe4be77452735a22e0f",
+        "bytes": 14011,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/71-2000-nd-cp.md",
+  "so_dieu": 10,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc |",
+        "| Số: 71/2000/NĐ-CP | Hà Nội, ngày 23 tháng 11 năm 2000 |",
+        "NGHỊ ĐỊNH",
+        "Quy định việc kéo dài thời gian công tác của cán bộ,công chức đến độ tuổi nghỉ hưu",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Căn cứ Bộ luật Lao động ngày 23 tháng 6 năm 1994;",
+        "Căn cứ vào Điều 31 của Pháp lệnh cán bộ, công chức ngày 26 tháng 02 năm 1998;",
+        "Theo đề nghị của Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Cán bộ, công chức quy định tại các khoản 2 và 3 Điều 1 của Pháp lệnh cán bộ, côngchức khi đến độ tuổi nghỉ hưu được xem xét kéo dài thêm thời gian công tác, bao gồm các đối tượng sau:",
+        "1. Những người trực tiếp làm công tác nghiên cứu ở các cơ quan của Đảng, Nhà nước được bổ nhiệm và hưởng bảng lương chuyên gia cao cấp quy định tại Nghị định số25/CP ngày 23 tháng 5 năm 1993 của Chính phủ quy định tạm thời chế độ tiền lương mới của công chức, viên chức khu vực hành chính, sự nghiệp và lực lượng vũtrang;",
+        "2. Những người có học vị tiến sĩ khoa học làm việc theo đúng chuyên ngành đào tạo; những người có chức danh giáo sư, phó giáo sư đang trực tiếp nghiên cứu, giảngdạy theo đúng chuyên ngành ở các Viện, Học viện và các trường đại học;",
+        "3. Những người thực sự có tài năng được cơ quan, tổ chức, đơn vị thừa nhận, đang trực tiếp làm việc theo đúng chuyên môn thuộc các lĩnh vực y tế, giáo dục - đàotạo, khoa học - công nghệ, văn hóa, nghệ thuật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Điều kiện kéo dài thêm thời gian công tác của cán bộ, công chức:",
+      "noi_dung": [
+        "1. Cơ quan, tổ chức, đơn vị sử dụng cán bộ, công chức thực sự có nhu cầu;",
+        "2. Cán bộ, công chức tự nguyện và có đủ sức khỏe để làm việc."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Nguyên tắc xét và thực hiện kéo dài thêm thời gian công tác của cán bộ, côngchức:",
+        "1. Thực hiện nguyên tắc tập thể, dân chủ đi đôi với phát huy trách nhiệm của người đứng đầu cơ quan, tổ chức, đơn vị;",
+        "2. Trong thời gian công tác kéo dài thêm, cán bộ, công chức không giữ chức vụ lãnhđạo, quản lý;",
+        "3. Cán bộ, công chức có thời gian công tác kéo dài thêm nằm trong tổng số biên chếcủa cơ quan, tổ chức, đơn vị do cơ quan có thẩm quyền giao."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "1. Thời gian công tác kéo dài thêm của cán bộ, công chức có thể từ 01 năm đếnkhông quá 5 năm;",
+        "2. Hàng năm, cơ quan sử dụng cán bộ, công chức có trách nhiệm xem xét lại nhu cầucủa cơ quan, tổ chức, đơn vị và sức khỏe của cán bộ, công chức để quyết địnhtheo thẩm quyền hoặc kiến nghị cấp có thẩm quyền xem xét, quyết định việc tiếptục kéo dài thêm thời gian công tác của cán bộ, công chức."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "Thủ tục, trình tự xem xét kéo dài thêm thời gian công tác của cán bộ, công chức:",
+      "noi_dung": [
+        "1. Tập thể lãnh đạo cơ quan, tổ chức, đơn vị thực hiện nhiệm vụ quản lý công táccán bộ, công chức có trách nhiệm xác định nhu cầu, đánh giá tài năng, sức khỏe của cán bộ, công chức sẽ kéo dài thêm thời gian công tác;",
+        "2. Có văn bản trao đổi với cán bộ, công chức sẽ kéo dài thêm thời gian công tác;",
+        "3. Cán bộ, công chức nếu đồng ý kéo dài thêm thời gian công tác theo yêu cầu củacơ quan, tổ chức, đơn vị thì có ý kiến bằng văn bản gửi cơ quan, tổ chức, đơn vị;",
+        "4. Cơ quan, tổ chức, đơn vị sử dụng cán bộ, công chức ra quyết định kéo dài thêm thời gian công tác theo thẩm quyền hoặc đề nghị cơ quan, tổ chức, đơn vị có thẩm quyền quyết định;",
+        "5. Việc xem xét kéo dài thêm thời gian công tác đối với cán bộ, công chức đến độ tuổi nghỉ hưu cần được thông báo cho cán bộ, công chức biết trước khi đến thời điểm nghỉ hưu 3 tháng;",
+        "6. Hồ sơ của cán bộ, công chức kéo dài thêm thời gian công tác và văn bản đề nghị của cơ quan, tổ chức, đơn vị gửi đến cơ quan có thẩm quyền xem xét, quyết định phải được hoàn tất chậm nhất là 2 tháng trước khi cán bộ, công chức đến thời điểm nghỉ hưu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "noi_dung": [
+        "Bộ trưởng, người đứng đầu cơ quan, tổ chức, đơn vị, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương ra quyết định đối với cán bộ, công chức thuộc thẩm quyền theo quy chế và phân công, phân cấp quản lý cán bộ hiện hành."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "noi_dung": [
+        "1. Cán bộ, công chức kéo dài thêm thời gian công tác được hưởng lương và các chếđộ theo nguyên tắc: làm công việc gì thì được điều chỉnh ngạch, bậc lương và các chế độ khác theo công việc đảm nhận, trên cơ sở bảo đảm tiền lương và chếđộ khác không thấp hơn tiền lương và chế độ đã hưởng trước khi thực hiện kéodài thêm thời gian công tác.",
+        "2. Cơ quan, tổ chức, đơn vị quản lý, sử dụng cán bộ, công chức chịu trách nhiệm bảo đảm điều kiện làm việc, thực hiện chế độ, chính sách đối với cán bộ, công chức được kéo dài thêm thời gian công tác theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "noi_dung": [
+        "Ban Tổ chức - Cán bộ Chính phủ phối hợp với Ban Tổ chức Trung ương hướng dẫn thực hiện Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "tieu_de": "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày ký."
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "noi_dung": [
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và người đứng đầu các cơ quan, tổ chức, đơn vị có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "5916"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7027",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7027",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1063977490ef71b9ebcf59b80c907a752c258c99ec2518e2063ee6df06cc90c6",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/08/1999",
+    "Ngày hiệu lực": "26/08/1999",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "69/1999/NĐ-CP",
+    "Trích yếu": "Về việc thành lập thị trấn thuộc các huyện Trà Lĩnh, Thông Nông, Thạch An và Quảng Hòa, tỉnh Cao Bằng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7027/noi-dung.html",
+      "sha256": "1063977490ef71b9ebcf59b80c907a752c258c99ec2518e2063ee6df06cc90c6",
+      "bytes": 9103,
+      "content_type": "text/html"
+    }
+  ]
+}

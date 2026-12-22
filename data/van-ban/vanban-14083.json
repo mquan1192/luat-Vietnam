@@ -1289,5 +1289,12 @@
   "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2005-04-05",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "10633"
+  }
 }

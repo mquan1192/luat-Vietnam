@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "44018",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=44018",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "debb52fe66ccb307bf783c7c2be545728f077b610e341b5b7d0c728a8c54c0ad",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/02/2014",
+    "Ngày hiệu lực": "27/03/2014",
+    "Người ký": "Cao Đức Phát",
+    "Số, ký hiệu": "07/2014/TT-BNNPTTN",
+    "Trích yếu": "Hướng dẫn công tác thi đua, khen thưởng trong ngành Nông nghiệp và phát triển nông thôn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/44018/noi-dung.html",
+      "sha256": "debb52fe66ccb307bf783c7c2be545728f077b610e341b5b7d0c728a8c54c0ad",
+      "bytes": 99689,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14449",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14449",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e32cca82e6ab0bbf60836d7dc60d62d798569c5a035ed125b711ec5665ae0c52",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính, Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/03/2004",
+    "Ngày hiệu lực": "31/03/2004",
+    "Người ký": "Lê Duy Đồng, Huỳnh Thị Nhân, Nguyễn Văn Rinh",
+    "Số, ký hiệu": "03/2004/TTLT/BLĐTBXH-BTC-BQP",
+    "Trích yếu": "Hướng dẫn thực hiện điều chỉnh lương hưu của người nghỉ hưu trước tháng 4 năm 1993 theo Nghị định số 31/2004/NĐ-CP ngày 19/01/2004 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14449/noi-dung.html",
+      "sha256": "e32cca82e6ab0bbf60836d7dc60d62d798569c5a035ed125b711ec5665ae0c52",
+      "bytes": 17662,
+      "content_type": "text/html"
+    }
+  ]
+}

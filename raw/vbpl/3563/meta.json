@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "3563",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3563",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5724f33d97735c0b367d43da84a832beb231c1df5bf3082ac8a363c484add3ed",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thương binh và xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/01/1983",
+    "Ngày hiệu lực": "21/01/1983",
+    "Người ký": "Nguyễn Kiện",
+    "Số, ký hiệu": "2/TBXH",
+    "Trích yếu": "Hướng dẫn thi hành Quyết định số 9-HĐBT ngày 19/1/1983 của Hội đồng Bộ trưởng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/3563/noi-dung.html",
+      "sha256": "5724f33d97735c0b367d43da84a832beb231c1df5bf3082ac8a363c484add3ed",
+      "bytes": 7848,
+      "content_type": "text/html"
+    }
+  ]
+}

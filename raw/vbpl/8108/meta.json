@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8108",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8108",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "15fc1a45ccf68bcb696fdb7db2a6bb2458420100c356b7101666117e42215794",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/12/1997",
+    "Ngày hiệu lực": "06/01/1998",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "116/1997/NĐ-CP",
+    "Trích yếu": "Về việc thành lập thị trấn Bích Động thuộc huyện Việt Yên và thị trấn Vôi thuộc huyện Lạng Giang, Tỉnh Bắc Giang."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8108/noi-dung.html",
+      "sha256": "15fc1a45ccf68bcb696fdb7db2a6bb2458420100c356b7101666117e42215794",
+      "bytes": 5828,
+      "content_type": "text/html"
+    }
+  ]
+}

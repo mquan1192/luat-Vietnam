@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "178965",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=178965",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7d0cdd6fe9eabfdb86c0dbdc827251b3d18352772dd8efe92404bb13e756634a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Dân tộc và Tôn giáo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Đào Ngọc Dung",
+    "Số, ký hiệu": "02/2025/TT-BDTTG",
+    "Trích yếu": "hướng dẫn chức năng, nhiệm vụ, quyền hạn của Sở Dân tộc và Tôn giáo thuộc Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương và công tác dân tộc, tín ngưỡng, tôn giáo của phòng chuyên môn thuộc Ủy ban nhân dân xã, phường, đặc khu thuộc tỉnh, thành phố trực thuộc trung ương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/178965/noi-dung.html",
+      "sha256": "7d0cdd6fe9eabfdb86c0dbdc827251b3d18352772dd8efe92404bb13e756634a",
+      "bytes": 44153,
+      "content_type": "text/html"
+    }
+  ]
+}

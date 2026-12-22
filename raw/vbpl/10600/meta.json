@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10600",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10600",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "505eee29969004790009b8324d2583e9dbdd99f260b2e16dd6cd46228a9ef03c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/08/1993",
+    "Ngày hiệu lực": "01/09/1993",
+    "Người ký": "Phan Văn Dĩnh",
+    "Số, ký hiệu": "72/A-TC-TCT",
+    "Trích yếu": "Hướng dẫn thi hành Nghị định 54/CP ngày 28/8/1993 quy định chi tiết thi hành Luật thuế xuất khẩu, thuế nhập khẩu và Luật sửa đổi, bổ sung một số điều của Luật thuế xuất khẩu, thuế nhập khẩu."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10600/noi-dung.html",
+      "sha256": "505eee29969004790009b8324d2583e9dbdd99f260b2e16dd6cd46228a9ef03c",
+      "bytes": 59156,
+      "content_type": "text/html"
+    }
+  ]
+}

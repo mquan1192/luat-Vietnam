@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25599",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25599",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9796b932b40b1ac2ca85a60dfdc00909dde99587fc77e1b36c182f1ecf05218c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thông tin và Truyền thông",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/09/2010",
+    "Ngày hiệu lực": "25/10/2010",
+    "Người ký": "Nguyễn Minh Hồng",
+    "Số, ký hiệu": "21/2010/TT-BTTTT",
+    "Trích yếu": "Quy định về lập đề cương và dự toán chi tiết đối với hoạt động ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước nhưng không yêu cầu phải lập dự án"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25599/noi-dung.html",
+      "sha256": "9796b932b40b1ac2ca85a60dfdc00909dde99587fc77e1b36c182f1ecf05218c",
+      "bytes": 49721,
+      "content_type": "text/html"
+    }
+  ]
+}

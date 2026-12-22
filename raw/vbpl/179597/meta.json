@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "179597",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=179597",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a388d41bc0172b4b4e4e1e915a6df2e329253b5297123b48a469f59fe4c8b1ff",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/12/2019",
+    "Ngày hiệu lực": "15/02/2020",
+    "Người ký": "Nguyễn Trường Sơn",
+    "Số, ký hiệu": "33/2019/TT-BYT",
+    "Trích yếu": "của Bộ Y tế về việc bãi bỏ một số văn bản quy phạm pháp luật trong lĩnh vực y tế do Bộ trưởng Bộ Y tế ban hành, liên tịch ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/179597/noi-dung.html",
+      "sha256": "a388d41bc0172b4b4e4e1e915a6df2e329253b5297123b48a469f59fe4c8b1ff",
+      "bytes": 9943,
+      "content_type": "text/html"
+    }
+  ]
+}

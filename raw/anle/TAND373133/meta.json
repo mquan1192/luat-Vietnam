@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND373133",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND373133",
+  "fetched_at": "2026-12-22T01:09:35.678956354Z",
+  "page_sha256": "a354e4fe51dd883eb8e2d709f1c7df17c4e09f4a1b295fe7bab67d29afc8c9ba",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Hôn nhân & Gia đình",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "24/12/2025",
+    "Ngày công bố": "25/12/2025",
+    "Ngày hiệu lực": "01/02/2026",
+    "Số, ký hiệu": "82/2025/AL",
+    "Trích yếu": "Về xác định tài sản chung của vợ chồng trước khi đăng ký kết hôn",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "82-2025-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND373133",
+      "path": "raw/anle/TAND373133/82-2025-AL.pdf",
+      "sha256": "a354e4fe51dd883eb8e2d709f1c7df17c4e09f4a1b295fe7bab67d29afc8c9ba",
+      "bytes": 720727,
+      "content_type": "application/pdf"
+    }
+  ]
+}

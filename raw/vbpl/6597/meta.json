@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6597",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6597",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "34968e60475fedc447309f1e256a4d4a55beb297e17d9cdaebca2c0aa9002324",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/04/1999",
+    "Ngày hiệu lực": "15/04/1999",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "08/1999/CT-TTg",
+    "Trích yếu": "Về việc tăng cường công tác bảo đảm chất lượng, vệ sinh an toàn thực phẩm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6597/noi-dung.html",
+      "sha256": "34968e60475fedc447309f1e256a4d4a55beb297e17d9cdaebca2c0aa9002324",
+      "bytes": 17692,
+      "content_type": "text/html"
+    }
+  ]
+}

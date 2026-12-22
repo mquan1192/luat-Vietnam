@@ -158,5 +158,19 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Lao động, việc làm, an sinh xã hội"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "94/2005/NĐ-CP",
+      "id": "vbpl-17924"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2005-08-08",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "9626"
+  }
 }

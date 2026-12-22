@@ -753,5 +753,11 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2026-05-29",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "179334"
+  }
 }

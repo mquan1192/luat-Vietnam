@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6989",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6989",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "71a22771962fba7504940a7f22afcae33bec61f66cefca3f0aa0bdc05f8428d0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/05/1999",
+    "Ngày hiệu lực": "15/02/1999",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "54/1999/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định số 04/1999/NĐ-CP ngày 30/01/1999 của Chính phủ về phí, lệ phí thuộc ngân sách nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6989/noi-dung.html",
+      "sha256": "71a22771962fba7504940a7f22afcae33bec61f66cefca3f0aa0bdc05f8428d0",
+      "bytes": 84096,
+      "content_type": "text/html"
+    }
+  ]
+}

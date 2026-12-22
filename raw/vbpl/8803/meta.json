@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8803",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8803",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d4853098603f688c82b0cd481e897a7104a6f85ff4318c4b5cb8f8a4bdf1e502",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/08/1996",
+    "Ngày hiệu lực": "26/08/1996",
+    "Người ký": "Trịnh Hồng Dương, Nguyễn Thị Tuyết",
+    "Số, ký hiệu": "04/TT-LN",
+    "Trích yếu": "Hướng dẫn áp dụnh Điều 12 Pháp lệnh Thủ tục giải quyết các vụ án kinh tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8803/noi-dung.html",
+      "sha256": "d4853098603f688c82b0cd481e897a7104a6f85ff4318c4b5cb8f8a4bdf1e502",
+      "bytes": 9104,
+      "content_type": "text/html"
+    }
+  ]
+}

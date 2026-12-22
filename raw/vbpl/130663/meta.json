@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "130663",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=130663",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "027f5f523045c294c8e4eb1608a65d1ec2b856e0df7b3d6b67fd074c4d56cbbc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/07/2018",
+    "Ngày hiệu lực": "26/08/2018",
+    "Người ký": "Thượng tướng Lê Chiêm",
+    "Số, ký hiệu": "93/2018/TT-BQP",
+    "Trích yếu": "Bãi bỏ một phần các văn bản quy phạm pháp luật về quân sự, quốc phòng do Bộ trưởng Bộ Quốc phòng ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/130663/noi-dung.html",
+      "sha256": "027f5f523045c294c8e4eb1608a65d1ec2b856e0df7b3d6b67fd074c4d56cbbc",
+      "bytes": 7820,
+      "content_type": "text/html"
+    }
+  ]
+}

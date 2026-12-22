@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "136967",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=136967",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "82d9b52483061bba5577c855c3e5574eaae24f0952972c8314676cb9bea3a62e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/07/2019",
+    "Ngày hiệu lực": "12/09/2019",
+    "Người ký": "Trần Tuấn Anh",
+    "Số, ký hiệu": "12/2019/TT-BCT",
+    "Trích yếu": "Quy định Quy tắc xuất xứ hàng hóa trongHiệp định khung về hợp tác kinh tế toàn diện giữaHiệp hội các quốc gia Đông Nam Á và nước Cộng hòa nhân dân Trung Hoa"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/136967/noi-dung.html",
+      "sha256": "82d9b52483061bba5577c855c3e5574eaae24f0952972c8314676cb9bea3a62e",
+      "bytes": 2209777,
+      "content_type": "text/html"
+    }
+  ]
+}

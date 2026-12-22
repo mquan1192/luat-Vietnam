@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "158808",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=158808",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1c3cabaac74b7a5e999454d2aea61b5292438211c1c100c67927187f52674955",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/12/2022",
+    "Ngày hiệu lực": "15/02/2023",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "12/2022/TT-BNV",
+    "Trích yếu": "Hướng dẫn về vị trí việc làm công chức lãnh đạo, quản lý; nghiệp vụ chuyên môn dùng chung; hỗ trợ, phục vụ trong cơ quan, tổ chức hành chính và vị trí việc làm chức danh nghề nghiệp chuyên môn dùng chung; hỗ trợ, phục vụ trong đơn vị sự nghiệp công lập"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/158808/noi-dung.html",
+      "sha256": "1c3cabaac74b7a5e999454d2aea61b5292438211c1c100c67927187f52674955",
+      "bytes": 30134,
+      "content_type": "text/html"
+    }
+  ]
+}

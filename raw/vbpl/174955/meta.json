@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "174955",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=174955",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "10ecb0b3faf3ad0177c9bbb0e37d6b3799318a1bd90d371405ec30d4412b19a2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/11/2024",
+    "Ngày hiệu lực": "10/01/2025",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "87/2024/TT-BCA",
+    "Trích yếu": "Quy định quản lý, sử dụng kinh phí đối với công tác biên soạn từ điển và bách khoa thư trong Công an nhân dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/174955/noi-dung.html",
+      "sha256": "10ecb0b3faf3ad0177c9bbb0e37d6b3799318a1bd90d371405ec30d4412b19a2",
+      "bytes": 85135,
+      "content_type": "text/html"
+    }
+  ]
+}

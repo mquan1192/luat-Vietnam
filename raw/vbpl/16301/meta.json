@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16301",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16301",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3bb9c6709b4af2a1528946ca4b186b883600cc9d1c4aa2c0aa595ea6101dac1e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/04/2006",
+    "Ngày hiệu lực": "01/05/2006",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "27/2006/TT-BTC",
+    "Trích yếu": "Hướng dẫn nguồn kinh phí để thanh toán cho các trường hợp thuộc diện thanh toán theo quy định tại Nghị định số 127/2005/NĐ-CP ngày 10/10/2005 của Chính phủ về việc hướng dẫn thực hiện Nghị quyết số 23/2003/QH11 ngày 26/11/2003 của Quốc hội và Nghị quyết số 755/2005/NQ-UBTVQH11 ngày 02/4/2005 của Uỷ ban Thường vụ Quốc hội quy định về việc giải quyết đối với một số trường hợp cụ thể về nhà đất trong quá trình thực hiện các chính sách quản lý nhà đất và chính sách cải tạo xã hội chủ nghĩa trước ngày 01 tháng 7 năm 1991"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16301/noi-dung.html",
+      "sha256": "3bb9c6709b4af2a1528946ca4b186b883600cc9d1c4aa2c0aa595ea6101dac1e",
+      "bytes": 53743,
+      "content_type": "text/html"
+    }
+  ]
+}

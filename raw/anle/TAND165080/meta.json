@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND165080",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND165080",
+  "fetched_at": "2026-12-22T01:11:04.024286736Z",
+  "page_sha256": "3d3c999fa34f814b0f50ecd3bd3d43c187cec1325ebe2f8ba1c7884646489674",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "24/02/2021",
+    "Ngày công bố": "12/03/2021",
+    "Ngày hiệu lực": "15/04/2021",
+    "Số, ký hiệu": "42/2021/AL",
+    "Trích yếu": "Về quyền lựa chọn Tòa án giải quyết tranh chấp của người tiêu dùng trong trường hợp hợp đồng theo mẫu có thỏa thuận trọng tài",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "42-2021-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND165080",
+      "path": "raw/anle/TAND165080/42-2021-AL.pdf",
+      "sha256": "3d3c999fa34f814b0f50ecd3bd3d43c187cec1325ebe2f8ba1c7884646489674",
+      "bytes": 363359,
+      "content_type": "application/pdf"
+    }
+  ]
+}

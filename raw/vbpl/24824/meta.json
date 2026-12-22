@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24824",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24824",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0655136829ef6c3b9142474872ad7de165cc290c88994ed3c6c0a023ca5660ed",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/09/2007",
+    "Ngày hiệu lực": "01/01/2008",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "295/2007/NQ-UBTVQH12",
+    "Trích yếu": "Về việc ban hành biểu thuế xuất khẩu theo danh mục nhóm hàng chịu thuế và khung thuế suất đối với từng nhóm hàng, biểu thuế nhập khẩu ưu đãi theo danh mục nhóm hàng chịu thuế và khung thuế suất ưu đãi đối với từng nhóm hàng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24824/noi-dung.html",
+      "sha256": "0655136829ef6c3b9142474872ad7de165cc290c88994ed3c6c0a023ca5660ed",
+      "bytes": 11527,
+      "content_type": "text/html"
+    }
+  ]
+}

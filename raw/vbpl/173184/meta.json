@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "173184",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=173184",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "738d04eed47ca50e5b135419eea492ab49641b985eda1ed8e61fdc741325fb2b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/12/2024",
+    "Ngày hiệu lực": "11/12/2024",
+    "Người ký": "Nguyễn Quốc Trị",
+    "Số, ký hiệu": "22/2024/TT-BNNPTNT",
+    "Trích yếu": "Quy định một số nội dung về lâm nghiệp thực hiện Chương trình phát triển lâm nghiệp bền vững và Chương trình mục tiêu quốc gia phát triển kinh tế - xã hội vùng đồng bào dân tộc thiểu số và miền núi giai đoạn 2021-2030, giai đoạn I: từ năm 2021 đến năm 2025"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/173184/noi-dung.html",
+      "sha256": "738d04eed47ca50e5b135419eea492ab49641b985eda1ed8e61fdc741325fb2b",
+      "bytes": 113057,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "vbpl-14415",
+  "so_ky_hieu": "76/2007/QH11",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2007-03-23",
+  "ngay_hieu_luc": "2007-04-23",
+  "trich_yeu": "Về việc bổ sung dự án luật sửa đổi, bổ sung Điều 73 của Bộ luật lao động vào Chương trình xây dựng luật, pháp lệnh năm 2007",
+  "nguoi_ky": "Nguyễn Phú Trọng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14415",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "c62434e0bf57f7f0aab68e8a7b81e9a0217766d40b1a362617b4758aab7864c7",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/14415/noi-dung.html",
+        "sha256": "c62434e0bf57f7f0aab68e8a7b81e9a0217766d40b1a362617b4758aab7864c7",
+        "bytes": 6002,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/76-2007-qh11.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "QUỐC HỘI",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 76/2007/NQ-QH11",
+        "Hà Nội, ngày 02 tháng 04 năm 2007",
+        "NGHỊ QUYẾT",
+        "Về việc bổ sung dự án luật sửa đổi, bổ sung Điều 73 của Bộ luật lao",
+        "động vào Chương trình xây dựng luật, pháp lệnh năm 2007",
+        "________________________",
+        "QUỐC HỘI NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Căn cứ vào Hiến pháp nước Cộng hoà xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung theo Nghị quyết số 51/2001/QH10 ngày 25 tháng 12 năm 2001 của Quốc hội khoá X, kỳ họp thứ 10;",
+        "Căn cứ vào Luật tổ chức Quốc hội, Luật ban hành văn bản quy phạm pháp luật;",
+        "Sau khi xem xét Tờ trình số 899/UBTVQH11 ngày 20 tháng 3 năm 2007 của Uỷ ban thường vụ Quốc hội về việc bổ sung dự án Luật sửa đổi, bổ sung Điều 73 của Bộ luật Lao động vào Chương trình xây dựng luật, pháp lệnh năm 2007 và ý kiến của các vị đại biểu Quốc hội;",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Bổ sung dự án Luật sửa đổi, bổ sung Điều 73 của Bộ luật lao động vào Chương trình xây dựng luật, pháp lệnh năm 2007."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Giao Ủy ban thường vụ Quốc hội chỉ đạo việc triển khai thực hiện Chương trình xây dựng luật, pháp lệnh năm 2007 đã được điều chỉnh."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Nghị quyết này đã được Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam khoá XI, kỳ họp thứ 11 thông qua ngày 23 tháng 3 năm 2007./.",
+        "CHỦ TỊCH QUỐC HỘI",
+        "(Đã ký)",
+        "Nguyễn Phú Trọng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội",
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "10/2012/QH13",
+      "id": "congbao-2771"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "14415"
+  }
+}

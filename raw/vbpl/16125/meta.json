@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16125",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16125",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "83d0d19032c26306b533cbe21c6958053252feb5a4d4bc79dd47d8f58bdf2c9b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/04/2005",
+    "Ngày hiệu lực": "11/05/2005",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "27/2005/TT-BTC",
+    "Trích yếu": "Hướng dẫn giải ngân và cơ chế tài chính đối với Hạn mức tín dụng của Ngân hàng Đầu tư Bắc Âu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16125/noi-dung.html",
+      "sha256": "83d0d19032c26306b533cbe21c6958053252feb5a4d4bc79dd47d8f58bdf2c9b",
+      "bytes": 29544,
+      "content_type": "text/html"
+    }
+  ]
+}

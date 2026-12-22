@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "36508",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=36508",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f14cbb3d2b7660714e80a306d76f7fd185eaf2d786df6adb0c37016e031e9b81",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp, Bộ Nông nghiệp và Phát triển nông thôn, Uỷ ban Dân tộc và Miền núi, Hội Nông dân Việt Nam, Bộ Văn hoá và Thông tin",
+    "Loại văn bản": "Nghị quyết liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/09/1999",
+    "Ngày hiệu lực": "22/09/1999",
+    "Người ký": "Uông Chu Lưu, Nguyễn Văn Đẳng, Lù Văn Que, Lê Văn Nhẫn, Phan Khắc Hải",
+    "Số, ký hiệu": "01/1999/NQLT-TP-VHTT-NNPTNT-DTMN-ND",
+    "Trích yếu": "Về việc phối hợp phổ biến, giáo dục pháp luật cho cán bộ, nhân dân ở nông thôn, vùng cao, vùng sâu, vùng xa, vùng đồng bào dân tộc ít người"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/36508/noi-dung.html",
+      "sha256": "f14cbb3d2b7660714e80a306d76f7fd185eaf2d786df6adb0c37016e031e9b81",
+      "bytes": 12019,
+      "content_type": "text/html"
+    }
+  ]
+}

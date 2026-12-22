@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80085",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80085",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "797ca185567efb294d1144404f76849647b0e95405b3ba9e8fba805b142ad01c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/05/1988",
+    "Ngày hiệu lực": "01/05/1988",
+    "Người ký": "Hồ Tế, Trần Đình Hoan",
+    "Số, ký hiệu": "16 TT/LB/TC-LĐTBXH",
+    "Trích yếu": "Hướng dẫn tạm thời chế độ khen thưởng, đãi ngộ, về phát hiện, thăm dò, khai thác, bảo vệ vàng và đá quý khai thác từ lòng đất"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80085/noi-dung.html",
+      "sha256": "797ca185567efb294d1144404f76849647b0e95405b3ba9e8fba805b142ad01c",
+      "bytes": 22636,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10596",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10596",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a69d63be1905db743fd45b8a10a5c74fb8a05cd0699e83bbe0fc93f8fde9d937",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/01/1993",
+    "Ngày hiệu lực": "01/02/1993",
+    "Người ký": "Phan Văn Dĩnh",
+    "Số, ký hiệu": "06/TC-TCT",
+    "Trích yếu": "Quy định và hướng dẫn việc áp dụng thuế suất thuế xuất khẩu, thuế nhập khẩu đối với thiết bị toàn bộ, thiết bị lẻ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10596/noi-dung.html",
+      "sha256": "a69d63be1905db743fd45b8a10a5c74fb8a05cd0699e83bbe0fc93f8fde9d937",
+      "bytes": 18993,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107463",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107463",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a3dd2ceac39980e972f33e93d0289caa5689f1ecbf52195adc3ea5288793692a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/12/1990",
+    "Ngày hiệu lực": "10/12/1990",
+    "Người ký": "Lê Quý An",
+    "Số, ký hiệu": "63/TC/KHKT",
+    "Trích yếu": "Thông tư hướng dẫn chế độ quản lý tài chính đối với các hoạt động khoa học và công nghệ ở các tỉnh, thành và đặc khu trực thuộc Trung ương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107463/noi-dung.html",
+      "sha256": "a3dd2ceac39980e972f33e93d0289caa5689f1ecbf52195adc3ea5288793692a",
+      "bytes": 13996,
+      "content_type": "text/html"
+    }
+  ]
+}

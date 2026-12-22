@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17298",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17298",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e80b3390ef64a227b9eb31530016fd5afce0c4dcd13618edde2235f656d50c54",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/10/2005",
+    "Ngày hiệu lực": "08/11/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "36/2005/CT-TTg",
+    "Trích yếu": "Về tiếp tục chỉ đạo xây dựng cơ sở vững mạnh toàn diện để đáp ứng yêu cầu nhiệm vụ quốc phòng, an ninh trong tình hình mới"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17298/noi-dung.html",
+      "sha256": "e80b3390ef64a227b9eb31530016fd5afce0c4dcd13618edde2235f656d50c54",
+      "bytes": 29709,
+      "content_type": "text/html"
+    }
+  ]
+}

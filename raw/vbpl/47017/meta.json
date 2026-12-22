@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "47017",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=47017",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6f7a3118e6af8b22a15e288a153a279ddab625052e161b9eed05c64a0b28fad5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/12/2014",
+    "Ngày hiệu lực": "01/02/2015",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "192/2014/TT-BTC",
+    "Trích yếu": "Quy định bổ sung hệ thống mục lục ngân sách nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/47017/noi-dung.html",
+      "sha256": "6f7a3118e6af8b22a15e288a153a279ddab625052e161b9eed05c64a0b28fad5",
+      "bytes": 8539,
+      "content_type": "text/html"
+    }
+  ]
+}

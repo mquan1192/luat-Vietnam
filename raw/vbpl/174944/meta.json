@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "174944",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=174944",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9874c0093338a3da8f0e56a867492643767aec871381864f7114d137fb439c68",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/02/2024",
+    "Ngày hiệu lực": "01/02/2024",
+    "Người ký": "Đại tướng Tô Lâm",
+    "Số, ký hiệu": "06/2024/TT-BCA",
+    "Trích yếu": "Bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Công an ban hành, liên tịch ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/174944/noi-dung.html",
+      "sha256": "9874c0093338a3da8f0e56a867492643767aec871381864f7114d137fb439c68",
+      "bytes": 22975,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17408",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17408",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fb93c7d1cb7f267d145529df21a0e344d424f171cc11e686abaa93652b654537",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/09/2005",
+    "Ngày hiệu lực": "23/10/2005",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "31/2005/CT-TTg",
+    "Trích yếu": "Về tăng cường công tác bảo đảm trật tự, an toàn giao thông đường thủy nội địa"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17408/noi-dung.html",
+      "sha256": "fb93c7d1cb7f267d145529df21a0e344d424f171cc11e686abaa93652b654537",
+      "bytes": 20177,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "156244",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=156244",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0c313b5e67a86dd3025dcc9edd4f22d8f6c234a094420f90833501efcd876dd3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/07/2022",
+    "Ngày hiệu lực": "12/09/2022",
+    "Người ký": "Võ Thành Hưng",
+    "Số, ký hiệu": "47/2022/TT-BTC",
+    "Trích yếu": "Hướng dẫn xây dựng dự toán ngân sách nhà nước năm 2023, kế hoạch tài chính - ngân sách nhà nước 03 năm 2023 - 2025"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/156244/noi-dung.html",
+      "sha256": "0c313b5e67a86dd3025dcc9edd4f22d8f6c234a094420f90833501efcd876dd3",
+      "bytes": 177004,
+      "content_type": "text/html"
+    }
+  ]
+}

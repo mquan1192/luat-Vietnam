@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2417",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2417",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "09271c18a5af999841261c5956a0338ffe7b9fa3266e822b234019e35f21810a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/09/1988",
+    "Ngày hiệu lực": "03/10/1989",
+    "Người ký": "Phạm Tâm Long",
+    "Số, ký hiệu": "10-TT/BNV(C13)",
+    "Trích yếu": "Hướng dẫn việc cấp và sử dụng giấy chứng nhận làm nghề trên biển"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2417/noi-dung.html",
+      "sha256": "09271c18a5af999841261c5956a0338ffe7b9fa3266e822b234019e35f21810a",
+      "bytes": 13319,
+      "content_type": "text/html"
+    }
+  ]
+}

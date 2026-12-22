@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8630",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8630",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d39725a7c85035040ebe3dd54a0059b865cb79ec6d60d6c100d9a62fdcb25eeb",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/03/1997",
+    "Ngày hiệu lực": "12/04/1997",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "27/CP",
+    "Trích yếu": "Về ứng dụng và phát triển công nghệ tự động hóa phục vụ công nghiệp hóa, hiện đại hóa đất nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8630/noi-dung.html",
+      "sha256": "d39725a7c85035040ebe3dd54a0059b865cb79ec6d60d6c100d9a62fdcb25eeb",
+      "bytes": 31874,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -153,5 +153,12 @@
       "so_ky_hieu": "24/L/CTN",
       "id": "vanban-1832"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2004-07-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "23290"
+  }
 }

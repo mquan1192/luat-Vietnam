@@ -448,5 +448,12 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng",
     "Giáo dục, khoa học, thông tin"
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2025-12-30",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "14355"
+  }
 }

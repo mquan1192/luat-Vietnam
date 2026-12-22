@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9255",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9255",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "902b3ce3568aece840e87f938fcfdb419f391c4ec4ee5babb1aaa2a3be5087fe",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/01/1996",
+    "Ngày hiệu lực": "03/01/1996",
+    "Người ký": "Cao Sĩ Kiêm",
+    "Số, ký hiệu": "01/CT-NH20",
+    "Trích yếu": "Về mở rộng dịch vụ thanh toán của ngân hàng trong khu vực dân cư"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9255/noi-dung.html",
+      "sha256": "902b3ce3568aece840e87f938fcfdb419f391c4ec4ee5babb1aaa2a3be5087fe",
+      "bytes": 11381,
+      "content_type": "text/html"
+    }
+  ]
+}

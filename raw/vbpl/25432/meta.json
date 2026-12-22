@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25432",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25432",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "19c7da332d533428e3ce2ce3e8ea74b4d53568e99fbfc37cd87d9b048fb6a356",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/08/2008",
+    "Ngày hiệu lực": "23/09/2008",
+    "Người ký": "Trần Văn Tuấn",
+    "Số, ký hiệu": "05/2008/TT-BNV",
+    "Trích yếu": "Hướng dẫn về biển tên cơ quan hành chính nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25432/noi-dung.html",
+      "sha256": "19c7da332d533428e3ce2ce3e8ea74b4d53568e99fbfc37cd87d9b048fb6a356",
+      "bytes": 32152,
+      "content_type": "text/html"
+    }
+  ]
+}

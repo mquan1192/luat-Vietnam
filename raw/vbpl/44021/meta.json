@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "44021",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=44021",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3432a52133a2e68347f26394387ff6237633043aa107dad1b3e49b0d6796aefc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/03/2014",
+    "Ngày hiệu lực": "12/05/2014",
+    "Người ký": "Cao Đức Phát",
+    "Số, ký hiệu": "08/2014/TT-BNNPTTN",
+    "Trích yếu": "Hướng dẫn thực hiện một số điều của Quyết định số 68/2013/QĐ-TTg ngày 14/11/2013 của Thủ tướng Chính phủ về chính sách hỗ trợ nhằm giảm tổn thất trong nông nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/44021/noi-dung.html",
+      "sha256": "3432a52133a2e68347f26394387ff6237633043aa107dad1b3e49b0d6796aefc",
+      "bytes": 12911,
+      "content_type": "text/html"
+    }
+  ]
+}

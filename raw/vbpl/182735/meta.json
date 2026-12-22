@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "182735",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=182735",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f9fcc7aebff4c79e3dd855b44dfe7b8cb4ef5f7d46b1aa4de572e7816766357e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/10/2025",
+    "Ngày hiệu lực": "14/11/2025",
+    "Người ký": "Thượng tướng Võ Minh Lương",
+    "Số, ký hiệu": "109/2025/TT-BQP",
+    "Trích yếu": "quy định tặng Kỷ niệm chương “Vì sự nghiệp gìn giữ hòa bình Liên hợp quốc”"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/182735/noi-dung.html",
+      "sha256": "f9fcc7aebff4c79e3dd855b44dfe7b8cb4ef5f7d46b1aa4de572e7816766357e",
+      "bytes": 35946,
+      "content_type": "text/html"
+    }
+  ]
+}

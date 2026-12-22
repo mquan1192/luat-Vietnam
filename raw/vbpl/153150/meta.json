@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "153150",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=153150",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6605d8d9bd1e0eb777748bb4b65d2e4258c8676dae473db5b1bd825ccbc6ae0b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/12/2021",
+    "Ngày hiệu lực": "22/01/2022",
+    "Người ký": "Đại tướng Tô Lâm",
+    "Số, ký hiệu": "119/2021/TT-BCA",
+    "Trích yếu": "Quy định biểu mẫu, giấy tờ, sổ sách về điều tra hình sự"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/153150/noi-dung.html",
+      "sha256": "6605d8d9bd1e0eb777748bb4b65d2e4258c8676dae473db5b1bd825ccbc6ae0b",
+      "bytes": 9768,
+      "content_type": "text/html"
+    }
+  ]
+}

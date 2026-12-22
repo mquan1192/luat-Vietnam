@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22429",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22429",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "393eba9b7e98fa96142a4ca802166c046336bab749aeda9f51390fa2708c9ceb",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/06/2002",
+    "Ngày hiệu lực": "11/06/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "13/2002/CT-TTg",
+    "Trích yếu": "Về việc triển khai thực hiện Pháp lệnh phí và lệ phí và Nghị định số 57/2002/NĐ-CP ngày 03 tháng 6 năm 2002 của Chính phủ quy định chi tiết thi hành Pháp lệnh phí và lệ phí"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22429/noi-dung.html",
+      "sha256": "393eba9b7e98fa96142a4ca802166c046336bab749aeda9f51390fa2708c9ceb",
+      "bytes": 13004,
+      "content_type": "text/html"
+    }
+  ]
+}

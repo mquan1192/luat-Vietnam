@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "170133",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=170133",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "024a9fee5b837eed2f3044b19cddfbf17e2cf354e14dd6f026680257e304e408",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/01/2024",
+    "Ngày hiệu lực": "01/03/2024",
+    "Người ký": "Đại tướng Tô Lâm",
+    "Số, ký hiệu": "03/2024/TT-BCA",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 42/2017/TT-BCA ngày 20 tháng 10 năm 2017 của Bộ trưởng Bộ Công an quy định chi tiết một số điều của Nghị định số 96/2016/NĐ-CP ngày 01 tháng 7 năm 2016 quy định điều kiện về an ninh, trật tự đối với một số ngành, nghề đầu tư kinh doanh có điều kiện, Thông tư số 43/2017/TT-BCA ngày 20 tháng 10 năm 2017 của Bộ trưởng Bộ Công an quy định về trình tự cấp, thu hồi Giấy chứng nhận đủ điều kiện về an ninh, trật tự và sát hạch, cấp Chứng chỉ nghiệp vụ bảo vệ, Thông tư số 45/2017/TT-BCA ngày 20 tháng 10 năm 2017 của Bộ trưởng Bộ Công an quy định về trình tự đăng ký mẫu con dấu, thu hồi và hủy con dấu, hủy giá trị sử dụng con dấu, kiểm tra việc quản lý và sử dụng con dấu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/170133/noi-dung.html",
+      "sha256": "024a9fee5b837eed2f3044b19cddfbf17e2cf354e14dd6f026680257e304e408",
+      "bytes": 67791,
+      "content_type": "text/html"
+    }
+  ]
+}

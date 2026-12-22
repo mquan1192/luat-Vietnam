@@ -180,10 +180,20 @@
   ],
   "bi_tac_dong": [
     {
+      "loai": "sua_doi",
+      "so_ky_hieu": "34/2020/NĐ-CP",
+      "id": "vbpl-143481"
+    },
+    {
       "loai": "thay_the",
       "so_ky_hieu": "60/2022/NĐ-CP",
       "id": "congbao-37861"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het_mot_phan",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "137249"
+  }
 }

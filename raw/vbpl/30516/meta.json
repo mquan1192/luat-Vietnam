@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "30516",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=30516",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2013c059038b789fb78d730b2232dd5c484fa716fa5ca46dc07287955bb7c047",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/03/2012",
+    "Ngày hiệu lực": "07/03/2012",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "06/NQ-CP",
+    "Trích yếu": "Ban hành Chương trình hành động của Chính phủ nhiệm kỳ 2011-2016"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/30516/noi-dung.html",
+      "sha256": "2013c059038b789fb78d730b2232dd5c484fa716fa5ca46dc07287955bb7c047",
+      "bytes": 59076,
+      "content_type": "text/html"
+    }
+  ]
+}

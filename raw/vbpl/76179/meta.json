@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "76179",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=76179",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f11b140d35ceac37030d546d7b332b9020e2aac518818c7d3ba02cf0a3633778",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thuỷ sản",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/01/2004",
+    "Ngày hiệu lực": "16/01/2004",
+    "Người ký": "Nguyễn Việt Thắng",
+    "Số, ký hiệu": "01/2004/CT-BTS",
+    "Trích yếu": "Về việc tăng cường quản lý tôm chân trắng ở Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/76179/noi-dung.html",
+      "sha256": "f11b140d35ceac37030d546d7b332b9020e2aac518818c7d3ba02cf0a3633778",
+      "bytes": 12523,
+      "content_type": "text/html"
+    }
+  ]
+}

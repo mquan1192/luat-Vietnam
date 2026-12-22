@@ -1,0 +1,59 @@
+{
+  "id": "vbpl-19619",
+  "so_ky_hieu": "26/2004/CT-TTg",
+  "loai": "Chỉ thị",
+  "co_quan": "Thủ tướng Chính phủ",
+  "ngay_ban_hanh": "2004-07-05",
+  "ngay_hieu_luc": "2004-07-28",
+  "trich_yeu": "Về việc tăng cường công tác phòng, chống dịchSốt xuất huyết",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19619",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "2f504177153c9dcf367ff4b68b0bb0b662be18a9d0da38a5c0f818d3eab15254",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/19619/noi-dung.html",
+        "sha256": "2f504177153c9dcf367ff4b68b0bb0b662be18a9d0da38a5c0f818d3eab15254",
+        "bytes": 11878,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/chi-thi/26-2004-ct-ttg.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| THỦ TƯỚNG CHÍNH PHỦ ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 26/2004/CT-TTg | Hà Nội, ngày 05 tháng 7 năm 2004 |",
+        "CHỈ THỊ",
+        "Về việc tăng cường công tác phòng, chống dịch Sốt xuất huyết",
+        "____________________",
+        "Theo thông báo của Tổ chức Y tế Thế giới, dịch Sốt xuất huyết tại một số quốc gia trong khu vực châu á hiện diễn biến phức tạp và đang có chiều hướng gia tăng. Tại Indonexia, từ ngày 01 tháng 01 đến ngày 01 tháng 6 năm 2004 đã ghi nhận 59.321 trường hợp mắc bệnh tại 30 tỉnh, trong đó có 669 trường hợp tử vong, tỷ lệ chết so với số mắc bệnh là 1,27%. Một số nước trong khu vực châu á cũng ghi nhận tỷ lệ bệnh nhân chết cao như Philipines (0,7%), Srilanka (0,6%).",
+        "Tại nước ta, theo báo cáo của Bộ Y tế, dịch Sốt xuất huyết vẫn tiếp tục diễn biến với nguy cơ ngày càng lan rộng và phức tạp, đặc biệt ở các tỉnh phía Nam. Tính đến ngày 24 tháng 6 năm 2004 cả nước đã ghi nhận 20.101 trường hợp mắc, 35 trường hợp tử vong, số mắc bệnh tăng 104,8% so với cùng kỳ năm 2003.",
+        "Tiếp theo công văn hoả tốc số 828/CP-VX ngày 15 tháng 6 năm 2004 của Thủ tướng Chính phủ về chỉ đạo công tác phòng, chống dịch bệnh cho người, để khẩn trương tiếp tục đẩy mạnh các biện pháp dập dịch, không để bùng phát thành dịch lớn, Thủ tướng Chính phủ chỉ thị:",
+        "1. Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương trực tiếp chỉ đạo ủy ban nhân dân cấp dưới triển khai ngay và ký cam kết dập dịch khẩn cấp trong địa bàn phụ trách; huy động các ban, ngành, đoàn thể phối hợp với ngành y tế triển khai các chiến dịch diệt muỗi, bọ gậy (lăng quăng) phòng sốt xuất huyết, có biện pháp xử lý kiên quyết đối với các địa phương cấp huyện, cấp xã để dịch lan rộng, kéo dài. Có kế hoạch cân đối ngân sách, huy động nguồn lực của địa phương để chi cho các hoạt động phòng, chống dịch;",
+        "2. Các Bộ trưởng: Kế hoạch và Đầu tư, Tài chính phối hợp với Bộ trưởng Bộ Y tế dự toán nguồn kinh phí và khẩn trương bổ sung kinh phí kịp thời cho công tác phòng, chống dịch đạt hiệu quả;",
+        "3. Bộ trưởng Bộ Y tế tiếp tục chỉ đạo các Sở Y tế, các đơn vị trực thuộc tiếp tục kiểm tra, kiểm soát chặt chẽ, phát hiện sớm, điều trị kịp thời các ca bệnh; có kế hoạch thu dung, phân tuyến điều trị, tránh tình trạng quá tải tại các bệnh viện tuyến trên; chuẩn bị mọi nguồn lực, thuốc, dịch truyền để xử lý kịp thời khi xảy ra dịch lớn; phối hợp với Chủ tịch ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Bộ trưởng Bộ Văn hóa - Thông tin, Bộ trưởng Bộ Giáo dục và Đào tạo chỉ đạo việc triển khai chiến dịch diệt bọ gậy (lăng quăng) triệt để, sâu rộng đến từng hộ gia đình dưới sự hướng dẫn chuyên môn của ngành y tế;",
+        "4. Bộ trưởng Bộ Giáo dục và Đào tạo chỉ đạo các Sở Giáo dục và Đào tạo huy động học sinh các trường phổ thông cơ sở, phổ thông trung học tham gia các hoạt động diệt muỗi, bọ gậy, (lăng quăng) tại gia đình và cộng đồng theo hướng dẫn của y tế, coi đây là một nội dung sinh hoạt hè của học sinh các cấp;",
+        "5. Bộ trưởng Bộ Văn hóa - Thông tin phối hợp với các Bộ, ngành liên quan, ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, các tổ chức chính trị - xã hội, các đoàn thể nhân dân tăng cường công tác thông tin, giáo dục, truyền thông với các hình thức đa dạng, phong phú, nhằm nâng cao nhận thức của cộng đồng trong công tác phòng, chống sốt xuất huyết;",
+        "6. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm chỉ đạo và thực hiện nghiêm túc Chỉ thị này và thường xuyên báo cáo kết quả thực hiện gửi về Bộ Y tế để tổng hợp báo cáo Thủ tướng Chính phủ ./.",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "19619"
+  }
+}

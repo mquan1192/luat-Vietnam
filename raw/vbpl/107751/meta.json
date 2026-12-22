@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107751",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107751",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "795da4263f04b887d77f3d029b373f42adc4517422dece4f10d7fa7ce15babf6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/02/1999",
+    "Ngày hiệu lực": "31/12/1998",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "13/1999/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ tài chính áp dụng thí điểm tại khu vực cửa khẩu Hà Tiên tỉnh Kiên Giang"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107751/noi-dung.html",
+      "sha256": "795da4263f04b887d77f3d029b373f42adc4517422dece4f10d7fa7ce15babf6",
+      "bytes": 25384,
+      "content_type": "text/html"
+    }
+  ]
+}

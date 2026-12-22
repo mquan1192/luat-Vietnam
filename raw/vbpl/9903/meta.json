@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9903",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9903",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "50f895317c7e17ed5ed9a6cd1833d60d1fef1ca8e2547256da2e0d33bd589198",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/05/1995",
+    "Ngày hiệu lực": "27/05/1995",
+    "Người ký": "Nguyễn Khánh",
+    "Số, ký hiệu": "323/TTg",
+    "Trích yếu": "Về việc các ngành, các cấp chính quyền kiểm điểm tình hình thực hiện Nghị quyết Hội nghị lần thứ 8 (NQ8B) Ban chấp hành Trung ương Đảng (khoá VI) \"Đổi mới công tác quần chúng của Đảng, tăng cường mối quan hệ giữa Đảng và dân\""
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9903/noi-dung.html",
+      "sha256": "50f895317c7e17ed5ed9a6cd1833d60d1fef1ca8e2547256da2e0d33bd589198",
+      "bytes": 7736,
+      "content_type": "text/html"
+    }
+  ]
+}

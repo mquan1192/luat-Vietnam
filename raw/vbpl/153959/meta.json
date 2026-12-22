@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "153959",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=153959",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "31e513661067b1dd3a2eefd4cae0f57eca98f23525531159a72d6df8fddebc30",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/10/2019",
+    "Ngày hiệu lực": "01/12/2019",
+    "Người ký": "Thượng tướng Trần Đơn",
+    "Số, ký hiệu": "157/2019/TT-BQP",
+    "Trích yếu": "hướng dẫn thực hiện quyền, trách nhiệm của đại diện chủ sở hữu đối với doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ và phần vốn nhà nước tại doanh nghiệp do Bộ Quốc phòng quyết định thành lập hoặc được giao quản lý"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/153959/noi-dung.html",
+      "sha256": "31e513661067b1dd3a2eefd4cae0f57eca98f23525531159a72d6df8fddebc30",
+      "bytes": 77429,
+      "content_type": "text/html"
+    }
+  ]
+}

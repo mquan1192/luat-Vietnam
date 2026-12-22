@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12178",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12178",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "daba978a45bc45de0d28c95eb72d0331302f51ad26fa96534abec4c716638110",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/03/2009",
+    "Ngày hiệu lực": "11/05/2009",
+    "Người ký": "Bùi Bá Bổng",
+    "Số, ký hiệu": "17/2009/TT-BNN",
+    "Trích yếu": "Ban hành \"Danh mục bổ sung phân bón được phép sản xuất, kinh doanh và sử dụng ở Việt Nam\""
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12178/noi-dung.html",
+      "sha256": "daba978a45bc45de0d28c95eb72d0331302f51ad26fa96534abec4c716638110",
+      "bytes": 5800,
+      "content_type": "text/html"
+    }
+  ]
+}

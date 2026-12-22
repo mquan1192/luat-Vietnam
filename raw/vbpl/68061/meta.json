@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "68061",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=68061",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1eb805be863a3bea3dd6d645737638b087168af7edaa88002a8aa7544000c627",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Ngoại giao, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/08/2012",
+    "Ngày hiệu lực": "01/10/2012",
+    "Người ký": "Hồ Xuân Sơn, Trần Anh Tuấn",
+    "Số, ký hiệu": "03/2012/TTLT-BNG-BNV",
+    "Trích yếu": "Hướng dẫn về quản lý, điều hành hoạt động của cán bộ biệt phái tại các cơ quan đại diện nước Cộng hòa xã hội chủ nghĩa Việt Nam ở nước ngoài"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/68061/noi-dung.html",
+      "sha256": "1eb805be863a3bea3dd6d645737638b087168af7edaa88002a8aa7544000c627",
+      "bytes": 27203,
+      "content_type": "text/html"
+    }
+  ]
+}

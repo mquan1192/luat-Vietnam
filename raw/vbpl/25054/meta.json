@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25054",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25054",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2ebd6d3b2b1b02d9f8db6dd302334ed9fe4ebd521e8a13fbf3391dfd5eb0c925",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/03/2010",
+    "Ngày hiệu lực": "17/04/2010",
+    "Người ký": "Phạm Sỹ Danh, Nguyễn Quân",
+    "Số, ký hiệu": "28/2010/TTLT-BTC-BKHCN",
+    "Trích yếu": "Hướng dẫn quản lý và sử dụng kinh phí đối với hoạt động kiểm tra nhà nước về chất lượng sản phẩm, hàng hoá"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25054/noi-dung.html",
+      "sha256": "2ebd6d3b2b1b02d9f8db6dd302334ed9fe4ebd521e8a13fbf3391dfd5eb0c925",
+      "bytes": 42143,
+      "content_type": "text/html"
+    }
+  ]
+}

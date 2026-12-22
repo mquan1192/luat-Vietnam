@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108274",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108274",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6b5f636b00f21642b3af966ade1679e2236b4c8ff138f2fa4a4d64d43ff84d06",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/01/1997",
+    "Ngày hiệu lực": "15/01/1997",
+    "Người ký": "Lý Tài Luận",
+    "Số, ký hiệu": "30 TT/LB",
+    "Trích yếu": "Hướng dẫn cách trích nộp kinh phí vào quỹ bảo hiểm xã hội do Tổng công đoàn Việt nam quản lý"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108274/noi-dung.html",
+      "sha256": "6b5f636b00f21642b3af966ade1679e2236b4c8ff138f2fa4a4d64d43ff84d06",
+      "bytes": 39672,
+      "content_type": "text/html"
+    }
+  ]
+}

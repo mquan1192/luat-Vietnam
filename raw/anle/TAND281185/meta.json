@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND281185",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND281185",
+  "fetched_at": "2026-12-22T01:10:32.146213181Z",
+  "page_sha256": "6dc88dcafd17b54f7f93e0e17405fcc21a6177922d50eb869394c84c4e7acc36",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Hôn nhân & Gia đình",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "07/09/2022",
+    "Ngày công bố": "14/10/2022",
+    "Ngày hiệu lực": "14/10/2022",
+    "Số, ký hiệu": "54/2022/AL",
+    "Trích yếu": "Về xác định quyền nuôi con dưới 36 tháng tuổi trong trường hợp người mẹ không trực tiếp chăm sóc, nuôi dưỡng, giáo dục con",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "54-2022-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND281185",
+      "path": "raw/anle/TAND281185/54-2022-AL.pdf",
+      "sha256": "6dc88dcafd17b54f7f93e0e17405fcc21a6177922d50eb869394c84c4e7acc36",
+      "bytes": 303833,
+      "content_type": "application/pdf"
+    }
+  ]
+}

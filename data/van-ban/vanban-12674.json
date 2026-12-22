@@ -503,7 +503,22 @@
   "quan_he": [
     {
       "loai": "thay_the",
-      "so_ky_hieu": "22/CP"
+      "so_ky_hieu": "22/CP",
+      "id": "vbpl-9409"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "98/2007/NĐ-CP",
+      "id": "vanban-27555"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2007-07-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "20652"
+  }
 }

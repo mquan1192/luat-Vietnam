@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "67573",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=67573",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1917187dbba0f40244bc68a1522561b6a33214c0e34a69f665c56033df0e6975",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường, Bộ Nội vụ, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/04/2015",
+    "Ngày hiệu lực": "19/05/2015",
+    "Người ký": "Trần Hồng Hà, Trần Anh Tuấn, Nguyễn Hữu Chí",
+    "Số, ký hiệu": "16/2015/TTLT-BTNMT-BNV-BTC",
+    "Trích yếu": "Hướng dẫn chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức và cơ chế hoạt động của Trung tâm phát triển quỹ đất trực thuộc Sở Tài nguyên và Môi trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/67573/noi-dung.html",
+      "sha256": "1917187dbba0f40244bc68a1522561b6a33214c0e34a69f665c56033df0e6975",
+      "bytes": 36974,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "vbpl-9909",
+  "so_ky_hieu": "33/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1995-05-23",
+  "ngay_hieu_luc": "1995-05-23",
+  "trich_yeu": "Về việc sửa đổi khoản 1 Điều 6 của Nghị định 95/CP ngày 27/8/1994 về thu một phần viện phí",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9909",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "88dc68d6d2bfabde511cd54870dea61ba664b1b87727a22c5c18f4bbd227b98c",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/9909/noi-dung.html",
+        "sha256": "88dc68d6d2bfabde511cd54870dea61ba664b1b87727a22c5c18f4bbd227b98c",
+        "bytes": 5281,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/33-cp-1995.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| THỦ TƯỚNG CHÍNH PHỦ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "| Số: 33-CP | Hà Nội, ngày 23 tháng 5 năm 1995 |",
+        "NGHỊ ĐỊNH",
+        "Về việc sửa đổi khoản 1, điều 6 của Nghị định 95/CP ngày 27/8/1994 về thu một phần viện phí",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30/9/1992;",
+        "Theo đề nghị của Bộ trưởng Bộ Y tế,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay sửa đổi khoản 1 Điều 6 Nghị định số 95/CP ngày 27/8/94 về việc thu một phần viện phí như sau:",
+        "Khoản thu một phần viện phí cả tiền viện phí do cơ quan Bảo hiểm y tế trả cho người bệnh là nguồn thu của ngân sách Nhà nước, được sử dụng theo quy định sau:",
+        "- 70% sử dụng cho cơ sở khám bệnh, chữa bệnh thu khoản viện phí đó để bổ sung kinh phí mua thuốc, máu, dịch truyền, hoá chất, phim X quang, vật tư, trang thiết bị, dụng cụ y tế phục vụ người bệnh kịp thời.",
+        "- 30% dành để khen thưởng cho cán bộ công nhân viên có tinh thần trách nhiệm cao đối với người bệnh và hoàn thành tốt nhiệm vụ chuyên môn; trong đó đơn vị trích từ 2 - 5% để nộp cho cơ quan chủ quản (Bộ Y tế, Sở Y tế, Bộ, ngành) để lập quỹ hỗ trợ và khen thưởng cho các đơn vị, cá nhân có thành tích trong công tác khám bệnh và các Bệnh viện không có điều kiện thu viện phí."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Bộ trưởng Bộ Y tế, Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội, Trưởng ban Ban Vật giá Chính phủ chịu trách nhiệm hướng dẫn, tổ chức việc thực hiện Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Võ Văn Kiệt"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "95/CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "43/2006/NĐ-CP",
+      "id": "vanban-15218"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "9909"
+  }
+}

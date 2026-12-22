@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7492",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7492",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6e2e7c8c0676299007eab36c4d605f68a47181751066ecc4d28fcda7350b739b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hoá và Thông tin",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/09/1998",
+    "Ngày hiệu lực": "27/09/1998",
+    "Người ký": "Nguyễn Khoa Điềm",
+    "Số, ký hiệu": "05/1998/TT-BVHTT",
+    "Trích yếu": "Hướng dẫn thi hành một số quy định của Hiệp định giữa Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Hợp chủng Quốc Hoa Kỳ về thiết lập quan hệ quyền tác giả"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7492/noi-dung.html",
+      "sha256": "6e2e7c8c0676299007eab36c4d605f68a47181751066ecc4d28fcda7350b739b",
+      "bytes": 16314,
+      "content_type": "text/html"
+    }
+  ]
+}

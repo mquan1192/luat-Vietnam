@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "147276",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=147276",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6d321e82fc02d224e87eaf25831119dd40cade65ef48ce713b508bd18e559993",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "15/02/2021",
+    "Người ký": "Nguyễn Thanh Long",
+    "Số, ký hiệu": "29/2020/TT-BYT",
+    "Trích yếu": "sửa đổi, bổ sung và bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Y tế ban hành, liên tịch ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/147276/noi-dung.html",
+      "sha256": "6d321e82fc02d224e87eaf25831119dd40cade65ef48ce713b508bd18e559993",
+      "bytes": 70183,
+      "content_type": "text/html"
+    }
+  ]
+}

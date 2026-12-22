@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "166148",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=166148",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e8178578f39f4bc8ccc15586b456d15d02b15d5679d4fe9e85412586533c739a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/07/2023",
+    "Ngày hiệu lực": "01/10/2023",
+    "Người ký": "Lê Công Thành",
+    "Số, ký hiệu": "06/2023/TT-BTNMT",
+    "Trích yếu": "Hướng dẫn lồng ghép nội dung ứng phó với biến đổi khí hậu vào chiến lược, quy hoạch"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/166148/noi-dung.html",
+      "sha256": "e8178578f39f4bc8ccc15586b456d15d02b15d5679d4fe9e85412586533c739a",
+      "bytes": 62351,
+      "content_type": "text/html"
+    }
+  ]
+}

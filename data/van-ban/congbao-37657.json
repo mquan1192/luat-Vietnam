@@ -391,5 +391,12 @@
     "Bộ máy nhà nước, cán bộ, công chức",
     "Tài chính, thuế, ngân hàng"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "115/2025/UBTVQH15",
+      "id": "vbpl-186664"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

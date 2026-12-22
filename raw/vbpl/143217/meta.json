@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "143217",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=143217",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9c2c25cdf8ce4a30f8e9381e83269a107215f37e78e85de0de01091293163a3f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/07/2020",
+    "Ngày hiệu lực": "01/09/2020",
+    "Số, ký hiệu": "66/2020/TT-BTC",
+    "Trích yếu": "Ban hành Quy chế mẫu về kiểm toán nội bộ áp dụng cho doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/143217/noi-dung.html",
+      "sha256": "9c2c25cdf8ce4a30f8e9381e83269a107215f37e78e85de0de01091293163a3f",
+      "bytes": 6288,
+      "content_type": "text/html"
+    }
+  ]
+}

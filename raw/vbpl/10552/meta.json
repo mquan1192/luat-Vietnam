@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10552",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10552",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0a94d29e5fe0b9a1d9a9dfa877245d73c537e1deaba93cecaf915dbd28ac0eab",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Xây dựng",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/02/1993",
+    "Ngày hiệu lực": "10/02/1993",
+    "Người ký": "Hồ Tế, Ngô Xuân Lộc",
+    "Số, ký hiệu": "08/LB-TT",
+    "Trích yếu": "Hướng dẫn việc thu và quản lý sử dụng tiền thu về cho thuê nhà ở thuộc sở hữu Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10552/noi-dung.html",
+      "sha256": "0a94d29e5fe0b9a1d9a9dfa877245d73c537e1deaba93cecaf915dbd28ac0eab",
+      "bytes": 51886,
+      "content_type": "text/html"
+    }
+  ]
+}

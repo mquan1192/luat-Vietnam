@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "42148",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=42148",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "19bbef4caabb5bbcc84078823e5d2fcc3cfe983e2c6c46f17099a3b10950725f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/11/2011",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "Đinh La Thăng",
+    "Số, ký hiệu": "56/2011/TT-BGTVT",
+    "Trích yếu": "Về việc ban hành 06 quy chuẩn kỹ thuật quốc gia về phương tiện cơ giới đường bộ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/42148/noi-dung.html",
+      "sha256": "19bbef4caabb5bbcc84078823e5d2fcc3cfe983e2c6c46f17099a3b10950725f",
+      "bytes": 10476,
+      "content_type": "text/html"
+    }
+  ]
+}

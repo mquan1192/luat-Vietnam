@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110953",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110953",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "426daf52255b96bb091ff6920b122cba41e55ad3c19d7558273cdcdf5b9af226",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/02/2016",
+    "Ngày hiệu lực": "15/04/2016",
+    "Người ký": "Nguyễn Hữu Chí",
+    "Số, ký hiệu": "32/2016/TT-BTC",
+    "Trích yếu": "Về việc tiếp tục áp dụng định mức phí nhập, xuất và bảo quản hạt giống rau và thuốc bảo vệ thực vật dự trữ quốc gia do Bộ Nông nghiệp và Phát triển nông thôn quản lý tại Thông tư số 21/2013/TT-BTC, Thông tư số 22/2013/TT-BTC đến hết năm 2016"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110953/noi-dung.html",
+      "sha256": "426daf52255b96bb091ff6920b122cba41e55ad3c19d7558273cdcdf5b9af226",
+      "bytes": 7213,
+      "content_type": "text/html"
+    }
+  ]
+}

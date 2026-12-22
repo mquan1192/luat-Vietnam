@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "43829",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=43829",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8b7f4fc26355f263c88dc8ba1de973b3a7c1857fbfc8ed49b0f435841f094f63",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/10/2013",
+    "Ngày hiệu lực": "15/12/2013",
+    "Người ký": "Bùi Hồng Lĩnh, Thượng tướng Nguyễn Thành Cung",
+    "Số, ký hiệu": "28/2013/TTLT-BLĐTBXH-BQP",
+    "Trích yếu": "Hướng dẫn xác nhận liệt sĩ, thương binh, người hưởng chính sách như thương binh trong chiến tranh không còn giấy tờ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/43829/noi-dung.html",
+      "sha256": "8b7f4fc26355f263c88dc8ba1de973b3a7c1857fbfc8ed49b0f435841f094f63",
+      "bytes": 88379,
+      "content_type": "text/html"
+    }
+  ]
+}

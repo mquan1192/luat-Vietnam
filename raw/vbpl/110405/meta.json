@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "110405",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110405",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5827a144717663411cc6ef0c29147b8b0852344a4f6741f1c8cf3e783273df18",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Xây dựng",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/02/1993",
+    "Người ký": "Hồ Tế, Ngô Xuân Lộc",
+    "Số, ký hiệu": "6-LBTT",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện Quyết định của Thủ tướng Chính phủ số 33-TTg ngày 5-2-1993 về chuyển việc quản lý quỹ nhà ở thuộc sở hữu Nhà nước sang phương thức kinh doanh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110405/noi-dung.html",
+      "sha256": "5827a144717663411cc6ef0c29147b8b0852344a4f6741f1c8cf3e783273df18",
+      "bytes": 22510,
+      "content_type": "text/html"
+    }
+  ]
+}

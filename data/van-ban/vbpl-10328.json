@@ -1,0 +1,85 @@
+{
+  "id": "vbpl-10328",
+  "so_ky_hieu": "43/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1994-05-28",
+  "ngay_hieu_luc": "1994-05-28",
+  "trich_yeu": "Về việc thành lập xã Tân Hà, xã Tân Hoà thuộc huyện Tân Châu, tỉnh Tây Ninh.",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10328",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "6fca1f1f0e4e2c5d5954e3428e57f7cbb097ea298e68c2ba3ec8dd326e03627a",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/10328/noi-dung.html",
+        "sha256": "6fca1f1f0e4e2c5d5954e3428e57f7cbb097ea298e68c2ba3ec8dd326e03627a",
+        "bytes": 7627,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/43-cp-1994.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 43/CP",
+        "Hà Nội, ngày 28 tháng 5 năm 1994",
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 43/CP NGÀY 28/5/1994 VỀ VIỆC THÀNH LẬP XÃ TÂN",
+        "HÀ, XÃ TÂN HÒA THUỘC HUYỆN TÂN CHÂU, TỈNH TÂY NINH",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Theo đề nghị của Uỷ ban nhân dân tỉnh Tây Ninh và Ban Tổ chức - Cán bộ Chính phủ;",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "- Nay thành lập xã mới thuộc huyện Tân Châu, tỉnh Tây Ninh như sau:",
+      "noi_dung": [
+        "1. Tách ấp Đông Hà thuộc xã Tân Đông để thành lập xã Tân Hà.",
+        "- Xã Tân Hà có 6.700 hecta diện tích tự nhiên và 3.015 nhân khẩu.",
+        "Địa giới xã Tân Hà: phía Đông giáp xã Tân Đông; phía Tây giáp xã Tân Lập, huyện Tân Biên; phía Nam giáp xã Tân Hội; phía Bắc giáp biên giới Căm-Pu-Chia.",
+        "- Xã Tân Đông còn lại 8.300 hécta diện tích tự nhiên với 7.003 nhân khẩu.",
+        "2. Tách các ấp 3, 4, 5 thuộc xã Suối Ngô để thành lập xã Tân Hoà.",
+        "- Xã Tân Hoà có 17.708 hécta diện tích tự nhiên với 3.010 nhân khẩu.",
+        "Địa giới xã Tân Hoà : Phía Đông giáp tỉnh Sông Bé; phía Tây giáp xã Suối Ngô; phía Nam giáp huyện Dương Minh Châu; Phía Bắc giáp biên giới Căm -Pu-Chia.",
+        "- Xã Suối Ngô còn lại 16.370 hécta diện tích tự nhiên với 4.666 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Uỷ ban nhân dân tỉnh Tây Ninh và Ban Tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "ĐANG CẬP NHẬT",
+        "(Đã ký)",
+        "Võ Văn Kiệt"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "10328"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24655",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24655",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f7abf96d30bb395f95f46cde644e3ceb3917a223e699a07eb8eb8ccb90880561",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/09/2007",
+    "Ngày hiệu lực": "09/10/2007",
+    "Người ký": "Hồ Xuân Hùng",
+    "Số, ký hiệu": "78/2007/TT-BNN",
+    "Trích yếu": "Hướng dẫn thực hiện Dự án Khuyến nông - lâm - ngư và hỗ trợ phát triển sản xuất, phát triển ngành nghề thuộc Chương trình mục tiêu quốc gia giảm nghèo giai đoạn 2006 - 2010"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24655/noi-dung.html",
+      "sha256": "f7abf96d30bb395f95f46cde644e3ceb3917a223e699a07eb8eb8ccb90880561",
+      "bytes": 29649,
+      "content_type": "text/html"
+    }
+  ]
+}

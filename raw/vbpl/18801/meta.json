@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "18801",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=18801",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4041652872335a99868cdb4ba907fae044b42e0ead5a5e1a8e849739630d1758",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/11/2004",
+    "Ngày hiệu lực": "30/11/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "37/2004/CT-TTg",
+    "Trích yếu": "Về việc tiếp tục thực hiện Nghị quyết số 09/1998/NQ-CP và Chương trình quốc gia phòng, chống tội phạm của Chính phủ đến năm 2010"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/18801/noi-dung.html",
+      "sha256": "4041652872335a99868cdb4ba907fae044b42e0ead5a5e1a8e849739630d1758",
+      "bytes": 24494,
+      "content_type": "text/html"
+    }
+  ]
+}

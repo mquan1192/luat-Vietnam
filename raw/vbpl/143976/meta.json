@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "143976",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=143976",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a80cca08d8e14448c88ba64a75cd623f7bb8612693abdcbfae7880a6ec14d599",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/08/2020",
+    "Ngày hiệu lực": "01/03/2021",
+    "Người ký": "Nguyễn Thị Phương Hoa",
+    "Số, ký hiệu": "06/2020/TT-BTNMT",
+    "Trích yếu": "Ban hành Quy chuẩn kỹ thuật quốc gia về chuẩn thông tin địa lý cơ sở"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/143976/noi-dung.html",
+      "sha256": "a80cca08d8e14448c88ba64a75cd623f7bb8612693abdcbfae7880a6ec14d599",
+      "bytes": 85149,
+      "content_type": "text/html"
+    }
+  ]
+}

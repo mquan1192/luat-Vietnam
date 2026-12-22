@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77604",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77604",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1be20322299de935b37142840b5f207ffaa70c8c27055960255805fd47cdbb50",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban bảo vệ bà mẹ và trẻ em Trung ương, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/11/1971",
+    "Ngày hiệu lực": "01/01/1972",
+    "Người ký": "Trịnh Văn Bính, Trần Thanh Quang",
+    "Số, ký hiệu": "07-LB/TT",
+    "Trích yếu": "Hướng dẫn việc quản lý thu chi nhà trẻ của các cơ quan, xí nghiệp nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77604/noi-dung.html",
+      "sha256": "1be20322299de935b37142840b5f207ffaa70c8c27055960255805fd47cdbb50",
+      "bytes": 9152,
+      "content_type": "text/html"
+    }
+  ]
+}

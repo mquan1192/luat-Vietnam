@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "49986",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=49986",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ad02db85f90a1ea302fb99898bd8cd74cbe36303573169a67f2a535b4c6638d8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Quốc phòng, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/02/2008",
+    "Ngày hiệu lực": "21/03/2008",
+    "Người ký": "Nguyễn Văn Được, Bùi Hồng Lĩnh, Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "21/2008/TTLT-BQP-BLĐTBXH-BTC",
+    "Trích yếu": "Thông tư sửa đổi, bổ sung Thông tư liên lịch số 191/2005/TTLT-BQP-BLĐTBXH-BTC ngày 07/12/2005 hướng dẫn thực hiện Quyết định số 290/2005/QĐ-TTg ngày 08/11/2005 về chế độ, chính sách đối với một số đối tượng trực tiếp tham gia kháng chiến chống Mỹ cứu nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/49986/noi-dung.html",
+      "sha256": "ad02db85f90a1ea302fb99898bd8cd74cbe36303573169a67f2a535b4c6638d8",
+      "bytes": 28822,
+      "content_type": "text/html"
+    }
+  ]
+}

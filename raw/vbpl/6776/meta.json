@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6776",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6776",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "643c5ff320456a00427311a733c0a8a5e589f276175ff0d161f66a3a47c8f50a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/01/1999",
+    "Ngày hiệu lực": "06/01/1999",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "03/1999/TT-BTC",
+    "Trích yếu": "Hướng dẫn Cơ chế giao hàng trả chậm trừ vào nợ của Chính phủ Việt nam đối với Iraq"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6776/noi-dung.html",
+      "sha256": "643c5ff320456a00427311a733c0a8a5e589f276175ff0d161f66a3a47c8f50a",
+      "bytes": 11561,
+      "content_type": "text/html"
+    }
+  ]
+}

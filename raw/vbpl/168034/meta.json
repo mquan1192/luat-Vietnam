@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "168034",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=168034",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d92f7309a5790d02acea4815ce752dcb5356ff277637964d7853bcafc68bb4d1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/06/2008",
+    "Ngày hiệu lực": "20/06/2008",
+    "Người ký": "Phạm Khôi Nguyên, Trần Văn Tuấn",
+    "Số, ký hiệu": "02/2008/TTLT-BTNMT-BNV",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ tự chủ, tự chịu trách nhiệm về thực hiện nhiệm vụ, tổ chức bộ máy, biên chế đối với đơn vị sự nghiệp công lập thuộc ngành tài nguyên và môi trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/168034/noi-dung.html",
+      "sha256": "d92f7309a5790d02acea4815ce752dcb5356ff277637964d7853bcafc68bb4d1",
+      "bytes": 52459,
+      "content_type": "text/html"
+    }
+  ]
+}

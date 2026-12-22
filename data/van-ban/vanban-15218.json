@@ -632,7 +632,8 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "33/CP"
+      "so_ky_hieu": "33/CP",
+      "id": "vbpl-9909"
     },
     {
       "loai": "bai_bo_mot_phan",
@@ -666,5 +667,11 @@
       "id": "congbao-6886"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2015-04-06",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "16232"
+  }
 }

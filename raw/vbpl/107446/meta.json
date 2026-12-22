@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107446",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107446",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "42f747b290e20485f73041465f8f00849edae8b8a0dd8460e87f923b63021771",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/01/1998",
+    "Ngày hiệu lực": "25/09/1997",
+    "Người ký": "Vũ Mộng Giao",
+    "Số, ký hiệu": "08/1998/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ Tài chính áp dụng thí điểm cho một số khu vực cửa khẩu Tỉnh Lạng Sơn."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107446/noi-dung.html",
+      "sha256": "42f747b290e20485f73041465f8f00849edae8b8a0dd8460e87f923b63021771",
+      "bytes": 30622,
+      "content_type": "text/html"
+    }
+  ]
+}

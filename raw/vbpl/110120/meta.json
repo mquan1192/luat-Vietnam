@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "110120",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110120",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bea5f661ca670663e07a305f907cbf55d2614236a32d2d6e249814a39e4f133c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/02/2004",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "11 /2004/TT-BTC",
+    "Trích yếu": "Hướng dẫn chế độ tài chính áp dụng tại Khu kinh tế mở Chu Lai"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110120/noi-dung.html",
+      "sha256": "bea5f661ca670663e07a305f907cbf55d2614236a32d2d6e249814a39e4f133c",
+      "bytes": 43806,
+      "content_type": "text/html"
+    }
+  ]
+}

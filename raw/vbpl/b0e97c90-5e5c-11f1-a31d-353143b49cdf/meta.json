@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "b0e97c90-5e5c-11f1-a31d-353143b49cdf",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "16552819efbfa08095a13b6f6375a3586dc82963e6610fc03d75a559d4ca5de5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/05/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Nguyễn Thị Liên Hương",
+    "Số, ký hiệu": "14/2026/TT-BYT",
+    "Trích yếu": "Quy định tiêu chuẩn chẩn đoán và quy trình chuyên môn để xác định tình trạng nghiện ma túy"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/b0e97c90-5e5c-11f1-a31d-353143b49cdf/noi-dung.html",
+      "sha256": "16552819efbfa08095a13b6f6375a3586dc82963e6610fc03d75a559d4ca5de5",
+      "bytes": 88802,
+      "content_type": "text/html"
+    }
+  ]
+}

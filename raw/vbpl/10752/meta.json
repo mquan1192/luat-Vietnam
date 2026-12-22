@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10752",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10752",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8ccd8b4e7753145645f6d3c4f70406d08ad2eb4323b2150c97d42421a09b2451",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/03/1993",
+    "Ngày hiệu lực": "12/03/1993",
+    "Người ký": "Phan Văn Dĩnh",
+    "Số, ký hiệu": "18-C/TCT",
+    "Trích yếu": "Hướng dẫn xử lý tiền phạt chậm nộp thuế xuất, nhập khẩu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10752/noi-dung.html",
+      "sha256": "8ccd8b4e7753145645f6d3c4f70406d08ad2eb4323b2150c97d42421a09b2451",
+      "bytes": 6236,
+      "content_type": "text/html"
+    }
+  ]
+}

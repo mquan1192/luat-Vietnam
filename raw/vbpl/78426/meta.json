@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78426",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78426",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c857f7f6fa406da68830dea52a952bdae62b3c5b93086403322364931975dc9d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/12/1980",
+    "Ngày hiệu lực": "19/12/1980",
+    "Người ký": "Đào Thiện Thi",
+    "Số, ký hiệu": "26-TC/CTN",
+    "Trích yếu": "Về việc vận dụng chính sách thuế CTN đối với 1 số hoạt động vận tải"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78426/noi-dung.html",
+      "sha256": "c857f7f6fa406da68830dea52a952bdae62b3c5b93086403322364931975dc9d",
+      "bytes": 10874,
+      "content_type": "text/html"
+    }
+  ]
+}

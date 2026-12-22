@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15252",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15252",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a4472cb0dd9927c2d7fcceed38a5ae4305ddda112fb6dab101bd2afd2d4f9aa6",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/08/2006",
+    "Ngày hiệu lực": "28/09/2006",
+    "Người ký": "Đặng Thanh Bình",
+    "Số, ký hiệu": "06/2006/TT-NHNN",
+    "Trích yếu": "Hướng dẫn thực hiện Khoản 3 Điều 6 Quyết định số 270/2005/QĐ-TTg ngày 31/10/2005 của Thủ tướng Chính phủ về việc tổ chức huy động, quản lý và sử dụng nguồn tiền gửi tiết kiệm Bưu điện"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15252/noi-dung.html",
+      "sha256": "a4472cb0dd9927c2d7fcceed38a5ae4305ddda112fb6dab101bd2afd2d4f9aa6",
+      "bytes": 37889,
+      "content_type": "text/html"
+    }
+  ]
+}

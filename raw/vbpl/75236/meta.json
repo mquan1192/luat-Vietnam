@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75236",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75236",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ac9b02fa307a87d29fadfc2272eea88a12b706938f3fc8afaeb2de4dc89d2a5d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Giao thông vận tải, Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/01/1963",
+    "Ngày hiệu lực": "15/01/1963",
+    "Người ký": "Tạ Hoàng Cơ, Hồng Xích Tâm, Trịnh Văn Bính",
+    "Số, ký hiệu": "01-057-TT/LB",
+    "Trích yếu": "Quy định một số nguyên tắc về cấp vốn và cho vay trong định mức vốn lưu động đối với các xí nghiệp vận tải quốc doanh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75236/noi-dung.html",
+      "sha256": "ac9b02fa307a87d29fadfc2272eea88a12b706938f3fc8afaeb2de4dc89d2a5d",
+      "bytes": 12558,
+      "content_type": "text/html"
+    }
+  ]
+}

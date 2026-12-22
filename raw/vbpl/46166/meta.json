@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "46166",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=46166",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8b572d8c9638a5afb974a8e46928060152d56df6ccf3241054175f6d4c2aaa86",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/12/2014",
+    "Ngày hiệu lực": "26/01/2015",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "190/2014/TT-BTC",
+    "Trích yếu": "Quy định thực hiện chính sách hỗ trợ tiền điện cho hộ nghèo và hộ chính sách xã hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/46166/noi-dung.html",
+      "sha256": "8b572d8c9638a5afb974a8e46928060152d56df6ccf3241054175f6d4c2aaa86",
+      "bytes": 40222,
+      "content_type": "text/html"
+    }
+  ]
+}

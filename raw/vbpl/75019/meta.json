@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75019",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75019",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8f713c3649ce49ea05c470cdeac9ee34727f19d896af7b84b51c4847bbf3a9df",
+  "attrs": {
+    "Cơ quan ban hành": "Tổng cục Bưu điện, Ngân hàng Nhà nước Việt Nam, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/08/1961",
+    "Ngày hiệu lực": "01/09/1961",
+    "Người ký": "Lê Viết Lượng, Trịnh Văn Bính",
+    "Số, ký hiệu": "002-LB",
+    "Trích yếu": "Thông tư liên bộ về thể thức thanh toán cước phí bưu điện ghi nợ đối với các cơ quan, xí nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75019/noi-dung.html",
+      "sha256": "8f713c3649ce49ea05c470cdeac9ee34727f19d896af7b84b51c4847bbf3a9df",
+      "bytes": 10234,
+      "content_type": "text/html"
+    }
+  ]
+}

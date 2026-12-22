@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10598",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10598",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "571893e09ddab33dfcc1282329e9858bfeb0b1e3b81af8ec71ec513c25b5f3ae",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/09/1993",
+    "Ngày hiệu lực": "10/09/1993",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "77/TC-CĐKT",
+    "Trích yếu": "Hướng dẫn kế toán về trích nộp tiền phụ thu và nhận tiền hỗ trợ từ quỹ bình ổn giá đối với các doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10598/noi-dung.html",
+      "sha256": "571893e09ddab33dfcc1282329e9858bfeb0b1e3b81af8ec71ec513c25b5f3ae",
+      "bytes": 17004,
+      "content_type": "text/html"
+    }
+  ]
+}

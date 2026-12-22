@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107702",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107702",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9dcf9ec28c2ae76866bd82749c9632ffa4245632fdbfae7fce13d5a8cd8d22dc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/07/2007",
+    "Ngày hiệu lực": "27/08/2007",
+    "Người ký": "Trần Văn Tá, Nguyễn Hồng Trường",
+    "Số, ký hiệu": "86/2007/TTLT/BTC-BGTVT",
+    "Trích yếu": "Hướng dẫn về mẫu vé xe khách; kê khai giá cước, niêm yết giá cước và kiểm tra thực hiện giá cước vận tải bằng ô tô"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107702/noi-dung.html",
+      "sha256": "9dcf9ec28c2ae76866bd82749c9632ffa4245632fdbfae7fce13d5a8cd8d22dc",
+      "bytes": 31523,
+      "content_type": "text/html"
+    }
+  ]
+}

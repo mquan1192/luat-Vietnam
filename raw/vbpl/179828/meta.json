@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "179828",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=179828",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d9ac327bdbceb31a08361c8aba39a3b670a6ce81c46cb13fe6962d5e19536172",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/07/2025",
+    "Ngày hiệu lực": "18/07/2025",
+    "Người ký": "Trần Hồng Hà",
+    "Số, ký hiệu": "66.1NQ/2025/NQ-CP",
+    "Trích yếu": "Quy định xử lý khó khăn, vướng mắc về việc lập mới, điều chỉnh và phê duyệt quy hoạch phân khu đối với khu vực hình thành đô thị khi thực hiện sắp xếp đơn vị hành chính các cấp và tổ chức chính quyền địa phương 02 cấp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/179828/noi-dung.html",
+      "sha256": "d9ac327bdbceb31a08361c8aba39a3b670a6ce81c46cb13fe6962d5e19536172",
+      "bytes": 16641,
+      "content_type": "text/html"
+    }
+  ]
+}

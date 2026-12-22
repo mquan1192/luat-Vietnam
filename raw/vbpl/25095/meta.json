@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25095",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25095",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3d6c8316743af815d26124975d40c52947af9795af0867c15a0249df2fd74c80",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/07/2008",
+    "Ngày hiệu lực": "27/07/2008",
+    "Người ký": "Trương Vĩnh Trọng",
+    "Số, ký hiệu": "21/2008/CT-TTg",
+    "Trích yếu": "Về việc tiếp tục tăng cường và nâng cao hiệu quả công tác thi hành án dân sự"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25095/noi-dung.html",
+      "sha256": "3d6c8316743af815d26124975d40c52947af9795af0867c15a0249df2fd74c80",
+      "bytes": 25569,
+      "content_type": "text/html"
+    }
+  ]
+}

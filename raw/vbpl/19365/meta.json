@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19365",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19365",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0aa91e7f9f8b24e7b012eb6f8ca39d392b6cbcc3d99dfd938eb1d472b41b7570",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/07/2004",
+    "Ngày hiệu lực": "08/08/2004",
+    "Người ký": "Hoàng Văn Phong",
+    "Số, ký hiệu": "18/2004/CT-BKHCN",
+    "Trích yếu": "Về việc tăng cường công tác thực thi quyền sở hữu trí tuệ và quản lý chất lượng sản phẩm, hàng hoá lưu thông trong nước và hàng hoá xuất nhập khẩu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19365/noi-dung.html",
+      "sha256": "0aa91e7f9f8b24e7b012eb6f8ca39d392b6cbcc3d99dfd938eb1d472b41b7570",
+      "bytes": 18103,
+      "content_type": "text/html"
+    }
+  ]
+}

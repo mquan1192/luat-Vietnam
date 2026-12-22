@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10490",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10490",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1c9a783ae8a5827cde351daa02deb054205b4775c1c987b7b6cf58a1571f7612",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/05/1993",
+    "Ngày hiệu lực": "12/05/1993",
+    "Người ký": "Trần Đình Hoan",
+    "Số, ký hiệu": "08/LĐTBXH-TT",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị quyết 05-CP ngày 29-1-1993 về ngăn chặn, chống tệ nạn mại dâm và Nghị quyết 06-CP ngày 29-1-1993 về phòng chống, kiểm soát ma tuý"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10490/noi-dung.html",
+      "sha256": "1c9a783ae8a5827cde351daa02deb054205b4775c1c987b7b6cf58a1571f7612",
+      "bytes": 10695,
+      "content_type": "text/html"
+    }
+  ]
+}

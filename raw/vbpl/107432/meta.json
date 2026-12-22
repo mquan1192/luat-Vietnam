@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107432",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107432",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "109286ba17b4d66085819b67a2e9ce91bc042041b83c051d2b0aece6271a564b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/10/1989",
+    "Ngày hiệu lực": "30/09/1989",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "48-TT/LB",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện Quyết định của Chủ tịch Hội đồng Bộ trưởng tại công văn số 1682-CN ngày 15/9/1989 của Hội đồng Bộ trưởng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107432/noi-dung.html",
+      "sha256": "109286ba17b4d66085819b67a2e9ce91bc042041b83c051d2b0aece6271a564b",
+      "bytes": 8199,
+      "content_type": "text/html"
+    }
+  ]
+}

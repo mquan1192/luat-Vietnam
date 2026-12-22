@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "175483",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=175483",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ee19c7911e255d5178217b02b8bc57b63e559f6bd7993a1d8dac1fa0331d31fc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/11/2024",
+    "Ngày hiệu lực": "27/11/2024",
+    "Người ký": "Đại tướng Phan Văn Giang",
+    "Số, ký hiệu": "104/2024/TT-BQP",
+    "Trích yếu": "Thay thế, bãi bỏ một số quy định, mẫu biểu tại các Thông tư liên tịch của Bộ Quốc phòng, Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính liên quan đến việc kê khai thông tin cá nhân khi thực hiện thủ tục hành chính"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/175483/noi-dung.html",
+      "sha256": "ee19c7911e255d5178217b02b8bc57b63e559f6bd7993a1d8dac1fa0331d31fc",
+      "bytes": 566053,
+      "content_type": "text/html"
+    }
+  ]
+}

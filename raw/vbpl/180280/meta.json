@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "180280",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=180280",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ee494ce33c3758c869090a71b60e8758ca2106f5d1d267e879da6b87f7255ee0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/08/2025",
+    "Ngày hiệu lực": "05/08/2025",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "15/2025/TT-BNV",
+    "Trích yếu": "Quy định biện pháp để tổ chức, hướng dẫn thi hành Luật Thi đua, khen thưởng và Nghị định số 152/2025/NĐ-CP ngày 14 tháng 6 năm 2025 của Chính phủ quy định về phân cấp, phân quyền trong lĩnh vực thi đua, khen thưởng; quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thi đua, khen thưởng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/180280/noi-dung.html",
+      "sha256": "ee494ce33c3758c869090a71b60e8758ca2106f5d1d267e879da6b87f7255ee0",
+      "bytes": 51354,
+      "content_type": "text/html"
+    }
+  ]
+}

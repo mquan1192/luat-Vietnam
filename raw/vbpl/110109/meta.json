@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110109",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110109",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d70863b67c4f6febb3febe7ff6666ffbfa8570906936a45aecafa6d4ca9d2729",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/11/1993",
+    "Ngày hiệu lực": "29/11/1993",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "98 - TC/KBNN",
+    "Trích yếu": "HƯớNG DẫN THANH TOáN công trái XDTQ LOạI Kỳ HạN 10 NăM PHáT HàNH 1983 -1986 THEO QUYếT ÐịNH Số 536-TTg NGàY 06/11/1993 CủA THủ TƯớNG CHíNH PHủ."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110109/noi-dung.html",
+      "sha256": "d70863b67c4f6febb3febe7ff6666ffbfa8570906936a45aecafa6d4ca9d2729",
+      "bytes": 77002,
+      "content_type": "text/html"
+    }
+  ]
+}

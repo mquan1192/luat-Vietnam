@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "3926",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3926",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "13aa357132a195dc9c8ff5b2b3e650382f2db1cda8b8585ccf8416acd831107e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lâm nghiệp, Bộ Thuỷ sản",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/12/1981",
+    "Ngày hiệu lực": "25/12/1981",
+    "Người ký": "Nguyễn Hữu Quang, Nguyễn Bá Phát",
+    "Số, ký hiệu": "7/TT-LB",
+    "Trích yếu": "Về việc hướng dẫn thực hiện Chỉ thị số 291-TTg ngày 24/10/80 của Thủ tướng Chính phủ về cung cấp gỗ cho nghề cá"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/3926/noi-dung.html",
+      "sha256": "13aa357132a195dc9c8ff5b2b3e650382f2db1cda8b8585ccf8416acd831107e",
+      "bytes": 9724,
+      "content_type": "text/html"
+    }
+  ]
+}

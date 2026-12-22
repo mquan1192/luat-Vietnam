@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25108",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25108",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "55046f173fce75208fcbe85f5ee92b932912614b14209b3617bb3478752e3d29",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/03/2010",
+    "Ngày hiệu lực": "02/05/2010",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "37/2010/TT-BTC",
+    "Trích yếu": "Hướng dẫn về việc phát hành, sử dụng, quản lý chứng từ khấu trừ thuế thu nhập cá nhân tự in trên máy tính"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25108/noi-dung.html",
+      "sha256": "55046f173fce75208fcbe85f5ee92b932912614b14209b3617bb3478752e3d29",
+      "bytes": 21491,
+      "content_type": "text/html"
+    }
+  ]
+}

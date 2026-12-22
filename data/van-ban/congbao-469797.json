@@ -115,5 +115,11 @@
     "Doanh nghiệp, đầu tư, thương mại",
     "Đất đai, xây dựng, giao thông"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "het_tu": "2027-02-28",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "938d2e70-80c2-11f1-af85-dd2af80f2f1e"
+  }
 }

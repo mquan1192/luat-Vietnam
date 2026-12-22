@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10465",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10465",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "27c47634ed90c3316303268dd35a98dbbedad5dc6127a1c8432c1ca43022f967",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng, Ban Vật Giá Chính Phủ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/01/1993",
+    "Ngày hiệu lực": "02/01/1993",
+    "Người ký": "Đang cập nhật",
+    "Số, ký hiệu": "01/TT-LB",
+    "Trích yếu": "Hướng dẫn cơ chế quản lý giá xi măng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10465/noi-dung.html",
+      "sha256": "27c47634ed90c3316303268dd35a98dbbedad5dc6127a1c8432c1ca43022f967",
+      "bytes": 14991,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23694",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23694",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a27447afb8b78314ff4e298cd634dfe732a427b7ae7853e874e668a113cc6a5f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/10/2009",
+    "Ngày hiệu lực": "01/01/2010",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "97/2009/NĐ-CP",
+    "Trích yếu": "Quy định mức lương tối thiểu vùng đối với người lao động làm việc ở công ty, doanh nghiệp, hợp tác xã, tổ hợp tác, trang trại, hộ gia đình, cá nhân và các tổ chức khác của Việt Nam có thuê mướn lao động"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23694/noi-dung.html",
+      "sha256": "a27447afb8b78314ff4e298cd634dfe732a427b7ae7853e874e668a113cc6a5f",
+      "bytes": 11452,
+      "content_type": "text/html"
+    }
+  ]
+}

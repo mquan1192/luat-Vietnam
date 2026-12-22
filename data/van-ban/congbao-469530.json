@@ -536,5 +536,10 @@
       "id": "congbao-5264"
     }
   ],
-  "tinh_trang": "chua_co_hieu_luc"
+  "tinh_trang": "chua_co_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "chua",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "ec5cde10-54bc-11f1-abb8-a5ee305e759c"
+  }
 }

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77280",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77280",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c3b3230c9f8fd49a2faa349f2da4e485076f709ec94d895f72a5c1c12f524da2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nội thương, Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/06/1966",
+    "Ngày hiệu lực": "30/06/1966",
+    "Người ký": "Trịnh Văn Bính, Hoàng Quốc Thịnh, Trần Dương",
+    "Số, ký hiệu": "21-TT/LB",
+    "Trích yếu": "Hướng dẫn thi hành Chỉ thị số 153-TTg/TN ngày 21/12/1965 của Thủ tướng Chính phủ về việc cho cán bộ, công nhân, viên chức vay tiền mua xe đạp và xe mô tô (hoặc xe đạp máy)"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77280/noi-dung.html",
+      "sha256": "c3b3230c9f8fd49a2faa349f2da4e485076f709ec94d895f72a5c1c12f524da2",
+      "bytes": 42695,
+      "content_type": "text/html"
+    }
+  ]
+}

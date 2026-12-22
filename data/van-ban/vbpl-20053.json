@@ -1,0 +1,58 @@
+{
+  "id": "vbpl-20053",
+  "so_ky_hieu": "07/2004/CT-TTg",
+  "loai": "Chỉ thị",
+  "co_quan": "Thủ tướng Chính phủ",
+  "ngay_ban_hanh": "2004-02-27",
+  "ngay_hieu_luc": "2004-03-19",
+  "trich_yeu": "Về việc thực hiện Nghị quyết số 23/2003/QH11 của Quốc hội về nhà đất do Nhà nước đã quản lý, bố trí sử dụng trong quá trình thực hiện các chính sách quản lý nhà đất và chính sách cải tạo xã hội chủ nghĩa trước ngày 01 tháng 7 năm 1991",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=20053",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "d800b4ec13e8198f27df4e392bcdda1af504a9a668ca29ec4ecebf1161e8f482",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/20053/noi-dung.html",
+        "sha256": "d800b4ec13e8198f27df4e392bcdda1af504a9a668ca29ec4ecebf1161e8f482",
+        "bytes": 7724,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/chi-thi/07-2004-ct-ttg.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| THỦ TƯỚNG CHÍNH PHỦ | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "| Số: 07/2004/CT-TTg | Hà Nội, ngày 27 tháng 02 năm 2004 |",
+        "CHỈ THỊ",
+        "Về việc thực hiện Nghị Quyết số 23/2003/qh11 của Quốc hội về nhà đất do Nhà nước đã quản lý, bố trí sử dụng trong quá trình thực hiện các chính sách quản lý nhà đất và chính sách cải tạo xã hội chủ nghĩa trước ngày 01 tháng 7 năm 1991",
+        "Để thực hiện Nghị quyết số 23/2003/QH11 về nhà đất do Nhà nước đã quản lý, bố trí sử dụng trong quá trình thực hiện các chính sách quản lý nhà đất và chính sách cải tạo xã hội chủ nghĩa trước ngày 01 tháng 7 năm 1991, Thủ tướng Chính phủ chỉ thị:",
+        "1. Các Bộ, ngành và Uỷ ban nhân dân các tỉnh, thành phố trực thuộc Trung ương tạm dừng không xem xét, giải quyết đối với các khiếu nại đòi lại nhà đất mà Nhà nước đã quản lý, bố trí sử dụng trong quá trình thực hiện các chính sách về quản lý nhà đất và chính sách cải tạo xã hội chủ nghĩa liên quan đến nhà đất trước ngày 01 tháng 7 năm 1991 (trừ trường hợp đã có ý kiến chỉ đạo của Thủ tướng Chính phủ bằng văn bản trước ngày ban hành Chỉ thị này).",
+        "2. Bộ Xây dựng chủ trì, phối hợp với các Bộ, ngành có liên quan khẩn trương chuẩn bị dự thảo Nghị quyết của Uỷ ban Thường vụ Quốc hội và dự thảo Nghị định của Chính phủ hướng dẫn thực hiện Nghị quyết số 23/2003/QH11 của Quốc hội, trình Chính phủ trong tháng 3 năm 2004.",
+        "3. Chủ tịch Uỷ ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chỉ đạo các cơ quan chức năng của địa phương tiến hành rà soát, thống kê và tổng hợp quỹ nhà đất mà Nhà nước đã quản lý, bố trí sử dụng trong quá trình thực hiện các chính sách về quản lý nhà đất và chính sách cải tạo xã hội chủ nghĩa liên quan đến nhà đất trước ngày 01 tháng 7 năm 1991 theo tinh thần Nghị quyết số 23/2003/QH11 của Quốc hội, báo cáo Thủ tướng Chính phủ và Bộ Xây dựng trước ngày 30 tháng 3 năm 2004 để phục vụ cho việc xây dựng Nghị quyết của Uỷ ban Thường vụ Quốc hội và Nghị định của Chính phủ.",
+        "4. Bộ Xây dựng chịu trách nhiệm hướng dẫn, tổng hợp số liệu về qũy nhà đất Nhà nước hiện đang quản lý bố trí sử dụng trong quá trình thực hiện chính sách về quản lý nhà đất và cải tạo xã hội chủ nghĩa trước ngày 01 tháng 7 năm 1991; kiểm tra, đôn đốc việc thực hiện Chỉ thị này.",
+        "5. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thực hiện nghiêm chỉnh Chỉ thị này.",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "20053"
+  }
+}

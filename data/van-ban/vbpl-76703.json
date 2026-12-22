@@ -1,0 +1,85 @@
+{
+  "id": "vbpl-76703",
+  "so_ky_hieu": "40/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2014-06-06",
+  "ngay_hieu_luc": "2014-06-06",
+  "trich_yeu": "Về việc phê duyệt “Hiệp định về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập và tài sản” giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Đông U-ru-goay",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=76703",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "da1241672668314186443a6c6436a4b91d21eae0440bf161b31481e39d94cbfa",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/76703/noi-dung.html",
+        "sha256": "da1241672668314186443a6c6436a4b91d21eae0440bf161b31481e39d94cbfa",
+        "bytes": 4739,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/40-nq-cp-2014.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 40/NQ-CP",
+        "Hà Nội, ngày 06 tháng 06 năm 2014",
+        "NGHỊ QUYẾT",
+        "Về việc phê duyệt “Hiệp định về tránh đánh thuế hai lần và ngăn ngừa việc",
+        "trốn lậu thuế đối với các loại thuế đánh vào thu nhập và tài sản” giữa Chính",
+        "phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa",
+        "Đông U-ru-goay",
+        "_________________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Căn cứ Luật Ký kết, gia nhập và thực hiện điều ước quốc tế ngày 14 tháng 6 năm 2005;",
+        "Xét đề nghị của Bộ Tài chính tại Tờ trình số 55/TTr-BTC ngày 06 tháng 5 năm 2014,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Phê duyệt \"Hiệp định về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập và tài sản\" giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Đông U-ru-goay, ký tại Đông U-ru-goay ngày 09 tháng 12 năm 2013."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Bộ Ngoại giao tiến hành các thủ tục đối ngoại cần thiết để Hiệp định chính thức có hiệu lực./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "76703"
+  }
+}

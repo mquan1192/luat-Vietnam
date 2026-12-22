@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16466",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16466",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a6df3d67d6964b36961e5ee5d1891c233e668c452507eb817401df50c8760d1a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/02/2006",
+    "Ngày hiệu lực": "16/03/2006",
+    "Người ký": "Diệp Kỉnh Tần",
+    "Số, ký hiệu": "11/2006/TT-BNN",
+    "Trích yếu": "Hướng dẫn thực hiện chính sách hỗ trợ di dân, ổn định dân cư các xã biên giới Việt - Trung theo Quyết định số 60/2005/QĐ-TTg ngày 24 tháng 3 năm 2005 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16466/noi-dung.html",
+      "sha256": "a6df3d67d6964b36961e5ee5d1891c233e668c452507eb817401df50c8760d1a",
+      "bytes": 35312,
+      "content_type": "text/html"
+    }
+  ]
+}

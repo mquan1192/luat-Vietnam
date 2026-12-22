@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25311",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25311",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6abd616f3eaec2d71bc365b75aecbde32e348127ac4583a467bb7955be4b1d4d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/04/2010",
+    "Ngày hiệu lực": "05/06/2010",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "61/2010/TT-BTC",
+    "Trích yếu": "Hướng dẫn miễn thuế nhập khẩu đối với máy thu trực canh cấp cho ngư dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25311/noi-dung.html",
+      "sha256": "6abd616f3eaec2d71bc365b75aecbde32e348127ac4583a467bb7955be4b1d4d",
+      "bytes": 11142,
+      "content_type": "text/html"
+    }
+  ]
+}

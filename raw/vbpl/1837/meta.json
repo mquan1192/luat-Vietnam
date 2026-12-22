@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1837",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1837",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b9561f59bbcf9223062c79e2af3e26446c10f7c8632e36e28af1ce1fbb873eca",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/03/1990",
+    "Ngày hiệu lực": "17/03/1990",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "17/TC-TQD",
+    "Trích yếu": "Hướng dẫn thực hiện Chỉ thị 21/CT ngày 19/1/1990 của Chủ tịch HĐBT, về tăng cường kỷ luật thu nộp NSNN trong các đơn vị kinh tế quốc doanh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1837/noi-dung.html",
+      "sha256": "b9561f59bbcf9223062c79e2af3e26446c10f7c8632e36e28af1ce1fbb873eca",
+      "bytes": 15376,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "vbpl-8749",
+  "so_ky_hieu": "09/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1997-01-30",
+  "ngay_hieu_luc": "1997-02-01",
+  "trich_yeu": "Về việc sửa đổi Điều 7 Quy chế cho người nước ngoài, người Việt Nam định cư ở nước ngoài thuê nhà tại Việt Nam",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8749",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "23b603283f5a043d89d97949a37418be3bf1bdbd5042fad35d3f57c2f860f425",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/8749/noi-dung.html",
+        "sha256": "23b603283f5a043d89d97949a37418be3bf1bdbd5042fad35d3f57c2f860f425",
+        "bytes": 6418,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/09-cp-1997.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 09/CP",
+        "Hà Nội, ngày 30 tháng 01 năm 1997",
+        "NGHỊ ĐỊNH CỦA CHÍNH PHỦ",
+        "CỦA CHÍNH PHỦ SỐ 09-CP NGÀY 30 THÁNG 01 NĂM 1997 VỀ VIỆC SỬA ĐỔI ĐIỀU 7 QUY",
+        "CHẾ CHO NGƯỜI NƯỚC NGOÀI, NGƯỜI VIỆT NAM ĐỊNH CƯ Ở NƯỚC NGOÀI THUÊ NHÀ",
+        "TẠI VIỆT NAM",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Theo đề nghị của Bộ trưởng Bộ Tài chính và Bộ trưởng Bộ Xây dựng,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Sửa đổi Điều 7 của Quy chế cho người nước ngoài, người Việt Nam định cư ở nước ngoài thuê nhà tại Việt Nam ban hành kèm theo Nghị định số 56/CP ngày 18 tháng 9 năm 1995 như sau:",
+        "Giá thuê nhà do hai bên thỏa thuận. Các khoản trích nộp vào ngân sách Nhà nước của bên cho thuê nhà phải căn cứ vào giá ghi trong hợp đồng thuê nhà nhưng không được thấp hơn mức giá tính thuế áp dụng tại địa phương do Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương quy định. Trong trường hợp giá nhà cho thuê tại địa phương có biến động (± 10%) thì Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương điều chỉnh lại giá tính thuế cho phù hợp với giá thực tế."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực từ ngày 01 tháng 2 năm 1997. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "KT. THỦ TƯỚNG CHÍNH PHỦ",
+        "PHÓ THỦ TƯỚNG",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "8749"
+  }
+}

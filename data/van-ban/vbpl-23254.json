@@ -1,0 +1,95 @@
+{
+  "id": "vbpl-23254",
+  "so_ky_hieu": "40/2001/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2001-07-13",
+  "ngay_hieu_luc": "2001-07-28",
+  "trich_yeu": "Về việc thành lập các xã thuộc huyện Đắkglei và huyện Đắk Tô, tỉnh Kon Tum. Đổi tên xã Măng Xăng, huyện Đắk Tô thành xã Tè Xăng",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23254",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "632028b1ed19d459dd09ef4bf9766771eec54bb3c4045b1d1a0b62266c3eca9f",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/23254/noi-dung.html",
+        "sha256": "632028b1ed19d459dd09ef4bf9766771eec54bb3c4045b1d1a0b62266c3eca9f",
+        "bytes": 8527,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/40-2001-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "********",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "********",
+        "Số: 40/2001/NĐ-CP",
+        "Hà Nội, ngày 13 tháng 7 năm 2001",
+        "NGHỊ ĐỊNH",
+        "Về việc thành lập các xã thuộc huyện Đắkglei và huyện Đắk Tô, tỉnh Kon",
+        "Tum. Đổi tên xã Măng Xăng, huyện Đắk Tô thành xã Tè Xăng",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch ủy ban nhân dân tỉnh Kon Tum và Bộ trưởng, Trưởng Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Nay thành lập các xã thuộc huyện Đắkglei và huyện Đắk Tô, tỉnh Kon Tum như sau:",
+      "noi_dung": [
+        "1. Thành lập xã Xốp thuộc huyện Đắkglei trên cơ sở 12.490 ha diện tích tự nhiên và 2.526 nhân khẩu của xã Đắk Choong;",
+        "Địa giới hành chính xã Xốp : Đông giáp xã Ngọk Linh; Tây giáp xã Đắk Pék và thị trấn Đắkglei; Nam giáp huyện Đắk Tô; Bắc giáp xã Đắk Choong.",
+        "Sau khi điều chỉnh địa giới hành chính thành lập xã Xốp, xã Đắk Choong còn lại 14.150 ha diện tích tự nhiên và 2.254 nhân khẩu.",
+        "2. Thành lập xã Măng Ri thuộc huyện Đắk Tô trên cơ sở 3.497 ha diện tích tự nhiên và 1.945 nhân khẩu của xã Măng Xăng;",
+        "Địa giới hành chính xã Măng Ri : Đông giáp xã Ngọk Lây; Tây giáp xã Tê Xăng và xã Đắk Na; Nam giáp xã Tê Xăng; Bắc giáp xã Ngọk Linh.",
+        "Sau khi điều chỉnh địa giới hành chính thành lập xã Măng Ri, xã Măng Xăng còn lại 5.893 ha diện tích tự nhiên và 1.871 nhân khẩu.",
+        "Đổi tên xã Măng Xăng thành xã Tê Xăng.",
+        "3. Thành lập xã Văn Xuôi thuộc huyện Đắk Tô trên cơ sở 9.130 ha diện tích tự nhiên và 1.967 nhân khẩu của xã Ngọk Yêu;",
+        "Địa giới hành chính xã Văn Xuôi : Đông giáp xã Ngọk Yêu; Tây giáp xã Ngọk Lây; Nam giáp xã Tu Mơ Rông; Bắc giáp thành phố Đà Nẵng.",
+        "Sau khi điều chỉnh địa giới hành chính thành lập xã Văn Xuôi, xã Ngọk Yêu còn lại 12.600 ha diện tích tự nhiên và 2.051 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày ký. Mọi quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Uỷ ban nhân dân tỉnh Kon Tum, Bộ trưởng, Trưởng Ban Tổ chức - Cán bộ Chính phủ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "23254"
+  }
+}

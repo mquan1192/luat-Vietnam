@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10955",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10955",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ff5a544a7f0907bb8faeb9b8b7d451a8e39512aacbd6bdcc4f2f28c04140702e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/07/1992",
+    "Ngày hiệu lực": "22/07/1992",
+    "Người ký": "Phan Văn Dĩnh",
+    "Số, ký hiệu": "33-TC/TCT",
+    "Trích yếu": "Hướng dẫn thu lệ phí cấp giấy phép kinh doanh theo Nghị định số 66-HĐBT ngày 2/3/1992 của Hội đồng Bộ trưởng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10955/noi-dung.html",
+      "sha256": "ff5a544a7f0907bb8faeb9b8b7d451a8e39512aacbd6bdcc4f2f28c04140702e",
+      "bytes": 8838,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12712",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12712",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "82d1a4e03610a2a9327de5448c4571746c44fac811e01a3ab3a953e96cbe9e91",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an, Bộ Khoa học và Công nghệ, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/11/2008",
+    "Ngày hiệu lực": "16/12/2008",
+    "Người ký": "Đặng Văn Hiếu, Trần Quốc Thắng, Nguyễn Công Nghiệp",
+    "Số, ký hiệu": "05/2008/TTLT-BCA-BKHCN-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện một số điều của Nghị định số 169/2007/NĐ-CP ngày 19 tháng 11 năm 2007 của Chính phủ về huy động tiềm lực khoa học và công nghệ phục vụ công tác công an"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12712/noi-dung.html",
+      "sha256": "82d1a4e03610a2a9327de5448c4571746c44fac811e01a3ab3a953e96cbe9e91",
+      "bytes": 36866,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7091",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7091",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "09f996c524cd25c36ddefde50fcaa3a2e4bff29dbce534f167bd36101a1999e5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/07/1999",
+    "Ngày hiệu lực": "08/07/1999",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "50/1999/NĐ-CP",
+    "Trích yếu": "Về tổ chức và hoạt động của Quỹ hỗ trợ phát triển"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7091/noi-dung.html",
+      "sha256": "09f996c524cd25c36ddefde50fcaa3a2e4bff29dbce534f167bd36101a1999e5",
+      "bytes": 27325,
+      "content_type": "text/html"
+    }
+  ]
+}

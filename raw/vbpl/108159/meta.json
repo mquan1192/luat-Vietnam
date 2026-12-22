@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108159",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108159",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "094ea29f45126ddb0ede60536d55cc7fe00c5dc9af349c6a4f69629bae3fd99c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/11/2001",
+    "Người ký": "Nguyễn Văn Rinh, Phạm Văn Trọng",
+    "Số, ký hiệu": "3729/2001/TTLT-BQP-BTC",
+    "Trích yếu": "Hướng dẫn nội dung chi và quản lý ngân sách thực hiện công tác quản lý, bảo vệ biên giới quốc gia, giữ gìn an ninh, trật tự, an toàn xã hội trong khu vực biên giới đất liền"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108159/noi-dung.html",
+      "sha256": "094ea29f45126ddb0ede60536d55cc7fe00c5dc9af349c6a4f69629bae3fd99c",
+      "bytes": 8232,
+      "content_type": "text/html"
+    }
+  ]
+}

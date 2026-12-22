@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75403",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75403",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4968bbd620a1a50571c4bcf38573de2cbdec295e69894fcd36d15b115442a204",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/10/1959",
+    "Ngày hiệu lực": "14/10/1959",
+    "Người ký": "Trịnh Văn Bính, Tô Quang Ðẩu",
+    "Số, ký hiệu": "50-TT/LB",
+    "Trích yếu": "Về việc chăm sóc giúp đỡ gia đình liệt sĩ, gia đình tử sĩ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75403/noi-dung.html",
+      "sha256": "4968bbd620a1a50571c4bcf38573de2cbdec295e69894fcd36d15b115442a204",
+      "bytes": 13750,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9070",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9070",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c9dd473774f1dbb91c0aa106b4ff02ce8e9ef5866670533c2e1277df76c3604f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Tổng cục Hải quan",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/09/1996",
+    "Ngày hiệu lực": "17/09/1996",
+    "Người ký": "Nguyễn Sinh Hùng, Phan Văn Dĩnh",
+    "Số, ký hiệu": "56-TT/LB",
+    "Trích yếu": "Hướng dẫn thực hiện Chỉ thị số 575/TTg ngày 24-8-1996 của Thủ tướng Chính phủ về các biện pháp đôn đốc và chống nợ đọng thuế xuất nhập khẩu trong các năm 1996-1997"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9070/noi-dung.html",
+      "sha256": "c9dd473774f1dbb91c0aa106b4ff02ce8e9ef5866670533c2e1277df76c3604f",
+      "bytes": 32284,
+      "content_type": "text/html"
+    }
+  ]
+}

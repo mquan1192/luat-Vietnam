@@ -1024,7 +1024,7 @@
     {
       "loai": "huong_dan",
       "so_ky_hieu": "193/2025/QH15",
-      "id": "congbao-44288"
+      "id": "vbpl-177029"
     }
   ],
   "bi_tac_dong": [
@@ -1034,5 +1034,10 @@
       "id": "congbao-469703"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "177799"
+  }
 }

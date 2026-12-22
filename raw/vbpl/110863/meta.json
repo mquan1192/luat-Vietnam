@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110863",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110863",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bc24af1b14340008461af13a9740ea57b30d003b837ada2daf994df866b279c0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/04/2014",
+    "Ngày hiệu lực": "16/06/2014",
+    "Người ký": "Trần Văn Hiếu, Nguyễn Hồng Trường",
+    "Số, ký hiệu": "35/2014/TTLT-BTC-BGTVT",
+    "Trích yếu": "Hướng dẫn cơ chế quản lý tài chính đối với Cục Đăng kiểm Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110863/noi-dung.html",
+      "sha256": "bc24af1b14340008461af13a9740ea57b30d003b837ada2daf994df866b279c0",
+      "bytes": 120621,
+      "content_type": "text/html"
+    }
+  ]
+}

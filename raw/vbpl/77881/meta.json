@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77881",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77881",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "752d29b6c3a9415104586c8959bc7628ca7a011f013c5ceebc94c4b1d7accb10",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/04/1973",
+    "Ngày hiệu lực": "10/04/1973",
+    "Người ký": "Đào Thiện Thi",
+    "Số, ký hiệu": "06-TC/NHKT",
+    "Trích yếu": "Hướng dẫn một số vấn đề về cho vay và cấp phát vốn đầu tư xây dựng cơ bản trong tình hình mới"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77881/noi-dung.html",
+      "sha256": "752d29b6c3a9415104586c8959bc7628ca7a011f013c5ceebc94c4b1d7accb10",
+      "bytes": 24206,
+      "content_type": "text/html"
+    }
+  ]
+}

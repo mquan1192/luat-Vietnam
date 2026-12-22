@@ -140,9 +140,20 @@
   "bi_tac_dong": [
     {
       "loai": "thay_the",
+      "so_ky_hieu": "85/2017/2017/NĐ-CP",
+      "id": "vbpl-131413"
+    },
+    {
+      "loai": "thay_the",
       "so_ky_hieu": "85/2017/NĐ-CP",
       "id": "congbao-24302"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2017-09-05",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "24845"
+  }
 }

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11995",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11995",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d37fe522bb2f8ab769a089fd0da44823b0f7e307e288292af02e70f27b461bc8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/04/2009",
+    "Ngày hiệu lực": "22/05/2009",
+    "Người ký": "Trần Xuân Hà",
+    "Số, ký hiệu": "71/2009/TT-BTC",
+    "Trích yếu": "Hướng dẫn đặt hàng, quản lý tài chính trong lĩnh vực cung ứng dịch vụ phát thanh, truyền hình trực tuyến trên internet phục vụ người Việt Nam ở nước ngoài của Tổng công ty Truyền thông đa phương tiện giai đoạn 2008 - 2010"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11995/noi-dung.html",
+      "sha256": "d37fe522bb2f8ab769a089fd0da44823b0f7e307e288292af02e70f27b461bc8",
+      "bytes": 29087,
+      "content_type": "text/html"
+    }
+  ]
+}

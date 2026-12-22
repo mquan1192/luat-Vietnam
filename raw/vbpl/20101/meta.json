@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "20101",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=20101",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "51e7d408615b4815a7760cac1857c5802994da9fbe986a2c140f44063b84857e",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/04/2004",
+    "Ngày hiệu lực": "27/04/2004",
+    "Người ký": "Vũ Khoan",
+    "Số, ký hiệu": "14/2004/CT-TTg",
+    "Trích yếu": "Về xử lý và ngăn chặn việc xuất nhập cảnh và cư trú trái phép của công dân Việt Nam ở nước ngoài"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/20101/noi-dung.html",
+      "sha256": "51e7d408615b4815a7760cac1857c5802994da9fbe986a2c140f44063b84857e",
+      "bytes": 21588,
+      "content_type": "text/html"
+    }
+  ]
+}

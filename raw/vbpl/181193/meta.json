@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "181193",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=181193",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "72750e8f177677d3e5ab311792d936e202006101ffe324913766b1e6efb3a2dc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/07/2025",
+    "Ngày hiệu lực": "11/09/2025",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "36/2025/TT-BYT",
+    "Trích yếu": "sửa đổi một số Điều về phân cấp của Thông tư 04/2018/TT-BYT quy định về Thực hành tốt phòng thí nghiệm do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/181193/noi-dung.html",
+      "sha256": "72750e8f177677d3e5ab311792d936e202006101ffe324913766b1e6efb3a2dc",
+      "bytes": 11841,
+      "content_type": "text/html"
+    }
+  ]
+}

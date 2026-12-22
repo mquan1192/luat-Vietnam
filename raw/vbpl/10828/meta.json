@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10828",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10828",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "989d38fe1a0c4576331c1f3e4715a69aaeaeacd5002d7b23e07e5293706097c1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ, Bộ Y tế",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/07/1992",
+    "Ngày hiệu lực": "16/07/1992",
+    "Người ký": "Đỗ Quang Trung, Trần Thị Trung Chiến",
+    "Số, ký hiệu": "203/TT-LB",
+    "Trích yếu": "Quy định mối quan hệ chỉ đạo và tổ chức đảm bảo đối với công tác y tế trong ngành công an nhân dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10828/noi-dung.html",
+      "sha256": "989d38fe1a0c4576331c1f3e4715a69aaeaeacd5002d7b23e07e5293706097c1",
+      "bytes": 21860,
+      "content_type": "text/html"
+    }
+  ]
+}

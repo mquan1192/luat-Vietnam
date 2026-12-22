@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "110495",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110495",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "29a67ef0267dcccd556e6d7a36cf902b753fafd622278754b1f4e481cf31ee27",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/11/2004",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "07/CT-BTC",
+    "Trích yếu": "của Bộ trưởng Bộ Tài chính về việc tiếp tục kiện toàn, tăng cường công tác pháp chế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110495/noi-dung.html",
+      "sha256": "29a67ef0267dcccd556e6d7a36cf902b753fafd622278754b1f4e481cf31ee27",
+      "bytes": 23401,
+      "content_type": "text/html"
+    }
+  ]
+}

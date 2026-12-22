@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "82997",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82997",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9550237d77961d8110469f96685f75861dab31134ec75ae151cd518bed4beb38",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/09/2007",
+    "Ngày hiệu lực": "25/10/2007",
+    "Người ký": "Trần Xuân Hà",
+    "Số, ký hiệu": "114/2007/TT-BTC",
+    "Trích yếu": "Về việc sửa đổi, bổ sung Thông tư số 95/2004/TT-BTC ngày 11/10/2004 của Bộ Tài chính hướng dẫn một số chính sách hỗ trợ tài chính và ưu đãi về thuế phát triển vùng nguyên liệu và công nghiệp chế biến nông, lâm, thuỷ sản, muối"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/82997/noi-dung.html",
+      "sha256": "9550237d77961d8110469f96685f75861dab31134ec75ae151cd518bed4beb38",
+      "bytes": 5680,
+      "content_type": "text/html"
+    }
+  ]
+}

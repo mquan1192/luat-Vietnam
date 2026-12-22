@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79806",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79806",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "16e5230571aa8777fea9af728827a12b2ada42e65f4da4e951f3e697f4e06b28",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/04/1987",
+    "Ngày hiệu lực": "04/04/1987",
+    "Người ký": "Hoàng Quy",
+    "Số, ký hiệu": "32 TC/CTN",
+    "Trích yếu": "Hướng dẫn việc thực hiện chế độ thuế buôn chuyến trong Ðiều lệ thuế công thương nghiệp và Quyết định số 80-CT của Chủ tịch Hội đồng Bộ trưởng về giải thể các trạm kiểm soát trên đường giao thông."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79806/noi-dung.html",
+      "sha256": "16e5230571aa8777fea9af728827a12b2ada42e65f4da4e951f3e697f4e06b28",
+      "bytes": 17027,
+      "content_type": "text/html"
+    }
+  ]
+}

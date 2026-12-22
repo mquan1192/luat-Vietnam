@@ -7327,7 +7327,7 @@
     {
       "loai": "sua_doi",
       "so_ky_hieu": "144/2016/QH13",
-      "id": "congbao-19934"
+      "id": "vbpl-112004"
     },
     {
       "loai": "sua_doi",
@@ -7340,10 +7340,20 @@
       "id": "congbao-45530"
     },
     {
+      "loai": "sua_doi",
+      "so_ky_hieu": "số 99/2025/QH15",
+      "id": "vbpl-179428"
+    },
+    {
       "loai": "thay_the",
       "so_ky_hieu": "41/2017/QH14",
       "id": "congbao-24114"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het_mot_phan",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "96172"
+  }
 }

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11632",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11632",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "13c2c8d950bae8eb8b526a5f6c2e97da8544ba2e4248691f86218c7f312d4e8c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/08/2009",
+    "Ngày hiệu lực": "11/08/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "35/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, thành lập xã thuộc huyện Chơn Thành, huyện Bình Long, huyện Phước Long; điều chỉnh địa giới hành chính huyện Bình Long, huyện Phước Long để thành lập thị xã Bình Long, thị xã Phước Long; thành lập các phường trực thuộc thị xã Bình Long, thị xã Phước Long, tỉnh Bình Phước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11632/noi-dung.html",
+      "sha256": "13c2c8d950bae8eb8b526a5f6c2e97da8544ba2e4248691f86218c7f312d4e8c",
+      "bytes": 24938,
+      "content_type": "text/html"
+    }
+  ]
+}

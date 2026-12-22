@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75390",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75390",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "addf2a13bf0e807707a280f8d860c4c34b9a61de5c52e3330c9837d3fd4c72fd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/10/1959",
+    "Ngày hiệu lực": "27/10/1959",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "40-TC/NN",
+    "Trích yếu": "Hướng dẫn cách thi hành biện pháp thu thuế nông nghiệp đối với hợp tác xã sản xuất nông nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75390/noi-dung.html",
+      "sha256": "addf2a13bf0e807707a280f8d860c4c34b9a61de5c52e3330c9837d3fd4c72fd",
+      "bytes": 37724,
+      "content_type": "text/html"
+    }
+  ]
+}

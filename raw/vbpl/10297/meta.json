@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10297",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10297",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "48f00b0081af8a5c221ad31997297c320da41d436e6ea63da362c54b2296323f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/07/1994",
+    "Ngày hiệu lực": "30/07/1994",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "73-CP",
+    "Trích yếu": "Quy định chi tiết thi hành Pháp lệnh về Quyền ưu đãi, miễn trừ dành cho cơ quan Đại diện ngoại giao, cơ quan Lãnh sự nước ngoài và cơ quan Đại diện của Tổ chức Quốc tế tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10297/noi-dung.html",
+      "sha256": "48f00b0081af8a5c221ad31997297c320da41d436e6ea63da362c54b2296323f",
+      "bytes": 25992,
+      "content_type": "text/html"
+    }
+  ]
+}

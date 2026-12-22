@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10747",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10747",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2240418f2d28a6423e3d3cbcf7eaba7587c4c509aca5afff93a26d1189821483",
+  "attrs": {
+    "Cơ quan ban hành": "Ban Tổ chức - Cán bộ Chính phủ, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/03/1993",
+    "Ngày hiệu lực": "01/01/1993",
+    "Người ký": "Trần Công Tuynh, Tào Hữu Phùng",
+    "Số, ký hiệu": "1-TT/LB",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 57-TTg ngày 15-2-1993 của Thủ tướng Chính phủ về việc trợ cấp cho cán bộ xã miền núi và xã có khó khăn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10747/noi-dung.html",
+      "sha256": "2240418f2d28a6423e3d3cbcf7eaba7587c4c509aca5afff93a26d1189821483",
+      "bytes": 22493,
+      "content_type": "text/html"
+    }
+  ]
+}

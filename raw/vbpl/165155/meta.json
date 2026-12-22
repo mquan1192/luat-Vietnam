@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "165155",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=165155",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c660e6923bdc6c0fffdd66496202dd30b7e71750e1ba19bbff12193683c1ae59",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/12/2023",
+    "Ngày hiệu lực": "15/02/2024",
+    "Người ký": "Trần Tiến Dũng",
+    "Số, ký hiệu": "10/2023/TT-BTP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 08/2017/TT-BTP ngày 15 tháng 11 năm 2017 của Bộ trưởng Bộ Tư pháp quy định chi tiết một số điều của Luật Trợ giúp pháp lý và hướng dẫn giấy tờ trong hoạt động trợ giúp pháp lý và Thông tư số 12/2018/TT-BTP ngày 28 tháng 8 năm 2018 của Bộ trưởng Bộ Tư pháp hướng dẫn một số hoạt động nghiệp vụ trợ giúp pháp lý và quản lý chất lượng vụ việc trợ giúp pháp lý"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/165155/noi-dung.html",
+      "sha256": "c660e6923bdc6c0fffdd66496202dd30b7e71750e1ba19bbff12193683c1ae59",
+      "bytes": 15012,
+      "content_type": "text/html"
+    }
+  ]
+}

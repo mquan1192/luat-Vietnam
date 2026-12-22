@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6505",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6505",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "eae40c52efb540479dd11028fdede5502cc122bb9ea48ea436dcbe7d11e7b0cb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Công an",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/12/1999",
+    "Ngày hiệu lực": "05/01/2000",
+    "Người ký": "Phạm Văn Trọng, Nguyễn Khánh Toàn",
+    "Số, ký hiệu": "148/1999/TTLT/BTC-BCA",
+    "Trích yếu": "Về quan hệ phối hợp công tác bảo đảm an ninh, trật tự trong môt số hoạt động thuộc lĩnh vực tài chính"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6505/noi-dung.html",
+      "sha256": "eae40c52efb540479dd11028fdede5502cc122bb9ea48ea436dcbe7d11e7b0cb",
+      "bytes": 20733,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2340",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2340",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "388fcdc74617ec878d89d797f82b9a88430e39efe07b07ab9985bdb3bcfbff44",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/09/1988",
+    "Ngày hiệu lực": "03/09/1988",
+    "Người ký": "Phạm Tâm Long",
+    "Số, ký hiệu": "09/TT-BNV",
+    "Trích yếu": "Về việc cấp bằng lái xe cơ giới đường bộ và phiếu kiểm soát lái xe"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2340/noi-dung.html",
+      "sha256": "388fcdc74617ec878d89d797f82b9a88430e39efe07b07ab9985bdb3bcfbff44",
+      "bytes": 18613,
+      "content_type": "text/html"
+    }
+  ]
+}

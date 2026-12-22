@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24856",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24856",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6bdf7203369a586fd28f20ac727617d6eb3a316b658a36e3dbc932f06d63caf5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/12/2009",
+    "Ngày hiệu lực": "02/02/2010",
+    "Người ký": "Đại tướng Lê Hồng Anh",
+    "Số, ký hiệu": "72/2009/TT-BCA",
+    "Trích yếu": "Quy định cụ thể thi hành Nghị định số 126/2008/NĐ-CP ngày 11 tháng 12 năm 2008 quy định chi tiết và hướng dẫn thi hành một số điều của Pháp lệnh bảo vệ công trình quan trọng liên quan đến an ninh quốc gia"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24856/noi-dung.html",
+      "sha256": "6bdf7203369a586fd28f20ac727617d6eb3a316b658a36e3dbc932f06d63caf5",
+      "bytes": 28839,
+      "content_type": "text/html"
+    }
+  ]
+}

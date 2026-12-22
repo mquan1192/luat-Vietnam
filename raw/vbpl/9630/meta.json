@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9630",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9630",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6dd00e86890173d6f26ead964a260cf7d56ec91978a4faefb0840e55fd180cca",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/12/1995",
+    "Ngày hiệu lực": "08/12/1995",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "86/CP",
+    "Trích yếu": "Quy định phân công trách nhiệm quản lý Nhà nước về chất lượng hàng hoá"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9630/noi-dung.html",
+      "sha256": "6dd00e86890173d6f26ead964a260cf7d56ec91978a4faefb0840e55fd180cca",
+      "bytes": 30209,
+      "content_type": "text/html"
+    }
+  ]
+}

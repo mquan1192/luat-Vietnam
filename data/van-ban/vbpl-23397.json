@@ -1,0 +1,89 @@
+{
+  "id": "vbpl-23397",
+  "so_ky_hieu": "28/2001/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2001-06-06",
+  "ngay_hieu_luc": "2001-01-01",
+  "trich_yeu": "Về ban hành Danh mục hàng hóa và thuế suất của Việt Nam để thực hiện Hiệp định ưu đãi thuế quan có hiệu lực chung (CEPT) của các nước ASEAN cho năm 2001",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23397",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "652375892952cce1f28a7ff9432ae1ce6ff784c96cbe16d9d9f117c8a9cec5aa",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/23397/noi-dung.html",
+        "sha256": "652375892952cce1f28a7ff9432ae1ce6ff784c96cbe16d9d9f117c8a9cec5aa",
+        "bytes": 6583,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/28-2001-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 28/2001/NĐ-CP",
+        "Hà nội, ngày 06 tháng 6 năm 2001",
+        "NGHỊ ĐỊNH CỦA CHÍNH PHỦ",
+        "Về ban hành Danh mục hàng hóa và thuế suất của Việt Nam",
+        "để thực hiện Hiệp định ưu đãi thuế quan có hiệu lực chung (CEPT) của các nước",
+        "ASEAN cho năm 2001",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Căn cứ Luật Thuế xuất khẩu, thuế nhập khẩu ngày 26 tháng 12 năm 1991; Luật sửa đổi, bổ sung một số điều của Luật Thuế xuất khẩu, thuế nhập khẩu ngày 05 tháng 7 năm 1993 và Luật sửa đổi, bổ sung một số điều của Luật Thuế xuất khẩu, thuế nhập khẩu số 04/1998/QH10 ngày 20 tháng 5 năm 1998;",
+        "Căn cứ Nghị quyết số 292/NQ-UBTVQH9 ngày 08 tháng 11 năm 1995 của Ủy ban Thường vụ Quốc hội về Chương trình giảm thuế nhập khẩu của Việt Nam để thực hiện Hiệp định về ưu đãi thuế quan có hiệu lực chung (CEPT) của các nước ASEAN;",
+        "Theo đề nghị của Bộ trưởng Bộ Tài chính;",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Ban hành kèm theo Nghị định này Danh mục hàng hóa và thuế suất các mặt hàng của Việt Nam để thực hiện Hiệp định về ưu đãi thuế quan có hiệu lực chung (CEPT) của các nước ASEAN cho năm 2001."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Bộ Tài chính hướng dẫn chi tiết thi hành Nghị định này."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Nghị định này có hiệu lực từ ngày 01 tháng 01 năm 2001. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "23397"
+  }
+}

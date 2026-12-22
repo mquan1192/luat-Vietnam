@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78632",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78632",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b31fd250b848bbc330cbec3949ea5cd09bb2f87df72f9b873ddc0dadf9a778c5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/12/1983",
+    "Ngày hiệu lực": "30/12/1983",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "48 TC/GTBĐ",
+    "Trích yếu": "Hướng dẫn thủ tục thanh toán tiền mua, bán sắt thép tồn đọng tại cảng Hải Phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78632/noi-dung.html",
+      "sha256": "b31fd250b848bbc330cbec3949ea5cd09bb2f87df72f9b873ddc0dadf9a778c5",
+      "bytes": 7927,
+      "content_type": "text/html"
+    }
+  ]
+}

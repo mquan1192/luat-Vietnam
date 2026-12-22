@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11634",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11634",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2403731b9a82fb07f7a0cb5a0dfb5e9ec653c84dccf2065e12a822955b183422",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/08/2009",
+    "Ngày hiệu lực": "11/08/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "33/NQ-CP",
+    "Trích yếu": "Về việc thành lập thành phố Đông Hà thuộc tỉnh Quảng Trị"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11634/noi-dung.html",
+      "sha256": "2403731b9a82fb07f7a0cb5a0dfb5e9ec653c84dccf2065e12a822955b183422",
+      "bytes": 6162,
+      "content_type": "text/html"
+    }
+  ]
+}

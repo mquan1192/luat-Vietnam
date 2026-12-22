@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11118",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11118",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b35a2ed92ab16a20929e5739e7047745be503674f8982e98b7558901a2e3c0c8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/09/1992",
+    "Ngày hiệu lực": "11/09/1992",
+    "Người ký": "Trần Đình Hoan",
+    "Số, ký hiệu": "18-LĐTBXH-BTXH",
+    "Trích yếu": "Hướng dẫn trợ cấp tiền tàu xe đi lại đối với công nhân, viên chức và quân nhân về hưu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11118/noi-dung.html",
+      "sha256": "b35a2ed92ab16a20929e5739e7047745be503674f8982e98b7558901a2e3c0c8",
+      "bytes": 6051,
+      "content_type": "text/html"
+    }
+  ]
+}

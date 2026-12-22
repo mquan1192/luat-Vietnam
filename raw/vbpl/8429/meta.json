@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8429",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8429",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7d682362ea79516f380b7a07e27c8499e6cb0f00867e790c5071397a0dee5a24",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/07/1997",
+    "Ngày hiệu lực": "15/07/1997",
+    "Người ký": "Trần Thị Trung Chiến",
+    "Số, ký hiệu": "09/BYT-TT",
+    "Trích yếu": "Hướng dẫn việc lập, quản lý và sử dụng quỹ khen thưởng, quỹ hỗ trợ được trích từ nguồn thu một phần viện phí"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8429/noi-dung.html",
+      "sha256": "7d682362ea79516f380b7a07e27c8499e6cb0f00867e790c5071397a0dee5a24",
+      "bytes": 18864,
+      "content_type": "text/html"
+    }
+  ]
+}

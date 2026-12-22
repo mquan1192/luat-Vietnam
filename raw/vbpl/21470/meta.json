@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21470",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21470",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d3b3211220f81f0a124dc343602a48e35060617ddb63fbeef84ac86746ccd644",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/07/2003",
+    "Ngày hiệu lực": "19/08/2003",
+    "Người ký": "Võ Hồng Phúc",
+    "Số, ký hiệu": "05/2003/TT-BKH",
+    "Trích yếu": "Hướng dẫn về nội dung, trình tự lập, thẩm định và quản lý các dự án quy hoạch phát triển ngành và quy hoạch tổng thể phát triển kinh tế - xã hội lãnh thổ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21470/noi-dung.html",
+      "sha256": "d3b3211220f81f0a124dc343602a48e35060617ddb63fbeef84ac86746ccd644",
+      "bytes": 81794,
+      "content_type": "text/html"
+    }
+  ]
+}

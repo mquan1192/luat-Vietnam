@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10439",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10439",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a42f184e5ad3814e482c13e48301ee2cd01a571d09c03d23304557e19be64edd",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/09/1993",
+    "Ngày hiệu lực": "29/09/1993",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "46-NQ/UBTVQH9",
+    "Trích yếu": "Ban hành Quy chế phối hợp giữa Bộ trưởng Bộ Tư pháp, Chánh án Toà án nhân dân tối cao và Bộ trưởng Bộ quốc phòng trong việc quản lý các Toà án nhân dân địa phương, các Toà án quân sự quân khu và tương đương, các Toà án quân sự khu vực về mặt tổ chức"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10439/noi-dung.html",
+      "sha256": "a42f184e5ad3814e482c13e48301ee2cd01a571d09c03d23304557e19be64edd",
+      "bytes": 15220,
+      "content_type": "text/html"
+    }
+  ]
+}

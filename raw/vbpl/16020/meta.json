@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16020",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16020",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "253fff8ec9f50e5a655a3564b98d030926488088235873e60e680a2b00ecf5f0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an, Bộ Quốc phòng, Bộ Y tế, Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/05/2006",
+    "Ngày hiệu lực": "12/06/2006",
+    "Người ký": "Lê Thế Tiệm, Nguyễn Văn Được, Nguyễn Thị Xuyên, Đặng Quang Phương, Khuất Văn Nga",
+    "Số, ký hiệu": "02/2006/TTLT/BCA-BQP-BYT-TANDTC-VKHNDTC",
+    "Trích yếu": "Hướng dẫn thi hành một số quy định của pháp luật về tạm đình chỉ chấp hành hình phạt tù đối với người đang chấp hành hình phạt tù bị bệnh nặng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16020/noi-dung.html",
+      "sha256": "253fff8ec9f50e5a655a3564b98d030926488088235873e60e680a2b00ecf5f0",
+      "bytes": 32678,
+      "content_type": "text/html"
+    }
+  ]
+}

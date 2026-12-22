@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "69937",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=69937",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a514cbad0f4d3f9ce5e9e23b8bfdac8f331be4feebcfb100173538de5d6d440f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/02/2012",
+    "Ngày hiệu lực": "22/02/2012",
+    "Người ký": "Diệp Kỉnh Tần",
+    "Số, ký hiệu": "395/CT-BNN-TY",
+    "Trích yếu": "Về việc tăng cường các biện pháp cấp bách phòng, chống dịch cúm gia cầm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/69937/noi-dung.html",
+      "sha256": "a514cbad0f4d3f9ce5e9e23b8bfdac8f331be4feebcfb100173538de5d6d440f",
+      "bytes": 14093,
+      "content_type": "text/html"
+    }
+  ]
+}

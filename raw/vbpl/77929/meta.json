@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77929",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77929",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d2f24467507ae5200e85ec313398f0aede6c4e658d7351b4ea333a887f045240",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/03/1974",
+    "Ngày hiệu lực": "25/03/1974",
+    "Người ký": "Đào Thiện Thi",
+    "Số, ký hiệu": "05 TC/CN-XD",
+    "Trích yếu": "Hướng dẫn thi hành quyết định của Thủ tướng Chính phủ về việc sử dụng nguồn điện Đi-ê-đen phục vụ sản xuất"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77929/noi-dung.html",
+      "sha256": "d2f24467507ae5200e85ec313398f0aede6c4e658d7351b4ea333a887f045240",
+      "bytes": 10314,
+      "content_type": "text/html"
+    }
+  ]
+}

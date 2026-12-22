@@ -1,0 +1,65 @@
+{
+  "id": "vbpl-8888",
+  "so_ky_hieu": "952/TTg",
+  "loai": "Chỉ thị",
+  "co_quan": "Thủ tướng Chính phủ",
+  "ngay_ban_hanh": "1996-12-21",
+  "ngay_hieu_luc": "1996-12-21",
+  "trich_yeu": "Triển khai thực hiện Nghị quyết của QH khoá IX kỳ họp thứ 10 về việc tiếp tục hoàn chỉnh Dự thảo Nghị quyết về giao dịch dân sự về nhà ở được xác lập trước ngày 01 tháng 7 năm 1991",
+  "nguoi_ky": "Trần Đức Lương",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8888",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "d1f7d8c387b5e71eae50bb106e84a23ecaaa10f7b9147516d633022ad297f9a0",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/8888/noi-dung.html",
+        "sha256": "d1f7d8c387b5e71eae50bb106e84a23ecaaa10f7b9147516d633022ad297f9a0",
+        "bytes": 8575,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/chi-thi/952-ttg-1996.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 952/TTg",
+        "Hà Nội, ngày 21 tháng 12 năm 1996",
+        "CHỈ THỊ",
+        "Triển khai thực hiện nghị quyết của Quốc hội",
+        "khoá IX kỳ họp thứ 10 về việc tiếp tục hoàn chỉnh Dự thảo Nghị quyết về",
+        "giao dịch dân sự về nhà ở được xác lập trước ngày 01 tháng 7 năm 1991",
+        "Tại kỳ họp thứ 10 Quốc hội khoá IX (từ ngày 15 tháng 10 đến ngày 12 tháng 11 năm 1996), Chính phủ đã trình Quốc hội Dự thảo Nghị quyết của Quốc hội về giao dịch dân sự về nhà ở được xác lập trước ngày 01 tháng 7 năm 1991. Sau khi xem xét Tờ trình của Chính phủ, Quốc hội đã quyết nghị giao cho Chính phủ phối hợp với Toà án nhân dân tối cao và Viện kiểm sát nhân dân tối cao tiếp tục nghiên cứu, khảo sát và tổng kết thực tiễn, hoàn thiện đề án trình Quốc hội tại kỳ họp sau.",
+        "Để thi hành Nghị quyết của Quốc hội và để tiếp tục hoàn chỉnh Dự thảo Nghị quyết của Quốc hội về giao dịch dân sự về nhà ở được xác lập trước ngày 1 tháng 7 năm 1991, Thủ tướng Chính phủ chỉ thị:",
+        "1. Chủ tịch Uỷ ban nhân dân các tỉnh, thành phố trực thuộc Trung ương tiến hành điều tra, khảo sát, thống kê số liệu cụ thể trên phạm vi địa phương mình về quản lý nhà ở thuộc sở hữu tư nhân và những vấn đề tồn đọng về nhà ở giữa cá nhân với cá nhân và cá nhân với cơ quan Nhà nước, tổ chức kinh tế, tổ chức xã hội liên quan đến việc thuê, mượn, ở nhờ nhà ở được xác lập trước ngày 01 tháng 7 năm 1991.",
+        "Các địa phương phải gửi báo cáo kèm theo số liệu điều tra về Bộ Xây dựng, đồng gửi Bộ Tư pháp và Văn phòng Chính phủ trước ngày 10 tháng 02 năm 1997.",
+        "2. Bộ Xây dựng hướng dẫn, chỉ đạo các địa phương tổ chức thực hiện việc điều tra, khảo sát, đồng thời cùng Bộ Tư pháp chủ trì, phối hợp với Bộ Tài chính, Văn phòng Chính phủ, mời Uỷ ban pháp luật của Quốc hội, Toà án nhân dân tối cao, Viện kiểm sát nhân dân tối cao tổ chức các đoàn khảo sát liên ngành tiến hành điều tra trong tháng 01 năm 1997 ở một số trọng điểm để nghiên cứu nắm tình hình, trong đó có thành phố Hà Nội, thành phố Hồ Chí Minh, thành phố Hải Phòng, thành phố Đà Nẵng.",
+        "3. Trên cơ sở đánh giá kết quả khảo sát, tổng kết thực tiễn, Bộ Tư pháp chủ trì phối hợp với Bộ Xây dựng và các cơ quan hữu quan hoàn chỉnh Dự thảo Nghị quyết của Quốc hội báo cáo Thủ tướng Chính phủ chậm nhất vào ngày 28 tháng 02 năm 1997 để Chính phủ xem xét việc trình Quốc hội tại kỳ họp thứ 11.",
+        "Bộ trưởng Bộ Xây dựng và Bộ trưởng Bộ Tư pháp, Chủ tịch Uỷ ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có trách nhiệm tổ chức thực hiện ngay Chỉ thị này. Nếu có khó khăn vướng mắc phải kịp thời báo cáo xin ý kiến chỉ đạo của Thủ tướng Chính phủ.",
+        "K.T. Thủ tướng",
+        "Trần Đức Lương",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp",
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "8888"
+  }
+}

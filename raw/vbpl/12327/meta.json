@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12327",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12327",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "32fde67297b3562d7c5e51db0396a7eb5a18ff28d898d7623946b9ce45c4abf2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/02/2009",
+    "Ngày hiệu lực": "11/04/2009",
+    "Người ký": "Nguyễn Hồng Quân",
+    "Số, ký hiệu": "02/2009/TT-BXD",
+    "Trích yếu": "Hướng dẫn sửa đổi, bổ sung điểm 2 Mục II Thông tư số 04/2004/TT-BXD ngày 07/7/2004 của Bộ Xây dựng hướng dẫn thực hiện Quyết định 78/2004/QĐ-TTg ngày 7/5/2004 của Thủ tướng Chính phủ về việc điều chỉnh,bổ sung một số cơ chế chính sách để đẩy nhanh tiến độ xây dựng cụm tuyến dân cư và nhà ở tại các tỉnh thường xuyên ngập lũ đồng bằng sông Cửu Long"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12327/noi-dung.html",
+      "sha256": "32fde67297b3562d7c5e51db0396a7eb5a18ff28d898d7623946b9ce45c4abf2",
+      "bytes": 6746,
+      "content_type": "text/html"
+    }
+  ]
+}

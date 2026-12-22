@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14822",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14822",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8789d0e0e6a3d1587ccc7616d2d6472fb436f8b549509e81bac6fd5cb24c1c9a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/09/2006",
+    "Ngày hiệu lực": "03/11/2006",
+    "Người ký": "Nguyễn Công Nghiệp",
+    "Số, ký hiệu": "88/2006/TT-BTC",
+    "Trích yếu": "Hướng dẫn xác định nhu cầu, nguồn và phương thức chi thực hiện điều chỉnh mức lương tối thiểu chung đối với cán bộ, công chức, viên chức, lực lượng vũ trang và điều chỉnh trợ cấp đối với cán bộ xã đã nghỉ việc năm 2006, 2007"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14822/noi-dung.html",
+      "sha256": "8789d0e0e6a3d1587ccc7616d2d6472fb436f8b549509e81bac6fd5cb24c1c9a",
+      "bytes": 39080,
+      "content_type": "text/html"
+    }
+  ]
+}

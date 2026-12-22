@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "177963",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=177963",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9c229115bbca3cc9fda79b001e07eb7c95e00adc51a9da2663a0b43dd52a71c1",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/09/1999",
+    "Ngày hiệu lực": "20/09/1999",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "149/1999/NĐ-CP",
+    "Trích yếu": "Phê chuẩn số đơn vị bầu cử, danh sách các đơn vị bầu cử và số đại biểu được bầu cử ở mỗi đơn vị bầu cử đại biểu HĐND tỉnh nhiệm kỳ 1999-2004 của tỉnh Hà Giang"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/177963/noi-dung.html",
+      "sha256": "9c229115bbca3cc9fda79b001e07eb7c95e00adc51a9da2663a0b43dd52a71c1",
+      "bytes": 20467,
+      "content_type": "text/html"
+    }
+  ]
+}

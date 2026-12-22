@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2546",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2546",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "098557491a8d10508915831f4f45624429e7ed0ca063a630be7d25cd568b4580",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Tổng Công đoàn Việt Nam, Uỷ ban Khoa học và Kỹ thuật Nhà nước",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/01/1988",
+    "Ngày hiệu lực": "01/01/1988",
+    "Người ký": "Đoàn Phương, Dương Xuân An, Lý Tài Luận",
+    "Số, ký hiệu": "1/TT-LB",
+    "Trích yếu": "Hướng dẫn việc tặng thưởng cho những người đạt danh hiệu lao động sáng tạo"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2546/noi-dung.html",
+      "sha256": "098557491a8d10508915831f4f45624429e7ed0ca063a630be7d25cd568b4580",
+      "bytes": 11692,
+      "content_type": "text/html"
+    }
+  ]
+}

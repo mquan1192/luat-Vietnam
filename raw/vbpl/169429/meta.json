@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "169429",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=169429",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "35e3bf5510a5db6cee8c279578f1a21dcbb1fa34c9746ff4066b9567a2df893e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/07/2024",
+    "Ngày hiệu lực": "10/09/2024",
+    "Người ký": "Cao Anh Tuấn",
+    "Số, ký hiệu": "53/2024/TT-BTC",
+    "Trích yếu": "Bãi bỏ toàn bộ Thông tư số 164/2007/TT-BTC ngày 31/12/2007 của Bộ trưởng Bộ Tài chính hướng dẫn việc trích lập, quản lý và sử dụng Quỹ trồng và chế biến nguyên liệu thuốc lá"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/169429/noi-dung.html",
+      "sha256": "35e3bf5510a5db6cee8c279578f1a21dcbb1fa34c9746ff4066b9567a2df893e",
+      "bytes": 8451,
+      "content_type": "text/html"
+    }
+  ]
+}

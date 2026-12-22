@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "5951",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5951",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "102cd256e638edec2a59420854efe94a060e0e90425c7a5025939e312205f504",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/07/2000",
+    "Ngày hiệu lực": "11/11/1999",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "76/2000/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện quyết định số 219/1999/QÐ-ttg ngày 11/11/1999 của thủ tướng chính phủ về chính sách bảo hộ quyền lợi của nhân dân địa phương nơi có khoáng sản được khai thác, chế biến và bảo vệ tài nguyên khoáng sản chưa khai thác"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/5951/noi-dung.html",
+      "sha256": "102cd256e638edec2a59420854efe94a060e0e90425c7a5025939e312205f504",
+      "bytes": 39855,
+      "content_type": "text/html"
+    }
+  ]
+}

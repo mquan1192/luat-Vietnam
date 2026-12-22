@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80150",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80150",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2354a969d146ca237057d404c8bc447330a498b59de5214ee576ef9fbed3a48d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Ủy ban Dân số và kế hoạch hóa gia đình",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/06/1988",
+    "Ngày hiệu lực": "06/06/1988",
+    "Người ký": "Lý Tài Luận, Lê Văn Toàn",
+    "Số, ký hiệu": "20/TT-LB",
+    "Trích yếu": "Hướng dẫn việc quản lý và sử dụng kinh phí tổng điều tra dân số căn cứ quyết định số 122/HĐBT ngày 17/8/1987 của Hội đồng Bộ trưởng về tổng điều tra dân số năm 1989 và văn bản số 1328/V5 ngày 18/11/1987 của văn phòng Hội đồng Bộ trưởng về việc thành lập văn phòng ban chỉ đạo tổng điều tra dân số ở cấp trung ương và cấp tỉnh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80150/noi-dung.html",
+      "sha256": "2354a969d146ca237057d404c8bc447330a498b59de5214ee576ef9fbed3a48d",
+      "bytes": 25479,
+      "content_type": "text/html"
+    }
+  ]
+}

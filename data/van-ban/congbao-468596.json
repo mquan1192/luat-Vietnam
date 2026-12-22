@@ -104,5 +104,11 @@
     "Đất đai, xây dựng, giao thông",
     "Dân sự, gia đình, tư pháp"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "het_tu": "2027-02-28",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "875151f0-424b-11f1-b4f9-eb67856c3d84"
+  }
 }

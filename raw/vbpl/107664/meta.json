@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107664",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107664",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "06e808cceafe9296620b365956b446434b8bc0bd1ac212f145e1a44c48c5e393",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/01/1997",
+    "Ngày hiệu lực": "01/01/1997",
+    "Người ký": "Vũ Mộng Giao",
+    "Số, ký hiệu": "03-TC/TCT",
+    "Trích yếu": "hướng dẫn sửa đổi, bổ sung Thông tư số 89-TC/TCT ngày 9/11/93 về tính giảm miễn thuế sử dụng đất nông nghiệp khi có thiên tai, địch hoạ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107664/noi-dung.html",
+      "sha256": "06e808cceafe9296620b365956b446434b8bc0bd1ac212f145e1a44c48c5e393",
+      "bytes": 10829,
+      "content_type": "text/html"
+    }
+  ]
+}

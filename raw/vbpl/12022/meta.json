@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12022",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12022",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "eb4c580905a89f13b948902b15cc90de8b8d55e9b8b4e81a4406eb8453fe195a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/05/2009",
+    "Ngày hiệu lực": "09/07/2009",
+    "Người ký": "Phạm Sỹ Danh",
+    "Số, ký hiệu": "104/2009/TT-BTC",
+    "Trích yếu": "Quy định thực hiện Quyết định số 29/2009/QĐ-TTg ngày 20/02/2009 của Thủ tướng Chính phủ về việc ban hành chế độ tự chủ về biên chế và kinh phí hoạt động của Uỷ ban Chứng khoán Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12022/noi-dung.html",
+      "sha256": "eb4c580905a89f13b948902b15cc90de8b8d55e9b8b4e81a4406eb8453fe195a",
+      "bytes": 43813,
+      "content_type": "text/html"
+    }
+  ]
+}

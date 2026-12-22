@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79761",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79761",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "aa81a5418f28ae0d06afd483ae6146336069a0d96f648ed11c4d7597059ef4ca",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội, Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/01/2012",
+    "Ngày hiệu lực": "05/03/2012",
+    "Người ký": "Nguyễn Thị Minh, Nguyễn Ngọc Phi, Nguyễn Thị Nghĩa",
+    "Số, ký hiệu": "03/2012/TTLT-BGDĐT-BTC-BLĐTB&XH",
+    "Trích yếu": "HƯỚNG DẪN THỰC HIỆN CHÍNH SÁCH HỖ TRỢ VỀ HỌC TẬP ĐỐI VỚI TRẺ EM, HỌC SINH, SINH VIÊN CÁC DÂN TỘC RẤT ÍT NGƯỜI THEO QUYẾT ĐỊNH SỐ 2123/QĐ-TTG NGÀY 22 THÁNG 11 NĂM 2010 CỦA THỦ TƯỚNG CHÍNH PHỦ PHÊ DUYỆT ĐỀ ÁN PHÁT TRIỂN GIÁO DỤC ĐỐI VỚI CÁC DÂN TỘC RẤT ÍT NGƯỜI GIAI ĐOẠN 2010 - 2015"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79761/noi-dung.html",
+      "sha256": "aa81a5418f28ae0d06afd483ae6146336069a0d96f648ed11c4d7597059ef4ca",
+      "bytes": 33732,
+      "content_type": "text/html"
+    }
+  ]
+}

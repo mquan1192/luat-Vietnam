@@ -24,6 +24,7 @@ tinh_trang: con_hieu_luc
 | Trích yếu | về tăng cường công tác dân tộc thời kỳ công nghiệp hóa, hiện đại hóa đất nước. |
 | Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại; Văn hóa, thể thao, du lịch, dân tộc, tôn giáo |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+| Tình trạng trên vbpl.vn (bản chụp 08/08/2026) | Còn hiệu lực |
 
 ## Nguồn
 

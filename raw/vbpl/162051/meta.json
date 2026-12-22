@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "162051",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=162051",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "422029769dfdad42300572e3bb338863872db6e6b613dd24f5995f0a4987cb00",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Ngoại giao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/03/2023",
+    "Ngày hiệu lực": "01/05/2023",
+    "Người ký": "Bùi Thanh Sơn",
+    "Số, ký hiệu": "01/2023/TT-BNG",
+    "Trích yếu": "Hướng dẫn về vị trí việc làm công chức nghiệp vụ chuyên ngành đối ngoại trong cơ quan, tổ chức thuộc ngành, lĩnh vực đối ngoại"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/162051/noi-dung.html",
+      "sha256": "422029769dfdad42300572e3bb338863872db6e6b613dd24f5995f0a4987cb00",
+      "bytes": 14318,
+      "content_type": "text/html"
+    }
+  ]
+}

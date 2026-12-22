@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "13831",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13831",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1ced314b0559936a90f406ac5d88feeb526040059e43fe556b84e5b44d4a6ad9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Bưu chính, Viễn thông",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/07/2007",
+    "Ngày hiệu lực": "18/08/2007",
+    "Người ký": "Đỗ Trung Tá",
+    "Số, ký hiệu": "07/CT-BBCVT",
+    "Trích yếu": "Về Định hướng Chiến lược phát triển Công nghệ thông tin và Truyền thông Việt Nam giai đoạn 2011 - 2020"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/13831/noi-dung.html",
+      "sha256": "1ced314b0559936a90f406ac5d88feeb526040059e43fe556b84e5b44d4a6ad9",
+      "bytes": 29663,
+      "content_type": "text/html"
+    }
+  ]
+}

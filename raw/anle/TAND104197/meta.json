@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND104197",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND104197",
+  "fetched_at": "2026-12-22T01:11:29.223333221Z",
+  "page_sha256": "b219caadbef3ed00005b846cd075d7a65086f0221d735530bcfcc99a814d47a5",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "05/02/2020",
+    "Ngày công bố": "25/02/2020",
+    "Ngày hiệu lực": "15/04/2020",
+    "Số, ký hiệu": "31/2020/AL",
+    "Trích yếu": "Án lệ số 31/2020/AL về xác định quyền thuê nhà, mua nhà thuộc sở hữu của Nhà nước theo Nghị định số 61/CP ngày 05-7-1994 của Chính phủ là quyền tài sản",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "31-2020-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND104197",
+      "path": "raw/anle/TAND104197/31-2020-AL.pdf",
+      "sha256": "b219caadbef3ed00005b846cd075d7a65086f0221d735530bcfcc99a814d47a5",
+      "bytes": 296779,
+      "content_type": "application/pdf"
+    }
+  ]
+}

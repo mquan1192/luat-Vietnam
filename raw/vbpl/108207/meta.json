@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108207",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108207",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "64f570b87ed8a383e213e64ed9d72c7e62bae1172c5514e80b610a639e537897",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Quốc phòng, Bộ Công Thương",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2007",
+    "Ngày hiệu lực": "29/01/2008",
+    "Người ký": "Đỗ Hữu Hào, Nguyễn Văn Được, Trần Xuân Hà",
+    "Số, ký hiệu": "160/2007/TTLT/BTC-BQP-BCT",
+    "Trích yếu": "Hướng dẫn giao, nhận và hoàn trả vốn đầu tư lưới điện của các đơn vị quân đội cho ngành điện quản lý"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108207/noi-dung.html",
+      "sha256": "64f570b87ed8a383e213e64ed9d72c7e62bae1172c5514e80b610a639e537897",
+      "bytes": 31001,
+      "content_type": "text/html"
+    }
+  ]
+}

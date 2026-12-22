@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1604",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1604",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0b6fdb5c901500e0cd67a6da0f8813dd6d75874bcb88c6e6a23c3c3dc4cfdde2",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/07/1976",
+    "Ngày hiệu lực": "02/07/1976",
+    "Người ký": "Trường Chinh",
+    "Số, ký hiệu": "Không số",
+    "Trích yếu": "Về việc tổ chức và hoạt động của Nhà nước trong khi chưa có Hiến pháp mới"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1604/noi-dung.html",
+      "sha256": "0b6fdb5c901500e0cd67a6da0f8813dd6d75874bcb88c6e6a23c3c3dc4cfdde2",
+      "bytes": 7969,
+      "content_type": "text/html"
+    }
+  ]
+}

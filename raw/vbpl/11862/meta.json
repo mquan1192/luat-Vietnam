@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11862",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11862",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "da359b0b51a24695a978537e1e561fb4c3e4138572ddd80d39dea1bc94d7fe50",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/06/2009",
+    "Ngày hiệu lực": "01/08/2009",
+    "Người ký": "Phạm Sỹ Danh",
+    "Số, ký hiệu": "123/2009/TT-BTC",
+    "Trích yếu": "Quy định nội dung chi, mức chi xây dựng chương trình khung và biên soạn chương trình, giáo trình các môn học đối với các ngành đào tạo Đại học, Cao đẳng, Trung cấp chuyên nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11862/noi-dung.html",
+      "sha256": "da359b0b51a24695a978537e1e561fb4c3e4138572ddd80d39dea1bc94d7fe50",
+      "bytes": 21475,
+      "content_type": "text/html"
+    }
+  ]
+}

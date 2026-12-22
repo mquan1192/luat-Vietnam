@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75423",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75423",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6131b3d1161452c36fb47f524faf0d5f2a6ade1b8fdf6d97f0f733635e2fe915",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Ngân hàng Nhà nước Việt Nam, Bộ Công Thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/03/1959",
+    "Ngày hiệu lực": "26/03/1959",
+    "Người ký": "Trịnh Văn Bính, Lê Viết Lượng, Vũ Anh",
+    "Số, ký hiệu": "100-LB",
+    "Trích yếu": "Quy định các chi tiết thi hành quyết định số 054-TTg ngày 19-02-1959 của thủ tướng chính phủ ấn định các nguyên tắc về cấp vốn lưu động đối với các xí nghiệp quốc doanh công nghiệp, lâm nghiệp, nông nghiệp, giao thông vận tải và bưu điện"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75423/noi-dung.html",
+      "sha256": "6131b3d1161452c36fb47f524faf0d5f2a6ade1b8fdf6d97f0f733635e2fe915",
+      "bytes": 16716,
+      "content_type": "text/html"
+    }
+  ]
+}

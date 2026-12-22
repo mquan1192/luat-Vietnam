@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80677",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80677",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d796e8a8c2c8a10fc1e60cdf3a94652d05bab1a519e0b5df890077a694294960",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/11/1991",
+    "Ngày hiệu lực": "14/11/1991",
+    "Người ký": "Lý Tài Luận",
+    "Số, ký hiệu": "66 LB-TC-NH",
+    "Trích yếu": "hướng dẫn bàn giao việc cho vay vốn đặc biệt từ Sở tài chính chyển sang Ngân hàng Nhà nước tỉnh, thành phố trực thuộc Trung ương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80677/noi-dung.html",
+      "sha256": "d796e8a8c2c8a10fc1e60cdf3a94652d05bab1a519e0b5df890077a694294960",
+      "bytes": 13180,
+      "content_type": "text/html"
+    }
+  ]
+}

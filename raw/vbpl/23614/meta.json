@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23614",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23614",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6cab2cc28d95aecfb8a4e972491c653c46d275516fae893d6724c1cf45375732",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/09/2009",
+    "Ngày hiệu lực": "12/11/2009",
+    "Người ký": "Nguyễn Thành Biên",
+    "Số, ký hiệu": "28/2009/TT-BCT",
+    "Trích yếu": "Xác nhận hạn ngạch thuế quan đối với mật ong tự nhiên nhập khẩu vào Nhật Bản theo Hiệp định giữa Nước cộng hòa xã hội chủ nghĩa Việt Nam và Nhật Bản về đối tác kinh tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23614/noi-dung.html",
+      "sha256": "6cab2cc28d95aecfb8a4e972491c653c46d275516fae893d6724c1cf45375732",
+      "bytes": 23245,
+      "content_type": "text/html"
+    }
+  ]
+}

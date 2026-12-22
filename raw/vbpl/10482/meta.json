@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10482",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10482",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "95048a807ccba0c21ef5ffea0d2f0013bf058ba2864874973e04c57358c1df0e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/05/1993",
+    "Ngày hiệu lực": "24/05/1993",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "40/TTLB",
+    "Trích yếu": "Thông tư hướng dẫn việc quản lý và điều hành ngân sách Nhà nước đầu tư cho ngành y tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10482/noi-dung.html",
+      "sha256": "95048a807ccba0c21ef5ffea0d2f0013bf058ba2864874973e04c57358c1df0e",
+      "bytes": 12147,
+      "content_type": "text/html"
+    }
+  ]
+}

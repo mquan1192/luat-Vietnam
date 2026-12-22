@@ -1,0 +1,112 @@
+{
+  "id": "vbpl-21460",
+  "so_ky_hieu": "78/2003/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2003-07-01",
+  "ngay_hieu_luc": "2003-07-01",
+  "trich_yeu": "Về việc ban hành Danh mục hàng hoá và thuế suất của Việt Nam để thực hiện Hiệp định Ưu đãi thuế quan có hiệu lực chung (CEPT)của các nước ASEAN cho các năm 2003 - 2006.",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21460",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "0bf173efebbdbef7b974bc926494a9fae60a5f03cf7cb69cec32ed774f3de066",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/21460/noi-dung.html",
+        "sha256": "0bf173efebbdbef7b974bc926494a9fae60a5f03cf7cb69cec32ed774f3de066",
+        "bytes": 6341,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/78-2003-nd-cp.md",
+  "so_dieu": 4,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc Lập - Tự Do - Hạnh Phúc |",
+        "| Số: 78/2003/NĐ - CP | Hà Nội, ngày 01 tháng 7 năm 2007 |",
+        "NGHỊ ĐỊNH",
+        "Về việc ban hành danh mục hàng hoá và thuế suất của Việt Nam",
+        "để thực hiện hiệp định ưu đãi thuế quan có hiệu lực chung (CEPT)",
+        "của các nước ASEAN cho các năm 2003 – 2006",
+        "______________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Căn cứ Luật Thuế xuất khẩu, Thuế nhập khẩu;",
+        "Căn cứ Nghị quyết số 292/NQ-UBTVQH9 ngày 08 tháng 11 năm 1995 của ủy ban Thường vụ Quốc hội về Chương trình giảm thuế nhập khẩu của Việt Nam để thực hiện Hiệp định Ưu đãi thuế quan có hiệu lực chung (CEPT) của các nước ASEAN;",
+        "Theo đề nghị của Bộ trưởng Bộ Tài chính,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Ban hành kèm theo Nghị định này Danh mục hàng hoá và thuế suất các mặt hàng của Việt Nam để thực hiện Hiệp định Ưu đãi thuế quan có hiệu lực chung (CEPT) của các nước ASEAN cho các năm 2003 - 2006."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành kể từ ngày ký và thay thế các Nghị định số 21/2002/NĐ-CP ngày 28 tháng 02 năm 2002 của Chính phủ về ban hành Danh mục hàng hoá và thuế suất của Việt Nam để thực hiện Hiệp định Ưu đãi thuế quan có hiệu lực chung (CEPT) của các nước ASEAN cho năm 2002 và Nghị định số 53/2002/NĐ-CP ngày 13 tháng 5 năm 2002 của Chính phủ sửa đổi, bổ sung Nghị định số 21/2002/NĐ-CP ngày 28 tháng 02 năm 2002."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Bộ Tài chính hướng dẫn thi hành Nghị định này."
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Đối ngoại, hội nhập"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "21/2002/NĐ-CP",
+      "id": "vbpl-22609"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "53/2002/NĐ-CP",
+      "id": "vanban-10567"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "151/2004/NĐ-CP",
+      "id": "vanban-13161"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "21460"
+  }
+}

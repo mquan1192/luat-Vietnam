@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "179835",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=179835",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e0c1180f9ff62d01f07aface54c261179f723a3d3120d508b2aceaf61946f133",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "226/2025/QH15",
+    "Trích yếu": "Về thí điểm một số cơ chế, chính sách đặc thù phát triển thành phố Hải Phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/179835/noi-dung.html",
+      "sha256": "e0c1180f9ff62d01f07aface54c261179f723a3d3120d508b2aceaf61946f133",
+      "bytes": 78757,
+      "content_type": "text/html"
+    }
+  ]
+}

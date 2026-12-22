@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND014299",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND014299",
+  "fetched_at": "2026-12-22T01:12:24.506715007Z",
+  "page_sha256": "f3a2a99cf2e295684604ee6c8f82204448b9900a6ea6c6bd68901ffd44e0ff76",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Hôn nhân & Gia đình",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "06/04/2016",
+    "Ngày công bố": "06/04/2016",
+    "Ngày hiệu lực": "25/05/2016",
+    "Số, ký hiệu": "03/2016/AL",
+    "Trích yếu": "Về vụ án “Ly hôn”",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "03-2016-AL.docx",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND014299",
+      "path": "raw/anle/TAND014299/03-2016-AL.docx",
+      "sha256": "f3a2a99cf2e295684604ee6c8f82204448b9900a6ea6c6bd68901ffd44e0ff76",
+      "bytes": 16184,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    }
+  ]
+}

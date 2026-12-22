@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108393",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108393",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c05bb1f83ceba013812f2a9c394dd1963a05d858bdbcb4722ffab68c1af6fdcc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/10/1998",
+    "Ngày hiệu lực": "13/11/1998",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "142/1998/TT/BTC",
+    "Trích yếu": "hướng dẫn bổ sung, sửa đổi Thông tư số 116-TC/ÐT ngày 24/12/1994 về việc quản lý, sử dụng 80 triệu NDT thuộc Hiệp định vay ODA của Chính phủ Trung Quốc"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108393/noi-dung.html",
+      "sha256": "c05bb1f83ceba013812f2a9c394dd1963a05d858bdbcb4722ffab68c1af6fdcc",
+      "bytes": 12562,
+      "content_type": "text/html"
+    }
+  ]
+}

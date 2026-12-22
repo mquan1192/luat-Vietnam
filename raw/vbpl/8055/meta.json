@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8055",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8055",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "302abbcaa8bb23950408170b78181462be922827d6c05dd3c61b14470b237248",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học, Công nghệ và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/03/1997",
+    "Ngày hiệu lực": "06/04/1997",
+    "Người ký": "Chu Tuấn Nhạ",
+    "Số, ký hiệu": "276/TT-MTg",
+    "Trích yếu": "Hướng dẫn kiểm soát ô nhiễm đối với các cơ sở sản xuất, kinh doanh sau khi có quyết định phê chuẩn báo cáo đánh giá tác động môi trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8055/noi-dung.html",
+      "sha256": "302abbcaa8bb23950408170b78181462be922827d6c05dd3c61b14470b237248",
+      "bytes": 33507,
+      "content_type": "text/html"
+    }
+  ]
+}

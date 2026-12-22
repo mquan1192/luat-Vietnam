@@ -1,0 +1,90 @@
+{
+  "id": "vbpl-25270",
+  "so_ky_hieu": "01/2010/NQLT-CP-HCCBVN",
+  "loai": "Nghị quyết liên tịch",
+  "co_quan": "Chính phủ, Hội Cựu chiến binh Việt Nam",
+  "ngay_ban_hanh": "2010-05-05",
+  "ngay_hieu_luc": "2010-06-19",
+  "trich_yeu": "Về việc ban hành Quy chế phối hợp công tác giữa Chính phủ và Trung ương Hội cựu chiến binh Việt Nam",
+  "nguoi_ky": "Nguyễn Tấn Dũng, Trần Hanh",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25270",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "b22b31d9e81fccb4f1debefd957078e6fd528f76aed647bc43bed31d5e10df9d",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/25270/noi-dung.html",
+        "sha256": "b22b31d9e81fccb4f1debefd957078e6fd528f76aed647bc43bed31d5e10df9d",
+        "bytes": 5625,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet-lien-tich/01-2010-nqlt-cp-hccbvn.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "Chính phủ - Hội Cựu chiến binh Việt Nam",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 01/2010/NQLT-CP-HCCBVN",
+        "Ngày 5 tháng 5 năm 2010",
+        "NGHỊ QUYẾT LIÊN TỊCH",
+        "Về việc ban hành Quy chế phối hợp công tác giữa Chính phủ và Trung ương Hội cựu chiến binh Việt Nam",
+        "CHÍNH PHỦ - TRUNG ƯƠNG HỘI CỰU CHIẾN BINH VIỆT NAM",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Căn cứ Pháp lệnh Cựu chiến binh ngày 07 tháng 10 năm 2005;",
+        "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 03 tháng 6 năm 2008;",
+        "Để tăng cường mối quan hệ phối hợp công tác giữa Chính phủ và Trung ương Hội Cựu chiến binh Việt Nam đồng thời thực hiện có hiệu quả chức năng, nhiệm vụ của mỗi bên theo quy định của pháp luật,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Ban hành kèm theo Nghị quyết này Quy chế phối hợp công tác giữa Chính phủ và Trung ương Hội Cựu chiến binh Việt Nam."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày 19 tháng 6 năm 2010."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Thường trực Trung ương Hội Cựu chiến binh Việt Nam, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có trách nhiệm thi hành Nghị quyết này.",
+        "Trong quá trình tổ chức thực hiện Nghị quyết, Văn phòng Chính phủ, Thường trực Trung ương Hội Cựu chiến binh Việt Nam có trách nhiệm kiến nghị Chính phủ và Trung ương Hội Cựu chiến binh Việt Nam xem xét sửa đổi, bổ sung khi cần thiết."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Nguyễn Tấn Dũng",
+        "CHỦ TỊCH",
+        "(Đã ký)",
+        "Trần Hanh"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "25270"
+  }
+}

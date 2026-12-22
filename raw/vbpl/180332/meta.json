@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "180332",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=180332",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b56ed53b03ebc19325ed667af18e03b7242b20515ac6ddfc4e65a5139e0ffd46",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/10/2015",
+    "Ngày hiệu lực": "01/12/2015",
+    "Người ký": "Đại tướng Trần Đại Quang",
+    "Số, ký hiệu": "52/2015/TT-BCA",
+    "Trích yếu": "QUY ĐỊNH VỀ CÔNG TÁC KHEN THƯỞNG THÀNH TÍCH CÓ NỘI DUNG BÍ MẬT NHÀ NƯỚC TRONG CÔNG AN NHÂN DÂN"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/180332/noi-dung.html",
+      "sha256": "b56ed53b03ebc19325ed667af18e03b7242b20515ac6ddfc4e65a5139e0ffd46",
+      "bytes": 35528,
+      "content_type": "text/html"
+    }
+  ]
+}

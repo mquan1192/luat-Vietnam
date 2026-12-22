@@ -1,0 +1,163 @@
+{
+  "id": "vbpl-18142",
+  "so_ky_hieu": "730/2004/NQ-UBTVQH11",
+  "loai": "Nghị quyết",
+  "co_quan": "Uỷ ban Thường vụ Quốc hội",
+  "ngay_ban_hanh": "2004-09-30",
+  "ngay_hieu_luc": "2004-10-01",
+  "trich_yeu": "Về việc phê chuẩn bảng lương chức vụ, bảng phụ cấp chức vụ đối với cán bộ lãnh đạo của nhà nước; bảng lương chuyên môn, nghiệp vụ ngành toà án, ngành kiểm sát",
+  "nguoi_ky": "Nguyễn Văn An",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=18142",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "e151b35cf978c321b701a0c48645717c60d6ceef2ca9c1cafddc5d9d70121a46",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/18142/noi-dung.html",
+        "sha256": "e151b35cf978c321b701a0c48645717c60d6ceef2ca9c1cafddc5d9d70121a46",
+        "bytes": 50968,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/730-2004-nq-ubtvqh11.md",
+  "so_dieu": 5,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "UỶ BAN THƯỜNG VỤ QUỐC HỘI",
+        "¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯",
+        "Số: 730/2004/NQ-UBTVQH11",
+        "CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập - Tự do - Hạnh phúc",
+        "¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯",
+        "Hà Nội, ngày 30 tháng 9 năm 2004",
+        "NGHỊ QUYẾT",
+        "Về việc phê chuẩn bảng lương chức vụ, bảng phụ cấp chức vụ",
+        "đối với cán bộ lãnh đạo của Nhà nước; bảng lương chuyên môn,",
+        "nghiệp vụ ngành Toà án, ngành Kiểm sát",
+        "¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯",
+        "UỶ BAN THƯỜNG VỤ QUỐC HỘI",
+        "Căn cứ Điều 7 Luật tổ chức Quốc hội năm 2001;",
+        "Căn cứ Điều 44 Luật tổ chức Toà án nhân dân năm 2002; Điều 48 Luật tổ chức Viện kiểm sát nhân dân năm 2002;",
+        "Theo đề nghị của Chính phủ,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Phê chuẩn bảng lương chức vụ, bảng phụ cấp chức vụ đối với cán bộ lãnh đạo của Nhà nước; bảng lương chuyên môn, nghiệp vụ ngành Toà án, ngành Kiểm sát (kèm theo)."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Chính phủ hướng dẫn việc chuyển xếp lương cũ sang lương mới; quy định các chế độ phụ cấp, chế độ nâng bậc lương và các chế độ khác có liên quan đến tiền lương đối với các đối tượng quy định tại Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Nghị quyết này có hiệu lực kể từ ngày 01 tháng 10 năm 2004."
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "Nghị quyết này thay thế các quy định tại các Nghị quyết:",
+      "noi_dung": [
+        "Nghị quyết số 35 NQ/UBTVQHK9 ngày 17/5/1993 của Uỷ ban Thường vụ Quốc hội phê chuẩn bảng lương chức vụ dân cử, bảng lương chuyên môn, nghiệp vụ ngành Toà án, ngành Kiểm sát; Nghị quyết số 52 NQ/UBTVQHK9 ngày 07/12/1993 của Uỷ ban Thường vụ Quốc hội quy định chế độ tiền lương mới của Trưởng ban Hội đồng nhân dân tỉnh, Hội đồng nhân dân huyện và cấp tương đương; Điều 2 và Điều 3 Nghị quyết số 138 NQ/UBTVQH11 ngày 21/11/2002 của Uỷ ban Thường vụ Quốc hội quy định tạm thời về tiền lương và một số chế độ đối với đại biểu Quốc hội hoạt động chuyên trách; Điều 5 Nghị quyết số 416 NQ/UBTVQH11 ngày 25/9/2003 của Uỷ ban Thường vụ Quốc hội quy định về chức năng, nhiệm vụ, tổ chức biên chế của Văn phòng Đoàn đại biểu Quốc hội."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "noi_dung": [
+        "Chính phủ hướng dẫn thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "CHỦ TỊCH",
+        "(Đã ký)",
+        "Nguyễn Văn An",
+        "Nơi nhân:",
+        "Thủ tướng Chính phủ;",
+        "Chánh án TANDTC:",
+        "Viện trưởng VKSNDTC;",
+        "Văn phòng TƯ Đảng:",
+        "Ban chỉ đạo nghiên cứu cải cách chính sách tiền lương nhà nước;",
+        "Văn phòng Chủ tịch nước;",
+        "Văn phòng Quốc hội;",
+        "Văn phòng Chính phủ;",
+        "HDND, UBND các tỉnh,",
+        "TP trực thuộc TW:",
+        "Đoàn ĐBQH các tỉnh, TP trực thuộc TW",
+        "Lui VPQH."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "BẢNG LƯƠNG CHỨC VỤ ĐỐI VỚI CÁN BỘ LÃNH ĐẠO CỦA NHÀ NƯỚC (Ban hành kèm theo Nghị quyết số 730/2004/NQ-UBTVQH11 ngày 30/9/2004 của Uỷ ban thường vụ Quốc hội)",
+      "noi_dung": [
+        "1. Các chức danh lãnh đạo quy định một mức lương.",
+        "Đơn vị tính: 1.000 đồng",
+        "I. Các chức danh lãnh đạo quy định hai bậc lương:",
+        "BẢNG PHỤ CẤP CHỨC VỤ ĐỐI VỚI CÁN BỘ LÃNH ĐẠO CỦA NHÀ NƯỚC VÀ ĐẠI BIỂU QUỐC HỘI HOAT ĐỘNG CHUYÊN TRÁCH",
+        "(Ban hành kèm theo Nghị quyết số 730 /2004/NQ-UBTVQH11 ngày 30/9/2004 của Uỷ ban thường vụ Quốc hội)",
+        "II ở Trung ương.",
+        "Đơn vị tính: 1.000 đồng",
+        "Ghi chú:",
+        "1/ Vụ nghiệp vụ và Viện nghiệp vụ thuộc Viện Kiểm sát nhân dân tối cao do Viện trưởng Viện Kiểm sát nhân dân tối cao quyết định phù hợp với quy định của pháp luật hiện hành. Các Vụ, các Viện và các tổ chức tương đương cấp Vụ còn lại thuộc Viện Kiểm sát nhân dân tối cao hưởng phụ cấp chức vụ bằng mức phụ cấp chức vụ của cấp Vụ thuộc Bộ do Chính phủ quy định.",
+        "2/ Các chức danh lãnh đạo ngoài quy định ở bảng phụ cấp chức vụ này thuộc các cơ quan Quốc hội, Văn phòng Chủ tịch nước, Toà án nhân dân tối cao và Viện Kiểm sát nhân dân tối cao hưởng phụ cấp chức vụ bằng mức phụ cấp chức vụ của các chức danh lãnh đạo tương ứng thuộc Bộ do Chính phủ quy định.",
+        "II/ Tỉnh, thành phố trực thuộc Trung ương (cấp tỉnh).",
+        "Ghi chú:",
+        "1/ Chủ tịch Hội đồng nhân dân thành phố Hà Nội, thành phố Hồ Chí Minh xếp mức lương chức vụ bằng mức lương chức vụ của Bộ trưởng: Bạc 1 có hệ số lương bằng 9,7; bạc 2 có hệ số lương bằng 10,3.",
+        "2/ Phòng nghiệp vụ thuộc Viện Kiểm sát nhân dân cấp tỉnh do Viện trưởng Viện Kiểm sát nhân dân tối cao quyết định phù hợp với quy định của pháp luật hiện hành. Các phòng và các tổ chức tương đương cấp phòng còn lại thuộc Viện Kiểm sát nhân dân cấp tỉnh hưởng phụ cấp chức vụ bằng mức phụ cấp chức vụ của cấp phòng thuộc Sở của cấp tỉnh do Chính phủ quy định.",
+        "3/ Các chức danh lãnh đạo ngoài quy định ở bảng phụ cấp chức vụ này thuộc Hội đồng nhân dân, Toà án nhân dân và Viện Kiểm sát nhân dân cấp tỉnh hưởng phụ cấp chức vụ bằng mức phụ cấp chức vụ của các chức danh lãnh đạo tương ứng thuộc Sở của cấp tỉnh do Chính phủ quy định.",
+        "III Thành phố thuộc tỉnh, quận, huyện, thị xã (cấp huyện).",
+        "Ghi chú: Các chức danh lãnh đạo ngoài quy định ở bảng phụ cấp chức vụ này thuộc Hội đồng nhân dân, Toà án nhân dân và Viện Kiểm sát nhân dân cấp huyện hưởng phụ cấp chức vụ bằng mức phụ cấp chức vụ của các chức danh lãnh đạo tương ứng thuộc phòng của cấp huyện do Chính phủ quy định."
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "25/2026/UBTVQH16",
+      "id": "vanban-220519"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "66/2025/UBTVQH15",
+      "id": "congbao-44121"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "823/2009/UBTVQH12",
+      "id": "vbpl-23725"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "973/2015/UBTVQH13",
+      "id": "congbao-15901"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "18142"
+  }
+}

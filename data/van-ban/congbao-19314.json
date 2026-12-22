@@ -929,5 +929,18 @@
       "id": "vanban-91900"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "87/2018/NĐ-CP",
+      "id": "vbpl-129477"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2018-08-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "99847"
+  }
 }

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "70289",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=70289",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5794c693b4bf54da8ebbf123a33465c733d7aba9bc16ca915556e7091357d8ac",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/05/2014",
+    "Ngày hiệu lực": "01/07/2014",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "72/2014/TT-BTC",
+    "Trích yếu": "Quy định về hoàn thuế giá trị gia tăng đối với hàng hoá của người nước ngoài, người Việt Nam định cư ở nước ngoài mang theo khi xuất cảnh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/70289/noi-dung.html",
+      "sha256": "5794c693b4bf54da8ebbf123a33465c733d7aba9bc16ca915556e7091357d8ac",
+      "bytes": 78008,
+      "content_type": "text/html"
+    }
+  ]
+}

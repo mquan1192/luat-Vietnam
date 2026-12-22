@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80414",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80414",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b2ec68cfa27810460b51b0cae248bd477577ac568bad3fd12319ee0cb351cddf",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/02/1990",
+    "Ngày hiệu lực": "14/02/1990",
+    "Người ký": "Nguyễn Cảnh Dinh",
+    "Số, ký hiệu": "74 KH/TL-TC",
+    "Trích yếu": "về việc vay vốn quỹ kuwait để xây dựng công trình thuỷ lợi yazun hạ tỉnh gia lai kon tum"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80414/noi-dung.html",
+      "sha256": "b2ec68cfa27810460b51b0cae248bd477577ac568bad3fd12319ee0cb351cddf",
+      "bytes": 17758,
+      "content_type": "text/html"
+    }
+  ]
+}

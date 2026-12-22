@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17379",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17379",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "346d43091921d7dff7c18c6d912fec28e5421c3d68dbe623f90b83586a5c3bd5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/10/2005",
+    "Ngày hiệu lực": "29/10/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "122/2005/NĐ-CP",
+    "Trích yếu": "Quy định tổ chức làm công tác thi đua, khen thưởng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17379/noi-dung.html",
+      "sha256": "346d43091921d7dff7c18c6d912fec28e5421c3d68dbe623f90b83586a5c3bd5",
+      "bytes": 16475,
+      "content_type": "text/html"
+    }
+  ]
+}

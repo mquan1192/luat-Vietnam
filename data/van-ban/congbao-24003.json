@@ -582,5 +582,11 @@
       "so_ky_hieu": "121/2012/TT-BTC"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2021-01-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "122337"
+  }
 }

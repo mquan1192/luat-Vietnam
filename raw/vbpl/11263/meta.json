@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11263",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11263",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c5751fe006fa70a93bf9f0a95d4cd9597b3e9c4a34953ba66d39cf240b7d6ec0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/10/1991",
+    "Ngày hiệu lực": "01/09/1991",
+    "Người ký": "Phan Văn Dĩnh",
+    "Số, ký hiệu": "54/TC-TCT",
+    "Trích yếu": "Hướng dẫn thu khoản điều tiết thu nhập bổ sung của cán bộ công nhân viên Việt Nam làm việc tại liên doanh dầu khí Việt - Xô"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11263/noi-dung.html",
+      "sha256": "c5751fe006fa70a93bf9f0a95d4cd9597b3e9c4a34953ba66d39cf240b7d6ec0",
+      "bytes": 10633,
+      "content_type": "text/html"
+    }
+  ]
+}

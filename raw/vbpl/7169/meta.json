@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7169",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7169",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "de929b7e41fcfea04fbb3ace1a9a8b6227d28e29247c15a7b3a3c4309b3d5374",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/09/1999",
+    "Ngày hiệu lực": "16/09/1999",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "89/1999/NĐ-CP",
+    "Trích yếu": "Về bảo hiểm tiền gửi"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7169/noi-dung.html",
+      "sha256": "de929b7e41fcfea04fbb3ace1a9a8b6227d28e29247c15a7b3a3c4309b3d5374",
+      "bytes": 24162,
+      "content_type": "text/html"
+    }
+  ]
+}

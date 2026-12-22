@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17199",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17199",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7a47c9825bb65a138f1cd25219672c3d8b6a99dd05c8d75c80eb8d4ddbabae37",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/06/2004",
+    "Ngày hiệu lực": "01/01/2004",
+    "Người ký": "Nguyễn Khánh Toàn, Trần Văn Tá",
+    "Số, ký hiệu": "54/2004/TTLT/BTC-BCA",
+    "Trích yếu": "hướng dẫn lập, chấp hành, quyết toán ngân sách nhà nước và quản lý tài sản nhà nước đối với một số hoạt động thuộc lĩnh vực an ninh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17199/noi-dung.html",
+      "sha256": "7a47c9825bb65a138f1cd25219672c3d8b6a99dd05c8d75c80eb8d4ddbabae37",
+      "bytes": 104202,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "3631",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3631",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "75e67f8ec02c8e442272dafd2e8380e7f9c5d397839a3a1ac2b2ddbf0771282b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/06/1983",
+    "Ngày hiệu lực": "02/06/1983",
+    "Người ký": "Trần Hiếu, Trần Văn Quang",
+    "Số, ký hiệu": "10/TT-LB",
+    "Trích yếu": "Hướng dẫn việc thực hiện chế độ hưu trí đối với quân nhân chuyên nghiệp."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/3631/noi-dung.html",
+      "sha256": "75e67f8ec02c8e442272dafd2e8380e7f9c5d397839a3a1ac2b2ddbf0771282b",
+      "bytes": 9203,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7357",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7357",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5fe84720768bbff503001cda65d2500207f6e22e681e91509a6af5557821c3ea",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/11/1998",
+    "Ngày hiệu lực": "02/12/1998",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "97/1998/NĐ-CP",
+    "Trích yếu": "Về xử lý kỷ luật và trách nhiệm vật chất đối với công chức"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7357/noi-dung.html",
+      "sha256": "5fe84720768bbff503001cda65d2500207f6e22e681e91509a6af5557821c3ea",
+      "bytes": 34578,
+      "content_type": "text/html"
+    }
+  ]
+}

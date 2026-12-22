@@ -1,0 +1,102 @@
+{
+  "id": "vbpl-8925",
+  "so_ky_hieu": "64-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1996-10-28",
+  "ngay_hieu_luc": "1996-10-28",
+  "trich_yeu": "Về việc thành lập các phường mới thuộc thị xã Hải Dương, tỉnh Hải Hưng",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8925",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "6296b6f95ad3a70396988124e84877a8af00ff46996ec821dff8e69a5015051f",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/8925/noi-dung.html",
+        "sha256": "6296b6f95ad3a70396988124e84877a8af00ff46996ec821dff8e69a5015051f",
+        "bytes": 10855,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/64-cp-1996-vbpl-8925.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 64-CP",
+        "Hà Nội, ngày 28 tháng 10 năm 1996",
+        "NGHỊ ĐỊNH",
+        "Về việc thành lập các phường mới thuộc thị xã Hải Dương, tỉnh Hải Hưng",
+        "_________________________________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức chính phủ ngày 30-9-1992;",
+        "Xét đề nghị của Chủ tịch Uỷ ban nhân dân tỉnh Hải Hưng và Bộ trưởng Trưởng ban Ban tổ chức - Cán bộ chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "- Nay thành lập phường mới thuộc thị xã Hải Dương, tỉnh Hải Hưng như sau:",
+      "noi_dung": [
+        "1- Thành lập phường Ngọc Châu trên cơ sở toàn bộ diện tích và dân số của xã Ngọc Châu.",
+        "- Phường Ngọc Châu có diện tích tự nhiên 654 ha và 13.379 nhân khẩu.",
+        "Địa giới phường Ngọc Châu: Đông và Bắc giáp huyện Nam Thanh; Tây giáp phường Trần Phú, phường Bình Hàn, phường Quang Trung và phường Trần Hưng Đạo; Nam giáp phường Hải Tân.",
+        "2- Thành lập phường Thanh Bình trên cở toàn bộ diện tích và dân số của xã Thanh Bình.",
+        "- Phường Thanh Bình có diện tích tự nhiên 365 ha và 15.378 nhân khẩu.",
+        "Địa giới phường Thanh Bình: Đông giáp phường Phạm Ngũ Lão và phường Lê Thanh Nghị và Bình Hàn; Tây giáp phường Hải Tân và huyện Gia Lộc xã Tứ Minh; Nam giáp huyện Tứ Lộc; Bắc giáp phường Cẩm Thượng và xã Việt Hoà.",
+        "3- Thành lập phường Hải Tân trên cơ sở toàn bộ diện tích và dân số của xã Hải Tân.",
+        "- Phường Hải Tân có diện tích tự nhiên 254 ha và 6.603 nhân khẩu. Địa giới phường Hải Tân: Đông giáp phường Ngọc Châu; Tây giáp phường Thanh Bình và huyện Gia Lộc; Nam giáp huyện Tứ Kỳ và huyện Gia Lộc; Bắc giáp phường Trần Phú và Lê Thanh Nghị.",
+        "4- Thành lập phường Cẩm Thượng trên cơ sở toàn bộ diện tích và dân số của xã Cẩm Thượng.",
+        "- Xã Cẩm Thượng có diện tích tự nhiên 250 ha và 4.682 nhân khẩu.",
+        "Địa giới phường Cẩm Thượng: Đông giáp phường Bình Hàn; Tây giáp xã Việt Hoà; Nam giáp phường Thanh Bình; Bắc giáp huyện Nam Thanh.",
+        "5- Thành lập phường Bình Hàn trên cơ sở toàn bộ diện tích và dân số của xã Bình Hàn.",
+        "Phường Bình Hàn có diện tích tự nhiên 307 ha và 9.639 nhân khẩu.",
+        "Địa giới phường Bình Hàn: Đông giáp phường Ngọc Châu và phường Nguyễn Trãi; Tây giáp phường Cẩm Thượng và phường Thanh Bình; Nam giáp phường Thanh Bình phường Phạm Ngũ Lão và phường Quang Trung; Bắc giáp huyện Nam Thanh.",
+        "6- Thành lập phường Lê Thanh Nghị trên cơ sở 140 ha diện tích tự nhiên và 8.100 nhân khẩu của phường Trần Phú.",
+        "- Phường Lê Thanh Nghị: Đông giáp phường Trần Phú; Tây giáp phường Thanh Bình; Nam giáp phường Hải Tân; Bắc giáp phường Phạm Ngũ Lão.",
+        "- Phường Trần Phú còn lại diện tích tự nhiên 110 ha và 10.025 nhân khẩu.",
+        "Địa giới phường Trần Phú: Đông giáp phường Ngọc Châu; Tây giáp phường Lê Thanh Nghị và phường Phạm Ngũ Lão; Nam giáp phường Hải Tân; Bắc giáp phường Trần Hưng Đạo và phường Phạm Ngũ Lão."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Nghị định này có hiệu lực kể từ ngày ban hành. Mọi quy định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "- Chủ tịch Uỷ ban nhân dân tỉnh Hải Hưng và Bộ trưởng - Trưởng ban Ban tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Võ Văn Kiệt"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "8925"
+  }
+}

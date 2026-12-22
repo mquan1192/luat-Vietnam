@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "113575",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=113575",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0d79cec8143a07fe4448560642831bae3415e82379b46ebc4222978fd3ef8262",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/02/2002",
+    "Ngày hiệu lực": "18/02/2002",
+    "Người ký": "Đỗ Quang Trung",
+    "Số, ký hiệu": "10/2002/TT-BTCCBCP",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 180/2001/QĐ-TTg ngày 16 tháng 11 năm 2001 của Thủ tướng Chính phủ về nhân sự Phó Tổng giám đốc, Kế toán trưởng, Giám đốc các đơn vị thành viên các Tổng công ty có 100% vốn Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/113575/noi-dung.html",
+      "sha256": "0d79cec8143a07fe4448560642831bae3415e82379b46ebc4222978fd3ef8262",
+      "bytes": 14023,
+      "content_type": "text/html"
+    }
+  ]
+}

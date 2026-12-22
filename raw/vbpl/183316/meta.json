@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "183316",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=183316",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "156f0591a675b7301a32f335983c3b53b7567ad591fbbebb6a79b3ff95141457",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/11/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Nguyễn Văn Hùng",
+    "Số, ký hiệu": "14/2025/TT-BVHTTDL",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 06/2021/TT-BVHTTDL ngày 22 tháng 7 năm 2021 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch quy định tiêu chuẩn phong đẳng cấp vận động viên thể thao thành tích cao"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/183316/noi-dung.html",
+      "sha256": "156f0591a675b7301a32f335983c3b53b7567ad591fbbebb6a79b3ff95141457",
+      "bytes": 7935,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9957",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9957",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "58dce9773c401738da166458b1c6312abbdd22f2e3183c55e868f0406d5ebc9d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/01/1995",
+    "Ngày hiệu lực": "01/01/1995",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "06TC/NSNN",
+    "Trích yếu": "Hướng dẫn một số điểm về Tài chính và Ngân sách trong Quyết định số 829/TTg ngày 30/12/1994 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9957/noi-dung.html",
+      "sha256": "58dce9773c401738da166458b1c6312abbdd22f2e3183c55e868f0406d5ebc9d",
+      "bytes": 26968,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23752",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23752",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a322f30d16fa1489528886c7c7e9517ccde877988116a9c6b48f54dc6ed16521",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/10/2009",
+    "Ngày hiệu lực": "15/11/2009",
+    "Người ký": "Phạm Sỹ Danh",
+    "Số, ký hiệu": "191/2009/TT-BTC",
+    "Trích yếu": "Hướng dẫn quản lý và sử dụng kinh phí hoạt động bình đẳng giới và hoạt động vì sự tiến bộ của phụ nữ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23752/noi-dung.html",
+      "sha256": "a322f30d16fa1489528886c7c7e9517ccde877988116a9c6b48f54dc6ed16521",
+      "bytes": 29405,
+      "content_type": "text/html"
+    }
+  ]
+}

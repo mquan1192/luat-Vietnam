@@ -1,0 +1,106 @@
+{
+  "id": "vbpl-100872",
+  "so_ky_hieu": "953/NQ-UBTVQH13",
+  "loai": "Nghị quyết",
+  "co_quan": "Uỷ ban Thường vụ Quốc hội",
+  "ngay_ban_hanh": "2015-05-28",
+  "ngay_hieu_luc": "2015-06-01",
+  "trich_yeu": "THÀNH LẬP VIỆN KIỂM SÁT NHÂN DÂN CẤP CAO",
+  "nguoi_ky": "Nguyễn Sinh Hùng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=100872",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "b2cb82e92b341f95e67358dad355137d2a641a7e030e8cd6281af478172cf378",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/100872/noi-dung.html",
+        "sha256": "b2cb82e92b341f95e67358dad355137d2a641a7e030e8cd6281af478172cf378",
+        "bytes": 11435,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/953-nq-ubtvqh13-2015.md",
+  "so_dieu": 4,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 953/NQ-UBTVQH13",
+        "Hà Nội, ngày 28 tháng 5 năm 2015",
+        "NGHỊ QUYẾT",
+        "THÀNH LẬP VIỆN KIỂM SÁT NHÂN DÂN CẤP CAO",
+        "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;",
+        "Căn cứ Luật tổ chức Viện kiểm sát nhân dân số 63/2014/QH13;",
+        "Căn cứ Nghị quyết số 82/2014/QH13 ngày 24/11/2014 của Quốc hội về việc thi hành Luật tổ chức Viện kiểm sát nhân dân;",
+        "Xét đề nghị của Viện trưởng Viện kiểm sát nhân dân tối cao,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "1. Thành lập 03 Viện kiểm sát nhân dân cấp cao:",
+        "a) Viện kiểm sát nhân dân cấp cao tại Hà Nội;",
+        "b) Viện kiểm sát nhân dân cấp cao tại Đà Nẵng;",
+        "c) Viện kiểm sát nhân dân cấp cao tại Thành phố Hồ Chí Minh.",
+        "2. Viện kiểm sát nhân dân cấp cao có Viện trưởng và các Phó Viện trưởng. Số lượng Phó Viện trưởng Viện kiểm sát nhân dân cấp cao không quá 04 người.",
+        "3. Bộ máy làm việc của Viện kiểm sát nhân dân cấp cao gồm có Ủy ban kiểm sát, Văn phòng, các Viện và tương đương. Văn phòng, Viện và tương đương có thể có Phòng và tương đương.",
+        "a) Số lượng cấp phó của Văn phòng, Viện và tương đương là không quá 03 người;",
+        "b) Số lượng cấp phó của mỗi đơn vị cấp phòng và tương đương là không quá 02 người;",
+        "c) Viện trưởng Viện kiểm sát nhân dân tối cao quy định cụ thể cơ cấu tổ chức bộ máy, nhiệm vụ, quyền hạn và quan hệ công tác của các đơn vị thuộc bộ máy làm việc của các Viện kiểm sát nhân dân cấp cao."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "1. Viện kiểm sát nhân dân cấp cao tại Hà Nội thực hành quyền công tố, kiểm sát hoạt động tư pháp đối với các vụ án, vụ việc thuộc thẩm quyền giải quyết của Tòa án nhân dân cấp cao tại Hà Nội.",
+        "2. Viện kiểm sát nhân dân cấp cao tại Đà Nẵng thực hành quyền công tố, kiểm sát hoạt động tư pháp đối với các vụ án, vụ việc thuộc thẩm quyền giải quyết của tòa án nhân dân cấp cao tại Đà Nẵng.",
+        "3. Viện kiểm sát nhân dân cấp cao tại Thành phố Hồ Chí Minh thực hành quyền công tố, kiểm sát hoạt động tư pháp đối với các vụ án, vụ việc thuộc thẩm quyền giải quyết của Tòa án nhân dân cấp cao tại Thành phố Hồ Chí Minh."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Căn cứ tổng biên chế, số lượng, cơ cấu tỷ lệ các ngạch Kiểm sát viên của Viện kiểm sát nhân dân đã được Ủy ban thường vụ Quốc hội quyết định, Viện trưởng Viện kiểm sát nhân dân tối cao quyết định biên chế, số lượng Kiểm sát viên, Kiểm tra viên, công chức khác và người lao động khác của từng Viện kiểm sát nhân dân cấp cao."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "1. Nghị quyết này có hiệu lực thi hành kể từ ngày 01 tháng 6 năm 2015.",
+        "2. Chính phủ, Viện trưởng Viện kiểm sát nhân dân tối cao trong phạm vi nhiệm vụ, quyền hạn của mình chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "CHỦ TỊCH",
+        "(Đã ký)",
+        "Nguyễn Sinh Hùng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "100872"
+  }
+}

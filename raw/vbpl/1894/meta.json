@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1894",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1894",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c226cac6b3ea22db5c801bbed481cf3c171804b347c6f9ee61ce05d79449ccb4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/10/1990",
+    "Ngày hiệu lực": "20/10/1990",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "50-TC/CĐKT",
+    "Trích yếu": "Hướng dẫn kế toán thuế doanh thu, thuế tiêu thụ đặc biệt, thuế lợi tức và các loại thuế khác ở các đơn vị kinh doanh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1894/noi-dung.html",
+      "sha256": "c226cac6b3ea22db5c801bbed481cf3c171804b347c6f9ee61ce05d79449ccb4",
+      "bytes": 45518,
+      "content_type": "text/html"
+    }
+  ]
+}

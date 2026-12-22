@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "153158",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=153158",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d3f01809fb8c8c6dac9dacc01faaa61cd76cb858e3b241953fbd35ddfcabfed5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/03/2018",
+    "Ngày hiệu lực": "30/04/2018",
+    "Người ký": "Thượng tướng Lê Chiêm",
+    "Số, ký hiệu": "27/2018/TT-BQP",
+    "Trích yếu": "Ban hành Nội quy cơ sở giam giữ trong Quân đội nhân dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/153158/noi-dung.html",
+      "sha256": "d3f01809fb8c8c6dac9dacc01faaa61cd76cb858e3b241953fbd35ddfcabfed5",
+      "bytes": 63456,
+      "content_type": "text/html"
+    }
+  ]
+}

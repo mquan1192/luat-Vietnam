@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2485",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2485",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2ea4bab2d986cf03c1faffdd7125260180ae5ff38042e7174cfff1eed1d4075c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/04/1988",
+    "Ngày hiệu lực": "26/04/1988",
+    "Người ký": "Đặng Hồi Xuân",
+    "Số, ký hiệu": "12/BYT-TT",
+    "Trích yếu": "Hướng dẫn bản danh mục số 2 các chức danh đầy đủ của viên chức chuyên môn kỹ thuật thuộc nhóm 7 làm công tác nghiên cứu nghiệp vụ quản lý nhà nước của ngành y tế tại các đơn vị trực thuộc Bộ, các Sở Y tế tỉnh, TP, đặc khu trực thuộc Trung ương và y tế các ngành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2485/noi-dung.html",
+      "sha256": "2ea4bab2d986cf03c1faffdd7125260180ae5ff38042e7174cfff1eed1d4075c",
+      "bytes": 25820,
+      "content_type": "text/html"
+    }
+  ]
+}

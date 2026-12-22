@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108639",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108639",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bfc70e58c69937c6ec4c82ab6ca4c1fde80c05fa213ffc490f805afdf1927a3f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/01/1984",
+    "Ngày hiệu lực": "27/01/1984",
+    "Người ký": "Ðặng Hữu",
+    "Số, ký hiệu": "3-TC/KHKT",
+    "Trích yếu": "Thông tư hướng dẫn chế độ trích lập và sử dụng các quỹ trong các cơ quan nghiên cứu khoa học và triển khai kỹ thuật"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108639/noi-dung.html",
+      "sha256": "bfc70e58c69937c6ec4c82ab6ca4c1fde80c05fa213ffc490f805afdf1927a3f",
+      "bytes": 31748,
+      "content_type": "text/html"
+    }
+  ]
+}

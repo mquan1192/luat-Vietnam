@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78723",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78723",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c0edde247a6fe64bf328c2b1e72387d568cf0bbf785a1da6252387df207f59ea",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp, Tổng cục Thống kê",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/06/2000",
+    "Ngày hiệu lực": "08/07/2000",
+    "Người ký": "Cao Đức Phát, Lê Mạnh Hùng",
+    "Số, ký hiệu": "69/2000/TTLT-BNN-TCTK",
+    "Trích yếu": "Hướng dẫn tiêu chí để xác định kinh tế trang trại"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78723/noi-dung.html",
+      "sha256": "c0edde247a6fe64bf328c2b1e72387d568cf0bbf785a1da6252387df207f59ea",
+      "bytes": 15394,
+      "content_type": "text/html"
+    }
+  ]
+}

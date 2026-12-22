@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "147387",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=147387",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "cdb48a232901bb0a2bee780f56b127105e72942928a0f79059da82ad133d5711",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "17/02/2021",
+    "Người ký": "Nguyễn Trường Sơn",
+    "Số, ký hiệu": "32/2020/TT-BYT",
+    "Trích yếu": "quy định tiêu chuẩn chế biến, bào chế thuốc cổ truyền trong các cơ sở khám bệnh, chữa bệnh bằng y học cổ truyền"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/147387/noi-dung.html",
+      "sha256": "cdb48a232901bb0a2bee780f56b127105e72942928a0f79059da82ad133d5711",
+      "bytes": 29479,
+      "content_type": "text/html"
+    }
+  ]
+}

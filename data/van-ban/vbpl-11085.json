@@ -1,0 +1,73 @@
+{
+  "id": "vbpl-11085",
+  "so_ky_hieu": "7-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1992-10-27",
+  "ngay_hieu_luc": "1992-12-01",
+  "trich_yeu": "Về việc giao Uỷ ban Kế hoạch Nhà nước quản lý Viện Nghiên cứu Quản lý kinh tế Trung ương",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11085",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "afffc9137bc0d7e05c9946bc34740543ea82c41f1556cf2ac9ecb1e7910deb99",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/11085/noi-dung.html",
+        "sha256": "afffc9137bc0d7e05c9946bc34740543ea82c41f1556cf2ac9ecb1e7910deb99",
+        "bytes": 5233,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/7-cp-1992.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 07-CP | Hà Nội, ngày 27 tháng 10 năm 1992 |",
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 7-CP NGÀY 27 THÁNG 10 NĂM 1992 VỀ VIỆC GIAO UỶ BAN KẾ HOẠCH NHÀ NƯỚC QUẢN Lí VIỆN NGHIẤN CỨU QUẢN Lí KINH TẾ TRUNG ƯƠNG",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Căn cứ Nghị quyết của Chính phủ trong phiên họp ngày 17 tháng 10 năm 1992,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Kể từ ngày 1 tháng 12 năm 1992, Uỷ ban kế hoạch Nhà nước chịu trách nhiệm quản lý về tổ chức và trực tiếp chỉ đạo mọi hoạt động của Viện nghiên cứu quản lý kinh tế trung ương."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Bộ trưởng, Chủ nhiệm Uỷ ban kế hoạch Nhà nước, Viện trưởng Viện nghiên cứu quản lý kinh tế Trung ương, Bộ trưởng các bộ, Thủ trưởng cơ quan ngang bộ, cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc trung ương có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Võ Văn Kiệt"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "11085"
+  }
+}

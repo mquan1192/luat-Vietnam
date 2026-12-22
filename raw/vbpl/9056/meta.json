@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9056",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9056",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "18b33965c98df70f04dda2e4a68b980921cf55906d0b059d7347e5cc9ddb87ca",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/09/1996",
+    "Ngày hiệu lực": "20/09/1996",
+    "Người ký": "Đỗ Quốc Sam",
+    "Số, ký hiệu": "08-BKH/TH",
+    "Trích yếu": "Hướng dẫn về kế hoạch hóa đầu tư theo Nghị định 42/CP của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9056/noi-dung.html",
+      "sha256": "18b33965c98df70f04dda2e4a68b980921cf55906d0b059d7347e5cc9ddb87ca",
+      "bytes": 45825,
+      "content_type": "text/html"
+    }
+  ]
+}

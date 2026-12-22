@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "129777",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=129777",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1ee2b94eeea7277ff3b89548a2b0c8157cd9240a9eff15f46dab3f5a965a2f74",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/06/2018",
+    "Ngày hiệu lực": "15/08/2018",
+    "Người ký": "Trần Tuấn Anh",
+    "Số, ký hiệu": "15/2018/TT-BCT",
+    "Trích yếu": "Quy định về việc phân luồng trong quy trình cấp Giấy chứng nhận xuất xứ hàng hóa ưu đãi"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/129777/noi-dung.html",
+      "sha256": "1ee2b94eeea7277ff3b89548a2b0c8157cd9240a9eff15f46dab3f5a965a2f74",
+      "bytes": 29667,
+      "content_type": "text/html"
+    }
+  ]
+}

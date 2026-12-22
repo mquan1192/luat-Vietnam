@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "158969",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=158969",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4138f2e65da2792943292b05d9662d918abfc5a3894e0c079e7c1312c69de82e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/12/2022",
+    "Ngày hiệu lực": "15/02/2023",
+    "Người ký": "Phùng Đức Tiến",
+    "Số, ký hiệu": "24/2022/TT-BNNPTNT",
+    "Trích yếu": "Quy định về cơ sở, vùng an toàn dịch bệnh động vật"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/158969/noi-dung.html",
+      "sha256": "4138f2e65da2792943292b05d9662d918abfc5a3894e0c079e7c1312c69de82e",
+      "bytes": 144829,
+      "content_type": "text/html"
+    }
+  ]
+}

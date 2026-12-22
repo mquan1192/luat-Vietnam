@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "155617",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=155617",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6316a7f13f105170cbc4f511c94e8f47ae9851f2992f9979be64080404d5b406",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn, Bộ Công an, Bộ Quốc phòng, Bộ Tài chính, Viện trưởng Viện kiểm sát nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/11/2021",
+    "Ngày hiệu lực": "14/01/2022",
+    "Người ký": "Trung tướng Nguyễn Duy Ngọc, Thượng tướng Lê Huy Vịnh, Vũ Thị Mai, Nguyễn Hoàng Hiệp, Nguyễn Duy Giảng",
+    "Số, ký hiệu": "01/2021/TTLT-BCA-BQP-BTC-BNN&PTNT-VKSNDTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư liên tịch số 01/2017/TTLT-BCA-BQP-BTC-BNNPTNT-VKSNDTC ngày 29/12/2017 của Bộ trưởng Bộ Công an, Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Tài chính, Bộ trưởng Bộ Nông nghiệp và phát triển nông thôn, Viện trưởng Viện kiểm sát nhân dân tối cao quy định việc phối hợp giữa các cơ quan có thẩm quyền trong việc thực hiện một số quy định của Bộ luật Tố tụng hình sự năm 2015 về tiếp nhận, giải quyết tố giác, tin báo về tội phạm, kiến nghị khởi tố"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/155617/noi-dung.html",
+      "sha256": "6316a7f13f105170cbc4f511c94e8f47ae9851f2992f9979be64080404d5b406",
+      "bytes": 14052,
+      "content_type": "text/html"
+    }
+  ]
+}

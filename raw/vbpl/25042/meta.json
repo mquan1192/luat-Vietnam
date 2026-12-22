@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25042",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25042",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d2a38b99059085c8c8a9f9a4697a044556ec4b7a8557a322c820296bb317796f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/03/2010",
+    "Ngày hiệu lực": "18/04/2010",
+    "Người ký": "Đỗ Hữu Hào",
+    "Số, ký hiệu": "09/2010/TT-BCT",
+    "Trích yếu": "Quy định trình tự thủ tục lập, phê duyệt và giám sát thực hiện kế hoạch vận hành hệ thống điện quốc gia"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25042/noi-dung.html",
+      "sha256": "d2a38b99059085c8c8a9f9a4697a044556ec4b7a8557a322c820296bb317796f",
+      "bytes": 148056,
+      "content_type": "text/html"
+    }
+  ]
+}

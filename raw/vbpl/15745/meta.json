@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15745",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15745",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f16d581dbba9ba68634f4db4a2432d02c6e728b9f62c2e6896f11a70e14d5e91",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/01/2005",
+    "Ngày hiệu lực": "08/02/2005",
+    "Người ký": "Nguyễn Huy Hiệu, Trần Văn Tá",
+    "Số, ký hiệu": "01/2005/TTLT/BQP-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ, chính sách đối với tổ chức, cá nhân được huy động phục vụ quốc phòng theo Nghị định số 19/2002/NĐ-CP ngày 19 tháng 02 năm 2002 của Chính phủ về huy động tiềm lực khoa học và công nghệ của Nhà nước phục vụ quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15745/noi-dung.html",
+      "sha256": "f16d581dbba9ba68634f4db4a2432d02c6e728b9f62c2e6896f11a70e14d5e91",
+      "bytes": 19592,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "vbpl-19738",
+  "so_ky_hieu": "384/2003/NQ-UBTVQH11",
+  "loai": "Nghị quyết",
+  "co_quan": "Uỷ ban Thường vụ Quốc hội",
+  "ngay_ban_hanh": "2003-03-17",
+  "ngay_hieu_luc": "2003-03-17",
+  "trich_yeu": "Về việc phê chuẩn bộ máy làm việc của Viện kiểm sát quân sự Trung ương",
+  "nguoi_ky": "Nguyễn Văn An",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19738",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "faccce4709c53f1f779989c91f7614f2d865374cd5ccc0fc8f1bfe308ac69baa",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/19738/noi-dung.html",
+        "sha256": "faccce4709c53f1f779989c91f7614f2d865374cd5ccc0fc8f1bfe308ac69baa",
+        "bytes": 6504,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/384-2003-nq-ubtvqh11.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "UỶ BAN THƯỜNG VỤ",
+        "QUỐC HỘI",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 384/2003/NQ-",
+        "UBTVQH11",
+        "Hà Nội, ngày 17 tháng 3 năm 2003",
+        "NGHỊ QUYẾT",
+        "Về việc phê chuẩn bộ máy làm việc của Viện Kiểm sát quân sự Trung ương",
+        "______________________",
+        "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "Căn cứ vào Hiến pháp nước Cộng hoà xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung theo Nghị quyết số 51/2001/QH10 ngày 25 tháng 12 năm 2001 của Quốc hội khoá X, kỳ họp thứ 10;",
+        "Căn cứ vào Luật tổ chức Viện kiểm sát nhân dân;",
+        "Căn cứ vào Pháp lệnh tổ chức Viện kiểm sát quân sự;",
+        "Xét đề nghị của Viện trưởng Viện kiểm sát nhân dân tối cao;",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Phê chuẩn Quyết định số 04/2003/QĐ/VKSTC-TCCB ngày 14 tháng 3 năm 2003 của Viện trưởng Viện Kiểm sát nhân dân tối cao về việc quy định bộ máy làm việc của Viện kiểm sát quân sự Trung ương."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Viện trưởng Viện Kiểm sát nhân dân tối cao, Bộ trưởng Bộ Quốc phòng trong phạm vi nhiệm vụ, quyền hạn của mình chịu trách nhiệm thi hành Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "CHỦ TỊCH",
+        "(Đã ký)",
+        "Nguyễn Văn An"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp",
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "19738"
+  }
+}

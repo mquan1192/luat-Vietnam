@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "185999",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=185999",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d67cc39dd6375922df3b829830f7a3dc83df6a8dd42f8cedcf1247a35dc30fc1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/12/2025",
+    "Ngày hiệu lực": "15/02/2025",
+    "Người ký": "Chưa xác định",
+    "Số, ký hiệu": "22/2025/TT-BVHTTDL",
+    "Trích yếu": "hướng dẫn thực hiện chế độ phụ cấp độc hại, nguy hiểm đối với cán bộ, công chức, viên chức trong các lĩnh vực thuộc phạm vi quản lý nhà nước của Bộ Văn hóa, Thể thao và Du lịch."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/185999/noi-dung.html",
+      "sha256": "d67cc39dd6375922df3b829830f7a3dc83df6a8dd42f8cedcf1247a35dc30fc1",
+      "bytes": 53336,
+      "content_type": "text/html"
+    }
+  ]
+}

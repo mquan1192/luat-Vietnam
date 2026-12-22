@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "44656",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=44656",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "60cbccbe37dd1e5623d06fd21b1f4ca73b38927c86d69a0ec849358e1c5f0abd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/10/2013",
+    "Ngày hiệu lực": "17/10/2013",
+    "Người ký": "Trần Văn Hiếu",
+    "Số, ký hiệu": "142/2013/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 109/2013/TT-BTC ngày 13/8/2013 của Bộ Tài chính hướng dẫn hỗ trợ lãi suất tiền vay ngân hàng để mua tạm trữ thóc, gạo vụ Hè Thu năm 2013"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/44656/noi-dung.html",
+      "sha256": "60cbccbe37dd1e5623d06fd21b1f4ca73b38927c86d69a0ec849358e1c5f0abd",
+      "bytes": 6929,
+      "content_type": "text/html"
+    }
+  ]
+}

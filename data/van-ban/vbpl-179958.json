@@ -1,0 +1,129 @@
+{
+  "id": "vbpl-179958",
+  "so_ky_hieu": "218/2025/QH15",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2025-06-26",
+  "ngay_hieu_luc": "2025-06-26",
+  "trich_yeu": "Về phổ cập giáo dục mầm non cho trẻ em từ 3 đến 5 tuổi",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=179958",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "059100ba997304ec917f2839cd9e5b591ffc54b035c0b84a3ce17d439b05d0d6",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/179958/noi-dung.html",
+        "sha256": "059100ba997304ec917f2839cd9e5b591ffc54b035c0b84a3ce17d439b05d0d6",
+        "bytes": 9741,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/218-2025-qh15.md",
+  "so_dieu": 6,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| QUỐC HỘI ------- | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- |",
+        "Nghị quyết số: 218/2025/QH15",
+        "NGHỊ QUYẾT",
+        "Về phổ cập giáo dục mầm non cho trẻ em từ 3 đến 5 tuổi",
+        "QUỐC HỘI",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 203/2025/QH15;",
+        "Căn cứ Luật Tổ chức Quốc hội số 57/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 65/2020/QH14 và Luật số 62/2025/QH15;",
+        "Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15;",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Phạm vi điều chỉnh và đối tượng áp dụng",
+      "noi_dung": [
+        "1. Nghị quyết này quy định về phổ cập giáo dục mầm non cho trẻ em từ 3 đến 5 tuổi.",
+        "2. Nghị quyết này áp dụng đối với trẻ em từ 3 đến 5 tuổi, cơ sở giáo dục mầm non và các tổ chức, cá nhân có liên quan."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Mục tiêu và nguyên tắc thực hiện",
+      "noi_dung": [
+        "1. Đến năm 2030: 100% tỉnh, thành phố trực thuộc trung ương đạt chuẩn phổ cập giáo dục mầm non cho trẻ em từ 3 đến 5 tuổi.",
+        "2. Việc phổ cập giáo dục mầm non cho trẻ em từ 3 đến 5 tuổi do Nhà nước bảo đảm nguồn lực và huy động xã hội hóa theo quy định của pháp luật.",
+        "3. Thực hiện phổ cập giáo dục mầm non cho trẻ em từ 3 đến 5 tuổi theo lộ trình, phù hợp với điều kiện phát triển kinh tế - xã hội của địa phương, bảo đảm các điều kiện phổ cập theo quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Cơ chế, chính sách thực hiện",
+      "noi_dung": [
+        "1. Đầu tư phát triển mạng lưới trường, lớp và bảo đảm cơ sở vật chất, trang thiết bị dạy học theo quy định.",
+        "2. Bảo đảm đủ số lượng giáo viên mầm non theo định mức quy định.",
+        "3. Bảo đảm chế độ, chính sách đối với trẻ em từ 3 đến 5 tuổi, đội ngũ cán bộ quản lý, giáo viên, nhân viên trong cơ sở giáo dục mầm non.",
+        "4. Huy động các nguồn lực xã hội phát triển giáo dục mầm non theo quy định của pháp luật.",
+        "5. Ưu tiên phát triển giáo dục mầm non ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn, vùng đồng bào dân tộc thiểu số và miền núi, biên giới, hải đảo, bãi ngang, ven biển, khu đông dân cư, địa bàn có khu, cụm công nghiệp, khu chế xuất."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "Nguồn tài chính thực hiện",
+      "noi_dung": [
+        "1. Kinh phí thực hiện chính sách phổ cập giáo dục mầm non cho trẻ em từ 3 đến 5 tuổi do ngân sách nhà nước bảo đảm thực hiện theo phân cấp quản lý ngân sách nhà nước.",
+        "2. Ngân sách trung ương hỗ trợ đối với các địa phương chưa cân đối được ngân sách để thực hiện chính sách phổ cập giáo dục mầm non cho trẻ em từ 3 đến 5 tuổi theo quy định của pháp luật.",
+        "3. Nguồn vốn huy động hợp pháp khác."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "Tổ chức thực hiện",
+      "noi_dung": [
+        "1. Chính phủ chỉ đạo, hướng dẫn tổ chức thực hiện Nghị quyết này.",
+        "2. Quốc hội, Ủy ban Thường vụ Quốc hội, Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam, Hội đồng Dân tộc, các Ủy ban của Quốc hội, các Đoàn đại biểu Quốc hội và đại biểu Quốc hội, Hội đồng nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn của mình, giám sát việc thực hiện Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "tieu_de": "Hiệu lực thi hành",
+      "noi_dung": [
+        "Nghị quyết này có hiệu lực từ ngày được Quốc hội thông qua."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Nghị quyết này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV, kỳ họp thứ 9 thông qua ngày 26 tháng 6 năm 2025.",
+        "CHỦ TỊCH QUỐC HỘI",
+        "(Đã ký)",
+        "Trần Thanh Mẫn"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "277/2025/NĐ-CP",
+      "id": "congbao-46447"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het_mot_phan",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "179958"
+  }
+}

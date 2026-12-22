@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110974",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110974",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3e609b2ff993280abb387608c6656f776f82c155ad3bc2a43b54471c24a4e8ec",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/01/2016",
+    "Ngày hiệu lực": "04/03/2016",
+    "Người ký": "Trần Văn Hiếu",
+    "Số, ký hiệu": "13/2016/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 114/2014/TT-BTC ngày 20 tháng 8 năm 2014 hướng dẫn cấp bù lãỉ suất do thực hiện chính sách tín dụng theo Nghị định số 67/2014/NĐ-CP ngày 07 tháng 7 năm 2014 của Chính phủ về một số chính sách phát triển thủy sản và Thông tư số 117/2014/TT-BT ngày 21 tháng 8 năm 2014 hướng dẫn thực hiện một số điều Nghị định số 67/2014/NĐ-CP ngày 07 tháng 7 năm 2014 của Chính phủ về một số chính sách phát triển thủy sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110974/noi-dung.html",
+      "sha256": "3e609b2ff993280abb387608c6656f776f82c155ad3bc2a43b54471c24a4e8ec",
+      "bytes": 13439,
+      "content_type": "text/html"
+    }
+  ]
+}

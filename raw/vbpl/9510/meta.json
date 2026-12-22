@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9510",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9510",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e012a5eca061f1b63dea942a0392e4067b280b5334fae6615b68839569aae17c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/07/1995",
+    "Ngày hiệu lực": "12/07/1995",
+    "Người ký": "Vũ Mộng Giao",
+    "Số, ký hiệu": "52/TC-TCT",
+    "Trích yếu": "Sửa đổi Thông tư số 23-TC/TCT ngày 01/03/95 hướng dẫn xử lý xe ô tô, xe 2 bánh gắn máy có nguồn nhập khẩu trái phép đang lưu hành trong một số đơn vị quân đội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9510/noi-dung.html",
+      "sha256": "e012a5eca061f1b63dea942a0392e4067b280b5334fae6615b68839569aae17c",
+      "bytes": 4032,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "source": "vbpl",
+  "id": "108215",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108215",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "479e6220769384745b95c050eb291ebc93d6367caff1506199ef0da6b36a6bee",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/11/1995",
+    "Số, ký hiệu": "83/TTLB",
+    "Trích yếu": "Thông tư hướng dẫn cấp phát và quản lý kinh phí ưu đãi người có công với cách mạng thuộc ngân sách trung ương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108215/noi-dung.html",
+      "sha256": "479e6220769384745b95c050eb291ebc93d6367caff1506199ef0da6b36a6bee",
+      "bytes": 19248,
+      "content_type": "text/html"
+    }
+  ]
+}

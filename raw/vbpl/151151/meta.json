@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "151151",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=151151",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "07dd68d47117d1739ae82c1fa2975a73d28d4ce27bc540e0609b6ce7a106e2bc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/11/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "Võ Thành Hưng",
+    "Số, ký hiệu": "95/2021/TT-BTC",
+    "Trích yếu": "Quy định việc lập dự toán, quản lý sử dụng và quyết toán kinh phí thực hiện Đề án \"Đào tạo và phát triển nguồn nhân lực an toàn thông tin giai đoạn 2021-2025\""
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/151151/noi-dung.html",
+      "sha256": "07dd68d47117d1739ae82c1fa2975a73d28d4ce27bc540e0609b6ce7a106e2bc",
+      "bytes": 19718,
+      "content_type": "text/html"
+    }
+  ]
+}

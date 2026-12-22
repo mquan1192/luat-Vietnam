@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "176756",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=176756",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3c9c3a9cad9fef39d2100f6a051fcc872ed9f52fa11e60e14c3955b6d93a590e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/01/2025",
+    "Ngày hiệu lực": "20/02/2025",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "03/2025/TT-BCA",
+    "Trích yếu": "Quy định chế độ điều dưỡng phục hồi sức khỏe trong Công an nhân dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/176756/noi-dung.html",
+      "sha256": "3c9c3a9cad9fef39d2100f6a051fcc872ed9f52fa11e60e14c3955b6d93a590e",
+      "bytes": 63405,
+      "content_type": "text/html"
+    }
+  ]
+}

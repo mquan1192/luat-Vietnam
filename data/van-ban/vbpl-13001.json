@@ -1,0 +1,122 @@
+{
+  "id": "vbpl-13001",
+  "so_ky_hieu": "09/2007/QH12",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2007-11-14",
+  "ngay_hieu_luc": "2007-11-14",
+  "trich_yeu": "Về phân bổ ngân sách trung ương năm 2008",
+  "nguoi_ky": "Nguyễn Phú Trọng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13001",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "0b82ece21b753c79a7252fd0b0a09a5d228fe82cdfc2c6914be777e185a0d5e7",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/13001/noi-dung.html",
+        "sha256": "0b82ece21b753c79a7252fd0b0a09a5d228fe82cdfc2c6914be777e185a0d5e7",
+        "bytes": 11620,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/09-2007-qh12.md",
+  "so_dieu": 7,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "QUỐC HỘI",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 09/2007/QH12",
+        "Hà Nội, Ngày 14 tháng 11 năm 2007",
+        "NGHỊ QUYẾT",
+        "Về phân bổ ngân sách trung ương năm 2008",
+        "_____________________",
+        "QUỐC HỘI",
+        "NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;",
+        "Căn cứ Luật ngân sách nhà nước và Nghị quyết số 08/2007/QH12 ngày 12 tháng 11 năm 2007 của Quốc hội về dự toán ngân sách nhà nước năm 2008;",
+        "Sau khi xem xét Báo cáo số 12/BC-CP ngày 18 tháng 10 năm 2007 của Chính phủ về phương án phân bổ ngân sách trung ương năm 2008; Báo cáo thẩm tra số 84/UBTCNS12 ngày 18 tháng 10 năm 2007 của Ủy ban Tài chính – Ngân sách của Quốc hội và ý kiến của các vị đại biểu Quốc hội,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Tổng số thu cân đối ngân sách trung ương năm 2008 là 227.818 tỷ đồng (hai trăm hai mươi bảy nghìn tám trăm mười tám tỷ đồng), chiếm 68,6% tổng số thu cân đối ngân sách nhà nước. Tổng số thu cân đối ngân sách địa phương là 104.262 tỷ đồng (một trăm lẻ tư nghìn hai trăm sáu mươi hai tỷ đồng), chiếm 31,4% tổng số thu cân đối ngân sách nhà nước."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Tổng số chi cân đối ngân sách trung ương năm 2008 là 294.718 tỷ đồng (hai trăm chín mươi tư nghìn bảy trăm mười tám tỷ đồng). Sau khi bổ sung cân đối, bổ sung để thực hiện điều chỉnh mức lương tối thiểu và bổ sung có mục tiêu từ ngân sách trung ương cho ngân sách từng tỉnh, thành phố trực thuộc Trung ương thì tổng số chi cân đối ngân sách trung ương là 223.565 tỷ đồng (hai trăm hai mươi ba nghìn năm trăm sáu mươi lăm tỷ đồng), chiếm 56% tổng số chi cân đối ngân sách nhà nước; tổng số chi ngân sách địa phương là 175.415 tỷ đồng (một trăm bảy mươi lăm nghìn bốn trăm mười lăm tỷ đồng), chiếm 44% tổng số chi cân đối ngân sách nhà nước."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Phân bổ ngân sách trung ương năm 2008 cho từng Bộ, cơ quan khác ở Trung ương và mức bổ sung từ ngân sách trung ương cho ngân sách từng tỉnh, thành phố trực thuộc Trung ương theo các Phụ lục số 1, 2, 3, 4, và 5 kèm theo."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "Về phân giao dự toán ngân sách nhà nước năm 2008, đề nghị Chính phủ:",
+      "noi_dung": [
+        "1. Giao nhiệm vụ thu, chi ngân sách cho từng Bộ, cơ quan khác ở Trung ương; giao nhiệm vụ thu, chi và mức bổ sung từ ngân sách trung ương cho ngân sách từng tỉnh, thành phố trực thuộc Trung ương trước ngày 20 tháng 11 năm 2007 theo đúng Nghị quyết của Quốc hội và thông báo đến từng Đoàn đại biểu Quốc hội của địa phương;",
+        "2. Chỉ đạo Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương trình Hội đồng nhân cùng cấp quyết định dự toán thu ngân sách nhà nước trên địa bàn, dự toán chi ngân sách địa phương, phân bổ dự toán ngân sách cấp mình theo quy định của Luật ngân sách nhà nước;",
+        "3. Chỉ đạo các Bộ, cơ quan khác ở Trung ương và các tỉnh, thành phố trực thuộc Trung ương triển khai giao dự toán thu, chi ngân sách nhà nước năm 2008 đến từng đơn vị trước ngày 31 tháng 12 năm 2007; chỉ đạo tổ chức công khai dự toán ngân sách theo đúng quy định của Luật ngân sách nhà nước;",
+        "4. Chỉ đạo các Bộ, cơ quan khác ở Trung ương và các địa phương phải bố trí vốn đầu tư tập trung cho các công trình, dự án kết cấu hạ tầng thuộc lĩnh vực kinh tế - xã hội không có khả năng thu hồi vốn và tập trung hỗ trợ có mục tiêu cho các nhiệm vụ quan trọng của nhà nước. Đối với những Bộ, cơ quan khác ở Trung ương và các địa phương còn nợ tồn đọng vốn đầu tư xây dựng cơ bản thuộc ngân sách nhà nước trái quy định phải bố trí trong dự toán ngân sách năm 2008 của đơn vị mình để thanh toán dứt điểm; không để phát sinh nợ tồn đọng mới và không bố trí vốn cho các dự án chưa đủ thủ tục đầu tư theo quy định của pháp luật;",
+        "5. Báo cáo Ủy ban thường vụ Quốc hội trước ngày 31 tháng 3 năm 2008 về tiến độ, kết quả phân giao dự toán ngân sách của các Bộ, cơ quan khác ở Trung ương và các địa phương, đặc biệt là kết quả khắc phục tình trạng đầu tư dàn trải, bố trí vốn để thanh toán nợ tồn đọng xây dựng cơ bản, phân giao từng khoản bổ sung có mục tiêu của ngân sách Trung ương cho ngân sách địa phương, mức huy động vốn năm 2008 để bổ sung đầu tư, mức dư nợ vốn huy động để đầu tư của ngân sách từng tỉnh, thành phố trực thuộc Trung ương và việc chấp hành các quy định khác của pháp luật về quản lý đầu tư và xây dựng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "noi_dung": [
+        "Giao Hội đồng nhân dân tỉnh, thành phố trực thuộc Trung ương quyết định cụ thể việc sử dụng nguồn kinh phí trợ giá, trợ cước và cấp không thu tiền một số mặt hàng chính sách năm 2008 đã được bố trí trong chi cân đối ngân sách địa phương, bảo đảm hiệu quả, đúng đối tượng thụ hưởng và phù hợp với thực tế ở địa phương."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "noi_dung": [
+        "Người đứng đầu cơ quan, đơn vị quản lý và sử dụng ngân sách phải chịu trách nhiệm theo quy định của pháp luật về những vi phạm trong quản lý và sử dụng ngân sách; đồng thời xử lý nghiêm, kịp thời và công khai các hành vi vi phạm."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "noi_dung": [
+        "Ủy ban thường vụ Quốc hội, Ủy ban Tài chính - Ngân sách, Hội đồng Dân tộc, các Ủy ban khác của Quốc hội, các đoàn đại biểu Quốc hội và các đại biểu Quốc hội theo chức năng, nhiệm vụ của mình, giám sát việc phân bổ, giao và chấp hành dự toán ngân sách nhà nước năm 2008 của các Bộ, cơ quan khác ở Trung ương và Hội đồng nhân dân. Ủy ban nhân dân các cấp."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Nghị quyết này đã được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XII, kỳ họp thứ hai thông qua ngày 14 tháng 11 năm 2007./.",
+        "CHỦ TỊCH QUỐC HỘI",
+        "(Đã ký)",
+        "Nguyễn Phú Trọng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "13001"
+  }
+}

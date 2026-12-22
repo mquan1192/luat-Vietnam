@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108567",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108567",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "526f376b2f8e8d9d16f007be2186664308d88bfc9f631b2f6cfef2b9d9f5b782",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/10/2000",
+    "Ngày hiệu lực": "25/10/2000",
+    "Người ký": "Vũ Văn Ninh",
+    "Số, ký hiệu": "166/2000/QÐ-BTC",
+    "Trích yếu": "Về việc quy định thuế suất thuế nhập khẩu đối với một số máy móc, thiết bị, phòng nổ chuyên dùng cho khai thác than trong hầm lò"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108567/noi-dung.html",
+      "sha256": "526f376b2f8e8d9d16f007be2186664308d88bfc9f631b2f6cfef2b9d9f5b782",
+      "bytes": 20325,
+      "content_type": "text/html"
+    }
+  ]
+}

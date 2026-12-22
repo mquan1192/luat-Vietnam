@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9169",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9169",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "16922236420d77bc807f975f9ee7c8fc5e2b40f8867a89efa2719ad5e13b4d7b",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/07/1996",
+    "Ngày hiệu lực": "05/07/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "454/TTg",
+    "Trích yếu": "Về việc tổ chức thực hiện Nghị định của Chính phủ về bảo đảm trật tự, an toàn giao thông đường sắt và đường thủy nội địa"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9169/noi-dung.html",
+      "sha256": "16922236420d77bc807f975f9ee7c8fc5e2b40f8867a89efa2719ad5e13b4d7b",
+      "bytes": 9838,
+      "content_type": "text/html"
+    }
+  ]
+}

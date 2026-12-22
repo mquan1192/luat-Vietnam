@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "82214",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82214",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a31f5ac67edcc8a33e0126425501075dad5e13c10f6e9fa6843e4698dde7a827",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/09/1993",
+    "Ngày hiệu lực": "13/09/1993",
+    "Người ký": "Tào Hữu Phùng",
+    "Số, ký hiệu": "5608/TT-LB",
+    "Trích yếu": "hướng dẫn thực hiện việc dạy thêm ngoài giờ của giáo viên các trường phổ thông công lập"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/82214/noi-dung.html",
+      "sha256": "a31f5ac67edcc8a33e0126425501075dad5e13c10f6e9fa6843e4698dde7a827",
+      "bytes": 21600,
+      "content_type": "text/html"
+    }
+  ]
+}

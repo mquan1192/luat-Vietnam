@@ -546,10 +546,26 @@
       "id": "congbao-23714"
     },
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "98/2021/NĐ-CP",
+      "id": "vbpl-153631"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "98/2021/NĐ-CP",
+      "id": "vbpl-e84f3720-76c0-11f1-99be-6126445423de"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "70/2021/NĐ-CP",
       "id": "congbao-34042"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2026-02-15",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "32607"
+  }
 }

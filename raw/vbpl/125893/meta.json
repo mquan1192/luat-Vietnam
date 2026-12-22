@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "125893",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=125893",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ffb16c4a0f932c81e4e046421dbb1339ce4d04e379abd5e28035768342bfba87",
+  "attrs": {
+    "Cơ quan ban hành": "Hội Liên hiệp phụ nữ Việt Nam, Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Nghị quyết liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/01/2005",
+    "Ngày hiệu lực": "31/03/2005",
+    "Người ký": "Nguyễn Phương Minh, Phạm Khôi Nguyên",
+    "Số, ký hiệu": "01/2005/NQLT-HPN-BTNMT",
+    "Trích yếu": "Về việc phối hợp hành động bảo vệ môi trường phục vụ phát triển bền vững"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/125893/noi-dung.html",
+      "sha256": "ffb16c4a0f932c81e4e046421dbb1339ce4d04e379abd5e28035768342bfba87",
+      "bytes": 21491,
+      "content_type": "text/html"
+    }
+  ]
+}

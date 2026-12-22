@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107767",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107767",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "56f0294cf28a31396c4ced87e9b6daae0c81a777672f438f39871231fd89db5d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/11/1996",
+    "Ngày hiệu lực": "01/11/1996",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "64-TC/ÐTPT",
+    "Trích yếu": "hướng dẫn quản lý, cấp phát vốn quy hoạch ngành, lãnh thổ, quy hoạch xây dựng đô thị và nông thôn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107767/noi-dung.html",
+      "sha256": "56f0294cf28a31396c4ced87e9b6daae0c81a777672f438f39871231fd89db5d",
+      "bytes": 33225,
+      "content_type": "text/html"
+    }
+  ]
+}

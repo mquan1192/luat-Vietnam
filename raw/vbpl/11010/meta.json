@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11010",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11010",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "82316036ab8cb7fa85924c37d3d08a4aeea17e17b13498e1ca089d21f536ce4d",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/11/1992",
+    "Ngày hiệu lực": "03/11/1992",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "46/TTg",
+    "Trích yếu": "Về công tác khen thưởng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11010/noi-dung.html",
+      "sha256": "82316036ab8cb7fa85924c37d3d08a4aeea17e17b13498e1ca089d21f536ce4d",
+      "bytes": 11631,
+      "content_type": "text/html"
+    }
+  ]
+}

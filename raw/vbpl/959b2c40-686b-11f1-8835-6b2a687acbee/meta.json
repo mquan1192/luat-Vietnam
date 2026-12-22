@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "959b2c40-686b-11f1-8835-6b2a687acbee",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "125ce0eb329beed89a3a49d1a5cd3ce32eaf097c7dd4fe0870e94d029ff37647",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/12/2023",
+    "Ngày hiệu lực": "01/01/2024",
+    "Người ký": "Trần Văn Thuấn",
+    "Số, ký hiệu": "27/2023/TT-BYT",
+    "Trích yếu": "Quy định tiêu chuẩn, chức năng, nhiệm vụ, phạm vi hoạt động khám bệnh, chữa bệnh và nội dung đào tạo chuyên môn, nghiệp vụ đối với Nhân viên y tế thôn, bản; Cô đỡ thôn, bản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/959b2c40-686b-11f1-8835-6b2a687acbee/noi-dung.html",
+      "sha256": "125ce0eb329beed89a3a49d1a5cd3ce32eaf097c7dd4fe0870e94d029ff37647",
+      "bytes": 129645,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12360",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12360",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bd0ad0a67021daafb48730f01a80f76ee46e02cd3ab22bcd877640bc350fbc13",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/02/2009",
+    "Ngày hiệu lực": "20/03/2009",
+    "Người ký": "Bùi Bá Bổng",
+    "Số, ký hiệu": "05/2009/TT-BNN",
+    "Trích yếu": "Về việc bổ sung một số loại thuốc bảo vệ thực vật vào Danh mục thuốc bảo vệ thực vật được phép sử dụng ở Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12360/noi-dung.html",
+      "sha256": "bd0ad0a67021daafb48730f01a80f76ee46e02cd3ab22bcd877640bc350fbc13",
+      "bytes": 8415,
+      "content_type": "text/html"
+    }
+  ]
+}

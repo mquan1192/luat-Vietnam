@@ -1,0 +1,135 @@
+{
+  "id": "vbpl-10360",
+  "so_ky_hieu": "30/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1994-04-04",
+  "ngay_hieu_luc": "1994-04-04",
+  "trich_yeu": "Về việc thành lập Đại học Huế",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10360",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "38c369fca91abdba6db8a3941166ea6bff099efce594dc2717b5484b1bad84e6",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/10360/noi-dung.html",
+        "sha256": "38c369fca91abdba6db8a3941166ea6bff099efce594dc2717b5484b1bad84e6",
+        "bytes": 11373,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/30-cp-1994.md",
+  "so_dieu": 8,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 30-CP",
+        "Hà Nội, ngày 04 tháng 4 năm 1994",
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 30-CP NGÀY 4-4-1994 VỀ VIỆC THÀNH LẬP ĐẠI HỌC HUẾ",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Căn cứ Nghị định số 15-CP ngày 2-3-1993 về nhiệm vụ quyền hạn và trách nhiệm quản lý Nhà nước của Bộ, cơ quan ngang Bộ.",
+        "Theo đề nghị của Bộ trưởng Bộ Giáo dục và Đào tạo (Tờ trình số 6395/TCCB ngày 13-10-1993) và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ;",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Thành lập Đại học Huế trực thuộc Bộ Giáo dục và Đào tạo trên cơ sở sắp xếp và tổ chức lại các Trường Đại học Sư phạm Huế, Trường Đại học Tổng hợp Huế, Trường Đại học Nông nghiệp 2 Huế, Trường Đại học Y Huế, Trường Cao đẳng Mỹ thuật Huế."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Đại học Huế là một trung tâm đào tạo và nghiên cứu khoa học khu vực và đa ngành. Đại học Huế có tư cách pháp nhân, có con dấu và tài khoản riêng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "- Đại học Huế có các nhiệm vụ chính sau:",
+      "noi_dung": [
+        "1. Đào tạo cán bộ các ngành khoa học và công nghệ với các trình độ đại học, sau đại học và các cấp học thấp hơn.",
+        "2. Nghiên cứu khoa học, công nghệ, gắn với giảng dạy, đào tạo, thông tin khoa học và triển khai các kết quả nghiên cứu vào sản xuất và đời sống."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "- Cơ cấu tổ chức của Đại học Huế gồm có:",
+      "noi_dung": [
+        "A. Các tổ chức đào tạo và nghiên cứu khoa học:",
+        "1. Trường Đại học Đại cương.",
+        "2. Trường Đại học Khoa học (tự nhiên và nhân văn-xã hội).",
+        "3. Trường Đại học Y khoa.",
+        "4. Trường Đại học Sư phạm.",
+        "5. Trường Đại học Nông lâm.",
+        "6. Trường Đại học Nghệ thuật.",
+        "7. Các Trung tâm nghiên cứu khoa học (do Giám đốc Đại học Huế đề nghị, Bộ trưởng Bộ Giáo dục và Đào tạo quyết định thành lập).",
+        "B. Các đơn vị phục vụ cho đào tạo và nghiên cứu khoa học:",
+        "1. Thư viện.",
+        "2. Trung tâm máy tính.",
+        "C. Các phòng chức năng giúp việc Giám đốc (do Giám đốc quyết định sau khi được sự chấp thuận của Bộ Giáo dục và Đào tạo)."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "- Lãnh đạo Đại học Huế gồm:",
+      "noi_dung": [
+        "Giám đốc, các Phó Giám đốc do Bộ trưởng Bộ Giáo dục và Đào tạo bổ nhiệm. Hiệu trưởng các trường Đại học và Giám đốc các Trung tâm nghiên cứu thuộc Đại học Huế do Giám đốc Đại học Huế đề nghị, Bộ trưởng Bộ Giáo dục và Đào tạo bổ nhiệm. Đại học Huế có Hội đồng khoa học và đào tạo làm chức năng tư vấn cho Giám đốc. Bộ trưởng Bộ Giáo dục và Đào tạo quyết định công nhận Chủ tịch và các thành viên của Hội đồng này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "noi_dung": [
+        "- Bộ trưởng Bộ Giáo dục và Đào tạo chủ trì phối hợp với Chủ nhiệm Uỷ ban Kế hoạch Nhà nước, Bộ trưởng các Bộ Xây dựng, Tài chính và Chủ tịch Uỷ ban nhân dân tỉnh Thừa Thiên - Huế lập luận chứng kinh tế kỹ thuật cải tạo các cơ sở cũ và xây dựng cơ sở mới cho Đại học Huế trình Thủ tướng Chính phủ phê duyệt."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "noi_dung": [
+        "- Nghị định này có hiệu lực kể từ ngày ban hành. Các quyết định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "noi_dung": [
+        "- Bộ trưởng Bộ Giáo dục và Đạo tạo, các Bộ trưởng và Thủ trưởng các cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ và Chủ tịch Uỷ ban nhân dân tỉnh Thừa Thiên - Huế chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Võ Văn Kiệt",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "10360"
+  }
+}

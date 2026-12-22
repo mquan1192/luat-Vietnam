@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "109001",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109001",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "667bc6def09704c5d0022bcca134d32d7a9bf9819ec0c36cb61f4929210d8674",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/08/1999",
+    "Ngày hiệu lực": "29/08/1999",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "105/1999/TT-BTC",
+    "Trích yếu": "hướng dẫn chi tiết cơ chế thưởng vượt dự toán thu Ngân sách Nhà nước năm 1999"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109001/noi-dung.html",
+      "sha256": "667bc6def09704c5d0022bcca134d32d7a9bf9819ec0c36cb61f4929210d8674",
+      "bytes": 11753,
+      "content_type": "text/html"
+    }
+  ]
+}

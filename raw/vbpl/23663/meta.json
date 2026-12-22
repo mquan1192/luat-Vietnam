@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23663",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23663",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b940576b03a69668f6f0384c3d23d94cd5191ff41800a358d5c1981a2cfdebe7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/09/2009",
+    "Ngày hiệu lực": "01/11/2009",
+    "Người ký": "Phạm Sỹ Danh",
+    "Số, ký hiệu": "185/2009/TT-BTC",
+    "Trích yếu": "Hướng dẫn việc huy động và quản lý, thanh toán, quyết toán vốn đầu tư cho các Dự án đầu tư (giai đoạn 2) thuộc Chương trình xây dựng cụm, tuyến dân cư và nhà ở vùng ngập lũ đồng bằng sông Cửu Long"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23663/noi-dung.html",
+      "sha256": "b940576b03a69668f6f0384c3d23d94cd5191ff41800a358d5c1981a2cfdebe7",
+      "bytes": 57485,
+      "content_type": "text/html"
+    }
+  ]
+}

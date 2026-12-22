@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11984",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11984",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "32a535aa02847caea95fca5f11b41edc610591ab9d217339112ba2439ec6eb11",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/04/2009",
+    "Ngày hiệu lực": "23/05/2009",
+    "Người ký": "Trần Quốc Thắng",
+    "Số, ký hiệu": "08/2009/TT-BKHCN",
+    "Trích yếu": "Hướng dẫn về yêu cầu, trình tự, thủ tục đăng ký lĩnh vực hoạt động đánh giá sự phù hợp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11984/noi-dung.html",
+      "sha256": "32a535aa02847caea95fca5f11b41edc610591ab9d217339112ba2439ec6eb11",
+      "bytes": 125045,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10991",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10991",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a20e1dec11e7e01a9e6b670d58562bdac899a947789826dc7aa707ede6aaac8d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/04/1992",
+    "Ngày hiệu lực": "01/05/1992",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "01/TT-LB",
+    "Trích yếu": "Thông tư hướng dẫn thi hành Nghị định của Hội đồng Bộ trưởng về xử phạt những hành vi vi phạm hành chính trong lĩnh vực kế toán thống kê"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10991/noi-dung.html",
+      "sha256": "a20e1dec11e7e01a9e6b670d58562bdac899a947789826dc7aa707ede6aaac8d",
+      "bytes": 55443,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "vbpl-7269",
+  "so_ky_hieu": "01/1999/CT-TTg",
+  "loai": "Chỉ thị",
+  "co_quan": "Thủ tướng Chính phủ",
+  "ngay_ban_hanh": "1999-01-04",
+  "ngay_hieu_luc": "1999-01-04",
+  "trich_yeu": "Về việc thực hiện lịch trình giảm thuế nhập khẩu của Việt Nam theo Hiệp định về Chương trình ưu đãi thuế quan có hiệu lực chung CEPT",
+  "nguoi_ky": "Nguyễn Mạnh Cầm",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7269",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "1fd9f707f6135a3bfffcf7e32567f504307f98e537fdfe7f63e2cbc14e692c93",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/7269/noi-dung.html",
+        "sha256": "1fd9f707f6135a3bfffcf7e32567f504307f98e537fdfe7f63e2cbc14e692c93",
+        "bytes": 11140,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/chi-thi/01-1999-ct-ttg.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| THỦ TƯỚNG CHÍNH PHỦ ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 01/1999/CT-TTg | Hà Nội, ngày 04 tháng 1 năm 1999 |",
+        "CHỈ THỊ",
+        "Về việc thực hiện lịch trình giảm thuế nhập khẩu của Việt Nam theo Hiệp định về Chương trình ưu đãi thuế quan có hiệu lực chung CEPT",
+        "Ngay sau khi trở thành thành viên chính thức của Hiệp hội các quốc gia Đông Nam á (ASEAN) tháng 7/1995, Chính phủ Việt Nam đã tham gia Hiệp định về Chương trình ưu đãi thuế quan có hiệu lực chung (CEPT), cam kết giảm dần thuế suất thuế nhập khẩu đối với hàng hoá của ASEAN. Việc giảm thuế nhập khẩu theo cam kết bắt đầu được thực hiện từ năm 1996 và phải hoàn thành vào năm 2006; giảm dần và thôi áp dụng các biện pháp bảo hộ phi quan thuế; tăng cường hợp tác về Hải quan nhằm tạo thuận lợi nhất cho giao lưu hàng hoá, trao đổi thương mại và đầu tư giữa các nước thành viên, hình thành Khu vực mậu dịch tự do ASEAN (AFTA).",
+        "Chính phủ đã thông qua lịch trình giảm thuế suất thuế nhập khẩu của Việt Nam với ASEAN cho giai đoạn 10 năm (1996 - 2006) và đã ban hành danh mục hàng hoá thực hiện CEPT đến hết năm 1998. Song, qua gần 3 năm thực hiện việc giảm thuế theo CEPT, các Bộ, ngành và địa phương trong cả nước, nhất là doanh nghiệp vẫn chưa nhận thức được hết khó khăn thách thức, tính cạnh tranh gay gắt của việc mở cửa thị trường hội nhập kinh tế khu vực, chưa có sự điều chỉnh cần thiết để thực hiện lịch trình giảm thuế nhập khẩu với ASEAN mà vẫn tiếp tục đầu tư, sản xuất theo cơ cấu cũ; và còn nhiều doanh nghiệp kiến nghị được bảo hộ như trước đây.",
+        "Nhằm nâng cao hiệu quả và sức cạnh tranh của nền kinh tế, chủ động thâm nhập và chiếm lĩnh thị trường trong điều kiện ta đã và đang giảm dần thuế suất thuế nhập khẩu đối với hàng hoá của ASEAN, Thủ tướng Chính phủ chỉ thị :",
+        "1. Các Bộ, ngành, địa phương trong cả nước cần tổ chức triển khai quán triệt chủ trương của Nhà nước về lịch trình giảm thuế Nhập Khẩu tới doanh nghiệp; kịp thời thông báo danh mục mặt hàng đưa vào giảm thuế CEPT hàng năm để từng doanh nghiệp có hướng phấn đấu cụ thể; và xác định rõ việc thực hiện giảm thuế nhập khẩu với ASEAN là nghĩa vụ của nước thành viên, nhưng cũng là cơ hội để chúng ta thâm nhập mở rộng thị trường, hội nhập kinh tế khu vực và quốc tế.",
+        "2. Các Bộ, ngành và địa phương khi xây dựng, xét duyệt hoặc trình phê duyệt các dự án đầu tư (cả đầu tư trong nước và đầu tư nước ngoài); doanh nghiệp khi xem xét, quyết định quy mô đầu tư, kế hoạch sản xuất - kinh doanh của mình, ngoài việc tính toán kỹ các yếu tố kinh tế - kỹ thuật, còn cần căn cứ vào lịch trình giảm thuế nhập khẩu đối với ASEAN để xem xét tính khả thi của dự án, đặc biệt lưu ý khả năng tiêu thụ sản phẩm, khả năng cạnh tranh so với sản phẩm, mặt hàng cùng loại của ASEAN theo lịch trình giảm thuế nhập khẩu của mặt hàng đó.",
+        "3. Các doanh nghiệp cần nhận thức rõ và nắm vững lịch trình giảm thuế nhập khẩu; danh mục thực hiện CEPT hàng năm, chủ động tiếp cận thị trường trong nước cũng như thị trường ASEAN, tính toán và quyết định việc thay đổi quy mô sản xuất, cơ cấu đầu tư; đổi mới công nghệ, thay đổi mẫu mã; đa dạng hoá các loại hình kinh doanh, dịch vụ; phấn đấu làm chủ thị trường trong nước dần dần vươn ra thị trường ASEAN và thế giới.",
+        "4. Căn cứ lịch trình giảm thuế nhập khẩu và danh mục hàng hoá thực hiện CEPT do Chính phủ ban hành, các Bộ quản lý Nhà nước về ngành kinh tế, kỹ thuật, Phòng Thương mại và Công nghiệp Việt Nam, Hội đồng Trung ương Liên minh các Hợp tác xã Việt Nam; Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Hiệp hội công thương các địa phương hướng dẫn và cung cấp thông tin về ngành hàng, sản phẩm có lợi thế cạnh tranh; chuyển hướng sản xuất, kinh doanh, nếu xét thấy việc giảm thuế nhập khẩu sẽ gây tác động bất lợi tới mặt hàng, sản phẩm của doanh nghiệp hoặc địa phương mình.",
+        "5. Bộ Thương mại chủ trì phối hợp với các Bộ, ngành liên quan khẩn trương xây dựng và hoàn thiện đề án chiến lược hội nhập tổng thể, bao gồm cả Lịch trình cắt giảm các biện pháp phi thuế quan thực hiện Hiệp định CEPT.",
+        "6. Bộ Kế hoạch và Đầu tư chủ trì phối hợp với Bộ Thương mại, Bộ Tài chính và Phòng Thương mại và Công nghiệp Việt Nam có kế hoạch cụ thể, định kỳ tổ chức các cuộc đối thoại với các doanh nghiệp; nắm chắc thông tin phản hồi và định kỳ hàng quý, báo cáo kết quả lên Thủ tướng Chính phủ./.",
+        "TM. CHÍNH PHỦ",
+        "PHÓ THỦ TƯỚNG",
+        "(Đã ký)",
+        "Nguyễn Mạnh Cầm"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "7269"
+  }
+}

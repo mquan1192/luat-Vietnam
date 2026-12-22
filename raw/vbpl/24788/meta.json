@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24788",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24788",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "19d583358f013b93bbd0076fbe39d3133f0dab7ecf068bd512da62291e217544",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/08/2003",
+    "Ngày hiệu lực": "21/09/2003",
+    "Người ký": "Đặng Huỳnh Mai, Nguyễn Công Nghiệp",
+    "Số, ký hiệu": "42/2003/TTLT/BGD-BTC",
+    "Trích yếu": "(Tam thoi) Hướng dẫn một số chính sách thực hiện Quyết định số 494/QĐ-Ttg ngày 24/6/2002 của Thủ tướng Chính phủ về \"Một số biện pháp nâng cao chất lượng và hiệu quả giảng dạy, học tập các môn khoa học Mác- Lênin, tư tưởng Hồ Chí Minh trong các trường đại học, cao đẳng, môn chính trị trong các trường trung học chuyên nghiệp và dạy nghề\""
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24788/noi-dung.html",
+      "sha256": "19d583358f013b93bbd0076fbe39d3133f0dab7ecf068bd512da62291e217544",
+      "bytes": 42767,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80366",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80366",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "10367c6fc05b94fe52b59f7937e74a055bddacc2ad18c05db10591eb95990e86",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/05/1990",
+    "Ngày hiệu lực": "26/05/1990",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "23-TC/TNN",
+    "Trích yếu": "Hướng dẫn tính thuế, lập bộ thuế và thu thuế nông nghiệp đối với các công ty cao su"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80366/noi-dung.html",
+      "sha256": "10367c6fc05b94fe52b59f7937e74a055bddacc2ad18c05db10591eb95990e86",
+      "bytes": 8058,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1570",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1570",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4aa7266c17e3765f4eaa4c09d11df8869f439b4e96f35f17d619d3a0d6383379",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/01/1978",
+    "Ngày hiệu lực": "23/01/1978",
+    "Người ký": "Trường Chinh",
+    "Số, ký hiệu": "181/NQ-QHK6",
+    "Trích yếu": "Về việc giao cho Toà án nhân dân đặc biệt có thẩm quyền xét xử những tội phạm nghiêm trọng về trật tự an toàn xã hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1570/noi-dung.html",
+      "sha256": "4aa7266c17e3765f4eaa4c09d11df8869f439b4e96f35f17d619d3a0d6383379",
+      "bytes": 8700,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75178",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75178",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2af5190c93e5115f903520d40e24113ada40cd7a4eb989283df51e357438c847",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lao động",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/12/1957",
+    "Ngày hiệu lực": "18/12/1957",
+    "Người ký": "Trịnh Văn Bính, Nguyễn Văn Tạo",
+    "Số, ký hiệu": "26-TT/LB",
+    "Trích yếu": "Về việc quy định tiêu chuẩn hội nghị liên hoan chiến sĩ thi đua các cấp, các ngành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75178/noi-dung.html",
+      "sha256": "2af5190c93e5115f903520d40e24113ada40cd7a4eb989283df51e357438c847",
+      "bytes": 17392,
+      "content_type": "text/html"
+    }
+  ]
+}

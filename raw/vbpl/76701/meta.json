@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "76701",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=76701",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "282a23260a11311dc5a3336c37d52fa2bbac6ae5b9cc239b0954892224350bec",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/03/2015",
+    "Ngày hiệu lực": "12/03/2015",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "19/NQ-CP",
+    "Trích yếu": "Về những nhiệm vụ, giải pháp chủ yếu tiếp tục cải thiện môi trường kinh doanh, nâng cao năng lực cạnh tranh quốc gia hai năm 2015 – 2016"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/76701/noi-dung.html",
+      "sha256": "282a23260a11311dc5a3336c37d52fa2bbac6ae5b9cc239b0954892224350bec",
+      "bytes": 91160,
+      "content_type": "text/html"
+    }
+  ]
+}

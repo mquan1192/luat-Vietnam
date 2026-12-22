@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "144648",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=144648",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d75163945694a343bd09cdc735948caea2a120c621d139af02362208bdf2360d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/10/2020",
+    "Ngày hiệu lực": "22/11/2020",
+    "Người ký": "Đại tướng Ngô Xuân Lịch",
+    "Số, ký hiệu": "121/2020/TT-BQP",
+    "Trích yếu": "Bãi bỏ một số văn bản quy phạm pháp luật về quân sự, quốc phòng do Bộ trưởng Bộ Quốc phòng ban hành, liên tịch ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/144648/noi-dung.html",
+      "sha256": "d75163945694a343bd09cdc735948caea2a120c621d139af02362208bdf2360d",
+      "bytes": 5105,
+      "content_type": "text/html"
+    }
+  ]
+}

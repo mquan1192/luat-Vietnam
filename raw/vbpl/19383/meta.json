@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19383",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19383",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "51eeeeb2b3e35b74b1070c3b20b208ca84e00c991175f48bd79d3a2c2e9e6d91",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/03/2004",
+    "Ngày hiệu lực": "17/03/2004",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "487/2004/NQ-UBTVQH11",
+    "Trích yếu": "Về việc kê khai tài sản đối với những người ứng cử đại biểu Hội đồng nhân dân các cấp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19383/noi-dung.html",
+      "sha256": "51eeeeb2b3e35b74b1070c3b20b208ca84e00c991175f48bd79d3a2c2e9e6d91",
+      "bytes": 15216,
+      "content_type": "text/html"
+    }
+  ]
+}

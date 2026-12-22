@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7781",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7781",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4935e2f92f56a3f629ad7898303879f48e716f3854b539d7afe82b08ab422108",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/04/1998",
+    "Ngày hiệu lực": "21/04/1998",
+    "Người ký": "Ngô Xuân Lộc",
+    "Số, ký hiệu": "20/1998/CT-TTg",
+    "Trích yếu": "Về đẩy mạnh sắp xếp và đổi mới doanh nghiệp nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7781/noi-dung.html",
+      "sha256": "4935e2f92f56a3f629ad7898303879f48e716f3854b539d7afe82b08ab422108",
+      "bytes": 26176,
+      "content_type": "text/html"
+    }
+  ]
+}

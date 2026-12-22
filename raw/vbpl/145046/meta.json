@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "145046",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=145046",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ea906f8d4adc943ff61904d977019a7ed5929050391593f22f8a7c3c6c5dbfd5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/10/2020",
+    "Ngày hiệu lực": "12/12/2020",
+    "Người ký": "Nguyễn Thanh Long",
+    "Số, ký hiệu": "16/2020/TT-BYT",
+    "Trích yếu": "ban hành tiêu chuẩn và hướng dẫn xét tặng giải thưởng Hải Thượng Lãn Ông về công tác y dược cổ truyền"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/145046/noi-dung.html",
+      "sha256": "ea906f8d4adc943ff61904d977019a7ed5929050391593f22f8a7c3c6c5dbfd5",
+      "bytes": 131179,
+      "content_type": "text/html"
+    }
+  ]
+}

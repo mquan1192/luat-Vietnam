@@ -1,0 +1,123 @@
+{
+  "id": "vbpl-6932",
+  "so_ky_hieu": "145/1999/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1999-09-20",
+  "ngay_hieu_luc": "2000-01-01",
+  "trich_yeu": "Về tổ chức lại Tổng cục Đầu tư phát triển trực thuộc Bộ Tài chính",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6932",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "7b3815b15e8ec0584cb6407743b6b76ceb707151f7d3e005ca0c83642d31c0b1",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/6932/noi-dung.html",
+        "sha256": "7b3815b15e8ec0584cb6407743b6b76ceb707151f7d3e005ca0c83642d31c0b1",
+        "bytes": 11211,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/145-1999-nd-cp.md",
+  "so_dieu": 6,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 145/1999/NĐ-CP | Hà Nội, ngày 20 tháng 9 năm 1999 |",
+        "NGHỊ ĐỊNH",
+        "Về tổ chức lại Tổng cục Đầu tư phát triển trực thuộc Bộ Tài chính",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Căn cứ Luật Ngân sách Nhà nước ngày 20 tháng 3 năm 1996 và Luật sửa đổi, bổ sung một số điều của Luật Ngân sách Nhà nước ngày 20 tháng 5 năm 1998;",
+        "Xét đề nghị của Bộ trưởng Bộ Tài chính, Bộ trưởng, Trưởng Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH :"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Giải thể Tổng cục Đầu tư phát triển trực thuộc Bộ Tài chính và thành lập mới các tổ chức sau đây :",
+        "1. Vụ Đầu tư trực thuộc Bộ Tài chính.",
+        "2. Vụ Thanh toán vốn đầu tư trực thuộc Kho bạc Nhà nước ở Trung ương.",
+        "3. Giao ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương thành lập Phòng Đầu tư thuộc Sở Tài chính - Vật giá."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Chuyển giao nhiệm vụ, nhân sự và biên chế của Tổng cục Đầu tư phát triển cho các tổ chức sau đây :",
+        "1. Vụ Đầu tư thuộc Bộ Tài chính thực hiện chức năng quản lý Nhà nước về tài chính đầu tư trong phạm vi cả nước.",
+        "2. Vụ Thanh toán vốn đầu tư thuộc Kho bạc Nhà nước ở Trung ương và các đơn vị thuộc Kho bạc Nhà nước ở địa phương thực hiện nhiệm vụ kiểm soát thanh toán, kế toán, quyết toán vốn đầu tư, vốn sự nghiệp có tính chất đầu tư và xây dựng thuộc nguồn vốn ngân sách Nhà nước các cấp.",
+        "3. Sở Tài chính - Vật giá giúp ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương thực hiện một số nhiệm vụ thuộc chức năng quản lý Nhà nước về tài chính đầu tư trên địa bàn.",
+        "4. Quỹ Hỗ trợ phát triển thực hiện nhiệm vụ quản lý tín dụng đầu tư Nhà nước theo Nghị định số 50/1999/NĐ-CP ngày 08 tháng 7 năm 1999 về tổ chức và hoạt động của Quỹ Hỗ trợ phát triển."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Bộ trưởng Bộ Tài chính quy định nhiệm vụ, quyền hạn và cơ cấu bộ máy của các tổ chức nói tại các khoản 1, 2 của Điều 1 Nghị định này; hướng dẫn nhiệm vụ, quyền hạn của Sở Tài chính - Vật giá trong việc thực hiện nhiệm vụ quản lý Nhà nước về tài chính đầu tư trên địa bàn."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "Bộ trưởng Bộ Tài chính có trách nhiệm phối hợp với Bộ trưởng, Trưởng Ban Tổ chức - Cán bộ Chính phủ hướng dẫn và tổ chức thực hiện việc bàn giao nhiệm vụ, hồ sơ tài liệu, tiền vốn, nhân sự, biên chế và tài sản của hệ thống Tổng cục Đầu tư phát triển cho các cơ quan, tổ chức liên quan theo quy định tại Nghị định này; bảo đảm cho Quỹ Hỗ trợ phát triển có trụ sở và phương tiện làm việc."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2000. Bãi bỏ Nghị định 187/CP ngày 10 tháng 12 năm 1994 của Chính phủ về nhiệm vụ, quyền hạn và tổ chức bộ máy của Tổng cục Đầu tư phát triển; điểm B.5 Điều 3 của Nghị định số 178/CP ngày 28 tháng 10 năm 1994 của Chính phủ về nhiệm vụ, quyền hạn và tổ chức bộ máy Bộ Tài chính và những quy định tại các văn bản khác trái với Nghị định này./."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "tieu_de": "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này"
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "178/CP",
+      "id": "vanban-2315"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "187/CP",
+      "id": "vanban-2241"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "6932"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1422",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1422",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "da1c9604fc81aa65c35b3c641be370926c9563b8441e7e808d53b3258769a97c",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/06/1980",
+    "Ngày hiệu lực": "06/06/1980",
+    "Người ký": "Tố Hữu",
+    "Số, ký hiệu": "184/TTg",
+    "Trích yếu": "Về việc quản lý chặt chẽ biên chế của các cơ quan Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1422/noi-dung.html",
+      "sha256": "da1c9604fc81aa65c35b3c641be370926c9563b8441e7e808d53b3258769a97c",
+      "bytes": 12460,
+      "content_type": "text/html"
+    }
+  ]
+}

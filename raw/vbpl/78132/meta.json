@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78132",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78132",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b3a77ae607d1ea37618e74ee0ce1331609e531cbafd07a4cb643f340fe1cce2f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/04/1976",
+    "Ngày hiệu lực": "20/04/1976",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "07-TC/CĐTC",
+    "Trích yếu": "Hướng dẫn trích lập các quỹ xí nghiệp năm 1974 của các xí nghiệp lương thực và công nghiệp chế biến thực phẩm, xây dựng cơ bản, thiết kế thuộc bộ lương thực và thực phẩm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78132/noi-dung.html",
+      "sha256": "b3a77ae607d1ea37618e74ee0ce1331609e531cbafd07a4cb643f340fe1cce2f",
+      "bytes": 19206,
+      "content_type": "text/html"
+    }
+  ]
+}

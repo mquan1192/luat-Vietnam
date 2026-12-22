@@ -468,5 +468,19 @@
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng",
     "Tài nguyên, môi trường, nông nghiệp"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "66/2010/NĐ-CP",
+      "id": "vbpl-25403"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2010-08-02",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "23286"
+  }
 }

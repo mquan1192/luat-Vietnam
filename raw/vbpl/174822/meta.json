@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "174822",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=174822",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "484b1a5f53f18cc840625bd6fa23797d958d012a58d9e84293f8687ef95d82e7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/12/2024",
+    "Ngày hiệu lực": "10/02/2025",
+    "Người ký": "Cao Anh Tuấn",
+    "Số, ký hiệu": "87/2024/TT-BTC",
+    "Trích yếu": "Bãi bỏ toàn bộ Thông tư số 212/2015/TT-BTC ngày 31 tháng 12 năm 2015 của Bộ trưởng Bộ Tài chính hướng dẫn chính sách thuế thu nhập doanh nghiệp đối với hoạt động bảo vệ môi trường quy định tại Nghị định số 19/2015/NĐ-CP ngày 14/02/2015 của Chính phủ quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/174822/noi-dung.html",
+      "sha256": "484b1a5f53f18cc840625bd6fa23797d958d012a58d9e84293f8687ef95d82e7",
+      "bytes": 8389,
+      "content_type": "text/html"
+    }
+  ]
+}

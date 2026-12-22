@@ -1,0 +1,88 @@
+{
+  "id": "vbpl-153920",
+  "so_ky_hieu": "01/2017/NQ-HĐTP",
+  "loai": "Nghị quyết",
+  "co_quan": "Tòa án nhân dân tối cao",
+  "ngay_ban_hanh": "2017-01-13",
+  "ngay_hieu_luc": "2017-02-24",
+  "trich_yeu": "Ban hành một số biểu mẫu trong tố tụng dân sự",
+  "nguoi_ky": "Nguyễn Hòa Bình",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=153920",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "feead7ff9bbe883a69c130f7f01693fc52a4707d229ab70c9e723b0ccc8b6ad8",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/153920/noi-dung.html",
+        "sha256": "feead7ff9bbe883a69c130f7f01693fc52a4707d229ab70c9e723b0ccc8b6ad8",
+        "bytes": 6438,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/01-2017-nq-hdtp.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÁNH ÁN Tòa ÁN NHÂN DÂN TỐI CAO",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 01/2017/NQ-HĐTP",
+        "Hà Nội, ngày 13 tháng 01 năm 2017",
+        "NGHỊ QUYẾT",
+        "BAN HÀNH MỘT SỐ BIỂU MẪU TRONG TỐ TỤNG DÂN SỰ",
+        "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CÁO",
+        "Căn cứ Luật tổ chức Tòa án nhân dân ngày 24 tháng 11 năm 2014;",
+        "Để áp dụng đúng và thống nhất biểu mẫu trong tố tụng dân sự;",
+        "Sau khi có ý kiến thống nhất của Viện trưởng Viện kiểm sát nhân dân tối cao và Bộ trưởng Bộ Tư pháp,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Ban hành biểu mẫu trong tố tụng dân sự",
+      "noi_dung": [
+        "1. Ban hành 93 biểu mẫu theo Danh mục kèm theo Nghị quyết này.",
+        "2. Các biểu mẫu khác sẽ tiếp tục được ban hành trong thời gian tới."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Hiệu lực thi hành"
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Nghị quyết này đã được Hội đồng Thẩm phán Tòa án nhân dân tối cao thông qua ngày 06 tháng 01 năm 2017 và có hiệu lực thi hành kể từ ngày 24 tháng 02 năm 2017.",
+        "Trong quá trình thực hiện (nếu có) những vướng mắc đề nghị phản ánh cho Tòa án nhân dân tối cao (thông qua Vụ Pháp chế và Quản lý khoa học) để có hướng dẫn bổ sung kịp thời.",
+        "TM. HỘI ĐỒNG THẨM PHÁN",
+        "CHÁNH ÁN",
+        "Nguyễn Hòa Bình"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "04/2018/NQ-HĐTP",
+      "id": "vbpl-153951"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "153920"
+  }
+}

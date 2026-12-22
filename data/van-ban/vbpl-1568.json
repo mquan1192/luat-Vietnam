@@ -1,0 +1,86 @@
+{
+  "id": "vbpl-1568",
+  "so_ky_hieu": "247/NQ-QHK6",
+  "loai": "Nghị quyết",
+  "co_quan": "Uỷ ban Thường vụ Quốc hội",
+  "ngay_ban_hanh": "1978-05-26",
+  "ngay_hieu_luc": "1978-05-26",
+  "trich_yeu": "Về việc bổ sung Điều 16 của Luật tổ chức Hội đồng nhân dân và Uỷ ban hành chính các cấp",
+  "nguoi_ky": "Trường Chinh",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1568",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "b5b436d1f525588d3786ca395146f8f3e94dfe16b85191c4c7462340a1441c33",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/1568/noi-dung.html",
+        "sha256": "b5b436d1f525588d3786ca395146f8f3e94dfe16b85191c4c7462340a1441c33",
+        "bytes": 5499,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/247-nq-qhk6-1978.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "UỶ BAN THƯỜNG VỤ QUỐC HỘI",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 247-NQ/QH/K6",
+        "Hà Nội, ngày 26 tháng 5 năm 1978",
+        "QUYẾT NGHỊ",
+        "BỔ SUNG NHIỆM VỤ VÀ QUYỀN HẠN CỦA HỘI ĐỒNG NHÂN DÂN VÀ UỶ BAN NHÂN DÂN CẤP HUYỆN VÀ QUY ĐỊNH LẠI SỐ LƯỢNG THÀNH VIÊN CỦA UỶ BAN NHÂN DÂN CẤP TỈNH VÀ CẤP HUYỆN",
+        "UỶ BAN THƯỜNG VỤ QUỐC HỘI",
+        "Căn cứ vào Điều 53 của Hiến pháp năm 1959;",
+        "Căn cứ vào Luật tổ chức Hội đồng nhân dân và Uỷ ban hành chính các cấp ngày 27 tháng 10 năm 1962;",
+        "Trong khi chờ đợi Hiến pháp mới và Luật mới về tổ chức Hội đồng nhân dân và Uỷ ban nhân dân các cấp;",
+        "Để bảo đảm điều kiện cho Hội đồng nhân dân và Uỷ ban nhân dân cấp tỉnh và cấp huyện thực hiện được nhiệm vụ và quyền hạn của mình trong giai đoạn cách mạng hiện nay;",
+        "Theo đề nghị của Hội đồng Chính phủ;",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nhiệm vụ và quyền hạn của Hội đồng nhân dân huyện quy định ở Điều 16 của Luật tổ chức Hội đồng nhân dân và Uỷ ban hành chính các cấp ngày 27 tháng 10 năm 1962, nay được bổ sung như sau:",
+        "- Căn cứ vào tài nguyên và cơ sở vật chất, kỹ thuật của huyện, vào yêu cầu nâng cao mức sống của nhân dân và nghĩa vụ đóng góp cho Nhà nước, và căn cứ vào nhiệm vụ chỉ tiêu kế hoạch do Uỷ ban nhân dân tỉnh, thành phố trực thuộc trung ương giao, Hội đồng nhân dân huyện quyết định kế hoạch phát triển kinh tế và văn hoá của huyện.",
+        "- Hội đồng nhân dân huyện xét duyệt dự toán và phê chuẩn quyết toán ngân sách của huyện."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Số lượng thành viên của Uỷ ban nhân dân cấp tỉnh và cấp huyện được qui định lại như sau:",
+        "- Các Uỷ ban nhân dân tỉnh, thành phố trực thuộc trung ương có từ có từ 17 đến 21 người.",
+        "- Các Uỷ ban nhân dân huyện và cấp tương đương có từ 11 đến 15 người."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Hội đồng Chính phủ hướng dẫn thi hành nghị quyết này.",
+      "noi_dung": [
+        "Trường Chinh",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "1568"
+  }
+}

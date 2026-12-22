@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22612",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22612",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "853bd1cb8fa164dc07be85fbb7ba799974b48054e2dc2bb0ad697ba297166159",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/01/2002",
+    "Ngày hiệu lực": "06/02/2002",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "09/2002/TT-BTC",
+    "Trích yếu": "hướng dẫn việc miễn giảm thuế sử dụng đất nông nghiệp từ năm 2002 theo quyết định số 199/2001/QÐ-ttg"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22612/noi-dung.html",
+      "sha256": "853bd1cb8fa164dc07be85fbb7ba799974b48054e2dc2bb0ad697ba297166159",
+      "bytes": 34708,
+      "content_type": "text/html"
+    }
+  ]
+}

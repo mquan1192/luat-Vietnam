@@ -1,0 +1,186 @@
+{
+  "id": "vbpl-22",
+  "so_ky_hieu": "139-BTC",
+  "loai": "Nghị định",
+  "co_quan": "Bộ Tài chính",
+  "ngay_ban_hanh": "1946-01-07",
+  "ngay_hieu_luc": "1946-01-22",
+  "trich_yeu": "Về việc đặt một thứ thuế đặc biệt đánh vào các cuộc mua vui công cộng",
+  "nguoi_ky": "Phạm Văn Đồng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "2e786756631296eec1fb808d45fbd1d20896c751a82ec06277ad267c353771cb",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/22/noi-dung.html",
+        "sha256": "2e786756631296eec1fb808d45fbd1d20896c751a82ec06277ad267c353771cb",
+        "bytes": 11327,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/139-btc-1946.md",
+  "so_dieu": 17,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "BỘ TÀI CHÍNH",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 139-BTC",
+        "Ngày 7 tháng 1 năm 1946",
+        "NGHỊ ĐỊNH CỦA BỘ TRƯỞNG BỘ TÀI CHÍNH",
+        "SỐ 139-TC NGÀY 7 THÁNG 1 NĂM 1946",
+        "BỘ TRƯỞNG BỘ TÀI CHÍNH",
+        "Chiển chi luật lệ hiện hành về thuế kẻ khó 10% và thuế đặc biệt 50%,",
+        "Cần xét phải sửa đổi thuế đặc biệt đánh vào các cuộc mua vui công cộng,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Thuế kẻ khó 10% và thuế đặc biệt 50% nay bãi bỏ."
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Kể từ ngày mùng 1 tháng 1 năm 1946, ở toàn cõi Việt Nam, đặt một thứ thuế riêng đánh vào những người đến mua vui trong những cuộc du hí công cộng: rạp hát, rạp xiếc, rạp chiếu bóng, tiệm khiêu vũ, nhà ả đào (cô đầu), cuộc đua ngựa ...",
+        "Thuế này do những người đứng tổ chức cuộc vui đứng làm trung gian phải chịu trách nhiệm thu và trả lại cho công khổ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Được miễn không phải nộp thuế này:",
+      "noi_dung": [
+        "- Những cuộc du hí tổ chức để lấy tiền thu được để giúp các cơ quan có tính cách công cộng, những việc từ thiện hay cứu tế được công nhận là có tính cách ích chung;",
+        "- Những cuộc du hí kể trên tổ chức tại các nơi thôn dã, không sát nhập vào một thành phố hay một tỉnh lỵ nào."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "Thuế thu vào các rạp hát tính là 15% giá tiền vé bán cho công chúng.",
+      "noi_dung": [
+        "Nếu rạp hát đưa trình sổ sách biên rõ tổng số thu hoạch từng tháng và có giữ cuống vé đã bán làm bằng, thì thuế mỗi tháng tính theo 15% số thu hoạch tháng trước. Nếu không có sổ sách hay sổ sách không đáng tin, thuế mỗi tháng sẽ đánh theo lối bao biện sau này: rạp hát phải đưa trình bản đồ và bảng kê tiền các hạng vé đều bán được hết, lấy 15% số tiền đó và nhân với 20 ngày."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "noi_dung": [
+        "Những gánh hát hay gánh xiếc rong ghé qua từng tỉnh trong một thời hạn ngắn và những buổi diễn bất thường do một nhóm nghệ sĩ hay một đoàn thể tổ chức cũng phả trả thuế trước khi diễn. Thuế 15% sẽ tính theo số và giá các chỗ ngồi dành cho công chúng nhân với số các buổi diễn."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "noi_dung": [
+        "Thuế thu vào các rạp chiếu bóng cũng theo thể thức như nói trong Điều 4 và Điều 5 trên đây, nhưng thuế biểu định là 25% giá tiền vé bán cho công chúng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "noi_dung": [
+        "Thuế thu vào các tiệm khiêu vũ định là 35% số tiền thu được (chưa kể tiền thuế). Thuế mỗi tháng căn cứ vào số tiền thu được tháng trước ghi trong sổ kế toán và có bản sao phiếu thu tiền minh chứng. Nếu không có sổ sách rõ ràng hay không đáng tin, thuế sẽ đánh theo lối bao biện căn cứ vào số trung bình hàng ngày nhân với 30 ngày."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "noi_dung": [
+        "Những tiệm ăn, các hàng cà phê, quán rượu, hàng bánh kẹo, các tiệm giải khát hay phòng trà, nếu có phòng khiêu vũ, cũng phải chịu thuế này tính theo 35% số tiền tổng thu trong cửa hàng, không phân biệt là khách chỉ đến ăn uống, hay khách đến khiêu vũ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "noi_dung": [
+        "Những cuộc ca vũ, khiêu vũ công cộng hay khiêu vũ bất thường tổ chức vào dịp chợ phiên hay khánh tiết nào mà không có mục đích cứu tế hay tính cách công ích, cũng đều phải theo như thể thức nói trong Điều 7 và Điều 8 trên đây."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "tieu_de": "Thuế thu vào các nhà ả đào tính theo số ả đào và ca nữ trong nhà.",
+      "noi_dung": [
+        "Trong hai thành phố Hà Nội và Hải Phòng (kể cả ngoại thành) thuế mỗi tháng định là 20Đ một ả đào hay một ca nữ. Trong hai thành phố Nam Định và Vinh, thuế mỗi tháng định là 15Đ một ả đào hay một ca nữ. Trong các tỉnh khác, thuế mỗi tháng định là 10Đ một ả đào hay một ca nữ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "11",
+      "noi_dung": [
+        "Về cuộc đua ngựa, thuế biểu định 100% thêm vào giá vé vào cửa và ít nhất là 1Đ (dù giá vé dưới 1Đ)."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "noi_dung": [
+        "Trong mỗi thành phố hay tỉnh, kiểm soát viên thuế trực thu kiểm soát thuế này. Bất cứ lúc nào, những viên ấy cũng có thể yêu sách các người tổ chức cuộc du hí đưa trình các sổ sách kế toán, sổ bán vé hay sổ phiếu thu tiền , và đòi hỏi các điều cần thiết trong việc tính thuế."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "13",
+      "noi_dung": [
+        "Mỗi tháng kiểm soát viên tính thuế và gửi cho người chủ tiệm hay người đứng tổ chức cuộc du hí, một \"giấy báo nộp tiền\" và đồng thời gửi cho sở kho bạc một \"lệnh thu tiền\"."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "14",
+      "noi_dung": [
+        "Nếu làm trái các điều kể trên hay có hành động gì ám muội mục đích là để ẩn lậu hay sai lạc thuế này, thì người đứng tổ chức du hí phải chịu phạt một số tiền gấp mười lần số tiền thuế ẩn lậu hay sai lạc."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "15",
+      "noi_dung": [
+        "Những người này, nếu vào trường hợp bắt buộc phải giữ sổ sách kế toán mà không chịu giữ hay không chịu xuất trình, thì sẽ bị đánh thuế căn cứ vào số thu nhập cao nhất của một nhà tương tự, và phải phạt thêm 25% ngoài số tiền thuế phải chịu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "16",
+      "noi_dung": [
+        "Những sự khiếu nại về cách thi hành Nghị định này sẽ xét xử theo nguyên tắc về thuế trực thu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "17",
+      "noi_dung": [
+        "Các ông Chủ tịch Uỷ ban hành chính Bắc, Trung, Nam bộ và Giám đốc nha Thuế trực thu chiểu nghị thi hành./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "BỘ TRƯỞNG",
+        "(Đã ký)",
+        "Phạm Văn Đồng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "22"
+  }
+}

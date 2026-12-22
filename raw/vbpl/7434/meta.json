@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7434",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7434",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b91e7be2f26cb2d5d7256393b6397a39459e14c2871bcbc9ec7eb57203a44c9e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/10/1998",
+    "Ngày hiệu lực": "01/10/1998",
+    "Người ký": "Nguyễn Thị Hằng",
+    "Số, ký hiệu": "12/1998/TT-LĐTBXH",
+    "Trích yếu": "Hướng dẫn chế độ đối với những người được cấp xã hợp đồng làm công tác bảo vệ rừng trong các tháng mùa khô"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7434/noi-dung.html",
+      "sha256": "b91e7be2f26cb2d5d7256393b6397a39459e14c2871bcbc9ec7eb57203a44c9e",
+      "bytes": 12141,
+      "content_type": "text/html"
+    }
+  ]
+}

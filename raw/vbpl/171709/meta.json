@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "171709",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=171709",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4e66992a7e393b5dda0966cc7736203f4dd9fb436da0638062e118d39f49c3d4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/11/2024",
+    "Ngày hiệu lực": "15/12/2024",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "28/2024/TT-BYT",
+    "Trích yếu": "về Danh mục thuốc thiết yếu và đặc điểm kinh tế - kỹ thuật của thuốc được sử dụng tại cơ sở khám bệnh, chữa bệnh thực hiện kê khai giá do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/171709/noi-dung.html",
+      "sha256": "4e66992a7e393b5dda0966cc7736203f4dd9fb436da0638062e118d39f49c3d4",
+      "bytes": 565997,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24661",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24661",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2e9aee2a56b43e62fdc6678af7df155a05b68dbe03dd0ee5fc0069220b5f8235",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/03/2005",
+    "Ngày hiệu lực": "01/03/2005",
+    "Người ký": "Nguyễn Bích Đạt",
+    "Số, ký hiệu": "Không số",
+    "Trích yếu": "Bản sửa đổi Nghị định thư ngày 12 tháng 11 năm 1997 giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Namvà Chính phủ nước Cộng hòa Pháp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24661/noi-dung.html",
+      "sha256": "2e9aee2a56b43e62fdc6678af7df155a05b68dbe03dd0ee5fc0069220b5f8235",
+      "bytes": 6532,
+      "content_type": "text/html"
+    }
+  ]
+}

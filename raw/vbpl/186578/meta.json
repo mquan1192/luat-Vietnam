@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "186578",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=186578",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "294913e502da78aa236f6efb7d60ecb0913959b7f4d45aec467c67299dab9b3d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/04/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Đại tướng Phan Văn Giang",
+    "Số, ký hiệu": "20/2025/TT-BQP",
+    "Trích yếu": "Quy định về lưu trữ thuộc phạm vi quản lý của Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/186578/noi-dung.html",
+      "sha256": "294913e502da78aa236f6efb7d60ecb0913959b7f4d45aec467c67299dab9b3d",
+      "bytes": 107851,
+      "content_type": "text/html"
+    }
+  ]
+}

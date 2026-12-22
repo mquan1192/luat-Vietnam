@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75384",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75384",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0d68f924382bce2f434557c3c7a827184475411652f073e3ef50906a62a01eae",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nội vụ, Bộ Giáo dục",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/07/1960",
+    "Ngày hiệu lực": "28/07/1960",
+    "Người ký": "Trịnh Văn Bính, Phan Kế Toại, Nguyễn Văn Huyên",
+    "Số, ký hiệu": "38-TT/LB",
+    "Trích yếu": "Hướng dẫn thi hành Thông tư số 168-TTg và số 169-TTg ngày 04/8/1960 của Thủ tướng Chính phủ về một số chế độ với giáo viên do nhân dân đài thọ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75384/noi-dung.html",
+      "sha256": "0d68f924382bce2f434557c3c7a827184475411652f073e3ef50906a62a01eae",
+      "bytes": 33667,
+      "content_type": "text/html"
+    }
+  ]
+}

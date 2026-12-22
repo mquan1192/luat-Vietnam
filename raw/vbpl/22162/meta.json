@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22162",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22162",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f1737a7ec28b94dbd86da5d59bc0288b4070f75072dd6a098488e3d4d3c498b6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/10/2002",
+    "Ngày hiệu lực": "07/11/2002",
+    "Người ký": "Trương Chí Trung",
+    "Số, ký hiệu": "98/2002/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện việc miễn thuế, giảm thuế cho các đối tượng được hưởng ưu đãi đầu tư theo Nghị định số 51/1999/NÐ-CP ngày 8/7/1999 của Chính phủ quy định chi tiết thi hành Luật khyến khích đầu tư trong nước (sửa đổi) số 03/1998/QH10."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22162/noi-dung.html",
+      "sha256": "f1737a7ec28b94dbd86da5d59bc0288b4070f75072dd6a098488e3d4d3c498b6",
+      "bytes": 118634,
+      "content_type": "text/html"
+    }
+  ]
+}

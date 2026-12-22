@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19550",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19550",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "629d1f6f7519bf96ad7bbd58be5432767b6ea0fc9f4955cef457cf8dc2c735f8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/05/2004",
+    "Ngày hiệu lực": "16/06/2004",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "43/2004/TT-BTC",
+    "Trích yếu": "Hướng dẫn xử lý lỗ phát sinh từ thời điểm xác định giá trị doanh nghiệp đến thời điểm doanh nghiệp nhà nước chính thức chuyển thành công ty cổ phần"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19550/noi-dung.html",
+      "sha256": "629d1f6f7519bf96ad7bbd58be5432767b6ea0fc9f4955cef457cf8dc2c735f8",
+      "bytes": 20005,
+      "content_type": "text/html"
+    }
+  ]
+}

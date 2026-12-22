@@ -1,0 +1,88 @@
+{
+  "id": "vbpl-179969",
+  "so_ky_hieu": "07/2025/UBTVQH15",
+  "loai": "Pháp lệnh",
+  "co_quan": "Uỷ ban Thường vụ Quốc hội",
+  "ngay_ban_hanh": "2025-06-03",
+  "ngay_hieu_luc": "2025-06-03",
+  "trich_yeu": "Sửa đổi, bổ sung điều 10 của Pháp lệnh dân số",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=179969",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "e96ed770d4073cd59b4c021df46e6342c2ac2f0cbf30f2c91607da55c4028089",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/179969/noi-dung.html",
+        "sha256": "e96ed770d4073cd59b4c021df46e6342c2ac2f0cbf30f2c91607da55c4028089",
+        "bytes": 4188,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/phap-lenh/07-2025-ubtvqh15.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| ỦY BAN THƯỜNG VỤ QUỐC HỘI ------- | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- |",
+        "Pháp lệnh số: 07/2025/UBTVQH15",
+        "PHÁP LỆNH",
+        "SỬA ĐỔI, BỔ SUNG ĐIỀU 10 CỦA PHÁP LỆNH DÂN SỐ",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;",
+        "Ủy ban Thường vụ Quốc hội ban hành Pháp lệnh sửa đổi, bổ sung Điều 10 của Pháp lệnh Dân số số 06/2003/PL-UBTVQH11 đã được sửa đổi, bổ sung theo Pháp lệnh số 08/2008/PL-UBTVQH12."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Sửa đổi, bổ sung Điều 10 của Pháp lệnh Dân số",
+      "noi_dung": [
+        "Sửa đổi, bổ sung Điều 10 của Pháp lệnh Dân số như sau:",
+        "“Điều 10. Quyền và nghĩa vụ của mỗi cặp vợ chồng, cá nhân trong việc thực hiện kế hoạch hóa gia đình, chăm sóc sức khỏe sinh sản",
+        "1. Quyết định về thời gian sinh con, số con và khoảng cách giữa các lần sinh phù hợp với lứa tuổi, tình trạng sức khoẻ, điều kiện học tập, lao động, công tác, thu nhập và nuôi dạy con của cặp vợ chồng, cá nhân trên cơ sở bình đẳng.",
+        "2. Bảo vệ sức khỏe, thực hiện các biện pháp phòng ngừa bệnh nhiễm khuẩn đường sinh sản, bệnh lây truyền qua đường tình dục, HIV/AIDS và thực hiện các biện pháp khác liên quan đến chăm sóc sức khỏe sinh sản.”."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Điều khoản thi hành",
+      "noi_dung": [
+        "1. Pháp lệnh này có hiệu lực thi hành từ ngày 03 tháng 6 năm 2025.",
+        "2. Pháp lệnh số 08/2008/PL-UBTVQH12 sửa đổi Điều 10 của Pháp lệnh Dân số hết hiệu lực thi hành từ ngày Pháp lệnh này có hiệu lực thi hành./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Pháp lệnh này được Ủy ban Thường vụ Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV, phiên họp thứ 46 thông qua ngày 03 tháng 6 năm 2025./.",
+        "TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "CHỦ TỊCH",
+        "Trần Thanh Mẫn"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Y tế, dược, thực phẩm"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "08/2008/PL-UBTVQH12",
+      "id": "vbpl-12661"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2026-07-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "179969"
+  }
+}

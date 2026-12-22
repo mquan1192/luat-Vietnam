@@ -1,0 +1,102 @@
+{
+  "id": "vbpl-13683",
+  "so_ky_hieu": "08/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2007-08-08",
+  "ngay_hieu_luc": "2007-08-08",
+  "trich_yeu": "Về việc chuyển Ban Thi đua - Khen thưởng Trung ương, Ban Tôn giáo Chính phủ, Ban Cơ yếu Chính phủ vào Bộ Nội vụ",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13683",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "ea7f808fecfd6734a341e4f3c3e9a6dff74130dabb1bb59013a2e0a0e98ff381",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/13683/noi-dung.html",
+        "sha256": "ea7f808fecfd6734a341e4f3c3e9a6dff74130dabb1bb59013a2e0a0e98ff381",
+        "bytes": 9012,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/08-nd-cp-2007.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 08/NĐ-CP",
+        "Hà Nội, ngày 08 tháng 8 năm 2007",
+        "NGHỊ ĐỊNH",
+        "Về việc chuyển Ban Thi đua - Khen thưởng Trung ương, Ban Tôn giáo",
+        "Chính phủ, Ban Cơ yếu Chính phủ vào Bộ Nội vụ",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Căn cứ Nghị quyết số 01/2007/QHH12 ngày 31 tháng 07 năm 2007 của Quốc hội về cơ cấu tổ chức của Chính phủ và số Phó Thủ tướng Chính phủ khóa XII;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ,",
+        "NGHỊ ĐỊNH:",
+        "Điều 1 Chuyển Ban Thi đua - Khen thưởng Trung ương, Ban Tôn giáo Chính phủ, Ban Cơ yếu Chính phủ vào Bộ Nội vụ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Bộ trưởng Bộ Nội vụ thực hiện chức năng quản lý nhà nước về thi đua - khen thưởng, tôn giáo, cơ yếu và quản lý đối với Ban Thi đua - Khen thưởng Trung ương, Ban Tôn giáo Chính phủ, Ban Cơ yếu Chính phủ; trình Thủ tướng Chính phủ ban hành Quyết định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ban Thi đua - Khen thưởng Trung ương, Ban Tôn giáo Chính phủ, Ban Cơ yếu Chính phủ thuộc Bộ Nội vụ theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành kể từ ngày ký; bãi bỏ quy định về Ban Thi đua - Khen thưởng Trung ương là cơ quan thuộc Chính phủ tại khoản 1 Điều 1 Nghị định số 158/2004/NĐ-CP ngày 25 tháng 08 năm 2004 của Chính phủ về việc thành lập Ban Thi đua - Khen thưởng Trung ương; bãi bỏ quy định về Ban Tôn giáo Chính phủ là cơ quan thuộc Chính phủ tại Điều 1 Nghị định số 91/2003/NĐ-CP ngày 13 tháng 8 năm 2003 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ban Tôn giáo Chính phủ; bãi bỏ quy định Ban Cơ yếu Chính phủ là cơ quan thuộc Chính phủ tại Điều 1 Nghị định 140/2003/NĐ-CP ngày 20 tháng 11 năm 2003 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ban Cơ yếu Chính phủ.",
+        "Ban Thi đua - Khen thưởng Trung ương, Ban Tôn giáo Chính phủ, Ban Cơ yếu Chính phủ tiếp tục thực hiện chức năng, nhiệm vụ, quyền hạn và giữ ổn định cơ cấu tổ chức được quy định như trong các Nghị định nêu tại Điều này; được sử dụng con dấu hiện nay cho đến khi Chính phủ ban hành Nghị định mới quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nội vụ.",
+        "Bộ trưởng Bộ Nội vụ, Trưởng Ban Thi đua - Khen thưởng Trung ương, Trưởng ban Ban Tôn giáo Chính phủ, Trưởng ban Ban Cơ yếu Chính phủ và các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này.",
+        "Bộ trưởng Bộ Nội vụ, Trưởng Ban Thi đua - Khen thưởng Trung ương, Trưởng ban Ban Tôn giáo Chính phủ, Trưởng ban Ban Cơ yếu Chính phủ và các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "140/2003/NĐ-CP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "158/2004/NĐ-CP",
+      "id": "vanban-13203"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "91/2003/NĐ-CP",
+      "id": "vanban-12162"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "13683"
+  }
+}

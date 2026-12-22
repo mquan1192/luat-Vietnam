@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "177569",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=177569",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d15d6119ae8012e52db36535711afc8a9a678f6971238b8228801abb2ed10f6c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/02/2025",
+    "Ngày hiệu lực": "20/04/2025",
+    "Người ký": "Cao Anh Tuấn",
+    "Số, ký hiệu": "09/2025/TT-BTC",
+    "Trích yếu": "Hướng dẫn cơ chế quản lý và sử dụng kinh phí ngân sách nhà nước thực hiện \"Chương trình hỗ trợ doanh nghiệp khu vực tư nhân kinh doanh bền vững giai đoạn 2022 - 2025\" ban hành kèm theo Quyết định số 167/QĐ-TTg ngày 08 tháng 02 năm 2022 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/177569/noi-dung.html",
+      "sha256": "d15d6119ae8012e52db36535711afc8a9a678f6971238b8228801abb2ed10f6c",
+      "bytes": 26259,
+      "content_type": "text/html"
+    }
+  ]
+}

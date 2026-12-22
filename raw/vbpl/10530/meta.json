@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10530",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10530",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7715911a8c2f132aff2ce8d7f690c0d6d26da8d5b8a649a967b0e3044ea4b4d9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/07/1993",
+    "Ngày hiệu lực": "08/07/1993",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "56/TC-NSNN",
+    "Trích yếu": "Hướng dẫn bổ sung, sửa đổi Mục lục ngân sách Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10530/noi-dung.html",
+      "sha256": "7715911a8c2f132aff2ce8d7f690c0d6d26da8d5b8a649a967b0e3044ea4b4d9",
+      "bytes": 18731,
+      "content_type": "text/html"
+    }
+  ]
+}

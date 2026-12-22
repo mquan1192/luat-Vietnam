@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "187855",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=187855",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d3face5d546adad332f616330993bd2c83541f435e97d3aa9261c7af9f6ccd7f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/01/2026",
+    "Ngày hiệu lực": "21/01/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "09/2026/TT-BCA",
+    "Trích yếu": "Quy định về tổ chức lễ tang trong Công an nhân dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/187855/noi-dung.html",
+      "sha256": "d3face5d546adad332f616330993bd2c83541f435e97d3aa9261c7af9f6ccd7f",
+      "bytes": 87130,
+      "content_type": "text/html"
+    }
+  ]
+}

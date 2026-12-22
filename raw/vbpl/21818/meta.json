@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21818",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21818",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "35bd7e30de94e7fc7db9b39b0e804abd5484868bcf02fa5e923676da50536cae",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/12/2002",
+    "Ngày hiệu lực": "19/12/2002",
+    "Người ký": "Đào Đình Bình",
+    "Số, ký hiệu": "25/2002/CT-BGTVT",
+    "Trích yếu": "Về việc tăng cường kiểm tra và chấn chỉnh công tác kiểm định phương tiện cơ giới đường bộ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21818/noi-dung.html",
+      "sha256": "35bd7e30de94e7fc7db9b39b0e804abd5484868bcf02fa5e923676da50536cae",
+      "bytes": 17534,
+      "content_type": "text/html"
+    }
+  ]
+}

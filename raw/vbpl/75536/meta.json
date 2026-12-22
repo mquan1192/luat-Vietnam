@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75536",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75536",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "33cc189c04535efa320585ad4a578e9fc9752f224e4a744fbb7b2f040c5a10e3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/02/1946",
+    "Ngày hiệu lực": "01/03/1946",
+    "Người ký": "Phạm Văn Ðồng",
+    "Số, ký hiệu": "825-VP",
+    "Trích yếu": "Về thuế đặc biệt đánh vào xe hơi vận tải"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75536/noi-dung.html",
+      "sha256": "33cc189c04535efa320585ad4a578e9fc9752f224e4a744fbb7b2f040c5a10e3",
+      "bytes": 13560,
+      "content_type": "text/html"
+    }
+  ]
+}

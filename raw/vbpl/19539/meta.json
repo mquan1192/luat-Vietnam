@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19539",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19539",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3c30e0f484e6ebd91c1abce1d9905ff4b8123d126080207be06dd41ce35424a0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/05/2004",
+    "Ngày hiệu lực": "06/06/2004",
+    "Người ký": "Đinh Tiến Dũng",
+    "Số, ký hiệu": "03/2004/TT-BXD",
+    "Trích yếu": "Hướng dẫn thực hiện hình thức tổng thầu xây lắp các dự án nguồn điện được chỉ định thầu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19539/noi-dung.html",
+      "sha256": "3c30e0f484e6ebd91c1abce1d9905ff4b8123d126080207be06dd41ce35424a0",
+      "bytes": 26970,
+      "content_type": "text/html"
+    }
+  ]
+}

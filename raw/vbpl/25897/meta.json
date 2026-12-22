@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25897",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25897",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "06fbf4bec655b2c42592fbebbbdf7088d22d09c80f547bdb0c9ade625c237b76",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/06/2009",
+    "Ngày hiệu lực": "14/08/2009",
+    "Người ký": "Trần Quốc Thắng",
+    "Số, ký hiệu": "19/2009/TT-BKHCN",
+    "Trích yếu": "Quy định các biện pháp quản lý chất lượng đối với sản phẩm, hàng hóa cần tăng cường quản lý trước khi đưa ra lưu thông trên thị trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25897/noi-dung.html",
+      "sha256": "06fbf4bec655b2c42592fbebbbdf7088d22d09c80f547bdb0c9ade625c237b76",
+      "bytes": 29317,
+      "content_type": "text/html"
+    }
+  ]
+}

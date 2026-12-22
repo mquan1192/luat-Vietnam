@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "919407f0-7aab-11f1-bf35-7b137c3ddef9",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d4c3069c80da5d43dbd4144a1f8d92471bd9e5c664907ff058cea393c6bed0b9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/05/2026",
+    "Ngày hiệu lực": "09/07/2026",
+    "Người ký": "Thượng tướng Nguyễn Quang Ngọc",
+    "Số, ký hiệu": "49/2026/TT-BQP",
+    "Trích yếu": "QUY ĐỊNH NIÊN HẠN SỬ DỤNG, ĐỊNH MỨC BẢO TRÌ, BẢO QUẢN, BẢO DƯỠNG, SỬA CHỮA HỆ THỐNG BẾP DẦU, BẾP ĐIỆN, BẾP LÒ HƠI CƠ KHÍ VÀ MÁY LỌC NƯỚC UỐNG ĐÓNG CHAI (BÌNH) TRONG QUÂN ĐỘI NHÂN DÂN VIỆT NAM"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/919407f0-7aab-11f1-bf35-7b137c3ddef9/noi-dung.html",
+      "sha256": "d4c3069c80da5d43dbd4144a1f8d92471bd9e5c664907ff058cea393c6bed0b9",
+      "bytes": 261684,
+      "content_type": "text/html"
+    }
+  ]
+}

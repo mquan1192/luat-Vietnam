@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND199115",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND199115",
+  "fetched_at": "2026-12-22T01:10:57.603645195Z",
+  "page_sha256": "5f0de7679fb28f224db6f51275ccf379489f28ced1336fc5210aa1e51c2e3c7d",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Hình sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "25/11/2021",
+    "Ngày công bố": "31/12/2021",
+    "Ngày hiệu lực": "31/12/2021",
+    "Số, ký hiệu": "45/2021/AL",
+    "Trích yếu": "Về xác định bị cáo phạm tội “Giết người” thuộc trường hợp “Phạm tội chưa đạt”",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "45-2021-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND199115",
+      "path": "raw/anle/TAND199115/45-2021-AL.pdf",
+      "sha256": "5f0de7679fb28f224db6f51275ccf379489f28ced1336fc5210aa1e51c2e3c7d",
+      "bytes": 315709,
+      "content_type": "application/pdf"
+    }
+  ]
+}

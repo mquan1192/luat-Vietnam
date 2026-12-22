@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9392",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9392",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2763086942d6201efd8adaeb8c616481726bbe34724870a728a183579dd73682",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/01/1996",
+    "Ngày hiệu lực": "01/01/1996",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "01/TC-NSNN",
+    "Trích yếu": "Hướng dẫn một số điểm về cơ chế và biện pháp điều hành ngân sách năm 1996"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9392/noi-dung.html",
+      "sha256": "2763086942d6201efd8adaeb8c616481726bbe34724870a728a183579dd73682",
+      "bytes": 60943,
+      "content_type": "text/html"
+    }
+  ]
+}

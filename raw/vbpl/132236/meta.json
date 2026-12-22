@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "132236",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=132236",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fe01116365da874c1ca08a3cdb290bf84f48434963778b29f0406813b3c16b7b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/09/2017",
+    "Ngày hiệu lực": "15/12/2017",
+    "Người ký": "Nguyễn Thanh Long",
+    "Số, ký hiệu": "37/2017/TT-BYT",
+    "Trích yếu": "Quy định về thực hành bảo đảm an toàn sinh học trong phòng xét nghiệm."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/132236/noi-dung.html",
+      "sha256": "fe01116365da874c1ca08a3cdb290bf84f48434963778b29f0406813b3c16b7b",
+      "bytes": 48717,
+      "content_type": "text/html"
+    }
+  ]
+}

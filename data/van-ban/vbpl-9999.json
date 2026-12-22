@@ -1,0 +1,61 @@
+{
+  "id": "vbpl-9999",
+  "so_ky_hieu": "172-TTg",
+  "loai": "Chỉ thị",
+  "co_quan": "Thủ tướng Chính phủ",
+  "ngay_ban_hanh": "1995-03-18",
+  "ngay_hieu_luc": "1995-03-18",
+  "trich_yeu": "Về việc chấn chỉnh công tác quản lý xây dựng tại Thủ đô Hà Nội",
+  "nguoi_ky": "Trần Đức Lương",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9999",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "e39629cebab204102323f37ff0e2be6e0263427071a693dc086c1284ac21ce71",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/9999/noi-dung.html",
+        "sha256": "e39629cebab204102323f37ff0e2be6e0263427071a693dc086c1284ac21ce71",
+        "bytes": 7726,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/chi-thi/172-ttg-1995.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| THỦ TƯỚNG CHÍNH PHỦ ******** Số: 172-TTg | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** Hà Nội, ngày 18 tháng 3 năm 1995 |",
+        "CHỈ THỊ",
+        "VỀ VIỆC CHẤN CHỈNH CỄNG TÁC QUẢN Lí XÂY DỰNG TẠI THỦ ĐÔ HÀ NỘI",
+        "Thời gian qua, công tác quản lý xây dựng theo quy hoạch tại Thủ đô Hà Nội tuy bước đầu có tiến bộ nhưng cũng có mặt bị buông lỏng.",
+        "Hiện tượng xây dựng không phép và trái phép còn phổ biến, nhất là các công trình nhỏ và vừa. Nhiều công trình được xây dựng tự phát, kiến trúc tùy tiện, không hài hoà với nhau và không phù hợp với không gian kiến trúc chung quanh.",
+        "Một số biệt thự trong khu phố cũ bị phá dỡ để tận dụng đất xây dựng nhà cao tầng, đã làm ảnh hưởng đến cảnh quan và gây mất an toàn cho các công trình thấp tầng bên cạnh. Mặt khác các công trình kiến trúc cao tầng này chưa được tính toán đồng bộ với các công trình hạ tầng trong khu vực có thể gây ùn tắc giao thông và không có cống thoát nước...",
+        "Việc bảo tồn khu phố cổ, tôn tạo khu phố cũ chưa thực hiện đúng theo Điều lệ quản lý xây dựng thành phố Hà Nội. Việc quản lý xây dựng khu vực Hồ Tây và khu vực ngoài đê sông Hồng không theo đúng Quyết định 132/CT ngày 18/4/1992 của Thủ tướng Chính phủ phê duyệt điều chỉnh Quy hoạch tổng mặt bằng Thủ đô Hà Nội.",
+        "Các thiếu sót trong quản lý xây dựng đã làm ảnh hưởng không tốt đến bộ mặt kiến trúc Thủ đô Hà Nội và vi phạm pháp luật và các quy định của Nhà nước. Để đáp ứng yêu cầu xây dựng Thủ đô Hà Nội thành một phố hiện đại, văn minh xứng đáng với vị trí là Thủ đô của cả nước, Thủ tướng Chính phủ yêu cầu:",
+        "1. Chủ tịch Ủy ban nhân dân thành phố Hà Nội chỉ đạo các ngành, các cấp thực hiện nghiêm túc Điều lệ quản lý xây dựng thành phố Hà Nội và Quyết định 132/CT ngày 18/4/1992 của Thủ tướng Chính phủ phê duyệt điều chỉnh quy hoạch tổng mặt bằng Thủ đô Hà Nội, đặc biệt chú trọng đến các khu phố cổ, khu phố cũ, khu Ba Đình và khu vực Hồ Tây.",
+        "Nghiêm cấm Ủy ban nhân dân quận, huyện, phường, xã xử phạt cho tồn tại công trình đối với tất cả các công trình xây dựng không phép và trái phép.",
+        "Việc phá dỡ các biệt thự trong khu phố cũ để tận dụng đất xây dựng các công trình cao tầng cần xem xét thận trọng, phải tính toán đồng bộ giữa công trình kiến trúc và công trình hạ tầng kỹ thuật và không làm mất vẻ đẹp kiến trúc vốn có của khu phố cũ.",
+        "2. Bộ trưởng Bộ Xây dựng tổ chức kiểm tra thường xuyên để phát hiện kịp thời các trường hợp vi phạm Điều lệ quản lý xây dựng tại thành phố Hà Nội, đặc biệt ở khu phố cổ và khu phố cũ, có biện pháp xử lý để đảm bảo yêu cầu bảo tồn khu phố cổ và tôn tạo khu phố cũ, là những khu có giá trị kiến trúc, lịch sử và thẩm mỹ của Thủ đô Hà Nội.",
+        "3. Chủ tịch Ủy ban nhân dân thành phố Hà Nội chỉ đạo Kiến trúc sư trưởng thành phố và các ngành có liên quan triển khai xây dựng đồng bộ các tuyến đường mới mở như các đường Giảng Võ, Láng Hạ, Kim Mã, Chùa Bộc, Thái Hà, Đường 32, tuyến đường ven Bờ Hồ Tây và chuẩn bị xây dựng tuyến Nam Thăng Long - Bưởi... để tập trung xây dựng các nhà cao tầng, xây dựng hoàn chỉnh công trình kiến trúc dọc theo các tuyến phố này tạo nên bộ mặt kiến trúc mới của Thủ đô Hà Nội, tránh việc chen chúc xây dựng nhiều nhà cao tầng trong khu phố cũ, không để lấn chiếm và xây dựng tự phát trên các tuyến đường phố mới mở.",
+        "Chủ tịch Ủy ban nhân dân thành phố Hà Nội, Bộ trưởng Bộ Xây dựng và Thủ trưởng các ngành, các cấp có liên quan tổ chức thực hiện tốt Chỉ thị này.",
+        "Trần Đức Lương",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "9999"
+  }
+}

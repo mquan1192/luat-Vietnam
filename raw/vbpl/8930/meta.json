@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8930",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8930",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ec063e7165f3573fdb34a08b8b2332c28f85e371d4b0cab91cf8943dee28ee24",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/11/1996",
+    "Ngày hiệu lực": "22/11/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "73-CP",
+    "Trích yếu": "Về việc thành lập các xã và thị trấn thuộc các huyện Kon Plông, Đắk Glei, Ngọc Hồi, Đắk Hà và thị xã Kon Tum, tỉnh Kon Tum"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8930/noi-dung.html",
+      "sha256": "ec063e7165f3573fdb34a08b8b2332c28f85e371d4b0cab91cf8943dee28ee24",
+      "bytes": 13044,
+      "content_type": "text/html"
+    }
+  ]
+}

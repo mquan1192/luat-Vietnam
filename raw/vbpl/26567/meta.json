@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "26567",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=26567",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e6813372d081f13051d3c58b23b3daaca34b2b88dceb93567396104e8f53143a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/05/2011",
+    "Ngày hiệu lực": "02/07/2011",
+    "Người ký": "Hồ Nghĩa Dũng",
+    "Số, ký hiệu": "40/2011/TT-BGTVT (trungvanban)",
+    "Trích yếu": "Quy định thủ tục xét, tặng Kỷ niệm chương “Vì sự nghiệp phát triển Giao thông vận tải Việt Nam”"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/26567/noi-dung.html",
+      "sha256": "e6813372d081f13051d3c58b23b3daaca34b2b88dceb93567396104e8f53143a",
+      "bytes": 44704,
+      "content_type": "text/html"
+    }
+  ]
+}

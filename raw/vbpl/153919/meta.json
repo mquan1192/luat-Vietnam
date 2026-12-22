@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "153919",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=153919",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1b8dbbfb8149b7cfae7a7a4924038f0d20af092f6b41ed7ef18fe55286f14467",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/12/2016",
+    "Ngày hiệu lực": "15/02/2017",
+    "Người ký": "Nguyễn Hòa Bình",
+    "Số, ký hiệu": "04/2016/NQ-HĐTP",
+    "Trích yếu": "Hướng dẫn thi hành một số quy định của Bộ luật Tố Tụng dân sự số 92/2015/QH13, Luật Tố tụng hành chính số 93/2015/QH13 về gửi, nhận đơn khởi kiện, tài liệu, chứng cứ và cấp, tống đạt, thông báo văn bản tố tụng bằng phương tiện điện tử"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/153919/noi-dung.html",
+      "sha256": "1b8dbbfb8149b7cfae7a7a4924038f0d20af092f6b41ed7ef18fe55286f14467",
+      "bytes": 53810,
+      "content_type": "text/html"
+    }
+  ]
+}

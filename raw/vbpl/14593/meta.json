@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14593",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14593",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8518b5f88e712ed36dda893296294e3dc642291f0e1dc81ac580c22bef8be952",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/11/2006",
+    "Ngày hiệu lực": "04/01/2007",
+    "Người ký": "Trịnh Quân Huấn",
+    "Số, ký hiệu": "15/2006/TT-BYT",
+    "Trích yếu": "Hướng dẫn việc kiểm tra vệ sinh nước sạch, nước ăn uống và nhà tiêu hộ gia đình"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14593/noi-dung.html",
+      "sha256": "8518b5f88e712ed36dda893296294e3dc642291f0e1dc81ac580c22bef8be952",
+      "bytes": 82330,
+      "content_type": "text/html"
+    }
+  ]
+}

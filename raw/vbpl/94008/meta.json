@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "94008",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=94008",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3794177c9fc421d2cfa50b005ba96de215413f340001b773a0be60cc053051c8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/12/2015",
+    "Ngày hiệu lực": "15/01/2016",
+    "Người ký": "Nguyễn Thanh Long",
+    "Số, ký hiệu": "48/2015/TT-BYT",
+    "Trích yếu": "Quy định hoạt động kiểm tra an toàn thực phẩm trong sản xuất, kinh doanh thực phẩm thuộc phạm vi quản lý của Bộ Y tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/94008/noi-dung.html",
+      "sha256": "3794177c9fc421d2cfa50b005ba96de215413f340001b773a0be60cc053051c8",
+      "bytes": 36122,
+      "content_type": "text/html"
+    }
+  ]
+}

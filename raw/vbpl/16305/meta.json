@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16305",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16305",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8faf440d2f3c9564dd1602df6f76f3e3aa49d116848e2172a79ebd695b7f8820",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/04/2006",
+    "Ngày hiệu lực": "05/05/2006",
+    "Người ký": "Cao Đức Phát",
+    "Số, ký hiệu": "24/2006/CT-BNN",
+    "Trích yếu": "Về việc tăng cường triển khai chương trình 3 giảm 3 tăng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16305/noi-dung.html",
+      "sha256": "8faf440d2f3c9564dd1602df6f76f3e3aa49d116848e2172a79ebd695b7f8820",
+      "bytes": 16734,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19900",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19900",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b7562b82a65b0427b0bf4a1975d9e6a339917b486c9e17fd04b55448727f3740",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/02/2004",
+    "Ngày hiệu lực": "25/02/2004",
+    "Người ký": "Đào Đình Bình",
+    "Số, ký hiệu": "03/2004/CT-BGTVT",
+    "Trích yếu": "Về việc chấn chỉnh công tác quản lý tài chính, kế toán và quyết toán vốn đầu tư dự án hoàn thành tại các Ban Quản lý dự án, các Chủ đầu tư"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19900/noi-dung.html",
+      "sha256": "b7562b82a65b0427b0bf4a1975d9e6a339917b486c9e17fd04b55448727f3740",
+      "bytes": 18980,
+      "content_type": "text/html"
+    }
+  ]
+}

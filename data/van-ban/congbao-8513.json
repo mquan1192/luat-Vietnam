@@ -468,5 +468,18 @@
       "so_ky_hieu": "67/CP"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "262/2026/NĐ-CP",
+      "id": "vbpl-aa8cc540-768b-11f1-ad6a-698ecbce699b"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2026-07-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "27860"
+  }
 }

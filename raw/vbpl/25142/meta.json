@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25142",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25142",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7560ebf02a040a44b5a15005f7a5d9760d616d75663330dd528a3c0f509c810e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/02/2010",
+    "Ngày hiệu lực": "25/03/2010",
+    "Người ký": "Cao Đức Phát",
+    "Số, ký hiệu": "07/2010/TT-BNNPTNT",
+    "Trích yếu": "Hướng dẫn quy hoạch phát triển sản xuất nông nghiệp cấp xã theo Bộ tiêu chí quốc gia về nông thôn mới"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25142/noi-dung.html",
+      "sha256": "7560ebf02a040a44b5a15005f7a5d9760d616d75663330dd528a3c0f509c810e",
+      "bytes": 50764,
+      "content_type": "text/html"
+    }
+  ]
+}

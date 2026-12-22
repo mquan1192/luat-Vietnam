@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17937",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17937",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6d5f3f042f1fcfeab9426c0c1d56498f74570e16734b0a07abcb5c3400f89cf7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng, Bộ Công an",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/06/2005",
+    "Ngày hiệu lực": "20/07/2005",
+    "Người ký": "Nguyễn Văn Được, Lê Thế Tiệm",
+    "Số, ký hiệu": "86/2005/TTLT/BQP-BCA",
+    "Trích yếu": "Hướng dẫn phối hợp thực hiện quản lý nhà nước giữa Bộ Quốc phòng với Bộ Công an về hoạt động của Lực lượng Cảnh sát biển và việc phối hợp hoạt động giữa Lực lượng Cảnh sát biển với các lực lượng hữu quan thuộc Bộ công an trên các vùng biển và thềm lục địa của nước Cộng hoà xã hội chủ nghĩa Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17937/noi-dung.html",
+      "sha256": "6d5f3f042f1fcfeab9426c0c1d56498f74570e16734b0a07abcb5c3400f89cf7",
+      "bytes": 23038,
+      "content_type": "text/html"
+    }
+  ]
+}

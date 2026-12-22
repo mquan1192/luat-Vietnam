@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9551",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9551",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ae471b900a1ba65d1b7b809e0d70a4426f8695cf397e2678c3954f5f2ba28f1a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lâm nghiệp, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/10/1995",
+    "Ngày hiệu lực": "13/10/1995",
+    "Người ký": "Trần Sơn Thuỷ, Tào Hữu Phùng",
+    "Số, ký hiệu": "74/TT-LB",
+    "Trích yếu": "Hướng dẫn việc sử dụng, quản lý cấp phát và quyết toán kinh phí chi giao đất NN cho tổ chức, hộ gia đình, cá nhân sử dụng lâu dài vào mục đích lâm nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9551/noi-dung.html",
+      "sha256": "ae471b900a1ba65d1b7b809e0d70a4426f8695cf397e2678c3954f5f2ba28f1a",
+      "bytes": 26106,
+      "content_type": "text/html"
+    }
+  ]
+}

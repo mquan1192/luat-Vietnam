@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1914",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1914",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ff3dc46b61609a679f6a194ac8bbb37407883ddcb3f7ee8115ba509e1c866639",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thương nghiệp, Bộ Y tế",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/12/1990",
+    "Ngày hiệu lực": "17/12/1990",
+    "Người ký": "Tạ Cả, Nguyễn Văn Đàn",
+    "Số, ký hiệu": "13-TT/LB-YT-TN",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định 113-CT ngày 9-5-89 về quản lý thống nhất xuất, nhập khẩu Thuốc-nguyên liệu làm thuốc chữa cho người bệnh và Chỉ thị 131-CT ngày 3-5-90 v/v tiếp tục đổi mới C/S và cơ chế quản lý hoạt động XNK"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1914/noi-dung.html",
+      "sha256": "ff3dc46b61609a679f6a194ac8bbb37407883ddcb3f7ee8115ba509e1c866639",
+      "bytes": 19269,
+      "content_type": "text/html"
+    }
+  ]
+}

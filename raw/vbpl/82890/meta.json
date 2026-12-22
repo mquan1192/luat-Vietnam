@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "82890",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82890",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "50ec7c75b8666e61cbfcf9d1324ff85c8589654b274bfa5c3115e1db0ff3c9be",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/08/2011",
+    "Ngày hiệu lực": "01/10/2011",
+    "Người ký": "Phạm Sỹ Danh",
+    "Số, ký hiệu": "110/2011/TT-BTC",
+    "Trích yếu": "HƯỚNG DẪN SỬA ĐỔI, BỔ SUNG THÔNG TƯ SỐ 22 TC/KBNN NGÀY 19/3/1993 CỦA BỘ TÀI CHÍNH HƯỚNG DẪN THI HÀNH QUYẾT ĐỊNH SỐ 17/TTG NGÀY 21/10/1992 CỦA THỦ TƯỚNG CHÍNH PHỦ VỀ VIỆC TRẢ LẠI VÀNG BẠC, TƯ TRANG TẠM GIỮ CHO MỘT SỐ ĐỐI TƯỢNG ĐÃ XỬ LÝ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/82890/noi-dung.html",
+      "sha256": "50ec7c75b8666e61cbfcf9d1324ff85c8589654b274bfa5c3115e1db0ff3c9be",
+      "bytes": 6163,
+      "content_type": "text/html"
+    }
+  ]
+}

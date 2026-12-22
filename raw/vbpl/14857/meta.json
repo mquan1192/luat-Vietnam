@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14857",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14857",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d681fab3a76e94a1f35b09e701d7dce015bd1ff7808542cd619a614ea2e63eb0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/09/2006",
+    "Ngày hiệu lực": "18/10/2006",
+    "Người ký": "Hứa Đức Nhị",
+    "Số, ký hiệu": "86/2006/CT-BNN",
+    "Trích yếu": "Về quản lý việc chuyển mục đích sử dụng rừng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14857/noi-dung.html",
+      "sha256": "d681fab3a76e94a1f35b09e701d7dce015bd1ff7808542cd619a614ea2e63eb0",
+      "bytes": 9121,
+      "content_type": "text/html"
+    }
+  ]
+}

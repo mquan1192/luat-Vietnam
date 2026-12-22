@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9147",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9147",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "02022d2b2b90eda7854fd9dbaaa5b5aedea591e725cb50c7cacc83cb36c6d33c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học, Công nghệ và Môi trường, Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/07/1996",
+    "Ngày hiệu lực": "15/07/1996",
+    "Người ký": "Chu Hảo, Ngô Thế Dân",
+    "Số, ký hiệu": "1537/KCM-NN",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định 86/CP ngày 8/12/95 của Chính phủ quy định trách nhiệm quản lý Nhà nước về chất lượng hàng hóa"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9147/noi-dung.html",
+      "sha256": "02022d2b2b90eda7854fd9dbaaa5b5aedea591e725cb50c7cacc83cb36c6d33c",
+      "bytes": 15805,
+      "content_type": "text/html"
+    }
+  ]
+}

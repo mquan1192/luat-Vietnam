@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75102",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75102",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f591b6b05bd57f0ab9f290eb072adab03599c55c26db8ac1f82c9cdeb6f98ae2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/01/1959",
+    "Ngày hiệu lực": "26/01/1959",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "06-TC-KTKT",
+    "Trích yếu": "Về cách giải quyết cụ thể đối với phế liệu, phế phẩm và các khoản thiệt hại ở các công trường kiến thiết cơ bản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75102/noi-dung.html",
+      "sha256": "f591b6b05bd57f0ab9f290eb072adab03599c55c26db8ac1f82c9cdeb6f98ae2",
+      "bytes": 27291,
+      "content_type": "text/html"
+    }
+  ]
+}

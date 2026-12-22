@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75461",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75461",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bc670f02ac266fb44d182eb9ed8b4f6ab15cfadd4affa919224e42ecd7503918",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/04/1957",
+    "Ngày hiệu lực": "01/01/1957",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "184-TC-SNP",
+    "Trích yếu": "Quy định lại việc thanh toán các khoản truy lĩnh đối với cán bộ, công nhân viên của chính phủ đã thuyên chuyển công tác qua nhiều đơn vị."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75461/noi-dung.html",
+      "sha256": "bc670f02ac266fb44d182eb9ed8b4f6ab15cfadd4affa919224e42ecd7503918",
+      "bytes": 5510,
+      "content_type": "text/html"
+    }
+  ]
+}

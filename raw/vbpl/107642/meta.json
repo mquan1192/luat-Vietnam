@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107642",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107642",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "24a5098aaca279c018b56bebe0dedd5a0c6c87259c5a334d5a4bf5453e345426",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/11/1995",
+    "Ngày hiệu lực": "31/12/1995",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "80-TC/KBNN",
+    "Trích yếu": "hướng dẫn quản lý cấp phát và cho vay vốn NSNN theo Quyết định 556/TTg ngày 12/9/1995 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107642/noi-dung.html",
+      "sha256": "24a5098aaca279c018b56bebe0dedd5a0c6c87259c5a334d5a4bf5453e345426",
+      "bytes": 99743,
+      "content_type": "text/html"
+    }
+  ]
+}

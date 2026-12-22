@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1328",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1328",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c5739de1ca59fb76b325d2a474e727fa601f7fc57f4c35e047983b56c469b669",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/09/1962",
+    "Ngày hiệu lực": "05/09/1962",
+    "Người ký": "Nguyễn Văn Huyên",
+    "Số, ký hiệu": "41-TTGD",
+    "Trích yếu": "Về việc hướng dẫn việc công nhận giáo viên chưa toàn cấp lên toàn cấp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1328/noi-dung.html",
+      "sha256": "c5739de1ca59fb76b325d2a474e727fa601f7fc57f4c35e047983b56c469b669",
+      "bytes": 18611,
+      "content_type": "text/html"
+    }
+  ]
+}

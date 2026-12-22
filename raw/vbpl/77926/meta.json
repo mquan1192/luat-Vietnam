@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77926",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77926",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ffcf10c415bcca809c0a58b30fad7740d5f871fb935126c141cd908594557d56",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/01/1974",
+    "Ngày hiệu lực": "15/01/1974",
+    "Người ký": "Ðặng Việt Châu",
+    "Số, ký hiệu": "01 TC/VP",
+    "Trích yếu": "Về việc nhận xét cán bộ năm 1973"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77926/noi-dung.html",
+      "sha256": "ffcf10c415bcca809c0a58b30fad7740d5f871fb935126c141cd908594557d56",
+      "bytes": 19808,
+      "content_type": "text/html"
+    }
+  ]
+}

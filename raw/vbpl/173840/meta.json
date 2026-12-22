@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "173840",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=173840",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fa07787d1e64767f9a9428184e4d3a4ae8356b778c3b449004d87e216f28dafa",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/12/2024",
+    "Ngày hiệu lực": "10/02/2025",
+    "Người ký": "Nguyễn Thị Liên Hương",
+    "Số, ký hiệu": "Thông tư 46/2024/TT-BYT",
+    "Trích yếu": "quy định Định mức kinh tế - kỹ thuật dịch vụ y tế dự phòng về lĩnh vực phòng, chống HIV/AIDS tại cơ sở y tế công lập do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/173840/noi-dung.html",
+      "sha256": "fa07787d1e64767f9a9428184e4d3a4ae8356b778c3b449004d87e216f28dafa",
+      "bytes": 172559,
+      "content_type": "text/html"
+    }
+  ]
+}

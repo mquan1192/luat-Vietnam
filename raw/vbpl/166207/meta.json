@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "166207",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=166207",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "cb2e69c2623f3c549b33e2cb583fa9f9a9389e4cb11cfbe2cac3ceb68e594132",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/12/2023",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "25/2023/TT-BYT",
+    "Trích yếu": "QUY ĐỊNH CHI TIẾT, HƯỚNG DẪN THI HÀNH MỘT SỐ ĐIỀU CỦA LUẬT THI ĐUA, KHEN THƯỞNG TRONG NGÀNH Y TẾ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/166207/noi-dung.html",
+      "sha256": "cb2e69c2623f3c549b33e2cb583fa9f9a9389e4cb11cfbe2cac3ceb68e594132",
+      "bytes": 36630,
+      "content_type": "text/html"
+    }
+  ]
+}

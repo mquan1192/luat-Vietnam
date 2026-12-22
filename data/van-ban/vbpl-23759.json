@@ -1,0 +1,98 @@
+{
+  "id": "vbpl-23759",
+  "so_ky_hieu": "82/2009/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2009-10-12",
+  "ngay_hieu_luc": "2009-12-01",
+  "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 63/2008/NĐ-CP ngày 13 tháng 5 năm 2008 của Chính phủ về phí bảo vệ môi trường đối với khai thác khoáng sản",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23759",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "a4aaf8406a979d21a44ee959ff43c726eb39b40f7a9b9d2764aaa2a8f2db28c9",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/23759/noi-dung.html",
+        "sha256": "a4aaf8406a979d21a44ee959ff43c726eb39b40f7a9b9d2764aaa2a8f2db28c9",
+        "bytes": 8101,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/82-2009-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "NGHỊ ĐỊNH",
+        "Sửa đổi, bổ sung một số điều của Nghị định số 63/2008/NĐ-CP",
+        "ngày 13 tháng 5 năm 2008 của Chính phủ về phí bảo vệ",
+        "môi trường đối với khai thác khoáng sản",
+        "________________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Căn cứ Luật Bảo vệ môi trường ngày 29 tháng 11 năm 2005;",
+        "Căn cứ Pháp lệnh Phí và lệ phí ngày 28 tháng 8 năm 2001;",
+        "Xét đề nghị của Bộ trưởng Bộ Tài chính,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Sửa đổi, bổ sung một số điều của Nghị định số 63/2008/NĐ-CP ngày 13 tháng 5 năm 2008 của Chính phủ về phí bảo vệ môi trường đối với khai thác khoáng sản như sau:",
+        "1. Điều 2 được sửa đổi, bổ sung như sau:",
+        "“Điều 2. Đối tượng chịu phí bảo vệ môi trường đối với khai thác khoáng sản theo quy định tại Nghị định này là: đá, fenspat, sỏi, cát, đất, than, nước khoáng thiên nhiên, sa khoáng titan (ilmenit), các loại khoáng sản kim loại, quặng apatít, dầu thô, khí thiên nhiên, khí than và các loại khoáng sản khác.”",
+        "2. Khoản 1 Điều 4 được sửa đổi, bổ sung như sau:",
+        "“1. Dầu thô: 100.000 đồng/tấn; khí thiên nhiên, khí than: 50 đồng/m3. Riêng khí thiên nhiên thu được trong quá trình khai thác dầu thô (khí đồng hành): 35 đồng/m3.”",
+        "3. Tiết i điểm 10 Biểu thức thu phí bảo vệ môi trường đối với khoáng sản quy định tại khoản 2 Điều 4 được sửa đổi lại như sau:",
+        "| STT | Loại khoáng sản | Đơn vị tính | Mức thu tối đa (đồng) |",
+        "| 11 | Quặng khoáng sản khác | Tấn | 10.000 |"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 12 năm 2009."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Tài nguyên, môi trường, nông nghiệp",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "63/2008/NĐ-CP",
+      "id": "vanban-66884"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "74/2011/NĐ-CP",
+      "id": "congbao-12257"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2012-01-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "23759"
+  }
+}

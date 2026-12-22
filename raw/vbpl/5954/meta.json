@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "5954",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5954",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a50c80828a8c9eae6eb8878423e5ececdc33a707d4c07d4f4ee2ff4fc418ce76",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/07/2000",
+    "Ngày hiệu lực": "28/07/2000",
+    "Người ký": "Vũ Văn Ninh",
+    "Số, ký hiệu": "79/2000/TT-BTC",
+    "Trích yếu": "Hướng dẫn bổ sung việc giảm, miễn thuế sử dụng đất nông nghiệp đối với vùng lũ lụt, vùng khó khăn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/5954/noi-dung.html",
+      "sha256": "a50c80828a8c9eae6eb8878423e5ececdc33a707d4c07d4f4ee2ff4fc418ce76",
+      "bytes": 24379,
+      "content_type": "text/html"
+    }
+  ]
+}

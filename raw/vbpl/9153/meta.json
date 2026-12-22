@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9153",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9153",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7d18283c32539bccf8b8515981525238e987a9e8fd144d2c77eca9c597623cc2",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/07/1996",
+    "Ngày hiệu lực": "02/07/1996",
+    "Người ký": "Cao Sĩ Kiêm",
+    "Số, ký hiệu": "07/CT-NH5",
+    "Trích yếu": "Về một số vấn đề cần chấn chỉnh trong tổ chức và hoạt động của các tổ chức tín dụng cổ phần"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9153/noi-dung.html",
+      "sha256": "7d18283c32539bccf8b8515981525238e987a9e8fd144d2c77eca9c597623cc2",
+      "bytes": 17219,
+      "content_type": "text/html"
+    }
+  ]
+}

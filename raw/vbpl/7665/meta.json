@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7665",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7665",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0f878b50a0a4c8844f82bd2b0b690fe2f4e7e20dc28c9787d91846329c47cc2f",
+  "attrs": {
+    "Cơ quan ban hành": "Ban Tổ chức - Cán bộ Chính phủ, Bộ Tài chính, Bộ Thuỷ sản",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/05/1998",
+    "Ngày hiệu lực": "01/01/1998",
+    "Người ký": "Tô Tử Hạ, Tào Hữu Phùng, Nguyễn Ngọc Hồng",
+    "Số, ký hiệu": "247/1998/TTLT/TCCP-TC-TS",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ bồi dưỡng đi biển đối với Thanh tra viên, Kiểm sát viên bảo vệ nguồn lợi thuỷ sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7665/noi-dung.html",
+      "sha256": "0f878b50a0a4c8844f82bd2b0b690fe2f4e7e20dc28c9787d91846329c47cc2f",
+      "bytes": 7654,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23935",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23935",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "309a0900181e07e65b89026995ff378b8efe0f34aa6157ab51923bef6c245c5c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thông tin và Truyền thông, Bộ Công an",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/11/2008",
+    "Ngày hiệu lực": "09/01/2009",
+    "Người ký": "Lê Nam Thắng, Nguyễn Văn Hưởng",
+    "Số, ký hiệu": "06/2008/TTLT-BTTTT-BCA",
+    "Trích yếu": "Về bảo đảm an toàn cơ sở hạ tầng và an ninh thông tin trong hoạt động bưu chính, viễn thông và công nghệ thông tin"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23935/noi-dung.html",
+      "sha256": "309a0900181e07e65b89026995ff378b8efe0f34aa6157ab51923bef6c245c5c",
+      "bytes": 42075,
+      "content_type": "text/html"
+    }
+  ]
+}

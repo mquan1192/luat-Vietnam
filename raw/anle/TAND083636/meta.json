@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND083636",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND083636",
+  "fetched_at": "2026-12-22T01:11:37.117984539Z",
+  "page_sha256": "7f738c4773e20fedb76880ddc249800d9f7700ada3097d7b616009833fa41b9d",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Hành chính",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "22/08/2019",
+    "Ngày công bố": "09/09/2019",
+    "Ngày hiệu lực": "10/10/2019",
+    "Số, ký hiệu": "27/2019/AL",
+    "Trích yếu": "Án lệ số 27/2019/AL về thụ lý, giải quyết vụ án hành chính liên quan đến nhà đất mà Nhà nước đã quản lý, bố trí sử dụng trong quá trình thực hiện chính sách quản lý nhà đất và chính sách cải tạo xã hội chủ nghĩa trước ngày 01-7-1991",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "27-2019-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND083636",
+      "path": "raw/anle/TAND083636/27-2019-AL.pdf",
+      "sha256": "7f738c4773e20fedb76880ddc249800d9f7700ada3097d7b616009833fa41b9d",
+      "bytes": 445244,
+      "content_type": "application/pdf"
+    }
+  ]
+}

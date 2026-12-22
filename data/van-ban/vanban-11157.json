@@ -111,5 +111,11 @@
       "id": "vanban-14549"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2005-06-12",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "22165"
+  }
 }

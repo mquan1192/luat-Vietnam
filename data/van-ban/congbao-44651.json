@@ -1348,5 +1348,18 @@
       "id": "congbao-31685"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "243/2025/NĐ-CP",
+      "id": "vbpl-9b8adda0-7e62-11f1-9c26-91051af51cab"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2025-09-11",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "177585"
+  }
 }

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24347",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24347",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c40d4fefab102d10d105b1781afb87d88c729099735806ca3f194fdeb6a097a7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/04/2008",
+    "Ngày hiệu lực": "24/05/2008",
+    "Người ký": "Trần Xuân Hà",
+    "Số, ký hiệu": "35/2008/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 89/QĐ-TTg ngày 18/3/2008 của Thủ tướng Chính phủ về ban hành một số chính sách hỗ trợ đồng bào dân tộc thiểu số, hộ thuộc diện chính sách, hộ nghèo, hộ cận nghèo và ngư dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24347/noi-dung.html",
+      "sha256": "c40d4fefab102d10d105b1781afb87d88c729099735806ca3f194fdeb6a097a7",
+      "bytes": 55963,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "vbpl-10023",
+  "so_ky_hieu": "06/BYT-CT",
+  "loai": "Chỉ thị",
+  "co_quan": "Bộ Y tế",
+  "ngay_ban_hanh": "1994-07-18",
+  "ngay_hieu_luc": "1994-07-18",
+  "trich_yeu": "Về việc tăng cường công tác an toàn vệ sinh thực phẩm",
+  "nguoi_ky": "Nguyễn Trọng Nhân",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10023",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "495bfda4becbc4ac736acea08c169c5154835e2e746be329dd7ac9b50464c228",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/10023/noi-dung.html",
+        "sha256": "495bfda4becbc4ac736acea08c169c5154835e2e746be329dd7ac9b50464c228",
+        "bytes": 6187,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/chi-thi/06-byt-ct-1994.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| BỘ Y TẾ ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 06/BYT-CT | Hà Nội, ngày 18 tháng 7 năm 1994 |",
+        "CHỈ THỊ",
+        "CỦA BỘ TRƯỞNG BỘ Y TẾ",
+        "Về việc tăng cường công tác an toàn vệ sinh thực phẩm",
+        "Trong nhiều năm qua, ngành y tế đã làm tốt công tác an toàn vệ sinh thực phẩm, ngăn chặn kịp thời các vụ ngộ độc ăn uống, các dịch vụ đường ruột, đảm bảo sức khoẻ cho nhân dân. Tuy vậy, trong mấy năm gần đây, khi nền kinh tế nước ta chuyển sang hướng kinh tế thị trường các loại thực phẩm chế biến sẵn, rượu bia, nước giải khát sản xuất trong và ngoài nước xuất hiện trên thị trường Việt Nam ngày càng nhiều, đặc biệt dịch vụ ăn uống trên hè phố ngày càng phát triển. Trong khi đó, nước sinh hoạt thiếu, nước thải ứ đọng ở nhiều nơi, các chất thải còn nhiều vấn đề chưa giải quyết được. Với bối cảnh vệ sinh môi trường như vậy, công tác vệ sinh thực phẩm ngày càng trở lên quan trọng và cấp bách.",
+        "Để thực hiện Nghị quyết Hội nghị lần thứ IV của Ban chấp hành Trung ương Đảng về những vấn đề cấp bách của sự nghiệp chăm sóc và bảo vệ sức khoẻ nhân dân, chỉ thị 331/TTg ngày 26/6/1993 của Thủ tướng Chính phủ về quản lý chất lượng sản phẩm đồ uống, đặc biệt từng bước đưa Luật bảo vệ sức khoẻ nhân dân vào cuộc sống, Bộ Y tế chỉ thị cho Giám đốc Sở Y tế các tỉnh, thành phố trực thuộc Trung ương phải có kế hoạch cụ thể đẩy mạnh hoạt động vệ sinh an toàn thực phẩm trong tỉnh, bắt đầu bằng tuần lễ phát động vào trung tuần tháng 8/1994, tập trung vào các nội dung chủ yếu như sau:",
+        "a. Bảo đảm vệ sinh an toàn thực phẩm, đặc biệt với các loại thức ăn chín, thực phẩm dễ ôi thiu, nước giải khát, bia rượu.",
+        "b. Các cơ sở dịch vụ ăn uống của Nhà nước và tư nhân phải đạt tiêu chuẩn vệ sinh, đặc biệt là các dịch vụ ăn uống trên hè phố.",
+        "c. Tuyên truyền các kiến thức tối thiểu về vệ sinh an toàn thực phẩm cho nhân viên làm dịch vụ ăn uống và cho toàn dân, chú trọng thông tin về ngộ độc ăn uống, dịch bệnh đường ruột và tình hình vệ sinh an toàn thực phẩm của địa phương. . Nhận được chỉ thị này, Giám đốc Sở Y tế phải xây dựng kế hoạch triển khai cụ thể và báo cáo với Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương để chỉ đạo thực hiện với sự tham gia của cơ quan truyền thông và các ban ngành, các đoàn thể và hội chữ thập đỏ của địa phương. Sau tuần lễ phát động và sau từng quý thực hiện kế hoạch vệ sinh an toàn thực phẩm, Giám đốc Sở Y tế phải báo cáo các kết quả cụ thể về Bộ Y tế (VSPD).",
+        "Sau tuần lễ phát động và sau từng quý thực hiện kế hoạch vệ sinh an toàn thực phẩm, Giám đốc Sở Y tế phải báo cáo các kết quả cụ thể về Bộ Y tế (VSPD).",
+        "Nguyễn Trọng Nhân",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "10023"
+  }
+}

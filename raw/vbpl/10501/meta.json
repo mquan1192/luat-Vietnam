@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10501",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10501",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "61be85e31ac8dd082571e24aa6d86a79d0d4e947236b551de7e9420939c13257",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học, Công nghệ và Môi trường, Ban Tổ chức - Cán bộ Chính phủ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/09/1993",
+    "Ngày hiệu lực": "06/09/1993",
+    "Người ký": "Đặng Hữu, Phan Ngọc Tường",
+    "Số, ký hiệu": "1450/LB-TT",
+    "Trích yếu": "Hướng dẫn chức năng, nhiệm vụ, quyền hạn và tổ chức cơ quản quản lý khoa học, công nghệ và môi trường các tỉnh, thành phố trực thuộc Trung ương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10501/noi-dung.html",
+      "sha256": "61be85e31ac8dd082571e24aa6d86a79d0d4e947236b551de7e9420939c13257",
+      "bytes": 14566,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8263",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8263",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "616043cc6043ed78ded9373a9365b57d3fff88363f462e55a765ee39c1dfc321",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/10/1997",
+    "Ngày hiệu lực": "01/10/1997",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "103/1997/NĐ-CP",
+    "Trích yếu": "Về việc sửa đổi nội dung Điều 36 của Điều lệ tổ chức và hoạt động của Tổng công ty Cà phê Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8263/noi-dung.html",
+      "sha256": "616043cc6043ed78ded9373a9365b57d3fff88363f462e55a765ee39c1dfc321",
+      "bytes": 6375,
+      "content_type": "text/html"
+    }
+  ]
+}

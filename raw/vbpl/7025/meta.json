@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7025",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7025",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1d5ad1da5dd8f080ad752a6bf24dabcc91748a8ad781c5a6f9df1b5d227139fa",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/08/1999",
+    "Ngày hiệu lực": "16/08/1999",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "71/1999/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính để thành lập phường, xã thuộc thị xã Hội An, huyện Hiên và đổi tên huyện Giằng, tỉnh Quảng Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7025/noi-dung.html",
+      "sha256": "1d5ad1da5dd8f080ad752a6bf24dabcc91748a8ad781c5a6f9df1b5d227139fa",
+      "bytes": 10526,
+      "content_type": "text/html"
+    }
+  ]
+}

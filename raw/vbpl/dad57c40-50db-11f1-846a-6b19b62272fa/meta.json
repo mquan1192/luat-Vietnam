@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "dad57c40-50db-11f1-846a-6b19b62272fa",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2d9f70402a837a6dfd164243a251aa7e3e92e9abfc70d2e4cbab9884f4d24b0b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/05/2026",
+    "Ngày hiệu lực": "29/06/2026",
+    "Người ký": "Lê Đức Luận",
+    "Số, ký hiệu": "09/2026/TT-BYT",
+    "Trích yếu": "Thông tư Quy định phân cấp thẩm quyền quyết định phê duyệt Báo cáo kinh tế - kỹ thuật đầu tư xây dựng và quyết toán dự án hoàn thành đối với nhiệm vụ sửa chữa, cải tạo, nâng cấp, mở rộng, xây dựng mới hạng mục công trình trong các dự án đã đầu tư xây dựng của các tổ chức, đơn vị thuộc phạm vi quản lý của Bộ Y tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/dad57c40-50db-11f1-846a-6b19b62272fa/noi-dung.html",
+      "sha256": "2d9f70402a837a6dfd164243a251aa7e3e92e9abfc70d2e4cbab9884f4d24b0b",
+      "bytes": 7077,
+      "content_type": "text/html"
+    }
+  ]
+}

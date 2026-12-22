@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108527",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108527",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8d597111c3f78e1c0c2af1798392827401d73c636a72e7b53f688bf5444c098a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/02/1999",
+    "Ngày hiệu lực": "17/02/1999",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "14/1999/TT-BTC",
+    "Trích yếu": "quy định chế độ quản lý tài chính đối với Phòng Thương mại và Công nghiệp Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108527/noi-dung.html",
+      "sha256": "8d597111c3f78e1c0c2af1798392827401d73c636a72e7b53f688bf5444c098a",
+      "bytes": 22036,
+      "content_type": "text/html"
+    }
+  ]
+}

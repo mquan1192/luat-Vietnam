@@ -133,5 +133,10 @@
       "so_ky_hieu": "13/2026/NQ-CP"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "5809dfa0-6de0-11f1-9036-3bddcf58c6b4"
+  }
 }

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25237",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25237",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "57c03d47e85496d0dca7f9e55c1614eb4fa9bc48d6046e8452050a7f4cb77dbf",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/05/2010",
+    "Ngày hiệu lực": "15/07/2010",
+    "Người ký": "Võ Hồng Phúc",
+    "Số, ký hiệu": "10/2010/TT-BKHĐT",
+    "Trích yếu": "Quy định về đào tạo, bồi dưỡng nghiệp vụ đấu thầu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25237/noi-dung.html",
+      "sha256": "57c03d47e85496d0dca7f9e55c1614eb4fa9bc48d6046e8452050a7f4cb77dbf",
+      "bytes": 50484,
+      "content_type": "text/html"
+    }
+  ]
+}

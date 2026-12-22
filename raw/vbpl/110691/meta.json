@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "110691",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110691",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bff1bbf118beae2878d901e96d89f02d7c3361831021089e1eb738395fb8c593",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/01/2006",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "01/2006/CT-BTC",
+    "Trích yếu": "Về việc tiếp tục đẩy mạnh và nâng cao chất lượng, hiệu quả phong trào thi đua yêu nước phấn đấu hoàn thành xuất sắc nhiệm vụ tài chính - ngân sách nhà nước năm 2006 và 5 năm (2006 - 2010)"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110691/noi-dung.html",
+      "sha256": "bff1bbf118beae2878d901e96d89f02d7c3361831021089e1eb738395fb8c593",
+      "bytes": 20401,
+      "content_type": "text/html"
+    }
+  ]
+}

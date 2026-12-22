@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10741",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10741",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0acca7bec8f4b98a3e67d10f1db0b65e43a1c579ef96d5094576668f490c2ed8",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/03/1993",
+    "Ngày hiệu lực": "27/03/1993",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "132-TTg",
+    "Trích yếu": "Về tăng cường quản lý thu, chi ngân sách nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10741/noi-dung.html",
+      "sha256": "0acca7bec8f4b98a3e67d10f1db0b65e43a1c579ef96d5094576668f490c2ed8",
+      "bytes": 18728,
+      "content_type": "text/html"
+    }
+  ]
+}

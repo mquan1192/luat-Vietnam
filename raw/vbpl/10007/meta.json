@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10007",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10007",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f76668f8dba54754692f14b3a8d10c6ae2d3e86458237491555c20ce2e3a310d",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/08/1994",
+    "Ngày hiệu lực": "25/08/1994",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "217/NQ-UBTVQH9",
+    "Trích yếu": "Về số lượng thẩm phán và hội thẩm nhân dân của các toà án nhân dân địa phương; số lượng thẩm phán và hội thẩm quân nhân của các toà án quân sự quân khu và tương đương, toà án quân sự khu vực"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10007/noi-dung.html",
+      "sha256": "f76668f8dba54754692f14b3a8d10c6ae2d3e86458237491555c20ce2e3a310d",
+      "bytes": 8166,
+      "content_type": "text/html"
+    }
+  ]
+}

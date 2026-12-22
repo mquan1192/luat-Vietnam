@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6430",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6430",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "34b5abf47c219dbdde44c461067b6a1f0bbb39d501a9c740e7f95d38ecb1e506",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/01/1999",
+    "Ngày hiệu lực": "09/01/1999",
+    "Người ký": "Nguyễn Mạnh Kiểm",
+    "Số, ký hiệu": "01/1999/CT-BXD",
+    "Trích yếu": "Về việc triển khai thực hiện các luật thuế mới"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6430/noi-dung.html",
+      "sha256": "34b5abf47c219dbdde44c461067b6a1f0bbb39d501a9c740e7f95d38ecb1e506",
+      "bytes": 14135,
+      "content_type": "text/html"
+    }
+  ]
+}

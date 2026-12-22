@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25851",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25851",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3d503872c37e5777704ec306987e2362527c4f82b7b9feb9b6680ad714002b8e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2009",
+    "Ngày hiệu lực": "14/02/2010",
+    "Người ký": "Trần Xuân Hà",
+    "Số, ký hiệu": "243/2009/TT-BTC",
+    "Trích yếu": "Hướng dẫn kế toán áp dụng cho Quỹ phát triển khoa học và công nghệ quốc gia"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25851/noi-dung.html",
+      "sha256": "3d503872c37e5777704ec306987e2362527c4f82b7b9feb9b6680ad714002b8e",
+      "bytes": 25441,
+      "content_type": "text/html"
+    }
+  ]
+}

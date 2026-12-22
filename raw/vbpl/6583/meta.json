@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6583",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6583",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bb88724e76748559bc47c0ff97a73b66d5089ae4d7384fe23f5adfbe29580979",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/09/1999",
+    "Ngày hiệu lực": "25/09/1999",
+    "Người ký": "Phạm Hồng Giang",
+    "Số, ký hiệu": "134/1999/TT-BNN/QLN",
+    "Trích yếu": "Hướng dẫn việc tổ chức thực hiện kiên cố kênh mương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6583/noi-dung.html",
+      "sha256": "bb88724e76748559bc47c0ff97a73b66d5089ae4d7384fe23f5adfbe29580979",
+      "bytes": 29142,
+      "content_type": "text/html"
+    }
+  ]
+}

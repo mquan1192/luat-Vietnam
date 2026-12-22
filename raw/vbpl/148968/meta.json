@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "148968",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=148968",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7f7b40f75a43ad2e604a3d73b8c70e62f2e34fb5460e7af9b0083b525d15ea33",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/06/2021",
+    "Ngày hiệu lực": "07/08/2021",
+    "Người ký": "Huỳnh Quang Hải",
+    "Số, ký hiệu": "46/2021/TT-BTC",
+    "Trích yếu": "Hướng dẫn một số nội dung về xử lý tài chính và xác định giá trị doanh nghiệp khi chuyển doanh nghiệp nhà nước và công ty trách nhiệm hữu hạn một thành viên do doanh nghiệp nhà nước đầu tư 100% vốn điều lệ thành công ty cổ phần"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/148968/noi-dung.html",
+      "sha256": "7f7b40f75a43ad2e604a3d73b8c70e62f2e34fb5460e7af9b0083b525d15ea33",
+      "bytes": 83883,
+      "content_type": "text/html"
+    }
+  ]
+}

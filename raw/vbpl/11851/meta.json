@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11851",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11851",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6de60f531f038e7bbeadb67d1a0775825c462e08aa50047d39931e3f852f91ce",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/06/2009",
+    "Ngày hiệu lực": "07/08/2009",
+    "Người ký": "Đỗ Hoàng Anh Tuấn, Nguyễn Thành Biên",
+    "Số, ký hiệu": "14/2009/TTLT-BCT-BTC",
+    "Trích yếu": "Thông tư hướng dẫn việc cấp chứng nhận và thủ tục nhập khẩu, xuất khẩu kim cương thô nhằm thực thi các quy định của quy chế chứng nhận quy trình Kimberley"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11851/noi-dung.html",
+      "sha256": "6de60f531f038e7bbeadb67d1a0775825c462e08aa50047d39931e3f852f91ce",
+      "bytes": 53223,
+      "content_type": "text/html"
+    }
+  ]
+}

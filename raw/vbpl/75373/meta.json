@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75373",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75373",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "502b6d1fbaa4823b74fd4590bc134bc9d3efb4651f3c22ae8c73622f42fba504",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nội thương",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/07/1959",
+    "Ngày hiệu lực": "23/07/1959",
+    "Người ký": "Trịnh Văn Bính, Đang cập nhật",
+    "Số, ký hiệu": "30-TC/LB",
+    "Trích yếu": "Về việc bàn giao ngành rượu ở Bộ Tài chính sang Bộ Nội thương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75373/noi-dung.html",
+      "sha256": "502b6d1fbaa4823b74fd4590bc134bc9d3efb4651f3c22ae8c73622f42fba504",
+      "bytes": 18115,
+      "content_type": "text/html"
+    }
+  ]
+}

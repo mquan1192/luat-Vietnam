@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "151043",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=151043",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6271e3dabb5c23ffa9b7ac1752bb71294f9bdddc91f1c55669a960d168a8307d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/07/2021",
+    "Ngày hiệu lực": "30/08/2021",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "59/2021/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung Điều 8 Thông tư số 74/2016/TT-BTC ngày 20 tháng 05 năm 2016 của Bộ Tài chính quy định việc quản lý, sử dụng số tiền thu được từ phí cho vay lại và phần trích phí bảo lãnh tại Bộ Tài chính giai đoạn 2016-2020 và Điều 10 Thông tư số 76/2016/TT-BTC ngày 30 tháng 05 năm 2016 của Bộ Tài chính quy định việc thực hiện cơ chế quản lý tài chính và biên chế đối với Tổng cục Thuế và Tổng cục Hải quan giai đoạn 2016-2020"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/151043/noi-dung.html",
+      "sha256": "6271e3dabb5c23ffa9b7ac1752bb71294f9bdddc91f1c55669a960d168a8307d",
+      "bytes": 10113,
+      "content_type": "text/html"
+    }
+  ]
+}

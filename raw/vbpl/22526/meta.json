@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22526",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22526",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6e03bbf63e7c40fe8064541d1224bf5c70cdab642d289cc863e0ecbb6bd38666",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/04/2002",
+    "Ngày hiệu lực": "10/04/2002",
+    "Người ký": "Bộ Tài chính",
+    "Số, ký hiệu": "32/2002/TT-BTC",
+    "Trích yếu": "Guiding the implementation of the Prime Minister's Decision No 172/2001/QD-TTg of November 5,2001 on the rescheduling, freezing and remission of tax debts and State budget payments for enterprises and production and/or business establishments meeting with the difficulties dueto objective causes (&lt;font color=\"red\"&gt;Content Attached&lt;/font&gt;)"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22526/noi-dung.html",
+      "sha256": "6e03bbf63e7c40fe8064541d1224bf5c70cdab642d289cc863e0ecbb6bd38666",
+      "bytes": 70494,
+      "content_type": "text/html"
+    }
+  ]
+}

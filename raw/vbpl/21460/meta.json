@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21460",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21460",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0bf173efebbdbef7b974bc926494a9fae60a5f03cf7cb69cec32ed774f3de066",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/07/2003",
+    "Ngày hiệu lực": "01/07/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "78/2003/NĐ-CP",
+    "Trích yếu": "Về việc ban hành Danh mục hàng hoá và thuế suất của Việt Nam để thực hiện Hiệp định Ưu đãi thuế quan có hiệu lực chung (CEPT)của các nước ASEAN cho các năm 2003 - 2006."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21460/noi-dung.html",
+      "sha256": "0bf173efebbdbef7b974bc926494a9fae60a5f03cf7cb69cec32ed774f3de066",
+      "bytes": 6341,
+      "content_type": "text/html"
+    }
+  ]
+}

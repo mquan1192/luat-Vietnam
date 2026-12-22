@@ -147,5 +147,12 @@
       "so_ky_hieu": "168/2007/NĐ-CP",
       "id": "vanban-47339"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2010-01-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "24609"
+  }
 }

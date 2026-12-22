@@ -172,5 +172,10 @@
       "id": "congbao-43574"
     }
   ],
-  "tinh_trang": "chua_co_hieu_luc"
+  "tinh_trang": "chua_co_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "chua",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "5ae3af70-54b9-11f1-b102-07539b2807f6"
+  }
 }

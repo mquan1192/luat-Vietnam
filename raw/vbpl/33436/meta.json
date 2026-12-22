@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "33436",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=33436",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "520bfd9f5c39b10127b6c7a7fbeb6dbc3b86ddeaf85287654de4a67affa3a6dc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an, Bộ Quốc phòng, Bộ Tư pháp, Viện trưởng Viện kiểm sát nhân dân tối cao, Tòa án nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/08/2013",
+    "Ngày hiệu lực": "06/11/2013",
+    "Người ký": "Thượng tướng Lê Quý Vương, Thượng tướng Nguyễn Thành Cung, Hoàng Thế Liên, Nguyễn Hải Phong, Đặng Quang Phương",
+    "Số, ký hiệu": "09/2013/TTLT-BCA-BQP-BTP-VKSNDTC-TANDTC",
+    "Trích yếu": "Hướng dẫn áp dụng quy định tại Chương XIX của Bộ luật Hình sự về các tội xâm phạm trật tự, an toàn giao thông"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/33436/noi-dung.html",
+      "sha256": "520bfd9f5c39b10127b6c7a7fbeb6dbc3b86ddeaf85287654de4a67affa3a6dc",
+      "bytes": 71550,
+      "content_type": "text/html"
+    }
+  ]
+}

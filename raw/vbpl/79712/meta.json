@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79712",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79712",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a810cd85e154fc474229094ea9a9088752fa31d8a5ff0d4d6840adcc7b251a71",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/10/1986",
+    "Ngày hiệu lực": "13/10/1986",
+    "Người ký": "Vũ Tuân",
+    "Số, ký hiệu": "30-TC/NSNN",
+    "Trích yếu": "Hướng dẫn lập kế hoạch tài chính và dự toán ngân sách nhà nước năm 1987"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79712/noi-dung.html",
+      "sha256": "a810cd85e154fc474229094ea9a9088752fa31d8a5ff0d4d6840adcc7b251a71",
+      "bytes": 20055,
+      "content_type": "text/html"
+    }
+  ]
+}

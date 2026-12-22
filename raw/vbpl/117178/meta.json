@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "117178",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=117178",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d4dc75af645cabb709abd65f20e112d4095cafe76402d2536d316210b3ff554e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/11/2010",
+    "Ngày hiệu lực": "01/12/2010",
+    "Người ký": "Trịnh Quân Huấn",
+    "Số, ký hiệu": "40/2010/TT-BYT",
+    "Trích yếu": "Quy định về tổ chức và hoạt động của Hội đồng tư vấn chuyên môn thẩm định hồ sơ đề nghị cấp giấy chứng nhận bị phơi nhiễm với HIV, giấy chứng nhận bị nhiễm HIV do tai nạn rủi ro nghề nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/117178/noi-dung.html",
+      "sha256": "d4dc75af645cabb709abd65f20e112d4095cafe76402d2536d316210b3ff554e",
+      "bytes": 25283,
+      "content_type": "text/html"
+    }
+  ]
+}

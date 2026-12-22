@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25159",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25159",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "181cfc76e32ab9f041b355f56e8a908cabab67107c90f9e1b8accb33d69ce754",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/01/2010",
+    "Ngày hiệu lực": "26/02/2010",
+    "Người ký": "Trần Xuân Hà",
+    "Số, ký hiệu": "03/2010/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định số 41/2009/NĐ-CP ngày 05 tháng 05 năm 2009 của Chính phủ quy định về xử phạt vi phạm hành chính trong lĩnh vực kinh doanh bảo hiểm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25159/noi-dung.html",
+      "sha256": "181cfc76e32ab9f041b355f56e8a908cabab67107c90f9e1b8accb33d69ce754",
+      "bytes": 58034,
+      "content_type": "text/html"
+    }
+  ]
+}

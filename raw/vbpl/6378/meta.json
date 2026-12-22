@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6378",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6378",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b1ced42fba51513babc04cfa63c33331cdb03f41ff6a001b48d20f41227aca95",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/02/2000",
+    "Ngày hiệu lực": "18/02/2000",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "03/2000/NĐ-CP",
+    "Trích yếu": "Hướng dẫn thi hành một số điều của Luật Doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6378/noi-dung.html",
+      "sha256": "b1ced42fba51513babc04cfa63c33331cdb03f41ff6a001b48d20f41227aca95",
+      "bytes": 173018,
+      "content_type": "text/html"
+    }
+  ]
+}

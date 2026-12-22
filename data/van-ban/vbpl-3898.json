@@ -1,0 +1,65 @@
+{
+  "id": "vbpl-3898",
+  "so_ky_hieu": "138-TTg",
+  "loai": "Chỉ thị",
+  "co_quan": "Thủ tướng Chính phủ",
+  "ngay_ban_hanh": "1981-06-27",
+  "ngay_hieu_luc": "1981-07-12",
+  "trich_yeu": "Về việc thi hành Nghị quyết của Bộ Chính trị về chính sách khoa học và kỹ thuật",
+  "nguoi_ky": "Võ Nguyên Giáp",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3898",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "a66853cc1e78163a7d77d8b03f7013a613334dc1b7d1cfe67055d0026c249cb6",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/3898/noi-dung.html",
+        "sha256": "a66853cc1e78163a7d77d8b03f7013a613334dc1b7d1cfe67055d0026c249cb6",
+        "bytes": 7830,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/chi-thi/138-ttg-1981.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| THỦ TƯỚNG CHÍNH PHỦ ******** Số: 138-TTg | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** Hà Nội, ngày 27 tháng 6 năm 1981 |",
+        "CHỈ THỊ",
+        "VỀ VIỆC THI HÀNH NGHỊ QUYẾT CỦA BỘ CHÍNH TRỊ VỀ CHÍNH SÁCH KHOA HỌC VÀ KỸ THUẬT",
+        "Trong phiên họp ngày 24/6/1981, Thường vụ Hội đồng Chính phủ đã thảo luận và thông qua kế hoạch thi hành Nghị quyết số 37-NQ/TƯ ngày 20/4/1981 của Bộ Chính trị về chính sách khoa học kỹ thuật.",
+        "Để thi hành nghị quyết này của Bộ Chính trị, có rất nhiều công việc phải làm trước mắt và lâu dài, từ Trung ương đến các địa phương và cơ sở, đòi hỏi có sự phối hợp giữa nhiều cấp, nhiều ngành. Thủ tướng Chính phủ yêu cầu các ngành, các địa phương ghi vấn đề thi hành Nghị quyết số 37-NQ/TƯ vào chương trình công tác của mình, nghiêm chỉnh thảo luận bản Kế hoạch thi hành nghị quyết của Bộ Chính trị về chính sách khoa học và kỹ thuật, đề ra kế hoạch và biện pháp cụ thể trong ngành, cấp của mình và tổ chức thực hiên tốt.",
+        "Trong khi thực hiện các điểm nêu trong kế hoạch, phải hết sức thiết thực, tránh hình thức, luôn luôn nắm vững phương châm gắn liền khoa học và kỹ thuật với sản xuất và đời sống xã hội.",
+        "Đồng thời với việc xây dựng kế hoạch phát triển khoa học và kỹ thuật năm 1982 và kế hoạch 5 năm 1981 - 1985 theo tiến độ chung, từ aày đến cuối năm cần tập trung sức vào một số trọng điểm sau đây:",
+        "1. Xác định ngay các tiến bộ khoa học và kỹ thuật đã kết luận trong ngành, trong địa phương để đưa vào sản xuất và đời sống xã hội trong năm 1982.",
+        "2. Xác định các biện pháp cụ thể để triển khai các chương trình tiến bộ khoa học kỹ thuật trọng điểm của Nhà nước đã được Hội đồng Chính phủ phê duyệt, đặc biệt là các chương trình lớn quan trọng nhất.",
+        "3. Có kế hoạch tổng kết ngay các điển hình tiên tiến về kinh tế và đời sống xã hội trên cơ sở khoa học và đề ra biện pháp nhanh chóng mở rộng và trọng điểm.",
+        "4. Thực hiện ngay việc kiểm kê cán bộ khoa học kỹ thuật trong ngành, trong địa phương, bố trí và điều chỉnh lại một bước theo tinh thần của nghị quyết.",
+        "5. Tiến hành ngay việc kiểm kê và đánh giá việc sử dụng các thiết bị khoa học, nhất là các thiết bị quý, hiếm, quy định một bước cách sử dụng hợp lý.",
+        "6. Trong kế hoạch kiện toàn các cơ quan nghiên cứu khoa học và kỹ thuật, cần xác định các viện và cơ sở trọng điểm để tập trung làm trước.",
+        "Sắp tới vào cuối tháng 8 hoặc tháng 9 năm 1981, Hội đồng Chính phủ sẽ có kỳ họp để bàn việc thi hành nghị quyết của Bộ Chính trị về chính sách khoa học và kỹ thuật. Nội dung chủ yếu của kỳ họp tập trung vào hai vấn đề :",
+        "1. Đưa những tiến bộ khoa học và kỹ thuật đã được kết luận vào sản xuất và đời sống xã hội.",
+        "2. Triển khai trực hiện các chương trình tiến bộ khoa học kỹ thuật trọng điểm cấp Nhà nước.",
+        "Vì vậy hai vấn đề đó cần được xúc tiến khẩn trương để kịp trình Hội đồng Chính phủ.",
+        "Để Thường vụ Hội đồng Chính phủ theo dõi được tình hình triển khai và chỉ đạo kịp thời, các ngành, các đị phương cần nghiêm chỉnh thực hiện chế độ báo cáo đã quy định trong bản kế hoạch.",
+        "Võ Nguyên Giáp",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "3898"
+  }
+}

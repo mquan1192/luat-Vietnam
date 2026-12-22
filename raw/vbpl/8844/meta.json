@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8844",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8844",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "dd3d351afcb7ae59b7f7cf45ba313d90e696cb95c8cd64a034758abaa465489d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/01/1996",
+    "Ngày hiệu lực": "01/01/1996",
+    "Người ký": "Vũ Mộng Giao",
+    "Số, ký hiệu": "83/TC-TCT",
+    "Trích yếu": "Hướng dẫn thực hiện nghĩa vụ thuế doanh thu và lợi tức của các tổ chức và cá nhân nước ngoài tiến hành hoạt động cung cấp dịch vụ chuyển phát nhanh hàng hoá, bưu phẩm tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8844/noi-dung.html",
+      "sha256": "dd3d351afcb7ae59b7f7cf45ba313d90e696cb95c8cd64a034758abaa465489d",
+      "bytes": 8456,
+      "content_type": "text/html"
+    }
+  ]
+}

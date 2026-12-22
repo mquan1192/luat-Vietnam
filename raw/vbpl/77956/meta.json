@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77956",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77956",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e9eedf7f487aabc4b5e44f9a21c05a52843b040bdff19727adfbe94b3460d1e6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/11/1974",
+    "Ngày hiệu lực": "02/11/1974",
+    "Người ký": "Hồ Trúc",
+    "Số, ký hiệu": "19 TTLB",
+    "Trích yếu": "V/v quản lý tài chính đối với các trường học sinh miền Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77956/noi-dung.html",
+      "sha256": "e9eedf7f487aabc4b5e44f9a21c05a52843b040bdff19727adfbe94b3460d1e6",
+      "bytes": 13215,
+      "content_type": "text/html"
+    }
+  ]
+}

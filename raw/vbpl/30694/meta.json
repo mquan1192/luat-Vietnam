@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "30694",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=30694",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "42dc013c099c5b7fd69ddb876f13da00b172a1cccbfa4bb2c902a0a47d794494",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/01/2013",
+    "Ngày hiệu lực": "01/02/2013",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "561/2013/UBTVQH13",
+    "Trích yếu": "Hướng dẫn lấy, bỏ phiếu tín nhiệm đối với người giữ chức vụ do Quốc hội, Hội đồng nhân dân bầu hoặc phê chuẩn theo Nghị quyết 35/2012/QH13"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/30694/noi-dung.html",
+      "sha256": "42dc013c099c5b7fd69ddb876f13da00b172a1cccbfa4bb2c902a0a47d794494",
+      "bytes": 44430,
+      "content_type": "text/html"
+    }
+  ]
+}

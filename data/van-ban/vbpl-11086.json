@@ -1,0 +1,69 @@
+{
+  "id": "vbpl-11086",
+  "so_ky_hieu": "6-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1992-10-27",
+  "ngay_hieu_luc": "1992-12-01",
+  "trich_yeu": "Về việc giao Ban Tổ chức - Cán bộ Chính phủ quản lý Cục Lưu trữ Nhà nước",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11086",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "4fb410abff77e595f203400df91670a9944ce9ecee659e640017c8ce0dccb3ec",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/11086/noi-dung.html",
+        "sha256": "4fb410abff77e595f203400df91670a9944ce9ecee659e640017c8ce0dccb3ec",
+        "bytes": 4344,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/6-cp-1992.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 6-CP | Hà Nội, ngày 27 tháng 10 năm 1992 |",
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 6-CP NGÀY 27 THÁNG 10 NĂM 1992 VỀ VIỆC GIAO BAN TỔ CHỨC - CÁN BỘ CHÍNH PHỦ QUẢN LÝ CỤC LƯU TRỮ NHÀ NƯỚC",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Căn cứ Nghị quyết của Chính phủ tại phiên họp ngày 17 tháng 10 năm 1992,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Kể từ ngày 1 tháng 12 năm 1992, Ban Tổ chức - Cán bộ Chính phủ chịu trách nhiệm quản lý về tổ chức và trực tiếp chỉ đạo mọi hoạt động của Cục lưu trữ Nhà nước."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Cục trưởng Cục lưu trữ Nhà nước; Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ; Bộ trưởng, Chủ nhiệm Văn phòng Chính phủ, Bộ trưởng các bộ, Thủ trưởng cơ quan ngang bộ, cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc trung ương có trách nhiệm thi hành Nghị định này.",
+        "Võ Văn Kiệt",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "11086"
+  }
+}

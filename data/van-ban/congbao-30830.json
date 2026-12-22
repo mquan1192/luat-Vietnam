@@ -1953,5 +1953,11 @@
       "id": "congbao-42763"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2024-09-16",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "141049"
+  }
 }

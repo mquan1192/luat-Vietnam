@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "5919",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5919",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8d7ca321135030ba2becbda5755537e164a329576e7864b2cc1f36ca881f792b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/11/2000",
+    "Ngày hiệu lực": "02/12/2000",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "68/2000/NĐ-CP",
+    "Trích yếu": "Về thực hiện chế độ hợp đồng một số loại công việc trong cơ quan hành chính nhà nước, đơn vị sự nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/5919/noi-dung.html",
+      "sha256": "8d7ca321135030ba2becbda5755537e164a329576e7864b2cc1f36ca881f792b",
+      "bytes": 15510,
+      "content_type": "text/html"
+    }
+  ]
+}

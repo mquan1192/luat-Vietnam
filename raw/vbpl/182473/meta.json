@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "182473",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=182473",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f782469d27529905e9e0e1415ff629824d2003ed3ec46543a449ba5bdafea590",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/09/2025",
+    "Người ký": "Nguyễn Hải Ninh",
+    "Số, ký hiệu": "15/2025/TT-BTP",
+    "Trích yếu": "Hướng dẫn thi hành Quyết định số 27/2025/QĐ-TTg ngày 04 tháng 8 năm 2025 của Thủ tướng Chính phủ quy định về xã, phường, đặc khu đạt chuẩn tiếp cận pháp luật"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/182473/noi-dung.html",
+      "sha256": "f782469d27529905e9e0e1415ff629824d2003ed3ec46543a449ba5bdafea590",
+      "bytes": 15361,
+      "content_type": "text/html"
+    }
+  ]
+}

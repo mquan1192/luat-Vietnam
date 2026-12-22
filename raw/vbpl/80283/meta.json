@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80283",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80283",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5895c8c4a898211a2634b1a5283d1219945ac7eb1991686ec357722ebd6436b1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Uỷ ban Khoa học và Kỹ thuật Nhà nước",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/06/1989",
+    "Ngày hiệu lực": "23/06/1989",
+    "Người ký": "Hoàng Quy, Đang cập nhật",
+    "Số, ký hiệu": "788/KHKT-TC",
+    "Trích yếu": "Hướng dẫn tạm thời phương thức cấp phát kinh phí cho hoạt động khoa học và kỹ thuật"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80283/noi-dung.html",
+      "sha256": "5895c8c4a898211a2634b1a5283d1219945ac7eb1991686ec357722ebd6436b1",
+      "bytes": 28291,
+      "content_type": "text/html"
+    }
+  ]
+}

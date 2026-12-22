@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "113948",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=113948",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "09d5a2cd6e22af80d42130bf2fbd46f22440cc89510acad1a39a79d6504e8d78",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/12/1999",
+    "Ngày hiệu lực": "01/01/1999",
+    "Người ký": "Phạm Hồng Giang",
+    "Số, ký hiệu": "181/1999/TT-BNN-XDCB",
+    "Trích yếu": "Hướng dẫn định mức chi phí chung và thu nhập chịu thuế tính trước đối với khối lượng công tác Xâu dựng cơ bản sử dụng lao động nghĩa vụ và tính thuế giá trị gia tăng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/113948/noi-dung.html",
+      "sha256": "09d5a2cd6e22af80d42130bf2fbd46f22440cc89510acad1a39a79d6504e8d78",
+      "bytes": 9856,
+      "content_type": "text/html"
+    }
+  ]
+}

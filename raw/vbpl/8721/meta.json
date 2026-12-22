@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8721",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8721",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "dfaef6021886a1927bee9dd07d57a0e680468dc5161bc8d7cc5fa64efd84f9e3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/02/1997",
+    "Ngày hiệu lực": "18/02/1997",
+    "Người ký": "Nguyễn Quang Hà",
+    "Số, ký hiệu": "01/NN-KL-TT",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định 77/CP về xử phạt vi phạm hành chính trong lĩnh vực quản lý rừng, bảo vệ rừng và quản lý lâm sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8721/noi-dung.html",
+      "sha256": "dfaef6021886a1927bee9dd07d57a0e680468dc5161bc8d7cc5fa64efd84f9e3",
+      "bytes": 39572,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "153202",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=153202",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c0a1ed9ec4a9cf78ad47b543f38d4869f935c0c9768e9ca98046c0a1ea3af2ff",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/12/2017",
+    "Ngày hiệu lực": "30/01/2018",
+    "Người ký": "Thượng tướng Lê Chiêm",
+    "Số, ký hiệu": "299/2017/TT-BQP",
+    "Trích yếu": "Quyđịnh việc bổ nhiệm, miễn nhiệm, cách chức; cấp, thu hồi Giấy chứng nhận Thủ trưởng, Phó Thủ trưởng Cơ quan điều tra, Điều tra viên và cán bộ điều tra trong Quân đội nhân dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/153202/noi-dung.html",
+      "sha256": "c0a1ed9ec4a9cf78ad47b543f38d4869f935c0c9768e9ca98046c0a1ea3af2ff",
+      "bytes": 92289,
+      "content_type": "text/html"
+    }
+  ]
+}

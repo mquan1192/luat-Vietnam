@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23894",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23894",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2cd8ff52565cdd41d2ae38b06728ce65572747e07e17bd8f726420f3b4f2b12a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/11/2008",
+    "Ngày hiệu lực": "11/12/2008",
+    "Người ký": "Phạm Sỹ Danh",
+    "Số, ký hiệu": "105/2008/TT-BTC",
+    "Trích yếu": "Hướng dẫn một số điều của Quyết định số 39/2008/QĐ-TTg ngày 14/3/2008 của Thủ tướng Chính phủ về đấu thầu, đặt hàng, giao nhiệm vụ cung cấp dịch vụ sự nghiệp công sử dụng ngân sách nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23894/noi-dung.html",
+      "sha256": "2cd8ff52565cdd41d2ae38b06728ce65572747e07e17bd8f726420f3b4f2b12a",
+      "bytes": 69904,
+      "content_type": "text/html"
+    }
+  ]
+}

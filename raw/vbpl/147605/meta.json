@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "147605",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=147605",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c237553e4ab476391979b4eb3e281f3be8b6141651d8c026dc34e26da161a783",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/02/2021",
+    "Ngày hiệu lực": "09/02/2021",
+    "Người ký": "Nguyễn Xuân Phúc",
+    "Số, ký hiệu": "09/2021/NĐ-CP",
+    "Trích yếu": "về quản lý vật liệu xây dựng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/147605/noi-dung.html",
+      "sha256": "c237553e4ab476391979b4eb3e281f3be8b6141651d8c026dc34e26da161a783",
+      "bytes": 40207,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "82230",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82230",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "51f7917d9270b705f9434842621fbd3c797d29dcbb9fba58a9546dcd4cadd511",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/03/1993",
+    "Ngày hiệu lực": "01/01/1993",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "24-TC/TCĐN",
+    "Trích yếu": "Quy định chế độ tài chính đối với một số nguồn thu của các cơ quan đại diện Việt Nam ở nước ngoài"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/82230/noi-dung.html",
+      "sha256": "51f7917d9270b705f9434842621fbd3c797d29dcbb9fba58a9546dcd4cadd511",
+      "bytes": 32026,
+      "content_type": "text/html"
+    }
+  ]
+}

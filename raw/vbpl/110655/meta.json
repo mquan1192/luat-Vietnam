@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "110655",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110655",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7500d8a563714bc986389a30a0be8ac03e065516e4b41168fe4a4e07fc5ea65b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Tư pháp",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/10/1997",
+    "Người ký": "Tào Hữu Phùng, Nguyễn Văn Sản",
+    "Số, ký hiệu": "1385/TTLT/BTC-BTP",
+    "Trích yếu": "của bộ tư pháp - bộ tài chính số 1385/TTLT/BTC-BYT ngày 11 tháng 10 năm 1997 hướng dẫn cấp phát, quản lý trang phục cho cán bộ, nhân viên thi hành án dân sự"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110655/noi-dung.html",
+      "sha256": "7500d8a563714bc986389a30a0be8ac03e065516e4b41168fe4a4e07fc5ea65b",
+      "bytes": 29732,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -163,5 +163,19 @@
       "so_ky_hieu": "167/2007/NĐ-CP",
       "id": "vanban-47338"
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "97/2009/NĐ-CP",
+      "id": "vbpl-23694"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2010-01-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "24608"
+  }
 }

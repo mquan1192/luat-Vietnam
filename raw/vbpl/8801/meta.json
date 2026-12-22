@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8801",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8801",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "04f2612ae67fbc32964eec3dfb29c862826929ee3d2987bfd472b42aa3857284",
+  "attrs": {
+    "Cơ quan ban hành": "Ban Tổ chức - Cán bộ Chính phủ, Bộ Giáo dục và Đào tạo, Bộ Tài chính, Trung ương Đoàn thanh niên cộng sản Hồ Chí Minh",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/01/1996",
+    "Ngày hiệu lực": "15/01/1996",
+    "Người ký": "Phan Ngọc Tường, Nguyễn Minh Hiển, Tào Hữu Phùng, Hồ Đức Việt",
+    "Số, ký hiệu": "23/TTLN",
+    "Trích yếu": "Về việc hướng dẫn chế độ công tác và phụ cấp trách nhiệm đối với giáo viên làm tổng phụ trách Đội TNTP Hồ Chí Minh trong trường phổ thông"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8801/noi-dung.html",
+      "sha256": "04f2612ae67fbc32964eec3dfb29c862826929ee3d2987bfd472b42aa3857284",
+      "bytes": 23556,
+      "content_type": "text/html"
+    }
+  ]
+}

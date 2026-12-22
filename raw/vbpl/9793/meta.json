@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9793",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9793",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fa724f9dd6889ddbd64337ff1fe641e2d58c764bd0bc65d243e071a0fc51431e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Ban Tổ chức - Cán bộ Chính phủ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/08/1995",
+    "Ngày hiệu lực": "19/08/1995",
+    "Người ký": "Trần Đình Hoan, Đỗ Quế Lượng",
+    "Số, ký hiệu": "21/TT-LB",
+    "Trích yếu": "Hướng dẫn triển khai thực hiện Nghị định 26/CP về chuyển giao nhiệm vụ quản lý chế độ chính sách tiền lương công chức, viên chức thuộc cơ quan quản lý Nhà nước và các tổ chức sự nghiệp, tổ chức xã hội từ Bộ LĐTBXH sang Ban TCCB Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9793/noi-dung.html",
+      "sha256": "fa724f9dd6889ddbd64337ff1fe641e2d58c764bd0bc65d243e071a0fc51431e",
+      "bytes": 9758,
+      "content_type": "text/html"
+    }
+  ]
+}

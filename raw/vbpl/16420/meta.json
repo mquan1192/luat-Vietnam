@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16420",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16420",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bd63f295ac6d62ed9d3dc298f1ff7326c787ce876aff94e8e94e09bf6f748ff6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/03/2006",
+    "Ngày hiệu lực": "09/04/2006",
+    "Người ký": "Phạm Văn Trà",
+    "Số, ký hiệu": "46/2006/CT-BQP",
+    "Trích yếu": "Về việc phát triển y dược học cổ truyền trong Quân đội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16420/noi-dung.html",
+      "sha256": "bd63f295ac6d62ed9d3dc298f1ff7326c787ce876aff94e8e94e09bf6f748ff6",
+      "bytes": 20621,
+      "content_type": "text/html"
+    }
+  ]
+}

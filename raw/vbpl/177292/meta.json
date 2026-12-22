@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "177292",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=177292",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3e6ea0619a19b9ed5cc0f28a4dec7949acd29ca9dc696d283426c62fab7d5827",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/06/2024",
+    "Ngày hiệu lực": "10/06/2024",
+    "Người ký": "Không xác định",
+    "Số, ký hiệu": "47/2024/UBTVQH15",
+    "Trích yếu": "Về việc thực hiện liên tục chế độ khoán họp đối với đại biểu Quốc hội hoạt động chuyên trách; chế độ khoán chi phục vụ hoạt động của Quốc hội đối với cán bộ, công chức, viên chức, người lao động thuộc các cơ quan của Quốc hội, cơ quan thuộc Ủy ban Thường vụ Quốc hội, Văn phòng Quốc hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/177292/noi-dung.html",
+      "sha256": "3e6ea0619a19b9ed5cc0f28a4dec7949acd29ca9dc696d283426c62fab7d5827",
+      "bytes": 7711,
+      "content_type": "text/html"
+    }
+  ]
+}

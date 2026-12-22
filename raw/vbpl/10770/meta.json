@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10770",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10770",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "dd020e6185165fc21f5ad00f0cd7e4412dbeb7da64c7f7420d252b6ccb360137",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Văn hoá và Thông tin",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/02/1993",
+    "Ngày hiệu lực": "20/02/1993",
+    "Người ký": "Tào Hữu Phùng, Vũ Khắc Liên",
+    "Số, ký hiệu": "11-TTLB",
+    "Trích yếu": "Hướng dẫn thực hiện chính sách tài trợ đối với xuất bản, báo chí"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10770/noi-dung.html",
+      "sha256": "dd020e6185165fc21f5ad00f0cd7e4412dbeb7da64c7f7420d252b6ccb360137",
+      "bytes": 11636,
+      "content_type": "text/html"
+    }
+  ]
+}

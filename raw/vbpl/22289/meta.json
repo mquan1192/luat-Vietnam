@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22289",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22289",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "96b7e19c534583ed706e0b023f50cced4a13be55895948feee4f5e9596ae3f11",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/08/2002",
+    "Ngày hiệu lực": "02/08/2002",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "17/2002/CT-TTg",
+    "Trích yếu": "Về việc tiếp tục đẩy mạnh thi hành Luật Doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22289/noi-dung.html",
+      "sha256": "96b7e19c534583ed706e0b023f50cced4a13be55895948feee4f5e9596ae3f11",
+      "bytes": 17901,
+      "content_type": "text/html"
+    }
+  ]
+}

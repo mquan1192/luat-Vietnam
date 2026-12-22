@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23560",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23560",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "421d5ed00fa08e78e933a39858b6f01509dd051899eba728312ec254b686899c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/01/2001",
+    "Ngày hiệu lực": "01/01/2001",
+    "Người ký": "Lê Duy Đồng, Trần Văn Tá",
+    "Số, ký hiệu": "01/2001/TTLT/BLĐTBXH-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện điều chỉnh mức lương hưu và trợ cấp bảo hiểm xã hội theo Nghị định số 77/2000/NĐ-CP ngày 15/12/2000 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23560/noi-dung.html",
+      "sha256": "421d5ed00fa08e78e933a39858b6f01509dd051899eba728312ec254b686899c",
+      "bytes": 18561,
+      "content_type": "text/html"
+    }
+  ]
+}

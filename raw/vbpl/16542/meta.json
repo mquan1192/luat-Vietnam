@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16542",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16542",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "04c18827922d8781361473a46b50e33ee15c297c6b649e45951dfb4e7cdd7dee",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thuỷ sản, Trung ương Đoàn thanh niên cộng sản Hồ Chí Minh",
+    "Loại văn bản": "Nghị quyết liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/01/2006",
+    "Ngày hiệu lực": "15/03/2006",
+    "Người ký": "Tạ Quang Ngọc, Đào Ngọc Dung",
+    "Số, ký hiệu": "02/2006/NQLT-BTS-TƯĐTN",
+    "Trích yếu": "Phát huy vai trò xung kích, tình nguyện của thanh niên trong sự nghiệp công nghiệp hoá, hiện đại hoá, ngành Thủy sản, giai đoạn 2006 - 2010"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16542/noi-dung.html",
+      "sha256": "04c18827922d8781361473a46b50e33ee15c297c6b649e45951dfb4e7cdd7dee",
+      "bytes": 23712,
+      "content_type": "text/html"
+    }
+  ]
+}

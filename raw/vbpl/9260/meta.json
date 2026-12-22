@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9260",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9260",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f7a87b3032c7107818932aa777d0ac5cb6cb27644e0f3ae4ddc864a067d2c548",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/06/1996",
+    "Ngày hiệu lực": "21/06/1996",
+    "Người ký": "Cao Sĩ Kiêm",
+    "Số, ký hiệu": "05/CT-NH1",
+    "Trích yếu": "Về một số biện pháp chỉ đạo công tác tiền tệ, tín dụng trong thời gian trước mắt"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9260/noi-dung.html",
+      "sha256": "f7a87b3032c7107818932aa777d0ac5cb6cb27644e0f3ae4ddc864a067d2c548",
+      "bytes": 13776,
+      "content_type": "text/html"
+    }
+  ]
+}

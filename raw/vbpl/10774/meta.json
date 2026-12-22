@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10774",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10774",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "eb34074ca20a0e8b68be2e1f313558d69a9fb1241875c91c0e5117067e686419",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/02/1993",
+    "Ngày hiệu lực": "10/02/1993",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "9-TC/TT",
+    "Trích yếu": "hướng dẫn tính và thu nộp khấu hao cơ bản đối với nhà ở thuộc sở hữu Nhà nước cho thuê"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10774/noi-dung.html",
+      "sha256": "eb34074ca20a0e8b68be2e1f313558d69a9fb1241875c91c0e5117067e686419",
+      "bytes": 7587,
+      "content_type": "text/html"
+    }
+  ]
+}

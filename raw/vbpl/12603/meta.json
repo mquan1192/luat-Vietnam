@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12603",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12603",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "42bf52c2e7271c41b3175df4fe09f4df6859303cfc57757d5b765b1795ef3511",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/01/2009",
+    "Ngày hiệu lực": "13/01/2009",
+    "Người ký": "Nguyễn Công Nghiệp",
+    "Số, ký hiệu": "08/2009/TT-BTC",
+    "Trích yếu": "Hướng dẫn xác định nhu cầu, nguồn và phương thức chi thực hiện trợ cấp khó khăn đối với cán bộ, công chức, viên chức, lực lượng vũ trang có mức lương thấp, đời sống khó khăn và điều chỉnh trợ cấp đối với cán bộ xã đã nghỉ việc năm 2009"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12603/noi-dung.html",
+      "sha256": "42bf52c2e7271c41b3175df4fe09f4df6859303cfc57757d5b765b1795ef3511",
+      "bytes": 46042,
+      "content_type": "text/html"
+    }
+  ]
+}

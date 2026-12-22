@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "3523",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3523",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "555dc152eea07ad4e789d8def8d7e79b277202e6f626f7cd8ebe363b19cd518c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/04/1983",
+    "Ngày hiệu lực": "18/04/1983",
+    "Người ký": "Nguyễn Văn Đàn",
+    "Số, ký hiệu": "13/BYT-TT",
+    "Trích yếu": "Về việc phân công, phân cấp công tác quản lý tổ chức và cán bộ trong ngành Y tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/3523/noi-dung.html",
+      "sha256": "555dc152eea07ad4e789d8def8d7e79b277202e6f626f7cd8ebe363b19cd518c",
+      "bytes": 51843,
+      "content_type": "text/html"
+    }
+  ]
+}

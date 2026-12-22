@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7014",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7014",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fc9254ab7804f5643424b512de85877ce78c3a04ac0512faaf207f029f838d24",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/08/1999",
+    "Ngày hiệu lực": "25/08/1999",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "83/1999/NĐ-CP",
+    "Trích yếu": "Về việc thành lập phường, thị trấn thuộc thị xã Uông Bí và huyện Cô Tô, tỉnh Quảng Ninh."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7014/noi-dung.html",
+      "sha256": "fc9254ab7804f5643424b512de85877ce78c3a04ac0512faaf207f029f838d24",
+      "bytes": 8883,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6810",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6810",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "574ad82921a2987c03e20f7a884a09e0384a6f3408347d0fceb0d8716444121c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học, Công nghệ và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/01/1999",
+    "Ngày hiệu lực": "03/01/1999",
+    "Người ký": "Chu Tuấn Nhạ",
+    "Số, ký hiệu": "260/1999/TT-BKHCNMT",
+    "Trích yếu": "Hướng dẫn thực hiện Chỉ thị số 43/1998/CT-TTg ngày 31/12/ 1998 của Thủ tướng Chính phủ về việc đề phòng, xử lý và khắc phục ảnh hưởng \"Sự cố năm 2000\" trong các lĩnh vực có sử dụng công nghệ thông tin"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6810/noi-dung.html",
+      "sha256": "574ad82921a2987c03e20f7a884a09e0384a6f3408347d0fceb0d8716444121c",
+      "bytes": 27235,
+      "content_type": "text/html"
+    }
+  ]
+}

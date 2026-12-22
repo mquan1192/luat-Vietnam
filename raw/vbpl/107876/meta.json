@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107876",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107876",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "657ff5dd8a5270d366abfef5c145ddfebd0a6300243dc4b761233cf374bfc351",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Y tế",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/02/2008",
+    "Ngày hiệu lực": "09/03/2008",
+    "Người ký": "Nguyễn Thị Xuyên, Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "15/2008/TTLT-BTC-BYT",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện khám, chữa bệnh; quản lý, sử dụng và quyết toán kinh phí khám, chữa bệnh cho trẻ em dưới sáu tuổi không phải trả tiền tại các cơ sở y tế công lập"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107876/noi-dung.html",
+      "sha256": "657ff5dd8a5270d366abfef5c145ddfebd0a6300243dc4b761233cf374bfc351",
+      "bytes": 37049,
+      "content_type": "text/html"
+    }
+  ]
+}

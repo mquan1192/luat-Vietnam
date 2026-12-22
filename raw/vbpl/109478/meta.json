@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "109478",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109478",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0d3af3a9e91abd237b4a410737050ffdbc214bcdfc4ff7a70539706e9c0527ba",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/10/2001",
+    "Người ký": "Trần Văn Tá, Phạm Duy Anh",
+    "Số, ký hiệu": "81/2001/TTLT-BTC-BGTVT",
+    "Trích yếu": "hướng dẫn sửa đổi, bổ sung một số nội dung tại Thông tư liên tịch số 56/2000/TTLT-BTC-BGTVT ngày 14 tháng 6 năm 2000 của Bộ Tài chính và Bộ Giao thông vận tải."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109478/noi-dung.html",
+      "sha256": "0d3af3a9e91abd237b4a410737050ffdbc214bcdfc4ff7a70539706e9c0527ba",
+      "bytes": 5145,
+      "content_type": "text/html"
+    }
+  ]
+}

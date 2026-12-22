@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "147587",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=147587",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1a80b0f645a5ba9b017aa44ea5bcc8b657906def6f7c93be7efa03b2ee6e4099",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/09/2020",
+    "Ngày hiệu lực": "01/12/2020",
+    "Người ký": "Nguyễn Hòa Bình",
+    "Số, ký hiệu": "02/2020/NQ-HĐTP",
+    "Trích yếu": "Hướng dẫn áp dụng một số quy định về các biện pháp khẩn cấp tạm thời của Bộ luật Tố tụng dân sự"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/147587/noi-dung.html",
+      "sha256": "1a80b0f645a5ba9b017aa44ea5bcc8b657906def6f7c93be7efa03b2ee6e4099",
+      "bytes": 44344,
+      "content_type": "text/html"
+    }
+  ]
+}

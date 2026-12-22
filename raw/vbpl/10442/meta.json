@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10442",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10442",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5dfd225512285fa473e4d442db03c389b49de573dbff7bd3f8f7fa0ee2cf55ec",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo, Bộ Y tế, Bộ Văn hoá và Thông tin",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/03/1993",
+    "Ngày hiệu lực": "17/03/1993",
+    "Người ký": "Trần Hồng Quân, Nguyễn Trọng Nhân, Trần Hoàn",
+    "Số, ký hiệu": "02/TT-LB",
+    "Trích yếu": "Quy định việc giáo dục truyền thông trong phòng chống nhiễm HIV/SIDA"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10442/noi-dung.html",
+      "sha256": "5dfd225512285fa473e4d442db03c389b49de573dbff7bd3f8f7fa0ee2cf55ec",
+      "bytes": 15383,
+      "content_type": "text/html"
+    }
+  ]
+}

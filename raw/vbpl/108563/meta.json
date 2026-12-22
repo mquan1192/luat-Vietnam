@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108563",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108563",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5ffa236eb9f72c17d1801c57e6710de23401a900be71a9eb9325c54ad70d7127",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/04/1993",
+    "Ngày hiệu lực": "26/04/1993",
+    "Người ký": "Nguyễn Ðức Phan",
+    "Số, ký hiệu": "33 - TT/LB",
+    "Trích yếu": "HƯớNG DẫN CÔNG TáC QUảN Lý Và CấP PHáT VốN ÐầU TƯ XDCB CÔNG TRìNH THUỷ ÐIệN YALY (Trong giai đoạn chưa có tổng dự toán được duyệt)"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108563/noi-dung.html",
+      "sha256": "5ffa236eb9f72c17d1801c57e6710de23401a900be71a9eb9325c54ad70d7127",
+      "bytes": 26451,
+      "content_type": "text/html"
+    }
+  ]
+}

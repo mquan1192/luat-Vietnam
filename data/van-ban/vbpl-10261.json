@@ -1,0 +1,121 @@
+{
+  "id": "vbpl-10261",
+  "so_ky_hieu": "Không số",
+  "loai": "Pháp lệnh",
+  "co_quan": "Uỷ ban Thường vụ Quốc hội",
+  "ngay_ban_hanh": "1994-08-29",
+  "ngay_hieu_luc": "1994-12-01",
+  "trich_yeu": "Quy định danh hiệu vinh dự Nhà nước \"Bà mẹ Việt Nam anh hùng\"",
+  "nguoi_ky": "Nông Đức Mạnh",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10261",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "85458c71a2d99b570c7425fb5249e8d06c91f5e9ffcf616a526269a8fc82662c",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/10261/noi-dung.html",
+        "sha256": "85458c71a2d99b570c7425fb5249e8d06c91f5e9ffcf616a526269a8fc82662c",
+        "bytes": 11256,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/phap-lenh/khong-so-1994-vbpl-10261.md",
+  "so_dieu": 8,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| UỶ BAN THƯỜNG VỤ QUỐC HỘI ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 36-L/CTN | Hà Nội, ngày 10 tháng 09 năm 1994 |",
+        "LỆNH",
+        "SỐ 36-L/CTN NGÀY 10/09/1994 CỦA CHỦ TỊCH NƯỚC CÔNG BỐ PHÁP LỆNH QUY ĐỊNH DANH HIỆU VINH DỰ NHÀ NƯỚC \"BÀ MẸ VIỆT NAM ANH HÙNG\"",
+        "CHỦ TỊCH NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Căn cứ vào Điều 103 và Điều 106 của Hiến pháp nước Cộng hoà xã hội chủ nghĩa Việt Nam năm 1992;",
+        "Căn cứ vào Điều 78 của Luật Tổ chức Quốc hội,",
+        "NAY CÔNG BỐ:",
+        "Pháp lệnh Quy định danh hiệu vinh dự Nhà nước \"Bà mẹ Việt Nam anh hùng\" đã được Uỷ ban thường vụ Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam khoá IX thông qua ngày 29 tháng 8 năm 1994.",
+        "CHỦ TỊCH NƯỚC CHXHCNVN",
+        "Lê Đức Anh",
+        "PHÁP LỆNH",
+        "QUY ĐỊNH DANH HIỆU VINH DỰ NHÀ NƯỚC \"BÀ MẸ VIỆT NAM ANH HÙNG\"",
+        "Để ghi nhớ công lao to lớn của các Bà mẹ Việt Nam đã có nhiều cống hiến, hy sinh cho Tổ quốc;",
+        "Để phát huy và giáo dục truyền thống cách mạng, tinh thần yêu nước và đạo lý \"uống nước nhớ nguồn\" của dân tộc ta;",
+        "Căn cứ vào các Điều 67, 84, 91 và 103 của Hiến pháp nước Cộng hoà xã hội chủ nghĩa Việt Nam năm 1992;",
+        "Căn cứ vào các Điều 67, 84, 91 và 103 của Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992;",
+        "Căn cứ vào Nghị quyết của Quốc hội khoá IX tại kỳ họp thứ 5 về chương trình xây dựng pháp luật 6 tháng cuối năm 1994;",
+        "Căn cứ vào Nghị quyết của Quốc hội Khóa IX tại Hội nghị lần thứ 5 về chương trình xây dựng luật xây dựng vào tháng 6 năm 1994;",
+        "Pháp lệnh này quy định danh hiệu vinh dự Nhà nước \"Bà mẹ Việt Nam anh hùng\".",
+        "Pháp lệnh này định danh hiệu vinh dự Nhà nước \"Bà mẹ Việt Nam anh hùng\"."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Quy định danh hiệu vinh dự Nhà nước \"Bà mẹ Việt Nam anh hùng\" để tặng hoặc truy tặng những bà mẹ có nhiều cống hiến, hy sinh vì sự nghiệp giải phóng dân tộc, bảo vệ Tổ quốc và làm nghĩa vụ quốc tế."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Những bà mẹ thuộc một trong các trường hợp sau đây được tặng hoặc truy tặng danh hiệu \"Bà mẹ Việt Nam anh hùng\":",
+        "1- Có 2 con là liệt sĩ và có chồng hoặc bản thân là liệt sĩ;",
+        "2- Có 2 con mà cả 2 con là liệt sĩ hoặc chỉ có 1 con mà người con đó là liệt sĩ;",
+        "3- Có từ 3 con trở lên là liệt sĩ;",
+        "4- Có 1 con là liệt sĩ, chồng và bản thân là liệt sĩ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Những bà mẹ đã được tuyên dương danh hiệu \"Anh hùng lực lượng vũ trang nhân dân\" mà thuộc một trong các trường hợp quy định tại Điều 2 của Pháp lệnh này thì vẫn được tặng hoặc truy tặng danh hiệu \"Bà mẹ Việt Nam anh hùng\"."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "Người được tặng hoặc truy tặng danh hiệu \"Bà mẹ Việt Nam anh hùng\" được cấp Bằng kèm theo Huy chương, được hưởng một khoản tiền một lần và được hưởng chế độ ưu đãi theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "noi_dung": [
+        "Việc tặng hoặc truy tặng danh hiệu \"Bà mẹ Việt Nam anh hùng\" do Chủ tịch nước quyết định theo đề nghị của Chính phủ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "noi_dung": [
+        "Những người đã được tặng danh hiệu \"Bà mẹ Việt Nam anh hùng\" nếu tỏ ra không còn xứng đáng với danh hiệu ấy nữa, thì Chính phủ xem xét, đề nghị Chủ tịch nước quyết định xoá bỏ danh hiệu đã được tặng, thu hồi Bằng và Huy chương."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "noi_dung": [
+        "Pháp lệnh này có hiệu lực kể từ ngày 1 tháng 12 năm 1994."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "noi_dung": [
+        "Chính phủ quy định chi tiết thi hành Pháp lệnh này.",
+        "ĐANG CẬP NHẬT",
+        "(Đã ký)",
+        "Nông Đức Mạnh"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc"
+}

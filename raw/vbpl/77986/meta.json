@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77986",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77986",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8cbf87c84b9a3c1d2a14dd619ab07cf6364ed86d238229b1978105277f73cfd5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/04/1975",
+    "Ngày hiệu lực": "15/04/1975",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "14-TC/CNXD",
+    "Trích yếu": "về việc phân biệt các nguồn kinh phí tuyển học sinh vào các trường đào tạo công nhân kỹ thuật và tuyển lao động vào ngành xây dựng."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77986/noi-dung.html",
+      "sha256": "8cbf87c84b9a3c1d2a14dd619ab07cf6364ed86d238229b1978105277f73cfd5",
+      "bytes": 15197,
+      "content_type": "text/html"
+    }
+  ]
+}

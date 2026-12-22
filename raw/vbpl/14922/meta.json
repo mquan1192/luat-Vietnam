@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14922",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14922",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ac5869d422132f54142dd49ecf546f9f1ea7a9eb623163a3f5a14552c22305ca",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thuỷ sản",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/11/2006",
+    "Ngày hiệu lực": "15/12/2006",
+    "Người ký": "Nguyễn Việt Thắng",
+    "Số, ký hiệu": "06/2006/TT-BTS",
+    "Trích yếu": "Hướng dẫn thực hiện một số nội dung trong Quyết định số 126/2005/QĐ-TTg ngày 01/6/2005 của Thủ tướng Chính phủ về một số chính sách khuyến khích phát triển nuôi trồng thuỷ hải sản trên biển và hải đảo"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14922/noi-dung.html",
+      "sha256": "ac5869d422132f54142dd49ecf546f9f1ea7a9eb623163a3f5a14552c22305ca",
+      "bytes": 19731,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "144640",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=144640",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d5cf3154fad3d6085bceebf7ba9febda26ca4b78fa503869895cb01acb3dbb91",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/06/2011",
+    "Ngày hiệu lực": "10/08/2011",
+    "Người ký": "Đại tướng Phùng Quang Thanh",
+    "Số, ký hiệu": "88/2011/TT-BQP",
+    "Trích yếu": "Quy định nhiệm vụ, quyền hạn các cơ quan, đơn vị quân đội thực hiện Đề án đào tạo cán bộ quân sự Ban chỉ huy quân sự cấp xã trình độ cao đẳng, đại học ngành quân sự cơ sở đến năm 2020 và những năm tiếp theo, theo Quyết định số 799/QĐ-TTg ngày 25 tháng 5 năm 2011 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/144640/noi-dung.html",
+      "sha256": "d5cf3154fad3d6085bceebf7ba9febda26ca4b78fa503869895cb01acb3dbb91",
+      "bytes": 52202,
+      "content_type": "text/html"
+    }
+  ]
+}

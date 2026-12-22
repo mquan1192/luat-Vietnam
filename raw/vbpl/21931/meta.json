@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21931",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21931",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "636b8d8fe16c12ed0a4d959ac104e715707ba44af7531072046287135e0b643c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thương mại",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/10/2002",
+    "Ngày hiệu lực": "11/10/2002",
+    "Người ký": "Lê Danh Vĩnh",
+    "Số, ký hiệu": "09/2002/TT-BTM",
+    "Trích yếu": "Về việc hiệu chỉnh thông số kỹ thuật lăng tạo bọt AFC-170 và AFC- 330 trong Thông tư liên tịch số 15/2001/TTLT-BTM-BCA ngày 10/5/2001."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21931/noi-dung.html",
+      "sha256": "636b8d8fe16c12ed0a4d959ac104e715707ba44af7531072046287135e0b643c",
+      "bytes": 4470,
+      "content_type": "text/html"
+    }
+  ]
+}

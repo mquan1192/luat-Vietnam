@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25110",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25110",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a2d4a197cf903484f1c025d9cb8d237a14fcb640fe906dcf5aa12d142c074723",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/03/2010",
+    "Ngày hiệu lực": "03/05/2010",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "38/2010/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện quy định về thuế đối với tổ chức, cá nhân chuyển nhượng quyền thăm dò, khai thác, chế biến khoáng sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25110/noi-dung.html",
+      "sha256": "a2d4a197cf903484f1c025d9cb8d237a14fcb640fe906dcf5aa12d142c074723",
+      "bytes": 21720,
+      "content_type": "text/html"
+    }
+  ]
+}

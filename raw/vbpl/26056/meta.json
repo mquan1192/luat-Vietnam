@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "26056",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=26056",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "abe50a6df2aca7a19b96d37bf23a5636b725627a76de069cb9ee6c53d4c55347",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/10/2007",
+    "Ngày hiệu lực": "07/11/2007",
+    "Người ký": "Nguyễn Thanh Hoà",
+    "Số, ký hiệu": "21/2007/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn chi tiết một số điều của Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng và Nghị định số 126/2007/NĐ-CP ngày 01 tháng 8 năm 2007của Chính phủ quy định chi tiết và hướng dẫn một số điều của Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/26056/noi-dung.html",
+      "sha256": "abe50a6df2aca7a19b96d37bf23a5636b725627a76de069cb9ee6c53d4c55347",
+      "bytes": 63321,
+      "content_type": "text/html"
+    }
+  ]
+}

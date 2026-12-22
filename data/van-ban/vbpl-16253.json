@@ -1,0 +1,92 @@
+{
+  "id": "vbpl-16253",
+  "so_ky_hieu": "39/2006/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2006-04-21",
+  "ngay_hieu_luc": "2006-05-15",
+  "trich_yeu": "Về việc điều chỉnh địa giới hành chính, thành lập các xã thuộc các huyện Chư Sê, Kông Chro, Đak Đoa, Ia Grai và KBang, tỉnh Gia Lai",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16253",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "52a6a1dd2b2ce31596826da3160bc18f196e52c744c0f4832016892e1e7d8382",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/16253/noi-dung.html",
+        "sha256": "52a6a1dd2b2ce31596826da3160bc18f196e52c744c0f4832016892e1e7d8382",
+        "bytes": 8795,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/39-2006-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 39/2006/NĐ-CP",
+        "Ngày 21 tháng 4 năm 2006",
+        "NGHỊ ĐỊNH",
+        "Về việc điều chỉnh địa giới hành chính, thành lập các xã thuộc các huyện Chư Sê, Kông Chro, Đak Đoa, Ia Grai và KBang, tỉnh Gia Lai",
+        "____________________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ và Ủy ban nhân dân tỉnh Gia Lai,",
+        "NGHỊ ĐỊNH"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay điều chỉnh địa giới hành chính; thành lập các xã thuộc các huyện Chư Sê, Kông Chro, Đak Đoa, Ia Grai và KBang, tỉnh Gia Lai như sau:",
+        "1. Thành lập xã Ia BLứ thuộc huyện Chư Sê trên cơ sở 19.114,50 ha diện tích tự nhiên và 4.688 nhân khẩu của xã Ia Le. Xã Ia Blứ có 19.114,50 ha diện tích tự nhiên và 4.688 nhân khẩu. Địa giới hành chính xã Ia BLứ: Đông giáp xã Ia Le; Tây giáp huyện Chư Prông; Nam giáp tỉnh Đắck Lắk; Bắc giáp các xã Ia Ko, Ia Phang, Nhơn Hòa. Sau khi điều chỉnh địa giới hành chính thành lập xã Ia BLứ, xã Ia Le còn lại 12.456,50 ha diện tích tự nhiên và 7.195 nhân khẩu.",
+        "2. Thành lập xã Đăk Pơ Pho thuộc huyện Kông Chro trên cơ sở 5.305 ha diện tích tự nhiên và 2.054 nhân khẩu của xã Yang Trung. Xã Đăk Pơ Pho có 5.305 ha diện tích tự nhiên và 2.054 nhân khẩu. Địa giới hành chính xã Đăk Pơ Pho: Đông giáp xã Yang Trung; Tây giáp huyện Mang Yang; Nam giáp xã Chơ Long; Bắc giáp các xã Chư Krêy, An Trung/ Sau khi điều chỉnh địa giới chính thành lập xã Đăk Pơ Pho, xã Yang Trung còn lại 4.700 ha diện tích tự nhiên và 2.185 nhân khẩu.",
+        "3. Thành lập xã Đắk Kơ Ning thuộc huyện Kông Chro trên cơ sở 3.553 ha diện tích tự nhiên và 740 nhân khẩu của xã Yang Nam, 9.869,20 ha diện tích tự nhiên và 1.503 nhân khẩu của xã SRó. - Xã Yang Nam còn lại 13.366 ha diện tích tự nhiên và 3.507 nhân khẩu. - Xã SRó còn lại 20.976,40 ha diện tích tự nhiên và 2.679 nhân khẩu",
+        "4. Thành lập xã HNol thuộc huyện Đak Đoa trên cơ sở 4.685 ha diện tích tự nhiên và 2.211 nhân khẩu của xã Trang. Xã HNol có 4.685 ha diện tích tự nhiên và 2.211 nhân khẩu. Địa giới hành chính xã HNol: Đông giáp huyện Mang Yang; Tây giáp xã Glar; Nam giáp xã Trang; Bắc giáp xã Kơ Dang. Sau khi điều chỉnh địa giới hành chính thành lập HNol, xã Trang còn lại 5.525 ha diện tích tự nhiên và 4.054 nhân khẩu.",
+        "5. Thành lập xã Ia Bă thuộc huyện Ia Grai trên cơ sở 11.212,05 ha diện tích tự nhiên và 5.905 nhân khẩu của xã Ia Hrung. Xã Ia Bă có 11.212,05 ha diện tích tự nhiên và 5.905 nhân khẩu. Địa giới hành chính xã Ia Bă: Đông giáp xã Ia Hrung; Tây giáp xã Ia Tô; Nam giáp thị trấn Ia Kha; Bắc giáp huyện Chư Păh. Sau khi điều chỉnh địa giới hành chính tàhnh lập xã Ia Bă, xã Ia Hrung còn lại 4.107,95 ha diện tích tự nhiên và 3.152 nhân khẩu.",
+        "6. Thành lập xã Ia Yok thuộc huyện Ia Grai trên cơ sở 2.642,71 ha diện tích tự nhiên và 8.246 nhân khẩu của xã Ia Sao. Xã Ia Yok có 2.642,71 ha diện tích tự nhiên và 8.246 nhân khẩu. Địa giới hành chính xã Ia Yok: Đông giáp xã Ia Sao; Tây giáp xã Ia Hrung và huyện Chư Păh; Nam giáp các xã Ia Hrung, Ia Dêr; Bắc giáp huyện Chư Păh. Sau khi điều chỉnh địa giới hành chính thành lập xã Ia Yok, xã Ia Sao còn lại 3.701,29 ha diện tích tự nhiên và 7.874 nhân khẩu.",
+        "7. Điều chỉnh 327 ha diện tích tự nhiên của xã Đông thuộc huyện KBang về thị trấn KBang quản lý.",
+        "8. Thành lập xã Đak Smar thuộc huyện KBang trên cơ sở 12.678,66 ha diện tích tự nhiên và 2.012 nhân khẩu của xã Đông. Xã Đak SMar có 12.678,66 ha diện tích tự nhiên và 2.012 nhân khẩu. Địa giới hành chính xã Đak SMar: Đông giáp tỉnh Bình Định; Tây giáp xã Lơ Ku; Nam giáp các xã Đông, Nghĩa An và thị trấn KBang; Bắc giáp xã Sơ Pai, Krong. Sau khi điều chỉnh địa giới hành chính, thành lập xã Đak SMark: - Thị trấn KBang có 2.087 ha diện tích tự nhiên và 13.510 nhân khẩu. - Xã Đông còn lại 3.597,84 ha diện tích tự nhiên và 4.948 nhân khẩu. - Xã Krong còn lại 31.281,50 ha diện tích tự nhiên và 4.012 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo. Mọi quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Bộ trưởng Bộ Nội vụ, Ủy ban nhân dân tỉnh Gia Lai và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "16253"
+  }
+}

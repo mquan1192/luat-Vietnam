@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "82346",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82346",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7d432f7fee502e98467227f178687d6987b16098f89aa2fb42819b8835ad7cf9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/11/1993",
+    "Ngày hiệu lực": "04/11/1993",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "85-TC/ĐT",
+    "Trích yếu": "Hướng dẫn việc sử dụng vốn vay đầu tư cho công trình đường ống dẫn Khí Bạch Hổ - Thủ Đức và công trình tuốc bin khí Bà Rịa và đường dây 220 KV Bà Rịa - Long Bình"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/82346/noi-dung.html",
+      "sha256": "7d432f7fee502e98467227f178687d6987b16098f89aa2fb42819b8835ad7cf9",
+      "bytes": 23503,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1595",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1595",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "560060b12815345a4362567e4fb6220f4a09a688623726481b19fb6534b00d05",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/12/1976",
+    "Ngày hiệu lực": "29/12/1976",
+    "Người ký": "Hồ Trúc",
+    "Số, ký hiệu": "36/GD-TT",
+    "Trích yếu": "Hướng dẫn xếp lương cho giáo viên phổ thông, công nhân, viên chức mới giải phóng được tuyển dụng chính thức"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1595/noi-dung.html",
+      "sha256": "560060b12815345a4362567e4fb6220f4a09a688623726481b19fb6534b00d05",
+      "bytes": 53703,
+      "content_type": "text/html"
+    }
+  ]
+}

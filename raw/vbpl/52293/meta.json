@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "52293",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=52293",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "45acf09ac4c35f2aec799ab8838c95e5c0d478980caf2fbd2dbc2e8fdc49eb94",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/03/2010",
+    "Ngày hiệu lực": "12/03/2010",
+    "Người ký": "Vũ Huy Hoàng",
+    "Số, ký hiệu": "10/CT-BCT",
+    "Trích yếu": "Về việc tăng cường công tác tiết kiệm điện năm 2010"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/52293/noi-dung.html",
+      "sha256": "45acf09ac4c35f2aec799ab8838c95e5c0d478980caf2fbd2dbc2e8fdc49eb94",
+      "bytes": 14554,
+      "content_type": "text/html"
+    }
+  ]
+}

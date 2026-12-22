@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25421",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25421",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6e57891b22567df289279d7c63617e85d9c466613fe3d5d6fd539495304018c3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/04/2008",
+    "Ngày hiệu lực": "05/05/2008",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "44/2008/NĐ-CP",
+    "Trích yếu": "Về sửa đổi, bổ sung một số điều của Nghị định số 198/2004/NĐ-CP ngày 03 tháng 12 năm 2004 của Chính phủ về thu tiền sử dụng đất"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25421/noi-dung.html",
+      "sha256": "6e57891b22567df289279d7c63617e85d9c466613fe3d5d6fd539495304018c3",
+      "bytes": 6166,
+      "content_type": "text/html"
+    }
+  ]
+}

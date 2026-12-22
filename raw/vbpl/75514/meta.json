@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75514",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75514",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "14f1ae70a3d694b54da354dcdb7ca8e5118444aaff1304dc2154eb4533fdaaa5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/11/1958",
+    "Ngày hiệu lực": "22/11/1958",
+    "Người ký": "Nguyễn Văn Vịnh, Nguyễn Xiển",
+    "Số, ký hiệu": "520-TT/LB",
+    "Trích yếu": "Hướng dẫn thi hành nghị định số 500-NĐ/LB của liên Bộ Quốc phòng – Tài chính - Cứu tế xã hội về vấn đề trợ cấp quân nhân tình nguyện ốm yếu cần cho phục viên mà không còn khả năng lao động"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75514/noi-dung.html",
+      "sha256": "14f1ae70a3d694b54da354dcdb7ca8e5118444aaff1304dc2154eb4533fdaaa5",
+      "bytes": 18522,
+      "content_type": "text/html"
+    }
+  ]
+}

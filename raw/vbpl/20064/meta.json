@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "20064",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=20064",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "06b654cac58e543eb0bd291e5d880319c448821d5608904f4e6feb8347442a22",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/03/2004",
+    "Ngày hiệu lực": "12/04/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "09/2004/CT-TTg",
+    "Trích yếu": "Về việc nâng cao năng lực và hiệu quả hoạt động của Ngân hàng Chính sách xã hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/20064/noi-dung.html",
+      "sha256": "06b654cac58e543eb0bd291e5d880319c448821d5608904f4e6feb8347442a22",
+      "bytes": 22952,
+      "content_type": "text/html"
+    }
+  ]
+}

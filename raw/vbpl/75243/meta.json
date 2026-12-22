@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75243",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75243",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f45ae38c4c45630fe934b1977394933d29fbb3dde479032d5311c19c326d2119",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/06/1963",
+    "Ngày hiệu lực": "07/06/1963",
+    "Người ký": "Nguyễn Thanh Sơn",
+    "Số, ký hiệu": "15-TC-TQD",
+    "Trích yếu": "quy định chi tiết thi hành quyết định số 40-cp ngày 08 tháng 04 năm 1963 của hội đồng chính phủ về việc bãi bỏ việc thu thuế doanh nghiệp vào các công trình kiến thiết cơ bản nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75243/noi-dung.html",
+      "sha256": "f45ae38c4c45630fe934b1977394933d29fbb3dde479032d5311c19c326d2119",
+      "bytes": 7533,
+      "content_type": "text/html"
+    }
+  ]
+}

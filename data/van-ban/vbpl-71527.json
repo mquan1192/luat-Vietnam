@@ -1,0 +1,98 @@
+{
+  "id": "vbpl-71527",
+  "so_ky_hieu": "28/2012/QH13",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2012-06-21",
+  "ngay_hieu_luc": "2012-06-21",
+  "trich_yeu": "Về bổ sung một số dự án sử dụng nguồn vốn trái phiếu Chính phủ giai đoạn 2011 – 2015",
+  "nguoi_ky": "Nguyễn Sinh Hùng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=71527",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "8c018088ef95bde45300656f563fb4d5dc2538afc3a77fd0bf73869b9227d84a",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/71527/noi-dung.html",
+        "sha256": "8c018088ef95bde45300656f563fb4d5dc2538afc3a77fd0bf73869b9227d84a",
+        "bytes": 10037,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/28-2012-qh13.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "QUỐC HỘI",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 28/2012/QH13",
+        "Hà Nội, ngày 21 tháng 06 năm 2012",
+        "NGHỊ QUYẾT",
+        "Về bổ sung một số dự án sử dụng nguồn vốn trái phiếu Chính phủ",
+        "giai đoạn 2011 – 2015",
+        "____________________",
+        "QUỐC HỘI",
+        "NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;",
+        "Căn cứ Luật tổ chức Quốc hội số 30/2001/QH10 đã được sửa đổi, bổ sung một số điều theo Luật số 83/2007/QH11; Luật ngân sách nhà nước số 01/2002/QH11; Nghị quyết số 10/2011/QH13 của Quốc hội về Kế hoạch phát triển kinh tế - xã hội 5 năm 2011 - 2015; Nghị quyết số 12/2011/QH13 của Quốc hội về kế hoạch vốn trái phiếu chính phủ giai đoạn 2011 - 2015;",
+        "Sau khi xem xét Tờ trình số 121/TTr-CP ngày 18 tháng 5 năm 2012 của Chính phủ; Báo cáo thẩm tra số 563/BC-UBTCNS13 ngày 18 tháng 5 năm 2012 của Ủy ban Tài chính - Ngân sách; ý kiến của các vị đại biểu Quốc hội và Báo cáo tiếp thu, giải trình số 175/BC-UBTVQH13 ngày 18 tháng 6 năm 2012 của",
+        "Ủy ban thường vụ Quốc hội về bổ sung một số dự án sử dụng nguồn vốn trái phiếu chính phủ giai đoạn 2011 - 2015;",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Bổ sung vào Danh mục các công trình, dự án sử dụng nguồn vốn trái phiếu chính phủ giai đoạn 2011 - 2015 các dự án sau:",
+        "1. Dự án Xây dựng cầu Năm Căn, tỉnh Cà Mau, thuộc Dự án đường Hồ Chí Minh;",
+        "2. Dự án cầu Kim Xuyên, tỉnh Tuyên Quang;",
+        "3. Dự án Ký túc xá sinh viên, trường Đại học Trà Vinh, tỉnh Trà Vinh;",
+        "4. Dự án Bệnh viện ung thư thành phố Đà Nẵng;",
+        "5. Năm dự án thành phần thuộc Dự án Đường ven biển tỉnh Ninh Thuận, bao gồm: Đường Ninh Chữ - Phan Rang, Đường Hiệp Kiết - Bình Tiên, Đường Vĩnh Hy - Ninh Chữ, Đường Mũi Dinh - Cà Ná, Cầu An Đông."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Giao Chính phủ:",
+        "1. Xây dựng phương án trình Ủy ban thường vụ Quốc hội xem xét, quyết định phân bổ vốn trái phiếu chính phủ giai đoạn 2011 - 2015 cho các dự án được quy định tại Điều 1 của Nghị quyết này;",
+        "2. Căn cứ mục tiêu, nguyên tắc, danh mục và tổng nguồn vốn trái phiếu chính phủ giai đoạn 2011 - 2015 đã được Quốc hội, Ủy ban thường vụ Quốc hội quyết định, triển khai thực hiện theo tiến độ, bảo đảm sử dụng vốn trái phiếu chính phủ đạt hiệu quả cao."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Ủy ban thường vụ Quốc hội, Ủy ban Tài chính - Ngân sách, Hội đồng Dân tộc, các Ủy ban khác của Quốc hội, các Đoàn đại biểu Quốc hội và các đại biểu Quốc hội theo chức năng, nhiệm vụ giám sát việc triển khai thực hiện phân bổ, sử dụng nguồn vốn trái phiếu chính phủ giai đoạn 2011 - 2015 cho các dự án được bổ sung theo quy định của Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Nghị quyết này đã được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khoá XIII, kỳ họp thứ 3 thông qua ngày 21 tháng 6 năm 2012./.",
+        "CHỦ TỊCH QUỐC HỘI",
+        "(Đã ký)",
+        "Nguyễn Sinh Hùng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "71527"
+  }
+}

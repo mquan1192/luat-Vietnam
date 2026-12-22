@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77629",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77629",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "07d4ef117470a293e63312b3f988f1eb1b7770b4dc000c6b8516900ba6fbb43a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nội thương",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/09/1971",
+    "Ngày hiệu lực": "01/09/1971",
+    "Người ký": "Lê Diệu Muội, Trịnh Văn Bính",
+    "Số, ký hiệu": "28-LB/TT",
+    "Trích yếu": "Hướng dẫn thi hành việc trợ cấp nhà ăn tập thể"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77629/noi-dung.html",
+      "sha256": "07d4ef117470a293e63312b3f988f1eb1b7770b4dc000c6b8516900ba6fbb43a",
+      "bytes": 20932,
+      "content_type": "text/html"
+    }
+  ]
+}

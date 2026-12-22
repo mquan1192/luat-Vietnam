@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "165143",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=165143",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b8827b7edd8353cd9b05cdf87a7190e4c14154e5b9d962519d896bc55242ee05",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/08/2023",
+    "Ngày hiệu lực": "20/10/2023",
+    "Người ký": "Nguyễn Hòa Bình",
+    "Số, ký hiệu": "02/2023/TT-TANDTC",
+    "Trích yếu": "hướng dẫn thi hành Điều 55 của Luật trách nhiệm bồi thường của Nhà nước về giải quyết yêu cầu bồi thường trong quá trình tố tụng hình sự, tố tụng hành chính tại Tòa án"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/165143/noi-dung.html",
+      "sha256": "b8827b7edd8353cd9b05cdf87a7190e4c14154e5b9d962519d896bc55242ee05",
+      "bytes": 25285,
+      "content_type": "text/html"
+    }
+  ]
+}

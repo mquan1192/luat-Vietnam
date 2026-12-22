@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "158962",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=158962",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0ea97d3190fb7da0c55ac478de8c636e2e0c786b5c8aa94e0463329b9503acda",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/12/2022",
+    "Ngày hiệu lực": "28/02/2023",
+    "Người ký": "Nguyễn Hoàng Hiệp",
+    "Số, ký hiệu": "27/2022/TT-BNNPTNT",
+    "Trích yếu": "Hướng dẫn xây dựng định mức kinh tế - kỹ thuật trong quản lý, khai thác công trình thủy lợi"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/158962/noi-dung.html",
+      "sha256": "0ea97d3190fb7da0c55ac478de8c636e2e0c786b5c8aa94e0463329b9503acda",
+      "bytes": 106573,
+      "content_type": "text/html"
+    }
+  ]
+}

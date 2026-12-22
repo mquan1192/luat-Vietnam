@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78584",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78584",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b23e3655a7aeffca25b07ab02eb66b8002e0d93292892e079d2e9b44187c94c7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/05/2005",
+    "Ngày hiệu lực": "20/05/2005",
+    "Người ký": "Cao Đức Phát",
+    "Số, ký hiệu": "27/2005/CT-BNN",
+    "Trích yếu": "Về việc tăng cường công tác đảm bảo an toàn hồ chứa trong mùa mưa lũ năm 2005 do Bộ Nông nghiệp và phát triển nông thôn ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78584/noi-dung.html",
+      "sha256": "b23e3655a7aeffca25b07ab02eb66b8002e0d93292892e079d2e9b44187c94c7",
+      "bytes": 8166,
+      "content_type": "text/html"
+    }
+  ]
+}

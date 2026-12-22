@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108376",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108376",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3ea352ce886447f2ca1725adbdfac70140ac48f47574109a9be9603e3c3d4995",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/11/1996",
+    "Ngày hiệu lực": "07/11/1996",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "71-TC/KBNN",
+    "Trích yếu": "hướng dẫn bổ sung việc thi hành Quyết định 17/TTg ngày 21/10/1992 của Thủ tướng Chính phủ về việc trả lại vàng bạc, tư trang tạm giữ cho một số đối tượng đã xử lý"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108376/noi-dung.html",
+      "sha256": "3ea352ce886447f2ca1725adbdfac70140ac48f47574109a9be9603e3c3d4995",
+      "bytes": 5449,
+      "content_type": "text/html"
+    }
+  ]
+}

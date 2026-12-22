@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107383",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107383",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "54dfdb17aea17668568a4f2f0c37c784c3adb8c576b5a265d2b528fc15d323f9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/05/1991",
+    "Ngày hiệu lực": "08/05/1991",
+    "Người ký": "Lý Tài Luận, Trần Chí Ðào",
+    "Số, ký hiệu": "31-TT/LB",
+    "Trích yếu": "Thông tư hướng dẫn quản lý kinh phí cho các chương trình mục tiêu của ngành giáo dục và đào tạo"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107383/noi-dung.html",
+      "sha256": "54dfdb17aea17668568a4f2f0c37c784c3adb8c576b5a265d2b528fc15d323f9",
+      "bytes": 13140,
+      "content_type": "text/html"
+    }
+  ]
+}

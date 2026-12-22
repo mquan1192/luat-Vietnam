@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "152662",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152662",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "31923183041071f9b40f41f4ec409dd271790614fc0f6d62d218d58e44827ac0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/12/2021",
+    "Ngày hiệu lực": "08/02/2022",
+    "Người ký": "Thượng tướng Lê Huy Vịnh",
+    "Số, ký hiệu": "169/2021/TT-BQP",
+    "Trích yếu": "Quy định về đăng ký, quản lý, sử dụng xe cơ giới, xe máy chuyên dùng trong Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/152662/noi-dung.html",
+      "sha256": "31923183041071f9b40f41f4ec409dd271790614fc0f6d62d218d58e44827ac0",
+      "bytes": 42287,
+      "content_type": "text/html"
+    }
+  ]
+}

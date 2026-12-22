@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22384",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22384",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "58b06122704166cd858671f6dc8ff963a836ad83243f887c0e926e51dc6fe0bf",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Pháp lệnh",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/05/2002",
+    "Ngày hiệu lực": "01/09/2002",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "41/2002/PL-UBTVQH10",
+    "Trích yếu": "Đối xử tối huệ quốc và đối xử quốc gia trong thương mại quốc tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22384/noi-dung.html",
+      "sha256": "58b06122704166cd858671f6dc8ff963a836ad83243f887c0e926e51dc6fe0bf",
+      "bytes": 35838,
+      "content_type": "text/html"
+    }
+  ]
+}

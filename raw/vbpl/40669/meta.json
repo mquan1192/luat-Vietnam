@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "40669",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=40669",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "18f0e11260d7a0251e7b0c9fa4cb0c008fffe5651c2c81138c11123e9c1bcc39",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/11/2008",
+    "Ngày hiệu lực": "14/11/2008",
+    "Người ký": "Võ Văn Quyền",
+    "Số, ký hiệu": "10966/ BCT-TTTN",
+    "Trích yếu": "hướng dẫn thực hiện TT số 10/2008/TT-BCT"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/40669/noi-dung.html",
+      "sha256": "18f0e11260d7a0251e7b0c9fa4cb0c008fffe5651c2c81138c11123e9c1bcc39",
+      "bytes": 10051,
+      "content_type": "text/html"
+    }
+  ]
+}

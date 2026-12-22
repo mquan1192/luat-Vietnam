@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25996",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25996",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "30d1b62f44e91d19712041d9004fc13ab8b01bb3106622208e176d3f931a83a1",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/12/2009",
+    "Ngày hiệu lực": "14/12/2009",
+    "Người ký": "Nguyễn Đồng Tiến",
+    "Số, ký hiệu": "24/2009/TT-NHNN",
+    "Trích yếu": "Quy định chi tiết thi hành việc hỗ trợ lãi suất đối với các tổ chức, cá nhân vay vốn trung, dài hạn Ngân hàng Phát triển Việt Nam và Quỹ đầu tư phát triển địa phương để thực hiện dự án đầu tư mới để phát triển sản xuất – kinh doanh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25996/noi-dung.html",
+      "sha256": "30d1b62f44e91d19712041d9004fc13ab8b01bb3106622208e176d3f931a83a1",
+      "bytes": 40962,
+      "content_type": "text/html"
+    }
+  ]
+}

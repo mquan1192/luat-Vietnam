@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "86091",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=86091",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5c2508ab1df89173607900e4d37648d4be356d4793db887fc40e0eb072e89d03",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/06/2013",
+    "Ngày hiệu lực": "07/06/2013",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "70/NQ-CP",
+    "Trích yếu": "Về quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất 5 năm kỳ đầu (2011 - 2015) tỉnh Nghệ An"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/86091/noi-dung.html",
+      "sha256": "5c2508ab1df89173607900e4d37648d4be356d4793db887fc40e0eb072e89d03",
+      "bytes": 188703,
+      "content_type": "text/html"
+    }
+  ]
+}

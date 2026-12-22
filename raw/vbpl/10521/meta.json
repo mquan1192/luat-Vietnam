@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10521",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10521",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a2b373e2ad30fb6c5616ea3b0f640be2cbfbb6c571e6b2d0b08c2a800ffbc58c",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/06/1993",
+    "Ngày hiệu lực": "26/06/1993",
+    "Người ký": "Nguyễn Khánh",
+    "Số, ký hiệu": "331/TTg",
+    "Trích yếu": "Về việc quản lý chất lượng sản phẩm rượu, bia, nước giải khát"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10521/noi-dung.html",
+      "sha256": "a2b373e2ad30fb6c5616ea3b0f640be2cbfbb6c571e6b2d0b08c2a800ffbc58c",
+      "bytes": 13392,
+      "content_type": "text/html"
+    }
+  ]
+}

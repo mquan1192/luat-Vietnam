@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "5771",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5771",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "dbf05a555141b2fc5f5e49bc708f0f3e8043e4e679fb0b12db03b9baa7ea1e2b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/07/2000",
+    "Ngày hiệu lực": "01/08/2000",
+    "Người ký": "Vũ Văn Ninh",
+    "Số, ký hiệu": "70/2000/TT-BTC",
+    "Trích yếu": "Hướng dẫn quyết toán vốn đầu tư"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/5771/noi-dung.html",
+      "sha256": "dbf05a555141b2fc5f5e49bc708f0f3e8043e4e679fb0b12db03b9baa7ea1e2b",
+      "bytes": 328766,
+      "content_type": "text/html"
+    }
+  ]
+}

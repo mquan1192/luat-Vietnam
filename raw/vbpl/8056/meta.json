@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8056",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8056",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ba3bfcd590290b8b1f2e5c557ab88c83285eb4f082edddd18f0a9d6282275adb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/04/1997",
+    "Ngày hiệu lực": "01/01/1997",
+    "Người ký": "Trần Đình Hoan",
+    "Số, ký hiệu": "15/LĐTBXH-TT",
+    "Trích yếu": "Hướng dẫn sử dụng sổ lương của doanh nghiệp Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8056/noi-dung.html",
+      "sha256": "ba3bfcd590290b8b1f2e5c557ab88c83285eb4f082edddd18f0a9d6282275adb",
+      "bytes": 13266,
+      "content_type": "text/html"
+    }
+  ]
+}

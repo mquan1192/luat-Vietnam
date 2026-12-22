@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "13929",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13929",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "de0c4f7e487d961b8564f8fc26f29e2f3d9584de1a296f83bff69fecfa462062",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/06/2007",
+    "Ngày hiệu lực": "30/07/2007",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "67/2007/TT-BTC",
+    "Trích yếu": "Hướng dẫn việc chuyển đổi các Trung tâm thẩm định giá, Trung tâm có chức năng hoạt động thẩm định giá sang hoạt động theo hình thức doanh nghiệp thẩm định giá"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/13929/noi-dung.html",
+      "sha256": "de0c4f7e487d961b8564f8fc26f29e2f3d9584de1a296f83bff69fecfa462062",
+      "bytes": 61197,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "166392",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=166392",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2a4ce15e208e97f02fbb7875eb269615e42b9b15c50a753e93b464a6fa6d67dd",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/03/2024",
+    "Ngày hiệu lực": "15/05/2024",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "26/2024/NĐ-CP",
+    "Trích yếu": "Quản lý hợp tác quốc tế về pháp luật và cải cách tư pháp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/166392/noi-dung.html",
+      "sha256": "2a4ce15e208e97f02fbb7875eb269615e42b9b15c50a753e93b464a6fa6d67dd",
+      "bytes": 58887,
+      "content_type": "text/html"
+    }
+  ]
+}

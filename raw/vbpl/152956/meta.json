@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "152956",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152956",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "258bf7f16ade9788a6f79e40d5473184ea5f40852e79e1de62d1c524f2015566",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/12/2021",
+    "Ngày hiệu lực": "27/02/2022",
+    "Người ký": "Nguyễn Trường Sơn",
+    "Số, ký hiệu": "31/2021/TT-BYT",
+    "Trích yếu": "quy định hoạt động điều dưỡng trong bệnh viện"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/152956/noi-dung.html",
+      "sha256": "258bf7f16ade9788a6f79e40d5473184ea5f40852e79e1de62d1c524f2015566",
+      "bytes": 76709,
+      "content_type": "text/html"
+    }
+  ]
+}

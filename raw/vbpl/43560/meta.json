@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "43560",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=43560",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f8234c555f71656332bda854ce7723bac37aa40bd3c14d2800142b6246f058d8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nông nghiệp và Công nghiệp thực phẩm, Tổng cục Quản lý ruộng đất",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/11/1993",
+    "Ngày hiệu lực": "10/11/1993",
+    "Người ký": "Phan Văn Dĩnh, Chu Văn Thỉnh, Ngô Thế Dân",
+    "Số, ký hiệu": "92-TT/LB",
+    "Trích yếu": "Thông tư hướng dẫn thi hành Nghị định số 73-CP ngày 25/10/1993 của Chính phủ quy định chi tiết việc phân hạng đất tính thuế sử dụng đất nông nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/43560/noi-dung.html",
+      "sha256": "f8234c555f71656332bda854ce7723bac37aa40bd3c14d2800142b6246f058d8",
+      "bytes": 36795,
+      "content_type": "text/html"
+    }
+  ]
+}

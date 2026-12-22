@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15116",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15116",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fa26f47a9848642be4f15887a371c788c50456964afa559ee015521008a970cd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/09/2006",
+    "Ngày hiệu lực": "16/10/2006",
+    "Người ký": "Cao Đức Phát",
+    "Số, ký hiệu": "73/2006/TT-BNN",
+    "Trích yếu": "Hướng dẫn nhiệm vụ, quyền hạn, tổ chức và biên chế của Thanh tra Nông nghiệp và phát triển nông thôn ở địa phương và của tổ chức thanh tra trong các cơ quan, đơn vị thuộc Bộ Nông nghiệp và Phát triển nông thôn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15116/noi-dung.html",
+      "sha256": "fa26f47a9848642be4f15887a371c788c50456964afa559ee015521008a970cd",
+      "bytes": 42938,
+      "content_type": "text/html"
+    }
+  ]
+}

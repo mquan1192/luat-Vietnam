@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15278",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15278",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "290c1a050b7fdd4c51b9b7ed57373a8c65b9e67df5c490efc01b93c0d012d100",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/08/2006",
+    "Ngày hiệu lực": "24/09/2006",
+    "Người ký": "Đỗ Hoàng Anh Tuấn, Trần Văn Nhung",
+    "Số, ký hiệu": "79/2006/TTLT/BTC-BGD",
+    "Trích yếu": "Hướng dẫn công tác quản lý tài chính đối với Đại hội Thể dục Thể thao sinh viên Đông Nam Á lần thứ XIII"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15278/noi-dung.html",
+      "sha256": "290c1a050b7fdd4c51b9b7ed57373a8c65b9e67df5c490efc01b93c0d012d100",
+      "bytes": 32609,
+      "content_type": "text/html"
+    }
+  ]
+}

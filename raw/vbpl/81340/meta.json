@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "81340",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=81340",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9802ff00ad32cb34a61e72235578b3f761d3aad43401c941610433412e48377c",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/01/2011",
+    "Ngày hiệu lực": "21/01/2011",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "1018/NQ-UBTVQH12",
+    "Trích yếu": "Công bố ngày bầu cử và thành lập Hội đồng bầu cử đại biểu Quốc hội khoá XIII và Hội đồng nhân dân các cấp nhiệm kỳ 2011 – 2016"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/81340/noi-dung.html",
+      "sha256": "9802ff00ad32cb34a61e72235578b3f761d3aad43401c941610433412e48377c",
+      "bytes": 13919,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND165077",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND165077",
+  "fetched_at": "2026-12-22T01:11:10.193899228Z",
+  "page_sha256": "98ff5499b75d69f1e63eb37865daa5208dcfc08146befd9c205394c2afff5188",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "23/02/2021",
+    "Ngày công bố": "12/03/2021",
+    "Ngày hiệu lực": "15/04/2021",
+    "Số, ký hiệu": "40/2021/AL",
+    "Trích yếu": "Về công nhận việc chuyển đổi quyền sử dụng đất trên thực tế",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "40-2021-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND165077",
+      "path": "raw/anle/TAND165077/40-2021-AL.pdf",
+      "sha256": "98ff5499b75d69f1e63eb37865daa5208dcfc08146befd9c205394c2afff5188",
+      "bytes": 287191,
+      "content_type": "application/pdf"
+    }
+  ]
+}

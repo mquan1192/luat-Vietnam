@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108556",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108556",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "03b323d11def6b4db6c869c26f7480836e32e1aa1ae1f93cb0da2afc6ad7c89b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/06/2008",
+    "Ngày hiệu lực": "09/07/2008",
+    "Người ký": "Phạm Sỹ Danh, Nguyễn Văn Đức",
+    "Số, ký hiệu": "47/2008/TTLT-BTC-BTNMT",
+    "Trích yếu": "Hướng dẫn sử dụng kinh phí cho hoạt động kiểm kê diện tích đất đang quản lý, sử dụng của các tổ chức được Nhà nước giao đất, cho thuê đất"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108556/noi-dung.html",
+      "sha256": "03b323d11def6b4db6c869c26f7480836e32e1aa1ae1f93cb0da2afc6ad7c89b",
+      "bytes": 26139,
+      "content_type": "text/html"
+    }
+  ]
+}

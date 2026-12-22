@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "44139",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=44139",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4c9c952725bfa9ba82f796286fab9f854be79c511dbacef5515a1a12521f9f79",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/07/2014",
+    "Ngày hiệu lực": "01/02/2015",
+    "Người ký": "Vũ Văn Tám",
+    "Số, ký hiệu": "22/2014/TT-BNNPTTN",
+    "Trích yếu": "Ban hành Quy chuẩn kỹ thuật Quốc gia về điều kiện nuôi thủy sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/44139/noi-dung.html",
+      "sha256": "4c9c952725bfa9ba82f796286fab9f854be79c511dbacef5515a1a12521f9f79",
+      "bytes": 7692,
+      "content_type": "text/html"
+    }
+  ]
+}

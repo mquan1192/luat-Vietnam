@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15115",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15115",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "732085f1487ec2b0a7103372bdc147195a79cb437d5f84dd80a302704437573b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/09/2006",
+    "Ngày hiệu lực": "16/10/2006",
+    "Người ký": "Cao Đức Phát",
+    "Số, ký hiệu": "74/2006/CT-BNN",
+    "Trích yếu": "Về việc triển khai thực hiện Chương trình hành động thực hiện Nghị quyết Đại hội Đảng lần thứ X của Ban cán sự Bộ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15115/noi-dung.html",
+      "sha256": "732085f1487ec2b0a7103372bdc147195a79cb437d5f84dd80a302704437573b",
+      "bytes": 6646,
+      "content_type": "text/html"
+    }
+  ]
+}

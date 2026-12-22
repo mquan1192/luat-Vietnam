@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9925",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9925",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c67dd0ff77067e0f66c417607573fd69536f884a41cebb733e4c40965668635a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/01/1995",
+    "Ngày hiệu lực": "21/01/1995",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "08/CP",
+    "Trích yếu": "Về việc thành lập thành phố Buôn Ma Thuột và điều chỉnh địa giới hành chính giữa thành phố với các huyện Cư Jút, Ea Súp, Krông Pắc thuộc tỉnh Đắk Lắc"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9925/noi-dung.html",
+      "sha256": "c67dd0ff77067e0f66c417607573fd69536f884a41cebb733e4c40965668635a",
+      "bytes": 12198,
+      "content_type": "text/html"
+    }
+  ]
+}

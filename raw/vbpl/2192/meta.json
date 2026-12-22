@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2192",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2192",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bd1a058d8505de2874ada0292df801332719697e794c19ed82eb816240c6af5f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Giáo dục",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/08/1989",
+    "Ngày hiệu lực": "14/08/1989",
+    "Người ký": "Lương Ngọc Toản, Lý Tài Luận",
+    "Số, ký hiệu": "16-TT/LB",
+    "Trích yếu": "Hướng dẫn thực hiện thu, chi quỹ học phí trong ngành giáo dục phổ thông"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2192/noi-dung.html",
+      "sha256": "bd1a058d8505de2874ada0292df801332719697e794c19ed82eb816240c6af5f",
+      "bytes": 11897,
+      "content_type": "text/html"
+    }
+  ]
+}

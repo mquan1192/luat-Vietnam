@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107685",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107685",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7f0614c3fe901efc4ed69a5e8fdc0dc5219f1da9e257854ede19fc41d8c0a54a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/04/1991",
+    "Ngày hiệu lực": "19/04/1991",
+    "Người ký": "Lý Tài Luận",
+    "Số, ký hiệu": "21-TC/HCVX",
+    "Trích yếu": "Thông tư quy định chế độ trợ cấp đối với cán bộ, công nhân viên chức nhà nước được cử đi dự các lớp huấn luyện, bồi dưỡng ngắn hạn từ 4 tháng trở xuống"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107685/noi-dung.html",
+      "sha256": "7f0614c3fe901efc4ed69a5e8fdc0dc5219f1da9e257854ede19fc41d8c0a54a",
+      "bytes": 5871,
+      "content_type": "text/html"
+    }
+  ]
+}

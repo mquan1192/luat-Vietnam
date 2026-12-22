@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23609",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23609",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "686db2fa498728375341b70de211d5f5e047287372623e55fc410fcf1e508cad",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/09/2009",
+    "Ngày hiệu lực": "14/11/2009",
+    "Người ký": "Trần Quốc Thắng",
+    "Số, ký hiệu": "22/2009/TT-BKHCN",
+    "Trích yếu": "Hướng dẫn trình tự, thủ tục đăng ký sản phẩm mới có khả năng gây mất an toàn thuộc trách nhiệm quản lý của Bộ Khoa học và Công nghệ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23609/noi-dung.html",
+      "sha256": "686db2fa498728375341b70de211d5f5e047287372623e55fc410fcf1e508cad",
+      "bytes": 36025,
+      "content_type": "text/html"
+    }
+  ]
+}

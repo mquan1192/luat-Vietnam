@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6020",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6020",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1b5054e93fc5003d417405199e734837d1d071e0a16ace4e55d93d5cbbbe4698",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/10/2000",
+    "Ngày hiệu lực": "02/10/2000",
+    "Người ký": "Nguyễn Văn Đẳng",
+    "Số, ký hiệu": "102/2000/TT-BNN-KL",
+    "Trích yếu": "Của Bộ Nông nghiệp và Phát triển nông thôn hướng dẫn lập dự toán cho các dự án theo dõi diễn biến rừng và đất lâm nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6020/noi-dung.html",
+      "sha256": "1b5054e93fc5003d417405199e734837d1d071e0a16ace4e55d93d5cbbbe4698",
+      "bytes": 127656,
+      "content_type": "text/html"
+    }
+  ]
+}

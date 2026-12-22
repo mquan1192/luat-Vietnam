@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25104",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25104",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "369b384cecf25017cb8e45f9ea427884ab6bf8d3aec3807f5a527be6076c6200",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/03/2010",
+    "Ngày hiệu lực": "06/05/2010",
+    "Người ký": "Nguyễn Xuân Cường",
+    "Số, ký hiệu": "08/2010/TT-BTNMT",
+    "Trích yếu": "Quy định việc xây dựng Báo cáo môi trường quốc gia, Báo cáo tình hình tác động môi trường của ngành, lĩnh vực và Báo cáo hiện trạng môi trường cấp tỉnh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25104/noi-dung.html",
+      "sha256": "369b384cecf25017cb8e45f9ea427884ab6bf8d3aec3807f5a527be6076c6200",
+      "bytes": 39067,
+      "content_type": "text/html"
+    }
+  ]
+}

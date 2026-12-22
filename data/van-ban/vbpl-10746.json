@@ -1,0 +1,56 @@
+{
+  "id": "vbpl-10746",
+  "so_ky_hieu": "104-TTg",
+  "loai": "Chỉ thị",
+  "co_quan": "Thủ tướng Chính phủ",
+  "ngay_ban_hanh": "1993-03-20",
+  "ngay_hieu_luc": "1993-03-20",
+  "trich_yeu": "Về mối quan hệ giữa các cấp chính quyền với Hội Cựu chiến binh Việt nam",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10746",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "81563fc2a0e66e4fb2afa23c57c7a3bd1f95deffe7ba9d90fc05b06b8198631f",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/10746/noi-dung.html",
+        "sha256": "81563fc2a0e66e4fb2afa23c57c7a3bd1f95deffe7ba9d90fc05b06b8198631f",
+        "bytes": 7634,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/chi-thi/104-ttg-1993.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| THỦ TƯỚNG CHÍNH PHỦ | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "| Số: 104-TTg | Hà Nội, ngày 20 tháng 3 năm 1993 |",
+        "CHỈ THỊ",
+        "VỀ MỐI QUAN HỆ GIỮA CÁC CẤP CHÍNH QUYỀN VỚI HỘI CỰU CHIẾN BINH VIỆT NAM",
+        "Ngày 18 tháng 12 năm 1989, Ban chấp hành Trung ương Đảng Cộng sản Việt Nam đã ra thông báo của Ban Bí thư (số 173-TB/TƯ) về thành lập Hội Cựu chiến binh Việt Nam.",
+        "Hội Cựu chiến binh Việt Nam là một đoàn thể quần chúng cách mạng do Đảng Cộng sản Việt Nam lãnh đạo, hoạt động chính trị xã hội trong khuôn khổ đường lối, chủ trương, chính sách của Đảng, Hiến pháp, pháp luật của Nhà nước và Điều lệ tổ chức của Hội, là thành viên của Mặt trận Tổ quốc Việt Nam.",
+        "Để phối hợp với các đoàn thể nhân dân trong khi thi hành nhiệm vụ của mình theo Điều 39 của Luật tổ chức Chính phủ ngày 30 tháng 9 năm 1992 và tạo điều kiện thuận lợi cho Hội Cựu chiến binh hoạt động, Thủ tướng Chính phủ chỉ thị cho các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ và Uỷ ban nhân dân các cấp thực hiện một số việc sau đây:",
+        "1. Phối hợp chặt chẽ với Hội Cựu chiến binh Việt Nam trong các hoạt động có liên quan đến các cựu chiến binh khi thực hiện chức năng, nhiệm vụ của mình. Đối với các phong trào quần chúng thực hiện các nhiệm vụ kinh tế, xã hội, an ninh, quốc phòng có liên quan đến chức năng, nhiệm vụ và lợi ích của Hội Cựu chiến binh Việt Nam, thì các cấp Chính quyền mời Hội tham gia góp ý kiến hoặc ra Nghị quyết liên tịch để tổ chức thực hiện.",
+        "2. Khi xây dựng pháp luật, chính sách, chế độ có liên quan đến Cựu chiến binh, thương binh, gia đình liệt sĩ, cần lấy ý kiến của Hội trước khi trình các cấp có thẩm quyền quyết định.",
+        "3. ý kiến đề xuất của Hội cựu chiến binh với Bộ, ngành nào, cấp nào thì các Bộ, ngành đó, cấp đó có trách nhiệm nghiên cứu, giải quyết và trả lời cho Hội. Khi vượt quá thẩm quyền mới trình lên cấp trên giải quyết.",
+        "4. Các cấp chính quyền có trách nhiệm thực hiện việc cung cấp thông tin, trụ sở làm việc. Bộ Tài chính và cơ quan tài chính các cấp cung cấp kinh phí và phương tiện làm việc cho các cấp hội như các đoàn thể chính trị xã hội khác.",
+        "5. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân các cấp chịu trách nhiệm thi hành Chỉ thị này./.",
+        "Võ Văn Kiệt",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "10746"
+  }
+}

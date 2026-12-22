@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75437",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75437",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "724dd2e3e5e7aa7eedffb228eba1e453b47bdcfa93c8d93603307658786191d4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/12/1958",
+    "Ngày hiệu lực": "23/12/1958",
+    "Người ký": "Nguyễn Thanh Sơn",
+    "Số, ký hiệu": "122-TC/HCP/P3",
+    "Trích yếu": "Về việc trả tiền công thải nam bộ và công phiếu kháng chiến nam bộ của bộ đội, cán bộ và đồng bào đã đem ra bắc"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75437/noi-dung.html",
+      "sha256": "724dd2e3e5e7aa7eedffb228eba1e453b47bdcfa93c8d93603307658786191d4",
+      "bytes": 23723,
+      "content_type": "text/html"
+    }
+  ]
+}

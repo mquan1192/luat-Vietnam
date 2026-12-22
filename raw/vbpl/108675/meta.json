@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108675",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108675",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d44f10584c3d14445a90ecafa053f13e06f3f39da407fc7b72f8c6d2717e7f4a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/12/1998",
+    "Ngày hiệu lực": "01/01/1999",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "179/1998/TT/BTC",
+    "Trích yếu": "hướng dẫn kế toán thuế giá trị gia tăng và thuế thu nhập doanh nghiệp áp dụng cho các doanh nghiệp hoạt động kinh doanh bảo hiểm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108675/noi-dung.html",
+      "sha256": "d44f10584c3d14445a90ecafa053f13e06f3f39da407fc7b72f8c6d2717e7f4a",
+      "bytes": 35276,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108165",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108165",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8eb873f0712f6b29dd78ab422c612ed8a857b82c8a61b672ad39bf45350dbf12",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Y tế, Ban Tổ chức - Cán bộ Chính phủ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/12/2001",
+    "Ngày hiệu lực": "01/07/2001",
+    "Người ký": "Nguyễn Trọng Điều, Trần Văn Tá, Trần Chí Liêm",
+    "Số, ký hiệu": "80/2001/TTLT/BTCCBCP-BTC-BYT",
+    "Trích yếu": "Hướng dẫn thực hiện quyết định số 97/2001/QĐ-TTg ngày 26/6/2001 của Thủ tướng Chính phủ về bổ sung chế độ phụ cấp đối với công chức, viên chức ngành y tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108165/noi-dung.html",
+      "sha256": "8eb873f0712f6b29dd78ab422c612ed8a857b82c8a61b672ad39bf45350dbf12",
+      "bytes": 6892,
+      "content_type": "text/html"
+    }
+  ]
+}

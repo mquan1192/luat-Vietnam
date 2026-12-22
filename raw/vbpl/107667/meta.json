@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107667",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107667",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "16a98b536068d7de13fa8e8f08b2528620dc618dd0427206165af483082e660b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/12/1998",
+    "Ngày hiệu lực": "18/12/1998",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "159/1998/TT-BTC",
+    "Trích yếu": "về việc hướng dẫn thực hiện giao hàng trả nợ Bungary"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107667/noi-dung.html",
+      "sha256": "16a98b536068d7de13fa8e8f08b2528620dc618dd0427206165af483082e660b",
+      "bytes": 6353,
+      "content_type": "text/html"
+    }
+  ]
+}

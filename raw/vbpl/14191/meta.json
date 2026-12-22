@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14191",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14191",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7d4950d4159c11feec68712302d2591629388cb579726dbd4144616b5bc77bc4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/06/2007",
+    "Ngày hiệu lực": "01/07/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "98/2007/NĐ-CP",
+    "Trích yếu": "Quy định về xử lý vi phạm pháp luật về thuế và cưỡng chế thi hành quyết định hành chính thuế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14191/noi-dung.html",
+      "sha256": "7d4950d4159c11feec68712302d2591629388cb579726dbd4144616b5bc77bc4",
+      "bytes": 114603,
+      "content_type": "text/html"
+    }
+  ]
+}

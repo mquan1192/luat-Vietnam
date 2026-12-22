@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "152937",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152937",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "814efd273e3c11e503d0abcef4f9ef387388f151fb91ae8f49fe99b988091254",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp, Viện trưởng Viện kiểm sát nhân dân tối cao, Tòa án nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/12/2021",
+    "Ngày hiệu lực": "25/02/2022",
+    "Người ký": "Mai Lương Khôi, Nguyễn Duy Giảng, Nguyễn Trí Tuệ",
+    "Số, ký hiệu": "12/2021/TTLT-BTP-VKSNDTC-TANDTC",
+    "Trích yếu": "Quy định về phối hợp trong thống kê thi hành án dân sự, theo dõi thi hành án hành chính liên ngành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/152937/noi-dung.html",
+      "sha256": "814efd273e3c11e503d0abcef4f9ef387388f151fb91ae8f49fe99b988091254",
+      "bytes": 44558,
+      "content_type": "text/html"
+    }
+  ]
+}

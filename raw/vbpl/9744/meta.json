@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9744",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9744",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0a6af906345def2a061cf2ed1b7b58418d8ee91f82c72521c23a8cd5ef654b14",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/05/1995",
+    "Ngày hiệu lực": "31/05/1995",
+    "Người ký": "Vũ Mộng Giao",
+    "Số, ký hiệu": "41/TC-TCT",
+    "Trích yếu": "Hướng dẫn tạm thời thi hành Quyết định số 763/TTg ngày 19-12-1994 của Chính phủ về một số chính sách đối với kinh tế hợp tác xã"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9744/noi-dung.html",
+      "sha256": "0a6af906345def2a061cf2ed1b7b58418d8ee91f82c72521c23a8cd5ef654b14",
+      "bytes": 12659,
+      "content_type": "text/html"
+    }
+  ]
+}

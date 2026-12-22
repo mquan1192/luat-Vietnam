@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "18054",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=18054",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "09b325cb5540f376dac9d01f2b0c78b70012f584875df199dccd24eaadd666f4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/06/2005",
+    "Ngày hiệu lực": "05/07/2005",
+    "Người ký": "Nguyễn Văn Liên",
+    "Số, ký hiệu": "04/2005/CT-BXD",
+    "Trích yếu": "Về việc tăng cường kiểm tra chất lượng các công trình được đầu tư bằng nguồn vốn ngân sách nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/18054/noi-dung.html",
+      "sha256": "09b325cb5540f376dac9d01f2b0c78b70012f584875df199dccd24eaadd666f4",
+      "bytes": 6229,
+      "content_type": "text/html"
+    }
+  ]
+}

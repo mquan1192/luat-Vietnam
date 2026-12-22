@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "139102",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=139102",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bfd801597b37af8e640fb0a36e1fcb6224c76f016cc1d471273cc2453559da1f",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/10/2019",
+    "Ngày hiệu lực": "01/12/2019",
+    "Người ký": "Nguyễn Hòa Bình",
+    "Số, ký hiệu": "07/2019/NQ-HĐTP",
+    "Trích yếu": "Hướng dẫn áp dụng một số quy định tại Điều 299 và Điều 300 của Bộ luật Hình sự"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/139102/noi-dung.html",
+      "sha256": "bfd801597b37af8e640fb0a36e1fcb6224c76f016cc1d471273cc2453559da1f",
+      "bytes": 17719,
+      "content_type": "text/html"
+    }
+  ]
+}

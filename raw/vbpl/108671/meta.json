@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108671",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108671",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e02ab1703b5f5da08e62b4f591b54cb4e668bfb43e130c8db59aeef44cb26bfc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/09/1964",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "18-TC-VP",
+    "Trích yếu": "hướng dẫn việc làm dự trừ, sử dụng kính phí và quyết toán chỉ tiêu về khen thưởng thi đua thi hành nghị định số 80-cp ngày 13-5-1964 của hội đồng chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108671/noi-dung.html",
+      "sha256": "e02ab1703b5f5da08e62b4f591b54cb4e668bfb43e130c8db59aeef44cb26bfc",
+      "bytes": 20496,
+      "content_type": "text/html"
+    }
+  ]
+}

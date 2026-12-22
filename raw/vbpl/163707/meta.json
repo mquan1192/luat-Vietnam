@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "163707",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=163707",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c102d80a7a8d423865111c28e4fe859b1da44eeed1c87e34d86efc0c88c9e582",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/12/2023",
+    "Ngày hiệu lực": "22/01/2024",
+    "Người ký": "Nguyễn Văn Hùng",
+    "Số, ký hiệu": "15/2023/TT-BVHTTDL",
+    "Trích yếu": "quy định tổ chức và hoạt động của Hội đồng lựa chọn dự án sản xuất phim sử dụng ngân sách nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/163707/noi-dung.html",
+      "sha256": "c102d80a7a8d423865111c28e4fe859b1da44eeed1c87e34d86efc0c88c9e582",
+      "bytes": 45169,
+      "content_type": "text/html"
+    }
+  ]
+}

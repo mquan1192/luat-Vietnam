@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110858",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110858",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "30dc3a9dbaf7cfd18160a1602cdb2412fc610c660ce5839f7f81b200e416002d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/11/2013",
+    "Ngày hiệu lực": "16/12/2013",
+    "Người ký": "Vũ Thị Mai",
+    "Số, ký hiệu": "254/2013/TT-BTC",
+    "Trích yếu": "Quy định mức thu, chế độ thu, nộp, qụản lý và sử dụng phí thẩm định cấp giấy phép hoạt động và lệ phí cấp giấy phép hoạt động đối với cơ sở điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay thế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110858/noi-dung.html",
+      "sha256": "30dc3a9dbaf7cfd18160a1602cdb2412fc610c660ce5839f7f81b200e416002d",
+      "bytes": 12544,
+      "content_type": "text/html"
+    }
+  ]
+}

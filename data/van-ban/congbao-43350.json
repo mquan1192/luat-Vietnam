@@ -135,5 +135,10 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "5f630d60-6ee1-11f1-b4f0-9f9743ba89c3"
+  }
 }

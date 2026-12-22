@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108377",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108377",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ef38af089bf0d6e8aed691a3f9175c0fe149f480465355eaf7787d4627b693ee",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/03/1993",
+    "Ngày hiệu lực": "19/03/1993",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "22 - TC/KBNN",
+    "Trích yếu": "HƯớNG DẫN THI HàNH QUYếT ÐịNH Số 17-TTg NGàY 21/10/1992 CủA THủ TƯớNG CHíNH PHủ Về VIệC TRả LạI VàNG BạC, TƯ TRANG TạM GIữ CHO MộT Số ÐốI TƯợNG Ðã Xử Lý."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108377/noi-dung.html",
+      "sha256": "ef38af089bf0d6e8aed691a3f9175c0fe149f480465355eaf7787d4627b693ee",
+      "bytes": 32741,
+      "content_type": "text/html"
+    }
+  ]
+}

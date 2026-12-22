@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND292160",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND292160",
+  "fetched_at": "2026-12-22T01:10:17.869448315Z",
+  "page_sha256": "f51ff858573b77993a9b21ccca2933c4415461568211468060a9fa11dd70993b",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Hôn nhân & Gia đình",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "01/02/2023",
+    "Ngày công bố": "24/02/2023",
+    "Ngày hiệu lực": "27/03/2023",
+    "Số, ký hiệu": "61/2023/AL",
+    "Trích yếu": "Về chấm dứt việc nuôi con nuôi khi con nuôi chưa thành niên",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "61-2023-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND292160",
+      "path": "raw/anle/TAND292160/61-2023-AL.pdf",
+      "sha256": "f51ff858573b77993a9b21ccca2933c4415461568211468060a9fa11dd70993b",
+      "bytes": 289390,
+      "content_type": "application/pdf"
+    }
+  ]
+}

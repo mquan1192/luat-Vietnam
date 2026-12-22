@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21992",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21992",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "95d2b8f0f25d0c5ab8cd49fff7f6ef9f80a3fc556d9309ee8c0751de278ff809",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/11/2002",
+    "Ngày hiệu lực": "08/11/2002",
+    "Người ký": "Nguyễn Huy Hiệu, Vũ Văn Ninh",
+    "Số, ký hiệu": "163/2002/TTLT- BQP-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 116/2002/QĐ-TTg ngày 17/9/2002 của Thủ tướng Chính phủ về chế độ phụ cấp quản lý trại tạm giam, nhà tạm giữ thuộc Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21992/noi-dung.html",
+      "sha256": "95d2b8f0f25d0c5ab8cd49fff7f6ef9f80a3fc556d9309ee8c0751de278ff809",
+      "bytes": 9432,
+      "content_type": "text/html"
+    }
+  ]
+}

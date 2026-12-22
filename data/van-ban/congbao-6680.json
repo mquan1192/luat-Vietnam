@@ -451,7 +451,7 @@
     {
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "26/2009/NĐ-CP",
-      "id": "vanban-88025"
+      "id": "vbpl-12291"
     },
     {
       "loai": "bai_bo_mot_phan",
@@ -501,5 +501,11 @@
       "id": "congbao-33813"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2025-12-15",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "51578"
+  }
 }

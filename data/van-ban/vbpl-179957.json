@@ -1,0 +1,109 @@
+{
+  "id": "vbpl-179957",
+  "so_ky_hieu": "217/2025/QH15",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2025-06-26",
+  "ngay_hieu_luc": "2025-06-26",
+  "trich_yeu": "Về miễn, hỗ trợ học phí đối với trẻ em mầm non, học sinh phổ thông, người học chương trình giáo dục phổ thông trong cơ sở giáo dục thuộc hệ thống giáo dục quốc dân",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=179957",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "8a91c7322c6a281426fc6569923f966e26961f0fa96854193f31cd5069c4409e",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/179957/noi-dung.html",
+        "sha256": "8a91c7322c6a281426fc6569923f966e26961f0fa96854193f31cd5069c4409e",
+        "bytes": 7870,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/217-2025-qh15.md",
+  "so_dieu": 5,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| QUỐC HỘI ------- | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- |",
+        "Nghị quyết số: 217/2025/QH15",
+        "NGHỊ QUYẾT",
+        "Về miền, hỗ trợ học phí đối với trẻ em mầm non,",
+        "học sinh phổ thông, người học chương trình giáo dục phổ thông",
+        "trong cơ sở giáo dục thuộc hệ thống giáo dục quốc dân",
+        "QUỐC HỘI",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 203/2025/QH15;",
+        "Căn cứ Luật Tổ chức Quốc hội số 57/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 65/2020/QH14 và Luật số 62/2025/QH15;",
+        "Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15;",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Phạm vi điều chỉnh",
+      "noi_dung": [
+        "Nghị quyết này quy định miễn, hỗ trợ học phí đối với trẻ em mầm non, học sinh phổ thông, người học chương trình giáo dục phổ thông là công dân Việt Nam, người gốc Việt Nam chưa xác định được quốc tịch đang sinh sống tại Việt Nam trong cơ sở giáo dục thuộc hệ thống giáo dục quốc dân."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Chính sách miễn, hỗ trợ học phí",
+      "noi_dung": [
+        "1. Miễn học phí đối với trẻ em mầm non, học sinh phổ thông, người học chương trình giáo dục phổ thông trong cơ sở giáo dục công lập.",
+        "2. Hỗ trợ học phí đối với trẻ em mầm non, học sinh phổ thông, người học chương trình giáo dục phổ thông trong cơ sở giáo dục dân lập, tư thục. Mức hỗ trợ học phí do Hội đồng nhân dân tỉnh, thành phố trực thuộc trung ương quyết định theo khung học phí do Chính phủ quy định nhưng không vượt mức thu học phí của cơ sở giáo dục dân lập, tư thục."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Kinh phí thực hiện",
+      "noi_dung": [
+        "1. Kinh phí thực hiện chính sách miễn, hỗ trợ học phí do ngân sách nhà nước bảo đảm theo quy định của pháp luật về phân cấp quản lý ngân sách.",
+        "2. Ngân sách trung ương hỗ trợ đối với các địa phương chưa cân đối được ngân sách để thực hiện chính sách miễn, hỗ trợ học phí theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "Tổ chức thực hiện",
+      "noi_dung": [
+        "1. Chính phủ chỉ đạo, hướng dẫn tổ chức thực hiện Nghị quyết này.",
+        "2. Quốc hội, Ủy ban Thường vụ Quốc hội, Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam, Hội đồng Dân tộc, các Ủy ban của Quốc hội, các Đoàn đại biểu Quốc hội và đại biểu Quốc hội, Hội đồng nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn của mình, giám sát việc thực hiện Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "Hiệu lực thi hành",
+      "noi_dung": [
+        "Nghị quyết này có hiệu lực thi hành từ ngày được Quốc hội thông qua và áp dụng từ năm học 2025 - 2026."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Nghị quyết này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV, kỳ họp thứ 9 thông qua ngày 26 tháng 6 năm 2025.",
+        "CHỦ TỊCH QUỐC HỘI",
+        "(Đã ký)",
+        "Trần Thanh Mẫn"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "179957"
+  }
+}

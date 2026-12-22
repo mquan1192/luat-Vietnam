@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107992",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107992",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a7a3e4618336f4b2c0fe68bedaff6c640699d6fe37ad6cad520d3efd874be57e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/12/1986",
+    "Ngày hiệu lực": "30/06/1986",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "46-TTLB/NHNN",
+    "Trích yếu": "Thông tư hướng dẫn việc quản lý vốn lưu động của các xí nghiệp quốc doanh theo Quyết định số 76-HÐBT ngày 26-6-1986 của Hội đồng Bộ trưởng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107992/noi-dung.html",
+      "sha256": "a7a3e4618336f4b2c0fe68bedaff6c640699d6fe37ad6cad520d3efd874be57e",
+      "bytes": 12208,
+      "content_type": "text/html"
+    }
+  ]
+}

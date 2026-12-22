@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "107874",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107874",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3def6249d139b6df989b703726f0ed32484c2adddfa8008fe94d214c52a00c5c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/08/2004",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "78/2004/TT/BTC",
+    "Trích yếu": "Circular guiding the management of withdrawal of Official Development Assisstance (ODA) capital (&lt;font color=\"red\"&gt;Content Attached&lt;/font&gt;)"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107874/noi-dung.html",
+      "sha256": "3def6249d139b6df989b703726f0ed32484c2adddfa8008fe94d214c52a00c5c",
+      "bytes": 62879,
+      "content_type": "text/html"
+    }
+  ]
+}

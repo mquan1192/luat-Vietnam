@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "169428",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=169428",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d3da772059ba7fe1751b6cfd122593a198cd50b10cd9d13487485583bc272367",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/07/2024",
+    "Ngày hiệu lực": "10/09/2024",
+    "Người ký": "Cao Anh Tuấn",
+    "Số, ký hiệu": "52/2024/TT-BTC",
+    "Trích yếu": "Bãi bỏ một số Thông tư của Bộ trưởng Bộ Tài chính trong lĩnh vực thuế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/169428/noi-dung.html",
+      "sha256": "d3da772059ba7fe1751b6cfd122593a198cd50b10cd9d13487485583bc272367",
+      "bytes": 8757,
+      "content_type": "text/html"
+    }
+  ]
+}

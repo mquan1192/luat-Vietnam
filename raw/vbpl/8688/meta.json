@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8688",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8688",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a414c34f7c7ef6e8b42d118bf12e44ff731f8524ffbde51faecd4413bcc7e73c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công nghiệp, Bộ Khoa học, Công nghệ và Môi trường",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/02/1997",
+    "Ngày hiệu lực": "16/03/1997",
+    "Người ký": "Lê Quốc Khánh, Chu Tuấn Nhạ",
+    "Số, ký hiệu": "01/TTLT/CN-KCM",
+    "Trích yếu": "Hướng dẫn thi hành chỉ thị của Thủ tướng Chính phủ về đình chỉ sản xuất, sử dụng chất hoạt động bề mặt dodecyl benzene sunfonic axit (gọi tắt là DBSA) trong công nghiệp chất tẩy rửa tổng hợp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8688/noi-dung.html",
+      "sha256": "a414c34f7c7ef6e8b42d118bf12e44ff731f8524ffbde51faecd4413bcc7e73c",
+      "bytes": 8432,
+      "content_type": "text/html"
+    }
+  ]
+}

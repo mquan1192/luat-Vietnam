@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "46962",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=46962",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d980caaf8ac2fee651775cbf8541af633076efc2689af15dbcdc396dd8f57238",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/07/2013",
+    "Ngày hiệu lực": "15/08/2013",
+    "Người ký": "Nguyễn Thanh Long",
+    "Số, ký hiệu": "18/2013/TT-BYT",
+    "Trích yếu": "Quy định về vị trí, thiết kế, điều kiện cơ sở vật chất, kỹ thuật, thiết bị của các cơ sở khám bệnh, chữa bệnh truyền nhiễm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/46962/noi-dung.html",
+      "sha256": "d980caaf8ac2fee651775cbf8541af633076efc2689af15dbcdc396dd8f57238",
+      "bytes": 44188,
+      "content_type": "text/html"
+    }
+  ]
+}

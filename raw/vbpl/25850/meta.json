@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25850",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25850",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d4e3887bf60e81da683023309912023fbe27481b6af61951c90b8ff90f7bfc26",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2009",
+    "Ngày hiệu lực": "14/02/2010",
+    "Người ký": "Nguyễn Quân",
+    "Số, ký hiệu": "23/2009/TT-BKHCN",
+    "Trích yếu": "Quy định việc sử dụng thống nhất dấu chất lượng đối với mũ bảo hiểm cho người đi mô tô, xe máy"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25850/noi-dung.html",
+      "sha256": "d4e3887bf60e81da683023309912023fbe27481b6af61951c90b8ff90f7bfc26",
+      "bytes": 30265,
+      "content_type": "text/html"
+    }
+  ]
+}

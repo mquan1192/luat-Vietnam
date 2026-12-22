@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21886",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21886",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bbd38ee0b9594054f0aece05e969d8875407687a831dfcf80dfac9b200f3354f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Uỷ ban Trung ương Mặt trận Tổ quốc Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/01/2002",
+    "Ngày hiệu lực": "25/01/2002",
+    "Người ký": "Nguyễn Sinh Hùng, Trần Văn Đăng",
+    "Số, ký hiệu": "02/2002/TTLT/BTC-MTTW",
+    "Trích yếu": "Hướng dẫn công tác quản lý tài chính thực hiện \"Cuộc vận động Toàn dân đoàn kết xây dựng đời sống văn hóa ở khu dân cư\" và các cuộc vận động quyên góp do ủy ban Trung ương Mặt trận Tổ quốc Việt Nam phát động."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21886/noi-dung.html",
+      "sha256": "bbd38ee0b9594054f0aece05e969d8875407687a831dfcf80dfac9b200f3354f",
+      "bytes": 35810,
+      "content_type": "text/html"
+    }
+  ]
+}

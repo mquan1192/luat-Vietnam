@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22041",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22041",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b088768d754169998d175af453615ebf666fe386a10fbbcb6f090716daca44c5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/12/2001",
+    "Ngày hiệu lực": "12/01/2001",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "104/2001/TT-BTC",
+    "Trích yếu": "hướng dẫn sửa đổi điểm 1, phần IV Thông tư số 85/1998/TT-BTC ngày 25/6/1998 của Bộ Tài chính về hướng dẫn Quy chế quản lý tài chính bảo hiểm xã hội Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22041/noi-dung.html",
+      "sha256": "b088768d754169998d175af453615ebf666fe386a10fbbcb6f090716daca44c5",
+      "bytes": 4530,
+      "content_type": "text/html"
+    }
+  ]
+}

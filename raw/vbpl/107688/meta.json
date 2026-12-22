@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107688",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107688",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7f9c12a8894295d549279ab3b8bffca1f84ea62459187c41ec344346891930cb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công nghiệp, Bộ Tài chính, Tổng cục Hải quan, Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/04/1998",
+    "Ngày hiệu lực": "31/12/1997",
+    "Người ký": "Lê Huy Côn, Nguyễn Văn Cầm, Nguyễn Xuân Quang, Vũ Mộng Giao",
+    "Số, ký hiệu": "53/1998/TTLT-TC-TM-CN-TCHQ",
+    "Trích yếu": "Thông tư hướng dẫn thi hành Nghị định 107/1997/NÐ-CP ngày 5/11/1997 của CP về ban hành danh mục hàng hoá và thuế xuất nhập khẩu để thực hiện chương trình giảm thuế hàng nhập khẩu từ các nước Cộng đồng Châu Âu (EU) cho năm 1998-2001"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107688/noi-dung.html",
+      "sha256": "7f9c12a8894295d549279ab3b8bffca1f84ea62459187c41ec344346891930cb",
+      "bytes": 36126,
+      "content_type": "text/html"
+    }
+  ]
+}

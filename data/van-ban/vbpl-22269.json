@@ -1,0 +1,90 @@
+{
+  "id": "vbpl-22269",
+  "so_ky_hieu": "75/2002/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2002-08-30",
+  "ngay_hieu_luc": "2003-01-01",
+  "trich_yeu": "Về việc điều chỉnh mức thuế môn bài",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22269",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "cd082840cbaa604b46c97766471ef113f2f06c2cce7bca07b589af0164dbaf32",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/22269/noi-dung.html",
+        "sha256": "cd082840cbaa604b46c97766471ef113f2f06c2cce7bca07b589af0164dbaf32",
+        "bytes": 5989,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/75-2002-nd-cp-vbpl-22269.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 75/2002/NĐ-CP",
+        "Ngày 30 tháng 8 năm 2002",
+        "NGHỊ ĐỊNH CỦA CHÍNH PHỦ",
+        "Về việc điều chỉnh mức thuế môn bài",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Căn cứ Điều lệ thuế công thương nghiệp ban hành kèm theo Quyết định số 200/NQ-TVQH ngày 18 tháng 01 năm 1966 của ủy ban Thường vụ Quốc hội; Pháp lệnh ngày 03 tháng 3 năm 1989 của Hội đồng Nhà nước sửa đổi, bổ sung một số điều trong các Pháp lệnh, Điều lệ về thuế công nghiệp và thuế hàng hoá; Nghị quyết số 473/NQ-HĐNN ngày 10 tháng 9 năm 1991 của Hội đồng Nhà nước về thuế môn bài và thuế sát sinh;",
+        "Căn cứ mức trượt giá từ năm 1996 đến nay;",
+        "Theo đề nghị của Bộ trưởng Bộ Tài chính,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Từ năm 2003 thuế môn bài áp dụng như sau:",
+      "noi_dung": [
+        "1. Các tổ chức kinh doanh nộp thuế môn bài theo 4 mức: 3.000.000 đồng, 2.000.000 đồng, 1.500.000 đồng, 1.000.000 đồng.",
+        "2. Hộ cá thể kinh doanh nộp thuế môn bài theo 6 mức: 1.000.000 đồng, 750.000 đồng, 500.000 đồng, 300.000 đồng, 100.000 đồng, 50.000 đồng.",
+        "Bộ Tài chính hướng dẫn cụ thể căn cứ tính thuế môn bài áp dụng cho các tổ chức kinh doanh và hộ cá thể kinh doanh theo các mức trên."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2003, thay thế các mức thuế môn bài quy định tại Nghị định số 52/CP ngày 09 tháng 9 năm 1996 của Chính phủ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "22269"
+  }
+}

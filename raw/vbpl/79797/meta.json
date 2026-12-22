@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79797",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79797",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f010b9980f50792fe4c5908010a421dd5efe316f9d7db6bef4b542b13ff64e7c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/04/1987",
+    "Ngày hiệu lực": "01/01/1987",
+    "Người ký": "Lê Danh",
+    "Số, ký hiệu": "27 TT/LB",
+    "Trích yếu": "Về việc lập, xét duyệt kế hoạch và quản lý vốn trong công tác quy hoạch xây dựng."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79797/noi-dung.html",
+      "sha256": "f010b9980f50792fe4c5908010a421dd5efe316f9d7db6bef4b542b13ff64e7c",
+      "bytes": 31815,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "37523",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=37523",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c39b448406d2423f07082e27c482ee4d826bcde8db6391ef2e002d53e632f59d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/10/2014",
+    "Ngày hiệu lực": "25/11/2014",
+    "Người ký": "Thượng tướng Trương Quang Khánh",
+    "Số, ký hiệu": "131/2014/TT-BQP",
+    "Trích yếu": "Quy chế quản lý kho vật chứng trong Quân đội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/37523/noi-dung.html",
+      "sha256": "c39b448406d2423f07082e27c482ee4d826bcde8db6391ef2e002d53e632f59d",
+      "bytes": 4382,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14311",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14311",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8c9c04388d06534d398cf9d95b3851735a31716cf1b631ad9cacf9b2a186a5e6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/12/2006",
+    "Ngày hiệu lực": "30/01/2007",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "113/2006/TT-BTC",
+    "Trích yếu": "Hướng dẫn một số nội dung về ngân sách nhà nước hỗ trợ phát triể ngành nghề nông thôn theo Nghị định số 66/2006/NĐ-CP ngày 07 tháng 7 năm 2006"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14311/noi-dung.html",
+      "sha256": "8c9c04388d06534d398cf9d95b3851735a31716cf1b631ad9cacf9b2a186a5e6",
+      "bytes": 25137,
+      "content_type": "text/html"
+    }
+  ]
+}

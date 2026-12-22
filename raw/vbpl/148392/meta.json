@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "148392",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=148392",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "50b93ee6476497d46cf3131f4a59c8ca7003be17c3091c5e18f21ce8295eab18",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/06/2021",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "107/2020/QH14",
+    "Trích yếu": "Về kéo dài thời hạn miễn thuế sử dụng đất nông nghiệp được quy định tại Nghị quyết số 55/2010/QH12 ngày 24 tháng 11 năm 2010 của Quốc hội về miễn, giảm thuế sử dụng đất nông nghiệp đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 28/2016/QH14 ngày 11 tháng 11 năm 2016 của Quốc hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/148392/noi-dung.html",
+      "sha256": "50b93ee6476497d46cf3131f4a59c8ca7003be17c3091c5e18f21ce8295eab18",
+      "bytes": 9385,
+      "content_type": "text/html"
+    }
+  ]
+}

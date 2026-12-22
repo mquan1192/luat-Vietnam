@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78575",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78575",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c9d9b7e3323b7208b74fc9474abc507e719a20ee8fa058948ed064938edbe65d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/03/1983",
+    "Ngày hiệu lực": "16/03/1983",
+    "Người ký": "Trần Tiêu",
+    "Số, ký hiệu": "08 TC/CNA",
+    "Trích yếu": "hướng dẫn thi hành quyết định số 39 - ct ngày 31/1/1983 của Chủ tịch Hội đồng Bộ trưởng về việc xét duyệt kết quả thực hiện kế hoạch nhà nước năm 1982."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78575/noi-dung.html",
+      "sha256": "c9d9b7e3323b7208b74fc9474abc507e719a20ee8fa058948ed064938edbe65d",
+      "bytes": 21738,
+      "content_type": "text/html"
+    }
+  ]
+}

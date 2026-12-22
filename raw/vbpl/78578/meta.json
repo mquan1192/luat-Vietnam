@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78578",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78578",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "06a8e2d8fd4cb481dbe3e8505cccb50e0bd9fffe4c9f179ac33d26feded228b9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Y tế",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/03/1983",
+    "Ngày hiệu lực": "01/04/1983",
+    "Người ký": "Đang cập nhật",
+    "Số, ký hiệu": "10-TT/LB",
+    "Trích yếu": "Về việc phân cấp quản lý tài chính đối với công tác sinh đẻ có kế hoạch, chống các bệnh xã hội, phòng và chống dịch, chống lụt bão và cấp cứu chiến thương ở địa phương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78578/noi-dung.html",
+      "sha256": "06a8e2d8fd4cb481dbe3e8505cccb50e0bd9fffe4c9f179ac33d26feded228b9",
+      "bytes": 16582,
+      "content_type": "text/html"
+    }
+  ]
+}

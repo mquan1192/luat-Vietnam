@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10573",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10573",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f1be0a2857b301c687e47e499c13cbc2b9be49b4a6ea2926fda56433c232842f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính, Ban Tổ chức - Cán bộ Chính phủ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/12/1993",
+    "Ngày hiệu lực": "01/01/1994",
+    "Người ký": "Trần Ðình Hoan, Phan Ngọc Tường, Hồ Tế",
+    "Số, ký hiệu": "33/LB-TT",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện chế độ phụ cấp thâm niên chức vụ bầu cử theo nhiệm kỳ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10573/noi-dung.html",
+      "sha256": "f1be0a2857b301c687e47e499c13cbc2b9be49b4a6ea2926fda56433c232842f",
+      "bytes": 16710,
+      "content_type": "text/html"
+    }
+  ]
+}

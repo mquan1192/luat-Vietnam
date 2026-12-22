@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9715",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9715",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "45acbf614583e626ecc9b1e921e86284e54d0ab3b549c08422ba08c4612f02fb",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/07/1995",
+    "Ngày hiệu lực": "17/07/1995",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "417-TTg",
+    "Trích yếu": "Về việc tiếp tục chấn chỉnh tổ chức, tăng cường quản lý, lập lại trật tự, đẩy mạnh sản xuất trong khai thác và kinh doanh than."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9715/noi-dung.html",
+      "sha256": "45acbf614583e626ecc9b1e921e86284e54d0ab3b549c08422ba08c4612f02fb",
+      "bytes": 17111,
+      "content_type": "text/html"
+    }
+  ]
+}

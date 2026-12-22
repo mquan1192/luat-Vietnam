@@ -1035,5 +1035,10 @@
       "id": "congbao-44623"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "37c68630-8037-11f1-b45e-3127ba599b1c"
+  }
 }

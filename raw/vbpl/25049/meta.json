@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25049",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25049",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ec333a18cd92ccc0134e508f5da1d12743d253e8337c24f1bdf68e678022d19e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/02/2010",
+    "Ngày hiệu lực": "29/03/2010",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "22/2010/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định số 100/2009/NĐ-CP ngày 03/11/2009 của Chính phủ quy định thu phụ thu đối với phần dầu lãi được chia của nhà thầu dầu khí khi giá dầu thô biến động tăng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25049/noi-dung.html",
+      "sha256": "ec333a18cd92ccc0134e508f5da1d12743d253e8337c24f1bdf68e678022d19e",
+      "bytes": 140269,
+      "content_type": "text/html"
+    }
+  ]
+}

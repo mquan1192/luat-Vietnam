@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "37701",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=37701",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e4836748fb36b5b327a5e96ee33ffaba2a6d61769a03747f776ecfdc7daa01f1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/07/2014",
+    "Ngày hiệu lực": "21/08/2014",
+    "Người ký": "Trương Chí Trung, Vũ Văn Tám",
+    "Số, ký hiệu": "88/2014/TTLT-BTC-BNNPTNT",
+    "Trích yếu": "Hướng dẫn chế độ quản lý, sử dụng và quyết toán kinh phí sự nghiệp thực hiện các nhiêm vụ, dự án thuộc Chương trình bảo vệ và phát triển nguồn lợi thủy sản đến năm 2020"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/37701/noi-dung.html",
+      "sha256": "e4836748fb36b5b327a5e96ee33ffaba2a6d61769a03747f776ecfdc7daa01f1",
+      "bytes": 31053,
+      "content_type": "text/html"
+    }
+  ]
+}

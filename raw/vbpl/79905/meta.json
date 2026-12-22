@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79905",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79905",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ee5c765b02993457aa75423bbc9e14b77bf9b2aef0643b33371f063a4c1181bd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/12/1987",
+    "Ngày hiệu lực": "11/12/1987",
+    "Người ký": "Lê Khả",
+    "Số, ký hiệu": "72 TT/LB",
+    "Trích yếu": "quy định chế độ khuyến khích thu gom hàng rơi vãi, vật tư phế liệu trên các tàu biển hoạt động tuyến nước ngoài"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79905/noi-dung.html",
+      "sha256": "ee5c765b02993457aa75423bbc9e14b77bf9b2aef0643b33371f063a4c1181bd",
+      "bytes": 27507,
+      "content_type": "text/html"
+    }
+  ]
+}

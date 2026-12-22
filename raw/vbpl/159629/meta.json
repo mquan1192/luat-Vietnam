@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "159629",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=159629",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e793b0bd7f198fd1705e1da1205a26a92ee89716feb5ac1f353467f5e22e46a5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/02/2023",
+    "Ngày hiệu lực": "24/03/2023",
+    "Người ký": "Cao Anh Tuấn",
+    "Số, ký hiệu": "08/2023/TT-BTC",
+    "Trích yếu": "Bãi bỏ Thông tư số 86/2016/TT-BTC ngày 20 tháng 06 năm 2016 của Bộ trưởng Bộ Tài chính hướng dẫn một số nội dung về Quỹ dự phòng rủi ro, bồi thường thiệt hại về môi trường theo quy định tại Nghị định số 19/2015/NĐ-CP ngày 14 tháng 02 năm 2015 của Chính phủ quy định chi tiết thi hành Luật Bảo vệ môi trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/159629/noi-dung.html",
+      "sha256": "e793b0bd7f198fd1705e1da1205a26a92ee89716feb5ac1f353467f5e22e46a5",
+      "bytes": 8079,
+      "content_type": "text/html"
+    }
+  ]
+}

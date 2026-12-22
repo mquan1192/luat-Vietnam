@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12005",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12005",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ed97db164706d17ba696ca6f9c335a20e5f02d80164ef1f68b639f85bbb30be5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thông tin và Truyền thông",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/05/2009",
+    "Ngày hiệu lực": "01/09/2009",
+    "Người ký": "Đỗ Quý Doãn",
+    "Số, ký hiệu": "18/2009/TT-BTTTT",
+    "Trích yếu": "Quy định một số yêu cầu về quản lý hoạt động cung cấp dịch vụ truyền hình cáp tương tự tại đầu cuối của người sử dụng dịch vụ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12005/noi-dung.html",
+      "sha256": "ed97db164706d17ba696ca6f9c335a20e5f02d80164ef1f68b639f85bbb30be5",
+      "bytes": 18580,
+      "content_type": "text/html"
+    }
+  ]
+}

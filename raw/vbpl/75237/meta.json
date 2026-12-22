@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75237",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75237",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d4a379adee5ad194d19c9403c89b7fde95e80b73ee7bf4ce5f18dee2b889d7f6",
+  "attrs": {
+    "Cơ quan ban hành": "Tổng Công đoàn Việt Nam, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/01/1963",
+    "Ngày hiệu lực": "22/01/1963",
+    "Người ký": "Trịnh Văn Bính, Trương Thị Mỹ",
+    "Số, ký hiệu": "01-TC-TVHC",
+    "Trích yếu": "Hướng dẫn việc quản lý thu chi nhà trẻ và việc chuyển kinh phí trợ cấp nhà trẻ sang tổng công đoàn việt nam quản lý"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75237/noi-dung.html",
+      "sha256": "d4a379adee5ad194d19c9403c89b7fde95e80b73ee7bf4ce5f18dee2b889d7f6",
+      "bytes": 27660,
+      "content_type": "text/html"
+    }
+  ]
+}

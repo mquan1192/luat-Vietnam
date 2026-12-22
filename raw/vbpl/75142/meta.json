@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75142",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75142",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "256ffcedd99a6f385b1d59508988982bad5748e465fabdd41da155c55e8c04ee",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/01/1957",
+    "Ngày hiệu lực": "26/01/1957",
+    "Người ký": "Nguyễn Kim Sơn",
+    "Số, ký hiệu": "15-TC/HCP",
+    "Trích yếu": "Về việc trả lương và phụ cấp của cán bộ đi sửa sai"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75142/noi-dung.html",
+      "sha256": "256ffcedd99a6f385b1d59508988982bad5748e465fabdd41da155c55e8c04ee",
+      "bytes": 15228,
+      "content_type": "text/html"
+    }
+  ]
+}

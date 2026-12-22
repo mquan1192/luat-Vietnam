@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108439",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108439",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3071514c1f450551c13e0eb0afac175e1fcb627c82b4b3b4ea143e110eabb4ce",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nội vụ, Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/08/1956",
+    "Người ký": "Phan Kế Toại, Trịnh Văn Bính, Lê Văn Hiến",
+    "Số, ký hiệu": "17-TT-LB",
+    "Trích yếu": "Thông tư về việc trả lương và phụ cấp cho quân nhân phục viên chuyển ngành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108439/noi-dung.html",
+      "sha256": "3071514c1f450551c13e0eb0afac175e1fcb627c82b4b3b4ea143e110eabb4ce",
+      "bytes": 22384,
+      "content_type": "text/html"
+    }
+  ]
+}

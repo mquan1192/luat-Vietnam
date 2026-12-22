@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25016",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25016",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c81a1c05e224bece181ab75ca29ddb70f88529956922fcaaca97a0fc5589b09b",
+  "attrs": {
+    "Cơ quan ban hành": "Thanh tra Chính phủ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/01/2010",
+    "Ngày hiệu lực": "16/03/2010",
+    "Người ký": "Trần Văn Truyền",
+    "Số, ký hiệu": "01/2010/TT-TTCP",
+    "Trích yếu": "Sửa đổi, bổ sung một số quy định tại Thông tư số 2442/2007/TT-TTCP ngày 13 tháng 11 năm 2007 của Thanh tra Chính phủ hướng dẫn thi hành một số điều của Nghị định số 37/2007/NĐ-CP ngày 09 tháng 3 năm 2007 của Chính phủ về minh bạch tài sản, thu nhập"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25016/noi-dung.html",
+      "sha256": "c81a1c05e224bece181ab75ca29ddb70f88529956922fcaaca97a0fc5589b09b",
+      "bytes": 41056,
+      "content_type": "text/html"
+    }
+  ]
+}

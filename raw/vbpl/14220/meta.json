@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14220",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14220",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "320bb37009300d40d0dfd21c325e671481daaac3bcd4f62badcb1cce2af4e511",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/01/2007",
+    "Ngày hiệu lực": "07/02/2007",
+    "Người ký": "Nguyễn Thị Hằng",
+    "Số, ký hiệu": "02/2007/TT-BLĐTBXH",
+    "Trích yếu": "Bổ sung, sửa đổi một số điểm của Thông tư số 07/2006/TT-BLĐTBXH ngày 26 tháng 7 năm 2006 của Bộ Lao động - Thương binh và Xã hội hướng dẫn về hồ sơ, lập hồ sơ thực hiện chế độ ưu đãi người có công với cách mạng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14220/noi-dung.html",
+      "sha256": "320bb37009300d40d0dfd21c325e671481daaac3bcd4f62badcb1cce2af4e511",
+      "bytes": 10122,
+      "content_type": "text/html"
+    }
+  ]
+}

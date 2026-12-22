@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "3710",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3710",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c4398b29abf69bb3b1f975e7f31776c74bc10968c10a5a581c60e18a747acbaa",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/09/1982",
+    "Ngày hiệu lực": "01/10/1982",
+    "Người ký": "Đào Thiện Thi",
+    "Số, ký hiệu": "19/LĐ-TT",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 117-HĐBT của Hội đồng Bộ trưởng ngày 15/7/1982 về việc ban hành bản danh mục số 1 các chức vụ viên chức Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/3710/noi-dung.html",
+      "sha256": "c4398b29abf69bb3b1f975e7f31776c74bc10968c10a5a581c60e18a747acbaa",
+      "bytes": 21021,
+      "content_type": "text/html"
+    }
+  ]
+}

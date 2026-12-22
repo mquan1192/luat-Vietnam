@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2657",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2657",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9e65cb3eb42fd3a6edd371b0794e28802461f8cde58e3be342f34b091eff2e6a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/08/1987",
+    "Ngày hiệu lực": "04/09/1987",
+    "Người ký": "Hoàng Thế Thiện",
+    "Số, ký hiệu": "6-LĐ/TBXH/TT",
+    "Trích yếu": "Về việc cấp, phát, sử dụng, thanh toán tiền chân tay giả và dụng cụ chỉnh hình"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2657/noi-dung.html",
+      "sha256": "9e65cb3eb42fd3a6edd371b0794e28802461f8cde58e3be342f34b091eff2e6a",
+      "bytes": 27631,
+      "content_type": "text/html"
+    }
+  ]
+}

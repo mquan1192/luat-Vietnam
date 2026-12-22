@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9515",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9515",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b9bc0b46c70dad37430e88f1471d0b7bd96c0dda7675d86ee94391ca30a50db6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Văn hoá và Thông tin",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/04/1995",
+    "Ngày hiệu lực": "25/04/1995",
+    "Người ký": "Tào Hữu Phùng, Lưu Trần Tiêu",
+    "Số, ký hiệu": "34/TT-LB",
+    "Trích yếu": "Hướng dẫn quản lý kinh phí sự nghiệp cho các chương trình mục tiêu ngành văn hoá"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9515/noi-dung.html",
+      "sha256": "b9bc0b46c70dad37430e88f1471d0b7bd96c0dda7675d86ee94391ca30a50db6",
+      "bytes": 14622,
+      "content_type": "text/html"
+    }
+  ]
+}

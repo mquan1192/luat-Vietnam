@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "86747",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=86747",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "be91c716c3986305e5f52110fd7768b1ee4eff5cdd53f66f1fbb8b9d9ddfd360",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/03/2011",
+    "Ngày hiệu lực": "14/03/2011",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "365/CT-TTg",
+    "Trích yếu": "Về thực hiện các biện pháp phòng, chống dịch bệnh gia súc, gia cầm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/86747/noi-dung.html",
+      "sha256": "be91c716c3986305e5f52110fd7768b1ee4eff5cdd53f66f1fbb8b9d9ddfd360",
+      "bytes": 11375,
+      "content_type": "text/html"
+    }
+  ]
+}

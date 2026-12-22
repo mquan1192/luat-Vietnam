@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10463",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10463",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7e71d55524e86492db7bae3e79c21d84cf21d8661c683162f64c48ae92560364",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/06/1993",
+    "Ngày hiệu lực": "01/04/1993",
+    "Người ký": "Trần Đình Hoan",
+    "Số, ký hiệu": "18/LĐTBXH-TT",
+    "Trích yếu": "Hướng dẫn chế độ trả lương làm thêm giờ và phụ cấp làm đêm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10463/noi-dung.html",
+      "sha256": "7e71d55524e86492db7bae3e79c21d84cf21d8661c683162f64c48ae92560364",
+      "bytes": 15264,
+      "content_type": "text/html"
+    }
+  ]
+}

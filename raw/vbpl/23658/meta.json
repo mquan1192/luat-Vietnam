@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23658",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23658",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "af46bf3b44dc1ef4c22f6770ebf5e9bdd528363993621acef39e9b6d02ca5d32",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/09/2009",
+    "Ngày hiệu lực": "15/09/2009",
+    "Người ký": "Trần Xuân Hà",
+    "Số, ký hiệu": "183/2009/TT-BTC",
+    "Trích yếu": "Hướng dẫn cấp bù lãi suất do thực hiện chính sách cho vay ưu đãi lãi suất theo chương trình hỗ trợ các huyện nghèo tại Nghị quyết số 30a/2008/NQ-CP ngày 27/12/2008 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23658/noi-dung.html",
+      "sha256": "af46bf3b44dc1ef4c22f6770ebf5e9bdd528363993621acef39e9b6d02ca5d32",
+      "bytes": 32283,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7123",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7123",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "11dd8dd15d8a27a3958ba47404bf3e3a1e529036e46ebbf519fd99b50e6a0429",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/03/1999",
+    "Ngày hiệu lực": "11/04/1999",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "15/1999/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính và thành lập thị trấn, xã của các huyện Kim Bôi, Mai Châu, Lạc Sơn và Yên Thủy, tỉnh Hòa Bình"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7123/noi-dung.html",
+      "sha256": "11dd8dd15d8a27a3958ba47404bf3e3a1e529036e46ebbf519fd99b50e6a0429",
+      "bytes": 7640,
+      "content_type": "text/html"
+    }
+  ]
+}

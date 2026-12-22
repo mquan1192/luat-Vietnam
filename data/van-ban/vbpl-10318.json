@@ -1,0 +1,86 @@
+{
+  "id": "vbpl-10318",
+  "so_ky_hieu": "54-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1994-06-28",
+  "ngay_hieu_luc": "1994-06-28",
+  "trich_yeu": "Về việc chia xã Đông Vĩnh Thành, phường Đông Vĩnh và xã Hưng Đông thuộc thành phố Vinh và chia xã Phú Thành thành xã Phú Thành và xã Hồng Thành, huyện Yên Thành, tỉnh Nghệ An",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10318",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "1d8af5badf42491e0cd74ec6680c0ae7e01aafec361949817da073fcfb26115b",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/10318/noi-dung.html",
+        "sha256": "1d8af5badf42491e0cd74ec6680c0ae7e01aafec361949817da073fcfb26115b",
+        "bytes": 9096,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/54-cp-1994.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 54-CP",
+        "Hà Nội ngày 28 tháng 6 năm 1994",
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 54-CP NGÀY 28-6-1994 VỀ VIỆC CHIA XÃ ĐÔNG VĨNH THÀNH, PHƯỜNG ĐÔNG VĨNH VÀ XÃ HƯNG ĐÔNG THUỘC THÀNH PHỐ VINH VÀ CHIA XÃ PHÚ THÀNH THÀNH XÃ PHÚ THÀNH VÀ XÃ HỒNG THÀNH, HUYỆN YẤN THÀNH, TỈNH NGHỆ AN",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Theo đề nghị của Chủ tịch Uỷ ban Nhân dân tỉnh Nghệ An và Bộ trưởng, Trưởng ban Ban tổ chức - Cán bộ Chính phủ;",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Nay chia xã Đông Vĩnh thuộc thành phố Vinh thành phường Đông Vĩnh, xã Hưng Đông và chia xã Phú Thành, huyện Yên Thành thành 2 xã Phú Thành và Hồng Thành, tỉnh Nghệ An như sau:",
+        "1. Chia xã Đông Vĩnh thuộc thành phố Vinh thành phường Đông Vĩnh và xã Hưng Đông.",
+        "-Phường Đông Vĩnh có diện tích tự nhiên 453,6 hécta; nhân khẩu 9.811.",
+        "Địa giới phường Đông Vĩnh: phía Đông giáp phường Lê Lợi và phường Đội Cung; phía Tây giáp xã Hưng Chính (huyện Hưng Nguyên); phía Nam giáp phường Cửa Nam; phía Bắc giáp xã Hưng Đông.",
+        "-Xã Hưng Đông có diện tích tự nhiên 596,4 héc ta, nhân khẩu 10.409.",
+        "Địa giới xã Hưng Đông : phía Đông giáp xã Huy Phú và phường Hà Huy Tập; phía Tây giáp xã Hưng Tây (huyện Hưng Nguyên); phía Nam giáp phường Đông Vĩnh và phường Lê Lợi; phía Bắc giáp xã Nghi Kim (huyện Nghi Lộc).",
+        "2. Chia xã Phú Thành thuộc huyện Yên Thành thành xã Phú Thành và xã Hồng Thành.",
+        "-Xã Phú Thành có diện tích tự nhiên 840 hécta, nhân khẩu 7.200.",
+        "Địa giới xã Phú Thành: phía Đông giáp các xã Diễn Thái và Diễn Liên (huyện Diễn Châu); phía Tây giáp xã Lăng Thành và xã Hậu Thành; phía Nam giáp xã Hợp Thành và xã Văn Thành; phía Bắc giáp xã Hồng Thành.",
+        "-Xã Hồng Thành có diện tích tự nhiên 703 hécta, nhân khẩu 6.873.",
+        "Địa giới xã Hồng Thành: phía Đông giáp xã Diễn Liên (huyện Diễn Châu); phía Tây giáp xã Mã Thành và xã Lăng Thành; phía Nam giáp xã Phú Thành; phía Bắc giáp xã Thọ Thành."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Nghị định này có hiệu lực kể từ ngày ký, những quy định trước đây trái với Nghị này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "- Chủ tịch Uỷ ban Nhân dân tỉnh Nghệ An và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này.",
+        "Võ Văn Kiệt",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "10318"
+  }
+}

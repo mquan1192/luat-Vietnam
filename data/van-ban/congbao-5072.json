@@ -368,5 +368,18 @@
     "Tài chính, thuế, ngân hàng",
     "Dân sự, gia đình, tư pháp"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "204/2025/NĐ-CP",
+      "id": "vbpl-179579"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2025-07-11",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "36937"
+  }
 }

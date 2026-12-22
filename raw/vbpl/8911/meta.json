@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8911",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8911",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d364909ae163e935a31227cbd4388408063f61eda9abce8c497bcfeae3c98fa2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/12/1996",
+    "Ngày hiệu lực": "06/12/1996",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "81-CP",
+    "Trích yếu": "Về việc đổi tên huyện Thanh Hưng thuộc tỉnh Đồng Tháp thành huyện Lấp Vò"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8911/noi-dung.html",
+      "sha256": "d364909ae163e935a31227cbd4388408063f61eda9abce8c497bcfeae3c98fa2",
+      "bytes": 6141,
+      "content_type": "text/html"
+    }
+  ]
+}

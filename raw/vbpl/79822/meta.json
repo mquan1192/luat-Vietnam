@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79822",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79822",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6039eefac4994df7fcb8c6a198187cf2651f23a5917abf8fb4d8e8dd7d3fb7b8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/08/1987",
+    "Ngày hiệu lực": "19/08/1987",
+    "Người ký": "Ngô Thiết Thạch",
+    "Số, ký hiệu": "41 TC/NTNT",
+    "Trích yếu": "Quy định về việc thanh toán vật tư, thiết bị nhập khẩu bằng vốn do Nhà nước ta vay nước ngoài năm 1987 qua IMEXCO và SEAPRODEX."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79822/noi-dung.html",
+      "sha256": "6039eefac4994df7fcb8c6a198187cf2651f23a5917abf8fb4d8e8dd7d3fb7b8",
+      "bytes": 24866,
+      "content_type": "text/html"
+    }
+  ]
+}

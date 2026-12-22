@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7822",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7822",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e1c3ce19183d7a8c4f82f00dd866e781c862f49be6b74b6fa203ba5df32769d9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/04/1998",
+    "Ngày hiệu lực": "17/04/1998",
+    "Người ký": "Vũ Mộng Giao",
+    "Số, ký hiệu": "42/1998/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Điều 4 Mục I Quyết định số 1179/1997/QĐ-TTg ngày 30/12/1997 của TTCP về một số chủ trương, biện pháp điều hành kế hoạch phát triển kinh tế xã hội và dự toán ngân sách Nhà nước năm 1998"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7822/noi-dung.html",
+      "sha256": "e1c3ce19183d7a8c4f82f00dd866e781c862f49be6b74b6fa203ba5df32769d9",
+      "bytes": 13195,
+      "content_type": "text/html"
+    }
+  ]
+}

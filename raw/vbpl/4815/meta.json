@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "4815",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=4815",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "54f93ec187584768855504af7f83008358f86b1376d8877a4cb30ec7f2960d0a",
+  "attrs": {
+    "Cơ quan ban hành": "Ban Tổ chức - Cán bộ Chính phủ, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/12/2000",
+    "Ngày hiệu lực": "18/10/2000",
+    "Người ký": "Đỗ Quang Trung, Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "73/2000/TTLT/BTCCBCP-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện chính sách tinh giản biên chế trong các cơ quan hành chính, đơn vị sự nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/4815/noi-dung.html",
+      "sha256": "54f93ec187584768855504af7f83008358f86b1376d8877a4cb30ec7f2960d0a",
+      "bytes": 66333,
+      "content_type": "text/html"
+    }
+  ]
+}

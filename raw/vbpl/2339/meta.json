@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2339",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2339",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "df1838c3356ffde1f95ac2dc5fdcd4ac88412b68f1e4dc31dab1b93a4d919bdb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/08/1988",
+    "Ngày hiệu lực": "01/04/1988",
+    "Người ký": "Ngô Thiết Thạch",
+    "Số, ký hiệu": "34/TCBH",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định số 30-HĐBT ngày 10-3-1988 của Hội đồng Bộ trưởng về chế độ bảo hiểm trách nhiệm dân sự của chủ xe cơ giới"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2339/noi-dung.html",
+      "sha256": "df1838c3356ffde1f95ac2dc5fdcd4ac88412b68f1e4dc31dab1b93a4d919bdb",
+      "bytes": 8820,
+      "content_type": "text/html"
+    }
+  ]
+}

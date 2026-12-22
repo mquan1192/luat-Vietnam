@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79717",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79717",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ab319500dbba742d80c77cbfc6d00f207475b1e15b3829c218bccd1b91edb734",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/02/1986",
+    "Ngày hiệu lực": "17/02/1986",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "36 LB/TC-NH",
+    "Trích yếu": "V/v Xử lý chênh lệch giá qua kiểm kê vật tư hàng hoá tồn kho 0 giờ ngày 1/10/1985"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79717/noi-dung.html",
+      "sha256": "ab319500dbba742d80c77cbfc6d00f207475b1e15b3829c218bccd1b91edb734",
+      "bytes": 35470,
+      "content_type": "text/html"
+    }
+  ]
+}

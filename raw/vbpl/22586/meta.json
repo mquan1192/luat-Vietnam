@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22586",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22586",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "399418b80b88fdecc53115c65943bc4c7412ae04c13eb587cdebc95bd962e40a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/03/2002",
+    "Ngày hiệu lực": "05/03/2002",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "02/2002/CT-BTC",
+    "Trích yếu": "Về việc tổ chức triển khai thực hiện chế độ kế toán ngân sách và tài chính xã"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22586/noi-dung.html",
+      "sha256": "399418b80b88fdecc53115c65943bc4c7412ae04c13eb587cdebc95bd962e40a",
+      "bytes": 12519,
+      "content_type": "text/html"
+    }
+  ]
+}

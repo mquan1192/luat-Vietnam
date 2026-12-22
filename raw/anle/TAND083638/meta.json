@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND083638",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND083638",
+  "fetched_at": "2026-12-22T01:11:34.971382033Z",
+  "page_sha256": "2a61c6516ffe0aa8051d9ba49494a80a3865dd80cf98e7c71e408e877dff0fb5",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Hình sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "22/08/2019",
+    "Ngày công bố": "09/09/2019",
+    "Ngày hiệu lực": "10/10/2019",
+    "Số, ký hiệu": "28/2019/AL",
+    "Trích yếu": "Án lệ số 28/2019/AL về tội “Giết người trong trạng thái tinh thần bị kích động mạnh”",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "28-2019-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND083638",
+      "path": "raw/anle/TAND083638/28-2019-AL.pdf",
+      "sha256": "2a61c6516ffe0aa8051d9ba49494a80a3865dd80cf98e7c71e408e877dff0fb5",
+      "bytes": 580163,
+      "content_type": "application/pdf"
+    }
+  ]
+}

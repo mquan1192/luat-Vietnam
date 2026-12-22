@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19259",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19259",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b4011b406fd8d04ce5aa50d945fa291b9a43355fa674c4376948be0642604841",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/12/2002",
+    "Ngày hiệu lực": "11/01/2003",
+    "Người ký": "Nguyễn Đình Liêu, Nguyễn Văn Đẳng",
+    "Số, ký hiệu": "147/2002/TTLT/BNNPTNT-BLĐTBXH",
+    "Trích yếu": "Về hướng dẫn một số điểm về việc xác nhận thương binh hoặc liệt sĩ đối với lực lượng kiểm lâm bị thương hoặc hy sinh trong khi làm nhiệm vụ bảo vệ rừng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19259/noi-dung.html",
+      "sha256": "b4011b406fd8d04ce5aa50d945fa291b9a43355fa674c4376948be0642604841",
+      "bytes": 27568,
+      "content_type": "text/html"
+    }
+  ]
+}

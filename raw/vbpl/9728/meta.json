@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9728",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9728",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "90015ffbf5c8d59fbf2334200dab464f19e05baea8271eb5df2cf16f5df213bc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hoá và Thông tin",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/12/1995",
+    "Ngày hiệu lực": "16/12/1995",
+    "Người ký": "Nguyễn Trung Kiên",
+    "Số, ký hiệu": "88/TT-ĐT",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ làm việc của cán bộ giảng dạy nghệ thuật trong các trường văn hóa nghệ thuật"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9728/noi-dung.html",
+      "sha256": "90015ffbf5c8d59fbf2334200dab464f19e05baea8271eb5df2cf16f5df213bc",
+      "bytes": 25682,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "134386",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=134386",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3ae787c4b65002147a0f832d516150cfe1edc5faf963405c4ffe51e89c252116",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/12/2014",
+    "Ngày hiệu lực": "12/02/2015",
+    "Người ký": "Cao Đức Phát",
+    "Số, ký hiệu": "54/2014/TT-BNNPTNT",
+    "Trích yếu": "Quy định về công nhận các tiêu chuẩn thực hành nông nghiệp tốt khác cho áp dụng để được hưởng chính sách hỗ trợ trong nông nghiệp, lâm nghiệp và thủy sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/134386/noi-dung.html",
+      "sha256": "3ae787c4b65002147a0f832d516150cfe1edc5faf963405c4ffe51e89c252116",
+      "bytes": 24960,
+      "content_type": "text/html"
+    }
+  ]
+}

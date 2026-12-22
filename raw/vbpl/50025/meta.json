@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "50025",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=50025",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "049a28c582d58e901241f7b79b47706510c3475024bdba1483696e65f292d6af",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/07/2014",
+    "Ngày hiệu lực": "15/07/2014",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "18/CT-TTg",
+    "Trích yếu": "Về việc tăng cường chỉ đạo thực hiện chương trình mục tiêu Quốc gia về xây dựng nông thôn mới"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/50025/noi-dung.html",
+      "sha256": "049a28c582d58e901241f7b79b47706510c3475024bdba1483696e65f292d6af",
+      "bytes": 27454,
+      "content_type": "text/html"
+    }
+  ]
+}

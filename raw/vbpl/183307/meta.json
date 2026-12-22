@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "183307",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=183307",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2f1c2b13b2168430e119c72e29226bb5c547723628ba584a66bf5434ab91d930",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/10/2025",
+    "Ngày hiệu lực": "20/11/2025",
+    "Người ký": "Nguyễn Mạnh Hùng",
+    "Số, ký hiệu": "21/2025/TT-BKHCN",
+    "Trích yếu": "Quy định về nội dung, trình tự phê duyệt quy hoạch kho số viễn thông, quy hoạch tài nguyên Internet và thực hiện việc phê duyệt quy hoạch"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/183307/noi-dung.html",
+      "sha256": "2f1c2b13b2168430e119c72e29226bb5c547723628ba584a66bf5434ab91d930",
+      "bytes": 38161,
+      "content_type": "text/html"
+    }
+  ]
+}

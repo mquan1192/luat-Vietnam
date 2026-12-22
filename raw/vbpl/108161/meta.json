@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108161",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108161",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "61a9308e4c08bacd00e052d7a341ce4a01507c5226839298640dd0aaef6aff3d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Ban Tài chính - Quản trị Trung ương",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/04/2004",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "225/2004/TTLT-BTCQTTW-BTC",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện chế độ chi hoạt động công tác đảng của tổ chức đảng các cấp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108161/noi-dung.html",
+      "sha256": "61a9308e4c08bacd00e052d7a341ce4a01507c5226839298640dd0aaef6aff3d",
+      "bytes": 267286,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108761",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108761",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "03869a7a70bb414278e33310bb5f7393a6e34f532d059af9be375fccc0e7047b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/12/1998",
+    "Ngày hiệu lực": "01/01/1999",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "185/1998/TT-BTC",
+    "Trích yếu": "hướng dẫn kế toán thuế giá trị gia tăng và thuế thu nhập doanh nghiệp của đơn vị HCSN"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108761/noi-dung.html",
+      "sha256": "03869a7a70bb414278e33310bb5f7393a6e34f532d059af9be375fccc0e7047b",
+      "bytes": 267181,
+      "content_type": "text/html"
+    }
+  ]
+}

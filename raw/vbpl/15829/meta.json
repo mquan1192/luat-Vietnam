@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15829",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15829",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f154816e402caa2607b545a5d96df9e8e5d00270f3ce4ecd06506c11fd3848af",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/07/2006",
+    "Ngày hiệu lực": "06/08/2006",
+    "Người ký": "Phạm Gia Khiêm",
+    "Số, ký hiệu": "23/2006/CT-TTg",
+    "Trích yếu": "Về việc tăng cường công tác y tế trong các trường học"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15829/noi-dung.html",
+      "sha256": "f154816e402caa2607b545a5d96df9e8e5d00270f3ce4ecd06506c11fd3848af",
+      "bytes": 20045,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "vbpl-72434",
+  "so_ky_hieu": "04/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2008-10-30",
+  "ngay_hieu_luc": "2008-11-14",
+  "trich_yeu": "Về việc điều chỉnh địa giới hành chính huyện Than Uyên để thành lập huyện Tân Uyên, tỉnh Lai Châu",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=72434",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "feb5795f44ca8a2d2bd94ec398ea1962e0052ee49e53831cd1d92685112a9b10",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/72434/noi-dung.html",
+        "sha256": "feb5795f44ca8a2d2bd94ec398ea1962e0052ee49e53831cd1d92685112a9b10",
+        "bytes": 10168,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/04-nd-cp-2008.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ Số: 04/NĐ-CP | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc Hà nội, ngày 30 tháng 10 năm 2008 |",
+        "NGHỊ ĐỊNH",
+        "Về việc điều chỉnh địa giới hành chính huyện Than Uyên",
+        "để thành lập huyện Tân Uyên, tỉnh Lai Châu",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ và Chủ tịch Uỷ ban nhân dân tỉnh Lai Châu,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Điều chỉnh địa giới hành chính huyện Than Uyên để thành lập huyện Tân Uyên, tỉnh Lai Châu như sau:",
+        "Thành lập huyện Tân Uyên thuộc tỉnh Lai Châu trên cơ sở điều chỉnh 90.326,75 ha diện tích tự nhiên và 42.221 nhân khẩu của huyện Than Uyên (bao gồm toàn bộ diện tích tự nhiên và nhân khẩu của các xã: Mường Khoa, Phúc Khoa, Nậm Sỏ, Nậm Cần, Thân Thuộc, Trung Đồng, Hố Mít, Pắc Ta, Tà Mít và trị trấn Tân Uyên).",
+        "Huyện Tân Uyên có 90.326,75 ha diện tích tự nhiên và 42.221 nhân khẩu, có 10 đơn vị hành chính trực thuộc, bao gồm các xã: Mường Khoa, Phúc Khoa, Nậm Sỏ, Nậm Cần, Thân Thuộc, Trung Đồng, Hố Mít, Pắc Ta, Tà Mít và thị trấn Tân Uyên.",
+        "Địa giới hành chính huyện Tân Uyên: Đông giáp huyện Sa Pa, tỉnh Lào Cai; tây giáp huyện Sìn Hồ, tỉnh Lai Châu; nam giáp huyện Than Uyên, tỉnh Lai Châu; bắc giáp huyện Tam Đường, tỉnh Lai Châu.",
+        "Sau khi điều chỉnh địa giới hành chính:",
+        "Huyện Than Uyên còn lại là: 79.680,50 ha diện tích tự nhiên và 53.338 nhân khẩu, có 12 đơn vị hành chính trực thuộc, bao gốm các xã: Pha Mu, Mường Mít, Phúc Than, Mường Than, Mường Cang, Hua Nà, Tà Hừa, Tà Gia, Tà Mung, Mường Kim, Khoen On và thị trấn Than Uyên.",
+        "Địa giới hành chính huyện Than Uyên: Đông giáp huyện Sa Pa, huyện Văn Bàn, tỉnh Lào Cai và huyện Mù Căng Chải, tỉnh Yên Bái; tây giáp huyện Quỳnh Nhai, tỉnh Sơn La; nam giáp huyện Mù Căng Chải, tỉnh Yên Bái và huyện Mường La, tỉnh Sơn La; bắc giáp huyện Tân Uyên, tỉnh Lai Châu.",
+        "Tỉnh Lai Châu có 911232,45 ha diện tích tự nhiên và 342797 nhân khẩu có 7 đơn vị hành chính trực thuộc, bao gồm các huyện: Tam Đường, Phong Thổ, Sìn Hồ, Mường Tè, Than Uyên, Tân Uyên và Thị xã Lai Châu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị đình này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Bộ trưởng Bộ Nội vụ, Chủ tịch Uy ban nhân dân tỉnh Lai Châu và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "T/M. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "72434"
+  }
+}

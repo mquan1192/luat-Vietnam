@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110240",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110240",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4831d038e70212e7ec65acfeefb13e5aa43435f691e81a516293267cb4900a43",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Thông tin và Truyền thông, Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/02/2012",
+    "Ngày hiệu lực": "01/04/2012",
+    "Người ký": "Nguyễn Thị Minh, Nguyễn Minh Hồng",
+    "Số, ký hiệu": "19/2012/TTLT-BTC - BKH&ĐT-BTTTT",
+    "Trích yếu": "Hướng dẫn quản lý và sử dụng kinh phí thực hiện Chương trình quốc gia về ứng dụng công nghệ thông tin trong hoạt động của cơ quan nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110240/noi-dung.html",
+      "sha256": "4831d038e70212e7ec65acfeefb13e5aa43435f691e81a516293267cb4900a43",
+      "bytes": 131099,
+      "content_type": "text/html"
+    }
+  ]
+}

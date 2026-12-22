@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "186677",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=186677",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "67ba5ddc9cf0c23f50467c3baaf8089ea99c5b2a23b37ce639db4b4009341d12",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/12/2025",
+    "Ngày hiệu lực": "12/12/2025",
+    "Người ký": "Thượng tướng Vũ Hải Sản",
+    "Số, ký hiệu": "141/2025/TT-BQP",
+    "Trích yếu": "Quy định một số nội dung về hoạt động đấu thầu trong phạm vi quản lý của Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/186677/noi-dung.html",
+      "sha256": "67ba5ddc9cf0c23f50467c3baaf8089ea99c5b2a23b37ce639db4b4009341d12",
+      "bytes": 130327,
+      "content_type": "text/html"
+    }
+  ]
+}

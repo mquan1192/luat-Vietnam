@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "186302",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=186302",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "07a250575bde03dc3d26d2f2ed1e4e220b4533ff2816c15050423231485b5c6a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2025",
+    "Ngày hiệu lực": "16/02/2026",
+    "Người ký": "Lê Công Thành",
+    "Số, ký hiệu": "91/2025/TT-BNNMT",
+    "Trích yếu": "Quy định nội dung công tác giám sát thi công Đề án thăm dò khoáng sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/186302/noi-dung.html",
+      "sha256": "07a250575bde03dc3d26d2f2ed1e4e220b4533ff2816c15050423231485b5c6a",
+      "bytes": 92828,
+      "content_type": "text/html"
+    }
+  ]
+}

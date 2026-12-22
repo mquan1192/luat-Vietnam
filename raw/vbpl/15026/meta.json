@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15026",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15026",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b91129d09c690a030a5d4297ba3d20150055a2c2584d267456db774fc2a6288c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/09/2006",
+    "Ngày hiệu lực": "21/10/2006",
+    "Người ký": "Lê Duy Đồng",
+    "Số, ký hiệu": "15/2006/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 181/2006/QĐ-TTg ngày 09/08/2006 của Thủ tướng Chính phủ về chế độ tiền lương đối với Tổng công ty Đầu tư và Kinh doanh vốn nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15026/noi-dung.html",
+      "sha256": "b91129d09c690a030a5d4297ba3d20150055a2c2584d267456db774fc2a6288c",
+      "bytes": 24056,
+      "content_type": "text/html"
+    }
+  ]
+}

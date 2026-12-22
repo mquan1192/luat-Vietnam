@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22475",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22475",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "247dc0e305f94439a916a9265f3d5c33c303a8ad6499168f595c48d6baea7e36",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/04/2002",
+    "Ngày hiệu lực": "26/04/2002",
+    "Người ký": "Vũ Văn Ninh",
+    "Số, ký hiệu": "39/2002/TT-BTC",
+    "Trích yếu": "Hướng dẫn quản lý , thanh toán vốn ngân sách nhà nước và vốn tín dụng đầu tư phát triển của nhà nước đầu tư xây dựng các cụm, tuyến dân cư vượt lũ vùng đồng bằng sông cửu long"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22475/noi-dung.html",
+      "sha256": "247dc0e305f94439a916a9265f3d5c33c303a8ad6499168f595c48d6baea7e36",
+      "bytes": 34428,
+      "content_type": "text/html"
+    }
+  ]
+}

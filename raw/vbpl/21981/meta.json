@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21981",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21981",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "31318c2668710495294c1219c557638de0852d0cb912c03f2d2aaf37588ee041",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2001",
+    "Ngày hiệu lực": "01/01/2002",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "109/2001/TT-BTC",
+    "Trích yếu": "Hướng dẫn kế toán tiếp nhận và sử dụng các khoản viện trợ không hoàn lại"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21981/noi-dung.html",
+      "sha256": "31318c2668710495294c1219c557638de0852d0cb912c03f2d2aaf37588ee041",
+      "bytes": 156004,
+      "content_type": "text/html"
+    }
+  ]
+}

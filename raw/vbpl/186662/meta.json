@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "186662",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=186662",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e4e75a2352292fa95d61c8851a588f9648ca57dd6ff0d7f4c9f96d55d2ff3c00",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/12/2025",
+    "Ngày hiệu lực": "24/12/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "114/2025/UBTVQH15",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành Luật Hoạt động giám sát của Quốc hội và Hội đồng nhân dân về hoạt động giám sát của Hội đồng nhân dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/186662/noi-dung.html",
+      "sha256": "e4e75a2352292fa95d61c8851a588f9648ca57dd6ff0d7f4c9f96d55d2ff3c00",
+      "bytes": 281184,
+      "content_type": "text/html"
+    }
+  ]
+}

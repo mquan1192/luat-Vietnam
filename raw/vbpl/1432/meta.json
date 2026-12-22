@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1432",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1432",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0031f749f889cd57459a5204dd5e3483a2b538d74fa6b6f64d3831897762f987",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thương binh và xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/04/1980",
+    "Ngày hiệu lực": "21/04/1980",
+    "Người ký": "Dương Quốc Chính",
+    "Số, ký hiệu": "393/TBXH",
+    "Trích yếu": "Hướng dẫn thi hành Nghị định số 351-CP ngày 25/9/1979 của Hội đồng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1432/noi-dung.html",
+      "sha256": "0031f749f889cd57459a5204dd5e3483a2b538d74fa6b6f64d3831897762f987",
+      "bytes": 41260,
+      "content_type": "text/html"
+    }
+  ]
+}

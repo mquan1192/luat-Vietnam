@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "173083",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=173083",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0fbfd14c6f3587d69cc43bb6b3f35977efff5d3026f9450ce7d267ab780d25c9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/12/2024",
+    "Ngày hiệu lực": "01/02/2024",
+    "Người ký": "Nguyễn Văn Hùng",
+    "Số, ký hiệu": "15/2024/TT-BVHTTDL",
+    "Trích yếu": "quy định về định mức kinh tế - kỹ thuật dịch vụ tập huấn chuyên môn, nghiệp vụ cho cộng tác viên thể dục, thể thao"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/173083/noi-dung.html",
+      "sha256": "0fbfd14c6f3587d69cc43bb6b3f35977efff5d3026f9450ce7d267ab780d25c9",
+      "bytes": 23036,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "147194",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=147194",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0afc78d65d62b890c2e491e26d5ad4e398515891ba09afdd7ba2394c7c278652",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/11/2020",
+    "Ngày hiệu lực": "15/01/2021",
+    "Người ký": "Nguyễn Trường Sơn",
+    "Số, ký hiệu": "21/2020/TT-BYT",
+    "Trích yếu": "hướng dẫn thực hành để cấp chứng chỉ hành nghề khám bệnh, chữa bệnh đa khoa đối với bác sỹ y khoa"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/147194/noi-dung.html",
+      "sha256": "0afc78d65d62b890c2e491e26d5ad4e398515891ba09afdd7ba2394c7c278652",
+      "bytes": 41312,
+      "content_type": "text/html"
+    }
+  ]
+}

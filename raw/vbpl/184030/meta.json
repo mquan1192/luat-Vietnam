@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "184030",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=184030",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "55aa166c0bb427101be27d7bb4e9e72889def58f1b581bee5b99375f899a0df0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/11/2025",
+    "Ngày hiệu lực": "15/01/2026",
+    "Người ký": "Trần Văn Thuấn",
+    "Số, ký hiệu": "45/2025/TT-BYT",
+    "Trích yếu": "bãi bỏ Thông tư 31/2015/TT-BYT quy định việc áp dụng chế độ bồi dưỡng, thời gian và số người thực hiện giám định đối với từng loại việc giám định pháp y, pháp y tâm thần"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/184030/noi-dung.html",
+      "sha256": "55aa166c0bb427101be27d7bb4e9e72889def58f1b581bee5b99375f899a0df0",
+      "bytes": 7539,
+      "content_type": "text/html"
+    }
+  ]
+}

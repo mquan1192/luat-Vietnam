@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8442",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8442",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8b26397bdf88fbe450f171627dfdd3fba74165d394e8af863e908753f90077d3",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/07/1997",
+    "Ngày hiệu lực": "21/07/1997",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "43/TC-TCNH",
+    "Trích yếu": "Hướng dẫn chế độ quản lý tài chính đối với Quỹ Đầu tư phát triển đô thị Thành phố Hồ Chí Minh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8442/noi-dung.html",
+      "sha256": "8b26397bdf88fbe450f171627dfdd3fba74165d394e8af863e908753f90077d3",
+      "bytes": 42719,
+      "content_type": "text/html"
+    }
+  ]
+}

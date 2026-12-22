@@ -90,5 +90,11 @@
     "Bộ máy nhà nước, cán bộ, công chức",
     "Giáo dục, khoa học, thông tin"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "het_tu": "2031-02-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "d5667220-4c33-11f1-9ea4-415bb9ec0888"
+  }
 }

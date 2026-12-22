@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "179614",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=179614",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "725a250a7d99640d4cf8963c7070c57469549fa03a62e477d05a156d40ef1be3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/06/2025",
+    "Ngày hiệu lực": "13/06/2025",
+    "Người ký": "Thượng tướng Võ Minh Lương",
+    "Số, ký hiệu": "45/2025/TT-BQP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 218/2013/TT-BQP ngày 19 năm 12 năm 2013 của Bộ trưởng Bộ Quốc phòng hướng dẫn khiếu nại và giải quyết khiếu nại trong Quân đội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/179614/noi-dung.html",
+      "sha256": "725a250a7d99640d4cf8963c7070c57469549fa03a62e477d05a156d40ef1be3",
+      "bytes": 14269,
+      "content_type": "text/html"
+    }
+  ]
+}

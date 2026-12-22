@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND104203",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND104203",
+  "fetched_at": "2026-12-22T01:11:17.968621965Z",
+  "page_sha256": "1b620cd5f14c1bafecb3a648d8b47e9861375a0fc6a6c1110e9ef18c7211221b",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Kinh doanh thương mại",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "05/02/2020",
+    "Ngày công bố": "25/02/2020",
+    "Ngày hiệu lực": "15/04/2020",
+    "Số, ký hiệu": "37/2020/AL",
+    "Trích yếu": "Án lệ số 37/2020/AL về hiệu lực của hợp đồng bảo hiểm tài sản trong trường hợp bên mua bảo hiểm đóng phí bảo hiểm sau khi kết thúc thời hạn đóng phí bảo hiểm",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "37-2020-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND104203",
+      "path": "raw/anle/TAND104203/37-2020-AL.pdf",
+      "sha256": "1b620cd5f14c1bafecb3a648d8b47e9861375a0fc6a6c1110e9ef18c7211221b",
+      "bytes": 387276,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21952",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21952",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "425e5e2d7508fafff69a5fbae3d9aa9778f3fd793a2e75fc028103d9502c289a",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/10/2002",
+    "Ngày hiệu lực": "15/10/2002",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "131/2002/NQ-UBTVQH10",
+    "Trích yếu": "Quy định một số điểm về việc thi hành Pháp lệnh Thẩm phán và hội thẩm Tòa án nhân dân, Pháp lệnh Kiểm sát viên Viện kiểm sát nhân dân."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21952/noi-dung.html",
+      "sha256": "425e5e2d7508fafff69a5fbae3d9aa9778f3fd793a2e75fc028103d9502c289a",
+      "bytes": 9541,
+      "content_type": "text/html"
+    }
+  ]
+}

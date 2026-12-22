@@ -1,0 +1,104 @@
+{
+  "id": "vbpl-12350",
+  "so_ky_hieu": "770/2009/UBTVQH12",
+  "loai": "Nghị quyết",
+  "co_quan": "Uỷ ban Thường vụ Quốc hội",
+  "ngay_ban_hanh": "2009-02-23",
+  "ngay_hieu_luc": "2009-03-01",
+  "trich_yeu": "Về việc bổ sung biên chế và số lượng thẩm phán của Tòa án nhân dân, Tòa án quân sự các cấp năm 2009 và năm 2010",
+  "nguoi_ky": "Nguyễn Phú Trọng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12350",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "99f2c8ef98af120167ec4a2ac50a87e7ab3d646f0719d5d4e06a37f34fa1ce0f",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/12350/noi-dung.html",
+        "sha256": "99f2c8ef98af120167ec4a2ac50a87e7ab3d646f0719d5d4e06a37f34fa1ce0f",
+        "bytes": 10105,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/770-2009-ubtvqh12.md",
+  "so_dieu": 4,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "UỶ BAN THƯỜNG VỤ QUỐC HỘI",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 770/2009/UBTVQH12",
+        "Ngày 23 tháng 2 năm 2009",
+        "NGHỊ QUYẾT",
+        "Về việc bổ sung biên chế và số lượng thẩm phán của Tòa án nhân dân, Tòa án quân sự các cấp năm 2009 và năm 2010",
+        "_____________________",
+        "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;",
+        "Căn cứ Luật tổ chức Tòa án nhân dân số 33/2002/QH10;",
+        "Căn cứ Pháp lệnh tổ chức Tòa án quân sự số 04/2002/PL-UBTVQH11;",
+        "Xét đề nghị của Chánh án Tòa án nhân dân tối cao,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Bổ sung 1.500 (một nghìn năm trăm) biên chế cho Tòa án nhân dân các cấp năm 2009 và năm 2010, trong đó có 508 (năm trăm linh tám) Thẩm phán Tòa án nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh. Tổng biên chế của Tòa án nhân dân các cấp là 13.524 (mười ba nghìn năm trăm hai mươi tư) người; trong đó có 5.436 (năm nghìn bốn trăm ba mươi sáu) Thẩm phán Tòa án nhân dân các cấp; cụ thể như sau:",
+        "1. Bổ sung 119 (một trăm mười chín) biên chế cho Tòa án nhân dân tối cao. Biên chế của Tòa án nhân dân tối cao là 722 (bảy trăm hai mươi hai) người. Giữ nguyên số lượng Thẩm phán Tòa án nhân dân tối cao là 120 (một trăm hai mươi) người theo quy định tại Nghị quyết số 716/2004/NQ-UBTVQH11 ngày 18 tháng 6 năm 2004 của Ủy ban Thường vụ Quốc hội.",
+        "2. Bổ sung 112 (một trăm mười hai) biên chế cho các Tòa án nhân dân tỉnh, thành phố trực thuộc Trung ương. Biên chế của Tòa án nhân dân tỉnh, thành phố trực thuộc Trung ương là 3.711 (ba nghìn bảy trăm mười một). Giữ nguyên số lượng Thẩm phán của Tòa án nhân dân tỉnh, thành phố trực thuộc Trung ương là 1.118 (một nghìn một trăm mười tám) người theo quy định tại Nghị quyết số 716/2004/NQ-UBTVQH11 ngày 18 tháng 6 năm 2004 của Ủy ban thường vụ Quốc hội.",
+        "3. Bổ sung 1.269 (một nghìn hai trăm sáu mươi chín) biên chế cho Tòa án nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh, trong đó có 508 (năm trăm linh tám) Thẩm phán. Biên chế của Tòa án nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh là 9.091 (chín nghìn không trăm chín mươi mốt) người, trong đó có 4.198 (bốn nghìn một trăm chín mươi tám) Thẩm phán."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Giữ nguyên biên chế Tòa án quân sự các cấp là 315 (ba trăm mười lăm) người, trong đó số lượng Thẩm phán Tòa án quân sự các cấp là 141 (một trăm bốn mươi mốt) người theo quy định tại Nghị quyết số 716/2004/NQ-UBTVQH11 ngày 18 tháng 6 năm 2004 của Ủy ban thường vụ Quốc hội, bao gồm:",
+        "1. Tòa án quân sự Trung ương là 54 (năm mươi tư) người, trong đó số lượng Thẩm phán Tòa án quân sự Trung ương là 19 (mười chín) người.",
+        "2. Tòa án quân sự quân khu và tương đương là 108 (một trăm linh tám) người, trong đó số lượng Thẩm phán Tòa án quân sự quân khu và tương đương là 54 (năm mươi tư) người.",
+        "3. Tòa án quân sự khu vực là 153 (một trăm năm mươi ba) người, trong đó số lượng Thẩm phán Tòa án quân sự khu vực là 68 (sáu mươi tám) người."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Việc thực hiện biên chế của Tòa án nhân dân và Tòa án quân sự các cấp quy định tại Điều 1 và Điều 2 của Nghị quyết này tại Điều 1 và Điều 2 của Nghị quyết này phải bảo đảm đúng cơ cấu chức danh, tiêu chuẩn và thủ tục tuyển dụng, bổ nhiệm theo quy định của pháp luật. Hàng năm, Tòa án nhân dân tối cao có trách nhiệm báo cáo tình hình thực hiện Nghị quyết trước Ủy ban nhân dân thường vụ Quốc hội."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "1. Nghị quyết này có hiệu lực từ ngày 01 tháng 03 năm 2009.",
+        "2. Chánh án Tòa án nhân dân tối cao, Bộ trưởng Bộ Quốc phòng trong phạm vi nhiệm vụ, quyền hạn của mình chịu trách nhiệm thi hành Nghị quyết này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "CHỦ TỊCH",
+        "(Đã ký)",
+        "Nguyễn Phú Trọng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "12350"
+  }
+}

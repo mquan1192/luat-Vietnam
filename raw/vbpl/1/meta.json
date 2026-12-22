@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b4a17587b2563446f1ff208e0d7f0f4157fc8282c4de9dfbb79bdf138f1321bd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/03/1950",
+    "Ngày hiệu lực": "27/03/1950",
+    "Người ký": "Nguyễn Văn Tạo",
+    "Số, ký hiệu": "24/LĐ-NĐ",
+    "Trích yếu": "Tổ chức các cơ quan Lao động địa phương liên khu và tỉnh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1/noi-dung.html",
+      "sha256": "b4a17587b2563446f1ff208e0d7f0f4157fc8282c4de9dfbb79bdf138f1321bd",
+      "bytes": 6989,
+      "content_type": "text/html"
+    }
+  ]
+}

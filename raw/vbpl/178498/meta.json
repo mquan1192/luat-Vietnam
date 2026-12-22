@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "178498",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=178498",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3b4a2e866f780bfc8dac4a9e212fd52e683d7d6e3ba668364dfe76579d871913",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Ngoại giao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/05/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Bùi Thanh Sơn",
+    "Số, ký hiệu": "01/2025/TT-BNG",
+    "Trích yếu": "Quy định chi tiết một số điều của Luật Lưu trữ thuộc phạm vi quản lý của Bộ Ngoại giao"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/178498/noi-dung.html",
+      "sha256": "3b4a2e866f780bfc8dac4a9e212fd52e683d7d6e3ba668364dfe76579d871913",
+      "bytes": 53987,
+      "content_type": "text/html"
+    }
+  ]
+}

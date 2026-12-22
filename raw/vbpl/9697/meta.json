@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9697",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9697",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fa9bd6601f995736aef8327c1c0a56c323cfa115d01910dab41c577fca0b1809",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/07/1995",
+    "Ngày hiệu lực": "03/07/1995",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "40-CP",
+    "Trích yếu": "Về trả nợ nước ngoài bằng hàng hoá và dịch vụ thu ngoại tệ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9697/noi-dung.html",
+      "sha256": "fa9bd6601f995736aef8327c1c0a56c323cfa115d01910dab41c577fca0b1809",
+      "bytes": 21865,
+      "content_type": "text/html"
+    }
+  ]
+}

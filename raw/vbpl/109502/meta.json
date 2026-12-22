@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "109502",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109502",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "80a07404d80b518d1ee80d844072c193dc0762d300fe1a8107faf8bd27b48669",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học, Công nghệ và Môi trường, Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/11/1998",
+    "Người ký": "Chu Hảo",
+    "Số, ký hiệu": "139/1998/TTLT-BTC-KHCNMT",
+    "Trích yếu": "liên tịch hướng dẫn chế độ thu và sử dụng phí thẩm định, lệ phí đăng ký hợp đồng chuyển giao công nghệ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109502/noi-dung.html",
+      "sha256": "80a07404d80b518d1ee80d844072c193dc0762d300fe1a8107faf8bd27b48669",
+      "bytes": 14971,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "39681",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=39681",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "26d8948a674566e63fc9b5b4407175cc885b119111051cf851fbbfb02b318908",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/07/2006",
+    "Ngày hiệu lực": "17/08/2007",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "84/2007/TT-BTC",
+    "Trích yếu": "Sửa đổi một số điểm của Thông tư số 18/2006/TT-BTC ngày 13/3/2006 của Bộ Tài chính hướng dẫn chế dộ kiểm soát chi đối với các cơ quan nhà nước thực hiện chế độ tự chủ, tự chịu trách nhiệm về sử dụng biên chế và kinh phí quản lý hành chính"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/39681/noi-dung.html",
+      "sha256": "26d8948a674566e63fc9b5b4407175cc885b119111051cf851fbbfb02b318908",
+      "bytes": 10557,
+      "content_type": "text/html"
+    }
+  ]
+}

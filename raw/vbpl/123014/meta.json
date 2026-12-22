@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "123014",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=123014",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "10bf3543ad329aea7568e25e815610c4e7e39bd5b1978169a7798e8a4256a6c9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/09/2008",
+    "Ngày hiệu lực": "11/03/2008",
+    "Người ký": "Huỳnh Thị Nhân",
+    "Số, ký hiệu": "20/2008/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn điều chỉnh lương hưu, trợ cấp bảo hiểm xã hội và trợ cấp hàng tháng đối với cán bộ xã đã nghỉ việc theo Nghị định số 101/2008/NĐ-CP ngày 12/9/2008 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/123014/noi-dung.html",
+      "sha256": "10bf3543ad329aea7568e25e815610c4e7e39bd5b1978169a7798e8a4256a6c9",
+      "bytes": 13733,
+      "content_type": "text/html"
+    }
+  ]
+}

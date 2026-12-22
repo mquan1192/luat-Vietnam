@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75219",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75219",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "abf0ec1d362bd1449e0a813ee364bbcb00c0397f86b4bdaa1faee387787d12b1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế, Bộ Tài chính, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/06/1962",
+    "Ngày hiệu lực": "29/06/1962",
+    "Người ký": "Vũ Văn Cẩn, Trịnh Văn Bính, Lê Tất Ðắc",
+    "Số, ký hiệu": "33-TT-LB",
+    "Trích yếu": "Thông tư về việc quy định và hướng dẫn thi hành chế độ đãi ngộ đối với cán bộ xã"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75219/noi-dung.html",
+      "sha256": "abf0ec1d362bd1449e0a813ee364bbcb00c0397f86b4bdaa1faee387787d12b1",
+      "bytes": 13031,
+      "content_type": "text/html"
+    }
+  ]
+}

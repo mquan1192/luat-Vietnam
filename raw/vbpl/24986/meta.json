@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24986",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24986",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "95f8bebe51aa04beb6aaca915d38289b76b925cd5e2f173a1a6555e903183cb1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/01/2010",
+    "Ngày hiệu lực": "01/02/2010",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "13/2010/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện mức thuế suất thuế nhập khẩu ưu đãi đối với một số mặt hàng thuộc nhóm 2710 tại Biểu thuế nhập khẩu ưu đãi"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24986/noi-dung.html",
+      "sha256": "95f8bebe51aa04beb6aaca915d38289b76b925cd5e2f173a1a6555e903183cb1",
+      "bytes": 6833,
+      "content_type": "text/html"
+    }
+  ]
+}

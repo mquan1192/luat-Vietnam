@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "184823",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=184823",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9fe783f61cf70c4dcf2b22c052378ef0ed90f661a8bbfd825ad91960c9846a34",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/11/2025",
+    "Ngày hiệu lực": "28/11/2025",
+    "Người ký": "Phạm Ngọc Thưởng",
+    "Số, ký hiệu": "24/2025/TT-BGDĐT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quy chế Cuộc thi nghiên cứu khoa học, kỹ thuật cấp quốc gia dành cho học sinh trung học cơ sở và trung học phổ thông ban hành kèm theo Thông tư số 06/2024/TT-BGDĐT ngày 10 tháng 4 năm 2024 của Bộ trưởng Bộ Giáo dục và Đào tạo."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/184823/noi-dung.html",
+      "sha256": "9fe783f61cf70c4dcf2b22c052378ef0ed90f661a8bbfd825ad91960c9846a34",
+      "bytes": 9571,
+      "content_type": "text/html"
+    }
+  ]
+}

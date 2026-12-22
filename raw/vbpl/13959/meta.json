@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "13959",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13959",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3eb8fc485b258718d338780b4cbd59c8383780df1509032af43d2b4f06686072",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/03/2007",
+    "Ngày hiệu lực": "23/04/2007",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "19/2007/TT-BTC",
+    "Trích yếu": "Hướng dẫn về quản lý, xử lý tang vật, phương tiện hết thời hạn tạm giữ bị tịch thu theo thủ tục hành chính và thu, nộp, quản lý, sử dụng phí lưu giữ, bảo quản tang vật, phương tiện bị tạm giữ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/13959/noi-dung.html",
+      "sha256": "3eb8fc485b258718d338780b4cbd59c8383780df1509032af43d2b4f06686072",
+      "bytes": 14699,
+      "content_type": "text/html"
+    }
+  ]
+}

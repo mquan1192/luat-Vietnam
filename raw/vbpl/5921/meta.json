@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "5921",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5921",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c188bdc6a59af7e3ec6015c7e6600a37f49f0fab8b7ea1ef0ddb9a4a61fbbfef",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/11/2000",
+    "Ngày hiệu lực": "24/11/2000",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "66/2000/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã Viên Sơn để thành lập phường Phú Thịnh và mở rộng phường Quang Trung thuộc thị xã Sơn Tây, tỉnh Hà Tây"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/5921/noi-dung.html",
+      "sha256": "c188bdc6a59af7e3ec6015c7e6600a37f49f0fab8b7ea1ef0ddb9a4a61fbbfef",
+      "bytes": 6700,
+      "content_type": "text/html"
+    }
+  ]
+}

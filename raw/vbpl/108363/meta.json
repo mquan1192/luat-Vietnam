@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108363",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108363",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a9d51c882d032073b58a740e17ac6b19ae4a73e28cf8042bad432ac8ae2bbf17",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/01/1964",
+    "Người ký": "Đào Thiện Thi, Lê Tất Ðắc",
+    "Số, ký hiệu": "02-TT-LB",
+    "Trích yếu": "Hướng dẫn thi hành quyết định số 62-CP ngày 08-5-1963 của Hội đồng Chính phủ về chế độ phụ cấp và cấp phí đi đường đối với đại biểu hội đồng nhân dân khi đi họp và trong thời gian họp hội đồng nhân dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108363/noi-dung.html",
+      "sha256": "a9d51c882d032073b58a740e17ac6b19ae4a73e28cf8042bad432ac8ae2bbf17",
+      "bytes": 14001,
+      "content_type": "text/html"
+    }
+  ]
+}

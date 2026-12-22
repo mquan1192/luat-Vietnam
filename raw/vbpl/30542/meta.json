@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "30542",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=30542",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9caa67acabf6192a887136d9ea99c150c758066d99a41254c419b36253dcbd54",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/09/1998",
+    "Ngày hiệu lực": "28/09/1998",
+    "Người ký": "Dương Thu Hương",
+    "Số, ký hiệu": "07/1998/TT-NHNN1",
+    "Trích yếu": "Hướng dẫn thực hiện một số nội dung liên quan đến ngân hàng khi chuyển doanh nghiệp nhà nước thành công ty cổ phần (theo Nghị định số 44/1998/NĐ-CP ngày 29/6/1998)"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/30542/noi-dung.html",
+      "sha256": "9caa67acabf6192a887136d9ea99c150c758066d99a41254c419b36253dcbd54",
+      "bytes": 8136,
+      "content_type": "text/html"
+    }
+  ]
+}

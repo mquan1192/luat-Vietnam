@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "87475",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=87475",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ea5c7a654be6740f3c2f9adf9a892686ae10cb03f461742525fb6be15f852ce6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/09/1998",
+    "Ngày hiệu lực": "16/09/1998",
+    "Người ký": "Trần Xuân Giá",
+    "Số, ký hiệu": "07/1998/TT-BKH",
+    "Trích yếu": "Hướng dẫn việc liên doanh trong hoạt động dầu khí"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/87475/noi-dung.html",
+      "sha256": "ea5c7a654be6740f3c2f9adf9a892686ae10cb03f461742525fb6be15f852ce6",
+      "bytes": 24044,
+      "content_type": "text/html"
+    }
+  ]
+}

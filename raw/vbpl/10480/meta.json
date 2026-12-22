@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10480",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10480",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ec8d203adc76bfee209b2329ad434a02a875108f6ffdf10809938509b22e5bbf",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/05/1993",
+    "Ngày hiệu lực": "29/05/1993",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "42/TC-TCTN",
+    "Trích yếu": "Hướng dẫn chế độ tài chính đối với các đơn vị thực hiện quan hệ thương mại Việt Nam - Cu Ba"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10480/noi-dung.html",
+      "sha256": "ec8d203adc76bfee209b2329ad434a02a875108f6ffdf10809938509b22e5bbf",
+      "bytes": 17823,
+      "content_type": "text/html"
+    }
+  ]
+}

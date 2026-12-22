@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8151f030-59a6-11f1-b005-252905659b22",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "00d477a185339c4765bc87179286852ebbcb733ffc42c4b482475171aeb6467e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/03/2026",
+    "Ngày hiệu lực": "27/03/2026",
+    "Người ký": "Cao Anh Tuấn",
+    "Số, ký hiệu": "32/2026/TT-BTC",
+    "Trích yếu": "Hướng dẫn thuế giá trị gia tăng, thuế thu nhập doanh nghiệp và thuế thu nhập cá nhân đối với giao dịch, chuyển nhượng, kinh doanh tài sản mã hóa"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8151f030-59a6-11f1-b005-252905659b22/noi-dung.html",
+      "sha256": "00d477a185339c4765bc87179286852ebbcb733ffc42c4b482475171aeb6467e",
+      "bytes": 15830,
+      "content_type": "text/html"
+    }
+  ]
+}

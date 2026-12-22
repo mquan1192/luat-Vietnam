@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6448",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6448",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c6537f98e5e28c0d9e762800923f744619df25d17ab1199e4544f2c31f579610",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thương mại, Bộ Công an, Bộ Giao thông vận tải, Tổng cục Hải quan",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/06/1999",
+    "Ngày hiệu lực": "08/07/1999",
+    "Người ký": "Hồ Huấn Nghiêm, Đào Đình Bình, Nguyễn Văn Cầm, Lê Thế Tiệm",
+    "Số, ký hiệu": "21/1999/TTLT/BTM-BCA-BGTVT-TCHQ",
+    "Trích yếu": "Hướng dẫn việc tổ chức phối hợp trong công tác đấu tranh chống vận chuyển hàng lậu trên các tuyến đường sắt"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6448/noi-dung.html",
+      "sha256": "c6537f98e5e28c0d9e762800923f744619df25d17ab1199e4544f2c31f579610",
+      "bytes": 10767,
+      "content_type": "text/html"
+    }
+  ]
+}

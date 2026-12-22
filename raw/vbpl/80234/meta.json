@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80234",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80234",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1812b956c5c47ca7a55b90f38c83894cd4020453b43a294ee5924d41b054407b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/10/1989",
+    "Ngày hiệu lực": "07/10/1989",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "37-TC/CĐKT",
+    "Trích yếu": "Hướng dẫn xử lý kết quả thừa, thiếu tài sản trong kiểm kê và kế toán kết quả kk và đánh giá lại vốn sản xuất kinh doanh theo Quyết định 101/HĐBT của Hội đồng Bộ trưởng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80234/noi-dung.html",
+      "sha256": "1812b956c5c47ca7a55b90f38c83894cd4020453b43a294ee5924d41b054407b",
+      "bytes": 43605,
+      "content_type": "text/html"
+    }
+  ]
+}

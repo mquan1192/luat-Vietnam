@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "104221",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=104221",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "58921a9de14d6ab16fb30ac3fb7826f6e092bfa40a320ed22f70cd02b5602058",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/04/2015",
+    "Ngày hiệu lực": "10/06/2015",
+    "Người ký": "Hà Công Tuấn, Trần Văn Hiếu",
+    "Số, ký hiệu": "17/2015/TTLT-BNNPTNT-BTC",
+    "Trích yếu": "Hướng dẫn phương pháp xác định giá trị rừng trồng, vườn cây để sắp xếp, đổi mới và phát triển, nâng cao hiệu quả hoạt động của các công ty nông, lâm nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/104221/noi-dung.html",
+      "sha256": "58921a9de14d6ab16fb30ac3fb7826f6e092bfa40a320ed22f70cd02b5602058",
+      "bytes": 92530,
+      "content_type": "text/html"
+    }
+  ]
+}

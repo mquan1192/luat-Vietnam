@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "180139",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=180139",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "253440103c342458f0d3b5a07aa94124c7aa8deca6af1c01908b94cc39373117",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "85/2025/UBTVQH15",
+    "Trích yếu": "Phê chuẩn đề nghị của Chánh án Tòa án nhân dân tối cao về việc thành lập các Tòa Phúc thẩm, cục, vụ và tương đương, cơ quan báo chí của Tòa án nhân dân tối cao"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/180139/noi-dung.html",
+      "sha256": "253440103c342458f0d3b5a07aa94124c7aa8deca6af1c01908b94cc39373117",
+      "bytes": 12461,
+      "content_type": "text/html"
+    }
+  ]
+}

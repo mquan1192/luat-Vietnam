@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110876",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110876",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e9dd9f292936d3d6064a9f5c2d06c8a8618bcfce37d3a2b02ed4319df554764e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/06/2009",
+    "Ngày hiệu lực": "13/08/2009",
+    "Người ký": "Phạm Sỹ Danh, Phạm Vũ Luận",
+    "Số, ký hiệu": "132/2009/TTLT-BTC-BGĐĐT",
+    "Trích yếu": "Sửa đổi, bổ sung Thông tư liên tịch số 49/2007/TTLT/BTC-BGDĐT ngày 18/05/2007 của liên Bộ Tài chính - Bộ Giáo dục và Đào tạo hướng dẫn tạm thời về nội dung, mức chi, công tác quản lý tài chính thực hiện xây dựng ngân hàng câu trắc nghiệm, tổ chức các kỳ thi phổ thông, chuẩn bị tham dự các kỳ thi Olympic quốc tế và khu vực"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110876/noi-dung.html",
+      "sha256": "e9dd9f292936d3d6064a9f5c2d06c8a8618bcfce37d3a2b02ed4319df554764e",
+      "bytes": 9878,
+      "content_type": "text/html"
+    }
+  ]
+}

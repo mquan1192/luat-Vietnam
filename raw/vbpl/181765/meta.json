@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "181765",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=181765",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "46bd13b4d55a47a39b2b56c0979659aac723b1cae6c473ad88169c91d421f401",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Pháp lệnh",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/03/2016",
+    "Ngày hiệu lực": "01/09/2016",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "11/2016/UBTVQH13.",
+    "Trích yếu": "Quản lý thị trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/181765/noi-dung.html",
+      "sha256": "46bd13b4d55a47a39b2b56c0979659aac723b1cae6c473ad88169c91d421f401",
+      "bytes": 108094,
+      "content_type": "text/html"
+    }
+  ]
+}

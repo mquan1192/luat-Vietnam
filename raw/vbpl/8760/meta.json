@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8760",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8760",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "54610e88fd088c1c2ba2e2348ff51400228ca94379eb3c0b0de89906938a009f",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/01/1997",
+    "Ngày hiệu lực": "18/01/1997",
+    "Người ký": "Trần Đức Lương",
+    "Số, ký hiệu": "39/TTg",
+    "Trích yếu": "Về việc bảo đảm an toàn cho người và phương tiện nghề cá hoạt động trên biển"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8760/noi-dung.html",
+      "sha256": "54610e88fd088c1c2ba2e2348ff51400228ca94379eb3c0b0de89906938a009f",
+      "bytes": 10599,
+      "content_type": "text/html"
+    }
+  ]
+}

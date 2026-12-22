@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78124",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78124",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "158afda04823a16175f7f53b28362fda3efd239a39e973e69e8ef4b7f87f88f9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/12/1979",
+    "Ngày hiệu lực": "11/12/1979",
+    "Người ký": "Ðào Thiện Thi",
+    "Số, ký hiệu": "19 TT/LB",
+    "Trích yếu": "Về việc khoá sổ thu, chi ngân sách Nhà nước cuối năm 1979."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78124/noi-dung.html",
+      "sha256": "158afda04823a16175f7f53b28362fda3efd239a39e973e69e8ef4b7f87f88f9",
+      "bytes": 37262,
+      "content_type": "text/html"
+    }
+  ]
+}

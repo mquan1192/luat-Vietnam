@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND014316",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND014316",
+  "fetched_at": "2026-12-22T01:12:06.513806423Z",
+  "page_sha256": "88a2fc7fa95b7ab33803202c11b658705d7e2f8f58e6de4258d051669b49d62b",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Kinh doanh thương mại",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "14/12/2017",
+    "Ngày công bố": "15/02/2018",
+    "Ngày hiệu lực": "15/02/2018",
+    "Số, ký hiệu": "12/2017/AL",
+    "Trích yếu": "Xác định trường hợp đương sự được triệu tập hợp lệ lần thứ nhất sau khi Tòa án đã hoãn phiên tòa",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "12-2017-AL.docx",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND014316",
+      "path": "raw/anle/TAND014316/12-2017-AL.docx",
+      "sha256": "88a2fc7fa95b7ab33803202c11b658705d7e2f8f58e6de4258d051669b49d62b",
+      "bytes": 23396,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    }
+  ]
+}

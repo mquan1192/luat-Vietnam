@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND199121",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND199121",
+  "fetched_at": "2026-12-22T01:10:38.141593376Z",
+  "page_sha256": "b0a92ef0f6c71027ddb9e94a45977d58f25676d26f2bdbdcee520b3d20973f60",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "25/11/2021",
+    "Ngày công bố": "31/12/2021",
+    "Ngày hiệu lực": "31/12/2021",
+    "Số, ký hiệu": "51/2021/AL",
+    "Trích yếu": "Về xác định quyền sở hữu đối với khu vực để xe ô tô của nhà chung cư",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "51-2021-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND199121",
+      "path": "raw/anle/TAND199121/51-2021-AL.pdf",
+      "sha256": "b0a92ef0f6c71027ddb9e94a45977d58f25676d26f2bdbdcee520b3d20973f60",
+      "bytes": 327098,
+      "content_type": "application/pdf"
+    }
+  ]
+}

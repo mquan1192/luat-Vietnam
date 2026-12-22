@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "161730",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=161730",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "621828700f7f7e044abc485a385a78e9ead68ef725df3a25cfb2a9af8eba8928",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/03/2015",
+    "Ngày hiệu lực": "01/05/2015",
+    "Người ký": "Nguyễn Thị Nghĩa, Trần Anh Tuấn",
+    "Số, ký hiệu": "06/2015/TTLT-BGD-BNV",
+    "Trích yếu": "quy định về danh mục khung vị trí việc làm và định mức số lượng người làm việc trong các cơ sở giáo dục mầm non công lập"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/161730/noi-dung.html",
+      "sha256": "621828700f7f7e044abc485a385a78e9ead68ef725df3a25cfb2a9af8eba8928",
+      "bytes": 25181,
+      "content_type": "text/html"
+    }
+  ]
+}

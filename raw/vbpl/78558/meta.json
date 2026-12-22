@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78558",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78558",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5905b3aa77ced931cc85a337db45ee33ad830120c55cc1eb479aff55245bc535",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/11/1982",
+    "Ngày hiệu lực": "10/11/1982",
+    "Người ký": "Ngô Thiết Thạch",
+    "Số, ký hiệu": "29/TC-NT",
+    "Trích yếu": "Hướng dẫn việc thanh toán tiền hàng và thặng số ngoại thương đối với hàng nhập khẩu thiết bị và kỹ thuật dầu khí"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78558/noi-dung.html",
+      "sha256": "5905b3aa77ced931cc85a337db45ee33ad830120c55cc1eb479aff55245bc535",
+      "bytes": 14504,
+      "content_type": "text/html"
+    }
+  ]
+}

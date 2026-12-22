@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8833",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8833",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3c19ff491dc0590ad6d5a54a0e8eaa1e5dac569e96e4ce816662ff3a77da5eef",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/05/1996",
+    "Ngày hiệu lực": "10/05/1996",
+    "Người ký": "Nguyễn Trọng Xuyên",
+    "Số, ký hiệu": "867/CT-QP",
+    "Trích yếu": "Về việc thi hành Nghị định của Chính phủ về xử phạt vi phạm hành chính trong lĩnh vực quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8833/noi-dung.html",
+      "sha256": "3c19ff491dc0590ad6d5a54a0e8eaa1e5dac569e96e4ce816662ff3a77da5eef",
+      "bytes": 8538,
+      "content_type": "text/html"
+    }
+  ]
+}

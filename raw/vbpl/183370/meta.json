@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "183370",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=183370",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "76e0445dd010a76f84fa91fc094a78194129aa2f5b0fa39eaa339a190ad9f71c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/11/2025",
+    "Ngày hiệu lực": "18/12/2025",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "41/2025/TT-BYT",
+    "Trích yếu": "quy định mã số, tiêu chuẩn chức danh nghề nghiệp bác sĩ, bác sĩ y học dự phòng, y sĩ do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/183370/noi-dung.html",
+      "sha256": "76e0445dd010a76f84fa91fc094a78194129aa2f5b0fa39eaa339a190ad9f71c",
+      "bytes": 96321,
+      "content_type": "text/html"
+    }
+  ]
+}

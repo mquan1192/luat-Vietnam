@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7580",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7580",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "dab0ce9511f690aa46354287808818eebfef890dee576d80d3d35e74e50afeac",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/07/1998",
+    "Ngày hiệu lực": "18/07/1998",
+    "Người ký": "Trần Văn Tá, Nguyễn Văn Giàu",
+    "Số, ký hiệu": "102/1998/TTLT/BTC-NHNN",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 95/1998/QĐ-TTg ngày 18/5/1998 của Thủ tướng Chính phủ về xử lý thanh toán nợ giai đoạn II"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7580/noi-dung.html",
+      "sha256": "dab0ce9511f690aa46354287808818eebfef890dee576d80d3d35e74e50afeac",
+      "bytes": 57777,
+      "content_type": "text/html"
+    }
+  ]
+}

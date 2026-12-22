@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND104200",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND104200",
+  "fetched_at": "2026-12-22T01:11:22.901347941Z",
+  "page_sha256": "0e5be16b6c4d900bc15ffc913d365ddf7c6afe2bbb8cd2487d896ed5ce565368",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "05/02/2020",
+    "Ngày công bố": "25/02/2020",
+    "Ngày hiệu lực": "15/04/2020",
+    "Số, ký hiệu": "34/2020/AL",
+    "Trích yếu": "Án lệ số 34/2020/AL về quyền lập di chúc định đoạt giá trị bồi thường về đất trong trường hợp đất bị Nhà nước thu hồi có bồi thường",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "34-2020-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND104200",
+      "path": "raw/anle/TAND104200/34-2020-AL.pdf",
+      "sha256": "0e5be16b6c4d900bc15ffc913d365ddf7c6afe2bbb8cd2487d896ed5ce565368",
+      "bytes": 224514,
+      "content_type": "application/pdf"
+    }
+  ]
+}

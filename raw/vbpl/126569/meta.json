@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "126569",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=126569",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "965c08493395fece7ba1d855c7033171fa12b40ec6577c1b2c0c55efa5555e57",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo, Bộ Lao động - Thương binh và Xã hội, Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/05/2016",
+    "Ngày hiệu lực": "21/06/2016",
+    "Người ký": "Nguyễn Thị Nghĩa, Huỳnh Văn Tí, Huỳnh Vĩnh Ái, Thượng tướng Bùi Văn Nam",
+    "Số, ký hiệu": "13/2016/TTLT-BGDDT-BVHTTDL-BLDTBXH-BCA",
+    "Trích yếu": "hướng dẫn thực hiện giáo dục chuyển đổi hành vi về xây dựng gia đình và phòng, chống bạo lực gia đình trong các cơ sở giáo dục thuộc hệ thống giáo dục quốc dân."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/126569/noi-dung.html",
+      "sha256": "965c08493395fece7ba1d855c7033171fa12b40ec6577c1b2c0c55efa5555e57",
+      "bytes": 26094,
+      "content_type": "text/html"
+    }
+  ]
+}

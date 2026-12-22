@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "177800",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=177800",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0378f0b83ff3f001617a11bedeb25a3a09abec703bf3267af04369bc11c3dda1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/05/2025",
+    "Ngày hiệu lực": "12/05/2025",
+    "Người ký": "Lê Tấn Cận",
+    "Số, ký hiệu": "25/2025/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của thông tư số 89/2015/tt-btc ngày 11 tháng 6 năm 2015 của bộ trưởng bộ tài chính hướng dẫn nhập, xuất, mua, bán hàng dự trữ quốc gia"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/177800/noi-dung.html",
+      "sha256": "0378f0b83ff3f001617a11bedeb25a3a09abec703bf3267af04369bc11c3dda1",
+      "bytes": 6230,
+      "content_type": "text/html"
+    }
+  ]
+}

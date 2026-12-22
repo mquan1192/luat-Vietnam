@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "3557",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3557",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d684ec520625b39a31aeb254047a8923721076c7a6dc4ce111bc11d7d4387bfb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thuỷ sản",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/03/1983",
+    "Ngày hiệu lực": "01/01/1983",
+    "Người ký": "Nguyễn Tấn Trịnh",
+    "Số, ký hiệu": "1/TS-TT",
+    "Trích yếu": "Hướng dẫn thi hành Nghị quyết số 187-HĐBT ngày 22/11/1982 về việc đẩy mạnh thực hiện chế độ hợp đồng kinh tế hai chiều"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/3557/noi-dung.html",
+      "sha256": "d684ec520625b39a31aeb254047a8923721076c7a6dc4ce111bc11d7d4387bfb",
+      "bytes": 24553,
+      "content_type": "text/html"
+    }
+  ]
+}

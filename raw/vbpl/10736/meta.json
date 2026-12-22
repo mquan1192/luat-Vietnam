@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10736",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10736",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8aa529f61dd921c593554b28487aafd10c4196959ed9ed9eaa6595c9c625df8e",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/04/1993",
+    "Ngày hiệu lực": "06/04/1993",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "145-TTg",
+    "Trích yếu": "Về việc thanh niên tham gia thực hiện các chương trình kinh tế - xã hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10736/noi-dung.html",
+      "sha256": "8aa529f61dd921c593554b28487aafd10c4196959ed9ed9eaa6595c9c625df8e",
+      "bytes": 14226,
+      "content_type": "text/html"
+    }
+  ]
+}

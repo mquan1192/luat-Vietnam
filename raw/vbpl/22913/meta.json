@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22913",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22913",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "59399eec7c16c10ef39aca82177dc4ed12edc5c254b24a7040ef60a258622b6e",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/12/2001",
+    "Ngày hiệu lực": "28/12/2002",
+    "Người ký": "Nguyễn Mạnh Cầm",
+    "Số, ký hiệu": "31/2001/CT-TTg",
+    "Trích yếu": "Về việc đẩy mạnh và nâng cao hiệu quả hoạt động xuất nhập khẩu hàng hoá năm 2002"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22913/noi-dung.html",
+      "sha256": "59399eec7c16c10ef39aca82177dc4ed12edc5c254b24a7040ef60a258622b6e",
+      "bytes": 24345,
+      "content_type": "text/html"
+    }
+  ]
+}

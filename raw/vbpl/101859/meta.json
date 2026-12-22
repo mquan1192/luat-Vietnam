@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "101859",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=101859",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ad355f507ce2de4cba3976d506dee0212f4ea3a96988f5bacb218d66bdc05213",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/04/2004",
+    "Ngày hiệu lực": "27/04/2004",
+    "Người ký": "Lê Đức Thuý",
+    "Số, ký hiệu": "04/2004/CT-NHNN",
+    "Trích yếu": "Về việc tăng cường quản lý, giám sát nhằm đảm bảo hoạt động tín dụng an toàn – hiệu quả - bền vững"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/101859/noi-dung.html",
+      "sha256": "ad355f507ce2de4cba3976d506dee0212f4ea3a96988f5bacb218d66bdc05213",
+      "bytes": 20881,
+      "content_type": "text/html"
+    }
+  ]
+}

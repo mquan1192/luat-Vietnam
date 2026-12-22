@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9137",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9137",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "51f13f9f14c71f10002707e0f69c43c19d72df0c886abc3935ac73ccbd6ecce2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/08/1996",
+    "Ngày hiệu lực": "03/08/1996",
+    "Người ký": "Trần Đức Lương",
+    "Số, ký hiệu": "45-CP",
+    "Trích yếu": "Về việc bổ sung Điều 10 của Nghị định số 60/CP ngày 5/7/1994 của Chính phủ về quyền sở hữu nhà ở và quyền sử dụng đất ở tại đô thị"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9137/noi-dung.html",
+      "sha256": "51f13f9f14c71f10002707e0f69c43c19d72df0c886abc3935ac73ccbd6ecce2",
+      "bytes": 9195,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "vbpl-19912",
+  "so_ky_hieu": "399/2003/NQ-UBTVQH11",
+  "loai": "Nghị quyết",
+  "co_quan": "Uỷ ban Thường vụ Quốc hội",
+  "ngay_ban_hanh": "2003-06-19",
+  "ngay_hieu_luc": "2003-07-01",
+  "trich_yeu": "Về việc sửa đổi, bổ sung biểu thuế theo danh mục nhóm hàng chịu thuế nhập khẩu",
+  "nguoi_ky": "Nguyễn Văn An",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19912",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "98ce12dfa8c40aa5a78e1b7c74304cc9bb5c069d3d140058af16671a23fce0b6",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/19912/noi-dung.html",
+        "sha256": "98ce12dfa8c40aa5a78e1b7c74304cc9bb5c069d3d140058af16671a23fce0b6",
+        "bytes": 7572,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/399-2003-nq-ubtvqh11.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| ỦY BAN THƯỜNG VỤ QUỐC HỘI | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "| Số: 399/2003/NQ-UBTVQH11 | Hà Nội, ngày 19 tháng 6 năm 2003 |",
+        "NGHỊ QUYẾT",
+        "Về việc sửa đổi, bổ sung biểu thuế theo danh mục nhóm hàng chịu thuế nhập khẩu",
+        "-----------------",
+        "UỶ BAN THƯỜNG VỤ QUỐC",
+        "Căn cứ vào Hiến pháp nước Cộng hoà xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung theo Nghị quyết số 51/2001/QH10 ngày 25 tháng 12 năm 2001 của Quốc hội khoá X, kỳ họp thứ 10;",
+        "Căn cứ vào Luật tổ chức Quốc hội;",
+        "Căn cứ vào Luật thuế xuất khẩu, thuế nhập khẩu ngày 26 tháng 12 năm 1991 đã được sửa đổi, bổ sung theo Luật sửa đổi, bổ sung một số điều của Luật thuế xuất khẩu, thuế nhập khẩu ngày 05 tháng 7 năm 1993 và Luật sửa đổi, bổ sung một số điều của Luật thuế xuất khẩu, thuế nhập khẩu ngày 20 tháng 5 năm 1998;",
+        "Sau khi xem xét Tờ trình số 785CP/KTTH ngày 13 tháng 6 năm 2003 của Chính phủ về việc sửa đổi, bổ sung khung thuế suất thuế nhập khẩu của một số nhóm hàng và Báo cáo thẩm tra số 335/UBKT-NS ngày 17 tháng 6 năm 2003 của Uỷ ban kinh tế và ngân sách của Quốc hội;",
+        "QUYẾT NGHỊ:",
+        "1. Sửa đổi, bổ sung khung thuế suất một số nhóm hàng của Biểu thuế theo Danh mục nhóm hàng chịu thuế nhập khẩu ban hành kèm theo Nghị quyết số 63/1998/NQ-UBTVQH10 ngày 10 tháng 10 năm 1998 của Uỷ ban thường vụ Quốc hội thành khung thuế suất mới theo Danh mục sửa đổi, bổ sung ban hành kèm theo Nghị quyết này.",
+        "2. Giao Chính phủ, trong phạm vi khung thuế suất thuế nhập khẩu của từng nhóm hàng, quy định mức thuế suất thuế nhập khẩu cụ thể cho từng mặt hàng trong từng thời gian, phù hợp với tiến trình hội nhập kinh tế quốc tế; bảo hộ hợp lý và góp phần phát triển sản xuất trong nước, không gây đột biến giá cả thị trường, nhất là những mặt hàng có ảnh hưởng nhiều đến sản xuất và đời sống của nhân dân.",
+        "3. Nghị quyết này có hiệu lực từ ngày 01 tháng 7 năm 2003./.",
+        "TM.ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "CHỦ TỊCH",
+        "(Đã ký)",
+        "Nguyễn Văn An"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "19912"
+  }
+}

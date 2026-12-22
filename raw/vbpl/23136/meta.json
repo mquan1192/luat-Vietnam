@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23136",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23136",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b90d8bcd294570fec4312b98636422a6c7ec916966335bd279436a0279e8589e",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam, Tổng cục Ðịa chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/05/2001",
+    "Ngày hiệu lực": "06/06/2001",
+    "Người ký": "Dương Thu Hương, Trần Văn Bé",
+    "Số, ký hiệu": "772/2001/TTLT/TCĐC-NHNN",
+    "Trích yếu": "Hướng dẫn thủ tục thế chấp giá trị quyền sử dụng đất và tài sản gắn liền với đất của doanh nghiệp có vốn đầu tư nước ngoài tại tổ chức tín dụng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23136/noi-dung.html",
+      "sha256": "b90d8bcd294570fec4312b98636422a6c7ec916966335bd279436a0279e8589e",
+      "bytes": 18397,
+      "content_type": "text/html"
+    }
+  ]
+}

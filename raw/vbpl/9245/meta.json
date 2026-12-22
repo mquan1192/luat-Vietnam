@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9245",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9245",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f130ef4041bd4db41315de181c70c6b9f7f1478580390e263639ee0c13b8c0ff",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/03/1996",
+    "Ngày hiệu lực": "26/03/1996",
+    "Người ký": "Nguyễn Văn Đẳng",
+    "Số, ký hiệu": "05/NN-ĐCĐC-KTM",
+    "Trích yếu": "Hướng dẫn thi hành Chỉ thị số 660/TTg ngày 17/10/1995 của Thủ tướng Chính phủ về việc giải quyết tình trạng di cư tự do đến Tây Nguyên và một số tỉnh khác"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9245/noi-dung.html",
+      "sha256": "f130ef4041bd4db41315de181c70c6b9f7f1478580390e263639ee0c13b8c0ff",
+      "bytes": 22056,
+      "content_type": "text/html"
+    }
+  ]
+}

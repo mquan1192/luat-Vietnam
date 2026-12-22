@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "187883",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=187883",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ed84e5b822589475139418dcdabcfc27d2e7d5a317de401f7588a7bf42fd8bd5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/01/2026",
+    "Ngày hiệu lực": "11/01/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "02/2026/TT-BCA",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 75/2024/TT-BCA ngày 15 tháng 11 năm 2024 của Bộ trưởng Bộ Công an quy định chi tiết một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ; Thông tư số 77/2024/TT-BCA ngày 15 tháng 11 năm 2024 của Bộ trưởng Bộ Công an quy định về biểu mẫu và trình tự cấp giấy phép, thông báo đăng ký khai báo, chứng nhận, chứng chỉ về vũ khí, vật liệu nổ, tiền chất thuốc nổ, công cụ hỗ trợ; thông báo xác nhận khai báo vũ khí thô sơ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/187883/noi-dung.html",
+      "sha256": "ed84e5b822589475139418dcdabcfc27d2e7d5a317de401f7588a7bf42fd8bd5",
+      "bytes": 54078,
+      "content_type": "text/html"
+    }
+  ]
+}

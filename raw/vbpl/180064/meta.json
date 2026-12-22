@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "180064",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=180064",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9693bb8d1624a9cab92324a5c649373b684a815f42c2fcee9afa3cc0191da3ce",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/05/2024",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Đào Minh Tú",
+    "Số, ký hiệu": "04/2025/TT-NHNN",
+    "Trích yếu": "Quy định thời hạn lưu trữ hồ sơ, tài liệu ngành Ngân hàng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/180064/noi-dung.html",
+      "sha256": "9693bb8d1624a9cab92324a5c649373b684a815f42c2fcee9afa3cc0191da3ce",
+      "bytes": 15102,
+      "content_type": "text/html"
+    }
+  ]
+}

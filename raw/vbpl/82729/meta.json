@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "82729",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82729",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2df064fc26fde9a2ffd9a678aa71c2d6c027fb2c055a8311715c398e160b6101",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/06/2010",
+    "Ngày hiệu lực": "08/06/2010",
+    "Người ký": "Trần Văn Hiếu",
+    "Số, ký hiệu": "83/2010/TT-BTC",
+    "Trích yếu": "Hướng dẫn hỗ trợ lãi suất vay ngân hàng để mua tạm trữ cà phê niên vụ 2009- 2010"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/82729/noi-dung.html",
+      "sha256": "2df064fc26fde9a2ffd9a678aa71c2d6c027fb2c055a8311715c398e160b6101",
+      "bytes": 15352,
+      "content_type": "text/html"
+    }
+  ]
+}

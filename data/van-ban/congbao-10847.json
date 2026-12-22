@@ -83,5 +83,11 @@
       "id": "vanban-63578"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2012-10-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "26560"
+  }
 }

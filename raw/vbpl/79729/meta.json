@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79729",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79729",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6740204309f7daf33d2fb40f67af55b07423c7844b635bc659d88b5e66aa604c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/12/1986",
+    "Ngày hiệu lực": "01/12/1986",
+    "Người ký": "Lý Tài Luận",
+    "Số, ký hiệu": "45 TC/TNVT",
+    "Trích yếu": "Hướng dẫn chế độ phân phối lợi nhuận và trích lập quỹ xí nghiệp trong các xí nghiệp cung ứng vật tư."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79729/noi-dung.html",
+      "sha256": "6740204309f7daf33d2fb40f67af55b07423c7844b635bc659d88b5e66aa604c",
+      "bytes": 28808,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77988",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77988",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "49a36775c8a793dcb0c1c612103e6985ed23884afa2a21cdc1874b4144e22fcd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/04/1975",
+    "Ngày hiệu lực": "14/04/1975",
+    "Người ký": "Hoàng Văn Diệm",
+    "Số, ký hiệu": "16-TC/NSĐP",
+    "Trích yếu": "về trợ cấp vốn xây dựng cơ bản của ngân sách trung ương cho ngân sách địa phương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77988/noi-dung.html",
+      "sha256": "49a36775c8a793dcb0c1c612103e6985ed23884afa2a21cdc1874b4144e22fcd",
+      "bytes": 12111,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7866",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7866",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "48ee021728e912539d067dd9539fbd4ad12a0abd1a4a0d054663148cd1794312",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/03/1998",
+    "Ngày hiệu lực": "01/04/1998",
+    "Người ký": "Vũ Mộng Giao",
+    "Số, ký hiệu": "32/1998/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện chính sách thuế và các khoản thu ngân sách Nhà nước đối với doanh nghiệp Nhà nước hoạt động công ích"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7866/noi-dung.html",
+      "sha256": "48ee021728e912539d067dd9539fbd4ad12a0abd1a4a0d054663148cd1794312",
+      "bytes": 13365,
+      "content_type": "text/html"
+    }
+  ]
+}

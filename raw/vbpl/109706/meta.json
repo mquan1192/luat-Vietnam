@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "109706",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109706",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1e042b6ff713a2daae7374f2b977d7f666a8bf8569b7bcf57a629d6d0076df86",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/12/1997",
+    "Ngày hiệu lực": "11/01/1998",
+    "Người ký": "Vũ Mộng Giao",
+    "Số, ký hiệu": "94/1997/TT-BTC",
+    "Trích yếu": "hướng dẫn bổ sung chế độ thu và quản lý Nhà nước về bảo đảm an toàn giao thông đường bộ và trật tự an toàn giao thông đô thị"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109706/noi-dung.html",
+      "sha256": "1e042b6ff713a2daae7374f2b977d7f666a8bf8569b7bcf57a629d6d0076df86",
+      "bytes": 7331,
+      "content_type": "text/html"
+    }
+  ]
+}

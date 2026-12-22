@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "113848",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=113848",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "aac4fd2d16c848cf89c46fcbec52d7450fbc0b86803dbc3cee94241b9e9f2ebe",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ, Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/06/2009",
+    "Ngày hiệu lực": "08/08/2009",
+    "Người ký": "Trần Văn Tuấn, Võ Hồng Phúc",
+    "Số, ký hiệu": "03/2009/TTLT-BNV-BKH&ĐT",
+    "Trích yếu": "Hướng dẫn thực hiện chuyển xếp ngạch và xếp lương đối với công chức ngành thống kê"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/113848/noi-dung.html",
+      "sha256": "aac4fd2d16c848cf89c46fcbec52d7450fbc0b86803dbc3cee94241b9e9f2ebe",
+      "bytes": 18924,
+      "content_type": "text/html"
+    }
+  ]
+}

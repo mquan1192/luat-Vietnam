@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "169866",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=169866",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "30f7beeab8f31ac8093340c710223a78cfd236e6ac6e17d26e972d563b0979cc",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/09/2024",
+    "Ngày hiệu lực": "11/09/2024",
+    "Người ký": "Trần Hồng Hà",
+    "Số, ký hiệu": "112/2024/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết về đất trồng lúa"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/169866/noi-dung.html",
+      "sha256": "30f7beeab8f31ac8093340c710223a78cfd236e6ac6e17d26e972d563b0979cc",
+      "bytes": 68277,
+      "content_type": "text/html"
+    }
+  ]
+}

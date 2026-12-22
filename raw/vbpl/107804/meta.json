@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "107804",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107804",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bc39f414a4dc5ca04a43c7f6758a5f70ee808b2c3f1e7ffb314c4f4e435adbcb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/12/2008",
+    "Người ký": "Vũ Văn Ninh",
+    "Số, ký hiệu": "04/2008/CT- BTC",
+    "Trích yếu": "Về việc đẩy mạnh cải cách, hiện đại hóa hải quan, phòng chống phiền hà, sách nhiễu, tiêu cực trong ngành Hải quan nhằm tạo điều kiện thuận lợi cho hoạt động xuất nhập khẩu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107804/noi-dung.html",
+      "sha256": "bc39f414a4dc5ca04a43c7f6758a5f70ee808b2c3f1e7ffb314c4f4e435adbcb",
+      "bytes": 17345,
+      "content_type": "text/html"
+    }
+  ]
+}

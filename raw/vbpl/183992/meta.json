@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "183992",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=183992",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "03d42ba8cbc3b59fe68a397cfb2ac7e69c7af4c1d4f3e62c6a143b3309e0c205",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Trung ương Mặt trận Tổ quốc Việt Nam, Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/09/2025",
+    "Ngày hiệu lực": "01/11/2025",
+    "Người ký": "Phạm Minh Chính, Đỗ Văn Chiến, Trần Thanh Mẫn",
+    "Số, ký hiệu": "102/2025/NQLT-UBTVQH15-CP-ĐCTUBTWMTTQVN",
+    "Trích yếu": "Hướng dẫn quy trình hiệp thương, giới thiệu người ứng cử đại biểu Quốc hội khóa XVI, đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2026 - 2031"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/183992/noi-dung.html",
+      "sha256": "03d42ba8cbc3b59fe68a397cfb2ac7e69c7af4c1d4f3e62c6a143b3309e0c205",
+      "bytes": 90408,
+      "content_type": "text/html"
+    }
+  ]
+}

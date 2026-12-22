@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "167471",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=167471",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "885e2370c9ac26b167e7709257b1ce4e28defc13cdcf1785e70cb0fd7740652a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/12/2022",
+    "Ngày hiệu lực": "28/02/2023",
+    "Người ký": "Lê Công Thành",
+    "Số, ký hiệu": "24/2022/TT-BTNMT",
+    "Trích yếu": "Ban hành Định mức kinh tế - kỹ thuật hoạt động của mạng lưới trạm khí tượng thủy văn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/167471/noi-dung.html",
+      "sha256": "885e2370c9ac26b167e7709257b1ce4e28defc13cdcf1785e70cb0fd7740652a",
+      "bytes": 4613907,
+      "content_type": "text/html"
+    }
+  ]
+}

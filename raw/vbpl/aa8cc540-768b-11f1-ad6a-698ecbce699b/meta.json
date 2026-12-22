@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "aa8cc540-768b-11f1-ad6a-698ecbce699b",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "63fae1b7a7d26954e7cab365af7ea042eae0142483d8ebb4335184cb93faf67f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "262/2026/NĐ-CP",
+    "Trích yếu": "Quy định về hoạt động báo chí của cơ quan báo chí nước ngoài, cơ quan đại diện nước ngoài, tổ chức nước ngoài tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/aa8cc540-768b-11f1-ad6a-698ecbce699b/noi-dung.html",
+      "sha256": "63fae1b7a7d26954e7cab365af7ea042eae0142483d8ebb4335184cb93faf67f",
+      "bytes": 185777,
+      "content_type": "text/html"
+    }
+  ]
+}

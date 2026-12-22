@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "136653",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=136653",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "807dcbd3b314e5388683486bd061c3f2fbd2ee3679883066c3824cac1a15bab0",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/01/2018",
+    "Ngày hiệu lực": "12/03/2018",
+    "Người ký": "Trung tướng Nguyễn Văn Sơn, Thượng tướng Lê Chiêm",
+    "Số, ký hiệu": "01/2018/TTLT-BCA-BQP- TANDTC-VKSNDTC",
+    "Trích yếu": "Quy định về quan hệ phối hợp giữa cơ sở giam giữ với cơ quan có thẩm quyền tiến hành tố tụng và Viện kiểm sát có thẩm quyền kiểm sát quản lý, thi hành tạm giữ, tạm giam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/136653/noi-dung.html",
+      "sha256": "807dcbd3b314e5388683486bd061c3f2fbd2ee3679883066c3824cac1a15bab0",
+      "bytes": 51695,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6412",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6412",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d64346855d44a47d35beffebfc21f0be9bbd011005bcaed58df776d098979a90",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/01/2000",
+    "Ngày hiệu lực": "12/01/2000",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "01/2000/CT-TTg",
+    "Trích yếu": "Về tăng cường điều hành kế hoạch đầu tư phát triển năm 2000"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6412/noi-dung.html",
+      "sha256": "d64346855d44a47d35beffebfc21f0be9bbd011005bcaed58df776d098979a90",
+      "bytes": 14481,
+      "content_type": "text/html"
+    }
+  ]
+}

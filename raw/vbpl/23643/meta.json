@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23643",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23643",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8054cba579ce432e8a02f1c7fd81f4bb91d32cf4050cb067fcc04ee12b76a888",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/09/2009",
+    "Ngày hiệu lực": "24/10/2009",
+    "Người ký": "Phạm Sỹ Danh, Nguyễn Thanh Hòa",
+    "Số, ký hiệu": "31/2009/TTLT-BLĐTBXH-BTC",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện một số nội dung Quyết định số 71/2009/QĐ-TTg ngày 29 tháng 4 năm 2009 của Thủ tướng Chính phủ về phê duyệt đề án \"Hỗ trợ các huyện nghèo đẩy mạnh xuất khẩu lao động góp phần giảm nghèo bền vững giai đoạn 2009-2020\""
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23643/noi-dung.html",
+      "sha256": "8054cba579ce432e8a02f1c7fd81f4bb91d32cf4050cb067fcc04ee12b76a888",
+      "bytes": 91348,
+      "content_type": "text/html"
+    }
+  ]
+}

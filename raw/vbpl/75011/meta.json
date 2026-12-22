@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75011",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75011",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d77446e05058ae422fe07a64e08cdf508118d2be2fd31164049b7be0082d46be",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nông lâm, Bộ Tư pháp",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/08/1957",
+    "Ngày hiệu lực": "14/08/1957",
+    "Người ký": "Trịnh Văn Bính, Nghiêm Xuân Yêm, Vũ Ðình Hoè",
+    "Số, ký hiệu": "03-TT/LB",
+    "Trích yếu": "Về việc giải quyết thù lao về canh giữ lâm sản phạm pháp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75011/noi-dung.html",
+      "sha256": "d77446e05058ae422fe07a64e08cdf508118d2be2fd31164049b7be0082d46be",
+      "bytes": 10483,
+      "content_type": "text/html"
+    }
+  ]
+}

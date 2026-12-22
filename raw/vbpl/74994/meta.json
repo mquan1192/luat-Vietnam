@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "74994",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=74994",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0097bb8ad27207411dcce301b8d5134472684abfc28ea99d8239948d91bbcff3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nội vụ, Bộ Cứu tế xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/05/1956",
+    "Ngày hiệu lực": "25/05/1956",
+    "Người ký": "Trịnh Văn Bính, Phan Kế Toại, Nguyễn Xiển",
+    "Số, ký hiệu": "01-CT",
+    "Trích yếu": "Tạm thời quy định tổ chức và biên chế ngành cứu tế xã hội tại các Khu, Tỉnh và Thành phố"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/74994/noi-dung.html",
+      "sha256": "0097bb8ad27207411dcce301b8d5134472684abfc28ea99d8239948d91bbcff3",
+      "bytes": 7143,
+      "content_type": "text/html"
+    }
+  ]
+}

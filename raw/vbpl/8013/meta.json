@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8013",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8013",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3c8be811453f5620749bc63425fed8576df0abf13daaeac829ce922d770ed3ba",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/01/1998",
+    "Ngày hiệu lực": "25/12/1997",
+    "Người ký": "Nguyễn Văn Đẳng",
+    "Số, ký hiệu": "01/1998/TT-BNN-PTLNl",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 1124/1997/QĐ-TTg ngày 25/12/1997 của Thủ tướng Chính phủ về việc xuất khẩu sản phẩm gỗ, lâm sản và nhập khẩu gỗ nguyên liệu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8013/noi-dung.html",
+      "sha256": "3c8be811453f5620749bc63425fed8576df0abf13daaeac829ce922d770ed3ba",
+      "bytes": 32883,
+      "content_type": "text/html"
+    }
+  ]
+}

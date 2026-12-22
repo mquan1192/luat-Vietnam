@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11475",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11475",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8736ea28830c7136ee21e52fd8b3d70146da68ae392d9c7032d86cc0061aca65",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/09/1991",
+    "Ngày hiệu lực": "01/08/1991",
+    "Người ký": "Trần Đình Hoan",
+    "Số, ký hiệu": "6/LĐTBXH-TT",
+    "Trích yếu": "Hướng dẫn bổ sung đối tượng hưởng phụ cấp thâm niên đối với giáo viên và cán bộ giảng dạy"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11475/noi-dung.html",
+      "sha256": "8736ea28830c7136ee21e52fd8b3d70146da68ae392d9c7032d86cc0061aca65",
+      "bytes": 9605,
+      "content_type": "text/html"
+    }
+  ]
+}

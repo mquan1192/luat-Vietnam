@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78622",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78622",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bb3725c4425f96142c89d901286a2a0dee65142430e5635d70d1728444fd0138",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nội thương",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/11/1983",
+    "Ngày hiệu lực": "01/01/1983",
+    "Người ký": "Trần Tiêu, Ngô Quốc Hạnh",
+    "Số, ký hiệu": "39-TT/LB",
+    "Trích yếu": "Hướng dẫn bù tiền chênh lệch giá vải"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78622/noi-dung.html",
+      "sha256": "bb3725c4425f96142c89d901286a2a0dee65142430e5635d70d1728444fd0138",
+      "bytes": 11700,
+      "content_type": "text/html"
+    }
+  ]
+}

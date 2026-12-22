@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15620",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15620",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a5fb82b8826310f682482a1741c5efa82c66ac58801dac80a2aabb74865756b1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/07/2006",
+    "Ngày hiệu lực": "11/08/2006",
+    "Người ký": "Nguyễn Ngọc Thuật",
+    "Số, ký hiệu": "56/2006/TT-BNN",
+    "Trích yếu": "Hướng dẫn điều chỉnh dự toán chi phí xây dựng công trình thuộc ngành Nông nghiệp và Phát triển nông thôn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15620/noi-dung.html",
+      "sha256": "a5fb82b8826310f682482a1741c5efa82c66ac58801dac80a2aabb74865756b1",
+      "bytes": 15101,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "142801",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=142801",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5d9d58fdcf54ccb833e494721110c2be9937a01c6ca3d4721ffdfebe13cd3162",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/08/2016",
+    "Ngày hiệu lực": "20/09/2016",
+    "Người ký": "Thượng tướng Bế Xuân Trường",
+    "Số, ký hiệu": "109/2016/TT-BQP",
+    "Trích yếu": "Ban hành Quy chuẩn QCVN 02:2016/BQP về hủy đốt thuốc phóng đạn dược"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/142801/noi-dung.html",
+      "sha256": "5d9d58fdcf54ccb833e494721110c2be9937a01c6ca3d4721ffdfebe13cd3162",
+      "bytes": 4371,
+      "content_type": "text/html"
+    }
+  ]
+}

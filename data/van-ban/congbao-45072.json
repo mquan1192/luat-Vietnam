@@ -728,6 +728,11 @@
     },
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "243/2025/NĐ-CP",
+      "id": "vbpl-9b8adda0-7e62-11f1-9c26-91051af51cab"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "254/2025/NĐ-CP",
       "id": "congbao-46303"
     },
@@ -762,5 +767,11 @@
       "id": "congbao-469247"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het_mot_phan",
+    "het_tu": "2027-03-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "178284"
+  }
 }

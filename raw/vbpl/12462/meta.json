@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12462",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12462",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "804b97f9fddb6950724bc89438a29bfa48211dd103b748e351acab5a1ec5987f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/12/2008",
+    "Ngày hiệu lực": "08/02/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "30a/2008/NQ-CP",
+    "Trích yếu": "Về Chương trình hỗ trợ giảm nghèo nhanh và bền vững đối với 61 huyện nghèo"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12462/noi-dung.html",
+      "sha256": "804b97f9fddb6950724bc89438a29bfa48211dd103b748e351acab5a1ec5987f",
+      "bytes": 52106,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "id": "vbpl-125639",
+  "so_ky_hieu": "84-CP (1)",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1994-08-08",
+  "ngay_hieu_luc": "1994-01-01",
+  "trich_yeu": "QUY ĐỊNH CHI TIẾT THI HÀNH PHÁP LỆNH THUẾ BỔ SUNG ĐỐI VỚI HỘ GIA ĐÌNH SỬ DỤNG ĐẤT NÔNG NGHIỆP VƯỢT QUÁ HẠN MỨC DIỆN TÍCH",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=125639",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "becaf443fe998938e16f7f9d9fdccfdf46c6fbb044e81a61b357f79fd843efaa",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/125639/noi-dung.html",
+        "sha256": "becaf443fe998938e16f7f9d9fdccfdf46c6fbb044e81a61b357f79fd843efaa",
+        "bytes": 12062,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/84-cp-1-1994.md",
+  "so_dieu": 13,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 84-CP | Hà Nội, ngày 08 tháng 8 năm 1994 |",
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 84-CP NGÀY 8-8-1994 QUY ĐỊNH CHI TIẾT THI HÀNH PHÁP LỆNH THUẾ BỔ SUNG ĐỐI VỚI HỘ GIA ĐÌNH SỬ DỤNG ĐẤT NÔNG NGHIỆP VƯỢT QUÁ HẠN MỨC DIỆN TÍCH",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Căn cứ Pháp lệnh Thuế bổ sung đối với hộ gia đình sử dụng đất nông nghiệp vượt quá hạn mức diện tích, được Uỷ ban thường vụ Quốc hội thông qua ngày 15 tháng 3 năm 1994;",
+        "Theo đề nghị của Bộ trưởng Bộ Tài chính,",
+        "NGHỊ ĐỊNH :",
+        "I- ĐỐI TƯỢNG NỘP THUẾ, ĐỐI TƯỢNG CHỊU THUẾ"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "- Đối tượng nộp thuế:",
+      "noi_dung": [
+        "Hộ gia đình sử dụng đất nông nghiệp vượt quá hạn mức diện tích theo quy định của pháp luật là đối tượng nộp thuế bổ sung theo quy định tại Nghị định này.",
+        "Hộ gia đình nộp thuế bổ sung bao gồm hộ gia đình nông dân, hộ tư nhân, hộ cá nhân đứng tên trong sổ thuế sử dụng đất nông nghiệp."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "- Đối tượng chịu thuế:",
+      "noi_dung": [
+        "Đối tượng chịu thuế bổ sung là phần diện tích đất nông nghiệp sử dụng vượt quá hạn mức theo quy định của pháp luật.",
+        "Hạn mức đất nông nghiệp của mỗi hộ gia đình được quy định tại Nghị định số 64-CP ngày 27-9-1993 của Chính phủ theo từng loại và cho từng địa phương như sau:",
+        "1- Đối với đất nông nghiệp để trồng cây hàng năm: các tỉnh Minh Hải, Kiên Giang, Sóc Trăng, Cần Thơ, An Giang, Vĩnh Long, Trà Vinh, Đồng Tháp, Tiền Giang, Long An, Bến Tre, Tây Ninh, Sông Bé, Đồng Nai, Bà Rịa - Vũng Tàu và thành phố Hồ Chí Minh, không quá 3 hécta; các tỉnh, thành phố trực thuộc Trung ương khác không quá 2 hécta.",
+        "2- Đối với đất nông nghiệp để trồng cây lâu năm: các xã đồng bằng không quá 10 hécta; các xã trung du, miền núi không quá 30 hécta.",
+        "II- CĂN CỨ TÍNH THUẾ"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "- Căn cứ tính thuế bổ sung là diện tích đất nông nghiệp sử dụng vượt quá hạn mức quy định, mức thuế ghi thu bình quân cho từng loại đất nông nghiệp và thuế suất bằng 20% (hai mươi phần trăm) mức thuế sử dụng đất nông nghiệp."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "- Nếu hộ nộp thuế sử dụng nhiều loại đất nông nghiệp thì diện tích đất tính bổ sung được tính theo hạn mức diện tích cho từng loại đất."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "noi_dung": [
+        "- Mức thuế ghi thu bình quân đối với từng loại đất nông nghiệp để tính thuế bổ sung là mức thuế sử dụng đất nông nghiệp tính bình quân trên một đơn vị diện tích cho từng loại đất của hộ nộp thuế.",
+        "III- KÊ KHAI, TÍNH THUẾ, NỘP THUẾ"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "tieu_de": "-",
+      "noi_dung": [
+        "Việc kê khai diện tích đất nông nghiệp để tính thuế bổ sung, thực hiện theo quy định tại Điều 11 Luật Thuế sử dụng đất nông nghiệp và Điều 9 Nghị định số 74-CP ngày 25-10-1993 của Chính phủ.",
+        "Hộ gia đình sử dụng đất nông nghiệp ở nhiều xã, phường, quận, huyện, thị xã, thành phố thuộc tỉnh hoặc ở nhiều tỉnh, thành phố trực thuộc Trung ương thì ngoài việc kê khai diện tích đất để tính thuế sử dụng đất nông nghiệp với cơ quan thuế tại nơi lập sổ thuế sử dụng đất nông nghiệp, còn phải kê khai tổng hợp toàn bộ số diện tích đất nông nghiệp thực hiện đang sử dụng ở các nơi với cơ quan thuế nơi hộ nộp thuế cư trú."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "noi_dung": [
+        "- Căn cứ vào tờ khai của hộ nộp thuế, cơ quan thuế tại nơi hộ nộp thuế cư trú kiểm tra toàn bộ diện tích đất nông nghiệp thực tế đang sử dụng ở nhiều nơi của hộ nộp thuế để tính thuế bổ sung đối với hộ gia đình sử dụng đất nông nghiệp vượt quá hạn mức diện tích, sau khi tính thuế theo Điều 9 của Luật thuế sử dụng đất nông nghiệp."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "noi_dung": [
+        "- Thuế bổ sung tính hàng năm, theo thuế sử dụng đất nông nghiệp, được cộng chung vào sổ thuế sử dụng đất nông nghiệp của hộ nộp thuế và nộp cùng với số thuế sử dụng đất nông nghiệp cho cơ quan thuế tại nơi hộ nộp thuế cư trú."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "tieu_de": "-",
+      "noi_dung": [
+        "Hộ nộp thuế bổ sung có sử dụng đất nông nghiệp ở nhiều nơi, nhưng cư trú ở nơi không có đất nông nghiệp, thì kê khai, và nộp thuế tại một nơi mà hộ có lập sổ thuế.",
+        "Việc tính thuế, lập sổ thuế, thu thuế bổ sung của trường hợp này, do các cơ quan thuế địa phương tại nơi lập sổ thuế cùng với hộ nộp thuế, thống nhất để xác định nơi nộp thuế bổ sung của phần đất nông nghiệp sử dụng vượt quá hạn mức diện tích.",
+        "IV- ĐIỀU KHOẢN THI HÀNH"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "noi_dung": [
+        "- Những quy định về giảm thuế, miễn thuế, xử lý vi phạm, khiếu nại, tổ chức thực hiện việc thu bổ sung đối với hộ gia đình sử dụng đất nông nghiệp vượt quá hạn mức diện tích, thực hiện theo Luật Thuế sử dụng đất nông nghiệp và các văn bản hướng dẫn thi hành Luật Thuế sử dụng đất nông nghiệp."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "11",
+      "tieu_de": "- Nghị định này có hiệu lực thi hành từ ngày 1 tháng 1 năm 1994."
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "tieu_de": "- Bộ trưởng Bộ Tài chính hướng dẫn thi hành Nghị định này."
+    },
+    {
+      "kind": "dieu",
+      "so": "13",
+      "noi_dung": [
+        "- Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm tổ chức thi hành Nghị định này.",
+        "Phan Văn Khải",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "125639"
+  }
+}

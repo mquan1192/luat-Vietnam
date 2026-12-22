@@ -522,8 +522,14 @@
   "quan_he": [
     {
       "loai": "huong_dan",
-      "so_ky_hieu": "250/2025/QH15"
+      "so_ky_hieu": "250/2025/QH15",
+      "id": "vbpl-185981"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "5cb33ce0-7506-11f1-b371-e3f05dc6bd92"
+  }
 }

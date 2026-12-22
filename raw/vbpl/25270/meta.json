@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25270",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25270",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b22b31d9e81fccb4f1debefd957078e6fd528f76aed647bc43bed31d5e10df9d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ, Hội Cựu chiến binh Việt Nam",
+    "Loại văn bản": "Nghị quyết liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/05/2010",
+    "Ngày hiệu lực": "19/06/2010",
+    "Người ký": "Nguyễn Tấn Dũng, Trần Hanh",
+    "Số, ký hiệu": "01/2010/NQLT-CP-HCCBVN",
+    "Trích yếu": "Về việc ban hành Quy chế phối hợp công tác giữa Chính phủ và Trung ương Hội cựu chiến binh Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25270/noi-dung.html",
+      "sha256": "b22b31d9e81fccb4f1debefd957078e6fd528f76aed647bc43bed31d5e10df9d",
+      "bytes": 5625,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "149144",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=149144",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1eb6199b7cc1d6a4fd26d9fc257aa50cee3702e5d68b68ce79681b9e72f1835f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/07/2021",
+    "Ngày hiệu lực": "01/09/2021",
+    "Người ký": "Thượng tướng Vũ Hải Sản",
+    "Số, ký hiệu": "94/2021/TT-BQP",
+    "Trích yếu": "ban hành Tiêu chuẩn TCVN/QS 1822:2021, Trang phục Dân quân tự vệ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/149144/noi-dung.html",
+      "sha256": "1eb6199b7cc1d6a4fd26d9fc257aa50cee3702e5d68b68ce79681b9e72f1835f",
+      "bytes": 5597,
+      "content_type": "text/html"
+    }
+  ]
+}

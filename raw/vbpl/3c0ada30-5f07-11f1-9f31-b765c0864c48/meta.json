@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "3c0ada30-5f07-11f1-9f31-b765c0864c48",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b23078c5fe17bd81a4d68f0acdd724007c431668d429baea4cd1332d500a971b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/12/2025",
+    "Ngày hiệu lực": "01/03/2026",
+    "Người ký": "Nguyễn Đức Tâm",
+    "Số, ký hiệu": "129/2025/TT-BTC",
+    "Trích yếu": "Quy định Hệ thống chỉ tiêu thống kê ngành Tài chính"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/3c0ada30-5f07-11f1-9f31-b765c0864c48/noi-dung.html",
+      "sha256": "b23078c5fe17bd81a4d68f0acdd724007c431668d429baea4cd1332d500a971b",
+      "bytes": 511540,
+      "content_type": "text/html"
+    }
+  ]
+}

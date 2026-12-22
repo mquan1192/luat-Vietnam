@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "186031",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=186031",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "aaca2c1f52bfb68890bd608ab983760404ff87dbc41663ca90b27d410fd13c48",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Nguyễn Thị Bích Ngọc",
+    "Số, ký hiệu": "144/2025/TT-BTCС",
+    "Trích yếu": "Hướng dẫn bố trí nguồn kinh phí, lập dự toán, quản lý, sử dụng, quyết toán kinh phí thực hiện ký kết hợp đồng thực hiện nhiệm vụ của công chức"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/186031/noi-dung.html",
+      "sha256": "aaca2c1f52bfb68890bd608ab983760404ff87dbc41663ca90b27d410fd13c48",
+      "bytes": 21667,
+      "content_type": "text/html"
+    }
+  ]
+}

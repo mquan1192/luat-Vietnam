@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19325",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19325",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "96735f578a856e1db24c56200edf179ba9d77583d3061283ed963d44e74fad88",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thương mại",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/08/2004",
+    "Ngày hiệu lực": "19/09/2004",
+    "Người ký": "Trương Đình Tuyển",
+    "Số, ký hiệu": "06/2004/CT-BTM",
+    "Trích yếu": "Về chấn chỉnh việc kiểm tra kiểm soát trên đường giao thông của lực lượng Quản lý thị trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19325/noi-dung.html",
+      "sha256": "96735f578a856e1db24c56200edf179ba9d77583d3061283ed963d44e74fad88",
+      "bytes": 18762,
+      "content_type": "text/html"
+    }
+  ]
+}

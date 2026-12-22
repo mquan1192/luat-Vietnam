@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "135693",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=135693",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "191f0038a62497847541479a6d1d13dc9c05190a6f0656af650ae1a143eaf859",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/04/2009",
+    "Ngày hiệu lực": "08/06/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "137/2009/NĐ-CP",
+    "Trích yếu": "Quy định các mục tiêu quan trọng về chính trị, kinh tế, ngoại giao, khoa học - kỹ thuật, văn hóa, xã hội do lực lượng Cảnh sát nhân dân có trách nhiệm vũ trang canh gác bảo vệ và trách nhiệm của cơ quan, tổ chức có liên quan"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/135693/noi-dung.html",
+      "sha256": "191f0038a62497847541479a6d1d13dc9c05190a6f0656af650ae1a143eaf859",
+      "bytes": 23196,
+      "content_type": "text/html"
+    }
+  ]
+}

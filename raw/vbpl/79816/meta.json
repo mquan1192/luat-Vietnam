@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79816",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79816",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3fa91aafb14b5419baa57f44ec0b33e4a41383fd26844d3ab1ec9eed34dffd24",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/07/1987",
+    "Ngày hiệu lực": "01/07/1987",
+    "Người ký": "Chu Tam Thức",
+    "Số, ký hiệu": "38 TC/TNVT",
+    "Trích yếu": "HƯớNG DẫN Bù GIá DầU HOả THắP SáNG Và DầU HOả CHấT ÐốT CHO CáN Bộ CNVC THEO QUYếT ÐịNH Số 101/HÐBT NGàY 30/6/1987 CủA HộI ÐồNG Bộ TRƯởNG"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79816/noi-dung.html",
+      "sha256": "3fa91aafb14b5419baa57f44ec0b33e4a41383fd26844d3ab1ec9eed34dffd24",
+      "bytes": 13821,
+      "content_type": "text/html"
+    }
+  ]
+}

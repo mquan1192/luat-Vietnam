@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78652",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78652",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f90ef2b8d50602305dc0d465644eeeebcbc4e043625156ead5f3af9a4af477bc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/03/1984",
+    "Ngày hiệu lực": "28/03/1984",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "15-TC/TNVT",
+    "Trích yếu": "Hướng dẫn bàn giao vốn, tài sản và vật tư dự trữ Nhà nước theo Nghị định số 31/HĐBT ngày 18/2/1984 của Hội đồng Bộ trưởng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78652/noi-dung.html",
+      "sha256": "f90ef2b8d50602305dc0d465644eeeebcbc4e043625156ead5f3af9a4af477bc",
+      "bytes": 21401,
+      "content_type": "text/html"
+    }
+  ]
+}

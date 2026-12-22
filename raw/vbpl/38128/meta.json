@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "38128",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=38128",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "17e38536b815b129c0057672e69cbf2a9c08b61ead9c02a267e82a9f9978ebe9",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/11/2014",
+    "Ngày hiệu lực": "12/01/2015",
+    "Người ký": "Đào Minh Tú",
+    "Số, ký hiệu": "37/2014/TT-NHNN",
+    "Trích yếu": "Quy định việc thiết kế mẫu tiền, chế bản và quản lý in, đúc tiền Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/38128/noi-dung.html",
+      "sha256": "17e38536b815b129c0057672e69cbf2a9c08b61ead9c02a267e82a9f9978ebe9",
+      "bytes": 40858,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16690",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16690",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b92d4f4f9c307006750e35ad24a72a344de525b22a4205621b2c0116a30d34d7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/12/2005",
+    "Ngày hiệu lực": "21/01/2006",
+    "Người ký": "Trần Quốc Thắng",
+    "Số, ký hiệu": "21/2005/TT-BKHCN",
+    "Trích yếu": "Hướng dẫn thực hiện một số điều về chính sách khoa học và công nghệ đối với nông trường quốc doanh, công ty lâm nghiệp quy định tại Nghị định số 170/2004/NĐ-CP và Nghị định 200/2004/NĐ-CP của Chính Phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16690/noi-dung.html",
+      "sha256": "b92d4f4f9c307006750e35ad24a72a344de525b22a4205621b2c0116a30d34d7",
+      "bytes": 26895,
+      "content_type": "text/html"
+    }
+  ]
+}

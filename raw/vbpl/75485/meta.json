@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75485",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75485",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6d4015f4af9bc84f4933a170097f0463d787986183c91e8cdbaea6efeecd0ce9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Giao thông và Bưu điện, Ngân hàng quốc gia",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/08/1959",
+    "Ngày hiệu lực": "27/08/1959",
+    "Người ký": "Trịnh Văn Bính, Đang cập nhật",
+    "Số, ký hiệu": "362-TDCTN",
+    "Trích yếu": "Về việc thi hành Quyết định số 054-TTg ngày 19-02-1959 của Thủ tướng Chính phủ đối với các xí nghiệp quốc doanh giao thông vận tải và bưu điện"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75485/noi-dung.html",
+      "sha256": "6d4015f4af9bc84f4933a170097f0463d787986183c91e8cdbaea6efeecd0ce9",
+      "bytes": 22859,
+      "content_type": "text/html"
+    }
+  ]
+}

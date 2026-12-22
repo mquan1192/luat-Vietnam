@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "122250",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=122250",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3cc16697f1eb5cb4e9df532a56aa1f98a0e8d2ffa6fc5b0f4654d2bd91600cb7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp, Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/08/2016",
+    "Ngày hiệu lực": "30/09/2016",
+    "Người ký": "Trần Tiến Dũng, Tống Anh Hào, Nguyễn Thị Thủy Khiêm",
+    "Số, ký hiệu": "11/2016/TTLT-BTP-TANDTC-VKSNDTC",
+    "Trích yếu": "Quy định một số vấn đề về thủ tục thi hành án dân sự và phối hợp liên ngành trong thi hành án dân sự"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/122250/noi-dung.html",
+      "sha256": "3cc16697f1eb5cb4e9df532a56aa1f98a0e8d2ffa6fc5b0f4654d2bd91600cb7",
+      "bytes": 53914,
+      "content_type": "text/html"
+    }
+  ]
+}

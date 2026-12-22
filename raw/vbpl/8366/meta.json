@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8366",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8366",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ce3d68cddb7454594265beb54015c783ca1bc82d720c0369aac7aa9302d42620",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/08/1997",
+    "Ngày hiệu lực": "02/09/1997",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "55/TC-TCDN",
+    "Trích yếu": "Hướng dẫn cấp bù chênh lệch lãi suất do sử dụng vốn ngắn hạn cho vay trung hạn, dài hạn đối với các ngân hàng thương mại quốc doanh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8366/noi-dung.html",
+      "sha256": "ce3d68cddb7454594265beb54015c783ca1bc82d720c0369aac7aa9302d42620",
+      "bytes": 19492,
+      "content_type": "text/html"
+    }
+  ]
+}

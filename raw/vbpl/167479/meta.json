@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "167479",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=167479",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "74bccb4c565807b0dee2e50febaaad7a7c69d547a175d907c2907e78c01b381f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/02/2022",
+    "Ngày hiệu lực": "15/04/2022",
+    "Người ký": "Trần Quý Kiên",
+    "Số, ký hiệu": "03/2022/TT-BTNMT (1)",
+    "Trích yếu": "Ban hành Quy định kỹ thuật và Định mức kinh tế - kỹ thuật về công tác thu nhận, lưu trữ, bảo quản và cung cấp thông tin, dữ liệu tài nguyên và môi trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/167479/noi-dung.html",
+      "sha256": "74bccb4c565807b0dee2e50febaaad7a7c69d547a175d907c2907e78c01b381f",
+      "bytes": 14509,
+      "content_type": "text/html"
+    }
+  ]
+}

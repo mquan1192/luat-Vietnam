@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6075",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6075",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "654af8d4516f16ad874340d7ee2fabf8f2375591fcaee73d4a920d0386a47f89",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao, Bộ Tư pháp, Bộ Công an",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/07/2000",
+    "Ngày hiệu lực": "20/07/2000",
+    "Người ký": "Trịnh Hồng Dương, Phạm Sĩ Chiến, Nguyễn Đình Lộc, Lê Thế Tiệm",
+    "Số, ký hiệu": "02/2000/TTLT-TANDTC-VKSNDTC-BTP-BCA",
+    "Trích yếu": "Hướng dẫn thi hành Điều 7 Bộ luật Hình sự năm 1999 và Mục 2 Nghị quyết số 32/1999/QH1O ngày 21 tháng 12 năm 1999 của Quốc hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6075/noi-dung.html",
+      "sha256": "654af8d4516f16ad874340d7ee2fabf8f2375591fcaee73d4a920d0386a47f89",
+      "bytes": 58958,
+      "content_type": "text/html"
+    }
+  ]
+}

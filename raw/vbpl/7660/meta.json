@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7660",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7660",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b0aeb76d08e220db36878a22cdee02dc107db558488ae11a2da27e28f93aaadb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/06/1998",
+    "Ngày hiệu lực": "10/07/1998",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "88/1998/TT-BTC",
+    "Trích yếu": "hướng dẫn cấp bù chênh lệch lãi suất huy động vốn để cho vay theo kế hoạch tín dụng đầu tư của Nhà nước năm 1998"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7660/noi-dung.html",
+      "sha256": "b0aeb76d08e220db36878a22cdee02dc107db558488ae11a2da27e28f93aaadb",
+      "bytes": 16284,
+      "content_type": "text/html"
+    }
+  ]
+}

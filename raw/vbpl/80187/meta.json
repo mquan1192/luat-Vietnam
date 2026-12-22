@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80187",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80187",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7dd2d8cfdcbbd4d5995b463fed1b6cca26c068aaca5a76eae0551695b599ba2f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/12/1988",
+    "Ngày hiệu lực": "01/11/1988",
+    "Người ký": "Chu Tam Thức",
+    "Số, ký hiệu": "51-TC/VP",
+    "Trích yếu": "Hướng dẫn sử dụng việc bù giá các mặt hàng định lượng đối với người ăn theo CBCNVC, lực lượng vũ trang và các đối trượng chính sách"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80187/noi-dung.html",
+      "sha256": "7dd2d8cfdcbbd4d5995b463fed1b6cca26c068aaca5a76eae0551695b599ba2f",
+      "bytes": 15395,
+      "content_type": "text/html"
+    }
+  ]
+}

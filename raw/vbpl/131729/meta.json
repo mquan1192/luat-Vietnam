@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "131729",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=131729",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "baf5b0129891f519172191e5fa2a7d49ee68b8207af600ceccb0bb43fe663054",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/01/2011",
+    "Ngày hiệu lực": "15/03/2011",
+    "Người ký": "Nguyễn Linh Ngọc",
+    "Số, ký hiệu": "03/2011/TT-BTNMT",
+    "Trích yếu": "Quy định nội dung lập bản đồ địa chất khoáng sản chi tiết và thiết kế, bố trí các dạng công việc đánh giá khoáng sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/131729/noi-dung.html",
+      "sha256": "baf5b0129891f519172191e5fa2a7d49ee68b8207af600ceccb0bb43fe663054",
+      "bytes": 60527,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "172398",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=172398",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "89632897d28266aed66423ffc92c70ebe6bb7fe48489f71e40e63aaccbefb235",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/10/2024",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "Thượng tướng Vũ Hải Sản",
+    "Số, ký hiệu": "72/2024/TT-BQP",
+    "Trích yếu": "quy định, hướng dẫn thực hiện chế độ quản lý, tính hao mòn, khấu hao tài sản cố định là tài sản chuyên dùng; chế độ báo cáo tài sản cố định là tài sản chuyên dùng, tài sản phục vụ công tác quản lý tại các đơn vị thuộc Bộ Quốc phòng và tài sản cố định do Nhà nước giao cho doanh nghiệp quản lý không tính thành phần vốn nhà nước tại doanh nghiệp thuộc Bộ Quốc phòn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/172398/noi-dung.html",
+      "sha256": "89632897d28266aed66423ffc92c70ebe6bb7fe48489f71e40e63aaccbefb235",
+      "bytes": 196171,
+      "content_type": "text/html"
+    }
+  ]
+}

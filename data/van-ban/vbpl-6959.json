@@ -1,0 +1,101 @@
+{
+  "id": "vbpl-6959",
+  "so_ky_hieu": "109/1999/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1999-09-15",
+  "ngay_hieu_luc": "1999-09-15",
+  "trich_yeu": "Về việc phê chuẩn số đại biểu HĐND tỉnh; danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Bến Tre nhiệm kỳ 1999 - 2004",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6959",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "d625ff427742d474dcac75fd41f66cc55de933fb507239ad8019eaa9f33b27b6",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/6959/noi-dung.html",
+        "sha256": "d625ff427742d474dcac75fd41f66cc55de933fb507239ad8019eaa9f33b27b6",
+        "bytes": 16529,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/109-1999-nd-cp.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 109/1999/NĐ-CP",
+        "Hà Nội, ngày 15 tháng 9 năm 1999",
+        "NGHỊ ĐỊNH",
+        "Về việc phê chuẩn số đại biểu HĐND tỉnh; danh sách các đơn vị",
+        "bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu",
+        "Hội đồng nhân dân tỉnh Bến Tre nhiệm kỳ 1999 - 2004",
+        "_______________________________________",
+        "CHÍNH PHỦ",
+        "Căn cứ Điều 9, Điều 10 và Điều 11 của Luật bầu cử đại biểu Hội đồng nhân dân (sửa đổi) được Quốc hội thông qua ngày 21 tháng 6 năm 1994;",
+        "Theo đề nghị của Chủ tịch Uỷ ban nhân dân tỉnh Bến Tre tại Tờ trình số 978/TT-UB ngày 04/9/1999 và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ tại Tờ trình số 215/TTr - BTCCBCP ngày 09 tháng 9 năm 1999,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Phê chuẩn số lượng 53 (năm mươi ba) đại biểu Hội đồng nhân dân tỉnh, 21 (hai mươi mốt) đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu HĐND tỉnh Bến Tre (có danh sách kèm theo)."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Chủ tịch Uỷ ban nhân dân tỉnh Bến Tre; Bộ trưởng - Trưởng ban Ban Tổ chức - Cán bộ Chính phủ và Bộ trưởng, Chủ nhiệm Văn phòng Chính phủ chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "DANH SÁCH ĐƠN VỊ BẦU CỬ VÀ SỐ ĐẠI BIỂU ĐƯỢC BẦU",
+      "noi_dung": [
+        "Ở MỖI ĐƠN VỊ BẦU CỬ ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN TỈNH BẾN TRE",
+        "| STT | ĐƠN VỊ HÀNH CHÍNH | ĐƠN VỊ BẦU CỬ | SỐ ĐẠI BIỂU ĐƯỢC BẦU Ở MỖI ĐƠN VỊ |",
+        "|  | Thị xã Bến Tre | Đơn vị bầu cử số 01 Đơn vị bầu cử số 02 | 02 đại biểu 03 đại biểu |",
+        "|  | Huyện Châu Thành | Đơn vị bầu cử số 03 Đơn vị bầu cử số 04 Đơn vị bầu cử số 05 | 02 đại biểu 02 đại biểu 03 đại biểu |",
+        "|  | Huyện Giồng Tôm | Đơn vị bầu cử số 06 Đơn vị bầu cử số 07 Đơn vị bầu cử số 08 | 02 đại biểu 02 đại biểu 03 đại biểu |",
+        "|  | Huyện Ba Tri | Đơn vị bầu cử số 09 Đơn vị bầu cử số 10 Đơn vị bầu cử số 11 | 02 đại biểu 02 đại biểu 03 đại biểu |",
+        "|  | Huyện Thạnh Phú | Đơn vị bầu cử số 12 Đơn vị bầu cử số 13 | 03 đại biểu 03 đại biểu |",
+        "|  | Huyện Bình Đại | Đơn vị bầu cử số 14 Đơn vị bầu cử số 15 | 02 đại biểu 03 đại biểu |",
+        "|  | Huyện Chợ Lách | Đơn vị bầu cử số 16 Đơn vị bầu cử số 17 | 02 đại biểu 03 đại biểu |",
+        "|  | Huyện Mỏ Cày | Đơn vị bầu cử số 18 Đơn vị bầu cử số 19 Đơn vị bầu cử số 20 Đơn vị bầu cử số 21 | 03 đại biểu 02 đại biểu 03 đại biểu 03 đại biểu |",
+        "Tổng hợp:",
+        "Bầu 03 đại biểu có 11 đơn vị.",
+        "Bầu 02 đại biểu có 10 đơn vị"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "6959"
+  }
+}

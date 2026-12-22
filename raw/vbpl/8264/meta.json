@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8264",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8264",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d5071c598982c3f6df095f36fe0f0d664dda9ba8db2a3417fb532ebd9bac3799",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/10/1997",
+    "Ngày hiệu lực": "11/10/1997",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "853/1997/CT-TTg",
+    "Trích yếu": "Về đấu tranh chống buôn lậu trong tình hình mới"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8264/noi-dung.html",
+      "sha256": "d5071c598982c3f6df095f36fe0f0d664dda9ba8db2a3417fb532ebd9bac3799",
+      "bytes": 18429,
+      "content_type": "text/html"
+    }
+  ]
+}

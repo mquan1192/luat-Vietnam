@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "146844",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=146844",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8da5fb8975689095c8f0789ea7aa264f3b597d52c7b5f3c48c4cd7bfb541bf34",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/04/2011",
+    "Ngày hiệu lực": "01/06/2011",
+    "Người ký": "Nguyễn Thị Nghĩa",
+    "Số, ký hiệu": "16/2011/TT-BGDĐT",
+    "Trích yếu": "Quy định về trang bị, quản lý, sử dụng đồ chơi trẻ em trong nhà trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/146844/noi-dung.html",
+      "sha256": "8da5fb8975689095c8f0789ea7aa264f3b597d52c7b5f3c48c4cd7bfb541bf34",
+      "bytes": 30219,
+      "content_type": "text/html"
+    }
+  ]
+}

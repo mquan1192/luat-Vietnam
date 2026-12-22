@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "166164",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=166164",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3edcdc797f86e185bd1cbe89ab9ad9725d88226150d43d5b71ce7c35df7db7bc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/10/2023",
+    "Ngày hiệu lực": "16/10/2023",
+    "Người ký": "Lê Minh Ngân",
+    "Số, ký hiệu": "14/2023/TT-BTNMT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của các thông tư liên quan đến việc nộp, xuất trình sổ hộ khẩu và giấy tờ liên quan cư trú khi thực hiện thủ tục hành chính, cung cấp dịch vụ công trong lĩnh vực đất đai"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/166164/noi-dung.html",
+      "sha256": "3edcdc797f86e185bd1cbe89ab9ad9725d88226150d43d5b71ce7c35df7db7bc",
+      "bytes": 50779,
+      "content_type": "text/html"
+    }
+  ]
+}

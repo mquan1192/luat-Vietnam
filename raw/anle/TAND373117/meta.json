@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND373117",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND373117",
+  "fetched_at": "2026-12-22T01:09:54.280841683Z",
+  "page_sha256": "69f3c75b3ba0558b8e794908a7695b9750c3210594c8cf816b8d7f77b5a1bdb5",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Hình sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "24/12/2025",
+    "Ngày công bố": "25/12/2025",
+    "Ngày hiệu lực": "01/02/2026",
+    "Số, ký hiệu": "73/2025/AL",
+    "Trích yếu": "Về việc áp dụng tình tiết tăng nặng trách nhiệm hình sự “Cố tình thực hiện tội phạm đến cùng”",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "73-2025-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND373117",
+      "path": "raw/anle/TAND373117/73-2025-AL.pdf",
+      "sha256": "69f3c75b3ba0558b8e794908a7695b9750c3210594c8cf816b8d7f77b5a1bdb5",
+      "bytes": 447959,
+      "content_type": "application/pdf"
+    }
+  ]
+}

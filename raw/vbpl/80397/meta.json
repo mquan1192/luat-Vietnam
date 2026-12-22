@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80397",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80397",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8e3cf9bfcc161e49d40c5035bff605a9e358514f770b06a618047af29abddf64",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/10/1990",
+    "Ngày hiệu lực": "25/10/1990",
+    "Người ký": "Lý Tài Luận",
+    "Số, ký hiệu": "42 TC/KB",
+    "Trích yếu": "Hướng dẫn thanh toán tiền công trái xây dựng tổ quốc loại có kỳ hạn 5 năm phát hành sau 1/6/1985 đến cuối năm 1986, đến hạn thanh toán từ quý 3/1990 theo Quyết định số 257/CT ngày 11/7/1990 của Chủ tịch Hội đồng Bộ trưởng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80397/noi-dung.html",
+      "sha256": "8e3cf9bfcc161e49d40c5035bff605a9e358514f770b06a618047af29abddf64",
+      "bytes": 28594,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80240",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80240",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0f9e311d1ca7b1b15a52622f602ecbe076bc7b7ff0d602a8971b891162c39ea9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/09/1989",
+    "Ngày hiệu lực": "19/09/1989",
+    "Người ký": "Chu Tam Thức",
+    "Số, ký hiệu": "43 TC/CTN",
+    "Trích yếu": "Hướng dẫn quản lý thu thuế đối với các cơ quan hành chính và các đoàn thể làm kinh tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80240/noi-dung.html",
+      "sha256": "0f9e311d1ca7b1b15a52622f602ecbe076bc7b7ff0d602a8971b891162c39ea9",
+      "bytes": 10975,
+      "content_type": "text/html"
+    }
+  ]
+}

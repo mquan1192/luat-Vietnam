@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "183861",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=183861",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "67c6bd264d418c952375c1c69c1250ff503488af27208681a4cbc41388a70985",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Dân tộc và Tôn giáo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/11/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Chưa xác định",
+    "Số, ký hiệu": "10/2025/TT-BDTTG",
+    "Trích yếu": "ban hành Quy chế xây dựng, ban hành và tổ chức thi hành văn bản quy phạm pháp luật, đề án do Bộ Dân tộc và Tôn giáo tham mưu trình ban hành hoặc ban hành theo thẩm quyền."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/183861/noi-dung.html",
+      "sha256": "67c6bd264d418c952375c1c69c1250ff503488af27208681a4cbc41388a70985",
+      "bytes": 6437,
+      "content_type": "text/html"
+    }
+  ]
+}

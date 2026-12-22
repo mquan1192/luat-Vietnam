@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16463",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16463",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "50ec49d3ce5e2dbec9b305785d8e218d15d0b6d3da9eef4731a43f4f596b9cd4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/03/2006",
+    "Ngày hiệu lực": "09/04/2006",
+    "Người ký": "Cao Đức Phát",
+    "Số, ký hiệu": "14/2006/TT-BNN",
+    "Trích yếu": "Hướng dẫn tạm thời thực hiện chế độ phụ cấp chức vụ lãnh đạo ngành kiểm lâm địa phương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16463/noi-dung.html",
+      "sha256": "50ec49d3ce5e2dbec9b305785d8e218d15d0b6d3da9eef4731a43f4f596b9cd4",
+      "bytes": 13779,
+      "content_type": "text/html"
+    }
+  ]
+}

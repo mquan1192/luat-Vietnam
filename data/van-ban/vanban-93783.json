@@ -879,7 +879,7 @@
     {
       "loai": "thay_the",
       "so_ky_hieu": "08/2007/NĐ-CP",
-      "id": "vanban-19836"
+      "id": "vbpl-14727"
     },
     {
       "loai": "thay_the",
@@ -914,5 +914,11 @@
       "id": "congbao-32591"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2020-12-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "25065"
+  }
 }

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "163745",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=163745",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9f7392f89f98859ebb42668350a4aa8e82a4552670e6474d26f68c6738f41269",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/11/2023",
+    "Ngày hiệu lực": "30/12/2023",
+    "Người ký": "Nguyễn Đức Chi",
+    "Số, ký hiệu": "69/2023/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 57/2021/TT-BTC ngày 12 tháng 7 năm 2021 của Bộ trưởng Bộ Tài chính quy định lộ trình sắp xếp lại thị trường giao dịch cổ phiếu, thị trường giao dịch trái phiếu, thị trường giao dịch chứng khoán phái sinh và thị trường giao dịch các loại chứng khoán khác"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/163745/noi-dung.html",
+      "sha256": "9f7392f89f98859ebb42668350a4aa8e82a4552670e6474d26f68c6738f41269",
+      "bytes": 14441,
+      "content_type": "text/html"
+    }
+  ]
+}

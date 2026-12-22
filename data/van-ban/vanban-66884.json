@@ -257,7 +257,7 @@
     {
       "loai": "sua_doi",
       "so_ky_hieu": "82/2009/NĐ-CP",
-      "id": "vanban-90982"
+      "id": "vbpl-23759"
     },
     {
       "loai": "thay_the",
@@ -265,5 +265,11 @@
       "id": "congbao-12257"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2012-01-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "24592"
+  }
 }

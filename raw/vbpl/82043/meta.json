@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "82043",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82043",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3bd8246ce875f21a8267572bb3a6894c3295103f8efdc9d44403596ac96bb2e4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/11/1992",
+    "Ngày hiệu lực": "01/01/1992",
+    "Người ký": "Cù Thị Hậu",
+    "Số, ký hiệu": "15/TT-LB-TLD",
+    "Trích yếu": "Hướng dẫn nguồn trích kinh phí Công đoàn và BHXH thuộc ngành Công đoàn quản lý"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/82043/noi-dung.html",
+      "sha256": "3bd8246ce875f21a8267572bb3a6894c3295103f8efdc9d44403596ac96bb2e4",
+      "bytes": 12622,
+      "content_type": "text/html"
+    }
+  ]
+}

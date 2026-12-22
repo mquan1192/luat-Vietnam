@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "122185",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=122185",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b8f856dda891786f2f33068a74eebe6c998fd9fc0970031e3582a1bf92e3f889",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an, Bộ Quốc phòng, Bộ Ngoại giao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/02/2012",
+    "Ngày hiệu lực": "02/04/2012",
+    "Người ký": "Lê Quý Vương, Nguyễn Thành Cung, Nguyễn Thanh Sơn",
+    "Số, ký hiệu": "03/2012/TTLT-BCA-BQP-BNG",
+    "Trích yếu": "Hướng dẫn việc thăm gặp, tiếp xúc lãnh sự đối với phạm nhân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/122185/noi-dung.html",
+      "sha256": "b8f856dda891786f2f33068a74eebe6c998fd9fc0970031e3582a1bf92e3f889",
+      "bytes": 29729,
+      "content_type": "text/html"
+    }
+  ]
+}

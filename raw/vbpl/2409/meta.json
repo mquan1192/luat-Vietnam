@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2409",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2409",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fabd956a6c830f1a3acb1aef0d3bad67ede3a492d7517a9c36bb0efd7cc5395a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/09/1988",
+    "Ngày hiệu lực": "24/09/1988",
+    "Người ký": "Trần Đình Hoan",
+    "Số, ký hiệu": "14-LĐTBXH/TT",
+    "Trích yếu": "Hướng dẫn sửa đổi chế độ bồi dưỡng khám nghiệm và mổ tử thi"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2409/noi-dung.html",
+      "sha256": "fabd956a6c830f1a3acb1aef0d3bad67ede3a492d7517a9c36bb0efd7cc5395a",
+      "bytes": 19288,
+      "content_type": "text/html"
+    }
+  ]
+}

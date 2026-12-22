@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22945",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22945",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "497b60f8f8391f8a0d95280d48de7bfce341f194633d20092ac41b5cb4b72a9a",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/09/2001",
+    "Ngày hiệu lực": "11/09/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "22/2001/CT-TTg",
+    "Trích yếu": "Về chấn chỉnh công tác thanh tra, kiểm tra doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22945/noi-dung.html",
+      "sha256": "497b60f8f8391f8a0d95280d48de7bfce341f194633d20092ac41b5cb4b72a9a",
+      "bytes": 12012,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "28112",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=28112",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f10e5b08b39d027f3a29d031c112e5f5f60ffeeaa13eeafc748ffb44ed1f1dc7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/01/2013",
+    "Ngày hiệu lực": "28/02/2013",
+    "Người ký": "Chu Ngọc Anh",
+    "Số, ký hiệu": "01/2013/TT-BKHCN",
+    "Trích yếu": "Quy định về việc xác định tiêu chí đề tài, đề án nghiên cứu và phát triển công nghệ cao và thẩm định hồ sơ đề nghị cấp giấy chứng nhận hoạt động nghiên cứu và phát triển công nghệ cao"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/28112/noi-dung.html",
+      "sha256": "f10e5b08b39d027f3a29d031c112e5f5f60ffeeaa13eeafc748ffb44ed1f1dc7",
+      "bytes": 18827,
+      "content_type": "text/html"
+    }
+  ]
+}

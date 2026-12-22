@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80346",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80346",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fdf1b206500de7072dcc3d920aeb5c5f5121737534fbd1b31b8be37b3632001e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/02/1990",
+    "Ngày hiệu lực": "01/01/1990",
+    "Người ký": "Ngô Thiết Thạch",
+    "Số, ký hiệu": "05 TT/NNVT",
+    "Trích yếu": "Hướng dẫn ngành Nội thương về quản lý và thanh toán nộp Ngân sách Nhà nước tiền hàng tiêu dùng nhập khẩu chính ngạch theo Nghị định thư đối với các nước xã hội chủ nghĩa"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80346/noi-dung.html",
+      "sha256": "fdf1b206500de7072dcc3d920aeb5c5f5121737534fbd1b31b8be37b3632001e",
+      "bytes": 14197,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "vbpl-9095",
+  "so_ky_hieu": "619-TTg",
+  "loai": "Chỉ thị",
+  "co_quan": "Thủ tướng Chính phủ",
+  "ngay_ban_hanh": "1996-09-06",
+  "ngay_hieu_luc": "1996-09-21",
+  "trich_yeu": "Về một số biện pháp cấp bách kiểm tra vệ sinh thực phẩm sữa tươi tiêu dùng trong nước",
+  "nguoi_ky": "Trần Đức Lương",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9095",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "6bb9becedd355b0440613fbb1b6fb31bb7292c4ec6276c9701d003ebf0799c00",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/9095/noi-dung.html",
+        "sha256": "6bb9becedd355b0440613fbb1b6fb31bb7292c4ec6276c9701d003ebf0799c00",
+        "bytes": 21365,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/chi-thi/619-ttg-1996.md",
+  "so_dieu": 5,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| THỦ TƯỚNG CHÍNH PHỦ | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "| Số: 611-TTg | Hà Nội, ngày 04 tháng 9 năm 1996 |",
+        "QUYẾT ĐỊNH",
+        "Về chế độ bồi dưỡng đối với công nhân, viên chức một số ngành,",
+        "nghề đặc biệt trong các doanh nghiệp",
+        "_________________________",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "Căn cứ Luật tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Căn cứ Nghị định số 26/CP ngày 23 tháng 5 năm 1993 của Chính phủ quy định tạm thời chế độ tiền lương mới trong các doanh nghiệp;",
+        "Theo đề nghị của Bộ trưởng Bộ Lao động - Thương binh và Xã hội,",
+        "QUYẾT ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Quy định chế độ áp dụng đối với công nhân, viên chức một số ngành, nghề đặc biệt trong các doanh nghiệp như sau:",
+        "1. Chế độ ăn định lượng: Mức ăn và đối tượng được áp dụng chế độ ăn định lượng quy định tại phụ lục kèm theo Quyết định này.",
+        "Chi phí về chế độ ăn theo định lượng được hạch toán 70% vào giá thành hoặc phí lưu thông của doanh nghiệp. Đối tượng được hưởng chế độ ăn định lượng đóng 30% mức tiền ăn theo định lượng và không hưởng chế độ bồi dưỡng nặng nhọc, độc hại bằng hiện vật.",
+        "2. Đối với những vùng thực sự thiếu nước ngọt theo mùa, doanh nghiệp được hạch toán vào giá thành hoặc phí lưu thông chi phí mua và vận chuyển nước ngọt phục vụ sinh hoạt cho công nhân, viên chức sau khi đã trừ phần chi phí nước ngọt sinh hoạt được tính trong tiền lương.",
+        "3. Trong ngành hàng không, những công nhân, viên chức trực tiếp phục vụ các chuyến bay, cơ vụ sân bay tạm thời được áp dụng chế độ thưởng an toàn hàng không với mức 20% lương cấp bậc, chức vụ.",
+        "4. Đối với thợ lặn sâu từ 3m trở xuống, tuỳ theo độ sâu được áp dụng phụ cấp tính theo giờ lặn thực tế với các mức từ 10% đến 100% một thành lương tối thiếu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Bộ trưởng Bộ Lao động - Thương binh và Xã hội, Bộ trưởng Bộ Tài chính, Bộ trưởng Bộ Giao thông vận tải và Cục trưởng Cục Hàng không Dân dụng Việt Nam quy định chế độ trả lương bằng ngoại tệ đối với thuyên viên tầu biển và tổ lái máy bay dân dụng khi đi làm việc ở nước ngoài."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Bộ trưởng Bộ Lao động - Thương binh và Xã hội, Bộ trưởng Bộ trưởng Bộ Tài chính hướng dẫn thi hành Quyết định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "Quyết định này có hiệu lực từ ngày ký, bãi bỏ các quy định trước đây trái với Quyết định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "noi_dung": [
+        "Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ; Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Quyết định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Phan Văn Khải",
+        "CHẾ ĐỘ ĂN ĐỊNH LƯỢNG ĐỐI VỚI MỘT SỐ NGÀNH, NGHỀ ĐẶC THÙ TRONG CÁC DOANH NGHIỆP"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
+        "(Ban hành kèm theo Quyết định số 611/TTg ngày 4 tháng 9 năm 1996 của Thủ tướng Chính phủ)",
+        "Định lượng trong 1 tháng",
+        "| Mặt hàng định lượng | Đơn vị tính | Mức I | Mức II | Mức III |",
+        "| Gạo | kg | 24 | 24 | 24 |",
+        "| Thịt, mỡ các loại | - | 6 | 4 | 4 |",
+        "| Cá | - | 4 | 3 | 2 |",
+        "| Rau | - | 10 | 10 | 10 |",
+        "| Đậu, vừng, lạc | - | 3 | 2 | 2 |",
+        "| Trứng | quả | 15 | 10 | 10 |",
+        "| Đường | kg | 3 | 3 | 3 |",
+        "| Sữa đặc | hộp | 3 | 2 | 2 |",
+        "| Chè | kg | 1 | 0,5 | 0,5 |",
+        "| Nước mắm | lít | 1,5 | 1,5 | 1,5 |",
+        "| Bánh, kẹo | kg | 3 | 2 | 2 |",
+        "| Hoa quả | kg | 10 | 5 | 5 |",
+        "| Gia vị, phụ phí | % trên tổng giá trị các mặt hàng định lượng | 5% | 10% | 10% |"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "9095"
+  }
+}

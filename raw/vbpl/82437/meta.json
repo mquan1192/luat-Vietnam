@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "82437",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82437",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "16d1341309654921ad3f3722f39ccc3e739970b848686b93463d990abab62d92",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/11/1994",
+    "Ngày hiệu lực": "01/01/1994",
+    "Người ký": "Tạ Cả",
+    "Số, ký hiệu": "93 TT/LB",
+    "Trích yếu": "QUY ÐịNH TạM THờI CHế Ðộ THU, QUảN Lý Và Sử DụNG Lệ PHí HạN NGạCH Về KINH DOANH XUấT KHẩU HàNG DệT, MAY VàO THị TRƯờNG EC."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/82437/noi-dung.html",
+      "sha256": "16d1341309654921ad3f3722f39ccc3e739970b848686b93463d990abab62d92",
+      "bytes": 10363,
+      "content_type": "text/html"
+    }
+  ]
+}

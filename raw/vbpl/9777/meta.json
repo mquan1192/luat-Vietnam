@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9777",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9777",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "345b8dc6748351cd4ca9ea9987e8ec397b62c35940c621fedf7c00d1ebd75dce",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thuỷ lợi, Tổng cục Ðịa chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/09/1995",
+    "Ngày hiệu lực": "13/09/1995",
+    "Người ký": "Nguyễn Cảnh Dinh, Tôn Gia Huyên",
+    "Số, ký hiệu": "07-TT/LBTL-ĐC",
+    "Trích yếu": "Hướng dẫn thủ tục lập hồ sơ giao đất để xây dựng công trình thuỷ lợi"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9777/noi-dung.html",
+      "sha256": "345b8dc6748351cd4ca9ea9987e8ec397b62c35940c621fedf7c00d1ebd75dce",
+      "bytes": 20199,
+      "content_type": "text/html"
+    }
+  ]
+}

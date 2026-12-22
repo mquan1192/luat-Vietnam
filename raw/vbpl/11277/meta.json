@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11277",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11277",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1b5634c50471f10eb850ccf42f4a26ee78446dc7fb5ecbc6306d8b78d335cc77",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thương nghiệp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/05/1991",
+    "Ngày hiệu lực": "18/05/1991",
+    "Người ký": "Hoàng Minh Thắng",
+    "Số, ký hiệu": "2477-TN/XNK",
+    "Trích yếu": "Hướng dẫn thi hành Chỉ thị của Chủ tịch Hội đồng Bộ trưởng số 388/CT ngày 10/11/1990 phần hoạt động xuất, nhập khẩu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11277/noi-dung.html",
+      "sha256": "1b5634c50471f10eb850ccf42f4a26ee78446dc7fb5ecbc6306d8b78d335cc77",
+      "bytes": 14349,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "144818",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=144818",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d71c972f0af85930b293e57327c33ab73c75a2eec67cbfcde87b792154f67ce7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/09/2020",
+    "Ngày hiệu lực": "30/11/2020",
+    "Người ký": "Nguyễn Thị Phương Hoa",
+    "Số, ký hiệu": "11/2020/TT-BTNMT",
+    "Trích yếu": "Quy định kỹ thuật xây dựng mạng lưới trọng lực quốc gia"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/144818/noi-dung.html",
+      "sha256": "d71c972f0af85930b293e57327c33ab73c75a2eec67cbfcde87b792154f67ce7",
+      "bytes": 155830,
+      "content_type": "text/html"
+    }
+  ]
+}

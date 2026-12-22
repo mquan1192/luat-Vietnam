@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108573",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108573",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "47a73312c8e283094efee5af641ec3ce7629204a1295e2f1ead92a76d1ffe1b5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/12/1991",
+    "Ngày hiệu lực": "10/12/1991",
+    "Người ký": "Lương Ngọc Toản",
+    "Số, ký hiệu": "150 /TT.LT",
+    "Trích yếu": "hướng dẫn bổ sung, sửa đổi về thu học phí đối với học sinh phổ thông"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108573/noi-dung.html",
+      "sha256": "47a73312c8e283094efee5af641ec3ce7629204a1295e2f1ead92a76d1ffe1b5",
+      "bytes": 7697,
+      "content_type": "text/html"
+    }
+  ]
+}

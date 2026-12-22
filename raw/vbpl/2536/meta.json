@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2536",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2536",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a371c9acc2c6a4eafd05d881942c1196b607ad5798001326a74a1e01cfd39351",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/02/1988",
+    "Ngày hiệu lực": "01/01/1988",
+    "Người ký": "Trần Hiếu",
+    "Số, ký hiệu": "2/LĐTBXH-TT",
+    "Trích yếu": "Hướng dẫn bổ sung điều kiện nghỉ hưu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2536/noi-dung.html",
+      "sha256": "a371c9acc2c6a4eafd05d881942c1196b607ad5798001326a74a1e01cfd39351",
+      "bytes": 6585,
+      "content_type": "text/html"
+    }
+  ]
+}

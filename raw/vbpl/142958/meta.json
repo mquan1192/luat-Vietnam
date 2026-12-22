@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "142958",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=142958",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0ad0be3edd2477391a2503b9f2901c33ad2ab187265e763b0dcf4a78d4f836fa",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/06/2020",
+    "Ngày hiệu lực": "01/08/2020",
+    "Số, ký hiệu": "53/2020/TT-BTC",
+    "Trích yếu": "Hướng dẫn lập dự toán, quản lý, sử dụng và quyết toán kinh phí thực hiện việc giám sát, gỉáo dục người dưới 18 tuôi phạm tội được miễn trách nhỉệm hình sự"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/142958/noi-dung.html",
+      "sha256": "0ad0be3edd2477391a2503b9f2901c33ad2ab187265e763b0dcf4a78d4f836fa",
+      "bytes": 29671,
+      "content_type": "text/html"
+    }
+  ]
+}

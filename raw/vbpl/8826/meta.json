@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8826",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8826",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "38408c0b841a76bf539594a9eaf1d2ffb67f45fd12712e30cddae8ad540916c9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/09/1996",
+    "Ngày hiệu lực": "12/09/1996",
+    "Người ký": "Trần Đình Hoan",
+    "Số, ký hiệu": "18/LĐTBXH-TT",
+    "Trích yếu": "Hướng dẫn thực hiện quy hoạch hệ thống cơ sở dạy nghề"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8826/noi-dung.html",
+      "sha256": "38408c0b841a76bf539594a9eaf1d2ffb67f45fd12712e30cddae8ad540916c9",
+      "bytes": 16698,
+      "content_type": "text/html"
+    }
+  ]
+}

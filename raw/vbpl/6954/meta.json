@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6954",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6954",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fb731876c47453d6d5231ccedc2fb08213832a8f8f3f8875c6207b7a4d385e5a",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/09/1999",
+    "Ngày hiệu lực": "24/09/1999",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "28/1999/CT-TTg",
+    "Trích yếu": "Về việc tổng kết thực hiện chính sách tiền lương, trợ cấp xã hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6954/noi-dung.html",
+      "sha256": "fb731876c47453d6d5231ccedc2fb08213832a8f8f3f8875c6207b7a4d385e5a",
+      "bytes": 33363,
+      "content_type": "text/html"
+    }
+  ]
+}

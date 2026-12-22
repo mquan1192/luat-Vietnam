@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10609",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10609",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "15e0a6c7b5fcbb2417b242a0a5918e477b7793378cd92598e782ecf574d45061",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/06/1993",
+    "Ngày hiệu lực": "11/06/1993",
+    "Người ký": "Nguyễn Trọng Nhân",
+    "Số, ký hiệu": "09/BYT-CT",
+    "Trích yếu": "Về việc tăng cường quản lý thuốc gây nghiện"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10609/noi-dung.html",
+      "sha256": "15e0a6c7b5fcbb2417b242a0a5918e477b7793378cd92598e782ecf574d45061",
+      "bytes": 20234,
+      "content_type": "text/html"
+    }
+  ]
+}

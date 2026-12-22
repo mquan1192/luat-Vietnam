@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78395",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78395",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "96c2e557c5f681159b5cbcbd0075f6ba694440fbe8f0cc7b09f58b72b5996d1e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/06/1980",
+    "Ngày hiệu lực": "30/06/1980",
+    "Người ký": "Trần Hữu Chinh",
+    "Số, ký hiệu": "07 TC/CTN",
+    "Trích yếu": "Hướng dẫn việc thi hành Pháp lệnh ngày 23-6-1980 của Uỷ ban thường vụ quốc hội và chỉ thị số 202-TTg ngày 25/6/1980 của thủ tướng Chính phủ về việc sửa đổi và bổ sung một số điểm về chính sách thuế công thương nghệp và thuế sát sinh."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78395/noi-dung.html",
+      "sha256": "96c2e557c5f681159b5cbcbd0075f6ba694440fbe8f0cc7b09f58b72b5996d1e",
+      "bytes": 34336,
+      "content_type": "text/html"
+    }
+  ]
+}

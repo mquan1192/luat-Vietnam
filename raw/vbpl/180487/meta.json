@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "180487",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=180487",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4ce3cd9cbbe90303420f8fec51d7453ae71268f896bd3b0666ec422218210b76",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/07/2025",
+    "Ngày hiệu lực": "15/09/2025",
+    "Người ký": "Nguyễn Tri Thức",
+    "Số, ký hiệu": "35/2025/TT-BYT",
+    "Trích yếu": "bãi bỏ Thông tư 29/2019/TT-BYT quy định việc xây dựng, ban hành và tổ chức triển khai thi hành văn bản quy phạm pháp luật về y tế do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/180487/noi-dung.html",
+      "sha256": "4ce3cd9cbbe90303420f8fec51d7453ae71268f896bd3b0666ec422218210b76",
+      "bytes": 7633,
+      "content_type": "text/html"
+    }
+  ]
+}

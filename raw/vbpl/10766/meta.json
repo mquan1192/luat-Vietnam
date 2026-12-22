@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10766",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10766",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7a52d85e62fbe0c17fff606570628286c8cf22af870b1798b5f92222a50d8222",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/02/1993",
+    "Ngày hiệu lực": "25/02/1993",
+    "Người ký": "Phan Văn Dĩnh",
+    "Số, ký hiệu": "12/TC-TCT",
+    "Trích yếu": "Hướng dẫn thi hành Chỉ thị số 208-TTg ngày 29-12-1992 của Thủ tướng Chính phủ về việc tiếp tục lập sổ thuế theo hộ gia đình"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10766/noi-dung.html",
+      "sha256": "7a52d85e62fbe0c17fff606570628286c8cf22af870b1798b5f92222a50d8222",
+      "bytes": 19670,
+      "content_type": "text/html"
+    }
+  ]
+}

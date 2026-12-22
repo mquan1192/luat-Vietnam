@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75021",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75021",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "12401bb7a01ae9c74d549f947156bc6c76c677fc93e7e9b345bbca4efc6b9a04",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/05/1961",
+    "Ngày hiệu lực": "25/05/1961",
+    "Người ký": "Bùi Văn Dư, Tạ Hoàng Cơ",
+    "Số, ký hiệu": "05-TT/LB",
+    "Trích yếu": "Thông tư hướng dẫn việc thanh toán công nợ của các liên đoàn, tập đoàn sản xuất miền nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75021/noi-dung.html",
+      "sha256": "12401bb7a01ae9c74d549f947156bc6c76c677fc93e7e9b345bbca4efc6b9a04",
+      "bytes": 19704,
+      "content_type": "text/html"
+    }
+  ]
+}

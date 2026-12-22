@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14106",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14106",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d82084262775800d483eabc29f73b7fd70298a538702433913f7ab36836b9968",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Pháp lệnh",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/04/2007",
+    "Ngày hiệu lực": "01/10/2007",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "32/2007/PL-UBTVQH11",
+    "Trích yếu": "Bảo vệ công trình quan trọng liên quan đến an ninh quốc gia"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14106/noi-dung.html",
+      "sha256": "d82084262775800d483eabc29f73b7fd70298a538702433913f7ab36836b9968",
+      "bytes": 57222,
+      "content_type": "text/html"
+    }
+  ]
+}

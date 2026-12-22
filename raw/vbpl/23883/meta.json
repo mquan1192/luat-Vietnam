@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23883",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23883",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4ab15a8814b3a7df64eab2758281b2f17b637bf0fc5cb020ff758520e5327b4f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Công Thương",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/10/2008",
+    "Ngày hiệu lực": "29/11/2008",
+    "Người ký": "Phạm Sỹ Danh, Đỗ Hữu Hào",
+    "Số, ký hiệu": "98/2008/TTLT-BTC-BCT",
+    "Trích yếu": "Hướng dẫn chế độ quản lý, sử dụng kinh phí ngân sách nhà nước chi cho Chương trình nghiên cứu khoa học công nghệ trọng điểm quốc gia phát triển công nghiệp hóa dược đến năm 2020"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23883/noi-dung.html",
+      "sha256": "4ab15a8814b3a7df64eab2758281b2f17b637bf0fc5cb020ff758520e5327b4f",
+      "bytes": 29128,
+      "content_type": "text/html"
+    }
+  ]
+}

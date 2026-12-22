@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "179959",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=179959",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5a5b70e48b8a9d5dd1ac178b51b2f496f70c3cc97f84a431083022e745c26f8b",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/06/2025",
+    "Ngày hiệu lực": "01/09/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "222/2025/QH15",
+    "Trích yếu": "Về Trung tâm tài chính quốc tế tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/179959/noi-dung.html",
+      "sha256": "5a5b70e48b8a9d5dd1ac178b51b2f496f70c3cc97f84a431083022e745c26f8b",
+      "bytes": 124053,
+      "content_type": "text/html"
+    }
+  ]
+}

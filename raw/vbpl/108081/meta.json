@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108081",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108081",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ec5f86b9d976bc04bb69afd6c8cd2f2e290befb4fbac53350bee127c8a7ec420",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư, Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/02/1996",
+    "Người ký": "Phạm Gia Khiêm, Nguyễn Lương Trào, Lê Thị Băng Tâm",
+    "Số, ký hiệu": "02/1996/TTLT/BTC-BLĐTBXH-BKHĐT",
+    "Trích yếu": "của Bộ Lao động - Thương binh và Xã hội - Tài chính - Kế hoạch và Đầu tư hướng dẫn ủy quyền quản lý vốn vay thuộc chương trình viện trợ nhân đạo của Chính phủ CHLB Séc và Slovakia (cũ)"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108081/noi-dung.html",
+      "sha256": "ec5f86b9d976bc04bb69afd6c8cd2f2e290befb4fbac53350bee127c8a7ec420",
+      "bytes": 17856,
+      "content_type": "text/html"
+    }
+  ]
+}

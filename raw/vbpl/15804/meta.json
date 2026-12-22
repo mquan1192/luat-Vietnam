@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15804",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15804",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a8ec1580861f544ac827dda17b274727346392e288feae7ed3b4dc26ac4fc650",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/01/2005",
+    "Ngày hiệu lực": "27/01/2005",
+    "Người ký": "Đào Đình Bình",
+    "Số, ký hiệu": "02/2005/CT-BGTVT",
+    "Trích yếu": "Về việc tăng cường công tác phòng, chống tác hại của thuốc lá trong ngành Giao thông vận tải"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15804/noi-dung.html",
+      "sha256": "a8ec1580861f544ac827dda17b274727346392e288feae7ed3b4dc26ac4fc650",
+      "bytes": 10120,
+      "content_type": "text/html"
+    }
+  ]
+}

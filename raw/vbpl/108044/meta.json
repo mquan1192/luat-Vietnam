@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108044",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108044",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3cba19f97ed63ccc0887a401b7980736172b64d04849633dfd77bd616678256f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/07/1998",
+    "Ngày hiệu lực": "30/07/1998",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "109/1998/TT-BTC",
+    "Trích yếu": "hướng dẫn sửa đổi, bổ sung quy định về giảm thuế tiêu thụ đặc biệt"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108044/noi-dung.html",
+      "sha256": "3cba19f97ed63ccc0887a401b7980736172b64d04849633dfd77bd616678256f",
+      "bytes": 8896,
+      "content_type": "text/html"
+    }
+  ]
+}

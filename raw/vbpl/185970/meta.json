@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "185970",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=185970",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3335322ad8cc33b6881ea63c21e4d1ec986abe2bdd3c7e4a9157c138150adddb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Dân tộc và Tôn giáo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2025",
+    "Ngày hiệu lực": "15/02/2026",
+    "Người ký": "Y Thông",
+    "Số, ký hiệu": "11/2025/TT-BDTTG",
+    "Trích yếu": "hướng dẫn thực hiện các điểm đ, h, i, k khoản 1 Điều 12a Nghị định số 05/2011/NĐ-CP ngày 14/01/2011 của Chính phủ về Công tác dân tộc được sửa đổi, bổ sung tại Nghị định số 127/2024/NĐ-CP ngày 10/10/2024 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/185970/noi-dung.html",
+      "sha256": "3335322ad8cc33b6881ea63c21e4d1ec986abe2bdd3c7e4a9157c138150adddb",
+      "bytes": 27550,
+      "content_type": "text/html"
+    }
+  ]
+}

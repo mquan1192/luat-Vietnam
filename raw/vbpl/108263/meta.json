@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108263",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108263",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0f6367f3b13cfaeba3bb3f769e3cc6a4f9cff395ae297e89ebe67f778c655187",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/09/1986",
+    "Ngày hiệu lực": "23/09/1986",
+    "Người ký": "Hoàng Ðình Phu",
+    "Số, ký hiệu": "28-TC/KHKT",
+    "Trích yếu": "Thông tư hướng dẫn việc trích lập và sử dụng quỹ phát triển khoa học - kỹ thuật tập trung"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108263/noi-dung.html",
+      "sha256": "0f6367f3b13cfaeba3bb3f769e3cc6a4f9cff395ae297e89ebe67f778c655187",
+      "bytes": 26983,
+      "content_type": "text/html"
+    }
+  ]
+}

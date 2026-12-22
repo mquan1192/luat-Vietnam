@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "50295",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=50295",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bffd5dd53f2a0b4dff35f68a9426f2dd61294d56b8de8dbdbbf53e923b94f590",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/08/2011",
+    "Ngày hiệu lực": "01/03/2012",
+    "Người ký": "Trịnh Quân Huấn",
+    "Số, ký hiệu": "34/2011/TT-BYT",
+    "Trích yếu": "Ban hành các Quy chuẩn kỹ thuật quốc gia về an toàn vệ sinh đối với bao bì, dụng cụ tiếp xúc trực tiếp với thực phẩm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/50295/noi-dung.html",
+      "sha256": "bffd5dd53f2a0b4dff35f68a9426f2dd61294d56b8de8dbdbbf53e923b94f590",
+      "bytes": 11018,
+      "content_type": "text/html"
+    }
+  ]
+}

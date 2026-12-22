@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110865",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110865",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "80ca1d6bb5258bb92a222f90dfb60d02943ca21b577e9c14cdd21ae9f47be7c5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/01/2014",
+    "Ngày hiệu lực": "20/03/2014",
+    "Người ký": "Hà Công Tuấn, Nguyễn Thị Minh",
+    "Số, ký hiệu": "22/2014/TTLT-BTC-BNNPTNT",
+    "Trích yếu": "Hướng dẫn cơ chế quản lý, sử dụng kinh phí ngân sách nhà nước thực hiện dự án \"Tổng điều tra, kiểm kê rừng toàn quốc giai đoạn 2013-2016\""
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110865/noi-dung.html",
+      "sha256": "80ca1d6bb5258bb92a222f90dfb60d02943ca21b577e9c14cdd21ae9f47be7c5",
+      "bytes": 44548,
+      "content_type": "text/html"
+    }
+  ]
+}

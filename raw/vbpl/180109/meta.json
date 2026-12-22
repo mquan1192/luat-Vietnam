@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "180109",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=180109",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5583eb6f061856bc5a2a40d0875668f973209653fd8edc8d4cfbd2f513f8b4f7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/07/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "32/2025/TT-BYT",
+    "Trích yếu": "quy định quản lý về chất lượng thuốc cổ truyền, vị thuốc cổ truyền, dược liệu do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/180109/noi-dung.html",
+      "sha256": "5583eb6f061856bc5a2a40d0875668f973209653fd8edc8d4cfbd2f513f8b4f7",
+      "bytes": 265887,
+      "content_type": "text/html"
+    }
+  ]
+}

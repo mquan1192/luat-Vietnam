@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108213",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108213",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8f7d878be5093583cfdb1eddb292a00c54f545ef1e20d5257898a6a7d4b99be7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/02/1995",
+    "Người ký": "Ngô Thế Dân, Tào Hữu Phùng",
+    "Số, ký hiệu": "92/TTLB",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện chế độ trang phục đối với viên chức kiểm dịch thực vật, động vật và thanh tra viên chuyên ngành bảo vệ thực vật và thanh tra thú y"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108213/noi-dung.html",
+      "sha256": "8f7d878be5093583cfdb1eddb292a00c54f545ef1e20d5257898a6a7d4b99be7",
+      "bytes": 38350,
+      "content_type": "text/html"
+    }
+  ]
+}

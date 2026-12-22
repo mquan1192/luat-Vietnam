@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11640",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11640",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1fdbe4219d4753f15e4379f78a8e9ab9b027a3c62c7d78705fb08ade3bbfb330",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao, Bộ Công an, Bộ Tư pháp",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/02/2008",
+    "Ngày hiệu lực": "02/04/2008",
+    "Người ký": "Đặng Quang Phương, Hoàng Nghĩa Mai, Thượng tướng Lê Thế Tiệm, Đinh Trung Tụng",
+    "Số, ký hiệu": "01/2008/TTLT-TANDTC-VKSNDTC-BCA-BTP",
+    "Trích yếu": "Hướng dẫn việc truy cứu trách nhiệm hình sự đối với các hành vi xâm phạm quyền sở hữu trí tuệ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11640/noi-dung.html",
+      "sha256": "1fdbe4219d4753f15e4379f78a8e9ab9b027a3c62c7d78705fb08ade3bbfb330",
+      "bytes": 19353,
+      "content_type": "text/html"
+    }
+  ]
+}

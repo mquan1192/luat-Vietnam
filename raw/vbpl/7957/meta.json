@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7957",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7957",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ca0ecb1c616ae63ca093135120234a726c3c7d6a045e460502f7068948f7a2f4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/02/1998",
+    "Ngày hiệu lực": "20/02/1998",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "14/1998/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ quản lý tài chính và hạch toán kinh doanh đối với các doanh nghiệp Nhà nước hoạt động kiểm toán độc lập"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7957/noi-dung.html",
+      "sha256": "ca0ecb1c616ae63ca093135120234a726c3c7d6a045e460502f7068948f7a2f4",
+      "bytes": 49394,
+      "content_type": "text/html"
+    }
+  ]
+}

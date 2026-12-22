@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23760",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23760",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8c99798de02af682b2551b024e5ea48f48df7825f9690ce7f504e7d4f87b0697",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/10/2009",
+    "Ngày hiệu lực": "01/12/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "81/2009/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 106/2005/NĐ-CP ngày 17 tháng 8 năm 2005 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Điện lực về bảo vệ an toàn công trình lưới điện cao áp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23760/noi-dung.html",
+      "sha256": "8c99798de02af682b2551b024e5ea48f48df7825f9690ce7f504e7d4f87b0697",
+      "bytes": 30195,
+      "content_type": "text/html"
+    }
+  ]
+}

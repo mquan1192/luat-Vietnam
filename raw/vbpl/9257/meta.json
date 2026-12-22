@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9257",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9257",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5125e3e924f48a3697c5db37dde6ac16758b435dc9e015a78a553bf36ea8582d",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/02/1996",
+    "Ngày hiệu lực": "09/02/1996",
+    "Người ký": "Cao Sĩ Kiêm",
+    "Số, ký hiệu": "03/TT-NH5",
+    "Trích yếu": "Hướng dẫn thực hiện \"Quy chế tạm thời về tổ chức và hoạt động của Công ty cho thuê tài chính tại Việt Nam (Ban hành kèm theo Nghị định 64/CP ngày 9/10/1995 của Chính phủ)"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9257/noi-dung.html",
+      "sha256": "5125e3e924f48a3697c5db37dde6ac16758b435dc9e015a78a553bf36ea8582d",
+      "bytes": 72018,
+      "content_type": "text/html"
+    }
+  ]
+}

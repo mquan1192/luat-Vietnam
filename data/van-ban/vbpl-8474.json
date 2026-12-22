@@ -1,0 +1,84 @@
+{
+  "id": "vbpl-8474",
+  "so_ky_hieu": "76/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1997-06-16",
+  "ngay_hieu_luc": "1997-07-01",
+  "trich_yeu": "Về việc thành lập Thị trấn Tư Kỳ thuộc huyện Tứ Kỳ, tỉnh Hải Dương",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8474",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "b6bbcc87aaa3e0df673334e657ef08a67861050789e9b832c96000470b4eb613",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/8474/noi-dung.html",
+        "sha256": "b6bbcc87aaa3e0df673334e657ef08a67861050789e9b832c96000470b4eb613",
+        "bytes": 5377,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/76-cp-1997.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 76-CP",
+        "Hà Nội, ngày 16 tháng 6 năm 1997",
+        "NGHỊ ĐỊNH",
+        "Về việc thành lập thị trấn Tứ Kỳ thuộc huyện Tứ Kỳ, tỉnh Hải Dương",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ, ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Uỷ ban nhân dân tỉnh Hải Dương và Bộ trưởng - Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Nay thành lập thị trấn Tứ Kỳ, thị trấn huyện lỵ của huyện Tứ Kỳ trên cơ sở toàn bộ diện tích và dân số của thôn An Nhân, thuộc xã Đông Kỳ và thôn La Tỉnh, thuộc xã Tây Kỳ.",
+        "- Thị trấn Tứ Kỳ có 476 ha diện tích tự nhiên và 6.722 nhân khẩu. Địa giới hành chính thị trấn Tứ Kỳ: Đông giáp xã Tây Kỳ, xã Văn Tố và xã Tứ Xuyên; Tây giáp xã Đông Kỳ và xã Quang Phục; Nam giáp xã Minh Đức; Bắc giáp xã Đông Kỳ và xã Tây Kỳ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Nghị định này có hiệu lực sau 15 ngày kể từ ngày ban hành. Mọi quy định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "- Chủ tịch Uỷ ban nhân dân tỉnh Hải Dương và Bộ trưởng - Trưởng ban Ban Tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Võ Văn Kiệt"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "8474"
+  }
+}

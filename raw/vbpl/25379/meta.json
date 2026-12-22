@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25379",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25379",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3fa2053d3db9e1b4a48d1cea7a8228ff222437350013a051204e88b8694cf1a2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/06/2010",
+    "Ngày hiệu lực": "16/07/2010",
+    "Người ký": "Phạm Minh Huân",
+    "Số, ký hiệu": "16/2010/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn Quyết định 613/QĐ-TTg ngày 06 tháng 5 năm 2010 của Thủ tướng Chính phủ về việc trợ cấp hàng tháng cho những người có từ đủ 15 năm đến dưới 20 năm công tác thực tế đã hết thời hạn hưởng trợ cấp mất sức lao động"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25379/noi-dung.html",
+      "sha256": "3fa2053d3db9e1b4a48d1cea7a8228ff222437350013a051204e88b8694cf1a2",
+      "bytes": 23385,
+      "content_type": "text/html"
+    }
+  ]
+}

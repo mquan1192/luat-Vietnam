@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21996",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21996",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3d3a51f8a7c56013643a1c331eac38b29b8948652b2f51631be9b925774db1b7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/10/2002",
+    "Ngày hiệu lực": "29/10/2002",
+    "Người ký": "Nguyễn Văn Rinh",
+    "Số, ký hiệu": "147/2002/TT-BQP",
+    "Trích yếu": "Hướng dẫn bổ sung thông tư 2546/1999/TT-BQT ngày 04/9/1999 hướng dẫn thi hành nghị định số 23/1999/NĐ-CP ngày 15/4/1999 của Chính phủ về chế độ đối với quân nhân, cán bộ đi chiến trường B, C, K trong thời kỳ chống Mỹ cứu nước, không có thân nhân phải trực tiếp nuôi dưỡng và quân nhân, cán bộ được đảng cử ở lại miền Nam hoạt động sau hiệp định GIƠNEVƠ năm 1954"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21996/noi-dung.html",
+      "sha256": "3d3a51f8a7c56013643a1c331eac38b29b8948652b2f51631be9b925774db1b7",
+      "bytes": 13762,
+      "content_type": "text/html"
+    }
+  ]
+}

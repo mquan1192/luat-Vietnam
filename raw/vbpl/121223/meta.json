@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "121223",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=121223",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c796b30808cadec964dd02ed68886b16411a7fcdcacbe95de8c66f1c24452bb8",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "01/08/2016",
+    "Người ký": "Nguyễn Hòa Bình",
+    "Số, ký hiệu": "01/2016/NQ-HĐTP",
+    "Trích yếu": "Hướng dẫn áp dụng một số quy định tại khoản 3 Điều 7 Bộ luật hình sự số 100/2015/QH13"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/121223/noi-dung.html",
+      "sha256": "c796b30808cadec964dd02ed68886b16411a7fcdcacbe95de8c66f1c24452bb8",
+      "bytes": 38252,
+      "content_type": "text/html"
+    }
+  ]
+}

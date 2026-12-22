@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107526",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107526",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "dbcd3bc20823cbccf018b465aa7d464f51784e2c1cfb228a170932a4962e9e5d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/07/2008",
+    "Ngày hiệu lực": "05/08/2008",
+    "Người ký": "Nguyễn Công Thành, Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "58/2008/TTLT-BTC-BTN&MT",
+    "Trích yếu": "Hướng dẫn thực hiện một số điều của Quyết định số 130/2007/QĐ-TTg ngày 02/8/2007 của Thủ tướng Chính phủ về một số cơ chế, chính sách tài chính đối với dự án đầu tư theo cơ chế phát triển sạch"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107526/noi-dung.html",
+      "sha256": "dbcd3bc20823cbccf018b465aa7d464f51784e2c1cfb228a170932a4962e9e5d",
+      "bytes": 37433,
+      "content_type": "text/html"
+    }
+  ]
+}

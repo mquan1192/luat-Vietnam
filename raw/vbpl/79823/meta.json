@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79823",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79823",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e25e60468a954f48dd9dd211050188acc747a48aceec23b9a5e5eec3ab5cfc19",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/08/1987",
+    "Ngày hiệu lực": "18/08/1987",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "42 TC/CN",
+    "Trích yếu": "Hướng dẫn thực hiện quyền tự chủ tài chính trong sản xuất kinh doanh của các hợp tác xã tiểu công nghiệp, thủ công nghiệp."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79823/noi-dung.html",
+      "sha256": "e25e60468a954f48dd9dd211050188acc747a48aceec23b9a5e5eec3ab5cfc19",
+      "bytes": 38876,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80434",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80434",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4dfa18c67426c1b3e0de05fcbb9379e6152325d73b8ef316def773b504dfcdfd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hoá và Thông tin",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/10/2000",
+    "Ngày hiệu lực": "15/11/2000",
+    "Người ký": "Nguyễn Trung Kiên",
+    "Số, ký hiệu": "28/2000/TT-BVHTT",
+    "Trích yếu": "Hướng dẫn Nghị định 26/2000/NĐ-CP sửa đổi Nghị định 48/CP về tổ chức hoạt động điện ảnh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80434/noi-dung.html",
+      "sha256": "4dfa18c67426c1b3e0de05fcbb9379e6152325d73b8ef316def773b504dfcdfd",
+      "bytes": 11679,
+      "content_type": "text/html"
+    }
+  ]
+}

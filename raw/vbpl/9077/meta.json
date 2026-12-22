@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9077",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9077",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7b36dc0b4091429efd288f915f808ded8ef845627dd3c39962a410a32073189c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/09/1996",
+    "Ngày hiệu lực": "26/09/1996",
+    "Người ký": "Trần Xuân Giá",
+    "Số, ký hiệu": "07-BKH/DN",
+    "Trích yếu": "Hướng dẫn việc đăng ký kinh doanh đối với công ty cho thuê tài chính tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9077/noi-dung.html",
+      "sha256": "7b36dc0b4091429efd288f915f808ded8ef845627dd3c39962a410a32073189c",
+      "bytes": 7713,
+      "content_type": "text/html"
+    }
+  ]
+}

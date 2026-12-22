@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10877",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10877",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d3d75d87975d861e81c8ad6319a169eb1cdab632992a9f86715ee482f6be5d92",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/11/1992",
+    "Ngày hiệu lực": "14/11/1992",
+    "Người ký": "Bùi Danh Lưu, Phan Văn Dĩnh",
+    "Số, ký hiệu": "70/TTLT",
+    "Trích yếu": "Về việc phối hợp kiểm tra, kiểm soát và thu thuế đối với hàng hoá, vận chuyển trên tuyến đường sắt"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10877/noi-dung.html",
+      "sha256": "d3d75d87975d861e81c8ad6319a169eb1cdab632992a9f86715ee482f6be5d92",
+      "bytes": 16344,
+      "content_type": "text/html"
+    }
+  ]
+}

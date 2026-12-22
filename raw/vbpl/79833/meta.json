@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79833",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79833",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d91460d6a62eae86df81879484bb4670e460b314e9f9f3c6c3b7f3a0f3be5a6d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/10/1987",
+    "Ngày hiệu lực": "16/10/1987",
+    "Người ký": "Lý Tài Luận, Nguyễn Văn Chuẩn",
+    "Số, ký hiệu": "48/TT-LB",
+    "Trích yếu": "Về trách nhiệm trong công tác quản lý phát hành công trái xây dựng tổ quốc"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79833/noi-dung.html",
+      "sha256": "d91460d6a62eae86df81879484bb4670e460b314e9f9f3c6c3b7f3a0f3be5a6d",
+      "bytes": 22812,
+      "content_type": "text/html"
+    }
+  ]
+}

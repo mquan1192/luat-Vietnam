@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16473",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16473",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "77a00ed1f7c4f29fc0950af1257929c29c54c4f21a62ad2a16aa514ea7c76631",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hoá và Thông tin",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/03/2006",
+    "Ngày hiệu lực": "15/04/2006",
+    "Người ký": "Phạm Quang Nghị",
+    "Số, ký hiệu": "36/2006/TT-BVHTT",
+    "Trích yếu": "Hướng dẫn thực hiện một số điều của Quy chế đặt tên, đổi tên đường, phố và công trình công cộng ban hành kèm theo Nghị định số 91/2005/NĐ-CP ngày 11 tháng 07 năm 2005 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16473/noi-dung.html",
+      "sha256": "77a00ed1f7c4f29fc0950af1257929c29c54c4f21a62ad2a16aa514ea7c76631",
+      "bytes": 21856,
+      "content_type": "text/html"
+    }
+  ]
+}

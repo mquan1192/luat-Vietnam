@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79912",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79912",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b19979a5b16f348c66effd5e08d3c95dc88932ee486d03ba903f9b67071e067a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Uỷ ban Vật giá Nhà nước",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/12/1987",
+    "Ngày hiệu lực": "22/12/1987",
+    "Người ký": "Hồ Tế, Trần Xuân Giá",
+    "Số, ký hiệu": "74/LB",
+    "Trích yếu": "Hướng dẫn điều chỉnh giá tài sản cố định trong khu vực kinh tế tập thể tiểu, thủ công nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79912/noi-dung.html",
+      "sha256": "b19979a5b16f348c66effd5e08d3c95dc88932ee486d03ba903f9b67071e067a",
+      "bytes": 16017,
+      "content_type": "text/html"
+    }
+  ]
+}

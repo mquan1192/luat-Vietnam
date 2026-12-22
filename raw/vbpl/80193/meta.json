@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80193",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80193",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ef7add2d6de34131620e1a228a978cdb1aef26a0068a54cecdfb32c775316cc9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/12/1988",
+    "Ngày hiệu lực": "01/01/1989",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "57-TC/CĐKT",
+    "Trích yếu": "Bổ sung, sửa đổi và hướng dẫn thi hành chế độ kế toán hợp tác xã nông nghiệp trong điều kiện thực hiện cơ chế khoán theo Nghị quyết số 10 - NQ/TW của Bộ Chính trị"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80193/noi-dung.html",
+      "sha256": "ef7add2d6de34131620e1a228a978cdb1aef26a0068a54cecdfb32c775316cc9",
+      "bytes": 48719,
+      "content_type": "text/html"
+    }
+  ]
+}

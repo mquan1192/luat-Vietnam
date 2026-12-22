@@ -1310,5 +1310,11 @@
     "Tài nguyên, môi trường, nông nghiệp",
     "Doanh nghiệp, đầu tư, thương mại"
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "het_tu": "2027-03-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "7c4e4db0-7e61-11f1-ba67-ed72668890f2"
+  }
 }

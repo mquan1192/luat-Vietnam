@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "47108",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=47108",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f278ffe31e676e3108a39955bed9839ad4d330292af8620546c7ee0909784d31",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/11/2014",
+    "Ngày hiệu lực": "10/11/2014",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "77/2014/QH13",
+    "Trích yếu": "Về kế hoạch phát triển kinh tế-xã hội năm 2015"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/47108/noi-dung.html",
+      "sha256": "f278ffe31e676e3108a39955bed9839ad4d330292af8620546c7ee0909784d31",
+      "bytes": 23281,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78574",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78574",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c670b54d78f989d9a6a903784fc8e255f6a5a03f31c855a26f1f0bf49c417c74",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/03/1983",
+    "Ngày hiệu lực": "01/02/1983",
+    "Người ký": "Phạm Thị Mai Cương",
+    "Số, ký hiệu": "05 TC/CTN",
+    "Trích yếu": "hướng dẫn thi hành chỉ thị số 16 ct ngày 14/1/1983 của chủ tịch hđbt về thuế sát sinh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78574/noi-dung.html",
+      "sha256": "c670b54d78f989d9a6a903784fc8e255f6a5a03f31c855a26f1f0bf49c417c74",
+      "bytes": 11456,
+      "content_type": "text/html"
+    }
+  ]
+}

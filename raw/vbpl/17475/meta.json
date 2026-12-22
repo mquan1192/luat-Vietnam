@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17475",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17475",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bf108c519dad8b7aaa3eb318bf981e472b60917712c788ef982f05630912aad6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Y tế",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/09/2005",
+    "Ngày hiệu lực": "17/10/2005",
+    "Người ký": "Lê Thị Băng Tâm, Trần Chí Liêm",
+    "Số, ký hiệu": "78/2005/TTLT/BTC-BYT",
+    "Trích yếu": "Hướng dẫn cơ chế quản lý tài chính và giải ngân dự án \"Chăm sóc sức khoẻ nhân dân các tỉnh Tây Nguyên\" sử dụng vốn vay Ngân hàng Phát triển Châu Á và nguồn viện trợ không hoàn lại của Chính phủ Thụy Điển"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17475/noi-dung.html",
+      "sha256": "bf108c519dad8b7aaa3eb318bf981e472b60917712c788ef982f05630912aad6",
+      "bytes": 78265,
+      "content_type": "text/html"
+    }
+  ]
+}

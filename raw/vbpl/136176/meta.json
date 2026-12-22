@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "136176",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=136176",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4c02a9663082b63174636a50d97be7eefedd014b2ebac1b33f2b56cf70be9317",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an, Bộ Quốc phòng, Bộ Tài chính, Bộ Nông nghiệp và Phát triển nông thôn, Viện trưởng Viện kiểm sát nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "01/03/2018",
+    "Người ký": "Thượng tướng Lê Quý Vương, Thượng tướng Lê Chiêm, Vũ Thị Mai, Nguyễn Hải Phong, Hà Công Tuấn",
+    "Số, ký hiệu": "01/2017/TTLT-BCA-BQP-BTC-BNN&PTNT-VKSNDTC",
+    "Trích yếu": "Quy định việc phối hợp giữa các cơ quan có thẩm quyền trong việc thực hiện một số quy định của Bộ luật Tố tụng hình sự năm 2015 về tiếp nhận, giải quyết tố giác, tin báo về tội phạm, kiến nghị khởi tố"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/136176/noi-dung.html",
+      "sha256": "4c02a9663082b63174636a50d97be7eefedd014b2ebac1b33f2b56cf70be9317",
+      "bytes": 63401,
+      "content_type": "text/html"
+    }
+  ]
+}

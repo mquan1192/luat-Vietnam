@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9396",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9396",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "894e143e9826dc8d808ede7ad2204806774a1fe4900004b274dba31dc6ac7be2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/01/1996",
+    "Ngày hiệu lực": "10/01/1996",
+    "Người ký": "Nguyễn Thiện Luân, Phạm Văn Trọng",
+    "Số, ký hiệu": "02/TT-LB",
+    "Trích yếu": "Hướng dẫn việc lập và sử dụng quỹ đầu tư phát triển, quỹ phúc lợi và chi phí quản lý trong giao khoán đất để sử dụng vào mục đích sản xuất nông nghiệp, lâm nghiệp tại các doanh nghiệp Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9396/noi-dung.html",
+      "sha256": "894e143e9826dc8d808ede7ad2204806774a1fe4900004b274dba31dc6ac7be2",
+      "bytes": 18671,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "92605",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=92605",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "334ab6be16c26232dad1b685b46041f6d35d9a7f5541d25d5a1586621e7dc56e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Giáo dục và Đào tạo, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/10/2015",
+    "Ngày hiệu lực": "02/12/2015",
+    "Người ký": "Huỳnh Văn Tí, Bùi Văn Ga, Trần Anh Tuấn",
+    "Số, ký hiệu": "39/2015/TTLT-BLĐTBXH-BGDĐT-BNV",
+    "Trích yếu": "Hướng dẫn việc sáp nhập Trung tâm dạy nghề, Trung tâm giáo dục thường xuyên, Trung tâm kỹ thuật tổng hợp - hướng nghiệp công lập cấp huyện thành Trung tâm Giáo dục nghề nghiệp - Giáo dục thường xuyên; chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Trung tâm Giáo dục nghề nghiệp - Giáo dục thường xuyên"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/92605/noi-dung.html",
+      "sha256": "334ab6be16c26232dad1b685b46041f6d35d9a7f5541d25d5a1586621e7dc56e",
+      "bytes": 58427,
+      "content_type": "text/html"
+    }
+  ]
+}

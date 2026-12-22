@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1472",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1472",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ffc582eb46d57dfb2c5bfcf6185ecdd4d6cae99c76f97d76099d557fe1d93ea4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lâm nghiệp",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/08/1980",
+    "Ngày hiệu lực": "18/08/1980",
+    "Người ký": "Nguyễn Thanh Bình",
+    "Số, ký hiệu": "35/TT-LB",
+    "Trích yếu": "Quy định tạm thời về các vùng đầu nguồn sông suối làm nhiệm vụ phòng hộ, hạn chế lũ lụt, khô hạn, xói mòn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1472/noi-dung.html",
+      "sha256": "ffc582eb46d57dfb2c5bfcf6185ecdd4d6cae99c76f97d76099d557fe1d93ea4",
+      "bytes": 47552,
+      "content_type": "text/html"
+    }
+  ]
+}

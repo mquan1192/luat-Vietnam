@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75561",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75561",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9c7088618d8171b5aa5f838c941779d1964ac84ea3ed229db41d09f5acc9ba10",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/12/1956",
+    "Ngày hiệu lực": "18/12/1956",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "1333-TC-HCP",
+    "Trích yếu": "Về việc trợ cấp thóc cho các gia đình cán bộ túng thiếu bị xử oan trong cải cách ruộng đất và chỉnh đốn tổ chức"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75561/noi-dung.html",
+      "sha256": "9c7088618d8171b5aa5f838c941779d1964ac84ea3ed229db41d09f5acc9ba10",
+      "bytes": 15356,
+      "content_type": "text/html"
+    }
+  ]
+}

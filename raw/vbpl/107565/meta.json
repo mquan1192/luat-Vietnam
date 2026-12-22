@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107565",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107565",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e71ead7dcabc97330a81ec881f665b6ad44b412707739585096ae43a2cbed680",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội, Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/04/2007",
+    "Ngày hiệu lực": "10/06/2007",
+    "Người ký": "Huỳnh Thị Nhân, Trần Văn Tá, Nguyễn Văn Được",
+    "Số, ký hiệu": "69/2007/TTLT-BQP-BLĐTBXH-BTC",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện NĐ số 159/2006/NĐ-CP ngày 28/12/2006 về việc thực hiện chế độ hưu trí đối với quân nhân trực tiếp tham gia kháng chiến chống Mỹ cứu nước từ 30/4/1975 trở về trước có 20 năm trở lên phục vụ quân đội đã phục viên, xuất ngũ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107565/noi-dung.html",
+      "sha256": "e71ead7dcabc97330a81ec881f665b6ad44b412707739585096ae43a2cbed680",
+      "bytes": 87342,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79827",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79827",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f12a979e3712736b7150e1f780ca04e8698cf6b716e3895dbc1c03b54b6b60e1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Uỷ ban Dân tộc và Miền núi",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/07/1995",
+    "Ngày hiệu lực": "01/07/1995",
+    "Người ký": "Phan Thanh Xuân, Tào Hữu Phùng",
+    "Số, ký hiệu": "50/TT/LB",
+    "Trích yếu": "Về việc hướng dẫn quản lý, cấp phát, sử dụng nguồn vốn hỗ trợ dân tộc thiểu số, dân tộc Khơ Me, Chăm đặc biệt khó khăn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79827/noi-dung.html",
+      "sha256": "f12a979e3712736b7150e1f780ca04e8698cf6b716e3895dbc1c03b54b6b60e1",
+      "bytes": 19093,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2025",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2025",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b60a97ef920a129d383a97266e8f59879db62319a1c98c1cecfa9350009895a3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lâm nghiệp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/04/1990",
+    "Ngày hiệu lực": "04/04/1990",
+    "Người ký": "Phan Xuân Đợt",
+    "Số, ký hiệu": "6/VP",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 99-CT ngày 24-4-1989 của Chủ tịch Hội đồng Bộ trưởng về việc đẩy mạnh xuất khẩu các mặt hàng chế biến từ gỗ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2025/noi-dung.html",
+      "sha256": "b60a97ef920a129d383a97266e8f59879db62319a1c98c1cecfa9350009895a3",
+      "bytes": 12727,
+      "content_type": "text/html"
+    }
+  ]
+}

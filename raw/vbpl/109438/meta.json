@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "109438",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109438",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "cb9a4e5db22a5bf1021c206df2760bab5beed2e9e8d6136c13cd6ed3871c065e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/12/1982",
+    "Người ký": "Ngô Thiết Thạch",
+    "Số, ký hiệu": "38-TT/LB",
+    "Trích yếu": "Thông tư hướng dẫn thi hành chế độ phân phối lợi nhuận đối với Tổng cục hàng không dân dụng Việt nam theo Quyết định số 146-HÐBT ngày 25/8/1982 của Hội đồng Bộ trưởng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109438/noi-dung.html",
+      "sha256": "cb9a4e5db22a5bf1021c206df2760bab5beed2e9e8d6136c13cd6ed3871c065e",
+      "bytes": 29158,
+      "content_type": "text/html"
+    }
+  ]
+}

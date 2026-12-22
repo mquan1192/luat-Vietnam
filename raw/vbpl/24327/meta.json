@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24327",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24327",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6621813833f39dee4306c0982e9a58cdffc62ac1b89368528839492c75c11deb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/05/2008",
+    "Ngày hiệu lực": "11/06/2008",
+    "Người ký": "Bùi Bá Bổng",
+    "Số, ký hiệu": "60/2008/TT-BNN",
+    "Trích yếu": "Sửa đổi, bổ sung một số nội dung tại Thông tư số 92/2007/BNN ngày 19 tháng 11 năm 2007 của Bộ Nông nghiệp và Phát triển nông thôn về việc hướng dẫn thực hiện một số điều tại Quyết định số 1405/QĐ-TTg ngày 16/10/2007 của Thủ tướng Chính phủ về điều kiện ấp trứng gia cầm và chăn nuôi thuỷ cầm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24327/noi-dung.html",
+      "sha256": "6621813833f39dee4306c0982e9a58cdffc62ac1b89368528839492c75c11deb",
+      "bytes": 16207,
+      "content_type": "text/html"
+    }
+  ]
+}

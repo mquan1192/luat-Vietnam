@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78665",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78665",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "78aa43bd3e36855c016c55dcfd253b7dc71c964347fee7e8d815a0b23966ab07",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/10/1984",
+    "Ngày hiệu lực": "20/10/1984",
+    "Người ký": "Chu Tam Thức",
+    "Số, ký hiệu": "43 TC/ĐT",
+    "Trích yếu": "Hướng dẫn thi hành Chỉ thị số 306- CT ngày 29-8-1984 của Chủ tịch Hội đồng Bộ trưởng về việc chuyển sang bán theo giá kinh doanh thương nghiệp quỹ hàng hoá công nghiệp tiêu dùng dành để đối lưu thu mua nông, lâm, thuỷ sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78665/noi-dung.html",
+      "sha256": "78aa43bd3e36855c016c55dcfd253b7dc71c964347fee7e8d815a0b23966ab07",
+      "bytes": 23110,
+      "content_type": "text/html"
+    }
+  ]
+}

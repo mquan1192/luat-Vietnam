@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "112570",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=112570",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1c1efb6e2c209de498ca490fdca854e3e6732706f44231dfa558199f0ec864c5",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/07/2016",
+    "Ngày hiệu lực": "01/08/2016",
+    "Người ký": "Nguyễn Đồng Tiến",
+    "Số, ký hiệu": "25/2016/TT_NHNN",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều tại Thông tư số 11/2013/TT-NHNN ngày 15 tháng 5 năm 2013 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về cho vay hỗ trợ nhà ở theo Nghị quyết số 02/NQ-CP ngày 07 tháng 01 năm 2013 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/112570/noi-dung.html",
+      "sha256": "1c1efb6e2c209de498ca490fdca854e3e6732706f44231dfa558199f0ec864c5",
+      "bytes": 25876,
+      "content_type": "text/html"
+    }
+  ]
+}

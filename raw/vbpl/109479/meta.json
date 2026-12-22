@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "109479",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109479",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e1c95fdbcd39c4c8dfbdb54f211468bce7fc86df27cc3668b32968cc0140a3e8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/04/1993",
+    "Ngày hiệu lực": "31/12/1992",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "34-TC/GTBÐ",
+    "Trích yếu": "quy định chế độ phụ cấp công tác cho các đối tượng làm nhiệm vụ trên không của ngành hàng không dân dụng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109479/noi-dung.html",
+      "sha256": "e1c95fdbcd39c4c8dfbdb54f211468bce7fc86df27cc3668b32968cc0140a3e8",
+      "bytes": 8763,
+      "content_type": "text/html"
+    }
+  ]
+}

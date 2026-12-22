@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11691",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11691",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "674261126d65d30d58f8e09276e33cdce7584abeefc13c3e4f7396a69bf7bccd",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao, Bộ Văn hoá, Thông tin và Thể thao, Bộ Khoa học và Công nghệ, Bộ Tư pháp",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/04/2008",
+    "Ngày hiệu lực": "22/05/2008",
+    "Người ký": "Đặng Quang Phương, Khuất Văn Nga, Trần Chiến Thắng, Nguyễn Quân, Đinh Trung Tụng",
+    "Số, ký hiệu": "02/2008/TTLT-TANDTC-VKSNDTC-BVHTT-BKH-BTP",
+    "Trích yếu": "Hướng dẫn áp dụng một số quy định của pháp luật trong việc giải quyết các tranh chấp về quyền sở hữu trí tuệ tại Toà án nhân dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11691/noi-dung.html",
+      "sha256": "674261126d65d30d58f8e09276e33cdce7584abeefc13c3e4f7396a69bf7bccd",
+      "bytes": 125229,
+      "content_type": "text/html"
+    }
+  ]
+}

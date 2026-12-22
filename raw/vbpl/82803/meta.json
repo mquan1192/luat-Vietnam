@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "82803",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82803",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ddfbb91059f5299077ed735b57dce1e97895fc1737721944aa08bc5df3676ab7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/08/2007",
+    "Ngày hiệu lực": "07/09/2007",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "93/2007/TT-BTC",
+    "Trích yếu": "Hướng dẫn một số cơ chế, chính sách ưu đãi về tài chính đối với đảo Phú Quý, tỉnh Bình Thuận"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/82803/noi-dung.html",
+      "sha256": "ddfbb91059f5299077ed735b57dce1e97895fc1737721944aa08bc5df3676ab7",
+      "bytes": 28912,
+      "content_type": "text/html"
+    }
+  ]
+}

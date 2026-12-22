@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10372",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10372",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e6eec0a28676945324c0e54ff5e4fef75f53b6b0b00678f9a63928ff64d1683c",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/03/1994",
+    "Ngày hiệu lực": "26/03/1994",
+    "Người ký": "Lê Văn Châu",
+    "Số, ký hiệu": "7/TT-NH7",
+    "Trích yếu": "Hướng dẫn việc quản lý vay và trả nợ nước ngoài của các doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10372/noi-dung.html",
+      "sha256": "e6eec0a28676945324c0e54ff5e4fef75f53b6b0b00678f9a63928ff64d1683c",
+      "bytes": 25101,
+      "content_type": "text/html"
+    }
+  ]
+}

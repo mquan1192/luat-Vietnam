@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "155457",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=155457",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1e6d52efdceb6b81b1bf1c956176f0136fa8705ecd38be79e66d5f5e1bfcd06d",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/09/2017",
+    "Người ký": "Nguyễn Hòa Bình",
+    "Số, ký hiệu": "05/2017/NQ-HĐTP",
+    "Trích yếu": "Ban hành một số biểu mẫu trong giai đoạn xét xử vụ án hình sự, xét lại bản án và quyết định đã có hiệu lực pháp luật của Bộ luật Tố tụng hình sự"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/155457/noi-dung.html",
+      "sha256": "1e6d52efdceb6b81b1bf1c956176f0136fa8705ecd38be79e66d5f5e1bfcd06d",
+      "bytes": 41042,
+      "content_type": "text/html"
+    }
+  ]
+}

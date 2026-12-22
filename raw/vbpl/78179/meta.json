@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78179",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78179",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7c121fb80ad88443a11c9f3e3e95875801409142366db4daa4ebbd1eb89c6f42",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/12/1977",
+    "Ngày hiệu lực": "01/01/1978",
+    "Người ký": "Đào Thiện Thi",
+    "Số, ký hiệu": "17 TC/QLNS",
+    "Trích yếu": "Hướng dẫn chi tiết việc áp dụng thống nhất chế độ kế hoạch hoá, hạch toán giá thành và phí lưu thông hàng hoá cho các xí nghiệp quốc doanh và công tư hợp doanh ở phía Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78179/noi-dung.html",
+      "sha256": "7c121fb80ad88443a11c9f3e3e95875801409142366db4daa4ebbd1eb89c6f42",
+      "bytes": 43439,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "97258",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=97258",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "684f5ec6de43cd605bd3ad2f410772ce7c5db3f3324d5fe7ffb0cd4979c7eb6b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/12/2015",
+    "Ngày hiệu lực": "01/03/2016",
+    "Người ký": "Nguyễn Viết Tiến",
+    "Số, ký hiệu": "53/2015/TT-BYT",
+    "Trích yếu": "Quy định điều kiện cơ sở vật chất, trang thiết bị, phương tiện giám định cho tổ chức giám định tư pháp công lập trong lĩnh vực pháp y, pháp y tâm thần"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/97258/noi-dung.html",
+      "sha256": "684f5ec6de43cd605bd3ad2f410772ce7c5db3f3324d5fe7ffb0cd4979c7eb6b",
+      "bytes": 19433,
+      "content_type": "text/html"
+    }
+  ]
+}

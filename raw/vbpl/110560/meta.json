@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "110560",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110560",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2f016e0f15e6fa0bf607a79598d1216058ed1c0be5f98d57850f2030f7463124",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư, Bộ Tài chính, Uỷ ban Dân tộc, Bộ Xây dựng, Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/11/2004",
+    "Người ký": "Hoàng Công Dung, Tống Văn Nga, Hứa Đức Nghị, Huỳnh Thị Nhân, Trương Văn Đoan",
+    "Số, ký hiệu": "819/2004/TTLT-UBDT-KHĐT-TC-XD-NNPTNT",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện Quyết định số 134/2004/QĐ-TTg ngày 20/7/2004 của Thủ tướng Chính phủ về một số chính sách hỗ trợ đất sản xuất, đất ở, nhà ở và nước sinh hoạt cho hộ đồng bào dân tộc thiểu số nghèo, đời sống khó khăn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110560/noi-dung.html",
+      "sha256": "2f016e0f15e6fa0bf607a79598d1216058ed1c0be5f98d57850f2030f7463124",
+      "bytes": 41289,
+      "content_type": "text/html"
+    }
+  ]
+}

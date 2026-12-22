@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9194",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9194",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9653c46a6f1d3e2ce25304acc9cba286cd99068f5137fb26372118d31430ffc4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/06/1996",
+    "Ngày hiệu lực": "25/06/1996",
+    "Người ký": "Đỗ Nguyên Phương",
+    "Số, ký hiệu": "07/BYT-CT",
+    "Trích yếu": "Về tăng cường công tác quản lý hành nghề y, dược tư nhân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9194/noi-dung.html",
+      "sha256": "9653c46a6f1d3e2ce25304acc9cba286cd99068f5137fb26372118d31430ffc4",
+      "bytes": 11750,
+      "content_type": "text/html"
+    }
+  ]
+}

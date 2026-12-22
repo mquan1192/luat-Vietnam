@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "44136",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=44136",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0c67c82b131eb90796b6024c3a5fa3d270624053db7769e17e451bdc40971e95",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/06/2014",
+    "Ngày hiệu lực": "11/08/2014",
+    "Người ký": "Cao Đức Phát",
+    "Số, ký hiệu": "21/2014/TT-BNNPTTN",
+    "Trích yếu": "Quy định một số nội dung về phân công và thẩm quyền quản lý vật tư nông nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/44136/noi-dung.html",
+      "sha256": "0c67c82b131eb90796b6024c3a5fa3d270624053db7769e17e451bdc40971e95",
+      "bytes": 15781,
+      "content_type": "text/html"
+    }
+  ]
+}

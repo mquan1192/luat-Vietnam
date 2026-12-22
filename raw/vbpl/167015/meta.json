@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "167015",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=167015",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e9f5574c0a82aa55bb2a9814614114aeb7e43203be03a92a00005ecf2c47f158",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/05/2024",
+    "Ngày hiệu lực": "01/07/2024",
+    "Người ký": "Nguyễn Văn Phúc",
+    "Số, ký hiệu": "08/2024/TT-BGDĐT",
+    "Trích yếu": "Hướng dẫn lồng ghép nội dung giáo dục quốc phòng và an ninh trong trường tiểu học, trường trung học cơ sở và trường phổ thông có nhiều cấp học"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/167015/noi-dung.html",
+      "sha256": "e9f5574c0a82aa55bb2a9814614114aeb7e43203be03a92a00005ecf2c47f158",
+      "bytes": 49177,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "177903",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=177903",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "473d26eb234a7addfb09d2cc7383dbdaf0d5bb7b12952c2e969b09a3e2a1897a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/02/2025",
+    "Ngày hiệu lực": "14/02/2025",
+    "Người ký": "Đại tướng Phan Văn Giang",
+    "Số, ký hiệu": "10/2025/TT-BQP",
+    "Trích yếu": "quy định về hạn tuồi của sĩ quan giữ chức vụ chỉ huy, quản lý; kéo dài tuổi phục vụ tại ngũ của sĩ quan"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/177903/noi-dung.html",
+      "sha256": "473d26eb234a7addfb09d2cc7383dbdaf0d5bb7b12952c2e969b09a3e2a1897a",
+      "bytes": 21509,
+      "content_type": "text/html"
+    }
+  ]
+}

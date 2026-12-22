@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "136167",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=136167",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1e65298b0ed93d30b45dd0eda1d8542a41351fe72a91380cbd8f57b3d547a1f3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/12/2018",
+    "Ngày hiệu lực": "12/02/2019",
+    "Người ký": "Trần Văn Hiếu",
+    "Số, ký hiệu": "131/2018/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư sổ 145/2013/TT-BTC ngày 21/10/2013 của Bộ trưởng Bộ Tài chính hướng dẫn kế hoạch dự trữ quốc gia và ngân sách nhà nước chi cho dự trữ quốc gia"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/136167/noi-dung.html",
+      "sha256": "1e65298b0ed93d30b45dd0eda1d8542a41351fe72a91380cbd8f57b3d547a1f3",
+      "bytes": 29818,
+      "content_type": "text/html"
+    }
+  ]
+}

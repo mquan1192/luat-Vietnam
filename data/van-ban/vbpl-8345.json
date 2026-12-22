@@ -1,0 +1,58 @@
+{
+  "id": "vbpl-8345",
+  "so_ky_hieu": "726/TTg",
+  "loai": "Chỉ thị",
+  "co_quan": "Thủ tướng Chính phủ",
+  "ngay_ban_hanh": "1997-09-04",
+  "ngay_hieu_luc": "1997-09-19",
+  "trich_yeu": "Về tăng cường chỉ đạo công tác lưu trữ trong thời gian tới",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8345",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "a32e3b2d2feaae4c08ce8a7f68a2ca5087977a96cdaad44b92515652de007746",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/8345/noi-dung.html",
+        "sha256": "a32e3b2d2feaae4c08ce8a7f68a2ca5087977a96cdaad44b92515652de007746",
+        "bytes": 8090,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/chi-thi/726-ttg-1997.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| THỦ TƯỚNG CHÍNH PHỦ | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "| Số: 726-TTg | Hà Nội, ngày 04 tháng 9 năm 1997 |",
+        "CHỈ THỊ",
+        "Về tăng cường chỉ đạo công tác lưu trữ trong thời gian tới",
+        "Thực hiện Pháp lệnh Bảo vệ tài liệu lưu trữ quốc gia do Hội đồng Nhà nước ban hành ngày 11 tháng 12 năm 1982, những năm gần đây công tác lưu trữ ở các cơ quan Trung ương và các địa phương đã từng bước đi vào nền nếp. Các tư liệu lưu trữ được sử dụng, khai tác đã đáp ứng một phần yêu cầu nghiên cứu phục vụ các nhiệm vụ chính trị của Đảng và Chính phủ.",
+        "Tuy nhiên công tác lưu trữ ở các cơ quan Nhà nước từ Trung ương đến địa phương còn có nhiều điểm yếu: Công tác lưu trữ ở nhiều Bộ, ngành, địa phương chưa được tổ chức thống nhất theo quy định chung của Nhà nước; điều kiện cơ sở vật chất và kỹ thuật không đủ để thực hiện tốt nhiệm vụ lưu trữ ở các ngành và địa phương; các kho lưu trữ chưa được xây dựng hoặc cải tạo theo quy hoạch, có hệ thống để bảo quản an toàn tài liệu; việc ứng dụng công nghệ thông tin vào công tác lữu trữ còn chậm. Hầu hết các phòng lưu trữ ở các Bộ và tỉnh mới có khả năng làm nhiệm vụ lưu giữ một số hồ sơ, tài liệu của Văn phòng Bộ và Văn phòng Uỷ ban nhân dân; lực lượng cán bộ lưu trữ ở các Bộ, ngành và các địa phương còn chưa đủ về số lượng và chưa đáp ứng yêu cầu về trình độ chuyên môn; nhiều nơi đã để xẩy ra tình trạng tài liệu bị thất lạc, mất mát, hư hỏng, không tìm được khi cần tra cứu v.v...",
+        "Nhằm sớm khắc phục tình hình trên, nâng cao chất lượng và hiệu quả của công tác lưu trữ đáp ứng yêu cầu của phát triển đất nước, của nhiệm vụ cải cách nền hành chính quốc gia, Thủ tướng Chính phủ yêu cầu các ngành, các cấp thực hiện những việc sau đây:",
+        "1. Ban Tổ chức - Cán bộ Chính phủ hướng dẫn các Bộ, Tổng cục, các tỉnh, thành phố tổ chức thống nhất bộ phận làm công tác lưu trữ ở các cơ quan nhà nước các cấp; xây dựng và thực hiện kế hoạch đào tạo cán bộ làm công tác lưu trữ, chấn chỉnh công tác văn thư ở các cơ quan, tổ chức tốt việc bảo quản, khai thác, sử dụng tài liệu lưu trữ phục vụ yêu cầu nghiên cứu. Các Bộ, ngành và địa phương phải bố trí, sử dụng cán bộ văn thư, lưu trữ theo đúng tiêu chuẩn ngạch công chức do Nhà nước ban hành.",
+        "2. Bộ Kế hoạch và Đầu tư hướng dẫn các ngành, các địa phương lập kế hoạch và các dự án cải tạo, nâng cấp các kho lưu trữ của các Bộ, ngành và địa phương theo hướng dẫn chuyên môn của Cục Lưu trữ Nhà nước bảo đảm yêu cầu bảo quản an toàn và lâu dài tài liệu lưu trữ.",
+        "Bộ Kế hoạch và Đầu tư, Bộ Tài chính bố trí trong Ngân sách hàng năm của các ngành, địa phương kinh phí cho việc thu thập và bảo quản tài liệu lưu trữ.",
+        "3. Cục Lưu trữ Nhà nước:",
+        "- Phối hợp với Cục Lưu trữ Văn phòng Trung ương Đảng, Văn phòng Chính phủ và Ban chỉ đạo Chương trình quốc gia về công nghệ thông tin hướng dẫn thống nhất về các nguyên tắc, phương pháp ứng dụng công nghệ thông tin vào công tác văn thư lưu trữ, đẩy nhanh các hoạt động này theo yêu cầu hiện đại hoá.",
+        "- Kiểm tra toàn bộ công tác bảo quản tài liệu trong các kho lưu trữ trong toàn quốc để chỉ đạo việc tu sửa, phục chế, bảo quản, bảo vệ an toàn tài liệu theo yêu cầu và tiêu chuẩn kỹ thuật.",
+        "4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Chỉ thị này.",
+        "Phan Văn Khải",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het_mot_phan",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "8345"
+  }
+}

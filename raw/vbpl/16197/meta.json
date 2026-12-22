@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16197",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16197",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a96ce93ae538f3e477be517211750448cef6806f8a76b3a3c21fb4378536d883",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/05/2006",
+    "Ngày hiệu lực": "02/06/2006",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "17/2006/CT-TTg",
+    "Trích yếu": "Về việc phát động thi đua thực hiện thắng lợi nhiệm vụ phát triển kinh tế - xã hội năm 2006và kế hoạch 5 năm (2006 - 2010) theo Nghị quyết Đại hội toàn quốc lần thứ X của Đảng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16197/noi-dung.html",
+      "sha256": "a96ce93ae538f3e477be517211750448cef6806f8a76b3a3c21fb4378536d883",
+      "bytes": 15438,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND014312",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND014312",
+  "fetched_at": "2026-12-22T01:12:11.343189522Z",
+  "page_sha256": "c9a8fb2c1e5e32866a360bb9b4049c2b52b963248fa57598768c18e95edbc38c",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Hành chính",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "10/07/2016",
+    "Ngày công bố": "17/10/2016",
+    "Ngày hiệu lực": "17/10/2016",
+    "Số, ký hiệu": "10/2016/AL",
+    "Trích yếu": "Về vụ án hành chính “Khiếu kiện Quyết định bồi thường, hỗ trợ và tái định cư khi nhà nước thu hồi đất”",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "10-2016-AL.doc",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND014312",
+      "path": "raw/anle/TAND014312/10-2016-AL.doc",
+      "sha256": "c9a8fb2c1e5e32866a360bb9b4049c2b52b963248fa57598768c18e95edbc38c",
+      "bytes": 94208,
+      "content_type": "application/msword"
+    }
+  ]
+}

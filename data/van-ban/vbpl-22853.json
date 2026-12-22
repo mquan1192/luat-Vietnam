@@ -1,0 +1,93 @@
+{
+  "id": "vbpl-22853",
+  "so_ky_hieu": "08/2002/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2002-01-14",
+  "ngay_hieu_luc": "2002-01-29",
+  "trich_yeu": "Về việc điều chỉnh địa giới hành chính huyện Mường Tè, huyện Mường Lay để thành lập huyện Mường Nhé và chia tách huyện Phong Thổ để thành lập huyện Tam Đường, tỉnh Lai Châu",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22853",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "50f1587a3b39d8db4aef435d111a311142ec70d8e403c6830aada13b81d00f55",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/22853/noi-dung.html",
+        "sha256": "50f1587a3b39d8db4aef435d111a311142ec70d8e403c6830aada13b81d00f55",
+        "bytes": 10074,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/08-2002-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 08/2002/NĐ-CP",
+        "Hà Nội, Ngày 14 tháng 1 năm 2002",
+        "NGHỊ ĐỊNH",
+        "Về việc điều chỉnh địa giới hành chính huyện Mường Tè, huyện Mường Lay để thành lập huyện Mường Nhé và chia tách huyện Phong Thổ để thành lập huyện Tam Đường, tỉnh Lai Châu",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch ủy ban nhân dân tỉnh Lai Châu và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Điều chỉnh địa giới hành chính huyện Mường Tè, huyện Mường Lay để thành lập huyện Mường Nhé và chia tách huyện Phong Thổ để thành lập huyện Tam Đường như sau:",
+        "1. Thành lập huyện Mường Nhé trên cơ sở 170.286 ha diện tích tự nhiên và 12.153 nhân khẩu của huyện Mường Tè; 80.504 ha diện tích tự nhiên và 13.364 nhân khẩu của huyện Mường Lay.",
+        "Huyện Mường Nhé có 250.790 ha diện tích tự nhiên và 25.517 nhân khẩu, gồm 6 đơn vị hành chính trực thuộc là các xã: Sín Thầu, Chung Chải, Mường Nhé, Mường Toong, Chà Cang và Nà Hỳ.",
+        "Địa giới hành chính huyện Mường Nhé: Đông giáp huyện Mường Tè; Tây giáp nước Cộng hoà Dân chủ nhân dân Lào; Nam giáp nước Cộng hoà Dân chủ nhân dân Lào và huyện Mường Lay; Bắc giáp nước Cộng hoà Nhân dân Trung Hoa và huyện Mường Tè.",
+        "Sau khi điều chỉnh địa giới hành chính để thành lập huyện Mường Nhé:",
+        "- Huyện Mường Tè còn lại 333.995 ha diện tích tự nhiên và 31.473 nhân khẩu, gồm 14 đơn vị hành chính trực thuộc là các xã: Bum Nưa, Bum Tở, Mường Mô, Mường Tè, Mù Cả, Ka Lăng, Thu Lũm, Nậm Khao, Can Hồ, Hua Bum, Tà Tổng, Pa ủ, Pa Vệ Sử và thị trấn Mường Tè.",
+        "- Huyện Mường Lay còn lại 242.523,5 ha diện tích tự nhiên và 52.290 nhân khẩu, gồm 14 đơn vị hành chính trực thuộc là các xã: Lay Nưa, Mường Tùng, Chăn Nưa, Nậm Hàng, Pú Đao, Pa Ham, Hừa Ngài, Huổi Lèng, Xá Tổng, Mường Mươn, Chà Nưa, Chà Tở, Si Pa Phìn và thị trấn Mường Lay.",
+        "2. Thành lập huyện Tam Đường trên cơ sở 82.843,7 ha diện tích tự nhiên và 52.567 nhân khẩu của huyện Phong Thổ.",
+        "Huyện Tam Đường có 15 đơn vị hành chính trực thuộc gồm các xã: Lản Nhì Thàng, Thèn Sin, Sùng Phài, Nậm Loỏng, Nùng Nàng, Tam Đường, Tả Lèng, Bản Hon, Bản Giang, Hồ Thầu, Bình Lư, Bản Bo, Khun Há, Nà Tăm và thị trấn Phong Thổ.",
+        "Địa giới hành chính huyện Tam Đường: Đông giáp tỉnh Lào Cai; Tây và Nam giáp huyện Sìn Hồ; Bắc giáp huyện Phong Thổ.",
+        "Sau khi điều chỉnh địa giới hành chính thành lập huyện Tam Đường, huyện Phong Thổ còn lại 81.910 ha diện tích tự nhiên và 44.769 nhân khẩu, gồm 15 đơn vị hành chính trực thuộc là các xã: Mường So, Nậm Xe, Khổng Lào, Hoang Thèn, Bản Lang, Mali Pho, Dào San, Mù Sang, Tung Qua Lìn, Vàng Ma Chải, Ma Li Chải, Pa Vây Sử, Mồ Sì San, Sì Lờ Lầu, Sin Súi Hồ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày ký. Mọi quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch ủy ban nhân dân tỉnh Lai Châu, Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "22853"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "151035",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=151035",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0fdacbb0c29dcbd307b8121eba5814069bac5b192b1835d548a740b9511792a7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/06/2021",
+    "Ngày hiệu lực": "15/08/2021",
+    "Người ký": "Trần Xuân Hà",
+    "Số, ký hiệu": "48/2021/TT-BTC",
+    "Trích yếu": "Hướng dẫn biểu mẫu báo cáo giải ngân vốn hỗ trợ phát triển chính thức (ODA) và vay ưu đãi của nhà tài trợ nước ngoài"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/151035/noi-dung.html",
+      "sha256": "0fdacbb0c29dcbd307b8121eba5814069bac5b192b1835d548a740b9511792a7",
+      "bytes": 30789,
+      "content_type": "text/html"
+    }
+  ]
+}

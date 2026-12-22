@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110867",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110867",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "74d1040abd70673d6b1330b8ffdc84650338c7c469ccd86f82d3e54c8793f183",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/11/2014",
+    "Ngày hiệu lực": "27/12/2014",
+    "Người ký": "Trần Văn Hiếu, Hồ Anh Tuấn",
+    "Số, ký hiệu": "163/2014/TTLT-BTC-",
+    "Trích yếu": "Hướng dẫn cơ chế quản lý tài chính Chương trình Xúc tiến du lịch quốc gia giai đoạn 2013-2020"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110867/noi-dung.html",
+      "sha256": "74d1040abd70673d6b1330b8ffdc84650338c7c469ccd86f82d3e54c8793f183",
+      "bytes": 70345,
+      "content_type": "text/html"
+    }
+  ]
+}

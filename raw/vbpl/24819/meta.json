@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24819",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24819",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c9c3df4896913238ec45b48fab9a1c027a0b66ac0142814fe2a7976a5f76d5e4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/01/2010",
+    "Ngày hiệu lực": "13/01/2010",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "06/2010/TT-BTC",
+    "Trích yếu": "Hướng dẫn xác định doanh thu tính thuế thu nhập doanh nghiệp đối với hoạt động bán vé, bán thẻ hội viên sân gôn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24819/noi-dung.html",
+      "sha256": "c9c3df4896913238ec45b48fab9a1c027a0b66ac0142814fe2a7976a5f76d5e4",
+      "bytes": 14616,
+      "content_type": "text/html"
+    }
+  ]
+}

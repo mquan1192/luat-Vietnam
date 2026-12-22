@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "176913",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=176913",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "07fbede67d47bbeeeb4a48678283a4a35844cf38d2102e914e0b79b3644131ad",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/04/2025",
+    "Ngày hiệu lực": "01/06/2025",
+    "Người ký": "Nguyễn Văn Hùng",
+    "Số, ký hiệu": "02/2025/TT-BVHTTDL",
+    "Trích yếu": "Quy định về định mức kinh tế - kỹ thuật dịch vụ tổ chức các giải thi đấu thể thao trong nước và quốc tế do Việt Nam đăng cai"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/176913/noi-dung.html",
+      "sha256": "07fbede67d47bbeeeb4a48678283a4a35844cf38d2102e914e0b79b3644131ad",
+      "bytes": 16088,
+      "content_type": "text/html"
+    }
+  ]
+}

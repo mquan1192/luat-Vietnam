@@ -1,0 +1,62 @@
+{
+  "id": "vbpl-1074",
+  "so_ky_hieu": "532/TTg",
+  "loai": "Nghị định",
+  "co_quan": "Thủ tướng Chính phủ",
+  "ngay_ban_hanh": "1955-05-18",
+  "ngay_hieu_luc": "1955-06-02",
+  "trich_yeu": "Về việc thành lập Vụ quản lý nhân công",
+  "nguoi_ky": "Phạm Văn Đồng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1074",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "411deb0e8d8ac8dc2ad7a8dbd91e1f3667e33d842b34bba9cfc669fc749e3c97",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/1074/noi-dung.html",
+        "sha256": "411deb0e8d8ac8dc2ad7a8dbd91e1f3667e33d842b34bba9cfc669fc749e3c97",
+        "bytes": 3712,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/532-ttg-1955.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "NGHỊ ĐỊNH",
+        "CỦA THỦ TƯỚNG CHÍNH PHỦ SỐ 532/TTG NGÀY 18 THÁNG 5 NĂM 1955 VỀ VIỆC THÀNH LẬP VỤ QUẢN LÝ NHÂN CÔNG",
+        "Theo Sắc lệnh số 226-SL ngày 28-11-1946 tổ chức Bộ Lao động.",
+        "Theo Nghị định số 65-LĐ-NĐ ngày 3-11-1954 đổi Vụ Dân công thành Phòng Nhân lực:",
+        "Theo đề nghị của Ông Bộ trưởng Bộ Lao động.",
+        "NGHỊ ĐỊNH:",
+        "Điều 1- Nay thành lập một Vụ Quản lý Nhân công trong Bộ Lao động thay cho Phòng Nhân lực.",
+        "NHIỆM VỤ, QUYỀN HẠN:",
+        "Điều 2- Vụ Quản lý nhân công có nhiệm vụ:",
+        "1) Nghiên cứu và kịp thời đề nghị ban hành chính sách và thể lệ về huy động và sử dụng nhân công; theo dõi sự thực hiện. Nghiên cứu chế độ dân công thời bình.",
+        "2) Đặt kế hoạch phân phối nhân công cho các ngành cần nhân công; giải quyết công việc làm cho công nhân thất nghiệp.",
+        "3) Phối hợp với Tổng liên đoàn Lao động Việt Nam(1) và các ngành có liên quan nghiên cứu kế hoạch đào tạo công nhân chuyên nghiệp, hướng dẫn việc tổ chức và giáo dục công nhân, nâng cao hiệu suất lao động.",
+        "TỔ CHỨC BỘ MÁY:",
+        "Điều 3- Tổ chức bộ máy của Vụ Quản lý nhân công do Bộ Lao động quy định",
+        "Điều 4- Vụ Quản lý nhân công do một Giám đốc điều khiển có thể có một hoặc hai Phó Giám đốc.",
+        "Điều 5- Ông Bộ trưởng Bộ Lao động chịu trách nhiệm thi hành Nghị định này.",
+        "(1) Nay là Tổng công đoàn Việt Nam.",
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "Phạm Văn Đồng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "1074"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "vbpl-177943",
+  "so_ky_hieu": "200/2025/QH151",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2025-05-23",
+  "ngay_hieu_luc": "2025-05-23",
+  "trich_yeu": "Về việc bổ sung dự toán ngân sách nhà nước chi thường xuyên (nguồn vốn viện trợ không hoàn lại của nước ngoài) năm 2025",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=177943",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "a7bf125e8ae016d98771e16def8ad8b040f916a9381e98d6e2f1e914b82aa8d9",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/177943/noi-dung.html",
+        "sha256": "a7bf125e8ae016d98771e16def8ad8b040f916a9381e98d6e2f1e914b82aa8d9",
+        "bytes": 8620,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/200-2025-qh151.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| QUỐC HỘI ------------- Nghị quyết số: 200/2025/QH15 | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------------------------------- |",
+        "NGHỊ QUYẾT",
+        "Về việc bổ sung dự toán ngân sách nhà nước chi thường xuyên",
+        "(nguồn vốn viện trợ không hoàn lại của nước ngoài) năm 2025",
+        "---------",
+        "QUỐC HỘI",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;",
+        "Căn cứ Luật Ngân sách nhà nước số 83/2015/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 59/2020/QH14 và Luật số 56/2024/QH15;",
+        "Trên cơ sở xem xét Tờ trình số 335/TTr-CP ngày 09 tháng 5 năm 2025 của Chính phủ; Báo cáo thẩm tra số 392/BC-UBKTTC15 ngày 17 tháng 5 năm 2025 của Ủy ban Kinh tế và Tài chính của Quốc hội và ý kiến các vị đại biểu Quốc hội,",
+        "QUYẾT NGHỊ"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Về bổ sung dự toán ngân sách nhà nước nguồn vốn viện trợ không hoàn lại của nước ngoài năm 2025",
+      "noi_dung": [
+        "1. Bổ sung dự toán thu ngân sách trung ương năm 2025 nguồn vốn viện trợ không hoàn lại của nước ngoài là 4.327,121 tỷ đồng và bổ sung tương ứng dự toán chi thường xuyên ngân sách trung ương năm 2025 nguồn vốn viện trợ không hoàn lại của nước ngoài là 4.327,121 tỷ đồng cho các Bộ, cơ quan trung ương và địa phương như Tờ trình số 335/TTr-CP ngày 09 tháng 5 năm 2025 của Chính phủ.",
+        "2. Chính phủ chịu trách nhiệm về tính chính xác của số liệu, nội dung đề xuất, bảo đảm việc bổ sung dự toán cho các Bộ, cơ quan trung ương, địa phương đủ thủ tục, tuân thủ tiêu chuẩn, định mức, chế độ chi và các điều kiện bổ sung dự toán, giao dự toán nguồn vốn viện trợ không hoàn lại của nước ngoài theo đúng quy định của pháp luật; bảo đảm hiệu quả, đúng mục đích, không để xảy ra thất thoát, lãng phí, tiêu cực."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Giám sát và kiểm toán việc thực hiện Nghị quyết",
+      "noi_dung": [
+        "1. Ủy ban Thường vụ Quốc hội, Chính phủ,",
+        "2. Ủy ban Thường vụ Quốc hội, Ủy ban Kinh tế và Tài chính, Hội đồng Dân tộc và các Ủy ban khác của Quốc hội, các Đoàn đại biểu Quốc hội, đại biểu Quốc hội, Mặt trận Tổ quốc Việt Nam và các tổ chức thành viên, trong phạm vi nhiệm vụ, quyền hạn của mình, giám sát việc thực hiện Nghị quyết này.",
+        "3. Kiểm toán nhà nước, trong phạm vi nhiệm vụ, quyền hạn của mình, kiểm toán việc thực hiện Nghị quyết này bảo đảm tuân thủ đúng quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "CHỦ TỊCH QUỐC HỘI",
+        "(Đã ký)",
+        "Trần Thanh Mẫn"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Đối ngoại, hội nhập"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "177943"
+  }
+}

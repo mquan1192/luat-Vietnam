@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "13789",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13789",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bc532a97ea98c66d0d16f6ebd99a744e2d2a7a1a1e7b454576654a9eac59fe21",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/09/2003",
+    "Ngày hiệu lực": "28/07/2003",
+    "Người ký": "Nguyễn Sinh Hùng, Ðỗ Quang Trung",
+    "Số, ký hiệu": "60/2003/TTLT-BNV-BTC",
+    "Trích yếu": "Hướng dẫn sửa đổi, bổ sung chính sách, đối tượng tinh giảm biên chế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/13789/noi-dung.html",
+      "sha256": "bc532a97ea98c66d0d16f6ebd99a744e2d2a7a1a1e7b454576654a9eac59fe21",
+      "bytes": 18266,
+      "content_type": "text/html"
+    }
+  ]
+}

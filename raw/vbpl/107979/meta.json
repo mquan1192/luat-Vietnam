@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "107979",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107979",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2facad85023908ac5e8e5bc764ba769118c20808a2f4d5b7ceaa5ce37f975a18",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Ngoại giao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/07/1997",
+    "Người ký": "Nguyễn Văn Ngạnh, Lê Thị Băng Tâm",
+    "Số, ký hiệu": "41/1997/TTLB/BTC-BNG",
+    "Trích yếu": "Thông tư liên bộ số 41/1997/TTLB/BTC-BNG hướng dẫn bổ sung thực hiện điều 1-2 mục V nghị định 105/CP ngày 22/6/1965 của Hội đồng Chính phủ (nay là Chính phủ) về chế độ đối với vợ (chồng) cán bộ ngoại giao được cử đi công tác dài hạn ở nước ngoài"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107979/noi-dung.html",
+      "sha256": "2facad85023908ac5e8e5bc764ba769118c20808a2f4d5b7ceaa5ce37f975a18",
+      "bytes": 4686,
+      "content_type": "text/html"
+    }
+  ]
+}

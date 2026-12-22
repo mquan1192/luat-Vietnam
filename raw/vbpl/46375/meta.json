@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "46375",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=46375",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "dbdc4fd34cbbd09718649b1bdd694055bad517ba483e4044f587b96f059b2e20",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/07/2014",
+    "Ngày hiệu lực": "22/08/2014",
+    "Người ký": "Trần Xuân Hà",
+    "Số, ký hiệu": "89/2014/TT-BTC",
+    "Trích yếu": "Hướng dẫn hỗ trợ lãi suất vay vốn và cấp bù chênh lệch lãi suất do thực hiện chính sách hỗ trợ nhằm giảm tổn thất trong nông nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/46375/noi-dung.html",
+      "sha256": "dbdc4fd34cbbd09718649b1bdd694055bad517ba483e4044f587b96f059b2e20",
+      "bytes": 51825,
+      "content_type": "text/html"
+    }
+  ]
+}

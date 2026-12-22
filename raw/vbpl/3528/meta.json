@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "3528",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3528",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "cef1d33e5cc867460a6d9ffa26c7c0e850c00ce96cd6a7a3d7e066bef4c2f68c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/08/1983",
+    "Ngày hiệu lực": "08/08/1983",
+    "Người ký": "Nguyễn Đình Doãn, Ngô Thiết Thạch",
+    "Số, ký hiệu": "2292/TT-GTVT-TC",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ bảo hiểm tai nạn hành khách"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/3528/noi-dung.html",
+      "sha256": "cef1d33e5cc867460a6d9ffa26c7c0e850c00ce96cd6a7a3d7e066bef4c2f68c",
+      "bytes": 24469,
+      "content_type": "text/html"
+    }
+  ]
+}

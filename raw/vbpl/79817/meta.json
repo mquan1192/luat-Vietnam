@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79817",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79817",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9d8733c70558c07b628a09edf97e34375d27d036c8bbd9d9f94e4f417923706e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/07/1996",
+    "Ngày hiệu lực": "31/07/1996",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "43-TC/QLCS",
+    "Trích yếu": "Hướng dẫn việc tiếp nhận và bàn giao tài sản giữa các cơ quan HCSN, tổ chức kinh tế theo quyết định của cơ quan có thẩm quyền"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79817/noi-dung.html",
+      "sha256": "9d8733c70558c07b628a09edf97e34375d27d036c8bbd9d9f94e4f417923706e",
+      "bytes": 16173,
+      "content_type": "text/html"
+    }
+  ]
+}

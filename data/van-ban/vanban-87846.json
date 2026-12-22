@@ -1101,7 +1101,8 @@
     },
     {
       "loai": "thay_the",
-      "so_ky_hieu": "14/1998/NĐ-CP"
+      "so_ky_hieu": "14/1998/NĐ-CP",
+      "id": "vbpl-7969"
     },
     {
       "loai": "thay_the",
@@ -1120,5 +1121,11 @@
       "id": "congbao-25442"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2018-01-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "31919"
+  }
 }

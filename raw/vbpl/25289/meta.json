@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25289",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25289",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5d3a15253790c105ebeb4f3df8eaee6d419e8af8b2a0e2cbf71313cfead471b6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/04/2010",
+    "Ngày hiệu lực": "05/06/2010",
+    "Người ký": "Nguyễn Quân",
+    "Số, ký hiệu": "03/2010/TT-BKHCN",
+    "Trích yếu": "Quy định về hoạt động đào tạo kiến thức quản lý hành chính nhà nước đối với chuyên gia tư vấn, chuyên gia đánh giá hệ thống quản lý chất lượng theo tiêu chuẩn quốc gia TCVN ISO 9001:2008 trong cơ quan hành chính nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25289/noi-dung.html",
+      "sha256": "5d3a15253790c105ebeb4f3df8eaee6d419e8af8b2a0e2cbf71313cfead471b6",
+      "bytes": 59969,
+      "content_type": "text/html"
+    }
+  ]
+}

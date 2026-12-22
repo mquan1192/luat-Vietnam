@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "117724",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=117724",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a760d960502331eea416f4a485d06c26bc9997b6faa9f548db6194d44f36a674",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/05/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "Chưa xác định",
+    "Số, ký hiệu": "06/2016/TTLT-BLDTBXH-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung khoản 2 và khoản 4 Điều 11 Thông tư liên tịch số 29/2014/TTLT-BLĐTBXH-BTC ngày 24 tháng 10 năm 2014 của Bộ Lao động - Thương binh và Xã hội và Bộ Tài chính hướng dẫn thực hiện một số điều của Nghị định số 136/2013/NĐ-CP ngày 21 tháng 10 năm 2013 của Chính phủ quy định chính sách trợ giúp xã hội đối với đối tượng bảo trợ xã hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/117724/noi-dung.html",
+      "sha256": "a760d960502331eea416f4a485d06c26bc9997b6faa9f548db6194d44f36a674",
+      "bytes": 11159,
+      "content_type": "text/html"
+    }
+  ]
+}

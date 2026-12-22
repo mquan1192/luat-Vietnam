@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77970",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77970",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1bba13ffe1c5feb4dd28f208c2043ac6a921315a9c0943019e256a450c90bc46",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/01/1975",
+    "Ngày hiệu lực": "07/01/1975",
+    "Người ký": "Hoàng Văn Diệm",
+    "Số, ký hiệu": "01-TC/HCVX",
+    "Trích yếu": "về việc hướng dẫn thi hành việc quản lý và cấp phát khoản phụ cấp bù giá lương thực khác thay gạo cho công nhân, viên chức nhà nước."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77970/noi-dung.html",
+      "sha256": "1bba13ffe1c5feb4dd28f208c2043ac6a921315a9c0943019e256a450c90bc46",
+      "bytes": 10694,
+      "content_type": "text/html"
+    }
+  ]
+}

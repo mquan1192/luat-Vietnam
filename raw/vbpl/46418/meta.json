@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "46418",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=46418",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7b47f0bdbb4dcb5d51fe8b6af176ad594c33d88f85c7a24f86d886dc882f8b35",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/10/2013",
+    "Ngày hiệu lực": "03/12/2013",
+    "Người ký": "Nguyễn Đình Toàn",
+    "Số, ký hiệu": "16/2013/TT-BXD",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 06/2013/TT-BXD ngày 13 tháng 5 năm 2013 của Bộ trưởng Bộ Xây dựng hướng dẫn về nội dung Thiết kế đô thị"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/46418/noi-dung.html",
+      "sha256": "7b47f0bdbb4dcb5d51fe8b6af176ad594c33d88f85c7a24f86d886dc882f8b35",
+      "bytes": 11233,
+      "content_type": "text/html"
+    }
+  ]
+}

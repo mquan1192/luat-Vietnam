@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "50968",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=50968",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "58be9eb4f151c91968ca170b31b6debf4229a98dcef3b43eaaf2c5ec0139229c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/12/2007",
+    "Ngày hiệu lực": "26/12/2007",
+    "Người ký": "Vũ Văn Ninh",
+    "Số, ký hiệu": "05/2007/CT-BTC",
+    "Trích yếu": "Về việc bình ổn giá trong dịp Tết Nguyên đán Mậu Tý 2008"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/50968/noi-dung.html",
+      "sha256": "58be9eb4f151c91968ca170b31b6debf4229a98dcef3b43eaaf2c5ec0139229c",
+      "bytes": 20925,
+      "content_type": "text/html"
+    }
+  ]
+}

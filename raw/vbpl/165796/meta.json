@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "165796",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=165796",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6a1032bba384661cb9f042618f9122ae9f689dc50127029d3589c50762e70775",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/12/2023",
+    "Ngày hiệu lực": "10/02/2024",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "31/2023/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ủy ban Biên giới quốc gia trực thuộc Bộ Ngoại giao."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/165796/noi-dung.html",
+      "sha256": "6a1032bba384661cb9f042618f9122ae9f689dc50127029d3589c50762e70775",
+      "bytes": 27321,
+      "content_type": "text/html"
+    }
+  ]
+}

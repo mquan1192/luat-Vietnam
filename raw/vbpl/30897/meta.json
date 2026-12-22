@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "30897",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=30897",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "42229c587907e06ef741edd5f422ff608326a376bbc893e3345babd770cdefbe",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Ngân hàng quốc gia, Bộ Thương nghiệp",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/05/1957",
+    "Ngày hiệu lực": "31/05/1957",
+    "Người ký": "Trịnh Văn Bính, Lê Viết Lương, Đang cập nhật",
+    "Số, ký hiệu": "03-TT/LB",
+    "Trích yếu": "Về việc thi hành thể lệ quản lý tiền mặt của chính phủ, quy định những biện pháp cung cấp nguyên vật liệu và mua hàng ở mậu dịch quốc doanh của cơ quan, bộ đội, xí nghiệp, công trường và thanh toán bằng chuyển khoản ngân hàng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/30897/noi-dung.html",
+      "sha256": "42229c587907e06ef741edd5f422ff608326a376bbc893e3345babd770cdefbe",
+      "bytes": 21271,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80412",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80412",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "be22fa8d99788987c4061563a5ca96dadb57f623221da0ecdbe473a2fc246a84",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Giao thông vận tải, Tổng cục Hải quan",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/06/1990",
+    "Ngày hiệu lực": "06/06/1990",
+    "Người ký": "Hồ Tế, Lê Khả, Lâm Văn Độ",
+    "Số, ký hiệu": "63-TTLB",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 40-CT ngày 6-2-1990 của Chủ tịch HĐBT về chế độ của thuyền viên tầu viễn dương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80412/noi-dung.html",
+      "sha256": "be22fa8d99788987c4061563a5ca96dadb57f623221da0ecdbe473a2fc246a84",
+      "bytes": 16922,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "18088",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=18088",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1ad58ec85ef72df3acf27962cffd368b8733302aeecc3f61d7e9c717a51c17f4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công nghiệp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/06/2005",
+    "Ngày hiệu lực": "21/07/2005",
+    "Người ký": "Bùi Xuân Khu",
+    "Số, ký hiệu": "03/2005/TT-BCN",
+    "Trích yếu": "Hướng dẫn thực hiện một số nội dung của Nghị định số 134/2004/NĐ-CP ngày 09 tháng 6 năm 2004 của Chính phủ về khuyến khích phát triển công nghiệp nông thôn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/18088/noi-dung.html",
+      "sha256": "1ad58ec85ef72df3acf27962cffd368b8733302aeecc3f61d7e9c717a51c17f4",
+      "bytes": 28075,
+      "content_type": "text/html"
+    }
+  ]
+}

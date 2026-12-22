@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8609",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8609",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8538ba7e266fd01a48d6a3038ac646434dc85fbb6464e706333e2a0d1ba1566c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hoá và Thông tin",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/04/1997",
+    "Ngày hiệu lực": "25/04/1997",
+    "Người ký": "Nguyễn Khoa Điềm",
+    "Số, ký hiệu": "26/VH-CT",
+    "Trích yếu": "Về việc tiếp tục đẩy mạnh thực hiện Nghị định 87/CP, 88/CP của Chính phủ và Chỉ thị 814 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8609/noi-dung.html",
+      "sha256": "8538ba7e266fd01a48d6a3038ac646434dc85fbb6464e706333e2a0d1ba1566c",
+      "bytes": 11841,
+      "content_type": "text/html"
+    }
+  ]
+}

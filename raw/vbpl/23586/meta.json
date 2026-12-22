@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23586",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23586",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "83d9cb191e1b17dbf3d45de295069a1aa289615bcbb8d037a734fde6682b93c1",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/06/2000",
+    "Ngày hiệu lực": "20/06/2000",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "07/2000/NQ-CP",
+    "Trích yếu": "Về xây dựng và phát triển công nghiệp phần mềm giai đoạn 2000 - 2005"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23586/noi-dung.html",
+      "sha256": "83d9cb191e1b17dbf3d45de295069a1aa289615bcbb8d037a734fde6682b93c1",
+      "bytes": 27256,
+      "content_type": "text/html"
+    }
+  ]
+}

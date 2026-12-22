@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "165038",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=165038",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a4b4a13126dc0453e64d42d85478cc37139958313f9b30955831b7c7b683f42c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/12/2023",
+    "Ngày hiệu lực": "01/01/2024",
+    "Người ký": "Võ Thành Hưng",
+    "Số, ký hiệu": "75/2023/TT-BTC",
+    "Trích yếu": "Hướng dẫn quản lý kinh phí đào tạo cho lưu học sinh Lào và Campuchia (diện Hiệp định) học tập tại Việt Nam sử dụng nguồn vốn viện trợ của Chính phủ Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/165038/noi-dung.html",
+      "sha256": "a4b4a13126dc0453e64d42d85478cc37139958313f9b30955831b7c7b683f42c",
+      "bytes": 30669,
+      "content_type": "text/html"
+    }
+  ]
+}

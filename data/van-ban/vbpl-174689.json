@@ -1,0 +1,99 @@
+{
+  "id": "vbpl-174689",
+  "so_ky_hieu": "56/2024/UBTVQH15",
+  "loai": "Nghị quyết",
+  "co_quan": "Uỷ ban Thường vụ Quốc hội",
+  "ngay_ban_hanh": "2024-11-15",
+  "ngay_hieu_luc": "2025-01-01",
+  "trich_yeu": "Ban hành Quy chế phối hợp giữa Tòa án nhân dân tối cao và Bộ Quốc phòng trong việc quản lý các Tòa án quân sự về tổ chức",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=174689",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "9dc5d2544aaa63b1ccc455f7d704fac054a5fe51a80b463f5be314413d1f7e1e",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/174689/noi-dung.html",
+        "sha256": "9dc5d2544aaa63b1ccc455f7d704fac054a5fe51a80b463f5be314413d1f7e1e",
+        "bytes": 8021,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/56-2024-ubtvqh15.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 56/2024/UBTVQH15",
+        "Hà Nội, Ngày 15 tháng 11 năm 2024",
+        "NGHỊ QUYẾT",
+        "Ban hành Quy chế phối hợp",
+        "giữa Tòa án nhân dân tối cao và Bộ Quốc phòng",
+        "trong việc quản lý các Tòa án quân sự về tổ chức",
+        "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;",
+        "Căn cứ Luật Tổ chức Tòa án nhân dân số 34/2024/QH15,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Ban hành Quy chế",
+      "noi_dung": [
+        "Ban hành kèm theo Nghị quyết này Quy chế phối hợp giữa Tòa án nhân dân tối cao và Bộ Quốc phòng trong việc quản lý các Tòa án quân sự về tổ chức."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Trách nhiệm thi hành",
+      "noi_dung": [
+        "Chánh án Tòa án nhân dân tối cao, Bộ trưởng Bộ Quốc phòng trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm thi hành Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Hiệu lực thi hành",
+      "noi_dung": [
+        "1. Nghị quyết này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2025.",
+        "2. Nghị quyết số 333/2017/NQ-UBTVQH14 ngày 11 tháng 01 năm 2017 của Ủy ban Thường vụ Quốc hội ban hành Quy chế phối hợp giữa Tòa án nhân dân tối cao và Bộ Quốc phòng trong việc quản lý các Tòa án quân sự về tổ chức hết hiệu lực kể từ ngày Nghị quyết này có hiệu lực thi hành."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Nghị quyết này được Ủy ban Thường vụ Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV, phiên họp thứ 39 thông qua ngày 15 tháng 11 năm 2024.",
+        "TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "CHỦ TỊCH",
+        "Trần Thanh Mẫn"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng",
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "333/2017/NQ-UBTVQH14"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "174689"
+  }
+}

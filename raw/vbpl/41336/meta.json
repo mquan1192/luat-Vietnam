@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "41336",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=41336",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "07d4d928b4034eaf2c971f3eadc688c5db7040982deb7af114da9435329222a5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/06/2012",
+    "Ngày hiệu lực": "01/08/2012",
+    "Người ký": "Thượng tướng Nguyễn Thành Cung",
+    "Số, ký hiệu": "50/2012/TT-BQP",
+    "Trích yếu": "Hướng dẫn thực hiện chính sách đối với người lao động dôi dư khi sắp xếp lại công ty trách nhiệm hữu hạn một thành viên do Nhà nước làm chủ sở hữu trong quân đội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/41336/noi-dung.html",
+      "sha256": "07d4d928b4034eaf2c971f3eadc688c5db7040982deb7af114da9435329222a5",
+      "bytes": 57776,
+      "content_type": "text/html"
+    }
+  ]
+}

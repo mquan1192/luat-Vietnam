@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "145104",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=145104",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7cb96d9f32cad30ac4dfeeba57b5ee67d4cc6beb2e3c64fce1c2444154e7e51e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/10/2020",
+    "Ngày hiệu lực": "15/12/2020",
+    "Người ký": "Trần Hồng Hà",
+    "Số, ký hiệu": "13/2020/TT-BTNMT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật kiểm tra, nghiệm thu sản phẩm viễn thám"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/145104/noi-dung.html",
+      "sha256": "7cb96d9f32cad30ac4dfeeba57b5ee67d4cc6beb2e3c64fce1c2444154e7e51e",
+      "bytes": 7355,
+      "content_type": "text/html"
+    }
+  ]
+}

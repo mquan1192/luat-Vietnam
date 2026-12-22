@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "129909",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=129909",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "62316d21cc782b58dbd39ca66860d26701ce28fc3e7550953a048ab8831d9236",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/12/2017",
+    "Ngày hiệu lực": "03/09/2018",
+    "Người ký": "Trần Quý Kiên",
+    "Số, ký hiệu": "57/2017/TT-BTNMT",
+    "Trích yếu": "Ban hành Quy định kỹ thuật điều tra, khảo sát tổng hợp tài nguyên, môi trường biển độ sâu từ 20m nước trở lên bằng tàu biển"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/129909/noi-dung.html",
+      "sha256": "62316d21cc782b58dbd39ca66860d26701ce28fc3e7550953a048ab8831d9236",
+      "bytes": 7513,
+      "content_type": "text/html"
+    }
+  ]
+}

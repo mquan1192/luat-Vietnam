@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "181194",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=181194",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d78742edcc2686f3f534bc94517d8f483accdd36ac1c6a4af95ea85a4a0e5b7b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/08/2025",
+    "Ngày hiệu lực": "07/08/2025",
+    "Người ký": "Lê Đức Luận",
+    "Số, ký hiệu": "37/2025/TT-BYT",
+    "Trích yếu": "sửa đổi Thông tư 05/2024/TT-BYT quy định danh mục thuốc, thiết bị y tế, vật tư xét nghiệm được áp dụng hình thức đàm phán giá và quy trình, thủ tục lựa chọn nhà thầu đối với các gói thầu áp dụng hình thức đàm phán giá do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/181194/noi-dung.html",
+      "sha256": "d78742edcc2686f3f534bc94517d8f483accdd36ac1c6a4af95ea85a4a0e5b7b",
+      "bytes": 11747,
+      "content_type": "text/html"
+    }
+  ]
+}

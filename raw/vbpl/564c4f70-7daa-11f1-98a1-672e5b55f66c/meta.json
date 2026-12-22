@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "564c4f70-7daa-11f1-98a1-672e5b55f66c",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1fead2efca571f94f0d7244e6adbc5366494fe5db9f68130949c3eb36fa20679",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/05/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "63/2026/TT-BCA",
+    "Trích yếu": "Quy định chi tiết việc nhận quà; việc cấp phát báo in, nghe phát thanh, xem chương trình truyền hình và tổ chức hoạt động căng tin phục vụ người bị tạm giữ, người bị tạm giam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/564c4f70-7daa-11f1-98a1-672e5b55f66c/noi-dung.html",
+      "sha256": "1fead2efca571f94f0d7244e6adbc5366494fe5db9f68130949c3eb36fa20679",
+      "bytes": 41400,
+      "content_type": "text/html"
+    }
+  ]
+}

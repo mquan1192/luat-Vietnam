@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11223",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11223",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c7dea211947b2202c91c45f7c9b3a3649aaf15293f494337cf563803525c787f",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/10/1992",
+    "Ngày hiệu lực": "17/10/1992",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "02/NQ-UBTVQH9",
+    "Trích yếu": "Về Tổ chức nhiệm vụ của Văn phòng Quốc hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11223/noi-dung.html",
+      "sha256": "c7dea211947b2202c91c45f7c9b3a3649aaf15293f494337cf563803525c787f",
+      "bytes": 24267,
+      "content_type": "text/html"
+    }
+  ]
+}

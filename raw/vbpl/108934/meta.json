@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108934",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108934",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9e65546aac969dc29b5477fe6e256d5d1c7fe62814ab55e73d42503de74021d6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/05/1999",
+    "Ngày hiệu lực": "04/08/1999",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "59/1999/TT-BTC",
+    "Trích yếu": "hướng dẫn cơ chế quản lý tài chính các dự án đầu tư cho hệ thống cấp nước và vệ sinh các thành phố, thị xã vay vốn ADB"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108934/noi-dung.html",
+      "sha256": "9e65546aac969dc29b5477fe6e256d5d1c7fe62814ab55e73d42503de74021d6",
+      "bytes": 49990,
+      "content_type": "text/html"
+    }
+  ]
+}

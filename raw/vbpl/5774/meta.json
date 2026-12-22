@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "5774",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5774",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "08556ad1fbd4b1849984026eea9b9b3f9f831f0167f2c9fb666fd8db530b0a2b",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/04/2000",
+    "Ngày hiệu lực": "26/04/2000",
+    "Người ký": "Nguyễn Mạnh Cầm",
+    "Số, ký hiệu": "10/2000/CT-TTg",
+    "Trích yếu": "Về tăng cường quản lý và đẩy mạnh công tác thông tin đối ngoại"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/5774/noi-dung.html",
+      "sha256": "08556ad1fbd4b1849984026eea9b9b3f9f831f0167f2c9fb666fd8db530b0a2b",
+      "bytes": 20936,
+      "content_type": "text/html"
+    }
+  ]
+}

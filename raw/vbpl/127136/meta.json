@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "127136",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=127136",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "cffd4608ec6853ff92ddd2e26a15a3105b6eec670de362c6919fff32977ff791",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/10/2017",
+    "Ngày hiệu lực": "01/12/2017",
+    "Người ký": "Lê Quang Hùng",
+    "Số, ký hiệu": "11/2017/TT-BXD",
+    "Trích yếu": "Ban hành quy trình kiểm định kỹ thuật an toàn đối với hệ thống cốp pha trượt; cần phân phối bê tông độc lập; máy khoan, máy ép cọc, đóng cọc sử dụng trong thi công xây dựng công trình"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/127136/noi-dung.html",
+      "sha256": "cffd4608ec6853ff92ddd2e26a15a3105b6eec670de362c6919fff32977ff791",
+      "bytes": 10495,
+      "content_type": "text/html"
+    }
+  ]
+}

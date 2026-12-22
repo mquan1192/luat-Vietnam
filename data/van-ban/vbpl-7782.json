@@ -1,0 +1,59 @@
+{
+  "id": "vbpl-7782",
+  "so_ky_hieu": "05/1998/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1998-04-28",
+  "ngay_hieu_luc": "1998-05-13",
+  "trich_yeu": "Phiên họp thường kỳ tháng 4 năm 1998 của Chính phủ",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7782",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "cd022429b93608276b4b80a93e90a7d481b1d9f394fb96765fdf2c6222003268",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/7782/noi-dung.html",
+        "sha256": "cd022429b93608276b4b80a93e90a7d481b1d9f394fb96765fdf2c6222003268",
+        "bytes": 6680,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/05-1998-nq-cp.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ Số: 5/1998/NQ-CP | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Hà Nội, ngày 28 tháng 4 năm 1998 |",
+        "NGHỊ QUYẾT",
+        "Phiên họp thường kỳ tháng 4 năm 1998 của Chính phủ",
+        "Ngày 26 tháng 4 năm 1998, Chính phủ họp phiên thường kỳ tháng 4 năm 1998 thảo luận và quyết nghị các vấn đề sau:",
+        "1. Thông qua Dự thảo Nghị định quy định chi tiết thi hành Pháp lệnh thực hành tiết kiệm, chống lãng phí do Bộ trưởng Bộ Tài chính Nguyễn Sinh Hùng trình. Giao Bộ Tài chính phối hợp với Bộ Tư pháp, Văn phòng Chính phủ và các cơ quan liên quan, căn cứ vào các ý kiến bổ sung trong phiên họp, hoàn chỉnh Dự thảo Nghị định trình Thủ tướng Chính phủ ký ban hành.",
+        "2. Thông qua Dự thảo Nghị định quy định chi tiết thi hành một số điều của Pháp lệnh chống tham nhũng do Tổng Thanh tra Nhà nước Tạ Hữu Thanh trình. Giao Thanh tra Nhà nước phối hợp với Bộ Tư pháp, Văn phòng Chính phủ và các cơ quan liên quan, căn cứ vào các ý kiến bổ sung trong phiên họp, hoàn chỉnh Dự thảo Nghị định trình Thủ tướng Chính phủ ký ban hành.",
+        "3. Về Dự thảo Nghị định ban hành Quy chế thực hiện dân chủ ở cơ quan do Bộ trưởng, Trưởng ban Tổ chức - Cán bộ Chính phủ Đỗ Quang Trung trình, giao Ban Tổ chức - Cán bộ Chính phủ phối hợp với Bộ Tư pháp, Văn phòng Chính phủ và các cơ quan liên quan, căn cứ vào các ý kiến bổ sung trong phiên họp, hoàn chỉnh Dự thảo Nghị định trình xin ý kiến Thường vụ Bộ Chính trị và Uỷ ban Thường vụ Quốc hội trước khi Thủ tướng Chính phủ ký ban hành.",
+        "4. Thông qua Dự án Nghị định về Chứng khoán và thị trường chứng khoán do Chủ tịch Uỷ ban chứng khoán Nhà nước Lê Văn Châu trình. Giao Uỷ ban Chứng khoán Nhà nước phối hợp với Bộ Tư pháp, Văn phòng Chính phủ và các cơ quan liên quan, căn cứ vào các ý kiến bổ sung trong phiên họp, hoàn chỉnh Dự thảo Nghị định trình Thủ tướng Chính phủ ký ban hành trong tháng 5 năm 1998.",
+        "Các cơ quan chủ trì soạn thảo những Nghị định trên đây và các cơ quan được phân công khẩn trương trình Thủ tướng Chính phủ ban hành hoặc ban hành theo thẩm quyền các văn bản hướng dẫn cần thiết để khi Nghị định có hiệu lực, bảo đảm triển khai thực hiện được ngay.",
+        "5. Thông qua Dự thảo Tờ trình Quốc hội về việc đổi tên Bộ Nội vụ thành Bộ Công An do Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ Đỗ Quang Trung trình. Giao Ban Tổ chức - Cán bộ Chính phủ phối hợp với Bộ Nội vụ, Bộ Tư pháp và Văn phòng Chính phủ, căn cứ vào các ý kiến bổ sung trong phiên họp, hoàn chỉnh Dự thảo Tờ trình, báo cáo Thủ tướng Chính phủ để kịp trình Quốc hội khoá X, Kỳ hợp thứ ba.",
+        "TM. CHÍNH PHỦ",
+        "Thủ tướng",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "7782"
+  }
+}

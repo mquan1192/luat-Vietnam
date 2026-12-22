@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "147192",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=147192",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2e98972b3137e119b1240580a53c72eee8a4596a989b4c78eb40a4b450432c56",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/11/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "Nguyễn Trường Sơn",
+    "Số, ký hiệu": "18/2020/TT-BYT",
+    "Trích yếu": "Quy định về hoạt động dinh dưỡng trong bệnh viện"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/147192/noi-dung.html",
+      "sha256": "2e98972b3137e119b1240580a53c72eee8a4596a989b4c78eb40a4b450432c56",
+      "bytes": 49628,
+      "content_type": "text/html"
+    }
+  ]
+}

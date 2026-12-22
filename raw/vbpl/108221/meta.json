@@ -1,0 +1,25 @@
+{
+  "source": "vbpl",
+  "id": "108221",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108221",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5df17f47d5ae8b345285c04a72ff8dc269a117ae84b5fa36c0e42a773c2fed0a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Giáo dục và Đào tạo, Ban Tổ chức - Cán bộ Chính phủ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/12/1995",
+    "Số, ký hiệu": "125/TTLB",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện quyết định số 779/TTg ngày 1-12-1995 của thủ tướng chính phủ về chế độ phụ cấp ưu đãi đối với giáo viên trực tiếp giảng dạy trong các trường công lập thuộc hệ thống giáo dục quốc dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108221/noi-dung.html",
+      "sha256": "5df17f47d5ae8b345285c04a72ff8dc269a117ae84b5fa36c0e42a773c2fed0a",
+      "bytes": 21503,
+      "content_type": "text/html"
+    }
+  ]
+}

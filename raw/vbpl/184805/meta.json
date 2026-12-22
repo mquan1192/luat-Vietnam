@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "184805",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=184805",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7b93aeb1c3cb032f9b847b39737494449d3d79a93c0dd127842fdcd5a7311b3d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/12/2025",
+    "Ngày hiệu lực": "15/12/2025",
+    "Người ký": "Nguyễn Đức Chi",
+    "Số, ký hiệu": "118/2025/TT-BTC",
+    "Trích yếu": "Quy định chi tiết thi hành một số điều của Luật Thi đua, khen thưởng và Nghị định số 152/2025/NĐ-CP ngày 14 tháng 6 năm 2025 của Chính phủ đối với ngành Tài chính"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/184805/noi-dung.html",
+      "sha256": "7b93aeb1c3cb032f9b847b39737494449d3d79a93c0dd127842fdcd5a7311b3d",
+      "bytes": 404792,
+      "content_type": "text/html"
+    }
+  ]
+}

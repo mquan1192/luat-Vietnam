@@ -184,8 +184,14 @@
   "quan_he": [
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "37/2009/NĐ-CP"
+      "so_ky_hieu": "37/2009/NĐ-CP",
+      "id": "vbpl-12214"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "152405"
+  }
 }

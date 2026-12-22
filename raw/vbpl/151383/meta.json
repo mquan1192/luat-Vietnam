@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "151383",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=151383",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "95d11ab31ea6c6f780f57335737eb2c22a65aed2be4aa43f89bea7b6e61701f7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/10/2021",
+    "Ngày hiệu lực": "11/12/2021",
+    "Người ký": "Lê Minh Khái",
+    "Số, ký hiệu": "93/2021/NĐ-CP",
+    "Trích yếu": "Về vận động, tiếp nhận, phân phối và sử dụng các nguồn đóng góp tự nguyện hỗ trợ khắc phục khó khăn do thiên tai, dịch bênh, sự cố; hỗ trợ bệnh nhân mắc bênh hiểm nghèo"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/151383/noi-dung.html",
+      "sha256": "95d11ab31ea6c6f780f57335737eb2c22a65aed2be4aa43f89bea7b6e61701f7",
+      "bytes": 103683,
+      "content_type": "text/html"
+    }
+  ]
+}

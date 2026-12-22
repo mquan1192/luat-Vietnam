@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "92839",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=92839",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "cca5daf89c039489fd96c36f44484e64999ec8f1002eb32edf0cff653c38aac4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/11/2015",
+    "Ngày hiệu lực": "20/12/2015",
+    "Người ký": "Nguyễn Quân",
+    "Số, ký hiệu": "20/2015/TT-BKHCN",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành Nghị định số 93/2014/NĐ-CP ngày 17 tháng 10 năm 2014 của Chính phủ về sửa đổi, bổ sung một số điều của Nghị định số 64/2013/NĐ-CP ngày 27 tháng 6 năm 2013 của Chính phủ quy định xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển giao công nghệ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/92839/noi-dung.html",
+      "sha256": "cca5daf89c039489fd96c36f44484e64999ec8f1002eb32edf0cff653c38aac4",
+      "bytes": 47446,
+      "content_type": "text/html"
+    }
+  ]
+}

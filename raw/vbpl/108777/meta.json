@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108777",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108777",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "261c5ad3c94b56ffb7897edebacca80108c7134d893ee4b03ce57b66f3ef5d21",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/01/1964",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "02-TC-CĐKT",
+    "Trích yếu": "quy định chế độ ghi chép kế toán tại cơ quan chủ quản xí nghiệp trung ương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108777/noi-dung.html",
+      "sha256": "261c5ad3c94b56ffb7897edebacca80108c7134d893ee4b03ce57b66f3ef5d21",
+      "bytes": 58532,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "153011",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=153011",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f4a1da5e1c07eabf0b4e341898b9646d6b0f71d066103b44014e4fbe61195ea2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2021",
+    "Ngày hiệu lực": "15/02/2022",
+    "Người ký": "Trần Văn Thuấn",
+    "Số, ký hiệu": "35/2021/TT-BYT",
+    "Trích yếu": "sửa đổi, bổ sung khoản 1 Điều 9 Thông tư số 30/2020/TT-BYT ngày 31 tháng 12 năm 2020 của Bộ trưởng Bộ Y tế quy định chi tiết và hướng dẫn biện pháp thi hành một số điều của Nghị định số 146/2018/NĐ-CP ngày 17 tháng 10 năm 2018 của Chính phủ quy định chi tiết và hướng dẫn biện pháp thi hành một số điều của Luật Bảo hiểm y tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/153011/noi-dung.html",
+      "sha256": "f4a1da5e1c07eabf0b4e341898b9646d6b0f71d066103b44014e4fbe61195ea2",
+      "bytes": 12295,
+      "content_type": "text/html"
+    }
+  ]
+}

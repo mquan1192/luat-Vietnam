@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "53762",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=53762",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f44f5977b12146fe342e6e3b4feb7cc209a179367d99c51d093c3d2305e50716",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/10/2011",
+    "Ngày hiệu lực": "15/10/2011",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "1792/CT-TTg_1",
+    "Trích yếu": "Về tăng cường quản lý đầu tư từ vốn ngân sách nhà nước và vốn trái phiếu chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/53762/noi-dung.html",
+      "sha256": "f44f5977b12146fe342e6e3b4feb7cc209a179367d99c51d093c3d2305e50716",
+      "bytes": 35590,
+      "content_type": "text/html"
+    }
+  ]
+}

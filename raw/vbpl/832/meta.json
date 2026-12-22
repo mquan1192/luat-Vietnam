@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "832",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=832",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "354163a77ab2b33447e067bb2c9fcd416c0bd6585f6106e76036ab4e5f449ecb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/04/1952",
+    "Ngày hiệu lực": "15/04/1952",
+    "Người ký": "Nguyễn Văn Tạo",
+    "Số, ký hiệu": "12/LĐ-NĐ",
+    "Trích yếu": "Bổ khuyết bảng tiêu chuẩn nghề nghiệp kèm theo sắc lệnh số 77/SL ngày 22 tháng 5 năm 1950"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/832/noi-dung.html",
+      "sha256": "354163a77ab2b33447e067bb2c9fcd416c0bd6585f6106e76036ab4e5f449ecb",
+      "bytes": 4497,
+      "content_type": "text/html"
+    }
+  ]
+}

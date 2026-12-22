@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "167480",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=167480",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "820830ee12d7a341a5aa482975a9fe5e4381ca43dec7f6c289896e602d6bf025",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/07/2022",
+    "Ngày hiệu lực": "20/09/2022",
+    "Người ký": "Nguyễn Thị Phương Hoa",
+    "Số, ký hiệu": "09/2022/TT-BTNMT",
+    "Trích yếu": "Quy định về Hôi đồng quản lý trong đơn vị sự nghiệp công lập thuộc ngành, lĩnh vực tài nguyên và môi trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/167480/noi-dung.html",
+      "sha256": "820830ee12d7a341a5aa482975a9fe5e4381ca43dec7f6c289896e602d6bf025",
+      "bytes": 55423,
+      "content_type": "text/html"
+    }
+  ]
+}

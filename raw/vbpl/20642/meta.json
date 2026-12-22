@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "20642",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=20642",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "45509a9a5651435b68f56a98bcbef5ea2989689a1a4fbba6e6887aceeb636b36",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/01/2004",
+    "Ngày hiệu lực": "06/02/2004",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "03/2004/CT-TTg",
+    "Trích yếu": "Về một số biện pháp cấp bách phòng, chống hạn, bảo vệ sản xuất vụ Đông Xuân và Hè Thu năm 2004"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/20642/noi-dung.html",
+      "sha256": "45509a9a5651435b68f56a98bcbef5ea2989689a1a4fbba6e6887aceeb636b36",
+      "bytes": 10573,
+      "content_type": "text/html"
+    }
+  ]
+}

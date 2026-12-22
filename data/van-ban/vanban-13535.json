@@ -3203,11 +3203,13 @@
     },
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "14/1998/NĐ-CP"
+      "so_ky_hieu": "14/1998/NĐ-CP",
+      "id": "vbpl-7969"
     },
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "25/1999/NĐ-CP"
+      "so_ky_hieu": "25/1999/NĐ-CP",
+      "id": "vbpl-7086"
     },
     {
       "loai": "bai_bo_mot_phan",
@@ -3216,7 +3218,8 @@
     },
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "58/1998/NQ-UBTVQH10"
+      "so_ky_hieu": "58/1998/NQ-UBTVQH10",
+      "id": "vbpl-7556"
     },
     {
       "loai": "bai_bo_mot_phan",
@@ -3324,5 +3327,11 @@
       "id": "vanban-90119"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2014-07-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "18542"
+  }
 }

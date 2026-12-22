@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "135742",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=135742",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "afe4e96b4bbba2ea44bb74403936991b0ed34965eb061d255676ae93428b1ac2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/01/2019",
+    "Ngày hiệu lực": "25/02/2019",
+    "Người ký": "Thượng tướng Bế Xuân Trường",
+    "Số, ký hiệu": "02/2019/TT-BQP",
+    "Trích yếu": "Quy định về hoạt động đo lường trong lĩnh vực quân sự, quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/135742/noi-dung.html",
+      "sha256": "afe4e96b4bbba2ea44bb74403936991b0ed34965eb061d255676ae93428b1ac2",
+      "bytes": 80178,
+      "content_type": "text/html"
+    }
+  ]
+}

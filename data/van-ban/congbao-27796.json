@@ -1391,7 +1391,8 @@
   "quan_he": [
     {
       "loai": "thay_the",
-      "so_ky_hieu": "16/2004/PL-UBTVQH11"
+      "so_ky_hieu": "16/2004/PL-UBTVQH11",
+      "id": "vbpl-19406"
     }
   ],
   "bi_tac_dong": [
@@ -1406,5 +1407,10 @@
       "id": "congbao-37572"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "137311"
+  }
 }

@@ -122,7 +122,7 @@
     {
       "loai": "huong_dan",
       "so_ky_hieu": "216/2025/QH15",
-      "id": "congbao-45390"
+      "id": "vbpl-179956"
     },
     {
       "loai": "thay_the",
@@ -140,5 +140,10 @@
       "id": "congbao-22420"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "187823"
+  }
 }

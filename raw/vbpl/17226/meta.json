@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17226",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17226",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3d131ed0b727c365c1c031c1f516f6029ddd653252c98d5e86d8990079545120",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/03/2004",
+    "Ngày hiệu lực": "01/01/2004",
+    "Người ký": "Trần Văn Tá, Nguyễn Văn Rinh",
+    "Số, ký hiệu": "23/2004/TTLT/BTC-BQP",
+    "Trích yếu": "Hướng dẫn lập, chấp hành, quyết toán ngân sách Nhà nước và quản lý tài sản nhà nước đối với một số hoạt động thuộc lĩnh vực quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17226/noi-dung.html",
+      "sha256": "3d131ed0b727c365c1c031c1f516f6029ddd653252c98d5e86d8990079545120",
+      "bytes": 93132,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22546",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22546",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ed969e2401a405a90f472f3a46c536712f7fc5c081a7210ce19a36ff53be9168",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/03/2002",
+    "Ngày hiệu lực": "11/03/2002",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "22/2002/TT-BTC",
+    "Trích yếu": "The Circular providing guidelines on handling of financial matters and accounting by Vietnamese state enterprises which have contributed capital for setting up joint-venture enterprises under the Law on Foreign Investment in Vietnam when these joint venture enterprises terminate operation."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22546/noi-dung.html",
+      "sha256": "ed969e2401a405a90f472f3a46c536712f7fc5c081a7210ce19a36ff53be9168",
+      "bytes": 35817,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25085",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25085",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8a846da83bfcfad7f6790d3bfc537fa7304af6ac6bb2694eff964ce22204c0c8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/03/2010",
+    "Ngày hiệu lực": "26/04/2010",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "35/2010/TT-BTC",
+    "Trích yếu": "Hướng dẫn về thuế xuất khẩu đối với gỗ và than cốc được sản xuất từ nguyên liệu nhập khẩu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25085/noi-dung.html",
+      "sha256": "8a846da83bfcfad7f6790d3bfc537fa7304af6ac6bb2694eff964ce22204c0c8",
+      "bytes": 6442,
+      "content_type": "text/html"
+    }
+  ]
+}

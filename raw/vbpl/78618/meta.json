@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78618",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78618",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "831baf5bf7f4b7860be9667cc2cfe0fbd6eee3ab0f9a751af2e5e2494763ece7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/11/1983",
+    "Ngày hiệu lực": "01/11/1983",
+    "Người ký": "Phạm Văn Huân",
+    "Số, ký hiệu": "37 TC/LB",
+    "Trích yếu": "Quy định việc quản lý hạch toán và phân phối thu nhập về tiêu thụ than thu hồi trong sản xuất điện."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78618/noi-dung.html",
+      "sha256": "831baf5bf7f4b7860be9667cc2cfe0fbd6eee3ab0f9a751af2e5e2494763ece7",
+      "bytes": 9087,
+      "content_type": "text/html"
+    }
+  ]
+}

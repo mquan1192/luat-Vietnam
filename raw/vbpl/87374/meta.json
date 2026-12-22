@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "87374",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=87374",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ffeb87f80667e53f978f4e985ed3865938f0fdcd6a69f0201baea89209b35127",
+  "attrs": {
+    "Cơ quan ban hành": "Ban Chấp hành Trung ương",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/02/2007",
+    "Ngày hiệu lực": "05/02/2007",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "08-NQ/TW",
+    "Trích yếu": "Về một số chủ trương chính sách lớn để nền kinh tế phát triển nhanh và bền vững khi Việt Nam là thành viên của Tổ chức Thương mại thế giới"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/87374/noi-dung.html",
+      "sha256": "ffeb87f80667e53f978f4e985ed3865938f0fdcd6a69f0201baea89209b35127",
+      "bytes": 44554,
+      "content_type": "text/html"
+    }
+  ]
+}

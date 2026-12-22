@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107861",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107861",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1e561fe687d2d3c6409ba02691462b49df5101587943491e01bacbb54cbcbe70",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Tổng Liên đoàn Lao động Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/06/1999",
+    "Ngày hiệu lực": "01/07/1999",
+    "Người ký": "Trần Văn Tá, Nguyễn An Lương",
+    "Số, ký hiệu": "76 /1999/ TTLT/TC-TLÐ",
+    "Trích yếu": "Hướng dẫn trích nộp kinh phí công đoàn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107861/noi-dung.html",
+      "sha256": "1e561fe687d2d3c6409ba02691462b49df5101587943491e01bacbb54cbcbe70",
+      "bytes": 13233,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "140211",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=140211",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9ed79b1bcaa8a30bb4fe41ba010d9e17530847ba9a0074e333dc35cafe019bd3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/12/2019",
+    "Ngày hiệu lực": "15/02/2020",
+    "Người ký": "Hà Công Tuấn",
+    "Số, ký hiệu": "25/2019/TT-BNNPTNT",
+    "Trích yếu": "Quy định về phòng cháy và chữa cháy rừng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/140211/noi-dung.html",
+      "sha256": "9ed79b1bcaa8a30bb4fe41ba010d9e17530847ba9a0074e333dc35cafe019bd3",
+      "bytes": 88899,
+      "content_type": "text/html"
+    }
+  ]
+}

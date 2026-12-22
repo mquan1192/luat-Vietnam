@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14633",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14633",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7a239387a8271b4a817dd0c29fc1f17bb7da7a1f2c08c61c777765d859653933",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/02/2007",
+    "Ngày hiệu lực": "14/03/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "04/2007/CT-TTg",
+    "Trích yếu": "Về việc tăng cường bảo hộ quyền tác giả đối với chương trình máy tính"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14633/noi-dung.html",
+      "sha256": "7a239387a8271b4a817dd0c29fc1f17bb7da7a1f2c08c61c777765d859653933",
+      "bytes": 16478,
+      "content_type": "text/html"
+    }
+  ]
+}

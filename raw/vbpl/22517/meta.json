@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22517",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22517",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6c1aa90e0278ab94c180b84007c6a94a75edff34de12de854371768a20c5723a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/04/2002",
+    "Ngày hiệu lực": "24/04/2002",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "05/2002/NQ-CP",
+    "Trích yếu": "Về một số giải pháp để triển khai thực hiện kế hoạch kinh tế - xã hội năm 2002."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22517/noi-dung.html",
+      "sha256": "6c1aa90e0278ab94c180b84007c6a94a75edff34de12de854371768a20c5723a",
+      "bytes": 75222,
+      "content_type": "text/html"
+    }
+  ]
+}

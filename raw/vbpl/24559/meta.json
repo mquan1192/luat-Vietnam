@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24559",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24559",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "167972723afa0e7235ec9796f9c4ce5eb72f5cbded5834db2a2571622c303170",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/06/2006",
+    "Ngày hiệu lực": "29/06/2006",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "56/2006/NQ-QH11",
+    "Trích yếu": "Về kế hoạch phát triển kinh tế - xã hội 5 năm 2006-2010"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24559/noi-dung.html",
+      "sha256": "167972723afa0e7235ec9796f9c4ce5eb72f5cbded5834db2a2571622c303170",
+      "bytes": 33209,
+      "content_type": "text/html"
+    }
+  ]
+}

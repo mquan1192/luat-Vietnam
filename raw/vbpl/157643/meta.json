@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "157643",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=157643",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "93aaea5db73a877ebcf9cae9e152000975103cf23e7ba0942e8b698f518b1395",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/11/2022",
+    "Ngày hiệu lực": "01/01/2023",
+    "Người ký": "Đại tướng Tô Lâm",
+    "Số, ký hiệu": "54/2022/TT-BCA",
+    "Trích yếu": "Quy định quy trình hoạt động tuần tra, kiểm soát của Cảnh sát cơ động"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/157643/noi-dung.html",
+      "sha256": "93aaea5db73a877ebcf9cae9e152000975103cf23e7ba0942e8b698f518b1395",
+      "bytes": 70245,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1425",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1425",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ca0413f02dc7a86292c4d086b1166162c6b5dd3ce3e8660213aa1d00f505830c",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/05/1980",
+    "Ngày hiệu lực": "06/05/1980",
+    "Người ký": "Đỗ Mười",
+    "Số, ký hiệu": "151/TTg",
+    "Trích yếu": "Về việc thực hiện Điều lệ liên hiệp các xí nghiệp quốc doanh và các hình thức tổ chức liên hiệp sản xuất"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1425/noi-dung.html",
+      "sha256": "ca0413f02dc7a86292c4d086b1166162c6b5dd3ce3e8660213aa1d00f505830c",
+      "bytes": 14439,
+      "content_type": "text/html"
+    }
+  ]
+}

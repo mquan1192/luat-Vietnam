@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2586",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2586",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2d384f90acc2ff40e22a2cec32e9ba486d33d8276dcde6e218b2bb93eb3f0e39",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Uỷ ban Khoa học và Kỹ thuật Nhà nước, Uỷ ban Vật giá Nhà nước",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/12/1987",
+    "Ngày hiệu lực": "01/01/1988",
+    "Người ký": "Hồ Tế, Đoàn Phương, Trần Xuân Giá",
+    "Số, ký hiệu": "2750/KHKT-VG-TC-TT",
+    "Trích yếu": "Quy định tạm thời việc khuyến khích vật chất đối với sản phẩm được cấp dấu chất lượng Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2586/noi-dung.html",
+      "sha256": "2d384f90acc2ff40e22a2cec32e9ba486d33d8276dcde6e218b2bb93eb3f0e39",
+      "bytes": 16664,
+      "content_type": "text/html"
+    }
+  ]
+}

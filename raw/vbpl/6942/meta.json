@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6942",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6942",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8369a2383f7f392ee0cf106abd6be771f41d4207097881601d322d926fbf404a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/08/1999",
+    "Ngày hiệu lực": "01/09/1999",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "100/1999/TT-BTC",
+    "Trích yếu": "hướng dẫn việc kê khai nộp thuế thu nhập doanh nghiệp đối với đại lý sổ số kiến thiết và việc sử dụng hoá đơn, chứng từ đối với hoạt động kinh doanh xổ số kiến thiết"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6942/noi-dung.html",
+      "sha256": "8369a2383f7f392ee0cf106abd6be771f41d4207097881601d322d926fbf404a",
+      "bytes": 20642,
+      "content_type": "text/html"
+    }
+  ]
+}

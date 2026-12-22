@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78697",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78697",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c3415721f69d4dc1b61f6f74a28c4d0ea0bd24d4417e08ec83071fefc5412daf",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/03/1985",
+    "Ngày hiệu lực": "14/03/1985",
+    "Người ký": "Phạm Thị Mai Cương",
+    "Số, ký hiệu": "06 TC/KS",
+    "Trích yếu": "Qui định về chế độ quản lý tài chính đối với các Ban quản lý xổ số kiến thiết trong cả nước."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78697/noi-dung.html",
+      "sha256": "c3415721f69d4dc1b61f6f74a28c4d0ea0bd24d4417e08ec83071fefc5412daf",
+      "bytes": 48812,
+      "content_type": "text/html"
+    }
+  ]
+}

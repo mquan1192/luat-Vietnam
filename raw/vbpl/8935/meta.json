@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8935",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8935",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "852cef5c2ddbf880cf1d84399972140c43a834e9b7e3868653ca2c1481758501",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/11/1996",
+    "Ngày hiệu lực": "21/11/1996",
+    "Người ký": "Cao Sĩ Kiêm",
+    "Số, ký hiệu": "14/CT-NH1",
+    "Trích yếu": "Thực hiện các biện pháp cấp bách đảm bảo chất lượng hoạt động tín dụng ngân hàng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8935/noi-dung.html",
+      "sha256": "852cef5c2ddbf880cf1d84399972140c43a834e9b7e3868653ca2c1481758501",
+      "bytes": 15179,
+      "content_type": "text/html"
+    }
+  ]
+}

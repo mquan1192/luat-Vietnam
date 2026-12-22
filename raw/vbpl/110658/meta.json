@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "110658",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110658",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b28f1d49bfc936914cca5f32157dbf1e7401e865fa1b7e280fdf626fdd0f3bba",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/07/2005",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "08/2005/CT-BTC",
+    "Trích yếu": "Về việc hưởng ứng và tổ chức triển khai thực hiện tốt cuộc vận động toàn dân tham gia mua trái phiếu Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110658/noi-dung.html",
+      "sha256": "b28f1d49bfc936914cca5f32157dbf1e7401e865fa1b7e280fdf626fdd0f3bba",
+      "bytes": 17102,
+      "content_type": "text/html"
+    }
+  ]
+}

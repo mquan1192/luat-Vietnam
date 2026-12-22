@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "169461",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=169461",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e588c30127d02eaf61dd2d7e01dbf8352e77e3bb397d7270cffaf36148a5d0d6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/11/2023",
+    "Ngày hiệu lực": "15/01/2024",
+    "Người ký": "Đại tướng Tô Lâm",
+    "Số, ký hiệu": "68/2023/TT-BCA",
+    "Trích yếu": "Quy định quy trình tiếp nhận, phân loại, giải quyết khiếu nại, tố cáo trong tố tụng hình sự thuộc thẩm quyền giải quyết của người có thẩm quyền tiến hành tố tụng trong Công an nhân dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/169461/noi-dung.html",
+      "sha256": "e588c30127d02eaf61dd2d7e01dbf8352e77e3bb397d7270cffaf36148a5d0d6",
+      "bytes": 74728,
+      "content_type": "text/html"
+    }
+  ]
+}

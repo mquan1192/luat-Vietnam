@@ -4030,6 +4030,11 @@
     },
     {
       "loai": "huong_dan",
+      "so_ky_hieu": "59/2006/NĐ-CP",
+      "id": "vbpl-16019"
+    },
+    {
+      "loai": "huong_dan",
       "so_ky_hieu": "59/NĐ-CP",
       "id": "vanban-15310"
     },
@@ -4086,7 +4091,7 @@
     {
       "loai": "sua_doi",
       "so_ky_hieu": "68/2009/NĐ-CP",
-      "id": "vanban-89903"
+      "id": "vbpl-11681"
     }
   ]
 }

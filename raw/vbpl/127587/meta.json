@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "127587",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=127587",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "85d6cc0a6a57f57394d6dac779be9b0ca1d11b6ca1f292c07ab4123e180d057d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/12/2017",
+    "Ngày hiệu lực": "15/02/2018",
+    "Người ký": "Nguyễn Linh Ngọc",
+    "Số, ký hiệu": "63/2017/TT-BTNMT",
+    "Trích yếu": "Quy định kỹ thuât đo vẽ bản đồ địa hình đáy biển tỷ lệ 1:5000"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/127587/noi-dung.html",
+      "sha256": "85d6cc0a6a57f57394d6dac779be9b0ca1d11b6ca1f292c07ab4123e180d057d",
+      "bytes": 136216,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "182080",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=182080",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5cc6243f3952c9fc644215324b274d31fe0eb40051d5ef246f393920379921eb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/04/2011",
+    "Ngày hiệu lực": "20/05/2011",
+    "Người ký": "Hoàng Quốc Vượng, Nguyễn Duy Thăng",
+    "Số, ký hiệu": "16/2011/TTLT-CT-BNV",
+    "Trích yếu": "về hướng dẫn chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức và biên chế của Trung tâm Khuyến công và Tư vấn phát triển công nghiệp trực thuộc Sở Công Thương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/182080/noi-dung.html",
+      "sha256": "5cc6243f3952c9fc644215324b274d31fe0eb40051d5ef246f393920379921eb",
+      "bytes": 23403,
+      "content_type": "text/html"
+    }
+  ]
+}

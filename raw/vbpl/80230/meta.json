@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80230",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80230",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7f772ab22313c80d614c49ef1798afb61f0d36a9bd937065f1f0d8b4294e6d0f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/07/1989",
+    "Ngày hiệu lực": "15/07/1989",
+    "Người ký": "Hoàng Quy",
+    "Số, ký hiệu": "28 TC/CTN",
+    "Trích yếu": "Hướng dẫn việc quản lý thu thuế đối với các tổ chức liên kết kinh tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80230/noi-dung.html",
+      "sha256": "7f772ab22313c80d614c49ef1798afb61f0d36a9bd937065f1f0d8b4294e6d0f",
+      "bytes": 8169,
+      "content_type": "text/html"
+    }
+  ]
+}

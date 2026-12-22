@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8625",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8625",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fcea75c3a6226b6234988a8ba8e9d92a001f1b793a43615e072b86f1ecb3c586",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/04/1997",
+    "Ngày hiệu lực": "18/04/1997",
+    "Người ký": "Nguyễn Khánh",
+    "Số, ký hiệu": "199/TTg",
+    "Trích yếu": "Về những biện pháp cấp bách trong công tác quản lý chất thải rắn ở các đô thị và không công nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8625/noi-dung.html",
+      "sha256": "fcea75c3a6226b6234988a8ba8e9d92a001f1b793a43615e072b86f1ecb3c586",
+      "bytes": 22125,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78194",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78194",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0afb9a8a2bed34247717e507c1c048f3e4f76e37e376309032fb8f20a8222c5d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/05/1978",
+    "Ngày hiệu lực": "01/01/1978",
+    "Người ký": "Trần Văn Quế",
+    "Số, ký hiệu": "12 TT/LB",
+    "Trích yếu": "Hướng dẫn thực hiện quyết định của Hội đồng Chính phủ số 272-CP ngày 3/10/1977 và Chỉ thị của Thủ tướng Chính phủ số 413 TTg ngày 17/11/1977 về chế độ cấp phát và quản lý vốn đầu tư hỗ trợ HTX mở rộng diện tích sản xuất lâm nghiệp và thực hiện định canh định cư."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78194/noi-dung.html",
+      "sha256": "0afb9a8a2bed34247717e507c1c048f3e4f76e37e376309032fb8f20a8222c5d",
+      "bytes": 37092,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "170592",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=170592",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d6c5860d051d5a93870be3e3b91493924187a502b34549b3fbd6c37c8c91aa8f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/09/2024",
+    "Ngày hiệu lực": "15/11/2024",
+    "Người ký": "Nguyễn Thị Liên Hương",
+    "Số, ký hiệu": "16/2024/TT-BYT",
+    "Trích yếu": "về Danh mục chế phẩm diệt côn trùng, diệt khuẩn trong lĩnh vực gia dụng và y tế đã được xác định mã số HS theo Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/170592/noi-dung.html",
+      "sha256": "d6c5860d051d5a93870be3e3b91493924187a502b34549b3fbd6c37c8c91aa8f",
+      "bytes": 34710,
+      "content_type": "text/html"
+    }
+  ]
+}

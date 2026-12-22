@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6788",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6788",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a4025e01079888c57f52d6a96d658e7d9b3d98a4d3bca4f667e4c875cde61964",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/03/1999",
+    "Ngày hiệu lực": "30/03/1999",
+    "Người ký": "Nguyễn Văn Đẳng",
+    "Số, ký hiệu": "56/1999/TT-BNN/KL",
+    "Trích yếu": "Hướng dẫn xây dựng quy ước bảo vệ và Phát triển rừng trong cộng đồng dân cư thôn, làng, buôn, bản, ấp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6788/noi-dung.html",
+      "sha256": "a4025e01079888c57f52d6a96d658e7d9b3d98a4d3bca4f667e4c875cde61964",
+      "bytes": 10781,
+      "content_type": "text/html"
+    }
+  ]
+}

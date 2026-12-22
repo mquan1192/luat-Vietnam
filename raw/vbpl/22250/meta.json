@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22250",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22250",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6a4419cc97aa50407c3b7c7cf56e4bd4aa79711f3f6af1683700cde3594c4f2d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/08/2002",
+    "Ngày hiệu lực": "10/08/2002",
+    "Người ký": "Nguyễn Thị Hằng",
+    "Số, ký hiệu": "13/2002/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn Bổ sung Thông tư số 17/1999/TTLT- BLĐTBXH -BTC - BTCCBCP ngày 21/7/1999 hướng dẫn thi hành Nghị định số 23/1999/NĐ-CP ngày 15/4/1999 của Chính phủ về chế độ đối với quân nhân, cán bộ đi chiến trường B,C,K trong thời kỳ chống Mỹ cứu nước không có thân nhân phải trực tiếp nuôi dưỡng và quân nhân, cán bộ được Đảng cử ở lại miền Nam hoạt động sau Hiệp định Giơnevơ năm 1954"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22250/noi-dung.html",
+      "sha256": "6a4419cc97aa50407c3b7c7cf56e4bd4aa79711f3f6af1683700cde3594c4f2d",
+      "bytes": 11283,
+      "content_type": "text/html"
+    }
+  ]
+}

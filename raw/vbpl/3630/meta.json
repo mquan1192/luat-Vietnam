@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "3630",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3630",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "920ac60e0c7de666048333f723aa9f809a0baa44b9e6379f69c2ec9c64a32454",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/04/1983",
+    "Ngày hiệu lực": "29/04/1983",
+    "Người ký": "Nguyễn Kiện",
+    "Số, ký hiệu": "04/TBXH",
+    "Trích yếu": "Về thủ tục hồ sơ trợ cấp Bảo hiểm xã hội."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/3630/noi-dung.html",
+      "sha256": "920ac60e0c7de666048333f723aa9f809a0baa44b9e6379f69c2ec9c64a32454",
+      "bytes": 12338,
+      "content_type": "text/html"
+    }
+  ]
+}

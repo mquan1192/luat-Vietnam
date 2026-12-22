@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "82430",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82430",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bd004d7c75c2b1f32fca6c3d2b51b5f723391a19e11924e7820a27a33bd4e4e2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Tổng cục Thống kê",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/06/1994",
+    "Ngày hiệu lực": "04/06/1994",
+    "Người ký": "Tào Hữu Phùng, Lê Văn Toàn",
+    "Số, ký hiệu": "50-TTLB",
+    "Trích yếu": "Hướng dẫn việc cấp phát, quản lý kinh phí chi cho tổng điều tra nông thôn và nông nghiệp năm 1994"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/82430/noi-dung.html",
+      "sha256": "bd004d7c75c2b1f32fca6c3d2b51b5f723391a19e11924e7820a27a33bd4e4e2",
+      "bytes": 8202,
+      "content_type": "text/html"
+    }
+  ]
+}

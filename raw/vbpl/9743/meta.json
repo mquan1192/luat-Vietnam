@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9743",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9743",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "40db1b0ed940ebebc5c53f5ab01f36bc51e10e7c728318ae6382cb9ae410a42c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/05/1995",
+    "Ngày hiệu lực": "01/01/1995",
+    "Người ký": "Tào Hữu Phùng, Nguyễn Thị Hằng",
+    "Số, ký hiệu": "39/TT-LB",
+    "Trích yếu": "Hướng dẫn quản lý, sử dụng kinh phí Chương trình phòng, chống tệ nạn mại dâm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9743/noi-dung.html",
+      "sha256": "40db1b0ed940ebebc5c53f5ab01f36bc51e10e7c728318ae6382cb9ae410a42c",
+      "bytes": 16359,
+      "content_type": "text/html"
+    }
+  ]
+}

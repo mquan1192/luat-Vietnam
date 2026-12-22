@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17907",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17907",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "98509a59ad534bdebba496184b15826500197affc097798653a0747a41a0e923",
+  "attrs": {
+    "Cơ quan ban hành": "Tổng Liên đoàn Lao động Việt Nam, Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/05/2005",
+    "Ngày hiệu lực": "15/06/2005",
+    "Người ký": "Cù Thị Hậu, Nguyễn Thị Hằng",
+    "Số, ký hiệu": "01/2005/TTLT/TLĐLĐVN-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn về tổ chức và hoạt động Đại hội công nhân viên chức trong công ty nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17907/noi-dung.html",
+      "sha256": "98509a59ad534bdebba496184b15826500197affc097798653a0747a41a0e923",
+      "bytes": 42178,
+      "content_type": "text/html"
+    }
+  ]
+}

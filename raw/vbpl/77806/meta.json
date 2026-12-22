@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77806",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77806",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "02a5910eff29d0567c15f379e0ea5072c416fc5e22abe8f23f6360e3e25d997b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/02/1972",
+    "Ngày hiệu lực": "03/02/1972",
+    "Người ký": "Nguyễn Thanh Sơn",
+    "Số, ký hiệu": "01-TC/TCCB",
+    "Trích yếu": "Hướng dẫn việc xếp lương cho cán bộ tốt nghiệp hệ chuyên tu đại học trường tài chính kế toán ngân hàng Trung ương đang công tác ở các cơ quan các xí nghiệp Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77806/noi-dung.html",
+      "sha256": "02a5910eff29d0567c15f379e0ea5072c416fc5e22abe8f23f6360e3e25d997b",
+      "bytes": 15617,
+      "content_type": "text/html"
+    }
+  ]
+}

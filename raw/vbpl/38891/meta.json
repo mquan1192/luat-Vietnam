@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "38891",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=38891",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c59c753c3faf0c3740e5a5368807d2b670859db090ee83499f291318946e0b37",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/09/2014",
+    "Ngày hiệu lực": "24/10/2014",
+    "Người ký": "Trần Hồng Hà, Nguyễn Hữu Chí",
+    "Số, ký hiệu": "54/2014/TTLT-BTNMT-BTC",
+    "Trích yếu": "Quy định chi tiết một số điều của Nghị định số 22/2012/NĐ-CP ngày 26 tháng 3 năm 2012 của Chính phủ quy định về đấu giá quyền khai thác khoáng sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/38891/noi-dung.html",
+      "sha256": "c59c753c3faf0c3740e5a5368807d2b670859db090ee83499f291318946e0b37",
+      "bytes": 48031,
+      "content_type": "text/html"
+    }
+  ]
+}

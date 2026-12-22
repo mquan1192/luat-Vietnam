@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "185584",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=185584",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2d8046f9b6bfc354fd4b2b74b30d9fb1e4fd8cbd1f51a7b775413dc5b6cbf553",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/12/2025",
+    "Ngày hiệu lực": "15/02/2026",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "46/2025/TT-BYT",
+    "Trích yếu": "phân cấp thẩm quyền quyết định tiêu chuẩn, định mức sử dụng máy móc, thiết bị chuyên dùng là thiết bị y tế thuộc thẩm quyền của Bộ Y tế cho các cơ quan, tổ chức, đơn vị thuộc phạm vi quản lý của Bộ Y tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/185584/noi-dung.html",
+      "sha256": "2d8046f9b6bfc354fd4b2b74b30d9fb1e4fd8cbd1f51a7b775413dc5b6cbf553",
+      "bytes": 16424,
+      "content_type": "text/html"
+    }
+  ]
+}

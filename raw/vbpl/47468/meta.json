@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "47468",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=47468",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2ecde3e5666e34b21a77e4288f2bca4ca96b9e20778a671ada3f61889156df79",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/11/2014",
+    "Ngày hiệu lực": "28/11/2014",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "87/2014/QH13",
+    "Trích yếu": "Về chất vấn và trả lời chất vấn tại kỳ họp thứ 8, Quốc hội khóa XIII"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/47468/noi-dung.html",
+      "sha256": "2ecde3e5666e34b21a77e4288f2bca4ca96b9e20778a671ada3f61889156df79",
+      "bytes": 19035,
+      "content_type": "text/html"
+    }
+  ]
+}

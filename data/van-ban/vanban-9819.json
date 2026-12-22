@@ -239,5 +239,19 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại",
     "Y tế, dược, thực phẩm"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "119/2007/NĐ-CP",
+      "id": "vanban-33075"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2007-08-18",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "23045"
+  }
 }

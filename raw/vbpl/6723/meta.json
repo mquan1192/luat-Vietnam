@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6723",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6723",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a097704f67d21ce6a2aacdd9ce3f0535b040fd061f1a26cb165203ac3caf65e1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/01/1999",
+    "Ngày hiệu lực": "11/02/1999",
+    "Người ký": "Phạm Hồng Giang",
+    "Số, ký hiệu": "19/1999/TT-BNN/ĐTXD",
+    "Trích yếu": "Về việc Hướng dẫn thực hiện quy chế đấu thầu đối với các dự án đầu tư của các đơn vị thuộc Bộ Nông nghiệp và PTNT"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6723/noi-dung.html",
+      "sha256": "a097704f67d21ce6a2aacdd9ce3f0535b040fd061f1a26cb165203ac3caf65e1",
+      "bytes": 21055,
+      "content_type": "text/html"
+    }
+  ]
+}

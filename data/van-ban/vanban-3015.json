@@ -113,5 +113,19 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức",
     "Doanh nghiệp, đầu tư, thương mại"
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "84/1999/NĐ-CP",
+      "id": "vbpl-7022"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "1999-10-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "9902"
+  }
 }

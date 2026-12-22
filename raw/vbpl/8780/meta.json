@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8780",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8780",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e91e7500fca84b1e3432e818295b224c3f14d831a15f95e4fd28464a79bca6a0",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/01/1997",
+    "Ngày hiệu lực": "02/01/1997",
+    "Người ký": "Nguyễn Ngọc Oánh",
+    "Số, ký hiệu": "01/1997/TT-NH11",
+    "Trích yếu": "Hướng dẫn \"quản lý các dự án đầu tư và xây dựng\" của ngành Ngân hàng theo Điều lệ quản lý đầu tư và xây dựng ban hành kèm theo Nghị định 42/CP của Chính phủ ngày 16/7/1996"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8780/noi-dung.html",
+      "sha256": "e91e7500fca84b1e3432e818295b224c3f14d831a15f95e4fd28464a79bca6a0",
+      "bytes": 25978,
+      "content_type": "text/html"
+    }
+  ]
+}

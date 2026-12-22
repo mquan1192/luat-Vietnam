@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "82433",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82433",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "021f4ae8b8f09bc154026ac1aae71aedf85c290d2f6d664670fa088a44c7622e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/08/1994",
+    "Ngày hiệu lực": "01/08/1994",
+    "Người ký": "Lê Văn Toàn",
+    "Số, ký hiệu": "67 TTLB",
+    "Trích yếu": "HƯớNG DẫN VIệC BàN GIAO TàI SảN, KINH PHí HOạT ÐộNG THUộC NGàNH THốNG KÊ ÐịA PHƯƠNG CHUYểN Về TổNG CụC THốNG KÊ QUảN Lý"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/82433/noi-dung.html",
+      "sha256": "021f4ae8b8f09bc154026ac1aae71aedf85c290d2f6d664670fa088a44c7622e",
+      "bytes": 36149,
+      "content_type": "text/html"
+    }
+  ]
+}

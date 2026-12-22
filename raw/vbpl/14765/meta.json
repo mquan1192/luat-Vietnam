@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14765",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14765",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7f22f232a64b0730c687d4851cbf1b28c732a8816a95233586bdc800bf851a7c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thương mại",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/11/2006",
+    "Ngày hiệu lực": "30/12/2006",
+    "Người ký": "Lê Danh Vĩnh",
+    "Số, ký hiệu": "13/2006/TT-BTM",
+    "Trích yếu": "Hướng dẫn thủ tục xuất khẩu, nhập khẩu hàng hóa của nhà thầu trong nước và nhà thầu nước ngoài quy định tại Nghị định số 111/2006/NĐ-CP ngày 29 tháng 9 năm 2006 của Chính phủ quy định chi tiết Luật Đấu thầu và lựa chọn nhà thầu xây dựng theo Luật Xây Dựng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14765/noi-dung.html",
+      "sha256": "7f22f232a64b0730c687d4851cbf1b28c732a8816a95233586bdc800bf851a7c",
+      "bytes": 7952,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "109264",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109264",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0dfbd0d02811f7e593fe36b5a5114a2e3ec8b372274852f3b60d5d4d23952cc9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội thương, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/09/1959",
+    "Người ký": "Hoàng Quốc Thịnh, Trịnh Văn Bính",
+    "Số, ký hiệu": "29-LB/TC/NT",
+    "Trích yếu": "Về việc bàn giao ngành muối ở bộ tài chính sang bộ nội thương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109264/noi-dung.html",
+      "sha256": "0dfbd0d02811f7e593fe36b5a5114a2e3ec8b372274852f3b60d5d4d23952cc9",
+      "bytes": 14247,
+      "content_type": "text/html"
+    }
+  ]
+}

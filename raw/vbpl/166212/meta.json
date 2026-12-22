@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "166212",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=166212",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5bcf146734490a7eda123c6d4d4a038ad8ac98af84e6676272eac96ad55eec78",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/11/2023",
+    "Ngày hiệu lực": "01/01/2024",
+    "Người ký": "Nguyễn Thị Liên Hương",
+    "Số, ký hiệu": "20/2023/TT-BYT",
+    "Trích yếu": "Bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/166212/noi-dung.html",
+      "sha256": "5bcf146734490a7eda123c6d4d4a038ad8ac98af84e6676272eac96ad55eec78",
+      "bytes": 12073,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110417",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110417",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2bba6929fef1804948192c64afdd0d4caa02fd684b43f5e6b51d457a4beac893",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp, Bộ Tài chính, Ban Tổ chức - Cán bộ Chính phủ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/09/1997",
+    "Ngày hiệu lực": "01/05/1997",
+    "Người ký": "Nguyễn Văn Sản, Tào Hữu Phùng, Tô Tử Hạ",
+    "Số, ký hiệu": "433/1997/TTLT/BTCCBCP-BTC-BTP",
+    "Trích yếu": "của Ban Tổ chức - Cán bộ Chính phủ, Bộ Tài chính, Bộ tư pháp hướng dẫn thực hiện chế độ bồi dưỡng đối với cán bộ viên chức trực tiếp tham gia cưỡng chế thi hành án"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110417/noi-dung.html",
+      "sha256": "2bba6929fef1804948192c64afdd0d4caa02fd684b43f5e6b51d457a4beac893",
+      "bytes": 8003,
+      "content_type": "text/html"
+    }
+  ]
+}

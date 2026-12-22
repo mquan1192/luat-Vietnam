@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "109163",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109163",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "147dc8193b2dd4e3448a899af300aa37aecba2f292886d10a80caf45a11ddaec",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/05/2002",
+    "Ngày hiệu lực": "24/05/2002",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "44/2002/TTLT-BTC-BYT",
+    "Trích yếu": "hướng dẫn cơ chế quản lý tài chính của dự án y tế nông thôn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109163/noi-dung.html",
+      "sha256": "147dc8193b2dd4e3448a899af300aa37aecba2f292886d10a80caf45a11ddaec",
+      "bytes": 88990,
+      "content_type": "text/html"
+    }
+  ]
+}

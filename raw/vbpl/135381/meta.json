@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "135381",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=135381",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a72ebed074ca46c395deffe09193f8e68fd72b4a08d6425e602d52710003c008",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/05/2013",
+    "Ngày hiệu lực": "20/06/2013",
+    "Người ký": "Thượng tướng Lê Hữu Đức",
+    "Số, ký hiệu": "63/2013/TT-BQP",
+    "Trích yếu": "Hướng đẫn thực hiện chế độ tiền ăn tập huấn, thi đấu đối với huấn luyện viên, vận động viên thể thao và chế độ chi tiêu tài chính đối với các giải thi đấu thể thao trong Quân đội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/135381/noi-dung.html",
+      "sha256": "a72ebed074ca46c395deffe09193f8e68fd72b4a08d6425e602d52710003c008",
+      "bytes": 38312,
+      "content_type": "text/html"
+    }
+  ]
+}

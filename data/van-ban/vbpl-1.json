@@ -1,0 +1,88 @@
+{
+  "id": "vbpl-1",
+  "so_ky_hieu": "24/LĐ-NĐ",
+  "loai": "Nghị định",
+  "co_quan": "Bộ Lao động",
+  "ngay_ban_hanh": "1950-03-27",
+  "ngay_hieu_luc": "1950-03-27",
+  "trich_yeu": "Tổ chức các cơ quan Lao động địa phương liên khu và tỉnh",
+  "nguoi_ky": "Nguyễn Văn Tạo",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "b4a17587b2563446f1ff208e0d7f0f4157fc8282c4de9dfbb79bdf138f1321bd",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/1/noi-dung.html",
+        "sha256": "b4a17587b2563446f1ff208e0d7f0f4157fc8282c4de9dfbb79bdf138f1321bd",
+        "bytes": 6989,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/24-ld-nd-1950.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "BỘ LAO ĐỘNG",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 24/LĐ-NĐ",
+        "Hà Nội, ngày 27 tháng 03 năm 1950",
+        "NGHỊ ĐỊNH BỘ TRƯỞNG BỘ LAO ĐỘNG",
+        "Tổ chức các cơ quan Lao động địa phương liên khu và tỉnh",
+        "BỘ TRƯỞNG BỘ LAO ĐỘNG",
+        "Chiểu Sắc lệnh số 226/SL ngày 28/11/1946 tổ chức Bộ Lao động trong Chính phủ hiện thời;",
+        "Chiểu Sắc lệnh số 169/SL ngày 14/04/1948 tổ chức các cơ quan Lao động địa phương;",
+        "Chiểu Nghị định số 20 ngày 15/05/1948 của Bộ trưởng Bộ Lao động ấn định nhiệm vụ của các Sở và Ty Lao động;",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "-Kể từ ngày ký nghị định này, các Sở Lao động sẽ gọi là \"Khu Lao động\", do một ông Giám đốc Khu Lao động điều khiển."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "-Ở tỉnh nào xét ra quan hệ nhiều về phương diện lao động sẽ đặt một Ty Lao động, do một Trưởng ty Lao động điều khiển.",
+        "Ở những tỉnh nào kế cận với nhau mà vấn đề lao động ít quan hệ hơn thì đặt một Ty Lao động liên tỉnh.",
+        "Ở các tỉnh khác công việc lao động sẽ do Ủy ban Kháng chiến hành chính tỉnh ấy trực tiếp đảm nhận."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "-Ông Đổng lý Văn phòng Bộ Lao động, các ông Chủ tịch UBKCHC các liên khu và các ông Giám đốc Khu Lao động chiểu nghị định thi hành./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "BỘ TRƯỞNG",
+        "(Đã ký)",
+        "Nguyễn Văn Tạo"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "1"
+  }
+}

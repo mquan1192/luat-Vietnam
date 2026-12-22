@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "110702",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110702",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "afb538b99cb4eef3875dcd43d5b8368bc493ffda6a0196bb996eb2a87f65ae03",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/05/2005",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "03/CT-BTC",
+    "Trích yếu": "Về việc chấn chỉnh công tác cán bộ nhằm đẩy mạnh cải cách hành chính trong lĩnh vực thuế, hải quan"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110702/noi-dung.html",
+      "sha256": "afb538b99cb4eef3875dcd43d5b8368bc493ffda6a0196bb996eb2a87f65ae03",
+      "bytes": 17858,
+      "content_type": "text/html"
+    }
+  ]
+}

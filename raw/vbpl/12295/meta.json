@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12295",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12295",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "33ae8b10fbdaa9655b64f6aed5b76eac731f45d87778d3aca13b8bac10b63fe0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/03/2009",
+    "Ngày hiệu lực": "20/04/2009",
+    "Người ký": "Hồ Xuân Hùng",
+    "Số, ký hiệu": "12/2009/TT-BNN",
+    "Trích yếu": "Hướng dẫn thực hiện dự án Hỗ trợ phát triển sản xuất thuộc Chương trình 135 giai đoạn 2006 - 2010"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12295/noi-dung.html",
+      "sha256": "33ae8b10fbdaa9655b64f6aed5b76eac731f45d87778d3aca13b8bac10b63fe0",
+      "bytes": 60637,
+      "content_type": "text/html"
+    }
+  ]
+}

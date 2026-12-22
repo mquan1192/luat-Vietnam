@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2615",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2615",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0e03a51f83df55e3e91266e04d85f787063c6bf760073826e9520a25c2b64cb8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/11/1987",
+    "Ngày hiệu lực": "29/11/1987",
+    "Người ký": "Hoàng Minh Thắng",
+    "Số, ký hiệu": "16-NT",
+    "Trích yếu": "Hướng dẫn về chức năng, nhiệm vụ và hệ thống tổ chức quản lý và kinh doanh của ngành Nội thương ở cấp tỉnh và huyện"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2615/noi-dung.html",
+      "sha256": "0e03a51f83df55e3e91266e04d85f787063c6bf760073826e9520a25c2b64cb8",
+      "bytes": 32202,
+      "content_type": "text/html"
+    }
+  ]
+}

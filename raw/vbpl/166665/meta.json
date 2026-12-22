@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "166665",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=166665",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "586d3de50e98f4ad6013dbcc4424006dd673e8aa0bd5938afe67fcf2e56b61a6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/03/2024",
+    "Ngày hiệu lực": "12/03/2024",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "02/2024/TT-BYT",
+    "Trích yếu": "quy định cấp giấy chứng nhận lương y, giấy chứng nhận người có bài thuốc gia truyền, giấy chứng nhận người có phương pháp chữa bệnh gia truyền và kết hợp y học cổ truyền với y học hiện đại tại cơ sở khám bệnh, chữa bệnh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/166665/noi-dung.html",
+      "sha256": "586d3de50e98f4ad6013dbcc4424006dd673e8aa0bd5938afe67fcf2e56b61a6",
+      "bytes": 166856,
+      "content_type": "text/html"
+    }
+  ]
+}

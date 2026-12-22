@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "159335",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=159335",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a29821c5ea1abbaec2381aec8a48e2fcd0e9da444396a3b644aa8b82fc153656",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/07/2022",
+    "Ngày hiệu lực": "25/08/2022",
+    "Người ký": "Lê Minh Khái",
+    "Số, ký hiệu": "16/2022/QĐ-TTg",
+    "Trích yếu": "về cơ chế hỗ trợ chi thường xuyên cho các đơn vị sự nghiệp y tế công lập thu không đủ chi do tác động của dịch COVID-19"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/159335/noi-dung.html",
+      "sha256": "a29821c5ea1abbaec2381aec8a48e2fcd0e9da444396a3b644aa8b82fc153656",
+      "bytes": 19244,
+      "content_type": "text/html"
+    }
+  ]
+}

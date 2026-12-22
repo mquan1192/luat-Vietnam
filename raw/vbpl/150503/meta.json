@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "150503",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=150503",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "58266d1a17661aa423c3eec4f38e7920390931ee636927aed9ea11d4f0cbc78b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/09/2021",
+    "Ngày hiệu lực": "25/11/2021",
+    "Người ký": "Nguyễn Hồng Diên",
+    "Số, ký hiệu": "07/2021/TT-BCT",
+    "Trích yếu": "bãi bỏ toàn bộ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Công Thương ban hành."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/150503/noi-dung.html",
+      "sha256": "58266d1a17661aa423c3eec4f38e7920390931ee636927aed9ea11d4f0cbc78b",
+      "bytes": 19470,
+      "content_type": "text/html"
+    }
+  ]
+}

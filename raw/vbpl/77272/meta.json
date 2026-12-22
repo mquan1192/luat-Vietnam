@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77272",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77272",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1f0606793307cd702c49cde7d079632e7af9c6649402158e08d8b17efa97e88d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/07/1966",
+    "Ngày hiệu lực": "21/07/1966",
+    "Người ký": "Trần Dương, Đào Thiện Thi",
+    "Số, ký hiệu": "02-LB/TC-NH",
+    "Trích yếu": "Về việc cấm chỉ các quan hệ vay mượn, tạm ứng, bán chịu và trả nợ giữa các tổ chức kinh tế mà không qua ngân hàng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77272/noi-dung.html",
+      "sha256": "1f0606793307cd702c49cde7d079632e7af9c6649402158e08d8b17efa97e88d",
+      "bytes": 19432,
+      "content_type": "text/html"
+    }
+  ]
+}

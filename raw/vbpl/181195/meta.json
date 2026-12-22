@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "181195",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=181195",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "269fbb3e9bf88b5c0bec15d08d81e24408f9710e056d4095587dddf55c50a03f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/08/2025",
+    "Ngày hiệu lực": "01/10/2025",
+    "Người ký": "Nguyễn Tri Thức",
+    "Số, ký hiệu": "38/2025/TT-BYT",
+    "Trích yếu": "hướng dẫn Nghị định 207/2025/NĐ-CP quy định về sinh con bằng kỹ thuật hỗ trợ sinh sản và điều kiện mang thai hộ vì mục đích nhân đạo do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/181195/noi-dung.html",
+      "sha256": "269fbb3e9bf88b5c0bec15d08d81e24408f9710e056d4095587dddf55c50a03f",
+      "bytes": 75763,
+      "content_type": "text/html"
+    }
+  ]
+}

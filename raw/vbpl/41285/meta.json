@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "41285",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=41285",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "35e40b9d3b42403db9d1fd3152ef3465c5f6f2439cd006968f4964717920f31b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương, Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/09/2014",
+    "Ngày hiệu lực": "01/12/2014",
+    "Người ký": "Cao Quốc Hưng, Lê Đình Thọ",
+    "Số, ký hiệu": "43/2014/TTLT-BGTVT-BCT",
+    "Trích yếu": "Quy định về dán nhãn năng lượng đối với xe ô tô con loại từ 07 chỗ trở xuống"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/41285/noi-dung.html",
+      "sha256": "35e40b9d3b42403db9d1fd3152ef3465c5f6f2439cd006968f4964717920f31b",
+      "bytes": 66109,
+      "content_type": "text/html"
+    }
+  ]
+}

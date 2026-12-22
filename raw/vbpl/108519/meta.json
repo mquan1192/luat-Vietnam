@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108519",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108519",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "13967d596dce685037509499bd4c343ba5a5bd69c174a0461a4826f3e87b4617",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/11/1999",
+    "Ngày hiệu lực": "26/11/1999",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "131/1999/TT-BTC",
+    "Trích yếu": "HƯỚNG DẪN CƠ CHẾ SỬ DỤNG VÀ QUẢN LÝ TÀI CHÍNH VỐN TÀI TRỢ CỦA CHÍNH PHỦ PHÁP NĂM 1998"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108519/noi-dung.html",
+      "sha256": "13967d596dce685037509499bd4c343ba5a5bd69c174a0461a4826f3e87b4617",
+      "bytes": 33535,
+      "content_type": "text/html"
+    }
+  ]
+}

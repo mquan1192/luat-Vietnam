@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1836",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1836",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "895cfa822194709d9eb6623a84a96c7f993fea104000c7346aada9b59ca1c22a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/10/1990",
+    "Ngày hiệu lực": "12/10/1990",
+    "Người ký": "Phạm Sĩ Liêm",
+    "Số, ký hiệu": "04/BXD-XDCB-DDT",
+    "Trích yếu": "Hướng dẫn thực hiện Chỉ thị số 239-CT ngày 9/9/1989 của Chủ tịch Hội đồng Bộ trưởng về việc đình chỉ trả nhà do Nhà nước quản lý cho tư nhân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1836/noi-dung.html",
+      "sha256": "895cfa822194709d9eb6623a84a96c7f993fea104000c7346aada9b59ca1c22a",
+      "bytes": 12896,
+      "content_type": "text/html"
+    }
+  ]
+}

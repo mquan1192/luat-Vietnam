@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "83061",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=83061",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bab4221b20203020a6a78757f4631f5d16fc0ec0eea43955db5f4198729b0df0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/08/2009",
+    "Ngày hiệu lực": "26/09/2009",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "160/2009/TT-BTC",
+    "Trích yếu": "Hướng dẫn miễn thuế thu nhập cá nhân năm 2009 theo Nghị quyết số 32/2009/QH12 ngay 19/6/2009 của Quốc hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/83061/noi-dung.html",
+      "sha256": "bab4221b20203020a6a78757f4631f5d16fc0ec0eea43955db5f4198729b0df0",
+      "bytes": 38406,
+      "content_type": "text/html"
+    }
+  ]
+}

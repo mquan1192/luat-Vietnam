@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17581",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17581",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d39e0cef0edbfe0282577d55284a249288b7d1d6c7dbd0648c1d19821fea3554",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/09/2005",
+    "Ngày hiệu lực": "01/10/2005",
+    "Người ký": "Lê Hồng Anh",
+    "Số, ký hiệu": "09/2005/TT-BCA",
+    "Trích yếu": "Hướng dẫn thi hành một số điều của Nghị định số 38/2005/NĐ-CP ngày 18/03/2005 của Chính phủ quy định một số biện pháp bảo đảm trật tự công cộng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17581/noi-dung.html",
+      "sha256": "d39e0cef0edbfe0282577d55284a249288b7d1d6c7dbd0648c1d19821fea3554",
+      "bytes": 45134,
+      "content_type": "text/html"
+    }
+  ]
+}

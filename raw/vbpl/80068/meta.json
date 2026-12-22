@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80068",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80068",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "dfa2325c8b3de4beb8d7d66af0818e35a2d693fb345fd1bae7d6bcb176f6ada1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/01/1988",
+    "Ngày hiệu lực": "02/01/1988",
+    "Người ký": "Lý Tài Luận",
+    "Số, ký hiệu": "01 TC/CĐTC",
+    "Trích yếu": "Hướng dẫn việc thực hiện tiền thưởng cuối năm 1987 đối với công nhân viên chức khu vực hành chính sự nghiệp và lực lượng vũ trang"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80068/noi-dung.html",
+      "sha256": "dfa2325c8b3de4beb8d7d66af0818e35a2d693fb345fd1bae7d6bcb176f6ada1",
+      "bytes": 18287,
+      "content_type": "text/html"
+    }
+  ]
+}

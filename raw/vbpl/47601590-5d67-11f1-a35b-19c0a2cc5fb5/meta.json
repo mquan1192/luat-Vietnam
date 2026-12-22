@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "47601590-5d67-11f1-a35b-19c0a2cc5fb5",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "57bc86e54ee5a7cb7b720c105816e6bb09ad913d42e7d335bcdb82085d454484",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/04/2026",
+    "Ngày hiệu lực": "20/04/2026",
+    "Người ký": "Tạ Anh Tuấn",
+    "Số, ký hiệu": "43/2026/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 202/2014/TT-BTC ngày 22/12/2014 của Bộ trưởng Bộ Tài chính về hướng dẫn phương pháp lập và trình bày Báo cáo tài chính hợp nhất"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/47601590-5d67-11f1-a35b-19c0a2cc5fb5/noi-dung.html",
+      "sha256": "57bc86e54ee5a7cb7b720c105816e6bb09ad913d42e7d335bcdb82085d454484",
+      "bytes": 903509,
+      "content_type": "text/html"
+    }
+  ]
+}

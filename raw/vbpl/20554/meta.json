@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "20554",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=20554",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "75da61ad555939753eedeac472809b01df1db5a1b2ca421f808f1d8b02e3905f",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/12/2003",
+    "Ngày hiệu lực": "01/01/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "28/2003/CT-TTg",
+    "Trích yếu": "Về việc tổ chức triển khai thi hành Luật Biên giới quốc gia"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/20554/noi-dung.html",
+      "sha256": "75da61ad555939753eedeac472809b01df1db5a1b2ca421f808f1d8b02e3905f",
+      "bytes": 13559,
+      "content_type": "text/html"
+    }
+  ]
+}

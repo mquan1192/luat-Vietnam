@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "174369",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=174369",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "326b8727590eaa48ed5bc1254123bd75ccfeb5cf9a2d272739dc3c2eca5ef8e8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2024",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "Mai Lương Khôi",
+    "Số, ký hiệu": "19/2024/TT-BTP",
+    "Trích yếu": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đấu giá tài sản số 01/2016/QH14 được sửa đổi, bổ sung một số điều theo Luật số 37/2024/QH15"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/174369/noi-dung.html",
+      "sha256": "326b8727590eaa48ed5bc1254123bd75ccfeb5cf9a2d272739dc3c2eca5ef8e8",
+      "bytes": 109679,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "vbpl-80491",
+  "so_ky_hieu": "34/2002/CT-BVHTT",
+  "loai": "Chỉ thị",
+  "co_quan": "Bộ Văn hoá và Thông tin",
+  "ngay_ban_hanh": "2002-03-27",
+  "ngay_hieu_luc": "2002-03-27",
+  "trich_yeu": "Về việc đẩy mạnh phong trào Thi đua yêu nước góp phần thực hiện",
+  "nguoi_ky": "Phạm Quang Nghị",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80491",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "548aee37d01a247190e8d194351f8e29549b33dda784f9297d8ba7b4b5ea8f1e",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/80491/noi-dung.html",
+        "sha256": "548aee37d01a247190e8d194351f8e29549b33dda784f9297d8ba7b4b5ea8f1e",
+        "bytes": 16745,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/chi-thi/34-2002-ct-bvhtt.md",
+  "so_dieu": 7,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| BỘ VĂN HOÁ-THÔNG TIN | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "| Số: 34/2002/QĐ-BVHTT | Hà Nội, ngày 10 tháng 12 năm 2002 |",
+        "QUYẾT ĐỊNH",
+        "Về việc thành lập Công ty Phát triển công nghệ và truyền hình",
+        "BỘ TRƯỞNG BỘ VĂN HOÁ – THÔNG TIN",
+        "Căn cứ Nghị định số 81/CP ngày 08 tháng 11 năm 1993 của Chính phủ về chức năng, nhiệm vụ, quyền hạn và tổ chức bộ máy của Bộ Văn hoá – Thông tin;",
+        "Căn cứ Nghị quyết số 07/NQ-BCS, ngày 02 tháng 12 năm 2002 của Ban Cán sự Đảng Bộ Văn hoá Thông tin;",
+        "Xét đề nghị của Vụ trưởng Vụ Tổ chức cán bộ,",
+        "QUYẾT ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Thành lập Công ty Phát triển Công nghệ và Truyền hình, trên cơ sở tổ chức và sắp xếp lại các đơn vị như sau:",
+        "- Công ty Tạo mẫu In và Quảng cáo.",
+        "- Trung tâm Công nghệ Điện ảnh - Truyền hình thuộc Công ty Xuất nhập khẩu Vật tư - Điện ảnh và Video.",
+        "Công ty Phát triển Công nghệ và Truyền hình là doanh nghiệp nhà nước hạch toán độc lập trực thuộc Bộ Văn hoá – Thông tin, có con dấu và tài khoản tại ngân hàng.",
+        "Công ty Phát triển Công nghệ và Truyền hình có trụ sở tại số 31 phố Nguyễn Chí Thanh Hà Nội."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Bộ máy tổ chức của Công ty Phát triển Công nghệ và Truyền hình gồm:",
+      "noi_dung": [
+        "- Giám đốc Công ty",
+        "- Các Phó Giám đốc",
+        "- Các phòng: Tổng hợp, Kế hoạch – Tài vụ, Quản lý Kỹ thuật, Kinh doanh Xuất nhập khẩu",
+        "- Các Trung tâm, Xí nghiệp:",
+        "+ Trung tâm Công nghệ Điện ảnh - Truyền hình",
+        "+ Trung tâm Tạo mẫu, In và Quảng cáo.",
+        "+ Trung tâm Công nghệ thiết bị kiểm tra.",
+        "+ Xí nghiệp sản xuất, kinh doanh in Tekcast",
+        "- Chi nhánh Công ty Phát triển Công nghệ và Truyền hình tại thành phố Hồ Chí Minh."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Công ty Phát triển Công nghệ và Truyền hình có nhiệm vụ:",
+      "noi_dung": [
+        "1. Kinh doanh Xuất nhập khẩu:",
+        "- Vật tư văn hoá, điện ảnh; phát thanh truyền hình, điện tử âm thanh, ánh sáng, cơ khí, quang học, viễn thông, các thiết bị điện, điện lạnh.",
+        "- Các thiết bị kiểm tra an ninh, đo lường, thí nghiệm, các loại máy phát điện, hệ thống thu phát sóng phát thanh, truyền hình, ăngten, trụ ăngten",
+        "- Các thiết bị vật tư ngành in, các vật thiết bị khác phục vụ ngành văn hoá – thông tin.",
+        "2. Sản xuất:",
+        "- Tạo mẫu, chế bản, in, quảng cáo, in các xuất bản phẩm, ấn phẩm khác.",
+        "- Thiết bị phát thanh- truyền hình; xây lắp studio và các thiết bị phụ trợ khác.",
+        "3. Tư vấn thiết kế, chuyển giao công nghệ, dịch vụ kỹ thuật, lắp đặt bảo hành các thiết bị được phép kinh doanh."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "Giao Vụ Tổ chức Cán bộ, Vụ Kế hoạch, Vụ Tài chính - Kế toán, hướng dẫn việc tổ chức bàn giao về tài chính, tài sản và tổ chức cho Công ty Phát triển Công nghệ và Truyền hình; Giám đốc Công ty Phát triển Công nghệ và Truyền hình chịu trách nhiệm quản lý tài chính, tài sản và tổ chức nhân sự khi nhận bàn giao theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "noi_dung": [
+        "Giám đốc Công ty Phát triển Công nghệ và Truyền hình có trách nhiệm sắp xếp tổ chức, bố trí nhân sự và xây dựng điều lệ về tổ chức, hoạt động của Công ty trình Bộ trưởng Bộ Văn hoá – Thông tin phê duyệt."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "tieu_de": "Quyết định này có hiệu lực thi hành sau 15 ngày kể từ ngày ký."
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "noi_dung": [
+        "Chánh Văn phòng Bộ, Vụ trưởng Vụ Tổ chức Cán bộ, Vụ trưởng Vụ Kế hoạch, Vụ trưởng Vụ Tài chính Kế toán, Thủ trưởng các đơn vị có liên quan và giám đốc Công ty Phát triển Công nghệ và Truyền hình chịu trách nhiệm thi hành quyết định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "| Nơi nhận: - Như điều 4, - Lưu VP, Vụ TCCB | BỘ TRƯỞNG BỘ VĂN HOÁ – THÔNG TIN (Đã ký) Phạm Quang Nghị |"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "80491"
+  }
+}

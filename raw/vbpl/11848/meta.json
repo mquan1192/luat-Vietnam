@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11848",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11848",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b33c3012d2cd433f97f0a337dda0d15f52aec186d79c9ebaa5744520b9a0047a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/06/2009",
+    "Ngày hiệu lực": "09/08/2009",
+    "Người ký": "Lê Dương Quang",
+    "Số, ký hiệu": "15/2009/TT-BCT",
+    "Trích yếu": "Quy định tiêu chuẩn trình độ, năng lực của Giám đốc điều hành mỏ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11848/noi-dung.html",
+      "sha256": "b33c3012d2cd433f97f0a337dda0d15f52aec186d79c9ebaa5744520b9a0047a",
+      "bytes": 20242,
+      "content_type": "text/html"
+    }
+  ]
+}

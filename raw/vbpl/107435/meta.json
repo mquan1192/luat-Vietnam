@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107435",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107435",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d9ec90ed6f29854bb0c57447198f28492e490c06e1408c9a71ba5463e5f17115",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/01/1997",
+    "Ngày hiệu lực": "05/01/1997",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "01-TT/LB",
+    "Trích yếu": "Thông tư hướng dẫn việc Ngân hàng phục vụ người nghèo cho Hội nông dân vay vốn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107435/noi-dung.html",
+      "sha256": "d9ec90ed6f29854bb0c57447198f28492e490c06e1408c9a71ba5463e5f17115",
+      "bytes": 9748,
+      "content_type": "text/html"
+    }
+  ]
+}

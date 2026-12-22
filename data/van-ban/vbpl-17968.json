@@ -1,0 +1,87 @@
+{
+  "id": "vbpl-17968",
+  "so_ky_hieu": "96/2005/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2005-07-26",
+  "ngay_hieu_luc": "2005-08-17",
+  "trich_yeu": "Về việc thành lập huyện Hoà Bình, tỉnh Bạc Liêu",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17968",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "d31c9079801937137b3437841db4294432fbc7cec3654ff8502464d4dfe2b752",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/17968/noi-dung.html",
+        "sha256": "d31c9079801937137b3437841db4294432fbc7cec3654ff8502464d4dfe2b752",
+        "bytes": 8089,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/96-2005-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 96/2005/NĐ-CP",
+        "Hà Nội, ngày 26 tháng 7 năm 2005",
+        "NGHỊ ĐỊNH",
+        "Về việc thành lập huyện Hoà Bình, tỉnh Bạc Liêu",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ và Uỷ ban nhân dân tỉnh Bạc Liêu,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay điều chỉnh địa giới hành chính huyện Vĩnh Lợi để thành lập huyện Hoà Bình, tỉnh Bạc Liêu như sau:",
+        "Thành lập huyện Hoà Bình trên cơ sở 41.133 ha diện tích tự nhiên và 102.063 nhân khẩu của huyện Vĩnh Lợi.",
+        "Huyện Hoà Bình có 41.133 ha diện tích tự nhiên và 102.063 nhân khẩu, có 8 đơn vị hành chính trực thuộc gồm các xã Minh Diệu, Vĩnh Bình, Vĩnh Mỹ A, Vĩnh Mỹ B, Vĩnh Thịnh, Vĩnh Hậu, Vĩnh Hậu A và thị trấn Hoà Bình.",
+        "Địa giới hành chính huyện Hoà Bình: Đông giáp thị xã Bạc Liêu; Tây giáp các huyện Đông Hải, Giá Rai; Nam giáp biển Đông; Bắc giáp các huyện Phước Long, Vĩnh Lợi.",
+        "Sau khi điều chỉnh địa giới hành chính thành lập huyện Hoà Bình, huyện Vĩnh Lợi còn lại 24.942 ha diện tích tự nhiên và 91.915 nhân khẩu, có 8 đơn vị hành chính trực thuộc gồm các xã Châu Hưng, Châu Hưng A, Hưng Thành, Hưng Hội, Châu Thới, Vĩnh Hưng, Vĩnh Hưng A, Long Thạnh."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo. Mọi quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Uỷ ban nhân dân tỉnh Bạc Liêu, Bộ trưởng Bộ Nội vụ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "Thủ tướng",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "17968"
+  }
+}

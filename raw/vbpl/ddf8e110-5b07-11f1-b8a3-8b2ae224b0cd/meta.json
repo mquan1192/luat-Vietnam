@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "ddf8e110-5b07-11f1-b8a3-8b2ae224b0cd",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0f0a36076a06c65a11ba61bfd32cbc9328ecafcb23338d4cd42421c168f7b3e8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Đỗ Thành Trung",
+    "Số, ký hiệu": "141/2025/TT-BTC",
+    "Trích yếu": "Hướng dẫn chế độ quản lý, tính hao mòn, khấu hao tài sản cố định tại cơ quan, tổ chức, đơn vị và tài sản cố định do Nhà nước giao cho doanh nghiệp quản lý không tính thành phần vốn nhà nước tại doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/ddf8e110-5b07-11f1-b8a3-8b2ae224b0cd/noi-dung.html",
+      "sha256": "0f0a36076a06c65a11ba61bfd32cbc9328ecafcb23338d4cd42421c168f7b3e8",
+      "bytes": 338329,
+      "content_type": "text/html"
+    }
+  ]
+}

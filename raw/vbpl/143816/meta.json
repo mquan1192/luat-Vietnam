@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "143816",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=143816",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "eea1ddf3e4d7d99abf68a9b449c2d0255d5f5889ddb64ba89bda2c8fc682eaf9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/12/2017",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "Trần Tuấn Anh.",
+    "Số, ký hiệu": "29/2017/TT-BCT.",
+    "Trích yếu": "Ban hành Quy chuẩn kỹ thuật Quốc gia về an toàn chai khí dầu mỏ hóa lỏng mini"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/143816/noi-dung.html",
+      "sha256": "eea1ddf3e4d7d99abf68a9b449c2d0255d5f5889ddb64ba89bda2c8fc682eaf9",
+      "bytes": 90171,
+      "content_type": "text/html"
+    }
+  ]
+}

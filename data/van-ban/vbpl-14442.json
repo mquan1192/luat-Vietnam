@@ -1,0 +1,95 @@
+{
+  "id": "vbpl-14442",
+  "so_ky_hieu": "78/2007/QH11",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2007-04-02",
+  "ngay_hieu_luc": "2007-05-09",
+  "trich_yeu": "Về việc thực hiện Nghị quyết của Quốc hội về công trình quan trọng quốc gia khí - điện - đạm tại Bà Rịa - Vũng Tàu",
+  "nguoi_ky": "Nguyễn Phú Trọng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14442",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "1d9993d2ff5cdbb5cc78b7c59709e6463a093d2c2a6aa685dcf3177d2e7d89c3",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/14442/noi-dung.html",
+        "sha256": "1d9993d2ff5cdbb5cc78b7c59709e6463a093d2c2a6aa685dcf3177d2e7d89c3",
+        "bytes": 8983,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/78-2007-qh11.md",
+  "so_dieu": 4,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "QUỐC HỘI",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 78/2007/NQ-QH11",
+        "Hà Nội, ngày 02 tháng 04 năm 2007",
+        "NGHỊ QUYẾT",
+        "Công trình quan trọng quốc gia khí - điện - đạm tại Bà Rịa – Vũng Tàu",
+        "__________________",
+        "QUỐC HỘI NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Căn cứ Hiến pháp nước Cộng hoà xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung theo Nghị quyết số 51/2001- QH10 ngày 25 tháng 12 năm 2001 của Quốc hội khoá X, kỳ họp thứ 10;",
+        "Trên cơ sở xem xét Báo cáo số 14/BC-CP ngày 26/02/2007 của Chính phủ về việc Tổng kết công trình quan trọng quốc gia Khí - Điện - Đạm tại Bà Rịa - Vũng Tàu, Báo cáo thẩm tra số 1481/UBKHCNMT11 ngày 19/3/2007 của Uỷ ban Khoa học, Công nghệ và Môi trường của Quốc hội về việc thực hiện Nghị quyết 06/1997/QH10 của Quốc hội về công trình quan trọng quốc gia Khí - Điện - Đạm tại Bà Rịa - Vũng Tàu và ý kiến của các vị đại biểu Quốc hội;",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Công nhận những kết quả đã đạt được của Công trình quan trọng quốc gia Khí - Điện - Đạm tại Bà Rịa - Vũng Tàu như báo cáo số 14/BC-CP ngày 26/02/2007 của Chính phủ. Những kết quả đó đã khẳng định chủ trương đầu tư được Quốc hội thông qua theo Nghị quyết số 06/1997/QH10 ngày 05/12/1997 là đúng đắn. Nhờ có chủ trương đầu tư này mà một ngành công nghiệp mới, ngành công nghiệp khai thác và chế biến khí đốt, đã được hình thành và phát triển. Các dự án thành phần chủ yếu sau khi hoàn thành và đưa vào vận hành đã đóng góp đáng kể cho sự tăng trưởng kinh tế của nước ta trong những năm gần đây.",
+        "Những mặt thành công và chưa thành công trong quá trình thực hiện Công trình quan trọng quốc gia Khí - Điện - Đạm tại Bà Rịa - Vũng Tàu là những bài học kinh nghiệm quý báu cho việc chuẩn bị đầu tư, tổ chức thực hiện và quản lý nhà nước đối với các công trình, dự án quan trọng quốc gia."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Chấp thuận kiến nghị của Chính phủ:",
+      "noi_dung": [
+        "a) Tách ra khỏi Dự án Khí - Điện - Đạm tại Bà Rịa - Vũng Tàu và giao Chính phủ chỉ đạo thực hiện một cách tập trung, bảo đảm tiến độ, đạt hiệu quả cao một số Dự án thành phần và hạng mục công trình sau: Dự án nhà máy điện Nhơn Trạch, Dự án chuyển đổi nhà máy điện Thủ Đức sang chạy khí; phần đầu tư xây dựng tuyến ống Hiệp Phước - Tp. Hồ Chí Minh thuộc Dự án đường ống Phú Mỹ - Tp. Hồ Chí Minh; các hạng mục công trình thuộc giai đoạn 2 của Dự án hệ thống phân phối khí thấp áp cho các khu công nghiệp Phú Mỹ, Mỹ Xuân, Gò Dầu.",
+        "b) Dừng 04 Dự án thành phần gồm: Dự án Liên doanh sản xuất Methanol, Dự án sản xuất quặng sắt hoàn nguyên, Dự án Nhà máy điện Wartsila tại Bà Rịa, Dự án Nhà máy điện Amata tại Thủ Đức, vì không có hiệu quả kinh tế và giao Chính phủ tiếp tục chỉ đạo nghiên cứu để có các giải pháp xử lý phù hợp."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Giao Chính phủ khẩn trương chỉ đạo các chủ đầu tư hoàn thành việc thanh quyết toán đối với 09 Dự án thành phần đã hoàn thành; có biện pháp đảm bảo các công trình của Dự án vận hành ổn định, an toàn, lâu dài và hiệu quả."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "Kết thúc việc hàng năm Chính phủ báo cáo Quốc hội tình hình thực hiện Công trình quan trọng quốc gia Khí - Điện - Đạm tại Bà Rịa - Vũng Tàu"
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Nghị quyết này được Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam khoá XI, kỳ họp thứ mười một thông qua ngày 02 tháng 4 năm 2007./.",
+        "CHỦ TỊCH",
+        "(Đã ký)",
+        "Nguyễn Phú Trọng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "14442"
+  }
+}

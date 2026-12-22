@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "178219",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=178219",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2e01020601cb08ef82b05d73928ee5f2257629f7b6e4d1b04ee3d9bd488c2cf3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/06/2025",
+    "Ngày hiệu lực": "21/07/2025",
+    "Người ký": "Nguyễn Tri Thức",
+    "Số, ký hiệu": "Thông tư 13/2025/TT-BYT",
+    "Trích yếu": "hướng dẫn triển khai hồ sơ bệnh án điện tử do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/178219/noi-dung.html",
+      "sha256": "2e01020601cb08ef82b05d73928ee5f2257629f7b6e4d1b04ee3d9bd488c2cf3",
+      "bytes": 22039,
+      "content_type": "text/html"
+    }
+  ]
+}

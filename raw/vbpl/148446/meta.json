@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "148446",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=148446",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d59fbe9720e8acf8112e317e3d80643ecac40df6f9aa11f1265a26ec4ab15ead",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Ngoại giao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/07/2021",
+    "Ngày hiệu lực": "01/08/2021",
+    "Người ký": "Phạm Quang Hiệu",
+    "Số, ký hiệu": "01/2021/TT-BNG",
+    "Trích yếu": "Bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Ngoại giao ban hành, liên tịch ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/148446/noi-dung.html",
+      "sha256": "d59fbe9720e8acf8112e317e3d80643ecac40df6f9aa11f1265a26ec4ab15ead",
+      "bytes": 10700,
+      "content_type": "text/html"
+    }
+  ]
+}

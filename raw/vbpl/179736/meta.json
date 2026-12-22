@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "179736",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=179736",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2334464f52a525739a4ade8c905d2e40916070ffe598aac45115eafd85eee8ef",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/07/2025",
+    "Ngày hiệu lực": "01/09/2025",
+    "Người ký": "Trần Văn Thuấn",
+    "Số, ký hiệu": "27/2025/TT-BYT",
+    "Trích yếu": "quy định nguyên tắc, tiêu chí xây dựng, cập nhật, ghi thông tin, cấu trúc danh mục và hướng dẫn thanh toán đối với thuốc dược liệu, thuốc có kết hợp dược chất với các dược liệu, thuốc cổ truyền, dược liệu thuộc phạm vi được hưởng của người tham gia bảo hiểm y tế do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/179736/noi-dung.html",
+      "sha256": "2334464f52a525739a4ade8c905d2e40916070ffe598aac45115eafd85eee8ef",
+      "bytes": 81654,
+      "content_type": "text/html"
+    }
+  ]
+}

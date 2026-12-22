@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "177804",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=177804",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e83db1dc42f13f25488e11228f28b499293feb22282fd25eaf39d0e168b767a6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/12/2023",
+    "Ngày hiệu lực": "15/02/2024",
+    "Người ký": "Lê Công Thành",
+    "Số, ký hiệu": "27/2023/TT-BTNMT",
+    "Trích yếu": "Quy định về Quy trình kỹ thuật dự báo, cảnh báo khí tượng thủy văn trong điều kiện bình thường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/177804/noi-dung.html",
+      "sha256": "e83db1dc42f13f25488e11228f28b499293feb22282fd25eaf39d0e168b767a6",
+      "bytes": 231036,
+      "content_type": "text/html"
+    }
+  ]
+}

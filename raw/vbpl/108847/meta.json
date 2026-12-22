@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108847",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108847",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b5cafdc6567c34705a2b1b0e4a1a2d22cd6e32301da18412b941056dabfee2dc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/08/1989",
+    "Ngày hiệu lực": "01/04/1989",
+    "Người ký": "Hoàng Quy",
+    "Số, ký hiệu": "29 - TC / CÐTC",
+    "Trích yếu": "Quy định chế độ thu nộp ngân sách Nhà nước và phân phối lợi nhuận đối với Ngân hàng."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108847/noi-dung.html",
+      "sha256": "b5cafdc6567c34705a2b1b0e4a1a2d22cd6e32301da18412b941056dabfee2dc",
+      "bytes": 33317,
+      "content_type": "text/html"
+    }
+  ]
+}

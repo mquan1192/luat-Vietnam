@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "37824",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=37824",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "33443be5830290ab02f2211aed827bf0db9a30ba135ea6bbe5eac8c203fcd02a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/02/2014",
+    "Ngày hiệu lực": "28/03/2014",
+    "Người ký": "Đào Quang Thu, Nguyễn Công Nghiệp",
+    "Số, ký hiệu": "02/2014/TTLT-BKHĐT-BTC-demo",
+    "Trích yếu": "Hướng dẫn lồng ghép các nguồn vốn thực hiện Chương trình hỗ trợ giảm nghèo nhanh và bền vững trên địa bàn các huyện nghèo"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/37824/noi-dung.html",
+      "sha256": "33443be5830290ab02f2211aed827bf0db9a30ba135ea6bbe5eac8c203fcd02a",
+      "bytes": 88051,
+      "content_type": "text/html"
+    }
+  ]
+}

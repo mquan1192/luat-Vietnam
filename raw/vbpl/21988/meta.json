@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "21988",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21988",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2a0791c97e8fc5fa2fe63a739ef52a143bdf8786d582a149f19c63492b1aa94f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/10/2002",
+    "Người ký": "Bộ Tài chính",
+    "Số, ký hiệu": "90/2002/TT-BTC",
+    "Trích yếu": "The Circular providing guidelines on export tax, import tax and value added tax on goods sold to foreign traders but delivered to other enterprise based in Vietnam and designated by foreign traders for use as raw materials for export goods production and/or processing (&lt;font color=\"red\"&gt;Content Attached&lt;/font&gt;)"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21988/noi-dung.html",
+      "sha256": "2a0791c97e8fc5fa2fe63a739ef52a143bdf8786d582a149f19c63492b1aa94f",
+      "bytes": 25089,
+      "content_type": "text/html"
+    }
+  ]
+}

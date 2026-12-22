@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "110768",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110768",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "55728ad831c70913c76182cdc7d06dae5abe6fcb5857adffd492624c7355e2e0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/05/2006",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "02/2006/CT-BTC",
+    "Trích yếu": "Về việc phát động phong trào thi đua thực hiện Chỉ thị số 17/CT-TTg ngày 8/5/2006 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110768/noi-dung.html",
+      "sha256": "55728ad831c70913c76182cdc7d06dae5abe6fcb5857adffd492624c7355e2e0",
+      "bytes": 26918,
+      "content_type": "text/html"
+    }
+  ]
+}

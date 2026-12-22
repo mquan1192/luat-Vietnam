@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6123",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6123",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6271b91ddebff3598f5ed3dc1002e3ddd013609f65e786594da43af4d42aae04",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/08/2000",
+    "Ngày hiệu lực": "04/08/2000",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "29/2000/NĐ-CP",
+    "Trích yếu": "Về việc thành lập các xã thuộc huyện Yên Mô, tỉnh Ninh Bình"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6123/noi-dung.html",
+      "sha256": "6271b91ddebff3598f5ed3dc1002e3ddd013609f65e786594da43af4d42aae04",
+      "bytes": 7770,
+      "content_type": "text/html"
+    }
+  ]
+}

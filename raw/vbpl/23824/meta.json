@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23824",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23824",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4ce837f810cee6057305145e3f481647836c21bd87af99956dae356c1763613f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/11/2009",
+    "Ngày hiệu lực": "20/12/2009",
+    "Người ký": "Nguyễn Thái Lai",
+    "Số, ký hiệu": "21/2009/TT-BTNMT",
+    "Trích yếu": "Quy định về Định mức kinh tế - kỹ thuật điều tra, đánh giá hiện trạng xả nước thải và khả năng tiếp nhận nước thải của nguồn nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23824/noi-dung.html",
+      "sha256": "4ce837f810cee6057305145e3f481647836c21bd87af99956dae356c1763613f",
+      "bytes": 6633,
+      "content_type": "text/html"
+    }
+  ]
+}

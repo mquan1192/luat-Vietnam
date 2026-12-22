@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "115650",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=115650",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "687453de8a190ae625f0d041aa31b48993192736ad8df7f24ff8cc36cecbf2f6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "19/08/2016",
+    "Người ký": "Nguyễn Viết Tiến",
+    "Số, ký hiệu": "18/2016/TT-BYT",
+    "Trích yếu": "Quy định Danh mục kỹ thuật, danh mục vật tư y tế dùng trong phục hồi chức năng và việc chi trả chi phí phục hồi chức năng ban ngày thuộc phạm vi thanh toán của Quỹ bảo hiểm y tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/115650/noi-dung.html",
+      "sha256": "687453de8a190ae625f0d041aa31b48993192736ad8df7f24ff8cc36cecbf2f6",
+      "bytes": 16534,
+      "content_type": "text/html"
+    }
+  ]
+}

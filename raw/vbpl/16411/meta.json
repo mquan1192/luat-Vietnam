@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16411",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16411",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c6239bb5eb176a539dd1c61384b116da9f5e50b020c8ba39f7f8c88d56bac55a",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/03/2006",
+    "Ngày hiệu lực": "01/04/2006",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "1005/2006/NQ-UBTVQH11",
+    "Trích yếu": "Về việc thành lập Cơ quan điều tra hình sự Binh đoàn 15, Cơ quan điều tra hình sự khu vực binh đoàn 15"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16411/noi-dung.html",
+      "sha256": "c6239bb5eb176a539dd1c61384b116da9f5e50b020c8ba39f7f8c88d56bac55a",
+      "bytes": 7299,
+      "content_type": "text/html"
+    }
+  ]
+}

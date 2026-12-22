@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "27854",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=27854",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "844cecbce5e33f6017c4967ff03af99a10501e2480a02e29bea25b930b4e7e62",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư, Bộ Công Thương",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/10/2012",
+    "Ngày hiệu lực": "26/11/2012",
+    "Người ký": "Nguyễn Văn Trung, Nguyễn Nam Hải",
+    "Số, ký hiệu": "31/2012/TTLT-BCT-BKHĐT",
+    "Trích yếu": "Hướng dẫn xử lý cụm công nghiệp hình thành trước khi Quy chế quản lý cụm công nghiệp ban hành kèm theo Quyết định số 05/2009/QĐ-TTG ngày 19 tháng 8 năm 2009 của Thủ tướng Chính phủ có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/27854/noi-dung.html",
+      "sha256": "844cecbce5e33f6017c4967ff03af99a10501e2480a02e29bea25b930b4e7e62",
+      "bytes": 50181,
+      "content_type": "text/html"
+    }
+  ]
+}

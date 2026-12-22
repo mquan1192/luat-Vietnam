@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "186002",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=186002",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c39ca0c45762c090a899b0e8cbd809a692e9bd9d2043752a548a29633b9e9195",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/12/2025",
+    "Ngày hiệu lực": "26/12/2025",
+    "Người ký": "Nguyễn Văn Hùng",
+    "Số, ký hiệu": "21/2025/TT-BVHTTDL",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Thông tư có quy định thủ tục hành chính liên quan đến hoạt động sản xuất, kinh doanh thuộc phạm vi quản lý của Bộ Văn hóa, Thể thao và Du lịch"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/186002/noi-dung.html",
+      "sha256": "c39ca0c45762c090a899b0e8cbd809a692e9bd9d2043752a548a29633b9e9195",
+      "bytes": 37885,
+      "content_type": "text/html"
+    }
+  ]
+}

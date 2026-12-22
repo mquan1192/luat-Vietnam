@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "82665",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82665",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "feeaf29f9eb54ec5b79be6ce3df6dd2f7cb0549003c7dd7b2b57b30c04324655",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/11/1995",
+    "Ngày hiệu lực": "21/11/1995",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "85 TC/TT/TCCB",
+    "Trích yếu": "hướng dẫn nhiệm vụ của tổ chức bộ máy quản lý tài chính, kế toán tại các Bộ, cơ quan ngang bộ, cơ quan thuộc chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/82665/noi-dung.html",
+      "sha256": "feeaf29f9eb54ec5b79be6ce3df6dd2f7cb0549003c7dd7b2b57b30c04324655",
+      "bytes": 12655,
+      "content_type": "text/html"
+    }
+  ]
+}

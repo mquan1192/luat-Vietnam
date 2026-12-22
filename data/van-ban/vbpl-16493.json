@@ -1,0 +1,86 @@
+{
+  "id": "vbpl-16493",
+  "so_ky_hieu": "29/2006/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2006-03-23",
+  "ngay_hieu_luc": "2006-04-15",
+  "trich_yeu": "Về việc thành lập phường thuộc thị xã Sơn La, tỉnh Sơn La",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16493",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "58ee5616553410d7ae1328152e0d4fd8887d8a8048dcb849cbdc336582fc628d",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/16493/noi-dung.html",
+        "sha256": "58ee5616553410d7ae1328152e0d4fd8887d8a8048dcb849cbdc336582fc628d",
+        "bytes": 4815,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/29-2006-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 29/2006/NĐ-CP",
+        "Hà Nội, ngày 23 tháng 3 năm 2006",
+        "NGHỊ ĐỊNH",
+        "Về việc thành lập phường thuộc thị xã Sơn La, tỉnh Sơn La",
+        "___________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ và Ủy ban nhân dân tỉnh Sơn La,",
+        "NGHỊ ĐỊNH"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay thành lập phường Chiềng Sinh và phường Chiềng An thuộc thị xã Sơn La, tỉnh Sơn La như sau:",
+        "1. Thành lập phường Chiềng Sinh trên cơ sở toàn bộ diện tích tự nhiên và dân số của xã Chiềng Sinh. Phường Chiềng Sinh có 2.269 ha diện tích tự nhiên và 11.163 nhân khẩu. Địa giới hành chính phường Chiềng Sinh: Đông giáp xã Chiềng Ngần; Tây giáp xã Chiềng Cơi, xã Hua La, phường Quyết Tâm và huyện Mai Sơn; Nam giáp huyện Mai Sơn; Bắc giáp xã Chiềng Ngần.",
+        "2. Thành lập phường Chiềng An trên cơ sợ toàn bộ diện tích tự nhiên và dân số của xã Chiềng An. Phường Chiềng An có 2.262,50 ha diện tích tự nhiên và 4.951 nhân khẩu. Địa giới hành chính phường Chiềng An: Đông giáp các xã Chiềng Ngần, Chiềng Xôm; Tây giáp các xã Chiềng Cọ, Chiềng Đen; Nam giáp các phường Chiềng Lề, Tô Hiệu, Quyết Thắng và xã Chiềng Cơi; Bắc giáp xã Chiềng Xôm."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo. Mọi quy định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Ủy ban nhân dân tỉnh Sơn La, Bộ trưởng Bộ Nội vụ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "16493"
+  }
+}

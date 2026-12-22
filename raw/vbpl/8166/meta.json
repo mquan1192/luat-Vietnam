@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8166",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8166",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "617b484d0d9a7145d12527db392e0d55160905678026a46cf02495f87d418342",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/11/1997",
+    "Ngày hiệu lực": "01/07/1997",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "79/1997/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định 23/CP ngày 18/4/1996 của Chính phủ Quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về những quy định riêng đối với lao động nữ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8166/noi-dung.html",
+      "sha256": "617b484d0d9a7145d12527db392e0d55160905678026a46cf02495f87d418342",
+      "bytes": 15074,
+      "content_type": "text/html"
+    }
+  ]
+}

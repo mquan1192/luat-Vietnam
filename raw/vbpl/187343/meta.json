@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "187343",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=187343",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b26429792e851db3487ab3cace0f009fc51af4318ca0292b52a1dcb75b9f52e7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/09/2025",
+    "Ngày hiệu lực": "26/09/2025",
+    "Người ký": "Đỗ Thành Trung",
+    "Số, ký hiệu": "91/2025/TT-BTC",
+    "Trích yếu": "Quy định về hệ thống mẫu biều sử dụng trong công tác quyết toán"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/187343/noi-dung.html",
+      "sha256": "b26429792e851db3487ab3cace0f009fc51af4318ca0292b52a1dcb75b9f52e7",
+      "bytes": 21632,
+      "content_type": "text/html"
+    }
+  ]
+}

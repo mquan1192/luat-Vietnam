@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108120",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108120",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "633fb91636110a97ddbc57cf3375b31dbaaa5108472ce1cb0c7daf18db3d97c5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/11/1987",
+    "Ngày hiệu lực": "28/11/1987",
+    "Người ký": "Vũ Xuân Hồng",
+    "Số, ký hiệu": "65 - LB/TT",
+    "Trích yếu": "quy định chế độ, tiêu chuẩn trang phục ngành hải quan"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108120/noi-dung.html",
+      "sha256": "633fb91636110a97ddbc57cf3375b31dbaaa5108472ce1cb0c7daf18db3d97c5",
+      "bytes": 11292,
+      "content_type": "text/html"
+    }
+  ]
+}

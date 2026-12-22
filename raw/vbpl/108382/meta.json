@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108382",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108382",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "23ebfc80b88f0ec9184fa9f4b0e654a4ff089c427f52b6bba1d5137f10cfae4d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/09/1999",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "115/1999/TT-BTC",
+    "Trích yếu": "hướng dẫn về kinh doanh mua, bán công trái giữa các tổ chức được phép kinh doanh công trái với tổ chức, cá nhân."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108382/noi-dung.html",
+      "sha256": "23ebfc80b88f0ec9184fa9f4b0e654a4ff089c427f52b6bba1d5137f10cfae4d",
+      "bytes": 16874,
+      "content_type": "text/html"
+    }
+  ]
+}

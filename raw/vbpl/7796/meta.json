@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7796",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7796",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9760892d315dfb0dc28b7d376d6dab6bccd5ddc99bfeb4953896793240dcdf5c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/05/1998",
+    "Ngày hiệu lực": "24/05/1998",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "27/1998/NĐ-CP",
+    "Trích yếu": "Về việc thành lập thị trấn huyện lỵ thuộc các huyện Trạm Tấu và Mù Cang Trải, tỉnh Yên Bái"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7796/noi-dung.html",
+      "sha256": "9760892d315dfb0dc28b7d376d6dab6bccd5ddc99bfeb4953896793240dcdf5c",
+      "bytes": 7788,
+      "content_type": "text/html"
+    }
+  ]
+}

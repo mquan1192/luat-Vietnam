@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "158649",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=158649",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fdef9163eb47460a960c496d277ebb837a2de8e325b105183321a5a10ac77832",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2022",
+    "Ngày hiệu lực": "15/02/2023",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "13/TT-BNV",
+    "Trích yếu": "Hướng dẫn việc xác định cơ cấu ngạch công chức"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/158649/noi-dung.html",
+      "sha256": "fdef9163eb47460a960c496d277ebb837a2de8e325b105183321a5a10ac77832",
+      "bytes": 28399,
+      "content_type": "text/html"
+    }
+  ]
+}

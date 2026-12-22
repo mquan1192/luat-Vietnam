@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12708",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12708",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9d85c61b274e5b1791d4b9fa97a64a1e3f4991f5f41e9d5a1186d7d01c77b8d3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/11/2008",
+    "Ngày hiệu lực": "16/12/2008",
+    "Người ký": "Nguyễn Hồng Quân",
+    "Số, ký hiệu": "08/2008/CT-BXD",
+    "Trích yếu": "Về thực hiện các giải pháp nhằm đẩy mạnh và nâng cao hiệu quả hoạt động, đảm bảo sự phát triển ổn định và tăng trưởng bền vững đối với các đơn vị thuộc Bộ Xây dựng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12708/noi-dung.html",
+      "sha256": "9d85c61b274e5b1791d4b9fa97a64a1e3f4991f5f41e9d5a1186d7d01c77b8d3",
+      "bytes": 28138,
+      "content_type": "text/html"
+    }
+  ]
+}

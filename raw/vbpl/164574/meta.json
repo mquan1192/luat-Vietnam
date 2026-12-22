@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "164574",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=164574",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e3a9a639c1f64c3cba0f0b61798d56c59bdfa3bd25e220e419ce27eca129fcc3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/12/2023",
+    "Ngày hiệu lực": "11/02/2024",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "38/2023/TT-BCT",
+    "Trích yếu": "quy định kỹ thuật đo đạc, báo cáo, thẩm định giảm nhẹ phát thải khí nhà kính và kiểm kê khí nhà kính ngành Công Thương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/164574/noi-dung.html",
+      "sha256": "e3a9a639c1f64c3cba0f0b61798d56c59bdfa3bd25e220e419ce27eca129fcc3",
+      "bytes": 87771,
+      "content_type": "text/html"
+    }
+  ]
+}

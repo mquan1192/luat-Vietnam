@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78379",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78379",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d5e8fd9b68a9e02cc8e948d8a4a35e548bc9e9024ab7538c3c841965e0946df1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/01/1980",
+    "Ngày hiệu lực": "18/01/1980",
+    "Người ký": "Võ Trí Cao",
+    "Số, ký hiệu": "02-TC/VP",
+    "Trích yếu": "quy định chế độ tài chính liên hiệp các xí nghiệp quốc doanh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78379/noi-dung.html",
+      "sha256": "d5e8fd9b68a9e02cc8e948d8a4a35e548bc9e9024ab7538c3c841965e0946df1",
+      "bytes": 40571,
+      "content_type": "text/html"
+    }
+  ]
+}

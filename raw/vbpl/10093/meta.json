@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10093",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10093",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "91f16cb7c71eed7a4292d73a0add00d645415cfe06eba7dcfd3019f2a2b8cde9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính, Uỷ ban Kế hoạch Nhà nước",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/04/1994",
+    "Ngày hiệu lực": "01/04/1994",
+    "Người ký": "Nguyễn Lương Trào, Nguyễn Sinh Hùng, Trần Xuân Giá",
+    "Số, ký hiệu": "12/TTLB",
+    "Trích yếu": "Hướng dẫn thu hồivà sử dụng vốn vay đến hạn trả của Quỹ Quốc gia về giải quyết việc làm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10093/noi-dung.html",
+      "sha256": "91f16cb7c71eed7a4292d73a0add00d645415cfe06eba7dcfd3019f2a2b8cde9",
+      "bytes": 29284,
+      "content_type": "text/html"
+    }
+  ]
+}

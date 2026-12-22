@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "82266",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82266",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7543c74b2d1d6ddfa939dc9d46db227a2d70417e8c4c785ce98941be9456549f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/07/1993",
+    "Ngày hiệu lực": "08/07/1993",
+    "Người ký": "Phan Văn Dĩnh",
+    "Số, ký hiệu": "55-TC/HCVX",
+    "Trích yếu": "Hướng dẫn thực hiện Chỉ thị số 06/TTg ngày 5/1/1993 của Thủ tướng Chính phủ về việc thực hành triệt để tiết kiệm, khắc phục tệ sử dụng lãng phí công quỹ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/82266/noi-dung.html",
+      "sha256": "7543c74b2d1d6ddfa939dc9d46db227a2d70417e8c4c785ce98941be9456549f",
+      "bytes": 19329,
+      "content_type": "text/html"
+    }
+  ]
+}

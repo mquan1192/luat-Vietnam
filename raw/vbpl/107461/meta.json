@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107461",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107461",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a11fb4f9c429163076c444fdb773901a1c1ebc0c9a2aa8d86095c27c0f0c70e3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/07/1986",
+    "Ngày hiệu lực": "01/07/1986",
+    "Người ký": "Ngô Thiết Thạch",
+    "Số, ký hiệu": "13 TT/LB",
+    "Trích yếu": "Hướng dẫn thi hành quyết định số 72/CT ngày 25 tháng 3 năm 1986 của chủ tịch Hội đồng Bộ Trưởng về chế độ trợ cấp tiền thuốc và tiền ăn cho người bệnh tại các cơ sở y tế của Nhà nước."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107461/noi-dung.html",
+      "sha256": "a11fb4f9c429163076c444fdb773901a1c1ebc0c9a2aa8d86095c27c0f0c70e3",
+      "bytes": 37099,
+      "content_type": "text/html"
+    }
+  ]
+}

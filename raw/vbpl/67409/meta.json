@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "67409",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=67409",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "43bad790fb288bceea9c0a2a561de393f6af263a5280d1f6e51e60a8239fd46b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/02/2015",
+    "Ngày hiệu lực": "03/02/2015",
+    "Người ký": "Vũ Thị Mai",
+    "Số, ký hiệu": "19/2015/TT-BTC",
+    "Trích yếu": "Hướng dẫn về cơ chế huy động, quản lý, sử dụng nguồn kinh phí hỗ trợ công tác phòng, chống buôn lậu thuốc lá điếu và chống sản xuất, buôn bán thuốc lá gỉả"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/67409/noi-dung.html",
+      "sha256": "43bad790fb288bceea9c0a2a561de393f6af263a5280d1f6e51e60a8239fd46b",
+      "bytes": 41674,
+      "content_type": "text/html"
+    }
+  ]
+}

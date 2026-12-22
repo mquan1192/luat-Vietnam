@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2438",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2438",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8e7d19d63177b3f3a954bcde533c190dc6a2582e48f88ecc2d222f6a41e6ec2d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ, Tổng cục Hải quan",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/07/1988",
+    "Ngày hiệu lực": "08/07/1988",
+    "Người ký": "Phạm Tâm Long, Lâm Văn Độ",
+    "Số, ký hiệu": "967/TTLB-NV-TCHQ",
+    "Trích yếu": "Quy định việc xử lý đối với xe gắn máy nhập khẩu không qua thủ tục hải quan"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2438/noi-dung.html",
+      "sha256": "8e7d19d63177b3f3a954bcde533c190dc6a2582e48f88ecc2d222f6a41e6ec2d",
+      "bytes": 19880,
+      "content_type": "text/html"
+    }
+  ]
+}

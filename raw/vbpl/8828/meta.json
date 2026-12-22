@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8828",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8828",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2f668c2029ff1296b72e577ca4b3c785bb97b4b2e89592af18a7c0532f9717ae",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/09/1996",
+    "Ngày hiệu lực": "12/09/1996",
+    "Người ký": "Trần Đình Hoan",
+    "Số, ký hiệu": "19/LĐTBXH-TT",
+    "Trích yếu": "Hướng dẫn việc dạy nghề, đào tạo lại nghề, bổ túc, bồi dưỡng nghề cho người lao động và dạy thêm nghề dự phòng cho lao động nữ làm việc trong doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8828/noi-dung.html",
+      "sha256": "2f668c2029ff1296b72e577ca4b3c785bb97b4b2e89592af18a7c0532f9717ae",
+      "bytes": 26734,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8284",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8284",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b6290922bd15ad8c698408bf50e1991334a7f3d5b702911c37ee43bbea701e1e",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/10/1997",
+    "Ngày hiệu lực": "03/10/1997",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "820/TTg",
+    "Trích yếu": "Về việc tổ chức điều tra, khảo sát, thống kê các loại giao dịch dân sự về nhà ở được xác lập trước ngày 1/7/1991 và quỹ nhà do Nhà nước quản lý trong quá trình thực hiện các chính sách nhà đất"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8284/noi-dung.html",
+      "sha256": "b6290922bd15ad8c698408bf50e1991334a7f3d5b702911c37ee43bbea701e1e",
+      "bytes": 8069,
+      "content_type": "text/html"
+    }
+  ]
+}

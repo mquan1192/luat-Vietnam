@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78039",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78039",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5b2df6ffe01fd2829d1bf62babd4ad308e6a6b82e15b86e36ccfce6dad9ee44a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/07/2015",
+    "Ngày hiệu lực": "15/09/2015",
+    "Người ký": "Phạm Minh Huân",
+    "Số, ký hiệu": "29/2015/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn thực hiện một số điều về thương lượng tập thể, thỏa ước lao động tập thể và giải quyết tranh chấp lao động quy định tại Nghị định số 05/2015/NĐ-CP ngày 12 tháng 01 năm 2015 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số nội dung của Bộ luật Lao động"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78039/noi-dung.html",
+      "sha256": "5b2df6ffe01fd2829d1bf62babd4ad308e6a6b82e15b86e36ccfce6dad9ee44a",
+      "bytes": 21956,
+      "content_type": "text/html"
+    }
+  ]
+}

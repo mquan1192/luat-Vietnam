@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "125561",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=125561",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "de62e82390e01feed8159c96bc2beec966d25bbc86f40f7aaf5823bfd435bb8c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/10/2017",
+    "Ngày hiệu lực": "30/11/2017",
+    "Người ký": "Nguyễn Linh Ngọc",
+    "Số, ký hiệu": "38/2017/TT-BTNMT",
+    "Trích yếu": "Quy định phương pháp quy đổi từ giá tính thuế tài nguyên để xác định giá tính tiền cấp quyền khai thác khoáng sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/125561/noi-dung.html",
+      "sha256": "de62e82390e01feed8159c96bc2beec966d25bbc86f40f7aaf5823bfd435bb8c",
+      "bytes": 38481,
+      "content_type": "text/html"
+    }
+  ]
+}

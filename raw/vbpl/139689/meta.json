@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "139689",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=139689",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "449109a1528a304255701784f6504e71e3477987f1136b9ffa51c15abfd19e74",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/12/2019",
+    "Ngày hiệu lực": "29/01/2020",
+    "Người ký": "Trần Tuấn Anh",
+    "Số, ký hiệu": "41/2019/TT-BCT",
+    "Trích yếu": "Bổ sung Danh mục chi tiết theo mã số HS của hàng hóa xuất khẩu, nhập khẩu quy định tại một số Thông tư của Bộ Công Thương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/139689/noi-dung.html",
+      "sha256": "449109a1528a304255701784f6504e71e3477987f1136b9ffa51c15abfd19e74",
+      "bytes": 59407,
+      "content_type": "text/html"
+    }
+  ]
+}

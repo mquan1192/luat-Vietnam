@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "66664",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=66664",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0005ea1e98fef7b07098827b0a28536b0c6812cc9e583ba6777985a7a49fdb93",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/12/2014",
+    "Ngày hiệu lực": "01/03/2015",
+    "Người ký": "Nguyễn Thanh Long",
+    "Số, ký hiệu": "51/2014/TT-BYT",
+    "Trích yếu": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức năng của Trung tâm y tế dự phòng tỉnh, thành phố trực thuộc Trung ương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/66664/noi-dung.html",
+      "sha256": "0005ea1e98fef7b07098827b0a28536b0c6812cc9e583ba6777985a7a49fdb93",
+      "bytes": 22690,
+      "content_type": "text/html"
+    }
+  ]
+}

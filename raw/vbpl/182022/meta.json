@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "182022",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=182022",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b6a342c118cbe93f3cde32ee1e4756e22d042bff0567ef9808ca8c2904a05eef",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/01/2005",
+    "Người ký": "Đỗ Quang Trung, Nguyễn Thị Hằng, Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "10/2005/TTLT-BNV-BLĐTBXH-BTC",
+    "Trích yếu": "Liên tịch của Bộ Nội vụ - Bộ Lao động - Thương binh và Xã hội - Bộ Tài chính hướng dẫn thực hiện chế độ phụ cấp thu hút"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/182022/noi-dung.html",
+      "sha256": "b6a342c118cbe93f3cde32ee1e4756e22d042bff0567ef9808ca8c2904a05eef",
+      "bytes": 17553,
+      "content_type": "text/html"
+    }
+  ]
+}

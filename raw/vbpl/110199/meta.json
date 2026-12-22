@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110199",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110199",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c13e298f913849d6b905da81d98584a8c238b4831092839b6bb6e9d46e507e49",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/03/2004",
+    "Ngày hiệu lực": "17/04/2005",
+    "Người ký": "Huỳnh Thị Nhân",
+    "Số, ký hiệu": "22 /2004/TT-BTC",
+    "Trích yếu": "Hướng dẫn quản lý và sử dụng kinh phí đào tạo bồi dưỡng cán bộ Hợp tác xã giai đoạn 2004-2005"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110199/noi-dung.html",
+      "sha256": "c13e298f913849d6b905da81d98584a8c238b4831092839b6bb6e9d46e507e49",
+      "bytes": 22823,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6825",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6825",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "073e5fedfa29e0d5575e98ec349578c89ddb25dcb9f3e5e70eca0eb4fd8bd017",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/10/1999",
+    "Ngày hiệu lực": "29/10/1999",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "32/1999/CT-TTg",
+    "Trích yếu": "Về cải tiến nội dung, phương thức, nâng cao hiệu quả, triệt để thực hành tiết kiệm trong việc tổ chức các cuộc họp và hội nghị"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6825/noi-dung.html",
+      "sha256": "073e5fedfa29e0d5575e98ec349578c89ddb25dcb9f3e5e70eca0eb4fd8bd017",
+      "bytes": 12489,
+      "content_type": "text/html"
+    }
+  ]
+}

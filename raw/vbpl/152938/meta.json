@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "152938",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152938",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9f41666886612a0910bbade9a6d61f67f5b0c58d388eca80b2f02a37ab3d6ff1",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/02/2022",
+    "Ngày hiệu lực": "15/04/2022",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "19/2022/NĐ-CP",
+    "Trích yếu": "Quy định biện pháp thi hành chế độ, chính sách đối với quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng chuyển ngành, công nhân và viên chức quốc phòng thôi việc theo quy định của Luật Quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/152938/noi-dung.html",
+      "sha256": "9f41666886612a0910bbade9a6d61f67f5b0c58d388eca80b2f02a37ab3d6ff1",
+      "bytes": 31652,
+      "content_type": "text/html"
+    }
+  ]
+}

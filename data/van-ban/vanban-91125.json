@@ -580,5 +580,12 @@
       "so_ky_hieu": "31/2007/NĐ-CP",
       "id": "vanban-20860"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2013-12-31",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "23715"
+  }
 }

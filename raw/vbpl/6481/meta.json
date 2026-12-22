@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6481",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6481",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1ac9083f52f857a925ffa57cf7a8085df22c67d1d582febbc5d82a4771b45da7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/12/1999",
+    "Ngày hiệu lực": "12/10/1999",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "150/1999/TT-BTC",
+    "Trích yếu": "của Bộ Tài chính hướng dẫn thi hành quyết định số 195/1999/Q Đ-Ttg ngày 27/9/1999 của Thủ tướng Chính phủ về việc lập, sử dụng và quản lý quỹ hỗ trợ xuất khẩu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6481/noi-dung.html",
+      "sha256": "1ac9083f52f857a925ffa57cf7a8085df22c67d1d582febbc5d82a4771b45da7",
+      "bytes": 44751,
+      "content_type": "text/html"
+    }
+  ]
+}

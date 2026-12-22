@@ -25,11 +25,16 @@ pub struct Stats {
 pub enum Can {
     Pdf,
     Word,
+    /// Ảnh scan (.tif, .jpg, .png) hoặc trang HTML.
+    Khac,
 }
 
 /// Ghi chú do `build::extract` viết khi thiếu bước OCR hoặc chuyển đổi.
 pub fn can_tai(ghi_chu: &str) -> Option<Can> {
-    if ghi_chu.contains("chưa nhận dạng chữ") {
+    if ghi_chu.contains("Chưa có file gốc") || ghi_chu.contains("bản ảnh scan, chưa nhận dạng")
+    {
+        Some(Can::Khac)
+    } else if ghi_chu.contains("chưa nhận dạng chữ") {
         Some(Can::Pdf)
     } else if ghi_chu.contains("chưa chuyển đổi") {
         Some(Can::Word)
@@ -43,6 +48,10 @@ fn hop_loai(name: &str, can: Can) -> bool {
     match can {
         Can::Pdf => l.ends_with(".pdf"),
         Can::Word => l.ends_with(".doc") || l.ends_with(".rtf"),
+        Can::Khac => {
+            crate::ocr::la_anh(&l)
+                || ((l.ends_with(".html") || l.ends_with(".htm")) && !l.starts_with("noi-dung"))
+        }
     }
 }
 
@@ -60,6 +69,29 @@ fn ghi_chu(store: &Store, m: &RawMeta) -> Option<String> {
     .and_then(|v| v["ghi_chu"].as_str().map(String::from))
 }
 
+/// Mã văn bản đang có trong danh mục. Bản trùng số hiệu đã bị nguồn ưu tiên hơn thay thế không nằm ở
+/// đây, nên không cần tải lại và nhận dạng. None khi chưa có danh mục nào.
+fn trong_danh_muc(store: &Store) -> Option<std::collections::HashSet<String>> {
+    let mut ids = None;
+    for p in ["data/catalog.json", "goi/data/catalog.json"] {
+        let Some(v) = std::fs::read(store.root.join(p))
+            .ok()
+            .and_then(|b| serde_json::from_slice::<serde_json::Value>(&b).ok())
+        else {
+            continue;
+        };
+        ids.get_or_insert_with(std::collections::HashSet::new)
+            .extend(
+                v["van_ban"]
+                    .as_array()
+                    .into_iter()
+                    .flatten()
+                    .filter_map(|x| x["id"].as_str().map(String::from)),
+            );
+    }
+    ids
+}
+
 /// `chi`: chỉ tải một loại (PDF chờ OCR, hoặc .doc/.rtf chờ chuyển); None = cả hai.
 pub fn run(
     f: &mut Fetcher,
@@ -68,7 +100,14 @@ pub fn run(
     limit: Option<usize>,
 ) -> Result<Stats> {
     let mut st = Stats::default();
+    let dang_dung = trong_danh_muc(store);
     for mut m in store.all_raw()? {
+        if dang_dung
+            .as_ref()
+            .is_some_and(|s| !s.contains(&format!("{}-{}", m.source, m.id)))
+        {
+            continue;
+        }
         let Some(can) = ghi_chu(store, &m).as_deref().and_then(can_tai) else {
             continue;
         };

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9b8adda0-7e62-11f1-9c26-91051af51cab",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0dc423e6c1d20fb2725e095f2b10e921d2301d838276cbc2f2d56262d9317c88",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/09/2025",
+    "Ngày hiệu lực": "11/09/2025",
+    "Người ký": "Trần Hồng Hà",
+    "Số, ký hiệu": "243/2025/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết một số điều của Luật Đầu tư theo phương thức đối tác công tư"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9b8adda0-7e62-11f1-9c26-91051af51cab/noi-dung.html",
+      "sha256": "0dc423e6c1d20fb2725e095f2b10e921d2301d838276cbc2f2d56262d9317c88",
+      "bytes": 1535471,
+      "content_type": "text/html"
+    }
+  ]
+}

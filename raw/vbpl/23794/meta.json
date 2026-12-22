@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23794",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23794",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "cc941e26847d4d05b4ba8b68acce77078581a3e3003c9d15a14fbcb8a1c173a8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/11/2009",
+    "Ngày hiệu lực": "01/01/2010",
+    "Người ký": "Nguyễn Mạnh Hiển",
+    "Số, ký hiệu": "23/2009/TT-BTNMT",
+    "Trích yếu": "Quy định về Định mức kinh tế - kỹ thuật kiểm tra nghiệm thu sản phẩm đo đạc bản đồ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23794/noi-dung.html",
+      "sha256": "cc941e26847d4d05b4ba8b68acce77078581a3e3003c9d15a14fbcb8a1c173a8",
+      "bytes": 6686,
+      "content_type": "text/html"
+    }
+  ]
+}

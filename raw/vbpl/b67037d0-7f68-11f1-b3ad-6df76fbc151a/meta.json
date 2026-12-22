@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "b67037d0-7f68-11f1-b3ad-6df76fbc151a",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e1f1078ca25fc93b4d3cab2edf95ce541e9ba3e8bc30a3ad58b158214c2a39c9",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/05/2026",
+    "Ngày hiệu lực": "20/07/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "27/2026/NQ-CP",
+    "Trích yếu": ", về việc kết thúc hoạt động và giải thể Quỹ Hỗ trợ Phụ nữ nghèo"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/b67037d0-7f68-11f1-b3ad-6df76fbc151a/noi-dung.html",
+      "sha256": "e1f1078ca25fc93b4d3cab2edf95ce541e9ba3e8bc30a3ad58b158214c2a39c9",
+      "bytes": 13058,
+      "content_type": "text/html"
+    }
+  ]
+}

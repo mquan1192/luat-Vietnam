@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107515",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107515",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "671820ad89cc5506f83dfdedb3ea85080bb7d3f7c890dda40eb1de14f816f7b7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/09/1998",
+    "Ngày hiệu lực": "17/09/1998",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "127/1998/TT/BTC",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ thuế nhập khẩu đối với số phụ tùng, chi tiết dự phòng nhập khẩu cùng bộ linh kiện SKD, CKD, IKD để phục vụ sản xuất"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107515/noi-dung.html",
+      "sha256": "671820ad89cc5506f83dfdedb3ea85080bb7d3f7c890dda40eb1de14f816f7b7",
+      "bytes": 8278,
+      "content_type": "text/html"
+    }
+  ]
+}

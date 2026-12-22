@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "144038",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=144038",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8179524ab2083d5b56ae8fc0292fea97715419f86f6681a1311c93c7fb4b2ea8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/10/2018",
+    "Ngày hiệu lực": "15/12/2018",
+    "Người ký": "Lê Quân",
+    "Số, ký hiệu": "19/2018/TT-BLĐTBXh",
+    "Trích yếu": "Hướng dẫn xây dựng văn bản thỏa thuận tham gia chương trình hưu trí bổ sung tự nguyện tại doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/144038/noi-dung.html",
+      "sha256": "8179524ab2083d5b56ae8fc0292fea97715419f86f6681a1311c93c7fb4b2ea8",
+      "bytes": 31067,
+      "content_type": "text/html"
+    }
+  ]
+}

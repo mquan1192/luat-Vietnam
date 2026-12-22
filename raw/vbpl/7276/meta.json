@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7276",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7276",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9b3ce8b6a3d2da71e5a8f3f300fccae9d45377656ab19d9a735f0bbb544ccab9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công nghiệp",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/02/1999",
+    "Ngày hiệu lực": "11/02/1999",
+    "Người ký": "Đặng Vũ Chư",
+    "Số, ký hiệu": "02/1999/CT-BCN",
+    "Trích yếu": "Về việc thực hiện tiết kiệm điện trong sản xuất và sinh hoạt mùa khô 1999"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7276/noi-dung.html",
+      "sha256": "9b3ce8b6a3d2da71e5a8f3f300fccae9d45377656ab19d9a735f0bbb544ccab9",
+      "bytes": 8826,
+      "content_type": "text/html"
+    }
+  ]
+}

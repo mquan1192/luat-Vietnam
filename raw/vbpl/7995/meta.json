@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7995",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7995",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "35413254b3d396e27d2897c212a7571c78bfe68a98a6170138c1d9e7b30cc3af",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/01/1998",
+    "Ngày hiệu lực": "06/02/1998",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "08/1998/NĐ-CP",
+    "Trích yếu": "Ban hành Quy chế thành lập Hiệp hội Doanh nghiệp nước ngoài tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7995/noi-dung.html",
+      "sha256": "35413254b3d396e27d2897c212a7571c78bfe68a98a6170138c1d9e7b30cc3af",
+      "bytes": 27379,
+      "content_type": "text/html"
+    }
+  ]
+}

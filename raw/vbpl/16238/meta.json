@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16238",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16238",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "728345743e91a6eba6ec264ff2f114906993d4c7868edd804e9b7156df911d2e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ, Uỷ ban Trung ương Mặt trận Tổ quốc Việt Nam",
+    "Loại văn bản": "Nghị quyết liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/04/2006",
+    "Ngày hiệu lực": "16/05/2006",
+    "Người ký": "Phan Văn Khải, Phạm Thế Duyệt",
+    "Số, ký hiệu": "05/2006/NQLT/CP-UBTWMTTQVN",
+    "Trích yếu": "Về việc ban hành Quy chế \"Mặt trận Tổ quốc Việt Nam giám sát cán bộ, công chức, đảng viên ở khu dân cư\""
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16238/noi-dung.html",
+      "sha256": "728345743e91a6eba6ec264ff2f114906993d4c7868edd804e9b7156df911d2e",
+      "bytes": 5954,
+      "content_type": "text/html"
+    }
+  ]
+}

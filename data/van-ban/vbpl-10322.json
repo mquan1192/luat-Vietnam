@@ -1,0 +1,76 @@
+{
+  "id": "vbpl-10322",
+  "so_ky_hieu": "48/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1994-06-08",
+  "ngay_hieu_luc": "1994-06-08",
+  "trich_yeu": "Về việc thành lập thị trấn Xuân An, huyện Nghi Xuân và sáp nhập thôn Mai Hồ vào thị trấn Đức Thọ, tỉnh Hà Tĩnh",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10322",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "4277fa6a1d0b96b304ee004f9eba20b4ba3af967bfb0b14a85c9e68e9ef4896a",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/10322/noi-dung.html",
+        "sha256": "4277fa6a1d0b96b304ee004f9eba20b4ba3af967bfb0b14a85c9e68e9ef4896a",
+        "bytes": 7429,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/48-cp-1994.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 48/CP",
+        "Hà Nội, ngày 08 tháng 06 năm 1994",
+        "NGHỊ ĐỊNH",
+        "Về việc thành lập thị trấn Xuân An huyện Nginh Xuân và sát nhập thôn Mai Hồ vào thị trấn Đức Thọ tỉnh Hà Tĩnh.",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Theo đề nghị của Uỷ ban nhân dân tỉnh Hà Tĩnh và Ban Tổ chức - Cán bộ Chính phủ;",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Thành lập thị trấn Xuân An, Huyện Nghi Xuân và sát nhập thôn Mai Hồ vào thị trấn Đức Thọ, Huyện Đức Thọ thuộc tỉnh Hà Tĩnh như sau:",
+        "1. Thành lập thị trấn Xuân An trên cơ sở xã Xuân An",
+        "Thị trấn Xuân An có diện tích tự nhiên 1.046 hecta với 8.660 nhân khẩu.",
+        "Địa giới thị trấn Xuân An: Phía Đông giáp xã Xuân Giang; phía Tây giáp xã Xuân Hồng; phía Nam giáp xã Xân Viên và xã Xuân Hồng; phía Bắc giáp thành phố Vinh, tỉnh Nghệ An.",
+        "2. Sát nhập thôn Mai Hồ thuộc xã Đức Yên có diện tích tự nhiên 197 hécta với 1.730 nhân khẩu vào thị trấn Đức Thọ.",
+        "Sau khi sát nhập thôn Mai Hồ vào thị trấn Đức Thọ, thị trấn Đức Thọ có diện tích tự nhiên 312,03 hécta với 6.164 nhân khẩu.",
+        "Địa giới thị trấn Đức Thọ: Phía Đông giáp xã Đức Yên; phía Tây giáp xã Tùng ảnh; phía Nam giáp xã Tùng ảnh và xã Đức Yên; phía Bắc giáp xã Liên Minh và xã Trường Sơn.",
+        "3. Xã Đức Yên sau khi điều chỉnh địa giới còn lại diện tích tự nhiên 308,9 hecta với 3.066 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Uỷ ban nhân dân tỉnh Hà Tĩnh và Ban Tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này./ .",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "10322"
+  }
+}

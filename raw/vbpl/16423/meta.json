@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16423",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16423",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5b4d6b1259ab90bcf36e4cb1e7632cac689465eec2c1be5f26f39e4f0cf545bd",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/01/2006",
+    "Ngày hiệu lực": "07/04/2006",
+    "Người ký": "Nguyễn Văn Hiện",
+    "Số, ký hiệu": "01/2006/CT-CA",
+    "Trích yếu": "Về việc triển khai, tổ chức thực hiện các nhiệm vụ trọng tâm công tác của ngành Tòa án nhân dân năm 2006"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16423/noi-dung.html",
+      "sha256": "5b4d6b1259ab90bcf36e4cb1e7632cac689465eec2c1be5f26f39e4f0cf545bd",
+      "bytes": 20984,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "179367",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=179367",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d3258b4eeaba49205862d95bc5b40372387de3a1c11269d2df3eb6738dc4c802",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Dân tộc và Tôn giáo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Nông Thị Hà",
+    "Số, ký hiệu": "07/2025/TT-BDTTG",
+    "Trích yếu": "quy định chế độ báo cáo thống kê công tác dân tộc, tín ngưỡng, tôn giáo"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/179367/noi-dung.html",
+      "sha256": "d3258b4eeaba49205862d95bc5b40372387de3a1c11269d2df3eb6738dc4c802",
+      "bytes": 22130,
+      "content_type": "text/html"
+    }
+  ]
+}

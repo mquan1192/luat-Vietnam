@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6634",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6634",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "67c20ab237f04a4da71d00497d61f5fba574b7669375c47de8c0b7331e97aaa8",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/10/1999",
+    "Ngày hiệu lực": "15/10/1999",
+    "Người ký": "Phạm Gia Khiêm",
+    "Số, ký hiệu": "29/1999/CT-TTg",
+    "Trích yếu": "Về việc phát huy vai trò của Hội Khuyến học Việt Nam trong phát triển sự nghiệp giáo dục"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6634/noi-dung.html",
+      "sha256": "67c20ab237f04a4da71d00497d61f5fba574b7669375c47de8c0b7331e97aaa8",
+      "bytes": 7414,
+      "content_type": "text/html"
+    }
+  ]
+}

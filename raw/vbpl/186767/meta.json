@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "186767",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=186767",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "147fbadb951607d9cc006e36ba88a4fa6a68593b685b70231fb38576bcacb0b5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/01/2026",
+    "Ngày hiệu lực": "28/01/2026",
+    "Người ký": "Mai Lương Khôi",
+    "Số, ký hiệu": "02/2026/TT-BTP",
+    "Trích yếu": "Quy định phân cấp thẩm quyền của Bộ trưởng Bộ Tư pháp quản lý trong các lĩnh vực ngân sách, tài sản công, đầu tư xây dựng và đầu tư ứng dụng công nghệ thông tin"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/186767/noi-dung.html",
+      "sha256": "147fbadb951607d9cc006e36ba88a4fa6a68593b685b70231fb38576bcacb0b5",
+      "bytes": 57494,
+      "content_type": "text/html"
+    }
+  ]
+}

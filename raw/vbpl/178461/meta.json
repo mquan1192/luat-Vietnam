@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "178461",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=178461",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4b05c79fc6bf55d6ff33481b1453085c01bc893ce456ce462f5dc6ca871b218d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/06/2025",
+    "Ngày hiệu lực": "11/06/2025",
+    "Người ký": "Bùi Văn Khắng",
+    "Số, ký hiệu": "34/2025/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số Điều của Thông tư số 07/2025/TT-BTC ngày 24 tháng 01 năm 2025 của Bộ Tài chính hướng dẫn việc xác định nguồn kinh phí và việc lập dự toán, quản lý, sử dụng và quyết toán kinh phí thực hiện chính sách quy định tại Nghị định số 178/2024/NĐ-CP ngày 31 tháng 12 năm 2024 của Chính phủ về chính sách, chế độ đối với cán bộ, công chức, viên chức, người lao động và lực lượng vũ trang trong thực hiện sắp xếp tổ chức bộ máy của hệ thống chính trị"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/178461/noi-dung.html",
+      "sha256": "4b05c79fc6bf55d6ff33481b1453085c01bc893ce456ce462f5dc6ca871b218d",
+      "bytes": 86092,
+      "content_type": "text/html"
+    }
+  ]
+}

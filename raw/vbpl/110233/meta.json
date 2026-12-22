@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110233",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110233",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ea0f919629b3ede2e3098316de32708e86c7d76e6a626fa836e9be28a4ed72e1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/08/1999",
+    "Ngày hiệu lực": "23/08/1999",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "104/1999/TT-BTC",
+    "Trích yếu": "hướng dẫn cấp phát, sử dụng và quyết toán kinh phí phục vụ cuộc bầu cử đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 1999-2004"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110233/noi-dung.html",
+      "sha256": "ea0f919629b3ede2e3098316de32708e86c7d76e6a626fa836e9be28a4ed72e1",
+      "bytes": 13068,
+      "content_type": "text/html"
+    }
+  ]
+}

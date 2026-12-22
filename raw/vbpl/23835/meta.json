@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23835",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23835",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4594c379cc9fa63be6b9d7a5f91203ee782e7be0207fb0ac5c1bea99707a5726",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư, Bộ Nông nghiệp và Phát triển nông thôn, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/11/2009",
+    "Ngày hiệu lực": "25/12/2009",
+    "Người ký": "Nguyễn Công Nghiệp, Hứa Đức Nhị, Cao Viết Sinh",
+    "Số, ký hiệu": "70/2009/TTLT-BNN-KHĐT-TC",
+    "Trích yếu": "Thông tư sửa đổi và bổ sung một số điểm của Thông tư liên tịch số 58/2008/TTLT-BNN-KHĐT-TC về hướng dẫn thực hiện Quyết định số 100/2007/QĐ-TTg và Thông tư liên tịch số 02/2008/TTLT-KH-NN-TC về hướng dẫn thực hiện Quyết định 147/QĐ-TTg ngày 10/9/2007"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23835/noi-dung.html",
+      "sha256": "4594c379cc9fa63be6b9d7a5f91203ee782e7be0207fb0ac5c1bea99707a5726",
+      "bytes": 21628,
+      "content_type": "text/html"
+    }
+  ]
+}

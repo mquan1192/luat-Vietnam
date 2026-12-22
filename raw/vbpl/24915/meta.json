@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24915",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24915",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7046b4cc883d8c673e717381b05458ad29809ce3b8e543f42d7e2851e6d6222d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thông tin và Truyền thông",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/01/2010",
+    "Ngày hiệu lực": "01/03/2010",
+    "Người ký": "Lê Nam Thắng",
+    "Số, ký hiệu": "01/2010/TT-BTTTT",
+    "Trích yếu": "Về việc ban hành cước kết nối giữa mạng viễn thông vô tuyến nội thị; vô tuyến di động nội tỉnh CDMA và mạng viễn thông cố định mặt đất, mạng viễn thông cố định đường dài trong nước, mạng thông tin di động mặt đất, mạng viễn thông cố định mặt đất quốc tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24915/noi-dung.html",
+      "sha256": "7046b4cc883d8c673e717381b05458ad29809ce3b8e543f42d7e2851e6d6222d",
+      "bytes": 8099,
+      "content_type": "text/html"
+    }
+  ]
+}

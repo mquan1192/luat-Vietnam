@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16117",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16117",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "917b4f4f84bbf6e67cd61f0b87f6b5e8a8574b107c913fbb004c8662cf1ed699",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/04/2005",
+    "Ngày hiệu lực": "08/05/2005",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "25/2005/TT-BTC",
+    "Trích yếu": "Hướng dẫn việc phát hành Công trái xây dựng Tổ quốc năm 2005 - Công trái giáo dục"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16117/noi-dung.html",
+      "sha256": "917b4f4f84bbf6e67cd61f0b87f6b5e8a8574b107c913fbb004c8662cf1ed699",
+      "bytes": 49710,
+      "content_type": "text/html"
+    }
+  ]
+}

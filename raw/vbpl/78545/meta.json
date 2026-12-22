@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78545",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78545",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "abc69aeb4370cd49e06ff969c6ece94ff50324b75d7041d204a1246fac71bafd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nông nghiệp",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/06/1982",
+    "Ngày hiệu lực": "01/07/1982",
+    "Người ký": "Lê Bá Thuỷ, Trần Khải",
+    "Số, ký hiệu": "14-TT/LB",
+    "Trích yếu": "Quy định chế độ tài chính gắn thu bù chi cho các đơn vị sự nghiệp nông nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78545/noi-dung.html",
+      "sha256": "abc69aeb4370cd49e06ff969c6ece94ff50324b75d7041d204a1246fac71bafd",
+      "bytes": 33965,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "41529",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=41529",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4c26ec2652347cf3ff3f052a73a879fc92dc297bbe1de212cd0a8edcd13d9ed2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/12/2010",
+    "Ngày hiệu lực": "15/02/2011",
+    "Người ký": "Nguyễn Vinh Hiển",
+    "Số, ký hiệu": "40/2010/TT-BGDĐT",
+    "Trích yếu": "Về việc sửa đổi, bổ sung một số điều của Quy chế tổ chức và hoạt động của trung tâm học tập cộng đồng tại xã, phường, thị trấn ban hành kèm theo Quyết định số 09/2008/QĐ-BGDĐT ngày 24 tháng 3 năm 2008 của Bộ trưởng Bộ Giáo dục và Đào tạo"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/41529/noi-dung.html",
+      "sha256": "4c26ec2652347cf3ff3f052a73a879fc92dc297bbe1de212cd0a8edcd13d9ed2",
+      "bytes": 18119,
+      "content_type": "text/html"
+    }
+  ]
+}

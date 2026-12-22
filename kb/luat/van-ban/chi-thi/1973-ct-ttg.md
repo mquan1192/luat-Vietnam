@@ -23,6 +23,7 @@ tinh_trang: con_hieu_luc
 | Trích yếu | về việc tiếp tục đẩy mạnh việc học tập và làm theo tấm gương đạo đức Hồ Chí Minh. |
 | Lĩnh vực (tự phân loại) | chưa phân loại |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+| Tình trạng trên vbpl.vn (bản chụp 08/08/2026) | Còn hiệu lực |
 
 ## Nguồn
 

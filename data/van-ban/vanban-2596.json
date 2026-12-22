@@ -331,5 +331,12 @@
       "so_ky_hieu": "09/2001/NĐ-CP",
       "id": "vanban-8590"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2001-07-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "9991"
+  }
 }

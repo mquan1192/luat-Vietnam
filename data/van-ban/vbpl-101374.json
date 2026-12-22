@@ -1,0 +1,82 @@
+{
+  "id": "vbpl-101374",
+  "so_ky_hieu": "24/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2016-04-01",
+  "ngay_hieu_luc": "2016-04-01",
+  "trich_yeu": "Về việc phê duyệt thỏa thuận giữa Chính phủ nước CHXHCN Việt Nam và Chính phủ Ô-xtơ-rây-li-a về chương trình lao động kết hợp kỳ nghỉ",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=101374",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "c80200dcb840e58260d0299e7e7b37bc260344065cf2a74aa823d9283e5d6897",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/101374/noi-dung.html",
+        "sha256": "c80200dcb840e58260d0299e7e7b37bc260344065cf2a74aa823d9283e5d6897",
+        "bytes": 9394,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/24-nq-cp-2016.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 24/NQ-CP",
+        "Hà Nội, ngày 01 tháng 4 năm 2016",
+        "NGHỊ QUYẾT",
+        "VỀ VIỆC PHẤ DUYỆT THỎA THUẬN GIỮA CHÍNH PHỦ NƯỚC CỘNG HỀA XÃ HỘI CHỦ NGHĨA VIỆT NAM VÀ CHÍNH PHỦ Ô-XTƠ-RÂY-LI-A VỀ CHƯƠNG TRÈNH LAO ĐỘNG KẾT HỢP KỲ NGHỈ",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015;",
+        "Căn cứ Luật Ký kết, gia nhập và thực hiện điều ước quốc tế ngày 14 tháng 6 năm 2005;",
+        "Căn cứ Thông báo nội dung phiên họp thứ 45 của Ủy ban Thường vụ Quốc hội tại văn bản số27/TB-TTKHQ ngày 01 tháng 3 năm 2016;",
+        "Xét đề nghị của Bộ Lao động - Thương binh và Xã hội tại Tờ trình số 34/TTr-LĐTBXH ngày 17 tháng 6 năm 2015,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Đồng ý phê duyệt Thỏa thuận giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Ô-xtơ-rây-li-a về Chương trình lao động kết hợp kỳ nghỉ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Bộ Ngoại giao chủ trì, phối hợp với Bộ Lao động - Thương binh và Xã hội tiến hành các thủ tục đối ngoại cần thiết liên quan theo quy định./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "101374"
+  }
+}

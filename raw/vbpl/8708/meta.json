@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8708",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8708",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6a0799feff4855b7a4b78605196a9bdeab07e89b4839419486854feca2cc27a8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hoá và Thông tin",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/01/1997",
+    "Ngày hiệu lực": "14/01/1997",
+    "Người ký": "Võ Hồng Quang",
+    "Số, ký hiệu": "04/CT",
+    "Trích yếu": "Về chấn chỉnh công tác quản lý hoạt động quảng cáo và xử lý nghiêm những vi phạm về quảng cáo"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8708/noi-dung.html",
+      "sha256": "6a0799feff4855b7a4b78605196a9bdeab07e89b4839419486854feca2cc27a8",
+      "bytes": 20653,
+      "content_type": "text/html"
+    }
+  ]
+}

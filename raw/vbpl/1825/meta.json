@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1825",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1825",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a06376616ab26f93717fbd762431537662c265920c7ab2479a2d0fbe99c8e741",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công nghiệp nặng, Bộ Nông nghiệp và Công nghiệp thực phẩm",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/11/1990",
+    "Ngày hiệu lực": "21/11/1990",
+    "Người ký": "Lê Văn Dỹ, Ngô Thế Dân",
+    "Số, ký hiệu": "04/TT-LB",
+    "Trích yếu": "Hướng dẫn việc thực hiện QĐ 47/CT của Chủ tịch HĐBT về quản lý, sản xuất, sử dụng, kinh doanh thuốc bảo vệ thực vật"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1825/noi-dung.html",
+      "sha256": "a06376616ab26f93717fbd762431537662c265920c7ab2479a2d0fbe99c8e741",
+      "bytes": 10520,
+      "content_type": "text/html"
+    }
+  ]
+}

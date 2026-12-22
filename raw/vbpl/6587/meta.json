@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6587",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6587",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ec01027ca08de5313afce1476dde8651096fae362864b63d128d2cb1dfb805e5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/09/1999",
+    "Ngày hiệu lực": "04/09/1999",
+    "Người ký": "Lê Huy Ngọ",
+    "Số, ký hiệu": "125/1999/CT-BNN/KH",
+    "Trích yếu": "Về xây dựng kế hoạch phát triển nông nghiệp và nông thôn năm 2000"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6587/noi-dung.html",
+      "sha256": "ec01027ca08de5313afce1476dde8651096fae362864b63d128d2cb1dfb805e5",
+      "bytes": 29410,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND377336",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND377336",
+  "fetched_at": "2026-12-22T01:08:50.090027993Z",
+  "page_sha256": "9b81a86cf1c4f15951e9ecb314d87b8499f9ed3ad32974431bd5bdd7dedba219",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Kinh doanh thương mại",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "21/05/2026",
+    "Ngày công bố": "29/05/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Số, ký hiệu": "86/2026/AL",
+    "Trích yếu": "Về sự kiện pháp lý làm phát sinh căn cứ để xem xét kháng nghị theo thủ tục tái thẩm",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "86-2026-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND377336",
+      "path": "raw/anle/TAND377336/86-2026-AL.pdf",
+      "sha256": "9b81a86cf1c4f15951e9ecb314d87b8499f9ed3ad32974431bd5bdd7dedba219",
+      "bytes": 3323752,
+      "content_type": "application/pdf"
+    }
+  ]
+}

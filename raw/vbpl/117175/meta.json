@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "117175",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=117175",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4f5d74cdbcda060bbdbe3d923e42c1c084299c815f99b5dee1799fcbd7f07005",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/11/2007",
+    "Ngày hiệu lực": "21/12/2007",
+    "Người ký": "Trịnh Quân Huấn, Trần Xuân Hà",
+    "Số, ký hiệu": "12/2007/TTLT-BYT-BTC",
+    "Trích yếu": "Hướng dẫn cơ chế quản lý tài chính đối với thuốc và thiết bị y tế thuộc chương trình viện trợ khẩn cấp của tổng thống hoa kỳ (pepfar) cho phòng, chống hiv/aids"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/117175/noi-dung.html",
+      "sha256": "4f5d74cdbcda060bbdbe3d923e42c1c084299c815f99b5dee1799fcbd7f07005",
+      "bytes": 46488,
+      "content_type": "text/html"
+    }
+  ]
+}

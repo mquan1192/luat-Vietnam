@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10589",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10589",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "dfb4343e0368c6cebc51bf31e999f5e55e9b1cb3bc2c221a0f1cef344feb420f",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/10/1993",
+    "Ngày hiệu lực": "29/10/1993",
+    "Người ký": "Lê Văn Châu",
+    "Số, ký hiệu": "07/NH-TT",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định số 63/CP ngày 24/9/93 của Chính phủ về quản lý Nhà nước đối với hoạt động kinh doanh vàng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10589/noi-dung.html",
+      "sha256": "dfb4343e0368c6cebc51bf31e999f5e55e9b1cb3bc2c221a0f1cef344feb420f",
+      "bytes": 32201,
+      "content_type": "text/html"
+    }
+  ]
+}

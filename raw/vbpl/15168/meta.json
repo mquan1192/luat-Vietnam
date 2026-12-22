@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15168",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15168",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "20dad614c50113c9e82711dfb70c322521da97f0af4f01a1354df78acb5bcd4a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/09/2006",
+    "Ngày hiệu lực": "11/10/2006",
+    "Người ký": "Đàm Hữu Đắc",
+    "Số, ký hiệu": "11/2006/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn xếp hạng các cơ sở quản lý người nghiện ma tuý, người bán dâm và người sau cai nghiện ma tuý"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15168/noi-dung.html",
+      "sha256": "20dad614c50113c9e82711dfb70c322521da97f0af4f01a1354df78acb5bcd4a",
+      "bytes": 62020,
+      "content_type": "text/html"
+    }
+  ]
+}

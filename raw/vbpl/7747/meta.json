@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7747",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7747",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8930e0f58eda45f53204c4c425a19ba8e2958b6c0b990e916c9b35b0c7d5c8e4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/06/1998",
+    "Ngày hiệu lực": "18/06/1998",
+    "Người ký": "Nguyễn Minh Hiển",
+    "Số, ký hiệu": "35/1998/CT-BGD",
+    "Trích yếu": "Về việc tăng cường các biện pháp bảo đảm để các kỳ thi tiến hành nghiêm túc"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7747/noi-dung.html",
+      "sha256": "8930e0f58eda45f53204c4c425a19ba8e2958b6c0b990e916c9b35b0c7d5c8e4",
+      "bytes": 7953,
+      "content_type": "text/html"
+    }
+  ]
+}

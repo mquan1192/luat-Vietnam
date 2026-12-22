@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "173646",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=173646",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "72fc7fc934756e6f34fb48ec6636165c8acdb424e5d6a3d2d3dfa8b84aa4c83a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/07/2024",
+    "Ngày hiệu lực": "01/07/2024",
+    "Người ký": "Lê Thành Long",
+    "Số, ký hiệu": "77/2024/NĐ-C",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 75/2021/NĐ-CP ngày 24 tháng 7 năm 2021 của Chính phủ quy định mức hưởng trợ cấp, phụ cấp và các chế độ ưu đãi người có công với cách mạng đã được sửa đổi, bổ sung một số điều theo Nghị định số 55/2023/NĐ-CP ngày 21 tháng 7 năm 2023 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/173646/noi-dung.html",
+      "sha256": "72fc7fc934756e6f34fb48ec6636165c8acdb424e5d6a3d2d3dfa8b84aa4c83a",
+      "bytes": 150480,
+      "content_type": "text/html"
+    }
+  ]
+}

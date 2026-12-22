@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "171885",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=171885",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0615e82c457603ed444b8a37cb42937157d33f5f631af72925c56f20371ee1b4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/11/2024",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "Trần Văn Thuấn",
+    "Số, ký hiệu": "39/2024/TT-BYT",
+    "Trích yếu": "sửa đổi Thông tư 35/2016/TT-BYT về Danh mục và tỷ lệ, điều kiện thanh toán đối với dịch vụ kỹ thuật y tế thuộc phạm vi được hưởng của người tham gia bảo hiểm y tế do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/171885/noi-dung.html",
+      "sha256": "0615e82c457603ed444b8a37cb42937157d33f5f631af72925c56f20371ee1b4",
+      "bytes": 67184,
+      "content_type": "text/html"
+    }
+  ]
+}

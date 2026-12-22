@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND014323",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND014323",
+  "fetched_at": "2026-12-22T01:12:02.505234399Z",
+  "page_sha256": "281c05eb88e1a9061abd44941ccb74242cb7970566cba146d1ecea3a1644953e",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "14/12/2017",
+    "Ngày công bố": "15/02/2018",
+    "Ngày hiệu lực": "15/02/2018",
+    "Số, ký hiệu": "14/2017/AL",
+    "Trích yếu": "Công nhận điều kiện của hợp đồng tặng cho quyền sử dụng đất mà điều kiện đó không được ghi trong hợp đồng",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "14-2017-AL.docx",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND014323",
+      "path": "raw/anle/TAND014323/14-2017-AL.docx",
+      "sha256": "281c05eb88e1a9061abd44941ccb74242cb7970566cba146d1ecea3a1644953e",
+      "bytes": 23025,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    }
+  ]
+}

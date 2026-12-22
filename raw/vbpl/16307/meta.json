@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16307",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16307",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0e45e45b16962ad16c2a08d076cb0aeccf165b8cd0e4d9adb5463d5c9de42be5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/03/2005",
+    "Ngày hiệu lực": "25/04/2005",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "22/2005/TT-BTC",
+    "Trích yếu": "Qui định cụ thể về phụ cấp chức vụ lãnh đạo trong các tổ chức chuyên ngành thuộc Bộ Tài chính"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16307/noi-dung.html",
+      "sha256": "0e45e45b16962ad16c2a08d076cb0aeccf165b8cd0e4d9adb5463d5c9de42be5",
+      "bytes": 21968,
+      "content_type": "text/html"
+    }
+  ]
+}

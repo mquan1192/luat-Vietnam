@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10753",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10753",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d12001089bf03383361a726e3712d91ab9ca3c2986e4a76f6f2371fb1da81ad1",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/03/1993",
+    "Ngày hiệu lực": "11/03/1993",
+    "Người ký": "Phạm Hưng",
+    "Số, ký hiệu": "136-NCPL",
+    "Trích yếu": "Về việc thực hiện các Nghị quyết của Chính phủ về phòng, chống và kiểm soát ma tuý; về ngăn chặn và chống tệ nạn mại dâm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10753/noi-dung.html",
+      "sha256": "d12001089bf03383361a726e3712d91ab9ca3c2986e4a76f6f2371fb1da81ad1",
+      "bytes": 8778,
+      "content_type": "text/html"
+    }
+  ]
+}

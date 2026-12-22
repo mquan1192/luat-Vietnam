@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11712",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11712",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3c559179984d6dbecce85459b2e077f1604605063832e47a1b3ff8c809dec243",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/07/2009",
+    "Ngày hiệu lực": "31/08/2009",
+    "Người ký": "Phạm Sỹ Danh, Trần Quốc Thắng",
+    "Số, ký hiệu": "145/2009/TTLT-BTC-BKHCN",
+    "Trích yếu": "Hướng dẫn quản lý và sử dụng kinh phí xây dựng tiêu chuẩn quốc gia và quy chuẩn kỹ thuật"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11712/noi-dung.html",
+      "sha256": "3c559179984d6dbecce85459b2e077f1604605063832e47a1b3ff8c809dec243",
+      "bytes": 28577,
+      "content_type": "text/html"
+    }
+  ]
+}

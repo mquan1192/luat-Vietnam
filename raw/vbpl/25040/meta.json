@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25040",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25040",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d24da48943cf293b1153d963498afe097ce244ead15da767db5123d40f2241e7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/03/2010",
+    "Ngày hiệu lực": "15/04/2010",
+    "Người ký": "Cao Minh Quang",
+    "Số, ký hiệu": "05/2010/TT-BYT",
+    "Trích yếu": "Hướng dẫn bảo mật dữ liệu thử nghiệm trong đăng ký thuốc"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25040/noi-dung.html",
+      "sha256": "d24da48943cf293b1153d963498afe097ce244ead15da767db5123d40f2241e7",
+      "bytes": 29989,
+      "content_type": "text/html"
+    }
+  ]
+}

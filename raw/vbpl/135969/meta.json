@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "135969",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=135969",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "002b48d8f0751629e8ec990431821e171e1e548c3843f1978eabaf3659f007fc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/12/2018",
+    "Ngày hiệu lực": "09/02/2019",
+    "Người ký": "Lê Tấn Dũng",
+    "Số, ký hiệu": "37/2018/TT-BLĐTBXH",
+    "Trích yếu": "Quy định về khai báo, điều tra, thống kê và báo cáo tai nạn lao động hằng hải"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/135969/noi-dung.html",
+      "sha256": "002b48d8f0751629e8ec990431821e171e1e548c3843f1978eabaf3659f007fc",
+      "bytes": 34115,
+      "content_type": "text/html"
+    }
+  ]
+}

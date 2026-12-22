@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "127999",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=127999",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "15e10bf20eb9a6410eaa43ea3fa1827334db2100083860c9ef4593a999e7de90",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/06/2015",
+    "Ngày hiệu lực": "06/08/2015",
+    "Người ký": "Hoàng Tuấn Anh",
+    "Số, ký hiệu": "05/2015/TT-BVHTTDL",
+    "Trích yếu": "bãi bỏ Quyết định số 93/2006/QĐ-BVHTT ngày 16 tháng 11 năm 2006 của Bộ trưởng Bộ Văn hóa-Thông tin và Điểm 1.2/1/VII Điều 2 Thông tư số 07/2011/TT-BVHTTDL ngày 07 tháng 6 năm 2011 của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/127999/noi-dung.html",
+      "sha256": "15e10bf20eb9a6410eaa43ea3fa1827334db2100083860c9ef4593a999e7de90",
+      "bytes": 7170,
+      "content_type": "text/html"
+    }
+  ]
+}

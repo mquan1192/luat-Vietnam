@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11779",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11779",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "625f6b9684ed19f415d8ee140d12456c828c55794b8b0a03560b6f12a79cc1b6",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/07/2009",
+    "Ngày hiệu lực": "06/05/2009",
+    "Người ký": "Nguyễn Đồng Tiến",
+    "Số, ký hiệu": "14/2009/TT-NHNN",
+    "Trích yếu": "Quy định chi tiết thi hành việc hỗ trợ lãi suất đối với các khoản vay của người nghèo và các đối tượng chính sách khác tại Ngân hàng Chính sách xã hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11779/noi-dung.html",
+      "sha256": "625f6b9684ed19f415d8ee140d12456c828c55794b8b0a03560b6f12a79cc1b6",
+      "bytes": 21828,
+      "content_type": "text/html"
+    }
+  ]
+}

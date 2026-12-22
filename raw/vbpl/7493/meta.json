@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7493",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7493",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "414c2eb45623350a699a6ff3de23bf99a95ddeb73bf3f5de1e3d2e15e9e71453",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Ban Biên giới của Chính phủ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/09/1998",
+    "Ngày hiệu lực": "01/09/1998",
+    "Người ký": "Nguyễn Sinh Hùng, Trần Công Trục",
+    "Số, ký hiệu": "124/1998/TTLT/BTC-BBGCP",
+    "Trích yếu": "Hướng dẫn nội dung chi tiêu phục vụ công tác biên giới quốc gia tại địa phương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7493/noi-dung.html",
+      "sha256": "414c2eb45623350a699a6ff3de23bf99a95ddeb73bf3f5de1e3d2e15e9e71453",
+      "bytes": 12163,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2567",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2567",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "aee8411a87be0d9fcd689b461d5583d4046a41ac89ff22889f1b2db055760673",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/01/1987",
+    "Ngày hiệu lực": "20/01/1987",
+    "Người ký": "Phạm Hưng",
+    "Số, ký hiệu": "01/NCPL",
+    "Trích yếu": "Về việc xét xử và thi hành án đối với các khoản bồi thường, bồi hoàn, thanh toán tài sản, cấp dưỡng trong các bản án hình sự và dân sự"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2567/noi-dung.html",
+      "sha256": "aee8411a87be0d9fcd689b461d5583d4046a41ac89ff22889f1b2db055760673",
+      "bytes": 8914,
+      "content_type": "text/html"
+    }
+  ]
+}

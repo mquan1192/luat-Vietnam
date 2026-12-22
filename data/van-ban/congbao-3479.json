@@ -90,8 +90,19 @@
   "bi_tac_dong": [
     {
       "loai": "huong_dan",
+      "so_ky_hieu": "719/2014/NQ-UBTVQH13",
+      "id": "vbpl-70182"
+    },
+    {
+      "loai": "huong_dan",
       "so_ky_hieu": "719/2014/UBTVQH13",
       "id": "congbao-3480"
     }
-  ]
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "32804"
+  }
 }

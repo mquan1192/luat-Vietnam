@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15926",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15926",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a758f187579fe03f16613d86197d92b12aa38bcd17b46071eda3550facb0ea7f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/06/2006",
+    "Ngày hiệu lực": "13/07/2006",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "60/2006/NĐ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính xã, phường; thành lập phường thuộc thị xã Tân An, tỉnh Long An"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15926/noi-dung.html",
+      "sha256": "a758f187579fe03f16613d86197d92b12aa38bcd17b46071eda3550facb0ea7f",
+      "bytes": 8578,
+      "content_type": "text/html"
+    }
+  ]
+}

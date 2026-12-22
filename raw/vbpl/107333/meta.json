@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107333",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107333",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "337a5f5eb6154cbe16f839d4cd94d28bf149f6368e194a23da1cfc6b65142cc6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/12/1990",
+    "Ngày hiệu lực": "03/12/1990",
+    "Người ký": "Lý Tài Luận",
+    "Số, ký hiệu": "34 - TT/LB",
+    "Trích yếu": "hướng dẫn việc cấp tiền thưởng các Nhà gáo nhân dân, nhà giáo ưu tú"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107333/noi-dung.html",
+      "sha256": "337a5f5eb6154cbe16f839d4cd94d28bf149f6368e194a23da1cfc6b65142cc6",
+      "bytes": 5785,
+      "content_type": "text/html"
+    }
+  ]
+}

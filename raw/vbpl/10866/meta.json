@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10866",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10866",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2b5cae66478836bdb874e2964a4e2fec575cd7547a88af341ac36bcf8366e246",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/04/1992",
+    "Ngày hiệu lực": "29/04/1992",
+    "Người ký": "Nguyễn Văn Đàn",
+    "Số, ký hiệu": "06-BYT/TT",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định số 66/HĐBT ngày 2/3/1992 của HĐBT về cá nhân và nhóm kinh doanh có vốn thấp hơn vốn pháp định trong lĩnh vực sản xuất thuốc y học cổ truyền dân tộc (YHCTDT)"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10866/noi-dung.html",
+      "sha256": "2b5cae66478836bdb874e2964a4e2fec575cd7547a88af341ac36bcf8366e246",
+      "bytes": 17002,
+      "content_type": "text/html"
+    }
+  ]
+}

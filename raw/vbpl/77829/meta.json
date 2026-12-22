@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77829",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77829",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "26b842fb985e1e228465749e392f7dd0d20cc5454b6042396724a2d4c7e60259",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/07/1972",
+    "Ngày hiệu lực": "01/07/1972",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "10-TC/NT",
+    "Trích yếu": "Về chế độ đãi ngộ đối với cán bộ, thuyền viên làm nhiệm vụ vận tải đặc biệt từ Trung - quốc về ta."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77829/noi-dung.html",
+      "sha256": "26b842fb985e1e228465749e392f7dd0d20cc5454b6042396724a2d4c7e60259",
+      "bytes": 14290,
+      "content_type": "text/html"
+    }
+  ]
+}

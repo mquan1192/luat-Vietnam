@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23676",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23676",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "29f2cf1e31f909630b10bf0f8bbb34a3a062ef9fe28d437027963f2a7d2004c6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/10/2009",
+    "Ngày hiệu lực": "11/12/2009",
+    "Người ký": "Trần Xuân Hà",
+    "Số, ký hiệu": "206/2009/TT-BTC",
+    "Trích yếu": "Hướng dẫn kế toán giao dịch mua bán lại trái phiếu Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23676/noi-dung.html",
+      "sha256": "29f2cf1e31f909630b10bf0f8bbb34a3a062ef9fe28d437027963f2a7d2004c6",
+      "bytes": 24484,
+      "content_type": "text/html"
+    }
+  ]
+}

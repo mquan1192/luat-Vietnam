@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1901",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1901",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "067c3b0841e78c322b932ca22a2d83407af31147d062b604f303f767969e7400",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/11/1990",
+    "Ngày hiệu lực": "13/11/1990",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "54/TCCN",
+    "Trích yếu": "Hướng dẫn xử lý tài chính khi giải thể xí nghiệp quốc doanh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1901/noi-dung.html",
+      "sha256": "067c3b0841e78c322b932ca22a2d83407af31147d062b604f303f767969e7400",
+      "bytes": 22175,
+      "content_type": "text/html"
+    }
+  ]
+}

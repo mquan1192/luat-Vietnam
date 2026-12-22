@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6257",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6257",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5722519653063d2666259858060798c3a523121afe674e2dcec6feda3acaccbe",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/06/2000",
+    "Ngày hiệu lực": "27/06/2000",
+    "Người ký": "Phan Quang Trung",
+    "Số, ký hiệu": "06/2000/TT-BKHĐT",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 38/2000/QĐ-TTg, ngày 24/3/2000 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6257/noi-dung.html",
+      "sha256": "5722519653063d2666259858060798c3a523121afe674e2dcec6feda3acaccbe",
+      "bytes": 23378,
+      "content_type": "text/html"
+    }
+  ]
+}

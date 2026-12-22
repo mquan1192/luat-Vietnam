@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "107879",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107879",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bbc47b8a79a84fe1d98f754f874f7d37490ef69bb288f608c7a6e37b6d9b6fee",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Giao thông vận tải, Bộ Thương mại",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/12/2004",
+    "Người ký": "Trương Chí Trung, Nguyễn Tiến Sâm, Trần Đức Minh",
+    "Số, ký hiệu": "08/2004/TTLT-BTM-BTC-BGTVT",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện dịch vụ trung chuyển container tại các cảng biển Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107879/noi-dung.html",
+      "sha256": "bbc47b8a79a84fe1d98f754f874f7d37490ef69bb288f608c7a6e37b6d9b6fee",
+      "bytes": 21337,
+      "content_type": "text/html"
+    }
+  ]
+}

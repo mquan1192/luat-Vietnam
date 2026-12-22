@@ -1,0 +1,98 @@
+{
+  "id": "vbpl-7107",
+  "so_ky_hieu": "33/1999/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1999-05-11",
+  "ngay_hieu_luc": "1999-05-26",
+  "trich_yeu": "Về việc thành lập các phường và xã thuộc thị xã Bắc Giang và huyện Yên Thế, tỉnh Bắc Giang",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7107",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "c685480e094d6f794a8ed8a2eed2efebd3c0eadeb16c8642255eb8828e721e57",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/7107/noi-dung.html",
+        "sha256": "c685480e094d6f794a8ed8a2eed2efebd3c0eadeb16c8642255eb8828e721e57",
+        "bytes": 9093,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/33-1999-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 33/1999/NĐ-CP",
+        "Hà Nội, ngày 11 tháng 5 năm 1999",
+        "NGHỊ ĐỊNH CỦA CHÍNH PHỦ",
+        "Về việc thành lập các phường và xã thuộc thị xã BắcGiang",
+        "và huyện Yên Thế, tỉnh Bắc Giang",
+        "____________________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Ủy ban nhân dân tỉnh Bắc Giang và Bộ trưởng, Trưởng banBan Tổ chức - Cán bộ Chính phủ.",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay thành lập các phường và xã thuộc thị xã Bắc Giang và huyện Yên Thế, tỉnh Bắc Giang như sau:",
+        "1. Thành lập phường Thọ Xương thuộc thị xã Bắc Giang trên cơ sở 439 ha diện tích tự nhiên và 12.309 nhân khẩu của xã Thọ Xương.",
+        "Địa giới hành chính phường Thọ Xương: Đông giáp xã Xương Giang; Tây giáp xã Song Mai; Nam giáp phường Trần Phú và phường Ngô Quyền; Bắc giáp huyện Lạng Giang.",
+        "2. Thành lập xã Xương Giang thuộc thị xã Bắc Giang trên cơ sở 250 ha diện tích tự nhiên và 6.218 nhân khẩu còn lại của xã Thọ Xương.",
+        "Địa giới hành chính xã Xương Giang: Đông và Bắc giáp huyện Lạng Giang; Tây giáp phường Thọ Xương; Nam giáp xã Dĩnh Kế.",
+        "3. Thành lập phường Hoàng Văn Thụ thuộc thị xã Bắc Giang trên cơ sở 52 ha diện tích tự nhiên và 6.469 nhân khẩu của phường Lê Lợi; 115 ha diện tích tự nhiên và 2.697 nhân khẩu của xã Dĩnh Kế.",
+        "Phường Hoàng Văn Thụ có 167 ha diện tích tự nhiên và 9.166 nhân khẩu.",
+        "Địa giới hành chính phường Hoàng Văn Thụ: Đông giáp xã Dĩnh Kế; Tây giáp phường Lê Lợi; Nam giáp phường Lê Lợi và xã Dĩnh Kế; Bắc giáp phường Ngô Quyền.",
+        "Sau khi điều chỉnh địa giới hành chính:",
+        "Phường Lê Lợi có 80 ha diện tích tự nhiên và 10.031 nhân khẩu.",
+        "Xã Dĩnh Kế có 432 ha diện tích tự nhiên và 10.055 nhân khẩu.",
+        "4. Thành lập xã Đồng Tiến thuộc huyện Yên Thế, tỉnh Bắc Giang trên cơ sở 3.700 ha diện tích tự nhiên và 3.116 nhân khẩu của xã Đồng Vương.",
+        "Địa giới hành chính xã Đồng Tiến: Đông và Bắc giáp tỉnh Lạng Sơn; Tây giáp xã Canh Nậu; Nam giáp xã Đồng Vương.",
+        "Sau khi điều chỉnh địa giới hành chính xã Đồng Vương có 2.436 ha diện tích tự nhiên và 3.849 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày kể từ ngày ban hành. Mọi quy định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Uỷ ban nhân dân tỉnh Bắc Giang, Bộ trưởng, Trưởng ban Tổ chức - Cán bộ Chính phủ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "7107"
+  }
+}

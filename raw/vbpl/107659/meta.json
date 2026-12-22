@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107659",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107659",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c7f86ccab29a5ca91d4b4263923ef76681f69af0cda72e4388b3f7293234b238",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/06/2007",
+    "Ngày hiệu lực": "24/07/2007",
+    "Người ký": "Đỗ Hoàng Anh Tuấn, Đàm Hữu Đắc",
+    "Số, ký hiệu": "68/2007/TTLT-BTC-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn quản lý kinh phí thực hiện Quyết định số 65/2005/QĐ-TTg ngày 25/3/2005 của Thủ tướng Chính phủ về việc phê duyệt Đề án “Chăm sóc trẻ em mồ côi không nơi nương tựa, trẻ em bị bỏ rơi, trẻ em tàn tật nặng, trẻ em là nạn nhân của chất độc hoá học và trẻ em nhiễm HIV/AIDS dựa vào cộng đồng giai đoạn 2005-2010”"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107659/noi-dung.html",
+      "sha256": "c7f86ccab29a5ca91d4b4263923ef76681f69af0cda72e4388b3f7293234b238",
+      "bytes": 26684,
+      "content_type": "text/html"
+    }
+  ]
+}

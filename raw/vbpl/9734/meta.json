@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9734",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9734",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bbc1f9e767337dd4e0d4e381808398e816dcb05b7d5ab2650f46d60c147b075f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/07/1995",
+    "Ngày hiệu lực": "15/07/1995",
+    "Người ký": "Vũ Mộng Giao",
+    "Số, ký hiệu": "55/TC-TCT",
+    "Trích yếu": "Về việc hướng dẫn bổ sung xử lý xe hai bánh gắn máy có nguồn nhập khẩu trái phép đang lưu hành trong dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9734/noi-dung.html",
+      "sha256": "bbc1f9e767337dd4e0d4e381808398e816dcb05b7d5ab2650f46d60c147b075f",
+      "bytes": 6822,
+      "content_type": "text/html"
+    }
+  ]
+}

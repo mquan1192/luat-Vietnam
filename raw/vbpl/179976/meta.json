@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "179976",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=179976",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "cec6f16f58408075bc9015438be60a8a7e0c8c9bd4981450112dd91e6b13f457",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/07/2025",
+    "Ngày hiệu lực": "15/09/2025",
+    "Người ký": "Thượng tướng Lê Huy Vịnh",
+    "Số, ký hiệu": "81/2025/TT-BQP",
+    "Trích yếu": "Quy định quản lý, cung cấp, sử dụng ứng dụng, dịch vụ và thông tin trên mạng Internet trong Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/179976/noi-dung.html",
+      "sha256": "cec6f16f58408075bc9015438be60a8a7e0c8c9bd4981450112dd91e6b13f457",
+      "bytes": 45705,
+      "content_type": "text/html"
+    }
+  ]
+}

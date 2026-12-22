@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8653",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8653",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8f3a0b9b944aa15f4bc180b0fe6a5095edcf31b294676d20920fb8b0484b9b04",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/04/1997",
+    "Ngày hiệu lực": "01/05/1997",
+    "Người ký": "Trần Đình Hoan",
+    "Số, ký hiệu": "12/LĐTBXH-TT",
+    "Trích yếu": "Hướng dẫn việc kiến nghị điều chỉnh Danh mục các doanh nghiệp không được đình công"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8653/noi-dung.html",
+      "sha256": "8f3a0b9b944aa15f4bc180b0fe6a5095edcf31b294676d20920fb8b0484b9b04",
+      "bytes": 9631,
+      "content_type": "text/html"
+    }
+  ]
+}

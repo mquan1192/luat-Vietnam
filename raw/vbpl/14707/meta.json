@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14707",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14707",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9badeb9dd966c88dd31aa3ba77ac996028f5ee74722e652e811b11a256f879fc",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/01/2007",
+    "Ngày hiệu lực": "04/01/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "01/NĐ-CP",
+    "Trích yếu": "Về việc chuyển Tổng cục Thống kê vào Bộ Kế hoạch và Đầu tư"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14707/noi-dung.html",
+      "sha256": "9badeb9dd966c88dd31aa3ba77ac996028f5ee74722e652e811b11a256f879fc",
+      "bytes": 6730,
+      "content_type": "text/html"
+    }
+  ]
+}

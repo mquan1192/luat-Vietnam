@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108963",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108963",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6f74991d7e450e225505c19664753f6bf10ba7c875ebb31216edf640f045fa57",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/04/2002",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "37/2002/TT-BTC",
+    "Trích yếu": "sửa đổi bổ sung Thông tư số 10/2002/TT-BTC ngày 30/1/2002 của Bộ Tài chính hướng dẫn cấp phát sử dụng và quyết toán kinh phí bầu cử Ðại biểu Quốc hội khoá XI"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108963/noi-dung.html",
+      "sha256": "6f74991d7e450e225505c19664753f6bf10ba7c875ebb31216edf640f045fa57",
+      "bytes": 4666,
+      "content_type": "text/html"
+    }
+  ]
+}

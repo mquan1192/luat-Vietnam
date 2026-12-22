@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7955",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7955",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0d259dee448f277c21ae119ee6e532bae68dd4eb794612a8e107897dd65d972e",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/02/1998",
+    "Ngày hiệu lực": "24/02/1998",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "12/1998/NĐ-CP",
+    "Trích yếu": "Về việc thành lập xã Sông Cầu thuộc huyện Khánh Vĩnh, tỉnh Khánh Hoà"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7955/noi-dung.html",
+      "sha256": "0d259dee448f277c21ae119ee6e532bae68dd4eb794612a8e107897dd65d972e",
+      "bytes": 7127,
+      "content_type": "text/html"
+    }
+  ]
+}

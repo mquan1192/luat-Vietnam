@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7940",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7940",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "37cbd3de50c4d90c8ad7677090a8b7b7ae11be98b550fd5541393ab8b6f66d43",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/01/1998",
+    "Ngày hiệu lực": "24/01/1998",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "05/1998/TT-BTC",
+    "Trích yếu": "Hướng dẫn thủ tục nộp, quản lý tiền đặt cọc hoặc ký quỹ đối với giấy phép thăm dò khoáng sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7940/noi-dung.html",
+      "sha256": "37cbd3de50c4d90c8ad7677090a8b7b7ae11be98b550fd5541393ab8b6f66d43",
+      "bytes": 11635,
+      "content_type": "text/html"
+    }
+  ]
+}

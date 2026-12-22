@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22735",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22735",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f1cbaaf3a8a5dbc419e727558596eac27697d986ba40b2ee1226baf0216e373b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/01/2002",
+    "Ngày hiệu lực": "01/02/2002",
+    "Người ký": "Vũ Văn Ninh",
+    "Số, ký hiệu": "03/2002/TT-BTC",
+    "Trích yếu": "Hướng dẫn chế độ quản lý thu thuế đối với các cơ sở hoạt động khai thác thuỷ sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22735/noi-dung.html",
+      "sha256": "f1cbaaf3a8a5dbc419e727558596eac27697d986ba40b2ee1226baf0216e373b",
+      "bytes": 54051,
+      "content_type": "text/html"
+    }
+  ]
+}

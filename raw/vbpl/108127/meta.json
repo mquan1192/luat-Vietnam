@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108127",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108127",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "21cda088c6c751b7cd7ab5a6ec812bc4e37e79b9ac5d1955232390c4eff99b76",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/09/1997",
+    "Ngày hiệu lực": "11/09/1997",
+    "Người ký": "Vũ Mộng Giao",
+    "Số, ký hiệu": "63-TC/CSTC",
+    "Trích yếu": "hướng dẫn bổ sung, sửa đổi một số quy định về việc tổ chức thu và quản lý biên lai thu tiền phạt hành chính của Thông tư số 52-TC/CSTC ngày 12/9/1996"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108127/noi-dung.html",
+      "sha256": "21cda088c6c751b7cd7ab5a6ec812bc4e37e79b9ac5d1955232390c4eff99b76",
+      "bytes": 6270,
+      "content_type": "text/html"
+    }
+  ]
+}

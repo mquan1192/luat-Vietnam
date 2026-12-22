@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11878",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11878",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3aadd3fa0e0f896de3f508dc15072ee0eb25015ec241f0978cb7aebf36507af3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/06/2009",
+    "Ngày hiệu lực": "20/08/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "56/2009/NĐ-CP",
+    "Trích yếu": "Về trợ giúp phát triển doanh nghiệp nhỏ và vừa"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11878/noi-dung.html",
+      "sha256": "3aadd3fa0e0f896de3f508dc15072ee0eb25015ec241f0978cb7aebf36507af3",
+      "bytes": 49104,
+      "content_type": "text/html"
+    }
+  ]
+}

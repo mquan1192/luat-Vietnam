@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "160788",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=160788",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f279f7aec95d6bbd3b96a0b5a4e114fa0249b13029a8efda790a6279b1cf1660",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/06/2023",
+    "Ngày hiệu lực": "01/08/2023",
+    "Người ký": "Đặng Hoàng An",
+    "Số, ký hiệu": "14/2023/TT-BCT",
+    "Trích yếu": "bãi bỏ Thông tư số 43/2012/TT-BCT ngày 27 tháng 12 năm 2012 của Bộ trưởng Bộ Công Thương quy định về quản lý quy hoạch, đầu tư xây dựng dự án thủy điện và vận hành khai thác công trình thủy điện"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/160788/noi-dung.html",
+      "sha256": "f279f7aec95d6bbd3b96a0b5a4e114fa0249b13029a8efda790a6279b1cf1660",
+      "bytes": 6312,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80609",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80609",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "482e07f041d5bf3a43939b16b9a9f0eeb25f2c8936a26f0f7c640a860f7f88b3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/08/2005",
+    "Ngày hiệu lực": "10/09/2005",
+    "Người ký": "Nguyễn Sinh Hùng, Đỗ Quang Trung",
+    "Số, ký hiệu": "81/2005/TTLT-BNV-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện chuyển xếp lương cũ sang lương mới đối với một số ngạch công chức, viên chức mới được bổ sung hoặc có thay đổi về phân loại công chức, viên chức thuộc Ngành Thủy lợi, Giáo dục và đào tạo, Văn hóa - thông tin, Y tế và Quản lý thị trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80609/noi-dung.html",
+      "sha256": "482e07f041d5bf3a43939b16b9a9f0eeb25f2c8936a26f0f7c640a860f7f88b3",
+      "bytes": 162059,
+      "content_type": "text/html"
+    }
+  ]
+}

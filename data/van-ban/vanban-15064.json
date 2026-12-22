@@ -142,6 +142,18 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "26/2008/NĐ-CP",
       "id": "vanban-84587"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "26/2009/NĐ-CP",
+      "id": "vbpl-12291"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2009-01-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "16935"
+  }
 }

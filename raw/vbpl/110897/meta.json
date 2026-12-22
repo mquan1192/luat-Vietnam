@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110897",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110897",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "183d49d7c008d1178b3b28e97a7454a6f2da2d6e2f1009d1a95605d552b49586",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/08/2015",
+    "Ngày hiệu lực": "26/10/2015",
+    "Người ký": "Huỳnh Quang Hải",
+    "Số, ký hiệu": "116/2015/TT-BTC",
+    "Trích yếu": "Quy định công tác quản lý tài chính đối với việc tư vấn, xây dựng, áp dụng, duy trì và cải tiến Hệ thống quản lý chất Iượng theo Tiêu chuấn quốc gia TCVN ISO 9001:2008 vào hoạt động của các cơ quan, tổ chức thuộc hệ thống hành chính nhà nưóc"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110897/noi-dung.html",
+      "sha256": "183d49d7c008d1178b3b28e97a7454a6f2da2d6e2f1009d1a95605d552b49586",
+      "bytes": 49920,
+      "content_type": "text/html"
+    }
+  ]
+}

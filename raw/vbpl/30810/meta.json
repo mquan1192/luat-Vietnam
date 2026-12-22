@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "30810",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=30810",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5d71b494ea8af5595f1e4a8710d7947b305d87c7112fdf7c40f57b2b226235cb",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/04/1960",
+    "Ngày hiệu lực": "30/04/1960",
+    "Người ký": "Phạm Hùng",
+    "Số, ký hiệu": "96-TTg",
+    "Trích yếu": "Quy định tạm thời về quan hệ giữa tài vụ xí nghiệp công tư hợp doanh và dự toán nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/30810/noi-dung.html",
+      "sha256": "5d71b494ea8af5595f1e4a8710d7947b305d87c7112fdf7c40f57b2b226235cb",
+      "bytes": 12873,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7861",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7861",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2dc4a22113f9973e95f3a47ea7e2b2119e1a6989d8d5e8f4a788c3e8a347fb2e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Thương mại, Bộ Nội vụ, Tổng cục Hải quan",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/03/1998",
+    "Ngày hiệu lực": "01/04/1998",
+    "Người ký": "Vũ Mộng Giao, Hồ Huấn Nghiêm, Lê Thế Tiệm, Nguyễn Văn Cầm",
+    "Số, ký hiệu": "30/1998/TTLT/BTC-BTM-BNV-TCHQ",
+    "Trích yếu": "Về việc dán tem hàng nhập khẩu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7861/noi-dung.html",
+      "sha256": "2dc4a22113f9973e95f3a47ea7e2b2119e1a6989d8d5e8f4a788c3e8a347fb2e",
+      "bytes": 28114,
+      "content_type": "text/html"
+    }
+  ]
+}

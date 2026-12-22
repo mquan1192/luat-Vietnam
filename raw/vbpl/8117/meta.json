@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8117",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8117",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "023d9bff838d48e55e044f2745c03bfac42cee6fd8dbf14a8c54d741e1da5f58",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/12/1997",
+    "Ngày hiệu lực": "03/08/1998",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "91/1997/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung Thông tư số 86/1997/TT/BTC ngày 26/11/1997 của Bộ Tài chính hướng dẫn nộp thuế đối với khoản phụ thu cước viễn thông tại khách sạn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8117/noi-dung.html",
+      "sha256": "023d9bff838d48e55e044f2745c03bfac42cee6fd8dbf14a8c54d741e1da5f58",
+      "bytes": 6714,
+      "content_type": "text/html"
+    }
+  ]
+}

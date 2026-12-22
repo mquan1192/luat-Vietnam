@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "81003",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=81003",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8f8823bdaf30dfd7a2bb3780b9da77e650dbc7003aa968d2212b08b8968d5fd2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/07/2004",
+    "Ngày hiệu lực": "08/08/2004",
+    "Người ký": "Trương Chí Trung, Đặng Huỳnh Mai",
+    "Số, ký hiệu": "71/2004/TTLT-BTC-BGDĐT",
+    "Trích yếu": "Sửa đổi Thông tư liên tịch 28/2003/TTLT-BTC-BGD&amp;ĐT quy định chế độ thu và sử dụng phí dự thi, dự tuyển (lệ phí tuyển sinh) vào các cơ sở giáo dục - đào tạo thuộc hệ thống giáo dục quốc dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/81003/noi-dung.html",
+      "sha256": "8f8823bdaf30dfd7a2bb3780b9da77e650dbc7003aa968d2212b08b8968d5fd2",
+      "bytes": 9251,
+      "content_type": "text/html"
+    }
+  ]
+}

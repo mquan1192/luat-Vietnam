@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "179104",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=179104",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "dfbf8c12f228fc1cec0492c6f85ff76f0bc6d1c50e29e0865f06a90421a061ea",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/07/2025",
+    "Ngày hiệu lực": "18/08/2025",
+    "Người ký": "Bùi Văn Khắng",
+    "Số, ký hiệu": "73/2025/TT-BTC",
+    "Trích yếu": "Bãi bỏ Thông tư liên tịch số 74/2004/TTLT-BTC-BVHTT ngày 19 tháng 7 năm 2004 của Bộ Tài chính, Bộ Văn hóa Thông tin hướng dẫn hỗ trợ kinh phí hoạt động sáng tạo tác phẩm công trình văn học nghệ thuật năm 2004"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/179104/noi-dung.html",
+      "sha256": "dfbf8c12f228fc1cec0492c6f85ff76f0bc6d1c50e29e0865f06a90421a061ea",
+      "bytes": 12886,
+      "content_type": "text/html"
+    }
+  ]
+}

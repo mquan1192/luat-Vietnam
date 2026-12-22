@@ -1,0 +1,84 @@
+{
+  "id": "vbpl-12655",
+  "so_ky_hieu": "09/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2008-12-23",
+  "ngay_hieu_luc": "2009-01-18",
+  "trich_yeu": "Về việc điều chỉnh địa giới hành chính huyện Lập Thạch để thành lập huyện Sông Lô, tỉnh Vĩnh Phúc",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12655",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "bc0a7a158778ddc0bf0e9a40181945cd62e21c82e86f24b8fee5048124ab34a1",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/12655/noi-dung.html",
+        "sha256": "bc0a7a158778ddc0bf0e9a40181945cd62e21c82e86f24b8fee5048124ab34a1",
+        "bytes": 7077,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/09-nd-cp-2008.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ------ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ------------- |",
+        "| Số: 09/NĐ-CP | Hà Nội, ngày 23 tháng 12 năm 2008 |",
+        "NGHỊ ĐỊNH",
+        "VỀ VIỆC ĐIỀU CHỈNH ĐỊA GIỚI HÀNH CHÍNH HUYỆN LẬP THẠCH ĐỂ THÀNH LẬP HUYỆN SÔNG LÔ, TỈNH VĨNH PHÚC",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ và Chủ tịch Ủy ban nhân dân tỉnh Vĩnh Phúc,",
+        "NGHỊ ĐỊNH"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Điều chỉnh địa giới hành chính huyện Lập Thạch để thành lập huyện Sông Lô, tỉnh Vĩnh Phúc như sau:",
+        "Thành lập huyện Sông Lô thuộc tỉnh Vĩnh Phúc trên cơ sở điều chỉnh 15.031,77 ha diện tích tự nhiên và 93.984 nhân khẩu của huyện Lập Thạch (bao gồm toàn bộ diện tích tự nhiên và nhân khẩu của các xã: Bạch Lưu, Hải Lựu, Đôn Nhân, Quang Yên, Lãng Công, Nhân Đạo, Phương Khoan, Đồng Quế, Nhạo Sơn, Như Thuỵ, Yên Thạch, Tân Lập, Tứ Yên, Đồng Thịnh, Đức Bác, Cao Phong và thị trấn Tam Sơn).",
+        "Huyện Sông Lô có 15.031,77 ha diện tích tự nhiên và 93.984 nhân khẩu, có 17 đơn vị hành chính trực thuộc, gồm các xã: Bạch Lưu, Hải Lựu, Đôn Nhân, Quang Yên, Lãng Công, Nhân Đạo, Phương Khoan, Đồng Quế, Nhạo Sơn, Như Thuỵ, Yên Thạch, Tân Lập, Tứ Yên, Đồng Thịnh, Đức Bác, Cao Phong và thị trấn Tam Sơn.",
+        "Địa giới hành chính huyện Sông Lô: Đông giáp huyện Lập Thạch; Tây giáp huyện Phù Ninh, tỉnh Phú Thọ; Nam giáp thành phố Việt Trì, tỉnh Phú Thọ; Bắc giáp huyện Sơn Dương, tỉnh Tuyên Quang.",
+        "Sau khi điều chỉnh địa giới hành chính:",
+        "Huyện Lập Thạch còn lại 17.310,22 ha diện tích tự nhiên và 123.664 nhân khẩu, có 20 đơn vị hành chính trực thuộc, bao gồm: thị trấn Lập Thạch, thị trấn Hoa Sơn, các xã: Sơn Đông, Triệu Đề, Đình Chu, Xuân Lôi, Văn Quán, Tiên Lữ, Đồng Ích, Bàn Giản, Tử Du, Liên Hòa, Ngọc Mỹ, Xuân Hòa, Vân Trục, Liễn Sơn, Thái Hòa, Bắc Bình, Hợp Lý, Quang Sơn.",
+        "Địa giới hành chính huyện Lập Thạch: Đông giáp huyện Tam Dương và Tam Đảo tỉnh Vĩnh Phúc; Tây giáp huyện Sông Lô, tỉnh Vĩnh Phúc và thành phố Việt Trì, tỉnh Phú Thọ; Nam giáp huyện Vĩnh Tường, tỉnh Vĩnh Phúc; Bắc giáp huyện Sơn Dương, tỉnh Tuyên Quang.",
+        "Tỉnh Vĩnh Phúc có 123.176,43 ha diện tích tự nhiên và 1.059.063 nhân khẩu, có 9 đơn vị hành chính cấp huyện trực thuộc là: thành phố Vĩnh Yên; thị xã Phúc Yên; các huyện: Tam Dương, Tam Đảo, Vĩnh Tường, Yên Lạc, Bình Xuyên, Lập Thạch và Sông Lô."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Bộ trưởng Bộ Nội vụ, Chủ tịch Ủy ban nhân dân tỉnh Vĩnh Phúc và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "12655"
+  }
+}

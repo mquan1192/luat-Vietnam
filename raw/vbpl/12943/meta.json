@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12943",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12943",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d6314c670a39c85dbf22a032972447f156bbe0d3192853ba10be1ad2f8757a07",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Giáo dục và Đào tạo, Bộ Ngoại giao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/12/2007",
+    "Ngày hiệu lực": "01/01/2008",
+    "Người ký": "Trần Xuân Hà, Trần Văn Nhung, Nguyễn Phú Bình",
+    "Số, ký hiệu": "144/2007/TTLT-BTC-BGDĐT-BNG",
+    "Trích yếu": "Hướng dẫn chế độ, cấp phát và quản lý kinh phí đào tạo lưu học sinh Việt Nam ở nước ngoài bằng nguồn vốn ngân sách Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12943/noi-dung.html",
+      "sha256": "d6314c670a39c85dbf22a032972447f156bbe0d3192853ba10be1ad2f8757a07",
+      "bytes": 68498,
+      "content_type": "text/html"
+    }
+  ]
+}

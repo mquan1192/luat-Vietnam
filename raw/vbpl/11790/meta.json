@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11790",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11790",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f328a85b10be24e200145de49cfdd3cd729245470fb55386d915ac1f32bda15b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/06/2009",
+    "Ngày hiệu lực": "15/08/2009",
+    "Người ký": "Cao Lại Quang",
+    "Số, ký hiệu": "19/2009/TT-BXD",
+    "Trích yếu": "Quy định về quản lý đầu tư xây dựng trong khu công nghiệp và khu kinh tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11790/noi-dung.html",
+      "sha256": "f328a85b10be24e200145de49cfdd3cd729245470fb55386d915ac1f32bda15b",
+      "bytes": 19711,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107529",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107529",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4c15f4830586ce13bb6225e1fa4d49d96e35e479a305d5b91518274a36821c66",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Văn hoá và Thông tin",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/04/1997",
+    "Ngày hiệu lực": "18/04/1997",
+    "Người ký": "Phạm Văn Trọng, Nguyễn Trung Kiên",
+    "Số, ký hiệu": "25/TTLB",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện chính sách đặt hàng, tài trợ đối với Ðiện ảnh theo Nghị định 48/CP ngày 17/7/1995 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107529/noi-dung.html",
+      "sha256": "4c15f4830586ce13bb6225e1fa4d49d96e35e479a305d5b91518274a36821c66",
+      "bytes": 17698,
+      "content_type": "text/html"
+    }
+  ]
+}

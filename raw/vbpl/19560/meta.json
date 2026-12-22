@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19560",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19560",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "df32a8a4b2e30cb4198798041e5b876d497ae9c5ba7eb8ac3462fd1dcc46d35b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/05/2004",
+    "Ngày hiệu lực": "22/06/2004",
+    "Người ký": "Trần Ngọc Bình",
+    "Số, ký hiệu": "01/2004/TTLT-BBCVT-BTC",
+    "Trích yếu": "Hướng dẫn về trách nhiệm, quan hệ phối hợp trong công tác kiểm tra, giám sát hải quan đối với thư, bưu phẩm, bưu kiện xuất khẩu, nhập khẩu gửi qua dịch vụ bưu chính và dịch vụ chuyển phát thư."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19560/noi-dung.html",
+      "sha256": "df32a8a4b2e30cb4198798041e5b876d497ae9c5ba7eb8ac3462fd1dcc46d35b",
+      "bytes": 14819,
+      "content_type": "text/html"
+    }
+  ]
+}

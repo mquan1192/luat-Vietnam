@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "137176",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=137176",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "82adbd837d964ed51475fd467fe59be00cf16e34c62c72cdcf77c4eab521df0d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/08/2019",
+    "Ngày hiệu lực": "10/10/2019",
+    "Số, ký hiệu": "48/2019/TT-BTC",
+    "Trích yếu": "Hướng dẫn việc trích lập và xử lý các khoản dự phòng giảm giá hàng tồn kho, tổn thất các khoản đầu tư, nợ phải thu khó đòi và bảo hành sản phẩm, hàng hóa, dịch vụ, công trình xây dựng tại doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/137176/noi-dung.html",
+      "sha256": "82adbd837d964ed51475fd467fe59be00cf16e34c62c72cdcf77c4eab521df0d",
+      "bytes": 470071,
+      "content_type": "text/html"
+    }
+  ]
+}

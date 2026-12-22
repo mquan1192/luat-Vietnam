@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14426",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14426",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1cb2f8de00a2b206b320a9665b264f7d9374a8812c7210f114e31d6ac5cf1948",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/03/2007",
+    "Ngày hiệu lực": "02/05/2007",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "07/2007/CT-TTg",
+    "Trích yếu": "Về việc triển khai thi hành Luật Cư trú"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14426/noi-dung.html",
+      "sha256": "1cb2f8de00a2b206b320a9665b264f7d9374a8812c7210f114e31d6ac5cf1948",
+      "bytes": 16759,
+      "content_type": "text/html"
+    }
+  ]
+}

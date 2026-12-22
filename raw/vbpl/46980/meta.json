@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "46980",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=46980",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9e9167fd8c22e870bda3ced99ec532ebcaf1c897e93f4e673a4404c28a2e3c4c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/09/2013",
+    "Ngày hiệu lực": "15/11/2013",
+    "Người ký": "Nguyễn Thị Xuyên",
+    "Số, ký hiệu": "26/2013/TT-BYT",
+    "Trích yếu": "Hướng dẫn hoạt động truyền máu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/46980/noi-dung.html",
+      "sha256": "9e9167fd8c22e870bda3ced99ec532ebcaf1c897e93f4e673a4404c28a2e3c4c",
+      "bytes": 275460,
+      "content_type": "text/html"
+    }
+  ]
+}

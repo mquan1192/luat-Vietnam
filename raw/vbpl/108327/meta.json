@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108327",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108327",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ff3860b14e431e8c85820b50b93edd2c7d080c134deef292f81815aadf1f8e56",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/02/2011",
+    "Ngày hiệu lực": "20/04/2011",
+    "Người ký": "Trương Chí Trung, Nguyễn Ngọc Phi",
+    "Số, ký hiệu": "27/2011/TTLT-BTC-BLĐTBXH",
+    "Trích yếu": "Quy định về nội dung và mức chi xây dựng danh mục thiết bị dạy nghề trình độ sơ cấp nghề, trung cấp nghề, cao đẳng nghề"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108327/noi-dung.html",
+      "sha256": "ff3860b14e431e8c85820b50b93edd2c7d080c134deef292f81815aadf1f8e56",
+      "bytes": 67568,
+      "content_type": "text/html"
+    }
+  ]
+}

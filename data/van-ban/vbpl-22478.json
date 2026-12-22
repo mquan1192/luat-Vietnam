@@ -1,0 +1,88 @@
+{
+  "id": "vbpl-22478",
+  "so_ky_hieu": "55/2002/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2002-05-13",
+  "ngay_hieu_luc": "2002-05-13",
+  "trich_yeu": "Về việc thành lập phường, xã thuộc thị xã Bạc Liêu và huyện Vĩnh Lợi, tỉnh Bạc Liêu",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22478",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "ba773cc74e9c49feecf88405518dcb7c78806c5c6c3366589699f543bb376965",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/22478/noi-dung.html",
+        "sha256": "ba773cc74e9c49feecf88405518dcb7c78806c5c6c3366589699f543bb376965",
+        "bytes": 9492,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/55-2002-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ****** Số: 55/2002/NĐ-CP | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** Hà Nội, ngày 13 tháng 05 năm 2002 |",
+        "NGHỊ ĐỊNH",
+        "VỀ VIỆC THÀNH LẬP PHƯỜNG, XÃ THUỘC THỊ XÃ BẠC LIÊU VÀ HUYỆN VĨNH LỢI, TỈNH BẠC LIÊU",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Chủ tịch ủy ban nhân dân tỉnh Bạc Liêu và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ.",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay điều chỉnh địa giới hành chính để thành lập phường, xã thuộc thị xã Bạc Liêu và huyện Vĩnh Lợi, tỉnh Bạc Liêu như sau :",
+        "1. Thành lập phường 1 thuộc thị xã Bạc Liêu trên cơ sở 582,6 ha diện tích tự nhiên và 17.568 nhân khẩu của phường 7.",
+        "Địa giới hành chính phường 1 : Đông giáp xã Hưng Hội; Tây giáp phường 7; Nam giáp phường 3 và phường 5; Bắc giáp huyện Vĩnh Lợi.",
+        "Sau khi điều chỉnh địa giới hành chính thành lập phường 1, phường 7 còn lại 305,37 ha diện tích tự nhiên và 16.066 nhân khẩu.",
+        "2. Thành lập xã Châu Hưng A thuộc huyện Vĩnh Lợi trên cơ sở 2.959,21 ha diện tích tự nhiên và 9.680 nhân khẩu của xã Châu Hưng.",
+        "Địa giới hành chính xã Châu Hưng A : Đông giáp tỉnh Sóc Trăng; Tây giáp xã Long Thạnh; Nam giáp thị xã Bạc Liêu; Bắc giáp tỉnh Sóc Trăng.",
+        "Sau khi điều chỉnh địa giới hành chính thành lập xã Châu Hưng A, xã Châu Hưng còn lại 2.801,92 ha diện tích tự nhiên và 11.164 nhân khẩu.",
+        "3. Thành lập xã Vĩnh Hưng A thuộc huyện Vĩnh Lợi trên cơ sở 2.080,93 ha diện tích tự nhiên và 9.380 nhân khẩu của xã Vĩnh Hưng.",
+        "Địa giới hành chính xã Vĩnh Hưng A : Đông giáp xã Vĩnh Hưng; Tây giáp huyện Phước Long; Nam giáp xã Vĩnh Hưng; Bắc giáp tỉnh Sóc Trăng.",
+        "Sau khi điều chỉnh địa giới hành chính thành lập xã Vĩnh Hưng A, xã Vĩnh Hưng còn lại 2.283,07 ha diện tích tự nhiên và 9.637 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành kể từ ngày ký. Mọi quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch ủy ban nhân dân tỉnh Bạc Liêu, Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này ./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "22478"
+  }
+}

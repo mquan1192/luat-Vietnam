@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "3505",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3505",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1088dfcfef23d8def23aaba5535b4199886dacbed8cf755e6d8fbcf9a2326d2a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/11/1983",
+    "Ngày hiệu lực": "10/11/1983",
+    "Người ký": "Lê Bá Thuỷ",
+    "Số, ký hiệu": "36/TC-CĐKT",
+    "Trích yếu": "Quy định chế độ quyết toán vốn đầu tư khi công trình xây dựng cơ bản hoàn thành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/3505/noi-dung.html",
+      "sha256": "1088dfcfef23d8def23aaba5535b4199886dacbed8cf755e6d8fbcf9a2326d2a",
+      "bytes": 55764,
+      "content_type": "text/html"
+    }
+  ]
+}

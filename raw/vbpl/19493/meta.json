@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19493",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19493",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "631222106ac8d7d2df7af6fa6b62596420a9aeb545248371e600885b44995e58",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thuỷ sản",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/04/2004",
+    "Ngày hiệu lực": "29/05/2004",
+    "Người ký": "Tạ Quang Ngọc",
+    "Số, ký hiệu": "04/2004/CT-BTS",
+    "Trích yếu": "Về việc triển khai thực hiện kế hoạch sắp xếp, đổi mới doanh nghiệp nhà nước thuộc Bộ năm 2004-2005 theo tinh thần Chỉ thị 11/2004/CT-TTg ngày 30/3/2004 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19493/noi-dung.html",
+      "sha256": "631222106ac8d7d2df7af6fa6b62596420a9aeb545248371e600885b44995e58",
+      "bytes": 11107,
+      "content_type": "text/html"
+    }
+  ]
+}

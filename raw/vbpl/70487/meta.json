@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "70487",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=70487",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4c443dc9f12cd07764978bef07250c1de25926444f300d90d5e7e7e220817923",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/11/2012",
+    "Ngày hiệu lực": "28/12/2012",
+    "Người ký": "Thượng tướng Trần Đại Quang",
+    "Số, ký hiệu": "69/2012/TT-BCA",
+    "Trích yếu": "Quy định chi tiết thi hành một số điều của “Quyết định số 73/2011/QĐ-TTg ngày 28/12/2011 của Thủ tướng Chính phủ quy định một số chế độ phụ cấp đặc thù đối với công chức, viên chức, người lao động trong các cơ sở y tế công lập và chế độ phụ cấp chống dịch” trong Công an nhân dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/70487/noi-dung.html",
+      "sha256": "4c443dc9f12cd07764978bef07250c1de25926444f300d90d5e7e7e220817923",
+      "bytes": 28777,
+      "content_type": "text/html"
+    }
+  ]
+}

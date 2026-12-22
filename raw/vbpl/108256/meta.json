@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108256",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108256",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "676bc235d449e7a2ea183441c93b3098e0e84c7edefab015b5c964a276dc167f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/06/1997",
+    "Người ký": "Tào Hữu Phùng",
+    "Số, ký hiệu": "31-TC/HCSN",
+    "Trích yếu": "hướng dẫn cấp phát, sử dụng, quản lý và quyết toán kinh phí bầu cử đại biểu Quốc hội khoá X và bầu bổ sung đại biểu Hội đồng nhân dân các cấp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108256/noi-dung.html",
+      "sha256": "676bc235d449e7a2ea183441c93b3098e0e84c7edefab015b5c964a276dc167f",
+      "bytes": 12967,
+      "content_type": "text/html"
+    }
+  ]
+}

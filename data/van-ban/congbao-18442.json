@@ -8264,6 +8264,11 @@
   "bi_tac_dong": [
     {
       "loai": "huong_dan",
+      "so_ky_hieu": "01/2001/NQ-HĐTP",
+      "id": "vbpl-26862"
+    },
+    {
+      "loai": "huong_dan",
       "so_ky_hieu": "01/2010/NQ-HĐTP",
       "id": "congbao-3942"
     },
@@ -8271,6 +8276,11 @@
       "loai": "huong_dan",
       "so_ky_hieu": "01/2013/NQ-HĐTP",
       "id": "congbao-9506"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "01/2016/NQ-HĐTP",
+      "id": "vbpl-121223"
     },
     {
       "loai": "huong_dan",
@@ -8294,13 +8304,23 @@
     },
     {
       "loai": "huong_dan",
+      "so_ky_hieu": "02/2024/NQ-HĐTP",
+      "id": "vbpl-167693"
+    },
+    {
+      "loai": "huong_dan",
       "so_ky_hieu": "03/2019/NQ-HĐTP",
       "id": "congbao-29051"
     },
     {
       "loai": "huong_dan",
       "so_ky_hieu": "03/2020/NQ-HĐTP",
-      "id": "congbao-33305"
+      "id": "vbpl-147540"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "03/2024/NQ-HĐTP",
+      "id": "vbpl-170130"
     },
     {
       "loai": "huong_dan",
@@ -8311,6 +8331,16 @@
       "loai": "huong_dan",
       "so_ky_hieu": "05/2019/NQ-HĐTP",
       "id": "congbao-29459"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "06/2019/NQ-HĐTP",
+      "id": "vbpl-139108"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "07/2019/NQ-HĐTP",
+      "id": "vbpl-139102"
     },
     {
       "loai": "sua_doi",
@@ -8330,7 +8360,7 @@
     {
       "loai": "sua_doi",
       "so_ky_hieu": "144/2016/QH13",
-      "id": "congbao-19934"
+      "id": "vbpl-112004"
     },
     {
       "loai": "sua_doi",
@@ -8348,10 +8378,20 @@
       "id": "congbao-45528"
     },
     {
+      "loai": "sua_doi",
+      "so_ky_hieu": "Số: 01/2022/NQ-HĐTP",
+      "id": "vbpl-167686"
+    },
+    {
       "loai": "thay_the",
       "so_ky_hieu": "41/2017/QH14",
       "id": "congbao-24114"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het_mot_phan",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "96122"
+  }
 }

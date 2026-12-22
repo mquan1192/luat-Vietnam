@@ -1,0 +1,95 @@
+{
+  "id": "vbpl-14707",
+  "so_ky_hieu": "01/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2007-01-04",
+  "ngay_hieu_luc": "2007-01-04",
+  "trich_yeu": "Về việc chuyển Tổng cục Thống kê vào Bộ Kế hoạch và Đầu tư",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14707",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "9badeb9dd966c88dd31aa3ba77ac996028f5ee74722e652e811b11a256f879fc",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/14707/noi-dung.html",
+        "sha256": "9badeb9dd966c88dd31aa3ba77ac996028f5ee74722e652e811b11a256f879fc",
+        "bytes": 6730,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/01-nd-cp-2007.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 01/NĐ-CP",
+        "Ngày 04 tháng 01 năm 2007",
+        "NGHỊ ĐỊNH",
+        "Số 01/2007/NĐ-CP của Chính phủ về việc chuyển Tổng cục Thống kê vào Bộ",
+        "Kế hoạch và Đầu tư",
+        "______________________________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001; Để thực hiện cải cách bộ máy của Chính phủ;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ tại Tờ trình số 4572/TTr-BNV ngày 28 tháng 12 năm 2006 về việc chuyển Tổng cục Thống kê vào Bộ Kế hoạch và Đầu tư.",
+        "NGHỊ ĐỊNH"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Chuyển Tổng cục Thống kê vào Bộ Kế hoạch và Đầu tư."
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Giao Bộ trưởng Bộ Kế hoạch và Đầu tư thực hiện công tác quản lý đối với Tổng cục Thống kê.",
+        "Bộ trưởng Bộ Kế hoạch và Đầu tư trình Thủ tướng Chính phủ ban hành quyết định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Tổng cục Thống kê theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành kể từ ngày ban hành và thay thế Nghị định số 101/2003/NĐ-CP ngày 03 tháng 9 năm 2003 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Tổng cục Thống kê.",
+        "Bộ trưởng Bộ Kế hoạch và Đầu tư, Bộ trưởng Bộ Nội vụ, Tổng cục trưởng Tổng cục Thống kê và các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "101/2003/NĐ-CP",
+      "id": "vanban-12212"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "14707"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "175799",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=175799",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3eeb3e6a3c9a583763c82c9ddf3a5d0eb5cf99905cf0c3b4eea35ba3d377a585",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/02/2024",
+    "Ngày hiệu lực": "10/04/2025",
+    "Người ký": "Trần Hồng Hà",
+    "Số, ký hiệu": "34/2025/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực hàng hải"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/175799/noi-dung.html",
+      "sha256": "3eeb3e6a3c9a583763c82c9ddf3a5d0eb5cf99905cf0c3b4eea35ba3d377a585",
+      "bytes": 425132,
+      "content_type": "text/html"
+    }
+  ]
+}

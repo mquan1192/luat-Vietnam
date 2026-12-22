@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7143",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7143",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "448a0b55c201b943eee94a56afce30507054727a1344b456c5ecca45f2491ca6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/02/1999",
+    "Ngày hiệu lực": "04/02/1999",
+    "Người ký": "Nguyễn Thị Hằng",
+    "Số, ký hiệu": "11/1999/TT-BLĐTB",
+    "Trích yếu": "Hướng dẫn về việc thành lập bộ phận giúp việc Ban chỉ đạo xây dựng Quỹ \"Đền ơn đáp nghĩa\" các cấp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7143/noi-dung.html",
+      "sha256": "448a0b55c201b943eee94a56afce30507054727a1344b456c5ecca45f2491ca6",
+      "bytes": 11455,
+      "content_type": "text/html"
+    }
+  ]
+}

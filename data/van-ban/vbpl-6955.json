@@ -1,0 +1,69 @@
+{
+  "id": "vbpl-6955",
+  "so_ky_hieu": "135/1999/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1999-09-20",
+  "ngay_hieu_luc": "1999-09-20",
+  "trich_yeu": "Về việc phê chuẩn số đơn vị bầu cử, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu HĐND tỉnh của tỉnh Bình Phước nhiệm kỳ 1999 - 2004",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6955",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "4a2c50413170b5551af17f1322c49c50858b6df62743fb4c7ed3a54d8f52d449",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/6955/noi-dung.html",
+        "sha256": "4a2c50413170b5551af17f1322c49c50858b6df62743fb4c7ed3a54d8f52d449",
+        "bytes": 4141,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/135-1999-nd-cp.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 135/1999/NĐ-CP | Hà Nội, ngày 20 tháng 9 năm 1999 |",
+        "NGHỊ ĐỊNH",
+        "Phê chuẩn số đơn vị bầu cử, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu HĐND tỉnh của tỉnh Bình Phước nhiệm kỳ 1999 - 2004",
+        "CHÍNH PHỦ",
+        "Căn cứ Điều 9, Điều 10 và Điều 11 của Luật bầu cử đại biểu Hội đồng nhân dân (sửa đổi) ngày 21 tháng 6 năm 1994;",
+        "Theo đề nghị của Chủ tịch Uỷ ban nhân dân tỉnh Bình Phước và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Phê chuẩn số lượng 52 (năm mươi hai) đại biểu Hội đồng nhân dân tỉnh, 19 (mười chín) đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Bình Phước (có danh sách kèm theo)."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Chủ tịch Uỷ ban nhân dân tỉnh Bình Phước; Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ và Bộ trưởng, Chủ nhiệm Văn phòng Chính phủ chịu trách nhiệm thi hành Nghị định này.",
+        "Phan Văn Khải",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "6955"
+  }
+}

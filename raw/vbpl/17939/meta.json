@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17939",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17939",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1af90847bd43284f7a981132d4054e980b5b34bd422802efbae2e8464b52d6a3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/07/2005",
+    "Ngày hiệu lực": "13/08/2005",
+    "Người ký": "Nguyễn Hồng Quân",
+    "Số, ký hiệu": "07/2005/CT-BXD",
+    "Trích yếu": "Về việc thực hiện Nghị quyết số 41/NQ-TW của Bộ Chính trị và Quyết định số 34/2005/QĐ-TTg của Thủ tướng Chính phủ về việc ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 41/NQ-TW"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17939/noi-dung.html",
+      "sha256": "1af90847bd43284f7a981132d4054e980b5b34bd422802efbae2e8464b52d6a3",
+      "bytes": 17419,
+      "content_type": "text/html"
+    }
+  ]
+}

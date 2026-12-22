@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "144642",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=144642",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7aa288614c3a9a6141c6a07da099e7e4f96e3a4a9d3d62d7e7f0daeb43866744",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "Thượng tướng Phan Văn Giang",
+    "Số, ký hiệu": "173/2018/TT-BQP",
+    "Trích yếu": "Công bố danh mục cụ thể hàng hóa cấm xuất khẩu, cẩm nhập khẩu thuộc diện quản lý chuyên ngành của Bộ Quốc phòng theo quy định tại Nghị định số 69/2018/NĐ-CP ngày 15 tháng 5 năm 2018 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/144642/noi-dung.html",
+      "sha256": "7aa288614c3a9a6141c6a07da099e7e4f96e3a4a9d3d62d7e7f0daeb43866744",
+      "bytes": 7341,
+      "content_type": "text/html"
+    }
+  ]
+}

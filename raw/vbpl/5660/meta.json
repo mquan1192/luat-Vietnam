@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "5660",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5660",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6637f841484f6dcf31f3b416525f385a26f0020bdd2d60b079f9557cae3ef278",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học, Công nghệ và Môi trường",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/12/2000",
+    "Ngày hiệu lực": "12/12/2000",
+    "Người ký": "Bùi Mạnh Hải",
+    "Số, ký hiệu": "2426/2000/CT- BKHCNMT",
+    "Trích yếu": "Về công tác tiêu chuẩn đo lường chất lượng địa phương năm 2001"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/5660/noi-dung.html",
+      "sha256": "6637f841484f6dcf31f3b416525f385a26f0020bdd2d60b079f9557cae3ef278",
+      "bytes": 6172,
+      "content_type": "text/html"
+    }
+  ]
+}

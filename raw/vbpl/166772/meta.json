@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "166772",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=166772",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6464d2117313eb516ed70795ed73030aeda5ef1263c4b066acc1733942c01596",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/03/2024",
+    "Ngày hiệu lực": "01/07/2024",
+    "Người ký": "Võ Thành Hưng",
+    "Số, ký hiệu": "22/2024/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 202/2012/TT-BTC ngày 19/11/2012 hướng dẫn về đăng ký, quản lý và công khai danh sách kiểm toán viên hành nghề kiểm toán, Thông tư số 203/2012/TT-BTC ngày 19/11/2012 về trình tự, thủ tục cấp, quản lý, sử dụng Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kiểm toán và Thông tư số 91/2017/TT-BTC ngày 31/8/2017 quy định về việc thi, cấp, quản lý chứng chỉ kiểm toán viên và chứng chỉ kế toán viên"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/166772/noi-dung.html",
+      "sha256": "6464d2117313eb516ed70795ed73030aeda5ef1263c4b066acc1733942c01596",
+      "bytes": 11959,
+      "content_type": "text/html"
+    }
+  ]
+}

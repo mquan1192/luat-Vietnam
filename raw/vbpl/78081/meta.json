@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78081",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78081",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3d5e61dee5c9d55f36121c5cdfd30d5a6b1b75dae240b518ee62be60270ada00",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/04/1979",
+    "Ngày hiệu lực": "25/04/1979",
+    "Người ký": "Võ Trí Cao",
+    "Số, ký hiệu": "07-TC/GTTL",
+    "Trích yếu": "Hướng dẫn thêm một số điểm về nhượng bán tài sản cố định qui định trong thông tư 260-TTg ngày 20-6-1977 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78081/noi-dung.html",
+      "sha256": "3d5e61dee5c9d55f36121c5cdfd30d5a6b1b75dae240b518ee62be60270ada00",
+      "bytes": 17487,
+      "content_type": "text/html"
+    }
+  ]
+}

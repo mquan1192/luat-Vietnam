@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10345",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10345",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "48c32f7adee117880087ad3bbf00c60d25f4d369ab29603624f4877590b88829",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/04/1994",
+    "Ngày hiệu lực": "30/04/1994",
+    "Người ký": "Lê Ngọc Trọng",
+    "Số, ký hiệu": "7/BYT-TT",
+    "Trích yếu": "Hướng dẫn việc thực hiện Pháp lệnh Hành nghề y, dược tư nhân và Nghị định số 6-CP ngày 29-02-1994 của Chính phủ về cụ thể hoá một số Điều của Pháp lệnh Hành nghề y, dược tư nhân thuộc lĩnh vực hành nghề y tư nhân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10345/noi-dung.html",
+      "sha256": "48c32f7adee117880087ad3bbf00c60d25f4d369ab29603624f4877590b88829",
+      "bytes": 32712,
+      "content_type": "text/html"
+    }
+  ]
+}

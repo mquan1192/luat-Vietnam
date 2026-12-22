@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "67616",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=67616",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e87698f9ff068c2e6193c10ec2afe8b5cd57846bd0bae9ffe50401cfff1f8bb0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/04/2015",
+    "Ngày hiệu lực": "01/05/2015",
+    "Người ký": "Vũ Thị Mai",
+    "Số, ký hiệu": "59/2015/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung khoản 2 Điều 5 Thông tư số 152/2011/TT-BTC ngày 11/11/2011 hương dẫn thi hành Nghị định số 67/2011/NĐ-CP ngày 08/8/2011 của Chính phủ quy định chỉ tiết và hướng dẫn thỉ hành một số điều của Luật thuế bảo vệ môi trường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/67616/noi-dung.html",
+      "sha256": "e87698f9ff068c2e6193c10ec2afe8b5cd57846bd0bae9ffe50401cfff1f8bb0",
+      "bytes": 10443,
+      "content_type": "text/html"
+    }
+  ]
+}

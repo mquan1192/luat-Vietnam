@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12252",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12252",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "576d1e09447c9506234a33400cf795dd7eb3675029d0aa9d6f70964b2f997bb9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/03/2009",
+    "Ngày hiệu lực": "25/04/2009",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "45/2009/TT-BTC",
+    "Trích yếu": "Hướng dẫn về thuế giá trị gia tăng, thuế tài nguyên, thuế thu nhập doanh nghiệp đối với các cơ sở sản xuất thủy điện"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12252/noi-dung.html",
+      "sha256": "576d1e09447c9506234a33400cf795dd7eb3675029d0aa9d6f70964b2f997bb9",
+      "bytes": 35376,
+      "content_type": "text/html"
+    }
+  ]
+}

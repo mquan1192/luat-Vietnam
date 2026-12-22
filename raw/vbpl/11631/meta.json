@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11631",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11631",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "77944fb5013b30e2e6605c43b15a934bddb30457d365e6dfe00506cbd319743d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/08/2009",
+    "Ngày hiệu lực": "11/08/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "36/NQ-CP",
+    "Trích yếu": "Về việc điều chỉnh địa giới hành chính huyện Bến Cát, huyện Tân Uyên để mở rộng địa giới hành chính thị xã Thủ Dầu Một; thành lập phường thuộc thị xã Thủ Dầu Một, thành lập thị trấn Thái Hòa thuộc huyện Tân Uyên, tỉnh Bình Dương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11631/noi-dung.html",
+      "sha256": "77944fb5013b30e2e6605c43b15a934bddb30457d365e6dfe00506cbd319743d",
+      "bytes": 14057,
+      "content_type": "text/html"
+    }
+  ]
+}

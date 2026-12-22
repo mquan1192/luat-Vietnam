@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7104",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7104",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1a29dc5d85b9a4faff4c6408e631ca201b0f45da3c1e51158f5f299e1a76dbf4",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/06/1999",
+    "Ngày hiệu lực": "30/06/1999",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "37/1999/NĐ-CP",
+    "Trích yếu": "Về việc thành lập thị trấn huyện lỵ các huyện Hàm Thuận Bắc, Hàm Thuận Nam, Đức Linh, Tánh Linh, tỉnh Bình Thuận"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7104/noi-dung.html",
+      "sha256": "1a29dc5d85b9a4faff4c6408e631ca201b0f45da3c1e51158f5f299e1a76dbf4",
+      "bytes": 9297,
+      "content_type": "text/html"
+    }
+  ]
+}

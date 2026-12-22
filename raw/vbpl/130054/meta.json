@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "130054",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=130054",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4ce3194dfd892378d822178bab8fb1c574659eed895d3a4031acad93550b23a9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/07/2018",
+    "Ngày hiệu lực": "14/09/2018",
+    "Người ký": "Lê Thành Long",
+    "Số, ký hiệu": "11/2018/TT-BTP",
+    "Trích yếu": "Bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Tư pháp ban hành, liên tịch ban hành trong lĩnh vực bồi thường nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/130054/noi-dung.html",
+      "sha256": "4ce3194dfd892378d822178bab8fb1c574659eed895d3a4031acad93550b23a9",
+      "bytes": 8841,
+      "content_type": "text/html"
+    }
+  ]
+}

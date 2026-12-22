@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "146991",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=146991",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b5465864af9fdeb75baac53cdd805971c1f429c988de0bab3f84d635b72af3e7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "27/04/2018",
+    "Người ký": "Thượng tướng Lê Chiêm",
+    "Số, ký hiệu": "23/2018/TT-BQP",
+    "Trích yếu": "Quy định chế độ quản lý, lưu trữ, khai thác, sử dụng hồ sơ quản lý tạm giữ, tạm giam trong Quân đội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/146991/noi-dung.html",
+      "sha256": "b5465864af9fdeb75baac53cdd805971c1f429c988de0bab3f84d635b72af3e7",
+      "bytes": 33347,
+      "content_type": "text/html"
+    }
+  ]
+}

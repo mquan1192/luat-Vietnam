@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "130771",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=130771",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6a761ee2f1aa1001ac795df38e47963237c461cde973441afd9e4a512e4fd4c0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/06/2018",
+    "Ngày hiệu lực": "06/08/2018",
+    "Người ký": "Lê Quốc Doanh",
+    "Số, ký hiệu": "06/2018/TT-BNNPTN",
+    "Trích yếu": "Sửa đổi Thông tư số 48/2012/TT-BNNPTNT ngày 26/9/2012 của Bộ Nông nghiệp và Phát triển nông thôn quy định về chứng nhận sản phẩm thủy sản, trồng trọt, chăn nuôi được sản xuất, sơ chế phù hợp với Quy trình thực hành sản xuất nông nghiệp tốt"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/130771/noi-dung.html",
+      "sha256": "6a761ee2f1aa1001ac795df38e47963237c461cde973441afd9e4a512e4fd4c0",
+      "bytes": 15614,
+      "content_type": "text/html"
+    }
+  ]
+}

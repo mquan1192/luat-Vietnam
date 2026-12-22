@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75023",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75023",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "13191c433ba92a130f381ce373978741ca82ce0b5e5a066d1e6a1d1664f4ad0c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/09/1961",
+    "Ngày hiệu lực": "16/09/1961",
+    "Người ký": "Trần Dương, Trịnh Văn Bính",
+    "Số, ký hiệu": "13-TT/LB",
+    "Trích yếu": "Về việc sửa đổi một số điểm cụ thể về biện pháp trả lương hai lần"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75023/noi-dung.html",
+      "sha256": "13191c433ba92a130f381ce373978741ca82ce0b5e5a066d1e6a1d1664f4ad0c",
+      "bytes": 11555,
+      "content_type": "text/html"
+    }
+  ]
+}

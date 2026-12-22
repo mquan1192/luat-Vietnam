@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "177729",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=177729",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4e9df63abc1d3d69f78c094cfbc0e85c7dba1d7bab1f377bfbcb877281567fba",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/03/2025",
+    "Ngày hiệu lực": "22/03/2025",
+    "Người ký": "Đại tướng Phan Văn Giang",
+    "Số, ký hiệu": "18/2025/TT-BQP",
+    "Trích yếu": "Quy định phong quân hàm học viên tốt nghiệp đào tạo sĩ quan tại ngũ; thăng quân hàm sĩ quan cấp tá, cấp úy vượt bậc, trước thời hạn và nâng lương sĩ quan trước thời hạn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/177729/noi-dung.html",
+      "sha256": "4e9df63abc1d3d69f78c094cfbc0e85c7dba1d7bab1f377bfbcb877281567fba",
+      "bytes": 33361,
+      "content_type": "text/html"
+    }
+  ]
+}

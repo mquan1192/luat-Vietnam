@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND281187",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND281187",
+  "fetched_at": "2026-12-22T01:10:28.174379086Z",
+  "page_sha256": "7463663732c0717827791575e9229c4e28c650dc45ce331d779f427fa2759ff3",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "07/09/2022",
+    "Ngày công bố": "14/10/2022",
+    "Ngày hiệu lực": "14/10/2022",
+    "Số, ký hiệu": "56/2022/AL",
+    "Trích yếu": "Về việc giải quyết tranh chấp di dời mồ mả",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "56-2022-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND281187",
+      "path": "raw/anle/TAND281187/56-2022-AL.pdf",
+      "sha256": "7463663732c0717827791575e9229c4e28c650dc45ce331d779f427fa2759ff3",
+      "bytes": 281839,
+      "content_type": "application/pdf"
+    }
+  ]
+}

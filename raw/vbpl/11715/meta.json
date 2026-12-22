@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11715",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11715",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "72998709f13e5c30d3d025a4dfb310ab7aeb00173b9c29e844c6aaf5ad46c79c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/07/2009",
+    "Ngày hiệu lực": "20/09/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "63/2009/NĐ-CP",
+    "Trích yếu": "Bãi bỏ Nghị định số 30/2003/NĐ-CP ngày 01 tháng 4 năm 2003 quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của cơ quan thuộc Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11715/noi-dung.html",
+      "sha256": "72998709f13e5c30d3d025a4dfb310ab7aeb00173b9c29e844c6aaf5ad46c79c",
+      "bytes": 6654,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8018",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8018",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6c062784d46b7a0254134552bdeac39ffa5dfa6c83bbeafa14e6d5ba2fcec904",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/01/1998",
+    "Ngày hiệu lực": "22/01/1998",
+    "Người ký": "Phạm Gia Khiêm",
+    "Số, ký hiệu": "04/1998/CT-TTg",
+    "Trích yếu": "Về các biện pháp thực hiện Hiệp định giữa Chính phủ Cộng hoà xã hội chủ nghĩa Việt Nam và Chính phủ Hợp chủng quốc Hoa Kỳ về thiết lập quan hệ quyền tác giả"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8018/noi-dung.html",
+      "sha256": "6c062784d46b7a0254134552bdeac39ffa5dfa6c83bbeafa14e6d5ba2fcec904",
+      "bytes": 10009,
+      "content_type": "text/html"
+    }
+  ]
+}

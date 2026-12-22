@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "86848",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=86848",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0ca4be888955757f1468edfdc3df8d21543c72256f43c156f143dc85ca47b349",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/09/1963",
+    "Ngày hiệu lực": "15/10/1963",
+    "Người ký": "Phạm Văn Đồng",
+    "Số, ký hiệu": "96-TTg",
+    "Trích yếu": "Về việc quy định chế độ nghỉ công tác, nghỉ sản xuất cho cán bộ, công nhân, viên chức theo học các trường và lớp nghiệp vụ chuyên môn, kỹ thuật trung học và đại học tại chức"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/86848/noi-dung.html",
+      "sha256": "0ca4be888955757f1468edfdc3df8d21543c72256f43c156f143dc85ca47b349",
+      "bytes": 8899,
+      "content_type": "text/html"
+    }
+  ]
+}

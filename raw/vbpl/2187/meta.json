@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2187",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2187",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "49d6134161750aaae1c45a4824e6156761a279c931dde12a1e266b97925bc8f6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/08/1989",
+    "Ngày hiệu lực": "21/08/1989",
+    "Người ký": "Trần Hiếu",
+    "Số, ký hiệu": "13/LĐTBXH-TT",
+    "Trích yếu": "Hướng dẫn thực hiện nghĩa vụ lao động công ích"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2187/noi-dung.html",
+      "sha256": "49d6134161750aaae1c45a4824e6156761a279c931dde12a1e266b97925bc8f6",
+      "bytes": 7930,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "3514",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3514",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "cfba4b961d647338e504340661aede9e0b19b3a796337d34463ec9cdae015c44",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Ngoại thương, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/10/1983",
+    "Ngày hiệu lực": "03/10/1983",
+    "Người ký": "Nguyễn Tu, Ngô Thiết Thạch",
+    "Số, ký hiệu": "123/TTLB-NgT-TC",
+    "Trích yếu": "Hướng dẫn thi hành chế độ thưởng tiền Việt Nam khuyến khích sản xuất và giao hàng xuất khẩu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/3514/noi-dung.html",
+      "sha256": "cfba4b961d647338e504340661aede9e0b19b3a796337d34463ec9cdae015c44",
+      "bytes": 8721,
+      "content_type": "text/html"
+    }
+  ]
+}

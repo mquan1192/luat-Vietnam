@@ -1,0 +1,109 @@
+{
+  "id": "vbpl-10320",
+  "so_ky_hieu": "51/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1994-06-23",
+  "ngay_hieu_luc": "1994-06-23",
+  "trich_yeu": "Về việc điều chỉnh địa giới huyện, xã thuộc tỉnh Đồng Nai",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10320",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "f28c19ab34db5620479b964e372f9b5c55cf5edf5f9faa332185a37a8ec62086",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/10320/noi-dung.html",
+        "sha256": "f28c19ab34db5620479b964e372f9b5c55cf5edf5f9faa332185a37a8ec62086",
+        "bytes": 11486,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/51-cp-1994.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 51/CP",
+        "Hà Nội, ngày 23 tháng 6 năm 1994",
+        "NGHỊ ĐỊNH",
+        "Về việc điều chỉnh địa giới huyện, xã thuộc tỉnh Đồng Nai.",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Theo đề nghị của Chủ tịch Uỷ ban Nhân dân tỉnh Đồng Nai và Bộ trưởng, Trưởng ban Ban Tổ chức- Cán bộ Chính phủ;",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "- Điều chỉnh địa giới huyện, xã thuộc tỉnh Đồng Nai như sau:",
+      "noi_dung": [
+        "A. Chia huyện Long Thành thành hai huyện: huyện Long Thành và huyện Nhơn Trạch.",
+        "Huyện Long Thành có diện tích tự nhiên 52. 032 hécta, nhân khẩu 162.169; có 16 đơn vị hành chính như sau: xã Hoà Hưng, xã Phúc Tân, xã Tam An, xã Tam Phước, Xã Long Đức, xã Lộc An, xã Long Phước, xã An Phước, xã Bình Sơn, xã Suối Trầu, xã Cẩm Đường, xã Bàu Cạn, xã Phước Thái, xã Tân Hiệp, xã Long An và thị trấn Long Thành.",
+        "Địa giới huyện Long Thành: phía Đông giáp huyện Long Khánh; phía Tây giáp huyện Nhơn Trạch và huyện Thủ Đức, thành phố Hồ Chí Minh; phía Nam giáp huyện Châu Thành, tỉnh Bà Rịa - Vũng Tàu; phía Bắc giáp thành phố Biên Hoà và huyện Thống Nhất.",
+        "Huyện Nhơn Trạch có diện tích tự nhiên 40.146 hécta, nhân khẩu 101.882; có 11 đơn vị hành chính như sau: xã Phước Thiên, xã Phú Hội, xã Long Tân, xã Phú Thạnh, xã Đại Phước, xã Phú Hữu, xã Phước Khánh, xã Vĩnh Thanh, xã Phước An, xã Long Thọ và xã Hiệp Phước.",
+        "Địa giới huyện Nhơn Trạch: phía Đông giáp huyện Long Thành (mới); phía Tây giáp huyện Nhà Bè, thành phố Hồ Chí Minh; phía Nam giáp huyện Cần Giờ, thành phố Hồ Chí Minh và huyện Châu Thành tỉnh Bà Rịa - Vũng Tầu; phía Bắc giáp huyện Thủ Đức, thành phố Hồ Chí Minh.",
+        "B. Điều chỉnh địa giới các xã Phú Hoa, Phú Ngọc, Phú Túc và thị trấn Định Quán thuộc huyện Định Quán.",
+        "1. Chia xã Phú Hoa thành 3 xã: Phú Lợi, Phú Vinh, Phú Tân;",
+        "Xã Phú Lợi có diện tích tự nhiên 2560 hécta, nhân khẩu 10.536.",
+        "Địa giới xã Phú Lợi: phía Đông giáp xã Phú Hoà và huyện Tân Phú; phía Tây giáp xã Gia Canh và thị trấn Định Quán; phía Nam giáp xã Gia Canh; phía Bắc giáp xã Phú Vinh và xã Phú Tân.",
+        "Xã Phú Vinh có diện tích tự nhiên: 2.430 hécta, nhân khẩu 11.852.",
+        "Địa giới xã Phú Vinh: phía Đông giáp xã Phú Tân; phía Tây giáp xã Ngọc Định; phía Nam giáp xã Phú Lợi; phía Bắc giáp xã Thanh Sơn.",
+        "Xã Phú Tân có diện tích tự nhiên: 4.062 hécta, nhân khẩu 8.800.",
+        "Địa giới xã Phú Tân: phía Đông giáp huyện Tân Phú; phía Tây giáp xã Phú Vinh và xã Thanh Sơn; phía Nam giáp xã Phú Lợi; phía Bắc giáp huyện Tân Phú.",
+        "2. Chuyển giao ấp 7 có diện tích tự nhiên 1.369 hécta, nhân khẩu 2851 thuộc xã Phú Ngọc sang xã Phú Túc quản lý. Chia xã Phú Túc thành 3 xã mới: La Ngà, Túc Trưng, Phú Túc.",
+        "Xã La Ngà có diện tích tự nhiên 4.725 hécta, nhân khẩu 8.753.",
+        "Địa giới xã La Ngà: phía Đông giáp xã Phú Ngọc; phía Tây giáp xã Phú Cường và thị xã Vĩnh An; phía Nam giáp xã Túc Trưng; phía Bắc giáp xã Thanh Sơn và thị xã Vĩnh An.",
+        "Xã Túc Trưng có diện tích tự nhiên 4.790 hécta, nhân khẩu 12.568.",
+        "Địa giới xã Túc Trưng: phía Đông giáp xã Phú Ngọc; phía Tây giáp xã Phú Cường; phía Nam giáp xã Phú Túc; phía Bắc giáp xã La Ngà.",
+        "Xã Phú Túc có diện tích tự nhiên 2.890 hécta, nhân khẩu 13.900.",
+        "Địa giới xã Phú Túc: Phía Đông giáp xã Suối Nho; phía Tây giáp xã Phú Cường; Phía Nam giáp xã Suối Nho và huyện Long Khánh; phía Bắc giáp xã Túc Trưng.",
+        "3. Chia xã Phú Ngọc thành 3 xã: xã Thanh Sơn, xã Ngọc Định, xã Phú Ngọc. Chuyển giao 2.712 hécta diện tích tự nhiên và 6.434 nhân nhẩu của thị trấn Định Quán sang xã Phú Ngọc quản lý.",
+        "Xã Thanh Sơn có diện tích tự nhiên 33.050 hécta, nhân khẩu 12.498.",
+        "Địa giới xã Thanh Sơn: phía Đông giáp huyện Tân Phú, phía Tây giáp thị xã Vĩnh An; phía Nam giáp xã La Ngà và xã Ngọc Định; phía Bắc giáp huyện Tân Phú.",
+        "Xã Ngọc Định có diện tích tự nhiên 4.276 hécta, nhân khẩu 8.366.",
+        "Địa giới xã Ngọc Định: phía Đông giáp xã Phú Vinh; phía Tây giáp xã La Ngà; phía Nam giáp xã Phú Ngọc và thị trấn Định Quán; phía Bắc giáp xã Thanh Sơn.",
+        "Xã Phú Ngọc: Sau khi điều chỉnh địa giới có diện tích tự nhiên 7.198 hécta, nhân khẩu 12.761.",
+        "Địa giới xã Phú Ngọc: phía Đông giáp xã Gia Canh và thị trấn Định Quán; phía Tây giáp xã La Ngà và xã Túc Trưng; phía Nam giáp huyện Xuân Lộc; phía Bắc giáp xã Ngọc Định.",
+        "4. Chia thị trấn Định Quán thành 2 đơn vị hành chính: xã Gia Canh và thị trấn Định Quán.",
+        "Xã Gia Canh có diện tích tự nhiên 18.144 hécta, nhân khẩu 11.176.",
+        "Địa giới xã Gia Canh: phía Đông giáp huyện Đức Linh (tỉnh Bình Thuận) và xã Phú Hoà; phía Tây giáp xã Phú Ngọc; phía Nam giáp huyện Xuân Lộc; phía Bắc giáp thị trấn Định Quán.",
+        "Thị trấn Định Quán có diện tích tự nhiên 1.100 hécta, nhân khẩu 19.166.",
+        "Địa giới thị trấn Định Quán: phía Đông giáp xã Phú Vinh và xã Phú Lợi; phía Tây giáp xã Phú Ngọc, phía Nam giáp xã Gia Canh; phía Bắc giáp xã Ngọc Định.",
+        "Huyện Định Quán sau khi điều chỉnh địa giới có 14 đơn vị hành chính là các xã: Phú Lợi, Phú Vinh, Phú Tân, Gia Canh, Ngọc Định, Thanh Sơn, Phú Ngọc, La Ngà, Túc Trưng, Phú Túc, Phú Hoà, Phú Cường, Suối Nho và thị trấn Định Quán."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Nghị định này có hiệu lực thi hành từ ngày ban hành, các quy định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "- Chủ tịch Uỷ ban Nhân dân tỉnh Đồng Nai và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này.",
+        "Võ Văn Kiệt",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "10320"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "177233",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=177233",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a638505ea2803c55bcab51b6d11641f8e654536764ddcf9996f08e2b967ddcfc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/10/2017",
+    "Ngày hiệu lực": "06/12/2017",
+    "Người ký": "Thượng tướng Tô Lâm",
+    "Số, ký hiệu": "43/2017/TT-BCA",
+    "Trích yếu": "Quy định về trình tự cấp, thu hồi Giấy chứng nhận đủ điều kiện về an ninh, trật tự và sát hạch, cấp Chứng chỉ nghiệp vụ bảo vệ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/177233/noi-dung.html",
+      "sha256": "a638505ea2803c55bcab51b6d11641f8e654536764ddcf9996f08e2b967ddcfc",
+      "bytes": 50437,
+      "content_type": "text/html"
+    }
+  ]
+}

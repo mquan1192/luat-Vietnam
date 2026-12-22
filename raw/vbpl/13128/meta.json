@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "13128",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13128",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6c2845c14906c4fe0accaf884d6d48e2520861b8239ec12a908b7fa1991a22be",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Công Thương",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/11/2007",
+    "Ngày hiệu lực": "03/12/2007",
+    "Người ký": "Trần Xuân Hà, Nguyễn Thành Biên",
+    "Số, ký hiệu": "06/2007/TTLT-BCT-BTC",
+    "Trích yếu": "Thông tư hướng dẫn chế độ chi tiêu và quản lý tài chính Chương trình Thương hiệu quốc gia Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/13128/noi-dung.html",
+      "sha256": "6c2845c14906c4fe0accaf884d6d48e2520861b8239ec12a908b7fa1991a22be",
+      "bytes": 15909,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "109661",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109661",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f7be0aed829e435c12f454e84660d1d0a5dc717e9cb2e8deb3530b4f052c8da1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội, Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/04/2002",
+    "Ngày hiệu lực": "25/04/2002",
+    "Người ký": "Lê Duy Ðồng, Nguyễn Thị Kim Ngân, Phan Quang Trung",
+    "Số, ký hiệu": "06/2002/TTLT/BLÐTBXH-BTC-BKHÐT",
+    "Trích yếu": "Thông tư hướng dẫn cơ chế quản lý Quỹ quốc gia hỗ trợ việc làm và lập quỹ giải quyết việc làm địa phương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109661/noi-dung.html",
+      "sha256": "f7be0aed829e435c12f454e84660d1d0a5dc717e9cb2e8deb3530b4f052c8da1",
+      "bytes": 56060,
+      "content_type": "text/html"
+    }
+  ]
+}

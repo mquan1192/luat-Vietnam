@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "46869",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=46869",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f378d6598a1a0e213c7efcf507a074e8495549cae13321a13f58ecf2941e4522",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/03/2013",
+    "Ngày hiệu lực": "21/03/2013",
+    "Người ký": "Nguyễn Công Nghiệp",
+    "Số, ký hiệu": "33/2013/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung Điều 2 Thông tư số 187/2010/TT-BTC ngày 22/11/2010 của Bộ Tài chính quy định về cơ chế, chính sách hỗ trợ giống cây trồng, vật nuôi, thuỷ sản để khôi phục sản xuất vùng bị thiệt hại do thiên tai, dịch bệnh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/46869/noi-dung.html",
+      "sha256": "f378d6598a1a0e213c7efcf507a074e8495549cae13321a13f58ecf2941e4522",
+      "bytes": 13971,
+      "content_type": "text/html"
+    }
+  ]
+}

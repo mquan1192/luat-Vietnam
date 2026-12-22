@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25219",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25219",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f2fcd7a2e69d294393171f41c47e353761862b3be4fc89f84e27ad27468b9f5b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ, Bộ Y tế, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/03/2010",
+    "Ngày hiệu lực": "15/05/2010",
+    "Người ký": "Nguyễn Duy Thăng, Nguyễn Thị Xuyên, Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "06/2010/TTLT-BYT-BNV-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định số 64/2009/NĐ-CP ngày 30 tháng 7 năm 2009 của Chính phủ về chính sách đối với cán bộ, viên chức y tế công tác ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25219/noi-dung.html",
+      "sha256": "f2fcd7a2e69d294393171f41c47e353761862b3be4fc89f84e27ad27468b9f5b",
+      "bytes": 55120,
+      "content_type": "text/html"
+    }
+  ]
+}

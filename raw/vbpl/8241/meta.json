@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8241",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8241",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9a3b83b3bdae59b287a7276b811ff14cac530b70e1b652c5f41f171f65ad2301",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học, Công nghệ và Môi trường, Bộ Xây dựng",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/10/1997",
+    "Ngày hiệu lực": "01/11/1997",
+    "Người ký": "Chu Tuấn Nhạ, Nguyễn Mạnh Kiểm",
+    "Số, ký hiệu": "1590/1997/TTLT/BKHCNMT-BXD",
+    "Trích yếu": "Hướng dẫn thi hành Chỉ thị số 199/TTg ngày 3/4/97 của Thủ tướng Chính phủ về các biện pháp cấp bách trong quản lý chất thải rắn ở các đô thị và khu công nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8241/noi-dung.html",
+      "sha256": "9a3b83b3bdae59b287a7276b811ff14cac530b70e1b652c5f41f171f65ad2301",
+      "bytes": 18121,
+      "content_type": "text/html"
+    }
+  ]
+}

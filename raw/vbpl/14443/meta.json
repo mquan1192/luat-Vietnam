@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14443",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14443",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "92ecf4182764433e9339f4cb960a9162a07a95be5ff30fada7eea4dcc8cd17cc",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/04/2007",
+    "Ngày hiệu lực": "09/05/2007",
+    "Người ký": "Nguyễn Phú Trọng",
+    "Số, ký hiệu": "77/2007/QH11",
+    "Trích yếu": "Về phương án quy hoạch, xây dựng nhà Quốc hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14443/noi-dung.html",
+      "sha256": "92ecf4182764433e9339f4cb960a9162a07a95be5ff30fada7eea4dcc8cd17cc",
+      "bytes": 7168,
+      "content_type": "text/html"
+    }
+  ]
+}

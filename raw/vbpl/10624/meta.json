@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10624",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10624",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c0897cfd5998c8a6d8888faf64b2e8e5785cc9b110b6a2fcdfa3e8a76d48dda2",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/08/1993",
+    "Ngày hiệu lực": "04/08/1993",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "49/CP",
+    "Trích yếu": "Về phát triển công nghệ thông tin ở nước ta trong những năm 90"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10624/noi-dung.html",
+      "sha256": "c0897cfd5998c8a6d8888faf64b2e8e5785cc9b110b6a2fcdfa3e8a76d48dda2",
+      "bytes": 51087,
+      "content_type": "text/html"
+    }
+  ]
+}

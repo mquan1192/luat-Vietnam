@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "49978",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=49978",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "58999f60805f0b82db131b9c7ba3b217f6773d077c34d4a09d15702e14e3d4f3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính, Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/12/2005",
+    "Ngày hiệu lực": "22/12/2005",
+    "Người ký": "Trần Văn Tá, Bùi Hồng Lĩnh, Nguyễn Văn Rinh",
+    "Số, ký hiệu": "190/2005/TTLT-BQP-BLĐTBXH-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện quyết định số 92/2005/qđ-ttg ngày 29 tháng 4 năm 2005 của thủ tướng chính phủ về thực hiện chế độ đối với quân nhân là dân tộc ít người thuộc quân khu 7, quân khu 9, tham gia kháng chiến chống Mỹ, về địa phương trước ngày 10/01/1982"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/49978/noi-dung.html",
+      "sha256": "58999f60805f0b82db131b9c7ba3b217f6773d077c34d4a09d15702e14e3d4f3",
+      "bytes": 35474,
+      "content_type": "text/html"
+    }
+  ]
+}

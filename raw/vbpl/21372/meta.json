@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21372",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21372",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d9805ed395799b5b39549ac276188c74787c7a1a72930227e57fec28e1f9f4b9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/05/2003",
+    "Ngày hiệu lực": "21/06/2003",
+    "Người ký": "Đỗ Quang Trung",
+    "Số, ký hiệu": "22/2003/TT-BNV",
+    "Trích yếu": "Hướng dẫn việc bổ nhiệm và miễn nhiệm các ngạch giáo sư, phó giáo sư trong các cơ sở giáo dục đại học và sau đại học công lập"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21372/noi-dung.html",
+      "sha256": "d9805ed395799b5b39549ac276188c74787c7a1a72930227e57fec28e1f9f4b9",
+      "bytes": 27262,
+      "content_type": "text/html"
+    }
+  ]
+}

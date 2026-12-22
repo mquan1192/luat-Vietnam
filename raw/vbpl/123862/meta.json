@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "123862",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=123862",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5a0af98c50bf941abd80b91090060883bfd23064e084e792ecbd8d5ffb5ef7c1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/04/2017",
+    "Ngày hiệu lực": "26/05/2017",
+    "Người ký": "Thượng tướng Bế Xuân Trường",
+    "Số, ký hiệu": "84/2017/TT-BQP",
+    "Trích yếu": "Quy định quản lý đề tài khoa học và công nghệ trong Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/123862/noi-dung.html",
+      "sha256": "5a0af98c50bf941abd80b91090060883bfd23064e084e792ecbd8d5ffb5ef7c1",
+      "bytes": 58232,
+      "content_type": "text/html"
+    }
+  ]
+}

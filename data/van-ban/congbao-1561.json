@@ -940,10 +940,25 @@
       "id": "congbao-28622"
     },
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "25/2019/NĐ-CP.",
+      "id": "vbpl-143058"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "25/2019/NĐ-CP",
       "id": "congbao-28622"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "25/2019/NĐ-CP.",
+      "id": "vbpl-143058"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het_mot_phan",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "26239"
+  }
 }

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21651",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21651",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6454760eedf5f42a591a4915156dac7c714250d0a6e3e2ab81359e644f4d559c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nông nghiệp và Phát triển nông thôn, Bộ Thuỷ sản",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/03/2003",
+    "Ngày hiệu lực": "01/04/2003",
+    "Người ký": "Trương Chí Trung, Bùi Bá Bổng, Nguyễn Thị Hồng Minh",
+    "Số, ký hiệu": "17/2003/TTLT/BTC-BNN-BTS",
+    "Trích yếu": "Hướng dẫn việc kiểm tra, giám sát hàng hoá xuất khẩu, nhập khẩu thuộc diện kiểm dịch động vật, kiểm dịch thực vật, kiểm dịch thuỷ sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21651/noi-dung.html",
+      "sha256": "6454760eedf5f42a591a4915156dac7c714250d0a6e3e2ab81359e644f4d559c",
+      "bytes": 18887,
+      "content_type": "text/html"
+    }
+  ]
+}

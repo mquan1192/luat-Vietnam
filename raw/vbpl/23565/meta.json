@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23565",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23565",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "583f19c002aeead5f016654cf69eaec700b22715a09f16d226dc4cd2bc5aea81",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/03/2001",
+    "Ngày hiệu lực": "24/03/2001",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "02/2001/CT-TTg",
+    "Trích yếu": "Về triển khai \"Năm xã hội tình nguyện vì trẻ em đặc biệt khó khăn\" 2001 - 2002"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23565/noi-dung.html",
+      "sha256": "583f19c002aeead5f016654cf69eaec700b22715a09f16d226dc4cd2bc5aea81",
+      "bytes": 9022,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "vbpl-8718",
+  "so_ky_hieu": "13/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1997-02-18",
+  "ngay_hieu_luc": "1997-03-06",
+  "trich_yeu": "Về việc thành lập thị trấn huyện lỵ huyện Thuận Thanh, tỉnh Bắc Ninh",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8718",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "7d636c2e62ce3ddb229098a0fc1b1d30b689abcab2b9b15f04606a29a41dfeaf",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/8718/noi-dung.html",
+        "sha256": "7d636c2e62ce3ddb229098a0fc1b1d30b689abcab2b9b15f04606a29a41dfeaf",
+        "bytes": 5585,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/13-cp-1997.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "| Số: 13-CP | Hà Nội, ngày 18 tháng 2 năm 1997 |",
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 13-CP NGÀY 18 THÁNG 02 NĂM 1997 VỀ VIỆC THÀNH LẬP THỊ TRẤN",
+        "HUYỆN LỴ HUYỆN THUẬN THÀNH,TỈNH BẮC NINH",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Uỷ ban nhân dân tỉnh Bắc Ninh và Bộ trưởng, Trưởng Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH :"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Nay thành lập thị trấn Hồ thuộc huyện Thuận Thành, tỉnh Bắc Ninh trên cơ sở 261,45 ha diện tích tự nhiên và 4.988 nhân khẩu của xã Song Hồ; 223,36 ha diện tích tự nhiên và 3.009 nhân khẩu của xã Gia Đông.",
+        "Thị trấn Hồ có diện tích tự nhiên 484,81 ha và 7.997 nhân khẩu.",
+        "Địa giới hành chính thị trấn Hồ: Đông giáp xã Hoài Thượng và xã An Bình; Tây giáp xã Song Hồ; Nam giáp xã Gia Đông, xã Trạm Lộ; Bắc giáp xã Tân Chi.",
+        "Sau khi điều chỉnh địa giới:",
+        "- Xã Song Hồ có 375,80 ha diện tích tự nhiên và 6.106 nhân khẩu.",
+        "- Xã Gia Đông có 881,33 ha diện tích tự nhiên và 7.689 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Nghị định này có hiệu lực sau 15 ngày kể từ ngày ký. Mọi quy định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "- Chủ tịch Uỷ ban nhân dân tỉnh Bắc Ninh và Bộ trưởng, Trưởng Ban Tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Võ Văn Kiệt",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "8718"
+  }
+}

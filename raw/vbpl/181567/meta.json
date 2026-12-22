@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "181567",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=181567",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "17b24f126ea54c2dd27ac72df51f95c10494dd0a54f6a191cae69be6baef97d9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/12/2020",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "Trần Tuấn Anh",
+    "Số, ký hiệu": "47/2020/TT-BCT",
+    "Trích yếu": "Ban hành Quy chuẩn kỹ thuật quốc gia về chất lượng tiền chất thuốc nổ sử dụng để sản xuất vật liệu nổ công nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/181567/noi-dung.html",
+      "sha256": "17b24f126ea54c2dd27ac72df51f95c10494dd0a54f6a191cae69be6baef97d9",
+      "bytes": 8977,
+      "content_type": "text/html"
+    }
+  ]
+}

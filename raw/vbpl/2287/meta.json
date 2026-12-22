@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2287",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2287",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6efcc81e0f981121ccd2e4d5253bf4510e67bcb966e24d8f38c525aff3d85ed3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/02/1989",
+    "Ngày hiệu lực": "28/02/1989",
+    "Người ký": "Phạm Sĩ Liêm",
+    "Số, ký hiệu": "39/BXD-XDCB-ĐT",
+    "Trích yếu": "Hướng dẫn thi hành Quyết định số 162-HĐBT ngày 18-10-1988 của Hội đồng Bộ trưởng về một số chính sách dân số và kế hoạch hoá gia đình"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2287/noi-dung.html",
+      "sha256": "6efcc81e0f981121ccd2e4d5253bf4510e67bcb966e24d8f38c525aff3d85ed3",
+      "bytes": 7201,
+      "content_type": "text/html"
+    }
+  ]
+}

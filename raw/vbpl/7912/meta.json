@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7912",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7912",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5d145030a3bcebd0410ab664554f2bd136801d505341ad650d3596cfc9b8b2fa",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng, Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/01/1998",
+    "Ngày hiệu lực": "22/02/1998",
+    "Người ký": "Nguyễn Trọng Xuyên, Đào Đình Bình",
+    "Số, ký hiệu": "17/1998/TTLT/BQP-BGTVT",
+    "Trích yếu": "Hướng dẫn thi hành Nghị định 39/CP của Chính phủ về bảo đảm trật tự an toàn giao thông đường sắt đối với quân đội."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7912/noi-dung.html",
+      "sha256": "5d145030a3bcebd0410ab664554f2bd136801d505341ad650d3596cfc9b8b2fa",
+      "bytes": 13158,
+      "content_type": "text/html"
+    }
+  ]
+}

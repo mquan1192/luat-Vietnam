@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "87819",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=87819",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ae9c82d2344b1941cd310bde7d33e2ee76c0925057b458071386db42f04d4e4d",
+  "attrs": {
+    "Cơ quan ban hành": "Thanh tra Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/05/2010",
+    "Ngày hiệu lực": "25/05/2010",
+    "Người ký": "Trần Văn Truyền",
+    "Số, ký hiệu": "1304/2010/CT-TTCP",
+    "Trích yếu": "Về việc tăng cường công tác tiếp dân, xử lý đơn thư và giải quyết khiếu nại, tố cáo phục vụ đại hội đảng các cấp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/87819/noi-dung.html",
+      "sha256": "ae9c82d2344b1941cd310bde7d33e2ee76c0925057b458071386db42f04d4e4d",
+      "bytes": 8485,
+      "content_type": "text/html"
+    }
+  ]
+}

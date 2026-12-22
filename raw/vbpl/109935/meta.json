@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "109935",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109935",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d48e52e8e19d8a86dd6b16f779e0fd01e45dc21a2faa089946fff68ad966cad1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/09/2002",
+    "Ngày hiệu lực": "10/09/2002",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "04/2002/CT-BTC",
+    "Trích yếu": "của bộ trưởng bộ tài chính Về việc tiếp tục ổn định, xây dựng, phát triển ngành Hải quan và thực hiện thắng lợi Chương trình công tác của ngành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109935/noi-dung.html",
+      "sha256": "d48e52e8e19d8a86dd6b16f779e0fd01e45dc21a2faa089946fff68ad966cad1",
+      "bytes": 18427,
+      "content_type": "text/html"
+    }
+  ]
+}

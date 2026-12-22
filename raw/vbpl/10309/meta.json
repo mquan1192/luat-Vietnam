@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10309",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10309",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c2dc2618b8a3a10e6a2c12315770a5fc66b50e2e9e3be407fa9257e3fb5bf3b0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/07/1994",
+    "Ngày hiệu lực": "11/07/1994",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "68-CP",
+    "Trích yếu": "Về việc thành lập huyện Tân Phước thuộc tỉnh Tiền Giang"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10309/noi-dung.html",
+      "sha256": "c2dc2618b8a3a10e6a2c12315770a5fc66b50e2e9e3be407fa9257e3fb5bf3b0",
+      "bytes": 13549,
+      "content_type": "text/html"
+    }
+  ]
+}

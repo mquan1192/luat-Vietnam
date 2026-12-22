@@ -1,0 +1,62 @@
+{
+  "id": "vbpl-6634",
+  "so_ky_hieu": "29/1999/CT-TTg",
+  "loai": "Chỉ thị",
+  "co_quan": "Thủ tướng Chính phủ",
+  "ngay_ban_hanh": "1999-10-15",
+  "ngay_hieu_luc": "1999-10-15",
+  "trich_yeu": "Về việc phát huy vai trò của Hội Khuyến học Việt Nam trong phát triển sự nghiệp giáo dục",
+  "nguoi_ky": "Phạm Gia Khiêm",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6634",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "67c20ab237f04a4da71d00497d61f5fba574b7669375c47de8c0b7331e97aaa8",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/6634/noi-dung.html",
+        "sha256": "67c20ab237f04a4da71d00497d61f5fba574b7669375c47de8c0b7331e97aaa8",
+        "bytes": 7414,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/chi-thi/29-1999-ct-ttg.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| THỦ TƯỚNG CHÍNH PHỦ | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "| Số: 29/1999/CT-TTg | Hà Nội, ngày 15 tháng 10 năm 1999 |",
+        "CHỈ THỊ",
+        "Về việc phát huy vai trò của Hội khuyến học Việt Nam",
+        "trong phát triển sự nghiệp giáo dục",
+        "Để quán triệt Chỉ thị số 50/CT-TW ngày 24 tháng 8 năm 1999 của Bộ Chính trị về việc tăng cường sự lãnh đạo của Đảng đối với Hội Khuyến học Việt Nam, Thủ tướng Chính phủ yêu cầu các Bộ và ngành hữu quan, Uỷ ban nhân dân các cấp thực hiện các việc sau đây:",
+        "1. Ban Tổ chức - Cán bộ Chính phủ, các cấp chính quyền địa phương theo thẩm quyền được pháp luật quy định xem xét và tạo điều kiện hỗ trợ cần thiết cho Hội Khuyến học Việt Nam hoạt động nhằm góp phần đẩy mạnh sự nghiệp giáo dục, đặc biệt ở những địa phương mà hoạt động giáo dục còn gặp nhiều khó khăn.",
+        "2. Các cơ quan thông tin báo chí từ Trung ương đến địa phương phối hợp với Hội Khuyến học Việt Nam trong việc tuyên truyền chủ trương, chính sách phát triển giáo dục của Đảng và Nhà nước, về Luật Giáo dục, về những điển hình tiên tiến trong phong trào khuyến học, nhằm từng bước hình thành một \"xã hội học tập\", đưa sự nghiệp giáo dục lên ngang tầm đòi hỏi của công nghiệp hoá và hiện đại hoá đất nước.",
+        "3. Bộ Giáo dục và Đào tạo cùng các ngành hữu quan (Kế hoạch và Đầu tư, Tài chính, Lao động - Thương binh và Xã hội, Quốc phòng....) có kế hoạch và các hình thức phối hợp thích hợp để Hội đóng góp tích cực vào việc phát triển giáo dục, đặc biệt là tham gia vào việc xoá mù chữ và phổ cập giáo dục tiểu học cho các vùng sâu, vùng xa, miền núi, biên giới và hải đảo.",
+        "4. Bộ Giáo dục và Đào tạo, Bộ Khoa học - Công nghệ và Môi trường cần chủ động tạo điều kiện để Hội làm tốt chức năng tham gia tư vấn trong xây dựng các chủ trương, chính sách liên quan đến giáo dục.",
+        "5. Bộ Tài chính, Bộ Kế hoạch và Đầu tư, Bộ Ngoại giao, Ban Tổ chức - Cán bộ Chính phủ, Uỷ ban về người Việt Nam ở nước ngoài, Liên hiệp các tổ chức hữu nghị Việt Nam..., Uỷ ban nhân dân các cấp tạo điều kiện để Quỹ Khuyến học của Hội Khuyến học Việt Nam hoạt động theo đúng tôn chỉ, mục đích của Quỹ và các quy định của Nhà nước về hoạt động Quỹ xã hội.",
+        "6. Hàng năm Bộ Giáo dục và Đào tạo và Trung ương Hội Khuyến học Việt Nam có kế hoạch phối hợp hành động nhằm thực hiện tốt nhiệm vụ năm học góp phần phát triển nền giáo dục, đào tạo của đất nước.",
+        "KT. THỦ TƯỚNG CHÍNH PHỦ",
+        "PHÓ THỦ TƯỚNG",
+        "(Đã ký)",
+        "Phạm Gia Khiêm"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "6634"
+  }
+}

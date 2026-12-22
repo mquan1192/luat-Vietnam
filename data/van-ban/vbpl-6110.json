@@ -1,0 +1,95 @@
+{
+  "id": "vbpl-6110",
+  "so_ky_hieu": "41/2000/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2000-08-29",
+  "ngay_hieu_luc": "2000-09-13",
+  "trich_yeu": "Về việc chia tách, thành lập xã thuộc các huyện Ngọc Hiển, Đầm Dơi, Thới Bình, tỉnh Cà Mau",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6110",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "8dd9b7eaec7be2a0fbdfcfd4def1e98ed8e07c36628299751545d10bb87f1e54",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/6110/noi-dung.html",
+        "sha256": "8dd9b7eaec7be2a0fbdfcfd4def1e98ed8e07c36628299751545d10bb87f1e54",
+        "bytes": 8585,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/41-2000-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 41/2000/NĐ-CP",
+        "Hà Nội, Ngày 29 tháng 8 năm 2000",
+        "NGHỊ ĐỊNH CỦA CHÍNH PHỦ",
+        "Về việc chia tách, thành lập xã thuộc các huyện Ngọc Hiển, Đầm Dơi, Thới Bình, tỉnh Cà Mau.",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Uỷ ban nhân dân tỉnh Cà Mau và Bộ trưởng, Trưởng ban Ban Tổ chứcCán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay thành lập xã thuộc các huyện Ngọc Hiển, Đầm Dơi và Thới Bình, tỉnh Cà Mau như sau:",
+        "1. Thành lập xã Tam Giang Tây thuộc huyện Ngọc Hiển trên cơ sở 9.235 ha diện tích tự nhiên và 6.672 nhân khẩu của xã Tam Giang.",
+        "Địa giới hành chính xã Tam Giang Tây: Đông giáp biển Đông; Tây giáp xã Tân Ân; Nam giáp xã Tân Ân; Bắc giáp các xã Hàng Vịnh, Hiệp Tùng và Tam Giang.",
+        "2. Thành lập xã Tam Giang Đông thuộc huyện Ngọc Hiển trên cơ sở 9.530,79 ha diện tích tự nhiên và 5.468 nhân khẩu của xã Tam Giang.",
+        "Địa giới hành chính xã Tam Giang Đông: Đông giáp biển Đông; Tây giáp xã Tam Giang; Nam giáp xã Tam Giang Tây; Bắc giáp huyện Đầm Dơi. Sau khi điều chỉnh địa giới hành chính để thành lập 2 xã Tam Giang Tây và xã Tam Giang Đông, xã Tam Giang có 9.652 ha diện tích tự nhiên và 9.398 nhân khẩu.",
+        "3. Thành lập xã Tạ An Khương Nam thuộc huyện Đầm Dơi trên cơ sở 3.124,81 ha diện tích tự nhiên và 8.657 nhân khẩu của xã Tạ An Khương. Địa giới hành chính xã Tạ An Khương Nam: Đông giáp xã Tạ An Khương Đông; Tây giáp xã Tạ An Khương; Nam giáp xã Tân Duyệt Đông; Bắc giáp xã Tạ An Khương.",
+        "4. Thành lập xã Tạ An Khương Đông thuộc huyện Đầm Dơi trên cơ sở 3.208,45 ha diện tích tự nhiên và 8.186 nhân khẩu của xã Tạ An Khương.",
+        "Địa giới hành chính xã Tạ An Khương Đông: Đông giáp xã Tân Đức; Tây giáp xã Tạ An Khương Nam; Nam giáp xã Tạ An Khương Nam; Bắc giáp thành phố Cà Mau và tỉnh Bạc Liêu.",
+        "Sau khi điều chỉnh địa giới hành chính để thành lập 2 xã Tạ An Khương Nam và Tạ An Khương Đông, xã Tạ An Khương có 3.604,4 ha diện tích tự nhiên và 9.011 nhân khẩu.",
+        "5. Thành lập xã Tân Lộc Bắc thuộc huyện Thới Bình trên cơ sở 3.709 ha diện tích tự nhiên và 10.156 nhân khẩu của xã Tân Lộc.",
+        "Địa giới hành chính xã Tân Lộc Bắc: Đông giáp xã Tân Lộc Đông; Tây giáp xã ThớiBình; Nam giáp xã Tân Lộc; Bắc giáp xã Tân Phú.",
+        "6. Thành lập xã Tân Lộc Đông thuộc huyện Thới Bình trên cơ sở 4.064 ha diện tích tự nhiên và 4.478 nhân khẩu của xã Tân Lộc.",
+        "Địa giới hành chính xã Tân Lộc Đông: Đông giáp tỉnh Bạc Liêu; Tây giáp xã Tân Lộc và Tân Lộc Bắc; Nam giáp xã Tân Lộc; Bắc giáp tỉnh Bạc Liêu.",
+        "Sau khi điều chỉnh địa giới hành chính để thành lập 2 xã Tân Lộc Bắc và Tân Lộc Đông, xã Tân Lộc có 3.420 ha diện tích tự nhiên và 10.100 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày ký. Mọi quy định trước đây trái Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Uỷ ban nhân dân tỉnh Cà Mau, Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "6110"
+  }
+}

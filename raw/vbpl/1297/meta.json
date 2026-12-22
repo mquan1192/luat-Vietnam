@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1297",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1297",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "66cda8e2fa5dbf6e3ed59e646cfc452d45ba00fc18587233e568aa96d1abee06",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/12/1963",
+    "Ngày hiệu lực": "13/12/1963",
+    "Người ký": "Phạm Văn Đồng",
+    "Số, ký hiệu": "Số hiệu: 117-TTg",
+    "Trích yếu": "Về việc bảo vệ và quản lý những sách và tài liệu văn hoá bằng chữ Hán, chữ Nôm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1297/noi-dung.html",
+      "sha256": "66cda8e2fa5dbf6e3ed59e646cfc452d45ba00fc18587233e568aa96d1abee06",
+      "bytes": 12874,
+      "content_type": "text/html"
+    }
+  ]
+}

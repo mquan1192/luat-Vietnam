@@ -1,0 +1,123 @@
+{
+  "id": "vbpl-10692",
+  "so_ky_hieu": "41-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1993-06-12",
+  "ngay_hieu_luc": "1993-06-12",
+  "trich_yeu": "Về chức năng, nhiệm vụ, quyền hạn và tổ chưc bộ máy của Uỷ ban Thanh niên Việt Nam",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10692",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "df05499da79b8a5c0715f111b136056b3f8ad3f1f02e45366f573685e1f6b964",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/10692/noi-dung.html",
+        "sha256": "df05499da79b8a5c0715f111b136056b3f8ad3f1f02e45366f573685e1f6b964",
+        "bytes": 13659,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/41-cp-1993.md",
+  "so_dieu": 7,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 41-CP",
+        "Hà Nội, ngày 12 tháng 6 năm 1993",
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 41-CP NGÀY 12-6-1993 VỀ CHỨC NĂNG, NHIỆM VỤ, QUYỀN HẠN VÀ TỔ CHỨC BỘ MÁY CỦA UỶ BAN THANH NIÊN VIỆT NAM",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Bộ trưởng chịu trách nhiệm công tác thanh niên và thể dục thể thao của Chính phủ, và Bộ trưởng, Trưởng ban Ban tổ chức - Cán bộ Chính phủ;",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "- Nay thành lập Uỷ ban Thanh niên Việt Nam thuộc Chính phủ.",
+      "noi_dung": [
+        "Uỷ ban Thanh niên Việt Nam là cơ quan tổ chức phối hợp hoạt động của các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ và các đoàn thể nhân dân để nghiên cứu, giải quyết những vấn đề về thanh niên; giúp Chính phủ quản lý Nhà nước trong lĩnh vực công tác thanh niên."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "- Uỷ ban Thanh niên Việt Nam có nhiệm vụ và quyền hạn:",
+      "noi_dung": [
+        "1. Chủ trì phối hợp với các Bộ cơ quan ngang Bộ, cơ quan thuộc Chính phủ, đoàn thể nhân dân trong việc soạn thảo trình Chính phủ chiến lược, quy hoạch chương trình, dự án, chế độ, chính sách đối với thanh niên; phối hợp giữa các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, đoàn thể nhân dân trong việc thực hiện chiến lược, quy hoạch, chương trình, dự án, chính sách, chế độ nói trên.",
+        "2. Theo dõi, hướng dẫn, đôn đốc, kiểm tra các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Uỷ ban Nhân dân các tỉnh, thành phố trực thuộc Trung ương, tổ chức xã hội, tổ chức kinh tế thực hiện những quy định của Nhà nước đối với thanh niên.",
+        "3. Phối hợp với Trung ương Đoàn Thanh niên Cộng sản Hồ Chí Minh, các Hội của thanh niên, đoàn thể nhân dân trong việc vận động, tổ chức thanh niên thực hiện các nhiệm vụ phát triển kinh tế - xã hội, bảo vệ Tổ quốc và chăm lo những lợi ích chính đáng của thanh niên."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "- Thành phần Uỷ ban thanh niên Việt Nam bao gồm:",
+      "noi_dung": [
+        "- Chủ nhiệm,",
+        "- Một Phó chủ nhiệm chuyên trách; một Phó chủ nhiệm là Bí thư thứ nhất Ban chấp hành Trung ương Đoàn Thanh niên Cộng sản Hồ Chí Minh,",
+        "- Chủ nhiệm và Phó chủ nhiệm chuyên trách do Thủ tướng Chính phủ bổ nhiệm, miễn nhiệm,",
+        "- Các uỷ viên Uỷ ban là đại diện lãnh đạo của các Bộ Giáo dục và Đào tạo, Quốc phòng, Lao động-Thương binh và Xã hội, Văn hoá - Thông tin, Tổng cục Thể dục thể thao, Hội liên hiệp phụ nữ Việt Nam và một số Uỷ viên chuyên trách.",
+        "Uỷ ban Thanh niên Việt Nam có Văn phòng Uỷ ban được tổ chức gọn nhẹ, có một số chuyên viên giúp việc.",
+        "Uỷ ban Thanh niên Việt Nam có con dấu và kinh phí riêng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "- Uỷ ban Thanh niên Việt Nam thực hiện nhiệm vụ, quyền hạn của mình thông qua hoạt động của tập thể Uỷ ban và từng thành viên trong Uỷ ban.",
+        "Chủ nhiệm Uỷ ban chịu trách nhiệm trước Thủ tướng Chính phủ về toàn bộ hoạt động của Uỷ ban.",
+        "Các Bộ, cơ quan thuộc Chính phủ, đoàn thể nhân dân có đại diện là thành viên Uỷ ban, có trách nhiệm chỉ đạo ngành và đoàn thể mình thực hiện nhiệm vụ về công tác thanh niên được Uỷ ban phân công, tạo điều kiện để các thành viên tham gia tích cực vào hoạt động của Uỷ ban."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "noi_dung": [
+        "- Ở Tỉnh, thành phố trực thuộc Trung ương thành lập Uỷ ban Thanh niên tỉnh, thành phố trực thuộc Uỷ ban nhân dân.",
+        "Uỷ ban Thanh niên tỉnh, thành phố trực thuộc Trung ương là cơ quan giúp Uỷ ban nhân dân tổ chức sự phối hợp hoạt động của các ngành để thực hiện những nhiệm vụ về công tác thanh niên ở địa phương.",
+        "Chủ nhiệm Uỷ ban và các thành viên khác của Uỷ ban Thanh niên do Chủ tịch Uỷ ban Nhân dân tỉnh, thành phố trực thuộc Trung ương quyết định.",
+        "Giúp việc Uỷ ban Thanh niên có một, hai chuyên viên chuyên trách, đặt tại Văn phòng Uỷ ban nhân dân."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "noi_dung": [
+        "- Ở cấp quận, huyện và tương đương phân công một Phó Chủ tịch Uỷ ban nhân dân chịu trách nhiệm phối hợp tổ chức thực hiện các nhiệm vụ về công tác thanh niên trên địa bàn và bố trí một chuyên viên thuộc văn phòng Uỷ ban nhân dân kiêm nhiệm công tác thanh niên."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "tieu_de": "- Nghị định này có hiệu lực từ ngày ban hành.",
+      "noi_dung": [
+        "Bộ trưởng phụ trách công tác thanh niên và thể dục thể thao của Chính phủ, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này.",
+        "Võ Văn Kiệt",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "10692"
+  }
+}

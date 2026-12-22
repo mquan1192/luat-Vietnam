@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75020",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75020",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "424a81bb1ac7606c106a78a44b11734e18238f2be90c1176297b2c0abee69258",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Tổng cục Lương thực, Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/05/1961",
+    "Ngày hiệu lực": "05/05/1961",
+    "Người ký": "Trần Văn Hiển, Lê Viết Lượng, Trịnh Văn Bính",
+    "Số, ký hiệu": "003-TT/LB",
+    "Trích yếu": "Quy định việc thanh toán tiền bán thóc và hiện vật khác của tài chính thu về thuế nông nghiệp và giao cho ngành lương thực"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75020/noi-dung.html",
+      "sha256": "424a81bb1ac7606c106a78a44b11734e18238f2be90c1176297b2c0abee69258",
+      "bytes": 11572,
+      "content_type": "text/html"
+    }
+  ]
+}

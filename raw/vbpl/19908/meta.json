@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19908",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19908",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "339a8a4c9f51016eab9df5974ea559ba1f2b8551a962b0ea7710946bfc52de2d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thuỷ sản",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2002",
+    "Ngày hiệu lực": "15/01/2003",
+    "Người ký": "Tạ Quang Ngọc",
+    "Số, ký hiệu": "03/2002/TT-BTS",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định số 73/2002/NÐ-CP ngày 20 tháng 8 năm 2002 của Chính Phủ bổ sung hàng hoá, dịch vụ thương mại vào Danh mục 1 về hàng hoá cấm lưu thông, dịch vụ thương mại cấm thực hiện và Danh mục 3 về hàng hoá, dịch vụ thương mại kinh doanh có điều kiện ban hành kèm theo Nghị định số 11/1999/NÐ-CP ngày 03 tháng 3 năm 1999 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19908/noi-dung.html",
+      "sha256": "339a8a4c9f51016eab9df5974ea559ba1f2b8551a962b0ea7710946bfc52de2d",
+      "bytes": 42704,
+      "content_type": "text/html"
+    }
+  ]
+}

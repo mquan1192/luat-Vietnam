@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "27038",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=27038",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4f39f4384698cbbc85b1ccc78674842a894fff1969b5818869a38bfcec019b1d",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao, Bộ Quốc phòng, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/10/2011",
+    "Ngày hiệu lực": "04/12/2011",
+    "Người ký": "Trần Văn Tú, Nguyễn Thành Cung, Văn Tất Thu",
+    "Số, ký hiệu": "01/2011/TTLT-TANDTC-BQP-BNV",
+    "Trích yếu": "Về việc hướng dẫn thi hành một số Quy định của Pháp lệnh Thẩm phán và Hội thẩm Tòa án nhân dân; Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh Thẩm phán và Hội thẩm Tòa án nhân dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/27038/noi-dung.html",
+      "sha256": "4f39f4384698cbbc85b1ccc78674842a894fff1969b5818869a38bfcec019b1d",
+      "bytes": 74399,
+      "content_type": "text/html"
+    }
+  ]
+}

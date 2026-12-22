@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25478",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25478",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4e8524873a8bda184f73c3b368ff9dff24d660b2112a1e16d366ba8c030af5dc",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/07/2010",
+    "Ngày hiệu lực": "14/07/2010",
+    "Người ký": "Diệp Kỉnh Tần",
+    "Số, ký hiệu": "43/2010/TT–BNNPTNT",
+    "Trích yếu": "Sửa đổi, bổ sung Điều 16 và Điều 17 của Thông tư số 06/TT-BNNPTNT ngày 02/02/2010 của Bộ Nông nghiệp và Phát triển nông thôn Quy định trình tự, thủ tục kiểm dịch thủy sản, sản phẩm thủy sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25478/noi-dung.html",
+      "sha256": "4e8524873a8bda184f73c3b368ff9dff24d660b2112a1e16d366ba8c030af5dc",
+      "bytes": 27550,
+      "content_type": "text/html"
+    }
+  ]
+}

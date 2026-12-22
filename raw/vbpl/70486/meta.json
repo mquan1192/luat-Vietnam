@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "70486",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=70486",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4b5e17f4bd2594db8ff6996626608a99c26db4f165673bdc9560dc1569280874",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/06/2013",
+    "Ngày hiệu lực": "20/06/2013",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "47/2013/QH13",
+    "Trích yếu": "về Chương trình hoạt động giám sát của Quốc hội năm 2014"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/70486/noi-dung.html",
+      "sha256": "4b5e17f4bd2594db8ff6996626608a99c26db4f165673bdc9560dc1569280874",
+      "bytes": 14685,
+      "content_type": "text/html"
+    }
+  ]
+}

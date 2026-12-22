@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "178819",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=178819",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "aefbc93e0fea04fad9078cc7e295a900bbf9a41867465bbd2b5c0efa43a32af4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/06/2025",
+    "Ngày hiệu lực": "08/08/2025",
+    "Người ký": "Bùi Văn Khắng",
+    "Số, ký hiệu": "45/2025/TT-BTC",
+    "Trích yếu": "Hướng dẫn việc lập dự toán, phân bổ, sử dụng và thanh quyết toán kinh phí ngân sách nhà nước hỗ trợ Chương trình cấp quốc gia về xúc tiến thương mại và Chương trình cấp quốc gia về xây dựng, phát triển thương hiệu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/178819/noi-dung.html",
+      "sha256": "aefbc93e0fea04fad9078cc7e295a900bbf9a41867465bbd2b5c0efa43a32af4",
+      "bytes": 23259,
+      "content_type": "text/html"
+    }
+  ]
+}

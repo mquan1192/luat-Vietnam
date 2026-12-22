@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15416",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15416",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2f00d40bbcd49d9f3e944764bb4da19a6b763ce3e6b0d6482ca82c3014d175a5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/08/2006",
+    "Ngày hiệu lực": "08/09/2006",
+    "Người ký": "Trương Chí Trung",
+    "Số, ký hiệu": "74/2006/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện miễn thuế đối với hoạt động đánh bắt hải sản, sản xuất muối chưa qua chế biến và giảm thuế đối với cơ sở kinh doanh sử dụng lao động là người dân tốc thiểu số từ năm 2006 đến hết năm 2010"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15416/noi-dung.html",
+      "sha256": "2f00d40bbcd49d9f3e944764bb4da19a6b763ce3e6b0d6482ca82c3014d175a5",
+      "bytes": 43249,
+      "content_type": "text/html"
+    }
+  ]
+}

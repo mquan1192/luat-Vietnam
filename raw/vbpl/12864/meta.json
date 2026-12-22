@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12864",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12864",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8bae6c748682054fccfd567d2656a40ae5dc33fb28018de57832e610575615b7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng, Hội Cựu chiến binh Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/08/2007",
+    "Ngày hiệu lực": "14/10/2007",
+    "Người ký": "Nguyễn Huy Hiệu, Phạm Hữu Bồng",
+    "Số, ký hiệu": "127/2007/TTLT-BQP-CCBVN",
+    "Trích yếu": "Hướng dẫn vận động, tập hợp Cựu quân nhân tham gia câu lạc bộ, ban liên lạc Cựu quân nhân cơ sở"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12864/noi-dung.html",
+      "sha256": "8bae6c748682054fccfd567d2656a40ae5dc33fb28018de57832e610575615b7",
+      "bytes": 16025,
+      "content_type": "text/html"
+    }
+  ]
+}

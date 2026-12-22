@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1421",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1421",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5f504a164bee64c3684f48a0304ef522fdd1c770132ddb2987d85aa9b18df066",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/06/1980",
+    "Ngày hiệu lực": "05/06/1980",
+    "Người ký": "Tố Hữu",
+    "Số, ký hiệu": "183/TTg",
+    "Trích yếu": "Về việc thi hành Điều lệ đăng ký kinh doanh công thương nghiệp và phục vụ trong khu vực kinh tế tập thể và cá thể"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1421/noi-dung.html",
+      "sha256": "5f504a164bee64c3684f48a0304ef522fdd1c770132ddb2987d85aa9b18df066",
+      "bytes": 14587,
+      "content_type": "text/html"
+    }
+  ]
+}

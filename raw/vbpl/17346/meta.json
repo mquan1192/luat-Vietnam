@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17346",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17346",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bcfa58196630047e862fb29ecc8a43fea6d4e687e4deac2530ffda3137c15314",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/10/2005",
+    "Ngày hiệu lực": "01/11/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "125/2005/NĐ-CP",
+    "Trích yếu": "Quy định chế độ bảo hiểm bắt buộc trách nhiệm dân sự của người kinh doanh vận tải hành khách, hàng hóa dễ cháy và dễ nổ trên đường thủy nội địa"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17346/noi-dung.html",
+      "sha256": "bcfa58196630047e862fb29ecc8a43fea6d4e687e4deac2530ffda3137c15314",
+      "bytes": 30574,
+      "content_type": "text/html"
+    }
+  ]
+}

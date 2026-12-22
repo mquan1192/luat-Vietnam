@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "157707",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=157707",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d44bab4db16fe1d0067864c273cd2547b52b9bc1bf1cfc4863ac0fbf99f57169",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/10/2021",
+    "Ngày hiệu lực": "02/12/2021",
+    "Người ký": "Thượng tướng Lê Huy Vịnh",
+    "Số, ký hiệu": "134/2021/TT-BQP",
+    "Trích yếu": "ban hành 03 Quy trình kiểm định kỹ thuật an toàn máy, thiết bị có yêu cầu nghiêm ngặt về an toàn lao động trong Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/157707/noi-dung.html",
+      "sha256": "d44bab4db16fe1d0067864c273cd2547b52b9bc1bf1cfc4863ac0fbf99f57169",
+      "bytes": 386566,
+      "content_type": "text/html"
+    }
+  ]
+}

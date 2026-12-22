@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "20",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=20",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "05d66f1dacb1330b29db054fdd56763b017e871fda96d4067b3c85cedec9016a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/11/1945",
+    "Ngày hiệu lực": "18/11/1945",
+    "Người ký": "Hoàng Minh Giám",
+    "Số, ký hiệu": "52-NV/cC",
+    "Trích yếu": "Về ciệc thi hành Sắc lệnh ngày 03 tháng 11 năm 1945 ấn định những điều kiện cho công chức về hưu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/20/noi-dung.html",
+      "sha256": "05d66f1dacb1330b29db054fdd56763b017e871fda96d4067b3c85cedec9016a",
+      "bytes": 8588,
+      "content_type": "text/html"
+    }
+  ]
+}

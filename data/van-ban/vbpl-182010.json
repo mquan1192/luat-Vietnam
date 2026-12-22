@@ -1,0 +1,55 @@
+{
+  "id": "vbpl-182010",
+  "so_ky_hieu": "293/1999/CT-BGTVT",
+  "loai": "Chỉ thị",
+  "co_quan": "Bộ Giao thông vận tải",
+  "ngay_ban_hanh": "1999-07-09",
+  "ngay_hieu_luc": "1999-08-19",
+  "trich_yeu": "Về việc kiểm tra đảm bảo an toàn các cầu đang sử dụng trên các tuyến đường trong cả nước",
+  "nguoi_ky": "Phạm Quang Tuyến",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=182010",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "1586ff813e83543a0e5edcf61cd6ebc0a1b5f004ce24174e1c4463ff77eb83c5",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/182010/noi-dung.html",
+        "sha256": "1586ff813e83543a0e5edcf61cd6ebc0a1b5f004ce24174e1c4463ff77eb83c5",
+        "bytes": 5944,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/chi-thi/293-1999-ct-bgtvt.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| BỘ GIAO THÔNG VẬN TẢI ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 293/1999/CT-BGTVT | Hà Nội, ngày 09 tháng 7 năm 1999 |",
+        "CHỈ THỊ",
+        "Về việc kiểm tra đảm bảo an toàn các cầu đang sử dụng trên các tuyến đường trong cả nước",
+        "Thực hiện Chỉ thị số 09/1999/CT-TTg ngày 17/4/1999 của Thủ tướng Chính phủ về việc kiểm tra đảm bảo an toàn các cầu đang sử dụng trên các tuyến đường trong cả nước (cả đường bộ và đường sắt), Bộ Giao thông vận tải chỉ thị Cục đường bộ Việt Nam, Liên hiệp ĐSVN, các Sở GTVT, GTCC trên toàn quốc:",
+        "1. Với chức năng quản lý được giao cần tăng cường chỉ đạo, hướng dẫn các đơn vị trực thuộc trực tiếp quản lý các cầu phải có biện pháp kiểm tra, thường xuyên bảo dưỡng, đặc biệt các cầu yếu, cầu treo, phát hiện các hư hỏng, thông báo kịp thời và sửa chữa nhanh chóng không để xảy ra sự cố gãy, sập cầu, đảm bảo an toàn cho người và phương tiện qua lại.",
+        "2. Phải có các bộ phận chuyên ngành quản lý khai thác cầu. Các kỹ sư, công nhân phải được tổ chức huấn luyện, hướng dẫn hiểu rõ về bản chất kỹ thuật, yêu cầu về đảm bảo an toàn của từng loại cầu. Chấm dứt ngay tình trạng người quản lý không am hiểu bản chất kỹ thuật và yêu cầu bảo quản cây cầu. Người quản lý phải có lịch trình, nội dung kiểm tra thường xuyên và kiểm tra định kỳ.",
+        "3. Lập kế hoạch điều tra, thống kê và có các phương án xử lý thích hợp đối với từng công trình cụ thể, báo cáo về Bộ, đồng thời phải nghiêm túc thực hiện theo kế hoạch, phương án đã vạch ra cũng như các ý kiến chỉ đạo của Bộ.",
+        "4. Phối hợp với chính quyền các cấp, các cơ quan liên quan để có những biện pháp hiệu quả bảo vệ, ngăn chặn kịp thời những hành vi xâm phạm, xử lý dứt khoát, không được để tồn đọng những vụ việc cố tình xâm phạm đến công trình và hành lang bảo vệ cầu.",
+        "Việc đảm bảo an toàn công trình cầu trong quá trình khai thác sử dụng, đặc biệt trong các mùa mưa bão, lũ lụt là hết sức quan trọng, vì vậy cùng với Chỉ thị này, Bộ yêu cầu các đơn vị quản lý theo phân cấp cần thực hiện nghiêm túc Chỉ thị của Thủ tướng Chính phủ và các Chỉ thị của BGTVT đã ban hành.",
+        "THỨ TRƯỞNG",
+        "(Đã ký)",
+        "Phạm Quang Tuyến"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "182010"
+  }
+}

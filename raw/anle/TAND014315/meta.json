@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND014315",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND014315",
+  "fetched_at": "2026-12-22T01:12:08.484008902Z",
+  "page_sha256": "43c8e2feb22232f5746b8bde70029e279dfca53050cd31d8ff59ccb3bee30d56",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "14/12/2017",
+    "Ngày công bố": "15/02/2018",
+    "Ngày hiệu lực": "15/02/2018",
+    "Số, ký hiệu": "11/2017/AL",
+    "Trích yếu": "Công nhận hợp đồng thế chấp quyền sử dụng đất mà trên đất có tài sản không thuộc sở hữu của bên thế chấp",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "11-2017-AL.docx",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND014315",
+      "path": "raw/anle/TAND014315/11-2017-AL.docx",
+      "sha256": "43c8e2feb22232f5746b8bde70029e279dfca53050cd31d8ff59ccb3bee30d56",
+      "bytes": 25528,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    }
+  ]
+}

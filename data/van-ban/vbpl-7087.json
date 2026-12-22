@@ -1,0 +1,104 @@
+{
+  "id": "vbpl-7087",
+  "so_ky_hieu": "56/1999/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1999-07-15",
+  "ngay_hieu_luc": "1999-07-30",
+  "trich_yeu": "Về việc giải thể các thị trấn nông trường Tân Trào, Sông Lô, Tháng 10 và thành lập các xã thuộc các huyện Na Hang, Hàm Yên, Yên Sơn, Sơn Dương, tỉnh Tuyên Quang",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7087",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "3a170096fddbfc4d14a970bcb274f0e8e99d9ffc2b36054414671b1da4ac3b48",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/7087/noi-dung.html",
+        "sha256": "3a170096fddbfc4d14a970bcb274f0e8e99d9ffc2b36054414671b1da4ac3b48",
+        "bytes": 14059,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/56-1999-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 56/1999/NĐ-CP",
+        "Hà Nội, ngày 15 tháng 7 năm 1999",
+        "NGHỊ ĐỊNH CỦA CHÍNH PHỦ",
+        "Về việc giải thể các thị trấn nông trường Tân Trào, Sông Lô, Tháng 10 và thành lập các xã thuộc các huyện Na Hang, Hàm Yên, Yên Sơn, Sơn Dương, tỉnh Tuyên Quang",
+        "___________________________________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Ủy ban Nhân dân tỉnh Tuyên Quang và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay giải thể các trị trấn nông trường và thành lập các xã thuộc các huyện NaHang, Hàm Yên, Yên Sơn và Sơn Dương, tỉnh Tuyên Quang như sau:",
+        "1. Giải thể thị trấn nông trường Tân Trào thuộc huyện Sơn Dương. Dân cư thuộc thị trấn nông trường hiện đang sinh sống trên địa bàn các xã Minh Thanh, Tú Thịnh, Phúc Ứng, Bình Yên, Thượng Ấm, Tân Trào và thị trấn Sơn Dương được giao về các xã và thị trấn nói trên quản lý.",
+        "2. Giải thể thị trấn nông trường Sông Lô thuộc huyện Yên Sơn. Dân cư thuộc thị trấn nông trường hiện đang sinh sống trên địa bàn các xã An Tường, Nhữ Khê, Đội Bình, An Khang, Thắng Quân, Thái Long, Lưỡng Vượng, Hoàng Khai, Đội Cấn và thị trấn Tân Bình được giao về các xã và thị trấn nói trên quản lý.",
+        "3. Giải thể thị trấn nông trường Tháng 10 thuộc huyện Yên Sơn. Dân cư thuộc thị trấn nông trường hiện đang sinh sống trên địa bàn các xã Mỹ Bằng, Phú Lâm, Nhữ Hán, Kim Phú được giao về cho các xã nói trên quản lý.",
+        "Cụm dân cư thuộc đội 15 (gồm 79 hộ với 304 nhân khẩu) hiện sinh sống trên địa bàn xã Yên Bình (huyện Yên Bình, tỉnh Yên Bái) nay giao xã Mỹ Bằng, huyện Yên Sơn quản lý.",
+        "Cụm dân cư thuộc đội 11 (gồm 5 hộ với 23 nhân khẩu) hiện sinh sống tại xã Đông Khê (huyện Đoan Hùng, tỉnh Phú Thọ) nay giao xã Nhữ Hán, huyện Yên Sơn quản lý.",
+        "4. Chia xã Đức Xuân thuộc huyện Na Hang thành hai xã Xuân Tân và Xuân Tiến.",
+        "Xã Xuân Tân có 7.600 ha diện tích tự nhiên và 2.353 nhân khẩu.",
+        "Địa giới hành chính xã Xuân Tân: Đông giáp xã Sinh Long, Tây giáp xã Khuôn Hà và xã Thúy Loa; Nam giáp xã Xuân Tiến; Bắc giáp xã Thúy Loa và huyện Bắc Quang (tỉnhHà Giang).",
+        "Xã Xuân Tiến có 5.434 ha diện tích tự nhiên và 1.903 nhân khẩu.",
+        "Địa giới hành chính xã Xuân Tiến: Đông giáp xã Côn Lôn, xã Trùng Khánh và xã Sinh Long; Tây giáp xã Thượng Lâm và xã Khuôn Hà; Nam giáp xã Thượng Lâm; Bắc giáp xã Xuân Tân.",
+        "5. Chia xã Yên Hương thuộc huyện Hàm Yên thành hai xã Yên Lâm và Yên Phú.",
+        "Xã Yên Lâm có 12.800 ha diện tích tự nhiên và 2.893 nhân khẩu.",
+        "Địa giới hành chính xã Yên Lâm: Đông giáp xã Yên Phú và xã Minh Khương; Tây giáp các huyện Lục Yên, Yên Bình (tỉnh Yên Bái); Nam giáp xã Yên Phú và huyện Yên Bình (tỉnh Yên Bái); Bắc giáp xã Bạch Xa và huyện Bắc Quang (tỉnh Hà Giang).",
+        "Xã Yên Phú có 8.450 ha diện tích tự nhiên và 6.263 nhân khẩu.",
+        "Địa giới hành chính xã Yên Phú: Đông giáp các xã Minh Dân, Phù Lưu và Tân Thành; Tây giáp xã Yên Lâm và huyện Yên Bình (tỉnh Yên Bái); Nam giáp huyện Yên Bình (tỉnh Yên Bái) và thị trấn Tân Yên; Bắc giáp các xã Minh Khương, Minh Dân và Yên Lâm.",
+        "6. Chia xã An Khê thuộc huyện Yên Sơn thành hai xã Nhữ Hán và Nhữ Khê.",
+        "Xã Nhữ Hán có 2.152 ha diện tích tự nhiên và 4.400 nhân khẩu.",
+        "Địa giới hành chính xã Nhữ Hán: Đông giáp xã Hoàng Khai và xã Đội Cấn; Tây giáp xã Mỹ Bằng và huyện Đoan Hùng (tỉnh Phú Thọ); Nam giáp xã Nhữ Khê và huyện Đoan Hùng (tỉnh Phú Thọ); Bắc giáp các xã Mỹ Bằng, Phú Lâm và Hoàng Khai.",
+        "Xã Nhữ Khê có 1.685 ha diện tích tự nhiên và 4.600 nhân khẩu.",
+        "Địa giới hành chính xã Nhữ Khê: Đông giáp xã Đội Cấn; Tây giáp xã Nhữ Hán và huyện Đoan Hùng (tỉnh Phú Thọ); Nam giáp xã Đội Bình và huyện Đoan Hùng (tỉnh Phú Thọ); Bắc giáp xã Nhữ Hán và xã Đội Cấn."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày kể từ ngày ký ban hành. Các quy định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Ủy ban Nhân dân tỉnh Tuyên Quang, Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "7087"
+  }
+}

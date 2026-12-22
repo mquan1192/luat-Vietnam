@@ -1814,9 +1814,21 @@
   ],
   "bi_tac_dong": [
     {
+      "loai": "huong_dan",
+      "so_ky_hieu": "03/2000/NĐ-CP",
+      "id": "vbpl-6378"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "125/2004/NĐ-CP",
       "id": "vanban-12957"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2006-07-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "7040"
+  }
 }

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "42238",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=42238",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f33eefae5fa303cd86bbf101a8b186217f02e7a9ab7d8a9bcdd1b60bb10f0875",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/02/2013",
+    "Ngày hiệu lực": "26/02/2013",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "29/NQ-CP",
+    "Trích yếu": "Về quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất 5 năm kỳ đầu (2011 - 2015) tỉnh Hà Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/42238/noi-dung.html",
+      "sha256": "f33eefae5fa303cd86bbf101a8b186217f02e7a9ab7d8a9bcdd1b60bb10f0875",
+      "bytes": 158657,
+      "content_type": "text/html"
+    }
+  ]
+}

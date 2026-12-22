@@ -1,0 +1,57 @@
+{
+  "id": "vbpl-10919",
+  "so_ky_hieu": "Không số",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "1992-04-15",
+  "ngay_hieu_luc": "1992-04-15",
+  "trich_yeu": "Quy định một số điểm về việc thi hành Hiến pháp năm 1992",
+  "nguoi_ky": "Lê Quang Đạo",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10919",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "499707c4aa46aae6281ef62f18c03d5f65f5db752b32963c1f18bbdd32bc28ff",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/10919/noi-dung.html",
+        "sha256": "499707c4aa46aae6281ef62f18c03d5f65f5db752b32963c1f18bbdd32bc28ff",
+        "bytes": 5936,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/khong-so-1992-vbpl-10919.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| QUỐC HỘI ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "Hà Nội, ngày 15 tháng 4 năm 1992",
+        "NGHỊ QUYẾT",
+        "QUY ĐỊNH MỘT SỐ ĐIỂM VỀ VIỆC THI HÀNH HIẾN PHÁP NĂM 1992",
+        "QUỐC HỘI NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Căn cứ vào Điều 83 của Hiến pháp nước Cộng hoà xã hội chủ nghĩa Việt Nam;",
+        "Theo đề nghị của Hội đồng Nhà nước;",
+        "QUYẾT NGHỊ",
+        "1. Hiến pháp năm 1992 của nước Cộng hoà xã hội chủ nghĩa Việt Nam đã được Quốc hội thông qua ngày 15/4/1992, có hiệu lực từ ngày công bố.",
+        "2. Quốc hội khoá VIII tiếp tục làm nhiệm vụ cho đến khi Quốc hội khoá IX họp kỳ thứ nhất, chậm nhất trước ngày 30/9/1992.",
+        "Các cơ quan các cấp của Nhà nước: Hội đồng Nhà nước, Hội đồng Bộ trưởng, Toà án nhân dân tối cao, Viện kiểm sát nhân dân tối cao tiếp tục thực hiện chức năng nhiệm vụ của mình cho đến khi Quốc hội khoá VII bầu ra các cơ quan các cấp của Nhà nước theo quy định của Hiến pháp năm 1992.",
+        "3. Giao cho Hội đồng Nhà nước từ nay đến kỳ họp thứ nhất của Quốc hội khoá IX thi hành các biện pháp cần thiết để bảo đảm thi hành Hiến pháp năm 1992, trước mắt tổ chức tốt cuộc bầu cử đại biểu Quốc hội khoá IX; tiến hành chậm nhất trước ngày 31/7/1992; chỉ đạo, đôn đốc,các cơquan Nhà nước hữu quan soạn thảo, hoàn chỉnh các dự án luật, pháp lệnh năm 1992 đã được xác định trong chương trình xây dựng pháp luật 1992, trước hết là các dự án Luật tổ chức bộ máy Nhà nước để kịp trình Quốc hội khoá IX tại kỳ họp thứ nhất."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Nghị quyết này đã được Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam khoá VIII, kỳ họp thứ 11 thông qua ngày 15/4/1992.",
+        "Lê Quang Đạo",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc"
+}

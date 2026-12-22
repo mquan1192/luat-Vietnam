@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9924",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9924",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "22cef6e2d5153140491ca71205901530038215d07be17ba435221de1dab03ad0",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/01/1995",
+    "Ngày hiệu lực": "21/01/1995",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "09/CP",
+    "Trích yếu": "Bổ sung Quy chế đặt Văn phòng Đại diện doanh nghiệp Việt Nam ở nước ngoài ban hành kèm theo Nghị định số 40/CP ngày 19-5-1994"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9924/noi-dung.html",
+      "sha256": "22cef6e2d5153140491ca71205901530038215d07be17ba435221de1dab03ad0",
+      "bytes": 5878,
+      "content_type": "text/html"
+    }
+  ]
+}

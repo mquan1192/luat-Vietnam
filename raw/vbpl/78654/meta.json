@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78654",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78654",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2fc988461a9ebe55f0718d0cf5dab7778a26584009655a3fdb91c8cca79561c2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/04/1984",
+    "Ngày hiệu lực": "03/04/1984",
+    "Người ký": "Ngô Thiết Thạch",
+    "Số, ký hiệu": "19-TC/NT",
+    "Trích yếu": "Hướng dẫn thi hành chế độ đãi ngộ thống nhất đối với chuyên gia được cử đi công tác ở các nước Châu Phi (thay thế Thông tư 19/TC - NT ngày 26/8/1981)"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78654/noi-dung.html",
+      "sha256": "2fc988461a9ebe55f0718d0cf5dab7778a26584009655a3fdb91c8cca79561c2",
+      "bytes": 20206,
+      "content_type": "text/html"
+    }
+  ]
+}

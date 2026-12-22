@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "109837",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109837",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ca2a2e5dde5685d888267535c514c719be0a48616e8c301d7141412a46419c54",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/11/1996",
+    "Ngày hiệu lực": "28/11/1996",
+    "Người ký": "Vũ Mộng Giao",
+    "Số, ký hiệu": "77-TC/TCT",
+    "Trích yếu": "hướng dẫn chế độ thu, nộp và quản lý lệ phí Nhà nước về bảo đảm trật tự an toàn giao thông đường bộ và trật tự an toàn giao thông đô thị"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109837/noi-dung.html",
+      "sha256": "ca2a2e5dde5685d888267535c514c719be0a48616e8c301d7141412a46419c54",
+      "bytes": 70472,
+      "content_type": "text/html"
+    }
+  ]
+}

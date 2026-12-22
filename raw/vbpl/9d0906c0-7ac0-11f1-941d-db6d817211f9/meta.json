@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9d0906c0-7ac0-11f1-941d-db6d817211f9",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2e2089e85a0ea1011a9b6e1537c4c050a6b76f87baa23b92570354c5695acd9d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/06/2026",
+    "Ngày hiệu lực": "25/06/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "102/2026/TT/BCA",
+    "Trích yếu": "Thông tư Quy định về đầu tư, mua sắm trong Công an nhân dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9d0906c0-7ac0-11f1-941d-db6d817211f9/noi-dung.html",
+      "sha256": "2e2089e85a0ea1011a9b6e1537c4c050a6b76f87baa23b92570354c5695acd9d",
+      "bytes": 112958,
+      "content_type": "text/html"
+    }
+  ]
+}

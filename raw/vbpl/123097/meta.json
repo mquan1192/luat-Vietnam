@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "123097",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=123097",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fca18409cf2ba35cba885760637a541d75349c8207a76f6293c6e3f96f1c2079",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/11/2004",
+    "Ngày hiệu lực": "25/11/2004",
+    "Người ký": "Đàm Hữu Đắc",
+    "Số, ký hiệu": "12/2004/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn về tổ chức công tác dạy nghề tại các Trung tâm Chữa bệnh – Giáo dục – Lao động xã hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/123097/noi-dung.html",
+      "sha256": "fca18409cf2ba35cba885760637a541d75349c8207a76f6293c6e3f96f1c2079",
+      "bytes": 15991,
+      "content_type": "text/html"
+    }
+  ]
+}

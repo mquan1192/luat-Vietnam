@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "65092",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=65092",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "193269edfa3033296e0dc1805b25895c9f9376863d36aef0e602470824e4bbfe",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/02/2012",
+    "Ngày hiệu lực": "23/02/2012",
+    "Người ký": "Hoàng Trung Hải",
+    "Số, ký hiệu": "06/CT-TTg",
+    "Trích yếu": "Về công tác phòng, chống thiên tai, lụt, bão và tìm kiếm, cứu nạn năm 2012"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/65092/noi-dung.html",
+      "sha256": "193269edfa3033296e0dc1805b25895c9f9376863d36aef0e602470824e4bbfe",
+      "bytes": 21156,
+      "content_type": "text/html"
+    }
+  ]
+}

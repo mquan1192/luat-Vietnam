@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108526",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108526",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "72d6ad71b4632020e9a306cd70a0e6eb45db0e125c6a15009e355985e6f0b1ef",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/12/1999",
+    "Ngày hiệu lực": "25/12/1999",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "143/99/TT-BTC",
+    "Trích yếu": "Hướng dẫn việc quản lý và sử dụng nguồn vốn vay tín dụng ưu đãi của Ðan mạch"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108526/noi-dung.html",
+      "sha256": "72d6ad71b4632020e9a306cd70a0e6eb45db0e125c6a15009e355985e6f0b1ef",
+      "bytes": 38527,
+      "content_type": "text/html"
+    }
+  ]
+}

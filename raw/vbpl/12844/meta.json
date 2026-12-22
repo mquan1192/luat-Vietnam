@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12844",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12844",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3f68d7b04a43bc93ccd6a5e24118d3010ed98f58b604175326b62d546069ad1a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Tổng Liên đoàn Lao động Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2007",
+    "Ngày hiệu lực": "25/02/2008",
+    "Người ký": "Nguyễn Thị Kim Ngân, Đặng Ngọc Tùng",
+    "Số, ký hiệu": "32/2007/TTLT-BLĐTBXH-TLĐLĐVN",
+    "Trích yếu": "Hướng dẫn tổ chức hoạt động của Hội nghị người lao động trong công ty cổ phần, công ty trách nhiệm hữu hạn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12844/noi-dung.html",
+      "sha256": "3f68d7b04a43bc93ccd6a5e24118d3010ed98f58b604175326b62d546069ad1a",
+      "bytes": 46384,
+      "content_type": "text/html"
+    }
+  ]
+}

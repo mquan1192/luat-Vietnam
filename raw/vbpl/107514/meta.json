@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107514",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107514",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b0fcfb4eef08fc71120830462392d73e8cdbc6bbae4b183dcdb19ade0c18c6e6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/02/1977",
+    "Ngày hiệu lực": "03/02/1977",
+    "Người ký": "Dương Văn Dật",
+    "Số, ký hiệu": "03 TC/CÐ",
+    "Trích yếu": "Bổ sung mục lục ngân sách nhà nước năm 1977"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107514/noi-dung.html",
+      "sha256": "b0fcfb4eef08fc71120830462392d73e8cdbc6bbae4b183dcdb19ade0c18c6e6",
+      "bytes": 20888,
+      "content_type": "text/html"
+    }
+  ]
+}

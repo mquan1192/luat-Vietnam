@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19232",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19232",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "41d104494d80d95df7ce65bda320b5c4af57122bbd4822892b03bfc832afcefe",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/08/2004",
+    "Ngày hiệu lực": "25/09/2004",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "727/2004/NQ-UBTVQH11",
+    "Trích yếu": "Về việc thi hành Pháp lệnh tổ chức điều tra hình sự"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19232/noi-dung.html",
+      "sha256": "41d104494d80d95df7ce65bda320b5c4af57122bbd4822892b03bfc832afcefe",
+      "bytes": 8053,
+      "content_type": "text/html"
+    }
+  ]
+}

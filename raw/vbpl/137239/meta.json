@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "137239",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=137239",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "60bb75a91a913d4c4f2960c1f0160ed2e920d8003cf13547b832c439414463cb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/06/2019",
+    "Ngày hiệu lực": "09/12/2019",
+    "Người ký": "Nguyễn Trường Sơn",
+    "Số, ký hiệu": "10/2019/TT-BYT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia - Giá trị giới hạn tiếp xúc cho phép 50 yếu tố hóa học tại nơi làm việc"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/137239/noi-dung.html",
+      "sha256": "60bb75a91a913d4c4f2960c1f0160ed2e920d8003cf13547b832c439414463cb",
+      "bytes": 7124,
+      "content_type": "text/html"
+    }
+  ]
+}

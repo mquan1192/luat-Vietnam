@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80940",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80940",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1dfe4095e9f1c074cee7d3f9657f79e7d410f7418da5762395fac8d53299a1c4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/06/2007",
+    "Ngày hiệu lực": "28/07/2007",
+    "Người ký": "Đỗ Hoàng Anh Tuấn, Hứa Đức Nhị",
+    "Số, ký hiệu": "61/2007/TTLT-BNN-BTC",
+    "Trích yếu": "Hướng dẫn chế độ quản lý, sử dụng kinh phí ngân sách nhà nước cấp cho hoạt động cơ quan Kiểm lâm các cấp; thanh toán chi phí cho các tổ chức, các nhân được huy động để ngăn chặn tình trạng chặt phá rừng trái phép, phòng cháy, chữa cháy rừng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80940/noi-dung.html",
+      "sha256": "1dfe4095e9f1c074cee7d3f9657f79e7d410f7418da5762395fac8d53299a1c4",
+      "bytes": 27360,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -389,5 +389,10 @@
       "so_ky_hieu": "81/2028/NĐ-CP"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "e2d19a90-7427-11f1-9778-49f883f4f26c"
+  }
 }

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "153812",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=153812",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "50ef1c2765ffd39caa383e2cc6de82f43d7ebf9b36920064673d40d2c9ed16f9",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/02/2022",
+    "Ngày hiệu lực": "15/04/2022",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "03/2022/QĐ-TTg",
+    "Trích yếu": "Về tiêu chuẩn, định mức nhà ở công vụ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/153812/noi-dung.html",
+      "sha256": "50ef1c2765ffd39caa383e2cc6de82f43d7ebf9b36920064673d40d2c9ed16f9",
+      "bytes": 24700,
+      "content_type": "text/html"
+    }
+  ]
+}

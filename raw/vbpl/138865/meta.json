@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "138865",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=138865",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e94286f4907fcbda8a1e70c4340190d84afcb139d2032db0e479dcd17838ecb3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/10/2019",
+    "Ngày hiệu lực": "18/12/2019",
+    "Người ký": "Nguyễn Hoàng Hiệp",
+    "Số, ký hiệu": "14/2019/TT-BNNPTNT",
+    "Trích yếu": "Ban hành định mức kinh tế - kỹ thuật về dự báo nguồn nước và xây dựng kế hoạch sử dụng nước; giám sát, dự báo chất lượng nước trong công trình thủy lợi; giám sát, dự báo xâm nhập mặn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/138865/noi-dung.html",
+      "sha256": "e94286f4907fcbda8a1e70c4340190d84afcb139d2032db0e479dcd17838ecb3",
+      "bytes": 5529,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "34729",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=34729",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f0466e991a8eb8d5420b39edb8188b290267f56768644460a0e58a0370a03946",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/1998",
+    "Ngày hiệu lực": "31/12/1998",
+    "Người ký": "Phạm Gia Khiêm",
+    "Số, ký hiệu": "43/1998/CT-TTg",
+    "Trích yếu": "Về việc đề phòng, xử lý và khắc phục ảnh hưởng \"sự cố năm 2000\" trong các lĩnh vực có sử dụng công nghệ thông tin"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/34729/noi-dung.html",
+      "sha256": "f0466e991a8eb8d5420b39edb8188b290267f56768644460a0e58a0370a03946",
+      "bytes": 7572,
+      "content_type": "text/html"
+    }
+  ]
+}

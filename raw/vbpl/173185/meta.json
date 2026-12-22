@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "173185",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=173185",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8e32688148d3ba6ab3f0804e5ee978a04cb868d23d0ef96013ca552d5effa751",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/12/2024",
+    "Ngày hiệu lực": "06/06/2025",
+    "Người ký": "Phùng Đức Tiến",
+    "Số, ký hiệu": "20/2024/TT-BNNPTNT",
+    "Trích yếu": "Ban hành QCVN 01-183:2024 sửa đổi, bổ sung QCVN 01-183:2016/BNNPTNT quy chuẩn kỹ thuật quốc gia về thức ăn chăn nuôi - Quy định giới hạn tối đa cho phép hàm lượng độc tố nấm mốc, kim loại nặng và vi sinh vật trong thức ăn hỗn hợp cho gia súc, gia cầm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/173185/noi-dung.html",
+      "sha256": "8e32688148d3ba6ab3f0804e5ee978a04cb868d23d0ef96013ca552d5effa751",
+      "bytes": 10546,
+      "content_type": "text/html"
+    }
+  ]
+}

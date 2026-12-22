@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9429",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9429",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e573f581bf48214cd221db1bfa164bf28d1c0598eeb185556ced76383c50fb74",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Pháp lệnh",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/02/1996",
+    "Ngày hiệu lực": "24/02/1996",
+    "Người ký": "Nông Đức Mạnh",
+    "Số, ký hiệu": "Không số",
+    "Trích yếu": "Về giám sát và hướng dẫn của Uỷ ban Thường vụ Quốc hội, hướng dẫn và kiểm tra của Chính phủ đối với Hội đồng nhân dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9429/noi-dung.html",
+      "sha256": "e573f581bf48214cd221db1bfa164bf28d1c0598eeb185556ced76383c50fb74",
+      "bytes": 36814,
+      "content_type": "text/html"
+    }
+  ]
+}

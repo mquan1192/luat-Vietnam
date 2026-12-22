@@ -308,7 +308,17 @@
       "loai": "sua_doi",
       "so_ky_hieu": "22/2022/NĐ-CP",
       "id": "congbao-36943"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "31/2025/NĐ-CP",
+      "id": "vbpl-175459"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het_mot_phan",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "27438"
+  }
 }

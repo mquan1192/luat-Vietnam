@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9295",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9295",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0fba3d37881c78a43eab818008030a6bd6406b1103f2e025cccb8d28f41de37a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/02/1996",
+    "Ngày hiệu lực": "01/01/1996",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "9/TC-CSTC",
+    "Trích yếu": "Hướng dẫn chi tiết việc sử dụng tiền thu về xử phạt đối với các hành vi vi phạm hành chính trong lĩnh vực trật tự an toàn giao thông đường bộ và trật tự an toàn giao thông đô thị"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9295/noi-dung.html",
+      "sha256": "0fba3d37881c78a43eab818008030a6bd6406b1103f2e025cccb8d28f41de37a",
+      "bytes": 12804,
+      "content_type": "text/html"
+    }
+  ]
+}

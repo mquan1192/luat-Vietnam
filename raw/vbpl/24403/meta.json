@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24403",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24403",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9c3a77505fc9190c92ea043510537447f51dba825494d4c17f35649bff58106a",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/04/2008",
+    "Ngày hiệu lực": "05/05/2008",
+    "Người ký": "Trần Minh Tuấn",
+    "Số, ký hiệu": "02/2008/TT-NHNN",
+    "Trích yếu": "Hướng dẫn thực hiện nghị định số 28/2005/nđ-cp ngày 09 tháng 3 năm 2005 của Chính phủ về tổ chức và hoạt động của tổ chức tài chính quy mô nhỏ tại Việt nam và Nghị định số 165/2007/nđ-cp ngày 15 tháng 11 năm 2007 của Chính phủ sửa đổi, bổ sung, bãi bỏ một số điều của Nghị định số 28/2005/NĐ-CP ngày 09 tháng 3 năm 2005 của Chính phủ về tổ chức và hoạt động của tổ chức tài chính quy mô nhỏ tại Việt nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24403/noi-dung.html",
+      "sha256": "9c3a77505fc9190c92ea043510537447f51dba825494d4c17f35649bff58106a",
+      "bytes": 243780,
+      "content_type": "text/html"
+    }
+  ]
+}

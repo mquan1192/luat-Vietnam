@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77815",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77815",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "680c2a4a0ecba85ae62cc95d8a2e77385dcc5a4cbce994ac80f61a8efbfdf1ee",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/04/1972",
+    "Ngày hiệu lực": "26/04/1972",
+    "Người ký": "Ðặng Việt Châu",
+    "Số, ký hiệu": "06 TC/HCVX",
+    "Trích yếu": "hướng dẫn chế độ chi tiêu và quản lý tài chính ở các đơn vị hành chính sự nghiệp trong tình hình mới."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77815/noi-dung.html",
+      "sha256": "680c2a4a0ecba85ae62cc95d8a2e77385dcc5a4cbce994ac80f61a8efbfdf1ee",
+      "bytes": 25531,
+      "content_type": "text/html"
+    }
+  ]
+}

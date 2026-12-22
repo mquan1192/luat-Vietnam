@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "5787",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5787",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1e9d3a3f7352bb61ca3cc2f953d87295dfc2a8c0bc08d9d5de59aa1be0eb0b85",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/04/2000",
+    "Ngày hiệu lực": "20/04/2000",
+    "Người ký": "Phạm Gia Khiêm",
+    "Số, ký hiệu": "09/2000/CT-TTg",
+    "Trích yếu": "Về việc tiến hành kiểm tra hoạt động dịch vụ văn hóa và kinh doanh văn hóa phẩm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/5787/noi-dung.html",
+      "sha256": "1e9d3a3f7352bb61ca3cc2f953d87295dfc2a8c0bc08d9d5de59aa1be0eb0b85",
+      "bytes": 5939,
+      "content_type": "text/html"
+    }
+  ]
+}

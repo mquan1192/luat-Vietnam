@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11918",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11918",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8a6d01455d12e3a83b714d33eeb179d3dbca079ec8997f9db76eec52a5027654",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/06/2009",
+    "Ngày hiệu lực": "08/06/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "25/NQ-CP",
+    "Trích yếu": "Phiên họp Chính phủ thường kỳ tháng 5 năm 2009"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11918/noi-dung.html",
+      "sha256": "8a6d01455d12e3a83b714d33eeb179d3dbca079ec8997f9db76eec52a5027654",
+      "bytes": 25477,
+      "content_type": "text/html"
+    }
+  ]
+}

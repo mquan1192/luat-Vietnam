@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9543",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9543",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "12a5141e79232e2d0634fa207b5b073438ce08098e4d92d8bfe8078c61a7cf51",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Thương mại, Tổng cục Hải quan, Uỷ ban Nhà nước về Hợp tác và Ðầu tư",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/10/1995",
+    "Ngày hiệu lực": "31/10/1995",
+    "Người ký": "Phạm Văn Trọng, Nguyễn Xuân Quang, Phan Văn Dĩnh, Nguyễn Nhạc",
+    "Số, ký hiệu": "01/LB",
+    "Trích yếu": "Về việc xử lý một số vấn đề liên quan đến xuất nhập khẩu của các xí nghiệp có vốn đầu tư nước ngoài"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9543/noi-dung.html",
+      "sha256": "12a5141e79232e2d0634fa207b5b073438ce08098e4d92d8bfe8078c61a7cf51",
+      "bytes": 14181,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "162256",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=162256",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4acf53c031e14c0e57e7864c89b963718279c940c1cfc7ce407fdd71f791fb5b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/08/2023",
+    "Ngày hiệu lực": "02/08/2023",
+    "Người ký": "Mai Lương Khôi",
+    "Số, ký hiệu": "03/2023/TT-BTP",
+    "Trích yếu": "Sửa đổi Thông tư 01/2022/TT-BTP hướng dẫn Nghị định 87/2020/NĐ-CP quy định về Cơ sở dữ liệu hộ tịch điện tử, đăng ký hộ tịch trực tuyến"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/162256/noi-dung.html",
+      "sha256": "4acf53c031e14c0e57e7864c89b963718279c940c1cfc7ce407fdd71f791fb5b",
+      "bytes": 16509,
+      "content_type": "text/html"
+    }
+  ]
+}

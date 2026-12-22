@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108455",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108455",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e06e1eb2226f4ac8bb0c6ca798791e277c975087db0b9b288697b04e021765cb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/03/1993",
+    "Ngày hiệu lực": "16/03/1993",
+    "Người ký": "Phan Văn Dĩnh",
+    "Số, ký hiệu": "19 - TC/TCT",
+    "Trích yếu": "HƯớNG DẫN THI HàNH QUYếT ÐịNH CủA Bộ TRƯởNG Bộ TàI CHíNH Số 65 TC/TCT NGàY 11 THáNG 2 NăM 1993"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108455/noi-dung.html",
+      "sha256": "e06e1eb2226f4ac8bb0c6ca798791e277c975087db0b9b288697b04e021765cb",
+      "bytes": 11105,
+      "content_type": "text/html"
+    }
+  ]
+}

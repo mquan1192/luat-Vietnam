@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108461",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108461",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c46c39093ce293f9dfb9199e89cac20023b5a44dcb501e6cf183ae33da6a8445",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/05/1999",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "56/1999/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện Nghị định số 34/1999/NÐ-CP ngày 12/5/1999 của Chính phủ quy định việc phát hành công trái xây dựng tổ quốc"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108461/noi-dung.html",
+      "sha256": "c46c39093ce293f9dfb9199e89cac20023b5a44dcb501e6cf183ae33da6a8445",
+      "bytes": 38603,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "110116",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110116",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8a23d1af1f561166a1703174a975976f9804a9de6c76dfda4d920df9e2758646",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/02/2004",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "03/2004/CT-BTC",
+    "Trích yếu": "của Bộ trưởng Bộ Tài chính về việc tăng cường công tác phổ biến, giáo dục pháp luật về tài chính"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110116/noi-dung.html",
+      "sha256": "8a23d1af1f561166a1703174a975976f9804a9de6c76dfda4d920df9e2758646",
+      "bytes": 18118,
+      "content_type": "text/html"
+    }
+  ]
+}

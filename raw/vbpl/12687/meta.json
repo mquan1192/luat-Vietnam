@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12687",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12687",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "707c61afc57a635cb2882bf55cd69e7808c38a9d409e09b11a795c1718c16f89",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/12/2008",
+    "Ngày hiệu lực": "14/01/2009",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "121/2008/TT-BTC",
+    "Trích yếu": "Hướng dẫn cơ chế ưu đãi và hỗ trợ tài chính đối với hoạt động đầu tư cho quản lý chất thải rắn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12687/noi-dung.html",
+      "sha256": "707c61afc57a635cb2882bf55cd69e7808c38a9d409e09b11a795c1718c16f89",
+      "bytes": 26282,
+      "content_type": "text/html"
+    }
+  ]
+}

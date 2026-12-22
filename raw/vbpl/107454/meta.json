@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107454",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107454",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e49346e8900a6c1d8c792292ad2fc97b745783e93f08a0a44036ce076f386e99",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/07/2008",
+    "Ngày hiệu lực": "04/07/2008",
+    "Người ký": "Phạm Sỹ Danh",
+    "Số, ký hiệu": "60/2008/TT-BTC",
+    "Trích yếu": "Hướng dẫn lập dự toán, quản lý và sử dụng kinh phí bảo đảm hoạt động của Uỷ ban Quốc gia và Ban Chỉ đạo phòng, chống AIDS và phòng, chống tệ nạn ma tuý, mại dâm ở các cấp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107454/noi-dung.html",
+      "sha256": "e49346e8900a6c1d8c792292ad2fc97b745783e93f08a0a44036ce076f386e99",
+      "bytes": 23194,
+      "content_type": "text/html"
+    }
+  ]
+}

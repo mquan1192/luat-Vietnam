@@ -766,5 +766,10 @@
       "so_ky_hieu": "20/2017/QĐ-TT"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "0d11d6e0-58d4-11f1-841a-cbfcf91acfa1"
+  }
 }

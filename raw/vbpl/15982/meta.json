@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15982",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15982",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "894ec40fd57bdc0879710669c13ea33918d8e9acf735dfe70d3577db444cbcfa",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/04/2005",
+    "Ngày hiệu lực": "01/05/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "13/2005/CT-TTg",
+    "Trích yếu": "Về một số giải pháp nhằm tạo chuyển biến mớitrong công tác thu hút đầu tư trực tiếp nước ngoài tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15982/noi-dung.html",
+      "sha256": "894ec40fd57bdc0879710669c13ea33918d8e9acf735dfe70d3577db444cbcfa",
+      "bytes": 34071,
+      "content_type": "text/html"
+    }
+  ]
+}

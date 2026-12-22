@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10876",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10876",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d38d77eb907bb2bcc9ffce703622b0f5d42a025423e828c4868a3b9ddd992c80",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/05/1992",
+    "Ngày hiệu lực": "01/05/1992",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "17-BTC/ĐT",
+    "Trích yếu": "Hướng dẫn chế độ quản lý vốn đầu tư xây dựng cơ bản đối với công trình đường dây 500KV Bắc-Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10876/noi-dung.html",
+      "sha256": "d38d77eb907bb2bcc9ffce703622b0f5d42a025423e828c4868a3b9ddd992c80",
+      "bytes": 26752,
+      "content_type": "text/html"
+    }
+  ]
+}

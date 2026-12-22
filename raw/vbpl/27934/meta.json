@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "27934",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=27934",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "dd28c0ef313c0b60ec8dc965c20a0c84451a03a746df659a39deb8be2602c3bd",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/11/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "48/2012/QĐ-TTg",
+    "Trích yếu": "Về việc sửa đổi, bổ sung Quyết định số 204/2005/QĐ-TTg ngày 15 tháng 8 năm 2005 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/27934/noi-dung.html",
+      "sha256": "dd28c0ef313c0b60ec8dc965c20a0c84451a03a746df659a39deb8be2602c3bd",
+      "bytes": 8199,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10473",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10473",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2f2d7a12df2b53b56f1406fcd30bd7ca9318660d11474cd08ab53a2f09a39685",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/01/1993",
+    "Ngày hiệu lực": "01/01/1993",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "05/TC-ĐT",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định 179/TTg ngày 22/12/1992 của Chính phủ về việc quản lý và sử dụng vốn khấu hao cơ bản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10473/noi-dung.html",
+      "sha256": "2f2d7a12df2b53b56f1406fcd30bd7ca9318660d11474cd08ab53a2f09a39685",
+      "bytes": 7019,
+      "content_type": "text/html"
+    }
+  ]
+}

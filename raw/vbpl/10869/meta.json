@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10869",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10869",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "11d90c5e66d74d5f7ed6ab26ac5d97f736c31be015e48802370d1646d08d8ae7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/03/1992",
+    "Ngày hiệu lực": "28/03/1992",
+    "Người ký": "Nguyễn Mạnh Kiểm",
+    "Số, ký hiệu": "169/LT-BXD-CĐ",
+    "Trích yếu": "Về việc triển khai thực hiện Pháp lệnh Bảo hộ lao động trong ngành xây dựng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10869/noi-dung.html",
+      "sha256": "11d90c5e66d74d5f7ed6ab26ac5d97f736c31be015e48802370d1646d08d8ae7",
+      "bytes": 8853,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "145290",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=145290",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "21f067b44dea17b44fca7ffd97383e67e2b7e688282e2e0cbd7fe8995adb0c80",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/11/2020",
+    "Ngày hiệu lực": "15/01/2021",
+    "Người ký": "Lê Tấn Dũng",
+    "Số, ký hiệu": "13/2020/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn việc thu thập, lưu trữ, tổng hợp, cung cấp, công bố, đánh giá về tình hình tai nạn lao động và sự cố kỹ thuật gây mất an toàn, vệ sinh lao động nghiêm trọng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/145290/noi-dung.html",
+      "sha256": "21f067b44dea17b44fca7ffd97383e67e2b7e688282e2e0cbd7fe8995adb0c80",
+      "bytes": 27863,
+      "content_type": "text/html"
+    }
+  ]
+}

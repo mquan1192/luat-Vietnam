@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22409",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22409",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "416749410398eabe8f71efdde44df040559c96e7c66f4c2dfbb18b17f6122fad",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn, Bộ Lao động - Thương binh và Xã hội, Bộ Văn hoá và Thông tin",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/05/2002",
+    "Ngày hiệu lực": "15/06/2002",
+    "Người ký": "Nguyễn Thiện Luân, Nguyễn Lương Trào, Võ Hồng Quang",
+    "Số, ký hiệu": "41/2002/TTLT/BNN-BLĐTBXH-BVHTT",
+    "Trích yếu": "Hướng dẫn tiêu chuẩn, thủ tục xét công nhận danh hiệu và một số chính sách đối với nghệ nhân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22409/noi-dung.html",
+      "sha256": "416749410398eabe8f71efdde44df040559c96e7c66f4c2dfbb18b17f6122fad",
+      "bytes": 24319,
+      "content_type": "text/html"
+    }
+  ]
+}

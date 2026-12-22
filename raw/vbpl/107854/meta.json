@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107854",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107854",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a106192b905afe793b851cec82ccf2f7018e1af87021344331ab9bb7b7ee9e7c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/04/1999",
+    "Ngày hiệu lực": "12/04/1999",
+    "Người ký": "Lê Thị Băng Tâm",
+    "Số, ký hiệu": "39/1999/TT-BTC",
+    "Trích yếu": "hướng dẫn cấp phát, thanh toán khối lượng xây dựng cơ bản vượt kế hoạch năm 1996-1997"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107854/noi-dung.html",
+      "sha256": "a106192b905afe793b851cec82ccf2f7018e1af87021344331ab9bb7b7ee9e7c",
+      "bytes": 61996,
+      "content_type": "text/html"
+    }
+  ]
+}

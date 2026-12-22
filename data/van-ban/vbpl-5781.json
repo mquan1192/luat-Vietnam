@@ -1,0 +1,65 @@
+{
+  "id": "vbpl-5781",
+  "so_ky_hieu": "24/2000/CT-TTg",
+  "loai": "Chỉ thị",
+  "co_quan": "Thủ tướng Chính phủ",
+  "ngay_ban_hanh": "2000-11-23",
+  "ngay_hieu_luc": "2000-11-23",
+  "trich_yeu": "Về việc triển khai sử dụng xăng không pha chì ở Việt Nam",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5781",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "af52428b1877f073ffd0f05ba2d7fefaaada91447464b152aee4ac6137bcdb5c",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/5781/noi-dung.html",
+        "sha256": "af52428b1877f073ffd0f05ba2d7fefaaada91447464b152aee4ac6137bcdb5c",
+        "bytes": 8151,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/chi-thi/24-2000-ct-ttg.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| THỦ TƯỚNG CHÍNH PHỦ ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 24/2000/CT-TTg | Hà Nội, ngày 23 tháng 11 năm 2000 |",
+        "CHỈ THỊ",
+        "VỀ VIỆC TRIỂN KHAI SỬ DỤNG XĂNG KHÔNG PHA CHÌ Ở VIỆT NAM",
+        "Để thi hành Luật Bảo vệ môi trường, tại khoản 1 Điều 71 của Điều lệ \"Trật tự an toàn giao thông đường bộ và trật tự an toàn giao thông đô thị\" ban hành kèm theo Nghị định số 36/CP ngày 29 tháng 5 năm 1995 của Chính phủ quy định: \"Cấm lưu hành trên đường phố các loại xe cơ giới sử dụng xăng pha chì, hoặc xả khói đen làm ô nhiễm môi trường\".",
+        "Nhằm ngăn ngừa mối nguy hại của chì đối với sức khoẻ con người và môi trường, nhất là môi trường đô thị do các phương tiện cơ giới đường bộ sử dụng xăng pha chì thải ra, Thủ tướng Chính phủ quyết định triển khai sử dụng xăng không pha chì bắt đầu từ ngày 01 tháng 07 năm 2001 trên toàn lãnh thổ Việt Nam và giao các Bộ, ngành, Uỷ ban nhân dân các tỉnh, thành phố trực thuộc Trung ương thực hiện ngay một số việc sau đây:",
+        "Bộ Giao thông vận tải:",
+        "1. Hoàn thành việc điều tra, nghiên cứu xác định ảnh hưởng của việc sử dụng xăng không pha chì đối với các đặc tính kỹ thuật của các loại phương tiện cơ giới đường bộ sử dụng động cơ xăng. Cần tính đến tính đặc thù của một số ngành như Quốc phòng, Công an đang sử dụng nhiều phương tiện dùng xăng pha chì để có giải pháp chuyển đổi thích hợp.",
+        "2. Ban hành các tiêu chuẩn kỹ thuật của các loại phương tiện thích ứng với từng loại xăng và các tiêu chuẩn khí xả đối với mỗi loại phương tiện. Tổ chức việc kiểm soát, xác định các nguồn thải từ các loại phương tiện cơ giới đường bộ gây ra, trước hết là tại các đô thị lớn.",
+        "3. Chủ trì, phối hợp với các Bộ, ngành xây dựng phương án loại bỏ xăng pha chì và chuyển sang sử dụng xăng không pha chì trình Thủ tướng Chính phủ phê duyệt trước ngày 31 tháng 1 năm 2001. Trong phương án phải đưa ra các giải pháp kinh tế, kỹ thuật, môi trường và xã hội trên cơ sở các thông tin và kinh nghiệm thực tế về việc loại bỏ xăng pha chì và chuyển sang sử dụng xăng không pha chì ở một số nước trong khu vực hoặc các nước có tình trạng phương tiện tương tự như nước ta.",
+        "4. Tổ chức sự phối hợp giữa các cơ quan Trung ương, các tổ chức đoàn thể nhân dân, Uỷ ban nhân dân các tỉnh, thành phố trực thuộc Trung ương trong việc tuyên truyền và phổ biến việc sử dụng xăng không pha chì nhằm bảo vệ môi trường và phục vụ sự nghiệp công nghiệp hoá, hiện đại hoá của đất nước.",
+        "5. Chủ trì việc tranh thủ sự giúp đỡ, hỗ trợ quốc tế (nếu thực sự cần thiết) để thực hiện các đề tài nghiên cứu, các dự án hợp tác liên quan tới loại bỏ xăng pha chì.",
+        "Bộ Thương mại:",
+        "1. Lập phương án nhập khẩu, phân phối xăng không pha chì trên phạm vi cả nước để bảo đảm việc cung ứng bình thường xăng dầu cho người tiêu dùng. Đặc biệt lưu ý phải bảo đảm giá xăng không pha chì không được vượt quá giá xăng pha chì.",
+        "2. Phối hợp với Bộ Giao thông vận tải lập danh mục cấm nhập khẩu các loại xe, kiểu xe dùng xăng pha chì bắt đầu từ ngày 01 tháng 01 năm 2001.",
+        "Bộ Khoa học, Công nghệ và Môi trường:",
+        "1. Ban hành các tiêu chuẩn về xăng không pha chì.",
+        "2. Lập kế hoạch và nội dung để tiến hành xác định chất lượng môi trường trước và sau khi đã chuyển sang dùng xăng không pha chì.",
+        "Uỷ ban nhân dân các tỉnh, thành phố trực thuộc Trung ương:",
+        "Có trách nhiệm phối hợp chặt chẽ với các Bộ, ngành triển khai thực hiện tốt Chỉ thị tại địa phương mình.",
+        "Thủ tướng Chính phủ yêu cầu các Bộ trưởng, Thủ trưởng có quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân các tỉnh, thành phố trực thuộc Trung ương tổ chức triển khai thực hiện nghiêm chỉnh Chỉ thị này.",
+        "Nguyễn Tấn Dũng",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "5781"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108003",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108003",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4d761eccd3af8858561d752d30a538ad6fffeb9bf2f0e93ddf8b91cbe65a1525",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/01/1999",
+    "Ngày hiệu lực": "31/12/1998",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "02/1999/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ tài chính áp dụng thí điểm tại khu vực kinh tế cửa khẩu Mộc Bài, tỉnh Tây Ninh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108003/noi-dung.html",
+      "sha256": "4d761eccd3af8858561d752d30a538ad6fffeb9bf2f0e93ddf8b91cbe65a1525",
+      "bytes": 18331,
+      "content_type": "text/html"
+    }
+  ]
+}

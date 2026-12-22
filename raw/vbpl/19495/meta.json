@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19495",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19495",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a9513d0bd2bd9bbb18b641c045fe054ff0ce49649b4aa07a94f6bfecd500d8fb",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/07/2004",
+    "Ngày hiệu lực": "13/08/2004",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "29/2004/CT-TTg",
+    "Trích yếu": "Về việc triển khai thực hiện nhiệm vụ và giải pháp Chính phủ đã báo cáo tại Kỳ họp thứ 5 Quốc hội khóa XI"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19495/noi-dung.html",
+      "sha256": "a9513d0bd2bd9bbb18b641c045fe054ff0ce49649b4aa07a94f6bfecd500d8fb",
+      "bytes": 47705,
+      "content_type": "text/html"
+    }
+  ]
+}

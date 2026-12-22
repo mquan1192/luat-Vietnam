@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22957",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22957",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3348c922ca0a98a2310fd0cbb03ba85c32a72c055eb4db9fabbca74455e44972",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thuỷ sản",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/09/2001",
+    "Ngày hiệu lực": "14/09/2001",
+    "Người ký": "Tạ Quang Ngọc",
+    "Số, ký hiệu": "06/2001/CT-BTS",
+    "Trích yếu": "Về việc tăng cường công tác quản lý và chỉ đạo nghiệp vụ văn thư lưu trữ trong ngành thuỷ sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22957/noi-dung.html",
+      "sha256": "3348c922ca0a98a2310fd0cbb03ba85c32a72c055eb4db9fabbca74455e44972",
+      "bytes": 13150,
+      "content_type": "text/html"
+    }
+  ]
+}

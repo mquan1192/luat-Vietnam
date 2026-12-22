@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "109759",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109759",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3a0c2b077ba6ba0d56d95af9fa419575ff1c50763b5ec7dfb27a15fba2833fc4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/12/2010",
+    "Ngày hiệu lực": "09/02/2011",
+    "Người ký": "Trương Chí Trung, Phạm Minh Huân",
+    "Số, ký hiệu": "39/2010/TTLT-BLĐTBXH-BTC",
+    "Trích yếu": "Hướng dẫn chi trả chế độ hưu trí và tử tuất từ quỹ bảo hiểm xã hội bắt buộc và quỹ bảo hiểm xã hội tự nguyện đối với người vừa có thời gian tham gia bảo hiểm xã hội bắt buộc vừa có thời gian tham gia bảo hiểm xã hội tự nguyện"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109759/noi-dung.html",
+      "sha256": "3a0c2b077ba6ba0d56d95af9fa419575ff1c50763b5ec7dfb27a15fba2833fc4",
+      "bytes": 21688,
+      "content_type": "text/html"
+    }
+  ]
+}

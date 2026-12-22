@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "160060",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=160060",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "139a015e30eb070b28ff7360f088d6b9e09b8fd52f10dd7c503f71c0106e5031",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/03/2023",
+    "Ngày hiệu lực": "10/05/2023",
+    "Người ký": "Nguyễn Hồng Diên",
+    "Số, ký hiệu": "07/2023/TT-BCT",
+    "Trích yếu": "hướng dẫn về vị trí việc làm lãnh đạo, quản lý và chức danh nghề nghiệp chuyên ngành trong đơn vị sự nghiệp công lập thuộc ngành, lĩnh vực công thương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/160060/noi-dung.html",
+      "sha256": "139a015e30eb070b28ff7360f088d6b9e09b8fd52f10dd7c503f71c0106e5031",
+      "bytes": 654925,
+      "content_type": "text/html"
+    }
+  ]
+}

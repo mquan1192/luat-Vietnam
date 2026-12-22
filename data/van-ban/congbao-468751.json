@@ -135,7 +135,7 @@
     {
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "204/2004/NĐ-CP",
-      "id": "vanban-13651"
+      "id": "vbpl-18654"
     },
     {
       "loai": "bai_bo_mot_phan",
@@ -160,7 +160,7 @@
     {
       "loai": "sua_doi",
       "so_ky_hieu": "204/2004/NĐ-CP",
-      "id": "vanban-13651"
+      "id": "vbpl-18654"
     },
     {
       "loai": "sua_doi",
@@ -168,5 +168,10 @@
       "id": "vanban-90604"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "186298"
+  }
 }

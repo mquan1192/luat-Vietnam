@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "5675",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5675",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "151e320e52c7bfa7ab2507fd8fe904f5ebb87d2d681da986489798927350631d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/12/2000",
+    "Ngày hiệu lực": "01/08/2001",
+    "Người ký": "Vũ Văn Ninh",
+    "Số, ký hiệu": "119/2000/TT-BTC",
+    "Trích yếu": "Hướng dẫn việc quản lý, thanh toán vốn ngân sách nhà nước đầu tư cho các dự án thuộc đề án tổng thể quân đội tham gia xây dựng phát triển kinh tế - xã hội ở các xã đặc biệt khó khăn, vùng sâu, vùng xa gắn với xây dựng các khu quốc phòng an ninh trên địa bàn chiến lược, biên giới, ven biển."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/5675/noi-dung.html",
+      "sha256": "151e320e52c7bfa7ab2507fd8fe904f5ebb87d2d681da986489798927350631d",
+      "bytes": 29672,
+      "content_type": "text/html"
+    }
+  ]
+}

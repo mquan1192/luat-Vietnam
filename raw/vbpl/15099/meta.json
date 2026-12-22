@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15099",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15099",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8e1a3548e7a838ca8dd6b66bf0af3858da0ea66d05aaed07ead2e6e6ebfa95de",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/09/2006",
+    "Ngày hiệu lực": "17/10/2006",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "85/2006/TT-BTC",
+    "Trích yếu": "Hướng dẫn việc quản lý và sử dụng kinh phí bảo đảm thực hiện Chương trình hành động quốc gia về du lịch giai đoạn 2006 - 2010"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15099/noi-dung.html",
+      "sha256": "8e1a3548e7a838ca8dd6b66bf0af3858da0ea66d05aaed07ead2e6e6ebfa95de",
+      "bytes": 28607,
+      "content_type": "text/html"
+    }
+  ]
+}

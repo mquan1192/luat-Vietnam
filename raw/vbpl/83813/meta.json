@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "83813",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=83813",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "17555b2193c4dc75bb238f9b3f897a24e5c1cc8e64e5168228007b893bfce92c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/06/1994",
+    "Ngày hiệu lực": "01/06/1994",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "48 TC/ĐT",
+    "Trích yếu": "Hướng dẫn quản lý và sử dụng khoản vay mua sắm máy móc thiết bị từ quỹ Côoét cho dự án Vân Đình"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/83813/noi-dung.html",
+      "sha256": "17555b2193c4dc75bb238f9b3f897a24e5c1cc8e64e5168228007b893bfce92c",
+      "bytes": 11268,
+      "content_type": "text/html"
+    }
+  ]
+}

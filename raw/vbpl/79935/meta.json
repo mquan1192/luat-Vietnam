@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79935",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79935",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e6cd050f7b80982d21cd47c3f92040f7abedd06535c712116aa0b7b489df8fc8",
+  "attrs": {
+    "Cơ quan ban hành": "Thanh tra Chính phủ, Bộ Nội vụ, Uỷ ban Kiểm tra Trung ương",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/03/2007",
+    "Ngày hiệu lực": "22/03/2007",
+    "Người ký": "Trần Văn Truyền, Đỗ Quang Trung, Nguyễn Văn Chi",
+    "Số, ký hiệu": "527/2007/TTLT-TTCP-BNV-UBKTTW",
+    "Trích yếu": "Hướng dẫn việc xác định cơ quan, đơn vị tiến hành xác minh tài sản, thu nhập phục vụ bầu cử đại biểu Quốc hội và bầu, phê chuẩn các chức danh tại Quốc hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79935/noi-dung.html",
+      "sha256": "e6cd050f7b80982d21cd47c3f92040f7abedd06535c712116aa0b7b489df8fc8",
+      "bytes": 13415,
+      "content_type": "text/html"
+    }
+  ]
+}

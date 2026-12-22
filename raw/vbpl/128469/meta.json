@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "128469",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=128469",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bef6f098ca167ed2198f19a257f1c82a1872a291ff3077d0600b84e2d7f1dd87",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo, Bộ Y tế",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/07/2003",
+    "Ngày hiệu lực": "16/07/2003",
+    "Người ký": "Nguyễn Minh Hiển, Trần Thị Trung Chiến",
+    "Số, ký hiệu": "30/2003/TTLT-BGDĐT-BYT",
+    "Trích yếu": "hướng dẫn việc chuyển đổi các văn bằng và trình độ đào tạo sau đại học trong lĩnh vực y tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/128469/noi-dung.html",
+      "sha256": "bef6f098ca167ed2198f19a257f1c82a1872a291ff3077d0600b84e2d7f1dd87",
+      "bytes": 17337,
+      "content_type": "text/html"
+    }
+  ]
+}

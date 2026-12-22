@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23772",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23772",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "57d8fc73024537fb2fe33bb769f4b44583d8aedfcdfc00f1b5fde41d9eb66c40",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/11/2009",
+    "Ngày hiệu lực": "31/12/2009",
+    "Người ký": "Phạm Minh Huân",
+    "Số, ký hiệu": "37/2009/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn thực hiện chế độ ăn giữa ca đối với công nhân, viên chức xây dựng công trình thủy điện Sơn La"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23772/noi-dung.html",
+      "sha256": "57d8fc73024537fb2fe33bb769f4b44583d8aedfcdfc00f1b5fde41d9eb66c40",
+      "bytes": 7707,
+      "content_type": "text/html"
+    }
+  ]
+}

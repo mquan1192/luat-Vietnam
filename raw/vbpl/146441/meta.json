@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "146441",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=146441",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d9e679f26572ce54e6e58cabca7f028f2e8d1a97b2e4d3872fcb936231d6904b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/01/2020",
+    "Ngày hiệu lực": "20/02/2020",
+    "Người ký": "Trần Xuân Hà",
+    "Số, ký hiệu": "04/2020/TT-BTC",
+    "Trích yếu": "Bãi bỏ Thông tư số 132/2008/TT-BTC ngày 29 tháng 12 năm 2008 của Bộ Tài chính hướng dẫn cơ chế quản lý vốn vay cho chương trình tín dụng chuyên ngành của Cơ quan Hợp tác Quốc tế Nhật Bản và Thông tư số 05/2008/TT-BTC ngày 14 tháng 01 năm 2008 của Bộ Tài chính hướng dẫn cơ chế quản lý vốn vay cho Dự án Hỗ trợ và phát triển đào tạo đại học và sau đại học về công nghệ thông tin do Cơ quan Hợp tác Quốc tế Nhật Bản tài trợ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/146441/noi-dung.html",
+      "sha256": "d9e679f26572ce54e6e58cabca7f028f2e8d1a97b2e4d3872fcb936231d6904b",
+      "bytes": 7122,
+      "content_type": "text/html"
+    }
+  ]
+}

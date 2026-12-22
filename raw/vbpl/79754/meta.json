@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79754",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79754",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "571040456f9b48a2e7d5176f4a8fd7fc965f512c60ab25385e98e73b2ce14021",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội, Bộ Kế hoạch và Đầu tư",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/03/1999",
+    "Ngày hiệu lực": "30/03/1999",
+    "Người ký": "Nguyễn Sinh Hùng, Nguyễn Thị Hằng, Trần Xuân Giá",
+    "Số, ký hiệu": "01/1999/TTLT-BKH-BTC-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn kế hoạch hoá việc lồng ghép các chương trình, dự án tham gia thực hiện xoá đói giảm nghèo"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79754/noi-dung.html",
+      "sha256": "571040456f9b48a2e7d5176f4a8fd7fc965f512c60ab25385e98e73b2ce14021",
+      "bytes": 56386,
+      "content_type": "text/html"
+    }
+  ]
+}

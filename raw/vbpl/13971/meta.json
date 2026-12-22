@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "13971",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13971",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "be21f2d826a20aff24456d8ede7ce0f8cb99cb8ee0390e2d83a984e78fe529d0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/04/2007",
+    "Ngày hiệu lực": "11/05/2007",
+    "Người ký": "Nguyễn Thị Hằng",
+    "Số, ký hiệu": "05/2007/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn việc tính mức lương hưu đối với công chức, viên chức ngành hải quan nghỉ hưu theo quy định tại Quyết định số 287/2006/QĐ-TTg ngày 27 tháng 12 năm 2006 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/13971/noi-dung.html",
+      "sha256": "be21f2d826a20aff24456d8ede7ce0f8cb99cb8ee0390e2d83a984e78fe529d0",
+      "bytes": 13706,
+      "content_type": "text/html"
+    }
+  ]
+}

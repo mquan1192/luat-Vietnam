@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108843",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108843",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c9162d20f43bc5b33281d6b479f933953fa1bdbd19e4f0f740c5b26beb9d4792",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/07/1998",
+    "Ngày hiệu lực": "31/07/1998",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "107/1998/TT-BTC",
+    "Trích yếu": "hướng dẫn thi hành NÐ 24/1998/NÐ-CP ngày 04/5/1998 của CP về việc sửa đổi, bổ sung thuế suất thuế doanh thu đối với một số sản phẩm, ngành nghề kinh doanh và hướng dẫn sửa đổi, bổ sung một số điểm trong TT 97-TC/TCT ngày 30/12/95 của Bộ Tài chính"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108843/noi-dung.html",
+      "sha256": "c9162d20f43bc5b33281d6b479f933953fa1bdbd19e4f0f740c5b26beb9d4792",
+      "bytes": 53555,
+      "content_type": "text/html"
+    }
+  ]
+}

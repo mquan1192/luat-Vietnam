@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "172023",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=172023",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3b0df1af5fa4d58dd69261c41e4500cad293d55bb813f9b0ad4910385b428071",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ công thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/11/2024",
+    "Ngày hiệu lực": "21/11/2024",
+    "Người ký": "Nguyễn Hoàng Long",
+    "Số, ký hiệu": "27/2024/TT-BCT",
+    "Trích yếu": "Quy định về tiêu chuẩn đánh giá hồ sơ dự thầu và mẫu hồ sơ đấu thầu lựa chọn nhà đầu tư thực hiện dự án đầu tư công trình năng lượng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/172023/noi-dung.html",
+      "sha256": "3b0df1af5fa4d58dd69261c41e4500cad293d55bb813f9b0ad4910385b428071",
+      "bytes": 16964,
+      "content_type": "text/html"
+    }
+  ]
+}

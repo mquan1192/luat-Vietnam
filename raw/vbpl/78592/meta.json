@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78592",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78592",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0a285b137d3bea2a8407b9b562c1559bd5632868d4d483bed19f3cc6a07bd5ce",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/06/1983",
+    "Ngày hiệu lực": "01/07/1983",
+    "Người ký": "Trần Tiêu",
+    "Số, ký hiệu": "16 TC/HCVX",
+    "Trích yếu": "Về việc áp dụng chế độ công tác phí cho cán bộ, công nhân viên chức đi dự các lớp tập huấn và học tại chức"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78592/noi-dung.html",
+      "sha256": "0a285b137d3bea2a8407b9b562c1559bd5632868d4d483bed19f3cc6a07bd5ce",
+      "bytes": 10280,
+      "content_type": "text/html"
+    }
+  ]
+}

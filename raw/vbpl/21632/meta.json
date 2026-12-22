@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21632",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21632",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c63ca3340c24ef158a93ce14289b44cc30fb84d703e002547dee5731800d8f08",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/01/2002",
+    "Ngày hiệu lực": "01/10/2001",
+    "Người ký": "Vũ Văn Ninh",
+    "Số, ký hiệu": "04/2002/TT-BTC",
+    "Trích yếu": "Hướng dẫn sử dụng vốn đầu tư phát triển từ ngân sách nhà nước mua tài sản, vật tư trang thiết bị để xây dựng trụ sở cơ quan"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21632/noi-dung.html",
+      "sha256": "c63ca3340c24ef158a93ce14289b44cc30fb84d703e002547dee5731800d8f08",
+      "bytes": 18952,
+      "content_type": "text/html"
+    }
+  ]
+}

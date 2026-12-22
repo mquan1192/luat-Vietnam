@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8624",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8624",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "62a060e716b541d0a043a899fb22348969673635ddac5668c98d2fd852994699",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/04/1997",
+    "Ngày hiệu lực": "08/04/1997",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "219/TTg",
+    "Trích yếu": "Về tăng cường công tác đấu tranh phòng chống, chống tội phạm, giữ gìn trật tự an toàn xã hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8624/noi-dung.html",
+      "sha256": "62a060e716b541d0a043a899fb22348969673635ddac5668c98d2fd852994699",
+      "bytes": 6541,
+      "content_type": "text/html"
+    }
+  ]
+}

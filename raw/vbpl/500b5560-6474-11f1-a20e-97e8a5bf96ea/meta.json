@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "500b5560-6474-11f1-a20e-97e8a5bf96ea",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fbeeaa48adf87f89aa5ed95c58f0301e77eaeae87313902cf5d35bd09040fedb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/04/2026",
+    "Ngày hiệu lực": "08/06/2026",
+    "Người ký": "Đại tướng Phan Văn Giang",
+    "Số, ký hiệu": "32/2026/TT-BQP",
+    "Trích yếu": "THÔNG TƯ QUY ĐỊNH LOẠI KHỎI BIÊN CHẾ VÀ XỬ LÝ TÀI SẢN CÔNG TRONG BỘ QUỐC PHÒNG"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/500b5560-6474-11f1-a20e-97e8a5bf96ea/noi-dung.html",
+      "sha256": "fbeeaa48adf87f89aa5ed95c58f0301e77eaeae87313902cf5d35bd09040fedb",
+      "bytes": 214873,
+      "content_type": "text/html"
+    }
+  ]
+}

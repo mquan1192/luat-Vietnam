@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8662",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8662",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "24c107429ee03aa9d9b0d2c003288bb36afece04130a4f0baaf38333509a38f0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/03/1997",
+    "Ngày hiệu lực": "01/01/1997",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "14/TC-NSNN",
+    "Trích yếu": "Hướng dẫn quản lý thu chi ngân sách xã, thị trấn, phường"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8662/noi-dung.html",
+      "sha256": "24c107429ee03aa9d9b0d2c003288bb36afece04130a4f0baaf38333509a38f0",
+      "bytes": 59173,
+      "content_type": "text/html"
+    }
+  ]
+}

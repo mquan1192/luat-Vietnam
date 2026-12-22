@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "154508",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=154508",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "459f46f61bcc0aa3d7a537fc8c845081ed9600a576ba20664529d9589cde1f7e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/06/2022",
+    "Ngày hiệu lực": "15/08/2022",
+    "Người ký": "Lê Công Thành",
+    "Số, ký hiệu": "05/2022/TT-BTNMT",
+    "Trích yếu": "Ban hành định mức kinh tế - kỹ thuật xây dựng, cập nhật cơ sở dữ liệu viễn thám quốc gia"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/154508/noi-dung.html",
+      "sha256": "459f46f61bcc0aa3d7a537fc8c845081ed9600a576ba20664529d9589cde1f7e",
+      "bytes": 322229,
+      "content_type": "text/html"
+    }
+  ]
+}

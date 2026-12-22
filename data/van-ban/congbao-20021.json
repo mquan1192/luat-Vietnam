@@ -491,7 +491,18 @@
       "loai": "sua_doi",
       "so_ky_hieu": "26/2022/UBTVQH15",
       "id": "congbao-37998"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "111/2025/UBTVQH15",
+      "id": "vbpl-185716"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2026-01-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "111516"
+  }
 }

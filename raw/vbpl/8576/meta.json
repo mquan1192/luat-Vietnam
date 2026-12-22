@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8576",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8576",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "95d60a267d4d0b0edb9d74131b8a2455f59562b9806ea4724838eb0dfda7d4e7",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "02/05/1997",
+    "Ngày hiệu lực": "02/05/1997",
+    "Người ký": "Trần Đức Lương",
+    "Số, ký hiệu": "288/TTg",
+    "Trích yếu": "Về công tác phòng chống lụt, bão, giảm nhẹ thiên tai năm 1997"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8576/noi-dung.html",
+      "sha256": "95d60a267d4d0b0edb9d74131b8a2455f59562b9806ea4724838eb0dfda7d4e7",
+      "bytes": 13414,
+      "content_type": "text/html"
+    }
+  ]
+}

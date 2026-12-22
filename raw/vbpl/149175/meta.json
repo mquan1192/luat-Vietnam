@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "149175",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=149175",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0d35ddccec5a0291a89418636510a3bad9d4e16d71bc2c6f329d1ed222a8661c",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/04/2017",
+    "Ngày hiệu lực": "01/06/2017",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "353/2017/UBTVQH14",
+    "Trích yếu": "Quy định bổ sung chế độ và điều kiện bảo đảm hoạt động của đại biểu Quốc hội do Ủy ban Thường vụ Quốc hội ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/149175/noi-dung.html",
+      "sha256": "0d35ddccec5a0291a89418636510a3bad9d4e16d71bc2c6f329d1ed222a8661c",
+      "bytes": 17231,
+      "content_type": "text/html"
+    }
+  ]
+}

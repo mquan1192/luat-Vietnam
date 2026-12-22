@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "144884",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=144884",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7a6f54a856f97052e55732522a8e0857029e46fe61f023b142b5116dbd873b63",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/08/2004",
+    "Ngày hiệu lực": "07/09/2004",
+    "Người ký": "Nguyễn Văn Vọng",
+    "Số, ký hiệu": "26/2004/TT-BGD&ĐT",
+    "Trích yếu": "Hướng dẫn định mức biên chế của cán bộ, giáo viên, nhân viên đối với các trường trung học phổ thông thực hiện thí điểm chương trình phân ban, trung học phổ thông kỹ thuật"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/144884/noi-dung.html",
+      "sha256": "7a6f54a856f97052e55732522a8e0857029e46fe61f023b142b5116dbd873b63",
+      "bytes": 13648,
+      "content_type": "text/html"
+    }
+  ]
+}

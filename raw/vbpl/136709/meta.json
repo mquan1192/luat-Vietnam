@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "136709",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=136709",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "506769c02213f023aa260dea3ac7fa15940a0d538523d17d3f561c7df5fda709",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an, Bộ Quốc phòng, Bộ Tài chính, Viện trưởng Viện kiểm sát nhân dân tối cao, Tòa án nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/08/2018",
+    "Ngày hiệu lực": "20/09/2018",
+    "Người ký": "Thượng tướng Lê Quý Vương, Thượng tướng Lê Chiêm, Đỗ Hoàng Anh Tuấn, Lê Hữu Thể, Nguyễn Trí Tuệ",
+    "Số, ký hiệu": "06/2018/TTLT-BCA-BQP-BTC-VKSNDTC-TANDTC",
+    "Trích yếu": "Quy định chi tiết trình tự, thủ tục, mức tiền đặt, việc tạm giữ, hoàn trả, tịch thu, nộp ngân sách nhà nước số tiền đã đặt để bảo đảm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/136709/noi-dung.html",
+      "sha256": "506769c02213f023aa260dea3ac7fa15940a0d538523d17d3f561c7df5fda709",
+      "bytes": 60100,
+      "content_type": "text/html"
+    }
+  ]
+}

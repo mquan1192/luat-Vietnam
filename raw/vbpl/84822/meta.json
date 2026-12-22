@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "84822",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=84822",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a19943f67f0b9b210434dbbd49993397a21a910e2e499e9b3c8196fd52b1cd63",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/11/2003",
+    "Ngày hiệu lực": "24/11/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "26/2003/CT-TTg",
+    "Trích yếu": "Về việc hoàn thành việc giải quyết tồn đọng công tác khen thưởng tổng kết thành tích kháng chiến"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/84822/noi-dung.html",
+      "sha256": "a19943f67f0b9b210434dbbd49993397a21a910e2e499e9b3c8196fd52b1cd63",
+      "bytes": 10587,
+      "content_type": "text/html"
+    }
+  ]
+}

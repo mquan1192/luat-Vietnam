@@ -1,0 +1,91 @@
+{
+  "id": "vbpl-832",
+  "so_ky_hieu": "12/LĐ-NĐ",
+  "loai": "Nghị định",
+  "co_quan": "Bộ Lao động",
+  "ngay_ban_hanh": "1952-04-15",
+  "ngay_hieu_luc": "1952-04-15",
+  "trich_yeu": "Bổ khuyết bảng tiêu chuẩn nghề nghiệp kèm theo sắc lệnh số 77/SL ngày 22 tháng 5 năm 1950",
+  "nguoi_ky": "Nguyễn Văn Tạo",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=832",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "354163a77ab2b33447e067bb2c9fcd416c0bd6585f6106e76036ab4e5f449ecb",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/832/noi-dung.html",
+        "sha256": "354163a77ab2b33447e067bb2c9fcd416c0bd6585f6106e76036ab4e5f449ecb",
+        "bytes": 4497,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/12-ld-nd-1952.md",
+  "so_dieu": 4,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| BỘ LAO ĐỘNG ------ Số: 12/LĐ-NĐ | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------------------------- Hà Nội, ngày 15 tháng 4 năm 1952 |",
+        "NGHỊ ĐỊNH",
+        "Bổ khuyết bảng tiêu chuẩn nghề nghiệp",
+        "kèm theo sắc lệnh số 77/SL ngày 22 tháng 5 năm 1950",
+        "BỘ TRƯỞNG BỘ LAO ĐỘNG",
+        "Chiểu Sắc lệnh số 77/SL ngày 22 tháng 5 năm 1950 ban hành Quy chế công nhân giúp việc Chính phủ trong thời kỳ kháng chiến;",
+        "Chiểu Sắc lệnh số 78/SL ngày 15 tháng 1 năm 1952 sửa đổi điều 3 Chương 1 trong Sắc lệnh 77/SL ngày 22 tháng 5 năm 1950.",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Nay bổ khuyết bảng tiêu chuẩn nghề nghiệp kèm theo Sắc lệnh số 77/SL bằng bảng tiêu chuẩn đính theo đây."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "- Bảng bổ khuyết có:",
+      "noi_dung": [
+        "a) Những tiêu chuẩn mới thêm vào tiêu chuẩn các nghề đã ghi trong bảng tiêu chuẩn kèm theo Sắc lệnh số 77/SL.",
+        "b) Những tiêu chuẩn các nghề chưa được ghi trong bảng cũ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "- Những tiêu chuẩn cũ của các nghề \"xẻ, nhuộm, sành, thuỷ tinh, nề, giấy, ảnh, in, máy, đúc, hoá chất\" trong bảng tiêu chuẩn đính theo Sắc lệnh số 77/SL nay sửa đổi và thay thế bằng những tiêu chuẩn của các nghề ấy ghi trong bảng tiêu chuẩn kèm theo nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "- Ông Giám đốc Nha Thanh tra Lao động và các ông Chủ tịch Uỷ ban kháng chiến hành chính Liên khu chiểu nghị đinh thi hành./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "BỘ TRƯỞNG",
+        "(Đã ký)",
+        "Nguyễn Văn Tạo"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "832"
+  }
+}

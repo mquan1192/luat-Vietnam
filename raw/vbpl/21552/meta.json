@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21552",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21552",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8a1696cf53863945de87f91f218c7d76072f134134d2883e504a083abce0511e",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/05/2003",
+    "Ngày hiệu lực": "09/06/2003",
+    "Người ký": "Phạm Gia Khiêm",
+    "Số, ký hiệu": "11/2003/CT-TTg",
+    "Trích yếu": "Về việc tăng cường công tác phòng, chống dịch viêm đường hô hấp cấp do virut (SARS)"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21552/noi-dung.html",
+      "sha256": "8a1696cf53863945de87f91f218c7d76072f134134d2883e504a083abce0511e",
+      "bytes": 8056,
+      "content_type": "text/html"
+    }
+  ]
+}

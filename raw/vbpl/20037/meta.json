@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "20037",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=20037",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d737422ef11a77695dfda5397e902e09825ec099dec6d085238c367f2b727ac1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/01/2004",
+    "Ngày hiệu lực": "12/02/2004",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "03/2004/TT- BTC",
+    "Trích yếu": "Hướng dẫn kế toán các đơn vị hành chính sự nghiệp thực hiện Luật Ngân sách nhà nước và khoán chi hành chính"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/20037/noi-dung.html",
+      "sha256": "d737422ef11a77695dfda5397e902e09825ec099dec6d085238c367f2b727ac1",
+      "bytes": 73357,
+      "content_type": "text/html"
+    }
+  ]
+}

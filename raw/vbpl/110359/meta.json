@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110359",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110359",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "815d0f710669e748f11ce07a1e6de8bbb6f461e7e0e1a6351f74c8b62ede005f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Tổng cục Khí tượng thủy văn, Ban Tổ chức - Cán bộ Chính phủ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/03/1996",
+    "Ngày hiệu lực": "31/12/1995",
+    "Người ký": "Tào Hữu Phùng, Nguyễn Ðức Ngữ, Tô Tử Hạ",
+    "Số, ký hiệu": "129/1996/TTLB/BTCCBCP-BTC-TCKTTV",
+    "Trích yếu": "hướng dẫn thực hiện Quyết định số 819/TTg ngày 14-12-1995 của Thủ tướng Chính phủ về một số chế độ phụ cấp đặc thù đối với công chức, viên chức ngành khí tượng thuỷ văn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110359/noi-dung.html",
+      "sha256": "815d0f710669e748f11ce07a1e6de8bbb6f461e7e0e1a6351f74c8b62ede005f",
+      "bytes": 12531,
+      "content_type": "text/html"
+    }
+  ]
+}

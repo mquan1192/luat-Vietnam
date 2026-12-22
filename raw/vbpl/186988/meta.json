@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "186988",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=186988",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "229f4bc2aa3a868d3cf7873da940cc3ac8fea2cc18635349bd1e8b83ff150ace",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/01/2015",
+    "Ngày hiệu lực": "15/03/2015",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "13/2015/TT-BTС",
+    "Trích yếu": "Quy định về kiểm tra, giám sát, tạm dừng làm thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu có yêu cầu bảo vệ quyền sở hữu trí tuệ; kiểm soát hàng giả và hàng hóa xâm phạm quyền sở hữu trí tuệ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/186988/noi-dung.html",
+      "sha256": "229f4bc2aa3a868d3cf7873da940cc3ac8fea2cc18635349bd1e8b83ff150ace",
+      "bytes": 106687,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77292",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77292",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d344ef1b06f24a9f6d104e2ff91f43100a7a682c378374bd32c9ef667887eec5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/05/1966",
+    "Ngày hiệu lực": "05/05/1966",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "74-TC/TQD",
+    "Trích yếu": "giải thích và hướng dẫn thi hành thuế lợi tức doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77292/noi-dung.html",
+      "sha256": "d344ef1b06f24a9f6d104e2ff91f43100a7a682c378374bd32c9ef667887eec5",
+      "bytes": 88635,
+      "content_type": "text/html"
+    }
+  ]
+}

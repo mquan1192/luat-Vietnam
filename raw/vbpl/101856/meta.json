@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "101856",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=101856",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "44acbb8155dc4c8a00e1fad21b789b8eb3467787935ffda2fc5affe6595d8e00",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/10/2007",
+    "Người ký": "Nguyễn Văn Giàu",
+    "Số, ký hiệu": "05/2007/CT-NHNN",
+    "Trích yếu": "Về việc trả lương qua tài khoản cho các đối tượng hưởng lương từ ngân sách nhà nước theo Chỉ thị số 20/2007/CT-TTg ngày 24/8/2007 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/101856/noi-dung.html",
+      "sha256": "44acbb8155dc4c8a00e1fad21b789b8eb3467787935ffda2fc5affe6595d8e00",
+      "bytes": 15016,
+      "content_type": "text/html"
+    }
+  ]
+}

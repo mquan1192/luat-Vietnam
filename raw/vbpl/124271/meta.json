@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "124271",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=124271",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d2b2448788d5364ae279eea0129ed080d991a1e45a720df6514a797f9b6204e1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/12/2016",
+    "Ngày hiệu lực": "06/02/2017",
+    "Người ký": "Phạm Lê Tuấn",
+    "Số, ký hiệu": "45/2016/TT-BYT",
+    "Trích yếu": "Ban hành Thông tư quy định Danh mục thuốc dùng cho người và mỹ phẩm nhập khẩu vào Việt Nam đã được xác định mã số hàng hóa theo Danh mục hàng hóa xuất khẩu, nhập khẩu và Biểu thuế nhập khẩu ưu đãi"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/124271/noi-dung.html",
+      "sha256": "d2b2448788d5364ae279eea0129ed080d991a1e45a720df6514a797f9b6204e1",
+      "bytes": 10092,
+      "content_type": "text/html"
+    }
+  ]
+}

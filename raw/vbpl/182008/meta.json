@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "182008",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=182008",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b85373268009a2b4bf025b510628621f9bd257b9a19a0ee0e3f1970f8a47516a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/08/1999",
+    "Ngày hiệu lực": "04/09/1999",
+    "Người ký": "Đào Đình Bình",
+    "Số, ký hiệu": "425/1999/TT-BGTVT",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định 56/1998/NĐ-CP của Chính phủ về \"Quy định các hình thức, đối tượng và tiêu chuẩn khen thưởng của Chính phủ, các bộ cơ quan ngang bộ, cơ quan thuộc Chính phủ; cụ thể hoá tiêu chuẩn khen thưởng huân chương lao động\" trong ngành GTVT"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/182008/noi-dung.html",
+      "sha256": "b85373268009a2b4bf025b510628621f9bd257b9a19a0ee0e3f1970f8a47516a",
+      "bytes": 46304,
+      "content_type": "text/html"
+    }
+  ]
+}

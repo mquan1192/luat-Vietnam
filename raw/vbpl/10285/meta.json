@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10285",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10285",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0a6d41d50fddc56bef2fbc9fb9cd573a71417472da7455c2647b8d6d64b8ef56",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/08/1994",
+    "Ngày hiệu lực": "08/08/1994",
+    "Người ký": "Nguyễn Khánh",
+    "Số, ký hiệu": "407-TTg",
+    "Trích yếu": "Về cuộc bầu cử Hội đồng Nhân dân các cấp nhiệm kỳ 1994-1999"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10285/noi-dung.html",
+      "sha256": "0a6d41d50fddc56bef2fbc9fb9cd573a71417472da7455c2647b8d6d64b8ef56",
+      "bytes": 9894,
+      "content_type": "text/html"
+    }
+  ]
+}

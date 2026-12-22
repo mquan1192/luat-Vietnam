@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7463",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7463",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "37bc2acfbf0449f1f31d1f38d7511fd73b8393ec91aa25976395a7341e0d350a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/10/1998",
+    "Ngày hiệu lực": "24/08/1998",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "131/1998/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 143/1998/QĐ-TTg ngày 8/8/98 của Thủ tướng Chính phủ về việc sửa đổi chế độ thuế xuất khẩu, thuế nhập khẩu tiểu ngạch"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7463/noi-dung.html",
+      "sha256": "37bc2acfbf0449f1f31d1f38d7511fd73b8393ec91aa25976395a7341e0d350a",
+      "bytes": 9147,
+      "content_type": "text/html"
+    }
+  ]
+}

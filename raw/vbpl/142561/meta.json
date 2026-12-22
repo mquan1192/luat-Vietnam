@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "142561",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=142561",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5d7bc2a87ecbe9ef213ee11b9c88ac889d9beebd2294de24d6514123b5b7a05b",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/02/2020",
+    "Ngày hiệu lực": "24/02/2020",
+    "Người ký": "Nguyễn Xuân Phúc",
+    "Số, ký hiệu": "24/2020/NĐ-CP.",
+    "Trích yếu": "Quy định chi tiết một số điều của Luật Phòng, chống tác hại của rượu, bia"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/142561/noi-dung.html",
+      "sha256": "5d7bc2a87ecbe9ef213ee11b9c88ac889d9beebd2294de24d6514123b5b7a05b",
+      "bytes": 81095,
+      "content_type": "text/html"
+    }
+  ]
+}

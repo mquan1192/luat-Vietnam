@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8386",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8386",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "03d932f3dea6cd1431feb98eab24fe262e3c3dd3519e254ecebf82c0ad5be0db",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/07/1997",
+    "Ngày hiệu lực": "14/08/1997",
+    "Người ký": "Ngô Xuân Lộc",
+    "Số, ký hiệu": "04/BXD-KTQH",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định 36/CP ngày 24/4/97 đối với việc lập, xét duyệt quy hoạch chi tiết, quản lý xây dựng theo quy hoạch và thẩm định thiết kế kỹ thuật công trình thuộc các dự án đầu tư vào khu công nghiệp, khu chế xuất, khu công nghệ cao"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8386/noi-dung.html",
+      "sha256": "03d932f3dea6cd1431feb98eab24fe262e3c3dd3519e254ecebf82c0ad5be0db",
+      "bytes": 19278,
+      "content_type": "text/html"
+    }
+  ]
+}

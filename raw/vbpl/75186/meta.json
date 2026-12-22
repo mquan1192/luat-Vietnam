@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75186",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75186",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "243a37a754c48de0fee6e876b807ee12f49f5e5ef7710ccaabfbc76c6f2bf705",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Tư pháp",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/06/1958",
+    "Ngày hiệu lực": "11/06/1958",
+    "Người ký": "Trịnh Văn Bính, Vũ Ðình Hoè",
+    "Số, ký hiệu": "27-TTLB",
+    "Trích yếu": "Về việc thu tiền, cấp phát giấy tờ ở các tòa án nhân dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75186/noi-dung.html",
+      "sha256": "243a37a754c48de0fee6e876b807ee12f49f5e5ef7710ccaabfbc76c6f2bf705",
+      "bytes": 12844,
+      "content_type": "text/html"
+    }
+  ]
+}

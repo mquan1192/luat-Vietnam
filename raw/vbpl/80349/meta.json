@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80349",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80349",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2558f4f51ae2f4ce0af9d3bfb246ca572bfa663e7a6ca213f621143821c6dad7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lâm nghiệp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/05/1990",
+    "Ngày hiệu lực": "05/05/1990",
+    "Người ký": "Chu Tam Thức, Đang cập nhật",
+    "Số, ký hiệu": "08-TT/LB",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị quyết của Hội đồng Bộ trưởng số 186-HĐBT ngày 27/11/1989 về phân cấp quản lý ngân sách cho địa phương số thu về tiền nuôi rừng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80349/noi-dung.html",
+      "sha256": "2558f4f51ae2f4ce0af9d3bfb246ca572bfa663e7a6ca213f621143821c6dad7",
+      "bytes": 27942,
+      "content_type": "text/html"
+    }
+  ]
+}

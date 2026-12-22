@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "151092",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=151092",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8ad5460531e892e8188d0e76053e587a7b231926f80cf70912a7ea6f6c10352b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/10/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "Tạ Anh Tuấn",
+    "Số, ký hiệu": "90/2021/TT-BTC",
+    "Trích yếu": "Hướng dẫn kế toán áp dụng cho Quỹ tài chính nhà nước ngoài ngân sách"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/151092/noi-dung.html",
+      "sha256": "8ad5460531e892e8188d0e76053e587a7b231926f80cf70912a7ea6f6c10352b",
+      "bytes": 25124,
+      "content_type": "text/html"
+    }
+  ]
+}

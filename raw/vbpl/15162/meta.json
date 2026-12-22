@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15162",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15162",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "02ab14ff7990b8b7e8413c45a550c1d1a02817e61754cd1ffe26320b957d8c1e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/09/2006",
+    "Ngày hiệu lực": "11/10/2006",
+    "Người ký": "Nguyễn Hồng Quân",
+    "Số, ký hiệu": "12/2006/CT-BXD",
+    "Trích yếu": "Về việc tăng cường chất lượng và hiệu quả của công tác khảo sát xây dựng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15162/noi-dung.html",
+      "sha256": "02ab14ff7990b8b7e8413c45a550c1d1a02817e61754cd1ffe26320b957d8c1e",
+      "bytes": 18048,
+      "content_type": "text/html"
+    }
+  ]
+}

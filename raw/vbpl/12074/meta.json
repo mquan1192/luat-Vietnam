@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12074",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12074",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "43045161975addfa9c22dde279cb2408fd8b6911b1b913bebf133f943e67e778",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thông tin và Truyền thông",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/03/2009",
+    "Ngày hiệu lực": "14/05/2009",
+    "Người ký": "Trần Đức Lai",
+    "Số, ký hiệu": "12/2009/TT-BTTTT",
+    "Trích yếu": "Quy định nguyên tắc xác định lại vùng được cung ứng dịch vụ viễn thông công ích khi có sự thay đổi, điều chỉnh địa giới, đơn vị hành chính"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12074/noi-dung.html",
+      "sha256": "43045161975addfa9c22dde279cb2408fd8b6911b1b913bebf133f943e67e778",
+      "bytes": 19983,
+      "content_type": "text/html"
+    }
+  ]
+}

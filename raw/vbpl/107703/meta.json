@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107703",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107703",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bf06b9813084801f92cbcc0d69233156a146c75c77f436322093f490692af660",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/06/2007",
+    "Ngày hiệu lực": "07/08/2007",
+    "Người ký": "Lê Bạch Hồng, Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "70/2007/TTLT-BTC-BLĐTBXH",
+    "Trích yếu": "Thông tư hướng dẫn việc quản lý và sử dụng kinh phí thực hiện chương trình quốc gia về bảo hộ lao động, an toàn lao động, vệ sinh lao động đến năm 2010"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107703/noi-dung.html",
+      "sha256": "bf06b9813084801f92cbcc0d69233156a146c75c77f436322093f490692af660",
+      "bytes": 41759,
+      "content_type": "text/html"
+    }
+  ]
+}

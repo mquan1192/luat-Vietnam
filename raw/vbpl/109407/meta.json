@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "109407",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109407",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4aa37f041a2491416158844c3e2cfee16dbca7c9deacc07069cf79ac34e35417",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/08/2012",
+    "Ngày hiệu lực": "20/08/2012",
+    "Người ký": "Trần Văn Hiếu",
+    "Số, ký hiệu": "139/2012/TT-BTC",
+    "Trích yếu": "Hướng dẫn hỗ trợ lãi suất tiền vay ngân hàng để mua tạm trữ thóc, gạo vụ Hè Thu năm 2012"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109407/noi-dung.html",
+      "sha256": "4aa37f041a2491416158844c3e2cfee16dbca7c9deacc07069cf79ac34e35417",
+      "bytes": 29198,
+      "content_type": "text/html"
+    }
+  ]
+}

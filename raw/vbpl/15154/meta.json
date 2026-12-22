@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15154",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15154",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f53fbd86dfb1cbdfe27fe844ae2b4433fae8b0b2791b466b975e7ff754f735ab",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/09/2006",
+    "Ngày hiệu lực": "15/10/2006",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "83/2006/TT-BTC",
+    "Trích yếu": "Hướng dẫn quản lý tài chính Dự án \"Giúp đỡ nạn nhân chất độc da cam các tỉnh khu vực Tây Nguyên và Tây Ninh giai đoạn 2006 đến 2010\""
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15154/noi-dung.html",
+      "sha256": "f53fbd86dfb1cbdfe27fe844ae2b4433fae8b0b2791b466b975e7ff754f735ab",
+      "bytes": 29035,
+      "content_type": "text/html"
+    }
+  ]
+}

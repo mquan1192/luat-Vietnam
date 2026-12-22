@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "164684",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=164684",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "be786356bfbc6e316e8b18844e2c95cf3b09ddca48516495b59ef18b85e833eb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/12/2023",
+    "Ngày hiệu lực": "15/02/2023",
+    "Người ký": "Đại tướng Phan Văn Giang",
+    "Số, ký hiệu": "143/2023/TT-BQP",
+    "Trích yếu": "quy định xử lý kỷ luật trong Quân đội nhân dân Việt Nam."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/164684/noi-dung.html",
+      "sha256": "be786356bfbc6e316e8b18844e2c95cf3b09ddca48516495b59ef18b85e833eb",
+      "bytes": 180293,
+      "content_type": "text/html"
+    }
+  ]
+}

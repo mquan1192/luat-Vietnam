@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12607",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12607",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c76c83a33cfcba4729d0f0390992b5c09b7046e138531d2e6ee3ef258cc550ad",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/01/2009",
+    "Ngày hiệu lực": "01/03/2009",
+    "Người ký": "Đàm Hữu Đắc",
+    "Số, ký hiệu": "02/2009/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn điều chỉnh thu nhập tháng đã đóng bảo hiểm xã hội đối với người lao động tham gia bảo hiểm xã hội tự nguyện theo Nghị định số 134/2008/NĐ-CP ngày 31 tháng 12 năm 2008 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12607/noi-dung.html",
+      "sha256": "c76c83a33cfcba4729d0f0390992b5c09b7046e138531d2e6ee3ef258cc550ad",
+      "bytes": 51977,
+      "content_type": "text/html"
+    }
+  ]
+}

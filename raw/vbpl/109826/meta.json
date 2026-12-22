@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "109826",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109826",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d5339b86ef720206b50c7c093c46ebbd5f271010d481068aba1c22e5efbeab86",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/1998",
+    "Ngày hiệu lực": "01/01/1999",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "190/1998/TT-BTC",
+    "Trích yếu": "hướng dẫn thi hành một số điểm về chủ trương, biện pháp điều hành dự toán ngân sách Nhà nước năm 1999"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109826/noi-dung.html",
+      "sha256": "d5339b86ef720206b50c7c093c46ebbd5f271010d481068aba1c22e5efbeab86",
+      "bytes": 35146,
+      "content_type": "text/html"
+    }
+  ]
+}

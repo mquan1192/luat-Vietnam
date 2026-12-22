@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "983",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=983",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "cf77623bcc1eacb6194cbfd0fcf13c0a2ffe6b07328d985c72568fd6a4317aab",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/01/1957",
+    "Ngày hiệu lực": "27/01/1957",
+    "Người ký": "Phan Kế Toại",
+    "Số, ký hiệu": "12/TTg",
+    "Trích yếu": "Về một số điểm trong chính sách cụ thể, cần nắm vững khi tiến hành sửa chữa sai lầm về cải cách ruộng đất"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/983/noi-dung.html",
+      "sha256": "cf77623bcc1eacb6194cbfd0fcf13c0a2ffe6b07328d985c72568fd6a4317aab",
+      "bytes": 24961,
+      "content_type": "text/html"
+    }
+  ]
+}

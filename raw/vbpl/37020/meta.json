@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "37020",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=37020",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e2d1d3fd9de79bb9be2bfb9f9b1c0db85c2ae4a92c78487ce1a45c9223c760e4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/06/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "Thượng tướng Đỗ Bá Tỵ",
+    "Số, ký hiệu": "40/2014/TT-BQP",
+    "Trích yếu": "Quy định mẫu giấy chứng nhận hoàn thành chương trình bồi dưỡng kiến thức quốc phòng và an ninh."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/37020/noi-dung.html",
+      "sha256": "e2d1d3fd9de79bb9be2bfb9f9b1c0db85c2ae4a92c78487ce1a45c9223c760e4",
+      "bytes": 7681,
+      "content_type": "text/html"
+    }
+  ]
+}

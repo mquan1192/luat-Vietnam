@@ -1419,7 +1419,8 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
-      "so_ky_hieu": "06/2000/NĐ-CP"
+      "so_ky_hieu": "06/2000/NĐ-CP",
+      "id": "vbpl-6374"
     },
     {
       "loai": "bai_bo_mot_phan",
@@ -1444,5 +1445,10 @@
       "id": "congbao-26753"
     }
   ],
-  "tinh_trang": "het_hieu_luc"
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "27848"
+  }
 }

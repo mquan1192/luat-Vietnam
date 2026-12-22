@@ -1,0 +1,81 @@
+{
+  "id": "vbpl-87211",
+  "so_ky_hieu": "25/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2014-04-07",
+  "ngay_hieu_luc": "2014-04-07",
+  "trich_yeu": "Về việc phê duyệt Hiệp định vận chuyển hàng không song phương giữa Chính phủ nước cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước cộng hòa Xây-sen",
+  "nguoi_ky": "Nguyễn Tấn Dũng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=87211",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "73814341c47e736e1528dfb77d307357957ca0a87496a99b80be7d1c4ac573a3",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/87211/noi-dung.html",
+        "sha256": "73814341c47e736e1528dfb77d307357957ca0a87496a99b80be7d1c4ac573a3",
+        "bytes": 5796,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/25-nq-cp-2014.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 25/NQ-CP",
+        "Hà Nội, ngày 07 tháng 04 năm 2014",
+        "NGHỊ QUYẾT",
+        "Về việc phê duyệt Hiệp định vận chuyển hàng không song phương giữa Chính phủ nước cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước cộng hòa Xây-sen",
+        "____________________________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Căn cứ Luật Ký kết, gia nhập và thực hiện điều ước quốc tế ngày 14 tháng 6 năm 2005;",
+        "Xét đề nghị của Bộ Giao thông vận tải tại Tờ trình số 2146/TTr-BGTVT ngày 03 tháng 3 năm 2014,",
+        "QUYẾT ĐỊNH"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Phê duyệt Hiệp định vận chuyển hàng không song phương giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Xây - sen."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Bộ Ngoại giao hoàn thành thủ tục đối ngoại theo quy định và thông báo cho các cơ quan hữu quan biết ngày bắt đầu có hiệu lực của Hiệp định./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "87211"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78640",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78640",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3dbdc94936aeb4ce861721f78a41fa397a0f5a27eec0a8d620b6bb1c8a916778",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/02/1984",
+    "Ngày hiệu lực": "07/02/1984",
+    "Người ký": "Lý Tài Luận",
+    "Số, ký hiệu": "04 TC/ĐT",
+    "Trích yếu": "Hướng dẫn việc lập kế hoạch vốn, chuyển cấp vốn XDCB các công trình đầu tư tập trung thuộc các tỉnh, thành phố và đặc khu trực thuộc trung ương quản lý"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78640/noi-dung.html",
+      "sha256": "3dbdc94936aeb4ce861721f78a41fa397a0f5a27eec0a8d620b6bb1c8a916778",
+      "bytes": 23646,
+      "content_type": "text/html"
+    }
+  ]
+}

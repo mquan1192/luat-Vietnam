@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "44014",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=44014",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bed4c387ea25155fd980b72feee1f91fc9a89b78bd3545eb17842163d1500f6f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/02/2014",
+    "Ngày hiệu lực": "27/03/2014",
+    "Người ký": "Cao Đức Phát",
+    "Số, ký hiệu": "06/2014/TT-BNNPTTN",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 1776/QĐ-TTg ngày 21 tháng 11 năm 2012 của Thủ tướng Chính phủ phê duyệt “Chương trình bố trí dân cư các vùng: thiên tai, đặc biệt khó khăn, biên giới, hải đảo, di cư tự do, khu rừng đặc dụng giai đoạn 2013-2015 và định hướng đến năm 2020”"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/44014/noi-dung.html",
+      "sha256": "bed4c387ea25155fd980b72feee1f91fc9a89b78bd3545eb17842163d1500f6f",
+      "bytes": 37173,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8936",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8936",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ef668f8518bef5e3607dc59cb5a1bd88f8d10b10890022753ba252332eb8ac7d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ, Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/09/1996",
+    "Ngày hiệu lực": "20/09/1996",
+    "Người ký": "Lê Thế Tiệm, Trịnh Hồng Dương, Phạm Sĩ Chiến",
+    "Số, ký hiệu": "06/TTLN",
+    "Trích yếu": "Hướng dẫn xử lý tội trốn thuế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8936/noi-dung.html",
+      "sha256": "ef668f8518bef5e3607dc59cb5a1bd88f8d10b10890022753ba252332eb8ac7d",
+      "bytes": 12201,
+      "content_type": "text/html"
+    }
+  ]
+}

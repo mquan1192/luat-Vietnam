@@ -757,8 +757,14 @@
   "quan_he": [
     {
       "loai": "thay_the",
-      "so_ky_hieu": "102/2008/NĐ-CP"
+      "so_ky_hieu": "102/2008/NĐ-CP",
+      "id": "vbpl-12676"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het_mot_phan",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "123524"
+  }
 }

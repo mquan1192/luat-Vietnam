@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "177044",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=177044",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "161b0273793af2ec609e5e869d9f1e240bd1ac2d10813f5dfd0851ce66a2c464",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/03/2025",
+    "Ngày hiệu lực": "05/05/2025",
+    "Người ký": "Hoàng Minh Sơn",
+    "Số, ký hiệu": "06/2025/TT-BGDĐT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quy chế tuyển sinh đại học, tuyển sinh cao đẳng ngành Giáo dục Mầm non ban hành kèm theo Thông tư số 08/2022/TT-BGDĐT"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/177044/noi-dung.html",
+      "sha256": "161b0273793af2ec609e5e869d9f1e240bd1ac2d10813f5dfd0851ce66a2c464",
+      "bytes": 34858,
+      "content_type": "text/html"
+    }
+  ]
+}

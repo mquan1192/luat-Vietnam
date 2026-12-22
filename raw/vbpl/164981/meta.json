@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "164981",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=164981",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "36862565acf4ffdbfce5347ca2e8f3eb707e613451c8c7915a64ae147642a8f3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/12/2023",
+    "Ngày hiệu lực": "01/03/2024",
+    "Người ký": "Nguyễn Văn Hùng",
+    "Số, ký hiệu": "16/2023/TT-BVHTTDL",
+    "Trích yếu": "ban hành Quy định tiêu chí, tiêu chuẩn chất lượng, định mức kinh tế - kỹ thuật và hướng dẫn triển khai việc thực hiện cung cấp dịch vụ xây dựng, xử lý, bảo quản tài nguyên thông tin; xây dựng cơ sở dữ liệu, hệ thống tra cứu thông tin tại thư viện công lập"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/164981/noi-dung.html",
+      "sha256": "36862565acf4ffdbfce5347ca2e8f3eb707e613451c8c7915a64ae147642a8f3",
+      "bytes": 8459,
+      "content_type": "text/html"
+    }
+  ]
+}

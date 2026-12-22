@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7105",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7105",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c241719179d910ba45a4637aea4915431f1bc9ddac279eee54197920b57e5ebb",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/05/1999",
+    "Ngày hiệu lực": "29/05/1999",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "35/1999/NĐ-CP",
+    "Trích yếu": "Về việc thành lập thị trấn Văn Giang thuộc huyện Châu Giang, tỉnh Hưng Yên"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7105/noi-dung.html",
+      "sha256": "c241719179d910ba45a4637aea4915431f1bc9ddac279eee54197920b57e5ebb",
+      "bytes": 6152,
+      "content_type": "text/html"
+    }
+  ]
+}

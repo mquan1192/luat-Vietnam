@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10365",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10365",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6140a65f486732a56555891488fc92ebd7f30abef710ac8f12688d51fbbc5e17",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Ban Tổ chức - Cán bộ Chính phủ, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/03/1994",
+    "Ngày hiệu lực": "01/01/1994",
+    "Người ký": "Trần Đình Hoan, Phan Ngọc Tường, Hồ Tế",
+    "Số, ký hiệu": "11/LBTT",
+    "Trích yếu": "Hướng dẫn nâng bậc lương năm 1993 đối với công chức, viên chức xếp lương theo Nghị định số 25-CP ngày 23-05-1993 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10365/noi-dung.html",
+      "sha256": "6140a65f486732a56555891488fc92ebd7f30abef710ac8f12688d51fbbc5e17",
+      "bytes": 29445,
+      "content_type": "text/html"
+    }
+  ]
+}

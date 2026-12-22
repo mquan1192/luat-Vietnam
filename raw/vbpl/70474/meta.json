@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "70474",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=70474",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "cf1c90befae9456d5aa248882696d46b1cee558cfd343d6214bf3bdbd16a29b3",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/06/2013",
+    "Ngày hiệu lực": "21/06/2013",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "50/2013/QH13",
+    "Trích yếu": "Về kết quả giám sát \"Việc thi hành Luật thực hành tiết kiệm, chống lãng phí trong sử dụng nguồn vốn trái phiếu chính phủ cho đầu tư xây dựng cơ bản giai đoạn 2006 - 2012\" do Quốc hội ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/70474/noi-dung.html",
+      "sha256": "cf1c90befae9456d5aa248882696d46b1cee558cfd343d6214bf3bdbd16a29b3",
+      "bytes": 14126,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12044",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12044",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3d7c249558e91113bed04c5a9896ce8ffd70826cadf011bc78b9a8fc4340503f",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/05/2009",
+    "Ngày hiệu lực": "20/05/2009",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "636/CT-TTg",
+    "Trích yếu": "Về triển khai thực hiện Luật ban hành văn bản quy phạm pháp luật và các biện pháp thi hành Luật"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12044/noi-dung.html",
+      "sha256": "3d7c249558e91113bed04c5a9896ce8ffd70826cadf011bc78b9a8fc4340503f",
+      "bytes": 26460,
+      "content_type": "text/html"
+    }
+  ]
+}

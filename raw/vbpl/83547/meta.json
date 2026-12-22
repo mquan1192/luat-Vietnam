@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "83547",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=83547",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "032178141879b53642cd0124a866b0d46c6913f8754343dfbf719f8d3dd69db7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/10/1994",
+    "Ngày hiệu lực": "31/10/1994",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "89 TC/VT",
+    "Trích yếu": "HƯớNG DẫN QUảN Lý TàI CHíNH Và Sử DụNG VIệN TRợ CủA CHíNH PHủ CHLB ÐứC THUộC HIệP ÐịNH TàI CHíNH 1991, 1992, 1993"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/83547/noi-dung.html",
+      "sha256": "032178141879b53642cd0124a866b0d46c6913f8754343dfbf719f8d3dd69db7",
+      "bytes": 25840,
+      "content_type": "text/html"
+    }
+  ]
+}

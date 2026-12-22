@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "26080",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=26080",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6ec7ca16acbbb1646df9c71daee17eb9541f7ddf0d0e1c029165cbffbb97bbf8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2007",
+    "Ngày hiệu lực": "05/02/2008",
+    "Người ký": "Nguyễn Văn Liên",
+    "Số, ký hiệu": "13/2007/TT-BXD",
+    "Trích yếu": "Hướng dẫn một số điều của Nghị định số 59/2007/NĐ-CP ngày 09/4/2007 của Chính phủ về quản lý chất thải rắn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/26080/noi-dung.html",
+      "sha256": "6ec7ca16acbbb1646df9c71daee17eb9541f7ddf0d0e1c029165cbffbb97bbf8",
+      "bytes": 31811,
+      "content_type": "text/html"
+    }
+  ]
+}

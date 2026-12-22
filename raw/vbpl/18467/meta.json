@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "18467",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=18467",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "bdff032851504713ec31714a84aa0039ebc7c6d021659ec396771a48c8202dd4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/02/2005",
+    "Ngày hiệu lực": "14/03/2005",
+    "Người ký": "Lê Thị Băng Tâm, Lê Duy Đồng",
+    "Số, ký hiệu": "13/2005/TTLT/BTC-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn tiêu chuẩn, điều kiện, thủ tục bổ nhiệm, bãi miễn và xếp lương kế toán trưởng, phụ trách kế toán trong các tổ chức hoạt động kinh doanh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/18467/noi-dung.html",
+      "sha256": "bdff032851504713ec31714a84aa0039ebc7c6d021659ec396771a48c8202dd4",
+      "bytes": 45262,
+      "content_type": "text/html"
+    }
+  ]
+}

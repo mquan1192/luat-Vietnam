@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21609",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21609",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7134dc0a992399c764ba70344ab5b9d3f4a10fe842528b32b58cadf57d915d15",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "15/04/2003",
+    "Ngày hiệu lực": "26/05/2003",
+    "Người ký": "Nguyễn Thị Hằng",
+    "Số, ký hiệu": "09/2003/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 187/2002/QĐ-TTg ngày 30/12/2002 của Thủ tuớng Chính phủ về chế độ tiền lương và phụ cấp đối với cán bộ, viên chức Ngân hàng Chính sách xã hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21609/noi-dung.html",
+      "sha256": "7134dc0a992399c764ba70344ab5b9d3f4a10fe842528b32b58cadf57d915d15",
+      "bytes": 24562,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2646",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2646",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a3bd3f7bd55f3a8d89b23f9e85d4d58cc874ee07ef4d0181d7f45cbb2b48ae41",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thuỷ lợi, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/09/1987",
+    "Ngày hiệu lực": "16/09/1987",
+    "Người ký": "Trần Nhơn, Hồ Tế",
+    "Số, ký hiệu": "44-TT/LB/TC/TL",
+    "Trích yếu": "Quy định việc cấp phát, quản lý và sử dụng các khoản kinh phí chi đột xuất cho phòng, chống và khắc phục hậu quả bão, lụt"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2646/noi-dung.html",
+      "sha256": "a3bd3f7bd55f3a8d89b23f9e85d4d58cc874ee07ef4d0181d7f45cbb2b48ae41",
+      "bytes": 22949,
+      "content_type": "text/html"
+    }
+  ]
+}

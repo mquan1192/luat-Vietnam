@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "178668",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=178668",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fc139e4d8f31e7486ec1a7476b4142d60850b90de88c1d35a5647f317cf3753c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Nguyễn Hoàng Hiệp",
+    "Số, ký hiệu": "18/2025/TT-BNNMT",
+    "Trích yếu": "Quy định chi tiết về phân quyền, phân cấp, phân định thẩm quyền quản lý nhà nước trong lĩnh vực đê điều và phòng, chống thiên tai"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/178668/noi-dung.html",
+      "sha256": "fc139e4d8f31e7486ec1a7476b4142d60850b90de88c1d35a5647f317cf3753c",
+      "bytes": 72394,
+      "content_type": "text/html"
+    }
+  ]
+}

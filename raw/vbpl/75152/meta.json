@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75152",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75152",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ec963838f6ac4480a952168588e94456d6d75830122010e4762ce63bea58fdb6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an, Bộ Tài chính, Bộ Giao thông và Bưu điện",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/12/1959",
+    "Ngày hiệu lực": "12/12/1959",
+    "Người ký": "Trần Quốc Hoàn, Trịnh Văn Bính, Nguyễn Hữu Mai",
+    "Số, ký hiệu": "20-TKV",
+    "Trích yếu": "Về việc áp dụng chế độ gửi thư, đi xe lửa, qua phà, qua bến đối với công an nhân dân vũ trang"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75152/noi-dung.html",
+      "sha256": "ec963838f6ac4480a952168588e94456d6d75830122010e4762ce63bea58fdb6",
+      "bytes": 8504,
+      "content_type": "text/html"
+    }
+  ]
+}

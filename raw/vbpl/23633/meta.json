@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23633",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23633",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "42df467b271cc093ec414dba21270bddfeb803e4758a47e9f70b60cdbab264e7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Kế hoạch và Đầu tư, Bộ Nội vụ, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/09/2009",
+    "Ngày hiệu lực": "24/10/2009",
+    "Người ký": "Phạm Sỹ Danh, Nguyễn Đức Hòa, Nguyễn Duy Thăng",
+    "Số, ký hiệu": "06/2009/TTLT-BKHĐT-BNV-BTC",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện Quyết định số 45/2009/QĐ-TTg ngày 27 tháng 3 năm 2009 của Thủ tướng Chính phủ về chế độ phụ cấp ưu đãi theo nghề đối với cán bộ, công chức làm công tác thống kê"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23633/noi-dung.html",
+      "sha256": "42df467b271cc093ec414dba21270bddfeb803e4758a47e9f70b60cdbab264e7",
+      "bytes": 18590,
+      "content_type": "text/html"
+    }
+  ]
+}

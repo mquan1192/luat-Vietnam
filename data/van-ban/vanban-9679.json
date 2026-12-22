@@ -109,5 +109,12 @@
       "loai": "sua_doi",
       "so_ky_hieu": "60/CP"
     }
-  ]
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2008-11-24",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "23152"
+  }
 }

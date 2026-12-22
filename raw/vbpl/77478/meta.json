@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "77478",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=77478",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2d9c716d8a7020bceb442b2a4f98d4a99b1ad467ca97cd7ad3ec625e2baebe41",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Y tế",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/04/1969",
+    "Ngày hiệu lực": "05/04/1969",
+    "Người ký": "Trịnh Văn Bính, Đinh Thị Cần",
+    "Số, ký hiệu": "07-TT/LB",
+    "Trích yếu": "Quy định và hướng dẫn việc thi hành chế độ khám và chữa bệnh phụ khoa cho nữ công nhân, viên chức"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/77478/noi-dung.html",
+      "sha256": "2d9c716d8a7020bceb442b2a4f98d4a99b1ad467ca97cd7ad3ec625e2baebe41",
+      "bytes": 6149,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80393",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80393",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d967d28884264b422a82e9f5eeabd3068e8a3d937d7264b135f00b463f2a810c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/08/1990",
+    "Ngày hiệu lực": "22/08/1990",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "36 TC/CN",
+    "Trích yếu": "Hướng dẫn việc phân hạng và xếp lương cho các công ty Bảo hiểm Nhà nước trực thuộc Tổng Công ty Bảo hiểm Việt nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80393/noi-dung.html",
+      "sha256": "d967d28884264b422a82e9f5eeabd3068e8a3d937d7264b135f00b463f2a810c",
+      "bytes": 23171,
+      "content_type": "text/html"
+    }
+  ]
+}

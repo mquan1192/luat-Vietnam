@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "108077",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108077",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0430215b9599b6ec497edf996563be683ab88e06a25705fcc0c97ac15cbdc7b9",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/10/2003",
+    "Ngày hiệu lực": "13/11/2003",
+    "Người ký": "Hoàng Khang, Nguyễn Công Nghiệp",
+    "Số, ký hiệu": "01/2003/TTLT/TANDTC-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện nghị quyết số 211/2003/NQ-UBTVQH11 ngày 09/01/2003 của Ủy ban thường vụ Quốc hội về chế độ trang phục đối với cán bộ, công chức tòa án nhân dân các cấp và hội thẩm nhân dân địa phương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108077/noi-dung.html",
+      "sha256": "0430215b9599b6ec497edf996563be683ab88e06a25705fcc0c97ac15cbdc7b9",
+      "bytes": 13141,
+      "content_type": "text/html"
+    }
+  ]
+}

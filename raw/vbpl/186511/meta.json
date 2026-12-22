@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "186511",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=186511",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ec6ea774a2bde4d33c93cea0bdc07ecf215a712a59349cee9c68ea1b80e0599f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/12/2025",
+    "Ngày hiệu lực": "15/02/2026",
+    "Người ký": "Lê Công Thành",
+    "Số, ký hiệu": "97/2025/TT-BNNMT",
+    "Trích yếu": "Quy định kỹ thuật điều tra, thành lập bản đồ hiện trạng, bản đồ phân vùng nguy cơ, phân vùng rủi ro do sạt lở đất, lũ quét tỷ lệ 1:10.000 và 1:2.000"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/186511/noi-dung.html",
+      "sha256": "ec6ea774a2bde4d33c93cea0bdc07ecf215a712a59349cee9c68ea1b80e0599f",
+      "bytes": 203935,
+      "content_type": "text/html"
+    }
+  ]
+}

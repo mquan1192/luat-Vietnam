@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78166",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78166",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3a27c41fd93dbf83c492a38beef9df7a1aef9161559210178b6bf6a775c0f996",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/11/1977",
+    "Ngày hiệu lực": "08/11/1977",
+    "Người ký": "Võ Trí Cao",
+    "Số, ký hiệu": "11 TC/CĐKT",
+    "Trích yếu": "Hướng dẫn kế toán thi hành Thông tư số 260 - TTg ngày 20/6/1977 của Thủ tướng Chính phủ về sửa đổi bổ sung một số quy định về quản lý và hạch toán tài sản cố định trong các xí nghiệp quốc doanh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78166/noi-dung.html",
+      "sha256": "3a27c41fd93dbf83c492a38beef9df7a1aef9161559210178b6bf6a775c0f996",
+      "bytes": 48866,
+      "content_type": "text/html"
+    }
+  ]
+}

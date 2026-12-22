@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108672",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108672",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a84067dd1b9c8f402eea64f3c7056fdeb48e64494ed74b560b213dd93d5b12d9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/06/1964",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "140-TC-TQD-T",
+    "Trích yếu": "bổ sung thông tư 802-TC-TQD ngày 24 tháng 12 năm 1962 về việc trả thù lao cho những người tham gia bắt lậu"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108672/noi-dung.html",
+      "sha256": "a84067dd1b9c8f402eea64f3c7056fdeb48e64494ed74b560b213dd93d5b12d9",
+      "bytes": 9083,
+      "content_type": "text/html"
+    }
+  ]
+}

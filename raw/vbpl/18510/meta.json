@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "18510",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=18510",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f75c1acf58e0c0bba3f9e7631654bbde3ea13c04cef5e7b94e290b56793f97e5",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/01/2005",
+    "Ngày hiệu lực": "10/02/2005",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "06/2005/NĐ-CP",
+    "Trích yếu": "Về việc lập và hoạt động của Văn phòng đại diện của các tổ chức hợp tác, nghiên cứu của nước ngoài tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/18510/noi-dung.html",
+      "sha256": "f75c1acf58e0c0bba3f9e7631654bbde3ea13c04cef5e7b94e290b56793f97e5",
+      "bytes": 27041,
+      "content_type": "text/html"
+    }
+  ]
+}

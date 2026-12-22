@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND373124",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND373124",
+  "fetched_at": "2026-12-22T01:09:48.328809244Z",
+  "page_sha256": "cfa67d293dfb155b7c16ee1c164326761c23ef94f3a643ff42cd065d66a656ef",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Hình sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "24/12/2025",
+    "Ngày công bố": "25/12/2025",
+    "Ngày hiệu lực": "01/02/2026",
+    "Số, ký hiệu": "76/2025/AL",
+    "Trích yếu": "Về việc tịch thu sung vào ngân sách Nhà nước công cụ, phương tiện dùng vào việc phạm tội chưa sang tên",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "76-2025-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND373124",
+      "path": "raw/anle/TAND373124/76-2025-AL.pdf",
+      "sha256": "cfa67d293dfb155b7c16ee1c164326761c23ef94f3a643ff42cd065d66a656ef",
+      "bytes": 557103,
+      "content_type": "application/pdf"
+    }
+  ]
+}

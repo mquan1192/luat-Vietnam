@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11085",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11085",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "afffc9137bc0d7e05c9946bc34740543ea82c41f1556cf2ac9ecb1e7910deb99",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/10/1992",
+    "Ngày hiệu lực": "01/12/1992",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "7-CP",
+    "Trích yếu": "Về việc giao Uỷ ban Kế hoạch Nhà nước quản lý Viện Nghiên cứu Quản lý kinh tế Trung ương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11085/noi-dung.html",
+      "sha256": "afffc9137bc0d7e05c9946bc34740543ea82c41f1556cf2ac9ecb1e7910deb99",
+      "bytes": 5233,
+      "content_type": "text/html"
+    }
+  ]
+}

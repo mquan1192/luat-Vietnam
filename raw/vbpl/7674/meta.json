@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7674",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7674",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "eb7093aeaf09c137871d78c09da7a7c33841208b6d3a1ea0710f23598dcfde0e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/05/1998",
+    "Ngày hiệu lực": "18/05/1998",
+    "Người ký": "Phạm Văn Trọng",
+    "Số, ký hiệu": "74/1998/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Hiệp định vay Bỉ cho Dự án thoát và xử lý nước thải thành phố Huế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7674/noi-dung.html",
+      "sha256": "eb7093aeaf09c137871d78c09da7a7c33841208b6d3a1ea0710f23598dcfde0e",
+      "bytes": 17896,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "109748",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109748",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0225d164378aaf77c4aad18f3f4393aff52b76705f84228475ec791b65bfccb8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Ngoại giao, Bộ Nội vụ, Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/10/2007",
+    "Ngày hiệu lực": "27/11/2007",
+    "Người ký": "Trần Xuân Hà, Huỳnh Thị Nhân, Nguyễn Phú Bình, Trần Hữu Thắng",
+    "Số, ký hiệu": "02/2007/TTLT-BNG-BNV-BTC-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định số 131/2007/NĐ-CP ngày 06/08/2007 của Chính phủ về việc sửa đổi, bổ sung Nghị định số 157/2005/NĐ-CP ngày 23/12/2005 của Chính phủ quy định một số chế độ đối với cán bộ, công chức công tác nhiệm kỳ tại cơ quan việt nam ở nước ngoài"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109748/noi-dung.html",
+      "sha256": "0225d164378aaf77c4aad18f3f4393aff52b76705f84228475ec791b65bfccb8",
+      "bytes": 8714,
+      "content_type": "text/html"
+    }
+  ]
+}

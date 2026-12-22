@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "19397",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19397",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2f5de58fc1405e3bd456a0c19aa5efdcdd26d926f6868e3e017bffb3ab493dff",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/11/2003",
+    "Ngày hiệu lực": "26/11/2003",
+    "Người ký": "Nguyễn Văn An",
+    "Số, ký hiệu": "22/2003/QH11",
+    "Trích yếu": "Về việc chia và điều chỉnh địa giới hành chính một số tỉnh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/19397/noi-dung.html",
+      "sha256": "2f5de58fc1405e3bd456a0c19aa5efdcdd26d926f6868e3e017bffb3ab493dff",
+      "bytes": 14720,
+      "content_type": "text/html"
+    }
+  ]
+}

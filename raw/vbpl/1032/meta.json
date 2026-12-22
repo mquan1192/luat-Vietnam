@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1032",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1032",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "02a10373a852eb275440cd8b000b20fa615e774770e5776feb2d70159414c86f",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/05/1957",
+    "Ngày hiệu lực": "26/06/1957",
+    "Người ký": "Hồ Chí Minh",
+    "Số, ký hiệu": "101-SL/L003",
+    "Trích yếu": "Luật Về việc quy định quyền tự do hội họp số 101-SL/L003"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1032/noi-dung.html",
+      "sha256": "02a10373a852eb275440cd8b000b20fa615e774770e5776feb2d70159414c86f",
+      "bytes": 8260,
+      "content_type": "text/html"
+    }
+  ]
+}

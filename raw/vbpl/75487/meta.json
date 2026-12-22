@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75487",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75487",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4a528d75076b1512c8f3c45e7c2a66ebd141311803ba7214b6d69f887ec90e86",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/10/1960",
+    "Ngày hiệu lực": "20/10/1960",
+    "Người ký": "Trịnh Văn Bính, Lê Viết Lượng",
+    "Số, ký hiệu": "383/TT/LB",
+    "Trích yếu": "Về việc trả lương cho cán bộ, công nhân viên và bộ đội làm hai kỳ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75487/noi-dung.html",
+      "sha256": "4a528d75076b1512c8f3c45e7c2a66ebd141311803ba7214b6d69f887ec90e86",
+      "bytes": 9951,
+      "content_type": "text/html"
+    }
+  ]
+}

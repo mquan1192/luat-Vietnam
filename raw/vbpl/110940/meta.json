@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110940",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110940",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a1e2d450ae173ad418ff4da4c0fab95042f0b89192139fdf9d7599b83339120d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/01/2016",
+    "Ngày hiệu lực": "01/03/2016",
+    "Người ký": "Nguyễn Hữu Chí",
+    "Số, ký hiệu": "04/2016/TT-BTC",
+    "Trích yếu": "Quy định về định mức thu hồi xay xát thóc dự trữ quốc gia thành gạo dự trữ quổc gia để thực hiện các Quyết định của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110940/noi-dung.html",
+      "sha256": "a1e2d450ae173ad418ff4da4c0fab95042f0b89192139fdf9d7599b83339120d",
+      "bytes": 11086,
+      "content_type": "text/html"
+    }
+  ]
+}

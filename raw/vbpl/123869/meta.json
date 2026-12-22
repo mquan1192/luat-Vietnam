@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "123869",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=123869",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "49b6a055bf2ea49380fbdb301adc9d4f071d914ea413b074d3414d6d8720458c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/04/2017",
+    "Ngày hiệu lực": "15/06/2017",
+    "Người ký": "Trung tướng Trần Đơn",
+    "Số, ký hiệu": "99/2017/TT-BQP",
+    "Trích yếu": "Hướng dẫn một số nội dung về công tác giám sát và đánh giá đầu tư trong Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/123869/noi-dung.html",
+      "sha256": "49b6a055bf2ea49380fbdb301adc9d4f071d914ea413b074d3414d6d8720458c",
+      "bytes": 87610,
+      "content_type": "text/html"
+    }
+  ]
+}

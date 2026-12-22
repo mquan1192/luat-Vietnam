@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "18349",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=18349",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b4cb6004616df95e468e24b79f5e204a68acdb40feb91c087556d4baf5e47e73",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ, Văn phòng Chính phủ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/05/2005",
+    "Ngày hiệu lực": "05/06/2005",
+    "Người ký": "Đặng Quốc Tiến, Nguyễn Văn Lâm",
+    "Số, ký hiệu": "55/2005/TTLT-BNV-VPCP",
+    "Trích yếu": "Hướng dẫn về thể thức và kỹ thuật trình bày văn bản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/18349/noi-dung.html",
+      "sha256": "b4cb6004616df95e468e24b79f5e204a68acdb40feb91c087556d4baf5e47e73",
+      "bytes": 55162,
+      "content_type": "text/html"
+    }
+  ]
+}

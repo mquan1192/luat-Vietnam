@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75035",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75035",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7e5f8ea47eb9d08905252da71e3bc95babe52d769de032f21a501a027d86cea7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nội vụ, Tổng cục Bưu điện",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/01/1962",
+    "Ngày hiệu lực": "10/01/1962",
+    "Người ký": "Trịnh Văn Bính, Nguyễn Văn Ngọc, Ngô Huy Văn",
+    "Số, ký hiệu": "05/TTLB",
+    "Trích yếu": "Thông tư về việc cải tiến tổ chức bưu điện xã và chế độ đãi ngộ đối với trưởng trạm, bưu tá viên xã"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75035/noi-dung.html",
+      "sha256": "7e5f8ea47eb9d08905252da71e3bc95babe52d769de032f21a501a027d86cea7",
+      "bytes": 27868,
+      "content_type": "text/html"
+    }
+  ]
+}

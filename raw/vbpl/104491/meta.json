@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "104491",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=104491",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8a47b7400107147a4d9f140a290f80f6276f3d7a2eddc43f9979bd1bc8bd2da6",
+  "attrs": {
+    "Cơ quan ban hành": "Uỷ ban Thường vụ Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/01/2016",
+    "Ngày hiệu lực": "14/01/2016",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "1130/2016/UBTVQH13",
+    "Trích yếu": "Về tiêu chuẩn, điều kiện thành lập Ban dân tộc của Hội đồng nhân dân tỉnh, huyện, thị xã và thành phố thuộc tỉnh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/104491/noi-dung.html",
+      "sha256": "8a47b7400107147a4d9f140a290f80f6276f3d7a2eddc43f9979bd1bc8bd2da6",
+      "bytes": 9433,
+      "content_type": "text/html"
+    }
+  ]
+}

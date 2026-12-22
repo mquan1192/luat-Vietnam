@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2177",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2177",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "de48e9401b5ebec9cdb0edfc6518c9df01696134feda8ba82e33caf43bcd8dda",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/09/1989",
+    "Ngày hiệu lực": "09/09/1989",
+    "Người ký": "Chu Tam Thức",
+    "Số, ký hiệu": "35-TC/CTN",
+    "Trích yếu": "Hướng dẫn nghiệp vụ thu thuế đối với thuế buôn chuyến"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2177/noi-dung.html",
+      "sha256": "de48e9401b5ebec9cdb0edfc6518c9df01696134feda8ba82e33caf43bcd8dda",
+      "bytes": 16311,
+      "content_type": "text/html"
+    }
+  ]
+}

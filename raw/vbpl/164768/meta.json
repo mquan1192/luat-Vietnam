@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "164768",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=164768",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d21626f5d86486c70c7a43181b5df50e29d91f2009cd3e95ded1ed5290c25970",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/04/2021",
+    "Ngày hiệu lực": "16/06/2021",
+    "Người ký": "Đại tướng Tô Lâm",
+    "Số, ký hiệu": "44/2021/TT-BCA",
+    "Trích yếu": "Quy định về thực hiện dân chủ trong tuyển sinh vào Công an nhân dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/164768/noi-dung.html",
+      "sha256": "d21626f5d86486c70c7a43181b5df50e29d91f2009cd3e95ded1ed5290c25970",
+      "bytes": 31000,
+      "content_type": "text/html"
+    }
+  ]
+}

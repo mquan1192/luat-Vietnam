@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "112385",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=112385",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e3c7cdb3ab83fef24daaf9bddc2532e8ddd8e46c119909f22c666770218a0eab",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp, Trung ương Đoàn thanh niên cộng sản Hồ Chí Minh",
+    "Loại văn bản": "Nghị quyết liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/11/1985",
+    "Ngày hiệu lực": "16/11/1985",
+    "Người ký": "Phan Hiền, Vũ Mão",
+    "Số, ký hiệu": "01/1985/NQLT/BTP-TNCS",
+    "Trích yếu": "Giữa Ban Bí thư Trung Đoàn TNCS Hồ Chí Minh và Bộ Tư pháp về việc tăng cường giáo dục pháp luật trong đoàn thanh niên và thanh niên"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/112385/noi-dung.html",
+      "sha256": "e3c7cdb3ab83fef24daaf9bddc2532e8ddd8e46c119909f22c666770218a0eab",
+      "bytes": 16319,
+      "content_type": "text/html"
+    }
+  ]
+}

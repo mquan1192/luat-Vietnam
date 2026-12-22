@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21876",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21876",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e449d4889cc2fcd8a2f3b111a99aa1b9533bb863644a383e2bf5cea81556bbba",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "11/11/2002",
+    "Ngày hiệu lực": "11/11/2002",
+    "Người ký": "Trương Chí Trung",
+    "Số, ký hiệu": "102/2002/TT-BTC",
+    "Trích yếu": "sửa đổi quy định khấu trừ thuế GTGT đối với hàng hoá mua vào là nông sản, lâm sản, thuỷ sản chưa qua chế biến hướng dẫn tại Thông tư số 82/2002/TT-BTC ngày 18/9/2002 sửa đổi, bổ sung một số nội dung của Thông tư số 122/2000/TT-BTC ngày 29/12/2002"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21876/noi-dung.html",
+      "sha256": "e449d4889cc2fcd8a2f3b111a99aa1b9533bb863644a383e2bf5cea81556bbba",
+      "bytes": 6159,
+      "content_type": "text/html"
+    }
+  ]
+}

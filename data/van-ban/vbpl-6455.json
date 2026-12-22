@@ -1,0 +1,89 @@
+{
+  "id": "vbpl-6455",
+  "so_ky_hieu": "64/1999/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1999-08-02",
+  "ngay_hieu_luc": "1999-08-17",
+  "trich_yeu": "Về việc thành lập một số phường thuộc thành phố Long Xuyên, tỉnh An Giang",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6455",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "a71ec795cb602035002f36eba6379a5943ce96ca31f6d3845b1be472c6a21b17",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/6455/noi-dung.html",
+        "sha256": "a71ec795cb602035002f36eba6379a5943ce96ca31f6d3845b1be472c6a21b17",
+        "bytes": 8908,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/64-1999-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 64/1999/NĐ-CP",
+        "Hà Nội, ngày 02 tháng 8 năm 1999",
+        "NGHỊ ĐỊNH",
+        "Về việc thành lập một số phường",
+        "thuộc thành phố Long Xuyên, tỉnh An Giang",
+        "_____________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Uỷ ban nhân dân tỉnh An Giang và Bộ trưởng, Trưởng Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Thành lập các phường thuộc thành phố Long Xuyên, tỉnh An Giang như sau:",
+      "noi_dung": [
+        "1. Thành lập phường Mỹ Thạnh trên cơ sở toàn bộ 1.389,82 ha diện tích tự nhiên và 24.881 nhân khẩu của xã Mỹ Thạnh. Địa giới hành chính phường Mỹ Thạnh: Đông giáp xã Hoà An (huyện Chợ Mới), xã Bình Thành và xã Định An (huyện Lấp Vò, tỉnh Đồng Tháp); tây giáp xã Phú Hoà (huyện Thoại Sơn); nam giáp xã Thới Thuận và xã Vĩnh Trinh (huyện Thốt Nốt); bắc giáp phường Mỹ Thới.",
+        "2. Thành lập phường Mỹ Thới trên cơ sở toàn bộ 2.000,31 ha diện tích tự nhiên và 19.875 nhân khẩu của xã Mỹ Thới. Địa giới hành chính phường Mỹ Thới: Đông giáp xã Hoà Bình và xã Hoà An (huyện Chợ Mới); tây giáp xã Phú Hoà (huyện Thoại Sơn); nam giáp phường Mỹ Thạch; bắc giáp phường Mỹ Quý.",
+        "3. Thành lập phường Bình Khánh trên cơ sở 628,80 ha diện tích tự nhiên và 24. 820 nhân khẩu của phường Bình Đức (gồm khóm Bình Thới 1, 2, 3 và khóm Bình Chánh 1, 2, 3, 4, 5). Địa giới hành chính của phường Bình Khánh: Đông giáp xã Mỹ Hoà Hưng; tây giáp xã Mỹ Khánh; nam giáp phường Mỹ Bình và xã Mỹ hoà; Bắc giáp phường Bình Đức. Sau khi điều chỉnh địa giới hành chính, phường Bình Dức có 1.106,80 ha diện tích tự nhiên và 16.058 nhân khẩu.",
+        "4. Thành lập phường Mỹ Quý trên cơ sở 472,22 ha diện tích tự nhiên và 9.983 nhân khẩu của phường Mỹ Phước (gồm các Khóm Mỹ Phú, Mỹ Qưới và Mỹ Tho). Địa giới phường Mỹ Quý: Đông giáp xã Hoà Bình của huyện Chợ Mới; tây giáp xã Mỹ Hoà; nam giáp phường Mỹ Thới; bắc giáp phường Mỹ Phước. Sau khi điều chỉnh địa giới hành chính, phường Mỹ Phước có 369,35 ha diện tích tự nhiên và 24.459 nhân khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày kể từ ngày ký ban hành, các quy định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Uỷ ban nhân dân tỉnh An Giang, Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ và Thủ trưởng các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "6455"
+  }
+}

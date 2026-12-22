@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78650",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78650",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7a2905395197faf81b3b6741acc27f7a95e2d5a25811f2dc87a6b8a0a3648dfb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/03/1984",
+    "Ngày hiệu lực": "21/03/1984",
+    "Người ký": "Ðỗ Văn Bát",
+    "Số, ký hiệu": "13 TT/LB",
+    "Trích yếu": "\"Tài chính - ủy ban xây dựng cơ bản Nhà nước\" quy định về việc quản lý cấp phát và sử dụng vốn trong công tác thiết kế điển hình"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78650/noi-dung.html",
+      "sha256": "7a2905395197faf81b3b6741acc27f7a95e2d5a25811f2dc87a6b8a0a3648dfb",
+      "bytes": 32047,
+      "content_type": "text/html"
+    }
+  ]
+}

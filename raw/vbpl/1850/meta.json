@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1850",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1850",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0bf34355baa459168da747f7a9c4827f5dfe887c0768c23346df621150844c42",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/08/1990",
+    "Ngày hiệu lực": "27/08/1990",
+    "Người ký": "Hoàng Quy",
+    "Số, ký hiệu": "39/TC-CTN",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định của Chủ tịch Hội đồng Bộ trưởng số 268/CT về đăng ký và hoạt động của các tổ chức làm kinh tế do các cơ quan hành chính và các đoàn thể thành lập"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1850/noi-dung.html",
+      "sha256": "0bf34355baa459168da747f7a9c4827f5dfe887c0768c23346df621150844c42",
+      "bytes": 30175,
+      "content_type": "text/html"
+    }
+  ]
+}

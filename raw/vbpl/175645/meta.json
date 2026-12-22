@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "175645",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=175645",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "089d576e34b651cc2844ad96973ef3b13c39730da0aaece38c5b0bb74290b9fb",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/09/2016",
+    "Ngày hiệu lực": "10/11/2016",
+    "Người ký": "Thượng tướng Tô Lâm",
+    "Số, ký hiệu": "37/2016/TT-BCA",
+    "Trích yếu": "Quy định về huấn luyện nghiệp vụ bảo vệ trên tàu hỏa"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/175645/noi-dung.html",
+      "sha256": "089d576e34b651cc2844ad96973ef3b13c39730da0aaece38c5b0bb74290b9fb",
+      "bytes": 30823,
+      "content_type": "text/html"
+    }
+  ]
+}

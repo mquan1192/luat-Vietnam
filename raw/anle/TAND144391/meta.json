@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND144391",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND144391",
+  "fetched_at": "2026-12-22T01:11:15.763592681Z",
+  "page_sha256": "0c1551f4e76688f324676f9289501cc970177e52b1fd5e61bd10fa959746373f",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "13/08/2020",
+    "Ngày công bố": "02/10/2020",
+    "Ngày hiệu lực": "15/11/2020",
+    "Số, ký hiệu": "38/2020/AL",
+    "Trích yếu": "Án lệ số 38/2020/AL về việc không thụ lý yêu cầu đòi tài sản đã được phân chia bằng bản án có hiệu lực pháp luật",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "38-2020-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND144391",
+      "path": "raw/anle/TAND144391/38-2020-AL.pdf",
+      "sha256": "0c1551f4e76688f324676f9289501cc970177e52b1fd5e61bd10fa959746373f",
+      "bytes": 288352,
+      "content_type": "application/pdf"
+    }
+  ]
+}

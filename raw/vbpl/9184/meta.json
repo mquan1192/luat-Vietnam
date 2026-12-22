@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9184",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9184",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e58c6aaafea28b39aa02f856d73cc959d59061faccd5d68911594b40abce73f8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/07/1996",
+    "Ngày hiệu lực": "01/01/1996",
+    "Người ký": "Vũ Mộng Giao",
+    "Số, ký hiệu": "33/TC-TCT",
+    "Trích yếu": "Hướng dẫn thi hành Nghị định 18/CP ngày 4/4/96 ban hành Danh mục hàng hóa và thuế suất thuế nhập khẩu để thực hiện chương trình giảm thuế hàng nhập khẩu từ các nước Cộng đồng châu Âu (EU) cho năm 96-97"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9184/noi-dung.html",
+      "sha256": "e58c6aaafea28b39aa02f856d73cc959d59061faccd5d68911594b40abce73f8",
+      "bytes": 25658,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6111",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6111",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "24bc3dd543a66035d25c5f8e4a7a80886cdc8a70e4cd0643976fb78e65d6be66",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/08/2000",
+    "Ngày hiệu lực": "13/09/2000",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "40/2000/NĐ-CP",
+    "Trích yếu": "Về việc thành lập xã Thanh Lòa và Lộc Yên thuộc huyện Cao Lộc, tỉnh Lạng Sơn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6111/noi-dung.html",
+      "sha256": "24bc3dd543a66035d25c5f8e4a7a80886cdc8a70e4cd0643976fb78e65d6be66",
+      "bytes": 6572,
+      "content_type": "text/html"
+    }
+  ]
+}

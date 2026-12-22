@@ -142,5 +142,11 @@
       "so_ky_hieu": "1504/QĐ-TT"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "het_tu": "2027-02-28",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "b2aa5590-6000-11f1-9b6f-0bddb65161bd"
+  }
 }

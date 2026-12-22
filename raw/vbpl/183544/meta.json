@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "183544",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=183544",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "97c06ff7c9bc73679bb3e0fb4a3ebf4d8b6b39115a96b5161f77122d167bc047",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/11/2025",
+    "Ngày hiệu lực": "22/12/2025",
+    "Người ký": "Phan Chí Hiếu",
+    "Số, ký hiệu": "20/2025/TT-BTP",
+    "Trích yếu": "Quy định chi tiết thi hành một số điều của Nghị định số 19/2020/NĐ-CP về kiểm tra, xử lý kỷ luật trong thi hành pháp luật về xử lý vi phạm hành chính, được sửa đổi, bổ sung bởi Nghị định số 93/2025/NĐ-CP"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/183544/noi-dung.html",
+      "sha256": "97c06ff7c9bc73679bb3e0fb4a3ebf4d8b6b39115a96b5161f77122d167bc047",
+      "bytes": 32002,
+      "content_type": "text/html"
+    }
+  ]
+}

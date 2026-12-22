@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107493",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107493",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1610b284766f48de21a61fce2d8edc9c2c7a39dca924abaa76105ea77f79f547",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/03/2007",
+    "Ngày hiệu lực": "29/04/2007",
+    "Người ký": "Bùi Bá Bổng, Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "15/2007/TTLT-BTC-BNN&PTNT",
+    "Trích yếu": "Thông tư hướng dẫn chế độ quản lý, sử dụng kinh phí ngân sách nhà nước chi cho chương trình giống cây trồng, giống vật nuôi và giống cây lâm nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107493/noi-dung.html",
+      "sha256": "1610b284766f48de21a61fce2d8edc9c2c7a39dca924abaa76105ea77f79f547",
+      "bytes": 39521,
+      "content_type": "text/html"
+    }
+  ]
+}

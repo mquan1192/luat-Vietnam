@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12492",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12492",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d98c209994accb8c058f0fd1e200ef682ca22df68df842442497737cfb30801e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/12/2008",
+    "Ngày hiệu lực": "07/02/2009",
+    "Người ký": "Nguyễn Quốc Triệu, Trần Văn Tuấn",
+    "Số, ký hiệu": "12/2008/TTLT-BYT-BNV",
+    "Trích yếu": "Hướng dẫn chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức và biên chế của Chi cục An toàn vệ sinh thực phẩm trực thuộc Sở Y tế các tỉnh, thành phố trực thuộc Trung ương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12492/noi-dung.html",
+      "sha256": "d98c209994accb8c058f0fd1e200ef682ca22df68df842442497737cfb30801e",
+      "bytes": 18478,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10982",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10982",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8c6d010439316203adb4a5ce9b350537a4cecdffae253843dc1a7c9c74621b2f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lâm nghiệp",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/08/1992",
+    "Ngày hiệu lực": "19/08/1992",
+    "Người ký": "Phan Xuân Đợt",
+    "Số, ký hiệu": "12-TCLĐ",
+    "Trích yếu": "Về việc đổi mới tổ chức quản lý các lâm trường quốc doanh (LTQD)"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10982/noi-dung.html",
+      "sha256": "8c6d010439316203adb4a5ce9b350537a4cecdffae253843dc1a7c9c74621b2f",
+      "bytes": 13024,
+      "content_type": "text/html"
+    }
+  ]
+}

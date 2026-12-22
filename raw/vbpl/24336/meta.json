@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "24336",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24336",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9bb31c1254e9379efe5de4aa1bc2853fc077cc7c1165025bab169e38ede3c7b2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/05/2008",
+    "Ngày hiệu lực": "04/06/2008",
+    "Người ký": "Bùi Hồng Lĩnh",
+    "Số, ký hiệu": "06/2008/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn thực hiện một số điều của Nghị định số 04/2005/NĐ - CP ngày 11 tháng 01 năm 2005 của Chính phủ về quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về khiếu nại, tố cáo về lao động"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/24336/noi-dung.html",
+      "sha256": "9bb31c1254e9379efe5de4aa1bc2853fc077cc7c1165025bab169e38ede3c7b2",
+      "bytes": 15722,
+      "content_type": "text/html"
+    }
+  ]
+}

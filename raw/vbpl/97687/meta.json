@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "97687",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=97687",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "97e7f1034983b37147a1099f47bec7c515cec9830ab1fc075bbe263c14c70f90",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/11/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "106/2015/QH13",
+    "Trích yếu": "Về việc bầu Tổng thư ký Quốc hội, nhiệm kỳ Quốc hội khóa XIII"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/97687/noi-dung.html",
+      "sha256": "97e7f1034983b37147a1099f47bec7c515cec9830ab1fc075bbe263c14c70f90",
+      "bytes": 4026,
+      "content_type": "text/html"
+    }
+  ]
+}

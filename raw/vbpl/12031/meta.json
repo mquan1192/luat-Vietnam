@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12031",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12031",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5d2c20fc9379e7f97f94ecd7176cfde370d64a7e85699c3245c580945da7d7df",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/05/2009",
+    "Ngày hiệu lực": "03/07/2009",
+    "Người ký": "Bành Tiến Long",
+    "Số, ký hiệu": "13/2009/TT-BGDĐT",
+    "Trích yếu": "Ban hành Chương trình đào tạo ngắn hạn giáo viên giáo dục quốc phòng – an ninh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12031/noi-dung.html",
+      "sha256": "5d2c20fc9379e7f97f94ecd7176cfde370d64a7e85699c3245c580945da7d7df",
+      "bytes": 6604,
+      "content_type": "text/html"
+    }
+  ]
+}

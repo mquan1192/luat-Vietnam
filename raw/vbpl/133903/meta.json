@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "133903",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=133903",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c8d8771a4a9ce8ae332c5a00ed8adfe9eac2e2fbac6024cf75707cfb56568830",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công Thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/12/2018",
+    "Ngày hiệu lực": "19/02/2019",
+    "Người ký": "Trần Tuấn Anh",
+    "Số, ký hiệu": "57/2018/TT-BCT",
+    "Trích yếu": "Quy định chi tiết một số điều của các Nghị định liên quan đến kinh doanh thuốc lá"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/133903/noi-dung.html",
+      "sha256": "c8d8771a4a9ce8ae332c5a00ed8adfe9eac2e2fbac6024cf75707cfb56568830",
+      "bytes": 70370,
+      "content_type": "text/html"
+    }
+  ]
+}

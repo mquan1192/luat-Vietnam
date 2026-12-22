@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9997",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9997",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4d814a709fed5470c63dfc481df7a3fb9acc87470c7acec74278bca19bbf1f88",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/02/1995",
+    "Ngày hiệu lực": "22/02/1995",
+    "Người ký": "Võ Văn Kiệt",
+    "Số, ký hiệu": "108/TTg",
+    "Trích yếu": "Về việc xử lý vi phạm Pháp lệnh đê điều ở đoạn đê sông Hồng thuộc phạm vi Hà Nội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9997/noi-dung.html",
+      "sha256": "4d814a709fed5470c63dfc481df7a3fb9acc87470c7acec74278bca19bbf1f88",
+      "bytes": 15364,
+      "content_type": "text/html"
+    }
+  ]
+}

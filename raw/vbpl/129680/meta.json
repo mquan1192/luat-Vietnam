@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "129680",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=129680",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "4ee2863fbf944f05a82060f3c65dc985ceae25280ee183237b2b377d85415744",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo, Bộ Y tế",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/07/2008",
+    "Ngày hiệu lực": "16/08/2008",
+    "Người ký": "Phạm Vũ Luận, Cao Minh Quang",
+    "Số, ký hiệu": "08/2008/TTLT-BYT-BGDĐT",
+    "Trích yếu": "Hướng dẫn công tác bảo đảm vệ sinh an toàn thực phẩm trong các cơ sở giáo dục"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/129680/noi-dung.html",
+      "sha256": "4ee2863fbf944f05a82060f3c65dc985ceae25280ee183237b2b377d85415744",
+      "bytes": 19434,
+      "content_type": "text/html"
+    }
+  ]
+}

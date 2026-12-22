@@ -1,0 +1,86 @@
+{
+  "id": "vbpl-8924",
+  "so_ky_hieu": "65-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1996-10-28",
+  "ngay_hieu_luc": "1996-10-28",
+  "trich_yeu": "Về việc thành lập thị trấn An Lưu thuộc huyện Kim Môn, tỉnh Hải Hưng",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8924",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "8db31c40f6bffcbb75440d3f4a8b90ebf350acf666bf84f00285e2523b21d6e5",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/8924/noi-dung.html",
+        "sha256": "8db31c40f6bffcbb75440d3f4a8b90ebf350acf666bf84f00285e2523b21d6e5",
+        "bytes": 6956,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/65-cp-1996.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 65-CP",
+        "Hà Nội, ngày 28 tháng 10 năm 1996",
+        "NGHỊ ĐỊNH",
+        "Về việc thành lập thị trấn An Lưu thuộc huyện Kim Môn, tỉnh Hải Hưng",
+        "____________________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Uỷ ban nhân dân tỉnh Hải Hưng và Bộ trưởng - Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Nay thành lập thị trấn An Lưu thuộc huyện Kim Môn, tỉnh Hải Hưng trên cơ sở toàn bộ diện tích và dân số của xã An Lưu.",
+        "- Thị trấn An Lưu có 258 ha diện tích tự nhiên và 6.400 nhân khẩu.",
+        "- Địa giới thị trấn An Lưu: Đông giáp xã An Sơn (huyện Thuỷ Nguyên, thành phố Hải Phòng); Tây giáp xã Hiệp An; Nam giáp xã Long Xuyên, xã Thái Thịnh; Bắc giáp xã Hiệp Sơn và xã Phú Thứ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "- Nghị định này có hiệu lực kể từ ngày ban hành. Mọi quy định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "- Chủ tịch Uỷ ban nhân dân tỉnh Hải Hưng và Bộ trưởng Trưởng ban Ban Tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "Võ Văn Kiệt",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "8924"
+  }
+}

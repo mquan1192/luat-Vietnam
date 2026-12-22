@@ -1,0 +1,79 @@
+{
+  "id": "vbpl-24695",
+  "so_ky_hieu": "3",
+  "loai": "Nghị định",
+  "co_quan": "Bộ Xã hội",
+  "ngay_ban_hanh": "1946-04-04",
+  "ngay_hieu_luc": "1946-04-04",
+  "trich_yeu": "Tổ chức Nha lao động Trung ương",
+  "nguoi_ky": "Trương Đình Tri",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24695",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "5b6034e02c40fa2d59d9deb846050a5eaed959cd6a322a0831952bc996a5f9fe",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/24695/noi-dung.html",
+        "sha256": "5b6034e02c40fa2d59d9deb846050a5eaed959cd6a322a0831952bc996a5f9fe",
+        "bytes": 10325,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/3-1946.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| BỘ XÃ HỘI | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "| Số: 3 | Hà Nội, ngày 04 tháng 4 năm 1946 |",
+        "NGHỊ ĐỊNH",
+        "SỐ 3 NGÀY 4/4/1946 CỦA BỘ TRƯỞNG BỘ XÃ HỘI TỔ CHỨC NHA LAO ĐỘNG TRUNG ƯƠNG",
+        "BỘ TRƯỞNG BỘ XÃ HỘI",
+        "Chiểu chi Sắc lệnh số 36 ngày 27/3/1946 tổ chức Bộ Xã hội;",
+        "Chiểu chi Sắc lệnh số 37 ngày 27/3/1946 bổ dụng các ông giám đốc những nha Y tế, Cứu tế, Lao động trung ương;",
+        "Chiểu theo lời đề nghị của ông Giám đốc nha Lao động trung ương,",
+        "NGHỊ ĐỊNH",
+        "Điều thứ nhất.",
+        "Nha Lao động trung ương gồm có hai phòng sự vụ, mỗi phòng do một chủ sự đảm nhiệm và một ban thanh tra do một thanh tra lao động hay kiểm soát lao động điều khiển.",
+        "Điều thứ hai.",
+        "- Phòng nhân sự và kế toán phụ trách những việc:",
+        "- Nhận, phân phát và gửi công văn;",
+        "- Kiểm soát và giữ hồ sơ nhân viên của nha và của các sở thuộc Nha Lao động trung ương;",
+        "- Làm lương cho các nhân viên;",
+        "- Giữ quỹ thường trực của Nha và mua bán các đồ đạc vật dụng cần dùng;",
+        "- Trông nom thư viện và những đồ đạc vật dụng của nha.",
+        "Điều thứ ba.",
+        "- Phòng hành chính và kiểm soát có nhiệm vụ:",
+        "- Thảo và đưa trình ông Bộ trưởng Bộ Xã hội những dự án luật, sắc lệnh, nghị định và thông tư về các vấn đề lao động;",
+        "- Sưu tầm các tài liệu về luật lệ và các cách tổ chức lao động ở các nước ngoài;",
+        "- Lập những thống kê lao động;",
+        "- Điều tra và đề nghị cách giải quyết các vấn đề lao động.",
+        "Điều thứ tư.",
+        "- Ban Thanh tra có nhiệm vụ:",
+        "- Kiểm soát việc thi hành các luật lệ lao động;",
+        "- Nhận và xét những tờ trình của các thanh tra lao động địa phương;",
+        "- Mở những cuộc điều tra hay dàn xếp tại chỗ những việc xích mích mà ông Bộ trưởng Bộ Xã hội hay ông Giám đốc nha Lao động trung ương giao cho.",
+        "Điều thứ năm.",
+        "- Ông Giám đốc nha lao động trung ương và ông Chánh văn phòng Bộ Xã hội chịu uỷ nhiệm thi hành Nghị định này.",
+        "BỘ TRƯỞNG",
+        "(Đã ký)",
+        "Trương Đình Tri"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "24695"
+  }
+}

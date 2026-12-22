@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8931",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8931",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e0a408a8dd6275fa7470792e480de4fca7b2703ef730ea558260430e5b52cdf7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ, Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/11/1996",
+    "Ngày hiệu lực": "25/11/1996",
+    "Người ký": "Lê Thế Tiệm, Trịnh Hồng Dương, Nguyễn Thị Tuyết",
+    "Số, ký hiệu": "01/TTLN",
+    "Trích yếu": "Hướng dẫn xử lý hình sự các hành vi sản xuất, vận chuyển, mua bán và đốt pháo nổ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8931/noi-dung.html",
+      "sha256": "e0a408a8dd6275fa7470792e480de4fca7b2703ef730ea558260430e5b52cdf7",
+      "bytes": 19083,
+      "content_type": "text/html"
+    }
+  ]
+}

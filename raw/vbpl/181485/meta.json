@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "181485",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=181485",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a95d7258c20a6c70f5930abf5b8a5c25028968d58261fc6d95a7d9ffe8ff7787",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/08/2025",
+    "Ngày hiệu lực": "24/10/2025",
+    "Người ký": "Lê Anh Tuấn",
+    "Số, ký hiệu": "23/2025/TT-BXD",
+    "Trích yếu": "Quy định đặc điểm kinh tế - kỹ thuật và định mức kinh tế - kỹ thuật dịch vụ kiểm định, miễn kiểm định lần đầu cho xe cơ giới, xe máy chuyên dùng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/181485/noi-dung.html",
+      "sha256": "a95d7258c20a6c70f5930abf5b8a5c25028968d58261fc6d95a7d9ffe8ff7787",
+      "bytes": 7279,
+      "content_type": "text/html"
+    }
+  ]
+}

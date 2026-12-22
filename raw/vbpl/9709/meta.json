@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9709",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9709",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "56121807bfa6347c411fbcb2095d6c4ffa2b394658e9eb01cd5c02ef55cc1601",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/10/1995",
+    "Ngày hiệu lực": "26/10/1995",
+    "Người ký": "Đào Duy Tùng",
+    "Số, ký hiệu": "10/CT-NH17",
+    "Trích yếu": "Về công tác kiểm soát, thanh tra, giám sát đối với hệ thống quỹ tín dụng nhân dân và hợp tác xã tín dụng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9709/noi-dung.html",
+      "sha256": "56121807bfa6347c411fbcb2095d6c4ffa2b394658e9eb01cd5c02ef55cc1601",
+      "bytes": 11178,
+      "content_type": "text/html"
+    }
+  ]
+}

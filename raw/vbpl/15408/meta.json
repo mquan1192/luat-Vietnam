@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15408",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15408",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a4ebecb5b55f33d1fbc6549b5fd901e9d37059bbf2921b627277937e23837c2a",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/03/2005",
+    "Ngày hiệu lực": "01/04/2005",
+    "Người ký": "Trần Minh Tuấn",
+    "Số, ký hiệu": "01/2005/TT-NHNN",
+    "Trích yếu": "Hướng dẫn thi hành Nghị định số 202/2004/NĐ-CP của Chính phủ ngày 10/12/2004 về xử phạt vi phạm hành chính trong lĩnh vực tiền tệ và hoạt động ngân hàng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15408/noi-dung.html",
+      "sha256": "a4ebecb5b55f33d1fbc6549b5fd901e9d37059bbf2921b627277937e23837c2a",
+      "bytes": 36597,
+      "content_type": "text/html"
+    }
+  ]
+}

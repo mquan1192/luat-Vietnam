@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "79828",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=79828",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ab937448f0db35769bbc163169c54a8506409acf321c015dc2df0da7c380061b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/09/1987",
+    "Ngày hiệu lực": "01/07/1987",
+    "Người ký": "Lữ Minh Châu",
+    "Số, ký hiệu": "46 TT/LB/TC-NH",
+    "Trích yếu": "Hướng dẫn việc xử lý chênh lệch giá vật tư, hàng hoá kiểm kê tồn kho."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/79828/noi-dung.html",
+      "sha256": "ab937448f0db35769bbc163169c54a8506409acf321c015dc2df0da7c380061b",
+      "bytes": 16974,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12282",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12282",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fb3c191c039311a1e9bd3babe8019fe1ec678f2ae6d3bc6c8e6b36566987394a",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/03/2009",
+    "Ngày hiệu lực": "13/03/2009",
+    "Người ký": "Nguyễn Văn Giàu",
+    "Số, ký hiệu": "04/2009/TT-NHNN",
+    "Trích yếu": "Sửa đổi, bổ sung Thông tư số 02/2009/TT-NHNN ngày 03 tháng 02 năm 2009 quy định chi tiết thi hành việc hỗ trợ lãi suất cho các tổ chức và cá nhân vay vốn ngân hàng để sản xuất - kinh doanh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12282/noi-dung.html",
+      "sha256": "fb3c191c039311a1e9bd3babe8019fe1ec678f2ae6d3bc6c8e6b36566987394a",
+      "bytes": 16294,
+      "content_type": "text/html"
+    }
+  ]
+}

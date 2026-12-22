@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "16978",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16978",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b02a9c88653bd37096d0cfd77f63102b5319e52c83816ab59f8ba586e60032f8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/01/2005",
+    "Ngày hiệu lực": "27/01/2005",
+    "Người ký": "Nguyễn Thị Hằng",
+    "Số, ký hiệu": "10/2005/TT-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn Thực hiện Nghị định số 210/2004/NĐ-CP ngày 20/12/2004 của Chính phủ quy định về chế độ trợ cấp, phụ cấp ưu đãi đối với người có công với cách mạng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/16978/noi-dung.html",
+      "sha256": "b02a9c88653bd37096d0cfd77f63102b5319e52c83816ab59f8ba586e60032f8",
+      "bytes": 16611,
+      "content_type": "text/html"
+    }
+  ]
+}

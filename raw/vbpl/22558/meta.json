@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22558",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22558",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "30ef203ad850c85653b63faf8d1072d979fd5d79e774c1aed08417624a56382e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/03/2002",
+    "Ngày hiệu lực": "02/10/2001",
+    "Người ký": "Trần Văn Tá",
+    "Số, ký hiệu": "31/2002/TT-BTC",
+    "Trích yếu": "hướng dẫn triển khai thực hiện xử lý nợ tồn đọng của Hợp tác xã nông nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22558/noi-dung.html",
+      "sha256": "30ef203ad850c85653b63faf8d1072d979fd5d79e774c1aed08417624a56382e",
+      "bytes": 291451,
+      "content_type": "text/html"
+    }
+  ]
+}

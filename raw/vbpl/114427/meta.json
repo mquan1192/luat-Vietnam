@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "114427",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=114427",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0958cc92da81c01fa2344d71b4cdfba2932a539c2fe84a7b103980981811dfb3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp, Bộ Công an, Bộ Tài chính, Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/05/2016",
+    "Ngày hiệu lực": "05/07/2016",
+    "Người ký": "Trần Tiến Dũng, Thượng tướng Bùi Văn Nam, Trương Chí Trung, Tống Anh Hào, Nguyễn Thị Thủy Khiêm",
+    "Số, ký hiệu": "05/2016/TTLT/BTP-BCA-BTC-TANDTC-VKSNDTC",
+    "Trích yếu": "Quy định hoạt động của Ban Chỉ đạo thi hành án dân sự"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/114427/noi-dung.html",
+      "sha256": "0958cc92da81c01fa2344d71b4cdfba2932a539c2fe84a7b103980981811dfb3",
+      "bytes": 46888,
+      "content_type": "text/html"
+    }
+  ]
+}

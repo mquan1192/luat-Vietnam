@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8321",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8321",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8441a8ac05c690d96ee49822cdb4a0500c2babb36b18af8517934ca0e5f540ae",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/09/1997",
+    "Ngày hiệu lực": "13/09/1997",
+    "Người ký": "Nguyễn Thiện Luân",
+    "Số, ký hiệu": "17/NN-TCKT-CT",
+    "Trích yếu": "Về việc tổ chức triển khai cổ phần hoá doanh nghiệp Nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8321/noi-dung.html",
+      "sha256": "8441a8ac05c690d96ee49822cdb4a0500c2babb36b18af8517934ca0e5f540ae",
+      "bytes": 12346,
+      "content_type": "text/html"
+    }
+  ]
+}

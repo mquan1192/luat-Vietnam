@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8433",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8433",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "583b2f3191a1d4f61182bc23c9bff328158d6a7dc3f846141987574c74d3ea72",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/07/1997",
+    "Ngày hiệu lực": "22/07/1997",
+    "Người ký": "Phạm Văn Trà",
+    "Số, ký hiệu": "1691/TT-QP",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định số 47/CP ngày 12/8/1996 của Chính phủ về quản lý vũ khí, vật liệu nổ và công cụ hỗ trợ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8433/noi-dung.html",
+      "sha256": "583b2f3191a1d4f61182bc23c9bff328158d6a7dc3f846141987574c74d3ea72",
+      "bytes": 37592,
+      "content_type": "text/html"
+    }
+  ]
+}

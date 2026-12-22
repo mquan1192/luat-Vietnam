@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107407",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107407",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "5acadc15eae23937832b441944dc040f3ab41564db8a730898117998a50c36b4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Y tế, Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/11/2006",
+    "Ngày hiệu lực": "16/12/2006",
+    "Người ký": "Huỳnh Thị Nhân, Đỗ Hoàng Anh Tuấn, Nguyễn Thị Xuyên",
+    "Số, ký hiệu": "13/2006/TTLT-BYT-BTC-BLĐTB&XH",
+    "Trích yếu": "Sửa đổi, bổ sung một số điểm Thông tư liên bộ số 14/TTLB ngày 30/9/1995 của liên Bộ Y tế - Tài chính - Lao động Thương bình và Xã hội - Ban Vật giá Chính phủ hướng dẫn thực hiện việc thu một phần viện phí"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107407/noi-dung.html",
+      "sha256": "5acadc15eae23937832b441944dc040f3ab41564db8a730898117998a50c36b4",
+      "bytes": 6270,
+      "content_type": "text/html"
+    }
+  ]
+}

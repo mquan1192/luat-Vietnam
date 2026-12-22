@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78629",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78629",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e93083a6520043d7580bca735bbc03625e41d4c55fe6cd52cad25558d56b6965",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/12/1983",
+    "Ngày hiệu lực": "26/12/1983",
+    "Người ký": "Hồ Tế",
+    "Số, ký hiệu": "45 TC/GTBĐ",
+    "Trích yếu": "Hướng dẫn xử lý đối với hàng hoá, vật tư, thiết bị không có chủ nhận và chủ không nhận tại cảng Hải Phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78629/noi-dung.html",
+      "sha256": "e93083a6520043d7580bca735bbc03625e41d4c55fe6cd52cad25558d56b6965",
+      "bytes": 38044,
+      "content_type": "text/html"
+    }
+  ]
+}

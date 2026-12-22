@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "171116",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=171116",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0df4d4bcee428c519521140249821af119875fb294d84486f5f22dad4fec9c2a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/11/2024",
+    "Ngày hiệu lực": "30/01/2025",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "27/2024/TT-BYT",
+    "Trích yếu": "sửa đổi Thông tư 20/2017/TT-BYT hướng dẫn Luật Dược và Nghị định 54/2017/NĐ-CP về thuốc và nguyên liệu làm thuốc phải kiểm soát đặc biệt do Bộ trưởng Bộ Y tế ban hành"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/171116/noi-dung.html",
+      "sha256": "0df4d4bcee428c519521140249821af119875fb294d84486f5f22dad4fec9c2a",
+      "bytes": 65096,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "17911",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17911",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "427f61a926ab75a8dcf70fe4a45cddbca5b51b2098fa4c699f3a897aea6cdf87",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/07/2005",
+    "Ngày hiệu lực": "15/08/2005",
+    "Người ký": "Đặng Hùng Võ",
+    "Số, ký hiệu": "04/2005/TT-BTNMT",
+    "Trích yếu": "Hướng dẫn các biện pháp quản lý, sử dụng đất đai khi sắp xếp, đổi mới và phát triển các nông, lâm trường quốc doanh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/17911/noi-dung.html",
+      "sha256": "427f61a926ab75a8dcf70fe4a45cddbca5b51b2098fa4c699f3a897aea6cdf87",
+      "bytes": 46186,
+      "content_type": "text/html"
+    }
+  ]
+}

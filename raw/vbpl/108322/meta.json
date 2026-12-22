@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108322",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108322",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0b63037340c0df2fe1d065cfe1c26facc36bb4c7f556fa7c1897d7659dcd30ee",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an, Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/11/2010",
+    "Người ký": "Phạm Minh Huân, Nguyễn Công Nghiệp, Nguyễn Khánh Toàn",
+    "Số, ký hiệu": "05/2010/TTLT-BCA-BLĐTBXH-BTC",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện Quyết định số 53/2010/QĐ-TTg ngày 20/8/2010 quy định về chế độ đối với cán bộ, chiến sĩ công an nhân dân tham gia kháng chiến chống Mỹ có dưới 20 năm công tác trong Công an nhân dân đã thôi việc, xuất ngũ về địa phương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108322/noi-dung.html",
+      "sha256": "0b63037340c0df2fe1d065cfe1c26facc36bb4c7f556fa7c1897d7659dcd30ee",
+      "bytes": 81043,
+      "content_type": "text/html"
+    }
+  ]
+}

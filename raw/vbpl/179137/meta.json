@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "179137",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=179137",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3c78a410cda822fb4067de162f4b7a459c472cd49e7a2e2ea619d4f7b570b20d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Lê Đức Luận",
+    "Số, ký hiệu": "Thông tư 14/2025/TT-BYT",
+    "Trích yếu": "quy định về phân định thẩm quyền của chính quyền địa phương hai cấp trong lĩnh vực bảo trợ xã hội và phòng, chống tệ nạn xã hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/179137/noi-dung.html",
+      "sha256": "3c78a410cda822fb4067de162f4b7a459c472cd49e7a2e2ea619d4f7b570b20d",
+      "bytes": 10505,
+      "content_type": "text/html"
+    }
+  ]
+}

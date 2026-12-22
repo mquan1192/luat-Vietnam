@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "140880",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=140880",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e06499274fea7bec04dba286b2f7ff613ef410c3ff77210031fd311c40194f35",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/06/2016",
+    "Ngày hiệu lực": "10/10/2016",
+    "Người ký": "Trung tướng Lê Chiêm",
+    "Số, ký hiệu": "115/2016/TT-BQP",
+    "Trích yếu": "quy định mẫu huy hiệu chiến sĩ thi đua; mẫu cờ, bằng, khung, hộp các hình thức khen thưởng và danh hiệu thi đua; huy hiệu, kỷ niệm chương; quản lý, cấp phát, cấp đổi, cấp lại, thu hồi hiện vật khen thưởng trong Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/140880/noi-dung.html",
+      "sha256": "e06499274fea7bec04dba286b2f7ff613ef410c3ff77210031fd311c40194f35",
+      "bytes": 61624,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9999",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9999",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e39629cebab204102323f37ff0e2be6e0263427071a693dc086c1284ac21ce71",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/03/1995",
+    "Ngày hiệu lực": "18/03/1995",
+    "Người ký": "Trần Đức Lương",
+    "Số, ký hiệu": "172-TTg",
+    "Trích yếu": "Về việc chấn chỉnh công tác quản lý xây dựng tại Thủ đô Hà Nội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9999/noi-dung.html",
+      "sha256": "e39629cebab204102323f37ff0e2be6e0263427071a693dc086c1284ac21ce71",
+      "bytes": 7726,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "12030",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12030",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ce8bcd6bf09957d3ac245e6a9c80b4ff2e18dd710c873d35ccef0ed961b4d337",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/05/2009",
+    "Ngày hiệu lực": "04/07/2009",
+    "Người ký": "Đàm Hữu Đắc",
+    "Số, ký hiệu": "15/2009/TT-BLĐTBXH",
+    "Trích yếu": "Quy định Chương trình khung trình độ trung cấp nghề và trình độ cao đẳng nghề"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/12030/noi-dung.html",
+      "sha256": "ce8bcd6bf09957d3ac245e6a9c80b4ff2e18dd710c873d35ccef0ed961b4d337",
+      "bytes": 6938,
+      "content_type": "text/html"
+    }
+  ]
+}

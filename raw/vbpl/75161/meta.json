@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75161",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75161",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a7b8f92d1dfccb0b0f43deedd53a7bf988e914d7a20f096ab966eaa9eeebae3c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/04/1959",
+    "Ngày hiệu lực": "13/04/1959",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "23-TC/KTKT",
+    "Trích yếu": "Về việc kiểm kê đánh giá tài sản xét định vốn các xí nghiệp quốc doanh địa phương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75161/noi-dung.html",
+      "sha256": "a7b8f92d1dfccb0b0f43deedd53a7bf988e914d7a20f096ab966eaa9eeebae3c",
+      "bytes": 22612,
+      "content_type": "text/html"
+    }
+  ]
+}

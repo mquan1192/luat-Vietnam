@@ -1,0 +1,69 @@
+{
+  "id": "vbpl-9864",
+  "so_ky_hieu": "39/CT-VHTT",
+  "loai": "Chỉ thị",
+  "co_quan": "Bộ Văn hoá và Thông tin",
+  "ngay_ban_hanh": "1995-07-08",
+  "ngay_hieu_luc": "1995-07-08",
+  "trich_yeu": "Thực hiện Nghị định 36/CP của Chính phủ và Chỉ thị 317/TTg của Thủ tướng Chính phủ về việc bảo đảm trật tự an toàn giao thông đường bộ và trật tự an toàn giao thông đô thị",
+  "nguoi_ky": "Trần Hoàn",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9864",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "5a25ecd760edc0640fae2c3191ade98c2aecf72a7621a4d7e47a6536423db63f",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/9864/noi-dung.html",
+        "sha256": "5a25ecd760edc0640fae2c3191ade98c2aecf72a7621a4d7e47a6536423db63f",
+        "bytes": 7921,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/chi-thi/39-ct-vhtt-1995.md",
+  "so_dieu": 0,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| BỘ VĂN HÓA - THÔNG TIN ******** | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 39-CT/VHTT | Hà Nội, ngày 08 tháng 7 năm 1995 |",
+        "CHỈ THỊ",
+        "THỰC HIỆN NGHỊ ĐỊNH 36/CP CỦA CHÍNH PHỦ VÀ CHỈ THỊ 317/TTG CỦA THỦ TƯỚNG CHÍNH PHỦ VỀ VIỆC BẢO ĐẢM TRẬT TỰ AN TOÀN GIAO THỄNG ĐƯỜNG BỘ VÀ TRẬT TỰ AN TOÀN GIAO THỄNG ĐÔ THỊ",
+        "Nghị định 36/CP của Hội đồng Chính phủ về bảo đảm trật tự an toàn giao thông đường bộ và trật tự an toàn giao thông đô thị đã được Thủ tướng Chính phủ ban hành ngày 29-5-1995 và có hiệu lực từ ngày 1-8-1995.",
+        "Để triển khai thực hiện những văn bản trên, Bộ Văn hoá - Thông tin chỉ thị:",
+        "1. Thủ trưởng các đơn vị trực thuộc Bộ nghiên cứu nội dung Nghị định 36/CP và chỉ thị 317/TTg để phổ biến sâu rộng đến từng cán bộ công nhân viên trong cơ quan nhằm nâng cao ý thức tôn trọng Pháp luật, thực hiện nghiêm chỉnh quy định về trật tự an toàn giao thông đường bộ và trật tự an toàn giao thông đô thị.",
+        "2. Cục Văn hoá - Thông tin cơ sở mở đợt tuyên truyền, phổ biến các văn bản pháp quy về trật tự an toàn giao thông đường bộ và trật tự an toàn giao thông đô thị liên tục từ nay đến Tết âm lịch, cụ thể là:",
+        "a. Chỉ đạo hướng dẫn các trung tâm thông tin triển lãm, các Nhà văn hoá thông tin tỉnh, thành phố mở đợt hoạt động tuyên truyền về trật tự an toàn giao thông.",
+        "b. Xây dựng cụm cổ động, in và phát hành tranh cổ động, Biên tập và phát hành tài liệu tuyên truyền về trật tự an toàn giao thông đường bộ và trật tự an toàn giao thông đô thị đến các đội thông tin lưu động cơ sở.",
+        "c. Các đội thông tin lưu động tổ chức hoạt động bằng các hình thức phát thanh, tranh cổ động, phát băng hình về trật tự an toàn giao thông.",
+        "d. Phối hợp với các cơ quan Công an giao thông kiểm tra và dỡ bỏ các biển quảng cáo, biển hiệu, pa nô, áp phích làm che khuất các biển báo, tín hiệu điều khiển giao thông, các biển quảng cáo panô, áp phích đặt trực diện với tầm nhìn, làm phân tán sự chú ý của người lái xe, ảnh hưởng tới an toàn giao thông.",
+        "e. Tổ chức thi sáng tác, biểu diễn trong quần chúng về các thể loại: thơ ca, tấu, tiểu phẩm, kịch ngắn... nhằm biểu dương người tốt, việc tốt và phê phán những hiện tượng vi phạm trật tự an toàn giao thông.",
+        "3. Cục Nghệ thuật biểu diễn chỉ đạo, hướng dẫn các đơn vị nghệ thuật trong toàn ngành sáng tác và biểu diễn các tiết mục nghệ thuật phục vụ chủ đề về trật tự an toàn giao thông.",
+        "4. Cục Điện ảnh chỉ đạo, hướng dẫn các hãng sản xuất phim, băng hình, làm các loại phim phóng sự, tài liệu tuyên truyền giáo dục, phục vụ chủ đề trật tự an toàn giao thông.",
+        "5. Vụ Báo chí hướng dẫn, đôn đốc các cơ quan báo chí từ Trung ương đến địa phương tập trung tuyên truyền kịp thời những văn bản mới ban hành về bảo đảm trật tự an toàn giao thông đường bộ và trật tự an toàn giao thông đô thị.",
+        "6. Tất cả các đài báo phải mở chuyên mục phổ biến kiến thức về luật lệ giao thông cho mọi tầng lớp nhân dân. Biểu dương kịp thời gương người tốt việc tốt, gương điển hình tiên tiến, mặt khác cần phê phán trên báo chí những hiện tượng tiêu cực, những hành vi không chấp hành luật lệ giao thông.",
+        "7. Các Sở Văn hoá - Thông tin địa phương căn cứ tình hình cụ thể phải tổ chức các hoạt động tuyên truyền rầm rộ, sâu rộng trên địa phương mình, tập trung ở hai thành phố Hà Nội, thành phố Hồ Chí Minh và các tuyến giao thông chính. Cần coi đây là công tác quan trọng từ nay đến Tết âm lịch.",
+        "8. Thủ trưởng các đơn vị đã được giao nhiệm vụ có trách nhiệm khẩn trương triển khai kế hoạch.",
+        "Việc quản lý trật tự an toàn giao thông là công tác thường xuyên, lâu dài, nhưng cần tập trung tuyên truyền, tạo sự chuyển biến cơ bản từ nay đến Tết Nguyên đán. Mở đợt tuyên truyền tập trung cao độ từ tháng 7 đến cuối tháng 9-1995 lập thành tích chào mừng Quốc khánh 2-9.",
+        "Trong quá trình triển khai thực hiện, yêu cầu các đơn vị kịp thời phản ánh những khó khăn vướng mắc về Bộ để xem xét giải quyết.",
+        "Trần Hoàn",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "9864"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80476",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80476",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c56751108ef6fdbe0596179995d537d699ad354ab5fba84bc3bf4899db748534",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/05/2014",
+    "Ngày hiệu lực": "15/07/2014",
+    "Người ký": "Hoàng Tuấn Anh",
+    "Số, ký hiệu": "05/2014/TT-BVHTTDL",
+    "Trích yếu": "Sửa đổi, bổ sung điều 6 của Thông tư số 12/2010/TT- BVHTTDL ngày 22 tháng 12 năm 2010 Quy định mẫu về tổ chức, hoạt động và tiêu chí của trung tâm văn hóa-thể thao xã và thông tư số 06/2011/TT-BVHTTDL ngày 08 tháng 3 năm 2011 Quy định mẫu về tổ chức, hoạt động và tiêu chí của nhà Văn hóa-Khu thể thao thôn"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80476/noi-dung.html",
+      "sha256": "c56751108ef6fdbe0596179995d537d699ad354ab5fba84bc3bf4899db748534",
+      "bytes": 17165,
+      "content_type": "text/html"
+    }
+  ]
+}

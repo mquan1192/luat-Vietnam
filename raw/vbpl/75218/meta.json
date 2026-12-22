@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75218",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75218",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7c9f7891672a3b8f56926b07be39a57cc56405e5448977be6f38c414ecc5b3ae",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/06/1962",
+    "Ngày hiệu lực": "01/07/1962",
+    "Người ký": "Nguyễn Thanh Sơn, Lê Văn Giạng",
+    "Số, ký hiệu": "26-TT-LB",
+    "Trích yếu": "Thông tư về việc uỷ nhiệm cho ủy ban hành chính địa phương quản lý một số trường của bộ giáo dục đóng ở địa phương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75218/noi-dung.html",
+      "sha256": "7c9f7891672a3b8f56926b07be39a57cc56405e5448977be6f38c414ecc5b3ae",
+      "bytes": 14149,
+      "content_type": "text/html"
+    }
+  ]
+}

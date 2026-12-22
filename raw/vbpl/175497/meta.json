@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "175497",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=175497",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a0c3e74ca42db873aa10b0f94ae5a89282e329e0780637c8f9495fd104b767e3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/02/2025",
+    "Ngày hiệu lực": "07/04/2025",
+    "Người ký": "Thượng tướng Võ Minh Lương",
+    "Số, ký hiệu": "13/2025/TT-BQP",
+    "Trích yếu": "bãi bỏ toàn bộ một số văn bản quy phạm pháp luật thuộc thẩm quyền ban hành của Bộ trưởng Bộ Quốc phòng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/175497/noi-dung.html",
+      "sha256": "a0c3e74ca42db873aa10b0f94ae5a89282e329e0780637c8f9495fd104b767e3",
+      "bytes": 26328,
+      "content_type": "text/html"
+    }
+  ]
+}

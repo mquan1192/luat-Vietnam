@@ -1,0 +1,89 @@
+{
+  "id": "vbpl-8104",
+  "so_ky_hieu": "07/1997/QH10",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "1997-12-05",
+  "ngay_hieu_luc": "1997-12-05",
+  "trich_yeu": "Về dự án Nhà máy lọc dầu số I Dung Quất",
+  "nguoi_ky": "Nông Đức Mạnh",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8104",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "1e50c20532f2f92d9313c8fb36462a413ad4f66a4424555b7ea27e9882508918",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/8104/noi-dung.html",
+        "sha256": "1e50c20532f2f92d9313c8fb36462a413ad4f66a4424555b7ea27e9882508918",
+        "bytes": 6243,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/07-1997-qh10.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "QUỐC HỘI",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 07/1997/QH10",
+        "Hà Nội, Ngày 05 tháng 12 năm 1997",
+        "NGHỊ QUYẾT",
+        "Về dự án nhà máy lọc dầu số 1 Dung Quất",
+        "QUỐC HỘI",
+        "NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Căn cứ vào Hiến pháp nước Cộng hoà xã hội chủ nghĩa Việt Nam năm 1992;",
+        "Căn cứ Nghị quyết số 05/1997/QH10 của Quốc hội khoá X tại kỳ họp thứ 2 về Tiêu chuẩn các công trình quan trọng quốc gia trình Quốc hội xem xét, quyết định chủ trương đầu tư;",
+        "Trên cơ sở xem xét Tờ trình số 399 KTN-m ngày 17/11/1997 của Chính phủ; Báo cáo thẩm tra số 44/KHCNMT ngày 20/11/1997 của Uỷ ban Khoa học, Công nghệ và Môi trường của Quốc hội và ý kiến của các đại biểu Quốc hội về dự án nhà máy lọc dầu số 1 Dung Quất;",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Dự án Nhà máy lọc dầu số 1 Dung Quất là công trình quan trọng quốc gia.",
+      "noi_dung": [
+        "Đồng ý chủ trương đầu tư xây dựng Nhà máy lọc dầu số 1 Dung Quất với công xuất thiết kế 6,5 triệu tấn dầu thô/năm."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Giao Chính phủ tổ chức thực hiện Dự án và lưu ý một số điểm sau:",
+      "noi_dung": [
+        "- Đảm bảo việc xây dựng Nhà máy lọc dầu số 1 Dung Quất phù hợp với quy hoạch phát triển ngành dầu khí, trong đó có kế hoạch nâng cao công xuất lọc dầu để phát triển công nghiệp hoá dầu; phù hợp với quy hoạch phát triển tổng thể của khu công nghiệp Dung Quất và quy hoạch phát triển kinh tế miền Trung;",
+        "- Trong tính toán báo cáo nghiên cứu khả thi, cần đặc biệt chú ý hiệu quả kinh tế - xã hội của Dự án, trình độ công nghệ, bảo đảm an toàn và bảo vệ môi trường;",
+        "- Có kế hoạch thích hợp huy động các nguồn vốn để bảo đảm thực hiện Dự án đúng tiến bộ và giảm bớt ảnh hưởng đến cân đối ngân sách và các dự án đầu tư quan trọng khác;",
+        "- Thực hiện tốt việc giải phóng mặt bằng và tái định cư.",
+        "- Hàng năm, Chính phủ báo cáo Quốc hội tình hình thực hiện dự án."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Nghị quyết này có hiệu lực kể từ ngày Quốc hội thông qua."
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Nghị quyết này đã được Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam khoá X kỳ họp thứ 2 thông qua ngày 5 tháng 12 năm 1997.",
+        "CHỦ TỊCH QUỐC HỘI",
+        "(Đã ký)",
+        "Nông Đức Mạnh"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "8104"
+  }
+}

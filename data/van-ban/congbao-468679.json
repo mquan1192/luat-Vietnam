@@ -613,8 +613,13 @@
     {
       "loai": "huong_dan",
       "so_ky_hieu": "63/2026/NĐ-CP",
-      "id": "congbao-469037"
+      "id": "vbpl-b4d4d460-4b80-11f1-942b-0b8be9ce56d4"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "187038"
+  }
 }

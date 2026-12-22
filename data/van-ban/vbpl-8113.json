@@ -1,0 +1,93 @@
+{
+  "id": "vbpl-8113",
+  "so_ky_hieu": "121/1997/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1997-12-30",
+  "ngay_hieu_luc": "1998-01-15",
+  "trich_yeu": "Về việc thành lập thị trấn và một số xã thuộc các huyện Sơn Hà và Nghĩa Thành, tỉnh Quảng Ngãi",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8113",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "dc0d10acc5c5b424a33e2cc830dd74733b0e83fd0d641ed8986061c125729be1",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/8113/noi-dung.html",
+        "sha256": "dc0d10acc5c5b424a33e2cc830dd74733b0e83fd0d641ed8986061c125729be1",
+        "bytes": 7373,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/121-1997-nd-cp.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 121/1997/NĐ-CP | Hà Nội, ngày 30 tháng 12 năm 1997 |",
+        "NGHỊ ĐỊNH",
+        "Về việc thành lập thị trấn và một số xã thuộc các huyện Sơn Hà và Nghĩa Thành, tỉnh Quảng Ngãi",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992",
+        "Xét đề nghị của Chủ tịch Uỷ ban nhân dân tỉnh Quảng Ngãi và Bộ trưởng, Trưởng ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Nay thành lập thị trấn và một số xã thuộc các huyện Sơn Hà và Nghĩa Hành, tỉnh Quảng Ngãi như sau:",
+        "1. Thành lập thị trấn Di Lăng và xã Sơn Trung thuộc huyện Sơn Hà trên cơ sở toàn bộ diện tích và dân số của xã Sơn Lãng:",
+        "a. Thị trấn Di Lăng có 5.128 ha diện tích tự nhiên và 9.107 nhân khẩu.",
+        "Địa giới hành chính thị trấn Di Lăng: Đông giáp xã Sơn Thành; Tây giáp xã Sơn Bao; Nam giáp xã Sơn Trung và xã Sơn Thượng; Bắc giáp huyện Trà Bồng.",
+        "b. Xã Sơn Trung có 2.551 ha diện tích tự nhiên và 3.574 nhân khẩu.",
+        "Địa giới hành chính xã Sơn Trung: Đông giáp các xã Sơn Giang, Sơn Thành và Sơn Hải; Tây giáp xã Sơn Thượng; Nam giáp xã Sơn Thuỷ; Bắc giáp thị trấn Di Lăng.",
+        "2. Thành lập xã Sơn Hải thuộc huyện Sơn Hà trên cơ sở 2.648 ha diện tích tự nhiên và 2.375 nhân khẩu của xã Sơn Thuỷ.",
+        "Địa giới hành chính xã Sơn Hải; Đông giáp xã Sơn Cao; Tây và Bắc giáp xã Sơn Trung; Nam giáp xã Sơn Thuỷ.",
+        "Sau khi điều chỉnh địa giới hành chính, xã Sơn Thuỷ có 4.257 ha diện tích tự nhiên và 3.485 nhân khẩu.",
+        "3. Thành lập xã Hành Tín Đông và xã Hành Tín Tây thuộc huyện Nghĩa Hành trên cơ sở toàn bộ diện tích và dân số của xã Hành Tín:",
+        "a. Xã Hành Tín Đông có 3.785 ha diện tích tự nhiên và 4.652 nhân khẩu.",
+        "Địa giới hành chính xã Hành Tín Đông: Đông giáp huyện Mộ Đức; Tây giáp xã Hành Tín Tây; Nam giáp huyện Đức Phổ và huyện Ba Tơ; Bắc giáp xã Hành Thiện.",
+        "b. Xã Hành Tín Tây có 3.577 ha diện tích tự nhiên và 4.091 nhân khẩu.",
+        "Địa giới hành chính xã Hành Tín Tây: Đông giáp xã Hành Tín Đông; Tây giáp huyện Minh Long; Nam giáp huyện Ba Tơ; Bắc giáp xã Hành Thiện."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị định này có hiệu lực sau 15 ngày kể từ ngày ban hành. Mọi quy định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Chủ tịch Uỷ ban nhân dân tỉnh Quảng Ngãi và Bộ trưởng, Trưởng ban Tổ chức - Cán bộ Chính phủ chịu trách nhiệm thi hành Nghị định này./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "8113"
+  }
+}

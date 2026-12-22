@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78409",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78409",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "2ca55397a68f1d7e05fa06af5c3473da9dd577f87469fb2e40ae36477562e742",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/11/1980",
+    "Ngày hiệu lực": "07/11/1980",
+    "Người ký": "Hoàng Anh",
+    "Số, ký hiệu": "18-TT",
+    "Trích yếu": "Hướng dẫn thi hành Chỉ thị số 295-TTg ngày 28-10-1980 của Thủ tướng Chính phủ về việc hạch toán tiền mua và bán hàng theo giá thoả thuận tại các địa phương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78409/noi-dung.html",
+      "sha256": "2ca55397a68f1d7e05fa06af5c3473da9dd577f87469fb2e40ae36477562e742",
+      "bytes": 36422,
+      "content_type": "text/html"
+    }
+  ]
+}

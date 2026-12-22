@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "107954",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=107954",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "03abeecd8a8d8be25d77147de9618e8eb4fd6455d3b62abb938cbf2c9c28f3bd",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/06/2000",
+    "Ngày hiệu lực": "09/03/2000",
+    "Người ký": "Lã Ngọc Khuê, Trần Văn Tá",
+    "Số, ký hiệu": "56/2000/TTLT-BTC-BGTVT",
+    "Trích yếu": "Thông tư hướng dẫn chế độ quản lý tài chính đối với doanh nghiệp Nhà nước hoạt động công ích trong ngành đăng kiểm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/107954/noi-dung.html",
+      "sha256": "03abeecd8a8d8be25d77147de9618e8eb4fd6455d3b62abb938cbf2c9c28f3bd",
+      "bytes": 44746,
+      "content_type": "text/html"
+    }
+  ]
+}

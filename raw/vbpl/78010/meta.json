@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "78010",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=78010",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7c5f8a1ba9b47541e3fa1876029ad291b39d37c5c1f12592ef965051eaa6c6e4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/12/1975",
+    "Ngày hiệu lực": "01/01/1975",
+    "Người ký": "Trịnh Văn Bính",
+    "Số, ký hiệu": "42-TC/NSĐP",
+    "Trích yếu": "hướng dẫn một số điểm về công tác tài chính và quản lý tài sản trong việc giải thể cấp khu và hợp tỉnh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/78010/noi-dung.html",
+      "sha256": "7c5f8a1ba9b47541e3fa1876029ad291b39d37c5c1f12592ef965051eaa6c6e4",
+      "bytes": 20154,
+      "content_type": "text/html"
+    }
+  ]
+}

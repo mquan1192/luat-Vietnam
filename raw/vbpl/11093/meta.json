@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11093",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11093",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "26e5443d3cdda29234542c1351388aa6c658062baa6e41452abacd4a1d76fabd",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/10/1992",
+    "Ngày hiệu lực": "19/10/1992",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "13-TTg",
+    "Trích yếu": "Về việc tăng cường chỉ đạo thực hiện chủ trương cấm nhập khẩu và lưu thông thuốc lá của nước ngoài trên thị trường nước ta"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11093/noi-dung.html",
+      "sha256": "26e5443d3cdda29234542c1351388aa6c658062baa6e41452abacd4a1d76fabd",
+      "bytes": 14003,
+      "content_type": "text/html"
+    }
+  ]
+}

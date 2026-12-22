@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "82712",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82712",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "1a13f0ebc8724effa5a84d9201678806c8a91e7748b7f6984229ed70318a06a9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "30/07/2008",
+    "Ngày hiệu lực": "29/08/2008",
+    "Người ký": "Trần Xuân Hà",
+    "Số, ký hiệu": "71/2008/TT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 965/QĐ-TTg ngày 21/7/2008 của Thủ tướng Chính phủ về việc sửa đổi, bổ sung các Quyết định số 289/QĐ-TTg ngày 18/3/2008, Quyết định số 602/QĐ-TTg ngày 22/5/2008 của Thủ tướng Chính phủ và sửa đổi, bổ sung Thông tư số 35/2008/TT-BTC ngày 25/4/2008 của Bộ Tài chính."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/82712/noi-dung.html",
+      "sha256": "1a13f0ebc8724effa5a84d9201678806c8a91e7748b7f6984229ed70318a06a9",
+      "bytes": 26075,
+      "content_type": "text/html"
+    }
+  ]
+}

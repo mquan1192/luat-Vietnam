@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21707",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21707",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "08678b26098d2380296da2677347d253089f6606857cf1ddd04ada639cc92ba3",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/02/2003",
+    "Ngày hiệu lực": "24/02/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "02/2003/CT-TTg",
+    "Trích yếu": "Về tăng cường công tác phòng, chống HIV/AIDS"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21707/noi-dung.html",
+      "sha256": "08678b26098d2380296da2677347d253089f6606857cf1ddd04ada639cc92ba3",
+      "bytes": 14458,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21636",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21636",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e00963cb5535b58acb6a46965c475a5625e86fcddde16b7092a4d6ff85702840",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/04/2003",
+    "Ngày hiệu lực": "03/04/2003",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "07/2003/CT-TTg",
+    "Trích yếu": "Về việc tổ chức triển khai phát hành Công trái giáo dục năm 2003"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21636/noi-dung.html",
+      "sha256": "e00963cb5535b58acb6a46965c475a5625e86fcddde16b7092a4d6ff85702840",
+      "bytes": 15100,
+      "content_type": "text/html"
+    }
+  ]
+}

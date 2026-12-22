@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7743",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7743",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a7c21d55a98d1561bab7188bb8f6da1d4a7d0c06599957d9758ad50f48995aa3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/05/1998",
+    "Ngày hiệu lực": "07/06/1998",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "33/1998/NĐ-CP",
+    "Trích yếu": "Về việc thành lập Tổng cục dạy nghề Bộ Lao động - Thương binh và xã hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7743/noi-dung.html",
+      "sha256": "a7c21d55a98d1561bab7188bb8f6da1d4a7d0c06599957d9758ad50f48995aa3",
+      "bytes": 12336,
+      "content_type": "text/html"
+    }
+  ]
+}

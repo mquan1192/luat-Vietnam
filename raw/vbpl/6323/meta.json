@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "6323",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=6323",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "200d5774951d4f540b97891e33c1e98cda5eea78c14899040c415f0c15e5b11e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thương mại, Bộ Kế hoạch và Đầu tư, Bộ Công nghiệp",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "12/05/2000",
+    "Ngày hiệu lực": "27/05/2000",
+    "Người ký": "Lương Văn Tự, Lại Quang Thực, Lê Huy Côn",
+    "Số, ký hiệu": "12/2000/TTLT/BTM-BKHĐT-BCN",
+    "Trích yếu": "Về việc thưởng hạn ngạch xuất khẩu hàng dệt may"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/6323/noi-dung.html",
+      "sha256": "200d5774951d4f540b97891e33c1e98cda5eea78c14899040c415f0c15e5b11e",
+      "bytes": 19193,
+      "content_type": "text/html"
+    }
+  ]
+}

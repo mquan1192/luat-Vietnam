@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22640",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22640",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f4d11a88898910e89e9e308ed1c66b17e26f5e1ddc314d3326246b73e929c20d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/01/2002",
+    "Ngày hiệu lực": "15/02/2002",
+    "Người ký": "Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "11/2002/TT-BTC",
+    "Trích yếu": "Hướng dẫn quản lý, sử dụng, quyết toán kinh phí phục vụ công tác phân giới cắm mốc biên giới đất liền việt Nam - trung quốc."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22640/noi-dung.html",
+      "sha256": "f4d11a88898910e89e9e308ed1c66b17e26f5e1ddc314d3326246b73e929c20d",
+      "bytes": 33673,
+      "content_type": "text/html"
+    }
+  ]
+}

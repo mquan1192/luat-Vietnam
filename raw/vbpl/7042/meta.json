@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "7042",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7042",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "75e282545088dcc06639895598a5b9b53ddfeb91df68ccd165be4afef1d2d797",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/07/1999",
+    "Ngày hiệu lực": "23/07/1999",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "52/1999/NĐ-CP",
+    "Trích yếu": "Về việc ban hành Quy chế Quản lý đầu tư và xây dựng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/7042/noi-dung.html",
+      "sha256": "75e282545088dcc06639895598a5b9b53ddfeb91df68ccd165be4afef1d2d797",
+      "bytes": 245254,
+      "content_type": "text/html"
+    }
+  ]
+}

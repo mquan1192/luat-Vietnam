@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2018",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2018",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3bce02df158611147438b71a1ce3251dea9b26d5aa857232b03a81b32d86e1d7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "24/04/1990",
+    "Ngày hiệu lực": "24/04/1990",
+    "Người ký": "Trần Đình Hoan",
+    "Số, ký hiệu": "5/LĐTBXH-TT",
+    "Trích yếu": "Hướng dẫn thi hành chế độ trợ cấp mất sức lao động theo Quyết định số 60-HĐBT ngày 01-03-1990 của Hội đồng Bộ trưởng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2018/noi-dung.html",
+      "sha256": "3bce02df158611147438b71a1ce3251dea9b26d5aa857232b03a81b32d86e1d7",
+      "bytes": 18795,
+      "content_type": "text/html"
+    }
+  ]
+}

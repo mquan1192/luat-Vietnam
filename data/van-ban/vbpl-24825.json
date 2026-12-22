@@ -1,0 +1,101 @@
+{
+  "id": "vbpl-24825",
+  "so_ky_hieu": "710/2008/NQ-UBTVQH12",
+  "loai": "Nghị quyết",
+  "co_quan": "Uỷ ban Thường vụ Quốc hội",
+  "ngay_ban_hanh": "2008-11-22",
+  "ngay_hieu_luc": "2009-01-01",
+  "trich_yeu": "Về việc sửa đổi Nghị quyết số 295/2007/NQ-UBTVQH12 ngày 28 tháng 9 năm 2007 của Ủy ban thường vụ Quốc hội về việc ban hành Biểu thuế xuất khẩu theo Danh mục nhóm hàng chịu thuế và khung thuế suất đối với từng nhóm hàng, Biểu thuế nhập khẩu ưu đãi theo Danh mục nhóm hàng chịu thuế và khung thuế suất ưu đãi đối với từng nhóm hàng",
+  "nguoi_ky": "Nguyễn Phú Trọng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24825",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "06cc8a6760ac8bbe88ba96573bd0ffa259a3b8fd11f8fc75007b35ff980fd4fa",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/24825/noi-dung.html",
+        "sha256": "06cc8a6760ac8bbe88ba96573bd0ffa259a3b8fd11f8fc75007b35ff980fd4fa",
+        "bytes": 8739,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/710-2008-nq-ubtvqh12.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "UỶ BAN THƯỜNG VỤ QUỐC HỘI",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 710/2008/NQ-UBTVQH12",
+        "Hà Nội, ngày 22 tháng 11 năm 2008",
+        "NGHỊ QUYẾT",
+        "Về việc sửa đổi Nghị quyết số 295/2007/NQ-UBTVQH12 ngày 28 tháng 9 năm 2007",
+        "của Ủy ban thường vụ Quốc hội về việc ban hành Biểu thuế xuất khẩu theo Danh",
+        "mục nhóm hàng chịu thuế và khung thuế suất đối với từng nhóm hàng, Biểu thuế",
+        "nhập khẩu ưu đãi theo Danh mục nhóm hàng chịu thuế và khung thuế suất ưu đãi",
+        "đối với từng nhóm hàng",
+        "___________________________",
+        "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung theo Nghị quyết số 51/2001/QH10;",
+        "Căn cứ Luật tổ chức Quốc hội số 30/2001/QH10 và Luật sửa đổi, bổ sung một số điều của Luật tổ chức Quốc hội số 83/2007/QH11;",
+        "Căn cứ Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11;",
+        "Theo đề nghị của Chính phủ,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Sửa đổi Biểu thuế xuất khẩu theo Danh mục nhóm hàng chịu thuế và khung thuế suất đối với từng nhóm hàng ban hành kèm theo Nghị quyết số 295/2007/NQ-UBTVQH12 ngày 28 tháng 9 năm 2007 của Ủy ban thường vụ Quốc hội thành Biểu thuế xuất khẩu theo Danh mục nhóm hàng chịu thuế và khung thuế suất đối với từng nhóm hàng ban hành kèm theo Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị quyết này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2009./."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "CHỦ TỊCH",
+        "(Đã ký)",
+        "Nguyễn Phú Trọng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "295/2007/NQ-UBTVQH12",
+      "id": "vbpl-24824"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "830/2009/UBTVQH12",
+      "id": "vbpl-25123"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "24825"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "160129",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=160129",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a6bde71cbfcc0e04a77f52ea169b8e8dd4fe39afa7ff766ae83bd8516a5d17a6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "04/04/2023",
+    "Ngày hiệu lực": "01/06/2023",
+    "Người ký": "Nguyễn Thị Liên Hương",
+    "Số, ký hiệu": "07/2023/TT-BYT",
+    "Trích yếu": "hướng dẫn quy trình, phương pháp giám sát dịch tễ học HIV/AIDS và giám sát các bệnh lây truyền qua đường tình dục"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/160129/noi-dung.html",
+      "sha256": "a6bde71cbfcc0e04a77f52ea169b8e8dd4fe39afa7ff766ae83bd8516a5d17a6",
+      "bytes": 66818,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "92351",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=92351",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "a104c5800f28373855d5cda8f3d8fa156576164ac1ab0eaa7d7a7f46d737296c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/10/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "Hoàng Tuấn Anh",
+    "Số, ký hiệu": "08/2015/TT-BVHTTDL",
+    "Trích yếu": "Quy đinh hoạt động của Đội chiếu phim lưu động thuộc Trung tâm Phát hành phim và Chiếu bóng hoặc Trung tâm Điện ảnh tỉnh, thành phố trực thuộc Trung ương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/92351/noi-dung.html",
+      "sha256": "a104c5800f28373855d5cda8f3d8fa156576164ac1ab0eaa7d7a7f46d737296c",
+      "bytes": 25080,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15071",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15071",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "cfd8971d7f75d703707535e8f5c0c38963197b6d55c0225adcf9ac9822b39168",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/09/2006",
+    "Ngày hiệu lực": "23/10/2006",
+    "Người ký": "Đặng Hùng Võ",
+    "Số, ký hiệu": "09/2006/TT-BTNMT",
+    "Trích yếu": "Hướng dẫn việc chuyển hợp đồng thuê đất và cấp giấy chứng nhận quyền sử dụng đất khi chuyển công ty nhà nước thành công ty cổ phần"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15071/noi-dung.html",
+      "sha256": "cfd8971d7f75d703707535e8f5c0c38963197b6d55c0225adcf9ac9822b39168",
+      "bytes": 26215,
+      "content_type": "text/html"
+    }
+  ]
+}

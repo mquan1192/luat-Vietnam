@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "2302",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2302",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e9674434f0c304978a653371b8015aaa8b214c62137859ce09e2d1b0e21b6e16",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thuỷ sản",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "10/01/1989",
+    "Ngày hiệu lực": "10/01/1989",
+    "Người ký": "Nguyễn Tấn Trịnh",
+    "Số, ký hiệu": "1/TS-TT",
+    "Trích yếu": "Hướng dẫn thực hiện các quy định về chính sách đối với kinh tế cá thể, tư doanh hoạt động sản xuất - kinh doanh trong khai thác, nuôi trồng, chế biến và dịch vụ sản xuất thuỷ sản"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/2302/noi-dung.html",
+      "sha256": "e9674434f0c304978a653371b8015aaa8b214c62137859ce09e2d1b0e21b6e16",
+      "bytes": 40701,
+      "content_type": "text/html"
+    }
+  ]
+}

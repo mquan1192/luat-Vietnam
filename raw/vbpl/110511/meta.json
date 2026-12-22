@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "110511",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=110511",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fa990492d00af0d34d93f264f87b4441be8889754bde30f05e99e533f93cd4e4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội, Bộ Y tế",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/11/2004",
+    "Ngày hiệu lực": "18/12/2004",
+    "Người ký": "Huỳnh Thị Nhân, Đàm Hữu Đắc, Nguyễn Thị Xuyên",
+    "Số, ký hiệu": "18 /2004/TTLT/BLĐTBXH- BYT- BTC",
+    "Trích yếu": "Hướng dẫn thực hiện một số chế độ đặc thù đối với cán bộ làm việc tại các cơ sở chữa bệnh được thành lập theo Pháp lệnh xử lý vi phạm hành chính."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/110511/noi-dung.html",
+      "sha256": "fa990492d00af0d34d93f264f87b4441be8889754bde30f05e99e533f93cd4e4",
+      "bytes": 17786,
+      "content_type": "text/html"
+    }
+  ]
+}

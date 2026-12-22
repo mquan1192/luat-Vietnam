@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "187342",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=187342",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8e7a5a8b9240940ed8f19dc55dd1f12b385be80f064c4bef5fd971e125627092",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/10/2025",
+    "Ngày hiệu lực": "01/12/2025",
+    "Người ký": "Trần Quốc Phương",
+    "Số, ký hiệu": "92/2025/TT-BTC",
+    "Trích yếu": "Bãi bỏ Thông tư liên tịch số 15/2010/TTLT-BTC-BGDĐT ngày 29/01/2010 của Bộ Tài chính và Bộ Giáo dục và Đào tạo hướng dẫn quản lý và sử dụng kinh phí thực hiện Chương trình đảm bảo chất lượng giáo dục trường học giai đoạn 2010 – 2015 và Thông tư liên tịch số 143/2013/TTLT-BTC-BGDĐT ngày 18/10/2013 của Bộ Tài chính và Bộ Giáo dục và Đào tạo sửa đổi, bổ sung một số điều của Thông tư liên tịch số 15/2010/TTLT-BTC-BGDĐT"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/187342/noi-dung.html",
+      "sha256": "8e7a5a8b9240940ed8f19dc55dd1f12b385be80f064c4bef5fd971e125627092",
+      "bytes": 8773,
+      "content_type": "text/html"
+    }
+  ]
+}

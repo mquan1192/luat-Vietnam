@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "140761",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=140761",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b0bb33ec00704eff001176dd625d7125e94111cf56456cdb6a32cdbdf8bc71b1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/02/2019",
+    "Ngày hiệu lực": "06/04/2019",
+    "Người ký": "Trần Văn Hiếu",
+    "Số, ký hiệu": "10/2019/TT-BTC",
+    "Trích yếu": "ngày 20/2/2019 của Bộ Tài chính hướng dẫn việc xác định giá trị tài sản là kết quả của nhiệm vụ khoa học và công nghệ sử dụng vốn nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/140761/noi-dung.html",
+      "sha256": "b0bb33ec00704eff001176dd625d7125e94111cf56456cdb6a32cdbdf8bc71b1",
+      "bytes": 58989,
+      "content_type": "text/html"
+    }
+  ]
+}

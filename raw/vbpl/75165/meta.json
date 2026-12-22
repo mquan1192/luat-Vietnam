@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "75165",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75165",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b62ae7c1e98e611e647fc40dd1deffd1c6f5c136a3740749e7967a4e4da7b62b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lao động, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "21/05/1959",
+    "Ngày hiệu lực": "21/05/1959",
+    "Người ký": "Tô Quang Ðẩu, Nguyễn Văn Tạo, Trịnh Văn Bính",
+    "Số, ký hiệu": "23-TT/LB",
+    "Trích yếu": "Sửa đổi 2 khoản tiền ăn và quân trang trong Thông tư số 29-TT/LB ngày 03 tháng 10 năm 1957 về việc sắp xếp lương cho quân nhân chuyển ngành."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/75165/noi-dung.html",
+      "sha256": "b62ae7c1e98e611e647fc40dd1deffd1c6f5c136a3740749e7967a4e4da7b62b",
+      "bytes": 14089,
+      "content_type": "text/html"
+    }
+  ]
+}

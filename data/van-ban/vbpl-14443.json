@@ -1,0 +1,89 @@
+{
+  "id": "vbpl-14443",
+  "so_ky_hieu": "77/2007/QH11",
+  "loai": "Nghị quyết",
+  "co_quan": "Quốc hội",
+  "ngay_ban_hanh": "2007-04-02",
+  "ngay_hieu_luc": "2007-05-09",
+  "trich_yeu": "Về phương án quy hoạch, xây dựng nhà Quốc hội",
+  "nguoi_ky": "Nguyễn Phú Trọng",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14443",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "92ecf4182764433e9339f4cb960a9162a07a95be5ff30fada7eea4dcc8cd17cc",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/14443/noi-dung.html",
+        "sha256": "92ecf4182764433e9339f4cb960a9162a07a95be5ff30fada7eea4dcc8cd17cc",
+        "bytes": 7168,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/77-2007-qh11.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| QUỐC HỘI ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 77/2007/NQ-QH11 | Hà Nội, ngày 02 tháng 04 năm 2007 |",
+        "NGHỊ QUYẾT",
+        "Về phương án quy hoạch, xây dựng nhà quốc hội",
+        "______________",
+        "QUỐC HỘI NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Căn cứ Hiến pháp nước Cộng hoà xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung theo Nghị quyết số 51/2001/QH10 ngày 25 tháng 12 năm 2001 của Quốc hội khoá X, kỳ họp thứ 10;",
+        "Trên cơ sở xem xét Báo cáo số 29/BC-CP ngày 15/03/2007 của Chính phủ về Phương án quy hoạch, xây dựng Nhà Quốc hội tại lô D khu Trung tâm chính trị Ba Đình; Báo cáo ý kiến của Ủy ban Khoa học, Công nghệ và Môi trường của Quốc hội số 1482/UBKHCNMT11 ngày 19/03/2007 và ý kiến của các vị đại biểu Quốc hội;",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Thống nhất phương án quy hoạch, xây dựng Nhà Quốc hội tại lô D khu Trung tâm chính trị Ba Đình với các nội dung như Báo cáo số 29/BC-CP ngày 15 tháng 03 năm 2007 của Chính phủ đã trình Quốc hội."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Giao Chính phủ triển khai xây dựng công trình với những yêu cầu cơ bản sau:",
+      "noi_dung": [
+        "1. Khẩn trương chỉ đạo tổ chức thi tuyển phương án quy hoạch, kiến trúc Nhà Quốc hội với sự tham gia của các tổ chức tư vấn thiết kế trong nước và quốc tế. Nhà Quốc hội phải là công trình tiêu biểu cho thời kỳ phát triển mới của đất nước, là biểu tượng cho sự tập trung ý chí và nguyện vọng của toàn dân, đồng thời cũng là biểu tượng của một nước Việt Nam yêu tự do, yêu hòa bình, sẵn sàng hợp tác với bạn bè quốc tế. Phương án xây dựng Nhà Quốc hội phải gắn với phương án bảo tồn di tích lịch sử, kết hợp hài hoà với không gian, cảnh quan kiến trúc của khu vực.",
+        "2. Triển khai xây dựng Nhà Quốc hội bảo đảm cao nhất chất lượng công trình, an toàn, thuận tiện cho hoạt động của Quốc hội và cần được triển khai đồng bộ với việc bảo tồn di tích lịch sử.",
+        "3. Đồng thời với việc xây dựng Nhà Quốc hội, cần xác định quy hoạch tổng thể, triển khai quy hoạch chi tiết khu Trung tâm chính trị Ba Đình thành một quần thể các công trình kiến trúc, văn hóa, lịch sử thống nhất, kết hợp hài hòa giữa các công trình hiện có với các công trình xây dựng mới, giữa bảo tồn và phát triển để xứng đáng là một Trung tâm chính trị - văn hóa của thủ đô và cả nước, xứng đáng với tầm vóc của dân tộc Việt Nam.",
+        "4. Hàng năm báo cáo Quốc hội tình hình xây dựng Nhà Quốc hội."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Uỷ ban thường vụ Quốc hội, các cơ quan hữu quan của Quốc hội có trách nhiệm giám sát việc xây dựng Nhà Quốc hội."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Nghị quyết này đã được Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam khoá XI, kỳ họp thứ 11 thông qua ngày 02 tháng 4 năm 2007./.",
+        "CHỦ TỊCH QUỐC HỘI",
+        "(Đã ký)",
+        "Nguyễn Phú Trọng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "14443"
+  }
+}

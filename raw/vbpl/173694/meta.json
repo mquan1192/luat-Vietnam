@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "173694",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=173694",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "936eeb84d30fd58f9b715d61cab6e19d44a771b445b6a27a9b8c78aec080b961",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài nguyên và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "31/07/2024",
+    "Ngày hiệu lực": "01/08/2024",
+    "Người ký": "Lê Minh Ngân",
+    "Số, ký hiệu": "09 /2024/TT-BTNMT",
+    "Trích yếu": "Quy định về nội dung, cấu trúc, kiểu thông tin cơ sở dữ liệu quốc gia về đất đai và yêu cầu kỹ thuật đối với phần mềm ứng dụng của Hệ thống thông tin quốc gia về đất đai"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/173694/noi-dung.html",
+      "sha256": "936eeb84d30fd58f9b715d61cab6e19d44a771b445b6a27a9b8c78aec080b961",
+      "bytes": 66601,
+      "content_type": "text/html"
+    }
+  ]
+}

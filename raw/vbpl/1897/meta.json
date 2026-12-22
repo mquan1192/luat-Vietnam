@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "1897",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1897",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ec5580a6f737569257f4b7d75d9a9169e1344821ce2ec1a8035329c4e6b57b6d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Thương nghiệp, Tổng cục Hải quan",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "13/11/1990",
+    "Ngày hiệu lực": "15/11/1990",
+    "Người ký": "Lê Văn Triết, Lâm Văn Độ",
+    "Số, ký hiệu": "12-TTLB/TN-HQ",
+    "Trích yếu": "Quy định về tổ chức và hoạt động kinh doanh của cửa hàng miễn thuế (Duty - free shop) tại cảng biển và cảng hàng không dân dụng quốc tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/1897/noi-dung.html",
+      "sha256": "ec5580a6f737569257f4b7d75d9a9169e1344821ce2ec1a8035329c4e6b57b6d",
+      "bytes": 11034,
+      "content_type": "text/html"
+    }
+  ]
+}

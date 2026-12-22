@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND165081",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND165081",
+  "fetched_at": "2026-12-22T01:11:02.072981868Z",
+  "page_sha256": "a15c4d9de06995e3c6acc51abb75f0d8b7bb9d25a5b0880b2c1a3d8f2560cc59",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Kinh doanh thương mại",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "24/02/2021",
+    "Ngày công bố": "12/03/2021",
+    "Ngày hiệu lực": "15/04/2021",
+    "Số, ký hiệu": "43/2021/AL",
+    "Trích yếu": "Về hiệu lực của hợp đồng thế chấp trong trường hợp tài sản thế chấp là nhà đất do bên thế chấp nhận chuyển nhượng của người khác nhưng chưa thanh toán đủ tiền cho bên bán",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "43-2021-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND165081",
+      "path": "raw/anle/TAND165081/43-2021-AL.pdf",
+      "sha256": "a15c4d9de06995e3c6acc51abb75f0d8b7bb9d25a5b0880b2c1a3d8f2560cc59",
+      "bytes": 369053,
+      "content_type": "application/pdf"
+    }
+  ]
+}

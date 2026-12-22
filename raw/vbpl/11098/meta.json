@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "11098",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11098",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "095428fd93e2db124032e007849192c49fbdee3cb1fde20060a7126c7fe389d6",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Chỉ thị",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "09/10/1992",
+    "Ngày hiệu lực": "09/10/1992",
+    "Người ký": "Trần Đức Lương",
+    "Số, ký hiệu": "8-TTg",
+    "Trích yếu": "Về việc khẩn trương hoàn thành công tác làm lại thủ tục thành lập và đăng ký doanh nghiệp Nhà nước theo Nghị định số 388-HĐBT ngày 20 tháng 11 năm 1991 của Hội đồng Bộ trưởng"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/11098/noi-dung.html",
+      "sha256": "095428fd93e2db124032e007849192c49fbdee3cb1fde20060a7126c7fe389d6",
+      "bytes": 14212,
+      "content_type": "text/html"
+    }
+  ]
+}

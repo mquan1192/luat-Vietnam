@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "9176",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=9176",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0082789854d6487abae4653207e0b53d51e091ceec886c33bea02af681919e4e",
+  "attrs": {
+    "Cơ quan ban hành": "Thanh Tra Nhà Nước",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/07/1996",
+    "Ngày hiệu lực": "20/07/1996",
+    "Người ký": "Tạ Hữu Thanh",
+    "Số, ký hiệu": "1118/TT-TTNN",
+    "Trích yếu": "Hướng dẫn một số vấn đề về giải quyết khiếu nại hành chính hiện nay"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/9176/noi-dung.html",
+      "sha256": "0082789854d6487abae4653207e0b53d51e091ceec886c33bea02af681919e4e",
+      "bytes": 30071,
+      "content_type": "text/html"
+    }
+  ]
+}

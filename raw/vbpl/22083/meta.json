@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22083",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22083",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "0a47cda5ff7348851c39f103210dae299c931c429bb377d30ad16a0f03ccaaa2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "29/07/2002",
+    "Ngày hiệu lực": "14/08/2002",
+    "Người ký": "Nguyễn Văn Rinh",
+    "Số, ký hiệu": "101/2002/TT-BQP",
+    "Trích yếu": "Hướng dẫn bổ sung một số điểm của Thông tư liên tịch số 1699/2001/TTLT-BQP-BLĐTBXH-BTC ngày 19/6/2001 giữa Bộ Quốc phòng - Bộ Lao động Thương binh và Xã hội - Bộ Tài chính hướng dẫn thực hiện Nghị định số 04/2001/NĐ-CP ngày 16/1/2001 của Chính phủ quy định chi tiết thi hành một số điều của Luật Sĩ quan Quân đội nhân dân Việt Nam năm 1999 về chế độ, chính sách đối với sĩ quan thôi phục vụ tại ngũ; sĩ quan chuyển sang quân nhân chuyên nghiệp hoặc chuyển sang công chức quốc phòng."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22083/noi-dung.html",
+      "sha256": "0a47cda5ff7348851c39f103210dae299c931c429bb377d30ad16a0f03ccaaa2",
+      "bytes": 11455,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "vbpl-10419",
+  "so_ky_hieu": "1/CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1994-01-11",
+  "ngay_hieu_luc": "1994-01-11",
+  "trich_yeu": "Về thành lập Cục Phòng, chống tệ nạn xã hội trực thuộc Bộ Lao động - Thương binh và xã hội",
+  "nguoi_ky": "Võ Văn Kiệt",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10419",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "e1b2f6cec9b94c4055e18e55b0f1c418b3f42e096e958a7583486e944f10cf5a",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/10419/noi-dung.html",
+        "sha256": "e1b2f6cec9b94c4055e18e55b0f1c418b3f42e096e958a7583486e944f10cf5a",
+        "bytes": 7995,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/1-cp-1994.md",
+  "so_dieu": 7,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| CHÍNH PHỦ ******** | CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** |",
+        "| Số: 1-CP | Hà Nội, ngày 11 tháng 1 năm 1994 |",
+        "NGHỊ ĐỊNH",
+        "CỦA CHÍNH PHỦ SỐ 1-CP NGÀY 11-1-1994 VỀ THÀNH LẬP CỤC PHÒNG, CHỐNG TỆ NẠN XÃ HỘI TRỰC THUỘC BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Trưởng ban Ban chỉ đạo phòng, chống tệ nạn xã hội, Bộ trưởng Bộ Lao động - Thương binh và Xã hội và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ,",
+        "NGHỊ ĐỊNH :"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "- Thành lập Cục phòng, chống tệ nạn xã hội trực thuộc Bộ Lao động - Thương binh và Xã hội."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "- Cục phòng, chống tệ nạn xã hội có nhiệm vụ:",
+      "noi_dung": [
+        "1. Giúp Bộ trưởng Bộ Lao động - Thương binh và Xã hội xây dựng chương trình, kế hoạch phòng, chống các tệ nạn xã hội, trước mắt là nạn mại dâm và nghiện hút ma tuý, để Bộ trưởng trình Chính phủ phê duyệt; sau đó hướng dẫn, kiểm tra việc thực hiện các chương trình, kế hoạch đó.",
+        "2. Phối hợp với các cơ quan có liên quan nghiên cứu xây dựng các dự án, chính sách, chế độ về phòng, chống các tệ nạn xã hội để Bộ Lao động - Thương binh và xã hội trình Chính phủ ban hành hoặc Bộ ban hành theo thẩm quyền; hướng dẫn và kiểm tra các ngành, các cấp và các cơ sở thực hiện các chính sách, chế độ đó.",
+        "3. Cùng các cơ quan có liên quan tổ chức việc tuyên truyền, vận động, đấu tranh chống các tệ nạn xã hội.",
+        "4. Cùng các địa phương và các ngành, các đoàn thể có liên quan tổ chức xây dựng và quản lý các cơ sở chữa trị, giáo dục, dạy nghề, tạo việc làm phù hợp cho các đối tượng tệ nạn xã hội."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "- Cục Phòng, chống tệ nạn xã hội có 1 Cục trưởng và 1 đến 2 Phó Cục trưởng.",
+      "noi_dung": [
+        "Cục trưởng và Phó Cục trưởng do Bộ trưởng Bộ Lao động - Thương binh và Xã hội bổ nhiệm, miễn nhiệm.",
+        "Căn cứ nhiệm vụ quy định ở Điều 2, Bộ trưởng Bộ Lao động - Thương binh và Xã hội quy định cơ cấu tổ chức và nhiệm vụ, quyền hạn cụ thể của Cục phòng, chống tệ nạn xã hội."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "- Cục phòng, chống tệ nạn xã hội có tư cách pháp nhân, có con dấu riêng, được cấp kinh phí sự nghiệp, được mở tài khoản tại kho bạc Nhà nước; biên chế của Cục trong tổng số biên chế của Bộ Lao động - Thương binh và Xã hội."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "noi_dung": [
+        "- Bộ trưởng Bộ Lao động - Thương binh và Xã hội phối hợp với Ban Tổ chức - Cán bộ Chính phủ hướng dẫn việc lập đơn vị chuyên trách về phòng, chống tệ nạn xã hội thuộc Sở Lao động - Thương binh và Xã hội các địa phương."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "noi_dung": [
+        "- Nghị định này có hiệu lực từ ngày ban hành. Các qui định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "noi_dung": [
+        "- Trưởng ban Ban Chỉ đạo phòng, chống tệ nạn xã hội, Bộ trưởng Bộ Lao động - Thương binh và Xã hội, Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ, các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này.",
+        "Võ Văn Kiệt",
+        "(Đã ký)"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "10419"
+  }
+}

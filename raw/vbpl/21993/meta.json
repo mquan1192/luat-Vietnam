@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21993",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21993",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "fd4aeea896d2954df5c1cc025b9caf7e6be9a12124457e6636bfd305df2f7ccb",
+  "attrs": {
+    "Cơ quan ban hành": "Ban Tổ chức - Cán bộ Chính phủ, Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính, Bộ Y tế",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "08/02/2002",
+    "Ngày hiệu lực": "08/02/2002",
+    "Người ký": "Đỗ Quang Trung, Nguyễn Thị Hằng, Nguyễn Sinh Hùng, Đỗ Nguyên Phương",
+    "Số, ký hiệu": "09/2002/TTLT/BTCCBCP-BLĐTBXH-BTC-BYT",
+    "Trích yếu": "Hướng dẫn về việc chuyển Bảo hiểm y tế Việt Nam sang Bảo hiểm xã hội Việt Nam."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21993/noi-dung.html",
+      "sha256": "fd4aeea896d2954df5c1cc025b9caf7e6be9a12124457e6636bfd305df2f7ccb",
+      "bytes": 24221,
+      "content_type": "text/html"
+    }
+  ]
+}

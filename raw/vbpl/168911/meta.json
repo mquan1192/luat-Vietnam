@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "168911",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=168911",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "ad82783dd42494c21d313c4459f9238b2a57126af30121e3a72ad0c5756904d3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/07/2024",
+    "Ngày hiệu lực": "15/09/2024",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "09/2024/TT-BNV",
+    "Trích yếu": "hướng dẫn về cơ cấu viên chức theo chức danh nghề nghiệp và định mức số lượng người làm việc trong đơn vị sự nghiệp công lập thuộc lĩnh vực lưu trữ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/168911/noi-dung.html",
+      "sha256": "ad82783dd42494c21d313c4459f9238b2a57126af30121e3a72ad0c5756904d3",
+      "bytes": 19504,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -730,5 +730,10 @@
       "id": "congbao-22480"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "ba49df70-7f2f-11f1-957f-a5e79254463a"
+  }
 }

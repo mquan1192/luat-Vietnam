@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "158387",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=158387",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "adf59b94c7451c261dfd32b4474696ed5c65a75ad521245663224fe7659459d0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "05/09/2022",
+    "Ngày hiệu lực": "01/11/2022",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "07/2022/TT-BYT",
+    "Trích yếu": "quy định thuốc phải thử tương đương sinh học và các yêu cầu đối với hồ sơ báo cáo số liệu nghiên cứu tương đương sinh học trong đăng ký lưu hành thuốc tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/158387/noi-dung.html",
+      "sha256": "adf59b94c7451c261dfd32b4474696ed5c65a75ad521245663224fe7659459d0",
+      "bytes": 98329,
+      "content_type": "text/html"
+    }
+  ]
+}

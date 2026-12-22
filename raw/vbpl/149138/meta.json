@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "149138",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=149138",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "14ad970040fc40493aec977b502c5bf11dd99f98d6cb24c8181ddc93950f16ca",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "14/01/2021",
+    "Ngày hiệu lực": "01/03/2021",
+    "Người ký": "Thượng tướng Phan Văn Giang",
+    "Số, ký hiệu": "09/2021/TT-BQP",
+    "Trích yếu": "Ban hành Quy chế quản lý, sử dụng trang thiết bị đào tạo tại các cơ sở đào tạo trong Quân đội."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/149138/noi-dung.html",
+      "sha256": "14ad970040fc40493aec977b502c5bf11dd99f98d6cb24c8181ddc93950f16ca",
+      "bytes": 6515,
+      "content_type": "text/html"
+    }
+  ]
+}

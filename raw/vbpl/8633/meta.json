@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "8633",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8633",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "3feeb594ddaab57f2af7ef30cbc72fe8e864cdc5a0e24ce8637c274ffdb690a1",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/03/1997",
+    "Ngày hiệu lực": "27/03/1997",
+    "Người ký": "Phan Văn Khải",
+    "Số, ký hiệu": "26/CP",
+    "Trích yếu": "Phiên họp thường kỳ tháng 3 năm 1997 của Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/8633/noi-dung.html",
+      "sha256": "3feeb594ddaab57f2af7ef30cbc72fe8e864cdc5a0e24ce8637c274ffdb690a1",
+      "bytes": 12614,
+      "content_type": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND292161",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND292161",
+  "fetched_at": "2026-12-22T01:10:16.135308067Z",
+  "page_sha256": "d441445708bc874e14f4f2a91a0d356140d312870487a44285157fbc066c2164",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Hôn nhân & Gia đình",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "01/02/2023",
+    "Ngày công bố": "24/02/2023",
+    "Ngày hiệu lực": "27/03/2023",
+    "Số, ký hiệu": "62/2023/AL",
+    "Trích yếu": "Về thời điểm bắt đầu thực hiện nghĩa vụ cấp dưỡng cho con chưa thành niên trong vụ án tranh chấp về xác định cha cho con",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "62-2023-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND292161",
+      "path": "raw/anle/TAND292161/62-2023-AL.pdf",
+      "sha256": "d441445708bc874e14f4f2a91a0d356140d312870487a44285157fbc066c2164",
+      "bytes": 303661,
+      "content_type": "application/pdf"
+    }
+  ]
+}

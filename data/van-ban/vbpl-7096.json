@@ -1,0 +1,127 @@
+{
+  "id": "vbpl-7096",
+  "so_ky_hieu": "45/1999/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "1999-07-01",
+  "ngay_hieu_luc": "1999-07-16",
+  "trich_yeu": "Về việc thành lập thị xã Vị Thanh, đổi tên huyện Vị Thanh thành huyện Vị Thủy và thành lập các phường, xã, thị trấn thuộc thị xã Vị Thanh và huyện Vị Thủy, tỉnh Cần Thơ",
+  "nguoi_ky": "Phan Văn Khải",
+  "nguon": {
+    "ten": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=7096",
+    "fetched_at": "2026-08-08T12:13:09Z",
+    "page_sha256": "6dcfdae7e8e35c72b45618fde92a50d5417945207b8e97c8442728b0e9f5f1a9",
+    "files": [
+      {
+        "name": "noi-dung.html",
+        "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+        "path": "raw/vbpl/7096/noi-dung.html",
+        "sha256": "6dcfdae7e8e35c72b45618fde92a50d5417945207b8e97c8442728b0e9f5f1a9",
+        "bytes": 14970,
+        "content_type": "text/html"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/45-1999-nd-cp.md",
+  "so_dieu": 5,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 45/1999/NĐ-CP",
+        "Hà Nội, ngày 01 tháng 7 năm 1999",
+        "NGHỊ ĐỊNH",
+        "Về việc thành lập thị xã Vị Thanh, đổi tên huyện Vị Thanh",
+        "thành huyện Vị Thủy và thành lập các phường, xã, thị trấn",
+        "thuộc thị xã Vị Thanh và huyện Vị Thủy, tỉnh Cần Thơ",
+        "__________________________________",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+        "Xét đề nghị của Chủ tịch Ủy ban Nhân dân tỉnh Cần Thơ và Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ",
+        "NGHỊ ĐỊNH:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Thành lập thị xã Vị Thanh và đổi tên huyện Vị Thanh thành huyện Vị Thủy như sau:",
+      "noi_dung": [
+        "1. Thành lập thị xã Vị Thanh trên cơ sở toàn bộ diện tích và dân số của thị trấn Vị Thanh, xã Vị Tân, xã Hỏa Lựu, xã Hỏa Tiến, 438 ha diện tích tự nhiên và 6.326 nhân khẩu của xã Vị Đông, huyện Vị Thanh.",
+        "Thị xã Vị Thanh có 11.582,15 ha diện tích tự nhiên và 70.456 nhân khẩu, có 7 đơn vị hành chính trực thuộc gồm 4 phường: phường I, phường III, phường IV, phường V và 3 xã: Vị Tân, Hoả Lựu và Hỏa Tiến.",
+        "Địa giới hành chính thị xã Vị Thanh: Đông giáp huyện Vị Thủy; Tây giáp huyện Gò Quao (tỉnh Kiên Giang); Nam giáp huyện Long Mỹ; Bắc giáp huyện Vị Thủy và huyện Giồng Riềng (tỉnh Kiên Giang).",
+        "2. Sau khi điều chỉnh địa giới hành chính, huyện Vị Thanh có 20.849,65 ha diện tích tự nhiên và 85.342 nhân khẩu và đổi tên thành huyện Vị Thủy.",
+        "Địa giới hành chính huyện Vị Thủy: Đông giáp huyện Phụng Hiệp; Tây giáp thị xã Vị Thanh; Nam giáp huyện Long Mỹ; Bắc giáp huyện Châu Thành và huyện Giồng Riềng(tỉnh Kiên Giang)."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Thành lập các phường thuộc thị xã Vị Thanh trên cơ sở thị trấn Vị Thanh (cũ),438 ha diện tích tự nhiên và 6.326 nhân khẩu của xã Vị Đông, cụ thể như sau:",
+        "1. Thành lập phường I trên cơ sở 102,63 ha diện tích tự nhiên và 6.402 nhân khẩu.",
+        "Địa giới hành chính phường I: Đông và Bắc giáp phường V; Tây giáp phường IV; Nam giáp phường III.",
+        "2. Thành lập phường III trên cơ sở 1.270,36 ha diện tích tự nhiên và 7.109 nhân khẩu.",
+        "Địa giới hành chính phường III: Đông giáp xã Vị Thủy; Tây giáp xã Hoả Lựu; Nam giáp xã Vĩnh Thuận Tây; Bắc giáp phường V, phường I và xã Vị Tân.",
+        "3. Thành lập phường IV trên cơ sở 562,32 ha diện tích tự nhiên và 11.272 nhân khẩu(trong đó có 210 ha diện tích tự nhiên và 3.754 nhân khẩu của xã Vị Đông).",
+        "Địa giới hành chính phường IV: Đông giáp xã Vị Đông; Tây và Bắc giáp xã Vị Tân; Nam giáp phường I và phường V.",
+        "4. Thành lập phường V trên cơ sở 803,38 ha diện tích tự nhiên và 7.497 nhân khẩu(trong đó có 228 ha diện tích tự nhiên và 2.572 nhân khẩu của xã Vị Đông).",
+        "Địa giới hành chính phường V: Đông giáp xã Vị Thủy; Tây giáp phường IV và xã Vị Đông; Nam giáp phường III; Bắc giáp xã Vị Đông."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Thành lập thị trấn và các xã thuộc huyện Vị Thủy và điều chuyển xã Vị Thắng của huyện Long Mỹ về huyện Vị Thủy:",
+        "1. Chuyển xã Vị Thắng thuộc huyện Long Mỹ với 2.321,49 ha diện tích tự nhiên và9.796 nhân khẩu về huyện Vị Thủy quản lý.",
+        "2. Thành lập thị trấn Nàng Mau thuộc huyện Vị Thủy trên cơ sở 420 ha diện tích tự nhiên và 3.803 nhân khẩu của xã Vị Thủy; 204 ha diện tích tự nhiên và 1.819nhân khẩu của xã Vị Thắng.",
+        "Thị trấn Nàng Mau có 624 ha diện tích tự nhiên và 5.622 nhân khẩu.",
+        "Địa giới hành chính thị trấn Nàng Mau: Đông giáp xã Vị Thắng; Tây và Nam giáp xã Vị Thủy; Bắc giáp xã Vị Trung.",
+        "3. Thành lập xã Vị Bình thuộc huyện Vị Thủy trên cơ sở 2.108,52 ha diện tích tự nhiên và 8.252 nhân khẩu của xã Vị Thanh.",
+        "Địa giới hành chính và Vị Bình: Đông giáp xã Tân Hòa, huyện Châu Thành; Tây và Nam Giáp xã Vị Thanh; Bắc giáp xã Hòa Hưng, huyện Giồng Riềng, tỉnh Kiên Giang và xã Trường Long Tây, huyện Châu Thành.",
+        "4. Thành lập xã Vị Trung thuộc huyện Vị Thủy trên cơ sở 2.141,73 ha diện tích tự nhiên và 8.299 nhân khẩu của xã Vị Thủy.",
+        "Địa giới hành chính xã Vị Trung: Đông giáp xã Vĩnh Tường; Tây giáp phường V; Nam giáp thị trấn Nàng Mau và xã Vị Thủy; Bắc giáp xã Vị Đông.",
+        "Sau khi điều chỉnh địa giới hành chính:",
+        "Xã Vị Đông có 3.334,63 ha diện tích tự nhiên và 12.918 nhân khẩu.",
+        "Xã Vị Thắng có 2.117,49 ha diện tích tự nhiên và 8.510 nhân khẩu.",
+        "Xã Vị Thủy có 1.884,70 ha diện tích tự nhiên và 8.462 nhân khẩu.",
+        "Huyện Long Mỹ có 40.092,58 ha diện tích tự nhiên và 136.873 nhân khẩu gồm 9 đơn vị hành chính là các xã: Long Trị, Long Phú, Thuận Hưng, Xà Phiên, Lương Tâm, Long Bình, Vĩnh Thuận Đông, Vĩnh Viễn và thị trấn Long Mỹ.",
+        "Huyện Vị Thủy có 23.171,04 ha diện tích tự nhiên và 95.138 nhân khẩu, gồm 10 đơn vị hành chính cấp xã là thị trấn Nàng Mau và các xã Vị Bình, Vị Trung, Vị Thủy, Vị Đông, Vị Thanh, Vĩnh Tường, Vĩnh Trung, Vĩnh Thuận Tây và Vị Thắng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "Nghị định này có hiệu lực thi hành sau 15 ngày kể từ ngày ban hành. Mọi quy định trước đây trái với Nghị định này đều bãi bỏ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "noi_dung": [
+        "Chủ tịch Ủy ban Nhân dân tỉnh Cần Thơ, Bộ trưởng, Trưởng ban Ban Tổ chức - Cán bộ Chính phủ và Thủ trưởng các cơ quan liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "(Đã ký)",
+        "Phan Văn Khải"
+      ]
+    }
+  ],
+  "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "7096"
+  }
+}

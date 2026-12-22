@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108063",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108063",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b860800954f7858e8c8b20bcd40108a9b146d03369ad538d69cae04f7e7e8107",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/06/1996",
+    "Người ký": "Phạm Văn Trọng, Lê Duy Ðồng",
+    "Số, ký hiệu": "15/1996/TTLT/BTC-BLĐTBXH",
+    "Trích yếu": "của Bộ lao động - Thương binh và Xã hội - Tài chính về việc hướng dẫn xếp hạng đặc biệt đối với doanh nghiệp nhà nước và xếp lương đối với viên chức quản lý doanh nghiệp được nhà nước xếp hạng đặc biệt."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108063/noi-dung.html",
+      "sha256": "b860800954f7858e8c8b20bcd40108a9b146d03369ad538d69cae04f7e7e8107",
+      "bytes": 26431,
+      "content_type": "text/html"
+    }
+  ]
+}

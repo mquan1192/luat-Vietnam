@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "15938",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15938",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "08f5dfb6ace534669d2a09afd50ef5f1794e1e80124383dabb538d612e17edbf",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/05/2006",
+    "Ngày hiệu lực": "18/06/2006",
+    "Người ký": "Trương Chí Trung",
+    "Số, ký hiệu": "45/2006/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung Thông tư số 63/2002/TT-BTC ngày 24/7/2002 của Bộ Tài chính hướng dẫn thực hiện các quy định pháp luật về phí và lệ phí"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/15938/noi-dung.html",
+      "sha256": "08f5dfb6ace534669d2a09afd50ef5f1794e1e80124383dabb538d612e17edbf",
+      "bytes": 24499,
+      "content_type": "text/html"
+    }
+  ]
+}

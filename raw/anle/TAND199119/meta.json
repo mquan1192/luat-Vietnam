@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND199119",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND199119",
+  "fetched_at": "2026-12-22T01:10:42.110874795Z",
+  "page_sha256": "f5dc815c2779e0f67f3092891f67e67c54322dfb703a3f0819c01cc822614175",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Hành chính",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "25/11/2021",
+    "Ngày công bố": "31/12/2021",
+    "Ngày hiệu lực": "31/12/2021",
+    "Số, ký hiệu": "49/2021/AL",
+    "Trích yếu": "Về xác định quyết định hành chính ban hành không đúng thẩm quyền",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "49-2021-AL.pdf",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND199119",
+      "path": "raw/anle/TAND199119/49-2021-AL.pdf",
+      "sha256": "f5dc815c2779e0f67f3092891f67e67c54322dfb703a3f0819c01cc822614175",
+      "bytes": 277662,
+      "content_type": "application/pdf"
+    }
+  ]
+}

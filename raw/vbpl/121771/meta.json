@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "121771",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=121771",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "00685696cb666e47a6607c3cc26f0594188ade6fbcc84f6da969ea5e1471ced3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/03/2016",
+    "Ngày hiệu lực": "18/04/2016",
+    "Người ký": "Đại tướng Trần Đại Quang",
+    "Số, ký hiệu": "10/2016/TT-BCA",
+    "Trích yếu": "Quy định về công tác tàng thư căn cước công dân"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/121771/noi-dung.html",
+      "sha256": "00685696cb666e47a6607c3cc26f0594188ade6fbcc84f6da969ea5e1471ced3",
+      "bytes": 69889,
+      "content_type": "text/html"
+    }
+  ]
+}

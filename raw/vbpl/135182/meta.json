@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "135182",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=135182",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "aa70b60e43941b97ebbc30657bf028b0890d5eabe05683965500e46dc25d124d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "07/12/2018",
+    "Ngày hiệu lực": "25/01/2019",
+    "Người ký": "Nguyễn Trường Sơn",
+    "Số, ký hiệu": "40/2018/TT-BYT",
+    "Trích yếu": "Quy định về quản lý mẫu bệnh phẩm bệnh truyền nhiễm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/135182/noi-dung.html",
+      "sha256": "aa70b60e43941b97ebbc30657bf028b0890d5eabe05683965500e46dc25d124d",
+      "bytes": 21980,
+      "content_type": "text/html"
+    }
+  ]
+}

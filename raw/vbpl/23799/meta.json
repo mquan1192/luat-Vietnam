@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23799",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23799",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "60d621e4a98ce4ccd527448b53655afd55311aa6810aa8320422593c5449171e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giao thông vận tải",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/11/2009",
+    "Ngày hiệu lực": "19/05/2010",
+    "Người ký": "Hồ Nghĩa Dũng",
+    "Số, ký hiệu": "31/2009/TT-BGTVT",
+    "Trích yếu": "Quy định quy chuẩn kỹ thuật quốc gia về khí thải xe ô tô sản xuất, lắp ráp và nhập khẩu mới"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23799/noi-dung.html",
+      "sha256": "60d621e4a98ce4ccd527448b53655afd55311aa6810aa8320422593c5449171e",
+      "bytes": 7080,
+      "content_type": "text/html"
+    }
+  ]
+}

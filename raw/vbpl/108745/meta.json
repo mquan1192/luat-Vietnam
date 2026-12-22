@@ -1,0 +1,26 @@
+{
+  "source": "vbpl",
+  "id": "108745",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=108745",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8faa0838377acfa4dd9baf39ba21d6e9142048fbad716162e4d8d11d6dde72bf",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ, Bộ Tài chính, Bộ Y tế",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "06/02/1975",
+    "Người ký": "Hoàng Văn Diệm, Lê Ðình Hiệp, Nguyễn Văn Tín",
+    "Số, ký hiệu": "5-TT/LB",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện chế độ khám bệnh, chữa bệnh đối với thương binh, những người bị thương được hưởng chính sách như thương binh, bệnh binh và cán bộ, công nhân, viên chức, quân nhân về hưu hoặc nghỉ việc vì mất sức lao động"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/108745/noi-dung.html",
+      "sha256": "8faa0838377acfa4dd9baf39ba21d6e9142048fbad716162e4d8d11d6dde72bf",
+      "bytes": 35955,
+      "content_type": "text/html"
+    }
+  ]
+}

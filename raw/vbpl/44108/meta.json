@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "44108",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=44108",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "c098d5a12d3b7a79d09de904955520f29ecfaf54a7bcb8c6a5b991e9008cfbf9",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Phát triển nông thôn",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "23/06/2014",
+    "Ngày hiệu lực": "07/08/2014",
+    "Người ký": "Lê Quốc Doanh",
+    "Số, ký hiệu": "19/2014/TT-BNNPTTN",
+    "Trích yếu": "Sửa đổi, bổ sung Thông tư số 38/2013/TT-BNNPTNT ngày 9/8/2013 ban hành Danh mục bổ sung phân bón được phép sản xuất, kinh doanh và sử dụng tại Việt Nam"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/44108/noi-dung.html",
+      "sha256": "c098d5a12d3b7a79d09de904955520f29ecfaf54a7bcb8c6a5b991e9008cfbf9",
+      "bytes": 6413,
+      "content_type": "text/html"
+    }
+  ]
+}

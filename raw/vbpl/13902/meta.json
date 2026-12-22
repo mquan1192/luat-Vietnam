@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "13902",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13902",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "537f361a5d39fd386b702472314d5552e45e4aee3c4b9b15e9b85a1dda0372ff",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "26/06/2007",
+    "Ngày hiệu lực": "07/08/2007",
+    "Người ký": "Đỗ Hoàng Anh Tuấn, Đặng Quốc Tiến",
+    "Số, ký hiệu": "71/2007/TTLT/BTC-BNV",
+    "Trích yếu": "Hướng dẫn sửa đổi Thông tư liên tịch số 03/2006/TTLT-BTC-BNV ngày 17/01/2006 của Liên Bộ Tài chính - Bộ Nội vụ hướng dẫn thực hiện Nghị định số 130/2005/NĐ-CP ngày 17/10/2005 của Chính phủ quy định chế độ tự chủ, tự chịu trách nhiệm về sử dụng biên chế và kinh phí quản lý hành chính đối với các cơ quan nhà nước"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/13902/noi-dung.html",
+      "sha256": "537f361a5d39fd386b702472314d5552e45e4aee3c4b9b15e9b85a1dda0372ff",
+      "bytes": 6790,
+      "content_type": "text/html"
+    }
+  ]
+}

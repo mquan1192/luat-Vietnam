@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "38252",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=38252",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "e2b7a5af86781d9829dcaa51132c5b27c74032f620d2f4be8ad503d8e498f2d2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ, Bộ Tài chính, Bộ Nội vụ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/06/2008",
+    "Ngày hiệu lực": "24/09/2008",
+    "Người ký": "Nguyễn Quân, Phạm Sỹ Danh, Trần Hữu Thắng",
+    "Số, ký hiệu": "06/2008/TTLT-BKHCN-BTC-BNV",
+    "Trích yếu": "Hướng dẫn thực hiện Nghị định số 80/2007/NĐ-CP ngày 19/5/2007 của Chính phủ về doanh nghiệp khoa học và công nghệ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/38252/noi-dung.html",
+      "sha256": "e2b7a5af86781d9829dcaa51132c5b27c74032f620d2f4be8ad503d8e498f2d2",
+      "bytes": 99694,
+      "content_type": "text/html"
+    }
+  ]
+}

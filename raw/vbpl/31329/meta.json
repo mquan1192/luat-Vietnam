@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "31329",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=31329",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "d9f51cd22a24a9d59ac23ba8d9edc2874d5cea4816d8dd797a227f884a8acb5d",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "01/11/2012",
+    "Ngày hiệu lực": "01/11/2012",
+    "Người ký": "Nguyễn Tấn Dũng",
+    "Số, ký hiệu": "70/NQ-CP",
+    "Trích yếu": "Phê chuẩn số đơn vị bầu cử, danh sách các đơn vị bầu cử và số đại biểu được bầu ở mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh Đắk Nông nhiệm kỳ 2011 – 2016"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/31329/noi-dung.html",
+      "sha256": "d9f51cd22a24a9d59ac23ba8d9edc2874d5cea4816d8dd797a227f884a8acb5d",
+      "bytes": 31145,
+      "content_type": "text/html"
+    }
+  ]
+}

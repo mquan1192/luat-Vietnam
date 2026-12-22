@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10882",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10882",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6114687f7ebba143c8368438132836bf502d1a44baa10dde5d225e57d959a099",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "19/05/1992",
+    "Ngày hiệu lực": "19/05/1992",
+    "Người ký": "Lý Tài Luận",
+    "Số, ký hiệu": "15-TC/HCVX",
+    "Trích yếu": "Hướng dẫn xét duyệt quyết toán năm cho các đơn vị Hành chính- Sự nghiệp"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10882/noi-dung.html",
+      "sha256": "6114687f7ebba143c8368438132836bf502d1a44baa10dde5d225e57d959a099",
+      "bytes": 31697,
+      "content_type": "text/html"
+    }
+  ]
+}

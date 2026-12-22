@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "20d8ee40-7aab-11f1-bc3f-23f0f841b0d0",
+  "url": "https://vbpl.vn/van-ban/trung-uong",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7ca337bf6685e3e91cd4f25496bf37cc93d350dddfc57528060758153fdf2b6d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/05/2026",
+    "Ngày hiệu lực": "08/07/2026",
+    "Người ký": "Thượng tướng Nguyễn Quang Ngọc",
+    "Số, ký hiệu": "45/2026/TT-BQP",
+    "Trích yếu": "Thông tư quy định về tiêu chuẩn, định mức vật chất hậu cần trong Quân đội nhân dân Việt Nam về tiêu chuẩn thuốc, hóa chất, vật tư y tế và tiêu chuẩn trang bị, dụng cụ y tế."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/20d8ee40-7aab-11f1-bc3f-23f0f841b0d0/noi-dung.html",
+      "sha256": "7ca337bf6685e3e91cd4f25496bf37cc93d350dddfc57528060758153fdf2b6d",
+      "bytes": 601656,
+      "content_type": "text/html"
+    }
+  ]
+}

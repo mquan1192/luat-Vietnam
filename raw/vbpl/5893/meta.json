@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "5893",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5893",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8fb991d84221b60122956df97c16bde6b1e010cd24dec234d47ca37d2883a008",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "03/05/1999",
+    "Ngày hiệu lực": "18/05/1999",
+    "Người ký": "Nguyễn Mạnh Kiểm",
+    "Số, ký hiệu": "02/1999/TT-BXD",
+    "Trích yếu": "Hướng dẫn quản lý nhà ở vắng chủ giữa cá nhân với cá nhân quy định tại Nghị quyết về giao dịch dân sự về nhà ở được xác lập trước ngày 01/7/1991 của Ủy ban Thường vụ Quốc hội"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/5893/noi-dung.html",
+      "sha256": "8fb991d84221b60122956df97c16bde6b1e010cd24dec234d47ca37d2883a008",
+      "bytes": 21532,
+      "content_type": "text/html"
+    }
+  ]
+}

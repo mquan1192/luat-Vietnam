@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "159083",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=159083",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "de2c17297c8720c6e3908f69a6c930eaab17462dc2a2c1c570a348d68818e136",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Văn hóa, Thể thao và Du lịch",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/12/2022",
+    "Ngày hiệu lực": "15/02/2023",
+    "Người ký": "Nguyễn Văn Hùng",
+    "Số, ký hiệu": "17/2022/TT-BVHTTDL",
+    "Trích yếu": "quy định các mẫu văn bản trong hoạt động điện ảnh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/159083/noi-dung.html",
+      "sha256": "de2c17297c8720c6e3908f69a6c930eaab17462dc2a2c1c570a348d68818e136",
+      "bytes": 77423,
+      "content_type": "text/html"
+    }
+  ]
+}

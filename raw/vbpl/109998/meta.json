@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "109998",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109998",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "6e4ad468f48c830d2b14023d8160b27ff84fecf8749500b8a952f84917c31d53",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "16/08/2012",
+    "Ngày hiệu lực": "30/09/2012",
+    "Người ký": "Đỗ Hoàng Anh Tuấn",
+    "Số, ký hiệu": "118/2012/TT-BTC",
+    "Trích yếu": "Hướng dẫn về thuế nhập khẩu và thuế giá trị gia tăng đối với hàng hóa nhập khẩu của các dự án điện"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/109998/noi-dung.html",
+      "sha256": "6e4ad468f48c830d2b14023d8160b27ff84fecf8749500b8a952f84917c31d53",
+      "bytes": 16405,
+      "content_type": "text/html"
+    }
+  ]
+}

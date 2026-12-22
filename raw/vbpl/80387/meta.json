@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "80387",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=80387",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "b6d53a68ae3376789a5a1e68fc8ff92358f68cbee2b7bb50ec8cbfa862999e9b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/07/1990",
+    "Ngày hiệu lực": "01/07/1990",
+    "Người ký": "Lý Tài Luận",
+    "Số, ký hiệu": "27 TC/CĐKT",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 212 TC/CĐKT ngày 15/12/1989 của Bộ Tài chính về công tác hạch toán kế toán ngành xổ số kiến thiết"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/80387/noi-dung.html",
+      "sha256": "b6d53a68ae3376789a5a1e68fc8ff92358f68cbee2b7bb50ec8cbfa862999e9b",
+      "bytes": 84289,
+      "content_type": "text/html"
+    }
+  ]
+}

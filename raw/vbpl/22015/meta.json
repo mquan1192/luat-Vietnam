@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "22015",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22015",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7bf4874f05b9c2a7d30f545f3b2566eabd2270a71875313f02dfcf24b4e3ad6a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "28/03/2002",
+    "Ngày hiệu lực": "28/03/2002",
+    "Người ký": "Trần Văn Nhung, Nguyễn Thị Kim Ngân",
+    "Số, ký hiệu": "13/2002/TTLT-BGDĐT-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 194/2002/QĐ - TTg ngày 21/12/2001 của Thủ tướng Chính phủ về việc điều chỉnh mức học bổng chính sách và trợ cấp xã hội đối với học sinh, sinh viên là người dân tộc thiểu số học tại các trường đào tạo công lập quy định tại Quyết định số 1121/1997/QĐ-TTg ngày 23/12/1997 của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/22015/noi-dung.html",
+      "sha256": "7bf4874f05b9c2a7d30f545f3b2566eabd2270a71875313f02dfcf24b4e3ad6a",
+      "bytes": 13667,
+      "content_type": "text/html"
+    }
+  ]
+}

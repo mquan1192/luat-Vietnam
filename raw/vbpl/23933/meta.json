@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "23933",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=23933",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "7dc99fdcbb114b68c8b098027f50afdb0404decd683fd61e64514d75201f981d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Quốc phòng, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/11/2008",
+    "Ngày hiệu lực": "01/01/2009",
+    "Người ký": "Bùi Hồng Lĩnh, Nguyễn Văn Được, Nguyễn Công Nghiệp",
+    "Số, ký hiệu": "144/2008/TTLT-BQP-BLĐTBXH-BTC",
+    "Trích yếu": "Hướng dẫn thực hiện Quyết định số 142/2008/QĐ-TTg ngày 27 tháng 10 năm 2008 của Thủ tướng Chính phủ về thực hiện chế độ đối với quân nhân tham gia kháng chiến chống Mỹ cứu nước có dưới 20 năm công tác trong quân đội đã phục viên, xuất ngũ về địa phương"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/23933/noi-dung.html",
+      "sha256": "7dc99fdcbb114b68c8b098027f50afdb0404decd683fd61e64514d75201f981d",
+      "bytes": 70021,
+      "content_type": "text/html"
+    }
+  ]
+}

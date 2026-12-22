@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "10868",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10868",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9fe4f00a73bc4ce5f065275395e4ac4a23791f6f32dee70b0c228dfb7e152a10",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Tổng cục Quản lý ruộng đất",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "18/08/1992",
+    "Ngày hiệu lực": "18/08/1992",
+    "Người ký": "Lý Tài Luận, Tôn Gia Huyên",
+    "Số, ký hiệu": "38/TTLT",
+    "Trích yếu": "Hướng dẫn chế độ quản lý tài chính trong ngành quản lý đất đai"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/10868/noi-dung.html",
+      "sha256": "9fe4f00a73bc4ce5f065275395e4ac4a23791f6f32dee70b0c228dfb7e152a10",
+      "bytes": 36301,
+      "content_type": "text/html"
+    }
+  ]
+}

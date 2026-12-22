@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "37951",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=37951",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "8e782ae3493aa615c01311230554e6cade6a0705823f150fb056ff891cbad892",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "17/11/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "Trương Chí Trung",
+    "Số, ký hiệu": "174/2014/TT-BTC",
+    "Trích yếu": "Quy định về quản lý và sử dụng kinh phí hoạt động đối với Ban Vận động và tiếp nhận tỉền, hàng cứu trợ trong các cuộc vận động quyên góp ủng hộ đồng bào khắc phục hậu quả thiên tai, hỏa hoạn, sự cố nghiêm trọng, trợ giúp quốc tế do ủy ban Mặt trận Tổ quổc các cấp phát động"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/37951/noi-dung.html",
+      "sha256": "8e782ae3493aa615c01311230554e6cade6a0705823f150fb056ff891cbad892",
+      "bytes": 22288,
+      "content_type": "text/html"
+    }
+  ]
+}

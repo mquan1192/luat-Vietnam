@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "5826",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=5826",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "af404e2789f160aebf38863f4a726a68e4c822b2780e117f51f995f592feca42",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Y tế",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "20/09/2000",
+    "Ngày hiệu lực": "05/10/2000",
+    "Người ký": "Nguyễn Đình Liêu, Lê Ngọc Trọng",
+    "Số, ký hiệu": "20/2000/TTLT/BLĐTBXH-BYT",
+    "Trích yếu": "Hướng dẫn về việc giám định lại thương tật đối với người bị thương và giám định lại khả năng lao động đối với bệnh binh"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/5826/noi-dung.html",
+      "sha256": "af404e2789f160aebf38863f4a726a68e4c822b2780e117f51f995f592feca42",
+      "bytes": 34162,
+      "content_type": "text/html"
+    }
+  ]
+}

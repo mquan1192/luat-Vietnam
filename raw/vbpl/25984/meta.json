@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "25984",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25984",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "431274dad8b7d4cd8cb36c5c88a4087e1cfb5c03e18e52c914b95c342f74f92e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Lao động - Thương binh và Xã hội, Bộ Tài chính",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "27/02/2009",
+    "Ngày hiệu lực": "27/02/2009",
+    "Người ký": "Phạm Sĩ Danh, Nguyễn Thanh Hòa",
+    "Số, ký hiệu": "06/2009/TTLT-BLĐTBXH-BTC",
+    "Trích yếu": "Thông tư hướng dẫn thực hiện Quyết định số 30/2009/QĐ-TTg ngày 23 tháng 2 năm 2009 của Thủ tướng Chính phủ về việc hỗ trợ đối với người lao động mất việc làm trong doanh nghiệp gặp khó khăn do suy giảm kinh tế"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/25984/noi-dung.html",
+      "sha256": "431274dad8b7d4cd8cb36c5c88a4087e1cfb5c03e18e52c914b95c342f74f92e",
+      "bytes": 23798,
+      "content_type": "text/html"
+    }
+  ]
+}

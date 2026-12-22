@@ -1,0 +1,29 @@
+{
+  "source": "anle",
+  "id": "TAND014300",
+  "url": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND014300",
+  "fetched_at": "2026-12-22T01:12:22.540331346Z",
+  "page_sha256": "0e92cdaf229140ad2d19c4880da80c5a10728c5be35c83c0390ccf01523b3466",
+  "attrs": {
+    "Cơ quan ban hành": "Tòa án nhân dân tối cao",
+    "Loại văn bản": "Án lệ",
+    "Lĩnh vực án lệ": "Dân sự",
+    "Nguồn": "Trang tin điện tử về án lệ, Tòa án nhân dân tối cao (anle.toaan.gov.vn)",
+    "Ngày ban hành": "06/04/2016",
+    "Ngày công bố": "25/05/2016",
+    "Ngày hiệu lực": "25/05/2016",
+    "Số, ký hiệu": "04/2016/AL",
+    "Trích yếu": "Về vụ án “Tranh chấp hợp đồng chuyển nhượng quyền sử dụng đất”",
+    "Trạng thái": "Đang có hiệu lực"
+  },
+  "files": [
+    {
+      "name": "04-2016-AL.docx",
+      "url": "https://anle.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND014300",
+      "path": "raw/anle/TAND014300/04-2016-AL.docx",
+      "sha256": "0e92cdaf229140ad2d19c4880da80c5a10728c5be35c83c0390ccf01523b3466",
+      "bytes": 16715,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    }
+  ]
+}

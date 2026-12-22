@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "14688",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14688",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "9fe733482b14c47c35d03be4f59ff09d5bce2f0720ca9c016c79d8441187da99",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Bộ Lao động - Thương binh và Xã hội",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "22/11/2006",
+    "Ngày hiệu lực": "22/12/2006",
+    "Người ký": "Đỗ Hoàng Anh Tuấn, Nguyễn Lương Trào",
+    "Số, ký hiệu": "109/2006/TTLT/BTC-BLĐTBXH",
+    "Trích yếu": "Hướng dẫn nội dung chi, mức chi, quản lý kinh phí Hội giảng giáo viên dạy nghề và Hội thi thiết bị dạy nghề tự làm"
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/14688/noi-dung.html",
+      "sha256": "9fe733482b14c47c35d03be4f59ff09d5bce2f0720ca9c016c79d8441187da99",
+      "bytes": 15801,
+      "content_type": "text/html"
+    }
+  ]
+}

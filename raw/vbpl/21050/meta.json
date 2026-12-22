@@ -1,0 +1,27 @@
+{
+  "source": "vbpl",
+  "id": "21050",
+  "url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=21050",
+  "fetched_at": "2026-08-08T12:13:09.000Z",
+  "page_sha256": "f416de558aed2bfded31015c3e61bfa1f1d476c77b01d9f977da6cf87256c329",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính, Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face",
+    "Ngày ban hành": "25/06/2003",
+    "Ngày hiệu lực": "27/07/2003",
+    "Người ký": "Nguyễn Công Nghiệp, Nguyễn Thị Kim Phụng",
+    "Số, ký hiệu": "62/2003/TTLT- BTC-NHNN",
+    "Trích yếu": "Hướng dẫn thực hiện chính sách cho các hộ đồng bào dân tộc thiểu số tại chỗ và hộ dân thuộc diện chính sách ở các tỉnh Tây Nguyên mua trả chậm nhà ở."
+  },
+  "files": [
+    {
+      "name": "noi-dung.html",
+      "url": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents/blob/8977887f17be2defae4c5171d55562e1cde7d695/data/content.parquet",
+      "path": "raw/vbpl/21050/noi-dung.html",
+      "sha256": "f416de558aed2bfded31015c3e61bfa1f1d476c77b01d9f977da6cf87256c329",
+      "bytes": 22167,
+      "content_type": "text/html"
+    }
+  ]
+}
