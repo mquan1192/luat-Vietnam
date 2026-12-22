@@ -4,37 +4,57 @@ So sánh điều cũ và điều mới của các luật sửa đổi, bổ sung
 en: Compare old and new articles of amending laws.
 ja: 改正法の旧条文と新条文を比較します。
 
-Chọn một luật để xem điều cũ đặt cạnh điều mới, chỗ khác nhau được đánh dấu.
-en: Choose a law to see old and new articles side by side, with differences marked.
-ja: 法律を選ぶと、旧条文と新条文が並び、違いに印が付きます。
+So sánh điều cũ và điều mới của các nghị định sửa đổi, bổ sung.
+en: Compare old and new articles of amending decrees.
+ja: 改正政令の旧条文と新条文を比較します。
 
-<b>Máy tự ghép {1} điều của {2} luật.</b> Khi cần căn cứ pháp lý, hãy đối chiếu văn bản gốc.
-en: <b>{1} articles of {2} laws matched by machine.</b> If you need a legal basis, check the original document.
-ja: <b>{2}法律の{1}か条を機械が対応付けました。</b>法的根拠として用いる場合は、原本と照合してください。
+Chọn một văn bản để xem điều cũ đặt cạnh điều mới, chỗ khác nhau được đánh dấu.
+en: Choose a document to see old and new articles side by side, with differences marked.
+ja: 文書を選ぶと、旧条文と新条文が並び、違いに印が付きます。
 
-Còn {1} câu lệnh máy chưa ghép được, liệt kê ở cuối mỗi luật.
-en: {1} instructions could not be matched; they are listed at the end of each law.
-ja: 対応付けできなかった改正文が{1}件あり、各法律の末尾に示しています。
+<b>Máy tự ghép {1} điều của {2} văn bản.</b> Khi cần căn cứ pháp lý, hãy đối chiếu văn bản gốc.
+en: <b>{1} articles of {2} documents matched by machine.</b> If you need a legal basis, check the original document.
+ja: <b>{2}文書の{1}か条を機械が対応付けました。</b>法的根拠として用いる場合は、原本と照合してください。
 
-Hiện mới có luật, bộ luật, pháp lệnh, chưa có nghị định.
-en: So far only laws, codes and ordinances are covered, not decrees.
-ja: 現在は法律、法典、国会常務委員会令のみで、政令は未対応です。
+Còn {1} câu lệnh máy chưa ghép được, liệt kê ở cuối mỗi văn bản.
+en: {1} instructions could not be matched; they are listed at the end of each document.
+ja: 対応付けできなかった改正文が{1}件あり、各文書の末尾に示しています。
+
+Phụ lục, biểu mẫu và thông tư chưa so sánh được.
+en: Appendices, forms and circulars cannot be compared yet.
+ja: 付録、様式、通達はまだ比較できません。
+
+Luật, bộ luật, pháp lệnh
+en: Laws, codes, ordinances
+ja: 法律、法典、国会常務委員会令
 
 Luật sửa đổi, bổ sung
 en: Amending laws
 ja: 改正法
 
-Luật sửa đổi, bổ sung <small>{1} luật</small>
-en: Amending laws <small>{1} laws</small>
-ja: 改正法<small>{1}法律</small>
+Luật sửa đổi, bổ sung <small>{1} văn bản</small>
+en: Amending laws <small>{1} documents</small>
+ja: 改正法<small>{1}件</small>
+
+Nghị định sửa đổi, bổ sung
+en: Amending decrees
+ja: 改正政令
+
+Nghị định sửa đổi, bổ sung <small>{1} văn bản</small>
+en: Amending decrees <small>{1} documents</small>
+ja: 改正政令<small>{1}件</small>
+
+Nghị định mới thay nghị định cũ
+en: New decrees replacing old ones
+ja: 旧政令に代わる新政令
 
 Luật mới thay luật cũ
 en: New laws replacing old ones
 ja: 旧法に代わる新法
 
-Các luật trước đó <small>{1} luật</small>
-en: Earlier laws <small>{1} laws</small>
-ja: それ以前の法律<small>{1}法律</small>
+Các cặp trước đó <small>{1} cặp</small>
+en: Earlier pairs <small>{1} pairs</small>
+ja: それ以前の組<small>{1}組</small>
 
 Sửa {1} điều:
 en: Amends {1} articles:
@@ -50,11 +70,11 @@ ja: 対応付けできなかった改正文{1}件
 
 Thay {1}. {2} trên {3} điều có điều cũ tương ứng
 en: Replaces {1}. {2} of {3} articles have an old counterpart
-ja: {1}に代わる法律。{3}か条中{2}か条に対応する旧条あり
+ja: {1}に代わる文書。{3}か条中{2}か条に対応する旧条あり
 
 Thay {1}.
 en: Replaces {1}.
-ja: {1}に代わる法律。
+ja: {1}に代わる文書。
 
 {1} trên {2} điều có điều cũ tương ứng
 en: {1} of {2} articles have an old counterpart
@@ -68,13 +88,13 @@ So sánh điều cũ và điều mới: {?1}
 en: Old and new articles compared: {?1}
 ja: 新旧条文の比較: {?1}
 
-{?1}: luật mới khác luật cũ thế nào?
-en: {?1}: how does the new law differ from the old?
-ja: {?1}: 新法は旧法とどう違うか
+{?1}: văn bản mới khác văn bản cũ thế nào?
+en: {?1}: how does the new document differ from the old one?
+ja: {?1}: 新文書は旧文書とどう違うか
 
-: luật mới khác luật cũ thế nào?
-en: : how does the new law differ from the old?
-ja: : 新法は旧法とどう違うか
+: văn bản mới khác văn bản cũ thế nào?
+en: : how does the new document differ from the old one?
+ja: : 新文書は旧文書とどう違うか
 
 <a>{1}</a>, {2} điều có thay đổi
 en: <a>{1}</a>, {2} articles changed
@@ -82,7 +102,7 @@ ja: <a>{1}</a>、{2}か条に変更
 
 <a>{1}</a>, hiệu lực từ {2}, thay <a>{3}</a>.
 en: <a>{1}</a>, in force from {2}, replaces <a>{3}</a>.
-ja: <a>{1}</a>({2}施行)は<a2>{3}</a>に代わる法律です。
+ja: <a>{1}</a>({2}施行)は<a2>{3}</a>に代わる文書です。
 
 , hiệu lực từ {1}.
 en: , in force from {1}.
@@ -96,9 +116,9 @@ ja: 、{1}施行
 en: <b>Articles are matched by machine from title and content; matches may be wrong or missing.</b> "Not found" does not necessarily mean a rule is new or was dropped.
 ja: <b>条名と内容から機械が対応付けたもので、誤りや漏れがある場合があります。</b>「見当たらない」は、新設または削除と確定したものではありません。
 
-Máy tự ghép nên có thể sót hoặc nhầm; câu lệnh chưa ghép được liệt kê ở cuối mỗi luật kèm lý do.
-en: Matching is automatic and may miss or misplace items; unmatched instructions are listed at the end of each law with the reason.
-ja: 機械による対応付けのため、漏れや誤りがある場合があります。対応付けできなかった改正文は各法律の末尾に理由とともに示しています。
+Máy tự ghép nên có thể sót hoặc nhầm; câu lệnh chưa ghép được liệt kê ở cuối mỗi văn bản kèm lý do.
+en: Matching is automatic and may miss or misplace items; unmatched instructions are listed at the end of each document with the reason.
+ja: 機械による対応付けのため、漏れや誤りがある場合があります。対応付けできなかった改正文は各文書の末尾に理由とともに示しています。
 
 Máy tự ghép; khi cần căn cứ pháp lý hãy đối chiếu văn bản gốc.
 en: Matched by machine; if you need a legal basis, check the original document.
@@ -116,13 +136,13 @@ ja: か条は小幅変更
 en: articles with major changes
 ja: か条は大幅変更
 
-điều chưa thấy ở luật cũ
-en: articles not found in the old law
-ja: か条は旧法に見当たらない
+điều chưa thấy ở văn bản cũ
+en: articles not found in the old document
+ja: か条は旧文書に見当たらない
 
-điều cũ chưa thấy ở luật mới
-en: old articles not found in the new law
-ja: か条の旧条は新法に見当たらない
+điều cũ chưa thấy ở văn bản mới
+en: old articles not found in the new document
+ja: か条の旧条は新文書に見当たらない
 
 Giữ nguyên chữ
 en: Unchanged
@@ -136,29 +156,29 @@ Sửa nhiều
 en: Major changes
 ja: 大幅変更
 
-Chưa thấy ở luật cũ
-en: Not found in the old law
-ja: 旧法に見当たらない
+Chưa thấy ở văn bản cũ
+en: Not found in the old document
+ja: 旧文書に見当たらない
 
-Chưa thấy ở luật mới
-en: Not found in the new law
-ja: 新法に見当たらない
+Chưa thấy ở văn bản mới
+en: Not found in the new document
+ja: 新文書に見当たらない
 
-Điều của luật cũ chưa thấy ở luật mới
-en: Articles of the old law not found in the new law
-ja: 新法に見当たらない旧法の条
+Điều của văn bản cũ chưa thấy ở văn bản mới
+en: Articles of the old document not found in the new document
+ja: 新文書に見当たらない旧文書の条
 
-Các chương của luật mới
-en: Chapters of the new law
-ja: 新法の章
+Các chương của văn bản mới
+en: Chapters of the new document
+ja: 新文書の章
 
-Luật cũ:
-en: Old law:
-ja: 旧法:
+Văn bản cũ:
+en: Old document:
+ja: 旧文書:
 
-Luật cũ: {?1}
-en: Old law: {?1}
-ja: 旧法: {?1}
+Văn bản cũ: {?1}
+en: Old document: {?1}
+ja: 旧文書: {?1}
 
 Trước khi sửa
 en: Before
@@ -200,9 +220,9 @@ Cột bên trái là chữ ngay trước lần sửa đó, đã gồm các lần
 en: The left column is the text just before that amendment, including earlier amendments.
 ja: 左の列はその改正の直前の文言で、それ以前の改正を反映しています。
 
-Chữ cũ là bản ngay trước khi luật mới ban hành, đã gồm các lần sửa máy gộp được.
-en: The old text is the version just before the new law, including the amendments the machine could merge.
-ja: 旧文言は新法公布直前の版で、機械が反映できた改正を含みます。
+Chữ cũ là bản ngay trước khi văn bản mới ban hành, đã gồm các lần sửa máy gộp được.
+en: The old text is the version just before the new document, including the amendments the machine could merge.
+ja: 旧文言は新文書の公布直前の版で、機械が反映できた改正を含みます。
 
 Chữ cũ đã gồm các lần sửa trước: <a>{1}</a>, <a>{2}</a>, <a>{3}</a>, <a>{4}</a>.
 en: The old text includes earlier amendments: <a>{1}</a>, <a>{2}</a>, <a>{3}</a>, <a>{4}</a>.
@@ -228,9 +248,29 @@ Có phần sửa của <a>{1}</a> máy chưa gộp được vào điều cũ, n�
 en: Part of the amendment by <a>{1}</a> could not be merged into the old article, so the old text may be incomplete.
 ja: <a>{1}</a>による改正の一部を旧条に反映できなかったため、旧文言が不完全な場合があります。
 
-Trước lần này, luật còn được sửa bởi {=1} mà máy chưa gộp được.
-en: Before this, the law was also amended by {=1}, which the machine could not merge.
+Trước lần này, văn bản còn được sửa bởi {=1} mà máy chưa gộp được.
+en: Before this, the document was also amended by {=1}, which the machine could not merge.
 ja: これ以前に{=1}による改正もありましたが、機械では反映できませんでした。
+
+<a>{1}</a> đã sửa văn bản này rồi lại được sửa bởi <a>{2}</a>.
+en: <a>{1}</a> amended this document and was itself later amended by <a>{2}</a>.
+ja: この文書を改正した<a>{1}</a>は、その後<a>{2}</a>で改正されています。
+
+<a>{1}</a> đã sửa văn bản này rồi lại được sửa bởi <a>{2}</a>, <a>{3}</a>.
+en: <a>{1}</a> amended this document and was itself later amended by <a>{2}</a>, <a>{3}</a>.
+ja: この文書を改正した<a>{1}</a>は、その後<a>{2}</a>、<a>{3}</a>で改正されています。
+
+Máy chưa tính lần sửa tiếp đó, nên chữ cũ có thể chưa đúng.
+en: The machine does not include that later amendment, so the old text may be inaccurate.
+ja: 機械はその後の改正を反映していないため、旧文言が正確でない場合があります。
+
+Sửa phụ lục, biểu mẫu: {1} câu lệnh
+en: Appendices and forms amended: {1} instructions
+ja: 付録・様式の改正: 改正文{1}件
+
+Phụ lục và biểu mẫu không chia theo điều nên trang này không đặt cũ cạnh mới.
+en: Appendices and forms are not divided into articles, so this page does not show old and new side by side.
+ja: 付録と様式は条に分かれていないため、このページでは新旧を並べて表示しません。
 
 Chữ ở cột "Trước khi sửa" có thể chưa phải bản ngay trước đó.
 en: The text in the "Before" column may not be the version immediately before.
@@ -252,13 +292,13 @@ Có thể đã bỏ, gộp vào điều khác, hoặc chuyển sang luật hay n
 en: They may have been dropped, merged into another article, or moved to another law or decree.
 ja: 削除、別の条への統合、ほかの法律や政令への移行が考えられます。
 
-Gần giống nhất: <a>{1}</a> của luật cũ, nhưng điều đó đã ghép với điều khác.
-en: Closest: <a>{1}</a> of the old law, but it is already matched with another article.
-ja: 最も近いのは旧法の<a>{1}</a>ですが、すでに別の条と対応付けられています。
+Gần giống nhất: <a>{1}</a> của văn bản cũ, nhưng điều đó đã ghép với điều khác.
+en: Closest: <a>{1}</a> of the old document, but it is already matched with another article.
+ja: 最も近いのは旧文書の<a>{1}</a>ですが、すでに別の条と対応付けられています。
 
-Gần giống nhất: <a>{1}</a> của luật mới, nhưng điều đó đã ghép với điều khác.
-en: Closest: <a>{1}</a> of the new law, but it is already matched with another article.
-ja: 最も近いのは新法の<a>{1}</a>ですが、すでに別の条と対応付けられています。
+Gần giống nhất: <a>{1}</a> của văn bản mới, nhưng điều đó đã ghép với điều khác.
+en: Closest: <a>{1}</a> of the new document, but it is already matched with another article.
+ja: 最も近いのは新文書の<a>{1}</a>ですが、すでに別の条と対応付けられています。
 
 Hãy đọc ở văn bản sửa đổi.
 en: Read it in the amending document.
@@ -284,9 +324,17 @@ Không đọc được câu lệnh sửa điều nào
 en: Could not tell which article is amended
 ja: どの条の改正か読み取れない
 
-Câu lệnh sửa phần mà máy chưa đọc được (tên chương, phụ lục, đoạn giữa khoản...)
-en: Instruction for a part the machine cannot read yet (chapter title, appendix, paragraph within a clause...)
-ja: 機械がまだ読み取れない部分への指示(章名、付録、項の中の段落など)
+Câu lệnh sửa phần mà máy chưa đọc được (tên chương, đoạn giữa khoản...)
+en: Instruction for a part the machine cannot read yet (chapter title, paragraph within a clause...)
+ja: 機械がまだ読み取れない部分への指示(章名、項の中の段落など)
+
+Câu lệnh chỉ sửa một đoạn trong khoản, điểm, máy chưa tách được
+en: Instruction for one paragraph within a clause or point, which the machine cannot separate yet
+ja: 項・号の中の一段落だけの改正で、機械がまだ分離できない
+
+Không thấy điều này trong bản đang có của văn bản được sửa
+en: Article not found in the available version of the amended document
+ja: 収録している被改正文書の版にこの条が見当たらない
 
 {1} khác {2} thế nào?
 en: How does {1} differ from {2}?
@@ -312,10 +360,18 @@ Có phần sửa của <a>{1}</a>, <a>{2}</a> máy chưa gộp được vào đi
 en: Part of the amendments by <a>{1}</a>, <a>{2}</a> could not be merged into this article, so the old text may be incomplete.
 ja: <a>{1}</a>、<a>{2}</a>による改正の一部をこの条に反映できなかったため、旧文言が不完全な場合があります。
 
-Kho chưa có luật sửa đổi nào ghép được.
-en: No amending law has been matched yet.
-ja: 対応付けできた改正法はまだありません。
+Kho chưa có văn bản sửa đổi nào ghép được.
+en: No amending document has been matched yet.
+ja: 対応付けできた改正文書はまだありません。
 
 Chưa rõ năm
 en: Year unknown
 ja: 年不明
+
+Không thấy nội dung mới đi kèm câu lệnh
+en: No new content found with the instruction
+ja: 指示に伴う新しい内容が見当たらない
+
+Câu lệnh sửa nhiều văn bản cùng lúc, máy chưa tách được
+en: Instruction amends several documents at once; the machine cannot separate them yet
+ja: 複数の文書を同時に改正する指示で、機械がまだ分離できない

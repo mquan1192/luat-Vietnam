@@ -2326,7 +2326,65 @@ fn thay_doi_gi() {
     let h = html::van_ban(&app, &goc);
     assert!(h.contains(r#"href="/luat/thay-doi/congbao-2#l1-dieu-1""#));
     assert!(h.contains("Đây là bản ban hành ban đầu"));
-    assert!(luat::web::doi::danh_sach(&app).contains("Luật 10/2026/QH16"));
+    assert!(
+        luat::web::doi::danh_sach(&app, luat::web::doi::Nhom::Luat).contains("Luật 10/2026/QH16")
+    );
+    let _ = fs::remove_dir_all(&root);
+}
+
+/// Nghị định có danh sách riêng; câu lệnh sửa phụ lục không bị tính là chưa ghép được.
+#[test]
+fn nghi_dinh_thay_doi_gi() {
+    use luat::web::doi::{danh_sach, trang, Nhom};
+    let root = fixture("nghi-dinh");
+    let mut ds = Vec::new();
+    let mut ghi = |id: &str, so: &str, ngay: &str, ten: &str, dong: &[&str]| {
+        let muc = serde_json::json!({
+            "id": id, "so_ky_hieu": so, "loai": "Nghị định", "co_quan": "CHÍNH PHỦ",
+            "ngay_ban_hanh": ngay, "ngay_hieu_luc": null, "trich_yeu": ten,
+            "so_dieu": 1, "kb_path": "kb/n.md", "nguon": ""});
+        let mut vb = muc.clone();
+        vb["nguon"] = serde_json::json!({"ten": "Công báo", "url": "https://congbao.chinhphu.vn/x.htm",
+            "fetched_at": "2026-12-13T05:00:00Z", "page_sha256": "ab", "files": []});
+        vb["cau_truc"] =
+            serde_json::json!([{"kind": "dieu", "so": "1", "tieu_de": ten, "noi_dung": dong}]);
+        fs::write(root.join(format!("data/van-ban/{id}.json")), vb.to_string()).unwrap();
+        ds.push(muc);
+    };
+    ghi(
+        "congbao-20",
+        "10/2015/NĐ-CP",
+        "2015-06-01",
+        "Quy định về du lịch",
+        &["1. Nộp hồ sơ tại phường."],
+    );
+    ghi(
+        "congbao-21",
+        "20/2020/NĐ-CP",
+        "2020-01-01",
+        "Sửa đổi, bổ sung một số điều của Nghị định số 10/2015/NĐ-CP",
+        &[
+            "1. Sửa đổi khoản 1 Điều 1 như sau:",
+            "“1. Nộp hồ sơ qua mạng.”.",
+            "2. Thay thế Phụ lục I ban hành kèm theo Nghị định số 10/2015/NĐ-CP.",
+        ],
+    );
+    let p = root.join("data/catalog.json");
+    let mut cat: serde_json::Value = serde_json::from_slice(&fs::read(&p).unwrap()).unwrap();
+    cat["van_ban"].as_array_mut().unwrap().extend(ds);
+    fs::write(&p, cat.to_string()).unwrap();
+    let app = load_app(&root);
+    app.thay_doi.lay();
+
+    assert!(danh_sach(&app, Nhom::NghiDinh).contains("Nghị định 20/2020/NĐ-CP"));
+    assert!(!danh_sach(&app, Nhom::Luat).contains("20/2020/NĐ-CP"));
+    let t = trang(
+        &app,
+        &luat::web::search::load_doc(&root, "congbao-21").unwrap(),
+    )
+    .expect("có trang so sánh");
+    assert!(t.contains("Sửa phụ lục, biểu mẫu: 1 câu lệnh"), "{t}");
+    assert!(!t.contains("Chưa ghép được"), "{t}");
     let _ = fs::remove_dir_all(&root);
 }
 
@@ -2430,7 +2488,10 @@ fn luat_moi_thay_luat_cu() {
     let (m, c) = (doc("congbao-11"), doc("congbao-10"));
     let t = luat::web::doi::trang_thay(&app, &m, "congbao-10").expect("có trang so sánh");
     // Điều 3 mới là Điều 2 cũ, chữ khác được tô.
-    assert!(t.contains("Luật cũ: <span data-ten>Điều 2. Bạn đọc"), "{t}");
+    assert!(
+        t.contains("Văn bản cũ: <span data-ten>Điều 2. Bạn đọc"),
+        "{t}"
+    );
     assert!(t.contains("<del>miễn phí</del>") && t.contains("<ins>có thu tiền</ins>"));
     assert!(t.contains(r#"<details class="dt moi" id="m-dieu-1">"#));
     assert!(t.contains(r#"<details class="dt bo" id="c-dieu-8">"#));
@@ -2442,7 +2503,7 @@ fn luat_moi_thay_luat_cu() {
     let lk = r#"href="/luat/thay-doi/congbao-11/congbao-10""#;
     assert!(html::van_ban(&app, &m).contains(lk));
     assert!(html::van_ban(&app, &c).contains(lk));
-    assert!(luat::web::doi::danh_sach(&app).contains(lk));
+    assert!(luat::web::doi::danh_sach(&app, luat::web::doi::Nhom::Luat).contains(lk));
     let _ = fs::remove_dir_all(&root);
 }
 
@@ -2465,6 +2526,7 @@ fn giao_dien_en_ja() {
         "/luat/huong-dan",
         "/luat/tra-loi",
         "/luat/thay-doi",
+        "/luat/thay-doi?loai=nghi-dinh",
         "/luat/tra-bang",
         "/luat/tinh",
         "/luat/van-ban/congbao-1",

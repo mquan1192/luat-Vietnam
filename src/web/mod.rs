@@ -1305,10 +1305,16 @@ async fn van_ban_bang(
     }
 }
 
-/// Danh sách luật sửa đổi có trang so sánh.
-async fn thay_doi_ds(State(app): St) -> Response {
+#[derive(serde::Deserialize)]
+struct DoiQ {
+    #[serde(default)]
+    loai: String,
+}
+
+/// Danh sách văn bản sửa đổi có trang so sánh.
+async fn thay_doi_ds(State(app): St, Query(q): Query<DoiQ>) -> Response {
     let a = app.clone();
-    match tokio::task::spawn_blocking(move || doi::danh_sach(&a)).await {
+    match tokio::task::spawn_blocking(move || doi::danh_sach(&a, doi::Nhom::tu(&q.loai))).await {
         Ok(h) => Html(h).into_response(),
         Err(_) => (
             StatusCode::INTERNAL_SERVER_ERROR,

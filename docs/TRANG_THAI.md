@@ -24,7 +24,7 @@ Trang này ghi tính năng nào đã phát hành, tính năng nào mới gộp v
 | Trang Tra bảng: lương tối thiểu theo xã phường, thuế, hóa chất, phòng cháy | | ✅ |
 | Công cụ tính: lương hưu, thuế thu nhập cá nhân, trợ cấp thôi việc | | ✅ |
 | Ảnh trang gốc cho bảng trong bản scan | | ✅ |
-| "Thay đổi gì?": điều cũ đặt cạnh điều mới | | ✅ |
+| "Thay đổi gì?": điều cũ đặt cạnh điều mới, cho luật và nghị định | | ✅ |
 | Cảnh báo khi hỏng (lượt thu lỗi, dữ liệu cũ, trang hay AI ngừng), trang `/trang-thai` | | ✅ |
 
 ## Số văn bản
