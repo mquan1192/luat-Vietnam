@@ -3,6 +3,7 @@
 pub mod ai_chon;
 pub mod co_quan;
 pub mod html;
+pub mod moi;
 pub mod nhat;
 pub mod nhat_ky;
 pub mod search;
@@ -48,6 +49,12 @@ pub struct CatItem {
     /// het_hieu_luc | chua_co_hieu_luc | con_hieu_luc | "" (chưa rõ).
     #[serde(default)]
     pub tinh_trang: String,
+    /// Nhóm ở trang tổng quan (vị trí trong `moi::NHOM`), tính lúc nạp danh mục.
+    #[serde(skip)]
+    pub nhom: Vec<u8>,
+    /// Văn bản mới có làm hết hiệu lực văn bản khác; chỉ tính cho văn bản gần đây.
+    #[serde(skip)]
+    pub thay_the: bool,
 }
 
 impl CatItem {
@@ -287,6 +294,17 @@ impl App {
         }
         for c in cat.van_ban.iter_mut() {
             bo_sung_linh_vuc(c);
+            c.nhom = moi::xep_nhom(c);
+        }
+        // Khung "3 tháng gần đây" chỉ trôi tới theo ngày, nên lúc nạp đọc quan hệ của văn bản
+        // trong khung là đủ cho tới lần khởi động sau.
+        let nay = html::today_vn();
+        let moi_nhat = cat.van_ban.iter().filter_map(|c| c.ngay_ban_hanh).max();
+        let tu = moi::tu_ngay(moi_nhat.map_or(nay, |d| d.min(nay)));
+        for c in cat.van_ban.iter_mut() {
+            if c.ngay_ban_hanh.is_some_and(|d| d >= tu) {
+                c.thay_the = moi::doc_thay_the(&cfg.data_root, &c.id);
+            }
         }
         let mut counts: BTreeMap<String, usize> = BTreeMap::new();
         for c in &cat.van_ban {
@@ -530,6 +548,12 @@ struct ListQ {
     /// "1" = tìm đúng từ đã gõ (không mở rộng đồng nghĩa).
     #[serde(default)]
     dung: String,
+    /// Danh mục: nhóm ở trang tổng quan (khóa trong `moi::NHOM`; "-" = chưa xếp nhóm).
+    #[serde(default)]
+    nhom: String,
+    /// Danh mục: "3t" = chỉ văn bản ban hành trong 3 tháng gần đây.
+    #[serde(default)]
+    gan: String,
     /// Kiểu hiển thị danh mục: "" thẻ, "bang".
     #[serde(default)]
     kieu: String,
@@ -555,6 +579,13 @@ async fn danh_muc(State(app): St, Query(q): Query<ListQ>) -> Html<String> {
             nam: &q.nam,
             lv: &q.lv,
             tt: &q.tt,
+            // Khóa nhóm lạ thì bỏ qua, coi như không lọc.
+            nhom: if moi::ten_nhom(&q.nhom).is_empty() {
+                ""
+            } else {
+                &q.nhom
+            },
+            tu: (q.gan == "3t").then(|| moi::tu_ngay(html::today_vn())),
             q: &q.q,
             sx: &q.sx,
             kieu: &q.kieu,

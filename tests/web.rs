@@ -128,6 +128,8 @@ fn search_and_render() {
                 nam: "",
                 lv: "",
                 tt: "",
+                nhom: "",
+                tu: None,
                 q,
                 sx: "",
                 kieu,
@@ -700,6 +702,8 @@ fn lp<'a>(lv: &'a str, tt: &'a str, loai: &'a str) -> html::ListParams<'a> {
         nam: "",
         lv,
         tt,
+        nhom: "",
+        tu: None,
         q: "",
         sx: "",
         kieu: "",
@@ -1807,4 +1811,64 @@ fn so_do_quan_he() {
     assert!(s.contains("/van-ban/congbao-1#lien-quan"));
     assert!(s.contains("0/2026/QH16&lt;") && !s.contains("QH16<<"));
     assert!(html::so_do(&app, &d, false).starts_with(r#"<details class="sodo""#));
+}
+
+/// Trang tổng quan: văn bản mới 3 tháng theo nhóm; liên kết "Xem tất cả" ra đúng danh mục đã lọc.
+#[test]
+fn van_ban_moi_ba_thang() {
+    let root = fixture("moi3t");
+    let vb = |id: &str, so: &str, ngay: &str, hl: serde_json::Value, ty: &str, lv: &[&str]| {
+        serde_json::json!({"id": id, "so_ky_hieu": so, "loai": "Nghị định", "co_quan": "Chính phủ",
+            "ngay_ban_hanh": ngay, "ngay_hieu_luc": hl, "trich_yeu": ty, "so_dieu": 1,
+            "nguon": "https://congbao.chinhphu.vn/x", "linh_vuc": lv})
+    };
+    let cat = serde_json::json!({"tong_hop_den": null, "so_van_ban": 4, "van_ban": [
+        vb("m-1", "9/2026/NĐ-CP", "2026-12-20", "2027-02-01".into(), "Quy định về thuế <b>", &[LV_TC]),
+        vb("m-2", "8/2026/NĐ-CP", "2026-09-22", serde_json::Value::Null, "Tên không có nhóm", &[]),
+        vb("m-3", "7/2026/NĐ-CP", "2026-09-21", serde_json::Value::Null, "Quy định cũ về thuế", &[LV_TC]),
+    ]});
+    let goc = fs::read_to_string(root.join("data/van-ban/congbao-1.json")).unwrap();
+    for id in ["m-1", "m-2", "m-3"] {
+        let mut d: serde_json::Value = serde_json::from_str(&goc).unwrap();
+        d["id"] = id.into();
+        d["quan_he"] = serde_json::json!([{"loai": "thay_the", "so_ky_hieu": "1/2020/NĐ-CP"}]);
+        fs::write(root.join(format!("data/van-ban/{id}.json")), d.to_string()).unwrap();
+    }
+    fs::write(root.join("data/catalog.json"), cat.to_string()).unwrap();
+    let app = load_app(&root);
+    let today = chrono::NaiveDate::from_ymd_opt(2026, 12, 22).unwrap();
+    let page = html::home_at(&app, today);
+    let khoi = page
+        .split(r#"id="vb-moi""#)
+        .nth(1)
+        .and_then(|s| s.split("</section>").next())
+        .expect("thiếu khối văn bản mới");
+    assert!(khoi.contains(r#"<b class="num">2</b> văn bản ban hành từ"#));
+    // Ngày 22/09 còn trong khung, 21/09 đã ra ngoài.
+    assert!(khoi.contains(r#"data-id="m-1""#) && khoi.contains(r#"data-id="m-2""#));
+    assert!(!khoi.contains(r#"data-id="m-3""#));
+    assert!(khoi.contains("Có hiệu lực từ 01/02/2027"));
+    assert!(khoi.contains(r#"<i class="nml nml-tt">Thay thế</i>"#));
+    assert!(khoi.contains("thuế &lt;b&gt;"));
+    // Văn bản chưa xếp nhóm vẫn hiện, nhưng không có nút lọc riêng; nhóm trống thì không hiện.
+    assert!(khoi.contains(r#"<article class="nmc" data-n="-" data-ids="m-2">"#));
+    assert!(!khoi.contains(r#"aria-pressed="false" data-n="-""#));
+    assert!(!khoi.contains(r#"data-n="nha-dat""#));
+    assert!(khoi.contains(r#"href="/luat/danh-muc?gan=3t&amp;nhom=tai-chinh""#));
+
+    let mut p = lp("", "", "");
+    p.nhom = "tai-chinh";
+    assert!(html::danh_muc(&app, &p).contains("<b>2</b><span>văn bản khớp bộ lọc"));
+    p.tu = Some(luat::web::moi::tu_ngay(today));
+    let dm = html::danh_muc(&app, &p);
+    assert!(dm.contains("<b>1</b><span>văn bản khớp bộ lọc"));
+    assert!(dm.contains("3 tháng gần đây (từ 22/09/2026)"));
+    // Ô tìm trong danh mục giữ hai bộ lọc này.
+    assert!(dm.contains(r#"<input type="hidden" name="gan" value="3t">"#));
+    assert!(dm.contains(r#"<input type="hidden" name="nhom" value="tai-chinh">"#));
+
+    // Kho cũ hơn 3 tháng: nói rõ, không để khối trống.
+    let sau = chrono::NaiveDate::from_ymd_opt(2027, 6, 1).unwrap();
+    assert!(html::home_at(&app, sau).contains("Kho chưa có văn bản nào ban hành từ 01/03/2027"));
+    let _ = fs::remove_dir_all(&root);
 }
