@@ -2,7 +2,7 @@
 
 Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 
-Đã kiểm 10.073 văn bản: **0 lỗi**, 298 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
+Đã kiểm 10.076 văn bản: **0 lỗi**, 298 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
 
 | Mục | Mức | Số văn bản |
 |---|---|---|

@@ -2,14 +2,14 @@
 
 _Trang sinh tự động bởi `luat build`; không sửa tay._
 
-**Dữ liệu tổng hợp đến ngày 19/12/2026.**
+**Dữ liệu tổng hợp đến ngày 22/12/2026.**
 
-Nghĩa là: các loại văn bản liệt kê dưới đây đã được đối chiếu với nguồn lúc 19/12/2026 23:21 (giờ VN); văn bản đăng sau thời điểm này chưa có trong kho.
+Nghĩa là: các loại văn bản liệt kê dưới đây đã được đối chiếu với nguồn lúc 22/12/2026 08:45 (giờ VN); văn bản đăng sau thời điểm này chưa có trong kho.
 
-- Văn bản ban hành gần nhất trong kho: 16/12/2026
+- Văn bản ban hành gần nhất trong kho: 18/12/2026
 - Văn bản ban hành sớm nhất trong kho: 01/10/1945
-- Tổng số văn bản: 10.073
-- Tổng số điều đã tách: 213.022
+- Tổng số văn bản: 10.076
+- Tổng số điều đã tách: 213.107
 - Văn bản chưa có toàn văn (chỉ có thuộc tính + nguồn): 164
 
 ## Trạng thái theo nguồn và loại
@@ -17,24 +17,25 @@ Nghĩa là: các loại văn bản liệt kê dưới đây đã được đối
 | Nguồn | Loại | Đã thu đủ tới | Lần chạy gần nhất | Số văn bản |
 |---|---|---|---|---|
 | anle | Án lệ | chưa đủ | 22/12/2026 08:18 (giờ VN) | 90 |
-| congbao | Chỉ thị | 19/12/2026 23:27 (giờ VN) | 19/12/2026 23:27 (giờ VN) | 1003 |
-| congbao | Hiến pháp | 20/12/2026 06:32 (giờ VN) | 20/12/2026 06:32 (giờ VN) | 2 |
-| congbao | Luật | 19/12/2026 23:21 (giờ VN) | 19/12/2026 23:21 (giờ VN) | 617 |
-| congbao | Nghị định | 19/12/2026 23:21 (giờ VN) | 19/12/2026 23:21 (giờ VN) | 4719 |
-| congbao | Nghị quyết | 19/12/2026 23:21 (giờ VN) | 19/12/2026 23:21 (giờ VN) | 2781 |
-| congbao | Nghị quyết liên tịch | 19/12/2026 23:21 (giờ VN) | 19/12/2026 23:21 (giờ VN) | 29 |
-| congbao | Pháp lệnh | 19/12/2026 23:21 (giờ VN) | 19/12/2026 23:21 (giờ VN) | 56 |
-| congbao | Thông tư | 19/12/2026 23:27 (giờ VN) | 19/12/2026 23:27 (giờ VN) | 9 |
-| congbao | Thông tư liên tịch | 19/12/2026 23:27 (giờ VN) | 19/12/2026 23:27 (giờ VN) | 0 |
-| congbao | Văn bản hợp nhất (chỉ `vbhn-vpqh`) | 19/12/2026 23:27 (giờ VN) | 19/12/2026 23:27 (giờ VN) | 612 |
+| congbao | Chỉ thị | 22/12/2026 08:46 (giờ VN) | 22/12/2026 08:46 (giờ VN) | 1003 |
+| congbao | Hiến pháp | 22/12/2026 08:45 (giờ VN) | 22/12/2026 08:45 (giờ VN) | 2 |
+| congbao | Luật | 22/12/2026 08:45 (giờ VN) | 22/12/2026 08:45 (giờ VN) | 618 |
+| congbao | Nghị định | 22/12/2026 08:45 (giờ VN) | 22/12/2026 08:45 (giờ VN) | 4721 |
+| congbao | Nghị quyết | 22/12/2026 08:45 (giờ VN) | 22/12/2026 08:45 (giờ VN) | 2781 |
+| congbao | Nghị quyết liên tịch | 22/12/2026 08:45 (giờ VN) | 22/12/2026 08:45 (giờ VN) | 29 |
+| congbao | Pháp lệnh | 22/12/2026 08:45 (giờ VN) | 22/12/2026 08:45 (giờ VN) | 56 |
+| congbao | Quyết định | chưa đủ | 22/12/2026 08:45 (giờ VN) | 3 |
+| congbao | Thông tư | 22/12/2026 08:46 (giờ VN) | 22/12/2026 08:46 (giờ VN) | 9 |
+| congbao | Thông tư liên tịch | 22/12/2026 08:46 (giờ VN) | 22/12/2026 08:46 (giờ VN) | 0 |
+| congbao | Văn bản hợp nhất (chỉ `vbhn-vpqh`) | 22/12/2026 08:46 (giờ VN) | 22/12/2026 08:46 (giờ VN) | 612 |
 | dieu-uoc | Điều ước quốc tế | chưa đủ | 22/12/2026 08:08 (giờ VN) | 0 |
-| vanban | Chính phủ | chưa đủ | 20/12/2026 06:57 (giờ VN) | 0 |
-| vanban | Chính phủ | 20/12/2026 06:35 (giờ VN) | 20/12/2026 06:57 (giờ VN) | 0 |
-| vanban | Hội đồng Chính phủ | 20/12/2026 06:35 (giờ VN) | 14/12/2026 02:40 (giờ VN) | 0 |
-| vanban | Mọi cơ quan trung ương | chưa đủ | 20/12/2026 06:35 (giờ VN) | 0 |
-| vanban | Quốc hội | 20/12/2026 06:35 (giờ VN) | 20/12/2026 06:34 (giờ VN) | 0 |
-| vanban | Thủ tướng Chính phủ | chưa đủ | 20/12/2026 06:35 (giờ VN) | 0 |
-| vanban | Ủy ban Thường vụ Quốc hội | chưa đủ | 20/12/2026 06:35 (giờ VN) | 0 |
+| vanban | Chính phủ | chưa đủ | 22/12/2026 08:47 (giờ VN) | 0 |
+| vanban | Chính phủ | 22/12/2026 08:47 (giờ VN) | 20/12/2026 06:57 (giờ VN) | 0 |
+| vanban | Hội đồng Chính phủ | 22/12/2026 08:47 (giờ VN) | 14/12/2026 02:40 (giờ VN) | 0 |
+| vanban | Mọi cơ quan trung ương | chưa đủ | 22/12/2026 08:47 (giờ VN) | 0 |
+| vanban | Quốc hội | 22/12/2026 08:47 (giờ VN) | 22/12/2026 08:46 (giờ VN) | 0 |
+| vanban | Thủ tướng Chính phủ | chưa đủ | 22/12/2026 08:47 (giờ VN) | 0 |
+| vanban | Ủy ban Thường vụ Quốc hội | chưa đủ | 22/12/2026 08:47 (giờ VN) | 0 |
 
 ## Nguồn dữ liệu
 

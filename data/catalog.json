@@ -1,7 +1,41 @@
 {
-  "tong_hop_den": "2026-12-19T16:21:16.230439941Z",
-  "so_van_ban": 10073,
+  "tong_hop_den": "2026-12-22T01:45:26.618854763Z",
+  "so_van_ban": 10076,
   "van_ban": [
+    {
+      "id": "vanban-220731",
+      "so_ky_hieu": "445/2026/NĐ-CP",
+      "loai": "Nghị định",
+      "co_quan": "Chính phủ",
+      "ngay_ban_hanh": "2026-12-18",
+      "ngay_hieu_luc": "2027-02-01",
+      "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 110/2024/NĐ-CP ngày 30 tháng 8 năm 2024 của Chính phủ về công tác xã hội và Nghị định số 162/2025/NĐ-CP ngày 29 tháng 6 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Phòng, chống mua bán người",
+      "so_dieu": 6,
+      "kb_path": "kb/luat/van-ban/nghi-dinh/445-2026-nd-cp.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220731&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức"
+      ],
+      "tinh_trang": "chua_co_hieu_luc"
+    },
+    {
+      "id": "vanban-220730",
+      "so_ky_hieu": "447/2026/NĐ-CP",
+      "loai": "Nghị định",
+      "co_quan": "Chính phủ",
+      "ngay_ban_hanh": "2026-12-18",
+      "ngay_hieu_luc": "2027-01-01",
+      "trich_yeu": "Về quản lý cán cân thanh toán quốc tế và trạng thái đầu tư quốc tế của Việt Nam",
+      "so_dieu": 23,
+      "kb_path": "kb/luat/van-ban/nghi-dinh/447-2026-nd-cp.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220730&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Doanh nghiệp, đầu tư, thương mại"
+      ],
+      "tinh_trang": "chua_co_hieu_luc"
+    },
     {
       "id": "vanban-220693",
       "so_ky_hieu": "49/2026/NQ-CP",
@@ -108,17 +142,17 @@
       "tinh_trang": "chua_co_hieu_luc"
     },
     {
-      "id": "vanban-220551",
+      "id": "congbao-472110",
       "so_ky_hieu": "437/2026/NĐ-CP",
       "loai": "Nghị định",
-      "co_quan": "Chính phủ",
+      "co_quan": "CHÍNH PHỦ",
       "ngay_ban_hanh": "2026-12-08",
       "ngay_hieu_luc": "2027-03-01",
-      "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 46/2020/NĐ-CP ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan",
+      "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 46/2020/NĐ-CP ngày 9 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan.",
       "so_dieu": 7,
       "kb_path": "kb/luat/van-ban/nghi-dinh/437-2026-nd-cp.md",
-      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551&classid=1",
-      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-437-2026-nd-cp-472110.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "linh_vuc": [
         "Bộ máy nhà nước, cán bộ, công chức",
         "Doanh nghiệp, đầu tư, thương mại"
@@ -126,17 +160,17 @@
       "tinh_trang": "chua_co_hieu_luc"
     },
     {
-      "id": "vanban-220557",
+      "id": "congbao-472111",
       "so_ky_hieu": "438/2026/NĐ-CP",
       "loai": "Nghị định",
-      "co_quan": "Chính phủ",
+      "co_quan": "CHÍNH PHỦ",
       "ngay_ban_hanh": "2026-12-08",
       "ngay_hieu_luc": "2027-02-01",
       "trich_yeu": "Quy định Cơ sở dữ liệu về di cư",
       "so_dieu": 23,
       "kb_path": "kb/luat/van-ban/nghi-dinh/438-2026-nd-cp.md",
-      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220557&classid=1",
-      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-438-2026-nd-cp-472111.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "linh_vuc": [
         "Giáo dục, khoa học, thông tin"
       ],
@@ -161,17 +195,17 @@
       "tinh_trang": "chua_co_hieu_luc"
     },
     {
-      "id": "vanban-220546",
+      "id": "congbao-472104",
       "so_ky_hieu": "436/2026/NĐ-CP",
       "loai": "Nghị định",
-      "co_quan": "Chính phủ",
+      "co_quan": "CHÍNH PHỦ",
       "ngay_ban_hanh": "2026-12-05",
       "ngay_hieu_luc": "2027-03-01",
       "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 52/2024/NĐ-CP ngày 15 tháng 5 năm 2024 của Chính phủ quy định về thanh toán không dùng tiền mặt",
-      "so_dieu": 18,
+      "so_dieu": 20,
       "kb_path": "kb/luat/van-ban/nghi-dinh/436-2026-nd-cp.md",
-      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220546&classid=1",
-      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-436-2026-nd-cp-472104.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "linh_vuc": [
         "Bộ máy nhà nước, cán bộ, công chức"
       ],
@@ -194,34 +228,34 @@
       ]
     },
     {
-      "id": "vanban-220541",
+      "id": "congbao-472103",
       "so_ky_hieu": "434/2026/NĐ-CP",
       "loai": "Nghị định",
-      "co_quan": "Chính phủ",
+      "co_quan": "CHÍNH PHỦ",
       "ngay_ban_hanh": "2026-12-04",
       "ngay_hieu_luc": "2026-12-04",
       "trich_yeu": "Sửa đổi, bổ sung một số điều của 06 Nghị định trong lĩnh vực quân sự, quốc phòng",
       "so_dieu": 39,
       "kb_path": "kb/luat/van-ban/nghi-dinh/434-2026-nd-cp.md",
-      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220541&classid=1",
-      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-434-2026-nd-cp-472103.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "linh_vuc": [
         "Hình sự, an ninh, quốc phòng"
       ],
       "tinh_trang": "con_hieu_luc"
     },
     {
-      "id": "vanban-220540",
+      "id": "congbao-472107",
       "so_ky_hieu": "433/2026/NĐ-CP",
       "loai": "Nghị định",
-      "co_quan": "Chính phủ",
+      "co_quan": "CHÍNH PHỦ",
       "ngay_ban_hanh": "2026-12-03",
       "ngay_hieu_luc": "2026-12-03",
       "trich_yeu": "Quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng cấp nước sạch",
       "so_dieu": 32,
       "kb_path": "kb/luat/van-ban/nghi-dinh/433-2026-nd-cp.md",
-      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220540&classid=1",
-      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-433-2026-nd-cp-472107.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "tinh_trang": "con_hieu_luc"
     },
     {
@@ -972,6 +1006,23 @@
       "tinh_trang": "chua_co_hieu_luc"
     },
     {
+      "id": "congbao-472085",
+      "so_ky_hieu": "35/2026/QH16",
+      "loai": "Luật",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2026-11-20",
+      "ngay_hieu_luc": "2027-03-01",
+      "trich_yeu": "Luật Tổ chức cơ quan điều tra hình sự",
+      "so_dieu": 54,
+      "kb_path": "kb/luat/van-ban/luat/35-2026-qh16.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/luat-so-35-2026-qh16-472085.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Hình sự, an ninh, quốc phòng"
+      ],
+      "tinh_trang": "chua_co_hieu_luc"
+    },
+    {
       "id": "vanban-220650",
       "so_ky_hieu": "37/2026/QH16",
       "loai": "Luật",
@@ -1591,7 +1642,7 @@
       "linh_vuc": [
         "Bộ máy nhà nước, cán bộ, công chức"
       ],
-      "tinh_trang": "chua_co_hieu_luc"
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "congbao-470923",
@@ -1609,7 +1660,7 @@
         "Doanh nghiệp, đầu tư, thương mại",
         "Giáo dục, khoa học, thông tin"
       ],
-      "tinh_trang": "chua_co_hieu_luc"
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "congbao-470922",
