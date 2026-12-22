@@ -1115,10 +1115,12 @@ footer .gh:hover{color:var(--pri)}
  .gt-b tr.gt-noi{background:color-mix(in srgb,var(--mark) 45%,transparent)}.gt-b tr.gt-noi td{background:none}
  .gt-f button{padding:0 14px}
  .gt-b td:first-child small,.gt-b td:first-child details{font-weight:400}
- .gt-loc{flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(-1*clamp(16px,3.4vw,24px));padding:2px clamp(16px,3.4vw,24px) 8px;scrollbar-width:none}
+ .gt-loc{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:2px 16px 8px;scrollbar-width:none}
  .gt-loc .pill{flex:none}
 }
-@media(max-width:420px){.top nav{gap:0;justify-content:space-between}.top nav a{font-size:clamp(13.5px,3.9vw,16px)}}
+/* Năm mục trên thanh đầu trang: màn vừa bỏ biểu tượng để ô tìm đủ chỗ, màn hẹp vuốt ngang */
+@media(min-width:761px) and (max-width:1340px){.top nav{gap:16px}.top nav .ic{display:none}.top .hq{min-width:200px}}
+@media(max-width:560px){.top nav{gap:16px;overflow-x:auto;flex:0 0 calc(100% + 32px);margin-inline:-16px;padding-inline:16px;scrollbar-width:none}.top nav a{flex:none}}
 
 /* ---------- 14. Trang tổng quan: văn bản mới 3 tháng theo nhóm (src/web/moi.rs) ---------- */
 .nmf{margin-top:18px}.nmf[hidden]{display:none}

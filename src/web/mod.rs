@@ -6,6 +6,7 @@ pub mod giao_thong;
 pub mod hang_cho;
 pub mod html;
 pub mod moi;
+pub mod nhat;
 pub mod nhat_ky;
 pub mod search;
 pub mod them_dau;
@@ -146,6 +147,8 @@ pub struct App {
     pub tra_loi_nhap: bool,
     /// Bảng mức phạt giao thông và các lý do bảng có thể đã cũ; None = kho không có bảng.
     pub muc_phat: Option<(crate::muc_phat::Bang, Vec<String>)>,
+    /// Luật Nhật Bản cho người Việt (`data/nuoc-ngoai/jp`), tách khỏi luật Việt Nam; None = không có dữ liệu.
+    pub nhat: Option<nhat::Kho>,
 }
 
 /// Một văn bản chỉ đạo điều hành kèm các từ đã tách sẵn để lọc theo từ khóa.
@@ -499,7 +502,13 @@ impl App {
             .into_iter()
             .map(DhMuc::moi)
             .collect();
+        // Phần thêm: dữ liệu luật Nhật lỗi thì trang luật Việt Nam vẫn chạy.
+        let nhat = nhat::Kho::nap(&cfg.data_root).unwrap_or_else(|e| {
+            eprintln!("Luật Nhật: tắt ({e:#}).");
+            None
+        });
         Ok(App {
+            nhat,
             nhat_ky,
             dieu_hanh,
             ai_chon,
@@ -1079,7 +1088,7 @@ async fn van_ban(State(app): St, AxPath(id): AxPath<String>) -> Response {
     }
 }
 
-pub(crate) const STYLE_CSS: &str = include_str!("style.css");
+pub(crate) const STYLE_CSS: &str = concat!(include_str!("style.css"), include_str!("nhat.css"));
 pub(crate) const APP_JS: &str = include_str!("app.js");
 /// Logo động (SVG tự chạy khi nhúng bằng thẻ ảnh); trang nhà cũng lấy file này cho thẻ dẫn.
 /// Phát ở /static/logo.svg, không kèm mã phiên bản nên chỉ cache 1 ngày (không dùng CACHE_LONG).
@@ -1247,7 +1256,7 @@ async fn font(AxPath(name): AxPath<String>) -> Response {
 /// trang nhà phải thêm các dòng này (xem README, mục "Máy tìm kiếm").
 async fn robots(State(app): St) -> Response {
     let b = &app.base;
-    let mut s = format!("User-agent: *\nAllow: {b}/\nDisallow: {b}/tim\nDisallow: {b}/goi-y\n");
+    let mut s = format!("User-agent: *\nAllow: {b}/\nDisallow: {b}/tim\nDisallow: {b}/goi-y\nDisallow: {b}/luat-nhat/tim\n");
     if let Some(u) = &app.site_url {
         s.push_str(&format!("Sitemap: {u}/sitemap.xml\n"));
     }
@@ -1283,6 +1292,15 @@ async fn sitemap(State(app): St) -> Response {
                 "<url><loc>{u}{}?nhom={}</loc></url>\n",
                 giao_thong::DUONG,
                 n.id
+            ));
+        }
+    }
+    if let Some(k) = &app.nhat {
+        s.push_str(&format!("<url><loc>{u}/luat-nhat</loc></url>\n"));
+        for m in &k.muc {
+            s.push_str(&format!(
+                "<url><loc>{u}/luat-nhat/{}</loc></url>\n",
+                m.m.khoa
             ));
         }
     }
@@ -1477,6 +1495,9 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/huong-dan", get(huong_dan))
         .route("/tra-loi", get(tra_loi_trang))
         .route(giao_thong::DUONG, get(muc_phat_trang))
+        .route("/luat-nhat", get(nhat::chinh))
+        .route("/luat-nhat/tim", get(nhat::tim))
+        .route("/luat-nhat/{khoa}", get(nhat::luat))
         .route("/van-ban/{id}", get(van_ban))
         .route("/static/style.css", get(style))
         .route("/static/app.js", get(app_js))
