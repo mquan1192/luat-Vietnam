@@ -523,6 +523,20 @@
     e.preventDefault(); tim.scrollIntoView({ block: 'center' }); tim.focus({ preventScroll: true });
   });
 
+  /* Văn bản mới: nút nhóm chỉ để lại thẻ của nhóm đang chọn (kèm thêm văn bản), "Tất cả" hiện lại mọi nhóm */
+  const nmf = ov.querySelector('.nmf'), nmg = ov.querySelector('.nmg');
+  if (nmf && nmg) {
+    nmf.hidden = false;
+    nmf.addEventListener('click', e => {
+      const b = e.target.closest('button[data-n]');
+      if (!b) return;
+      for (const x of $$('button', nmf)) x.setAttribute('aria-pressed', x === b);
+      for (const c of $$('.nmc', nmg)) c.hidden = !!b.dataset.n && c.dataset.n !== b.dataset.n;
+      nmg.classList.toggle('chon', !!b.dataset.n);
+      b.scrollIntoView({ block: 'nearest', inline: 'center', behavior: calm ? 'auto' : 'smooth' });
+    });
+  }
+
   /* Dòng thời gian: rê hoặc đưa tiêu điểm vào cột nào thì đọc số của năm đó */
   const ny = document.getElementById('nam-y'), nn = document.getElementById('nam-n'), nam = ov.querySelector('.nam');
   if (ny && nn && nam) {

@@ -454,12 +454,12 @@ const THANG: [(&str, &str, Option<&str>); 9] = [
 ];
 
 /// Ngày hôm nay theo giờ Việt Nam, để tính số ngày còn lại tới mốc hiệu lực.
-fn today_vn() -> chrono::NaiveDate {
+pub(super) fn today_vn() -> chrono::NaiveDate {
     (chrono::Utc::now() + chrono::TimeDelta::hours(7)).date_naive()
 }
 
 /// Tên văn bản để hiện trong danh sách ngắn: viết hoa chữ đầu, bỏ dấu chấm cuối.
-fn ten_gon(it: &CatItem) -> String {
+pub(super) fn ten_gon(it: &CatItem) -> String {
     let t = if it.trich_yeu.is_empty() {
         it.so_ky_hieu.trim()
     } else {
@@ -644,6 +644,9 @@ fn overview(app: &App, today: chrono::NaiveDate) -> String {
     }
     s.push_str("</section>");
 
+    // 1b. Văn bản mới 3 tháng gần đây, theo tám nhóm.
+    s.push_str(&super::moi::khoi(app, today, ICON_VB));
+
     // 2. Sáu lối vào.
     let bo: Vec<&CatItem> = app
         .catalog
@@ -682,7 +685,7 @@ fn overview(app: &App, today: chrono::NaiveDate) -> String {
             "Mới ban hành",
             "Văn bản vừa được công bố, mới nhất xếp trước",
             T_MOI,
-            format!("{b}/danh-muc"),
+            "#vb-moi".to_string(),
             format!("{} văn bản năm {nam_moi}", fmt_num(n_moi)),
         ),
         (
@@ -983,6 +986,10 @@ pub struct ListParams<'a> {
     pub lv: &'a str,
     /// Tình trạng hiệu lực: het_hieu_luc | chua_co_hieu_luc | con_hieu_luc.
     pub tt: &'a str,
+    /// Nhóm ở trang tổng quan: khóa trong `moi::NHOM`, hoặc "-" = chưa xếp nhóm.
+    pub nhom: &'a str,
+    /// Chỉ văn bản ban hành từ ngày này (khung 3 tháng gần đây).
+    pub tu: Option<chrono::NaiveDate>,
     /// Lọc nhanh theo tên hoặc số hiệu (không phân biệt hoa thường, dấu).
     pub q: &'a str,
     /// Thứ tự: "" = mới ban hành trước, "cu" = cũ trước, "ten" = theo tên.
@@ -1016,6 +1023,8 @@ impl ListParams<'_> {
             ("nam", self.nam),
             ("lv", self.lv),
             ("tt", self.tt),
+            ("nhom", self.nhom),
+            ("gan", if self.tu.is_some() { "3t" } else { "" }),
             ("sx", self.sx),
             ("kieu", self.kieu),
         ] {
@@ -1108,6 +1117,8 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
         .catalog
         .iter()
         .filter(|c| p.nam.is_empty() || c.nam() == p.nam)
+        .filter(|c| p.nhom.is_empty() || super::moi::thuoc_nhom(c, p.nhom))
+        .filter(|c| p.tu.is_none_or(|t| c.ngay_ban_hanh.is_some_and(|d| d >= t)))
         .filter(|c| hit_q(c))
         .collect();
     let mut items: Vec<&CatItem> = base
@@ -1128,6 +1139,8 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
         && p.nam.is_empty()
         && p.lv.is_empty()
         && p.tt.is_empty()
+        && p.nhom.is_empty()
+        && p.tu.is_none()
         && needle.is_empty());
 
     let mut s = String::new();
@@ -1329,12 +1342,20 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
             ("nam", format!("Năm {}", p.nam)),
             ("lv", lv_ten(p.lv).to_string()),
             ("tt", crate::quan_he::nhan_tinh_trang(p.tt).to_string()),
+            (
+                "gan",
+                p.tu.map(|t| format!("3 tháng gần đây (từ {})", vn_date(&t)))
+                    .unwrap_or_default(),
+            ),
+            ("nhom", super::moi::ten_nhom(p.nhom).to_string()),
         ] {
             let on = match k {
                 "q" => !needle.is_empty(),
                 "loai" => !p.loai.is_empty(),
                 "lv" => !p.lv.is_empty(),
                 "tt" => !p.tt.is_empty(),
+                "gan" => p.tu.is_some(),
+                "nhom" => !p.nhom.is_empty(),
                 _ => !p.nam.is_empty(),
             };
             if on {
@@ -1352,7 +1373,15 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
             dm_url(
                 app,
                 &pairs,
-                &[("q", ""), ("loai", ""), ("nam", ""), ("lv", ""), ("tt", "")],
+                &[
+                    ("q", ""),
+                    ("loai", ""),
+                    ("nam", ""),
+                    ("lv", ""),
+                    ("tt", ""),
+                    ("nhom", ""),
+                    ("gan", ""),
+                ],
             )
         );
     }
@@ -1433,6 +1462,8 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
                 && p.nam.is_empty()
                 && p.lv.is_empty()
                 && p.tt.is_empty()
+                && p.nhom.is_empty()
+                && p.tu.is_none()
                 && p.q.trim().is_empty()
                 && p.sx.is_empty()
                 && p.kieu.is_empty()
