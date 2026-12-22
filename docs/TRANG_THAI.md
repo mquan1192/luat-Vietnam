@@ -18,6 +18,7 @@ Trang này ghi tính năng nào đã phát hành, tính năng nào mới gộp v
 | Luật Nhật cho người Việt | | Có trang đọc và ô tìm riêng |
 | Tra mức phạt giao thông theo lỗi và loại xe | | ✅ |
 | Tra biển báo, vạch kẻ đường bằng hình | | ✅ |
+| Tra trong bảng, tới từng dòng | | ✅ |
 | "Thay đổi gì?": điều cũ đặt cạnh điều mới | | ✅ |
 
 ## Số văn bản
