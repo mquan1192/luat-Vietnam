@@ -174,6 +174,30 @@ fn khop_tai(gp: &[String], i: usize) -> Option<(usize, &'static KhaiNiem)> {
     best
 }
 
+/// Viết đủ chữ viết tắt trong câu hỏi trước khi đưa cho mô hình AI: "luật thuế tncn" thành "luật
+/// thuế thu nhập cá nhân". Mô hình không biết các chữ này nên đoán sang chủ đề khác. Chỉ đổi chữ có
+/// trong từ điển, từ ba chữ cái, không có nguyên âm; phần còn lại của câu giữ nguyên.
+pub fn dien_viet_tat(q: &str) -> String {
+    let viet_du = |w: &str| -> Option<String> {
+        let t = tach(w);
+        let [m] = t.as_slice() else { return None };
+        if m.chars().count() < 3 || m.contains(['a', 'e', 'i', 'o', 'u', 'y']) {
+            return None;
+        }
+        let k = tu_dien()
+            .iter()
+            .find(|k| k.go.iter().any(|g| g.len() == 1 && g[0] == *m))?;
+        // Giữ dấu câu dính liền ("bhxh?").
+        let chu = w.trim_matches(|c: char| !c.is_alphanumeric());
+        Some(w.replacen(chu, &k.van_ban[0], 1))
+    };
+    let tu: Vec<String> = q
+        .split_whitespace()
+        .map(|w| viet_du(w).unwrap_or_else(|| w.to_string()))
+        .collect();
+    tu.join(" ")
+}
+
 /// Phần truy vấn Tantivy cho một cụm khớp từ điển: nhóm `("gõ"^2 OR "văn bản" OR "rộng"^0.3)`,
 /// hoặc chỉ cụm gõ khi từ điển không thêm được gì.
 fn nhom(k: &KhaiNiem, go: &str) -> (String, Option<MoRong>) {
@@ -463,6 +487,26 @@ pub use crate::build::la_tinh;
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn viet_du_chu_viet_tat() {
+        assert_eq!(
+            dien_viet_tat("luật thuế tncn"),
+            "luật thuế thu nhập cá nhân"
+        );
+        assert_eq!(
+            dien_viet_tat("rút BHXH, BHTN?"),
+            "rút bảo hiểm xã hội, bảo hiểm thất nghiệp?"
+        );
+        // Chữ thường, số hiệu và chữ viết tắt ngắn giữ nguyên.
+        for q in [
+            "nghỉ phép năm mấy ngày",
+            "168/2024/NĐ-CP",
+            "phạt trộm chó tt nđ",
+        ] {
+            assert_eq!(dien_viet_tat(q), q);
+        }
+    }
 
     #[test]
     fn tu_dien_hop_le() {

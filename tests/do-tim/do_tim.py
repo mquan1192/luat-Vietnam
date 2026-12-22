@@ -34,7 +34,7 @@ for f in bo:
         rv=None; dieu=[]
         for i,g in enumerate(grps):
             so=set()
-            for x in re.findall(r'class="num">([^<]*\d/[^<]*)<',g): so.update(t for t in html.unescape(x).split(' ') if '/' in t)
+            for x in re.findall(r'class="num"[^>]*>([^<]*\d/[^<]*)<',g): so.update(t for t in html.unescape(x).split(' ') if '/' in t)
             dung=bool(so&exp)
             if rv is None and dung: rv=i+1
             for h in re.findall(r'<li class="hit">.*?<h3><a [^>]*>(.*?)</a></h3>',g,re.S):
@@ -42,7 +42,7 @@ for f in bo:
         g_=nhan.get(q,[])
         khop=lambda ok,h: any(h.startswith(x) and (ok or len(x.split())>=5) for x in g_)
         rd=next((k+1 for k,(ok,h) in enumerate(dieu) if khop(ok,h)),None)
-        m=re.search(r'<section class="ddau".*?<h2><a [^>]*>Điều [^.]*\.\s*(.*?)</a></h2><p class="ddau-vb num">([^<]*)',s,re.S)
+        m=re.search(r'<section class="ddau".*?<h2><a [^>]*>Điều [^.]*\.\s*(.*?)</a></h2><p class="ddau-vb num"[^>]*>([^<]*)',s,re.S)
         the=None
         if m:
             vb=set(t for t in html.unescape(m.group(2)).split(' ') if '/' in t)

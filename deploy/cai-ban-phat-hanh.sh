@@ -120,6 +120,8 @@ if [ -z "${LUAT_KHONG_TAI_GOI:-}" ] && [ -d "$DATA_REPO" ]; then
     rm -rf "$DATA_REPO/goi.moi"
     mkdir -p "$DATA_REPO/goi.moi"
     tar -C "$DATA_REPO/goi.moi" -xzf "$TMP/$GOI_ASSET.tar.gz"
+    # luat-keo-du-lieu.sh so mã này với bản "du-lieu" để khỏi tải lại đúng gói vừa cài.
+    cut -d' ' -f1 "$TMP/$GOI_ASSET.tar.gz.sha256" > "$DATA_REPO/goi.moi/SHA256"
     chown -R --reference="$DATA_REPO" "$DATA_REPO/goi.moi"
     rm -rf "$DATA_REPO/goi.cu"
     [ -d "$DATA_REPO/goi" ] && mv -T "$DATA_REPO/goi" "$DATA_REPO/goi.cu"

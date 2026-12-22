@@ -1,10 +1,10 @@
 # Trạng thái
 
-Trang này ghi tính năng nào đã phát hành, tính năng nào mới gộp vào `main`, và các số đo trong README lấy từ đâu. Đo ngày 22/12/2026. Khi gắn tag bản mới, cập nhật trang này cùng bảng "Trạng thái" và cột "Kết quả đo được" của [README](../README.md).
+Trang này ghi tính năng nào nằm ở bản phát hành nào, và các số đo trong README lấy từ đâu. Đo ngày 22/12/2026. Khi gắn tag bản mới, cập nhật trang này cùng bảng "Trạng thái" và cột "Kết quả đo được" của [README](../README.md).
 
 ## Tính năng theo bản
 
-| Tính năng | v0.1.9 | `main` |
+| Tính năng | v0.1.9 | v0.1.10 |
 |---|:---:|:---:|
 | Tìm theo từ, bộ lọc, trang văn bản, Phiếu nguồn, Sổ ghi | ✅ | ✅ |
 | Tìm theo nghĩa, nhãn cho biết lượt tìm có dùng AI | ✅ | ✅ |
@@ -16,7 +16,7 @@ Trang này ghi tính năng nào đã phát hành, tính năng nào mới gộp v
 | Sơ đồ quan hệ giữa các văn bản | | ✅ |
 | Văn bản mới 3 tháng theo tám nhóm | | ✅ |
 | Án lệ, tình trạng hiệu lực và văn bản thiếu từ bản sao vbpl.vn | | ✅ |
-| Mục Quốc tế: danh mục 1.923 điều ước, đọc và tìm trong toàn văn | | Có trang; toàn văn mới có ở một phần nhóm ưu tiên |
+| Mục Quốc tế: danh mục 1.923 điều ước, đọc và tìm trong toàn văn | | ✅ Toàn văn đọc được ở 838 văn bản; còn lại có thông tin và liên kết nguồn |
 | Luật Nhật cho người Việt | | Có trang đọc và ô tìm riêng |
 | Tra mức phạt giao thông theo lỗi và loại xe | | ✅ |
 | Tra biển báo, vạch kẻ đường bằng hình | | ✅ |
@@ -33,31 +33,36 @@ Kho gồm hai phần: phần nằm trong git (`data/catalog.json`) và gói thô
 
 | Nơi | Trong git | Trong gói | Tổng văn bản | Tổng điều | Dữ liệu đến |
 |---|---:|---:|---:|---:|---|
-| Trang đang mở, đọc ở trang chủ | | | 18.515 | 315.705 | 13/12/2026 |
 | v0.1.9 | 8.214 | 11.891 | 20.105 | 341.331 | 19/12/2026 |
-| `main` cùng gói của bản phát hành `du-lieu` | 10.026 | 11.898 | 21.924 | 350.391 | 19/12/2026 |
+| v0.1.10 | 10.076 | 17.492 | 27.568 | 383.903 | 20/12/2026 |
 
-Lần dựng kho trong [PR 25](https://github.com/mquan1192/luat-Vietnam/pull/25) ra 26.672 văn bản, vì gói dựng lúc đó có 16.646 văn bản. Gói này chưa được phát hành nên README không dùng con số trên.
+Số văn bản và số điều của v0.1.10 là số máy chủ in ra khi mở kho (`Chỉ mục sẵn sàng`, `Tìm theo nghĩa`).
 
 ## Số đo máy tìm
 
-Đo ngày 22/12/2026 trên `main` ở commit `c9ec92982`, kho 21.924 văn bản, máy thử 4 nhân, mô hình chạy tại chỗ. Bộ câu hỏi và lệnh đo ở [`tests/do-tim`](../tests/do-tim/README.md).
+Đo ngày 22/12/2026 trên bản v0.1.10, kho 27.568 văn bản, máy thử 4 nhân. Máy tìm gọi dịch vụ nhúng và dịch vụ đọc kỹ qua cổng AI có token, như trên máy chủ. Bộ câu hỏi và lệnh đo ở [`tests/do-tim`](../tests/do-tim/README.md).
 
 | Phép đo | Kết quả |
 |---|---|
-| Văn bản đúng trong 3 kết quả đầu, có tìm theo nghĩa | 95/115 câu |
-| Văn bản đúng trong 3 kết quả đầu, tắt tìm theo nghĩa (`LUAT_NGHIA=0`) | 77/115 câu |
-| Câu không dấu: điều đúng trong 3 điều đầu, có bảng thêm dấu | 56/111 câu |
-| Câu không dấu: điều đúng trong 3 điều đầu, chưa có bảng thêm dấu | 6/111 câu |
-| Khối "AI chọn" có điều đúng, mô hình nhỏ | 73/115 câu, trung vị 1,3 giây mỗi câu |
+| Văn bản đúng trong 3 kết quả đầu, có tìm theo nghĩa | 99/115 câu |
+| Văn bản đúng trong 3 kết quả đầu, tắt tìm theo nghĩa (`LUAT_NGHIA=0`) | 80/115 câu |
+| Điều đúng trong 3 điều đầu của trang kết quả | 63/115 câu |
+| Câu không dấu: văn bản đúng trong 3 kết quả đầu | 91/111 câu |
+| Câu không dấu: điều đúng trong 3 điều đầu, có bảng thêm dấu | 58/111 câu |
+| Câu không dấu: điều đúng trong 3 điều đầu, chưa có bảng thêm dấu | 7/111 câu |
+| Khối "AI chọn" có điều đúng, mô hình lớn | 87/115 câu, đứng đầu ở 74 câu |
+| Khối "AI chọn", hỏi bằng tiếng Anh | 18/30 câu |
+| Khối "AI chọn", hỏi bằng tiếng Nhật | 16/30 câu |
+| Thời gian một lượt tìm | trung vị 215 ms, p95 390 ms |
+| Thời gian khối "AI chọn", mô hình lớn 4 luồng | trung vị 3,3 giây, p95 7,7 giây |
 
-Với mô hình lớn, khối "AI chọn" có điều đúng ở 87/115 câu; hỏi bằng tiếng Anh thì 18/30 câu, tiếng Nhật 17/30 câu. Thông số trộn được chọn trên chính 115 câu này nên với câu mới mức tăng có thể thấp hơn. Các số này lấy từ [PR 40](https://github.com/mquan1192/luat-Vietnam/pull/40).
+Thông số trộn được chọn trên chính 115 câu này nên với câu mới kết quả có thể thấp hơn. Với mô hình nhỏ, khối "AI chọn" có điều đúng ở 73/115 câu (đo trên kho 21.924 văn bản).
 
-Số đo 40 người dùng cùng lúc lấy từ [PR 27](https://github.com/mquan1192/luat-Vietnam/pull/27), đo cùng ngày với `LUAT_THREADS=2`: mở văn bản trung vị 1.793 ms trước khi có hàng chờ và 6 ms sau đó; khối AI (mô hình nhỏ) chờ trung vị 34 giây. Với mô hình lớn, PR 40 đo 40 người hỏi liên tục: mở văn bản trung vị 7 ms, AI trung vị 28 giây.
+Số đo 40 người dùng cùng lúc lấy từ [PR 27](https://github.com/mquan1192/luat-Vietnam/pull/27), đo cùng ngày với `LUAT_THREADS=2`: mở văn bản trung vị 1.793 ms trước khi có hàng chờ và 6 ms sau đó; khối AI (mô hình nhỏ) chờ trung vị 34 giây. Với mô hình lớn, [PR 40](https://github.com/mquan1192/luat-Vietnam/pull/40) đo 40 người hỏi liên tục: mở văn bản trung vị 7 ms, AI trung vị 28 giây.
 
-## Việc phải làm trước khi phát hành bản sau
+Máy vừa đổi dữ liệu thì dựng lại chỉ mục trước khi mở cổng (khoảng 2 phút rưỡi trên máy thử), rồi dựng bảng thêm dấu ở nền thêm khoảng 4 phút; trong lúc đó câu gõ không dấu cho kết quả kém hơn.
 
-- Chạy workflow `cap-nhat` đợt `tuan` để gói `du-lieu` có văn bản mới từ bản sao vbpl.vn.
-- Tính lại kho vectơ rồi ghim hai file dữ liệu mới trong [`deploy/goi-nen.txt`](../deploy/goi-nen.txt); file này còn ghim gói và kho vectơ của v0.1.8.
-- Đưa gói mô hình đọc kỹ `luat-doc-ky.tar` lên R2 và ghim trong `deploy/goi-nen.txt`; cài dịch vụ bằng `deploy/cai-doc-ky.sh`.
-- Chạy lại `deploy/tai-mo-hinh.sh` trên máy chủ để có mô hình của khối "AI chọn".
+## Việc còn lại
+
+- Đo khối "AI chọn" trên máy chủ thật.
+- 77 văn bản hợp nhất chưa tìm được văn bản gốc nên giữ tình trạng cũ; vài điều ước nhận dạng chữ còn kém (HB1042 gần như trống).

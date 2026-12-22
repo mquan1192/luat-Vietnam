@@ -46,7 +46,7 @@ def mot_(b,x):
     m=re.search(r'data-diem="([^"]*)"',s); hang=None
     for k,li in enumerate(re.findall(r'<li>(.*?)</li>',s,re.S)):
         h=re.sub('<[^>]+>','',re.search(r'<h3>(.*?)</h3>',li,re.S).group(1)); h=gap(re.sub(r'^Điều [^.]*\.\s*','',h))
-        v=html.unescape(re.sub('<[^>]+>',' ',re.search(r'aichon-vb num">(.*?)</p>',li,re.S).group(1)))
+        v=html.unescape(re.sub('<[^>]+>',' ',re.search(r'aichon-vb num"[^>]*>(.*?)</p>',li,re.S).group(1)))
         ok=bool({w.rstrip(':') for w in v.split()}&exp)
         if hang is None and any(h.startswith(y) and (ok or len(y.split())>=5) for y in nhan.get(q,[])): hang=k+1
     return f,q,exp=={'-'},hang,float(m.group(1)) if m else None,t

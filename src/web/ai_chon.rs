@@ -331,12 +331,14 @@ impl AiChon {
     ) -> Result<KetQua> {
         let trang = ung_vien(r);
         let mut kho = Kho::new();
+        // Lượt tìm gần nghĩa tự viết đủ chữ viết tắt; hai mô hình chấm nhận câu đã viết đủ.
+        let hoi = super::tu_dien::dien_viet_tat(q);
         let cach = match &self.ky {
             Some(_) if self.nhanh.is_some() && self.hang.so_cho() > DONG => Cach::DuPhong,
             Some(cham) => {
                 let ngoai = r.tieng.is_some();
                 let gan = search.dieu_gan(q, fl, if ngoai { SO_XA } else { SO_GAN });
-                match chon_ky(cham, data_root, q, trang.clone(), gan, ngoai, &mut kho) {
+                match chon_ky(cham, data_root, &hoi, trang.clone(), gan, ngoai, &mut kho) {
                     Ok(kq) => return Ok(kq),
                     Err(e) if self.nhanh.is_none() => return Err(e),
                     Err(e) => eprintln!("AI chọn: mô hình lớn lỗi, dùng mô hình nhỏ ({e:#})."),
@@ -349,7 +351,7 @@ impl AiChon {
             .nhanh
             .as_ref()
             .ok_or_else(|| anyhow::anyhow!("không có mô hình nhỏ"))?;
-        chon_nhanh(cham, data_root, q, trang, cach, &mut kho)
+        chon_nhanh(cham, data_root, &hoi, trang, cach, &mut kho)
     }
 }
 

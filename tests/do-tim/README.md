@@ -14,4 +14,4 @@ python3 -I do_ai.py http://127.0.0.1:8080 nhan-dieu.tsv a.tsv b.tsv c.tsv d.tsv
 - `khong-dau/`: các câu trên bỏ hết dấu.
 - `do_tim.py` chấm trang `/tim` ở cấp văn bản và cấp điều; `do_ai.py` chấm 3 điều của khối "AI chọn".
 
-Số đo ngày 22/12/2026 (kho 20.105 văn bản, 115 câu có đáp án): khối "AI chọn" có điều đúng ở 72 câu, đứng đầu ở 60 câu; mỗi lượt khoảng 1 giây với 2 luồng.
+Số đo của từng bản nằm ở [`docs/TRANG_THAI.md`](../../docs/TRANG_THAI.md). Máy vừa dựng chỉ mục thì chờ log ghi "Bảng thêm dấu" (khoảng 4 phút) rồi hãy đo, nếu không các câu không dấu sẽ thấp.

@@ -137,5 +137,29 @@ for ten in "${TEN[@]}"; do
     echo "Không có nguồn cho $ten; bản $TAG không kèm file này." >&2
   fi
 done
+
+# Máy nhà kéo gói mỗi ngày từ bản phát hành "du-lieu" (deploy/luat-keo-du-lieu.sh). Gói ghim của bản
+# này mới hơn thì chép sang đó, nếu không lượt kéo đầu tiên sau khi cài sẽ đưa máy về gói cũ. Bản
+# "du-lieu" đã được cập nhật sau khi <tag> phát hành (chạy lại job của một bản cũ) thì để nguyên.
+dong_bo_du_lieu() {
+  local ten=luat-du-lieu-goi.tar.gz ma phat_hanh cap_nhat
+  ma="$(ke "$ten")"
+  [ -n "$ma" ] && [ "$(ma_tren "$TAG" "$ten")" = "$ma" ] || return 0
+  [ "$(ma_tren du-lieu "$ten")" != "$ma" ] || return 0
+  cap_nhat="$(gh release view du-lieu --json assets --jq ".assets[] | select(.name == \"$ten\") | .updatedAt" 2>/dev/null)" || return 0
+  phat_hanh="$(gh release view "$TAG" --json publishedAt --jq .publishedAt)"
+  if [[ -n "$cap_nhat" && ! "$cap_nhat" < "$phat_hanh" ]]; then
+    echo "Bản du-lieu có gói mới hơn bản $TAG, để nguyên."
+    return 0
+  fi
+  gh release download "$TAG" -p "$ten" -D "$TMP" --clobber
+  dung_ma "$ten" "$ma" || { echo "File $ten ở bản $TAG sai SHA-256." >&2; return 1; }
+  (cd "$TMP" && sha256sum "$ten" > "$ten.sha256")
+  gh release upload du-lieu "$TMP/$ten" "$TMP/$ten.sha256" --clobber
+  echo "Đã chép $ten của bản $TAG sang bản du-lieu"
+  rm -f "$TMP/$ten" "$TMP/$ten.sha256"
+}
+[ -z "$GHIM" ] || dong_bo_du_lieu
+
 # Có khóa R2 mà vẫn thiếu file ghim: coi là lỗi, để job lấy từ R2 đỏ thay vì im lặng.
 if [ -n "$THIEU" ] && co_khoa_r2; then exit 1; fi
