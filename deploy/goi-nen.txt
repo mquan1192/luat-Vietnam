@@ -7,10 +7,10 @@
 #   <tên file> <mã>    SHA-256 của file
 # deploy/phat-hanh-du-lieu.sh đọc file này. Với tag khác dòng "ban", nó chép file từ bản phát hành
 # "du-lieu" hoặc bản phát hành trước.
-ban v0.1.10
-# v0.1.10: gói, kho vectơ mới và mô hình đọc kỹ cho máy AI (deploy/cai-doc-ky.sh). Bản phát hành đã kèm
+ban v0.1.11
+# v0.1.11: gói, kho vectơ mới và mô hình đọc kỹ cho máy AI (deploy/cai-doc-ky.sh). Bản phát hành đã kèm
 # sẵn file đúng mã thì job du-lieu-r2 không cần tới R2.
-r2 qlaw/v0.1.10
-luat-du-lieu-goi.tar.gz 99b450effa91b033ef92782fca01cb5f74822a31d007a2483f38e1d8098fad27
-luat-kho-vecto.tar 757e92cd5ed5e8f1df200fa3cd009afbcdd4d1f09ea8f0d70591eaaaf4d72745
+r2 qlaw/v0.1.11
+luat-du-lieu-goi.tar.gz 5f663fefedf69bd2fc99a49a9176482144e5b805c888455aaa0ce93f389a6ee4
+luat-kho-vecto.tar 1bde568cd17b851040eed81a4009a7a6aaf4392a000664aacee7c91d3e000262
 luat-doc-ky.tar 5640a8c5fd5a7a8d778930b3defd015cb11b635e8115860a0fceaabfb00165ce

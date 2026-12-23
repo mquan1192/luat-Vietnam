@@ -9,6 +9,7 @@ Trang viết tay, ghi điều mã nguồn không tự nói ra. Sửa qua PR; `lu
 
 ## Quyết định (mới nhất ở trên)
 
+- 2026-12-23 · User (chat, 2026-12-23) · Merge toàn bộ PR của đợt, chốt bản v0.1.11, dự tính deploy trong ngày → `topics/phat-hanh-va-deploy.md`
 - 2026-12-23 · User (chat, 2026-12-23) · Mọi thẻ trả lời nhanh có câu lưu ý ở đầu: do AI tổng hợp, phải kiểm lại bằng điều luật được dẫn.
 - 2026-12-23 · User (chat, 2026-12-23) · Soạn đủ 50 thẻ trả lời mới, duyệt theo 5 lô; thẻ chưa duyệt để `ban-nhap`, không hiện công khai → `topics/ke-hoach-dot-2026-12-23.md`
 - 2026-12-23 · User (chat, 2026-12-23) · Đợt mới gom vào một bản phát hành, hỏi trước khi deploy → `topics/ke-hoach-dot-2026-12-23.md`
@@ -26,7 +27,7 @@ Trang viết tay, ghi điều mã nguồn không tự nói ra. Sửa qua PR; `lu
 
 ## Điểm còn mở
 
-- **OPEN-004** · Trạng thái: mở · Ảnh hưởng: bản phát hành · Nguồn: `docs/TRANG_THAI.md` · Phần sửa theo audit (PR 59) và công cụ Rust (PR 60) đã vào main, chưa phát hành, chưa deploy.
+- **OPEN-004** · Trạng thái: mở · Ảnh hưởng: bản phát hành · Nguồn: `docs/TRANG_THAI.md` · v0.1.11 gom PR 59 đến 68, chưa deploy.
 - **OPEN-005** · Trạng thái: mở · Ảnh hưởng: dữ liệu · Nguồn: `docs/TRANG_THAI.md` · 77 văn bản hợp nhất chưa tìm được văn bản gốc; vài điều ước nhận dạng chữ còn kém.
 - **OPEN-006** · Trạng thái: mở · Ảnh hưởng: khối "AI chọn" · Nguồn: `docs/TRANG_THAI.md` · Chưa đo trên máy chủ thật.
 - **OPEN-007** · Trạng thái: mở · Ảnh hưởng: lượt thu đêm · Nguồn: User (chat, 2026-12-23), `.github/workflows/cap-nhat.yml` · Lượt theo lịch ngày 22/12/2026 (UTC) hỏng do phiên bản Python; đã sửa ở PR 60 và chạy thử đạt, chờ lượt theo lịch kế tiếp xác nhận.

@@ -9,7 +9,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Công điện](#cong-dien) | 3 |
 | [Hiến pháp](#hien-phap) | 2 |
 | [Hướng dẫn](#huong-dan) | 1 |
-| [Luật](#luat) | 618 |
+| [Luật](#luat) | 619 |
 | [Lệnh](#lenh) | 1 |
 | [Nghị quyết](#nghi-quyet) | 2789 |
 | [Nghị quyết liên tịch](#nghi-quyet-lien-tich) | 29 |
@@ -1100,6 +1100,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [32/2026/QH16](luat/32-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật Văn bản quy phạm pháp luật |
 | [34/2026/QH16](luat/34-2026-qh16.md) | 20/11/2026 | 31/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Đầu tư |
 | [35/2026/QH16](luat/35-2026-qh16.md) | 20/11/2026 | 01/03/2027 | QUỐC HỘI | Luật Tổ chức cơ quan điều tra hình sự |
+| [36/2026/QH16](luat/36-2026-qh16.md) | 20/11/2026 | 01/03/2027 | QUỐC HỘI | Bộ luật Hình sự |
 | [37/2026/QH16](luat/37-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật Thỏa thuận quốc tế |
 | [39/2026/QH16](luat/39-2026-qh16.md) | 20/11/2026 | 01/07/2027 | Quốc hội | Luật An ninh dữ liệu |
 | [40/2026/QH16](luat/40-2026-qh16.md) | 20/11/2026 | 01/01/2028 | Quốc hội | Luật Xử lý vi phạm hành chính |
@@ -4560,7 +4561,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [422/2026/NĐ-CP](nghi-dinh/422-2026-nd-cp.md) | 26/11/2026 | 01/12/2026 | CHÍNH PHỦ | Quy định cơ chế, chính sách phát triển thành phố Đồng Nai |
 | [423/2026/NĐ-CP](nghi-dinh/423-2026-nd-cp.md) | 26/11/2026 | 12/01/2027 | CHÍNH PHỦ | Quy định chính sách ưu tiên tuyển sinh, hỗ trợ học tập đối với người học thuộc các dân tộc thiểu số rất ít người |
 | [419/2026/NĐ-CP](nghi-dinh/419-2026-nd-cp.md) | 23/11/2026 | 15/01/2027 | CHÍNH PHỦ | Quy định xử phạt vi phạm hành chính trong lĩnh vực khoáng sản |
-| [420/2026/NĐ-CP](nghi-dinh/420-2026-nd-cp.md) | 23/11/2026 | 10/01/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 61/2023/NĐ-CP ngày 16 tháng 8 năm 2023 của Chính phủ về xây dựng và thực hiện hương ước, quy ước của cộng đồng dân cư |
+| [420/2026/NĐ-CP](nghi-dinh/420-2026-nd-cp.md) | 23/11/2026 | 10/01/2027 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 61/2023/NĐ-CP ngày 16 tháng 8 năm 2023 của Chính phủ về xây dựng và thực hiện hương ước, quy ước của cộng đồng dân cư |
 | [417/2026/NĐ-CP](nghi-dinh/417-2026-nd-cp.md) | 20/11/2026 | 01/03/2027 | CHÍNH PHỦ | Quy định về quản lý hải quan đối với hàng hóa xuất khẩu, nhập khẩu qua nền tảng thương mại điện tử |
 | [418/2026/NĐ-CP](nghi-dinh/418-2026-nd-cp.md) | 20/11/2026 | 05/01/2027 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 143/2024/NĐ-CP ngày 01 tháng 11 năm 2024 của Chính phủ quy định về bảo hiểm tai nạn lao động theo hình thức tự nguyện đối với người lao động làm việc không theo hợp đồng lao động |
 | [415/2026/NĐ-CP](nghi-dinh/415-2026-nd-cp.md) | 19/11/2026 | 05/01/2027 | CHÍNH PHỦ | Quy định xử phạt vi phạm hành chính trong lĩnh vực khoa học và công nghệ |
@@ -4885,7 +4886,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [83/2026/NĐ-CP](nghi-dinh/83-2026-nd-cp.md) | 23/03/2026 | 23/03/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 06/2022/NĐ-CP ngày 07 tháng 01 năm 2022 của Chính phủ quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn, được sửa đổi, bổ sung bởi Nghị định số 119/2025/NĐ-CP ngày 09 tháng 6 năm 2025 của Chính phủ |
 | [82/2026/NĐ-CP](nghi-dinh/82-2026-nd-cp.md) | 20/03/2026 | 04/05/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều Nghị định số 162/2013/NĐ-CP ngày 12 tháng 11 năm 2013 của Chính phủ quy định xử phạt vi phạm hành chính trên các vùng biển, đảo và thềm lục địa của nước Cộng hòa xã hội chủ nghĩa Việt Nam đã được sửa đổi, bổ sung bởi Nghị định số 23/2017/NĐ-CP và Nghị định số 37/2022/NĐ-CP |
 | [80/2026/NĐ-CP](nghi-dinh/80-2026-nd-cp.md) | 19/03/2026 | 15/05/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 142/2017/NĐ-CP ngày 11 tháng 12 năm 2017 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực hàng hải được sửa đổi, bổ sung theo Nghị định số 123/2021/NĐ-CP ngày 28 tháng 12 năm 2021 của Chính phủ và Nghị định số 139/2021/NĐ-CP ngày 31 tháng 12 năm 2021 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường thủy nội địa |
-| [81/2026/NĐ-CP](nghi-dinh/81-2026-nd-cp.md) | 19/03/2026 | 15/05/2025 | CHÍNH PHỦ | Quy định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường sắt |
+| [81/2026/NĐ-CP](nghi-dinh/81-2026-nd-cp.md) | 19/03/2026 | 15/05/2026 | CHÍNH PHỦ | Quy định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường sắt |
 | [79/2026/NĐ-CP](nghi-dinh/79-2026-nd-cp.md) | 18/03/2026 | 02/05/2026 | CHÍNH PHỦ | Quy định xử phạt vi phạm hành chính trong lĩnh vực quản lý, bảo vệ biên giới quốc gia |
 | [77/2026/NĐ-CP](nghi-dinh/77-2026-nd-cp.md) | 17/03/2026 | 17/03/2026 | CHÍNH PHỦ | Quy định về tổ chức và hoạt động của Quỹ Đổi mới công nghệ quốc gia |
 | [78/2026/NĐ-CP](nghi-dinh/78-2026-nd-cp.md) | 17/03/2026 | 01/05/2026 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 174/2024/NĐ-CP ngày 30 tháng 12 năm 2024 của Chính phủ quy định về xử phạt vi phạm hành chính trong lĩnh vực kinh doanh bảo hiểm |
@@ -5075,7 +5076,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [261/2025/NĐ-CP](nghi-dinh/261-2025-nd-cp.md) | 10/10/2025 | 10/10/2025 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 100/2024/NĐ-CP ngày 26 tháng 7 năm 2024 của Chính phủ quy định chi tiết một số điều. |
 | [258/2025/NĐ-CP](nghi-dinh/258-2025-nd-cp.md) | 09/10/2025 | 09/10/2025 | CHÍNH PHỦ | về quản lý công viên, cây xanh, mặt nước. |
 | [257/2025/NĐ-CP](nghi-dinh/257-2025-nd-cp.md) | 08/10/2025 | 08/10/2025 | CHÍNH PHỦ | quy định chi tiết về việc thực hiện dự án áp dụng loại hợp đồng Xây dựng - Chuyển giao. |
-| [255/2025/NĐ-CP](nghi-dinh/255-2025-nd-cp.md) | 29/09/2025 | 15/11/2021 | CHÍNH PHỦ | xác định các dân tộc còn gặp nhiều khó khăn, có khó khăn đặc thù giai đoạn 2026 - 2030. |
+| [255/2025/NĐ-CP](nghi-dinh/255-2025-nd-cp.md) | 29/09/2025 | 15/11/2025 | CHÍNH PHỦ | xác định các dân tộc còn gặp nhiều khó khăn, có khó khăn đặc thù giai đoạn 2026 - 2030. |
 | [253/2025/NĐ-CP](nghi-dinh/253-2025-nd-cp.md) | 26/09/2025 | 26/09/2025 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 45/2021/NĐ-CP ngày 31 tháng 3 năm 2021 của Chính phủ về thành lập, tổ chức và hoạt động của Quỹ hỗ trợ phát triển hợp tác xã. |
 | [254/2025/NĐ-CP](nghi-dinh/254-2025-nd-cp.md) | 26/09/2025 | 26/09/2025 | CHÍNH PHỦ | quy định về quản lý, thanh toán, quyết toán dự án sử dụng vốn đầu tư công. |
 | [251/2025/NĐ-CP](nghi-dinh/251-2025-nd-cp.md) | 23/09/2025 | 23/09/2025 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 172/2025/NĐ-CP ngày 30 tháng 6 năm 2025 của Chính phủ quy định về xử lý kỷ luật cán bộ, công chức. |
@@ -5140,7 +5141,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [181/2025/NĐ-CP](nghi-dinh/181-2025-nd-cp.md) | 01/07/2025 | 01/07/2025 | CHÍNH PHỦ | quy định chi tiết thi hành một số điều của Luật Thuế giá trị gia tăng. |
 | [182/2025/NĐ-CP](nghi-dinh/182-2025-nd-cp.md) | 01/07/2025 | 01/07/2025 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 134/2016/NĐ-CP ngày 01 tháng 9 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Thuế xuất khẩu, thuế nhập khẩu đã được sửa đổi, bổ sung theo Nghị định số 18/2021/NĐ-CP ngày 11 tháng 3 năm 2021 của Chính phủ. |
 | [183/2025/NĐ-CP](nghi-dinh/183-2025-nd-cp.md) | 01/07/2025 | 15/08/2025 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 156/2018/NĐ-CP ngày 16 tháng 11 năm 2018 của Chính phủ quy định chi tiết thi hành một số điều của Luật Lâm nghiệp. |
-| [184/2025/NĐ-CP](nghi-dinh/184-2025-nd-cp.md) | 01/07/2025 | 01/07/2015 | CHÍNH PHỦ | quy định phân định thẩm quyền khi tổ chức chính quyền địa phương 02 cấp và sửa đổi, bổ sung một số điều của các Nghị định của Chính phủ trong lĩnh vực an ninh, trật tự. |
+| [184/2025/NĐ-CP](nghi-dinh/184-2025-nd-cp.md) | 01/07/2025 | 01/07/2025 | CHÍNH PHỦ | quy định phân định thẩm quyền khi tổ chức chính quyền địa phương 02 cấp và sửa đổi, bổ sung một số điều của các Nghị định của Chính phủ trong lĩnh vực an ninh, trật tự. |
 | [186/2025/NĐ-CP](nghi-dinh/186-2025-nd-cp.md) | 01/07/2025 | 01/07/2025 | CHÍNH PHỦ | quy định chi tiết một số điều của Luật Quản lý, sử dụng tài sản công. |
 | [187/2025/NĐ-CP](nghi-dinh/187-2025-nd-cp.md) | 01/07/2025 | 01/07/2025 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 78/2025/NĐ-CP ngày 01 tháng 4 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Ban hành văn bản quy phạm pháp luật và Nghị định số 79/2025/NĐ-CP ngày 01 tháng 4 năm 2025 của Chính phủ về kiểm tra, rà soát, hệ thống hóa và xử lý văn bản quy phạm pháp luật. |
 | [188/2025/NĐ-CP](nghi-dinh/188-2025-nd-cp.md) | 01/07/2025 | 15/08/2025 | CHÍNH PHỦ | quy định chi tiết và hướng dẫn thi hành một số điều của Luật Bảo hiểm y tế. |
@@ -5165,7 +5166,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [161/2025/NĐ-CP](nghi-dinh/161-2025-nd-cp.md) | 29/06/2025 | 29/06/2025 | CHÍNH PHỦ | quy định chi tiết một số điều và biện pháp thi hành Pháp lệnh Quản lý, bảo vệ Khu Di tích Lăng Chủ tịch Hồ Chí Minh. |
 | [162/2025/NĐ-CP](nghi-dinh/162-2025-nd-cp.md) | 29/06/2025 | 01/07/2025 | CHÍNH PHỦ | quy định chi tiết một số điều và biện pháp thi hành Luật Phòng, chống mua bán người. |
 | [163/2025/NĐ-CP](nghi-dinh/163-2025-nd-cp.md) | 29/06/2025 | 01/07/2025 | CHÍNH PHỦ | quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Dược. |
-| [164/2025/NĐ-CP](nghi-dinh/164-2025-nd-cp.md) | 29/06/2025 | 07/01/2025 | CHÍNH PHỦ | quy định về giao dịch điện tử trong lĩnh vực bảo hiểm xã hội và Cơ sở dữ liệu quốc gia về bảo hiểm. |
+| [164/2025/NĐ-CP](nghi-dinh/164-2025-nd-cp.md) | 29/06/2025 | 01/07/2025 | CHÍNH PHỦ | quy định về giao dịch điện tử trong lĩnh vực bảo hiểm xã hội và Cơ sở dữ liệu quốc gia về bảo hiểm. |
 | [157/2025/NĐ-CP](nghi-dinh/157-2025-nd-cp.md) | 25/06/2025 | 01/07/2025 | CHÍNH PHỦ | quy định chi tiết và biện pháp thi hành một số điều của Luật Bảo hiểm xã hội về bảo hiểm xã hội bắt buộc đối với quân nhân, công an nhân dân, dân quân thường trực và người làm công tác cơ yếu hưởng lương như đối với quân nhân. |
 | [158/2025/NĐ-CP](nghi-dinh/158-2025-nd-cp.md) | 25/06/2025 | 01/07/2025 | CHÍNH PHỦ | quy định chi tiết và hướng dẫn thi hành một số điều của Luật Bảo hiểm xã hội về bảo hiểm xã hội bắt buộc. |
 | [159/2025/NĐ-CP](nghi-dinh/159-2025-nd-cp.md) | 25/06/2025 | 01/07/2025 | CHÍNH PHỦ | quy định chi tiết và hướng dẫn thi hành một số điều của Luật Bảo hiểm xã hội về bảo hiểm xã hội tự nguyện. |
@@ -5173,8 +5174,8 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [156/2025/NĐ-CP](nghi-dinh/156-2025-nd-cp.md) | 16/06/2025 | 01/07/2025 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 55/2015/NĐ-CP ngày 09 tháng 6 năm 2015 của Chính phủ về chính sách tín dụng phục vụ phát triển nông nghiệp, nông thôn đã được sửa đổi, bổ sung một số điều theo Nghị định số 116/2018/NĐ-CP ngày 07 tháng 9 năm 2018 của Chính phủ. |
 | [153/2025/NĐ-CP](nghi-dinh/153-2025-nd-cp.md) | 15/06/2025 | 01/07/2025 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 72/2023/NĐ-CP ngày 26 tháng 9 năm 2023 của Chính phủ quy định tiêu chuẩn, định mức sử dụng xe ô tô. |
 | [154/2025/NĐ-CP](nghi-dinh/154-2025-nd-cp.md) | 15/06/2025 | 16/06/2025 | CHÍNH PHỦ | quy định về tinh giản biên chế. |
-| [152/2025/NĐ-CP](nghi-dinh/152-2025-nd-cp.md) | 14/06/2025 | 07/01/2025 | CHÍNH PHỦ | quy định về phân cấp, phân quyền trong lĩnh vực thi đua, khen thưởng; quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thi đua, khen thưởng. |
-| [131/2025/NĐ-CP](nghi-dinh/131-2025-nd-cp.md) | 12/06/2025 | 07/01/2025 | CHÍNH PHỦ | quy định phân định thẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực quản lý nhà nước của Bộ Nông nghiệp và Môi trường. |
+| [152/2025/NĐ-CP](nghi-dinh/152-2025-nd-cp.md) | 14/06/2025 | 01/07/2025 | CHÍNH PHỦ | quy định về phân cấp, phân quyền trong lĩnh vực thi đua, khen thưởng; quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thi đua, khen thưởng. |
+| [131/2025/NĐ-CP](nghi-dinh/131-2025-nd-cp.md) | 12/06/2025 | 01/07/2025 | CHÍNH PHỦ | quy định phân định thẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực quản lý nhà nước của Bộ Nông nghiệp và Môi trường. |
 | [132/2025/NĐ-CP](nghi-dinh/132-2025-nd-cp.md) | 12/06/2025 | 01/07/2025 | CHÍNH PHỦ | quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực quản lý nhà nước của Bộ Khoa học và Công nghệ. |
 | [133/2025/NĐ-CP](nghi-dinh/133-2025-nd-cp.md) | 12/06/2025 | 01/07/2025 | CHÍNH PHỦ | quy định về phân quyền, phân cấp trong lĩnh vực quản lý nhà nước của Bộ Khoa học và Công nghệ. |
 | [134/2025/NĐ-CP](nghi-dinh/134-2025-nd-cp.md) | 12/06/2025 | 01/07/2025 | CHÍNH PHỦ | quy định về phân quyền, phân cấp trong lĩnh vực đối ngoại. |
@@ -5736,7 +5737,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [128/2021/NĐ-CP](nghi-dinh/128-2021-nd-cp.md) | 30/12/2021 | 01/01/2022 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 156/2020/NĐ-CP ngày 31 tháng 12 năm 2020 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực chứng khoán và thị trường chứng khoán. |
 | [129/2021/NĐ-CP](nghi-dinh/129-2021-nd-cp.md) | 30/12/2021 | 01/01/2022 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của các Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực du lịch; thể thao; quyền tác giả, quyền liên quan; văn hóa và quảng cáo. |
 | [130/2021/NĐ-CP](nghi-dinh/130-2021-nd-cp.md) | 30/12/2021 | 01/01/2022 | CHÍNH PHỦ | quy định xử phạt vi phạm hành chính trong lĩnh vực bảo trợ, trợ giúp xã hội và trẻ em. |
-| [131/2021/NĐ-CP](nghi-dinh/131-2021-nd-cp.md) | 30/12/2021 | 01/01/1945 | CHÍNH PHỦ | quy định chi tiết và biện pháp thi hành Pháp lệnh Ưu đãi người có công với cách mạng. |
+| [131/2021/NĐ-CP](nghi-dinh/131-2021-nd-cp.md) | 30/12/2021 | 15/02/2022 | CHÍNH PHỦ | quy định chi tiết và biện pháp thi hành Pháp lệnh Ưu đãi người có công với cách mạng. |
 | [134/2021/NĐ-CP](nghi-dinh/134-2021-nd-cp.md) | 30/12/2021 | 15/02/2022 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 59/2019/NĐ-CP ngày 01 tháng 7 năm 2019 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Phòng, chống tham nhũng. |
 | [122/2021/NĐ-CP](nghi-dinh/122-2021-nd-cp.md) | 28/12/2021 | 01/01/2022 | CHÍNH PHỦ | quy định về xử phạt vi phạm hành chính trong lĩnh vực kế hoạch và đầu tư. |
 | [123/2021/NĐ-CP](nghi-dinh/123-2021-nd-cp.md) | 28/12/2021 | 01/01/2022 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của các Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực hàng hải; giao thông đường bộ, đường sắt; hàng không dân dụng. |
@@ -5783,7 +5784,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [84/2021/NĐ-CP](nghi-dinh/84-2021-nd-cp.md) | 22/09/2021 | 30/11/2021 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 06/2019/NĐ-CP ngày 22 tháng 01 năm 2019 của Chính phủ về quản lý thực vật rừng, động vật rừng nguy cấp, quý, hiếm và thực thi Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp. |
 | [83/2021/NĐ-CP](nghi-dinh/83-2021-nd-cp.md) | 13/09/2021 | 13/09/2021 | CHÍNH PHỦ | biểu thuế nhập khẩu ưu đãi đặc biệt của Việt Nam để thực hiện Bản Thỏa thuận thúc đẩy thương mại song phương giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Campuchia giai đoạn 2021 - 2022 |
 | [82/2021/NĐ-CP](nghi-dinh/82-2021-nd-cp.md) | 06/09/2021 | 06/09/2021 | CHÍNH PHỦ | về kéo dài thời gian thực hiện và sửa đổi, bổ sung một số điều của Nghị định số 121/2016/NĐ-CP ngày 24 tháng 8 năm 2016 đã được sửa đổi, bổ sung tại Nghị định số 74/2020/NĐ-CP ngày 01 tháng 7 năm 2020 của Chính phủ về thực hiện thí điểm quản lý lao động, tiền lương đối với Tập đoàn Công nghiệp -Viễn thông Quân đội |
-| [81/2021/NĐ-CP](nghi-dinh/81-2021-nd-cp.md) | 27/08/2021 | 02/10/2015 | CHÍNH PHỦ | quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo |
+| [81/2021/NĐ-CP](nghi-dinh/81-2021-nd-cp.md) | 27/08/2021 | 15/10/2021 | CHÍNH PHỦ | quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo |
 | [80/2021/NĐ-CP](nghi-dinh/80-2021-nd-cp.md) | 26/08/2021 | 15/10/2021 | CHÍNH PHỦ | quy định chi tiết và hướng dẫn thi hành một số điều của Luật Hỗ trợ doanh nghiệp nhỏ và vừa |
 | [79/2021/NĐ-CP](nghi-dinh/79-2021-nd-cp.md) | 16/08/2021 | 01/10/2021 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 97/2018/NĐ-CP ngày 30 tháng 6 năm 2018 về cho vay lại vốn vay ODA, vay ưu đãi nước ngoài của Chính phủ. |
 | [77/2021/NĐ-CP](nghi-dinh/77-2021-nd-cp.md) | 01/08/2021 | 01/07/2020 | CHÍNH PHỦ | quy định chế độ phụ cấp thâm niên nhà giáo |
@@ -6027,7 +6028,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [94/2019/NĐ-CP](nghi-dinh/94-2019-nd-cp.md) | 13/12/2019 | 01/02/2020 | CHÍNH PHỦ | quy định chi tiết một số điều của Luật Trồng trọt về giống cây trồng và canh tác. |
 | [93/2019/NĐ-CP](nghi-dinh/93-2019-nd-cp.md) | 25/11/2019 | 15/01/2020 | CHÍNH PHỦ | về tổ chức, hoạt động của quỹ xã hội, quỹ từ thiện. |
 | [92/2019/NĐ-CP](nghi-dinh/92-2019-nd-cp.md) | 20/11/2019 | 06/01/2020 | CHÍNH PHỦ | biểu thuế nhập khẩu ưu đãi đặc biệt để thực hiện Bản Thỏa thuận thúc đẩy thương mại song phương giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Campuchia giai đoạn 2019 - 2020. |
-| [91/2019/NĐ-CP](nghi-dinh/91-2019-nd-cp.md) | 19/11/2019 | 01/07/2014 | CHÍNH PHỦ | về xử phạt vi phạm hành chính trong lĩnh vực đất đai. |
+| [91/2019/NĐ-CP](nghi-dinh/91-2019-nd-cp.md) | 19/11/2019 | 05/01/2020 | CHÍNH PHỦ | về xử phạt vi phạm hành chính trong lĩnh vực đất đai. |
 | [89/2019/NĐ-CP](nghi-dinh/89-2019-nd-cp.md) | 15/11/2019 | 01/01/2020 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 92/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định về các ngành, nghề kinh doanh có điều kiện trong lĩnh vực hàng không dân dụng và Nghị định số 30/2013/NĐ-CP ngày 08 tháng 4 năm 2013 của Chính phủ về kinh doanh vận chuyển hàng không và hoạt động hàng không chung. |
 | [90/2019/NĐ-CP](nghi-dinh/90-2019-nd-cp.md) | 15/11/2019 | 01/01/2020 | CHÍNH PHỦ | quy định mức lương tối thiểu vùng đối với người lao động làm việc theo hợp đồng lao động. |
 | [84/2019/NĐ-CP](nghi-dinh/84-2019-nd-cp.md) | 14/11/2019 | 01/01/2020 | CHÍNH PHỦ | quy định về quản lý phân bón. |

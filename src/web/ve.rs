@@ -16,20 +16,20 @@ pub const DUONG: &str = "/ve-qlaw";
 
 /// Ngày đo và bản được đo. Đổi bảng trong docs/TRANG_THAI.md thì đổi các hằng số này; test
 /// `ve_qlaw_khop_so_do` báo khi hai nơi lệch nhau.
-pub const NGAY_DO: &str = "22/12/2026";
-pub const BAN_DO: &str = "0.1.10";
+pub const NGAY_DO: &str = "23/12/2026";
+pub const BAN_DO: &str = "0.1.11";
 /// Số câu của bộ câu hỏi có đáp án, và của phần gõ không dấu.
 pub const SO_CAU: u32 = 115;
 pub const SO_CAU_KHONG_DAU: u32 = 111;
 /// Văn bản đúng trong 3 kết quả đầu: có và không có tìm theo nghĩa.
-pub const VB_DUNG: u32 = 99;
-pub const VB_DUNG_TAT_NGHIA: u32 = 80;
+pub const VB_DUNG: u32 = 108;
+pub const VB_DUNG_TAT_NGHIA: u32 = 83;
 /// Điều đúng trong 3 điều đầu của danh sách thường.
-pub const DIEU_DUNG: u32 = 63;
-pub const KHONG_DAU_DUNG: u32 = 91;
+pub const DIEU_DUNG: u32 = 85;
+pub const KHONG_DAU_DUNG: u32 = 99;
 /// Khối "AI chọn": có điều đúng, và điều đúng đứng đầu.
-pub const AI_DUNG: u32 = 87;
-pub const AI_DUNG_DAU: u32 = 74;
+pub const AI_DUNG: u32 = 98;
+pub const AI_DUNG_DAU: u32 = 90;
 /// Hỏi bằng tiếng Anh, tiếng Nhật: số câu đúng trên `SO_CAU_NGOAI`.
 pub const AI_DUNG_EN: u32 = 18;
 pub const AI_DUNG_JA: u32 = 16;
