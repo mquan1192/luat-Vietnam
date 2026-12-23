@@ -319,8 +319,9 @@ pub fn ghi_bam(data_root: &Path, thu_muc: &str) -> Result<usize> {
 
 /// Các thẻ đang được hiện. `nhap` = cho cả bản nháp.
 pub fn dang_hien(ds: &[The], nhap: bool) -> impl Iterator<Item = &The> {
+    let nay = hom_nay();
     ds.iter()
-        .filter(move |t| (t.duyet || nhap) && t.can_soat.is_empty())
+        .filter(move |t| (t.duyet || nhap) && t.ly_do_an(nay).is_empty())
 }
 
 /// Thẻ hợp câu hỏi: đủ mọi nhóm của một luật khớp, không có cụm loại trừ. Nhiều thẻ cùng khớp thì
@@ -442,7 +443,9 @@ mod tests {
         ds[0].duyet = false;
         assert!(tim(&ds, "cách tính lương hưu", false).is_none());
         assert!(tim(&ds, "cách tính lương hưu", true).is_some());
+        assert_eq!(dang_hien(&ds, true).count(), 1);
         ds[0].can_soat.push("đổi".into());
+        assert_eq!(dang_hien(&ds, true).count(), 0);
         assert!(tim(&ds, "cách tính lương hưu", true).is_none());
     }
 
