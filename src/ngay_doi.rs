@@ -13,6 +13,8 @@ use std::fmt::Write;
 use std::path::Path;
 
 pub const TEP: &str = "data/ngay-doi.tsv";
+/// Bản kèm trong git cho gói `goi/` phát hành trước khi có file này; gói có file riêng thì thôi dùng.
+const TEP_GOI_CU: &str = "data/ngay-doi-goi.tsv";
 
 /// Thêm một mẩu chữ đã gộp khoảng trắng, kết thúc bằng ký tự ngăn để hai mẩu liền nhau không lẫn.
 fn them(s: &mut String, chu: &str) {
@@ -55,7 +57,10 @@ pub fn dau(d: &VanBan) -> String {
 
 /// Đọc file; không có file thì trả None, dòng hỏng thì báo lỗi kèm số dòng.
 fn doc_tep(goc: &Path) -> Result<Option<HashMap<String, (NaiveDate, String)>>> {
-    let p = goc.join(TEP);
+    let mut p = goc.join(TEP);
+    if !p.exists() && goc.ends_with(crate::build::GOI_DIR) {
+        p = goc.with_file_name(TEP_GOI_CU);
+    }
     let chu = match std::fs::read_to_string(&p) {
         Ok(c) => c,
         Err(e) if e.kind() == std::io::ErrorKind::NotFound => return Ok(None),
@@ -76,7 +81,7 @@ fn doc_tep(goc: &Path) -> Result<Option<HashMap<String, (NaiveDate, String)>>> {
     Ok(Some(ra))
 }
 
-/// Ngày đổi theo mã văn bản, cho máy chủ web. Gói dữ liệu cũ chưa có file thì trả bảng trống.
+/// Ngày đổi theo mã văn bản, cho máy chủ web. Không có file thì trả bảng trống.
 pub fn doc(goc: &Path) -> Result<HashMap<String, NaiveDate>> {
     Ok(doc_tep(goc)?
         .unwrap_or_default()
@@ -130,6 +135,21 @@ mod tests {
         std::fs::create_dir_all(t.join("data")).unwrap();
         let ngay = |s: &str| s.parse::<NaiveDate>().unwrap();
         assert!(doc(&t).unwrap().is_empty());
+
+        // Gói chưa có file riêng thì đọc bản kèm trong git, có rồi thì đọc của gói.
+        let goi = t.join("goi");
+        std::fs::create_dir_all(goi.join("data")).unwrap();
+        let g = vb("g", "x");
+        let dong = |ngay: &str| format!("g\t{ngay}\t{}\n", dau(&g));
+        std::fs::write(t.join(TEP_GOI_CU), dong("2026-12-16")).unwrap();
+        assert_eq!(doc(&goi).unwrap()["g"], ngay("2026-12-16"));
+        ghi(&goi, std::slice::from_ref(&g), ngay("2026-12-20")).unwrap();
+        assert_eq!(
+            std::fs::read_to_string(goi.join(TEP)).unwrap(),
+            dong("2026-12-16")
+        );
+        std::fs::write(t.join(TEP_GOI_CU), dong("2026-12-01")).unwrap();
+        assert_eq!(doc(&goi).unwrap()["g"], ngay("2026-12-16"));
 
         // Lần đầu lấy ngày tải theo giờ Việt Nam.
         ghi(&t, &[vb("a", "x y"), vb("b", "x")], ngay("2026-12-20")).unwrap();
