@@ -35,6 +35,9 @@ enum Cmd {
         #[arg(long)]
         ghi: bool,
     },
+    /// Soát các câu hỏi đời thường gắn vào điều luật (data/cau-hoi.txt) với văn bản trong kho; có
+    /// chỗ cần soát lại thì mã thoát 2.
+    CauHoi,
     /// Lập bảng mức phạt giao thông (data/giao-thong/muc-phat.json) từ nghị định trong kho.
     MucPhat,
     /// Soát phần "Thay đổi gì?": tỷ lệ lệnh sửa đổi ghép được với điều cũ, từng văn bản. Có mã
@@ -812,6 +815,18 @@ fn main() -> Result<()> {
                 }
             }
             if soat > 0 {
+                std::process::exit(2);
+            }
+        }
+        Cmd::CauHoi => {
+            let (dung, bo) = luat::cau_hoi::nap(&cli.root)?;
+            let so_cau: usize = dung.iter().map(|d| d.hoi.len()).sum();
+            println!("{} điều dùng được, {so_cau} câu hỏi.", dung.len());
+            for b in &bo {
+                let d = &b.dieu;
+                println!("CẦN SOÁT: {} Điều {}: {}", d.so_ky_hieu, d.so, b.ly_do);
+            }
+            if !bo.is_empty() {
                 std::process::exit(2);
             }
         }
