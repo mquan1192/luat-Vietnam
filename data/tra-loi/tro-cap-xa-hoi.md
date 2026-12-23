@@ -9,7 +9,7 @@ can_cu: congbao-45409 3,4 | 92b16aa392e4
 can_cu: congbao-470340 4,5,6,8,31 | 662510b488c9
 da_xem: 53/2026/QH16
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 | Người được hưởng | Mức mỗi tháng |

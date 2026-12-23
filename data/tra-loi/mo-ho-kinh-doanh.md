@@ -8,7 +8,7 @@ can_cu: congbao-45354 82,83,85,99,100 | 0d64bbc88555
 can_cu: congbao-470177 19 | b3230c7df86e
 da_xem: 296/2026/NĐ-CP
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 Nộp hồ sơ ở **cơ quan đăng ký kinh doanh cấp xã** (không bắt buộc đúng nơi đặt trụ sở), được cấp giấy trong **3 ngày làm việc** nếu hồ sơ đủ điều kiện.

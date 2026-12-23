@@ -12,7 +12,7 @@ can_cu: congbao-46543 8,9,13,36 | 9231f1f1b747
 can_cu: congbao-471966 6,22,25,27 | aefc5ecb3339
 da_xem: 17/2026/NĐ-CP, 59/2026/NĐ-CP, 347/2026/NĐ-CP
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 Mức phạt với **cá nhân**:

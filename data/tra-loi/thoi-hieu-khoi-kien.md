@@ -10,7 +10,7 @@ can_cu: congbao-18405 116 | e2618cc281dd
 can_cu: congbao-1007 9 | 225b0ddcc243
 da_xem: 52/2026/QH16, 85/2025/QH15, 136/2025/QH15, 155/2026/NĐ-CP
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 | Việc | Thời hiệu | Tính từ |

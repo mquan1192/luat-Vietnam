@@ -8,7 +8,7 @@ can_cu: congbao-42576 42,43,44,45 | 4571a567723d
 da_xem: 53/2026/QH16
 moc: 01/03/2027 | Luật 53/2026/QH16 bỏ điều về hồ sơ, thủ tục; số ngày và mức hưởng trong thẻ không đổi | da-ghi
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 Quỹ bảo hiểm xã hội trả **75% lương đóng bảo hiểm** của tháng liền trước khi nghỉ. Tiền một ngày = lương đóng bảo hiểm × 75% ÷ 24.

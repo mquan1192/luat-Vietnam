@@ -12,7 +12,7 @@ can_cu: congbao-45240 5 | 8511d7488298
 da_xem: 424/2026/NĐ-CP
 moc: 01/03/2027 | Luật 54/2026/QH16 sửa danh mục cơ sở khám chữa bệnh ban đầu, tỷ lệ trái tuyến không đổi | da-ghi
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 Tỷ lệ dưới đây tính trên **mức hưởng của thẻ** (80%, 95% hoặc 100%), không phải trên toàn bộ viện phí.

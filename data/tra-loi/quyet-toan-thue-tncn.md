@@ -10,7 +10,7 @@ can_cu: congbao-468670 16 | c860c80d2c23
 da_xem: 373/2025/NĐ-CP
 moc: 05/05/2027 | Hết hạn quyết toán thuế của năm 2026, cập nhật hạn cho năm sau
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 Hạn quyết toán cho thu nhập **năm 2026**:
