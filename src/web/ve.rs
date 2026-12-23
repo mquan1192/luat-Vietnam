@@ -17,7 +17,7 @@ pub const DUONG: &str = "/ve-qlaw";
 /// Ngày đo và bản được đo. Đổi bảng trong docs/TRANG_THAI.md thì đổi các hằng số này; test
 /// `ve_qlaw_khop_so_do` báo khi hai nơi lệch nhau.
 pub const NGAY_DO: &str = "23/12/2026";
-pub const BAN_DO: &str = "0.1.11";
+pub const BAN_DO: &str = "0.1.12";
 /// Số câu của bộ câu hỏi có đáp án, và của phần gõ không dấu.
 pub const SO_CAU: u32 = 115;
 pub const SO_CAU_KHONG_DAU: u32 = 111;
@@ -26,11 +26,12 @@ pub const VB_DUNG: u32 = 108;
 pub const VB_DUNG_TAT_NGHIA: u32 = 83;
 /// Điều đúng trong 3 điều đầu của danh sách thường.
 pub const DIEU_DUNG: u32 = 85;
-pub const KHONG_DAU_DUNG: u32 = 99;
+pub const KHONG_DAU_DUNG: u32 = 98;
 /// Khối "AI chọn": có điều đúng, và điều đúng đứng đầu.
-pub const AI_DUNG: u32 = 98;
-pub const AI_DUNG_DAU: u32 = 90;
-/// Hỏi bằng tiếng Anh, tiếng Nhật: số câu đúng trên `SO_CAU_NGOAI`.
+pub const AI_DUNG: u32 = 103;
+pub const AI_DUNG_DAU: u32 = 86;
+/// Hỏi bằng tiếng Anh, tiếng Nhật: số câu đúng trên `SO_CAU_NGOAI`, đo ở bản `BAN_DO_NGOAI`.
+pub const BAN_DO_NGOAI: &str = "0.1.11";
 pub const AI_DUNG_EN: u32 = 18;
 pub const AI_DUNG_JA: u32 = 16;
 pub const SO_CAU_NGOAI: u32 = 30;
@@ -238,7 +239,7 @@ pub fn trang(app: &App) -> String {
         &mut s,
         AI_DUNG_EN,
         SO_CAU_NGOAI,
-        &format!("Hỏi bằng tiếng Anh, AI chọn được điều đúng. Tiếng Nhật: {AI_DUNG_JA} trên {SO_CAU_NGOAI}."),
+        &format!("Hỏi bằng tiếng Anh, AI chọn được điều đúng. Tiếng Nhật: {AI_DUNG_JA} trên {SO_CAU_NGOAI}. Hai số này đo ở bản {BAN_DO_NGOAI}."),
     );
     o_do(
         &mut s,

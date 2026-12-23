@@ -510,6 +510,10 @@ Tiếng Nhật: {1} trên {2}.
 en: In Japanese: {1} of {2}.
 ja: 日本語では{2}問中{1}問。
 
+Hai số này đo ở bản {=1}.
+en: Both figures were measured on version {=1}.
+ja: この2つの数値はバージョン{=1}で測定。
+
 Khi chưa có AI chọn: điều đúng nằm trong 3 điều đầu của danh sách thường.
 en: Without AI picks: the right article is among the first 3 articles of the ordinary list.
 ja: AIの選択なしの場合: 通常の一覧の上位3条に正しい条が入った質問。
