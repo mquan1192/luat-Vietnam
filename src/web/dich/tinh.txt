@@ -1,4 +1,4 @@
-# Trang /tinh: công cụ tính lương hưu, thuế thu nhập cá nhân, trợ cấp thôi việc.
+# Trang /tinh: các công cụ tính.
 # Thuật ngữ theo docs/BAN_DICH.md và data/ban-dich.
 
 # --- Số, đơn vị ---
@@ -97,6 +97,26 @@ ja: 2025年雇用法 {1}
 en: {1}, Labour Code 2019
 ja: 2019年労働法典 {1}
 
+{1} Luật Dân số 2025
+en: {1}, Law on Population 2025
+ja: 2025年人口法 {1}
+
+{1} Luật Thuế giá trị gia tăng 2024
+en: {1}, Law on Value-Added Tax 2024
+ja: 2024年付加価値税法 {1}
+
+{1} Bộ luật Tố tụng dân sự 2015
+en: {1}, Civil Procedure Code 2015
+ja: 2015年民事訴訟法典 {1}
+
+{1} Thông tư {2}
+en: {1}, Circular {2}
+ja: 通達{2} {1}
+
+{1} Nghị quyết {2}
+en: {1}, Resolution {2}
+ja: 決議{2} {1}
+
 {1} Nghị định {2}
 en: {1}, Decree {2}
 ja: 政令{2} {1}
@@ -119,25 +139,25 @@ Công cụ tính | QLaw
 en: Calculators | QLaw
 ja: 計算ツール | QLaw
 
-lương hưu, thuế tiền lương, trợ cấp thôi việc
-en: pension, tax on salary, severance allowance
-ja: 年金、給与の所得税、退職手当
+lương hưu, thuế, làm thêm giờ, thai sản, nhà đất
+en: pension, tax, overtime, maternity, property
+ja: 年金、税金、残業代、出産、不動産
 
 Nhập số của anh chị, trang tính theo quy định đang áp dụng và ghi điều luật bên cạnh từng bước.
 en: Enter your figures. The page calculates under the rules now in force and shows the legal basis next to each step.
 ja: 数字を入力すると、現在適用されている規定で計算し、各段階の横に根拠条文を示します。
 
-Tính lương hưu, thuế thu nhập cá nhân từ tiền lương, trợ cấp thôi việc và mất việc làm, kèm điều luật của từng bước.
-en: Calculate a Vietnamese pension, personal income tax on salary, and severance or job-loss allowance, with the legal basis for each step.
-ja: ベトナムの老齢年金、給与の個人所得税、退職手当・失職手当を、各段階の根拠条文とともに計算します。
+Tính lương hưu, thuế, tiền làm thêm giờ, trợ cấp thất nghiệp, thôi việc, thai sản, thuế phí nhà đất và án phí, kèm điều luật của từng bước.
+en: Calculate a Vietnamese pension, tax, overtime pay, unemployment benefit, severance, maternity benefit, property taxes and fees, and court fees, with the legal basis for each step.
+ja: ベトナムの老齢年金、税金、残業代、失業給付、退職手当、出産給付、不動産の税・手数料、訴訟費用を、各段階の根拠条文とともに計算します。
 
 Kết quả để tham khảo.
 en: Results are for reference.
 ja: 計算結果は参考です。
 
-Số chính thức do cơ quan bảo hiểm xã hội, cơ quan thuế hoặc người sử dụng lao động xác định theo hồ sơ.
-en: The official figure is set by the social insurance agency, the tax authority or the employer, based on your records.
-ja: 正式な金額は、社会保険機関、税務当局又は使用者が記録に基づいて決定します。
+Số chính thức do cơ quan có thẩm quyền hoặc người sử dụng lao động xác định theo hồ sơ.
+en: The official figure is set by the competent authority or the employer, based on your records.
+ja: 正式な金額は、管轄機関又は使用者が記録に基づいて決定します。
 
 Tính
 en: Calculate
@@ -953,9 +973,9 @@ ja: 失業保険に加入していた期間は、保険機関が支給する失�
 
 # --- Trang hướng dẫn ---
 
-Trang <a>Công cụ tính</a> tính lương hưu, thuế thu nhập cá nhân từ tiền lương, trợ cấp thôi việc và mất việc làm từ số anh chị nhập.
-en: The <a>Calculators</a> page works out pensions, personal income tax on salary, and severance and job-loss allowances from the figures you enter.
-ja: <a>計算ツール</a>のページでは、入力した数字から年金、給与の個人所得税、退職手当・失職手当を計算します。
+Trang <a>Công cụ tính</a> tính lương hưu, thuế, tiền làm thêm giờ, trợ cấp thất nghiệp, thôi việc, thai sản, thuế phí nhà đất và án phí từ số anh chị nhập.
+en: The <a>Calculators</a> page works out pensions, tax, overtime pay, unemployment benefit, severance, maternity benefit, property taxes and fees, and court fees from the figures you enter.
+ja: <a>計算ツール</a>のページでは、入力した数字から年金、税金、残業代、失業給付、退職手当、出産給付、不動産の税・手数料、訴訟費用を計算します。
 
 Mỗi bước ghi kết quả, cách tính và điều luật để mở ra đối chiếu.
 en: Each step shows the result, the method and the article, which you can open to check.
@@ -968,3 +988,1265 @@ ja: 金額は 15.000.000 でも 15,5 triệu(1,550万)でも入力できます�
 Khi điều luật làm căn cứ thay đổi mà công thức chưa được soát lại, trang hiện cảnh báo.
 en: If an article used as the basis changes and the formula has not been reviewed yet, the page shows a warning.
 ja: 根拠条文が変わり、計算式の見直しがまだの場合は、警告を表示します。
+
+# --- Dùng chung cho các công cụ thêm sau ---
+
+giờ
+en: hours
+ja: 時間
+
+con
+en: children
+ja: 人
+
+Không
+en: No
+ja: いいえ
+
+{1} ngày làm việc
+en: {1} working days
+ja: {1}営業日
+
+{1} đồng ÷ {2} giờ
+en: {1} VND ÷ {2} hours
+ja: {1}ドン ÷ {2}時間
+
+{1} đồng ÷ 24 × {2} ngày
+en: {1} VND ÷ 24 × {2} days
+ja: {1}ドン ÷ 24 × {2}日
+
+{1} × ({2} đồng − {3} đồng)
+en: {1} × ({2} VND − {3} VND)
+ja: {1} × ({2}ドン − {3}ドン)
+
+Chỉ nhập số giờ, như 8 hoặc 2,5.
+en: Enter hours only, such as 8 or 2,5.
+ja: 時間数だけを 8 又は 2,5 のように入力してください。
+
+Chỉ nhận từ tháng {1} đến tháng {2}.
+en: Only {1} to {2} is accepted.
+ja: {1}から{2}までのみ入力できます。
+
+Để trống nếu không có.
+en: Leave blank if none.
+ja: ない場合は空欄にしてください。
+
+# --- Tiền làm thêm giờ ---
+
+Tính tiền làm thêm giờ
+en: Overtime pay calculator
+ja: 残業代の計算
+
+Ngày thường, ngày nghỉ, lễ tết và làm đêm
+en: Normal days, days off, public holidays and night work
+ja: 平日、休日、祝日・テト、深夜勤務
+
+Tính tiền làm thêm giờ. Ngày thường, ngày nghỉ, lễ tết và làm đêm.
+en: Overtime pay calculator. Normal days, days off, public holidays and night work.
+ja: 残業代の計算。平日、休日、祝日・テト、深夜勤務。
+
+Tính số tiền ít nhất người sử dụng lao động phải trả cho giờ làm thêm và giờ làm đêm trong một tháng, theo Bộ luật Lao động 2019.
+en: Work out the least the employer must pay for overtime and night hours in a month, under the Labour Code 2019.
+ja: 2019年労働法典に基づき、1か月の時間外労働と深夜労働に対して使用者が支払うべき最低額を計算します。
+
+Tiền lương tháng để tính làm thêm giờ
+en: Monthly pay used for overtime
+ja: 残業代の計算に用いる月額賃金
+
+Lương thực trả cho công việc trong tháng.
+en: The pay actually earned for the month's work.
+ja: その月の業務に対して実際に支払われる賃金です。
+
+Không gồm tiền làm thêm giờ, thưởng, ăn giữa ca, xăng xe, điện thoại, nhà ở và khoản hỗ trợ khác.
+en: Leave out overtime pay, bonuses, and meal, fuel, phone, housing and other support payments.
+ja: 残業代、賞与、食事、交通費、電話、住宅その他の補助は含みません。
+
+Số giờ làm việc bình thường trong tháng
+en: Normal working hours in the month
+ja: その月の通常の労働時間数
+
+Số ngày nhân số giờ mỗi ngày.
+en: Days multiplied by hours per day.
+ja: 日数 × 1日の時間数です。
+
+Làm 26 ngày, mỗi ngày 8 giờ là 208.
+en: 26 days of 8 hours is 208.
+ja: 26日、1日8時間なら208です。
+
+Làm thêm vào ngày thường
+en: Overtime on normal days
+ja: 平日の時間外労働
+
+Làm thêm vào ngày nghỉ hằng tuần
+en: Overtime on weekly days off
+ja: 週休日の時間外労働
+
+Làm thêm vào ngày lễ, tết
+en: Overtime on public holidays and Tet
+ja: 祝日・テトの時間外労働
+
+Giờ ban đêm trong ca bình thường
+en: Night hours within a normal shift
+ja: 通常の勤務時間内の深夜時間
+
+Ban ngày
+en: Daytime
+ja: 日中
+
+Ban đêm
+en: Night
+ja: 深夜
+
+Ban đêm tính từ 22 giờ đến 6 giờ sáng hôm sau.
+en: Night means 10 p.m. to 6 a.m.
+ja: 深夜は22時から翌朝6時までです。
+
+Trước khi làm thêm đêm ngày thường, đã làm thêm ban ngày trong cùng ngày
+en: Daytime overtime was worked on the same normal day before the night overtime
+ja: 平日の深夜残業の前に、同じ日に日中の残業もした
+
+Ngày lễ trùng ngày nghỉ hằng tuần thì ghi ở đây.
+en: Use this field when a holiday falls on a weekly day off.
+ja: 祝日が週休日と重なる場合はここに入力してください。
+
+Làm vào ngày nghỉ bù thì ghi ở ô ngày nghỉ hằng tuần.
+en: For work on a substitute day off, use the weekly day off field.
+ja: 振替休日の労働は週休日の欄に入力してください。
+
+Không phải giờ làm thêm.
+en: These are not overtime hours.
+ja: 時間外労働ではありません。
+
+Người hưởng lương theo sản phẩm: cùng tỷ lệ, nhưng tính trên đơn giá sản phẩm.
+en: Piece-rate workers: the same percentages apply, but to the price per item.
+ja: 出来高払いの労働者。割増率は同じですが、製品単価を基に計算します。
+
+Giới hạn làm thêm theo ngày: mỗi ngày không quá một nửa số giờ làm việc bình thường.
+en: The daily overtime limit: no more than half of the normal hours in a day.
+ja: 1日の時間外労働の上限。1日の通常労働時間の半分までです。
+
+Nhập số giờ ở ít nhất một ô.
+en: Enter hours in at least one field.
+ja: 少なくとも一つの欄に時間数を入力してください。
+
+Tiền làm thêm giờ, làm đêm
+en: Overtime and night pay
+ja: 残業代・深夜手当
+
+Mức ít nhất phải trả, ngoài tiền lương tháng
+en: The least that must be paid, on top of the monthly pay
+ja: 月額賃金とは別に支払うべき最低額
+
+Tiền lương một giờ
+en: Hourly pay
+ja: 1時間当たりの賃金
+
+{1} giờ × {2} tiền lương một giờ
+en: {1} hours × {2} of hourly pay
+ja: {1}時間 × 1時間当たりの賃金の{2}
+
+Ngày thường, ban ngày
+en: Normal day, daytime
+ja: 平日、日中
+
+Ngày thường, ban đêm
+en: Normal day, night
+ja: 平日、深夜
+
+Ngày nghỉ hằng tuần, ban ngày
+en: Weekly day off, daytime
+ja: 週休日、日中
+
+Ngày nghỉ hằng tuần, ban đêm
+en: Weekly day off, night
+ja: 週休日、深夜
+
+Ngày lễ, tết, ban ngày
+en: Public holiday, daytime
+ja: 祝日・テト、日中
+
+Ngày lễ, tết, ban đêm
+en: Public holiday, night
+ja: 祝日・テト、深夜
+
+Trả thêm cho giờ đêm trong ca
+en: Extra for night hours within the shift
+ja: 勤務時間内の深夜時間に対する割増分
+
+Tổng số giờ làm thêm là {1} giờ, vượt mức 40 giờ trong một tháng.
+en: Total overtime is {1} hours, above the limit of 40 hours in a month.
+ja: 時間外労働の合計は{1}時間で、月40時間の上限を超えています。
+
+Mỗi năm được làm thêm tối đa 200 giờ, một số ngành nghề và trường hợp là 300 giờ.
+en: Overtime is limited to 200 hours a year, or 300 hours for some industries and cases.
+ja: 時間外労働は年200時間まで、一部の業種・場合は年300時間までです。
+
+Người hưởng lương ngày còn được trả tiền lương của chính ngày lễ, tết đó.
+en: Workers paid by the day also receive the normal pay for the holiday itself.
+ja: 日給の労働者は、その祝日・テトの日の賃金も別に受け取れます。
+
+Tiền làm thêm giờ, làm đêm theo đúng mức luật định được miễn thuế thu nhập cá nhân, phần trả cao hơn thì phải chịu thuế.
+en: Overtime and night pay at the statutory rates is exempt from personal income tax. Anything paid above those rates is taxable.
+ja: 法定の率による残業代・深夜手当は個人所得税が免除され、それを上回る部分は課税されます。
+
+Tiền lương một giờ hiện số đã làm tròn, các dòng khác tính từ số chưa làm tròn.
+en: Hourly pay is shown rounded. The other lines use the unrounded figure.
+ja: 1時間当たりの賃金は端数処理後の表示です。他の行は端数処理前の数字で計算しています。
+
+# --- Trợ cấp thất nghiệp ---
+
+Tính trợ cấp thất nghiệp
+en: Unemployment benefit calculator
+ja: 失業給付の計算
+
+Mức hưởng mỗi tháng và số tháng được nhận
+en: Monthly amount and number of months
+ja: 月額と支給月数
+
+Tính trợ cấp thất nghiệp. Mức hưởng mỗi tháng và số tháng được nhận.
+en: Unemployment benefit calculator. Monthly amount and number of months.
+ja: 失業給付の計算。月額と支給月数。
+
+Tính mức trợ cấp thất nghiệp mỗi tháng, số tháng được nhận và phần thời gian đóng được giữ lại, theo Luật Việc làm 2025.
+en: Work out the monthly unemployment benefit, how many months it is paid and the contribution time carried forward, under the Law on Employment 2025.
+ja: 2025年雇用法に基づき、失業給付の月額、支給月数、次回に繰り越される納付期間を計算します。
+
+Hết hạn hợp đồng, hai bên thỏa thuận, mất việc, bị sa thải hoặc xin nghỉ đúng luật
+en: Contract expired, mutual agreement, job loss, dismissal, or lawful resignation
+ja: 契約満了、合意による終了、失職、解雇、又は適法な自己都合退職
+
+Tự chấm dứt hợp đồng trái luật
+en: Ended the contract unlawfully yourself
+ja: 自ら違法に契約を終了した
+
+Nghỉ khi đã đủ điều kiện hưởng lương hưu
+en: Left when already eligible for a pension
+ja: 年金の受給要件を満たして退職した
+
+Thời gian đã đóng bảo hiểm thất nghiệp
+en: Time paying unemployment insurance
+ja: 失業保険の納付期間
+
+Chỉ tính phần chưa hưởng trợ cấp.
+en: Count only the time not yet used for a benefit.
+ja: まだ給付を受けていない期間だけを数えます。
+
+Xem trên sổ bảo hiểm xã hội.
+en: See your social insurance book.
+ja: 社会保険手帳で確認できます。
+
+Bình quân tiền lương đóng bảo hiểm thất nghiệp
+en: Average salary for unemployment insurance contributions
+ja: 失業保険料の算定に用いた賃金の平均額
+
+Mỗi tháng, của 6 tháng đã đóng gần nhất trước khi nghỉ.
+en: Per month, over the last 6 months of contributions before leaving.
+ja: 月額。退職前に納付した直近6か月の平均です。
+
+Dùng để tính mức tối đa.
+en: Used to work out the maximum.
+ja: 上限額の計算に使います。
+
+Tháng đóng cuối cùng
+en: Last month of contributions
+ja: 最後に納付した月
+
+Để trống thì lấy tháng này.
+en: Leave blank to use this month.
+ja: 空欄の場合は今月とします。
+
+Trường hợp bị tạm dừng, chấm dứt hưởng giữa chừng hoặc được bổ sung thời gian đóng sau khi đã hưởng.
+en: Benefits suspended or ended part-way, or contribution time added after the benefit was granted.
+ja: 給付が途中で一時停止・終了した場合や、受給後に納付期間が追加された場合。
+
+Hỗ trợ học nghề và các chế độ khác của bảo hiểm thất nghiệp.
+en: Vocational training support and other unemployment insurance schemes.
+ja: 職業訓練支援など、失業保険のその他の制度。
+
+Trợ cấp thôi việc, mất việc làm do người sử dụng lao động trả, có công cụ riêng.
+en: Severance and job-loss allowances paid by the employer, which have their own calculator.
+ja: 使用者が支払う退職手当・失職手当。別の計算ツールがあります。
+
+Không có trợ cấp thất nghiệp
+en: No unemployment benefit
+ja: 失業給付はありません
+
+Người lao động tự chấm dứt hợp đồng trái luật không được hưởng trợ cấp thất nghiệp.
+en: Employees who end their contract unlawfully do not receive unemployment benefit.
+ja: 自ら違法に契約を終了した労働者は、失業給付を受けられません。
+
+Người nghỉ việc khi đã đủ điều kiện hưởng lương hưu nhận lương hưu, không hưởng trợ cấp thất nghiệp.
+en: People who leave when already eligible for a pension receive the pension, not unemployment benefit.
+ja: 年金の受給要件を満たして退職した人は、失業給付ではなく年金を受け取ります。
+
+Cần đóng bảo hiểm thất nghiệp từ đủ 12 tháng trong 24 tháng trước khi nghỉ việc.
+en: You need at least 12 full months of unemployment insurance in the 24 months before leaving.
+ja: 退職前の24か月間に、失業保険を満12か月以上納付している必要があります。
+
+Phải đóng đủ 12 tháng trong 24 tháng trước khi nghỉ việc.
+en: The 12 months of contributions must fall within the 24 months before leaving.
+ja: 退職前の24か月間に12か月分を納付していることが必要です。
+
+Hợp đồng từ đủ 1 tháng đến dưới 12 tháng thì xét trong 36 tháng.
+en: For contracts of 1 to under 12 months, the period is 36 months.
+ja: 期間が1か月以上12か月未満の契約では、36か月間で判断します。
+
+Trợ cấp thất nghiệp mỗi tháng
+en: Monthly unemployment benefit
+ja: 失業給付の月額
+
+Nhận trong {1} tháng, tổng cộng {2} đồng
+en: Paid for {1} months, {2} VND in total
+ja: {1}か月間支給、合計{2}ドン
+
+60% bình quân tiền lương
+en: 60% of the average salary
+ja: 平均賃金の60%
+
+Mức tối đa
+en: Maximum
+ja: 上限額
+
+5 × {1} đồng, lương tối thiểu tháng của vùng
+en: 5 × {1} VND, the regional monthly minimum wage
+ja: 5 × {1}ドン(地域別最低賃金の月額)
+
+Số tháng được nhận
+en: Months of benefit
+ja: 支給月数
+
+Đủ 12 đến 36 tháng được 3 tháng, thêm mỗi 12 tháng được 1 tháng, tối đa 12 tháng
+en: 12 to 36 months gives 3 months, plus 1 month for every further 12, up to 12 months
+ja: 12~36か月で3か月、以後12か月ごとに1か月加算、上限12か月
+
+Tổng số tiền
+en: Total amount
+ja: 合計額
+
+Thời gian đóng được giữ lại
+en: Contribution time carried forward
+ja: 繰り越される納付期間
+
+Tính cho lần hưởng sau
+en: Counts towards the next benefit
+ja: 次回の給付の算定に使います
+
+Đóng trên 144 tháng thì {1} tháng vượt không được giữ lại cho lần sau.
+en: Beyond 144 months of contributions, the extra {1} months are not carried forward.
+ja: 納付期間が144か月を超えるため、超過した{1}か月は次回に繰り越されません。
+
+Nộp hồ sơ trong 3 tháng từ ngày chấm dứt hợp đồng.
+en: Apply within 3 months of the contract ending.
+ja: 契約終了日から3か月以内に申請してください。
+
+Trợ cấp tính từ ngày làm việc thứ 11 sau khi nộp đủ hồ sơ, nếu lúc đó vẫn chưa có việc làm phải đóng bảo hiểm xã hội bắt buộc.
+en: The benefit runs from the 11th working day after a complete application, if you still have no job with compulsory social insurance by then.
+ja: 給付は、書類がそろった申請から11営業日目に始まります。その時点で強制社会保険の対象となる職に就いていないことが条件です。
+
+Hằng tháng phải thông báo việc tìm việc làm, không thông báo thì bị tạm dừng trợ cấp.
+en: You must report your job search every month. Otherwise the benefit is suspended.
+ja: 毎月、求職活動を報告する必要があります。報告しないと給付が一時停止されます。
+
+Trợ cấp thất nghiệp không phải chịu thuế thu nhập cá nhân.
+en: Unemployment benefit is not subject to personal income tax.
+ja: 失業給付に個人所得税はかかりません。
+
+# --- Thai sản ---
+
+Tính tiền thai sản
+en: Maternity benefit calculator
+ja: 出産給付の計算
+
+Thời gian nghỉ và trợ cấp của mẹ, của chồng
+en: Leave and benefit for the mother and the husband
+ja: 母親と夫の休暇期間と給付
+
+Tính tiền thai sản. Thời gian nghỉ và trợ cấp của mẹ, của chồng.
+en: Maternity benefit calculator. Leave and benefit for the mother and the husband.
+ja: 出産給付の計算。母親と夫の休暇期間と給付。
+
+Tính thời gian nghỉ và số tiền bảo hiểm xã hội trả khi sinh con, gồm mức mới cho con thứ hai áp dụng từ 01/07/2026.
+en: Work out the leave and the amount social insurance pays for a birth, including the new level for a second child from 1 July 2026.
+ja: 出産時の休暇期間と社会保険から支給される金額を計算します。2026年7月1日から適用される第2子の新しい基準を含みます。
+
+Người hưởng
+en: Who receives the benefit
+ja: 受給者
+
+Người mẹ
+en: Mother
+ja: 母親
+
+Người chồng
+en: Husband
+ja: 夫
+
+Thời gian đóng bảo hiểm xã hội của mẹ
+en: The mother's social insurance contributions
+ja: 母親の社会保険の納付期間
+
+Từ đủ 6 tháng trong 12 tháng trước khi sinh
+en: At least 6 full months in the 12 months before the birth
+ja: 出産前の12か月間に満6か月以上
+
+Phải nghỉ dưỡng thai theo chỉ định: đã đóng từ đủ 12 tháng, trong đó từ đủ 3 tháng trong 12 tháng trước khi sinh
+en: Prescribed rest during pregnancy: at least 12 full months in all, with at least 3 in the 12 months before the birth
+ja: 医師の指示で妊娠中に休業した場合: 通算満12か月以上、うち出産前の12か月間に満3か月以上
+
+Phải nghỉ việc để điều trị vô sinh: từ đủ 6 tháng trong 24 tháng trước khi sinh
+en: Stopped work for infertility treatment: at least 6 full months in the 24 months before the birth
+ja: 不妊治療のため休業した場合: 出産前の24か月間に満6か月以上
+
+Chưa đủ các mức trên
+en: None of the above
+ja: 上記のいずれも満たさない
+
+Tháng sinh con
+en: Month of birth
+ja: 出産月
+
+Chưa sinh thì ghi tháng dự sinh.
+en: If the child is not born yet, enter the due month.
+ja: まだ生まれていない場合は出産予定月を入力してください。
+
+Số con sinh lần này
+en: Children born this time
+ja: 今回生まれた子の数
+
+Để trống thì tính 1 con.
+en: Leave blank for 1 child.
+ja: 空欄の場合は1人とします。
+
+Sinh đôi ghi 2.
+en: Enter 2 for twins.
+ja: 双子は2と入力してください。
+
+Sinh con thứ hai: lúc sinh, người mẹ đang có một con đẻ còn sống
+en: Second child: at the birth, the mother has one living biological child
+ja: 第2子の出産: 出産時に、母親に存命の実子が1人いる
+
+Sinh phải phẫu thuật
+en: Birth by surgery
+ja: 手術による出産
+
+Con sinh dưới 32 tuần tuổi
+en: Child born before 32 weeks
+ja: 妊娠32週未満での出生
+
+Vợ không đủ điều kiện hưởng, chồng đã đóng từ đủ 6 tháng trong 12 tháng trước khi vợ sinh
+en: The wife does not qualify and the husband has paid for at least 6 full months in the 12 months before the birth
+ja: 妻が受給要件を満たさず、夫が出産前の12か月間に満6か月以上納付している
+
+Bình quân tiền lương đóng bảo hiểm xã hội 6 tháng cuối
+en: Average salary for social insurance, last 6 months
+ja: 社会保険料の算定に用いた直近6か月の平均賃金
+
+Mỗi tháng, của 6 tháng gần nhất trước khi nghỉ.
+en: Per month, over the last 6 months before the leave.
+ja: 月額。休暇前の直近6か月の平均です。
+
+Đóng chưa đủ 6 tháng thì lấy bình quân các tháng đã đóng.
+en: With under 6 months of contributions, use the average of the months paid.
+ja: 納付が6か月未満の場合は、納付した月の平均とします。
+
+Sinh từ ngày 15 trở đi và tháng đó có đóng thì tính cả tháng sinh.
+en: If the birth is on or after the 15th and that month was paid, include the month of birth.
+ja: 15日以降の出産で、その月に納付があれば、出産月も含めます。
+
+Sảy thai, phá thai, thai chết, tránh thai, nhận con nuôi và mang thai hộ.
+en: Miscarriage, abortion, stillbirth, contraception, adoption and surrogacy.
+ja: 流産、中絶、死産、避妊、養子縁組、代理出産。
+
+Trường hợp mẹ hoặc con chết sau khi sinh.
+en: Cases where the mother or child dies after the birth.
+ja: 出産後に母親又は子が死亡した場合。
+
+Người đóng bảo hiểm xã hội tự nguyện, quân đội, công an.
+en: People in voluntary social insurance, the army or the police.
+ja: 任意社会保険の加入者、軍人、公安。
+
+Ngày nghỉ và tiền công ty tự trả thêm ngoài bảo hiểm xã hội.
+en: Extra leave or pay the company gives on top of social insurance.
+ja: 社会保険とは別に会社が独自に与える休暇や手当。
+
+Chưa đủ điều kiện hưởng chế độ thai sản
+en: Maternity conditions not met
+ja: 出産給付の要件を満たしていません
+
+Nếu chồng đã đóng bảo hiểm xã hội bắt buộc từ đủ 6 tháng trong 12 tháng trước khi sinh thì chồng được nhận trợ cấp một lần {1} đồng.
+en: If the husband has paid compulsory social insurance for at least 6 full months in the 12 months before the birth, he receives a one-time allowance of {1} VND.
+ja: 夫が出産前の12か月間に強制社会保険を満6か月以上納付していれば、夫が一時金{1}ドンを受け取れます。
+
+Tiền thai sản của người mẹ
+en: The mother's maternity benefit
+ja: 母親の出産給付
+
+Nghỉ {1} tháng, tính cả trợ cấp một lần
+en: {1} months of leave, including the one-time allowance
+ja: 休暇{1}か月、一時金を含む
+
+Thời gian nghỉ
+en: Leave
+ja: 休暇期間
+
+Sinh con thứ hai từ 01/07/2026
+en: Second child born from 1 July 2026
+ja: 2026年7月1日以降の第2子の出産
+
+6 tháng, thêm 1 tháng cho mỗi con từ con thứ hai trong lần sinh này
+en: 6 months, plus 1 month for each child after the first in this birth
+ja: 6か月。今回の出産の2人目以降1人につき1か月加算
+
+Gồm cả thời gian nghỉ trước khi sinh, tối đa 2 tháng
+en: Including leave before the birth, up to 2 months
+ja: 出産前の休暇(最長2か月)を含む
+
+Trợ cấp trong thời gian nghỉ
+en: Benefit during the leave
+ja: 休暇中の給付
+
+Trợ cấp một lần khi sinh con
+en: One-time birth allowance
+ja: 出産一時金
+
+{1} con × 2 × {2} đồng, mức tham chiếu của tháng sinh
+en: Children: {1} × 2 × {2} VND, the reference level in the month of birth
+ja: 子{1}人 × 2 × {2}ドン(出産月の参照額)
+
+Điều kiện về thời gian đóng anh chị đã chọn.
+en: The contribution condition you selected.
+ja: 選択した納付期間の要件です。
+
+Luật chưa nói rõ sinh đôi ở lần sinh con thứ hai có được cộng cả hai mức hay không.
+en: The law does not say whether twins at a second birth can combine both levels.
+ja: 第2子の出産で双子の場合に両方の基準を合算できるかは、法律に明記されていません。
+
+Trang tính theo mức cao hơn, anh chị nên hỏi cơ quan bảo hiểm xã hội.
+en: This page uses the higher level. Please check with the social insurance agency.
+ja: このページでは高い方の基準で計算しています。社会保険機関にご確認ください。
+
+Trước khi sinh được nghỉ khám thai tối đa 5 lần, mỗi lần không quá 2 ngày làm việc, mỗi ngày {1} đồng.
+en: Before the birth you may take up to 5 antenatal check-up breaks of at most 2 working days each, at {1} VND a day.
+ja: 出産前に妊婦健診のため最大5回、1回2営業日以内の休暇を取れます。1日当たり{1}ドンです。
+
+Trong 30 ngày sau khi hết thời gian nghỉ, sức khỏe chưa phục hồi thì được nghỉ dưỡng sức tối đa {1} ngày, mỗi ngày {2} đồng.
+en: Within 30 days after the leave ends, a mother who has not recovered may take up to {1} days of convalescence leave at {2} VND a day.
+ja: 休暇終了後30日以内に体調が回復していない場合は、最大{1}日の療養休暇を取れます。1日当たり{2}ドンです。
+
+Thời gian nghỉ sinh được tính là thời gian đóng bảo hiểm xã hội, mẹ và người sử dụng lao động không phải đóng.
+en: Maternity leave counts as contribution time, and neither the mother nor the employer pays contributions for it.
+ja: 産休期間は社会保険の納付期間に算入され、母親も使用者も保険料を納付する必要はありません。
+
+Mẹ đã nghỉ việc trước khi sinh thì không được tính.
+en: It does not count if the mother had left her job before the birth.
+ja: 出産前に退職していた場合は算入されません。
+
+Ngoài bảo hiểm xã hội, phụ nữ dân tộc thiểu số rất ít người được hỗ trợ ít nhất 2.000.000 đồng khi sinh con.
+en: Apart from social insurance, women of very small ethnic minorities receive at least 2,000,000 VND in support for a birth.
+ja: 社会保険とは別に、人口が極めて少ない少数民族の女性は、出産時に2,000,000ドン以上の支援を受けられます。
+
+Từ 01/01/2027 có thêm phụ nữ ở tỉnh, thành phố có mức sinh thấp và phụ nữ sinh đủ 2 con trước 35 tuổi.
+en: From 1 January 2027 this extends to women in provinces and cities with low birth rates and women who have 2 children before the age of 35.
+ja: 2027年1月1日からは、出生率の低い省・市の女性と、35歳になる前に子を2人産んだ女性も対象です。
+
+Tiền thai sản của người chồng
+en: The husband's paternity benefit
+ja: 夫の出産給付
+
+Nghỉ {1} ngày làm việc
+en: {1} working days of leave
+ja: 休暇{1}営業日
+
+Vợ sinh con thứ hai từ 01/07/2026
+en: Wife had a second child from 1 July 2026
+ja: 2026年7月1日以降に妻が第2子を出産
+
+Vợ sinh phải phẫu thuật hoặc con sinh dưới 32 tuần tuổi
+en: Birth by surgery, or child born before 32 weeks
+ja: 手術による出産、又は妊娠32週未満での出生
+
+Vợ sinh một con, không phẫu thuật
+en: One child, no surgery
+ja: 子1人、手術なし
+
+Sinh đôi phải phẫu thuật 14 ngày, thêm 3 ngày cho mỗi con từ con thứ ba
+en: Twins by surgery: 14 days, plus 3 days for each child from the third
+ja: 手術による双子の出産は14日、3人目から1人につき3日加算
+
+Sinh đôi 10 ngày, thêm 3 ngày cho mỗi con từ con thứ ba
+en: Twins: 10 days, plus 3 days for each child from the third
+ja: 双子は10日、3人目から1人につき3日加算
+
+Chồng phải đang đóng bảo hiểm xã hội bắt buộc khi vợ sinh.
+en: The husband must be paying compulsory social insurance when the child is born.
+ja: 出産時に夫が強制社会保険を納付している必要があります。
+
+Phải bắt đầu nghỉ trong 60 ngày từ ngày vợ sinh.
+en: The leave must start within 60 days of the birth.
+ja: 休暇は出産日から60日以内に開始する必要があります。
+
+Có thể chia nhiều lần, lần cuối cũng phải bắt đầu trong 60 ngày đó.
+en: It may be split, but the last part must also start within those 60 days.
+ja: 分割もできますが、最後の休暇もその60日以内に開始する必要があります。
+
+Vợ không đủ điều kiện mà chồng đã đóng từ đủ 6 tháng trong 12 tháng trước khi vợ sinh thì chồng nhận thêm trợ cấp một lần {1} đồng.
+en: If the wife does not qualify and the husband has paid for at least 6 full months in the 12 months before the birth, he also receives a one-time allowance of {1} VND.
+ja: 妻が要件を満たさず、夫が出産前の12か月間に満6か月以上納付している場合は、夫が一時金{1}ドンも受け取れます。
+
+# --- Thuế, phí nhà đất ---
+
+Tính thuế, phí nhà đất
+en: Property tax and fee calculator
+ja: 不動産の税・手数料の計算
+
+Khi mua bán, tặng cho, thừa kế
+en: On sale, gift or inheritance
+ja: 売買、贈与、相続のとき
+
+Tính thuế, phí nhà đất. Khi mua bán, tặng cho, thừa kế.
+en: Property tax and fee calculator. On sale, gift or inheritance.
+ja: 不動産の税・手数料の計算。売買、贈与、相続のとき。
+
+Tính thuế thu nhập cá nhân, lệ phí trước bạ và phí công chứng khi cá nhân mua bán, tặng cho hoặc thừa kế nhà đất.
+en: Work out personal income tax, the registration fee and the notary fee when individuals sell, give or inherit property.
+ja: 個人が不動産を売買、贈与、相続するときの個人所得税、登録料、公証手数料を計算します。
+
+Loại giao dịch
+en: Type of transaction
+ja: 取引の種類
+
+Mua bán
+en: Sale
+ja: 売買
+
+Tặng cho, thừa kế
+en: Gift or inheritance
+ja: 贈与・相続
+
+Giá ghi trong hợp đồng
+en: Price in the contract
+ja: 契約書に記載した価格
+
+Giá trị theo bảng giá của tỉnh
+en: Value under the province's price table
+ja: 省の価格表による価額
+
+Đất theo bảng giá đất, nhà theo giá tính lệ phí trước bạ, đều do tỉnh ban hành.
+en: Land by the land price table, buildings by the price for the registration fee, both issued by the province.
+ja: 土地は土地価格表、建物は登録料の算定価格によります。いずれも省が定めます。
+
+Chưa biết thì để trống.
+en: Leave blank if you do not know it.
+ja: 分からない場合は空欄にしてください。
+
+Tài sản
+en: Property
+ja: 対象の不動産
+
+Nhà gắn với đất, căn hộ
+en: House with land, or apartment
+ja: 土地付きの建物、マンション
+
+Chỉ có đất
+en: Land only
+ja: 土地のみ
+
+Bên bán có được miễn thuế thu nhập cá nhân không
+en: Is the seller exempt from personal income tax?
+ja: 売主は個人所得税を免除されますか
+
+Có, bán cho vợ chồng, cha mẹ, con, con dâu, con rể, ông bà, cháu hoặc anh chị em ruột
+en: Yes, sold to a spouse, parent, child, child-in-law, grandparent, grandchild or sibling
+ja: はい。配偶者、父母、子、子の配偶者、祖父母、孫又は兄弟姉妹への売却
+
+Có, bán toàn bộ nhà ở, đất ở duy nhất đã đứng tên từ đủ 183 ngày
+en: Yes, sale of the whole of the only home or residential land, held in the seller's name for at least 183 full days
+ja: はい。満183日以上名義人である唯一の住宅・宅地の全部の売却
+
+Người cho, người để lại di sản
+en: The giver or the deceased
+ja: 贈与者又は被相続人
+
+Vợ chồng, cha mẹ và con, cha mẹ và con dâu, con rể, ông bà và cháu, anh chị em ruột
+en: Spouses, parents and children, parents and children-in-law, grandparents and grandchildren, siblings
+ja: 夫婦、父母と子、父母と子の配偶者、祖父母と孫、兄弟姉妹
+
+Người khác
+en: Someone else
+ja: その他の人
+
+Phí thẩm định hồ sơ và lệ phí cấp giấy chứng nhận: mỗi tỉnh quy định một mức.
+en: The file appraisal fee and the certificate fee: each province sets its own.
+ja: 書類審査手数料と証明書の発行手数料。省ごとに金額が異なります。
+
+Thù lao công chứng, phí đo đạc và tiền môi giới.
+en: Notary service charges, surveying fees and broker commission.
+ja: 公証人の報酬、測量費、仲介手数料。
+
+Tiền sử dụng đất khi chuyển mục đích và tiền còn nợ Nhà nước.
+en: Land use fees for changing the land use purpose, and money still owed to the State.
+ja: 用途変更時の土地使用料、及び国への未納金。
+
+Người bán là doanh nghiệp hoặc cá nhân không cư trú.
+en: Sellers that are companies or non-resident individuals.
+ja: 売主が企業又は非居住者の場合。
+
+Trường hợp khác được miễn lệ phí trước bạ, như nhà đất được bồi thường, tái định cư.
+en: Other exemptions from the registration fee, such as compensation or resettlement property.
+ja: 補償や再定住で取得した不動産など、その他の登録料の免除。
+
+Tổng thuế, lệ phí và phí công chứng
+en: Total tax, registration fee and notary fee
+ja: 税、登録料、公証手数料の合計
+
+Bên bán {1} đồng, bên mua {2} đồng, phí công chứng {3} đồng
+en: Seller {1} VND, buyer {2} VND, notary fee {3} VND
+ja: 売主{1}ドン、買主{2}ドン、公証手数料{3}ドン
+
+Người nhận nộp {1} đồng thuế và lệ phí trước bạ, phí công chứng {2} đồng
+en: The recipient pays {1} VND in tax and registration fee, plus a notary fee of {2} VND
+ja: 受贈者・相続人の税と登録料は{1}ドン、公証手数料は{2}ドン
+
+{1} × {2} đồng, giá hợp đồng
+en: {1} × {2} VND, the contract price
+ja: {1} × {2}ドン(契約価格)
+
+{1} × {2} đồng, giá đất của tỉnh
+en: {1} × {2} VND, the province's land price
+ja: {1} × {2}ドン(省の土地価格)
+
+{1} × {2} đồng, giá của tỉnh vì cao hơn giá hợp đồng
+en: {1} × {2} VND, the province's price because it is above the contract price
+ja: {1} × {2}ドン(契約価格より高いため省の価格)
+
+Thuế thu nhập cá nhân của bên bán
+en: Seller's personal income tax
+ja: 売主の個人所得税
+
+Thuế thu nhập cá nhân của người nhận
+en: Recipient's personal income tax
+ja: 受贈者・相続人の個人所得税
+
+Miễn khi chuyển nhượng giữa người thân
+en: Exempt for transfers between relatives
+ja: 親族間の譲渡のため免除
+
+Miễn khi bán nhà ở, đất ở duy nhất
+en: Exempt for the sale of an only home or residential land
+ja: 唯一の住宅・宅地の売却のため免除
+
+Miễn khi tặng cho, thừa kế giữa người thân
+en: Exempt for gifts and inheritance between relatives
+ja: 親族間の贈与・相続のため免除
+
+Giá trị không quá 20.000.000 đồng thì không phải nộp
+en: Nothing is due on a value of up to 20,000,000 VND
+ja: 価額が20,000,000ドン以下の場合は納付不要
+
+Lệ phí trước bạ
+en: Registration fee
+ja: 登録料
+
+Lệ phí trước bạ của bên mua
+en: Buyer's registration fee
+ja: 買主の登録料
+
+Phí công chứng
+en: Notary fee
+ja: 公証手数料
+
+Theo bậc, tính trên {1} đồng
+en: By bracket, on {1} VND
+ja: 段階別の料率、{1}ドンを基に計算
+
+Chỉ có đất thì lệ phí trước bạ tính theo bảng giá đất của tỉnh.
+en: For land only, the registration fee is based on the province's land price table.
+ja: 土地のみの場合、登録料は省の土地価格表を基に計算します。
+
+Anh chị chưa nhập giá này nên trang tạm lấy giá hợp đồng.
+en: You did not enter that price, so the page uses the contract price for now.
+ja: この価格が未入力のため、仮に契約価格を使っています。
+
+Chưa nhập giá của tỉnh nên trang lấy giá hợp đồng.
+en: No provincial price was entered, so the page uses the contract price.
+ja: 省の価格が未入力のため、契約価格を使っています。
+
+Nếu giá của tỉnh cao hơn thì thuế, lệ phí và phí công chứng đều tăng.
+en: If the provincial price is higher, the tax, registration fee and notary fee all rise.
+ja: 省の価格の方が高い場合は、税、登録料、公証手数料がいずれも増えます。
+
+Mua bán giữa người thân vẫn phải nộp lệ phí trước bạ.
+en: Sales between relatives still carry the registration fee.
+ja: 親族間の売買でも登録料は必要です。
+
+Chỉ tặng cho và thừa kế mới được miễn.
+en: Only gifts and inheritance are exempt.
+ja: 免除されるのは贈与と相続だけです。
+
+Hai bên có thể thỏa thuận người trả các khoản này khác với bảng trên.
+en: The parties may agree to share these costs differently from the table.
+ja: 各費用の負担者は、当事者の合意で上の表と異なる形にできます。
+
+Tổ chức công chứng còn thu thù lao soạn thảo, sao chụp và chi phí khác nếu anh chị yêu cầu.
+en: The notary office also charges for drafting, copying and other services you request.
+ja: 公証役場は、依頼に応じて書類作成、複写などの報酬・費用も請求します。
+
+Thuế thu nhập cá nhân tính theo giá đất của tỉnh có thể phải nhân thêm hệ số điều chỉnh giá đất, nếu tỉnh có quy định.
+en: Where income tax is based on the provincial land price, a land price adjustment coefficient may also apply if the province has set one.
+ja: 省の土地価格を基に個人所得税を計算する場合、省の定めがあれば土地価格調整係数も掛けることがあります。
+
+Nhiều người cùng nhận thì mỗi người tính thuế trên phần của mình và đều được trừ 20.000.000 đồng.
+en: With several recipients, each pays tax on their own share and each deducts 20,000,000 VND.
+ja: 複数人で受け取る場合は、各自の持分に課税され、それぞれ20,000,000ドンを控除できます。
+
+Người nhận vẫn phải nộp hồ sơ khai thuế, lệ phí trước bạ và giấy tờ chứng minh quan hệ để được miễn.
+en: To be exempt, the recipient must still file the tax and registration fee declarations with proof of the relationship.
+ja: 免除を受けるには、税と登録料の申告書及び関係を証明する書類の提出が必要です。
+
+# --- Án phí ---
+
+Tính án phí
+en: Court fee calculator
+ja: 訴訟費用の計算
+
+Án phí và tiền tạm ứng khi khởi kiện
+en: Court fees and the advance payable when suing
+ja: 訴訟費用と提訴時の予納金
+
+Tính án phí. Án phí và tiền tạm ứng khi khởi kiện.
+en: Court fee calculator. Court fees and the advance payable when suing.
+ja: 訴訟費用の計算。訴訟費用と提訴時の予納金。
+
+Tính án phí sơ thẩm của mỗi bên, tiền tạm ứng phải nộp khi khởi kiện và án phí phúc thẩm khi kháng cáo.
+en: Work out each side's first-instance court fee, the advance payable when suing and the fee on appeal.
+ja: 各当事者の第一審の訴訟費用、提訴時の予納金、控訴時の訴訟費用を計算します。
+
+Loại vụ án
+en: Type of case
+ja: 事件の種類
+
+Dân sự: đòi nợ, bồi thường, hợp đồng, nhà đất
+en: Civil: debts, compensation, contracts, property
+ja: 民事: 債権回収、損害賠償、契約、不動産
+
+Chia thừa kế, chia tài sản chung
+en: Dividing an inheritance or common property
+ja: 遺産分割、共有財産の分割
+
+Ly hôn, có hoặc không chia tài sản
+en: Divorce, with or without dividing property
+ja: 離婚(財産分与の有無を問わない)
+
+Kinh doanh, thương mại
+en: Business and commercial
+ja: 経営・商事
+
+Hành chính: kiện quyết định của cơ quan nhà nước
+en: Administrative: challenging a decision of a state body
+ja: 行政: 国家機関の決定に対する訴え
+
+Giá trị tranh chấp
+en: Value in dispute
+ja: 係争額
+
+Số tiền đòi hoặc tổng giá trị tài sản xin chia.
+en: The amount claimed, or the total value of the property to be divided.
+ja: 請求額、又は分割を求める財産の総額です。
+
+Để trống nếu yêu cầu không tính được bằng tiền.
+en: Leave blank if the claim cannot be valued in money.
+ja: 請求を金銭に換算できない場合は空欄にしてください。
+
+Phần nguyên đơn được Tòa án chấp nhận hoặc được chia
+en: Part awarded or allotted to the plaintiff
+ja: 原告の請求が認められた額又は原告の取得分
+
+Để trống thì tính như Tòa án chấp nhận toàn bộ.
+en: Leave blank to assume the Court accepts the whole claim.
+ja: 空欄の場合は、請求が全部認められたものとして計算します。
+
+Chia tài sản thì ghi phần nguyên đơn được chia.
+en: When dividing property, enter the plaintiff's share.
+ja: 財産の分割では、原告の取得分を入力してください。
+
+Chia tài sản thì cần ghi phần nguyên đơn được chia.
+en: The plaintiff's share is needed when dividing property.
+ja: 財産の分割では、原告の取得分の入力が必要です。
+
+Số này không được lớn hơn giá trị tranh chấp.
+en: This cannot be more than the value in dispute.
+ja: 係争額を超えることはできません。
+
+Tòa án giải quyết theo thủ tục rút gọn
+en: The Court uses the simplified procedure
+ja: 裁判所が簡易手続で審理する
+
+Yêu cầu phản tố của bị đơn và yêu cầu độc lập của người liên quan.
+en: Counterclaims by the defendant and independent claims by related persons.
+ja: 被告の反訴及び利害関係人の独立した請求。
+
+Vụ án có nhiều nguyên đơn, nhiều bị đơn hoặc nhiều người được chia tài sản.
+en: Cases with several plaintiffs, defendants or people sharing the property.
+ja: 原告、被告又は財産の取得者が複数いる事件。
+
+Án phí hình sự và lệ phí giải quyết việc dân sự, như công nhận thuận tình ly hôn.
+en: Criminal court fees and fees for civil matters, such as recognising a consensual divorce.
+ja: 刑事の訴訟費用、及び協議離婚の承認など民事非訟事件の手数料。
+
+Chi phí giám định, định giá tài sản, luật sư và thi hành án.
+en: Costs of expert examination, valuation, lawyers and enforcement.
+ja: 鑑定、財産評価、弁護士、判決執行の費用。
+
+Tổng án phí sơ thẩm
+en: Total first-instance court fee
+ja: 第一審の訴訟費用の合計
+
+Án phí sơ thẩm
+en: First-instance court fee
+ja: 第一審の訴訟費用
+
+Nguyên đơn chịu {1} đồng, bị đơn chịu {2} đồng
+en: Plaintiff bears {1} VND, defendant bears {2} VND
+ja: 原告の負担{1}ドン、被告の負担{2}ドン
+
+Án phí ly hôn
+en: Divorce court fee
+ja: 離婚の訴訟費用
+
+Nguyên đơn chịu, dù Tòa án có chấp nhận yêu cầu hay không
+en: Borne by the plaintiff, whether or not the Court accepts the claim
+ja: 請求が認められるかどうかにかかわらず原告が負担
+
+Nguyên đơn, trên phần được chia
+en: Plaintiff, on the share received
+ja: 原告、取得分について
+
+Nguyên đơn, trên phần không được chấp nhận
+en: Plaintiff, on the part rejected
+ja: 原告、認められなかった部分について
+
+Bị đơn, trên phần được chia
+en: Defendant, on the share received
+ja: 被告、取得分について
+
+Bị đơn, trên phần được chấp nhận
+en: Defendant, on the part accepted
+ja: 被告、認められた部分について
+
+Không có phần này nên không chịu án phí
+en: There is no such part, so no fee is due
+ja: 該当部分がないため費用の負担なし
+
+{1} đồng, thêm {2} của phần vượt {3} đồng, tính trên {4} đồng
+en: {1} VND plus {2} of the part above {3} VND, on {4} VND
+ja: {1}ドンに{3}ドンを超える部分の{2}を加算、{4}ドンを基に計算
+
+Mức thấp nhất, tính trên {1} đồng
+en: The minimum fee, on {1} VND
+ja: 最低額、{1}ドンを基に計算
+
+Giảm 50% theo thủ tục rút gọn
+en: Reduced by 50% under the simplified procedure
+ja: 簡易手続のため50%減額
+
+Mức cố định
+en: Fixed amount
+ja: 定額
+
+Bên thua kiện chịu
+en: Borne by the losing side
+ja: 敗訴した側が負担
+
+Người khởi kiện chịu nếu thua, bên bị kiện chịu nếu quyết định, hành vi bị kiện là trái luật
+en: Borne by the claimant if they lose, or by the respondent if the challenged decision or act is unlawful
+ja: 敗訴した場合は提訴者、対象の決定・行為が違法な場合は被告側が負担
+
+Tạm ứng khi khởi kiện
+en: Advance payable when suing
+ja: 提訴時の予納金
+
+Khoảng 50% án phí của phần nguyên đơn yêu cầu, Tòa án ghi số chính thức trong thông báo
+en: About 50% of the fee on the plaintiff's claim. The Court's notice states the official amount
+ja: 原告の請求額に対する費用の約50%。正式な金額は裁判所の通知に記載されます
+
+Bằng mức án phí
+en: Same as the court fee
+ja: 訴訟費用と同額
+
+Án phí phúc thẩm
+en: Appeal court fee
+ja: 控訴審の訴訟費用
+
+Người kháng cáo chịu nếu Tòa án cấp phúc thẩm giữ nguyên bản án
+en: Borne by the appellant if the appeal court upholds the judgment
+ja: 控訴審が原判決を維持した場合は控訴人が負担
+
+Nộp tạm ứng trong 7 ngày kể từ ngày nhận giấy báo của Tòa án, sau đó Tòa án mới thụ lý vụ án.
+en: Pay the advance within 7 days of receiving the Court's notice. Only then does the Court accept the case.
+ja: 裁判所の通知を受け取った日から7日以内に予納してください。その後に裁判所が事件を受理します。
+
+Nộp tạm ứng trong 10 ngày kể từ ngày nhận thông báo của Tòa án.
+en: Pay the advance within 10 days of receiving the Court's notice.
+ja: 裁判所の通知を受け取った日から10日以内に予納してください。
+
+Hòa giải thành trước khi mở phiên tòa thì chỉ chịu 50% án phí.
+en: If mediation succeeds before the hearing opens, only 50% of the fee is due.
+ja: 開廷前に調停が成立した場合、負担は訴訟費用の50%です。
+
+Đối thoại thành trước khi mở phiên tòa thì chỉ chịu 50% án phí.
+en: If dialogue succeeds before the hearing opens, only 50% of the fee is due.
+ja: 開廷前に対話が成立した場合、負担は訴訟費用の50%です。
+
+Có đòi bồi thường thiệt hại thì phần đó tính án phí như vụ án dân sự.
+en: A claim for damages in the same case carries the civil court fee.
+ja: 損害賠償も請求する場合、その部分は民事事件と同じ費用がかかります。
+
+Thuận tình ly hôn thì mỗi bên chịu một nửa án phí ly hôn.
+en: In a divorce by mutual consent, each side bears half of the divorce court fee.
+ja: 双方が離婚に合意した場合は、離婚の訴訟費用を半分ずつ負担します。
+
+Tranh chấp đất hoặc tài sản mà Tòa án chỉ xét ai có quyền, không định giá, thì án phí là 300.000 đồng.
+en: In a land or property dispute where the Court only decides who holds the right, without a valuation, the fee is 300,000 VND.
+ja: 土地や財産の争いで、裁判所が評価をせず権利の帰属だけを判断する場合、訴訟費用は300,000ドンです。
+
+Người lao động đòi lương, trợ cấp, bảo hiểm xã hội, bồi thường hoặc kiện vì bị sa thải trái luật được miễn án phí và tạm ứng.
+en: Employees suing for wages, allowances, social insurance, compensation or over unlawful dismissal are exempt from court fees and the advance.
+ja: 賃金、手当、社会保険、補償を請求する労働者や、不当解雇を争う労働者は、訴訟費用と予納金を免除されます。
+
+Trẻ em, người cao tuổi, người khuyết tật, hộ nghèo, hộ cận nghèo, người có công và một số trường hợp khác được miễn án phí và tạm ứng.
+en: Children, older persons, persons with disabilities, poor and near-poor households, people with meritorious service and some others are exempt from court fees and the advance.
+ja: 子ども、高齢者、障害者、貧困世帯、準貧困世帯、革命功労者などは、訴訟費用と予納金を免除されます。
+
+# --- Thuế hộ kinh doanh, cho thuê nhà ---
+
+Tính thuế hộ kinh doanh, cho thuê nhà
+en: Household business and rental tax calculator
+ja: 個人事業・不動産賃貸の税金の計算
+
+Thuế giá trị gia tăng và thuế thu nhập cá nhân cả năm
+en: Value-added tax and personal income tax for the year
+ja: 年間の付加価値税と個人所得税
+
+Tính thuế hộ kinh doanh, cho thuê nhà. Thuế giá trị gia tăng và thuế thu nhập cá nhân cả năm.
+en: Household business and rental tax calculator. Value-added tax and personal income tax for the year.
+ja: 個人事業・不動産賃貸の税金の計算。年間の付加価値税と個人所得税。
+
+Tính thuế giá trị gia tăng và thuế thu nhập cá nhân cả năm của hộ kinh doanh, người bán hàng và người cho thuê nhà đất, áp dụng cho năm 2026 và 2027.
+en: Work out the yearly value-added tax and personal income tax of household businesses, sellers and landlords, for 2026 and 2027.
+ja: 事業世帯、販売者、不動産の貸主の年間の付加価値税と個人所得税を計算します。2026年と2027年が対象です。
+
+Nguồn thu
+en: Source of income
+ja: 収入の種類
+
+Kinh doanh
+en: Business
+ja: 事業
+
+Cho thuê nhà, đất
+en: Renting out property
+ja: 不動産の賃貸
+
+Doanh thu bán hàng hóa
+en: Revenue from selling goods
+ja: 商品販売の売上
+
+Cửa hàng tạp hóa, quần áo, vật liệu, bán hàng trên mạng.
+en: Grocery, clothing or building material shops, online sales.
+ja: 雑貨店、衣料品店、資材店、ネット販売。
+
+Doanh thu dịch vụ
+en: Revenue from services
+ja: サービスの売上
+
+Cắt tóc, tư vấn, môi giới, nhà nghỉ, xây dựng không kèm vật liệu.
+en: Hairdressing, consulting, brokerage, guest houses, construction without materials.
+ja: 理髪、コンサルティング、仲介、宿泊、材料を含まない建設。
+
+Doanh thu ăn uống, sản xuất, vận tải
+en: Revenue from food service, production, transport
+ja: 飲食、製造、運送の売上
+
+Gồm cả sửa chữa xe, máy móc và xây dựng có kèm vật liệu.
+en: Including repair of vehicles and machinery, and construction with materials.
+ja: 車両・機械の修理、材料込みの建設を含みます。
+
+Doanh thu nội dung số, cho thuê tài sản
+en: Revenue from digital content, renting out assets
+ja: デジタルコンテンツ、資産賃貸の売上
+
+Trò chơi, phim, nhạc, quảng cáo số.
+en: Digital games, films, music and advertising.
+ja: ゲーム、映画、音楽、デジタル広告。
+
+Cho thuê xe, máy móc không kèm người lái.
+en: Renting out vehicles or machinery without an operator.
+ja: 運転者なしの車両・機械の賃貸。
+
+Doanh thu hoạt động khác
+en: Revenue from other activities
+ja: その他の事業の売上
+
+Chi phí kinh doanh cả năm
+en: Business costs for the year
+ja: 年間の事業経費
+
+Chỉ tính chi phí có hóa đơn, chứng từ.
+en: Count only costs with invoices or supporting documents.
+ja: 請求書・証憑のある経費だけを数えます。
+
+Bắt buộc khi doanh thu trên 3 tỷ đồng, còn lại để trống được.
+en: Required when revenue is above 3 billion VND, otherwise optional.
+ja: 売上が30億ドンを超える場合は必須、それ以外は空欄でもかまいません。
+
+Năm 2026, hàng hóa, dịch vụ thuộc diện được giảm thuế giá trị gia tăng
+en: Year 2026, and the goods or services qualify for the value-added tax cut
+ja: 2026年分で、付加価値税の減税対象の商品・サービスである
+
+Tiền cho thuê thu được cả năm
+en: Rent received in the year
+ja: 年間の賃貸収入
+
+Cộng tiền thuê của mọi nhà, đất, mặt bằng cho thuê trong năm.
+en: Add up the rent from all houses, land and premises let in the year.
+ja: その年に貸したすべての建物、土地、店舗の賃料を合計します。
+
+Không gồm tiền điện, nước thu hộ.
+en: Leave out electricity and water charges collected on behalf of others.
+ja: 代わりに集めた電気・水道代は含みません。
+
+Người vừa kinh doanh vừa cho thuê nhà đất.
+en: People who both run a business and rent out property.
+ja: 事業と不動産賃貸の両方を行う人。
+
+Đại lý bảo hiểm, xổ số, bán hàng đa cấp.
+en: Insurance and lottery agents, multi-level marketing.
+ja: 保険代理店、宝くじ販売、マルチ商法。
+
+Vàng, bạc, đá quý và hàng chịu thuế tiêu thụ đặc biệt.
+en: Gold, silver, gemstones and goods subject to excise tax.
+ja: 金、銀、宝石、及び特別消費税の対象品。
+
+Thuế tài nguyên, thuế bảo vệ môi trường và tiền thuê đất.
+en: Natural resource tax, environmental protection tax and land rent.
+ja: 資源税、環境保護税、土地賃料。
+
+Phần thuế sàn thương mại điện tử đã khấu trừ, nộp thay.
+en: Tax already withheld and paid by an e-commerce platform.
+ja: 電子商取引プラットフォームが源泉徴収・代納した税。
+
+Nhập doanh thu ở ít nhất một ô.
+en: Enter revenue in at least one field.
+ja: 少なくとも一つの欄に売上を入力してください。
+
+Doanh thu trên 3 tỷ đồng phải tính thuế theo lợi nhuận nên cần nhập chi phí.
+en: Revenue above 3 billion VND is taxed on profit, so the costs are needed.
+ja: 売上が30億ドンを超える場合は利益に基づいて課税されるため、経費の入力が必要です。
+
+Không phải nộp hai loại thuế này
+en: Neither tax is due
+ja: この二つの税は納付不要です
+
+Thu cả năm {1} đồng, chưa vượt 1 tỷ đồng nên không phải nộp thuế giá trị gia tăng và thuế thu nhập cá nhân.
+en: Income for the year is {1} VND, not above 1 billion VND, so no value-added tax or personal income tax is due.
+ja: 年間収入は{1}ドンで10億ドンを超えないため、付加価値税と個人所得税を納付する必要はありません。
+
+Vẫn phải thông báo doanh thu của năm cho cơ quan thuế, chậm nhất ngày 31/01 năm sau.
+en: You must still report the year's revenue to the tax authority by 31 January of the next year.
+ja: その年の売上は、翌年1月31日までに税務当局へ届け出る必要があります。
+
+Tổng thuế cả năm
+en: Total tax for the year
+ja: 年間の税額合計
+
+Thuế giá trị gia tăng {1} đồng, thuế thu nhập cá nhân {2} đồng
+en: Value-added tax {1} VND, personal income tax {2} VND
+ja: 付加価値税{1}ドン、個人所得税{2}ドン
+
+Thuế giá trị gia tăng
+en: Value-added tax
+ja: 付加価値税
+
+Thuế thu nhập cá nhân theo doanh thu: {1} đồng
+en: Personal income tax on revenue: {1} VND
+ja: 売上に基づく個人所得税: {1}ドン
+
+Thuế thu nhập cá nhân theo lợi nhuận: {1} đồng
+en: Personal income tax on profit: {1} VND
+ja: 利益に基づく個人所得税: {1}ドン
+
+Lợi nhuận
+en: Profit
+ja: 利益
+
+Doanh thu {1} đồng, trừ chi phí
+en: Revenue of {1} VND less costs
+ja: 売上{1}ドンから経費を控除
+
+Giảm 30% thuế thu nhập cá nhân
+en: 30% cut in personal income tax
+ja: 個人所得税の30%減税
+
+Áp dụng năm 2026 và 2027 khi doanh thu cả năm không quá 10 tỷ đồng
+en: Applies in 2026 and 2027 when yearly revenue is no more than 10 billion VND
+ja: 年間売上が100億ドン以下の場合に、2026年と2027年に適用
+
+Tổng ở trên lấy cách tính theo doanh thu, ít hơn cách kia {1} đồng.
+en: The total above uses the tax on revenue, which is {1} VND less than the other method.
+ja: 上の合計は売上に基づく方法によるもので、もう一方より{1}ドン少なくなります。
+
+Tổng ở trên lấy cách tính theo lợi nhuận, ít hơn cách kia {1} đồng.
+en: The total above uses the tax on profit, which is {1} VND less than the other method.
+ja: 上の合計は利益に基づく方法によるもので、もう一方より{1}ドン少なくなります。
+
+Hai cách tính ra số thuế bằng nhau.
+en: Both methods give the same tax.
+ja: どちらの方法でも税額は同じです。
+
+Chọn cách tính theo lợi nhuận thì phải giữ cách này trong 2 năm liên tục.
+en: If you choose the tax on profit, you must keep it for 2 years in a row.
+ja: 利益に基づく方法を選ぶと、2年続けてその方法を使う必要があります。
+
+Doanh thu từ 3 tỷ đồng trở xuống được chọn tính theo lợi nhuận.
+en: With revenue of 3 billion VND or less, you may choose the tax on profit instead.
+ja: 売上が30億ドン以下の場合は、利益に基づく方法も選べます。
+
+Nhập thêm chi phí để so sánh hai cách.
+en: Enter your costs to compare the two methods.
+ja: 経費を入力すると二つの方法を比べられます。
+
+Doanh thu trên 3 tỷ đồng bắt buộc tính thuế thu nhập cá nhân theo lợi nhuận, và giữ cách này trong 2 năm liên tục.
+en: With revenue above 3 billion VND, personal income tax must be based on profit, and this method is kept for 2 years in a row.
+ja: 売上が30億ドンを超える場合、個人所得税は利益に基づいて計算し、2年続けてその方法を使う必要があります。
+
+Mức trừ 1 tỷ đồng được trừ vào ngành có thuế suất cao trước, là cách có lợi nhất.
+en: The 1 billion VND deduction is applied to the highest-taxed activities first, which is the most favourable way.
+ja: 10億ドンの控除は、最も有利になるよう、税率の高い業種から順に適用しています。
+
+Mức trừ 1 tỷ đồng tính chung cho mọi nhà đất cho thuê trong năm.
+en: The 1 billion VND deduction covers all property let in the year taken together.
+ja: 10億ドンの控除は、その年に貸したすべての不動産の合計に対して適用します。
+
+Giảm thuế giá trị gia tăng chỉ áp dụng đến hết ngày 31/12/2026.
+en: The value-added tax cut only applies until the end of 31 December 2026.
+ja: 付加価値税の減税は2026年12月31日までです。
+
+Tính cho năm 2027 thì bỏ đánh dấu ô này.
+en: Untick this box when calculating for 2027.
+ja: 2027年分を計算する場合は、このチェックを外してください。
+
+Khai một lần, chậm nhất ngày 31/01 năm sau, hoặc hai lần, chậm nhất ngày 31/07 và ngày 31/01 năm sau.
+en: File once, by 31 January of the next year, or twice, by 31 July and by 31 January of the next year.
+ja: 申告は、翌年1月31日までの1回、又は7月31日までと翌年1月31日までの2回です。
+
+Cho thuê theo ngày như nhà nghỉ, homestay là dịch vụ lưu trú.
+en: Letting by the day, such as a guest house or homestay, is an accommodation service.
+ja: ゲストハウスやホームステイなど日単位の賃貸は宿泊サービスです。
+
+Hãy dùng mục Kinh doanh, ô Doanh thu dịch vụ.
+en: Use the Business tab and the Revenue from services field.
+ja: 「事業」タブの「サービスの売上」欄を使ってください。
+
+Chưa xét mức tối đa, vì kho luật không có mức lương tối thiểu của tháng này.
+en: The cap has not been applied, because the law store has no minimum wage for this month.
+ja: この月の最低賃金がデータにないため、上限額は反映していません。
