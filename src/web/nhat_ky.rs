@@ -1,7 +1,11 @@
 //! Nhật ký câu tìm không ra kết quả hoặc kết quả kém: để biết người dùng hỏi gì mà kho, từ điển
 //! hay trả lời soạn sẵn chưa đáp được, và làm bộ câu đo mới. Mỗi dòng chỉ có ngày, loại và câu
 //! tìm; không ghi địa chỉ IP, giờ, trình duyệt hay bất kỳ thông tin nào về người gõ. Tắt bằng `LUAT_NHAT_KY=0`.
+//!
+//! Chữ trong nhật ký do người lạ gõ nên không tin được: có trần mỗi câu và mỗi loại một ngày, bỏ
+//! câu có liên kết hay thông tin cá nhân, và chỉ dùng để người xem lại (xem `phan_hoi`).
 
+use std::collections::HashMap;
 use std::fs::{self, OpenOptions};
 use std::io::Write;
 use std::path::{Path, PathBuf};
@@ -14,8 +18,13 @@ const TEN_FILE: &str = "tim-khong-ra.tsv";
 const TRAN_BYTE: u64 = 1024 * 1024;
 const TRAN_KY_TU: usize = 160;
 
+/// Mỗi câu (kể cả khi đổi cách viết) mỗi loại ghi tối đa chừng này lần một ngày.
+const TRAN_CAU: u32 = 3;
+/// Mỗi loại ghi tối đa chừng này dòng một ngày: gửi dồn cũng không đẩy mất câu của các ngày khác.
+const TRAN_NGAY: u32 = 300;
+
 /// Vì sao câu tìm được ghi lại.
-#[derive(Clone, Copy)]
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]
 pub enum Loai {
     /// Không có kết quả nào.
     Khong,
@@ -27,24 +36,93 @@ pub enum Loai {
     Sai,
 }
 
+impl Loai {
+    pub const MOI: [Loai; 4] = [Loai::Khong, Loai::Noi, Loai::Kem, Loai::Sai];
+
+    fn ma(self) -> &'static str {
+        match self {
+            Loai::Khong => "khong",
+            Loai::Noi => "noi",
+            Loai::Kem => "kem",
+            Loai::Sai => "sai",
+        }
+    }
+}
+
+/// Một dòng nhật ký đã đọc lại.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct Dong {
+    pub ngay: String,
+    pub loai: Loai,
+    pub cau: String,
+}
+
+fn doc_dong(l: &str) -> Option<Dong> {
+    let mut o = l.splitn(3, '\t');
+    let (ngay, ma, cau) = (o.next()?, o.next()?, o.next()?);
+    Some(Dong {
+        ngay: ngay.into(),
+        loai: Loai::MOI.into_iter().find(|x| x.ma() == ma)?,
+        cau: cau.into(),
+    })
+}
+
+/// Hai câu hỏi cùng ý thì cùng khóa: bỏ dấu, bỏ từ hỏi, không kể thứ tự từ.
+pub fn khoa_cau(q: &str) -> String {
+    let sach: String = q
+        .chars()
+        .map(|c| if c.is_alphanumeric() { c } else { ' ' })
+        .collect();
+    let mut tu: Vec<String> = super::tu_dien::phan_tich(&sach)
+        .tu
+        .iter()
+        .map(|w| super::tu_dien::gap(w))
+        .collect();
+    tu.sort();
+    tu.dedup();
+    tu.join(" ")
+}
+
+/// Số dòng đã ghi trong ngày.
+#[derive(Default)]
+struct Dem {
+    ngay: String,
+    cau: HashMap<(Loai, String), u32>,
+    loai: HashMap<Loai, u32>,
+}
+
+impl Dem {
+    /// Còn chỗ thì tính thêm một dòng.
+    fn them(&mut self, loai: Loai, khoa: String) -> bool {
+        let n = self.loai.entry(loai).or_default();
+        let c = self.cau.entry((loai, khoa)).or_default();
+        if *n >= TRAN_NGAY || *c >= TRAN_CAU {
+            return false;
+        }
+        *n += 1;
+        *c += 1;
+        true
+    }
+}
+
 pub struct NhatKy {
     /// `None` = tắt.
     duong: Option<PathBuf>,
-    khoa: Mutex<()>,
+    khoa: Mutex<Dem>,
 }
 
 impl NhatKy {
     pub fn tat() -> Self {
         NhatKy {
             duong: None,
-            khoa: Mutex::new(()),
+            khoa: Default::default(),
         }
     }
 
     pub fn mo(index_dir: &Path) -> Self {
         NhatKy {
             duong: Some(index_dir.join(THU_MUC).join(TEN_FILE)),
-            khoa: Mutex::new(()),
+            khoa: Default::default(),
         }
     }
 
@@ -56,20 +134,58 @@ impl NhatKy {
     pub fn ghi(&self, loai: Loai, q: &str) {
         let Some(p) = &self.duong else { return };
         let Some(q) = gon(q) else { return };
-        let Ok(_g) = self.khoa.lock() else { return };
-        let dong = format!(
-            "{}\t{}\t{}\n",
-            chrono::Utc::now().format("%Y-%m-%d"),
-            match loai {
-                Loai::Khong => "khong",
-                Loai::Noi => "noi",
-                Loai::Kem => "kem",
-                Loai::Sai => "sai",
-            },
-            q
-        );
-        let _ = ghi_dong(p, &dong);
+        let khoa = khoa_cau(&q);
+        let Ok(mut dem) = self.khoa.lock() else {
+            return;
+        };
+        let ngay = chrono::Utc::now().format("%Y-%m-%d").to_string();
+        if dem.ngay != ngay {
+            // Sang ngày mới, hoặc máy chủ vừa chạy lại: đếm tiếp từ các dòng đã ghi hôm nay.
+            *dem = Dem {
+                ngay: ngay.clone(),
+                ..Default::default()
+            };
+            for d in self.doc().into_iter().filter(|d| d.ngay == ngay) {
+                dem.them(d.loai, khoa_cau(&d.cau));
+            }
+        }
+        if dem.them(loai, khoa) {
+            let _ = ghi_dong(p, &format!("{ngay}\t{}\t{q}\n", loai.ma()));
+        }
     }
+
+    /// Mọi dòng còn giữ, cũ trước; dòng hỏng thì bỏ qua.
+    pub fn doc(&self) -> Vec<Dong> {
+        let Some(p) = &self.duong else {
+            return Vec::new();
+        };
+        [p.with_extension("tsv.cu"), p.clone()]
+            .iter()
+            .filter_map(|p| fs::read(p).ok())
+            .flat_map(|b| {
+                String::from_utf8_lossy(&b)
+                    .lines()
+                    .filter_map(doc_dong)
+                    .collect::<Vec<_>>()
+            })
+            .collect()
+    }
+}
+
+/// Câu có liên kết hoặc tên miền: quảng cáo, không phải câu hỏi luật.
+fn co_lien_ket(s: &str) -> bool {
+    const DUOI: [&str; 14] = [
+        "com", "net", "org", "vn", "info", "xyz", "io", "me", "top", "site", "shop", "online",
+        "club", "link",
+    ];
+    s.contains("://")
+        || s.split_whitespace().any(|w| {
+            let mien = w.split(['/', '?', ':']).next().unwrap_or("");
+            w.starts_with("www.")
+                || mien.rsplit_once('.').is_some_and(|(ten, duoi)| {
+                    DUOI.contains(&duoi) && ten.ends_with(|c: char| c.is_ascii_alphanumeric())
+                })
+        })
 }
 
 fn ghi_dong(p: &Path, dong: &str) -> std::io::Result<()> {
@@ -88,7 +204,7 @@ fn ghi_dong(p: &Path, dong: &str) -> std::io::Result<()> {
 
 /// Gọn câu tìm về một dòng: bỏ ký tự điều khiển, gộp khoảng trắng, viết thường, cắt độ dài.
 /// Câu có vẻ là thông tin cá nhân (thư điện tử, dãy số dài như số điện thoại, số định danh)
-/// thì không ghi.
+/// hoặc có liên kết thì không ghi.
 fn gon(q: &str) -> Option<String> {
     let s: String = q
         .chars()
@@ -98,7 +214,7 @@ fn gon(q: &str) -> Option<String> {
         .collect::<Vec<_>>()
         .join(" ")
         .to_lowercase();
-    if s.is_empty() || s.contains('@') {
+    if s.is_empty() || s.contains('@') || co_lien_ket(&s) {
         return None;
     }
     let mut lien = 0;
@@ -130,6 +246,11 @@ mod tests {
         assert_eq!(gon("nguyen van a a@example.com"), None);
         assert_eq!(gon("tra cứu 0912 345 678"), None);
         assert_eq!(gon("mã số 012345678901"), None);
+        // Liên kết, tên miền: không ghi. Dấu chấm trong câu thường thì không sao.
+        for q in ["xem https://a.b/c", "vay tiền nhanh tại abc.com", "www.abc.vn/x"] {
+            assert_eq!(gon(q), None, "{q}");
+        }
+        assert!(gon("lương 5.310.000 đồng. phạt thế nào").is_some());
         // Số hiệu văn bản thì vẫn ghi.
         assert_eq!(
             gon("nghị định 168/2024/NĐ-CP").as_deref(),
@@ -153,6 +274,23 @@ mod tests {
         assert!(dong[1].ends_with("\tnoi\tmức phạt xây nhà"));
         // Mỗi dòng đúng 3 cột: ngày, loại, câu tìm.
         assert!(dong.iter().all(|l| l.split('\t').count() == 3));
+        // Gửi dồn một câu, đổi cách viết cho khác: vẫn tính là một câu, có trần mỗi ngày.
+        for q in ["mức phạt xây nhà", "XÂY NHÀ mức phạt", "muc phat xay nha", "phạt mức xây nhà"] {
+            nk.ghi(Loai::Noi, q);
+        }
+        assert_eq!(nk.doc().len(), 4);
+        // Máy chủ chạy lại thì đếm tiếp, không đếm lại từ đầu; loại khác tính riêng.
+        let nk = NhatKy::mo(&d);
+        nk.ghi(Loai::Noi, "mức phạt xây nhà");
+        assert_eq!(nk.doc().len(), 4);
+        nk.ghi(Loai::Sai, "mức phạt xây nhà");
+        assert_eq!(nk.doc().last().unwrap().loai, Loai::Sai);
+        // Trần cả ngày của một loại.
+        for i in 0..TRAN_NGAY + 20 {
+            nk.ghi(Loai::Kem, &format!("câu số{i}"));
+        }
+        let kem = nk.doc().iter().filter(|x| x.loai == Loai::Kem).count();
+        assert_eq!(kem, TRAN_NGAY as usize);
         // Quá trần thì xoay sang file .cu.
         fs::write(&p, vec![b'x'; TRAN_BYTE as usize]).unwrap();
         nk.ghi(Loai::Khong, "abc");

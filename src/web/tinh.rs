@@ -69,17 +69,16 @@ pub fn nut_cho_the(app: &App, the: &str) -> String {
         .unwrap_or_default()
 }
 
-/// Dòng dẫn ở trang kết quả tìm, khi câu hỏi hợp công cụ mà không có thẻ trả lời.
-pub fn the_tim(app: &App, q: &str) -> String {
-    tra_loi::tim(&app.tinh, q, true)
-        .and_then(|t| CONG_CU.iter().find(|c| c.khoa == t.id))
-        .map(|c| {
-            format!(
-                r#"<p class="lv-noi"><a href="{}{DUONG}/{}">{}</a></p>"#,
-                app.base, c.khoa, c.ten
-            )
-        })
-        .unwrap_or_default()
+/// Công cụ hợp câu hỏi. `the` = thẻ trả lời đang hiện cho câu đó; thẻ cùng chủ đề đã có nút mở công
+/// cụ thì thôi.
+pub fn dan(app: &App, q: &str, the: Option<&str>) -> Option<super::y_dinh::Dich> {
+    let t = tra_loi::tim(&app.tinh, q, true)?;
+    let c = CONG_CU.iter().find(|c| c.khoa == t.id)?;
+    (the != Some(c.the)).then(|| super::y_dinh::Dich {
+        ten: c.ten.into(),
+        loai: "Công cụ tính",
+        url: format!("{}{DUONG}/{}", app.base, c.khoa),
+    })
 }
 
 /// Các ô dẫn tới công cụ, dùng ở `/tinh` và `/tra-bang`.

@@ -1386,7 +1386,7 @@ pub async fn lop(State(app): State<Arc<App>>, mut req: Request, next: Next) -> R
         } else if loai.starts_with("text/plain") {
             chu(nn, &s)
         } else {
-            goi_y(nn, &s)
+            goi_y(nn, &a.base, &s)
         }
     };
     // Văn bản dài vài MB: dịch ngoài luồng async. Trang tiếng Việt chỉ chèn hai chỗ nên làm ngay.
@@ -1398,13 +1398,20 @@ pub async fn lop(State(app): State<Arc<App>>, mut req: Request, next: Next) -> R
     Response::from_parts(p, Body::from(s))
 }
 
-/// Nhãn của gợi ý khi gõ: `[[giá trị, nhãn], ...]`.
-fn goi_y(nn: Nn, s: &str) -> String {
-    let Ok(mut v) = serde_json::from_str::<Vec<(String, String)>>(s) else {
+/// Gợi ý khi gõ, `[[giá trị, nhãn, địa chỉ], ...]`: dịch nhãn, gắn tiền tố vào địa chỉ. Chữ chính
+/// chỉ dịch khi nó là tên công cụ, tên bảng của trang; câu hỏi và tên thẻ giữ tiếng Việt.
+fn goi_y(nn: Nn, base: &str, s: &str) -> String {
+    let Ok(mut v) = serde_json::from_str::<Vec<(String, String, String)>>(s) else {
         return s.to_string();
     };
     for x in v.iter_mut() {
+        if ["Công cụ tính", "Mức phạt giao thông", "Tra bảng"].contains(&x.1.as_str()) {
+            x.0 = chu(nn, &x.0);
+        }
         x.1 = chu(nn, &x.1);
+        if x.2.starts_with(base) {
+            x.2.insert_str(base.len(), nn.tien_to());
+        }
     }
     serde_json::to_string(&v).unwrap_or_else(|_| s.to_string())
 }

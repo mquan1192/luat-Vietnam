@@ -12,10 +12,12 @@ pub mod giao_thong;
 pub mod hang_cho;
 pub mod html;
 pub mod luong_vung;
+pub mod luot_ai;
 pub mod moi;
 pub mod ngon_ngu;
 pub mod nhat;
 pub mod nhat_ky;
+pub mod phan_hoi;
 pub mod quoc_te;
 pub mod search;
 pub mod them_dau;
@@ -24,6 +26,8 @@ pub mod tra_bang;
 pub mod tra_loi;
 pub mod trang_thai;
 pub mod tu_dien;
+pub mod viec_nen;
+pub mod y_dinh;
 
 use crate::store::Manifest;
 use anyhow::{Context, Result};
@@ -169,6 +173,8 @@ pub struct App {
     pub tra_loi: Vec<tra_loi::The>,
     /// Hiện cả bản nháp chưa duyệt (máy thử).
     pub tra_loi_nhap: bool,
+    /// Câu hỏi gắn sẵn vào điều luật, để gợi ý khi gõ.
+    pub cau_san: Vec<y_dinh::CauSan>,
     /// Bảng mức phạt giao thông và các lý do bảng có thể đã cũ; None = kho không có bảng.
     pub muc_phat: Option<(crate::muc_phat::Bang, Vec<String>)>,
     /// Biển báo và vạch kẻ đường, tách từ quy chuẩn báo hiệu đường bộ.
@@ -603,7 +609,7 @@ impl App {
                 }
             }
         }
-        nap_cau_hoi(&cfg.data_root, &search);
+        let cau_hoi = nap_cau_hoi(&cfg.data_root, &search);
         let (ai_chon, do_doc_ky) = nap_ai_chon(&cfg);
         let do_ai = trang_thai::DoAi::moi(do_nhung, do_doc_ky);
         let tra_loi = tra_loi::nap(&cfg.data_root, tra_loi::THU_MUC);
@@ -681,7 +687,14 @@ impl App {
             eprintln!("Luật Nhật: tắt ({e:#}).");
             None
         });
+        let by_id: HashMap<String, usize> = cat
+            .van_ban
+            .iter()
+            .enumerate()
+            .map(|(i, c)| (c.id.clone(), i))
+            .collect();
         Ok(App {
+            cau_san: y_dinh::cau_san(&cau_hoi, &cat.van_ban, &by_id),
             thay_doi,
             nhat,
             ban_dich: ban_dich::nap(&cfg.data_root),
@@ -708,12 +721,7 @@ impl App {
                 .filter(|u| u.starts_with("https://") || u.starts_with("http://")),
             as_of,
             ids: id_list.into_iter().collect(),
-            by_id: cat
-                .van_ban
-                .iter()
-                .enumerate()
-                .map(|(i, c)| (c.id.clone(), i))
-                .collect(),
+            by_id,
             so_map: {
                 // Danh mục xếp mới trước: số hiệu trùng thì giữ bản đầu (mới nhất). Luật và nghị
                 // quyết của Quốc hội trùng số thì lấy Luật.
@@ -739,8 +747,11 @@ impl App {
 }
 
 /// Nạp các câu hỏi đời thường gắn vào điều luật (`cau_hoi`). Vectơ tính ở luồng nền; trong lúc đó,
-/// hoặc khi lỗi, máy tìm chạy như không có chúng.
-fn nap_cau_hoi(data_root: &std::path::Path, search: &search::Search) {
+/// hoặc khi lỗi, máy tìm chạy như không có chúng. Trả các điều dùng được, để gợi ý khi gõ.
+fn nap_cau_hoi(
+    data_root: &std::path::Path,
+    search: &search::Search,
+) -> Vec<crate::cau_hoi::DieuHoi> {
     let ds = match crate::cau_hoi::nap(data_root) {
         Ok((ds, bo)) => {
             if !bo.is_empty() {
@@ -753,15 +764,15 @@ fn nap_cau_hoi(data_root: &std::path::Path, search: &search::Search) {
         }
         Err(e) => {
             eprintln!("Câu hỏi gắn sẵn: tắt ({e:#}).");
-            return;
+            return Vec::new();
         }
     };
     let so_dieu = ds.len();
     let Some(viec) = search
-        .viec_cau_hoi(ds, std::time::Duration::from_secs(30))
+        .viec_cau_hoi(ds.clone(), std::time::Duration::from_secs(30))
         .filter(|_| so_dieu > 0)
     else {
-        return;
+        return ds;
     };
     std::thread::spawn(move || {
         let t = std::time::Instant::now();
@@ -773,6 +784,7 @@ fn nap_cau_hoi(data_root: &std::path::Path, search: &search::Search) {
             Err(e) => eprintln!("Câu hỏi gắn sẵn: tắt (không tính được vectơ: {e:#})."),
         }
     });
+    ds
 }
 
 impl App {
@@ -1132,6 +1144,16 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
         anyhow::Ok(r)
     })
     .await;
+    let mut r = r;
+    // Câu này đã có kết quả "AI chọn" trong bộ nhớ thì gửi luôn cùng trang.
+    if let (Ok(Ok(res)), Some(ai), Some(luot)) = (&mut r, &app.ai_chon, luot_ai::LuotAi::tu(&q)) {
+        if page == 0 {
+            res.ai = ai.hang.xem(&luot.khoa());
+        }
+        if let Some(kq) = &res.ai {
+            ghi_ai_kem(&app, &luot, kq);
+        }
+    }
     // Câu hỏi kho chưa đáp được: ghi lại để bổ sung từ điển, văn bản. Chỉ tính trang đầu và khi
     // không có bộ lọc nào, để lỗi là ở câu tìm chứ không phải ở bộ lọc.
     if let Ok(Ok(res)) = &r {
@@ -1207,89 +1229,24 @@ fn dang_dong(app: &App) -> Response {
 /// - 204: không áp dụng (không có mô hình, câu một từ, có bộ sắp xếp khác...);
 /// - 503: hàng chờ đầy, thử lại sau; 500: mô hình lỗi.
 async fn tim_ai(State(app): St, Query(q): Query<ListQ>) -> Response {
-    let query = q.q.trim().to_string();
-    let td = q.td == "1";
-    let dung = q.dung == "1";
-    let Some(ai) = &app.ai_chon else {
+    let (Some(ai), Some(luot)) = (&app.ai_chon, luot_ai::LuotAi::tu(&q)) else {
         return StatusCode::NO_CONTENT.into_response();
-    };
-    if !html::ai_chon_ap_dung(&query, td, &q.sx) {
-        return StatusCode::NO_CONTENT.into_response();
-    }
-    let xem: &'static str = match q.xem.as_str() {
-        "dieu" => "dieu",
-        "luat" => "luat",
-        _ => "",
-    };
-    // Khóa của lượt chờ: câu hỏi (không kể chữ hoa, khoảng trắng thừa) và bộ lọc.
-    let cau = query.split_whitespace().collect::<Vec<_>>().join(" ");
-    let khoa = [
-        &cau.to_lowercase(),
-        &q.loai,
-        &q.nam,
-        &q.lv,
-        &q.tt,
-        &q.cq,
-        xem,
-    ]
-    .map(|s: &str| s)
-    .join("\u{1f}")
-        + if dung { "\u{1f}dung" } else { "" };
-    let viec = || -> hang_cho::Viec<Arc<ai_chon::KetQua>> {
-        let app = app.clone();
-        let qq = cau.clone();
-        let (loai, nam, lv, tt, cq) = (
-            q.loai.clone(),
-            q.nam.clone(),
-            q.lv.clone(),
-            q.tt.clone(),
-            q.cq.clone(),
-        );
-        Box::new(move || {
-            let fl = search::Filt {
-                loai: &loai,
-                nam: &nam,
-                lv: &lv,
-                tt: &tt,
-                dung,
-                cq: &cq,
-                td,
-                sx: "",
-            };
-            let che_do = if xem == "dieu" {
-                search::Xem::Dieu
-            } else {
-                search::Xem::VanBan
-            };
-            let r = app
-                .search
-                .search_ex(&qq, fl, 0, PER_PAGE, xem == "luat", che_do)?;
-            // Câu đã thêm dấu thì mô hình đọc câu có dấu.
-            let cau = r.them_dau.as_deref().unwrap_or(&qq);
-            let ai = app.ai_chon.as_ref().context("AI chọn đã tắt")?;
-            Ok(Arc::new(ai.chon(
-                &app.data_root,
-                &app.search,
-                cau,
-                &fl,
-                &r,
-            )?))
-        })
     };
     let khong_luu = (header::CACHE_CONTROL, "no-store");
     let cho = match ai
         .hang
-        .doi(&khoa, ai_chon::GIU_KET_NOI, ai_chon::GIU_KHI_XEP, viec)
+        .doi(
+            &luot.khoa(),
+            ai_chon::GIU_KET_NOI,
+            ai_chon::GIU_KHI_XEP,
+            || luot.viec(&app),
+        )
         .await
     {
         hang_cho::TrangThai::Xong(kq) => {
-            let co_loc = [&q.loai, &q.nam, &q.lv, &q.tt, &q.cq]
-                .iter()
-                .any(|v| !v.is_empty());
-            if kq.chac == ai_chon::Chac::Kem && !co_loc && !dung {
-                app.nhat_ky.ghi(nhat_ky::Loai::Kem, &query);
-            }
-            return ([khong_luu], Html(html::ai_chon_khoi(&app, &query, &kq))).into_response();
+            ghi_ai_kem(&app, &luot, &kq);
+            let khoi = html::ai_chon_khoi(&app, q.q.trim(), &kq);
+            return ([khong_luu], Html(khoi)).into_response();
         }
         hang_cho::TrangThai::Loi => {
             return (StatusCode::INTERNAL_SERVER_ERROR, [khong_luu]).into_response()
@@ -1314,10 +1271,11 @@ async fn tim_ai(State(app): St, Query(q): Query<ListQ>) -> Response {
         .into_response()
 }
 
-#[derive(Deserialize)]
-struct PhanHoiQ {
-    #[serde(default)]
-    q: String,
+/// AI thấy không điều nào hợp câu hỏi: ghi nhật ký (trừ khi có bộ lọc).
+fn ghi_ai_kem(app: &App, luot: &luot_ai::LuotAi, kq: &ai_chon::KetQua) {
+    if kq.chac == ai_chon::Chac::Kem && !luot.co_loc() {
+        app.nhat_ky.ghi(nhat_ky::Loai::Kem, &luot.cau);
+    }
 }
 
 /// Trần số lượt báo sai cả trang nhận mỗi phút: nhật ký nhỏ, một máy gửi dồn sẽ đẩy mất câu thật.
@@ -1337,15 +1295,33 @@ fn con_luot_phan_hoi() -> bool {
 }
 
 /// Nút "Kết quả này sai?" ở khối AI chọn: ghi câu tìm vào nhật ký (không ghi gì về người bấm).
-async fn phan_hoi(State(app): St, axum::Form(f): axum::Form<PhanHoiQ>) -> StatusCode {
+/// Chỉ nhận câu mà máy chủ vừa trả khối AI, từ nút trên chính trang này: gửi bừa câu bất kỳ thì
+/// không vào được nhật ký. Lượt báo chỉ để người xem lại (`phan_hoi`), không đổi kết quả tìm.
+async fn phan_hoi(
+    State(app): St,
+    dau: axum::http::HeaderMap,
+    axum::Form(q): axum::Form<ListQ>,
+) -> StatusCode {
+    // Trình duyệt tự ghi đầu này; trang khác gửi hộ thì không phải người đọc bấm nút.
+    let noi = dau.get("sec-fetch-site").map(HeaderValue::as_bytes);
+    if noi.is_some_and(|v| v != b"same-origin") {
+        return StatusCode::FORBIDDEN;
+    }
     if !con_luot_phan_hoi() {
         return StatusCode::TOO_MANY_REQUESTS;
     }
-    let q = f.q.trim();
-    if !q.is_empty() && q.chars().count() <= 300 {
-        app.nhat_ky.ghi(nhat_ky::Loai::Sai, q);
+    let co = |l: &luot_ai::LuotAi| {
+        let ai = app.ai_chon.as_ref();
+        ai.is_some_and(|ai| ai.hang.da_lam(&l.khoa()))
+    };
+    match luot_ai::LuotAi::tu(&q).filter(co) {
+        Some(l) => {
+            app.nhat_ky.ghi(nhat_ky::Loai::Sai, &l.cau);
+            StatusCode::NO_CONTENT
+        }
+        // Khối trên trang đã cũ (máy chủ vừa chạy lại) hoặc câu gửi bừa.
+        None => StatusCode::CONFLICT,
     }
-    StatusCode::NO_CONTENT
 }
 
 async fn trang_ban_dich(State(app): St, nn: Option<Extension<da_ngu::Nn>>) -> Response {
@@ -1798,20 +1774,26 @@ struct GoiYQ {
     q: String,
 }
 
-/// Gợi ý khi gõ ở ô tìm: số hiệu văn bản (khi có chữ số), tên luật, cụm trong từ điển.
-/// Trả mảng `[giá trị, nhãn]`; trình duyệt hiện trong `<datalist>`.
-pub fn goi_y(app: &App, q: &str) -> Vec<(String, String)> {
-    let q = q.trim();
+/// Số gợi ý nhiều nhất, và phần dành cho câu hỏi có sẵn đáp án.
+const GOI_Y: usize = 8;
+const GOI_Y_CAU: usize = 4;
+
+/// Gợi ý khi gõ ở ô tìm: số hiệu văn bản (khi có chữ số), nơi trả lời thẳng (thẻ, công cụ, bảng),
+/// câu hỏi có sẵn đáp án, tên luật, cụm trong từ điển.
+/// Trả mảng `[giá trị, nhãn, địa chỉ]`; bấm vào gợi ý thì mở địa chỉ đó.
+pub fn goi_y(app: &App, go: &str) -> Vec<(String, String, String)> {
+    let q = go.trim();
     let n = q.chars().count();
     if !(2..=60).contains(&n) {
         return Vec::new();
     }
-    let mut out: Vec<(String, String)> = Vec::new();
-    let them = |v: String, l: String, out: &mut Vec<(String, String)>| {
-        if !out.iter().any(|(x, _)| *x == v) {
-            out.push((v, l));
+    let mut out: Vec<(String, String, String)> = Vec::new();
+    let them = |v: String, l: String, u: String, out: &mut Vec<(String, String, String)>| {
+        if !out.iter().any(|x| y_dinh::trung(&x.0, &v) || x.2 == u) {
+            out.push((v, l, u));
         }
     };
+    let mo = |c: &CatItem| format!("{}/van-ban/{}", app.base, c.id);
     let nhan = |c: &CatItem| {
         let ty: String = c.trich_yeu.trim().chars().take(90).collect();
         let nam = c.nam();
@@ -1831,8 +1813,15 @@ pub fn goi_y(app: &App, q: &str) -> Vec<(String, String)> {
             .collect();
         v.sort_by(moi);
         for c in v.into_iter().take(6) {
-            them(c.so_ky_hieu.clone(), nhan(c), &mut out);
+            them(c.so_ky_hieu.clone(), nhan(c), mo(c), &mut out);
         }
+    }
+    for d in y_dinh::goi_y(app, q) {
+        them(d.ten, d.loai.into(), d.url, &mut out);
+    }
+    // Giữ khoảng trắng cuối: từ cuối đã gõ xong hay chưa là hai chuyện khác nhau.
+    for (v, l, u) in y_dinh::goi_y_cau(app, go.trim_start(), GOI_Y_CAU) {
+        them(v, l, u, &mut out);
     }
     let f = tu_dien::gap(q);
     let mut luat: Vec<&CatItem> = app
@@ -1861,12 +1850,13 @@ pub fn goi_y(app: &App, q: &str) -> Vec<(String, String)> {
             n if n.is_empty() => ty,
             n => format!("{ty} ({n})"),
         };
-        them(c.so_ky_hieu.clone(), l, &mut out);
+        them(c.so_ky_hieu.clone(), l, mo(c), &mut out);
     }
     for t in tu_dien::goi_y(q, 5) {
-        them(t, "Cụm hay tìm".into(), &mut out);
+        let u = format!("{}/tim?q={}", app.base, html::qs(&t));
+        them(t, "Cụm hay tìm".into(), u, &mut out);
     }
-    out.truncate(10);
+    out.truncate(GOI_Y);
     out
 }
 

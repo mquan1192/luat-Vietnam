@@ -91,6 +91,10 @@ struct Cli {
     /// Hiện cả trả lời soạn sẵn chưa duyệt (trang_thai: ban-nhap). Chỉ bật ở máy thử.
     #[arg(long, default_value = "0", env = "LUAT_TRA_LOI_NHAP")]
     tra_loi_nhap: String,
+    /// Đặt 0 hoặc false để tắt việc nền: tính sẵn khối "AI chọn" cho các câu hay gợi ý lúc máy rảnh,
+    /// và mỗi ngày soát câu tìm trượt thành <index>/nhat-ky/can-xem.md.
+    #[arg(long, default_value = "1", env = "LUAT_VIEC_NEN")]
+    viec_nen: String,
     /// Với --nhung: chỉ tính luật, pháp lệnh, nghị định, nghị quyết, văn bản hợp nhất.
     #[arg(long, requires = "nhung")]
     chi_goc: bool,
@@ -170,6 +174,11 @@ fn main() -> Result<()> {
     })?;
     app.cua_tim = cua_tim(luong * 2);
     let app = Arc::new(app);
+    if !tat(&cli.viec_nen) {
+        if let Err(e) = luat::web::viec_nen::bat(app.clone()) {
+            eprintln!("Việc nền: không chạy được ({e}).");
+        }
+    }
     // Mỗi cửa (trang tìm, trang văn bản) có đủ luồng của mình; "AI chọn" chạy ở luồng riêng.
     let rt = tokio::runtime::Builder::new_multi_thread()
         .worker_threads(luong)

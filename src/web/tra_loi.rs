@@ -242,6 +242,12 @@ pub fn ghi_bam(data_root: &Path, thu_muc: &str) -> Result<usize> {
     Ok(so)
 }
 
+/// Các thẻ đang được hiện. `nhap` = cho cả bản nháp.
+pub fn dang_hien(ds: &[The], nhap: bool) -> impl Iterator<Item = &The> {
+    ds.iter()
+        .filter(move |t| (t.duyet || nhap) && t.can_soat.is_empty())
+}
+
 /// Thẻ hợp câu hỏi: đủ mọi nhóm của một luật khớp, không có cụm loại trừ. Nhiều thẻ cùng khớp thì
 /// lấy thẻ có luật nhiều nhóm hơn (cụ thể hơn). `nhap` = cho cả bản nháp.
 pub fn tim<'a>(ds: &'a [The], q: &str, nhap: bool) -> Option<&'a The> {

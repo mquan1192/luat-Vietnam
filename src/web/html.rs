@@ -235,7 +235,7 @@ pub fn layout(app: &App, p: Page) -> String {
         )
     } else {
         format!(
-            r#"<form class="hq" action="{b}/tim" method="get" role="search" aria-label="Tìm trong kho văn bản"><input type="search" name="q" value="{qv}" placeholder="Từ khóa hoặc số hiệu" aria-label="Từ khóa, số hiệu hoặc tên văn bản" list="gy" autocomplete="off"><button aria-label="Tìm">{ICON_BUA}</button></form>"#,
+            r#"<form class="hq" action="{b}/tim" method="get" role="search" aria-label="Tìm trong kho văn bản"><input type="search" name="q" value="{qv}" placeholder="Từ khóa hoặc số hiệu" aria-label="Từ khóa, số hiệu hoặc tên văn bản" data-gy autocomplete="off"><button aria-label="Tìm">{ICON_BUA}</button></form>"#,
             qv = esc(p.q)
         )
     };
@@ -274,7 +274,6 @@ pub fn layout(app: &App, p: Page) -> String {
 </div></header>
 <main>{hero}<div class="wrap page">{body}</div></main>
 <footer><div class="wrap"><span class="fmark">{ICON_CAN}</span><div><p>Dữ liệu tổng hợp đến ngày {asof}. Nguồn và bản gốc của từng văn bản ghi ở Phiếu nguồn trên trang văn bản đó.</p><p>Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Nội dung trích tự động; khi cần căn cứ pháp lý, hãy đối chiếu bản gốc. <a href="{b}/huong-dan">Hướng dẫn sử dụng</a><a class="gh" href="{REPO}" rel="noopener" title="Mã nguồn trên GitHub">{ICON_GH}<span>Mã nguồn</span></a><span class="ver">Phiên bản {ban}</span></p></div></div></footer>
-<datalist id="gy"></datalist>
 <button class="totop lg" type="button" aria-label="Lên đầu trang" hidden><span class="lg__lens" aria-hidden="true"></span>{ICON_LEN}</button>
 <dialog id="helpDlg" aria-labelledby="helpT"><header><h2 id="helpT">Hướng dẫn nhanh</h2><button class="tbtn" type="button" id="helpClose">Đóng</button></header>
 <ol class="steps"><li><div><strong>Tìm</strong><span>Gõ từ khóa, số hiệu (ví dụ 31/2024/QH15) hoặc tên văn bản, có dấu hay không dấu. Gõ đúng số hiệu sẽ mở thẳng văn bản; khi đang gõ, ô tìm gợi ý số hiệu và tên luật.</span></div></li>
@@ -1109,7 +1108,7 @@ pub fn home_at(app: &App, today: chrono::NaiveDate) -> String {
 <p class="lede">Tìm tới từng điều. Mỗi văn bản ghi rõ lấy từ đâu, tải ngày nào và mã đối chiếu với bản gốc.</p>
 <form class="q" action="{b}/tim" method="get" role="search" aria-label="Tìm trong kho văn bản">
 <div class="scope" role="radiogroup" aria-label="Phạm vi tìm">{scope}</div>
-<div class="row"><div class="field"><input id="tim" type="search" name="q" required placeholder="Từ khóa hoặc số hiệu" aria-label="Từ khóa, số hiệu hoặc tên văn bản" list="gy" autocomplete="off"></div><button class="btn">{ICON_BUA}<span>Tìm điều luật</span></button></div>
+<div class="row"><div class="field"><input id="tim" type="search" name="q" required placeholder="Từ khóa hoặc số hiệu" aria-label="Từ khóa, số hiệu hoặc tên văn bản" data-gy autocomplete="off"></div><button class="btn">{ICON_BUA}<span>Tìm điều luật</span></button></div>
 </form>
 <p class="try">Thử nhanh {tries}</p>
 <ul class="asof num"><li>{ICON_LICH}<b>{asof}</b>dữ liệu tổng hợp đến ngày</li><li>{ICON_VB}<b>{nvb}</b>văn bản</li><li>{ICON_CAN}<b>{nd}</b>điều đã tách</li><li>{ICON_COT}<b>{nl}</b>loại văn bản</li></ul>
@@ -2445,6 +2444,13 @@ fn ai_chon_khung(
         return String::new();
     }
     let url = tim_url(app, q, f, xem, 0).replacen("/tim?", "/tim/ai?", 1);
+    // Câu này đã có kết quả nhớ sẵn: hiện luôn, trình duyệt khỏi hỏi lại.
+    if let Some(kq) = &r.ai {
+        return format!(
+            r#"<section class="aichon aichon-san" data-ai="{url}" data-xong aria-label="AI chọn">{}</section>"#,
+            ai_chon_khoi(app, q, kq)
+        );
+    }
     format!(
         r#"<section class="aichon" data-ai="{url}" aria-label="AI chọn" aria-busy="true"><p class="aichon-k"><b>AI chọn</b><span class="aichon-cho" role="status">{}</span></p><div class="aichon-sk" aria-hidden="true"><i></i><i></i><i></i></div></section><noscript><style>.aichon{{display:none}}</style></noscript>"#,
         ai_chon_dang_cho(0, ky)
@@ -2676,9 +2682,6 @@ pub fn results_ex(
         s.push_str(&super::luong_vung::the_tim(app, cau, today_vn()));
         let the = soan_san(app, cau);
         s.push_str(&the);
-        if the.is_empty() {
-            s.push_str(&super::tinh::the_tim(app, cau));
-        }
         s.push_str(&super::giao_thong::the_tim(
             app,
             cau,
@@ -2691,7 +2694,10 @@ pub fn results_ex(
             app,
             r.them_dau.as_deref().unwrap_or(q),
         ));
-        s.push_str(&super::tra_bang::the_tim(app, q));
+        s.push_str(&super::y_dinh::hang(
+            app,
+            r.them_dau.as_deref().unwrap_or(q),
+        ));
     }
     s.push_str(&ai_chon_khung(app, q, f, xem, page, r));
     if let Some(d) = &r.so_do {

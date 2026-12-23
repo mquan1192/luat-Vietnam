@@ -231,6 +231,8 @@ struct Hieu {
     kmh: Option<u32>,
     /// Câu hỏi về mức phạt giao thông: đủ căn cứ để hiện thẻ ở trang tìm chung.
     hoi_phat: bool,
+    /// Hỏi mức phạt khi đi đường nhưng chưa rõ lỗi nào: chỉ đủ để dẫn tới cả bảng.
+    phat_chung: bool,
 }
 
 fn hieu(q: &str) -> Hieu {
@@ -283,6 +285,7 @@ fn hieu(q: &str) -> Hieu {
         .captures(&c.kd.join(" "))
         .and_then(|m| m[1].parse().ok());
     Hieu {
+        phat_chung: !khac && gt && c.co("phạt") && hay.is_none(),
         hoi_phat: !khac && hay.is_some_and(|(_, g)| phat || g.la_loi),
         nhom: hay.map(|h| h.0.id),
         xe,
@@ -557,6 +560,60 @@ fn nguon(app: &App, b: &Bang) -> String {
         );
     }
     s
+}
+
+/// Địa chỉ trang mức phạt, chưa đổi ký tự HTML.
+fn dia_chi(app: &App, l: Loc) -> String {
+    url(app, l).replace("&amp;", "&")
+}
+
+/// Trang mức phạt của nhóm lỗi mà câu hỏi nói tới (trang kết quả hiện nhóm này thành thẻ).
+pub fn dan(app: &App, q: &str) -> Option<super::y_dinh::Dich> {
+    let h = hieu(q);
+    let (_, cu) = app.muc_phat.as_ref()?;
+    let n = nhom().iter().find(|n| Some(n.id) == h.nhom)?;
+    (cu.is_empty() && h.hoi_phat).then(|| super::y_dinh::Dich {
+        ten: match XE.iter().find(|x| Some(x.0) == h.xe) {
+            Some(x) => format!("Mức phạt {}, {}", thuong_dau(n.ten), x.1.to_lowercase()),
+            None => format!("Mức phạt {}", thuong_dau(n.ten)),
+        },
+        loai: "Mức phạt giao thông",
+        url: dia_chi(
+            app,
+            Loc {
+                q: "",
+                xe: h.xe.unwrap_or(""),
+                nhom: n.id,
+            },
+        ),
+    })
+}
+
+/// Hỏi mức phạt khi đi đường mà không nhận ra nhóm lỗi: dẫn tới cả bảng, tìm sẵn theo câu gõ nếu
+/// có hành vi khớp.
+pub fn dan_ca_bang(app: &App, q: &str) -> Option<super::y_dinh::Dich> {
+    let h = hieu(q);
+    let (b, cu) = app.muc_phat.as_ref()?;
+    if !cu.is_empty() || !h.phat_chung {
+        return None;
+    }
+    let l = Loc {
+        q,
+        ..Loc::default()
+    };
+    let co = !loc(b, l).loi.is_empty();
+    Some(super::y_dinh::Dich {
+        ten: "Tra mức phạt giao thông".into(),
+        loai: "Mức phạt giao thông",
+        url: dia_chi(
+            app,
+            Loc {
+                q: if co { q } else { "" },
+                xe: if co { "" } else { h.xe.unwrap_or("") },
+                nhom: "",
+            },
+        ),
+    })
 }
 
 /// Thẻ mức phạt trên trang kết quả tìm. `co_the` = đã có thẻ soạn sẵn, khi đó chỉ thêm liên kết.
@@ -930,7 +987,13 @@ mod tests {
             "luật giao thông đường bộ",
             "đi xe máy gây tai nạn bị phạt tù bao nhiêu năm",
         ] {
-            assert!(!hieu(q).hoi_phat, "{q}: {:?}", hieu(q));
+            let h = hieu(q);
+            assert!(!h.hoi_phat && !h.phat_chung, "{q}: {h:?}");
+        }
+        // Hỏi phạt khi đi đường mà không rõ lỗi: không hiện thẻ, chỉ dẫn tới cả bảng.
+        for q in ["xe tải không có phù hiệu bị phạt bao nhiêu tiền", "csgt phạt lỗi gì"] {
+            let h = hieu(q);
+            assert!(!h.hoi_phat && h.phat_chung, "{q}: {h:?}");
         }
     }
 

@@ -339,7 +339,7 @@ fn hiep_dinh(app: &App, q: &str) -> String {
 }
 
 /// Dòng dẫn ở trang kết quả tìm: câu có mã CAS, mã hàng hoặc hỏi thuế xuất nhập khẩu.
-pub fn the_tim(app: &App, q: &str) -> String {
+pub fn dan(app: &App, q: &str) -> Option<super::y_dinh::Dich> {
     static CAS: OnceLock<Regex> = OnceLock::new();
     static HS: OnceLock<Regex> = OnceLock::new();
     let cas = CAS
@@ -360,27 +360,20 @@ pub fn the_tim(app: &App, q: &str) -> String {
         let t = hs.captures(q).map(|c| c[1].to_string());
         ("thue-xuat-nhap-khau", t.unwrap_or_default())
     } else {
-        return String::new();
+        return None;
     };
-    let Some(n) = nhom(app, k) else {
-        return String::new();
+    let ten = super::giao_thong::thuong_dau(nhom(app, k)?.ten);
+    let (ten, sau) = if tim.is_empty() {
+        (format!("Tra bảng: {ten}"), String::new())
+    } else {
+        (
+            format!("Tra {tim} trong bảng: {ten}"),
+            format!("?q={}", qs(&tim)),
+        )
     };
-    format!(
-        r#"<p class="lv-noi"><a href="{}{DUONG}/{k}{}">{}</a></p>"#,
-        app.base,
-        if tim.is_empty() {
-            String::new()
-        } else {
-            format!("?q={}", qs(&tim))
-        },
-        if tim.is_empty() {
-            format!("Tra bảng: {}", super::giao_thong::thuong_dau(n.ten))
-        } else {
-            format!(
-                "Tra {} trong bảng: {}",
-                esc(&tim),
-                super::giao_thong::thuong_dau(n.ten)
-            )
-        }
-    )
+    Some(super::y_dinh::Dich {
+        ten,
+        loai: "Tra bảng",
+        url: format!("{}{DUONG}/{k}{sau}", app.base),
+    })
 }
