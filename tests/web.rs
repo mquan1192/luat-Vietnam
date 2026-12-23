@@ -32,6 +32,8 @@ fn fixture(ten: &str) -> std::path::PathBuf {
         "ngay_ban_hanh": "2024-01-18", "ngay_hieu_luc": null, "trich_yeu": "Luật Đất đai", "so_dieu": 2,
         "kb_path": "kb/x.md", "nguon": "https://congbao.chinhphu.vn/van-ban/x-1.htm"}]});
     fs::write(root.join("data/catalog.json"), cat.to_string()).unwrap();
+    let ngay_doi = "congbao-1\t2026-12-19\tabcdef012345\n";
+    fs::write(root.join("data/ngay-doi.tsv"), ngay_doi).unwrap();
     root
 }
 
@@ -706,7 +708,12 @@ fn seo_cong_khai() {
     let res = get_site("/luat", "/luat/sitemap.xml", site);
     assert_eq!(res.status(), 200);
     let xml = res.text().unwrap();
-    assert!(xml.contains("<loc>https://example.org/luat/van-ban/congbao-1</loc>"));
+    assert!(xml.contains(
+        "<loc>https://example.org/luat/van-ban/congbao-1</loc><lastmod>2026-12-19</lastmod>"
+    ));
+    // Trang chủ lấy ngày của văn bản đổi gần nhất; trang không biết ngày đổi thì không ghi.
+    assert!(xml.contains("<loc>https://example.org/luat/</loc><lastmod>2026-12-19</lastmod>"));
+    assert!(xml.contains("<loc>https://example.org/luat/huong-dan</loc></url>"));
     // Không đặt site_url thì không có sitemap (sitemap cần URL tuyệt đối).
     assert_eq!(get("/luat", "/luat/sitemap.xml").status(), 404);
 }

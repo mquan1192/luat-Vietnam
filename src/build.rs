@@ -275,6 +275,11 @@ fn vn_tz() -> FixedOffset {
     FixedOffset::east_opt(7 * 3600).unwrap()
 }
 
+/// Ngày theo giờ Việt Nam.
+pub fn ngay_vn(t: &DateTime<Utc>) -> NaiveDate {
+    t.with_timezone(&vn_tz()).date_naive()
+}
+
 pub fn vn_datetime(t: &DateTime<Utc>) -> String {
     t.with_timezone(&vn_tz())
         .format("%d/%m/%Y %H:%M (giờ VN)")
@@ -1227,6 +1232,7 @@ fn build_set(
     write_tong_hop(out, &docs, &manifest, as_of)?;
     write_sources(out, &docs)?;
     write_catalog(out, &docs, as_of)?;
+    crate::ngay_doi::ghi(&out.root, &docs, ngay_vn(&Utc::now()))?;
     write_version(out, as_of)?;
     let van_de = crate::kiem::ghi(&out.root, &docs)?;
     let stats = BuildStats {
