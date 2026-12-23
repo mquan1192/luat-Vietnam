@@ -9,7 +9,7 @@ can_cu: congbao-45520 1 | 3f9721d9a7d1
 can_cu: vbpl-126526 6,7,12,26 | 6a99bc438b7e
 da_xem: 85/2025/QH15
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 **Nộp đơn khởi kiện** tại Tòa án nhân dân khu vực nơi **người vay** cư trú hoặc làm việc. Hai bên có thể thỏa thuận bằng văn bản để kiện ở nơi của người cho vay.

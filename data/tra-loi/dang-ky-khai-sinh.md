@@ -13,7 +13,7 @@ can_cu: congbao-469530 15 | 0bf6fdad6ec3
 da_xem: 03/2026/QH16, 87/2020/NĐ-CP, 191/2025/NĐ-CP, 280/2025/NĐ-CP, 301/2026/NĐ-CP
 moc: 01/03/2027 | Luật Hộ tịch 03/2026/QH16 thay Luật Hộ tịch 2014, kiểm lại hồ sơ theo nghị định hướng dẫn
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 Cha hoặc mẹ phải đăng ký trong **60 ngày** kể từ ngày sinh. Đúng hạn thì **không mất lệ phí**.

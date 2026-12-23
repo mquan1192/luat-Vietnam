@@ -12,7 +12,7 @@ can_cu: congbao-469530 19 | 27d2cf539da8
 da_xem: 03/2026/QH16, 87/2020/NĐ-CP, 280/2025/NĐ-CP
 moc: 01/03/2027 | Luật Hộ tịch 03/2026/QH16 thay Luật Hộ tịch 2014, kiểm lại hồ sơ theo nghị định hướng dẫn
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 | Việc cần làm | Được khi |

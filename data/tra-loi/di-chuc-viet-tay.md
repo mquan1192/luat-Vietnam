@@ -6,7 +6,7 @@ tru: không có di chúc|không để lại di chúc|không di chúc|khai nhận
 can_cu: congbao-18397 627,628,630,631,632,633,634,640,643,644 | 189bc1f9ccdd
 can_cu: congbao-46465 1 | 346070ba6fac
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 **Có giá trị**, không bắt buộc công chứng, nếu:

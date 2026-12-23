@@ -7,7 +7,7 @@ tru: thuế|án phí|lệ phí|khai nhận|sang tên|di chúc viết tay|viết 
 can_cu: congbao-18397 613,623,650,651,652 | 4ebd82845c7b
 can_cu: congbao-6127 66 | 945d11773c10
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 Di sản chia **đều** cho những người **còn sống trong cùng một hàng**. Còn người ở hàng trước thì hàng sau không được nhận.

@@ -14,7 +14,7 @@ can_cu: congbao-36658 10 | 388a17a15c63
 da_xem: 04/2026/QH16, 413/2026/NĐ-CP, 280/2025/NĐ-CP, 66.14/2026/NQ-CP, 12/2024/NĐ-CP, 226/2025/NĐ-CP, 229/NQ-CP, 43/2024/QH15, 47/2026/QH16, 09/2026/QH16, 175/2025/NĐ-CP, 202/2026/NĐ-CP, 51/2025/NĐ-CP, 146/2025/QH15
 moc: 01/07/2027 | Luật Đất đai 47/2026/QH16 thay Luật Đất đai 2024
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 1. **Chuẩn bị giấy tờ:** giấy chứng tử; sổ đỏ hoặc sổ hồng; căn cước của những người thừa kế; di chúc nếu có. Không có di chúc thì cần giấy tờ chứng minh quan hệ như khai sinh, kết hôn.

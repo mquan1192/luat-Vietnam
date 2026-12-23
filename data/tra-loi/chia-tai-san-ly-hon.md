@@ -8,7 +8,7 @@ tru: thừa kế|di chúc|án phí|thuế|nhà ở xã hội
 can_cu: congbao-6127 33,43,59,62 | 4d75f0ddf086
 can_cu: vbpl-126526 27 | b05b76485789
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 Hai người **tự thỏa thuận** trước. Không thỏa thuận được thì Tòa án **chia đôi tài sản chung, có điều chỉnh** theo công sức, hoàn cảnh và lỗi của mỗi bên. Tài sản riêng của ai người đó giữ.

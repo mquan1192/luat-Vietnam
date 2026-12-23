@@ -9,7 +9,7 @@ can_cu: congbao-18442 201 | b4463b592200
 can_cu: congbao-28517 5,7,9 | 98d97d4345f3
 da_xem: 01/2022/NQ-HĐTP, 12/2017/QH14, 144/2016/QH13, 37/2009/QH12, 41/2017/QH14, 86/2025/QH15, 04/L/CTN, Số: 01/2022/NQ-HĐTP
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 Cá nhân cho nhau vay được thỏa thuận lãi, nhưng **không quá 20% một năm** (khoảng 1,67% một tháng). Phần vượt **không có hiệu lực**, người vay không phải trả.

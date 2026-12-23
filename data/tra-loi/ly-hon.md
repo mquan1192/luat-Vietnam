@@ -10,7 +10,7 @@ can_cu: congbao-41972 2,4,11 | 8d87007b5a44
 can_cu: vbpl-126526 6,7,27 | e7b2d54573a6
 da_xem: 85/2025/QH15
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 | | Thuận tình | Đơn phương |

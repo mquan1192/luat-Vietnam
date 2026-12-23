@@ -11,7 +11,7 @@ can_cu: congbao-470908 3 | 23bab3b50d8f
 da_xem: 399/2026/NĐ-CP
 moc: 01/01/2027 | Lương tối thiểu vùng mới, mức cấp dưỡng tối thiểu tăng theo | da-ghi
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 **Ai nuôi con:** cha mẹ tự thỏa thuận. Không được thì Tòa án quyết định theo lợi ích của con.
