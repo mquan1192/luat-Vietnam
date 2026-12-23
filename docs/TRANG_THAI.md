@@ -22,7 +22,7 @@ Trang này ghi tính năng nào nằm ở bản phát hành nào, và các số 
 | Tra biển báo, vạch kẻ đường bằng hình | | ✅ |
 | Tra trong bảng, tới từng dòng | | ✅ |
 | Trang Tra bảng: lương tối thiểu theo xã phường, thuế, hóa chất, phòng cháy | | ✅ |
-| Công cụ tính: lương hưu, thuế thu nhập cá nhân, trợ cấp thôi việc | | ✅ |
+| Công cụ tính: lương hưu, thuế thu nhập cá nhân, trợ cấp thôi việc, làm thêm giờ, thất nghiệp, thai sản, nhà đất, hộ kinh doanh, án phí | | ✅ |
 | Ảnh trang gốc cho bảng trong bản scan | | ✅ |
 | "Thay đổi gì?": điều cũ đặt cạnh điều mới, cho luật và nghị định | | ✅ |
 | Cảnh báo khi hỏng (lượt thu lỗi, dữ liệu cũ, trang hay AI ngừng), trang `/trang-thai` | | ✅ |

@@ -313,7 +313,7 @@ pub fn trang(app: &App) -> String {
         true,
         tinh::DUONG,
         "Công cụ tính",
-        "lương hưu, thuế thu nhập cá nhân, trợ cấp thôi việc",
+        "lương hưu, thuế, làm thêm giờ, thai sản, nhà đất",
     );
     o(
         true,

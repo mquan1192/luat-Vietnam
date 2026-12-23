@@ -657,7 +657,7 @@ fn tinh_huong(app: &App) -> String {
     }
     let _ = write!(
         s,
-        r#"<a href="{}{}"><b>Công cụ tính</b><small>lương hưu, thuế tiền lương, trợ cấp thôi việc</small></a>"#,
+        r#"<a href="{}{}"><b>Công cụ tính</b><small>lương hưu, thuế, làm thêm giờ, thai sản, nhà đất</small></a>"#,
         app.base,
         super::tinh::DUONG
     );
@@ -3920,7 +3920,7 @@ pub fn huong_dan(app: &App) -> String {
     }
     let _ = write!(
         s,
-        r#"<section class="hd-s"><h2><b class="num">+</b>Công cụ tính</h2><div><p>Trang <a href="{b}{}">Công cụ tính</a> tính lương hưu, thuế thu nhập cá nhân từ tiền lương, trợ cấp thôi việc và mất việc làm từ số anh chị nhập. Mỗi bước ghi kết quả, cách tính và điều luật để mở ra đối chiếu. Số tiền ghi như 15.000.000 hoặc 15,5 triệu đều được. Khi điều luật làm căn cứ thay đổi mà công thức chưa được soát lại, trang hiện cảnh báo.</p></div></section>"#,
+        r#"<section class="hd-s"><h2><b class="num">+</b>Công cụ tính</h2><div><p>Trang <a href="{b}{}">Công cụ tính</a> tính lương hưu, thuế, tiền làm thêm giờ, trợ cấp thất nghiệp, thôi việc, thai sản, thuế phí nhà đất và án phí từ số anh chị nhập. Mỗi bước ghi kết quả, cách tính và điều luật để mở ra đối chiếu. Số tiền ghi như 15.000.000 hoặc 15,5 triệu đều được. Khi điều luật làm căn cứ thay đổi mà công thức chưa được soát lại, trang hiện cảnh báo.</p></div></section>"#,
         super::tinh::DUONG
     );
     s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>Sơ đồ quan hệ</h2><div><p>Tìm đúng tên một văn bản (ví dụ "luật bảo hiểm xã hội") thì trang kết quả có thêm sơ đồ: bên trái là văn bản mà nó thay thế, sửa đổi hoặc hướng dẫn, bên phải là văn bản ra sau tác động tới nó. Viền nét đứt là văn bản đã hết hiệu lực; bấm vào ô để mở văn bản. Ở trang văn bản, sơ đồ nằm trong mục "Sơ đồ quan hệ" thu gọn đầu trang. Quan hệ do máy tự nhận từ điều khoản thi hành, nên có thể thiếu.</p></div></section>"#);

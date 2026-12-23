@@ -216,12 +216,14 @@ pub fn the_tim(app: &App, q: &str, nay: NaiveDate) -> String {
     s
 }
 
-/// Các nghị định lương tối thiểu có Phụ lục địa bàn tách được, cũ trước.
+/// Các nghị định lương tối thiểu có Phụ lục địa bàn tách được, cũ trước. Giữ cả nghị định đã hết
+/// hiệu lực áp dụng từ năm 2026: công cụ tính cần mức của tháng đã qua.
 pub fn nap(root: &Path, catalog: &[CatItem]) -> Vec<Nd> {
     let mut v: Vec<Nd> = catalog
         .iter()
         .filter(|c| {
-            c.tinh_trang != "het_hieu_luc"
+            (c.tinh_trang != "het_hieu_luc"
+                || c.ngay_hieu_luc >= NaiveDate::from_ymd_opt(2026, 1, 1))
                 && c.so_ky_hieu.ends_with("/NĐ-CP")
                 && c.trich_yeu
                     .to_lowercase()
@@ -246,8 +248,9 @@ fn dang_dung(ds: &[Nd], nay: NaiveDate) -> &[Nd] {
 }
 
 /// Mức lương tối thiểu tháng bốn vùng của nghị định đang áp dụng vào `nay`, kèm mã và số hiệu.
+/// Kho không có nghị định của ngày đó thì không trả mức của nghị định sau.
 pub fn muc_thang(ds: &[Nd], nay: NaiveDate) -> Option<(&str, &str, [i64; 4])> {
-    let n = dang_dung(ds, nay).first()?;
+    let n = dang_dung(ds, nay).first().filter(|n| n.tu_ngay <= nay)?;
     let mut m = [0; 4];
     for (o, (thang, _)) in m.iter_mut().zip(&n.muc) {
         *o = thang.replace('.', "").parse().ok()?;

@@ -2486,6 +2486,19 @@ fn tra_bang_va_luong_toi_thieu() {
     them("congbao-44912", "con_hieu_luc");
     app.luong_vung = luong_vung::nap(&root, &app.catalog);
     assert_eq!(app.luong_vung.len(), 2);
+    // Sang 2027, Nghị định 293/2025 hết hiệu lực: tháng 12/2026 vẫn lấy đúng mức cũ.
+    let mut cu = app.catalog.clone();
+    for c in cu.iter_mut().filter(|c| c.id == "congbao-46568") {
+        c.tinh_trang = "het_hieu_luc".into();
+    }
+    let ds = luong_vung::nap(&root, &cu);
+    let muc = |y, m| {
+        let d = chrono::NaiveDate::from_ymd_opt(y, m, 1).unwrap();
+        luong_vung::muc_thang(&ds, d).map(|x| x.2[0])
+    };
+    assert_eq!(muc(2026, 12), Some(5_310_000));
+    assert_eq!(muc(2027, 1), Some(5_700_000));
+    assert_eq!(muc(2025, 12), None);
 
     let p = luong_vung::trang(&app, "Gia Lâm", "", nay).unwrap();
     assert!(p.contains("5.310.000 đồng/tháng") && p.contains("5.700.000 đồng/tháng"));
@@ -3140,11 +3153,25 @@ fn cong_cu_tinh_theo_van_ban_trong_repo() {
     let root = fixture("tinh");
     fs::create_dir_all(root.join("data/tinh")).unwrap();
     // Nghị định lương tối thiểu không ghi trong can_cu vì trang tự tìm bản đang áp dụng.
-    let mut ma = BTreeSet::from(["congbao-46568".to_string()]);
+    let mut ma = BTreeSet::from(["congbao-46568".to_string(), "congbao-470908".to_string()]);
     let mut can_cu: HashMap<String, BTreeSet<(String, String)>> = HashMap::new();
-    for khoa in ["luong-huu", "thue-tncn", "thoi-viec"] {
+    for khoa in tinh::cac_trang()
+        .iter()
+        .filter_map(|d| d.strip_prefix("/tinh/"))
+    {
         let f = format!("data/tinh/{khoa}.md");
-        let s = fs::read_to_string(repo.join(&f)).unwrap();
+        // Căn cứ chỉ có trong gói dữ liệu (không nằm trong git) thì trang ghi chữ thường, không dẫn.
+        let s: String = fs::read_to_string(repo.join(&f))
+            .unwrap()
+            .lines()
+            .filter(|l| {
+                l.strip_prefix("can_cu: ").is_none_or(|c| {
+                    let id = c.split(' ').next().unwrap();
+                    repo.join(format!("data/van-ban/{id}.json")).exists()
+                })
+            })
+            .map(|l| format!("{l}\n"))
+            .collect();
         for l in s.lines().filter_map(|l| l.strip_prefix("can_cu: ")) {
             let (id, dieu) = l.split('|').next().unwrap().trim().split_once(' ').unwrap();
             ma.insert(id.into());
@@ -3172,7 +3199,7 @@ fn cong_cu_tinh_theo_van_ban_trong_repo() {
 
     let nay = chrono::NaiveDate::from_ymd_opt(2026, 12, 22).unwrap();
     // (công cụ, số nhập, các chữ phải có)
-    let ca: [(&str, &str, &[&str]); 11] = [
+    let ca: &[(&str, &str, &[&str])] = &[
         ("luong-huu", "", &["Điền các ô rồi bấm Tính."]),
         (
             "luong-huu",
@@ -3224,10 +3251,149 @@ fn cong_cu_tinh_theo_van_ban_trong_repo() {
             "luong=<script>x</script>",
             &["Chưa tính được", "&lt;script&gt;x&lt;/script&gt;"],
         ),
+        ("lam-them", "", &["Ban đêm tính từ 22 giờ"]),
+        (
+            "lam-them",
+            "luong=10.400.000&gc=208&tn=30&td=4&truoc=1&nn=8&nd=2&ln=1,5&ld=1&dc=16",
+            &["4.400.000 đồng", "210%", "là 46,5 giờ, vượt mức 40 giờ"],
+        ),
+        (
+            "lam-them",
+            "luong=10tr&gc=0&tn=2,555",
+            &["Chưa tính được", "Chỉ nhập số giờ"],
+        ),
+        ("that-nghiep", "", &["Lý do nghỉ việc"]),
+        (
+            "that-nghiep",
+            "ly=dung&dn=5&dt=5&bq=10.000.000&vung=1",
+            &["6.000.000 đồng", "Nhận trong 5 tháng", "5 × 5.310.000"],
+        ),
+        // Tháng đóng cuối sang năm 2027: mức tối đa theo lương tối thiểu mới.
+        (
+            "that-nghiep",
+            "ly=dung&dn=13&dt=2&bq=80.000.000&vung=4&tc=1&nc=2027",
+            &["20.200.000 đồng", "399/2026/NĐ-CP", "14 tháng vượt"],
+        ),
+        ("that-nghiep", "ly=dung&dt=8&bq=9tr", &["Chưa đủ điều kiện"]),
+        ("that-nghiep", "ly=trai", &["Không có trợ cấp thất nghiệp"]),
+        ("thai-san", "", &["Người mẹ"]),
+        ("thai-san", "ai=chong", &["Người chồng"]),
+        (
+            "thai-san",
+            "dk=6&ts=12&ns=2026&con=1&hai=1&bq=10.000.000",
+            &["75.060.000 đồng", "Nghỉ 7 tháng"],
+        ),
+        // Sinh con thứ hai trước ngày 01/07/2026: vẫn 6 tháng, mức tham chiếu cũ.
+        (
+            "thai-san",
+            "dk=vs&ts=6&ns=2026&hai=1&bq=10.000.000",
+            &["64.680.000 đồng", "Nghỉ 6 tháng"],
+        ),
+        (
+            "thai-san",
+            "dk=6&ts=12&ns=2026&con=2&hai=1&bq=10.000.000",
+            &["Luật chưa nói rõ"],
+        ),
+        (
+            "thai-san",
+            "ai=chong&ts=12&ns=2026&con=1&hai=1&mot=1&bq=12.000.000",
+            &["10.060.000 đồng", "10 ngày làm việc"],
+        ),
+        (
+            "thai-san",
+            "ai=chong&ts=12&ns=2025&con=3&pt=1&bq=12.000.000",
+            &["8.500.000 đồng", "17 ngày làm việc"],
+        ),
+        (
+            "thai-san",
+            "dk=khong&ts=1&ns=2020",
+            &["Chưa tính được", "Chỉ nhận từ tháng 07/2025"],
+        ),
+        ("nha-dat", "", &["Giá ghi trong hợp đồng"]),
+        ("nha-dat", "viec=tang", &["Người cho, người để lại di sản"]),
+        (
+            "nha-dat",
+            "gia=3.000.000.000&bang=1.800.000.000&co=nha&mien=khong",
+            &["77.200.000 đồng", "60.000.000 đồng", "2.200.000 đồng"],
+        ),
+        (
+            "nha-dat",
+            "gia=3.000.000.000&bang=4.800.000.000&co=dat&mien=mot",
+            &["Miễn khi bán nhà ở, đất ở duy nhất", "24.000.000 đồng"],
+        ),
+        (
+            "nha-dat",
+            "gia=1.000.000.000&co=dat&mien=than",
+            &["6.000.000 đồng", "tạm lấy giá hợp đồng"],
+        ),
+        (
+            "nha-dat",
+            "viec=tang&bang=1.520.000.000&than=khong",
+            &["150.000.000 đồng", "7.600.000 đồng"],
+        ),
+        (
+            "nha-dat",
+            "viec=tang&bang=1.520.000.000&than=co",
+            &["1.312.000 đồng", "giữa người thân"],
+        ),
+        ("ho-kinh-doanh", "", &["Doanh thu dịch vụ"]),
+        ("ho-kinh-doanh", "loai=thue", &["Tiền cho thuê thu được"]),
+        (
+            "ho-kinh-doanh",
+            "hh=2.000.000.000&cp=1.999.000.000",
+            &["20.105.000 đồng", "theo lợi nhuận, ít hơn cách kia"],
+        ),
+        (
+            "ho-kinh-doanh",
+            "hh=1.200.000.000&dv=800.000.000&giam=1",
+            &["45.100.000 đồng", "1% × 80% × 1.200.000.000 đồng"],
+        ),
+        (
+            "ho-kinh-doanh",
+            "sx=5.000.000.000&cp=4 tỷ",
+            &["269.000.000 đồng", "17% × 1.000.000.000 đồng"],
+        ),
+        (
+            "ho-kinh-doanh",
+            "hh=4.000.000.000",
+            &["Chưa tính được", "cần nhập chi phí"],
+        ),
+        (
+            "ho-kinh-doanh",
+            "hh=1 tỷ",
+            &["Không phải nộp hai loại thuế này"],
+        ),
+        (
+            "ho-kinh-doanh",
+            "loai=thue&tt=1.200.000.000",
+            &["67.000.000 đồng"],
+        ),
+        ("an-phi", "", &["Loại vụ án"]),
+        (
+            "an-phi",
+            "loai=ds&gia=500.000.000&duoc=300.000.000",
+            &["25.000.000 đồng", "12.000.000 đồng"],
+        ),
+        (
+            "an-phi",
+            "loai=lh&gia=2.000.000.000&duoc=1.000.000.000&rg=1",
+            &["42.150.000 đồng", "Giảm 50% theo thủ tục rút gọn"],
+        ),
+        ("an-phi", "loai=hc", &["300.000 đồng", "Đối thoại thành"]),
+        (
+            "an-phi",
+            "loai=ld&gia=900tr",
+            &["22.000.000 đồng", "Người lao động đòi lương"],
+        ),
+        (
+            "an-phi",
+            "loai=chia&gia=5tr&duoc=9tr",
+            &["Chưa tính được", "không được lớn hơn"],
+        ),
     ];
     let mut dan: BTreeSet<(String, String)> = BTreeSet::new();
     let mut thieu = Vec::new();
-    for (khoa, q, co) in ca {
+    for &(khoa, q, co) in ca {
         let p: HashMap<String, String> = q
             .split('&')
             .filter_map(|x| x.split_once('='))
