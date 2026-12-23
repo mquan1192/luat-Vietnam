@@ -8,7 +8,7 @@ can_cu: congbao-40868 23 | 5dccb1d2ee11
 da_xem: 43/2024/QH15, 48/2026/QH16
 moc: 01/07/2027 | Luật Kinh doanh bất động sản 48/2026/QH16 thay Luật 2023, kiểm lại mức cọc tối đa 5%
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 | Ai không thực hiện | Hậu quả, nếu hai bên không thỏa thuận khác |

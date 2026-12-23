@@ -8,7 +8,7 @@ can_cu: congbao-468695 43 | 2825f7fe825f
 can_cu: congbao-469819 53,54,60 | 07aa5c1aeea2
 da_xem: 347/2026/NĐ-CP
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 | Công trình | Có phải xin giấy phép |

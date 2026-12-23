@@ -10,7 +10,7 @@ can_cu: congbao-469355 1 | 193a41fbea16
 da_xem: 90/2025/QH15, 136/2026/NĐ-CP, 43/2024/QH15, 56/2026/QH16, 261/2025/NĐ-CP
 moc: 01/07/2027 | Luật Nhà ở 56/2026/QH16 thay Luật Nhà ở 2023
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 Phải thuộc **nhóm được mua**, đạt **điều kiện nhà ở** và **điều kiện thu nhập**.

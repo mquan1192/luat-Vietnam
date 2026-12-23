@@ -9,7 +9,7 @@ can_cu: congbao-36658 7,8,10 | bfeb7f69890d
 can_cu: congbao-45318 1 | 23116ddb2056
 da_xem: 09/2026/QH16, 175/2025/NĐ-CP, 202/2026/NĐ-CP, 51/2025/NĐ-CP
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 | Khoản phải nộp | Mua bán | Tặng cho, thừa kế trong gia đình | Tặng cho, thừa kế ngoài gia đình |

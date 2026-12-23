@@ -8,7 +8,7 @@ can_cu: congbao-18397 328 | f9e9d21f66dd
 da_xem: 90/2025/QH15, 136/2026/NĐ-CP, 43/2024/QH15, 56/2026/QH16
 moc: 01/07/2027 | Luật Nhà ở 56/2026/QH16 thay Luật Nhà ở 2023
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 - **Hợp đồng** phải bằng văn bản, không bắt buộc công chứng.

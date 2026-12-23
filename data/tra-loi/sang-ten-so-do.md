@@ -11,7 +11,7 @@ da_xem: 146/2025/QH15, 12/2024/NĐ-CP, 226/2025/NĐ-CP, 229/NQ-CP, 43/2024/QH15,
 moc: 01/03/2027 | Nghị định 151/2025 và phần thẩm quyền của Nghị định 49/2026 hết thời hạn áp dụng
 moc: 01/07/2027 | Luật Đất đai 47/2026/QH16 thay Luật Đất đai 2024
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 **Các bước**
