@@ -1,5 +1,5 @@
 //! Dữ liệu từ bản sao công khai của Cơ sở dữ liệu quốc gia về pháp luật (vbpl.vn), do
-//! `tools/vbpl_nap.py` nạp: tình trạng hiệu lực (`data/vbpl/tinh-trang.tsv`) và toàn văn HTML của
+//! `luat vbpl` nạp: tình trạng hiệu lực (`data/vbpl/tinh-trang.tsv`) và toàn văn HTML của
 //! văn bản kho chưa có (`raw/vbpl/<mã>/noi-dung.html`).
 
 use crate::build::VanBan;
@@ -47,7 +47,7 @@ impl HieuLuc {
     }
 }
 
-/// Cùng quy tắc với `chuan_so` trong tools/vbpl_nap.py: in hoa, bỏ khoảng trắng, bỏ số 0 đầu.
+/// Cùng quy tắc với `chuan_so` trong src/vbpl_nap.rs: in hoa, bỏ khoảng trắng, bỏ số 0 đầu.
 fn chuan_so(s: &str) -> String {
     let s: String = crate::thieu::norm(s)
         .chars()

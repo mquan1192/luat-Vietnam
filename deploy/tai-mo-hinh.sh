@@ -68,22 +68,12 @@ SO_SHA="8902e52a04bf6bf26f1613746811d6194f9c97ce7a6a7a28452b48522d3bd8d0"
 if dung_sha "$DICH/libonnxruntime.so" "$SO_SHA"; then
   echo "Đã có libonnxruntime.so"
 else
+  command -v unzip >/dev/null || { echo "Thiếu lệnh unzip (apt install unzip)" >&2; exit 1; }
   echo "Tải ONNX Runtime 1.29.0 (gói wheel trên PyPI)"
   curl -fL --retry 3 --progress-bar -o "$TMP/ort.whl" "$WHL"
   dung_sha "$TMP/ort.whl" "$WHL_SHA" || { echo "Sai mã SHA-256: gói wheel onnxruntime" >&2; exit 1; }
-  # Wheel là file zip: lấy riêng thư viện, bằng unzip hoặc python3 (cái nào máy có).
-  if command -v unzip >/dev/null; then
-    unzip -p "$TMP/ort.whl" "$SO_TRONG_WHL" > "$TMP/libonnxruntime.so"
-  elif command -v python3 >/dev/null; then
-    python3 -I - "$TMP/ort.whl" "$SO_TRONG_WHL" "$TMP/libonnxruntime.so" <<'PY'
-import sys, zipfile
-with zipfile.ZipFile(sys.argv[1]) as z, open(sys.argv[3], "wb") as out:
-    out.write(z.read(sys.argv[2]))
-PY
-  else
-    echo "Cần unzip hoặc python3 để giải nén gói wheel (apt install unzip)." >&2
-    exit 1
-  fi
+  # Wheel là file zip: lấy riêng thư viện.
+  unzip -p "$TMP/ort.whl" "$SO_TRONG_WHL" > "$TMP/libonnxruntime.so"
   dung_sha "$TMP/libonnxruntime.so" "$SO_SHA" || { echo "Sai mã SHA-256: libonnxruntime.so" >&2; exit 1; }
   mv -f "$TMP/libonnxruntime.so" "$DICH/libonnxruntime.so"
 fi

@@ -29,7 +29,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      # Repo dùng định dạng đối tượng SHA-256; actions/checkout không fetch được. Chỉ lấy hai tệp cần.
+      # Repo dùng định dạng đối tượng SHA-256; actions/checkout không fetch được. Chỉ lấy các tệp cần.
       - name: Checkout (SHA-256)
         env:
           TOKEN: ${{ github.token }}
@@ -38,9 +38,15 @@ jobs:
           git remote add origin "https://github.com/${GITHUB_REPOSITORY}"
           auth=$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)
           git config http.https://github.com/.extraheader "AUTHORIZATION: basic $auth"
-          git sparse-checkout set --no-cone /tools/canh_bao.py /data/catalog.json
+          git sparse-checkout set --no-cone /Cargo.toml /Cargo.lock /src/ /cong-cu/ /data/catalog.json
           git fetch -q --depth=1 --filter=blob:none origin main
           git checkout -q FETCH_HEAD
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          shared-key: canh-bao
+      - name: Build
+        run: cargo build --release --locked -p canh-bao
       - name: Kiểm và báo
         env:
           GH_TOKEN: ${{ github.token }}
@@ -48,4 +54,4 @@ jobs:
           LUAT_CANH_BAO_NGAY: ${{ vars.LUAT_CANH_BAO_NGAY }}
           LUAT_AI_CAN: ${{ vars.LUAT_AI_CAN }}
           THU: ${{ inputs.thu && '--thu' || '' }}
-        run: python3 tools/canh_bao.py $THU
+        run: ./target/release/canh-bao $THU

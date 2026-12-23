@@ -1,4 +1,4 @@
-//! Ảnh trang gốc của các bảng trong bản scan (`data/anh-bang`, do `tools/anh_bang.py` cắt). Máy nhận
+//! Ảnh trang gốc của các bảng trong bản scan (`data/anh-bang`, do `cong-cu anh-bang` cắt). Máy nhận
 //! dạng chữ đọc bảng scan hay sai số, nên trang văn bản hiện ảnh và không dựng bảng từ chữ OCR.
 
 use std::collections::HashMap;

@@ -82,7 +82,7 @@ Từng tính năng nằm ở bản nào và cách đếm: [`docs/TRANG_THAI.md`]
 
 ## 🚀 Chạy thử
 
-Cần: Rust 1.87 trở lên ([rustup](https://rustup.rs)).
+Cần: Rust 1.88 trở lên ([rustup](https://rustup.rs)).
 
 ```bash
 cargo build --release
@@ -109,6 +109,7 @@ Lần đầu máy dựng chỉ mục trước khi mở cổng. Bản clone chỉ
 |---|---|
 | `src/` | Công cụ `luat` (thu thập, tách điều, dựng kho) |
 | `src/web/`, `src/bin/luat-web.rs` | Máy chủ web và máy tìm |
+| `cong-cu/` | Công cụ chạy khi cần (ảnh bảng, biển báo, sửa dấu, logo, đo máy tìm) và cảnh báo khi trang hỏng |
 | `raw/` | `meta.json` của từng bản gốc: URL, thời điểm tải, SHA-256 |
 | `data/` | Văn bản đã tách điều, danh mục, thẻ trả lời soạn sẵn, luật Nhật |
 | `kb/` | Bộ kiến thức Markdown, mỗi văn bản một trang |
@@ -119,9 +120,11 @@ Lần đầu máy dựng chỉ mục trước khi mở cổng. Bản clone chỉ
 ## ✅ Kiểm trước khi merge
 
 ```bash
-cargo fmt --check
+cargo fmt --all --check
 cargo clippy --all-targets -- -D warnings
+cargo clippy --all-targets -p cong-cu -p canh-bao -- -D warnings
 cargo test
+cargo test -p cong-cu -p canh-bao
 cargo run --release -- build && git diff --exit-code kb data docs/KIEM_TRA.md   # KB khớp với dữ liệu
 cargo run --release -- kiem-tra   # không còn văn bản bị cắt, thiếu điều
 ```

@@ -1,5 +1,5 @@
 //! Tra biển báo và vạch kẻ đường bằng hình: trang `/giao-thong/bien-bao`, trang từng mục và thẻ trên
-//! trang kết quả tìm. Hình và lời lấy từ quy chuẩn báo hiệu đường bộ, do `tools/bien_bao.py` tách.
+//! trang kết quả tìm. Hình và lời lấy từ quy chuẩn báo hiệu đường bộ, do `cong-cu bien-bao` tách.
 
 use std::collections::{BTreeMap, HashMap, HashSet};
 use std::fmt::Write;

@@ -10,7 +10,7 @@
 # sang bản đó rồi khởi động lại luat-web. Các bản cũ được giữ để quay về.
 # Thư mục: LUAT_HOME (mặc định /opt/qlaw: releases/, current) và LUAT_VAR (mặc định /var/lib/qlaw:
 # repo/ dữ liệu, index/, mo-hinh/). Máy cài kiểu cũ: LUAT_HOME=/opt/luat LUAT_VAR=/opt/luat.
-# Yêu cầu: Linux x86_64, glibc >= 2.35 (Ubuntu 22.04, Debian 12 trở lên), curl, tar, sha256sum.
+# Yêu cầu: Linux x86_64, glibc >= 2.39 (Debian 13, Ubuntu 24.04 trở lên), curl, tar, sha256sum.
 set -euo pipefail
 
 REPO_SLUG="${LUAT_GITHUB:-mquan1192/luat-Vietnam}"
@@ -55,6 +55,8 @@ curl -fsSL --retry 3 -o "$TMP/$ASSET.tar.gz" "$BASE/$ASSET.tar.gz"
 curl -fsSL --retry 3 -o "$TMP/$ASSET.tar.gz.sha256" "$BASE/$ASSET.tar.gz.sha256"
 (cd "$TMP" && sha256sum -c "$ASSET.tar.gz.sha256")
 tar -C "$TMP" -xzf "$TMP/$ASSET.tar.gz"
+# File chạy build trên Debian 13. Máy quá cũ thì dừng ở đây, bản đang chạy còn nguyên.
+"$TMP/$ASSET/luat" --version >/dev/null || { echo "Máy này không chạy được bản vừa tải, cần glibc từ 2.39 (Debian 13, Ubuntu 24.04 trở lên)." >&2; exit 1; }
 
 VER="$(cat "$TMP/$ASSET/VERSION")"
 case "$VER" in

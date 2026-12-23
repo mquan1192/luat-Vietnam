@@ -224,6 +224,29 @@ enum Cmd {
         #[arg(long, default_value_t = 1000)]
         delay_ms: u64,
     },
+    /// Nạp bản sao công khai của vbpl.vn (Hugging Face, CC BY 4.0): tình trạng hiệu lực vào
+    /// data/vbpl/, toàn văn của văn bản kho chưa có vào raw/vbpl/. Bộ dữ liệu chưa đổi thì bỏ qua.
+    /// Cần gói goi/ để không nạp trùng. Không dựng KB.
+    Vbpl {
+        /// Nơi giữ các tệp parquet tải về (toàn văn gần 800 MB). Mặc định <thư mục tạm>/luat-vbpl.
+        #[arg(long, env = "LUAT_VBPL_TAM")]
+        kho_tam: Option<PathBuf>,
+        /// Loại văn bản cần nạp toàn văn, cách nhau dấu phẩy (vd. "Quyết định"). Mặc định luật,
+        /// pháp lệnh, nghị định, nghị quyết, chỉ thị, thông tư.
+        #[arg(long, value_delimiter = ',')]
+        loai: Vec<String>,
+        /// Chỉ lấy tình trạng hiệu lực (tải khoảng 15 MB).
+        #[arg(long)]
+        chi_tinh_trang: bool,
+        /// Chỉ dựng lại noi-dung.html của văn bản đã nạp mà cả data/ lẫn goi/ đều chưa có bản trích.
+        #[arg(long, conflicts_with_all = ["loai", "chi_tinh_trang", "ep"])]
+        bu_goc: bool,
+        /// Chạy cả khi bộ dữ liệu chưa đổi.
+        #[arg(long)]
+        ep: bool,
+    },
+    /// Ghi danh sách bản gốc cần đưa lên R2 (deploy/r2-dong-bo.sh), mỗi dòng một đường dẫn trong raw/.
+    R2DanhSach { file: PathBuf },
     /// Tải PDF cho các văn bản chưa có file gốc (nguồn không có bản Word), rồi dựng lại KB.
     BoSungPdf {
         #[arg(long, default_value_t = 1000)]
@@ -791,6 +814,31 @@ fn main() -> Result<()> {
             if soat > 0 {
                 std::process::exit(2);
             }
+        }
+        Cmd::Vbpl {
+            kho_tam,
+            loai,
+            chi_tinh_trang,
+            bu_goc,
+            ep,
+        } => {
+            let kho_tam = kho_tam.unwrap_or_else(|| std::env::temp_dir().join("luat-vbpl"));
+            if bu_goc {
+                luat::vbpl_nap::bu_goc(&cli.root, &kho_tam)?;
+            } else {
+                let o = luat::vbpl_nap::NapOpts {
+                    kho_tam,
+                    loai: loai.iter().map(|l| l.trim().to_string()).collect(),
+                    chi_tinh_trang,
+                    ep,
+                };
+                luat::vbpl_nap::nap(&cli.root, &o)?;
+            }
+        }
+        Cmd::R2DanhSach { file } => {
+            let (ds, byte) = luat::r2::danh_sach(&cli.root)?;
+            std::fs::write(&file, ds.join("\n") + "\n")?;
+            eprintln!("{} file, {:.2} GB", ds.len(), byte as f64 / 1e9);
         }
         Cmd::MucPhat => {
             let n = luat::muc_phat::ghi(&cli.root)?;

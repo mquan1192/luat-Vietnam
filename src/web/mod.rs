@@ -1397,7 +1397,7 @@ fonts!(
 );
 
 /// Bộ icon: favicon, icon màn hình chính iOS, icon cài ứng dụng (PWA).
-/// Sinh bằng tools/icon/logo_qlaw.py (SVG) và tools/icon/chup_icon.js (PNG, ICO).
+/// Sinh bằng `cong-cu logo` (SVG) và `cong-cu icon` (PNG, ICO), xem cong-cu/kho.
 const ICONS: &[(&str, &str, &[u8])] = &[
     (
         "favicon.ico",
