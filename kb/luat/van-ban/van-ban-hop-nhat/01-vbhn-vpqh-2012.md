@@ -8,7 +8,7 @@ ngay_hieu_luc: 2012-07-30
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-01-vbhn-vpqh-16628.htm
 fetched_at: 2026-12-13T06:07:15.408984517+00:00
 linh_vuc: ["Lao động, việc làm, an sinh xã hội"]
-tinh_trang: con_hieu_luc
+tinh_trang: het_hieu_luc
 ---
 
 # Văn bản hợp nhất số 01/VBHN-VPQH: hợp nhất pháp lệnh ưu đãi người có công với cách mạng.
@@ -23,7 +23,7 @@ tinh_trang: con_hieu_luc
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất pháp lệnh ưu đãi người có công với cách mạng. |
 | Lĩnh vực (tự phân loại) | Lao động, việc làm, an sinh xã hội |
-| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+| Tình trạng (theo dữ liệu trong kho) | Hết hiệu lực |
 
 ## Nguồn
 

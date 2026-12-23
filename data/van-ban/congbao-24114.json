@@ -168,7 +168,14 @@
       "id": "vbpl-112004"
     }
   ],
-  "tinh_trang": "con_hieu_luc",
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "54/2026/QH16",
+      "id": "vanban-220518"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",
     "ngay_chup": "2026-08-08",

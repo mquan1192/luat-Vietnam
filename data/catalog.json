@@ -1,6 +1,6 @@
 {
   "tong_hop_den": "2026-12-22T01:45:26.618854763Z",
-  "so_van_ban": 10076,
+  "so_van_ban": 10087,
   "van_ban": [
     {
       "id": "vanban-220731",
@@ -773,6 +773,22 @@
       "tinh_trang": "chua_co_hieu_luc"
     },
     {
+      "id": "vanban-220404",
+      "so_ky_hieu": "55/2026/QH16",
+      "loai": "Nghị quyết",
+      "co_quan": "Quốc hội",
+      "ngay_ban_hanh": "2026-11-21",
+      "ngay_hieu_luc": null,
+      "trich_yeu": "Về chất vấn tại Kỳ họp thứ 2, Quốc hội khóa XVI",
+      "so_dieu": 0,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/55-2026-qh16.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220404&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức"
+      ]
+    },
+    {
       "id": "vanban-220669",
       "so_ky_hieu": "55/2026/QH16",
       "loai": "Luật",
@@ -788,6 +804,23 @@
         "Y tế, dược, thực phẩm"
       ],
       "tinh_trang": "chua_co_hieu_luc"
+    },
+    {
+      "id": "vanban-220524",
+      "so_ky_hieu": "56/2026/QH16",
+      "loai": "Nghị quyết",
+      "co_quan": "Quốc hội",
+      "ngay_ban_hanh": "2026-11-21",
+      "ngay_hieu_luc": null,
+      "trich_yeu": "Về chủ trương đầu tư Dự án đầu tư xây dựng đường bộ cao tốc Bảo Hà - Lai Châu, đoạn Bảo Hà - Tân Phong",
+      "so_dieu": 5,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/56-2026-qh16.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220524&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Đất đai, xây dựng, giao thông",
+        "Doanh nghiệp, đầu tư, thương mại"
+      ]
     },
     {
       "id": "vanban-220670",
@@ -809,17 +842,52 @@
     {
       "id": "vanban-220523",
       "so_ky_hieu": "57/2026/QH16",
-      "loai": "Luật",
+      "loai": "Nghị quyết",
       "co_quan": "Quốc hội",
       "ngay_ban_hanh": "2026-11-21",
       "ngay_hieu_luc": null,
-      "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật An toàn, vệ sinh lao động",
+      "trich_yeu": "Về chủ trương đầu tư Dự án đầu tư xây dựng đường bộ cao tốc Quảng Ngãi - Kon Tum",
       "so_dieu": 4,
-      "kb_path": "kb/luat/van-ban/luat/57-2026-qh16.md",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/57-2026-qh16.md",
       "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220523&classid=1",
       "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
       "linh_vuc": [
+        "Đất đai, xây dựng, giao thông",
+        "Doanh nghiệp, đầu tư, thương mại"
+      ]
+    },
+    {
+      "id": "vanban-220671",
+      "so_ky_hieu": "57/2026/QH16",
+      "loai": "Luật",
+      "co_quan": "Quốc hội",
+      "ngay_ban_hanh": "2026-11-21",
+      "ngay_hieu_luc": "2027-03-01",
+      "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật An toàn, vệ sinh lao động",
+      "so_dieu": 2,
+      "kb_path": "kb/luat/van-ban/luat/57-2026-qh16.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220671&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
         "Lao động, việc làm, an sinh xã hội"
+      ],
+      "tinh_trang": "chua_co_hieu_luc"
+    },
+    {
+      "id": "vanban-220525",
+      "so_ky_hieu": "58/2026/QH16",
+      "loai": "Nghị quyết",
+      "co_quan": "Quốc hội",
+      "ngay_ban_hanh": "2026-11-21",
+      "ngay_hieu_luc": null,
+      "trich_yeu": "Về chủ trương đầu tư Dự án đầu tư xây dựng đường bộ cao tốc Mộc Châu - Sơn La - Điện Biên, địa phận tỉnh Sơn La",
+      "so_dieu": 5,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/58-2026-qh16.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220525&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Đất đai, xây dựng, giao thông",
+        "Doanh nghiệp, đầu tư, thương mại"
       ]
     },
     {
@@ -857,6 +925,24 @@
       "tinh_trang": "chua_co_hieu_luc"
     },
     {
+      "id": "vanban-220461",
+      "so_ky_hieu": "60/2026/QH16",
+      "loai": "Nghị quyết",
+      "co_quan": "Quốc hội",
+      "ngay_ban_hanh": "2026-11-21",
+      "ngay_hieu_luc": "2026-12-03",
+      "trich_yeu": "Về việc thi hành Bộ luật Tố tụng hình sự số 50/2026/QH16",
+      "so_dieu": 4,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/60-2026-qh16.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220461&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Dân sự, gia đình, tư pháp",
+        "Hình sự, an ninh, quốc phòng"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
       "id": "vanban-220674",
       "so_ky_hieu": "60/2026/QH16",
       "loai": "Luật",
@@ -871,6 +957,20 @@
       "linh_vuc": [
         "Doanh nghiệp, đầu tư, thương mại"
       ],
+      "tinh_trang": "chua_co_hieu_luc"
+    },
+    {
+      "id": "vanban-220460",
+      "so_ky_hieu": "61/2026/QH16",
+      "loai": "Nghị quyết",
+      "co_quan": "Quốc hội",
+      "ngay_ban_hanh": "2026-11-21",
+      "ngay_hieu_luc": "2027-03-01",
+      "trich_yeu": "Thực hiện thí điểm cơ chế thu hồi và xử lý tài sản liên quan đến tội phạm không qua kết tội",
+      "so_dieu": 23,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/61-2026-qh16.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220460&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
       "tinh_trang": "chua_co_hieu_luc"
     },
     {
@@ -893,14 +993,31 @@
     {
       "id": "vanban-220405",
       "so_ky_hieu": "62/2026/QH16",
-      "loai": "Luật",
+      "loai": "Nghị quyết",
       "co_quan": "Quốc hội",
       "ngay_ban_hanh": "2026-11-21",
       "ngay_hieu_luc": "2027-01-01",
-      "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật Kế toán và Luật Kiểm toán độc lập",
+      "trich_yeu": "Về việc điều chỉnh địa giới đơn vị hành chính giữa thành phố Hà Nội và tỉnh Phú Thọ",
       "so_dieu": 3,
-      "kb_path": "kb/luat/van-ban/luat/62-2026-qh16.md",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/62-2026-qh16.md",
       "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220405&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức"
+      ],
+      "tinh_trang": "chua_co_hieu_luc"
+    },
+    {
+      "id": "vanban-220676",
+      "so_ky_hieu": "62/2026/QH16",
+      "loai": "Luật",
+      "co_quan": "Quốc hội",
+      "ngay_ban_hanh": "2026-11-21",
+      "ngay_hieu_luc": "2027-03-01",
+      "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật Kế toán và Luật Kiểm toán độc lập",
+      "so_dieu": 4,
+      "kb_path": "kb/luat/van-ban/luat/62-2026-qh16.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220676&classid=1",
       "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
       "linh_vuc": [
         "Tài chính, thuế, ngân hàng"
@@ -1154,6 +1271,41 @@
       "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220656&classid=1",
       "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
       "tinh_trang": "chua_co_hieu_luc"
+    },
+    {
+      "id": "vanban-220462",
+      "so_ky_hieu": "53/2026/QH16",
+      "loai": "Nghị quyết",
+      "co_quan": "Quốc hội",
+      "ngay_ban_hanh": "2026-11-20",
+      "ngay_hieu_luc": "2026-11-20",
+      "trich_yeu": "Phê duyệt chủ trương đầu tư Chương trình mục tiêu quốc gia phòng, chống ma túy và tội phạm giai đoạn 2026 - 2035",
+      "so_dieu": 3,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/53-2026-qh16.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220462&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Hình sự, an ninh, quốc phòng",
+        "Doanh nghiệp, đầu tư, thương mại"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "vanban-220518",
+      "so_ky_hieu": "54/2026/QH16",
+      "loai": "Nghị quyết",
+      "co_quan": "Quốc hội",
+      "ngay_ban_hanh": "2026-11-20",
+      "ngay_hieu_luc": "2026-12-03",
+      "trich_yeu": "Về việc thi hành Bộ luật Hình sự số 36/2026/QH16",
+      "so_dieu": 4,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/54-2026-qh16.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220518&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Hình sự, an ninh, quốc phòng"
+      ],
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "congbao-471975",
@@ -4946,7 +5098,8 @@
       "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "linh_vuc": [
         "Lao động, việc làm, an sinh xã hội"
-      ]
+      ],
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "congbao-470320",
@@ -18990,7 +19143,7 @@
       "ngay_ban_hanh": "2025-10-03",
       "ngay_hieu_luc": "2025-10-03",
       "trich_yeu": "về giải pháp thực hiện hiệu quả chính quyền địa phương 2 cấp theo Kết luận của Bộ Chính trị, Ban Bí thư.",
-      "so_dieu": 3,
+      "so_dieu": 0,
       "kb_path": "kb/luat/van-ban/nghi-quyet/303-nq-cp-2025.md",
       "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-303-nq-cp-46334.htm",
       "nguon_ten": "Công báo (congbao.chinhphu.vn)",
@@ -33441,7 +33594,7 @@
         "Hình sự, an ninh, quốc phòng",
         "Doanh nghiệp, đầu tư, thương mại"
       ],
-      "tinh_trang": "con_hieu_luc"
+      "tinh_trang": "het_hieu_luc"
     },
     {
       "id": "congbao-43581",
@@ -44202,13 +44355,13 @@
     {
       "id": "congbao-39098",
       "so_ky_hieu": "04/2023/UBTVQH15",
-      "loai": "Nghị quyết",
+      "loai": "Pháp lệnh",
       "co_quan": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
       "ngay_ban_hanh": "2023-02-28",
       "ngay_hieu_luc": "2023-05-01",
       "trich_yeu": "xử phạt vi phạm hành chính trong lĩnh vực kiểm toán nhà nước.",
       "so_dieu": 21,
-      "kb_path": "kb/luat/van-ban/nghi-quyet/04-2023-ubtvqh15.md",
+      "kb_path": "kb/luat/van-ban/phap-lenh/04-2023-ubtvqh15.md",
       "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-04-2023-ubtvqh15-39098.htm",
       "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "linh_vuc": [
@@ -47221,13 +47374,13 @@
     {
       "id": "congbao-37741",
       "so_ky_hieu": "02/2022/UBTVQH15",
-      "loai": "Nghị quyết",
+      "loai": "Pháp lệnh",
       "co_quan": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
       "ngay_ban_hanh": "2022-08-18",
       "ngay_hieu_luc": "2022-09-01",
       "trich_yeu": "xử phạt vi phạm hành chính đối với hành vi cản trở hoạt động tố tụng.",
       "so_dieu": 48,
-      "kb_path": "kb/luat/van-ban/nghi-quyet/02-2022-ubtvqh15.md",
+      "kb_path": "kb/luat/van-ban/phap-lenh/02-2022-ubtvqh15.md",
       "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-02-2022-ubtvqh15-37741.htm",
       "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "linh_vuc": [
@@ -56547,13 +56700,13 @@
     {
       "id": "congbao-32840",
       "so_ky_hieu": "02/2020/UBTVQH14",
-      "loai": "Nghị quyết",
+      "loai": "Pháp lệnh",
       "co_quan": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
       "ngay_ban_hanh": "2020-12-09",
       "ngay_hieu_luc": "2021-07-01",
       "trich_yeu": "pháp lệnh Ưu đãi người có công với cách mạng.",
       "so_dieu": 58,
-      "kb_path": "kb/luat/van-ban/nghi-quyet/02-2020-ubtvqh14.md",
+      "kb_path": "kb/luat/van-ban/phap-lenh/02-2020-ubtvqh14.md",
       "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-02-2020-ubtvqh14-32840.htm",
       "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "linh_vuc": [
@@ -69963,7 +70116,7 @@
       "linh_vuc": [
         "Lao động, việc làm, an sinh xã hội"
       ],
-      "tinh_trang": "con_hieu_luc"
+      "tinh_trang": "het_hieu_luc"
     },
     {
       "id": "congbao-28056",
@@ -79947,7 +80100,7 @@
         "Hình sự, an ninh, quốc phòng",
         "Dân sự, gia đình, tư pháp"
       ],
-      "tinh_trang": "con_hieu_luc"
+      "tinh_trang": "het_hieu_luc"
     },
     {
       "id": "congbao-24032",
@@ -88968,7 +89121,7 @@
         "Dân sự, gia đình, tư pháp",
         "Hình sự, an ninh, quốc phòng"
       ],
-      "tinh_trang": "con_hieu_luc"
+      "tinh_trang": "het_hieu_luc"
     },
     {
       "id": "congbao-18257",
@@ -105725,7 +105878,7 @@
       "linh_vuc": [
         "Lao động, việc làm, an sinh xã hội"
       ],
-      "tinh_trang": "con_hieu_luc"
+      "tinh_trang": "het_hieu_luc"
     },
     {
       "id": "congbao-16482",
@@ -113618,6 +113771,42 @@
       "kb_path": "kb/luat/van-ban/nghi-dinh/69-2010-nd-cp.md",
       "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-69-2010-nd-cp-237.htm",
       "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "tinh_trang": "het_hieu_luc"
+    },
+    {
+      "id": "congbao-2573",
+      "so_ky_hieu": "48/2010/QH12",
+      "loai": "Nghị quyết",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2010-06-19",
+      "ngay_hieu_luc": "2010-06-19",
+      "trich_yeu": "Chương trình xây dựng luật, pháp lệnh năm 2011, điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2010 và bổ sung Chương trình xây dựng luật, pháp lệnh của Quốc hội nhiệm kỳ khóa XII.",
+      "so_dieu": 4,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/48-2010-qh12.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-48-2010-qh12-2573.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức",
+        "Đất đai, xây dựng, giao thông"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "congbao-789",
+      "so_ky_hieu": "49/2010/QH12",
+      "loai": "Nghị quyết",
+      "co_quan": "CHỦ TỊCH NƯỚC",
+      "ngay_ban_hanh": "2010-06-19",
+      "ngay_hieu_luc": "2010-08-01",
+      "trich_yeu": "về dự án, công trình quan trọng quốc gia trình Quốc hội quyết định chủ trương đầu tư.",
+      "so_dieu": 10,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/49-2010-qh12.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-49-2010-qh12-789.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức",
+        "Doanh nghiệp, đầu tư, thương mại"
+      ],
       "tinh_trang": "het_hieu_luc"
     },
     {

@@ -2,7 +2,7 @@
 
 Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 
-Đã kiểm 10.076 văn bản: **0 lỗi**, 298 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
+Đã kiểm 10.087 văn bản: **0 lỗi**, 298 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
 
 | Mục | Mức | Số văn bản |
 |---|---|---|
@@ -10,8 +10,8 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 | Còn dòng "Xem tiếp Công báo": nội dung chưa ghép đủ | Lỗi | 0 |
 | Có nội dung nhưng không tách được điều | Lỗi | 0 |
 | Số điều nhảy cóc | Cảnh báo | 68 |
-| Không bắt đầu từ Điều 1 | Cảnh báo | 44 |
-| Không thấy câu kết "... thông qua" | Cảnh báo | 20 |
+| Không bắt đầu từ Điều 1 | Cảnh báo | 45 |
+| Không thấy câu kết "... thông qua" | Cảnh báo | 19 |
 | File nguồn chỉ có trang bìa / lệnh công bố | Cảnh báo | 163 |
 | Chưa có toàn văn | Cảnh báo | 2 |
 
@@ -130,7 +130,8 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [564/2018/UBTVQH14](../kb/luat/van-ban/nghi-quyet/564-2018-ubtvqh14.md) (vanban-194794): điều đầu tiên là Điều 2
 - [255/2025/QH15](../kb/luat/van-ban/nghi-quyet/255-2025-qh15.md) (vanban-216740): điều đầu tiên là Điều 2
 - [256/2025/QH15](../kb/luat/van-ban/nghi-quyet/256-2025-qh15.md) (vanban-216741): điều đầu tiên là Điều 2
-- [57/2026/QH16](../kb/luat/van-ban/luat/57-2026-qh16.md) (vanban-220523): điều đầu tiên là Điều 2
+- [53/2026/QH16](../kb/luat/van-ban/nghi-quyet/53-2026-qh16.md) (vanban-220462): điều đầu tiên là Điều 2
+- [57/2026/QH16](../kb/luat/van-ban/nghi-quyet/57-2026-qh16.md) (vanban-220523): điều đầu tiên là Điều 2
 - [10/CP](../kb/luat/van-ban/nghi-dinh/10-cp-1996.md) (vanban-3135): điều đầu tiên là Điều 7
 - [55/CP](../kb/luat/van-ban/nghi-dinh/55-cp-1996.md) (vanban-6875): điều đầu tiên là Điều 2
 - [12/2001/NĐ-CP](../kb/luat/van-ban/nghi-dinh/12-2001-nd-cp.md) (vanban-8771): điều đầu tiên là Điều 2
@@ -143,8 +144,6 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [12/2017/QH14](../kb/luat/van-ban/luat/12-2017-qh14.md) (vanban-190507): không thấy câu "... thông qua ngày ..." (Điều cuối: 3)
 - [81/2025/QH15](../kb/luat/van-ban/luat/81-2025-qh15.md) (vanban-214577): không thấy câu "... thông qua ngày ..." (Điều cuối: 3)
 - [92/2025/QH15](../kb/luat/van-ban/luat/92-2025-qh15.md) (vanban-214589): không thấy câu "... thông qua ngày ..." (Điều cuối: 27)
-- [62/2026/QH16](../kb/luat/van-ban/luat/62-2026-qh16.md) (vanban-220405): không thấy câu "... thông qua ngày ..." (Điều cuối: 3)
-- [57/2026/QH16](../kb/luat/van-ban/luat/57-2026-qh16.md) (vanban-220523): không thấy câu "... thông qua ngày ..." (Điều cuối: 5)
 - [31/2026/QH16](../kb/luat/van-ban/luat/31-2026-qh16.md) (vanban-220643): không thấy câu "... thông qua ngày ..." (Điều cuối: 31)
 - [34/2026/QH16](../kb/luat/van-ban/luat/34-2026-qh16.md) (vanban-220646): không thấy câu "... thông qua ngày ..." (Điều cuối: 3)
 - [37/2026/QH16](../kb/luat/van-ban/luat/37-2026-qh16.md) (vanban-220650): không thấy câu "... thông qua ngày ..." (Điều cuối: 47)
@@ -157,6 +156,7 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [54/2026/QH16](../kb/luat/van-ban/luat/54-2026-qh16.md) (vanban-220667): không thấy câu "... thông qua ngày ..." (Điều cuối: 8)
 - [55/2026/QH16](../kb/luat/van-ban/luat/55-2026-qh16.md) (vanban-220669): không thấy câu "... thông qua ngày ..." (Điều cuối: 1)
 - [60/2026/QH16](../kb/luat/van-ban/luat/60-2026-qh16.md) (vanban-220674): không thấy câu "... thông qua ngày ..." (Điều cuối: 59)
+- [62/2026/QH16](../kb/luat/van-ban/luat/62-2026-qh16.md) (vanban-220676): không thấy câu "... thông qua ngày ..." (Điều cuối: 4)
 - [101-SL/L003](../kb/luat/van-ban/luat/101-sl-l003-1957.md) (vbpl-1032): không thấy câu "... thông qua ngày ..." (Điều cuối: 10)
 - [Không số](../kb/luat/van-ban/luat/khong-so-1953.md) (vbpl-1105): không thấy câu "... thông qua ngày ..." (Điều cuối: 38)
 

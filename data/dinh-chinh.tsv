@@ -1,5 +1,5 @@
 # Đính chính chỗ nguồn ghi sai, áp lúc `luat build` (src/dinh_chinh.rs).
-# mã văn bản<TAB>việc (so, bo, bo-file, ngay-ban-hanh dd/mm/yyyy, nguoi-ky, tinh-trang, hop-nhat-tu)<TAB>giá trị<TAB>lý do
+# mã văn bản<TAB>việc (so, loai, bo, bo-file, ngay-ban-hanh dd/mm/yyyy, nguoi-ky, tinh-trang, hop-nhat-tu)<TAB>giá trị<TAB>lý do
 vanban-84687	so	27/2009/NĐ-CP	Nguồn gõ nhầm năm; văn bản ký 19/03/2009, đầu văn bản ghi 27/2009/NĐ-CP
 vanban-84587	so	26/2009/NĐ-CP	Nguồn gõ nhầm năm; văn bản ký 16/03/2009, đầu văn bản ghi 26/2009/NĐ-CP
 vanban-15100	so	03/2006/NĐ-CP	Nguồn gõ nhầm năm; văn bản ký 06/01/2006, đầu văn bản ghi 03/2006/NĐ-CP
@@ -18,3 +18,11 @@ vanban-1671	tinh-trang	het_hieu_luc	Hiến pháp năm 2013 thay Hiến pháp nă
 vanban-171264	so	-	Nguồn ghi số hiệu là một dấu chấm; Hiến pháp không có số ký hiệu
 vanban-171264	tinh-trang	con_hieu_luc	Hiến pháp năm 2013 đang có hiệu lực, đã sửa đổi, bổ sung bởi Nghị quyết 203/2025/QH15
 congbao-45714	hop-nhat-tu	vanban-171264	Trích yếu ghi hợp nhất Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam, tức Hiến pháp năm 2013 và các lần sửa đổi
+congbao-32840	loai	Pháp lệnh	Công báo xếp nhầm vào mục Nghị quyết; đầu văn bản ghi "Pháp lệnh số: 02/2020/UBTVQH14"
+congbao-37741	loai	Pháp lệnh	Công báo xếp nhầm vào mục Nghị quyết; đầu văn bản ghi "Pháp lệnh số: 02/2022/UBTVQH15"
+congbao-39098	loai	Pháp lệnh	Công báo xếp nhầm vào mục Nghị quyết; đầu văn bản ghi "Pháp lệnh số: 04/2023/UBTVQH15"
+congbao-43601	loai	Pháp lệnh	Công báo xếp nhầm vào mục Nghị quyết; đầu văn bản ghi "Pháp lệnh số: 05/2024/UBTVQH15"
+congbao-46334	bo-file	2026_21_	File đính kèm nhầm: bản thử của Công báo ("test 07"), nội dung là một mục lục thử; bản đúng là file 2025_1457 + 1458
+congbao-46333	bo-file	2026_21_	File đính kèm nhầm: bản thử của Công báo, nội dung không phải 26/2025/TT-BXD; bản đúng là file năm 2025
+congbao-46332	bo-file	2026_21_	File đính kèm nhầm: bản thử của Công báo, nội dung không phải 86/2025/TT-BCA; bản đúng là file năm 2025
+congbao-46272	bo		File của Công báo là bản thử, nội dung không phải 34/2025/QĐ-TTg; bản đúng là vanban-215367
