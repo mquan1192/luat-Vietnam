@@ -63,10 +63,13 @@ jobs:
           auth=$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)
           git -c http.extraheader="AUTHORIZATION: basic $auth" fetch -q --depth=1 origin "$GITHUB_REF"
           git checkout -q FETCH_HEAD
-      - uses: dtolnay/rust-toolchain@stable
-      - uses: Swatinem/rust-cache@v2
-        with:
-          shared-key: debian13
+      # Rust lấy bằng rustup của Debian, không gọi action của bên thứ ba và không dùng bộ đệm
+      # của lượt khác, vì lượt này có quyền ghi vào repo.
+      - name: Rust stable
+        run: |
+          apt-get install -y -q --no-install-recommends rustup
+          rustup toolchain install stable --profile minimal
+          rustup default stable
       - name: Build
         run: |
           cargo build --release --locked --bins

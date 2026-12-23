@@ -105,10 +105,13 @@ jobs:
           fi
           echo "NHANH=$nhanh" >> "$GITHUB_ENV"
           echo "Nhánh dữ liệu: $nhanh"
-      - uses: dtolnay/rust-toolchain@stable
-      - uses: Swatinem/rust-cache@v2
-        with:
-          shared-key: debian13
+      # Rust lấy bằng rustup của Debian, không gọi action của bên thứ ba và không dùng bộ đệm
+      # của lượt khác, vì lượt này có quyền ghi vào repo.
+      - name: Rust stable
+        run: |
+          apt-get install -y -q --no-install-recommends rustup
+          rustup toolchain install stable --profile minimal
+          rustup default stable
       - name: Build
         run: cargo build --release --locked --bin luat
       # Bộ đệm của gói: lấy bản mới hơn giữa bản phát hành "du-lieu" và bản phát hành chính thức mới

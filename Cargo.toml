@@ -21,7 +21,7 @@ axum = "0.8"
 chrono = { version = "0.4", default-features = false, features = ["clock", "std", "serde"] }
 clap = { version = "4", features = ["derive", "env"] }
 parquet = { version = "60.2.0", default-features = false, features = ["zstd"] }
-quick-xml = "0.37"
+quick-xml = "0.43"
 regex = "1"
 reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls-native-roots", "gzip"] }
 scraper = "0.21"
@@ -33,7 +33,7 @@ tokio = { version = "1.54.2", features = ["rt-multi-thread", "macros", "net", "s
 tower-http = { version = "0.7.1", features = ["compression-gzip", "set-header"] }
 unicode-normalization = "0.1"
 url = "2"
-zip = { version = "2", default-features = false, features = ["deflate"] }
+zip = { version = "7.3", default-features = false, features = ["deflate"] }
 # Tìm theo nghĩa: nạp libonnxruntime.so lúc chạy (không liên kết tĩnh) để file chạy
 # vẫn dùng được trên máy không có thư viện này.
 ort = { version = "=2.0.0-rc.15", default-features = false, features = ["std", "load-dynamic", "api-22"], optional = true }

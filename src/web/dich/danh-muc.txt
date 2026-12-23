@@ -194,9 +194,9 @@ Phụ lục, phần mở đầu và văn bản không chia điều (kế hoạch
 en: Appendices, preambles and documents without articles (plans, lists attached to decisions) are searchable too: such results are marked "matching passages outside articles" and rank below equally matching articles.
 ja: 付録、前文、条に分かれていない文書(計画、決定に付属する一覧など)も検索できます。この種の結果には「条以外の一致箇所」と表示され、同程度に一致する条より下に並びます。
 
-Văn bản cùng chủ đề ban hành lại qua nhiều năm (ví dụ nghị định lương cơ sở, các lần hợp nhất một luật) gộp vào bản mới nhất, các bản trước ghi gọn bên dưới.
-en: Documents reissued on the same subject over the years (e.g. base salary decrees, successive consolidations of one law) are grouped under the newest, with earlier ones listed briefly below.
-ja: 同じ主題で何年も公布し直される文書(基礎賃金の政令、同一法律の統合版など)は最新版にまとめ、以前の版は下に簡潔に示します。
+Văn bản cùng chủ đề ban hành lại qua nhiều năm (ví dụ nghị định lương cơ sở, các lần hợp nhất một luật) gộp vào bản đang áp dụng, các bản khác ghi gọn bên dưới.
+en: Documents reissued on the same subject over the years (e.g. base salary decrees, successive consolidations of one law) are grouped under the one in force, with the others listed briefly below.
+ja: 同じ主題で何年も公布し直される文書(基礎賃金の政令、同一法律の統合版など)は適用中の版にまとめ、ほかの版は下に簡潔に示します。
 
 Cột bên trái liệt kê loại văn bản, năm ban hành, lĩnh vực, tình trạng hiệu lực và cơ quan ban hành kèm số văn bản khớp với chính truy vấn đang xem; dòng "Chỉ văn bản còn hiệu lực" ở đầu cột lọc nhanh theo tình trạng.
 en: The left column lists document types, years, fields, validity and issuing bodies with the number of documents matching the current query; "Only documents in force" at the top filters by status in one press.
@@ -270,7 +270,7 @@ Văn bản chuyển đổi từ bản quét hoặc nhập tay có cảnh báo ri
 en: Documents converted from scans or typed by hand carry their own warning; check them more carefully against the original.
 ja: スキャンからの変換や手入力の文書には個別の警告があります。原本とより慎重に照合してください。
 
-Nút "Sổ ghi" trên đầu trang mở ngăn bên phải: bạn viết ghi chú cho từng mục, bỏ mục không cần, rồi chọn Markdown hoặc Prompt cho AI và chép vào bộ nhớ tạm.
+Nút "Sổ ghi" trên đầu trang mở ngăn bên phải: anh chị viết ghi chú cho từng mục, bỏ mục không cần, rồi chọn Markdown hoặc Prompt cho AI và chép vào bộ nhớ tạm.
 en: The "Notebook" button at the top opens a side panel: write a note for each item, remove what you do not need, then choose Markdown or Prompt for AI and copy to the clipboard.
 ja: ページ上部の「ノート」で右側のパネルが開きます。項目ごとにメモを書き、不要な項目を外し、「Markdown」または「AI用プロンプト」を選んでクリップボードにコピーします。
 

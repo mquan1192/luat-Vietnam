@@ -56,9 +56,17 @@ Chữ lớn hơn
 en: Larger text
 ja: 文字を大きく
 
+A+, chữ lớn hơn
+en: A+, larger text
+ja: A+、文字を大きく
+
 Chữ nhỏ hơn
 en: Smaller text
 ja: 文字を小さく
+
+A−, chữ nhỏ hơn
+en: A−, smaller text
+ja: A−、文字を小さく
 
 In văn bản kèm nguồn
 en: Print the document with its source
@@ -187,6 +195,10 @@ ja: この文書は{2}文書の{1}か条を改正します。
 Văn bản này thay {1}.
 en: This document replaces {1}.
 ja: この文書は{1}に代わるものです。
+
+Văn bản này sẽ được thay bằng {1}.
+en: This document will be replaced by {1}.
+ja: この文書は{1}に置き換えられる予定です。
 
 Văn bản này đã được thay bằng {1}.
 en: This document has been replaced by {1}.
@@ -347,3 +359,7 @@ ja: ファイル{1}、{2}ページ、<a>原本ファイルを開く</a>
 Chữ máy đọc từ một bảng, có thể sai số; <a>xem ảnh gốc</a>
 en: Text read by machine from a table; figures may be wrong; <a>see the original image</a>
 ja: 表から機械で読み取った文字のため、数値に誤りの可能性があります。<a>原本画像を見る</a>
+
+Được hợp nhất trong
+en: Consolidated in
+ja: 統合先の文書

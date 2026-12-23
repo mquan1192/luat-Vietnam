@@ -96,7 +96,7 @@ Có hai cách chạy hằng ngày, chọn một:
 
 File của nguồn này là PDF, .doc hoặc .rtf; bản .doc / .rtf chuyển bằng `luat chuyen-doc`, bản PDF scan nhận dạng bằng OCR và trang KB ghi rõ "có thể sai chữ, số, đối chiếu bản PDF gốc". Khi một số hiệu có ở nhiều nguồn, kho giữ một bản theo thứ tự Công báo, vanban.chinhphu.vn, rồi các nguồn còn lại.
 
-Luật và nghị quyết của Quốc hội có thể trùng số (34/2026/QH16 là cả hai), nên kho giữ riêng từng bản. Chỗ nguồn gõ nhầm số hiệu hoặc gắn nhầm file thì ghi vào `data/dinh-chinh.tsv` kèm lý do; `raw/` vẫn giữ đúng những gì nguồn ghi.
+Luật và nghị quyết của Quốc hội có thể trùng số (34/2026/QH16 là cả hai), nên kho giữ riêng từng bản. Chỗ nguồn gõ nhầm số hiệu hoặc gắn nhầm file thì ghi vào `data/dinh-chinh.tsv` kèm lý do (sửa được số hiệu, ngày ban hành, người ký, tình trạng và văn bản gốc của bản hợp nhất); `raw/` vẫn giữ đúng những gì nguồn ghi.
 
 Văn bản được viện dẫn mà kho chưa có:
 
@@ -127,6 +127,7 @@ Quy tắc thu thập:
 - Văn bản dài bị Công báo chia qua nhiều số ("Xem tiếp Công báo số ..."), mỗi số một file. `luat` tải và ghép mọi phần theo thứ tự trên trang nguồn, bỏ đoạn nối giữa hai số (chữ ký số, đầu trang). Kho cũ thiếu phần thì chạy `luat bo-sung-pdf`.
 - Văn bản cũ gõ phông TCVN3 (.VnTime) được chuyển sang Unicode khi dựng (`src/tcvn3.rs`). File .rtf của nguồn thiếu ngoặc đóng được sửa trên bản sao trước khi LibreOffice chuyển.
 - Bản chuyển phông trước 22/12/2026 làm hỏng dấu ở đoạn có chữ hoa Unicode ("không" thành "khụng"). Lỗi đã sửa trong `src/tcvn3.rs`; văn bản đã dựng mà không còn file gốc thì `cargo run --release -p cong-cu -- sua-dau` khôi phục dấu theo tần suất từ trong kho (`--do` để đo, `--ghi` để ghi) và ghi chú ở văn bản. Đoạn không đủ chứng cứ là hỏng thì để nguyên, nên vài bảng danh mục thiết bị vẫn còn chữ như "Dựng cho" (đúng là "Dùng cho"). Sau khi chạy phải chạy lại `luat muc-phat`, `luat ban-dich`, `luat tra-loi`.
+- Văn bản nhận dạng bằng OCR hay mất dấu ("người su dụng dat"). `src/sua_ocr.rs` thay theo bảng `src/sua-ocr.txt`, mỗi dòng gồm từ sai, từ đúng, từ đứng trước, từ đứng sau: chỉ sửa khi từ đứng ngay cạnh có trong bảng. Văn bản được sửa có thêm ghi chú nhắc đối chiếu bản gốc. Chữ của điều luật đổi thì vectơ của điều đó phải tính lại bằng `luat nhung`.
 - Mỗi lần `luat build` sinh `docs/KIEM_TRA.md` và `data/kiem-tra.json`: văn bản thiếu phần, còn dòng "Xem tiếp", luật không tách được điều là **lỗi**; điều nhảy cóc, không bắt đầu từ Điều 1, thiếu câu "... thông qua", nguồn chỉ có trang bìa là **cảnh báo** để rà tay (phần lớn đến từ bản PDF scan đọc bằng OCR).
 - `luat kiem-tra` thoát mã 1 khi còn lỗi; CI chạy lệnh này.
 

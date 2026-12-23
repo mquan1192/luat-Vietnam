@@ -1144,6 +1144,8 @@ pub fn dau(app: &App, d: &VanBan) -> Dau {
             },
             if la_moi {
                 "Văn bản này thay"
+            } else if kia.tinh_trang == "chua_co_hieu_luc" {
+                "Văn bản này sẽ được thay bằng"
             } else {
                 "Văn bản này đã được thay bằng"
             },

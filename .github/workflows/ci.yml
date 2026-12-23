@@ -2,6 +2,9 @@ name: ci
 # Chỉ chạy khi có pull request (mọi thay đổi vào main đều đi qua PR), để tiết kiệm phút Actions.
 on:
   pull_request:
+# Chỉ cần đọc mã: token của lượt chạy không ghi được gì vào repo.
+permissions:
+  contents: read
 # Đẩy thêm commit lên cùng PR thì hủy lượt đang chạy dở.
 concurrency:
   group: ci-${{ github.ref }}
@@ -34,9 +37,12 @@ jobs:
           auth=$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)
           git -c http.extraheader="AUTHORIZATION: basic $auth" fetch -q --depth=1 origin "$GITHUB_REF"
           git checkout -q FETCH_HEAD
-      - uses: dtolnay/rust-toolchain@stable
-        with:
-          components: rustfmt, clippy
+      # Rust lấy bằng rustup của Debian, không gọi action của bên thứ ba.
+      - name: Rust stable
+        run: |
+          apt-get install -y -q --no-install-recommends rustup
+          rustup toolchain install stable --profile minimal --component rustfmt,clippy
+          rustup default stable
       - run: cargo fmt --all --check
       # Gói công cụ chạy lệnh riêng: gộp với gói luat thì serde_json của trang bật thêm tính năng
       # preserve_order mà bản phát hành không có.

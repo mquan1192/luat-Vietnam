@@ -30,6 +30,9 @@ cargo build --release
 - Sơ đồ quan hệ: câu tìm gọi đúng tên một văn bản có từ hai quan hệ trở lên thì trang kết quả có sơ đồ văn bản có trước, văn bản đó, văn bản ra sau; trang văn bản có cùng sơ đồ, thu gọn. Vẽ ngay phía máy chủ bằng HTML và CSS, không cần JavaScript.
 - Câu tìm không có kết quả (hoặc phải bỏ bớt một từ mới có kết quả) ghi vào `<LUAT_INDEX>/nhat-ky/tim-khong-ra.tsv`, ba cột: ngày, loại, câu tìm. Loại là `khong` (không có kết quả), `noi` (phải bỏ bớt từ), `kem` (AI chọn cho điểm thấp mọi điều đầu) hoặc `sai` (người dùng bấm "Kết quả này sai?"). Không ghi địa chỉ IP, giờ hay trình duyệt; câu có thư điện tử hoặc dãy 9 chữ số trở lên thì bỏ qua. File quá 1 MB thì đổi tên thành `.tsv.cu` (đè bản cũ) và ghi file mới; thư mục này được giữ khi dựng lại chỉ mục. Xem câu hay gặp: `cut -f3 /var/lib/qlaw/index/nhat-ky/tim-khong-ra.tsv | sort | uniq -c | sort -rn | head -30`. Tắt bằng `LUAT_NHAT_KY=0`.
 
+- Xếp hạng theo tình trạng hiệu lực: trong một họ văn bản cùng tên, bản đang áp dụng đứng đầu, rồi bản chưa có hiệu lực, rồi bản đã hết hiệu lực; sắp theo ngày thì giữ đúng thứ tự ngày. Văn bản chưa có hiệu lực nhân điểm 0,85, hết hiệu lực nhân 0,6. "AI chọn" chỉ đọc văn bản đang áp dụng, trừ khi người dùng lọc theo tình trạng khác. "Điều 100 Luật Đất đai" cũng mở bản đang áp dụng.
+- Văn bản sắp bị thay: lúc nạp danh mục, `ghi_sap_thay` (`src/web/mod.rs`) đọc quan hệ của các văn bản chưa có hiệu lực. Luật đang áp dụng có nhãn "Bị thay từ <ngày>"; cả hai trang luật cũ và luật mới có câu nói hiện áp dụng bản nào, tới ngày nào.
+
 ## Trang và nội dung
 
 - Trang chủ là trang tổng quan: văn bản sắp có hiệu lực kèm số ngày còn lại, sáu lối vào, thang văn bản pháp luật (Điều 4 Luật Ban hành văn bản quy phạm pháp luật), dòng thời gian ban hành theo năm, danh sách văn bản theo nhóm và số văn bản theo từng nguồn. Số liệu tính từ `data/catalog.json` mỗi lần dựng trang.
@@ -52,17 +55,30 @@ cargo build --release
 
 ## Giao diện
 
-- HTML dựng ở máy chủ, nén gzip, in được. Tắt JavaScript trang vẫn tìm, lọc, đọc và mở nguồn bình thường; `src/web/app.js` chỉ thêm phần tăng cường (sáng / tối theo giờ, chép trích dẫn kèm nguồn, vạch mục lục, hiệu ứng).
-- Giao diện "Sơn mài, ấn son" (`src/web/style.css`): đỏ son và vàng, sáng từ 06:00, tối từ 18:00 theo giờ máy người xem, nút trên thanh đầu trang đổi vòng Theo giờ / Sáng / Tối. Chữ Be Vietnam Pro và Source Serif 4 nhúng sẵn trong file chạy (`src/web/fonts/`, giấy phép OFL), không gọi máy chủ ngoài.
-- Kính lỏng (liquid glass, theo skill `q-design:liquid-glass` của Q Kit 3.1.0) chỉ dùng cho ba lớp nổi: thanh "Tìm trong văn bản này", nút lên đầu trang và thanh tác vụ ở đáy màn điện thoại (Tìm, Bộ lọc hoặc Mục lục, Sổ ghi, Đầu trang). Chrome, Edge, Cốc Cốc bẻ cong viền kính; trình duyệt khác thấy kính mờ; giảm trong suốt, tương phản cao hoặc ô "Tắt hiệu ứng kính" trong hộp Hướng dẫn thì dùng nền đặc. Chữ luật, Phiếu nguồn, bảng không phủ kính.
-- Logo QLaw theo nét logo QHome: chữ Q là kính lúp vàng nét mảnh (cán kính là đuôi Q) soi cán cân bạc bên trong, trên ô đỏ son sẫm. Logo động `src/web/logo.svg` (ấn nện, cán cân lắc rồi tự cân bằng) phát ở `/static/logo.svg`, dùng cho thẻ chia sẻ; nhúng bằng thẻ ảnh là chạy, tự đứng yên khi máy bật "giảm chuyển động". Mọi file logo, favicon, icon PWA sinh bằng lệnh: `cargo run --release -p cong-cu -- logo` (SVG, thông số ở đầu `cong-cu/kho/src/logo.rs`) rồi `cargo run --release -p cong-cu -- icon` (PNG, `favicon.ico`, ảnh xem trước `docs/anh/icon-qlaw-xem-truoc.png`).
+- HTML dựng ở máy chủ, nén gzip, in được. Tắt JavaScript trang vẫn tìm, lọc, đọc và mở nguồn bình thường; `src/web/app.js` chỉ thêm phần tăng cường (sáng / tối tự động, chép trích dẫn kèm nguồn, vạch mục lục, hiệu ứng).
+- Giao diện "Sơn mài, ấn son" (`src/web/style.css`): đỏ son và vàng, nút trên thanh đầu trang đổi vòng Tự động / Sáng / Tối. Tự động: tối khi máy hoặc trình duyệt đòi nền tối, còn lại sáng từ 06:00, tối từ 18:00 theo giờ máy người xem. Chữ Be Vietnam Pro và Source Serif 4 nhúng sẵn trong file chạy (`src/web/fonts/`, giấy phép OFL), không gọi máy chủ ngoài.
+- Plugin và trình duyệt ép nền tối: trang giữ bảng màu của mình, và ở chế độ Tự động thì tự chuyển sang bản tối. Người xem đã chọn Sáng hoặc Tối thì trang giữ đúng lựa chọn đó. Mã ở `HEAD_JS` (`src/web/html.rs`). Thử ngày 23/12/2026 trên Chromium:
+
+  | Nguồn ép nền tối | Kết quả | Cách làm |
+  |---|---|---|
+  | Dark Reader 4.9.135, kiểu Dynamic (mặc định) | Chặn được | Thẻ `darkreader-lock` |
+  | Dark Reader, kiểu Filter, Filter+, Static | Chặn được | Ba kiểu này không đọc thẻ khóa; trang tắt tấm phủ `#dark-reader-style` |
+  | Chế độ ép nền tối của Chrome | Chặn được | `color-scheme: only light` hoặc `only dark` |
+  | Night Eye 6.1.1, Midnight Lizard 11.0.0, Dark Mode 0.5.9 | Chưa chặn được | Không thấy cách khai báo để trang từ chối; người xem tắt plugin cho trang này |
+  | Samsung Internet, Firefox, Safari | Chưa thử | Đã khai `<meta name="color-scheme" content="light dark">` theo hướng dẫn của Samsung |
+
+  Dark Reader không báo gì cho trang khi bị khóa, nên trang đọc dấu `__darkreader__wasEnabledForHost` của nó trong `sessionStorage`. Dấu này không có trong tài liệu của Dark Reader; nếu họ đổi tên thì trang vẫn giữ màu, chỉ không tự chuyển tối ban ngày. Ở thẻ mới mở, lần đầu có thể thấy bản sáng khoảng 0,3 giây rồi mới chuyển.
+- Kính lỏng (liquid glass, theo skill `design-liquid-glass` của Q Kit) chỉ dùng cho ba lớp nổi: thanh "Tìm trong văn bản này", nút lên đầu trang và thanh tác vụ ở đáy màn điện thoại (Tìm, Bộ lọc hoặc Mục lục, Sổ ghi, Đầu trang). Chrome, Edge, Cốc Cốc bẻ cong viền kính; trình duyệt khác thấy kính mờ; giảm trong suốt, tương phản cao hoặc ô "Tắt hiệu ứng kính" trong hộp Hướng dẫn thì dùng nền đặc. Chữ luật, Phiếu nguồn, bảng không phủ kính.
+- Logo QLaw theo nét logo QHome: chữ Q là kính lúp vàng nét mảnh (cán kính là đuôi Q) soi cán cân bạc bên trong, trên ô đỏ son sẫm. Logo động `src/web/logo.svg` (ấn nện, cán cân lắc rồi tự cân bằng) phát ở `/static/logo.svg`; nhúng bằng thẻ ảnh là chạy, tự đứng yên khi máy bật "giảm chuyển động". Mọi file logo, favicon, icon PWA sinh bằng lệnh: `cargo run --release -p cong-cu -- logo` (SVG, thông số ở đầu `cong-cu/kho/src/logo.rs`) rồi `cargo run --release -p cong-cu -- icon` (PNG, `favicon.ico`, ảnh xem trước `docs/anh/icon-qlaw-xem-truoc.png`).
 
 ## Máy tìm kiếm và bảo mật
 
-- Máy tìm kiếm: mỗi trang có `meta description`, thẻ Open Graph và `canonical`; trang kết quả tìm, danh mục có lọc và trang 404 mang `noindex, follow`. Đặt `LUAT_SITE_URL` (vd. `https://<tên miền>/luat`) để có URL tuyệt đối và `/luat/sitemap.xml` (mọi văn bản, một file). Máy tìm kiếm chỉ đọc `robots.txt` ở gốc tên miền, nên khi chạy dưới `/luat` cần thêm vào `robots.txt` của trang nhà hai dòng `Disallow: /luat/tim` và `Sitemap: <LUAT_SITE_URL>/sitemap.xml` (`/luat/robots.txt` in sẵn nội dung này).
+- Thẻ chia sẻ dùng ảnh `src/web/og.png` (1200 × 630, phát ở `/static/og.png`) vì nhiều mạng xã hội không nhận SVG.
+- `/phan-hoi` nhận tối đa 30 lượt mỗi phút cho cả trang, quá thì trả 429. Đếm chung vì trang không giữ địa chỉ người gửi. Lỗi tìm kiếm ghi ra log chỉ kèm độ dài câu tìm, không kèm câu.
+- Máy tìm kiếm: mỗi trang có `meta description`, thẻ Open Graph và `canonical`; trang kết quả tìm, danh mục có lọc và trang 404 mang `noindex, follow`. Đặt `LUAT_SITE_URL` (vd. `https://<tên miền>/luat`) để có URL tuyệt đối và `/luat/sitemap.xml` (mọi văn bản, một file). Máy tìm kiếm chỉ đọc `robots.txt` ở gốc tên miền, nên khi chạy dưới `/luat` cần chép nội dung `/luat/robots.txt` in sẵn vào `robots.txt` của trang nhà: các dòng `Disallow` cho trang tìm ở cả ba ngôn ngữ và dòng `Sitemap`.
 - Bảo mật: mọi phản hồi có `Content-Security-Policy` (chỉ tải tài nguyên cùng nguồn; script đầu trang được phép theo mã băm), `X-Content-Type-Options: nosniff`, `Referrer-Policy`, `X-Frame-Options: SAMEORIGIN`. Lỗi máy chủ hiện trang lỗi chung, chi tiết ghi ra log.
 
 ## Tài nguyên
 
-- Lần đầu chạy dựng chỉ mục vào `<data>/.index` (khoảng 10 giây, ~100 MB đĩa); dữ liệu đổi thì tự dựng lại.
-- Đo trên 1.047 văn bản / 62.502 điều: RAM khi chạy ~60-75 MB (đỉnh ~110 MB lúc dựng chỉ mục), trang tìm kiếm 3-5 ms, 600 yêu cầu song song 32 luồng trong ~1 giây.
+- Lần đầu chạy dựng chỉ mục vào `<data>/.index`; dữ liệu đổi thì tự dựng lại. Với kho v0.1.10 (27.568 văn bản) mất khoảng 2 phút rưỡi trên máy thử 4 nhân.
+- Thời gian một lượt tìm, khối "AI chọn" và số người dùng cùng lúc: xem [TRANG_THAI.md](TRANG_THAI.md). Bộ nhớ khi có và không có mô hình tại chỗ ghi ở mục Tìm kiếm phía trên.

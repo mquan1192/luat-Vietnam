@@ -1086,7 +1086,21 @@ fn build_set(
         }
         docs.push(d);
     }
-    docs.iter_mut().for_each(crate::quan_he::sua_ngay_hieu_luc);
+    for d in docs.iter_mut() {
+        dinh_chinh.sua_thuoc_tinh(d);
+        // Sửa xong chữ "Điêu 158" thì điều dính trong điều trước mới tách ra được; tách xong lại soát tiếp,
+        // để lần dựng sau (đọc bản trích đã lưu) không ra khác lần này.
+        for _ in 0..6 {
+            if !crate::sua_ocr::sua_van_ban(d) {
+                break;
+            }
+            if d.loai != crate::an_le::LOAI && structure::tach_sot(&mut d.cau_truc) {
+                structure::tach_cuoi(&mut d.cau_truc);
+                d.so_dieu = d.cau_truc.iter().filter(|n| n.kind == Kind::Dieu).count();
+            }
+        }
+        crate::quan_he::sua_ngay_hieu_luc(d);
+    }
     // Cùng số hiệu từ nhiều nguồn: giữ bản có toàn văn, rồi theo thứ tự Công báo (có Word) >
     // vanban.chinhphu.vn (PDF) > nhập tay. Số hiệu không năm (VBHN) xét kèm năm ban hành.
     let rank = |src: &str| match src {
@@ -1183,6 +1197,7 @@ fn build_set(
     let het_tu = crate::quan_he::dien(&mut docs, ngoai, moc);
     crate::vbpl::Bang::doc(&store.root)?.ap_dung(&mut docs, ngoai, moc);
     crate::tinh_trang::soat(&mut docs, &het_tu, moc);
+    dinh_chinh.sua_quan_he(&mut docs);
     for d in docs.iter_mut().filter(|d| an_le_het.contains(&d.id)) {
         d.tinh_trang = "het_hieu_luc".into();
     }

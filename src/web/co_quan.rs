@@ -106,9 +106,103 @@ pub fn chuan(s: &str) -> Vec<&'static str> {
     out
 }
 
+/// Tên cơ quan để hiện trên trang: giữ đúng cơ quan nguồn ghi (không đổi "Bộ Thương mại" thành bộ
+/// kế tục như bộ lọc), chỉ chỉnh cách viết: "CHÍNH PHỦ" → "Chính phủ", "Uỷ ban" → "Ủy ban", bỏ
+/// chữ "VĂN BẢN HỢP NHẤT" lẫn vào ô cơ quan. Tên lạ viết hoa hết thì chỉ hoa chữ đầu.
+pub fn hien(s: &str) -> String {
+    /// Cơ quan cũ hoặc tên dài không có trong bảng lọc.
+    const THEM: &[&str] = &[
+        "Hội đồng Thẩm phán Tòa án nhân dân tối cao",
+        "Hội đồng Bộ trưởng",
+        "Hội đồng Chính phủ",
+        "Chủ tịch Quốc hội",
+        "Bộ Thương mại",
+        "Bộ Công nghiệp",
+        "Bộ Bưu chính, Viễn thông",
+        "Ngân hàng Nhà nước Việt Nam",
+        "Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam",
+    ];
+    static TEN: OnceLock<Vec<(Vec<char>, &'static str)>> = OnceLock::new();
+    let ten = TEN.get_or_init(|| {
+        let mut v: Vec<(Vec<char>, &str)> = BANG
+            .iter()
+            .map(|x| x.1)
+            .chain(THEM.iter().copied())
+            .map(|t| (t.to_uppercase().chars().collect(), t))
+            .collect();
+        v.sort_by_key(|x| std::cmp::Reverse(x.0.len()));
+        v.dedup();
+        v
+    });
+    let s: String = s
+        .nfc()
+        .collect::<String>()
+        .replace("Uỷ ", "Ủy ")
+        .replace("UỶ ", "ỦY ")
+        .replace("TOÀ ", "TÒA ")
+        .replace("Toà ", "Tòa ");
+    let mut s = s.trim();
+    for bo in ["VĂN BẢN HỢP NHẤT", "Văn bản hợp nhất"] {
+        s = s.strip_prefix(bo).unwrap_or(s);
+        s = s.trim_start_matches([' ', '-', ',']);
+    }
+    let hoa_het = !s.chars().any(char::is_lowercase);
+    let goc: Vec<char> = s.chars().collect();
+    // So từng ký tự đã viết hoa; chữ Việt viết hoa vẫn là một ký tự nên vị trí khớp nhau.
+    let lon: Vec<char> = goc
+        .iter()
+        .map(|c| c.to_uppercase().next().unwrap_or(*c))
+        .collect();
+    let dau_tu = |i: usize| i == 0 || !lon[i - 1].is_alphanumeric();
+    let (mut ra, mut i) = (String::with_capacity(s.len()), 0);
+    while i < goc.len() {
+        let khop = ten.iter().find(|(t, _)| {
+            dau_tu(i)
+                && lon[i..].starts_with(t)
+                && lon.get(i + t.len()).is_none_or(|c| !c.is_alphanumeric())
+        });
+        if let Some((t, hien)) = khop {
+            ra.push_str(hien);
+            i += t.len();
+        } else {
+            if hoa_het && i > 0 {
+                ra.extend(goc[i].to_lowercase());
+            } else {
+                ra.push(goc[i]);
+            }
+            i += 1;
+        }
+    }
+    ra
+}
+
 #[cfg(test)]
 mod tests {
-    use super::chuan;
+    use super::{chuan, hien};
+
+    #[test]
+    fn hien_ten_co_quan() {
+        assert_eq!(hien("CHÍNH PHỦ"), "Chính phủ");
+        assert_eq!(hien("QUỐC HỘI - CHỦ TỊCH NƯỚC"), "Quốc hội - Chủ tịch nước");
+        assert_eq!(
+            hien("VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI"),
+            "Văn phòng Quốc hội"
+        );
+        assert_eq!(hien("VĂN BẢN HỢP NHẤT"), "");
+        assert_eq!(
+            hien("Uỷ ban Thường vụ Quốc hội"),
+            "Ủy ban Thường vụ Quốc hội"
+        );
+        assert_eq!(hien("Bộ Công thương"), "Bộ Công Thương");
+        assert_eq!(hien("BỘ THƯƠNG MẠI"), "Bộ Thương mại", "giữ tên cơ quan cũ");
+        assert_eq!(
+            hien("HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO"),
+            "Hội đồng Thẩm phán Tòa án nhân dân tối cao"
+        );
+        assert_eq!(hien("TỔNG CỤC THỐNG KÊ"), "Tổng cục thống kê");
+        assert_eq!(hien("Bộ Văn hoá và Thông tin"), "Bộ Văn hoá và Thông tin");
+        assert_eq!(hien(""), "");
+    }
 
     #[test]
     fn nhan_ten_co_quan() {

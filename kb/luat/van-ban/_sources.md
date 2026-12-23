@@ -7179,7 +7179,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị định 125/2006/NĐ-CP](nghi-dinh/125-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=17098&classid=1> | 2026-12-20 00:22:40 | `396e5da63863e884` |
 | [Nghị định 126/2006/NĐ-CP](nghi-dinh/126-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=17099&classid=1> | 2026-12-20 00:22:38 | `97125ac4bcc370fe` |
 | [Nghị định 127/2006/NĐ-CP](nghi-dinh/127-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=17115&classid=1> | 2026-12-20 00:22:46 | `de6a91657640bca3` |
-| [Hiến pháp .](hien-phap/-2013.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=171264&classid=1> | 2026-12-13 08:55:41 | `09214e410b5a6fca` |
+| [Hiến pháp ](hien-phap/vanban-171264.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=171264&classid=1> | 2026-12-13 08:55:41 | `09214e410b5a6fca` |
 | [Nghị định 129/2006/NĐ-CP](nghi-dinh/129-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=17135&classid=1> | 2026-12-20 00:22:32 | `7a8d47387befdbf2` |
 | [Nghị quyết 26/2006/NQ-CP](nghi-quyet/26-2006-nq-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=17235&classid=1> | 2026-12-20 00:22:37 | `4ea881727038c2e2` |
 | [Nghị quyết 27/2006/NQ-CP](nghi-quyet/27-2006-nq-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=17315&classid=1> | 2026-12-20 00:22:34 | `d88067289d75a135` |

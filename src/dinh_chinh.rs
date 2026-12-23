@@ -3,8 +3,11 @@
 //! `raw/**/meta.json` giữ đúng những gì nguồn ghi. Chỗ nguồn gõ nhầm số hiệu hoặc gắn nhầm file thì sửa
 //! ở bảng này và áp lúc dựng kho, để lần thu sau không ghi đè mất.
 
+use crate::build::VanBan;
+use crate::quan_he::QuanHe;
 use crate::store::RawMeta;
 use anyhow::{bail, Context, Result};
+use chrono::NaiveDate;
 use std::collections::HashMap;
 use std::path::Path;
 
@@ -18,6 +21,12 @@ enum Sua {
     Bo,
     /// Bỏ các file có tên chứa chuỗi này.
     BoFile(String),
+    NgayBanHanh(NaiveDate),
+    NguoiKy(String),
+    /// Tình trạng hiệu lực (mã như `VanBan::tinh_trang`) khi kho không tự suy ra được.
+    TinhTrang(String),
+    /// Văn bản hợp nhất này hợp nhất từ văn bản có mã ghi ở đây.
+    HopNhatTu(String),
 }
 
 #[derive(Debug, Default)]
@@ -42,14 +51,30 @@ impl Bang {
             let c: Vec<&str> = l.split('\t').map(str::trim).collect();
             let sua = match c.as_slice() {
                 [_, "so", gt, ly_do] if !gt.is_empty() && !ly_do.is_empty() => {
-                    Sua::So((*gt).into())
+                    // "-": văn bản không có số ký hiệu.
+                    Sua::So(if *gt == "-" { "" } else { gt }.into())
                 }
                 [_, "bo", _, ly_do] if !ly_do.is_empty() => Sua::Bo,
                 [_, "bo-file", gt, ly_do] if !gt.is_empty() && !ly_do.is_empty() => {
                     Sua::BoFile((*gt).into())
                 }
+                [_, "ngay-ban-hanh", gt, ly_do] if !ly_do.is_empty() => Sua::NgayBanHanh(
+                    NaiveDate::parse_from_str(gt, "%d/%m/%Y")
+                        .with_context(|| format!("{FILE} dòng {}: ngày {gt}", i + 1))?,
+                ),
+                [_, "nguoi-ky", gt, ly_do] if !gt.is_empty() && !ly_do.is_empty() => {
+                    Sua::NguoiKy((*gt).into())
+                }
+                [_, "hop-nhat-tu", gt, ly_do] if !gt.is_empty() && !ly_do.is_empty() => {
+                    Sua::HopNhatTu((*gt).into())
+                }
+                [_, "tinh-trang", gt @ ("con_hieu_luc" | "het_hieu_luc" | "chua_co_hieu_luc"), ly_do]
+                    if !ly_do.is_empty() =>
+                {
+                    Sua::TinhTrang((*gt).into())
+                }
                 _ => bail!(
-                    "{FILE} dòng {}: cần 4 cột mã, việc (so, bo, bo-file), giá trị, lý do",
+                    "{FILE} dòng {}: cần 4 cột mã, việc (so, bo, bo-file, ngay-ban-hanh, nguoi-ky, tinh-trang, hop-nhat-tu), giá trị, lý do",
                     i + 1
                 ),
             };
@@ -75,6 +100,14 @@ impl Bang {
                             m.attrs.insert("Số, ký hiệu".into(), so.clone());
                         }
                         Sua::BoFile(t) => m.files.retain(|f| !f.name.contains(t.as_str())),
+                        Sua::NgayBanHanh(n) => {
+                            m.attrs
+                                .insert("Ngày ban hành".into(), n.format("%d/%m/%Y").to_string());
+                        }
+                        Sua::NguoiKy(t) => {
+                            m.attrs.insert("Người ký".into(), t.clone());
+                        }
+                        Sua::TinhTrang(_) | Sua::HopNhatTu(_) => {}
                     }
                 }
                 Some(m)
@@ -88,6 +121,44 @@ impl Bang {
             Sua::So(so) => Some(so.as_str()),
             _ => None,
         })
+    }
+
+    /// Ngày ban hành, người ký đã đính chính, áp vào bản trích sẵn.
+    pub fn sua_thuoc_tinh(&self, d: &mut VanBan) {
+        for s in self.0.get(&d.id).into_iter().flatten() {
+            match s {
+                Sua::NgayBanHanh(n) => d.ngay_ban_hanh = Some(*n),
+                Sua::NguoiKy(t) => d.nguoi_ky = t.clone(),
+                _ => {}
+            }
+        }
+    }
+
+    /// Tình trạng và quan hệ hợp nhất ghi tay, áp sau khi kho đã suy từ nội dung các văn bản.
+    pub fn sua_quan_he(&self, docs: &mut [VanBan]) {
+        let mut hop_nhat: Vec<(usize, usize)> = Vec::new();
+        for i in 0..docs.len() {
+            for s in self.0.get(&docs[i].id).into_iter().flatten() {
+                match s {
+                    Sua::TinhTrang(t) => docs[i].tinh_trang = t.clone(),
+                    Sua::HopNhatTu(goc) => {
+                        hop_nhat.extend(docs.iter().position(|d| d.id == *goc).map(|j| (i, j)));
+                    }
+                    _ => {}
+                }
+            }
+        }
+        for (i, j) in hop_nhat {
+            let q = |d: &VanBan| QuanHe {
+                loai: "hop_nhat".into(),
+                so_ky_hieu: d.so_ky_hieu.clone(),
+                id: Some(d.id.clone()),
+            };
+            let (goc, hn) = (q(&docs[j]), q(&docs[i]));
+            docs[i].quan_he = vec![goc];
+            docs[j].bi_tac_dong.push(hn);
+            docs[j].bi_tac_dong.sort();
+        }
     }
 }
 
@@ -105,6 +176,9 @@ mod tests {
         assert_eq!(b.so("congbao-2"), None);
         assert!(Bang::tu_tsv("vanban-1\tso\t26/2009/NĐ-CP\n").is_err());
         assert!(Bang::tu_tsv("vanban-1\tla\tx\ty\n").is_err());
+        assert!(Bang::tu_tsv("vanban-1\tngay-ban-hanh\t18/01/2024\tnguồn sai\n").is_ok());
+        assert!(Bang::tu_tsv("vanban-1\tngay-ban-hanh\t2024-01-18\tnguồn sai\n").is_err());
+        assert!(Bang::tu_tsv("vanban-1\ttinh-trang\thet\tnguồn sai\n").is_err());
     }
 
     #[test]

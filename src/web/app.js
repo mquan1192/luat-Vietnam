@@ -11,13 +11,14 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
   const still = matchMedia('(prefers-reduced-motion: reduce)');
   d.classList.add('js');
 
-  /* Sáng tối theo giờ máy người xem: sáng từ 06:00, tối từ 18:00. Nút đổi vòng: theo giờ, sáng, tối. */
-  const MODE = { auto: T('Theo giờ'), light: T('Sáng'), dark: T('Tối') };
-  const byHour = () => { const h = new Date().getHours(); return h >= 6 && h < 18 ? 'light' : 'dark'; };
+  /* Sáng tối tự động: tối khi máy, trình duyệt hoặc Dark Reader đòi nền tối (qlawToi ở đầu trang);
+     còn lại sáng từ 06:00, tối từ 18:00 theo giờ máy người xem. Nút đổi vòng: tự động, sáng, tối. */
+  const MODE = { auto: T('Tự động'), light: T('Sáng'), dark: T('Tối') };
+  const tuDong = () => { const h = new Date().getHours(); return window.qlawToi?.() || h < 6 || h >= 18 ? 'dark' : 'light'; };
   let pref = d.dataset.pref in MODE ? d.dataset.pref : 'auto';
   const btn = $('#modeBtn'), txt = $('#modeTxt');
   function apply(anim) {
-    const m = pref === 'auto' ? byHour() : pref;
+    const m = pref === 'auto' ? tuDong() : pref;
     const set = () => { d.dataset.mode = m; d.dataset.pref = pref; };
     if (anim && m !== d.dataset.mode && document.startViewTransition && !still.matches) {
       d.classList.add('wipe');
@@ -35,7 +36,11 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
     });
   }
   apply(false);
-  setInterval(() => { if (pref === 'auto') apply(true); }, 60000);
+  const xemLai = () => { if (pref === 'auto') apply(true); };
+  setInterval(xemLai, 60000);
+  matchMedia('(prefers-color-scheme:dark)').addEventListener('change', xemLai);
+  /* Dark Reader bật sau khi trang đã vẽ và không báo gì cho trang, nên xem lại hai lần. */
+  for (const ms of [300, 1500]) setTimeout(xemLai, ms);
   addEventListener('storage', e => { if (e.key === 'luat-mode' && e.newValue in MODE) { pref = e.newValue; apply(false); } });
 
   /* Chiều cao thanh đầu trang, để mục lục dính và điểm nhảy không bị che */
@@ -80,6 +85,28 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
   for (const f of $$('form.q')) f.addEventListener('submit', () => { const b = $('.btn', f); if (b) b.classList.add('busy'); });
   addEventListener('pageshow', () => { for (const b of $$('.btn.busy')) b.classList.remove('busy'); });
 
+  /* Màn hẹp: thu sơ đồ và phần "Cách xem, sắp xếp" để kết quả lên sớm; màn rộng luôn mở */
+  const hep = matchMedia('(max-width:760px)');
+  const thuGon = () => { for (const d of $$('.sodo-tim,.cxem')) d.open = !hep.matches || 'mo' in d.dataset; };
+  if (hep.matches) thuGon();
+  hep.addEventListener('change', thuGon);
+
+  /* Bảng rộng hơn khung: vào được bằng bàn phím để cuộn ngang */
+  const bangCuon = () => {
+    for (const el of $$('.tblw,main table')) {
+      const cuon = el.scrollWidth > el.clientWidth + 1;
+      if (cuon && !el.hasAttribute('tabindex')) {
+        el.tabIndex = 0;
+        if (el.tagName !== 'TABLE') el.setAttribute('role', 'region');
+        if (!el.hasAttribute('aria-label')) el.setAttribute('aria-label', T('Bảng cuộn ngang được'));
+      } else if (!cuon) el.removeAttribute('tabindex');
+    }
+  };
+  bangCuon();
+  /* Bề rộng bảng đổi khi nạp xong phông hoặc xoay máy. */
+  const doRong = new ResizeObserver(bangCuon);
+  for (const el of $$('.tblw,main table')) { doRong.observe(el); if (el.firstElementChild) doRong.observe(el.firstElementChild); }
+
   /* Kết quả vào lần lượt */
   for (const r of $$('.res')) r.classList.add('in');
 
@@ -111,7 +138,7 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
       if (!nut || nut.disabled) return;
       nut.disabled = true;
       fetch(box.dataset.ai.split('/tim/ai?')[0] + '/phan-hoi', { method: 'POST', body: new URLSearchParams({ q: nut.dataset.q }) })
-        .then(r => { if (!r.ok) throw r.status; nut.textContent = T('Đã ghi, cảm ơn bạn'); })
+        .then(r => { if (!r.ok) throw r.status; nut.textContent = T('Đã ghi, cảm ơn anh chị'); })
         .catch(() => { nut.disabled = false; nut.textContent = T('Chưa gửi được, bấm lại'); });
     });
   });

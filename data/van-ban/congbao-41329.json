@@ -3,10 +3,10 @@
   "so_ky_hieu": "31/2024/QH15",
   "loai": "Luật",
   "co_quan": "QUỐC HỘI",
-  "ngay_ban_hanh": "2024-07-31",
+  "ngay_ban_hanh": "2024-01-18",
   "ngay_hieu_luc": "2024-08-01",
   "trich_yeu": "Luật Đất đai",
-  "nguoi_ky": "Lê Minh Ngân",
+  "nguoi_ky": "Vương Đình Huệ",
   "nguon": {
     "ten": "Công báo (congbao.chinhphu.vn)",
     "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-31-2024-qh15-41329.htm",
@@ -4964,6 +4964,11 @@
     },
     {
       "loai": "huong_dan",
+      "so_ky_hieu": "102/2024/NĐ-CP",
+      "id": "congbao-42485"
+    },
+    {
+      "loai": "huong_dan",
       "so_ky_hieu": "49/2026/NĐ-CP",
       "id": "congbao-468908"
     },
@@ -4971,6 +4976,11 @@
       "loai": "huong_dan",
       "so_ky_hieu": "50/2026/NĐ-CP",
       "id": "congbao-468912"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "12/2024/NĐ-CP",
+      "id": "congbao-41279"
     },
     {
       "loai": "sua_doi",
@@ -4986,7 +4996,17 @@
       "loai": "sua_doi",
       "so_ky_hieu": "43/2024/QH15",
       "id": "congbao-42578"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "47/2026/QH16",
+      "id": "vanban-220660"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "con",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "177815"
+  }
 }

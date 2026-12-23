@@ -27,6 +27,26 @@ Trang này ghi tính năng nào nằm ở bản phát hành nào, và các số 
 | "Thay đổi gì?": điều cũ đặt cạnh điều mới, cho luật và nghị định | | ✅ |
 | Cảnh báo khi hỏng (lượt thu lỗi, dữ liệu cũ, trang hay AI ngừng), trang `/trang-thai` | | ✅ |
 
+## Đã sửa sau v0.1.10, chưa phát hành
+
+Các mục trong báo cáo audit ngày 23/12/2026 ([PR 59](https://github.com/mquan1192/luat-Vietnam/pull/59)):
+
+- Tìm tên luật thì luật đang có hiệu lực đứng trước luật mới ban hành chưa có hiệu lực. Luật sắp bị thay có nhãn "Bị thay từ ..." và câu nói luật nào thay, từ ngày nào.
+- Khôi phục dấu tiếng Việt cho văn bản nhận dạng từ bản scan: số văn bản hỏng nhiều dấu giảm từ 115 còn 5, không còn luật nào.
+- Câu gõ bừa bằng chữ không có trong kho thì báo không tìm thấy, không đưa kết quả "gần nghĩa". Câu hỏi có dấu "?" ở cuối hoặc dấu phẩy, dấu phần trăm được tìm theo nghĩa như câu không có. Thêm cách nói "nợ lương", "chậm lương".
+- Giao diện điện thoại, bản in, câu chữ, bản tiếng Anh và tiếng Nhật.
+
+Đo ngày 23/12/2026, hai bản chạy trên cùng một máy, cùng kho và cùng câu hỏi:
+
+| Phép đo | v0.1.10 | Bản đã sửa |
+|---|---:|---:|
+| Văn bản đúng trong 3 kết quả đầu | 99/115 | 102/115 |
+| Điều đúng trong 3 điều đầu | 63/115 | 68/115 |
+| Câu không dấu: văn bản đúng trong 3 kết quả đầu | 91/111 | 93/111 |
+| Câu không dấu: điều đúng trong 3 điều đầu | 58/111 | 63/111 |
+
+Cách nói "nợ lương" thêm vào từ điển lấy từ chính bộ câu này, nên với câu mới mức tăng có thể thấp hơn.
+
 ## Số văn bản
 
 Kho gồm hai phần: phần nằm trong git (`data/catalog.json`) và gói thông tư, quyết định phát hành riêng (`luat-du-lieu-goi.tar.gz`). Trang web gộp cả hai.

@@ -53,13 +53,13 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [159/2004/NĐ-CP](../kb/luat/van-ban/nghi-dinh/159-2004-nd-cp.md) (vanban-13292): thiếu Điều 26
 - [93/CP](../kb/luat/van-ban/nghi-dinh/93-cp-1993.md) (vanban-14083): thiếu Điều 18
 - [128/2005/NĐ-CP](../kb/luat/van-ban/nghi-dinh/128-2005-nd-cp.md) (vanban-14925): thiếu Điều 8
-- [.](../kb/luat/van-ban/hien-phap/-2013.md) (vanban-171264): thiếu Điều 3–4
+- [](../kb/luat/van-ban/hien-phap/vanban-171264.md) (vanban-171264): thiếu Điều 3–4
 - [37/2026/QH16](../kb/luat/van-ban/nghi-quyet/37-2026-qh16.md) (vanban-219326): thiếu Điều 8
 - [46/2026/QH16](../kb/luat/van-ban/nghi-quyet/46-2026-qh16.md) (vanban-219332): thiếu Điều 5
 - [40/2026/QH16](../kb/luat/van-ban/luat/40-2026-qh16.md) (vanban-220653): thiếu Điều 86, thiếu Điều 88
 - [47/2026/QH16](../kb/luat/van-ban/luat/47-2026-qh16.md) (vanban-220660): thiếu Điều 58, thiếu Điều 68
 - [48/2026/QH16](../kb/luat/van-ban/luat/48-2026-qh16.md) (vanban-220661): thiếu Điều 15, thiếu Điều 26, thiếu Điều 48, thiếu Điều 59
-- [50/2026/QH16](../kb/luat/van-ban/luat/50-2026-qh16.md) (vanban-220663): thiếu Điều 18, thiếu Điều 23, thiếu Điều 28, thiếu Điều 40–41, thiếu Điều 66, thiếu Điều 72, thiếu Điều 77, thiếu Điều 87, thiếu Điều 90, thiếu Điều 97, thiếu Điều 99, thiếu Điều 122, thiếu Điều 139, thiếu Điều 147, thiếu Điều 150, thiếu Điều 152, thiếu Điều 156, thiếu Điều 159–160, thiếu Điều 167, thiếu Điều 179, thiếu Điều 185–186, thiếu Điều 188, thiếu Điều 192, thiếu Điều 194, thiếu Điều 199, thiếu Điều 201, thiếu Điều 209–210, thiếu Điều 213, thiếu Điều 216, thiếu Điều 221, thiếu Điều 223, thiếu Điều 227–228, thiếu Điều 235, thiếu Điều 239–240, thiếu Điều 251, thiếu Điều 262
+- [50/2026/QH16](../kb/luat/van-ban/luat/50-2026-qh16.md) (vanban-220663): thiếu Điều 18, thiếu Điều 23, thiếu Điều 28, thiếu Điều 40–41, thiếu Điều 66, thiếu Điều 72, thiếu Điều 77, thiếu Điều 87, thiếu Điều 90, thiếu Điều 97, thiếu Điều 99, thiếu Điều 122, thiếu Điều 139, thiếu Điều 147, thiếu Điều 150, thiếu Điều 152, thiếu Điều 156, thiếu Điều 159–160, thiếu Điều 167, thiếu Điều 179, thiếu Điều 186, thiếu Điều 188, thiếu Điều 192, thiếu Điều 194, thiếu Điều 199, thiếu Điều 201, thiếu Điều 209, thiếu Điều 213, thiếu Điều 216, thiếu Điều 221, thiếu Điều 223, thiếu Điều 227–228, thiếu Điều 235, thiếu Điều 239–240, thiếu Điều 251, thiếu Điều 262
 - [519/TTg](../kb/luat/van-ban/nghi-dinh/519-ttg-1957.md) (vanban-2428): thiếu Điều 15
 - [151/TTg](../kb/luat/van-ban/nghi-dinh/151-ttg-1959.md) (vanban-2478): thiếu Điều 2
 - [389/TTg](../kb/luat/van-ban/nghi-dinh/389-ttg-1959.md) (vanban-2485): thiếu Điều 10

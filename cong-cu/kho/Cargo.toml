@@ -24,4 +24,4 @@ tempfile = "3"
 unicode-normalization = "0.1"
 url = "2"
 webp = { version = "0.3.1", default-features = false }
-zip = { version = "2", default-features = false, features = ["deflate"] }
+zip = { version = "7.3", default-features = false, features = ["deflate"] }

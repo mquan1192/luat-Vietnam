@@ -293,9 +293,9 @@ Lên đầu trang
 en: Back to top
 ja: ページの先頭へ
 
-Theo giờ
-en: By time of day
-ja: 時刻に合わせる
+Tự động
+en: Auto
+ja: 自動
 
 Phân trang
 en: Pagination
@@ -449,7 +449,7 @@ In
 en: Print
 ja: 印刷
 
-Tự phân loại, nên đối chiếu văn bản gốc.
+Máy tự phân loại, anh chị nên đối chiếu văn bản gốc.
 en: Classified automatically; check against the original document.
 ja: 自動分類です。原本と照合してください。
 
@@ -726,3 +726,15 @@ ja: 未確定
 Dữ liệu tổng hợp đến chưa xác định.
 en: Data compiled up to: not determined.
 ja: データの集計日: 未確定。
+
+{=1}<small>Hết hiệu lực</small>
+en: {=1}<small>No longer in force</small>
+ja: {=1}<small>失効</small>
+
+Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.
+en: Some Vietnamese diacritics were restored by software. Check the original before quoting.
+ja: ベトナム語の声調記号の一部は機械で復元しています。引用する際は原本を確認してください。
+
+Không số
+en: No number
+ja: 番号なし

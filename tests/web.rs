@@ -753,7 +753,7 @@ fn danh_muc_loc_linh_vuc_va_tinh_trang() {
     let app = load_app(&root);
     // Không lọc: chip lĩnh vực kèm số, văn bản có hai nhóm được tính ở cả hai.
     let all = html::danh_muc(&app, &lp("", "", ""));
-    assert!(all.contains("Tự phân loại, nên đối chiếu văn bản gốc."));
+    assert!(all.contains("Máy tự phân loại, anh chị nên đối chiếu văn bản gốc."));
     assert!(all.contains(&format!("danh-muc?lv={}", html::qs(LV_DAT))));
     assert!(all.contains(&format!("{LV_DAT}<small>2</small>")));
     assert!(all.contains(&format!("{LV_TC}<small>1</small>")));
@@ -1356,7 +1356,7 @@ fn ai_chon_xep_hang_khong_chan_trang_khac() {
     assert!(chu.contains("đang đọc"), "{chu}");
     let (ma, chu) = goi("/tim/ai", "đất nông nghiệp");
     assert_eq!(ma, 202);
-    assert!(chu.contains("trước bạn còn 1 câu"), "{chu}");
+    assert!(chu.contains("phía trước còn 1 câu"), "{chu}");
     // AI đang bận: trang tìm và trang văn bản vẫn trả lời.
     let (ma, trang) = goi("/tim", "thời hạn sử dụng đất");
     assert_eq!(ma, 200);
@@ -2507,6 +2507,68 @@ fn luat_moi_thay_luat_cu() {
     let _ = fs::remove_dir_all(&root);
 }
 
+/// Luật mới chưa có hiệu lực: tìm tên luật thì luật đang áp dụng đứng trước, trang của luật đó báo
+/// ngày bị thay.
+#[test]
+fn luat_dang_ap_dung_dung_truoc_luat_moi() {
+    let root = fixture("sap-thay");
+    let luat = |id: &str, so: &str, ngay: &str, hl: &str, tt: &str, qh: serde_json::Value| {
+        let muc = serde_json::json!({
+            "id": id, "so_ky_hieu": so, "loai": "Luật", "co_quan": "QUỐC HỘI",
+            "ngay_ban_hanh": ngay, "ngay_hieu_luc": hl, "trich_yeu": "Luật Thư viện",
+            "tinh_trang": tt, "so_dieu": 1, "kb_path": "kb/t.md", "nguon": ""});
+        let mut vb = muc.clone();
+        vb["nguon"] = serde_json::json!({"ten": "Công báo", "url": "https://congbao.chinhphu.vn/x.htm",
+            "fetched_at": "2026-12-13T05:00:00Z", "page_sha256": "ab", "files": []});
+        vb["cau_truc"] = serde_json::json!([{"kind": "dieu", "so": "1", "tieu_de": "Phạm vi điều chỉnh",
+            "noi_dung": ["Luật này quy định về tổ chức và hoạt động thư viện."]}]);
+        vb["quan_he"] = qh;
+        fs::write(root.join(format!("data/van-ban/{id}.json")), vb.to_string()).unwrap();
+        muc
+    };
+    let muc = [
+        luat(
+            "congbao-21",
+            "12/2026/QH16",
+            "2026-06-01",
+            "2099-07-01",
+            "chua_co_hieu_luc",
+            serde_json::json!([{"loai": "thay_the", "so_ky_hieu": "11/2011/QH13", "id": "congbao-20"}]),
+        ),
+        luat(
+            "congbao-20",
+            "11/2011/QH13",
+            "2011-06-01",
+            "2012-07-01",
+            "con_hieu_luc",
+            serde_json::json!([]),
+        ),
+    ];
+    let p = root.join("data/catalog.json");
+    let mut cat: serde_json::Value = serde_json::from_slice(&fs::read(&p).unwrap()).unwrap();
+    cat["van_ban"].as_array_mut().unwrap().extend(muc);
+    fs::write(&p, cat.to_string()).unwrap();
+    let app = load_app(&root);
+    let r = app
+        .search
+        .search_ex(
+            "luật thư viện",
+            Default::default(),
+            0,
+            10,
+            false,
+            luat::web::search::Xem::VanBan,
+        )
+        .unwrap();
+    assert_eq!(r.nhom[0].dau.id, "congbao-20");
+    let trang = html::van_ban(
+        &app,
+        &luat::web::search::load_doc(&root, "congbao-20").unwrap(),
+    );
+    assert!(trang.contains("Bị thay từ 01/07/2099"), "{trang}");
+    let _ = fs::remove_dir_all(&root);
+}
+
 /// Bản tiếng Anh, tiếng Nhật: liên kết giữ ngôn ngữ, nội dung luật giữ nguyên, trang chính không
 /// còn câu giao diện nào thiếu bản dịch (thiếu thì thêm mục vào src/web/dich, xem docs/NGON_NGU.md).
 #[test]
@@ -2564,6 +2626,16 @@ fn giao_dien_en_ja() {
         );
         assert!(chan.contains(&dong), "{p}: {chan}");
     }
+
+    // Plugin nền tối: khóa Dark Reader phải có trước script đầu trang, màu do trang tự chọn.
+    for p in ["/luat/", "/luat/ja/", "/luat/van-ban/congbao-1"] {
+        let h = doc(p);
+        let khoa = h.find(r#"<meta name="darkreader-lock">"#).unwrap();
+        assert!(khoa < h.find("<script>").unwrap(), "{p}");
+        assert!(h.contains(r#"<meta name="color-scheme" content="light dark">"#));
+    }
+    let css = doc("/luat/static/style.css");
+    assert!(css.contains("color-scheme:only light") && css.contains("color-scheme:only dark"));
 
     let ja = doc("/luat/ja/");
     assert!(

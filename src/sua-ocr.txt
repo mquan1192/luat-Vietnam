@@ -1,0 +1,1562 @@
+# Tiếng bị nhận dạng sai dấu trong văn bản scan và cách sửa (src/sua_ocr.rs).
+# sai<TAB>đúng<TAB>tiếng đứng ngay trước (cách nhau bằng dấu cách)<TAB>tiếng đứng ngay sau; 0 = một số.
+# Lập 23/12/2026 từ kho: cặp tiếng gần như không có trong văn bản không qua OCR (tối đa 1 lần), và chỉ đổi dấu một tiếng
+# thì thành đúng một cặp thường gặp (từ 200 lần trở lên). Chỉ sửa khi có đúng ngữ cảnh ghi ở đây.
+bieu	biểu	các và đại	hội
+biên	biến		động
+biên	biển	tàu ven	báo việt
+biêu	biểu	có của hành lập phát quả thức tiêu và đại	của diễn giá hiện hội quyết quốc số toàn tượng ý
+biến	biên	vào	
+biến	biển	cảng tàu ven	việt
+biếu	biểu	mẫu đại	quốc số
+biền	biên	vào	bản chế
+biền	biển	bờ gian trường ven	
+biều	biểu	mẫu phát đại	0 diễn hội quyết quốc số ý
+biển	biến	diễn	
+biễn	biên	kê	
+biễn	biến		đổi
+biễn	biển	bờ gian trên trường ven	quốc
+biễu	biểu		0
+boi	bội		chi
+bác	bậc		0
+bán	bản	cơ	án
+bát	bất	doanh dịch	động
+bát	bắt		buộc
+bân	bản	văn	sửa
+bât	bất	có do doanh dịch giới kiện lợi nhượng trường với	chính cập cứ hợp khả kỳ lợi thường động
+bât	bắt	khi	
+bâu	bầu	cuộc hội luật ngày quả tác việc vị được đồng	cử hoặc ra ở
+bãng	bằng	khác nhận	hoặc phương
+bão	bảo		vệ
+bãt	bắt	bị dục pháp	đầu
+bä	bà		rịa
+bät	bắt	pháp	buộc
+bê	bề	trên	mặt
+bê	bể		chứa
+bên	bến		cảng
+bêp	bếp	nhà	
+bín	bin	tua	
+bòi	bồi	án	dưỡng thường
+bó	bố	ban công khủng	trí
+bói	bồi		thường
+bói	bội		chi
+bô	bố	công khủng tiên tuyên	mất trí
+bô	bổ	cử phạt tu tư	ngân nhiệm sung trợ
+bôc	bọc	và	
+bôi	bối	trong	cảnh
+bôi	bồi	cầu lớp nhiệm phải quyết tác việc vụ án đòi được	dưỡng hoàn thường
+bôn	bốn		bánh mươi
+bõ	bổ		nhiệm sung
+bö	bỏ	hủy	
+bö	bố	công	
+bö	bổ	phạt	sung
+băc	bắc	phía	ninh
+băn	bản	cơ	
+băng	bằng	báo công hiện liệu lời mặt thuận tính văn	bảo cao chứng cách cụm một ngoại phương sông tay tiếng vật xe điện
+băt	bắt	hội nghiện ngày	buộc
+bĩn	bin	tua	
+bơi	bởi	sung	nghị
+bưộc	buộc		đối
+bạn	ban	ủy	nhân thường
+bản	bán		buôn
+bảng	bằng		văn
+bảo	báo		chí
+bảy	bày	trình	ý
+bất	bắt	dục nghiện	buộc
+bần	bản	văn	
+bầt	bất	giới	động
+bẩu	bầu	luật phiếu	
+bẫn	bản	văn	
+bắng	bằng	báo công hiện liệu lời ý được	cách hợp khen mức văn
+bắt	bất	lợi	khả kỳ
+bằu	bầu	phiếu đồng	
+bặc	bậc		0
+bẻn	bến		cảng
+bế	bề	công	
+bện	bên		được
+bỉ	bí		mật
+bỉnh	binh	thương	
+bọ	bộ	các do từng	tài
+bọi	bội		chi
+bỏ	bổ		sung
+bỏ	bộ	của	
+bỏi	bồi		thường
+bố	bổ		nhiệm
+bồ	bố	công tiên	trí
+bồ	bổ	đổi	ngân nhiệm sung
+bồng	bổng	học	
+bỗ	bỏ	hủy	cụm
+bỗ	bố	công tuyên	trí
+bỗ	bổ	hạn khai phạt	ngân nhiệm sung
+bỗ	bộ	do	
+bỗi	bồi	nhiệm tiền được	dưỡng thường
+bỗn	bốn		bánh
+bỗng	bổng	học	
+bộ	bổ		sung
+bở	bờ	vùng	
+bủ	bù	và	
+cac	các	rõ	dịch nội
+cach	cách		chức
+cap	cấp		nước
+chinh	chính	hiện	sách
+chiêm	chiếm	bị	từ tỷ đoạt
+chiên	chiến	các của cựu dựng hiện nghệ sàng trạng với	binh lược sĩ tranh
+chiêu	chiếu	bị hộ tham đối	còn công hoặc ngoại phim sáng với
+chiêu	chiều		cao
+chiêu	chiểu	lưu	
+chiều	chiếu	hộ	
+chu	chủ	hội	tịch
+chuyen	chuyên	quan tra	môn đề
+chuyen	chuyển		mục nhượng tiếp
+chuyên	chuyển	bên di luân phải vận điều	biến giao hàng hướng hồ nhượng quyền tiếp tiền tài đến đổi
+chuyến	chuyển		sang
+chuyền	chuyển	di do dịch hạn hợp khi luân nhận phép phải trung điều được	biến giao hình mạch mục người nhượng phát quyền sang tiếp tiền tài đổi
+chuyễn	chuyển		nhượng sang tiếp
+chuán	chuẩn	tiêu	của
+chuân	chuẩn	các gian hiệu hạn hợp phê quy tiêu việc và vụ được đạt	an bị của diện hoặc hóa kỹ môi mực quy quyết quốc sau theo và về đo đánh đề
+chuãn	chuẩn	phê	
+chuän	chuẩn	hạn phê	
+chuản	chuẩn	quy tiêu	bị
+chuần	chuẩn	tiêu	
+chuận	chuẩn	phê	
+chám	chấm		dứt
+cháp	chấp	không tranh	lao nhận về
+chát	chất	cao hóa và vật về	liệu lượng lỏng nguy và vấn
+châm	chấm	tục điểm	dứt
+châm	chậm	thì	
+chân	chẩn		đoán
+châp	chấp	ban bản chỉ chỉnh gian hoãn hoặc hạn không miễn nghị người nước phải phủ quyền sự thế thời tranh tục việc và đang đã được để định	có hoặc hành hợp không lao nhận phát theo thuận thì tài về đất
+chât	chất	bản bảo bị cao chuẩn chứa các có dược dụng giá hoá hoạt hoặc hóa khoáng khử loại là lượng lời lực như nhận phép phẩm sinh thể tích tính từ và vật về với xuất đảm địa định	cho chuyên có của dinh dùng dạng gây gắn hoạt hoặc hóa hướng hữu khác khí không kích kết kỹ liệu làm lượng lỏng ma màu mới nguy phóng phải theo thuốc thuộc thải trong trên và vô về ô được đạo đặc độc
+chè	chế	quy	được
+ché	chế	biên chưa các cơ cưỡng hạn nghiệp quy sáng sơ tinh tái và	biến làm phối quản tạo được độ
+chê	chế	biên bào chưa các cơ cưỡng dụng hiện hưởng hạn khu máy nghiệp pha pháp qua quy quản sáng sơ theo tinh trợ tái và về với điều đúng đảm định	biến chia chính công cạnh của di dân hóa làm một này năng phát quản sản sử sự thi thu thử thực tài tác tạo từ tự văn xuất được đặc độ
+chêt	chết	bị khi làm người đã	hoặc
+chí	chi		nhánh
+chí	chỉ		huy
+chôi	chối	từ	phải
+chông	chống	phòng soát	buôn bán bạo bệnh cháy các dịch khủng lãng lũ lại ma mua rửa tham thiên trợ tội
+chông	chồng	vợ	chéo
+chú	chủ		nhiệm tịch
+chăc	chắc	vững	
+chĩ	chỉ		điều
+chĩnh	chỉnh	điều	
+chơ	cho	chi kiện thiết án đảm	các thành tòa việc
+chảm	chấm		dứt
+chảo	chào		bán
+chầm	chấm	điểm	dứt
+chẩm	chấm	phải	dứt
+chập	chấp	bản không người phải tranh việc đang được	hành lao nhận thuận
+chật	chất	hóa tiền tính địa	của theo thải trên và
+chắp	chấp	tranh việc	lao nhận
+chắt	chất	khoáng	
+chặc	chắc	vững	
+chẻ	chế	và	
+chẽ	chế	cưỡng	
+chế	chẽ	chặt	
+chề	chế	và	biến
+chễ	chế	cơ	tài độ
+chệ	chế	biên hạn	độ
+chỉ	chi	chịu	cục nhánh phối
+chỉủ	chịu		trách
+chị	chi		phí
+chọ	cho	chi	
+chỏi	chối	từ	
+chỗi	chối	từ	nhận
+chỗng	chống	phòng	buôn bạo hiv lãng lũ lại ma tham thiên tội
+chờ	cho	bệnh	
+chứng	chúng	đại	
+chững	chứng	ban ty tư	
+cua	của	nhiệm	chính hộ luật nghị nhà
+cuôi	cuối	họp kỳ ngày năm tháng định	cùng kỳ năm
+cuôn	cuộn		hoặc
+cuỏi	cuối	kỳ	
+cuỗi	cuối	ngày	cùng năm
+cuỡng	cưỡng	pháp	chế
+càn	cần	sự	thiết thơ
+càu	cầu	yêu	
+cán	căn		hộ
+cán	cản		trở
+cáng	cảng	bến	
+cáp	cấp	cung dân nghị phân phụ	lại nước quốc tỉnh xã
+cáu	cấu	cơ kết	hạ lại
+cáu	cầu	yêu	
+câm	cấm	chất nghiêm vực	cư hoạt hành kinh nhập sử theo đảm
+câm	cầm	cụ gia	tay
+cân	cần	dung hợp thấy tin	phải thiết
+câp	cấp	an cao chính chức cung các cáo cùng của diện do doanh dân hoạch hóa hạn hội hợp khẩn kiện là lý lịch mỗi nam nghiệp nghị nguy ngành ngày nâng năm nơi nước pháp phân phí phương phụ quan quyền sách sơ sự theo thuộc thì thông thứ trung trình trường trợ tầng tỉnh tục từ từng ubnd về vị với vụ xin xuất xét án đa đoàn đã được đất định động ở	0 ban bách bù bản bảo bậc bộ bởi cao cho chính chức chứng các có công cơ của cứu do dưới dưỡng dịch giấy hiệu hoặc huyện hàng hưu học hộ iii khác không là lại mã mình một mới ngày ngân nhiệm nhà nước phát phép phòng phó phúc phải quy quyết quân quản quốc sơ sản theo thâm thì thôi thông thẻ thị trung trên trước trưởng tín tương tại tạm tỉnh từ viện và văn về với xem xã đăng đặc địa đối độ ưu ủy
+cât	cất	chưng nơi	giữ
+câu	cấu	cơ kết	hạ kiện lại trúc tạo
+câu	cầu	nhu toàn trưng yêu	bên bảo cho chủ cung cơ cảng cụ của giám giải hỗ khai không khởi kỹ là mua người nhiệm nhà phát phòng phải phản quy quản sau sửa tham thanh theo thi thì thông thực trong tòa tại về vệ xử áp ý đó được đặc định độc
+cã	cà		mau
+cãi	cải		cách
+cäp	cấp	cùng	hoặc
+cóc	cốc	than	
+cóng	công	lý	bảo
+cô	có		mặt quyền
+cô	cơ	các do	
+cô	cố	củng kiên	an môi
+cô	cổ	khảo	phiếu phần tức đông
+côc	cốc	ngũ	
+côn	cồn	chứa độ	
+côt	cốt	nòng	
+cö	có	người nhân quan	hành mặt nhiều trách
+cúa	của	ban hành nghị pháp viên đạo định	chính hội kiểm luật người nhà quyết quốc thường từng ủy
+căn	cán		bộ
+căn	cần		thiết
+căt	cắt	máy	
+cũa	của	khoán luật nhiệm	các cơ
+cưng	cung	việc	
+cưu	cứu	nghiên	khoa
+cường	cưỡng	pháp	
+cảm	cấm		đi
+cảo	cáo	bản bị	
+cảu	cầu	trưng yêu	
+cấu	cầu	yêu	
+cầm	cấm	nghiêm	
+cần	cản		trở
+cầo	cáo	kháng	
+cầp	cấp	an cao chính cung các cùng của dân là nam nghị ngành nước phân phí phụ quan sách sơ sự trung trình trợ án được ở	bách cao cho chứng có công dịch huyện hộ lại một ngày nhà nước phó phúc quân theo thôi thông thị trên tỉnh từ và xã ủy
+cầu	cấu	cơ	
+cẩm	cấm	nghiêm	đi
+cẩu	cầu	yêu	
+cẫc	các		chỉ
+cập	cấp	an cao cung các cùng của dân hoạch nguy nâng nước phân phụ sự án	chứng huyện lại sơ tỉnh xã
+cắc	các	cho	căn lĩnh trường
+cắm	cấm	bị chất nghiêm	cư hoạt hành kinh lưu sử tham theo trong việc đi đảm
+cắp	cấp	an cung của dân khẩn nghị sát sự án	phúc quân trên trưởng tỉnh xã
+cẳn	cần		thiết
+cọng	cộng		hòa
+cỏ	có	khác không người quan đã	biên căn hiệu liên mặt quyền trách tội đủ
+cống	công		ty
+cồ	cổ		đông
+cỗ	có	quan đã	lưu phân
+cỗ	cơ	cho của do trong về	
+cỗ	cố		môi
+cỗ	cổ	khảo	phiếu phần tức đông
+cỗng	công		dân ty
+cớ	có	nam đó	các trách
+cớ	cơ	tên	
+cờ	có		bàn
+cờ	cơ		quan
+cợ	cơ		quan sở
+củ	cư	người	
+củ	cụ		thể
+củ	cứ	chứng	
+củ	cử	quan	
+củng	cùng		một với
+củà	của	ban	quốc
+củá	của	nhiệm	người
+củả	của	hoạt	người nhân
+cử	cứ	chứng căn	xác
+cửa	của		công
+cửu	cứu	truy	trách
+cữ	cứ	chứng	
+cựm	cụm	bằng	từ
+da	đã		được
+den	đến		lĩnh
+diên	diễn		nghệ
+diêp	diếp	rau	
+diêu	điều	tại	0
+diền	diễn	biểu	nghệ
+doi	dõi	theo	
+doạnh	doanh	kinh	bất
+dàu	dầu		thô
+dák	đắk		lắk
+dán	dân	công nhân	sự
+dáu	dấu	đóng	
+dáy	dây		điện
+dân	dẫn	chỉ	
+dâu	dấu	đóng	hiệu vết
+dâu	dầu	chứa xăng	khí mỏ thô
+dê	dễ		cháy
+dên	đến		ngày
+dình	đình	gia	
+dích	đích	mục	
+dõ	dỡ	phá	
+dúng	đúng		mục
+dút	dứt	chấm	hiệu
+dău	dấu		hiệu
+dơanh	doanh	của nhập	nghiệp
+dơn	đơn	tên được	kháng
+dư	dự		toán
+dưng	dung	nội	
+dưt	dứt		hiệu việc
+dược	được		thông
+dại	đại	người	
+dạnh	danh	hợp	sách
+dạo	đạo		các
+dải	dài	kéo	
+dần	dân	nhân	
+dầu	dấu		hiệu
+dẩn	dân	nhân	cấp
+dẫn	dân		tộc
+dẫu	dấu	đóng	hiệu
+dẫu	đầu		cơ
+dận	dân	nhân	cấp
+dắn	dân	nhân	tối
+dẻn	đến	quan	việc
+dến	đến	cm quan	khi vụ
+dễn	đến	quan	
+dị	đi	người	
+dồng	đồng		bộ
+dỗi	dối	lừa	
+dỗi	đổi	sửa thay	
+ghê	ghế	bàn	
+ghì	ghi	được	vào
+ghí	ghi	bản phải	nhận rõ
+ghỉ	ghi	bản bị chưa dung hoặc hạn phải thì và đó được	biên chép chú chức hình họ nhận rõ số theo trong trên tên vào âm
+ghị	ghi	được	họ trong
+giay	giấy		phép thông
+giá	gia	quốc	đình
+giái	giải		quyết
+giáu	giấu	cất	
+giáy	giấy	dụng lại sung theo trong	chứng phép triệu tờ xác
+giâu	giấu	che	
+giây	giấy	bản bột các có dung hoặc hồi hủy loại lại ngày sung theo thì trong tại từ về với	chứng hẹn khai khen tờ xác đăng ủy
+giãm	giám	cầu	định
+giãm	giảm		nhẹ
+giãu	giấu	che	
+giãy	giấy		triệu
+giäi	giải	trình	quyết
+giêng	giềng	láng	
+giông	giống	của dụng hạt hộ nhân về với	cây
+giù	giữ	tạm	
+giơi	giới	địa	đơn
+giạn	gian	thời	thử
+giả	giá	đánh	lại
+giảm	giám	luận người	đốc
+giảu	giấu	cất	
+giảy	giấy	theo	triệu
+giầy	giấy		chứng phép tờ
+giẫu	giấu	che	
+giẫy	giấy	cấp lại theo	phép triệu
+giỗng	giống		cây
+giủp	giúp	trợ	pháp
+gân	gần	họp nơi	nhất
+gãn	gắn	sản	
+gìầy	giấy	hoặc	tờ
+gìữ	giữ	bị	trong
+gía	gia	tham	
+gïa	gia	quốc	
+gïữ	giữ	tạm	
+gòm	gồm		chi
+góc	gốc	nguồn nợ	
+góï	gói	đóng	
+gô	gỗ	từ	
+gôc	gốc	bản nguồn người nợ	hoặc thực từ việt
+gôm	gốm		sứ
+gôm	gồm	bao nghị này quan sơ sản	0 các có công cả giá một người nhà những số việc đại
+gö	gỗ	từ	
+göm	gồm	bao	
+găn	gần		0
+găn	gắn	khác không mình sản được ở	liền với
+gưi	gửi	phải	quyết
+gả	gà	xì	
+gấy	gây	chính	
+gầy	gây	hoặc	ra tổn
+gẫn	gần		nhất
+gồc	gốc	nguồn	
+gỗm	gồm	bao sơ	các cả
+gộm	gồm	bao	
+gợn	gọn	rút	
+hanh	hành	ban tục	
+hiem	hiểm	bảo	
+hinh	hình	luật nhiệm tụng án	phạt sự
+hiêm	hiếm	quý	nhóm
+hiêm	hiểm	bảo bệnh nguy	bắt cho cháy của hưu nghèo nhân phi phải tai thất trong trách xe xã y
+hiên	hiến	thủ	
+hiên	hiển		thị
+hiên	hiện		chương hoặc khi thì xác được
+hiêu	hiệu	có	
+hiẹn	hiện		các
+hiếm	hiểm	bảo	
+hiến	hiện		bằng
+hiềm	hiểm	bảo	y
+hiển	hiến	cứ	
+hiễm	hiếm		nhóm
+hiễn	hiến	cứ	
+hiễn	hiện		không
+hiệm	hiếm	quý	nhóm
+hiệm	hiểm	bảo nguy	của thất trong xã y
+ho	hồ		sơ
+ho	hỗ		trợ
+hoi	hỏi	câu	
+hoi	hồi	phục thu	đất
+hoi	hội		0
+hoản	hoàn	không nhận tuần	thành trả
+hoặn	hoãn		phiên
+huan	huân		chương
+hung	hùng	anh	
+huán	huân		chương
+huân	huấn	tập	luyện
+huông	huống	tình	
+huản	huấn	tập	
+huần	huấn	tập	luyện
+huận	huấn		luyện
+hánh	hành		theo
+hâp	hấp		thụ
+hã	hà		tĩnh
+hãnh	hành	ban phát phạm thi thực tiến	bản chính các hoạt khi một nghề quyết quyền theo tại tổ án
+hét	hết	khi	thời
+hêt	hết	chưa dụng hoặc hợp khi ngày đã đến	hiệu hạn ngày thời
+hò	hồ	đồng	chí
+hói	hồi	thu	
+hô	hồ	bộ dựng giá gửi lưu lập nhận nộp sung thiện trong trên trữ vào đồng đủ	chí chứa sơ
+hô	hỗ	cụ mức phí vụ	trợ
+hôi	hối	ngoại	
+hôi	hồi	phản phục thu	chức di giấy môi nợ tài đất
+hông	hồng	hoa	
+hăn	hạn		là
+hĩnh	hình	dụng	thức
+hơị	hội		0
+hường	hưởng	được	
+hả	hà		nội tĩnh
+hản	hạn	trong	ghi giải nêu theo và
+hảng	hàng		nước
+hảnh	hành	ban chấp các có của hiện thi thực tiến về vị định	biện bản cho chính các hoạt khi khám một ngay nghề nhưng quyết quyền sản theo trong tại vi việc văn án điều
+hất	hạt	bị	
+hắt	hạt	bị	
+hễ	hệ	vụ	
+hệt	hết	chưa hoặc khi ngày	hiệu hạn ngày thời
+hỉnh	hình	các hoặc nhiệm tụng tử án	phạt sự thức
+họ	hộ		kinh
+họi	hội	chức của quốc tịch xã	0 chủ khóa nghị
+hỏ	hồ		sơ
+hỏ	hỗ		trợ
+hỏi	hồi	phục thu	vụ
+hồ	hỗ	nghiệp quỹ	trợ
+hồi	hối	ngoại	
+hổi	hồi	phục thu	đất
+hỗ	hồ	gửi lại nộp trữ	chí sơ
+hỗi	hồi	phục thu	vụ đất
+hỗi	hội	và	
+hộ	hồ		sơ
+hợ	họ		tên
+hợ	hồ	trả	
+hợn	hơn		quy
+hợp	họp	cuộc	
+hụy	huy		động
+hữữ	hữu		riêng
+ich	ích	lợi	quốc
+it	ít	phạm	
+iì	ii		năm
+ií	ii	chương lục	kèm
+iï	ii	chương	năm và
+ke	kế		hoạch
+ket	kết	sản	các cấu thỏa
+khac	khác	quan	
+khieu	khiếu		nại
+khiên	khiển	điều	hành phương trách
+khiêt	khiết	tinh	
+khiêu	khiếu	bị có hiệu hạn năng quyết quyền việc về đơn được	kiện nại
+khiến	khiển	điều	hành
+khiểu	khiếu	bị người quyết quyền được	nại
+khiễn	khiển	điều	
+khoán	khoản	tại	
+khoăn	khoản	a sung	0
+khoấn	khoán	chứng	
+khoắn	khoán	chứng	
+khoắn	khoản	sau sung	0
+khuyét	khuyết	người	tật
+khuyên	khuyến	được	mại nghị
+khuyêt	khuyết	người	tật
+khuât	khuất	che	
+khuêch	khuếch		đại
+khá	khả		kháng
+kháu	khâu	chỉ	
+kháu	khấu		trừ
+khân	khẩn	hợp pháp trạng	cấp trương
+khâu	khấu	sân trích	hao trừ
+khâu	khẩu	cửa hộ nhân nhập xuất	cho cảng hàng không là phục quốc theo việt
+khãn	khẩn	hợp	cấp
+khäc	khác	độ	
+khäc	khắc		phục
+khôi	khối	có mét với	lượng đại
+khăc	khác	bản tự	ở
+khăc	khắc	và	phục
+khăm	khám		xét
+khăn	khẩn	hợp	cấp
+khăng	khẳng		định
+khảm	khám		xét
+khản	khẩn	hợp	cấp
+khấc	khắc		phục
+khắc	khác	người	của
+khắn	khẩn	hợp	cấp
+khắng	khẳng		định
+khẳn	khẩn	hợp	cấp
+khẳng	kháng		cáo nghị
+khỗng	không	hoặc	thể được
+khới	khởi	nghị quyền	kiện
+kiem	kiểm	việc viện được	nghiệm sát tra
+kin	kín		khí
+kién	kiến	dự ý	các nghị
+kiêm	kiếm	tìm	việc
+kiêm	kiểm	cáo có cường của dung hành hạn hậu kỳ luận luật là mục ngành năng phí phải quan quả sơ sở trình tượng tổng viện với đoàn đã định đội	chứng dịch kê lâm ngư soát toán tra định
+kiên	kiến	chứng có dưỡng dự hoặc khung lời nhật những quyết về ý được	các nghị nhân phản thức trúc với đại
+kiên	kiện		quy
+kiếm	kiểm	viện và	sát toán tra
+kiềm	kiểm	viện	sát toán
+kiền	kiến		nghị
+kiểm	kiếm	tìm	
+kiển	kiến	chứng quyền ý	nghị
+kiễm	kiểm	viện	sát toán
+kiễn	kiến	chứng ý	các nghị
+ky	kỳ		họp
+ké	kế	duyệt kiến lập theo thiết và độ	toán
+két	kết	ký sản	cấu dư thúc thỏa
+kê	kế	bộ của duyệt lập thiết thừa	hoạch
+kê	kể	lực tháng	
+kêm	kèm		theo
+kêt	kết	báo bản bị cam chuẩn các cáo có cứ doanh duyệt dụng dựng giao giá gắn hiện hoạch hoặc hợp hủy khi không ký liên là lệch ngày nhận những sơ sản sở theo thiêu tra trình trả tập tổng từ việc và vào về vệ với điểm đoàn đã được định	bảo các của dính giữa hoặc hôn hợp luận nối theo thúc thỏa thực toàn trong trước việc và về với án
+kím	kim	bạch	
+kính	kinh		doanh
+ký	kỷ		luật
+kẻ	kê		biên
+kẻ	kế		hoạch
+kẻ	kể	giờ ngày tháng	cả từ
+kẻm	kèm	liệu	theo
+kẽ	kê		biên
+kẽ	kể		từ
+kẽm	kèm		theo
+kế	kê		biên
+kế	kể	giờ	
+kề	kể	lực ngày tháng	cả
+kệt	kết	cam cáo giao	luận quả
+kỉm	kim		loại
+kỉnh	kinh	chức	tế
+kỷ	ký	thư	tòa
+kỷ	kỳ		họp
+kỹ	ký	đăng	
+kỹ	kỷ		luật
+la	là		điều
+lien	liên	khác tin	quan
+liên	liền	gắn	với
+liền	liên	có	quan
+liễn	liên	có	quan
+luát	luật	pháp	và
+luât	luật	bộ	
+luông	luồng		đường
+luạt	luật	pháp	quốc tài
+ly	lý	quản rõ xử	nhà thị tài vi
+làn	lần		0
+lám	làm	liệu	
+lám	lâm		nghiệp sản đồng
+láo	lao	người	động
+láp	lắp	xây	
+láy	lấy		lời ý
+lân	lấn	bị	
+lân	lần	các hai lệ mỗi một nại thương từng	khi không mức thì thứ trở được
+lâp	lấp	chôn	
+lâp	lập		hoặc
+lây	lấy	bản chức khi nhiệm phải sơ thì được	lời ý
+lã	là	cáo	công cơ ngày thành
+lãm	lâm	kiểm	
+lãp	lắp		đặt
+lä	là	coi nam nhân phải	chứng người thành tài
+lê	lễ		tân
+lê	lệ		an
+lôi	lối	đường	mở
+lôi	lỗi	do sửa	
+lông	lồng		ghép
+lôp	lớp	phủ	
+lú	lũ		của
+lÿ	lý	xử	
+lăp	lập		được
+lăp	lắp	xây	ráp đặt
+lạo	lao	đoàn	động
+lạp	lập		pháp
+lả	là	cao coi cáo gọi nam nhất phải sự thời toán định động	bị chứng cấp ngày người quyết thành tiền văn đại
+lảm	làm	dùng khác ngày người nơi được	chứng căn hư mất rõ thay việc
+lấ	là	đa	
+lầy	lấy		lời ý
+lẫn	lần	một	thứ
+lẫy	lấy	bản khi phải việc được để	lời ý
+lắm	làm	dùng gian không ngày người năm nơi phải được	chủ chứng căn rõ thay việc đơn ảnh
+lắm	lăm	mười	
+lắn	lấn		biển
+lắn	lần	một nhiều	thứ
+lắy	lấy		lời
+lằm	làm		việc
+lằn	lần		thứ
+lẳn	lần	một	
+lẹnh	lệnh	pháp	
+lẻ	lệ		phần
+lề	lễ	chức	
+lỗi	lối	đường	
+lới	lời		khai
+lục	lực		lượng
+lủ	lũ	chống	của
+lỷ	lý	quản	nhà
+mam	mầm	dục	non
+mau	mẫu		0
+mien	miễn	nghị	nhiệm
+minh	mình	tự	
+miên	miền	tên vùng ở	nam núi trung
+miên	miễn	hoặc hưởng nghị việc xét được	dịch hoặc nhiệm phí trách trừ
+miền	miễn	được	nhiệm trừ
+miễn	miền	tên	núi
+muôi	muối	làm	
+má	mà	người	không mình
+mám	mầm		non
+mâm	mầm	dục	bệnh non
+mân	mẫn	thanh	
+mât	mất	bị gây người	an khả mát năng tích
+mâu	mẫu	theo	do
+mã	mà	án	bị
+mãn	mẫn	thanh	
+mät	mất		khả
+mêm	mềm	phần thân	và ứng
+mình	minh	chứng xác	
+mính	minh	xác	
+mô	mổ	giết	
+môc	mốc		giới
+môi	mối	đầu	
+môi	mỗi		bên
+mõ	mô		tả
+măc	mắc	vướng	
+mả	ma	chất	
+mả	mà	mặt người sự tội án	bị bộ chưa họ hội mình người nước đã
+mảu	màu		vàng
+mầu	mẫu	theo	
+mắt	mất	bị cấp người	năng việc
+mắu	mẫu	biểu	
+mặc	mắc	vướng	bệnh
+mặi	mại		của
+mặt	mật	bí	
+mỉnh	minh	chứng nghiêm thuyết xác	bạch nguồn nhân
+mỉnh	mình	của	
+mị	mi	sơ	
+mịnh	minh	chứng	
+mọt	một	sung	số
+mồn	môn	chuyên	
+mỗn	môn	chuyên	của về
+mội	môi	lý và đến	giới
+mội	mới		trong
+mỡ	mở		phiên
+nay	này	luật	
+nganh	ngành	theo và	kinh trung
+ngay	ngày	cp	
+nghia	nghĩa	chủ và	việt vụ
+nghiẹp	nghiệp	doanh	
+nghiềm	nghiêm	biệt rất	trọng
+nghiểm	nghiêm	lý ít	minh trọng
+nghiễm	nghiêm	biệt luật lý phạm rất ít	chỉnh minh trọng
+nghiễn	nghiên		cứu
+nghè	nghề	dạy dục hành làng ngành năng tạo	chứng luật nghiệp đấu
+nghè	nghệ		thông
+nghê	nghề	bệnh dạy dục hành hội ngành năng tạo đức	chứng dược khám kinh luật nghiệp đào đầu
+nghê	nghệ		cao
+nghĩả	nghĩa	đủ	vụ
+nghẹ	nghệ	công	
+nghẻ	nghề	dạy hành tạo đức	dược nghiệp đầu
+nghẻo	nghèo	hiểm người	
+nghễ	nghề	hành	chứng
+nghệ	nghề		luật nghiệp
+nghỉ	nghị	đề	
+ngoai	ngoài	nước	trong
+ngoái	ngoài	nước	
+ngoãi	ngoài	nước	
+ngoäi	ngoài	nước	
+ngoải	ngoài	nước	có nước thì trong được đối
+ngu	ngũ	nhập	
+nguyen	nguyên	tài	liệu
+nguyên	nguyễn		thị
+nguyền	nguyên	đảm	
+nguyễn	nguyên	giữ	nhân tắc đơn
+nguòn	nguồn		lực thu
+nguôn	nguồn	bằng chuyển các có của dụng hoặc lý mọi quyết rõ thuộc triển trí tạo từ và vào về vệ với đảm định động	chi cung gen gốc hỗ hợp khác kinh lợi lực ngân nhân năng nước thu thông thải tin tài vốn điện
+nguỏn	nguồn	bằng dụng từ	ngân thu
+nguỗn	nguồn		nước tin
+nguội	người		và
+nguời	người	và	ký lập
+ngán	ngân	luật toán	hàng sách
+ngâm	ngầm	trình điện	và
+ngây	ngày	từ	kể nhận ra
+ngãn	ngăn	pháp	
+ngôi	ngồi	chỗ	trở
+ngũyên	nguyễn		thị
+ngươi	người	lý	bị đại
+ngưới	người	của	khác
+ngưởi	người	của giữ hoặc khi vệ để	bảo bị chưa có dịch làm phiên tham trong
+ngạy	ngày	cp	0
+ngản	ngân	chi toán	sách
+ngảnh	ngành	chuyên	
+ngảy	ngày	từ đến	0 kết kể làm nhận ra thụ
+ngần	ngân	chi của do toán	hàng sách
+ngầy	ngày	từ	
+ngắn	ngân		sách
+ngắn	ngăn	pháp	chặn
+ngồn	ngôn		ngữ
+ngỡ	ngờ	nghi	
+nhan	nhân	án	
+nhiêm	nhiễm	bị lây truyền	hiv môi
+nhiêm	nhiệm		thực
+nhiêp	nhiếp		ảnh
+nhiêu	nhiều	cho chính còn có gặp hay hoặc trong với ở	bên công cơ doanh hình hơn khó lao lĩnh ngành thành tỉnh đơn
+nhiềm	nhiễm	ô	môi
+nhiệp	nhiếp		ảnh
+nhán	nhân	ban của hạt sát án đồng	dân thân
+nhán	nhận		bảo
+nháp	nhập	hợp	của
+nhát	nhất	hợp thứ	
+nhâm	nhầm	gây	
+nhât	nhất	cao chậm duy gian gần hạn hợp không lớn thống thứ việc vực ít đồng	0 cho của hai là một quản trí việc với được định
+nhãm	nhằm		mục ngăn
+nhãn	nhân	an ban cá sát án đội	dân khác phẩm thân
+nhãt	nhất		với
+nhä	nhà	quan	nước
+nhäm	nhằm		bảo
+nhän	nhân	ban cá	dân
+nhù	như		sau
+nhăm	nhằm	khác không luật pháp	bảo mục ngăn nâng phát phục thu thực tạo đáp
+nhạm	nhám		hoặc
+nhạp	nhập	hóa thu	cá khẩu
+nhạt	nhất		được
+nhả	nhà	bạc của hàng lý mật quan quỹ sách toán	nước trường
+nhản	nhân	cá của	
+nhảp	nhập	được	của
+nhần	nhân	cá nguồn sát án đồng	có dân lực nước
+nhẫn	nhân	cá pháp án	dân dẫn
+nhật	nhất	cao chậm gần hợp thứ ít	
+nhắm	nhằm	khác pháp	bảo hạn mục ngăn nâng tạo
+nhắn	nhân	của pháp sát án	dân dẫn
+nhắp	nhập		của
+nhằm	nhầm		lẫn
+nhẳn	nhân	cá	
+nhố	nhỏ		hơn
+nhừ	như		sau
+niềm	niêm	mở	phong
+niền	niên	thành	
+niễm	niêm	việc được	phong yết
+niễn	niên	thanh thành	
+nuoi	nuôi	con	con
+nuóc	nước	thoát	và
+nuöi	nuôi		dưỡng
+nuốc	nước	nhà	0
+nuối	nuôi	con	
+nuồi	nuôi	con	
+nàm	năm	trong	0
+nám	năm	hội lệnh	0
+nám	nắm		giữ
+náng	nâng		cao
+nãng	năng	khả	
+nãy	này	khoản luật lệnh người	phải quy đã
+nèn	nền	của	kinh tảng
+néu	nếu		có
+nên	nền	các có của	kinh màu tảng
+nêu	nếu		gây người
+nình	ninh	an	quốc
+nói	nối	khớp	
+nô	nổ	liệu	
+nôi	nơi	pháp	người
+nôi	nối	khớp kết	các với
+nôi	nồi		hơi
+nông	nồng		độ
+nĩnh	ninh	an	
+nơ	nợ	trả	
+nảo	nào	người thức	thì
+nảy	này	chương hợp khoản luật người quan điều điểm định	cho có hoặc không mà phải quy thì và được
+nằm	nắm		giữ
+nẳm	nắm		giữ
+nẻn	nền		kinh
+nẻu	nếu		có
+nều	nêu	phải	rõ
+nều	nếu		có không người phát thấy được
+nễu	nếu		có
+nỉnh	ninh	an	chính mạng quốc theo trật và
+nọi	nội	toán	dung địa
+nồ	nổ	liệu	
+nồi	nối	kết	
+nỗ	nổ	cháy chất liệu thuốc	quân
+nỗi	nối	kết	mạng với
+nỗi	nồi		hơi
+nỗi	nổi	dập	
+nỗi	nội		dung
+phap	pháp	biện phạm	luật
+phe	phê		duyệt
+phe	phế		liệu
+phi	phí	lệ	trong
+phiêu	phiếu	bỏ cổ lập số trái	an biểu chuyển chính có của doanh hoặc kín lý phát theo thu tín và được
+phiến	phiên		họp tòa
+phiền	phiên	gia hoãn người tại tọa	dịch tòa
+phiều	phiếu	trái	
+phiển	phiên	hoãn	tòa
+phiễn	phiên	tại	tòa
+phong	phòng		chính
+phu	phủ	chính	
+phàn	phần	thành	mềm trăm
+phám	phẩm	sản thực	
+phâm	phạm	giữ	
+phâm	phẩm	bưu bản chế dược hóa mỹ nhân phòng phụ sinh sản thành thương thực tác vật ấn	báo bảo bằng chứa dùng dạng dầu dệt hoàn hóa làm mật nông phụ quảng sinh thuốc thông thủy trung tương vệ ăn điện động
+phân	phấn		đấu
+phân	phần	cổ góp	còn diện kinh mềm trăm
+phâu	phẫu		thuật
+phé	phê	quyền	chuẩn
+phé	phế		liệu thải
+phê	phế		liệu thải
+phìm	phim	xuất	
+phó	phố	thành	hà hồ
+phói	phối		hợp
+phô	phố	dân khu thành	hoặc hà hồ nơi thuộc trực đà
+phô	phổ	chiếu dục học trường trợ	biến cập thông
+phôi	phối	chi chức nhiệm phân quan sự trì điều động	các hợp lợi điện
+phú	phủ	chính	ban quy
+phũ	phủ	chính	quy
+phản	phán		tòa
+phản	phần	thành	
+phảp	pháp	biện của hiện phạm tư	của giảm luật ngăn
+phấp	pháp	của hợp theo	luật
+phầm	phẩm	nhân thực	chứa
+phần	phân	sự	
+phẩn	phần		trăm
+phẫm	phẩm	sản	
+phẫn	phần	thành	ba hội
+phắp	pháp	lực	luật
+phẻ	phê	quyền định	chuẩn
+phếp	phép	cho trái	
+phề	phê		chuẩn
+phề	phế		liệu
+phể	phê		chuẩn
+phỏ	phổ		thông
+phỏng	phòng	biên quốc	
+phố	phổ	dục	
+phỗ	phố	thành	
+phỗ	phổ	dục	thông
+quoc	quốc	ninh thuận tịch vụ	gia hội
+quyen	quyền	chính nhận và về	của hạn và địa
+quyet	quyết	nghị	toán định
+quyèn	quyền	chính chủ hiện ủy	quốc trong tự và địa
+quyèt	quyết		nghị
+quyén	quyền		hạn
+quyét	quyết	giải hành hội hợp nghị và	khiếu nghị số toán tranh về định
+quyên	quyền	bản bộ cho chuyển chính chủ chứng các có dụng giao giá hoặc hành hưởng hạn hộ ký là lý lại lập minh nhượng phân phạm phục soát thuê thuộc thì thẩm thừa toàn trị trọng tước uỷ vi và về vệ với đảm đặc đến độc ủy	ban bán bảo cho chấp chỉ chủ con các có công cấp của do giao giám giải hoặc hạn hợp khai khi khiếu khác kháng không khởi kinh ký liên là làm lập lợi lựa lực mua nhân nhận nước nộp phát phân phê phải quy quyết quản ra riêng rút sau sở sử tham theo thi thu thuê thuộc thì thông thương thực tiến tiếp trong trình trước tác tại tạm từ tự việc văn về xem xác xét xử yêu áp đang điều đã đình đòi đó được đề để địa ở
+quyêt	quyết	biểu bỏ bộ cao chính chỉnh các cáo có của duyệt dân giao giải gửi hiện hoặc hành hồi hội hợp hủy khi kiên ký là nghị ngày người nhận này nước nại phán pháp phương phủ quan quyền ra sao sung theo thì thảo trong trình trị tư tại tỉnh tục tự việc và về với xong xã xét án đã được	cho các có công của hoặc không liên liệt nghị những này số theo thì thông thủ toán tranh trong tán tại tố việc và về vụ yêu được đại định
+quyến	quyền	có hành vệ ủy	của giải phê ra tiến và đã
+quyềt	quyết	giải hiện nghị ngày sung theo xã	các này định
+quyển	quyền	có hành ủy	công hạn khiếu sử tự
+quyễn	quyền	ủy	hạn
+quyện	quyền	có về	làm sau
+quyệt	quyết		định
+quá	quả	hiệu	thực
+quán	quản		lý
+quáng	quảng		bá
+quân	quần		áo
+quãn	quân		sự
+quãn	quản	bảo	
+quä	quả	kết	xác
+quóc	quốc	bộ của do học họp nghiệp ninh thuận tiêu trường trọng tịch vụ	gia hội phòng
+quôc	quốc	ban biểu bán bộ cho chuẩn chính chức các cáo có công cấp của cử danh do dục hình học họp hợp khi khách không ký kỳ liệu luật lược lượng lại lệ lịch lực mang một nghiệp nghệ nghị ngành nhân nhập ninh năm phòng phú quyền sản sắt thuật thông thầu thể tin tiêu toàn toán tranh trung trình trước trường trọng trữ tác tích tư tạo tịch tổ tử và vật về với vụ vực ích điện đích được đạo đảm đất độ động ước ở	doanh dân gia huy lộ phòng tế tịch việt và
+quý	quy	ngoài	
+quÿ	quỹ		đầu
+quạn	quan	cơ	có
+quả	quá	trong	
+quản	quân		sự
+quấn	quân		sự
+quần	quân	huy	sự tự
+quần	quản		lý
+quẫn	quân		sự
+quỏc	quốc	trường tịch vụ	doanh hội
+quồc	quốc	cáo của họp ký nhập phòng trình tịch vụ ước	hội tịch
+quỗc	quốc	cáo thuật	gia
+quộc	quốc	biểu bộ chức của ký luật ninh phòng tác tịch vật vụ ước	gia hội phòng tịch
+qùan	quan	cơ	
+qữần	quản		lý
+rut	rút	tục	gọn
+rât	rất	phạm	nghiêm
+rä	ra	quyền xảy	quyết
+rôi	rối	gây	loạn trật
+rúi	rủi		ro
+răn	rắn	dạng liệu thải	sinh
+răng	rằng		người
+rảng	ràng	rõ	
+rọng	rộng	mở	
+rồi	rối	gây	loạn
+rỗi	rối	gây	loạn
+rỡ	rõ	ghi	
+rủt	rút	tục	gọn
+rứt	rút	tục	gọn
+sach	sách		địa
+saủ	sau		thời
+soặt	soát	rà	và
+sua	sửa	được	
+suát	suất	lãi	
+suât	suất	công hiệu lãi năng thuế tỷ áp	0 cho của lao lợi áp ưu
+suôt	suốt	thông trong	quá thời
+suật	suất	năng	lao
+sán	sản	tài	xuất
+sây	sấy	máy	khô
+sän	sản	tài	
+sät	sát	kiểm	viên
+só	số	biểu dân một quyết thiểu thuật định	liệu tiền tt vốn điều
+só	sổ		sách
+sô	số	bản bộ chỉ chữ doanh dân dựng gia hệ hội hộp kê liệu lại lệnh lực mã mẫu nghệ quyết quá thông toán trình trừ tư tảng đa đai định đủ ở	biện cử dư hiệu liệu lĩnh lương lượng lợi ngày năm thuê tháng thứ tiền trang tăng vô điều điểm đại
+sô	sổ	cửa	sách
+sô	sở		làm
+sông	sống	sinh đời	
+sö	số	một tảng đa	
+săm	sắm	mua	hàng tập
+săn	sản	khu	được
+săn	sẵn		sàng
+săt	sắt	đường	
+sư	sử		dụng
+sưa	sửa	luật được	đổi
+sưng	sung	bổ	bởi các khoản một vào điều điểm đoạn
+sảng	sàng	lâm sẵn	chiến
+sảng	sáng	mới	tạo
+sảt	sát	kiểm	cùng quản
+sảu	sau	kiện	đây
+sấp	sắp		xếp
+sất	sát	kiểm	
+sắn	sản		với
+sắng	sáng	mới	
+sắt	sát	cảnh giám kiểm	cùng nhân quân viên việc điều
+sỏ	số	hệ	
+sỗ	số	biển	
+sộ	số	định	lượng
+sỡ	sở	cơ	
+sủa	sửa		đổi
+sứ	sử		dụng
+sựy	suy		giảm
+tang	tầng	hạ	
+tao	tạo		động
+te	tế	kinh quốc	nhân
+tet	tết	liệu	
+theơ	theo	tin	quy
+theồ	theo	kèm	
+theờ	theo		định
+thi	thì	hại mặt nhau	bị hội thời tòa tùy
+thich	thích	giải	
+thiet	thiết		bị
+thiét	thiết		bị
+thiêt	thiết	các cần của sơ theo trang và được	bị khác kế lập thực
+thiêu	thiếu	còn	niên sót
+thiêu	thiểu	giảm tối tộc	0 cho là phải quy số tác vùng
+thiễn	thiên	do	tai
+thiệt	thiết	cần sơ trang	cho khác lập phải
+thong	thông		tin
+thu	thủ		tục
+thue	thuê	cho	
+thuyên	thuyền	du tàu	khác và
+thuyêt	thuyết	bản	minh
+thuân	thuần		phong
+thuân	thuẫn	mâu	
+thuän	thuần		phong
+thué	thuế	giảm hoàn	
+thuê	thuế	chịu giảm hoàn luật miễn tính	nhập quan
+thuóc	thuốc	làm	trên
+thuôc	thuốc	bài bán của dạng làm lá mua quản tên với	bảo chữa dược gây hướng lá nhập nổ phiện phải thay thuộc thú trên trừ tại
+thuôc	thuộc	khi khác này	
+thuẩn	thuẫn	mâu	
+thuẻ	thuế		thu
+thuề	thuế	cục	
+thuọc	thuộc	trực	
+thuỏc	thuốc	làm	
+thuồc	thuốc	làm	
+thàu	thầu	gói mời nhà	là mua
+thày	thầy		thuốc
+thái	thải	nước	
+thám	thẩm	cáo có phúc theo	phán quyền tra
+thán	thân	nhân	
+thánh	thành		lập
+thát	thất	hiểm	nghiệp
+tháu	thầu	mời mở nhà đóng	
+thâm	thẩm	cáo của họp một phúc quá sơ thuộc thì thư tái tổ vượt đúng đốc đồng đổi	bản bị có duyệt giải hủy là lại mỹ nhân phán phải quyền ra thì tra tòa vụ được định đối
+thân	thần	tinh tâm	
+thâp	thấp	giá không mức được	hơn nhất
+thât	thất	hiểm nội	nghiệp thoát được
+thâu	thấu		kính
+thâu	thầu	dự gói mời mở nhà trúng tổng đóng đấu	bao cho cung có của hoặc hạn khi khác không là lựa mua mà nhưng nước phải phụ rộng sau sẽ tham theo thiết thuộc thì thực trong trên trúng tư và về với xây đáp đã được
+thây	thay	có	
+thây	thấy	cho xét	có cần không việc
+thây	thầy		thuốc
+thãm	thẩm	ban có phúc sơ thuộc	quyền
+thão	thảo		nghị
+thäm	thẩm	có phúc	quyền định
+thèo	theo	này	sự
+thé	thế	thay	chấp
+théo	theo	lý	quy
+thê	thẻ	dụng	
+thê	thế	lợi sản thay vị	chấp cụm giới nghị trận
+thê	thể	chủ cá có cụ dục giải không môn phải sở thiện thân toàn tập tổng vật về đoàn đấu động	bị chuyển chất chế cơ di doanh dục dữ gia giao gây hiện hình hóa khai khắc kéo kết loại làm mà mời như phân quyền quốc ra rắn sau sử tham thao thay thu thuộc thỏa thức thực tiếp trung tách tích tự việc về xác xảy yêu áp được đề ủy
+thí	thi	lực	hành
+thòng	thống	hệ	kê thông
+thóng	thống	hệ	định
+thô	thổ	lãnh	việt
+thông	thống		mạng
+thú	thủ		trưởng tục
+thăm	thẩm	có phúc thuộc	quyền
+thăng	thắng	lam	cảnh
+thĩ	thi	khả	
+thũ	thủ		tục
+thơi	thời	hạn trong	gian hạn
+thưởng	thường	ban	thiệt vụ
+thảm	thẩm	phúc sơ thuộc	quyền
+thản	thân	người	thích
+thảnh	thành		viên
+thảu	thầu	gói nhà	tư
+thấi	thải	nước	
+thấm	thẩm	cáo phúc sơ theo thuộc tái đốc	có hủy phán tra trong định
+thấng	tháng		0
+thấu	thầu	gói nhà	
+thầm	thẩm	cáo phúc sơ thuộc tái	tra định
+thần	thân	người	thích
+thầp	thấp		hơn
+thầy	thấy	xét	cần
+thẩu	thầu	đấu	là
+thẫm	thẩm	có	quyền định
+thẫy	thấy	xét	cần
+thậm	thẩm	có	quyền
+thập	thấp		hơn
+thật	thất		nghiệp
+thắc	thác	khai ủy	
+thắm	tham	chống	dự
+thắm	thẩm	ban cáo có của một phúc sơ theo thuộc thì tái vượt đốc đồng	bản có hủy nhân phán phải quyền ra tra tòa vụ được định
+thắn	thần	tâm	
+thằm	thẩm	thuộc	quyền
+thằn	thần	tâm	
+thẳm	thẩm	cáo có phúc sơ theo thuộc tái đốc	có phải quyền tra định
+thẻ	thế	thay	
+thẻ	thể	cụ không tập tổng đoàn	dục hiện thao
+thẻo	theo	cầu hành quyết	quy thẩm
+thề	thể	cơ	
+thể	thế	thay	
+thỉ	thi	dẫn lực	hành
+thỉ	thì		chủ cơ hội phải quyết thời việc
+thị	thi	khả phải	hành đua
+thị	thì		tòa
+thỏ	thổ	lãnh	
+thỏi	thời		được
+thồng	thông	thống	
+thỗ	thổ	lãnh	
+thỗng	thông		tin
+thỗng	thống	hệ	
+thởi	thời	có của trong trước	gian hạn
+thủ	thù		lao
+thừ	thư		viện
+tiep	tiếp		nhận tục xúc
+tieu	tiêu	tự	thụ
+tiép	tiếp	trực	của
+tiêm	tiềm		năng
+tiên	tiến	cải khi người nhanh phải quan quyền tiên xúc	hành độ
+tiên	tiền	bằng giảm khoản nhận nộp phạt rửa sách thu trả đủ	khả thưởng tạm tệ
+tiên	tiễn	thực	
+tiêng	tiếng	ra và đài	anh nói nước việt
+tiêp	tiếp	bước chuyển chức cáo cầu giao gián hoặc hội khi không kiện kỳ liên ngày nhiệm năm năng nơi nước phép phải phủ quan quyền sở thì trực việc và về vị điểm đã được để định động	cho các công cận của giáp hoặc ký nhận nuôi nước phục quản sau tham theo thu thị thực trong tại tục từ và với xúc đến
+tiêt	tiết	dụng hành tình	giảm khoản kiệm một và ở
+tiền	tiến	quyền tiên	độ
+tiềng	tiếng		nước
+tiềp	tiếp	trực	
+tiềt	tiết	tình	
+tiều	tiêu	chỉ mục và	của hủy quốc
+tiển	tiến	khi quyền	hành
+tiển	tiền	phạt	
+tiểu	tiêu	mục	hủy
+tiễn	tiến	khi không người nhanh nơi phải quan thể tiên việc vẫn xúc điểm đúng	bộ độ
+tiễn	tiền	khoản phạt số đặt	thu
+tiễp	tiếp	không trực việc	nhận tục
+tiễu	tiêu	mục	quốc
+tiệp	tiếp	chức cáo giao gián hoặc khi không liên ngày người nhiệm năm năng nơi nước phép phải quan sở thì trực tác việc và vẫn về vị vụ đã được để định	cho công cận của hoặc nhận nước phục quản sản sử tham theo thu thị thực trong tại tục và vào với xúc đến
+tiệt	tiết	chi dụng thời tình	giảm khoản kiệm liên lộ một thi
+toan	toàn	an	
+toan	toán	thanh	
+toi	tối		cao
+toãn	toán	kiểm	
+toän	toàn		diện
+toản	toàn	an hoặc với	bộ diện thể vẹn
+toản	toán	dự kiểm quyết	ngân
+toắn	toàn		bộ
+trach	trách	và	nhiệm
+tren	trên	tin án	
+tri	trì	chủ	
+trien	triển	phát	công kinh
+trinh	trình	theo	tự
+triên	triển	chức hoạch hình khi phát trong trình tục việc và được đạo để	bền chính các công cơ của doanh du dịch giao giáo hoạt hạ hệ hợp khai khoa khu kinh kết lãm mạng mới nguồn ngành nhanh nhà nhân nông năng quỹ rừng sản sự theo thị toàn trong việt và vùng văn điện đô đất
+triến	triển	phát	
+triền	triển		công kinh
+triễn	triển	phát	của theo và
+triện	triển		khai
+truyên	truyền	bệnh bị tiện tuyên và vụ đài	dẫn hoặc hình nhiễm thanh thông tải
+truyễn	truyền		tải
+truyện	truyền	trình tuyên và	hình thông
+trá	trả		nợ
+trân	trấn	thị	
+trân	trần	ông	
+trã	trả	phải	lời
+trä	tra	điều	
+trính	trình		quản
+trôn	trốn	bỏ vi	tránh
+trông	trong		đó
+trông	trồng	cây nuôi	cây lúa thủy trọt
+trăc	trắc	quan	
+trĩnh	trình		chủ
+trũ	trữ	dự	
+trơng	trong	giữ	trường
+trưng	trung	thuộc	
+trương	trường	thị	
+trướng	trưởng	bộ cấp viện đội	bộ viện đơn
+trưởng	trường	thuộc trong	
+trạ	tra	thanh	
+trạt	trật	và	tự
+trả	tra	điều	
+trải	trái		pháp
+trần	trấn	thị	
+trắn	trấn	thị	
+trế	trẻ		em
+trỉnh	trình	việc	
+trị	trì	chủ	
+trọ	trợ	phụ	
+trồn	trốn	bỏ	
+trỗn	trốn	bỏ	tránh
+trợng	trồng		thủy
+trủ	trú	cư tạm	
+trủy	truy	hoặc	
+trử	trừ		những trường
+tuyên	tuyến	trực vô	điện đường
+tuyên	tuyển	sơ thi	chọn dụng sinh
+tuyêt	tuyết	trượt	
+tuyến	tuyển	sơ	chọn
+tuât	tuất	tử	
+tuãn	tuân	việc	theo
+tuôi	tuổi	cao lứa tháng độ đủ	nghỉ phạm thọ thực trở và được đến
+tuơng	tướng		phó
+tuần	tuân		thủ
+tuỗi	tuổi	cao	
+ty	tỷ		lệ
+tàm	tầm		nhìn
+tàng	tầng	hạ	
+tác	tắc	nguyên	
+tái	tải	vận	
+tâm	tấm	các dạng	
+tâm	tầm		nhìn
+tâm	tẩm	ngâm	
+tân	tấn		dũng
+tân	tần	dụng	số
+tâng	tầng	hạ	cấp giao khu kinh kỹ lớp mạng thông thủy xã ô đường
+tât	tất	của hoàn với	cả
+tâu	tàu	hoặc vũng	bay biển
+tâu	tẩu		tán
+tây	tẩy		xóa
+té	tế	kinh quốc y	
+tê	tế	kinh quốc thực y	ban bao biên bào các công dự giữa là mà mới nhà phù quy sau sử thuộc thực trong trước tư tập việt vĩ về xã đã được đặc
+têt	tết	liệu	bện
+tìn	tin		báo về
+tín	tin	thông	
+tính	tinh	thủy	
+tò	tờ	xét	trình
+tòn	tồn		đọng
+tó	tố	khởi yếu	cáo tụng vụ
+tó	tổ	khi	chức
+tóa	tòa	thì	
+tóc	tốc		độ
+tói	tối	dân lương	cao đa
+tóng	tổng		mức
+tô	tố	khởi nguyên quyết truy yếu	cáo giác tụng vụ
+tô	tổ	ban cho chọn các cấu cầu diện do hình hợp khi mà nhiệm nơi phải quan thì thức trưởng trận tên tỉnh viên vệ để	dân quốc trưởng
+tôa	tòa	án	
+tôc	tốc	cao	bắc độ
+tôi	tối	hạn lương mức	thiểu đa
+tôi	tội	về	phạm
+tôm	tóm		tắt
+tôn	tồn	bảo	tại
+tôn	tổn		thương
+tông	tổng	ba bản bộ cho chính chỉnh chức cáo của da do giá hoạch hợp liệu là lý mà nhiệm nhưng nửa phó quá sợi thuộc thì tiêu trong trên tính tăng tại tử viên về với điểm	biên bí chi cộng cục diện doanh giá giám hợp khối kiểm kết mức quát sản số tham thu thầu thể thời vốn đài
+tôt	tốt	hiện hành làm nhận đức	các công hơn nghiệp nhiệm nhất sản đẹp
+tõ	tố		giác tụng
+tö	tố	khởi truy	cáo tụng vụ
+tö	tổ	cho của	chức
+töa	tòa	cho ký phiên phán án	
+tý	tỷ	có mà theo tổng	lệ đồng
+tÿ	tỷ		lệ trọng
+tăc	tắc	quy	
+tũ	từ		ngày
+tưng	từng	theo	lĩnh
+tường	tướng	thủ	
+tạn	tấn	thông	
+tạó	tạo	và	
+tải	tài	biên mục vào với	liệu
+tảng	tàng		trữ
+tảng	tầng	hạ	
+tảu	tàu	khi	bay
+tất	tắt	tóm	
+tắc	tác	hợp	
+tắm	tấm	các xuất	phủ
+tắn	tấn	thông	công
+tắng	tăng	gia	nặng
+tắt	tất		cả
+tằng	tầng	hạ	giao
+tặc	tắc	nguyên quy	đạo
+tặp	tập	triệu	
+tặt	tắt	tóm	
+tẻ	tế	kinh quốc	
+tẽ	tế	quốc	
+tền	tên		và
+tỉn	tin	báo thông đưa	báo cho cơ giải khác liên sai theo trên và về điện đại
+tỉn	tín	chức uy	dụng
+tỉnh	tinh		bột chế giản thần
+tỉnh	tình		tiết trạng
+tỉnh	tính	máy đảm	hợp mạng
+tọi	tội		phạm
+tỏ	tố	khởi truy	giác tụng
+tỏ	tổ	các của	chức
+tỏa	tòa	cho ký phiên án	xét
+tỏi	tối	dân	cao
+tỏng	tổng	của phó trong	chi công cộng giám hợp mức số thu thư
+tốn	tổn	bị làm lệ	hại thương thất
+tống	tổng	của	số
+tồ	tố		tụng
+tồn	tôn		giáo
+tồn	tổn	lệ	thương thất
+tồng	tổng		hợp
+tổ	tố	khởi truy	cáo giác tụng vụ
+tổn	tồn	bảo	
+tỗ	tố	khởi quyết truy	cáo giác tụng vụ
+tỗ	tổ	chọn các cấu cầu của hợp là thuộc trận	chức quốc
+tỗi	tối	dân	cao
+tỗi	tội	về	phạm
+tỗi	tới	dẫn	
+tỗng	tổng	các phó	công kiểm mức số
+tội	tối	dân	
+tủ	tù	phạt tha	
+tủ	từ		chức
+tử	tư	đầu	
+tử	từ	kể	chối
+tữ	từ	kế	ngày
+tực	tục	thủ	rút thi
+uu	ưu	nhân	tiên tú đãi
+uy	ủy	cáo gửi ngày phòng thuộc	
+uóng	uống	ăn	
+uông	ương		cho của khác và được
+uỗng	uống	ăn	
+va	và	xuất	
+van	văn	phan	bản
+vao	vào	ký	
+ve	về	quyết	
+vi	vì		lý
+vien	viên	ủy	
+viên	viễn	mạng	
+viêt	việt	hội	
+viẹc	việc	trong	
+viẻn	viên	thành	
+viếc	việc	với	tổ
+viền	viên	sát	
+viển	viên	thành	của
+viễn	viên	sát thành tra	
+viễn	viện		kiểm
+việt	viết		tắt
+vàn	văn		bản số
+vá	và	quyền	lợi
+ván	văn		bản
+ván	vấn	tư	
+vân	vấn	những tham tư	pháp đề
+vân	vẫn	nhưng	
+vã	và	b họ khoán liệu nước quyền tiết vụ đảm	b chủ chứng hướng hội lợi nghĩa quyền tên điều
+vãn	văn		phòng
+vãng	vắng		mặt
+vä	và	nghiệp nghị	quy việc
+vè	về	chí nước phủ quyết trở định	phòng quy
+vé	về	định	
+vê	về	báo chí chính cáo dân gia giao gửi hại hội khác kiện liệu luận luật môn nghị ngoài nhau nhiệm nhận nước nại pháp phạm phủ quan sách sát thu thuận thuật thuộc thường thức tin trở trợ tác tỉnh tử vụ xã án đãi định động ước	buôn báo bảo bộ chuyên chương chứng cùng cạnh danh doanh dân dược dự giao giá giáo hoạt hàng hình hạn hợp khoa khám kinh kỹ lao luật lâm lưu mặt một mức ngân nhà những nuôi nông năng nội phát phân phí phòng phạm quy quyết quản quỹ sở sự tham thanh thời trình trước tâm tình tín tội việc việt văn xác xây xử đăng đầu địa định
+ví	vi	hành phạm	phạm
+vï	vi	hành	
+vòn	vốn		nhà
+vói	với	án	
+vón	vốn	hạn sung	ngoài ngân nước phát trong đầu
+vôn	vốn	có doanh dụng giao giảm góp hồi hữu khoản lý lại mô mức nguồn nhận sung số trên trị tăng tư từ vay động đủ ứng	cho chủ của do góp hoặc huy hợp khác ngân nhà nước oda pháp quy theo thành thực tín từ vay và vào điều được đầu
+võ	vô		tư
+văc	vắc		xin
+văng	vắng	sự tạm viên xử	mặt
+văo	vào		hệ
+vĩ	vi		phạm
+vơi	với		công đất
+vả	và	bản chung chứng cáo cử do gian hạn họ liệu luật nghị nhận phạm quan quyền sự tra trọng tập tội án định độ	bảo cho chuyển chứng các có căn cơ giải gửi khoản kiểm lợi nghĩa người những nêu thông thủ thực trong trách trình tương tỉnh tội việc viện xử yêu điều điểm được địa
+vảo	vào	cứ ghi khẩu nhập tiếp tư	biên công kết mục
+vần	vấn	tư	
+vần	vẫn	nhưng	
+vẩ	và	nước quyết	cho
+vẫn	văn		bản
+vẫn	vấn	chất	
+vẫng	vắng	xử	mặt
+vậ	và	thực	
+vắnh	vành		đai
+vặt	vật	quản	chứng
+vẹ	vệ	bảo tự	
+vẻ	về	báo chung chấp cáo hại luật nước pháp quyết sự tin điểm định	hình những nội tội việc
+vẻ	vệ	bảo	
+vẽ	về	quyết	kế tội việc
+vẽ	vệ	bảo	
+vệ	về	hội nước phủ	
+vỉ	vi	hành phạm phạt tiện	bị nhiệm phạm vi áp
+vỉ	vì		lý
+vị	vi	vi	
+vỗn	vốn	lý trí tư	nhà điều
+vục	vực	lĩnh	biển
+vữa	vừa	và	
+xa	xã		hội
+xet	xét	xem	
+xuat	xuất	trục và	sản và
+xuát	xuất	sản trục	các và
+xuât	xuất	chiết chế cấm doanh hoá hoãn hàng hành hóa khi lý ngừng nhà nhận nước phép phải soát sở truy trích trục tái tích tạm tờ tục việc và về đã được đề động đột	biện băng bản cho chính chương chủ các có công cảnh của dự giải hiện hoặc hàng hóa khác không khẩu kinh kênh linh là nguồn nhập nông phim phát phân phương phải ra rượu sản sắc sửa theo thiết thuốc thức thử thực trang trong trình tại từ và vật về với xưởng xứ được đồ
+xuät	xuất	trích	
+xuông	xuống	trở	được
+xuật	xuất	sản và về	cảnh trong trình
+xuắt	xuất	sản	
+xá	xã		hội
+xáu	xấu	nợ	
+xáy	xây	trình	dựng
+xâu	xấu	hưởng nợ động	của
+xây	xảy		ra
+xãm	xâm		phạm
+xêp	xếp	sắp được	các dỡ hàng hạng loại lương lại theo thứ vào đơn
+xó	xổ		số
+xô	xổ		số
+xú	xử	xét	
+xư	xử	bị thức việc và xét	lý phúc phạt
+xấy	xây	tư	
+xầm	xâm	vi	hại
+xắc	xác		định
+xắm	xâm		phạm
+xắu	xấu	nợ	
+xặc	xác	điểm	định
+xẻt	xét	hoặc khám	xử
+xết	xét	tục việc xem đồng	xử
+xệp	xếp		loại
+xố	xổ		số
+xỗ	xổ		số
+xủ	xử	xét	lý
+xủi	xúi		giục
+xứ	xử	quyền xét	phúc phạt
+xữ	xử	xét	phúc sơ
+y	ý		kiến
+yéu	yếu	chủ	của
+yêt	yết	niêm	công tại
+yêu	yếu	chủ	hoặc sau
+yếu	yêu		cầu
+à	a		và
+àn	án		hình
+án	an	cục	ninh
+â	a		và
+ân	án	bản tòa vụ	
+ân	ấn	các in	định
+ä	a	điểm	khoản
+äm	âm	ghi	
+än	án	bản tòa vụ	hình thuộc đã
+äp	áp	nghị việc	dụng
+è	e	và	khoản và
+ì	i		năm và
+ï	i	chương loại và	khoản và
+ïn	in	chữ	hoa
+ït	ít	có	nhất
+ôm	ốm	bị	đau
+ôn	ổn	dụng kỳ sự đảm	định
+ông	ống	đường	dẫn
+ôp	ốp	gạch	
+ö	ô		nhiễm
+ö	ở		địa
+ÿ	y	vực	tế
+ÿ	ý	đồng	của kiến
+ă	a		khoản và
+ăn	án	chánh tòa	hình quân ra tòa
+đanh	danh	hợp nhân trong định	dự hiệu mục nghĩa sách tương và
+đat	đất	dụng	đai
+đe	đề		nghị
+đen	đến	quan	an
+đi	di		tích
+điem	điểm	thời địa	
+đieu	điều	số và vốn	của kiện lệ
+đinh	đình	gia	
+đièu	điều	hiện hạn số và	của kiện ước
+điêm	điểm	bỏ các dứt hoặc khởi quan sung số thí thời trang trọng tại từ và đặc đến địa	0 a b ban bắt c chỉ các có cơ của du dân dự e g giao h hoặc hợp k khác không kinh ký kết kỹ làm lập nghị người nhận này nộp phát quy theo thu thực trong tính tập từ và về xác đ đã đóng đăng được đặt đề để
+điên	diện		nước
+điên	điển		hình
+điên	điện	dịch	
+điêu	điều	a ban bản bộ chỉ chức các có của cứ dung duyệt hiện hoạch hoặc hành hạn hợp khi không ký luật là lý nghị người như nhận nhập những năng pháp phép phải quan quả sung sát số sở sự theo thảo thủ tra trong trình tên tại tạo từ vi viên việc và về vị vốn với vụ xét đã đê được đảm định động đủ ứng	0 của dưỡng hoà hành hòa khoản kiện lệ này theo tra trị động ước
+điềm	điểm	các khởi thời tại từ và địa	c k
+điểu	điều	tại	theo tra và ước
+điễm	điểm	khởi tại địa	a thực
+điễn	diễn	biểu	nghệ
+điễu	điếu	lá	
+điễu	điều	hiện khi quan sát số trình tại việc về vốn động	0 chỉnh của kiện lệ này theo tra trị và ước
+điệm	điểm	các thí thời trọng tại và địa	0 a b c cơ d e h khác phát đ đóng đăng đặt
+điệu	điều	tại	0 chỉnh kiện tra
+đoanh	doanh	cho các của hợp kinh nhập thể tại vào	có dịch nghiệp thu trong vật
+đoân	đoàn	viên	kiểm
+đoản	đoàn		trưởng
+đoần	đoàn		lao
+đung	dung	nội	
+đuyệt	duyệt	phê	và
+đài	dài	kéo	hạn thời
+đài	đại	qua	
+đàn	dân	chế	
+đành	dành		cho
+đàu	đầu	chi chủ nhà án	
+đám	đảm	bảo	của
+đáp	đắp	bù	
+đát	đất	chấp của dụng giao kê luật thuê với	kỳ là nông nước quốc đai đã
+đáu	đấu		thầu
+đáu	đầu	trương án	tư
+đâ	đã	nhân	
+đâm	đảm	bảo	
+đân	dân	bào công tác tổ án đồng	cư cấp do khu là phố quân số sự thành tỉnh tối tộc việt xã đã
+đât	đất	có của dưới dụng giao giá giới hồi khu kê liệu luật lòng lại mặt quỹ sang thuê thửa trên tích từ vào vùng về vệ với đưa	an bị cho chuyên chưa còn có cấp của do dành giao hằng hợp khi khác không kỳ là lâm mà ngập nhưng này nông nước phi phải phục quốc rừng sang sau sét sản sử theo thu thuê thuộc thông thực trả trồng tôn với xây đai đang đã đó để đối ở
+đât	đặt		ra
+đâu	dầu		dùng
+đâu	đấu	bán mạng trúng	giá thầu tranh
+đâu	đầu	ban bước bắt chi chủ hàng hút khoản ký lần mở mức ngày nhà nhận năm nước quân quỹ thuật tháng tiên tiêu trung trương trợ tăng tự vốn án đã đãi định đứng	bộ cơ hoạt máy người năm phiên ra tiên tư đơn
+đây	đầy	chưa cấp ghi sơ tên tính ứng	
+đây	đẩy	thúc	mạnh nhanh phát
+đã	dã	hoang	
+đãn	dân	nhân	tối
+đãng	đăng		ký
+đãy	đây	sau	
+đè	đề	vấn đơn	nghị án
+đé	để	vay	thực trả đề
+đén	đến	quan	0 an năm quy quản quốc
+đép	dép	giày	
+đê	đề	chuyên theo vấn đơn	nghị xuất án
+đê	để	dùng khác kiện lực thiết điện ở	bán chứng cung các ghép giải hỗ kịp lại lập người nâng phục quản sản sử tham thanh thu thành tính tạo vận xem xác xây xảy xử áp đánh đáp đưa đảm
+đên	đến	báo bản chuyển chính chưa cáo cực dẫn gam gia giờ giữ gửi hiện hành hướng hưởng hại không kilôgam lớn mà nghị người nhìn nhưng này năm nơi nại phạm quan sơ tháng tiếp trị trọng tính xấu đất đồng động ương	0 an ban bảo bộ chính chủ chức các công cơ cảng dưới dự giá hai hoạt hành hạn hết hệ hội khai khi kinh liên lĩnh lợi môi mục mức nay ngành ngày người nhiệm nhà nhận năm nơi nội quy quá quản quốc sản sở sức sự thay thời trước tài tính tòa từng việc việt vận vụ điểm đơn đại đầu địa ủy
+đên	đền		bù ơn
+đêu	đều	này	bãi bị có phải được
+đò	dò	thăm	
+đòng	đồng	hội hợp	nhân
+đóc	đốc	giám đôn	ngân sở
+đói	đối	cân thức tuyệt	ngân tác tượng với
+đói	đổi	sửa	số
+đót	đốt	khí	
+đô	đo		đạc
+đô	đồ		chơi trang uống vật án
+đôc	đốc	giám đôn	các công cơ hoặc sở trung việc
+đôi	đối	biệt bản chung cháy chính các cáo cân công cảnh duyệt dân dục dụng gia giao giá hàng hành hại hệ học hội hữu khác liệu luật là lương mạng nghiệm ngoài ngày nhiệm nhóm như này năm nước phí phạm phạt phản phủ quan quyết riêng sách sát sản sở sự thuộc tháng thường thức tiên toàn toán tra trú trường trọng trừ tuyệt tác tư tỉnh tử vệ đa đai đúng độ ứng	ngân thoại tác tượng xử ứng
+đôi	đổi	biến chuyển hoán quy sửa thay trao tâm	do gen hiện hàng học hợp khí loại luật mô mới mục nghề người nhà nội phương ra sang số sở thành thông tên về
+đông	đồng	cộng hợp sự tỷ	bào thời xét ý
+đôt	đốt	cơ	cháy trong
+đõi	dõi	theo	
+đõi	đổi	thay	người
+đö	đồ		vật
+đöi	dõi	theo	
+đùng	dụng	gia	
+đú	đủ	không đầy	điều
+đúc	dục		được
+đút	dứt	chấm	hiệu hoạt
+đăm	đảm	bảo	có không quy việc
+đăm	đắm	chìm	
+đăng	đẳng	bình cao	giới
+đăp	đắp	bù	
+đĩnh	đình	gia	chỉ
+đơanh	doanh	kinh	chứng
+đưng	dung	nội	
+đưới	dưới	con cấp em người ngữ đến	0 hình sự đây
+đưỡng	dưỡng	bảo bồi giáo điều	nghiệp
+được	dược		liệu phẩm
+đạng	dạng	chất	thuốc
+đạng	đăng	nhận	
+đạy	dạy	giảng sở viên	nghề
+đải	đài		phát
+đải	đại	là	
+đản	dân	công nhân	khu việt
+đảnh	đánh		giá
+đảu	đầu	bắt chủ	tư
+đảy	đầy	chưa	đủ
+đấi	đãi	ưu	
+đấm	đắm	chìm	
+đấn	dẫn	hướng	thi
+đấp	đáp		ứng
+đấp	đắp	bù	
+đấu	dấu		hiệu
+đấy	đây	sau	
+đấy	đẩy	thúc	nhanh phát
+đần	dân		sự
+đầt	đất	khu với	nhưng
+đầu	đấu	chiến	giá tranh
+đầy	đây	sau	
+đầy	đẩy	thúc	mạnh nhanh phát
+đẩn	dân	công	
+đẩu	đầu	mục	
+đẫn	dân	nhân	
+đẫn	dẫn		độ
+đẫu	đấu		giá
+đẫu	đầu	nhà vốn	tư
+đật	đất	dụng giao quỹ thuê tích	chưa của không nông
+đắng	đẳng	bình	
+đắt	đất	dụng mặt	đai
+đặp	đắp	bù	
+đẻ	đề	vấn	nghị xuất
+đẻ	để	nghị vay	bù thay thực trả
+đẻn	đến		khi
+đếo	đẽo		thô
+đếu	đều		có
+đề	để		bán quyết thu thành tạo vận áp
+đền	đến	hưởng năm phạm quan	0 an cơ dưới tính việc vụ
+đễ	để		triển
+đệt	dệt	hàng không liệu phẩm sợi vải	khác kim thoi được
+đỉnh	đinh		vít
+đỉnh	đình	tạm	chỉ
+địch	dịch	cấp giao người phiên động	bệnh chứng thuật
+địch	đích	mục	
+đọ	độ	chế	
+đọi	đổi		số
+đọn	dọn	thu	
+đỏ	đó	người trong trước	
+đỏ	đồ		vật
+đỏi	đối	cân	ngân với
+đỏi	đổi	chuyển sửa thay	mới thành
+đỏng	đồng	hội	nhân
+đồc	đốc	giám	
+đồi	đối		với
+đồi	đổi	biến chuyển sửa thay trao	khí mới số
+đổi	đối	cân thuộc tháng	tượng
+đỗ	đồ		vật
+đỗi	đối	các dụng gia khác là lên ngoài ngày nại phạt ra sự thuộc tra độ	chiếu tượng với
+đỗi	đổi	biến chuyển quy sửa thay trao	khí mới người nội số tên
+độc	đốc	giám đôn	công sở
+đời	dời	di	
+đỡ	dỡ	bốc phá tháo	
+đụ	du		lịch
+đụ	dụ	ví	
+đục	dục		bắt mầm
+đụng	dung	nội	
+đụng	dụng	tín	biện lao
+đứt	dứt	lý quyết	hiệu hoạt hợp điểm
+đữ	dữ	sẻ vệ	liệu
+đữ	dự	của	
+đự	dự	chỉnh các của dung hiện sơ trong tên vị	bị kiến phòng toán trữ án
+đựa	đưa	định	vụ
+ĩ	i	mục	
+šùng	sung	bổ	khoản
+šố	số		vốn
+šự	sự		nghiệp
+ơ	ở	mm nam	
+ưng	ứng	cung và	dịch dụng phó
+ạ	a		và
+ảm	âm		thanh
+ản	án	bản chánh dự hưởng tuyên tòa vụ	chưa hình nước quân ra treo tòa xét đã
+ảp	áp	chỉ	dụng
+ấn	án	tòa	
+ấp	áp	định	dụng
+ầm	âm		thanh
+ẫ	a		và
+ắn	an	lý	
+ắn	án	bản dự nghị tòa vụ	do hình nước phải quân sơ tòa
+ắp	áp	phải định	dụng
+ẳn	án	tòa	quân
+ặc	ắc		quy
+ẽ	e		và
+ế	e	và	
+ể	e		và
+ỉ	i		năm
+ị	i	cấp loại phần và	chương của hoặc khoản năm
+ịch	ích		quốc
+ọ	ô	bị	
+ọ	ở	chức khác	trung đơn
+ốn	ổn		định
+ồn	ổn		định
+ỗ	ở		của
+ỗn	ổn	bình	giá định
+ộ	ở	hội không	đơn
+ớ	ở		việt
+ỡ	ở	nơi	tại
+# Thêm tay 23/12/2026: các cặp có lẫn ở vài văn bản khác nên bảng trên không lấy, nhưng không có nghĩa nào khác trong văn bản pháp luật.
+sô	số	luật một thiểu đối tần	0 hộ tiên tiền
+điêu	điều		chỉnh khiên khiển
+đôi	đối		với
+đât	đất	loại lý	

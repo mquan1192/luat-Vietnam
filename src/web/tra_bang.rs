@@ -202,7 +202,7 @@ pub fn trang(app: &App, n: &Nhom, q: &str) -> Result<String> {
                     c.ngay_hieu_luc
                         .map(|d| format!(", hiệu lực từ {}", vn_date(&d)))
                         .unwrap_or_default(),
-                    esc(&c.trich_yeu)
+                    esc(&super::html::ten_gon(c))
                 );
             }
             s.push_str("</ul>");

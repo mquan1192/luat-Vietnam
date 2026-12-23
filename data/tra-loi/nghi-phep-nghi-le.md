@@ -6,7 +6,7 @@ khop: nghỉ lễ|nghỉ tết|ngày lễ|lễ tết|ngày nghỉ lễ + mấy n
 tru: làm thêm|tăng ca|công chức|viên chức|cán bộ|quân nhân|công an|thai sản|việc riêng|lương ngày lễ|đi làm ngày
 can_cu: congbao-30232 112,113,114 | 97369a6670fb
 can_cu: congbao-32732 66,67 | 473a1c0b2462
-can_cu: vanban-220665 1 | 462dde661045
+can_cu: vanban-220665 1 | 187657eedf5e
 da_xem: 52/2026/QH16
 kiem_ngay: 22/12/2026
 trang_thai: da-duyet
