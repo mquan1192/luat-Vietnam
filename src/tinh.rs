@@ -1,7 +1,15 @@
-//! Công cụ tính: lương hưu, thuế thu nhập cá nhân từ tiền lương, trợ cấp thôi việc và mất việc làm.
+//! Công cụ tính: lương hưu, thuế thu nhập cá nhân từ tiền lương, trợ cấp thôi việc và mất việc làm; các
+//! công cụ khác ở mô-đun con.
 //!
 //! Chỉ có phép tính trên số nguyên (đồng, tháng), không đụng tới trang web. Mức tiền, tỷ lệ và mốc
 //! tuổi lấy từ các điều ghi trong `data/tinh/*.md`; `luat tra-loi` báo khi các điều đó đổi.
+
+pub mod an_phi;
+pub mod ho_kinh_doanh;
+pub mod lam_them;
+pub mod nha_dat;
+pub mod thai_san;
+pub mod that_nghiep;
 
 /// Tháng dương lịch, đếm liên tục để cộng trừ được.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash)]

@@ -1,8 +1,9 @@
-//! Trang `/tinh`: công cụ tính lương hưu, thuế thu nhập cá nhân từ tiền lương, trợ cấp thôi việc.
+//! Trang `/tinh`: công cụ tính lương hưu, thuế thu nhập cá nhân từ tiền lương, trợ cấp thôi việc; các công
+//! cụ khác ở mô-đun con.
 //!
 //! Biểu mẫu gửi bằng POST để lương, thu nhập không nằm trong địa chỉ trang, nhật ký máy chủ hay bộ
 //! đệm trung gian. Máy chủ tính và dựng kết quả nên tắt JavaScript vẫn dùng được. Query chỉ dùng cho
-//! số ví dụ và tab "Cả năm". Phép tính nằm ở `src/tinh.rs`; mỗi dòng kết quả dẫn tới điều luật, các điều đó phải có trong `data/tinh/*.md`.
+//! số ví dụ và các tab. Phép tính nằm ở `src/tinh.rs`; mỗi dòng kết quả dẫn tới điều luật, các điều đó phải có trong `data/tinh/*.md`.
 
 use std::collections::HashMap;
 use std::fmt::Write;
@@ -17,17 +18,24 @@ use crate::tinh::{
     HuuRa, HuuVao, Ky, LyDo, MucHuu, Thang, ThoiRa, ThoiVao, ThueRa, ThueVao, HUU_TU, PHU_THUOC,
 };
 
+mod an_phi;
+mod ho_kinh_doanh;
+mod lam_them;
+mod nha_dat;
+mod thai_san;
+mod that_nghiep;
+
 pub const DUONG: &str = "/tinh";
 
 struct CongCu {
     khoa: &'static str,
     ten: &'static str,
     ta: &'static str,
-    /// Thẻ trả lời soạn sẵn cùng chủ đề (`data/tra-loi`).
+    /// Thẻ trả lời soạn sẵn cùng chủ đề (`data/tra-loi`); trống khi chưa có thẻ.
     the: &'static str,
 }
 
-const CONG_CU: [CongCu; 3] = [
+const CONG_CU: [CongCu; 9] = [
     CongCu {
         khoa: "luong-huu",
         ten: "Tính lương hưu",
@@ -41,10 +49,46 @@ const CONG_CU: [CongCu; 3] = [
         the: "thue-tncn-tien-luong",
     },
     CongCu {
+        khoa: "lam-them",
+        ten: "Tính tiền làm thêm giờ",
+        ta: "Ngày thường, ngày nghỉ, lễ tết và làm đêm",
+        the: "",
+    },
+    CongCu {
+        khoa: "that-nghiep",
+        ten: "Tính trợ cấp thất nghiệp",
+        ta: "Mức hưởng mỗi tháng và số tháng được nhận",
+        the: "tro-cap-that-nghiep",
+    },
+    CongCu {
         khoa: "thoi-viec",
         ten: "Tính trợ cấp thôi việc, mất việc làm",
         ta: "Theo thời gian làm việc và lương 6 tháng cuối",
         the: "tro-cap-thoi-viec-mat-viec",
+    },
+    CongCu {
+        khoa: "thai-san",
+        ten: "Tính tiền thai sản",
+        ta: "Thời gian nghỉ và trợ cấp của mẹ, của chồng",
+        the: "",
+    },
+    CongCu {
+        khoa: "nha-dat",
+        ten: "Tính thuế, phí nhà đất",
+        ta: "Khi mua bán, tặng cho, thừa kế",
+        the: "",
+    },
+    CongCu {
+        khoa: "ho-kinh-doanh",
+        ten: "Tính thuế hộ kinh doanh, cho thuê nhà",
+        ta: "Thuế giá trị gia tăng và thuế thu nhập cá nhân cả năm",
+        the: "",
+    },
+    CongCu {
+        khoa: "an-phi",
+        ten: "Tính án phí",
+        ta: "Án phí và tiền tạm ứng khi khởi kiện",
+        the: "",
     },
 ];
 
@@ -109,13 +153,13 @@ pub fn chinh(app: &App) -> String {
             cur: "tinh",
             hero: None,
             body: s,
-            desc: "Tính lương hưu, thuế thu nhập cá nhân từ tiền lương, trợ cấp thôi việc và mất việc làm, kèm điều luật của từng bước.".into(),
+            desc: "Tính lương hưu, thuế, tiền làm thêm giờ, trợ cấp thất nghiệp, thôi việc, thai sản, thuế phí nhà đất và án phí, kèm điều luật của từng bước.".into(),
             canon: Some(DUONG.into()),
         },
     )
 }
 
-const MIEN_TRU: &str = r#"<p class="soan-ft">Kết quả để tham khảo. Số chính thức do cơ quan bảo hiểm xã hội, cơ quan thuế hoặc người sử dụng lao động xác định theo hồ sơ.</p>"#;
+const MIEN_TRU: &str = r#"<p class="soan-ft">Kết quả để tham khảo. Số chính thức do cơ quan có thẩm quyền hoặc người sử dụng lao động xác định theo hồ sơ.</p>"#;
 
 // ---------- Đọc số nhập ----------
 
@@ -124,6 +168,7 @@ const LOI_TIEN: &str = "Không đọc được số tiền. Ghi như 15.000.000 
 const LOI_TIEN_NHO: &str = "Số tiền quá nhỏ. Ghi đủ số đồng, như 15.000.000, hoặc ghi 15 triệu.";
 const LOI_TIEN_LON: &str = "Số tiền quá lớn, tối đa 100 tỷ đồng.";
 const LOI_SO: &str = "Chỉ nhập số nguyên.";
+const LOI_GIO: &str = "Chỉ nhập số giờ, như 8 hoặc 2,5.";
 const LOI_THANG: &str = "Số tháng từ 0 đến 11.";
 const LOI_CHON: &str = "Chưa chọn mục này.";
 
@@ -255,6 +300,65 @@ impl<'a> Nhap<'a> {
         }
     }
 
+    /// Số giờ có tối đa hai chữ số lẻ ("2,5"), trả phần trăm giờ; ô trống là 0.
+    fn gio(&mut self, k: &'static str, ten: &'static str, tran: i64) -> i64 {
+        let s = self.chu(k);
+        let (a, b) = s.split_once([',', '.']).unwrap_or((s, ""));
+        let la_so = |x: &str| x.bytes().all(|c| c.is_ascii_digit());
+        if s.is_empty() {
+            return 0;
+        }
+        if a.is_empty() || a.len() > 4 || b.len() > 2 || !la_so(a) || !la_so(b) {
+            self.sai(k, ten, LOI_GIO);
+            return 0;
+        }
+        let n = format!("{a}{b:0<2}").parse::<i64>().unwrap_or(0);
+        if n > tran * 100 {
+            self.sai(k, ten, format!("Số lớn nhất nhận được là {tran}."));
+            return 0;
+        }
+        n
+    }
+
+    /// Ô tháng và ô năm; cả hai trống là `None`. Chỉ nhận tháng từ `dau` tới `cuoi`.
+    fn thang_nam(
+        &mut self,
+        (kt, kn): (&'static str, &'static str),
+        ten: &'static str,
+        dau: Thang,
+        cuoi: Thang,
+    ) -> Option<Thang> {
+        let t = self.so(kt, ten, 12).filter(|t| *t > 0);
+        let n = self.so(kn, ten, 9999);
+        match (t, n) {
+            (None, None) => None,
+            (None, Some(_)) => {
+                self.sai(kt, ten, LOI_CHON);
+                None
+            }
+            (Some(_), None) => {
+                self.sai(kn, ten, LOI_TRONG);
+                None
+            }
+            (Some(t), Some(n)) => {
+                let ra = Thang::new(n, t).filter(|x| (dau..=cuoi).contains(x));
+                if ra.is_none() {
+                    self.sai(
+                        kn,
+                        ten,
+                        format!("Chỉ nhận từ tháng {dau} đến tháng {cuoi}."),
+                    );
+                }
+                ra
+            }
+        }
+    }
+
+    /// Ô đánh dấu đang bật.
+    fn co(&self, k: &str) -> bool {
+        self.chu(k) == "1"
+    }
+
     fn loi_cua(&self, k: &str) -> Option<&str> {
         self.loi.iter().find(|l| l.0 == k).map(|l| l.2.as_str())
     }
@@ -336,6 +440,30 @@ impl<'a> Nhap<'a> {
         s
     }
 
+    /// Hai ô số giờ ban ngày, ban đêm.
+    fn o_ngay_dem(&self, kn: &str, kd: &str, nhan: &str, goi_y: &str) -> String {
+        let (tn, sau_n) = self.mo_ta(kn, goi_y);
+        let (td, sau_d) = self.mo_ta(kd, "");
+        let o = |k: &str, truoc: &str, tt: &str| {
+            format!(
+                r#"<label class="ct-dv ngan"><span>{truoc}</span><input id="{k}" name="{k}" value="{}" inputmode="decimal" autocomplete="off" maxlength="6"{tt}><span>giờ</span></label>"#,
+                esc(self.chu(k))
+            )
+        };
+        format!(
+            r#"<fieldset class="ct-o"><legend>{nhan}</legend><div class="ct-hai">{}{}</div>{sau_n}{sau_d}</fieldset>"#,
+            o(kn, "Ban ngày", &tn),
+            o(kd, "Ban đêm", &td)
+        )
+    }
+
+    fn o_danh_dau(&self, k: &str, nhan: &str) -> String {
+        format!(
+            r#"<div class="ct-o ct-ch"><label><input type="checkbox" name="{k}" value="1"{}><span>{nhan}</span></label></div>"#,
+            if self.co(k) { " checked" } else { "" }
+        )
+    }
+
     /// Nhóm nút chọn một; `mac_dinh` là giá trị được chọn khi chưa nhập.
     fn chon(&self, k: &str, nhan: &str, ds: &[(&str, &str)], mac_dinh: &str) -> String {
         let nay = match self.chu(k) {
@@ -384,6 +512,15 @@ fn pt(n: i64) -> String {
     match n % 10 {
         0 => format!("{}%", n / 10),
         l => format!("{},{l}%", n / 10),
+    }
+}
+
+/// Phần trăm giờ thành "2,5".
+fn gio(n: i64) -> String {
+    match n % 100 {
+        0 => so(n / 100),
+        l if l % 10 == 0 => format!("{},{}", so(n / 100), l / 10),
+        l => format!("{},{l:02}", so(n / 100)),
     }
 }
 
@@ -528,6 +665,26 @@ fn luu_y(ds: &[String]) -> String {
     s
 }
 
+/// Căn cứ của kết luận bằng lời, khi không có bảng từng bước.
+fn can_cu(ds: &[String]) -> String {
+    format!(r#"<p class="soan-ft">Căn cứ:<br>{}</p>"#, ds.join("<br>"))
+}
+
+/// Dãy nút đổi biểu mẫu trong cùng công cụ: (query, chữ, đang mở).
+fn day_tab(app: &App, khoa: &str, nhan: &str, ds: &[(&str, &str, bool)]) -> String {
+    let mut s = format!(r#"<nav class="gt-loc ct-tab" aria-label="{nhan}">"#);
+    for (q, ten, mo) in ds {
+        let _ = write!(
+            s,
+            r#"<a class="pill" href="{}{DUONG}/{khoa}{q}"{}>{ten}</a>"#,
+            app.base,
+            if *mo { r#" aria-current="page""# } else { "" }
+        );
+    }
+    s.push_str("</nav>");
+    s
+}
+
 /// Một trang công cụ đã dựng xong phần riêng.
 struct Khung {
     lede: &'static str,
@@ -549,6 +706,12 @@ pub fn trang(app: &App, khoa: &str, p: &HashMap<String, String>, nay: NaiveDate)
     let k = match khoa {
         "luong-huu" => trang_huu(app, &mut n, nay),
         "thue-tncn" => trang_thue(app, &mut n, nay),
+        "lam-them" => lam_them::trang(app, &mut n),
+        "that-nghiep" => that_nghiep::trang(app, &mut n, nay),
+        "thai-san" => thai_san::trang(app, &mut n, nay),
+        "nha-dat" => nha_dat::trang(app, &mut n),
+        "ho-kinh-doanh" => ho_kinh_doanh::trang(app, &mut n),
+        "an-phi" => an_phi::trang(app, &mut n),
         _ => trang_thoi(app, &mut n),
     };
     let b = &app.base;
@@ -1109,20 +1272,16 @@ fn trang_thue(app: &App, n: &mut Nhap, nay: NaiveDate) -> Khung {
             "Qua tổ chức, quỹ được phép hoạt động, có chứng từ.",
         ));
     }
-    let duong = format!("{}{DUONG}/thue-tncn", app.base);
-    let nay_la = |k| {
-        if ky == k {
-            r#" aria-current="page""#
-        } else {
-            ""
-        }
-    };
     Khung {
         lede: "Tính thuế thu nhập cá nhân từ tiền lương của cá nhân cư trú theo biểu thuế năm bậc, áp dụng từ kỳ tính thuế 2026.",
-        tab: format!(
-            r#"<nav class="gt-loc ct-tab" aria-label="Kỳ tính thuế"><a class="pill" href="{duong}"{}>Theo tháng</a><a class="pill" href="{duong}?ky=nam"{}>Cả năm, để quyết toán</a></nav>"#,
-            nay_la(Ky::Thang),
-            nay_la(Ky::Nam)
+        tab: day_tab(
+            app,
+            "thue-tncn",
+            "Kỳ tính thuế",
+            &[
+                ("", "Theo tháng", ky == Ky::Thang),
+                ("?ky=nam", "Cả năm, để quyết toán", ky == Ky::Nam),
+            ],
         ),
         ky: if ky == Ky::Nam { "?ky=nam" } else { "" },
         form: f,
@@ -1373,7 +1532,7 @@ fn trang_thoi(app: &App, n: &mut Nhap) -> Khung {
             }
             let v = ThoiVao {
                 ly_do,
-                du_huu: if n.chu("huu") == "1" {
+                du_huu: if n.co("huu") {
                     DuHuu::Roi
                 } else {
                     DuHuu::Chua
@@ -1423,11 +1582,7 @@ fn trang_thoi(app: &App, n: &mut Nhap) -> Khung {
         "Tiền lương bình quân 6 tháng cuối",
         "Mỗi tháng, theo hợp đồng lao động, của 6 tháng liền trước khi nghỉ.",
     ));
-    let _ = write!(
-        f,
-        r#"<div class="ct-o ct-ch"><label><input type="checkbox" name="huu" value="1"{}><span>Đã đủ điều kiện hưởng lương hưu</span></label></div>"#,
-        if n.chu("huu") == "1" { " checked" } else { "" }
-    );
+    f.push_str(&n.o_danh_dau("huu", "Đã đủ điều kiện hưởng lương hưu"));
     Khung {
         lede: "Tính số tiền người sử dụng lao động phải trả khi hợp đồng lao động chấm dứt, theo Bộ luật Lao động 2019.",
         tab: String::new(),
@@ -1489,11 +1644,7 @@ fn kq_thoi(app: &App, v: &ThoiVao) -> String {
         } => return kq_duoc_thoi(app, v, (thang, nua_nam, theo_nam, tien)),
     };
     let mut s = khong(nhan, loi);
-    let _ = write!(
-        s,
-        r#"<p class="soan-ft">Căn cứ:<br>{}</p>"#,
-        can_cu.join("<br>")
-    );
+    s.push_str(&self::can_cu(&can_cu));
     s
 }
 
@@ -1627,10 +1778,36 @@ mod tests {
     }
 
     #[test]
+    fn doc_gio() {
+        let doc = |s: &str| {
+            let p = HashMap::from([("g".to_string(), s.to_string())]);
+            let mut n = Nhap::new(&p);
+            let g = n.gio("g", "Giờ", 100);
+            (g, n.loi.is_empty())
+        };
+        for (s, g) in [
+            ("", 0),
+            ("8", 800),
+            ("2,5", 250),
+            ("2.25", 225),
+            ("100", 10_000),
+        ] {
+            assert_eq!(doc(s), (g, true), "{s}");
+        }
+        for s in ["-1", "+5", "2,555", ",5", "101", "100,01", "8 giờ", "99999"] {
+            assert!(!doc(s).1, "{s}");
+        }
+    }
+
+    #[test]
     fn viet_so() {
         assert_eq!((so(-3_150_000), so(0)), ("−3.150.000".into(), "0".into()));
         assert_eq!((pt(455), pt(750)), ("45,5%".into(), "75%".into()));
         assert_eq!((nua(13), nua(12)), ("6,5".into(), "6".into()));
+        assert_eq!(
+            (gio(800), gio(250), gio(225), gio(5)),
+            ("8".into(), "2,5".into(), "2,25".into(), "0,05".into())
+        );
         assert_eq!(nam_thang(76), "6 năm 4 tháng");
         assert_eq!(nam_thang(0), "0 tháng");
         assert_eq!(
