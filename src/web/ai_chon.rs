@@ -338,7 +338,14 @@ impl AiChon {
             Some(cham) => {
                 let ngoai = r.tieng.is_some();
                 let gan = search.dieu_gan(q, fl, if ngoai { SO_XA } else { SO_GAN });
-                match chon_ky(cham, data_root, &hoi, trang.clone(), gan, ngoai, &mut kho) {
+                let san = search.dieu_hoi(q, fl);
+                let nguon = Nguon {
+                    trang: trang.clone(),
+                    gan,
+                    san,
+                    ngoai,
+                };
+                match chon_ky(cham, data_root, &hoi, nguon, &mut kho) {
                     Ok(kq) => return Ok(kq),
                     Err(e) if self.nhanh.is_none() => return Err(e),
                     Err(e) => eprintln!("AI chọn: mô hình lớn lỗi, dùng mô hình nhỏ ({e:#})."),
@@ -396,24 +403,43 @@ fn chon_nhanh(
     })
 }
 
-/// Mô hình lớn đọc 20 điều đầu trang và các điều gần nghĩa nhất. `ngoai` = câu hỏi tiếng nước
-/// ngoài: chỉ lấy `SO_GAN_NGOAI` điều đầu trong `gan`, hạng tính lại theo các điều được lấy.
-fn chon_ky(
-    cham: &Cham,
-    data_root: &Path,
-    q: &str,
+/// Các điều đưa cho mô hình lớn.
+struct Nguon {
+    /// 20 điều đầu trang.
     trang: Vec<Hit>,
+    /// Các điều gần nghĩa nhất: (mã văn bản, neo, hạng).
     gan: Vec<(String, String, usize)>,
+    /// Điều có câu gắn sẵn giống câu hỏi: (mã văn bản, neo, câu gắn sẵn).
+    san: Vec<(String, String, String)>,
+    /// Câu hỏi tiếng nước ngoài: chỉ lấy `SO_GAN_NGOAI` điều đầu trong `gan`, hạng tính lại theo
+    /// các điều được lấy.
     ngoai: bool,
-    kho: &mut Kho,
-) -> Result<KetQua> {
+}
+
+/// Mô hình lớn đọc các điều của `nguon`, chọn `SO_CHON` điều.
+fn chon_ky(cham: &Cham, data_root: &Path, q: &str, nguon: Nguon, kho: &mut Kho) -> Result<KetQua> {
+    let Nguon {
+        trang,
+        gan,
+        san,
+        ngoai,
+    } = nguon;
     // Điều gần nghĩa đã có trên trang thì thôi: hạng trên trang đã tính cả nghĩa.
     let tren_trang: HashSet<(&str, &str)> = trang
         .iter()
         .map(|h| (h.id.as_str(), h.anchor.as_str()))
         .collect();
-    let them: Vec<(Hit, usize)> = gan
+    // Điều có câu gắn sẵn đứng đầu danh sách gần nghĩa, để không bị cắt mất.
+    let gan_san: Vec<(String, String, usize)> = san
+        .iter()
+        .enumerate()
+        .map(|(i, (id, neo, _))| (id.clone(), neo.clone(), i))
+        .collect();
+    let la_san = |id: &str, neo: &str| san.iter().find(|x| x.0 == id && x.1 == neo);
+    let gan = gan.into_iter().filter(|x| la_san(&x.0, &x.1).is_none());
+    let them: Vec<(Hit, usize)> = gan_san
         .into_iter()
+        .chain(gan)
         .filter(|(id, neo, _)| !tren_trang.contains(&(id.as_str(), neo.as_str())))
         .map(|(id, anchor, hang)| {
             let hit = Hit {
@@ -457,7 +483,9 @@ fn chon_ky(
             .chars()
             .take(TEN_VB)
             .collect();
-        let doc = format!("{vb}. Điều {}. {ten}. {doan}", n.so);
+        // Câu gắn sẵn cho mô hình biết điều này trả lời loại câu hỏi nào bằng lời thường.
+        let cau = la_san(&hit.id, &hit.anchor).map_or(String::new(), |x| format!(" ({})", x.2));
+        let doc = format!("{vb}. Điều {}. {ten}{cau}. {doan}", n.so);
         if gan.is_some() {
             hit.title = d.trich_yeu.clone();
             hit.heading = super::tu_dien::la_tinh(&n.heading()).into_owned();
