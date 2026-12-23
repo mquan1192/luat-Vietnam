@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220807",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220807&classid=1",
+  "fetched_at": "2026-12-23T23:42:19.807516296Z",
+  "page_sha256": "4fec384ab7536fbc773b07c72f0be3518189e9c181c873116a6b901d7cbff580",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/12/2026",
+    "Ngày hiệu lực": "04/02/2027",
+    "Người ký": "Đoàn Thái Sơn",
+    "Số, ký hiệu": "61/2026/TT-NHNN",
+    "Trích yếu": "Sửa đổi, bổ sung một số Thông tư của Thống đốc Ngân hàng Nhà nước Việt Nam trong lĩnh vực thành lập và hoạt động ngân hàng do thay đổi cơ cấu, tổ chức bộ máy"
+  },
+  "files": [
+    {
+      "name": "61-nhnn.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/61-nhnn.signed.pdf",
+      "path": "raw/vanban/220807/61-nhnn.signed.pdf",
+      "sha256": "e7c03664acba8baa75f556bbdab462f4f7c8d9483e33504e61f60a8f3b90005a",
+      "bytes": 2971265,
+      "content_type": "application/pdf"
+    }
+  ]
+}

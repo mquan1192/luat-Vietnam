@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220776",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220776&classid=1",
+  "fetched_at": "2026-12-23T23:42:26.291149255Z",
+  "page_sha256": "fe5030b3e029377ca20a996186976e60be75cc32f72d560cdd07cac2235cda3f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/12/2026",
+    "Ngày hiệu lực": "18/12/2026",
+    "Người ký": "Phạm Ngọc Thưởng",
+    "Số, ký hiệu": "112/2026/TT-BGDĐT",
+    "Trích yếu": "Hướng dẫn công tác giáo dục bắt buộc và xóa mù chữ"
+  },
+  "files": [
+    {
+      "name": "112-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/112-bgddt.signed.pdf",
+      "path": "raw/vanban/220776/112-bgddt.signed.pdf",
+      "sha256": "e3cc19ff5063f5f2f4b5de1de7b7cde192f6fe63cae71b3873b8a317a757eb0d",
+      "bytes": 13911067,
+      "content_type": "application/pdf"
+    }
+  ]
+}

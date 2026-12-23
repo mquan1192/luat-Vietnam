@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220795",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220795&classid=1",
+  "fetched_at": "2026-12-23T23:41:08.005757383Z",
+  "page_sha256": "a667cc7f5171a20e0f0f83983a079d54f2b0076ea9eccead09e1f0839b20f402",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/12/2026",
+    "Ngày hiệu lực": "22/12/2026",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "451/2026/NĐ-CP",
+    "Trích yếu": "Quy định về giải quyết khiếu nại trong lĩnh vực lao động, an toàn, vệ sinh lao động, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng"
+  },
+  "files": [
+    {
+      "name": "451_2026_ndcp_22122026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/451_2026_ndcp_22122026-signed.signed.pdf",
+      "path": "raw/vanban/220795/451_2026_ndcp_22122026-signed.signed.pdf",
+      "sha256": "3fe163f739db832ab3bbb993eadd2952ecbb8e3371f4bda0194b775e8ed062f3",
+      "bytes": 9934302,
+      "content_type": "application/pdf"
+    }
+  ]
+}

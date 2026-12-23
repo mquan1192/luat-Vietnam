@@ -1,0 +1,491 @@
+{
+  "id": "vanban-220819",
+  "so_ky_hieu": "449/2026/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2026-12-22",
+  "ngay_hieu_luc": "2027-07-01",
+  "trich_yeu": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý ngoại thương về xuất xứ hàng hóa",
+  "nguoi_ky": "Phạm Gia Túc",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220819&classid=1",
+    "fetched_at": "2026-12-23T23:41:10.738157145Z",
+    "page_sha256": "1700eec02070f5427fdd4aff6fa749bfd65cbf8e1d4a53d78d96cb69ac8ffca7",
+    "files": [
+      {
+        "name": "449_2026_ndcp_22122026-signed.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/449_2026_ndcp_22122026-signed.signed.pdf",
+        "path": "raw/vanban/220819/449_2026_ndcp_22122026-signed.signed.pdf",
+        "sha256": "ed9257a3d4e9b10b35e6dd6ccd9983d633aebab2b2531649e653867284ae2199",
+        "bytes": 10072244,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/449-2026-nd-cp.md",
+  "so_dieu": 27,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "\" . @ 0i $, Cơ quan phát hành: VĂN PHÒNG CHÍNH PHỦ HP? Thi gan ký: 23122026 15:52⁄32 10700 CHÍNH PHỦ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM ———— Độc lập - Tự do - Hạnh phúc Số: 449/2026/NĐ-CP Hà Nội, ngày 22 tháng 12 năm 2026 NGHỊ ĐỊNH Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý ngoại thương về xuất xứ hàng hóa Căn cứ Luật Tổ chức Chính phủ số 63/2025/QH15;",
+        "Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15, Căn cứ Luật Quản lý ngoại thương số 05/201 7/QH14 đã được sửa đổi, bổ sung một số điều theo Luật số 27/2026/QH16, Theo đề nghị của Bộ trưởng Bộ Công Thương;",
+        "Chính phủ ban hành Nghị định quy định chi tiết một số điễểu và biện pháp để tổ chức, hướng dân thi hành Luật Quản lý ngoại thương về xuất xứ hàng hóa."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "I",
+      "tieu_de": "QUY ĐỊNH CHUNG"
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Phạm vi điều chỉnh",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Nghị định này quy định về xuất xứ hàng hóa xuất khẩu và xuất xứ hàng hóa nhập khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Đối tượng áp dụng",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "Nghị định này áp dụng đối với các cơ quan, tô chức, thương nhân và cá nhân có hoạt động liên quan đến xuất xứ hàng hóa xuất khẩu và xuất xứ hàng hóa nhập khẩu.",
+        ": 5"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Giải thích từ ngữ",
+      "vi_tri": "Chương I",
+      "noi_dung": [
+        "1. Theo Nghị định này, các từ ngữ dưới đây được hiểu như sau:",
+        "a) Xuất xứ hàng hóa là nước, nhóm nước hoặc vùng lãnh thổ nơi sản xuất ra toàn bộ hàng hóa hoặc nơi thực hiện công đoạn gia công, chế biến cuối cùng làm thay đổi cơ bản hàng hóa trong trường hợp có nhiều nước, nhóm nước hoặc vùng lãnh thổ tham gia vào quá trình sản xuất ra hàng hóa đó.",
+        "b) Quy tắc xuất xứ hàng hóa ưu đãi là các quy định về xuất xứ hàng hóa áp dụng cho hàng hóa có cam kết, có ưu đãi theo chế độ thuế quan phổ cập, các ưu đãi đơn phương khác hoặc thỏa thuận ưu đãi về thuế quan và ưu đãi về phi thuế quan, trừ các thỏa thuận đối xử tối huệ quốc trong quan hệ thương mại với Việt Nam.",
+        "c) Quy tắc xuất xứ hàng hóa không ưu đãi là các quy định về xuất xứ hàng hóa áp dụng cho hàng hóa ngoài quy định tại điểm b khoản này hoặc trong các trường hợp áp dụng các biện pháp thương mại không ưu đãi về đối xử tối huệ quốc, chống bán phá giá, chống trợ cấp, tự vệ, hạn chế số lượng hay hạn ngạch;",
+        "thuế quan, mua sắm chính phủ hoặc thống kê thương mại.",
+        "d) Giấy chứng nhận xuất xứ hàng hóa là văn bản hoặc các hình thức có giá trị pháp lý tương đương do cơ quan, tổ chức thuộc nước, nhóm nước, hoặc vùng lãnh thổ xuất khẩu hàng hóa cấp dựa trên quy định và yêu cầu liên quan về xuất xứ, chỉ rõ xuất xứ của hàng hóa đó.",
+        "đ) Chứng từ chứng nhận xuất xứ hàng hóa giáp lưng là chứng từ chứng nhận xuất xứ hàng hóa theo quy định tại điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên, do cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa hoặc nhà xuất khẩu, nhà sản xuất, nhà nhập khẩu tại một nước thành viên phát hành dựa trên một hoặc nhiều chứng từ chứng nhận xuất xứ hàng hóa của nước thành viên xuất khẩu trước đó.",
+        "e) Giấy chứng nhận hàng hóa không thay đổi xuất xứ là Giấy chứng nhận cấp cho hàng hóa có xuất xứ từ nước khác, được đưa vào kho ngoại quan, kho CEFS hoặc khu vực hải quan riêng của Việt Nam, sau đó xuất khẩu đi nước tiếp theo, dựa trên Giây chứng nhận xuất xứ hàng hóa đã được cấp đầu tiên hoặc Chứng từ tự chứng nhận xuất xứ hàng hóa đã được phát hành đầu tiên.",
+        "ø) Tự chứng nhận xuất xứ hàng hóa là hình thức thương nhân tự khai báo và cam kết về xuất xứ của hàng hóa theo quy định của pháp luật.",
+        "kS :",
+        "h) Chứng từ tự chứng nhận xuất xứ hàng hóa là văn bản hoặc các hình thức có giá trị pháp lý tương đương do thương nhân tự phát hành theo quy định tại điểm ø khoản này.",
+        "¡) Văn bản chấp thuận tự chứng nhận xuất xứ hàng hóa là văn bản do cơ quan có thẩm quyền của Việt Nam ban hành, cho phép nhà sản xuất, nhà xuất khẩu đủ điều kiện, nhà nhập khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa theo điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên và theo quy định của pháp luật.",
+        "k) Nguyên liệu là bất cứ vật liệu hay chất liệu nào được sử dụng hoặc tiêu tốn trong quá trình sản xuất ra hàng hóa hoặc kết hợp tự nhiên thành một hàng hóa khác hoặc tham gia vào quy trình sản xuất ra một hàng hóa khác.",
+        "l) Hàng hóa có xuất xứ hoặc nguyên liệu có xuất xứ là hàng hóa hoặc nguyên liệu đáp ứng quy tắc xuất xứ hàng hóa theo quy định tại Chương II Nghị định này.",
+        "m) Hàng hóa không có xuất xứ hoặc nguyên liệu không có xuất xứ là hàng hóa hoặc nguyên liệu không đáp ứng quy tắc xuất xứ hàng hóa theo quy định tại Chương II Nghị định này.",
+        "n) Thương nhân đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa là nhà xuất khẩu, nhà sản xuất hoặc người đại diện hợp pháp của nhà xuất khẩu, nhà sản xuất.",
+        "o) Hệ thống quản lý và cấp chứng nhận xuất xứ điện tử trực tuyến tập trung là dịch vụ công trực tuyến tập trung do Bộ Công Thương xây dựng, quản lý và vận hành nhắm giúp cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa và Văn bản chấp thuận tự chứng nhận xuất xứ hàng hóa xuất khẩu tiếp nhận và giải quyết các thủ tục hành chính liên quan do thương nhân khai báo tại địa chỉ https://ecosys.gov.vn.",
+        "p) Giả mạo chứng từ chứng nhận xuất xứ là hành vi làm giả chứng từ chứng nhận xuất xứ hàng hóa hoặc sử dụng chứng từ chứng nhận xuất xứ hàng hóa giả.",
+        "2. Trường hợp điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên giải thích từ ngữ khác với quy định tại khoản 1 Điều này, cơ quan, tô chức, thương nhân và cá nhân có hoạt động liên quan đến xuất xứ hàng",
+        ":",
+        "hóa xuất khẩu và xuất xứ hàng hóa nhập khẩu thực hiện theo quy định của điều ước quốc tế đó."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "II",
+      "tieu_de": "QUY TẮC XUẤT XỨ HÀNG HÓA"
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "Quy tắc xuất xứ hàng hóa ưu đãi theo điều ước quốc tế",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Việc xác định xuất xứ hàng hóa xuất khẩu, hàng hóa nhập khẩu để được hưởng chế độ ưu đãi về thuế quan và phi thuế quan được áp dụng theo điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên và theo quy định của Bộ trưởng Bộ Công Thương, Bộ trưởng Bộ Tài chính hướng dẫn điều ước quốc tế đó, trừ các thỏa thuận đối xử tối huệ quốc trong quan hệ thương mại với Việt Nam."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "Quy tắc xuất xứ hàng hóa ưu đãi theo chế độ ưu đãi thuế quan phố cập và các ưu đãi đơn phương khác",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Việc xác định xuất xứ hàng hóa xuất khẩu để được hưởng chế độ ưu đãi thuế quan phổ cập và các ưu đãi đơn phương khác được thực hiện theo quy tắc xuất xứ hàng hóa của nước nhập khẩu dành cho các ưu đãi này hoặc theo quy định của Bộ trưởng Bộ Công Thương hướng dẫn quy tắc xuất xứ hàng hóa đó."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "tieu_de": "Quy tắc xuất xứ hàng hóa không ưu đãi",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Việc xác định xuất xứ hàng hóa xuất khẩu, hàng hóa nhập khẩu được áp dụng theo quy định của Bộ trưởng Bộ Công Thương hướng dẫn quy tắc xuất xứ hàng hóa không ưu đãi."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "II",
+      "tieu_de": "CHỨNG NHẬN, KIỂM TRA XUÁT XỨ HÀNG HÓA"
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "tieu_de": "Cấp Giấy chứng nhận xuất xứ hàng hóa và Giấy chứng nhận hàng hóa không thay đổi xuất xứ",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Giấy chứng nhận xuất xứ hàng hóa được cấp trước thời điểm hàng xuất khẩu hoặc tại thời điểm hàng xuất khẩu.",
+        "2. Cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa xem xét cấp Giấy chứng nhận xuất xứ hàng hóa trong các trường hợp sau nếu đáp ứng quy b. Š tắc xuất xứ hàng hóa ưu đãi hoặc quy tắc xuất xứ hàng hóa không ưu đãi theo quy định tại Chương II Nghị định này và các văn bản quy phạm pháp luật có liên quan:",
+        "a) Hàng hóa xuất khẩu đưa ra khỏi lãnh thổ Việt Nam hoặc đưa vào khu vực đặc biệt nằm trên lãnh thổ Việt Nam được coi là khu vực hải quan riêng theo quy định pháp luật có liên quan.",
+        "b) Một lô hàng xuất khẩu được đề nghị cấp hai hay nhiều Giấy chứng nhận xuất xứ hàng hóa vì các mục đích khác nhau hoặc theo yêu cầu của nước nhập khẩu.",
+        "e) Hàng hóa xuất khẩu sử dụng nguyên liệu nhập khẩu có xuất xứ trong quá trình sản xuất đã được cấp hoặc phát hành chứng từ chứng nhận xuất xứ nhưng quá thời hạn hiệu lực theo quy định của điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên vì lý do bất khả kháng hoặc do những nguyên nhân chính đáng khác nằm ngoài kiểm soát của thương nhân đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa hoặc nhà nhập khẩu nguyên liệu.",
+        "d) Hàng hóa xuất khẩu gửi kho ngoại quan đến các nước thành viên theo điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.",
+        "đ) Hàng hóa từ nước ngoài đưa vào kho ngoại quan, kho CES hoặc khu vực hải quan riêng của Việt Nam, sau đó đưa từ kho ngoại quan, kho CES hoặc khu vực hải quan riêng của Việt Nam ra nước ngoài, cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa xem xét cấp Giấy chứng nhận xuất xứ hàng hóa giáp lưng theo điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.",
+        "e) Hàng hóa xuất khẩu, nhập khẩu từ doanh nghiệp chế xuất, khu chế xuất có quan hệ nhập khẩu, xuất khẩu với nội địa.",
+        "ø) Hàng hóa xuất khẩu từ nội địa vào kho ngoại quan, kho CFS hoặc khu vực hải quan riêng của Việt Nam.",
+        "3. Cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa xem xét cấp Giây chứng nhận hàng hóa không thay đổi xuất xứ trong trường hợp hàng hóa từ nước ngoài đưa vào kho ngoại quan, kho CES hoặc khu vực hải quan riêng của Việt Nam, sau đó đưa từ kho ngoại quan, kho CFS hoặc khu vực hải quan riêng của Việt Nam ra nước ngoài.",
+        ":",
+        "4. Bộ trưởng Bộ Công Thương quy định hồ sơ, quy trình, thủ tục cấp, cấp lại Giấy chứng nhận xuất xứ hàng hóa xuất khẩu bao gồm Giấy chứng nhận xuất xứ hàng hóa, Giấy chứng nhận xuất xứ hàng hóa cấp sau, Giấy chứng nhận xuất xứ hàng hóa giáp lưng, Giấy chứng nhận hàng hóa không thay đổi xuất xứ quy định từ khoản 1 đến khoản 3 Điều này, tại Điều 8 và Điều 9 Nghị định này;",
+        "quy trình, thủ tục cấp Giấy chứng nhận xuất xứ hàng hóa bao gồm xác minh cơ sở sản xuất của thương nhân trước khi cấp Giấy chứng nhận xuất xứ hàng hóa trong trường hợp cần thiết."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "tieu_de": "Giấy chứng nhận xuất xứ hàng hóa cấp sau",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Trong trường hợp Giấy chứng nhận xuất xứ hàng hóa không được cấp trước thời điểm hàng xuất khẩu hoặc tại thời điểm hàng xuất khẩu theo quy định tại khoản 1 Điều 7 Nghị định này, Giấy chứng nhận xuất xứ hàng hóa được phép cấp sau và thể hiện cụm từ \"ISSUED RETROACTIVELY\" hoặc \"ISSUED RETROSPECTIVELY\" lên Giấy chứng nhận xuất xứ hàng hóa.",
+        "2. Trường hợp điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên có quy định Giấy chứng nhận xuất xứ hàng hóa được phép cấp sau, thương nhân đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa, cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa thực hiện theo quy định của Bộ trưởng Bộ Công Thương hướng dẫn điều ước quốc tế đó."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "tieu_de": "Cấp lại Giấy chứng nhận xuất xứ hàng hóa",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Cơ quan, tổ chức cấp lại Giấy chứng nhận xuất xứ hàng hóa trong các trường hợp sau đây:",
+        "a) Trường hợp Giấy chứng nhận xuất xứ hàng hóa đã cấp bị mất, thất lạc, hư hỏng hoặc tiêu hủy, thương nhân đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa có báo cáo bằng văn bản nêu rõ lý do. Cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa hủy Giấy chứng nhận xuất xứ hàng hóa đó trên Hệ thống quản lý và cấp chứng nhận xuất xứ điện tử trực tuyến tập trung tại địa chỉ https://ecosys.gov.vn và cấp Giấy chứng nhận xuất xứ hàng hóa mới.",
+        "b) Trường hợp cần tách Giấy chứng nhận xuất xứ hàng hóa đã cấp thành hai hay nhiều bộ, thương nhân đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa có báo cáo bằng văn bản nêu rõ lý do. Cơ quan, tô chức cấp Giấy chứng nhận xuất xứ hàng hóa hủy Giấy chứng nhận xuất xứ hàng hóa đó trên Hệ thống quản lý và cấp chứng nhận xuất xứ điện tử trực tuyến tập trung tại địa chỉ https://ecosys.gov.vn và cấp Giấy chứng nhận xuất xứ hàng hóa mới.",
+        "F 7",
+        "c) Trường hợp do lỗi hoặc sai sót không cố ý trên Giấy chứng nhận xuất xứ hàng hóa đã cấp, thương nhân đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa có báo cáo bằng văn bản nêu rõ lý do. Cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa hủy Giấy chứng nhận xuất xứ hàng hóa đó trên Hệ thống quản lý và cấp chứng nhận xuất xứ điện tử trực tuyến tập trung tại địa chỉ https://ecosys.gov.vn và cấp Giấy chứng nhận xuất xứ hàng hóa mới.",
+        "d) Trường hợp tái nhập khẩu toàn bộ lô hàng đã được cấp Giấy chứng nhận xuất xứ hàng hóa để tái chế, chuyển sang nước nhập khẩu khác hoặc chuyên lại nước xuất khẩu ban đầu, thương nhân đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa có báo cáo bằng văn bản nêu rõ lý do. Cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa hủy Giấy chứng nhận xuất xứ hàng hóa đó trên Hệ thống quản lý và cấp chứng nhận xuất xứ điện tử trực tuyến tập trung tại địa chỉ https://ecosys.gov.vn và cấp Giấy chứng nhận xuất xứ hàng hóa mới.",
+        "đ) Trường hợp tái nhập khẩu một phần lô hàng đã được cấp Giấy chứng nhận xuất xứ hàng hóa để tái chế, chuyển sang nước nhập khẩu khác hoặc chuyền lại nước xuất khẩu ban đầu, thương nhân đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa có báo cáo bằng văn bản nêu rõ lý do. Cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa mới cho một phần lô hàng đó.",
+        "Trường hợp cấp lại Giấy chứng nhận xuất xứ hàng hóa theo quy định tại các điểm a, b, c và d khoản này, Giấy chứng nhận xuất xứ hàng hóa lấy số tham chiếu mới, ngày cấp mới và được thể hiện nội dung \"THIS C/O REPLACES THE C/O No. (số tham chiếu Giấy chứng nhận xuất xứ hàng hóa đã cấp bị hủy) DATED (ngày phát hành Giấy chứng nhận xuất xứ hàng hóa đã cấp bị hủy)\".",
+        "2. Cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa cấp Giấy chứng nhận xuất xứ hàng hóa mới theo quy định tại khoản 1 Điều này trong trường hợp hàng hóa đáp ứng quy định tại khoản 2 Điều 7 Nghị định này.",
+        "3. Trường hợp điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên có quy định việc cấp lại Giấy chứng nhận xuất xứ hàng hóa, thương nhân đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa, cơ quan, tô chức cấp Giấy chứng nhận xuất xứ hàng hóa thực hiện theo quy định của Bộ trưởng Bộ Công Thương hướng dẫn điều ước quốc tế đó."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "tieu_de": "Từ chối cấp Giấy chứng nhận xuất xứ hàng hóa",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa từ chối cấp Giấy chứng nhận xuất xứ hàng hóa hoặc thông báo trên Hệ thống quản lý và cấp",
+        ":",
+        "chứng nhận xuất xứ điện tử trực tuyến tập trung tại địa chỉ https://ecosys.gov.vn và nêu rõ lý do đối với thương nhân đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa vi phạm các trường hợp sau:",
+        "1. Chưa thực hiện việc đăng ký hồ sơ thương nhân hoặc chưa cập nhật hồ sơ thương nhân theo quy định của Bộ trưởng Bộ Công Thương.",
+        "2. Không tuân thủ quy trình, thủ tục và hồ sơ đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa theo quy định của Bộ trưởng Bộ Công Thương.",
+        "3. Có nội dung khai báo mâu thuẫn trong hồ sơ đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa.",
+        "4. Không khai báo bằng tiếng Anh, khai bằng mực màu đỏ, viết tay, bị tẩy xóa chữ, cắt dán hoặc các dữ liệu thông tin mờ không đọc được, in bằng nhiều màu mực khác nhau trên Giấy chứng nhận xuất xứ hàng hóa.",
+        "5. Hàng hóa không có xuất xứ hoặc không đáp ứng quy tắc xuất xứ hàng hóa quy định tại Chương II Nghị định này.",
+        "6. Có hành vi gian lận về xuất xứ từ lần cấp Giấy chứng nhận xuất xứ hàng hóa trước đó và vụ việc chưa được giải quyết xong.",
+        "7. Không cung cấp đầy đủ hồ sơ, chứng từ, thông tin và tài liệu liên quan đề chứng minh xuất xứ hàng hóa hoặc không hợp tác trong quá trình kiểm tra, xác minh xuất xứ hàng hóa với cơ quan, tổ chức có thẩm quyền."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "11",
+      "tieu_de": "Thu hồi Giấy chứng nhận xuất xứ hàng hóa đã cấp",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa thu hồi Giấy chứng nhận xuất xứ hàng hóa đã cấp trong các trường hợp sau:",
+        "a) Giấy chứng nhận xuất xứ hàng hóa đã cấp không đáp ứng quy tắc xuất xứ hàng hóa.",
+        "b) Thương nhân đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa không nộp bổ sung chứng từ, tài liệu liên quan trong thời hạn theo quy định của Bộ trưởng Bộ Công Thương.",
+        "c) Thương nhân đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa giả mạo chứng từ trong hồ sơ đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa hoặc \" ö tẩy xóa, sửa chữa làm sai lệch nội dung của Giấy chứng nhận xuất xứ hàng hóa đã cấp.",
+        "d) Thương nhân đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa thông báo bằng văn bản hoặc trên Hệ thống quản lý và cấp chứng nhận xuất xứ điện tử trực tuyến tập trung tại địa chỉ https://ecosys.gov.vn về việc hủy Giấy chứng nhận xuất xứ hàng hóa đã cấp.",
+        "2. Cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa thu hồi Giấy chứng nhận xuất xứ hàng hóa đã cấp trên Hệ thống quản lý và cấp chứng nhận xuất xứ điện tử trực tuyến tập trung tại địa chỉ https://ecosys.gov.vn."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "tieu_de": "Tự chứng nhận xuất xứ hàng hóa xuất khẩu",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Thực hiện điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên về tự chứng nhận xuất xứ hàng hóa, Bộ trưởng Bộ Công Thương quy định tiêu chí lựa chọn nhà xuất khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa xuất khẩu; hồ sơ, quy trình, thủ tục cấp Văn bản chấp thuận tự chứng nhận xuất xứ hàng hóa bao gồm xác minh cơ sở sản xuất của thương nhân trước khi cấp Văn bản chấp thuận."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "13",
+      "tieu_de": "Tự chứng nhận xuất xứ hàng hóa nhập khẩu",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "Thực hiện điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên về tự chứng nhận xuất xứ hàng hóa, Bộ trưởng Bộ Tài chính quy định tiêu chí lựa chọn nhà nhập khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa nhập khẩu; hồ sơ cấp Văn bản chấp thuận cho nhà nhập khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa nhập khẩu; hồ Sơ, quy trình, thủ tục cấp Văn bản chấp thuận bao gồm kiểm tra, xác minh việc tự chứng nhận xuất xứ hàng hóa nhập khẩu của thương nhân."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "14",
+      "tieu_de": "Chứng từ chứng nhận xuất xứ hàng hóa nhập khẩu",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Chứng từ chứng nhận xuất xứ hàng hóa nhập khẩu nộp cho cơ quan hải quan trong các trường hợp sau:",
+        "a) Hàng hóa có xuất xứ từ nước, nhóm nước, hoặc vùng lãnh thổ được Việt Nam cho hưởng ưu đãi thuế quan và phi thuế quan theo quy định pháp luật Việt Nam và theo điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.",
+        ": 10",
+        "b) Hàng hóa thuộc diện do Việt Nam hoặc các tổ chức quốc tế thông báo có nguy cơ gây hại đến an toàn xã hội, sức khoẻ của cộng đồng hoặc vệ sinh môi trường cần được kiểm soát.",
+        "c) Hàng hóa thuộc diện Việt Nam thông báo đang ở thời điểm áp dụng thuế chống bán phá giá, thuế chống trợ cấp, các biện pháp tự vệ, biện pháp hạn ngạch thuế quan, biện pháp lân tránh các biện pháp phòng vệ thương mại, biện pháp hạn chế số lượng.",
+        "d) Hàng hóa thuộc diện tuân thủ theo quy định quản lý nhập khẩu của pháp luật Việt Nam hoặc theo điều ước quốc tế hai bên hoặc nhiều bên mà nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước, nhóm nước, hoặc vùng lãnh thổ cùng là thành viên.",
+        "2. Bộ Tài chính, các bộ quản lý chuyên ngành theo chức năng, nhiệm vụ được giao thông báo trường hợp nộp chứng từ chứng nhận xuất xứ hàng hóa theo quy định tại điểm b, điểm c và điểm d khoản 1 Điều này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "15",
+      "tieu_de": "Xác định trước xuất xứ hàng hóa nhập khẩu",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Trường hợp đề nghị xác định trước xuất xứ cho hàng hóa nhập khẩu, thương nhân gửi văn bản, tài liệu liên quan đề nghị cơ quan hải quan xác định trước xuất xứ cho lô hàng nhập khẩu.",
+        "2. Trường hợp điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên có quy định cụ thể, thương nhân thực hiện theo quy định của Bộ trưởng Bộ Tài chính hướng dẫn điều ước quốc tế đó.",
+        "3. Bộ trưởng Bộ Tài chính quy định hồ sơ đề nghị xác định trước xuất xứ hàng hóa nhập khẩu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "16",
+      "tieu_de": "Kiểm tra, xác minh xuất xứ hàng hóa xuất khẩu, hàng hóa nhập khẩu",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Bộ Công Thương quy định trình tự, nội dung, phương thức kiểm tra, xác minh xuất xứ hàng hóa xuất khẩu cho cơ quan, tổ chức chứng nhận xuất xứ hàng hóa thực hiện trong các trường hợp sau:",
+        "a) Kiểm tra Giấy chứng nhận xuất xứ hàng hóa do cơ quan, tổ chức cấp Giây chứng nhận xuất xứ hàng hóa đã cấp hoặc chứng từ tự chứng nhận xuất xứ hàng hóa do thương nhân đã phát hành nhằm quản lý rủi ro và chống gian",
+        "A T",
+        "lận xuất xứ hàng hóa theo xác suất, định kỳ hoặc khi có nghi ngờ gian lận xuất xứ.",
+        "b) Phối hợp kiểm tra Giấy chứng nhận xuất xứ hàng hóa do cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa đã cấp hoặc chứng từ tự chứng nhận xuất xứ hàng hóa do thương nhân đã phát hành theo đề nghị của cơ quan hải quan trong nước, cơ quan hải quan hoặc cơ quan có thẩm quyền của nước nhập khẩu.",
+        "c) Thành lập đoàn xác minh cơ sở sản xuất nhằm quản lý rủi ro và chống gian lận xuất xứ hàng hóa theo xác suất, định kỳ hoặc đột xuất khi có nghi ngờ gian lận xuất xứ đối với: Thương nhân đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa, nhà sản xuất, nhà cung cấp hàng hóa xuất khẩu hoặc nguyên liệu cho thương nhân để sản xuất hàng xuất khẩu sau khi được cấp Giấy chứng nhận xuất xứ hàng hóa; Nhà xuất khẩu đủ điều kiện sau khi đã phát hành chứng từ tự chứng nhận xuất xứ hàng hóa; Nhà xuất khẩu đăng ký sau khi đã phát hành chứng từ tự chứng nhận xuất xứ hàng hóa.",
+        "d) Phối hợp xác minh cơ sở sản xuất của thương nhân đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa, nhà xuất khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa, nhà xuất khẩu đăng ký tự chứng nhận xuất xứ hàng hóa theo quy định của nước nhập khẩu, nhà sản xuất, nhà cung cấp hàng hóa xuất khẩu hoặc nguyên liệu để sản xuất hàng xuất khẩu nhằm kiểm tra, xác minh xuất xứ hàng hóa theo đề nghị của cơ quan hải quan trong nước, cơ quan hải quan hoặc cơ quan có thấm quyền của nước nhập khẩu trong trường hợp kết quả kiểm tra hồ sơ Giấy chứng nhận xuất xứ hàng hóa đã cấp hoặc chứng từ tự chứng nhận xuất xứ hàng hóa đã phát hành theo quy định tại điểm b khoản này không được chấp nhận.",
+        "2. Bộ Tài chính chỉ đạo cơ quan hải quan kiểm tra, xác minh xuất xứ hàng hóa xuất khẩu, nhập khẩu khi thực hiện thủ tục hải quan theo quy định pháp luật về hải quan trong các trường hợp sau:",
+        "a) Đối với hàng hóa xuất khẩu: Tiến hành kiểm tra, xác minh xuất xứ hàng hóa trong quá trình làm thủ tục xuất khẩu và tại cơ sở sản xuất hàng hóa xuất khẩu trong trường hợp có nghi ngờ xuất xứ hàng hóa xuất khẩu hoặc có thông tin cảnh báo về gian lận xuất xứ, chuyền tải bất hợp pháp; trường hợp nghỉ ngờ về tính xác thực của chứng từ chứng nhận xuất xứ hàng hóa do nhà xuất khẩu xuất trình cho cơ quan hải quan, thông báo với cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa để xác minh tính hợp lệ hoặc phối hợp với các cơ quan",
+        "12 :",
+        "liên quan để kiểm tra, xác định xuất xứ hàng hóa xuất khẩu đối với các vụ việc phức tạp có nghi ngờ hay phát hiện dấu hiệu gian lận xuất xứ của hàng hóa xuất khẩu.",
+        "b) Đối với hàng hóa nhập khẩu: Tiến hành kiểm tra, xác minh xuất xứ hàng hóa của thương nhân nhập khẩu khi thực hiện thủ tục hải quan; trường hợp có lý do nghỉ ngờ hoặc kiểm tra xác suất về tính hợp lệ của chứng từ chứng nhận xuất xứ hàng hóa hoặc xuất xứ hàng hóa nhập khẩu, gửi đề nghị xác minh đến cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa của nước xuất khẩu hoặc nhà xuất khẩu, nhà sản xuất hoặc cơ quan hải quan của nước xuất khẩu; Thành lập đoàn kiểm tra thực tế tại cơ sở sản xuất của thương nhân nước xuất khẩu theo điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên trong trường hợp không chấp nhận kết quả kiểm tra hồ sơ, chứng từ chứng nhận xuất xứ hàng hóa của cơ quan hải quan hoặc cơ quan có thẩm quyền của nước xuất khẩu, đồng thời thông báo kịp thời bằng văn bản cho Bộ Công Thương để phối hợp.",
+        "i Ủy ban nhân dân cấp tỉnh kiểm tra, xác minh hoặc chỉ đạo cơ quan, tổ chức chứng nhận xuất xứ hàng hóa kiểm tra, xác minh xuất xứ hàng hóa xuất khẩu theo thẩm quyền; chủ trì, phối hợp với các cơ quan chức năng trong nước;",
+        "phối hợp với các cơ quan chức năng điều tra của nước nhập khẩu kiểm tra, xác minh xuất xứ hàng hóa."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "17",
+      "tieu_de": "Biện pháp chống gian lận xuất xứ trong trường hợp cấp Giấy chứng nhận xuất xứ hàng hóa",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa tạm dừng cấp Giấy chứng nhận xuất xứ hàng hóa có thời hạn và công bố trên Hệ thống quản lý và cấp chứng nhận xuất xứ điện tử trực tuyến tập trung tại địa chỉ https://ecosys.gov.vn đối với các trường hợp sau:",
+        "a) 01 tháng kể từ ngày cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa có văn bản kết luận về việc thương nhân đăng tải các thông tin, dữ liệu không liên quan đến việc đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa hoặc không cập nhật thông tin thay đổi của thương nhân trên Hệ thống quản lý và cấp chứng nhận xuất xứ điện tử trực tuyến tập trung tại địa chỉ hftps://eeosys.øov.vn.",
+        "b) Đối với mặt hàng theo mã số cụ thể của Hệ thống hài hòa mô tả và mã hóa hàng hóa theo thị trường xuất khẩu và mẫu Giấy chứng nhận xuất xứ hàng",
+        "\" =",
+        "hóa tương ứng kể từ ngày cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa có văn bản kết luận về gian lận xuất xứ hàng hóa trong các trường hợp sau:",
+        "03 tháng đối với hành vi tẩy xóa, sửa chữa làm sai lệch nội dung Giấy chứng nhận xuất xứ hàng hóa; 06 tháng đối với hành vi cung cấp các tài liệu, chứng từ không đúng sự thật với cơ quan, tổ chức có thầm quyền khi đề nghị cấp hoặc xác minh Giấy chứng nhận xuất xứ hàng hóa; 09 tháng đối với hành vi giả mạo Giấy chứng nhận xuất xứ hàng hóa bao gồm việc làm giả Giấy chứng nhận xuất xứ hàng hóa hoặc sử dụng Giấy chứng nhận xuất xứ hàng hóa giả trong trường hợp không bị truy cứu trách nhiệm hình sự.",
+        "2. Cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa áp dụng chế độ luồng đỏ và công bố trên Hệ thống quản lý và cấp chứng nhận xuất xứ điện tử trực tuyến tập trung tại địa chỉ https://ecosys.gov.vn theo thời hạn quy định tại điểm b khoản 1 Điều này trong các trường hợp sau:",
+        "a) Đối với mặt hàng theo mã số cụ thể của Hệ thống hài hòa mô tả và mã hóa hàng hóa theo thị trường xuất khẩu và mẫu Giấy chứng nhận xuất xứ hàng hóa tương ứng sau khi kết thúc thời hạn áp dụng biện pháp chống gian lận xuất xứ quy định tại điểm b khoản 1 Điều này.",
+        "b) Đối với tất cả các mặt hàng theo thị trường xuất khẩu khác và mẫu Giấy chứng nhận xuất xứ hàng hóa tương ứng mà thương nhân đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa không gian lận xuất xứ cùng thời điểm áp dụng biện pháp chống gian lận xuất xứ quy định tại điểm b khoản 1 Điều này.",
+        "3. Trường hợp thương nhân đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa không thực hiện trách nhiệm theo quy định của Bộ trưởng Bộ Công Thương và Điều 19 Nghị định này, cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa áp dụng chế độ luồng đỏ và niêm yết công khai tên, địa chỉ, mã số thuế và sai phạm của thương nhân đó trong vòng 06 tháng.",
+        "4. Trong trường hợp cần thiết, Bộ trưởng Bộ Công Thương, Bộ trưởng Bộ Tài chính, Chủ tịch Ủy ban nhân dân cấp tỉnh và Thủ trưởng bộ, ngành liên quan báo cáo Thủ tướng Chính phủ biện pháp cụ thể nhằm ngăn chặn chuyền tải bất hợp pháp, chống gian lận xuất xứ, bảo vệ uy tín của hàng hóa xuất khẩu Việt Nam tránh nguy cơ bị nước nhập khẩu điều tra và áp dụng biện pháp phòng vệ thương mại.",
+        ": 14"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "18",
+      "tieu_de": "Biện pháp chống gian lận xuất xứ trong trường hợp cấp Văn bản chấp thuận cho nhà xuất khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa xuất khẩu",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Cơ quan, tổ chức cấp Văn bản chấp thuận cho nhà xuất khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa xuất khẩu tạm dừng cấp Văn bản chấp thuận có thời hạn và công bố trên Hệ thống quản lý và cấp chứng nhận xuất xứ điện tử trực tuyến tập trung tại địa chỉ https://ecosys.gov.vn kể từ ngày có văn bản kết luận về việc thương nhân gian lận xuất xứ hàng hóa trong các trường hợp sau:",
+        "a) 01 tháng đối với hành vi đăng tải thông tin, dữ liệu không liên quan đến việc đề nghị cấp Văn bản chấp thuận cho nhà xuất khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa xuất khẩu hoặc không cập nhật thông tin thay đổi của thương nhân trên Hệ thống quản lý và cấp chứng nhận xuất xứ điện tử trực tuyến tập trung tại địa chỉ https://ecosys.øov.vn.",
+        "b) 03 tháng đối với hành vi tẩy xóa, sửa chữa làm sai lệch nội dung chứng từ tự chứng nhận xuất xứ hàng hóa đã phát hành.",
+        "c) 06 tháng đối với hành vi cung cấp tài liệu, chứng từ không đúng sự thật với cơ quan, tô chức có thẩm quyền khi đề nghị được tự chứng nhận xuất xứ hàng hóa.",
+        "d) 09 tháng đối với hành vi giả mạo chứng từ tự chứng nhận xuất xứ hàng hóa bao gồm việc làm giả chứng từ tự chứng nhận xuất xứ hàng hóa hoặc sử dụng chứng từ tự chứng nhận xuất xứ hàng hóa giả trong trường hợp không bị truy cứu trách nhiệm hình sự.",
+        "2. Cơ quan, tổ chức cấp Văn bản chấp thuận cho nhà xuất khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa xuất khẩu thu hồi Văn bản chấp thuận đã cấp và công bố trên Hệ thống quản lý và cấp chứng nhận xuất xứ điện tử trực tuyến tập trung tại địa chỉ https://ecosys.gov.vn kể từ ngày cơ quan, tổ chức cấp Văn bản chấp thuận có văn bản kết luận về việc thương nhân gian lận xuất xứ hàng hóa trong các trường hợp sau:",
+        "a) Tẩy xóa, sửa chữa làm sai lệch nội dung Văn bản chấp thuận cho nhà xuất khẩu đủ điều kiện đã cấp.",
+        "b) Tự chứng nhận sai xuất xứ hàng hóa sau khi đã được cấp Văn bản chấp thuận cho nhà xuất khẩu đủ điều kiện.",
+        "# 15",
+        "c) Cung cấp các tài liệu, chứng từ không đúng sự thật với cơ quan, tổ chức có thẩm quyền khi được yêu cầu xác minh chứng từ tự chứng nhận xuất xứ hàng hóa.",
+        "d) Không duy trì tiêu chí lựa chọn nhà xuất khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa xuất khẩu theo quy định của Bộ trưởng Bộ Công Thương.",
+        "đ) Không thực hiện trách nhiệm của nhà xuất khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa xuất khẩu theo quy định của Bộ trưởng Bộ Công Thương.",
+        "3. Thương nhân bị thu hồi Văn bản chấp thuận cho nhà xuất khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa theo quy định tại khoản 2 Điều này áp dụng chế độ luồng đỏ và niêm yết công khai tên, địa chỉ, mã số thuế và sai phạm của thương nhân đó trên Hệ thống quản lý và cấp chứng nhận xuất xứ điện tử trực tuyến tập trung tại địa chỉ https://ecosys.gov.vn trong vòng 06 tháng khi thương nhân chuyển sang đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa.",
+        "4. Trong trường hợp cần thiết, Bộ trưởng Bộ Công Thương, Bộ trưởng Bộ Tài chính, Chủ tịch Ủy ban nhân dân cấp tỉnh và Thủ trưởng bộ, ngành liên quan báo cáo Thủ tướng Chính phủ biện pháp cụ thể nhằm ngăn chặn tình trạng chuyền tải bất hợp pháp, chống gian lận xuất xứ, bảo vệ uy tín của hàng hóa xuất khẩu Việt Nam tránh nguy cơ bị nước nhập khẩu điều tra và áp dụng biện pháp phòng vệ thương mại."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "19",
+      "tieu_de": "Lưu trữ hồ sơ",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa và Văn bản chấp thuận tự chứng nhận xuất xứ hàng hóa lưu trữ hồ sơ đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa, Văn bản chấp thuận tự chứng nhận xuất xứ hàng hóa và các chứng từ liên quan dưới dạng văn bản giấy hoặc dạng văn bản điện tử trong thời hạn tối thiểu 05 năm kể từ ngày cấp.",
+        "2. Cơ quan hải quan lưu trữ hồ sơ liên quan đến xác định xuất xứ hàng hóa nhập khẩu dưới dạng văn bản giấy hoặc dạng văn bản điện tử trong thời hạn tối thiểu 05 năm kể từ ngày đăng ký tờ khai hải quan.",
+        "3. Thương nhân đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa và Văn bản chấp thuận tự chứng nhận xuất xứ hàng hóa lưu trữ hồ sơ đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa, Văn bản chấp thuận tự chứng nhận xuất xứ hàng hóa và chứng từ liên quan dưới dạng văn bản giấy hoặc dạng văn bản điện tử l6 trong thời hạn tối thiểu 05 năm kể từ ngày cấp Giấy chứng nhận xuất xứ hàng hóa và Văn bản chấp thuận tự chứng nhận xuất xứ hàng hóa.",
+        "4. Nhà sản xuất, nhà xuất khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa, nhà nhập khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa, nhà xuất khẩu đăng ký tự chứng nhận xuất xứ hàng hóa lưu trữ hồ sơ, báo cáo và tài liệu để chứng minh hàng hóa tự khai báo xuất xứ đáp ứng tiêu chí xuất xứ theo quy định và chứng từ liên quan dưới dạng văn bản giấy hoặc dạng văn bản điện tử trong thời hạn tối thiểu 05 năm, kể từ ngày phát hành chứng từ tự chứng nhận xuất xứ hàng hóa.",
+        "5. Hồ sơ, chứng từ, thông tin và tài liệu liên quan phục vụ công tác kiểm tra, xác minh xuất xứ hàng hóa được bảo mật. Trường hợp cung cấp cho cơ quan có thẩm quyền trong nước và nước ngoài hồ sơ, chứng từ, thông tin và tài liệu, thương nhân, cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa và Văn bản chấp thuận tự chứng nhận xuất xứ hàng hóa thông tin cho Bộ Công Thương và Ủy ban nhân dân cấp tỉnh.",
+        "6. Trong trường hợp điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên có quy định khác về lưu trữ hồ sơ, cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa và Văn bản chấp thuận tự chứng nhận xuất xứ hàng hóa, cơ quan hải quan, thương nhân đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa, Văn bản chấp thuận tự chứng nhận xuất xứ hàng hóa và nhà sản xuất, nhà xuất khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa, nhà nhập khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa thực hiện theo quy định của Bộ trưởng Bộ Công Thương hướng dẫn điều ước quốc tế đó."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "20",
+      "tieu_de": "Phí chứng nhận xuất xứ hàng hóa",
+      "vi_tri": "Chương II",
+      "noi_dung": [
+        "1. Việc thu, nộp, sử dụng và quản lý phí chứng nhận xuất xứ hàng hóa thực hiện theo quy định pháp luật về phí và lệ phí, sử dụng ngân sách và các quy định liên quan.",
+        "2. Bộ trưởng Bộ Tài chính quy định cụ thể về mức phí chứng nhận xuất xứ hàng hóa.",
+        "MP ."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "IV",
+      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN NHÀ NƯỚC VÀ CÁC TỔ CHỨC, CÁ NHÂN CÓ LIÊN QUAN"
+    },
+    {
+      "kind": "dieu",
+      "so": "21",
+      "tieu_de": "Trách nhiệm của Bộ Công Thương",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1. Xây dựng, trình cấp có thẩm quyền ban hành hoặc ban hành theo thẩm quyền văn bản quy phạm pháp luật về xuất xứ hàng hóa; hướng dẫn thực thi pháp luật về xuất xứ hàng hóa.",
+        "2. Ban hành quy chế, quy định hoặc thông báo hướng dẫn quy trình truyền dữ liệu Giấy chứng nhận xuất xứ hàng hóa điện tử theo điều ước quốc tế, thỏa thuận quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên và theo quy định của nước nhập khẩu.",
+        "3. Hướng dẫn phân luồng thương nhân đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa và Văn bản chấp thuận cho nhà xuất khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa.",
+        "4. Tổ chức, phối hợp trong công tác đào tạo, tập huấn cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa và Văn bản chấp thuận cho nhà xuất khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa và thương nhân.",
+        "5. Quản lý hoạt động nghiên cứu, đào tạo, phổ biến, tuyên truyền, thực hiện các hoạt động hợp tác có yếu tố nước ngoài trong lĩnh vực xuất xứ hàng hóa.",
+        "6ó. Chủ trì đàm phán về Quy tắc xuất xứ hàng hóa theo điều ước quốc tế, thỏa thuận quốc tế.",
+        "7, Chủ trì, phối hợp với bộ, ngành, Ủy ban nhân dân cấp tỉnh và cơ quan liên quan trong công tác quản lý nhà nước về xuất xứ hàng hóa.",
+        "8. Chia sẻ với Bộ Tài chính thông tin liên quan đến dữ liệu Giấy chứng nhận xuất xứ hàng hóa."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "22",
+      "tieu_de": "Trách nhiệm của Bộ Tài chính",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1. Tổ chức thực hiện việc cấp, sửa đổi, thu hồi Văn bản chấp thuận cho nhà nhập khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa theo điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.",
+        ": 18",
+        "2. Chỉ đạo cơ quan hải quan kiểm tra xuất xứ hàng hóa xuất khẩu, nhập khẩu và thực hiện việc kiểm tra, xác minh xuất xứ đối với hàng hóa xuất khẩu, nhập khẩu khi thực hiện thủ tục hải quan theo quy định pháp luật về hải quan.",
+        "3. Tổ chức mạng lưới thông tin, chế độ báo cáo, xây dựng và quản lý hệ thống cơ sở dữ liệu phục vụ và tạo điều kiện thuận lợi cho các đơn vị thực hiện công tác kiểm tra, xác minh xuất xứ hàng hóa xuất khẩu và hàng hóa nhập khẩu.",
+        "4. Chia sẻ với Bộ Công Thương về tình hình thực hiện việc cấp, sửa đổi, thu hồi Văn bản chấp thuận cho nhà nhập khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa theo điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên; cơ sở dữ liệu, chứng từ liên quan đến thủ tục xuất khẩu, nhập khẩu do Bộ Tài chính quản lý.",
+        "5. Trao đổi thông tin về gian lận xuất xứ, chuyền tải bất hợp pháp, tỷ lệ sử dụng chứng từ chứng nhận xuất xứ hàng hóa nhập khẩu theo điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.",
+        "6. Chủ trì, phối hợp với Bộ Công Thương hướng dẫn thương nhân thực hiện đối với hàng hóa đưa vào kho ngoại quan, kho CFS hoặc khu vực hải quan riêng của Việt Nam, sau đó đưa từ kho ngoại quan, kho CFS hoặc khu vực hải quan riêng của Việt Nam vào nội địa chịu sự giám sát của Bộ Tài chính."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "23",
+      "tieu_de": "Trách nhiệm của Ủy ban nhân dân cấp tỉnh",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1. Tổ chức thực hiện cấp, sửa đổi, thu hồi Giấy chứng nhận xuất xứ hàng hóa, Văn bản chấp thuận cho nhà xuất khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa xuất khẩu; tiếp nhận đăng ký mã số chứng nhận xuất xứ hàng hóa theo chế độ ưu đãi thuế quan phổ cập và các ưu đãi đơn phương khác của nước nhập khẩu dành cho Việt Nam.",
+        "2. Tổ chức đào tạo, tập huấn nghiệp vụ đáp ứng trình độ chuyên môn về xuất xứ hàng hóa.",
+        "3. Xây dựng và công bố quy chế, quy trình cấp Giấy chứng nhận xuất xứ hàng hóa và Văn bản chấp thuận tự chứng nhận xuất xứ hàng hóa xuất khẩu tại địa phương, đảm bảo công khai, minh bạch và thuận lợi cho thương nhân.",
+        "4. Tăng cường công tác phòng chống gian lận xuất xứ hàng hóa; chủ trì việc kiểm tra, xác minh xuất xứ hàng hóa xuất khẩu khi chứng nhận xuất xứ theo thâm quyên; phối hợp cung cấp hồ sơ, tài liệu và phối hợp với Bộ Công",
+        "VỀ 19",
+        "Thương, bộ, ngành, cơ quan liên quan trong việc kiểm tra, xác minh xuất xứ hàng hóa.",
+        "5. Có biện pháp xử lý trong trường hợp cơ quan, tổ chức chứng nhận xuất - xứ hàng hóa xuất khẩu không duy trì tiêu chí thực hiện chứng nhận xuất xứ hàng hóa.",
+        "6. Báo cáo định kỳ hoặc đột xuất về công tác quản lý xuất xứ hàng hóa tại địa phương."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "24",
+      "tieu_de": "Trách nhiệm của bộ, ngành, cơ quan liên quan",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Bộ, ngành, cơ quan liên quan trong phạm vi chức năng, nhiệm vụ, quyền hạn có trách nhiệm phối hợp với Bộ Công Thương và Bộ Tài chính thực hiện quản lý nhà nước về xuất xứ hàng hóa theo quy định tại Nghị định này và quy định pháp luật có liên quan."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "25",
+      "tieu_de": "Trách nhiệm của cơ quan, tô chức cấp Giấy chứng nhận xuất xứ hàng hóa và Văn bản chấp thuận cho nhà xuất khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "1. Hướng dẫn, trả lời, giải đáp thắc mắc của thương nhân đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa và Văn bản chấp thuận cho nhà xuất khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa.",
+        "2. Tiếp nhận, kiểm tra hồ sơ thương nhân và hồ sơ đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa và Văn bản chấp thuận cho nhà xuất khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa.",
+        "3. Tuân thủ quy trình cấp Giấy chứng nhận xuất xứ hàng hóa và Văn bản chấp thuận cho nhà xuất khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa.",
+        "4. Lưu trữ hồ sơ cấp Giấy chứng nhận xuất xứ hàng hóa và Văn bản chấp thuận cho nhà xuất khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa theo quy định tại Điều 19 Nghị định này.",
+        "5. Đăng ký, cập nhật mẫu chữ ký của người có thẩm quyền ký Giấy chứng nhận xuất xứ hàng hóa và mẫu con dấu của cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa theo hướng dẫn của Bộ Công Thương để thông báo với cơ quan có thẩm quyền hoặc cơ quan hải quan của nước nhập khẩu và cơ quan, tô chức liên quan.",
+        ": ỹ :",
+        "6. Gửi báo cáo tình hình cấp Giấy chứng nhận xuất xứ hàng hóa, Văn bản chấp thuận cho nhà xuất khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa và số liệu cấp Giấy chứng nhận xuất xứ hàng hóa và Văn bản chấp thuận cho nhà xuất khẩu đủ điều kiện tự chứng nhận xuất xứ hàng hóa ở dạng văn bản hoặc dạng điện tử theo yêu cầu của Bộ Công Thương.",
+        "7. Chủ động kiểm tra, xác minh xuất xứ hàng hóa xuất khẩu, báo cáo kết quả kiểm tra, xác minh và đề xuất biện pháp chống gian lận xuất xứ phù hợp (nếu có) về Bộ Công Thương và Ủy ban nhân dân cấp tỉnh."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "V",
+      "tieu_de": "ĐIỀU KHOẢN THI HÀNH"
+    },
+    {
+      "kind": "dieu",
+      "so": "26",
+      "tieu_de": "Hiệu lực thi hành",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "I. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2027, trừ trường hợp quy định tại khoản 3, khoản 4 Điều này có hiệu lực thi hành kể từ ngày 22 tháng 12 năm 2026.",
+        "2. Nghị định này thay thế Nghị định số 31/2018/NĐ-CP ngày 08 tháng 3 năm 2018 của Chính phủ quy định chi tiết Luật Quản lý ngoại thương về xuất xứ hàng hóa.",
+        "3. Bãi bỏ khoản 5, khoản 6 và khoản 7 điểm Đ Mục 1 Phụ lục III ban hành kèm theo Nghị quyết số 19/2026/NQ-CP ngày 29 tháng 4 năm 2026 của Chính phủ về cắt giảm, phân cấp, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh thuộc phạm vi quản lý của Bộ Công Thương.",
+        "4. Từ ngày 29 tháng 4 năm 2026 đến ngày 22 tháng 12 năm 2026, đối với Giấy chứng nhận xuất xứ hàng hóa cấp sau, Giấy chứng nhận xuất xứ hàng hóa cấp cho hàng hóa xuất khẩu gửi kho ngoại quan đến các nước thành viên theo điều ước quốc tế mà Việt Nam ký kết hoặc gia nhập, Giấy chứng nhận xuất xứ hàng hóa cấp cho hàng hóa xuất khẩu, nhập khẩu từ doanh nghiệp chế xuất, khu chế xuất, kho ngoại quan, khu phi thuế quan và các khu vực hải quan riêng có quan hệ xuất nhập khẩu với nội địa:",
+        "a) Cơ quan hải quan chấp nhận Giấy chứng nhận xuất xứ hàng hóa đã được cấp và nộp cho cơ quan hải quan.",
+        "b) Trường hợp lô hàng chưa được cấp Giấy chứng nhận xuất xứ hàng hóa, trong thời hạn tối đa 30 ngày kế từ ngày 22 tháng 12 năm 2026, thương nhân nộp Giấy chứng nhận xuất xứ hàng hóa cho cơ quan hải quan đối với hàng hóa thuộc diện Việt Nam thông báo đang ở trong thời điểm áp dụng thuế chống bán phá giá, thuê chống trợ giá, các biện pháp tự vệ, biện pháp hạn ngạch thuế quan, biện pháp hạn chế số lượng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "27",
+      "tieu_de": "Trách nhiệm thi hành",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân cấp tỉnh trong phạm vi chức năng, nhiệm vụ của mình chịu trách nhiệm hướng dẫn và thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Nơi nhận: TM, CHÍNH PHỦ",
+        "- Ban Bí thư Trung ương Đảng; \" '!DUYỀN ỚN",
+        "- Thủ tướng, các Phó Thủ tướng Chính phủ; — NÓNG",
+        "- Các bộ, cơ quan ngang bộ; : Đy/ +",
+        "- HĐND, UBND các tỉnh, thành phố; CÍẾ:/ w \\ °",
+        "- Văn phòng Trung ương và các Ban của Đảng: t2 `.# ` .x/k",
+        "- Văn phòng Tổng Bí thư; t \\hv (2 ý /",
+        "- Văn phòng Chủ tịch nước; : Và -.Z42,",
+        "- Hội đông Dân tộc và các Uy ban của Quốc hội; . Mi.",
+        "- Văn phòng Quốc hội;",
+        "- Tòa án nhân dân tối cao; Phạm Gia Túc",
+        "- Viện kiểm sát nhân dân tối Cao;",
+        "- Kiểm toán nhà nước; :",
+        "- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam; :",
+        "- Cơ quan trung ương của các tổ chức chính trị - xã hội;",
+        "- VPCP: BTCN, các PCN, Trợ lý TTg, các Vụ, Cục, Công báo;",
+        "- Luu: VT, KTTH G):xz+"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Độ tin cậy máy báo: 96%. Đối chiếu bản PDF gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "19/2026/NQ-CP",
+      "id": "congbao-469466"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "05/2017/QH14",
+      "id": "congbao-24234"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "31/2018/NĐ-CP",
+      "id": "congbao-26098"
+    }
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
+}

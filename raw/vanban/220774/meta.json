@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220774",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220774&classid=1",
+  "fetched_at": "2026-12-23T23:42:32.810339238Z",
+  "page_sha256": "ca16c75b9a589a3b40e8f5c84dc91e7486e469984f33ab8f0210b7fb353c428f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/12/2026",
+    "Ngày hiệu lực": "02/02/2027",
+    "Người ký": "Phạm Quang Hưng",
+    "Số, ký hiệu": "108/2026/TT-BGDĐT",
+    "Trích yếu": "Quy định về quản lý nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo do Bộ Giáo dục và Đào tạo tài trợ, đặt hàng"
+  },
+  "files": [
+    {
+      "name": "108-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/108-bgddt.signed.pdf",
+      "path": "raw/vanban/220774/108-bgddt.signed.pdf",
+      "sha256": "3d775ca39788fcc61c4b385ad23c2c96a36a56b0c66fc8fbef1ebf96b9161f9b",
+      "bytes": 11090255,
+      "content_type": "application/pdf"
+    }
+  ]
+}

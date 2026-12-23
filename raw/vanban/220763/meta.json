@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220763",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220763&classid=1",
+  "fetched_at": "2026-12-23T23:42:40.077776673Z",
+  "page_sha256": "838c64609b7285361f1728bc067be7f15e19287797a11a40494288de2a068406",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Nguyễn Quốc Trị",
+    "Số, ký hiệu": "83/2026/TT-BNNMT",
+    "Trích yếu": "Quy định về hoạt động chăn nuôi và sản phẩm xử lý chất thải chăn nuôi"
+  },
+  "files": [
+    {
+      "name": "83-bnnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/83-bnnmt.signed.pdf",
+      "path": "raw/vanban/220763/83-bnnmt.signed.pdf",
+      "sha256": "4149ee0106cffcc63656bf44b2b725e43a1d021bccaa5510516bcf61589ea8af",
+      "bytes": 1759158,
+      "content_type": "application/pdf"
+    }
+  ]
+}
