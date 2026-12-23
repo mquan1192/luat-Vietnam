@@ -58,7 +58,7 @@ macro_rules! ic {
     };
 }
 /// Cán cân: đòn cân và hai đĩa là nhóm riêng để nghiêng rồi tự cân bằng lại.
-const ICON_CAN: &str = ic!(
+pub(crate) const ICON_CAN: &str = ic!(
     "can",
     r#"<path d="M12 5v15M8 20h8"/><circle cx="12" cy="4" r="1"/><g class="beam"><path d="M5 7h14"/><g class="pan l"><path d="M5 7 2.5 13h5zM2.5 13a2.5 2.5 0 0 0 5 0"/></g><g class="pan r"><path d="M19 7l-2.5 6h5zM16.5 13a2.5 2.5 0 0 0 5 0"/></g></g>"#
 );
@@ -87,11 +87,11 @@ pub(crate) const ICON_DIA_CAU: &str = ic!(
     "",
     r#"<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>"#
 );
-const ICON_LICH: &str = ic!(
+pub(crate) const ICON_LICH: &str = ic!(
     "",
     r#"<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>"#
 );
-const ICON_KHIEN: &str = ic!(
+pub(crate) const ICON_KHIEN: &str = ic!(
     "khien",
     r#"<path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/><path class="tick" pathLength="1" d="m9 12 2.2 2.2L15.5 10"/>"#
 );
@@ -104,7 +104,7 @@ const ICON_IN: &str = ic!(
     r#"<path d="M7 9V3h10v6M7 18H4v-7h16v7h-3"/><path d="M7 14h10v7H7z"/>"#
 );
 const ICON_GH: &str = r#"<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>"#;
-const REPO: &str = "https://github.com/mquan1192/luat-Vietnam";
+pub(crate) const REPO: &str = "https://github.com/mquan1192/luat-Vietnam";
 /// Tên thương hiệu hiển thị (tên cũ: Tra cứu luật / Luật Việt Nam). Repo, đường dẫn, biến môi trường giữ tên cũ.
 pub const SITE: &str = "QLaw";
 /// Phần sau tên trang trong thẻ title.
@@ -225,7 +225,8 @@ pub fn layout(app: &App, p: Page) -> String {
         }
     };
     // Trang chủ đã có ô tìm lớn nên thanh đầu trang không lặp lại ô tìm.
-    let search = if p.hero.is_some() {
+    // Trang "Về QLaw" cũng có hero nhưng không có ô tìm lớn ở đầu, nên vẫn giữ ô tìm trên thanh.
+    let search = if p.hero.is_some() && p.cur != "ve-qlaw" {
         r#"<span class="gap"></span>"#.to_string()
     } else if p.cur == "luat-nhat" {
         // Trong phần luật Nhật, ô tìm đầu trang tìm luật Nhật để không lẫn với luật Việt Nam.
@@ -273,7 +274,7 @@ pub fn layout(app: &App, p: Page) -> String {
 <button class="modebtn" id="modeBtn" type="button" hidden>{ICON_MODE}<span id="modeTxt">Tự động</span></button>
 </div></header>
 <main>{hero}<div class="wrap page">{body}</div></main>
-<footer><div class="wrap"><span class="fmark">{ICON_CAN}</span><div><p>Dữ liệu tổng hợp đến ngày {asof}. Nguồn và bản gốc của từng văn bản ghi ở Phiếu nguồn trên trang văn bản đó.</p><p>Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Nội dung trích tự động; khi cần căn cứ pháp lý, hãy đối chiếu bản gốc. <a href="{b}/huong-dan">Hướng dẫn sử dụng</a><a class="gh" href="{REPO}" rel="noopener" title="Mã nguồn trên GitHub">{ICON_GH}<span>Mã nguồn</span></a><span class="ver">Phiên bản {ban}</span></p></div></div></footer>
+<footer><div class="wrap"><span class="fmark">{ICON_CAN}</span><div><p>Dữ liệu tổng hợp đến ngày {asof}. Nguồn và bản gốc của từng văn bản ghi ở Phiếu nguồn trên trang văn bản đó.</p><p>Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Nội dung trích tự động; khi cần căn cứ pháp lý, hãy đối chiếu bản gốc. <a href="{b}{ve}">Về QLaw</a> <a href="{b}/huong-dan">Hướng dẫn sử dụng</a><a class="gh" href="{REPO}" rel="noopener" title="Mã nguồn trên GitHub">{ICON_GH}<span>Mã nguồn</span></a><span class="ver">Phiên bản {ban}</span></p></div></div></footer>
 <button class="totop lg" type="button" aria-label="Lên đầu trang" hidden><span class="lg__lens" aria-hidden="true"></span>{ICON_LEN}</button>
 <dialog id="helpDlg" aria-labelledby="helpT"><header><h2 id="helpT">Hướng dẫn nhanh</h2><button class="tbtn" type="button" id="helpClose">Đóng</button></header>
 <ol class="steps"><li><div><strong>Tìm</strong><span>Gõ từ khóa, số hiệu (ví dụ 31/2024/QH15) hoặc tên văn bản, có dấu hay không dấu. Gõ đúng số hiệu sẽ mở thẳng văn bản; khi đang gõ, ô tìm gợi ý số hiệu và tên luật.</span></div></li>
@@ -288,6 +289,7 @@ pub fn layout(app: &App, p: Page) -> String {
 <footer><div class="row"><button class="pill" type="button" id="soMd" aria-pressed="true">Markdown</button><button class="pill" type="button" id="soPr" aria-pressed="false">Prompt cho AI</button><button class="pill clr" type="button" id="soClear">Xóa hết</button></div><pre id="soOut" tabindex="0" aria-label="Bản xem trước"></pre><button class="pbtn" type="button" id="soCopy">Chép vào bộ nhớ tạm</button></footer></aside>
 </body></html>"#,
         mau = "#7C0B13",
+        ve = super::ve::DUONG,
         cho_dau = super::da_ngu::CHO_DAU,
         cho_nut = super::da_ngu::CHO_NUT,
         title = esc(p.title),
@@ -2452,7 +2454,7 @@ fn ai_chon_khung(
         );
     }
     format!(
-        r#"<section class="aichon" data-ai="{url}" aria-label="AI chọn" aria-busy="true"><p class="aichon-k"><b>AI chọn</b><span class="aichon-cho" role="status">{}</span></p><div class="aichon-sk" aria-hidden="true"><i></i><i></i><i></i></div></section><noscript><style>.aichon{{display:none}}</style></noscript>"#,
+        r#"<section class="aichon" data-ai="{url}" aria-label="AI chọn" aria-busy="true"><p class="aichon-k"><b>AI chọn</b><span class="aichon-cho" role="status">{}</span></p><ol class="aichon-buoc" aria-hidden="true"><li class="xong"><span>Đã lấy các điều gần câu hỏi</span></li><li class="dang"><span>Đọc kỹ từng điều</span></li><li><span>Chọn điều hợp nhất</span></li></ol><div class="aichon-sk" aria-hidden="true"><i></i><i></i><i></i></div></section><noscript><style>.aichon{{display:none}}</style></noscript>"#,
         ai_chon_dang_cho(0, ky)
     )
 }

@@ -26,6 +26,7 @@ pub mod tra_bang;
 pub mod tra_loi;
 pub mod trang_thai;
 pub mod tu_dien;
+pub mod ve;
 pub mod viec_nen;
 pub mod y_dinh;
 
@@ -1261,7 +1262,8 @@ async fn tim_ai(State(app): St, Query(q): Query<ListQ>) -> Response {
         hang_cho::TrangThai::DangChay => 0,
         hang_cho::TrangThai::Cho(n) => n,
     };
-    // Còn đứng sau người khác thì 2 giây nữa hỏi lại là đủ.
+    // Còn đứng sau người khác thì 2 giây nữa hỏi lại là đủ. app.js dựa vào Retry-After lớn hơn 0
+    // để biết câu hỏi còn xếp hàng và cho khung chờ đứng yên.
     let hoi_lai = if cho == 0 { "0" } else { "2" };
     (
         StatusCode::ACCEPTED,
@@ -1469,7 +1471,11 @@ async fn trang_doi(
     }
 }
 
-pub(crate) const STYLE_CSS: &str = concat!(include_str!("style.css"), include_str!("nhat.css"));
+pub(crate) const STYLE_CSS: &str = concat!(
+    include_str!("style.css"),
+    include_str!("nhat.css"),
+    include_str!("ve.css")
+);
 pub(crate) const APP_JS: &str = include_str!("app.js");
 /// Logo động (SVG tự chạy khi nhúng bằng thẻ ảnh); trang nhà cũng lấy file này cho thẻ dẫn.
 /// Phát ở /static/logo.svg, không kèm mã phiên bản nên chỉ cache 1 ngày (không dùng CACHE_LONG).
@@ -1700,6 +1706,7 @@ async fn sitemap(State(app): St) -> Response {
             "/thay-doi",
             "/quoc-te",
             "/huong-dan",
+            ve::DUONG,
         ] {
             s.push_str(&format!("<url><loc>{u}{}{p}</loc></url>\n", nn.tien_to()));
         }
@@ -1878,6 +1885,10 @@ async fn healthz() -> &'static str {
 
 async fn huong_dan(State(app): St) -> Response {
     Html(html::huong_dan(&app)).into_response()
+}
+
+async fn ve_qlaw(State(app): St) -> Response {
+    Html(ve::trang(&app)).into_response()
 }
 
 #[derive(Deserialize, Default)]
@@ -2085,6 +2096,7 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/dieu-hanh", get(dieu_hanh))
         .route("/quoc-te", get(quoc_te_trang))
         .route("/huong-dan", get(huong_dan))
+        .route(ve::DUONG, get(ve_qlaw))
         .route("/tra-loi", get(tra_loi_trang))
         .route(giao_thong::DUONG, get(muc_phat_trang))
         .route(bien_bao::DUONG, get(bien_bao_trang))
