@@ -1731,6 +1731,7 @@ fn chi_dao_dieu_hanh() {
 fn tim_theo_nghia() {
     use luat::nghia::{luong_tu, Kho, Muc, CHIEU, THU_MUC};
     use luat::web::search::{dieu_dau, CachTim, Filt, NguonNhung, Xem};
+    use std::sync::atomic::Ordering;
     let root = fixture("nghia");
     let _ = fs::remove_file(root.join("data/van-ban/congbao-1.json"));
     let nguon = serde_json::json!({"ten": "Công báo", "url": "https://congbao.chinhphu.vn/van-ban/x.htm",
@@ -1835,6 +1836,7 @@ fn tim_theo_nghia() {
 
     // Hàm nhúng giả: câu nói về đuổi việc gần Điều 41 Bộ luật Lao động; câu có chữ "hỏng" thì lỗi.
     let kho = Kho::doc(&kho_dir).unwrap();
+    let da_loi = std::sync::atomic::AtomicBool::new(false);
     let n = app.search.bat_nghia(
         kho,
         Box::new(move |q: &str| {
@@ -1845,6 +1847,13 @@ fn tim_theo_nghia() {
             if q.contains("đuổi việc") {
                 v[0] = 0.995;
                 v[1] = 0.1;
+            } else if q.contains("đi trễ") {
+                // Hai câu hỏi về đi trễ giống nhau, không gần điều luật nào. Câu gắn sẵn lỗi ở lần
+                // nhúng đầu: phải được thử lại.
+                if q.contains("trừ lương") && !da_loi.swap(true, Ordering::SeqCst) {
+                    anyhow::bail!("dịch vụ chưa sẵn sàng");
+                }
+                v[7] = 1.0;
             } else {
                 v[3] = 1.0;
             }
@@ -1988,6 +1997,71 @@ fn tim_theo_nghia() {
         assert!(r.total <= 1);
     }
     assert_eq!(tim(&app, "\"đuổi việc\"", khong, Xem::VanBan).gan_nghia, 0);
+    // Câu hỏi gắn sẵn vào điều luật: chưa tính xong vectơ thì chưa có tác dụng.
+    let gan = |id: &str, so: &str, hoi: &str| luat::cau_hoi::DieuHoi {
+        id: id.into(),
+        so: so.into(),
+        so_ky_hieu: String::new(),
+        ten: String::new(),
+        hoi: vec![hoi.into()],
+    };
+    let tre = "đi trễ có sao không";
+    let viec = app.search.viec_cau_hoi(
+        vec![
+            gan("ld", "1", "đi trễ bị trừ lương à"),
+            // Điều không có trong kho vectơ và văn bản không còn trong danh mục: bỏ qua.
+            gan("kd", "5", "đi trễ một"),
+            gan("khong-con", "9", "đi trễ hai"),
+        ],
+        std::time::Duration::ZERO,
+    );
+    assert_eq!(tim(&app, tre, khong, Xem::VanBan).total, 0);
+    assert!(app.search.dieu_hoi(tre, &khong).is_empty());
+    assert_eq!(viec.unwrap()().unwrap(), 1);
+    let r = tim(&app, tre, khong, Xem::VanBan);
+    assert_eq!((r.total, r.gan_nghia), (1, 1));
+    let d = &r.nhom[0].dau;
+    assert_eq!((d.id.as_str(), d.hits[0].anchor.as_str()), ("ld", "dieu-1"));
+    assert_eq!(
+        app.search.dieu_hoi(tre, &khong),
+        [(
+            "ld".to_string(),
+            "dieu-1".to_string(),
+            "đi trễ bị trừ lương à".to_string()
+        )]
+    );
+    // Bộ lọc và kiểu tìm đúng từ vẫn áp cho điều gắn sẵn; câu khác nghĩa thì không khớp.
+    let nd = Filt {
+        loai: "Nghị định",
+        ..khong
+    };
+    assert_eq!(tim(&app, tre, nd, Xem::VanBan).total, 0);
+    assert!(app.search.dieu_hoi(tre, &nd).is_empty());
+    assert_eq!(tim(&app, tre, fd, Xem::VanBan).total, 0);
+    assert!(app.search.dieu_hoi(q, &khong).is_empty());
+    // Khối "AI chọn": mô hình lớn được đọc điều gắn sẵn dù nó không có trên trang.
+    let trong = luat::web::search::Results {
+        nhom: Vec::new(),
+        ..tim(&app, tre, khong, Xem::VanBan)
+    };
+    let ai = luat::web::ai_chon::AiChon::voi(
+        None,
+        Some(Box::new(|_, d| {
+            let diem = |x: &String| {
+                if x.contains("Điều 1. Phạm vi") {
+                    4.0
+                } else {
+                    -4.0
+                }
+            };
+            Ok(d.iter().map(diem).collect())
+        })),
+    )
+    .unwrap();
+    let kq = ai
+        .chon(&app.data_root, &app.search, tre, &khong, &trong)
+        .unwrap();
+    assert_eq!(kq.chon[0].hit.id, "ld");
     // Mô hình lỗi: vẫn trả kết quả theo từ.
     let r = tim(&app, "đuổi việc hỏng", khong, Xem::VanBan);
     assert_eq!((r.total, r.gan_nghia), (0, 0));

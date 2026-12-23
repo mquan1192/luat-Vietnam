@@ -52,6 +52,31 @@ Thêm ngày 23/12/2026, theo yêu cầu của chủ dự án:
 - Trang "Về QLaw" (`/ve-qlaw`), có bản tiếng Anh và tiếng Nhật: máy tìm chạy thế nào, kho dựng ra sao, số đo, so với các trang tìm luật khác. Số đo trên trang là số của bản v0.1.10 ở bảng "Số đo máy tìm" bên dưới; khi đo lại cho bản mới thì sửa cả bảng và các hằng số ở đầu `src/web/ve.rs`.
 - Khung chờ của khối "AI chọn" đổi sang kiểu vệt sáng quét, chậm bằng nửa kiểu cũ (3,2 giây một vòng so với 1,6 giây) và có dòng ba bước. Đo 5 giây trên Chromium: kiểu cũ làm trình duyệt vẽ lại 603 lần, kiểu mới 4 lần.
 
+### Câu hỏi đời thường gắn vào điều luật
+
+632 câu người dân hay hỏi được gắn vào 344 điều luật (`data/cau-hoi.txt`). Câu đang hỏi gần giống một câu đã gắn thì điều đó được đưa lên đầu và được mô hình "AI chọn" đọc. Cách hoạt động ở [WEB.md](WEB.md), mục "Tìm kiếm".
+
+Đo ngày 23/12/2026, hai bản chạy trên cùng một máy và cùng kho. "Trước" là bản đã gồm PR 59.
+
+| Phép đo | Trước | Sau |
+|---|---:|---:|
+| **Bộ mới, 95 câu thật từ mục hỏi đáp của báo** | | |
+| Văn bản đúng trong 3 kết quả đầu | 70/95 | 74/95 |
+| Điều đúng trong 3 điều đầu | 36/95 | 43/95 |
+| Khối "AI chọn" có điều đúng | 53/95 | 56/95 |
+| Khối "AI chọn" đặt điều đúng ở đầu | 39/95 | 45/95 |
+| **Bộ cũ, 115 câu** | | |
+| Văn bản đúng trong 3 kết quả đầu | 102/115 | 108/115 |
+| Điều đúng trong 3 điều đầu | 68/115 | 85/115 |
+| Khối "AI chọn" có điều đúng | 88/115 | 98/115 |
+| Câu không dấu: văn bản đúng trong 3 kết quả đầu | 93/111 | 99/111 |
+| Câu không dấu: điều đúng trong 3 điều đầu | 63/111 | 73/111 |
+
+- Số của bộ mới gần với thực tế hơn. Bộ cũ đã dùng để chọn ngưỡng khớp câu, và có 2 câu trùng nguyên văn với câu gắn sẵn.
+- Trong 95 câu mới, 73 câu có điều đúng đã được gắn câu hỏi, 22 câu thì không. Khối "AI chọn" tăng từ 39 lên 42 câu ở nhóm đầu, giữ nguyên 14 câu ở nhóm sau.
+- Có câu kém đi: "làm giám đốc nhiều công ty cùng lúc có được không" nay ra điều về nhiều hợp đồng lao động đứng trước điều về giám đốc.
+- Thời gian một lượt tìm không đổi (trung vị 170 đến 187 ms). Khối "AI chọn" trung vị 2,7 giây ở cả hai bản, mô hình lớn chạy tại chỗ với 4 luồng.
+
 ## Số văn bản
 
 Kho gồm hai phần: phần nằm trong git (`data/catalog.json`) và gói thông tư, quyết định phát hành riêng (`luat-du-lieu-goi.tar.gz`). Trang web gộp cả hai.
