@@ -34,7 +34,7 @@
 |---|---|---|---|
 | 💬 **Người hỏi dùng chữ khác luật** | So nghĩa câu hỏi với từng điều bằng mô hình nhỏ chạy trên CPU, rồi trộn với hạng tìm theo từ | Văn bản đúng nằm trong 3 kết quả đầu ở 108/115 câu mẫu; chỉ tìm theo từ thì 83/115 | [`nghia.rs`](src/nghia.rs) |
 | ⌨️ **Gõ không dấu** | Khôi phục dấu theo thống kê cặp âm tiết của chính kho, không cần mô hình | Điều đúng trong 3 điều đầu ở 73/111 câu; không thêm dấu thì 7/111 | [`them_dau.rs`](src/web/them_dau.rs) |
-| 🤖 **Chọn điều hợp nhất** | Kết quả nhanh hiện trước; mô hình lớn đọc khoảng 30 điều rồi chọn 3, máy đông thì dùng mô hình nhỏ | Có điều đúng ở 98/115 câu, đứng đầu ở 90 câu | [`ai_chon.rs`](src/web/ai_chon.rs) |
+| 🤖 **Chọn điều hợp nhất** | Kết quả nhanh hiện trước; mô hình lớn đọc 30 đến 40 điều rồi chọn 3, máy đông thì dùng mô hình nhỏ | Có điều đúng ở 98/115 câu, đứng đầu ở 90 câu | [`ai_chon.rs`](src/web/ai_chon.rs) |
 | 🚦 **Nhiều người hỏi AI cùng lúc** | AI chạy ở hàng chờ riêng, câu trùng chỉ tính một lần | 40 người cùng lúc: mở văn bản trung vị 7 ms (trước là 1.793 ms); đổi lại, khối AI chờ trung vị 28 giây | [`hang_cho.rs`](src/web/hang_cho.rs) |
 | 📜 **File cũ, nhiều định dạng** | Ghép văn bản đăng rải nhiều số Công báo, đổi phông TCVN3 sang Unicode, nhận dạng chữ bản scan | Mỗi lần dựng kho đều kiểm; CI không cho qua khi văn bản thiếu phần hoặc không tách được điều | [`kiem.rs`](src/kiem.rs) |
 | 🛡️ **Trang gọn và kín** | HTML dựng ở máy chủ, chữ nhúng sẵn, CSP chỉ cho tài nguyên cùng nguồn | Tắt JavaScript vẫn tìm, lọc và đọc được | [`mod.rs`](src/web/mod.rs) |
@@ -61,6 +61,7 @@ Tính năng gộp vào `main` rồi gom lại thành bản phát hành, nên tra
 | Giai đoạn | Đang chạy |
 | Bản phát hành v0.1.11 | 27.580 văn bản, 384.524 điều, dữ liệu đến 22/12/2026 |
 | Mới ở v0.1.11 | Câu hỏi đời thường gắn sẵn vào 344 điều luật, 50 thẻ trả lời ngắn, sáu công cụ tính (làm thêm giờ, thất nghiệp, thai sản, nhà đất, hộ kinh doanh, án phí), gợi ý khi gõ, nhớ kết quả AI, trang Về QLaw, Bộ luật Hình sự 36/2026/QH16 |
+| Đã vào `main`, chờ bản sau | Thêm 1.414 câu hỏi đời thường (tổng 2.046 câu, 1.248 điều), "AI chọn" đọc thêm 10 điều có câu gần nghĩa, sửa tương phản và bố cục điện thoại, lọc danh mục theo cơ quan ban hành, sitemap ghi ngày văn bản đổi |
 | Chưa đủ | Điều ước quốc tế: 838 văn bản đọc được toàn văn, khoảng 1.080 văn bản mới có thông tin và liên kết nguồn |
 
 Từng tính năng nằm ở bản nào và cách đếm: [`docs/TRANG_THAI.md`](docs/TRANG_THAI.md).

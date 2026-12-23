@@ -106,6 +106,13 @@ Thêm ngày 23/12/2026, theo yêu cầu của chủ dự án:
 - Bộ 95 câu không còn kín hẳn: người soạn câu mới đã xem 39 câu trượt của bộ này khi phân loại. Không chép câu nào của bộ đo vào `data/cau-hoi.txt` (công cụ gộp có kiểm), nhưng con số 64/95 nên đọc là mức trên. Muốn số sạch cần soạn một bộ câu mới.
 - Câu do máy soạn chưa có người duyệt từng câu. Máy chủ ở nhà chưa đo. Bảng "Số đo" ở dưới, README và trang Về QLaw vẫn ghi số của bản 0.1.11; đổi khi đo lại lúc chốt bản sau.
 
+## Đã vào `main` sau v0.1.11, chưa phát hành
+
+- Câu hỏi gắn sẵn và "AI chọn" đọc thêm điều ([PR 70](https://github.com/mquan1192/luat-Vietnam/pull/70)): số đo ở mục "Đợt bổ sung sau bản 0.1.11" ngay trên.
+- Giao diện và câu chữ ([PR 71](https://github.com/mquan1192/luat-Vietnam/pull/71)): tương phản ở nền tối, menu trên điện thoại, thang văn bản ở trang chủ đếm đúng theo cơ quan ban hành, danh mục lọc được theo cơ quan.
+- Sitemap ghi `lastmod` cho từng văn bản: ngày nội dung đổi thật, từ `data/ngay-doi.tsv`. Ngày ban đầu lấy từ lịch sử git và các gói dữ liệu đã phát hành. Gói dữ liệu chưa có file này thì văn bản trong gói không có `lastmod`.
+- Trang "Về QLaw": nói thêm về câu hỏi gắn sẵn và thẻ trả lời soạn trước.
+
 ## Số văn bản
 
 Kho gồm hai phần: phần nằm trong git (`data/catalog.json`) và gói thông tư, quyết định phát hành riêng (`luat-du-lieu-goi.tar.gz`). Trang web gộp cả hai.
