@@ -96,7 +96,7 @@ Có hai cách chạy hằng ngày, chọn một:
 
 File của nguồn này là PDF, .doc hoặc .rtf; bản .doc / .rtf chuyển bằng `luat chuyen-doc`, bản PDF scan nhận dạng bằng OCR và trang KB ghi rõ "có thể sai chữ, số, đối chiếu bản PDF gốc". Khi một số hiệu có ở nhiều nguồn, kho giữ một bản theo thứ tự Công báo, vanban.chinhphu.vn, rồi các nguồn còn lại.
 
-Luật và nghị quyết của Quốc hội có thể trùng số (34/2026/QH16 là cả hai), nên kho giữ riêng từng bản. Chỗ nguồn gõ nhầm số hiệu hoặc gắn nhầm file thì ghi vào `data/dinh-chinh.tsv` kèm lý do (sửa được số hiệu, ngày ban hành, người ký, tình trạng và văn bản gốc của bản hợp nhất); `raw/` vẫn giữ đúng những gì nguồn ghi.
+Luật và nghị quyết của Quốc hội có thể trùng số (34/2026/QH16, 57/2026/QH16 là cả hai, có khi thông qua cùng ngày), nên kho giữ riêng từng bản. Chỗ nguồn gõ nhầm số hiệu hoặc gắn nhầm file thì ghi vào `data/dinh-chinh.tsv` kèm lý do (sửa được số hiệu, loại văn bản, ngày ban hành, người ký, tình trạng và văn bản gốc của bản hợp nhất); `raw/` vẫn giữ đúng những gì nguồn ghi.
 
 Văn bản được viện dẫn mà kho chưa có:
 

@@ -17,6 +17,8 @@ const FILE: &str = "data/dinh-chinh.tsv";
 enum Sua {
     /// Số hiệu đúng.
     So(String),
+    /// Loại văn bản đúng (nguồn xếp nhầm mục).
+    Loai(String),
     /// Không đưa văn bản vào kho (nội dung là của văn bản khác đã có).
     Bo,
     /// Bỏ các file có tên chứa chuỗi này.
@@ -54,6 +56,11 @@ impl Bang {
                     // "-": văn bản không có số ký hiệu.
                     Sua::So(if *gt == "-" { "" } else { gt }.into())
                 }
+                [_, "loai", gt @ ("Luật" | "Pháp lệnh" | "Nghị quyết" | "Nghị định"), ly_do]
+                    if !ly_do.is_empty() =>
+                {
+                    Sua::Loai((*gt).into())
+                }
                 [_, "bo", _, ly_do] if !ly_do.is_empty() => Sua::Bo,
                 [_, "bo-file", gt, ly_do] if !gt.is_empty() && !ly_do.is_empty() => {
                     Sua::BoFile((*gt).into())
@@ -74,7 +81,7 @@ impl Bang {
                     Sua::TinhTrang((*gt).into())
                 }
                 _ => bail!(
-                    "{FILE} dòng {}: cần 4 cột mã, việc (so, bo, bo-file, ngay-ban-hanh, nguoi-ky, tinh-trang, hop-nhat-tu), giá trị, lý do",
+                    "{FILE} dòng {}: cần 4 cột mã, việc (so, loai, bo, bo-file, ngay-ban-hanh, nguoi-ky, tinh-trang, hop-nhat-tu), giá trị, lý do",
                     i + 1
                 ),
             };
@@ -99,6 +106,9 @@ impl Bang {
                         Sua::So(so) => {
                             m.attrs.insert("Số, ký hiệu".into(), so.clone());
                         }
+                        Sua::Loai(t) => {
+                            m.attrs.insert("Loại văn bản".into(), t.clone());
+                        }
                         Sua::BoFile(t) => m.files.retain(|f| !f.name.contains(t.as_str())),
                         Sua::NgayBanHanh(n) => {
                             m.attrs
@@ -119,6 +129,14 @@ impl Bang {
     pub fn so(&self, id: &str) -> Option<&str> {
         self.0.get(id)?.iter().find_map(|s| match s {
             Sua::So(so) => Some(so.as_str()),
+            _ => None,
+        })
+    }
+
+    /// Loại văn bản đã đính chính, để sửa cả bản trích sẵn.
+    pub fn loai(&self, id: &str) -> Option<&str> {
+        self.0.get(id)?.iter().find_map(|s| match s {
+            Sua::Loai(t) => Some(t.as_str()),
             _ => None,
         })
     }
@@ -179,6 +197,10 @@ mod tests {
         assert!(Bang::tu_tsv("vanban-1\tngay-ban-hanh\t18/01/2024\tnguồn sai\n").is_ok());
         assert!(Bang::tu_tsv("vanban-1\tngay-ban-hanh\t2024-01-18\tnguồn sai\n").is_err());
         assert!(Bang::tu_tsv("vanban-1\ttinh-trang\thet\tnguồn sai\n").is_err());
+        let b = Bang::tu_tsv("congbao-3\tloai\tPháp lệnh\tnguồn xếp nhầm\n").unwrap();
+        assert_eq!(b.loai("congbao-3"), Some("Pháp lệnh"));
+        assert_eq!(b.loai("congbao-4"), None);
+        assert!(Bang::tu_tsv("congbao-3\tloai\tPhap lenh\tnguồn xếp nhầm\n").is_err());
     }
 
     #[test]

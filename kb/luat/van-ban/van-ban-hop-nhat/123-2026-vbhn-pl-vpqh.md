@@ -7,6 +7,7 @@ ngay_ban_hanh: 2026-08-05
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-123-2026-vbhn-pl-vpqh-470219.htm
 fetched_at: 2026-12-16T06:28:09.068268027+00:00
 linh_vuc: ["Lao động, việc làm, an sinh xã hội"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 123/2026/VBHN-PL-VPQH: Hợp nhất Pháp lệnh Ưu đãi người có công với cách mạng
@@ -21,7 +22,13 @@ linh_vuc: ["Lao động, việc làm, an sinh xã hội"]
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | Hợp nhất Pháp lệnh Ưu đãi người có công với cách mạng |
 | Lĩnh vực (tự phân loại) | Lao động, việc làm, an sinh xã hội |
-| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
+
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hợp nhất từ: 02/2020/UBTVQH14
 
 ## Nguồn
 
