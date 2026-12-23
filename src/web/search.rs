@@ -201,6 +201,17 @@ const NGHIA_KHOANG: f32 = 0.08;
 /// Câu tiếng Việt không khớp từ nào: điều gần nhất phải giống nghĩa từ chừng này. Đo 23/12/2026: câu hỏi
 /// thật có dấu từ 0,853 (9 trên 10 câu từ 0,875), chữ gõ bừa tới 0,847.
 const NGHIA_SAN: f32 = 0.86;
+/// Câu gắn sẵn vào điều luật (`cau_hoi`) phải giống câu đang hỏi từ chừng này. Hai câu hỏi so với
+/// nhau cho độ giống cao hơn hẳn câu hỏi so với điều luật, nên ngưỡng này không dùng cho `kho`.
+const HOI_SAN: f32 = 0.935;
+/// Chỉ lấy điều có câu gắn sẵn kém câu giống nhất không quá chừng này.
+const HOI_KHOANG: f32 = 0.02;
+/// Một câu hỏi lấy tối đa chừng này điều gắn sẵn.
+const HOI_TOI_DA: usize = 3;
+/// Trọng số của hạng theo câu gắn sẵn so với hạng theo từ.
+const HOI_TRONG_SO: f32 = 3.0;
+/// Số lần thử lại khi tính vectơ cho câu gắn sẵn mà dịch vụ nhúng lỗi.
+const HOI_THU_LAI: usize = 40;
 /// Họ văn bản đứng trong chừng này hạng đầu theo từ thì giữ thứ tự điều theo từ.
 const NGHIA_TU_DAN: usize = 3;
 /// Số vectơ câu hỏi giữ lại (sang trang, đổi bộ lọc không phải tính lại).
@@ -243,10 +254,45 @@ pub type NhungCauHoi = Box<dyn Fn(&str) -> Result<(Vec<f32>, NguonNhung)> + Send
 /// Vectơ câu hỏi đang nhớ: câu hỏi, vectơ, nơi đã tính.
 type DemNhung = std::collections::VecDeque<(String, std::sync::Arc<Vec<f32>>, NguonNhung)>;
 
+/// Câu hỏi đời thường gắn sẵn vào điều luật, đã đổi thành vectơ.
+#[derive(Default)]
+struct KhoHoi {
+    /// Điều được gắn: dòng trong kho vectơ.
+    dieu: Vec<usize>,
+    /// Mỗi câu: vị trí trong `dieu`, câu hỏi, vectơ.
+    cau: Vec<(usize, String, Vec<f32>)>,
+}
+
+impl KhoHoi {
+    /// Các điều có câu gắn sẵn giống câu đang hỏi, giống nhất trước: (dòng kho, độ giống, câu).
+    fn khop(&self, v: &[f32]) -> Vec<(usize, f32, &str)> {
+        let mut nhat: HashMap<usize, (f32, &str)> = HashMap::new();
+        for (i, hoi, w) in &self.cau {
+            let s: f32 = w.iter().zip(v).map(|(a, b)| a * b).sum();
+            let x = nhat.entry(*i).or_insert((f32::MIN, hoi));
+            if s > x.0 {
+                *x = (s, hoi);
+            }
+        }
+        let mut ra: Vec<(usize, f32, &str)> = nhat
+            .into_iter()
+            .filter(|(_, (s, _))| *s >= HOI_SAN)
+            .map(|(i, (s, h))| (self.dieu[i], s, h))
+            .collect();
+        ra.sort_by(|a, b| b.1.total_cmp(&a.1).then(a.0.cmp(&b.0)));
+        let dinh = ra.first().map_or(0.0, |x| x.1);
+        ra.retain(|x| x.1 >= dinh - HOI_KHOANG);
+        ra.truncate(HOI_TOI_DA);
+        ra
+    }
+}
+
 /// Phần tìm theo nghĩa của máy tìm.
 struct Nghia {
     kho: crate::nghia::Kho,
-    nhung: NhungCauHoi,
+    nhung: std::sync::Arc<NhungCauHoi>,
+    /// Câu hỏi gắn sẵn; trống tới khi luồng nền tính xong vectơ.
+    hoi: std::sync::Arc<std::sync::OnceLock<KhoHoi>>,
     /// Số thứ tự văn bản (trong `meta`) của từng dòng kho; `u32::MAX` = văn bản không còn trong danh mục.
     vb: Vec<u32>,
     dem: std::sync::Mutex<DemNhung>,
@@ -977,7 +1023,8 @@ impl Search {
         let n = vb.iter().filter(|&&v| v != u32::MAX).count();
         self.nghia = Some(Nghia {
             kho,
-            nhung,
+            nhung: std::sync::Arc::new(nhung),
+            hoi: Default::default(),
             vb,
             dem: Default::default(),
             da_bao_loi: Default::default(),
@@ -985,6 +1032,56 @@ impl Search {
         });
         n
     }
+
+    /// Tính vectơ cho các câu hỏi gắn sẵn vào điều luật (`cau_hoi`). Gọi sau `bat_nghia`; chạy vài
+    /// giây tới vài chục giây nên máy chủ gọi ở luồng nền: hàm này trả việc để chạy. Nhúng lỗi thì
+    /// nghỉ `nghi` rồi thử lại, tối đa `HOI_THU_LAI` lần cho cả lượt.
+    pub fn viec_cau_hoi(
+        &self,
+        ds: Vec<crate::cau_hoi::DieuHoi>,
+        nghi: std::time::Duration,
+    ) -> Option<impl FnOnce() -> Result<usize> + Send + 'static> {
+        let ng = self.nghia.as_ref()?;
+        let dong: HashMap<(&str, &str), usize> = ng
+            .kho
+            .muc
+            .iter()
+            .enumerate()
+            .map(|(i, m)| ((m.id.as_str(), m.anchor.as_str()), i))
+            .collect();
+        // Điều chưa có vectơ hoặc văn bản không còn trong danh mục thì thôi.
+        let ds: Vec<(usize, Vec<String>)> = ds
+            .into_iter()
+            .filter_map(|d| {
+                let i = *dong.get(&(d.id.as_str(), anchor_of(&d.so).as_str()))?;
+                (ng.vb[i] != u32::MAX).then_some((i, d.hoi))
+            })
+            .collect();
+        let (nhung, hoi) = (ng.nhung.clone(), ng.hoi.clone());
+        Some(move || {
+            let mut kho = KhoHoi::default();
+            // Dịch vụ nhúng có thể khởi động sau trang web hoặc lỗi chốc lát: nghỉ rồi làm tiếp.
+            let mut con_thu = HOI_THU_LAI;
+            for (dong, cau) in ds {
+                for c in cau {
+                    let v = loop {
+                        match nhung(&c) {
+                            Ok((v, _)) => break v,
+                            Err(_) if con_thu > 0 => con_thu -= 1,
+                            Err(e) => return Err(e),
+                        }
+                        std::thread::sleep(nghi);
+                    };
+                    kho.cau.push((kho.dieu.len(), c, v));
+                }
+                kho.dieu.push(dong);
+            }
+            let n = kho.cau.len();
+            let _ = hoi.set(kho);
+            Ok(n)
+        })
+    }
+
     /// Ghi rằng máy chủ gọi dịch vụ embedding dùng chung (gọi sau `bat_nghia`). Khi đó câu hỏi
     /// nhúng tại chỗ được coi là đường dự phòng. Chỉ giữ cờ, không giữ địa chỉ: tên máy nội bộ
     /// không được lên trang.
@@ -1200,6 +1297,38 @@ impl Search {
                 (m.id.clone(), m.anchor.clone(), hang)
             })
             .collect()
+    }
+
+    /// Các điều có câu gắn sẵn giống câu hỏi `q`: (mã văn bản, neo, câu gắn sẵn), giống nhất trước.
+    /// Chỉ trả điều của văn bản đang áp dụng và lọt bộ lọc.
+    pub fn dieu_hoi(&self, q: &str, fl: &Filt) -> Vec<(String, String, String)> {
+        let Some(ng) = self.nghia.as_ref().filter(|_| !fl.dung && !fl.td) else {
+            return Vec::new();
+        };
+        let Some(hoi) = ng.hoi.get() else {
+            return Vec::new();
+        };
+        let q = super::tu_dien::la_tinh(&q.nfc().collect::<String>()).into_owned();
+        let Some((v, _)) = ng.vec_cau_hoi(q.trim()) else {
+            return Vec::new();
+        };
+        hoi.khop(&v)
+            .into_iter()
+            .filter(|&(dong, _, _)| {
+                let vb = ng.vb[dong] as usize;
+                self.dang_ap_dung(vb) && self.qua(fl, vb).iter().all(|&x| x)
+            })
+            .map(|(dong, _, cau)| {
+                let m = &ng.kho.muc[dong];
+                (m.id.clone(), m.anchor.clone(), cau.to_string())
+            })
+            .collect()
+    }
+
+    /// Văn bản số `vb` không phải bản đã hết hoặc chưa có hiệu lực.
+    fn dang_ap_dung(&self, vb: usize) -> bool {
+        let tt = self.meta[vb].tinh_trang.as_str();
+        !matches!(tt, "het_hieu_luc" | "chua_co_hieu_luc")
     }
 
     /// Tìm từng điều (giữ cho mã cũ và kiểm thử).
@@ -1431,6 +1560,9 @@ impl Search {
         // điều gần nghĩa nhất đưa thêm văn bản của chúng vào kết quả (dù không chứa từ đã gõ) và
         // góp hạng khi xếp. `nghia_vb`: văn bản → (hạng dòng, dòng kho), gần nhất trước.
         let mut nghia_vb: HashMap<usize, Vec<(usize, usize)>> = HashMap::new();
+        // Điều có câu hỏi gắn sẵn giống câu đang hỏi: văn bản → (hạng, dòng kho).
+        let mut hoi_vb: HashMap<usize, Vec<(usize, usize)>> = HashMap::new();
+        let mut hoi_vb_so = 0;
         let nghia = self.nghia.as_ref().filter(|_| {
             xem == Xem::VanBan
                 && thuong
@@ -1497,11 +1629,18 @@ impl Search {
                     }
                     nghia_vb.entry(vb).or_default().push((hang, dong));
                 }
+                for (dong, _, _) in ng.hoi.get().map(|h| h.khop(&v)).unwrap_or_default() {
+                    let vb = ng.vb[dong] as usize;
+                    if self.dang_ap_dung(vb) {
+                        hoi_vb.entry(vb).or_default().push((hoi_vb_so, dong));
+                        hoi_vb_so += 1;
+                    }
+                }
                 if tieng.is_some() && !nghia_vb.is_empty() {
                     by_vb.clear();
                     noi = false;
                 }
-                for &vb in nghia_vb.keys() {
+                for &vb in nghia_vb.keys().chain(hoi_vb.keys()) {
                     by_vb.entry(vb).or_insert(Acc {
                         best: f32::MIN,
                         so_dieu: 0,
@@ -1572,6 +1711,7 @@ impl Search {
         let keep = |vb: usize| qua(vb).iter().all(|&x| x);
         by_vb.retain(|&vb, _| keep(vb));
         nghia_vb.retain(|vb, _| by_vb.contains_key(vb));
+        hoi_vb.retain(|vb, _| by_vb.contains_key(vb));
         let total = by_vb.len();
         let total_dieu: usize = by_vb.values().map(|a| a.so_dieu).sum();
         let gan_nghia = by_vb.values().filter(|a| a.muc.is_empty()).count();
@@ -1691,8 +1831,11 @@ impl Search {
                     _ => 0,
                 };
                 v.sort_by(|&a, &b| {
-                    bac(a)
-                        .cmp(&bac(b))
+                    // Văn bản có điều gắn sẵn đúng câu hỏi đứng đầu họ.
+                    let hoi = |vb: usize| !hoi_vb.contains_key(&vb);
+                    hoi(a)
+                        .cmp(&hoi(b))
+                        .then(bac(a).cmp(&bac(b)))
                         .then(self.meta[b].ngay_ban_hanh.cmp(&self.meta[a].ngay_ban_hanh))
                         .then(by_score(by_vb[&a].best, by_vb[&b].best))
                         .then(a.cmp(&b))
@@ -1726,7 +1869,7 @@ impl Search {
         // nghĩa nhất đứng trước điều khớp từ. Họ đã đứng đầu theo từ thì giữ thứ tự điều theo từ
         // (bộ xếp theo từ đã hiểu câu hỏi), điều gần nghĩa chỉ lên đầu khi cũng khớp từ.
         let mut nghia_dan: std::collections::HashSet<usize> = std::collections::HashSet::new();
-        if nghia.is_some() && !nghia_vb.is_empty() {
+        if nghia.is_some() && !(nghia_vb.is_empty() && hoi_vb.is_empty()) {
             // `ho_list` đang xếp theo điểm khớp từ; họ chỉ gần nghĩa (điểm f32::MIN) nằm cuối.
             for (i, h) in ho_list.iter().enumerate() {
                 if i >= NGHIA_TU_DAN || h.0 == f32::MIN {
@@ -1757,6 +1900,12 @@ impl Search {
                 .collect();
             for (r, &(_, i)) in theo_nghia.iter().enumerate() {
                 tron[i] += NGHIA_TRONG_SO / (NGHIA_K + r as f32 + 1.0);
+            }
+            for (i, h) in ho_list.iter().enumerate() {
+                let hang = h.1.iter().filter_map(|vb| hoi_vb.get(vb)).flatten();
+                if let Some(r) = hang.map(|x| x.0).min() {
+                    tron[i] += HOI_TRONG_SO / (NGHIA_K + r as f32 + 1.0);
+                }
             }
             for (h, t) in ho_list.iter_mut().zip(tron) {
                 h.0 = t;
@@ -1821,6 +1970,15 @@ impl Search {
                     }
                     tron.sort_by(|x, y| by_score(x.0, y.0));
                     xep = tron.into_iter().map(|x| x.1).collect();
+                }
+            }
+            // Điều có câu gắn sẵn giống câu đang hỏi đứng đầu văn bản.
+            if let (Some(ng), Some(dn)) = (nghia.filter(|_| n_snip > 0), hoi_vb.get(&vb)) {
+                for &(_, dong) in dn.iter().rev() {
+                    if let Some(addr) = tra_dong(ng, dong)? {
+                        xep.retain(|&x| x != addr);
+                        xep.insert(0, addr);
+                    }
                 }
             }
             let hits = xep
@@ -1956,6 +2114,29 @@ mod tests {
             trich_yeu: ty.into(),
             ..Default::default()
         }
+    }
+
+    #[test]
+    fn khop_cau_gan_san() {
+        // Vectơ hai chiều, câu đang hỏi là (1, 0): độ giống chính là số thứ nhất.
+        let cau = |i: usize, s: f32| (i, format!("{i}:{s}"), vec![s, 0.0]);
+        let kho = |cau: Vec<(usize, String, Vec<f32>)>| KhoHoi {
+            dieu: (10..20).collect(),
+            cau,
+        };
+        let v = [1.0, 0.0];
+        assert!(kho(vec![cau(0, HOI_SAN - 0.01)]).khop(&v).is_empty());
+        // Một điều lấy câu giống nhất; điều kém quá `HOI_KHOANG` thì bỏ.
+        let k = kho(vec![
+            cau(0, 0.94),
+            cau(1, 0.99),
+            cau(0, 0.98),
+            cau(2, 0.99 - HOI_KHOANG - 0.005),
+        ]);
+        assert_eq!(k.khop(&v), [(11, 0.99, "1:0.99"), (10, 0.98, "0:0.98")]);
+        let k = kho((0..6).map(|i| cau(i, 0.99)).collect());
+        assert_eq!(k.khop(&v).len(), HOI_TOI_DA);
+        assert!(KhoHoi::default().khop(&v).is_empty());
     }
 
     #[test]
