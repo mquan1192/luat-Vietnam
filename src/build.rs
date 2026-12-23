@@ -572,7 +572,7 @@ pub fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)
         };
         let note = join_notes(missing_note(&html_parts, html_local.len()), Some(base));
         if m.source == crate::vbpl::SOURCE {
-            // Độ đầy đủ đã xét lúc nạp (tools/vbpl_nap.py): chỉ thị, thông tư ngắn vẫn là toàn văn.
+            // Độ đầy đủ đã xét lúc nạp (src/vbpl_nap.rs): chỉ thị, thông tư ngắn vẫn là toàn văn.
             let mut nodes = tach(blocks);
             structure::tach_cuoi(&mut nodes);
             return Ok((nodes, note));

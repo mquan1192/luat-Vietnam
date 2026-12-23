@@ -30,11 +30,34 @@ env:
   # Số văn bản ít nhất mà gói nền phải có (gói của bản 0.1.7). Gói nền cũ hơn thì các Thông tư,
   # Quyết định thu sau đó mất nội dung khi dựng lại, nên workflow dừng thay vì đưa gói thiếu lên.
   GOI_TOI_THIEU: "11891"
+  LANG: C.UTF-8
+  # Bấm chạy từ nhánh khác main là chạy thử mã của nhánh đó: thu và dựng đủ các bước nhưng không
+  # commit, không đưa gói lên, không mở PR.
+  CHAY_THU: ${{ github.ref != 'refs/heads/main' && '1' || '' }}
 jobs:
   cap-nhat:
-    runs-on: ubuntu-22.04
+    # Cùng hệ điều hành với máy nhà (Debian 13); ảnh luôn là bản vá mới nhất của 13.x.
+    runs-on: ubuntu-26.04
+    container: debian:13
     timeout-minutes: 180
+    defaults:
+      run:
+        shell: bash -e {0}
     steps:
+      # Ảnh debian:13 chỉ có phần tối thiểu. gh lấy từ kho của GitHub vì bản trong Debian đã cũ.
+      - name: Cài công cụ
+        run: |
+          apt-get update -q
+          apt-get install -y -q --no-install-recommends \
+            build-essential ca-certificates curl git jq tzdata zstd \
+            tesseract-ocr tesseract-ocr-vie tesseract-ocr-eng poppler-utils libreoffice-writer-nogui antiword
+          install -d -m 755 /etc/apt/keyrings
+          curl -fsSL -o /etc/apt/keyrings/githubcli.gpg https://cli.github.com/packages/githubcli-archive-keyring.gpg
+          echo "deb [arch=amd64 signed-by=/etc/apt/keyrings/githubcli.gpg] https://cli.github.com/packages stable main" \
+            > /etc/apt/sources.list.d/github-cli.list
+          apt-get update -q
+          apt-get install -y -q gh
+          git config --global --add safe.directory "$PWD"
       # Repo dùng định dạng đối tượng SHA-256; actions/checkout tạo repo SHA-1 nên không fetch được.
       # PR dữ liệu còn mở: làm tiếp trên nhánh của PR đó (gộp main vào trước). Không thì mở nhánh mới
       # từ main, tên có ngày, nên không bao giờ phải ghi đè nhánh cũ.
@@ -48,6 +71,12 @@ jobs:
           git config http.https://github.com/.extraheader "AUTHORIZATION: basic $auth"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$CHAY_THU" ]; then
+            git fetch -q origin "$GITHUB_REF"
+            git checkout -q -B chay-thu FETCH_HEAD
+            echo "Chạy thử mã của $GITHUB_REF, không lưu kết quả."
+            exit 0
+          fi
           git fetch -q origin main
           nhanh=$(gh api "repos/${GITHUB_REPOSITORY}/pulls?state=open&base=main&per_page=100" \
             --jq "[.[] | select(.head.ref | startswith(\"${NHANH_DAU}\")) | .head.ref][0] // empty")
@@ -79,14 +108,9 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
         with:
-          shared-key: release
+          shared-key: debian13
       - name: Build
         run: cargo build --release --locked --bin luat
-      - name: Cài công cụ nhận dạng chữ và chuyển Word
-        run: |
-          sudo apt-get update -q
-          sudo apt-get install -y -q --no-install-recommends \
-            tesseract-ocr tesseract-ocr-vie tesseract-ocr-eng poppler-utils libreoffice-writer-nogui antiword
       # Bộ đệm của gói: lấy bản mới hơn giữa bản phát hành "du-lieu" và bản phát hành chính thức mới
       # nhất. Thiếu bộ đệm thì văn bản trong gói mất nội dung khi dựng lại, nên không có là dừng.
       - name: Lấy gói Thông tư, Quyết định
@@ -113,9 +137,7 @@ jobs:
           echo "Gói nền: $co văn bản"
       # Văn bản vbpl nằm trong gói mà gói nền chưa có bản trích: lấy lại nội dung trước khi dựng.
       - name: Bù nội dung gói từ bản sao vbpl.vn
-        run: |
-          pip install --quiet duckdb==2.0.1
-          python3 tools/vbpl_nap.py --bu-goc
+        run: ./target/release/luat vbpl --bu-goc
       - name: Thu thập, nhận dạng chữ, dựng kho
         env:
           LUAT_DOT: ${{ inputs.dot || 'tu-dong' }}
@@ -138,6 +160,11 @@ jobs:
             exit 0
           fi
           so=$(git diff --cached --name-only --diff-filter=A -- 'raw/**/meta.json' | wc -l)
+          if [ -n "$CHAY_THU" ]; then
+            echo "DOI=0" >> "$GITHUB_ENV"
+            echo "Chạy thử: thu được $so văn bản mới, không lưu." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
           git commit -q -m "Cập nhật dữ liệu $(TZ=Asia/Ho_Chi_Minh date +%d/%m/%Y)"
           {
             echo "DOI=1"

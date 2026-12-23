@@ -233,7 +233,9 @@ impl Kho {
         let q: Vec<i32> = luong_tu(q).into_iter().map(i32::from).collect();
         let mut diem: Vec<(i32, usize)> = self
             .vec
-            .chunks_exact(CHIEU)
+            .as_chunks::<CHIEU>()
+            .0
+            .iter()
             .enumerate()
             .map(|(i, v)| {
                 let s: i32 = v.iter().zip(&q).map(|(&a, &b)| a as i32 * b).sum();
@@ -414,7 +416,7 @@ pub(crate) mod chay {
             }
             // Trung bình các token rồi chuẩn hóa về vectơ đơn vị.
             let mut v = vec![0f32; CHIEU];
-            for hang in an.chunks_exact(CHIEU) {
+            for hang in an.as_chunks::<CHIEU>().0 {
                 for (a, b) in v.iter_mut().zip(hang) {
                     *a += b;
                 }
