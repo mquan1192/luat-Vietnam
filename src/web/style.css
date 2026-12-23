@@ -14,7 +14,7 @@
 @font-face{font-family:"Source Serif 4";font-weight:200 900;font-display:swap;src:url(fonts/source-serif-4-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 
 /* ---------- 1. Màu: token ngữ nghĩa, bản sáng là mặc định (kể cả khi không có JavaScript) ---------- */
-:root{color-scheme:light;
+:root{color-scheme:light;color-scheme:only light;
 --bg:#F7F4F0;--paper:#FFFFFF;--ink:#1D1213;--mute:#5F5152;--pri:#930D15;--onpri:#FFFFFF;--gold:#7D5C05;--goldf:#D9A520;
 --line:#E4DCD7;--edge:#8B7D7C;--mark:#FBE59A;--wash:#F3E6E2;
 --slab:#7C0B13;--slab2:#4B060C;--onslab:#FFF7EE;--slabmute:#F3CFCB;--star:#F5D272;
@@ -22,7 +22,7 @@
 --sans:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;--serif:"Source Serif 4",Georgia,"Times New Roman",serif;
 --topH:65px;
 --glass:rgb(255 255 255/.58);--glass2:rgb(255 255 255/.8);--rim:rgb(255 255 255/.85);--gline:rgb(90 30 30/.14);--gshadow:0 14px 34px -22px rgb(90 14 20/.45);--glow1:rgb(168 15 24/.10);--glow2:rgb(217 165 32/.16)}
-@media screen{:root[data-mode=dark]{color-scheme:dark;
+@media screen{:root[data-mode=dark]{color-scheme:dark;color-scheme:only dark;
 --bg:#140A0B;--paper:#1E1112;--ink:#F5EDE6;--mute:#BDABA6;--pri:#F25860;--onpri:#1A0809;--gold:#E8C15A;--goldf:#E8C15A;
 --line:#3B2729;--edge:#8A7472;--mark:#5C4410;--wash:#2B1517;
 --slab:#2B0A0E;--slab2:#120506;--onslab:#F8EEE4;--slabmute:#D9BDB8;--star:#E8C15A;

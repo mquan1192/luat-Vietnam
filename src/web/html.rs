@@ -35,7 +35,12 @@ pub fn qs(s: &str) -> String {
 }
 
 /// Đặt chế độ sáng / tối trước khi vẽ để không nháy sai màu. Không có JavaScript thì trang dùng bản sáng.
-pub(crate) const HEAD_JS: &str = r#"(function(){var d=document.documentElement,m='auto';try{m=localStorage.getItem('luat-mode')||'auto'}catch(e){}if(!/^(auto|light|dark)$/.test(m))m='auto';var h=new Date().getHours();d.dataset.pref=m;d.dataset.mode=m==='auto'?(h>=6&&h<18?'light':'dark'):m;try{var c=localStorage.getItem('luat-co');if(/^[1-5]$/.test(c))d.dataset.co=c;if(localStorage.getItem('luat-kinh')==='dac')d.setAttribute('data-lg-solid','')}catch(e){}})()"#;
+/// Ở chế độ tự động, `toi()` trả lời "có gì đang đòi nền tối không": máy đặt nền tối, trình duyệt tự ép
+/// nền tối (nền `canvas` của phần tử khai sáng không còn trắng), hoặc Dark Reader đang bật cho trang.
+/// Dark Reader xóa dấu của nó khi thấy trang đã tối, nên `luat-ep` giữ câu trả lời tới khi đóng thẻ;
+/// thiếu nó trang sẽ đổi qua lại giữa sáng và tối.
+/// `chan()` tắt tấm phủ của Dark Reader ở kiểu Filter và Static, hai kiểu này không đọc `darkreader-lock`.
+pub(crate) const HEAD_JS: &str = r#"(function(){var d=document.documentElement,m='auto';try{m=localStorage.getItem('luat-mode')||'auto'}catch(e){}if(!/^(auto|light|dark)$/.test(m))m='auto';var ep=false;try{var t=document.createElement('i');t.style.cssText='display:none;color-scheme:light;background-color:canvas';d.appendChild(t);ep=getComputedStyle(t).backgroundColor!=='rgb(255, 255, 255)';t.remove()}catch(e){}function toi(){if(ep||matchMedia('(prefers-color-scheme:dark)').matches)return true;try{var k=sessionStorage;if(k.getItem('__darkreader__wasEnabledForHost')==='true')k.setItem('luat-ep','1');return k.getItem('luat-ep')==='1'}catch(e){return false}}window.qlawToi=toi;function dat(){var h=new Date().getHours();d.dataset.mode=m==='auto'?(toi()||h<6||h>=18?'dark':'light'):m}d.dataset.pref=m;dat();function chan(){var s=document.getElementById('dark-reader-style');if(s&&s.media!=='not all'){s.media='not all';ep=true;try{sessionStorage.setItem('luat-ep','1')}catch(e){}if(d.dataset.pref==='auto')d.dataset.mode='dark'}}chan();new MutationObserver(chan).observe(document.head,{childList:true});try{var c=localStorage.getItem('luat-co');if(/^[1-5]$/.test(c))d.dataset.co=c;if(localStorage.getItem('luat-kinh')==='dac')d.setAttribute('data-lg-solid','')}catch(e){}})()"#;
 
 const ICON_MODE: &str = r#"<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg>"#;
 pub(crate) const ICON_WARN: &str = r#"<svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 2 16.5 15.5h-15z" stroke-linejoin="round"/><path d="M9 7.2v4M9 13.2v.4" stroke-linecap="round"/></svg>"#;
@@ -244,6 +249,8 @@ pub fn layout(app: &App, p: Page) -> String {
 <meta name="application-name" content="{SITE}">
 <meta name="apple-mobile-web-app-title" content="{SITE}">
 {seo}
+<meta name="darkreader-lock">
+<meta name="color-scheme" content="light dark">
 <script>{HEAD_JS}</script>
 <link rel="preload" href="{b}/static/fonts/be-vietnam-pro-vietnamese-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="{b}/static/icons/favicon.ico?v={v}" sizes="48x48">
@@ -263,7 +270,7 @@ pub fn layout(app: &App, p: Page) -> String {
 <button class="sobtn" id="soBtn" type="button" hidden aria-haspopup="dialog" aria-controls="soDrawer">{ICON_SOGHI}<span>Sổ ghi</span><b class="num" id="soN">0</b></button>
 <a class="helpbtn" id="helpBtn" href="{b}/huong-dan" aria-label="Hướng dẫn sử dụng" title="Hướng dẫn sử dụng">?</a>
 {cho_nut}
-<button class="modebtn" id="modeBtn" type="button" hidden>{ICON_MODE}<span id="modeTxt">Theo giờ</span></button>
+<button class="modebtn" id="modeBtn" type="button" hidden>{ICON_MODE}<span id="modeTxt">Tự động</span></button>
 </div></header>
 <main>{hero}<div class="wrap page">{body}</div></main>
 <footer><div class="wrap"><span class="fmark">{ICON_CAN}</span><div><p>Dữ liệu tổng hợp đến ngày {asof}. Nguồn và bản gốc của từng văn bản ghi ở Phiếu nguồn trên trang văn bản đó.</p><p>Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Nội dung trích tự động; khi cần căn cứ pháp lý, hãy đối chiếu bản gốc. <a href="{b}/huong-dan">Hướng dẫn sử dụng</a><a class="gh" href="{REPO}" rel="noopener" title="Mã nguồn trên GitHub">{ICON_GH}<span>Mã nguồn</span></a><span class="ver">Phiên bản {ban}</span></p></div></div></footer>

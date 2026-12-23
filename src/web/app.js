@@ -11,13 +11,14 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
   const still = matchMedia('(prefers-reduced-motion: reduce)');
   d.classList.add('js');
 
-  /* Sáng tối theo giờ máy người xem: sáng từ 06:00, tối từ 18:00. Nút đổi vòng: theo giờ, sáng, tối. */
-  const MODE = { auto: T('Theo giờ'), light: T('Sáng'), dark: T('Tối') };
-  const byHour = () => { const h = new Date().getHours(); return h >= 6 && h < 18 ? 'light' : 'dark'; };
+  /* Sáng tối tự động: tối khi máy, trình duyệt hoặc Dark Reader đòi nền tối (qlawToi ở đầu trang);
+     còn lại sáng từ 06:00, tối từ 18:00 theo giờ máy người xem. Nút đổi vòng: tự động, sáng, tối. */
+  const MODE = { auto: T('Tự động'), light: T('Sáng'), dark: T('Tối') };
+  const tuDong = () => { const h = new Date().getHours(); return window.qlawToi?.() || h < 6 || h >= 18 ? 'dark' : 'light'; };
   let pref = d.dataset.pref in MODE ? d.dataset.pref : 'auto';
   const btn = $('#modeBtn'), txt = $('#modeTxt');
   function apply(anim) {
-    const m = pref === 'auto' ? byHour() : pref;
+    const m = pref === 'auto' ? tuDong() : pref;
     const set = () => { d.dataset.mode = m; d.dataset.pref = pref; };
     if (anim && m !== d.dataset.mode && document.startViewTransition && !still.matches) {
       d.classList.add('wipe');
@@ -35,7 +36,11 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
     });
   }
   apply(false);
-  setInterval(() => { if (pref === 'auto') apply(true); }, 60000);
+  const xemLai = () => { if (pref === 'auto') apply(true); };
+  setInterval(xemLai, 60000);
+  matchMedia('(prefers-color-scheme:dark)').addEventListener('change', xemLai);
+  /* Dark Reader bật sau khi trang đã vẽ và không báo gì cho trang, nên xem lại hai lần. */
+  for (const ms of [300, 1500]) setTimeout(xemLai, ms);
   addEventListener('storage', e => { if (e.key === 'luat-mode' && e.newValue in MODE) { pref = e.newValue; apply(false); } });
 
   /* Chiều cao thanh đầu trang, để mục lục dính và điểm nhảy không bị che */

@@ -2627,6 +2627,16 @@ fn giao_dien_en_ja() {
         assert!(chan.contains(&dong), "{p}: {chan}");
     }
 
+    // Plugin nền tối: khóa Dark Reader phải có trước script đầu trang, màu do trang tự chọn.
+    for p in ["/luat/", "/luat/ja/", "/luat/van-ban/congbao-1"] {
+        let h = doc(p);
+        let khoa = h.find(r#"<meta name="darkreader-lock">"#).unwrap();
+        assert!(khoa < h.find("<script>").unwrap(), "{p}");
+        assert!(h.contains(r#"<meta name="color-scheme" content="light dark">"#));
+    }
+    let css = doc("/luat/static/style.css");
+    assert!(css.contains("color-scheme:only light") && css.contains("color-scheme:only dark"));
+
     let ja = doc("/luat/ja/");
     assert!(
         ja.contains(r#"hreflang="en" href="https://vd.test/en/""#),

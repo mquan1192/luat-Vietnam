@@ -2,9 +2,9 @@
 
 # Câu trong app.js, gọi bằng T('câu tiếng Việt', giá trị của {1}, {2}...).
 
-Theo giờ
-en: By time of day
-ja: 時刻に合わせる
+Tự động
+en: Auto
+ja: 自動
 
 Sáng
 en: Light
