@@ -536,51 +536,79 @@ const ICON_THANG: &str = ic!(
 );
 const ICON_DONG: &str = ic!("", r#"<path d="M4 6h16M4 12h16M4 18h10"/>"#);
 
+/// Một loại văn bản trong một bậc: (loại trong danh mục, cơ quan ban hành đã chuẩn hóa hoặc "" = mọi
+/// cơ quan, chữ đứng sau số đếm).
+type LoaiBac = (&'static str, &'static str, &'static str);
+
 /// Thang văn bản quy phạm pháp luật ở trung ương, theo Điều 4 Luật Ban hành văn bản quy phạm
-/// pháp luật (bản hợp nhất 54/VBHN-VPQH). Cột cuối là tên loại trong danh mục, nếu kho có thu thập.
-const THANG: [(&str, &str, Option<&str>); 9] = [
-    ("Hiến pháp", "Quốc hội", Some("Hiến pháp")),
+/// pháp luật (bản hợp nhất 54/VBHN-VPQH). "Nghị quyết", "Quyết định" có ở nhiều bậc nên phải kèm cơ quan.
+const THANG: [(&str, &str, &[LoaiBac]); 9] = [
+    ("Hiến pháp", "Quốc hội", &[("Hiến pháp", "", "văn bản")]),
     (
         "Bộ luật, luật, nghị quyết của Quốc hội",
         "Quốc hội",
-        Some("Luật"),
+        &[
+            ("Luật", "", "luật"),
+            ("Nghị quyết", "Quốc hội", "nghị quyết"),
+        ],
     ),
     (
         "Pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội",
         "Ủy ban Thường vụ Quốc hội",
-        Some("Pháp lệnh"),
+        &[
+            ("Pháp lệnh", "", "pháp lệnh"),
+            ("Nghị quyết", "Ủy ban Thường vụ Quốc hội", "nghị quyết"),
+        ],
     ),
     (
         "Lệnh, quyết định của Chủ tịch nước",
         "Chủ tịch nước",
-        Some("Lệnh"),
+        &[
+            ("Lệnh", "", "lệnh"),
+            ("Quyết định", "Chủ tịch nước", "quyết định"),
+        ],
     ),
     (
         "Nghị định, nghị quyết của Chính phủ",
         "Chính phủ",
-        Some("Nghị định"),
+        &[
+            ("Nghị định", "", "nghị định"),
+            ("Nghị quyết", "Chính phủ", "nghị quyết"),
+        ],
     ),
     (
         "Quyết định của Thủ tướng Chính phủ",
         "Thủ tướng Chính phủ",
-        None,
+        &[("Quyết định", "Thủ tướng Chính phủ", "quyết định")],
     ),
     (
         "Nghị quyết của Hội đồng Thẩm phán Tòa án nhân dân tối cao",
         "Tòa án nhân dân tối cao",
-        None,
+        &[("Nghị quyết", "Tòa án nhân dân tối cao", "nghị quyết")],
     ),
     (
         "Thông tư",
         "Bộ trưởng, Chánh án, Viện trưởng, Tổng Kiểm toán nhà nước",
-        Some("Thông tư"),
+        &[("Thông tư", "", "văn bản")],
     ),
     (
         "Thông tư liên tịch",
         "Liên ngành ở trung ương",
-        Some("Thông tư liên tịch"),
+        &[("Thông tư liên tịch", "", "văn bản")],
     ),
 ];
+
+/// Hàm kiểm một văn bản có phải do cơ quan `cq` ban hành ("" = mọi cơ quan). Nhớ kết quả theo tên
+/// ghi trong nguồn: kho có hàng chục nghìn văn bản nhưng chỉ vài trăm cách ghi tên.
+fn loc_co_quan<'a>(cq: &'a str) -> impl FnMut(&'a CatItem) -> bool {
+    let mut nho: std::collections::HashMap<&'a str, bool> = std::collections::HashMap::new();
+    move |c| {
+        cq.is_empty()
+            || *nho
+                .entry(c.co_quan.as_str())
+                .or_insert_with(|| super::co_quan::chuan(&c.co_quan).contains(&cq))
+    }
+}
 
 /// Ngày hôm nay theo giờ Việt Nam, để tính số ngày còn lại tới mốc hiệu lực.
 pub fn today_vn() -> chrono::NaiveDate {
@@ -640,12 +668,16 @@ fn tinh_huong(app: &App) -> String {
         }
         let _ = write!(
             s,
-            r#"<a href="{}/tim?q={}"><b>{}</b><small lang="vi">{}</small></a>"#,
+            r#"<a href="{}/tim?q={}"><b>{}</b>"#,
             app.base,
             qs(q),
-            esc(nhan),
-            esc(q)
+            esc(nhan)
         );
+        // Dòng phụ nói câu sẽ tìm; trùng với nhãn thì bỏ.
+        if nhan.to_lowercase() != q {
+            let _ = write!(s, r#"<small lang="vi">{}</small>"#, esc(q));
+        }
+        s.push_str("</a>");
     }
     if !super::tra_bang::cac_trang(app).is_empty() {
         let _ = write!(
@@ -687,7 +719,7 @@ fn khong_co(app: &App, q: &str, f: Filt, xem: &str) -> String {
         };
         let _ = write!(
             s,
-            r#"<li><a href="{}">Bỏ bộ lọc</a> và tìm lại trong toàn kho.</li>"#,
+            r#"<li><a href="{}">Xóa hết bộ lọc</a> và tìm lại trong toàn kho.</li>"#,
             tim_url(app, q, bo, xem, 0)
         );
     }
@@ -922,21 +954,49 @@ fn overview(app: &App, today: chrono::NaiveDate) -> String {
         r##"<section id="thang" class="blk"><h2 class="sec">{ICON_THANG}Thang văn bản pháp luật</h2><p class="note">Văn bản ở bậc trên có hiệu lực cao hơn bậc dưới. Thứ tự theo Điều 4 Luật Ban hành văn bản quy phạm pháp luật (bản hợp nhất 54/VBHN-VPQH); từ bậc 10 trở xuống là văn bản của địa phương, kho chưa thu thập.</p><ol class="thang">"##
     );
     for (k, (ten, cq, loai)) in THANG.iter().enumerate() {
-        let n = loai.map_or(0, loai_n);
+        // Loại nào kho chưa có văn bản thì không nêu.
+        let co: Vec<(String, usize, &str)> = loai
+            .iter()
+            .filter_map(|&(l, cq_loc, chu)| {
+                let n = if cq_loc.is_empty() {
+                    loai_n(l)
+                } else {
+                    let mut dung = loc_co_quan(cq_loc);
+                    app.catalog
+                        .iter()
+                        .filter(|c| c.loai == l && dung(c))
+                        .count()
+                };
+                let mut url = format!("{b}/danh-muc?loai={}", qs(l));
+                if !cq_loc.is_empty() {
+                    let _ = write!(url, "&amp;cq={}", qs(cq_loc));
+                }
+                (n > 0).then_some((url, n, chu))
+            })
+            .collect();
         let inner = format!(
             r#"<b class="num">{}</b><span><strong>{ten}</strong><small>{cq}</small></span>"#,
             k + 1
         );
-        match loai {
-            Some(l) if n > 0 => {
+        match co.as_slice() {
+            [(url, n, chu)] => {
                 let _ = write!(
                     s,
-                    r#"<li style="--i:{k}"><a class="g" href="{b}/danh-muc?loai={}">{inner}<em class="num">{} văn bản</em></a></li>"#,
-                    qs(l),
-                    fmt_num(n)
+                    r#"<li style="--i:{k}"><a class="g" href="{url}">{inner}<em class="num">{} {chu}</em></a></li>"#,
+                    fmt_num(*n)
                 );
             }
-            _ => {
+            [_, _, ..] => {
+                let _ = write!(
+                    s,
+                    r#"<li style="--i:{k}"><div class="g">{inner}<em class="num">"#
+                );
+                for (url, n, chu) in &co {
+                    let _ = write!(s, r#"<a href="{url}">{} {chu}</a>"#, fmt_num(*n));
+                }
+                s.push_str("</em></div></li>");
+            }
+            [] => {
                 let _ = write!(
                     s,
                     r#"<li style="--i:{k}"><div class="g">{inner}<em class="none">chưa có trong kho</em></div></li>"#
@@ -1155,6 +1215,8 @@ pub struct ListParams<'a> {
     pub tt: &'a str,
     /// Nhóm ở trang tổng quan: khóa trong `moi::NHOM`, hoặc "-" = chưa xếp nhóm.
     pub nhom: &'a str,
+    /// Cơ quan ban hành (tên đã chuẩn hóa ở `co_quan`).
+    pub cq: &'a str,
     /// Chỉ văn bản ban hành từ ngày này (khung 3 tháng gần đây).
     pub tu: Option<chrono::NaiveDate>,
     /// Lọc nhanh theo tên hoặc số hiệu (không phân biệt hoa thường, dấu).
@@ -1191,6 +1253,7 @@ impl ListParams<'_> {
             ("lv", self.lv),
             ("tt", self.tt),
             ("nhom", self.nhom),
+            ("cq", self.cq),
             ("gan", if self.tu.is_some() { "3t" } else { "" }),
             ("sx", self.sx),
             ("kieu", self.kieu),
@@ -1276,9 +1339,11 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
     };
     let tt_ok = |c: &CatItem| p.tt.is_empty() || c.tinh_trang == p.tt;
     let loai_ok = |c: &CatItem| p.loai.is_empty() || c.loai == p.loai;
+    let mut cq_ok = loc_co_quan(p.cq);
     let base: Vec<&CatItem> = app
         .catalog
         .iter()
+        .filter(|c| cq_ok(c))
         .filter(|c| p.nam.is_empty() || c.nam() == p.nam)
         .filter(|c| p.nhom.is_empty() || super::moi::thuoc_nhom(c, p.nhom))
         .filter(|c| p.tu.is_none_or(|t| c.ngay_ban_hanh.is_some_and(|d| d >= t)))
@@ -1303,6 +1368,7 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
         && p.lv.is_empty()
         && p.tt.is_empty()
         && p.nhom.is_empty()
+        && p.cq.is_empty()
         && p.tu.is_none()
         && needle.is_empty());
 
@@ -1350,11 +1416,7 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
         let _ = write!(s, r#"<option{sel}>{y}</option>"#);
     }
     s.push_str(r#"</select><select name="sx" aria-label="Thứ tự">"#);
-    for (v, l) in [
-        ("", "Mới ban hành trước"),
-        ("cu", "Cũ trước"),
-        ("ten", "Theo tên A–Z"),
-    ] {
+    for (v, l) in [("", "Mới nhất"), ("cu", "Cũ nhất"), ("ten", "Theo tên A–Z")] {
         let sel = if v == p.sx { " selected" } else { "" };
         let _ = write!(s, r#"<option value="{v}"{sel}>{l}</option>"#);
     }
@@ -1511,6 +1573,7 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
                     .unwrap_or_default(),
             ),
             ("nhom", super::moi::ten_nhom(p.nhom).to_string()),
+            ("cq", p.cq.to_string()),
         ] {
             let on = match k {
                 "q" => !needle.is_empty(),
@@ -1519,6 +1582,7 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
                 "tt" => !p.tt.is_empty(),
                 "gan" => p.tu.is_some(),
                 "nhom" => !p.nhom.is_empty(),
+                "cq" => !p.cq.is_empty(),
                 _ => !p.nam.is_empty(),
             };
             if on {
@@ -1543,6 +1607,7 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
                     ("lv", ""),
                     ("tt", ""),
                     ("nhom", ""),
+                    ("cq", ""),
                     ("gan", ""),
                 ],
             )
@@ -1850,7 +1915,7 @@ fn facets(app: &App, q: &str, f: Filt, xem: &str, r: &super::search::Results) ->
         };
         let _ = write!(
             s,
-            r#"<a class="fclr" href="{}">Bỏ mọi bộ lọc</a>"#,
+            r#"<a class="fclr" href="{}">Xóa hết bộ lọc</a>"#,
             tim_url(app, q, bo, xem, 0)
         );
     }
@@ -2267,6 +2332,54 @@ fn md_dong(app: &App, t: &str) -> String {
     dam.replace_all(&t, "<b>$1</b>").into_owned()
 }
 
+/// Ghi chú cách trích (ghi lúc dựng kho, có tên công cụ và câu lệnh cho người vận hành) viết lại cho
+/// người đọc. Câu không có trong bảng thì giữ nguyên.
+fn ghi_chu_hien(g: &str) -> String {
+    const XEM_GOC: &str = "chưa có chữ để đọc trên trang này; xem bản gốc ở Phiếu nguồn.";
+    const DOI: [(&str, &str); 9] = [
+        (
+            "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+            "Nguồn chỉ có file Word đời cũ (.doc); chữ trên trang lấy từ bản đã chuyển định dạng.",
+        ),
+        (
+            "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+            "Nguồn chỉ có file .rtf; chữ trên trang lấy từ bản đã chuyển định dạng.",
+        ),
+        (
+            "nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+            "chữ trên trang do máy trích ra, chỗ xuống dòng và bảng có thể lệch.",
+        ),
+        (
+            "nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số.",
+            "chữ trên trang do máy đọc từ ảnh, có thể sai chữ, số.",
+        ),
+        (
+            "File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+            "File gốc dùng phông chữ cũ (TCVN3), chữ trên trang đã được chuyển mã.",
+        ),
+        (
+            "LibreOffice không mở được file nên phần này lấy chữ bằng antiword: mất số thứ tự tự động và khung bảng, cần đối chiếu bản gốc.",
+            "File gốc khó đọc nên trang thiếu số thứ tự tự động và khung bảng, cần đối chiếu bản gốc.",
+        ),
+        (" (chạy `luat bo-sung-pdf` để tải PDF).", "."),
+        ("chưa nhận dạng chữ; chạy `luat ocr`", XEM_GOC),
+        ("chưa chuyển đổi được; chạy `luat chuyen-doc`", XEM_GOC),
+    ];
+    let mut t = g.to_string();
+    for (cu, moi) in DOI {
+        t = t.replace(cu, moi);
+    }
+    t = t.replace(
+        "Nguồn chỉ có bản .doc (Word 97), chưa tải hoặc chưa chuyển đổi; chạy `luat chuyen-doc`",
+        &format!("Nguồn chỉ có file Word đời cũ (.doc), {XEM_GOC}"),
+    );
+    // Phần còn lại của câu lệnh: "(cần ...)." hoặc dấu chấm.
+    for duoi in [" (cần tesseract-ocr-vie).", " (cần LibreOffice).", "."] {
+        t = t.replace(&format!("{XEM_GOC}{duoi}"), XEM_GOC);
+    }
+    t
+}
+
 /// Nội dung thẻ soạn sẵn: đoạn văn, gạch đầu dòng, bảng (dòng đầu là tiêu đề cột).
 fn md(app: &App, src: &str) -> String {
     let o = |l: &str| -> Vec<String> {
@@ -2284,7 +2397,12 @@ fn md(app: &App, src: &str) -> String {
             let dau = o(dong[0]);
             s.push_str(r#"<div class="tblw"><table class="soan-b"><thead><tr>"#);
             for c in &dau {
-                let _ = write!(s, r#"<th scope="col">{c}</th>"#);
+                // Ô góc để trống không phải tiêu đề cột.
+                if c.is_empty() {
+                    s.push_str("<td></td>");
+                } else {
+                    let _ = write!(s, r#"<th scope="col">{c}</th>"#);
+                }
             }
             s.push_str("</tr></thead><tbody>");
             for l in &dong[2..] {
@@ -2677,8 +2795,17 @@ pub fn results_ex(
             }
         }
     );
-    s.push_str(r#"<div class="srch">"#);
-    s.push_str(&facets(app, q, f, xem, r));
+    // Không có kết quả và không bật bộ lọc nào: không còn gì để lọc hay sắp xếp, bỏ cả hai khối.
+    let trong = r.so_muc == 0
+        && [f.loai, f.nam, f.lv, f.tt, f.cq]
+            .iter()
+            .all(|v| v.is_empty());
+    if trong {
+        s.push_str(r#"<div class="srch trong">"#);
+    } else {
+        s.push_str(r#"<div class="srch">"#);
+        s.push_str(&facets(app, q, f, xem, r));
+    }
     s.push_str(r#"<div class="srr">"#);
     // Màn hẹp: cột lọc nằm sau kết quả, nút này nhảy tới đó (không cần JavaScript).
     let bat = [f.loai, f.nam, f.lv, f.tt, f.cq]
@@ -2769,36 +2896,38 @@ pub fn results_ex(
             }
         )
     };
-    // Màn hẹp: nút lọc và nút mở "Cách xem, sắp xếp" chung một hàng (app.js thu phần này lại).
-    let _ = write!(
-        s,
-        r#"<div class="hxem">{nut_loc}<details class="cxem"{} open><summary>Cách xem, sắp xếp</summary><nav class="views" aria-label="Cách xem kết quả">{}{}{}</nav>"#,
-        if xem.is_empty() && f.sx.is_empty() && !f.td {
-            ""
-        } else {
-            " data-mo"
-        },
-        pill("", "Gom theo văn bản"),
-        pill("dieu", "Từng điều"),
-        pill("luat", "Ưu tiên luật trước")
-    );
-    // Hàng thứ hai: thứ tự và phạm vi tìm. Liên kết thường, không cần JavaScript.
-    let chon = |g: Filt, on: bool, label: &str| {
-        format!(
-            r#"<a class="pill" href="{}"{}>{label}</a>"#,
-            tim_url(app, q, g, xem, 0),
-            if on { r#" aria-current="true""# } else { "" }
-        )
-    };
-    let _ = write!(
-        s,
-        r#"<nav class="views sxep" aria-label="Thứ tự và phạm vi tìm"><span>Sắp theo</span>{}{}{}<span>Tìm trong</span>{}{}</nav></details></div>"#,
-        chon(Filt { sx: "", ..f }, f.sx.is_empty(), "Khớp nhất"),
-        chon(Filt { sx: "moi", ..f }, f.sx == "moi", "Mới nhất"),
-        chon(Filt { sx: "cu", ..f }, f.sx == "cu", "Cũ nhất"),
-        chon(Filt { td: false, ..f }, !f.td, "Toàn văn"),
-        chon(Filt { td: true, ..f }, f.td, "Tên văn bản"),
-    );
+    if !trong {
+        // Màn hẹp: nút lọc và nút mở "Cách xem, sắp xếp" chung một hàng (app.js thu phần này lại).
+        let _ = write!(
+            s,
+            r#"<div class="hxem">{nut_loc}<details class="cxem"{} open><summary>Cách xem, sắp xếp</summary><nav class="views" aria-label="Cách xem kết quả">{}{}{}</nav>"#,
+            if xem.is_empty() && f.sx.is_empty() && !f.td {
+                ""
+            } else {
+                " data-mo"
+            },
+            pill("", "Gom theo văn bản"),
+            pill("dieu", "Từng điều"),
+            pill("luat", "Ưu tiên luật trước")
+        );
+        // Hàng thứ hai: thứ tự và phạm vi tìm. Liên kết thường, không cần JavaScript.
+        let chon = |g: Filt, on: bool, label: &str| {
+            format!(
+                r#"<a class="pill" href="{}"{}>{label}</a>"#,
+                tim_url(app, q, g, xem, 0),
+                if on { r#" aria-current="true""# } else { "" }
+            )
+        };
+        let _ = write!(
+            s,
+            r#"<nav class="views sxep" aria-label="Thứ tự và phạm vi tìm"><span>Sắp theo</span>{}{}{}<span>Tìm trong</span>{}{}</nav></details></div>"#,
+            chon(Filt { sx: "", ..f }, f.sx.is_empty(), "Khớp nhất"),
+            chon(Filt { sx: "moi", ..f }, f.sx == "moi", "Mới nhất"),
+            chon(Filt { sx: "cu", ..f }, f.sx == "cu", "Cũ nhất"),
+            chon(Filt { td: false, ..f }, !f.td, "Toàn văn"),
+            chon(Filt { td: true, ..f }, f.td, "Tên văn bản"),
+        );
+    }
     if r.so_muc == 0 {
         s.push_str(&khong_co(app, q, f, xem));
     } else {
@@ -3679,12 +3808,18 @@ pub fn van_ban_nn(app: &App, d: &VanBan, nn: super::da_ngu::Nn) -> String {
     let note = match d.ghi_chu.as_deref() {
         Some(g) if la_ocr => format!(
             r#"<p class="warn ocr" role="note">{ICON_WARN}<span><b>Nội dung nhận dạng từ bản scan, có thể sai chữ</b>{}{}</span></p>"#,
-            esc(g),
+            esc(&ghi_chu_hien(g)),
             super::anh_bang::dan(app, d)
         ),
         Some(g) => format!(
-            r#"<p class="warn" role="note">{ICON_WARN}<span>{}</span></p>"#,
-            esc(g)
+            r#"<p class="warn{}" role="note">{ICON_WARN}<span>{}</span></p>"#,
+            // Có đủ chữ, chỉ khác định dạng nguồn: ghi chú thường, không dùng màu cảnh báo.
+            if g.to_lowercase().contains("chưa") || g.contains("không chứa toàn văn") {
+                ""
+            } else {
+                " nhe"
+            },
+            esc(&ghi_chu_hien(g))
         ),
         None => String::new(),
     };
@@ -3859,7 +3994,7 @@ pub fn huong_dan(app: &App) -> String {
         &mut s,
         4,
         "Kiểm nguồn",
-        "Mỗi văn bản có Phiếu nguồn ở cột bên phải: lấy từ đâu, ngày tải, liên kết về trang nguồn và về các bản gốc đã lưu, kèm mã SHA-256 của từng bản gốc để đối chiếu. Ấn \"Đã đối chiếu nguồn\" xuất hiện khi nội dung được trích thẳng từ bản gốc có mã SHA-256. Văn bản chuyển đổi từ bản quét hoặc nhập tay có cảnh báo riêng, hãy đối chiếu kỹ hơn với bản gốc.",
+        "Mỗi văn bản có Phiếu nguồn ở cột bên phải: lấy từ đâu, ngày tải, liên kết về trang nguồn và về các bản gốc đã lưu, kèm mã SHA-256 của từng bản gốc để đối chiếu. Ấn \"Đã đối chiếu nguồn\" xuất hiện khi nội dung được trích thẳng từ bản gốc có mã SHA-256. Văn bản chuyển đổi từ bản scan hoặc nhập tay có cảnh báo riêng, hãy đối chiếu kỹ hơn với bản gốc.",
         "",
     );
     sec(
@@ -3867,7 +4002,7 @@ pub fn huong_dan(app: &App) -> String {
         5,
         "Sổ ghi",
         "Bấm \"Thêm vào sổ\" ở kết quả tìm hoặc ở từng điều trong trang văn bản. Nút \"Sổ ghi\" trên đầu trang mở ngăn bên phải: anh chị viết ghi chú cho từng mục, bỏ mục không cần, rồi chọn Markdown hoặc Prompt cho AI và chép vào bộ nhớ tạm. Sổ chỉ lưu trong trình duyệt này, không cần tài khoản; đổi máy hoặc xóa dữ liệu trình duyệt thì sẽ không còn.",
-        r#"<div class="hd-demo"><span class="so-add hd-fake"><span>Thêm vào sổ</span></span><span class="so-add hd-fake" aria-hidden="true"><span>Đã trong sổ</span></span></div>"#,
+        r#"<div class="hd-demo"><span class="so-add hd-fake"><span>Thêm vào sổ</span></span><span class="so-add hd-fake" aria-hidden="true"><span>Đã có trong sổ</span></span></div>"#,
     );
     sec(
         &mut s,

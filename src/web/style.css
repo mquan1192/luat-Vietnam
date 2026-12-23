@@ -28,6 +28,11 @@
 --slab:#2B0A0E;--slab2:#120506;--onslab:#F8EEE4;--slabmute:#D9BDB8;--star:#E8C15A;
 --glass:rgb(255 240 235/.05);--glass2:rgb(255 240 235/.09);--rim:rgb(255 235 225/.14);--gline:rgb(255 225 215/.12);--gshadow:0 16px 36px -22px rgb(0 0 0/.8);--glow1:rgb(242 88 96/.13);--glow2:rgb(232 193 90/.08)}}
 
+/* Nền tối: chữ xám và liên kết đỏ nằm trên vệt đánh dấu chỉ đạt 4,2 và 2,8 lần, nên dùng màu chữ chính.
+   Ô tìm ở trang chủ trùng màu mảng sơn mài, cần viền. */
+@media screen{:root[data-mode=dark] :is(.snip b,mark,.body p.k:target a,.body p.d:target a,.ve-go .o mark){color:var(--ink)}
+:root[data-mode=dark] .hero .field input{box-shadow:inset 0 0 0 1px var(--edge)}}
+
 /* Tiếng Nhật: phông tự lưu không có chữ Nhật, dùng phông có sẵn trên máy người xem */
 :root:lang(ja){--sans:"Be Vietnam Pro","Hiragino Sans","Yu Gothic UI","Noto Sans JP","Noto Sans CJK JP",system-ui,sans-serif;--serif:"Source Serif 4","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP","Noto Serif CJK JP",serif}
 
@@ -193,6 +198,7 @@ h2.sec+.res{margin-top:0;border-top:0}
 .facts dd{margin:0;font-weight:500}
 .warn{display:flex;gap:12px;margin:0 0 20px;padding:14px 16px;border:1px solid var(--line);border-radius:4px;background:var(--wash);font-size:14px}
 .warn svg{flex:none;width:18px;height:18px;margin-top:2px;color:var(--pri)}
+.warn.nhe{background:none}.warn.nhe svg{color:var(--mute)}
 .warn.ocr{border:1.5px solid var(--pri);border-left-width:6px;font-size:15px}
 .warn.ocr b{display:block;margin-bottom:2px;color:var(--pri)}
 .body{overflow-wrap:anywhere}
@@ -265,6 +271,7 @@ mark.hl{padding:0 1px;border-radius:2px;background:color-mix(in srgb,var(--goldf
 
 footer{border-top:1px solid var(--line);padding-block:28px;color:var(--mute);font-size:13px}
 footer p{margin:0 0 4px;max-width:90ch}
+footer p a+a{margin-left:14px}
 .toast{position:fixed;z-index:40;left:50%;bottom:24px;max-width:calc(100% - 32px);padding:12px 18px;border-radius:4px;background:var(--ink);color:var(--bg);font-size:14px;font-weight:500;translate:-50% 0;transform:translateY(80px);opacity:0;pointer-events:none;transition:transform var(--t3) var(--snap),opacity var(--t1)}
 .toast.show{transform:none;opacity:1}
 
@@ -341,11 +348,14 @@ h2.sec+.res{margin-top:16px}
 .toc{padding:14px 6px 10px 0;overflow:hidden}
 .toc summary{display:flex;align-items:center;gap:8px}
 .toc summary .ic{color:var(--pri)}
+/* Màn hẹp mục lục gập sẵn: mũi tên cho biết bấm được */
+@media(max-width:1080px){.toc summary{min-height:44px;padding:0 16px}.toc summary::after{content:"";width:8px;height:8px;margin-left:auto;border-right:2px solid currentColor;border-bottom:2px solid currentColor;rotate:45deg;translate:0 -2px}.toc[open] summary::after{rotate:225deg;translate:0 2px}}
 .toc nav{border-left:0;margin-left:14px;box-shadow:inset 1px 0 0 var(--gline)}
 .facts{gap:10px;padding:0;border:0}
 .facts>div{padding:10px 14px;transition:transform var(--t2) var(--snap),border-color var(--t2)}
 @media(hover:hover){.facts>div:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--gold) 55%,transparent)}}
 .warn{border-radius:10px;background:linear-gradient(var(--wash),var(--wash)),var(--glass);background-blend-mode:normal}
+.warn.nhe{background:var(--glass)}
 .warn.ocr{border:1.5px solid var(--pri);border-left-width:6px}
 .box{border-top:3px solid var(--pri);border-radius:12px}
 .box h2{display:flex;align-items:center;gap:8px}
@@ -455,7 +465,8 @@ h2.sec .tag{margin-left:6px;padding:3px 8px;border:1.5px solid var(--pri);border
 .thang li:first-child .g{border-color:color-mix(in srgb,var(--goldf) 70%,var(--rim))}
 .thang strong{display:block;font:600 16.5px/1.3 var(--sans)}.thang small{color:var(--mute);font-size:13.5px}
 .thang em{font-style:normal;font-size:13.5px;font-weight:600;color:var(--pri);white-space:nowrap}.thang em.none{color:var(--mute);font-weight:400}
-@media(hover:hover){.thang a:hover,.thang a:focus-visible{transform:translateX(10px);border-color:var(--pri)}}
+.thang em>a{display:block;padding:4px 0;color:var(--pri);text-align:right;text-underline-offset:3px}
+@media(hover:hover){.thang a.g:hover,.thang a.g:focus-visible{transform:translateX(10px);border-color:var(--pri)}}
 /* D. theo năm */
 .namw{margin-top:18px;padding:20px 20px 14px}
 .namt{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin:0 0 14px}
@@ -508,6 +519,7 @@ h2.sec .tag{margin-left:6px;padding:3px 8px;border:1.5px solid var(--pri);border
 .ngu>i{position:absolute;left:0;bottom:0;height:4px;width:var(--w);background:linear-gradient(90deg,var(--pri),var(--goldf));transform-origin:left}
 @media (max-width:900px){.mocs{grid-template-columns:1fr}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.thang li{width:100%}}
 @media (max-width:620px){.tiles,.ngus{grid-template-columns:1fr}.moc{grid-template-columns:1fr}.dem{justify-self:start;grid-auto-flow:column;align-items:baseline;gap:8px;min-width:0}.moc li a{grid-template-columns:1fr;gap:0}.thang .g{grid-template-columns:44px minmax(0,1fr)}.thang em{grid-column:2}.nam{height:150px}.tabs{overflow-x:auto;max-width:100%}}
+@media(max-width:620px){.thang em:has(>a){display:flex;flex-wrap:wrap;gap:0 18px}}
 @media (prefers-reduced-motion:no-preference){
  .js .ov .moc,.js .ov .tile,.js .ov .thang li,.js .ov .ngu{opacity:0;translate:0 18px;transition:opacity .45s var(--snap),translate .45s var(--snap);transition-delay:calc(var(--i,0)*55ms)}
  .js .ov .seen .moc,.js .ov .seen .tile,.js .ov .seen .thang li,.js .ov .seen .ngu{opacity:1;translate:none}
@@ -653,7 +665,7 @@ h2.sec .tag{margin-left:6px;padding:3px 8px;border:1.5px solid var(--pri);border
 /* ---------- 11. Tìm kiếm: cột lọc, gom theo văn bản; Sổ ghi ---------- */
 .srch{display:grid;gap:20px;align-items:start}
 .srr{min-width:0}
-@media(min-width:1000px){.srch{grid-template-columns:clamp(230px,17vw,330px) minmax(0,1fr);gap:clamp(24px,2.4vw,56px)}.fac{position:sticky;top:calc(var(--topH) + 16px);max-height:calc(100vh - var(--topH) - 32px);max-height:calc(100dvh - var(--topH) - 32px);overflow:auto;overscroll-behavior:contain}}
+@media(min-width:1000px){.srch:not(.trong){grid-template-columns:clamp(230px,17vw,330px) minmax(0,1fr);gap:clamp(24px,2.4vw,56px)}.fac{position:sticky;top:calc(var(--topH) + 16px);max-height:calc(100vh - var(--topH) - 32px);max-height:calc(100dvh - var(--topH) - 32px);overflow:auto;overscroll-behavior:contain}}
 .fac{display:grid;gap:18px;padding:14px;border:1px solid var(--gline);border-radius:10px;background:var(--glass2)}
 .fac h2{margin:0 0 8px;font:700 12px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
 .fac ul{list-style:none;margin:0;padding:0;display:grid;gap:3px}
@@ -699,7 +711,7 @@ h2.sec .tag{margin-left:6px;padding:3px 8px;border:1.5px solid var(--pri);border
 .soan summary{padding:6px 0;color:var(--pri);font-weight:600;cursor:pointer}
 .soan details .soan-n{padding-top:6px}
 .soan-ft{margin:0;font-size:13.5px;line-height:1.5;color:var(--mute)}
-.soan-ml{margin:0 0 24px;padding-left:20px;line-height:1.9}.soan-ml a{color:var(--pri)}
+.soan-ml{margin:0 0 24px;padding-left:20px;line-height:1.9;columns:420px;column-gap:48px}.soan-ml li{break-inside:avoid}.soan-ml a{color:var(--pri)}
 @media(max-width:760px){
  .soan{padding:14px}.soan h2{font-size:19px}
  .soan-b thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
@@ -769,11 +781,11 @@ h2.sec .tag{margin-left:6px;padding:3px 8px;border:1.5px solid var(--pri);border
 @keyframes aihien{from{opacity:0;transform:translateY(8px)}}
 html:not(.js) .aichon-sai{display:none}
 /* Hàng "Đi thẳng tới": công cụ, bảng trả lời đúng câu hỏi */
-.thang{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 18px}
-.thang p{margin:0;font-size:14px;font-weight:600;color:var(--mute)}
-.thang ul{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
-.thang .pill{padding-block:6px;border-color:var(--pri);color:var(--pri);font-weight:600}
-.thang .pill:hover{background:var(--pri);color:var(--onpri)}
+.dthang{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 18px}
+.dthang p{margin:0;font-size:14px;font-weight:600;color:var(--mute)}
+.dthang ul{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.dthang .pill{padding-block:6px;border-color:var(--pri);color:var(--pri);font-weight:600}
+.dthang .pill:hover{background:var(--pri);color:var(--onpri)}
 /* Danh sách gợi ý khi gõ; app.js đặt vị trí ngay dưới ô tìm */
 .gyl{position:fixed;z-index:60;overflow:auto;overscroll-behavior:contain;padding:6px;border:1px solid var(--edge);border-radius:10px;background:var(--paper);color:var(--ink);box-shadow:0 18px 40px -18px rgb(0 0 0/.45)}
 .gyl[hidden]{display:none}
@@ -819,7 +831,7 @@ details.sodo{padding:12px 20px}
  .sodo-c.truoc::after{top:calc(100% + 4px)}
  .sodo-c.sau::after{top:-26px}
 }
-@media print{.aichon,.sodo,.thang,.gyl{display:none}}
+@media print{.aichon,.sodo,.dthang,.gyl{display:none}}
 @media(min-width:761px){.aichon-ds h3{-webkit-line-clamp:1}}
 @media(max-width:760px){.aichon{padding:14px}.aichon:not(.aichon-co,.aichon-loi,.aichon-san){height:664px}}
 @media(max-width:620px){.aichon-buoc{flex-direction:column;align-items:flex-start;gap:5px}.aichon-buoc li+li::before{display:none}}
@@ -1251,9 +1263,10 @@ footer .ver{display:block;margin-top:4px;color:var(--mute);font-size:13px;font-v
  .bb-to:not(.bb-vach){grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.bb-to:not(.bb-vach) .bb-h{height:140px}
  .bb-vach .bb-h{height:220px}.gt-tab a{padding:0 10px}
 }
-/* Năm mục trên thanh đầu trang: màn vừa bỏ biểu tượng để ô tìm đủ chỗ, màn hẹp chữ nhỏ hơn, không đủ chỗ thì xuống dòng */
+/* Năm mục trên thanh đầu trang: màn vừa bỏ biểu tượng để ô tìm đủ chỗ, màn hẹp chữ nhỏ hơn, không đủ chỗ thì vuốt ngang */
 @media(min-width:761px) and (max-width:1340px){.top nav{gap:16px}.top nav .ic{display:none}.top .hq{min-width:200px}}
-@media(max-width:560px){.top nav{gap:0 6px;flex-wrap:wrap;justify-content:space-between;font-size:14px}.top nav a{flex:none}}
+@media(max-width:560px){.top .wrap nav{gap:0 6px;justify-content:space-between;font-size:13.5px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}.top nav a{flex:none}.top nav .ic{display:none}}
+@media(max-width:374px){.top .wrap nav{gap:0 5px;font-size:13px}}
 
 /* ---------- 14. Trang tổng quan: văn bản mới 3 tháng theo nhóm (src/web/moi.rs) ---------- */
 .nmf{margin-top:18px}.nmf[hidden]{display:none}

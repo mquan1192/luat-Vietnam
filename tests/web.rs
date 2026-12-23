@@ -145,6 +145,7 @@ fn search_and_render() {
                 lv: "",
                 tt: "",
                 nhom: "",
+                cq: "",
                 tu: None,
                 q,
                 sx: "",
@@ -211,7 +212,7 @@ fn search_and_render() {
     assert!(page.contains(r#"<ol class="res">"#) && !page.contains(r#"class="grp""#));
     assert!(page.contains(r#"href="/luat/tim?q=%C4%91%E1%BA%A5t&amp;nam=2024&amp;xem=dieu" style="--w:100%" aria-current="true""#));
     assert!(page.contains(r#"href="/luat/tim?q=%C4%91%E1%BA%A5t&amp;loai=Lu%E1%BA%ADt&amp;xem=dieu" style="--w:100%" aria-current="true""#));
-    assert!(page.contains("Bỏ mọi bộ lọc"));
+    assert!(page.contains("Xóa hết bộ lọc"));
     assert!(!page.contains(r#"<select"#));
 
     // Mở lại: dùng chỉ mục cũ (không dựng lại) vẫn tìm được.
@@ -866,6 +867,7 @@ fn lp<'a>(lv: &'a str, tt: &'a str, loai: &'a str) -> html::ListParams<'a> {
         lv,
         tt,
         nhom: "",
+        cq: "",
         tu: None,
         q: "",
         sx: "",
@@ -967,7 +969,7 @@ fn huy_hieu_tinh_trang() {
         .unwrap();
     assert!(r2.hits.iter().all(|h| h.id == "congbao-3"));
     let page2 = html::results_ex(&app, "đất", f(LV_DAT, "chua_co_hieu_luc"), "", 0, &r2, 10);
-    assert!(page2.contains("tt=chua_co_hieu_luc") && page2.contains("Bỏ mọi bộ lọc"));
+    assert!(page2.contains("tt=chua_co_hieu_luc") && page2.contains("Xóa hết bộ lọc"));
     let _ = fs::remove_dir_all(&root);
 }
 
@@ -1111,7 +1113,7 @@ fn tim_mo_rong_dong_nghia() {
     assert!(page.contains(r#"<div class="empty khong">"#));
     assert!(
         page.contains(
-            r#"<a href="/luat/tim?q=%22s%E1%BB%95+%C4%91%E1%BB%8F%22&amp;dung=1">Bỏ bộ lọc</a>"#
+            r#"<a href="/luat/tim?q=%22s%E1%BB%95+%C4%91%E1%BB%8F%22&amp;dung=1">Xóa hết bộ lọc</a>"#
         ),
         "{page}"
     );
@@ -3466,4 +3468,99 @@ fn cong_cu_tinh_khong_de_so_o_dia_chi() {
     let dai: &'static str = Box::leak("tn=1&".repeat(4000).into_boxed_str());
     let r = gui("/luat", "/luat/tinh/thue-tncn", None, Some(dai));
     assert_eq!(r.status(), 413);
+}
+
+/// Thang văn bản: một bậc có nhiều loại thì đếm riêng từng loại, "Nghị quyết" và "Quyết định" đếm
+/// theo cơ quan; liên kết mở danh mục đã lọc đúng số đó và gỡ được bộ lọc cơ quan.
+#[test]
+fn thang_van_ban_dem_theo_co_quan() {
+    let root = fixture_lv("thang-cq");
+    let mut app = load_app(&root);
+    for (i, loai, cq) in [
+        (0, "Nghị quyết", "QUỐC HỘI"),
+        (1, "Quyết định", "THỦ TƯỚNG CHÍNH PHỦ"),
+        (2, "Nghị quyết", "Uỷ ban Thường vụ Quốc hội"),
+    ] {
+        app.catalog[i].loai = loai.into();
+        app.catalog[i].co_quan = cq.into();
+    }
+    let p = html::home(&app);
+    let url = |loai: &str, cq: &str| {
+        format!(
+            "/luat/danh-muc?loai={}&amp;cq={}",
+            html::qs(loai),
+            html::qs(cq)
+        )
+    };
+    let ttg = url("Quyết định", "Thủ tướng Chính phủ");
+    assert!(p.contains(&format!(r#"<a class="g" href="{ttg}">"#)));
+    assert!(p.contains(r#"<em class="num">1 quyết định</em>"#));
+    // Chỉ một nghị quyết của Quốc hội, nghị quyết của Ủy ban Thường vụ không tính vào.
+    let qh = url("Nghị quyết", "Quốc hội");
+    assert!(
+        p.contains(&format!(r#"<a href="{qh}">1 nghị quyết</a>"#)),
+        "{p}"
+    );
+
+    let mut q = lp("", "", "Nghị quyết");
+    q.cq = "Quốc hội";
+    let dm = html::danh_muc(&app, &q);
+    assert!(dm.contains("<b>1</b><span>văn bản khớp bộ lọc"));
+    assert!(dm.contains(r#"title="Bỏ điều kiện này">Quốc hội<i"#));
+}
+
+/// Ghi chú cách trích hiện bằng lời của người đọc, không lộ tên công cụ hay câu lệnh.
+#[test]
+fn ghi_chu_khong_lo_cau_lenh() {
+    let root = fixture("ghi-chu");
+    let app = load_app(&root);
+    let goc = luat::web::search::load_doc(&root, "congbao-1").unwrap();
+    let trang = |g: &str| {
+        let mut d = goc.clone();
+        d.ghi_chu = Some(g.into());
+        html::van_ban(&app, &d)
+    };
+    let mo = "chưa có chữ để đọc trên trang này; xem bản gốc ở Phiếu nguồn.</span>";
+    for (g, can) in [
+        ("Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).", mo),
+        ("Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).", mo),
+        ("Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc`.", mo),
+        ("Nguồn chỉ có bản .doc (Word 97), chưa tải hoặc chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice).", mo),
+        ("Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).", "theo đường dẫn nguồn.</span>"),
+        ("Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.", r#"class="warn nhe""#),
+        ("Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.", r#"class="warn nhe""#),
+        ("Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số.", r#"class="warn ocr""#),
+    ] {
+        let p = trang(g);
+        assert!(p.contains(can), "{g}");
+        for lo in ["`", "luat ocr", "tesseract", "LibreOffice", "pdftotext"] {
+            let dau = p.find(r#"role="note""#).unwrap();
+            let doan = &p[dau..dau + p[dau..].find("</p>").unwrap()];
+            assert!(!doan.contains(lo), "còn {lo}: {doan}");
+        }
+    }
+}
+
+/// Không có kết quả và không bật bộ lọc: không hiện cột lọc, nút sắp xếp vô dụng.
+#[test]
+fn khong_ket_qua_khong_hien_bo_loc() {
+    let app = load_app(&fixture("trong"));
+    let f = luat::web::search::Filt {
+        dung: true,
+        ..Default::default()
+    };
+    let r = app
+        .search
+        .search_ex("zzkhongco", f, 0, 10, false, luat::web::search::Xem::VanBan)
+        .unwrap();
+    assert_eq!(r.so_muc, 0);
+    let p = html::results_ex(&app, "zzkhongco", f, "", 0, &r, 20);
+    assert!(p.contains(r#"<div class="empty khong">"#));
+    assert!(!p.contains(r#"id="loc""#) && !p.contains(r#"class="hxem""#));
+    let co = luat::web::search::Filt {
+        loai: "Nghị định",
+        ..f
+    };
+    let p = html::results_ex(&app, "zzkhongco", co, "", 0, &r, 20);
+    assert!(p.contains(r#"id="loc""#));
 }

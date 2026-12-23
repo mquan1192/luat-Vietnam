@@ -53,7 +53,7 @@ pub fn hang(app: &App, q: &str) -> String {
         return String::new();
     }
     let mut s =
-        String::from(r#"<nav class="thang" aria-label="Đi thẳng tới"><p>Đi thẳng tới</p><ul>"#);
+        String::from(r#"<nav class="dthang" aria-label="Đi thẳng tới"><p>Đi thẳng tới</p><ul>"#);
     for d in ds {
         let _ = write!(
             s,
