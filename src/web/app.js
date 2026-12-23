@@ -506,7 +506,7 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
     for (const b of $$('button.so-add')) {
       const on = memo.some(m => m.url === b.dataset.url);
       b.setAttribute('aria-pressed', on);
-      $('span', b).textContent = on ? T('Đã trong sổ') : T('Thêm vào sổ');
+      $('span', b).textContent = on ? T('Đã có trong sổ') : T('Thêm vào sổ');
     }
   }
   function paint(list) {

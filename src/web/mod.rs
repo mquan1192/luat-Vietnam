@@ -831,7 +831,7 @@ struct ListQ {
     /// Thứ tự trong danh mục: "" mới trước, "cu", "ten". Trang tìm: "" khớp nhất, "moi", "cu".
     #[serde(default)]
     sx: String,
-    /// Trang tìm: cơ quan ban hành (tên đã chuẩn hóa; "-" = chưa nhận ra).
+    /// Cơ quan ban hành (tên đã chuẩn hóa; trang tìm có thêm "-" = chưa nhận ra).
     #[serde(default)]
     cq: String,
     /// Trang tìm: "1" = chỉ tìm trong tên văn bản.
@@ -880,6 +880,7 @@ async fn danh_muc(State(app): St, Query(q): Query<ListQ>) -> Html<String> {
             } else {
                 &q.nhom
             },
+            cq: &q.cq,
             tu: (q.gan == "3t").then(|| moi::tu_ngay(html::today_vn())),
             q: &q.q,
             sx: &q.sx,

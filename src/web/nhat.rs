@@ -567,7 +567,7 @@ pub fn trang_tim(app: &App, kho: &Kho, q: &str) -> String {
     } else {
         let _ = write!(
             s,
-            r#"<p class="lede">{} điều khớp trong luật Nhật Bản. <a href="{b}/tim?q={qq}">Tìm trong luật Việt Nam</a></p><ol class="res">"#,
+            r#"<p class="lede">{} điều khớp trong luật Nhật Bản. <a href="{b}/tim?q={qq}">Tìm trong luật Việt Nam</a></p><h2 class="vh">Kết quả</h2><ol class="res">"#,
             kq.len(),
             b = app.base,
             qq = qs(q)
