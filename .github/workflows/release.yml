@@ -45,10 +45,12 @@ jobs:
           auth=$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)
           git -c http.extraheader="AUTHORIZATION: basic $auth" fetch -q --depth=1 origin "$GITHUB_REF"
           git checkout -q FETCH_HEAD
-      - uses: dtolnay/rust-toolchain@stable
-      - uses: Swatinem/rust-cache@v2
-        with:
-          shared-key: release
+      # Lượt này có quyền ghi bản phát hành: không gọi action của bên thứ ba và không dùng bộ đệm
+      # của lượt khác, file chạy dựng mới hoàn toàn từ mã của tag.
+      - name: Rust stable
+        run: |
+          rustup toolchain install stable --profile minimal
+          rustup default stable
       - name: Build
         run: cargo build --release --locked --bins
       - name: Đóng gói

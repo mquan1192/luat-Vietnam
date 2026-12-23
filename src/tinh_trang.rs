@@ -185,6 +185,9 @@ pub fn soat(docs: &mut [VanBan], het_tu: &HashMap<String, NaiveDate>, moc: Optio
     // trước 2000 thiếu số hiệu, điều thi hành ghi sai số). Bản hợp nhất không rõ gốc cũng theo cách này.
     let co_goc: std::collections::HashSet<usize> = goc.iter().map(|x| x.0).collect();
     let mut het: Vec<usize> = Vec::new();
+    // (luật cũ, luật mới cùng tên ra ngay sau nó) khi kho chưa có quan hệ thay thế nào: điều thi hành của
+    // luật mới bị nhận dạng sai chữ hoặc nằm ngoài các điều.
+    let mut thay: Vec<(usize, usize)> = Vec::new();
     for (i, d) in docs.iter().enumerate() {
         let t = ten(&d.trich_yeu);
         let loai = match d.loai.as_str() {
@@ -204,9 +207,39 @@ pub fn soat(docs: &mut [VanBan], het_tu: &HashMap<String, NaiveDate>, moc: Optio
         }) {
             het.push(i);
         }
+        // Chỉ nối cho luật mà kho đang ghi còn hiệu lực: luật xưa hơn có thể đã bị một luật kho chưa có thay.
+        if d.loai != LOAI
+            && d.tinh_trang == "con_hieu_luc"
+            && !d.bi_tac_dong.iter().any(|q| q.loai == "thay_the")
+        {
+            thay.extend(
+                v.iter()
+                    .copied()
+                    .filter(|&j| {
+                        docs[j].ngay_ban_hanh > d.ngay_ban_hanh
+                            && docs[j].ngay_hieu_luc > d.ngay_ban_hanh
+                            && crate::thieu::norm(&docs[j].so_ky_hieu)
+                                != crate::thieu::norm(&d.so_ky_hieu)
+                    })
+                    .min_by_key(|&j| docs[j].ngay_ban_hanh)
+                    .map(|j| (i, j)),
+            );
+        }
     }
     for i in het {
         docs[i].tinh_trang = "het_hieu_luc".into();
+    }
+    for (cu, moi) in thay {
+        let q = |d: &VanBan| QuanHe {
+            loai: "thay_the".into(),
+            so_ky_hieu: d.so_ky_hieu.clone(),
+            id: Some(d.id.clone()),
+        };
+        let (toi, boi) = (q(&docs[cu]), q(&docs[moi]));
+        docs[moi].quan_he.push(toi);
+        docs[moi].quan_he.sort();
+        docs[cu].bi_tac_dong.push(boi);
+        docs[cu].bi_tac_dong.sort();
     }
 
     for (i, j) in goc {
@@ -265,6 +298,54 @@ mod tests {
     }
 
     const NS: &str = "LUẬT\nNGÂN SÁCH NHÀ NƯỚC\nLuật Ngân sách nhà nước số 83/2015/QH13 ngày 25 tháng 6 năm 2015 của Quốc hội được sửa đổi, bổ sung bởi:\nLuật số 56/2024/QH15 ngày 29 tháng 11 năm 2024";
+
+    #[test]
+    fn luat_moi_cung_ten_noi_voi_luat_cu() {
+        let dat = |id: &str, so: &str, ngay: &str, hl: &str, tt: &str| {
+            vb(id, "Luật", so, ngay, hl, "Luật Đất đai", tt)
+        };
+        let mut docs = vec![
+            dat(
+                "a",
+                "45/2013/QH13",
+                "2013-11-29",
+                "2014-07-01",
+                "het_hieu_luc",
+            ),
+            dat(
+                "b",
+                "31/2024/QH15",
+                "2024-01-18",
+                "2024-08-01",
+                "con_hieu_luc",
+            ),
+            dat(
+                "c",
+                "47/2026/QH16",
+                "2026-11-21",
+                "2027-07-01",
+                "chua_co_hieu_luc",
+            ),
+        ];
+        soat(&mut docs, &HashMap::new(), "2026-12-19".parse().ok());
+        // Luật mới chưa tới ngày hiệu lực: luật cũ vẫn còn, chỉ có thêm quan hệ thay thế.
+        assert_eq!(docs[1].tinh_trang, "con_hieu_luc");
+        let thay = |v: &[QuanHe]| -> Vec<(String, Option<String>)> {
+            v.iter().map(|q| (q.loai.clone(), q.id.clone())).collect()
+        };
+        assert_eq!(
+            thay(&docs[2].quan_he),
+            [("thay_the".into(), Some("b".into()))]
+        );
+        assert_eq!(
+            thay(&docs[1].bi_tac_dong),
+            [("thay_the".into(), Some("c".into()))]
+        );
+        assert!(docs[0].bi_tac_dong.is_empty());
+        // Chạy lại không thêm lần nữa.
+        soat(&mut docs, &HashMap::new(), "2026-12-19".parse().ok());
+        assert_eq!(docs[2].quan_he.len(), 1);
+    }
 
     #[test]
     fn hop_nhat_theo_van_ban_goc() {

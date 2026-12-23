@@ -1,5 +1,5 @@
 # Đính chính chỗ nguồn ghi sai, áp lúc `luat build` (src/dinh_chinh.rs).
-# mã văn bản<TAB>việc (so, bo, bo-file)<TAB>giá trị<TAB>lý do
+# mã văn bản<TAB>việc (so, bo, bo-file, ngay-ban-hanh dd/mm/yyyy, nguoi-ky, tinh-trang, hop-nhat-tu)<TAB>giá trị<TAB>lý do
 vanban-84687	so	27/2009/NĐ-CP	Nguồn gõ nhầm năm; văn bản ký 19/03/2009, đầu văn bản ghi 27/2009/NĐ-CP
 vanban-84587	so	26/2009/NĐ-CP	Nguồn gõ nhầm năm; văn bản ký 16/03/2009, đầu văn bản ghi 26/2009/NĐ-CP
 vanban-15100	so	03/2006/NĐ-CP	Nguồn gõ nhầm năm; văn bản ký 06/01/2006, đầu văn bản ghi 03/2006/NĐ-CP
@@ -11,3 +11,10 @@ congbao-46368	bo		Công báo ghi 163/2024/NĐ-CP nhưng nội dung là Thông t�
 congbao-46290	bo-file	2026_14_	File đính kèm nhầm: bản thử của Công báo, nội dung là Nghị định 278/2025/NĐ-CP
 congbao-42067	bo-file	.doc	File .doc của số Công báo này chứa Thông tư 10/2024/TT-BKHĐT; bản PDF đúng là 62/2024/NĐ-CP
 vbpl-152619	bo		Bản sao ghi 122/2021/NĐ-CP nhưng nội dung là Nghị định 122/2020/NĐ-CP (đã có ở congbao-32266)
+congbao-41329	ngay-ban-hanh	18/01/2024	Công báo ghi nhầm thuộc tính của một thông tư (31/07/2024); cuối văn bản ghi Quốc hội thông qua ngày 18/01/2024
+congbao-41329	nguoi-ky	Vương Đình Huệ	Công báo ghi nhầm người ký của một thông tư; cuối văn bản ghi Chủ tịch Quốc hội Vương Đình Huệ
+congbao-41339	ngay-ban-hanh	18/01/2024	Công báo ghi ngày có hiệu lực (01/07/2024); cuối văn bản ghi Quốc hội thông qua ngày 18/01/2024
+vanban-1671	tinh-trang	het_hieu_luc	Hiến pháp năm 2013 thay Hiến pháp năm 1992, có hiệu lực từ 01/01/2014 (Nghị quyết 64/2013/QH13)
+vanban-171264	so	-	Nguồn ghi số hiệu là một dấu chấm; Hiến pháp không có số ký hiệu
+vanban-171264	tinh-trang	con_hieu_luc	Hiến pháp năm 2013 đang có hiệu lực, đã sửa đổi, bổ sung bởi Nghị quyết 203/2025/QH15
+congbao-45714	hop-nhat-tu	vanban-171264	Trích yếu ghi hợp nhất Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam, tức Hiến pháp năm 2013 và các lần sửa đổi

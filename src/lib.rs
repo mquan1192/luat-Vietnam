@@ -21,6 +21,7 @@ pub mod quan_he;
 pub mod store;
 pub mod structure;
 pub mod sua_doi;
+pub mod sua_ocr;
 pub mod tai_goc;
 pub mod tcvn3;
 pub mod thay_doi;

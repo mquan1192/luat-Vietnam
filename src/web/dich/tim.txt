@@ -48,7 +48,7 @@ Bấm một dòng để lọc, bấm lại để bỏ lọc.
 en: Press a line to filter, press again to clear.
 ja: 行を押すと絞り込み、もう一度押すと解除します。
 
-Lĩnh vực<small>Tự phân loại, nên đối chiếu văn bản gốc.</small>
+Lĩnh vực<small>Máy tự phân loại, anh chị nên đối chiếu văn bản gốc.</small>
 en: Field<small>Classified automatically; check against the original.</small>
 ja: 分野<small>自動分類です。原本と照合してください。</small>
 
@@ -224,7 +224,7 @@ ja: 文書での表記でも検索
 en: Few articles match every word, so the results include articles missing one word of the query.
 ja: すべての語に一致する条が少ないため、1語欠ける条も結果に含めています。
 
-Văn bản đã hết hiệu lực xếp sau văn bản đang áp dụng.
+Văn bản đã hết hiệu lực hoặc chưa có hiệu lực xếp sau văn bản đang áp dụng; văn bản sắp bị thay có nhãn ghi ngày bị thay.
 en: Documents no longer in force are listed after those that apply.
 ja: 失効した文書は適用中の文書の後に表示します。
 
@@ -248,13 +248,29 @@ Thu hẹp bằng <a>bộ lọc</a>.
 en: Narrow down with <a>filters</a>.
 ja: <a>絞り込み</a>で絞れます。
 
-Bản cùng chủ đề ban hành trước ({1}):
-en: Earlier documents on the same subject ({1}):
-ja: 同じ主題の以前の文書({1}):
+Bản khác cùng chủ đề ({1}):
+en: Other versions on the same subject ({1}):
+ja: 同じ主題のほかの文書({1}):
 
-Bản cùng chủ đề ban hành trước
-en: Earlier documents on the same subject
-ja: 同じ主題の以前の文書
+Bị thay từ {1}
+en: Replaced from {1}
+ja: {1}から置き換え
+
+Đang áp dụng. <a>{1}</a> sẽ thay từ ngày {2}.
+en: In force. <a>{1}</a> will replace it from {2}.
+ja: 現在適用中です。{2}から<a>{1}</a>に置き換わります。
+
+Trước ngày đó vẫn áp dụng <a>{1}</a>.
+en: Until then, <a>{1}</a> still applies.
+ja: それまでは<a>{1}</a>が引き続き適用されます。
+
+Trước ngày đó vẫn áp dụng <a>{1}</a>, <a>{2}</a>.
+en: Until then, <a>{1}</a> and <a2>{2}</a2> still apply.
+ja: それまでは<a>{1}</a>と<a2>{2}</a2>が引き続き適用されます。
+
+Có hiệu lực từ ngày {1}.
+en: Takes effect on {1}.
+ja: {1}に施行されます。
 
 <b>Không tìm thấy điều nào khớp.</b> Anh chị có thể thử:
 en: <b>No matching article found.</b> You can try:
@@ -526,7 +542,7 @@ AI đang đọc các điều đầu để chọn điều hợp câu hỏi nhất
 en: AI is reading the top articles to pick the ones that best fit your question…
 ja: AIが上位の条を読み、質問に最も合う条を選んでいます…
 
-Đang chờ tới lượt, trước bạn còn {1} câu hỏi. Kết quả bên dưới đã đủ để đọc trước.
+Đang chờ tới lượt, phía trước còn {1} câu hỏi. Kết quả bên dưới đã đủ để đọc trước.
 en: Waiting for your turn, {1} questions ahead of you. You can already read the results below.
 ja: 順番を待っています。前に{1}件の質問があります。下の結果は先にご覧いただけます。
 
@@ -534,7 +550,7 @@ Kết quả bên dưới đã đủ để đọc trước.
 en: You can already read the results below.
 ja: 下の結果は先にご覧いただけます。
 
-Đang chờ tới lượt, trước bạn còn {1} câu hỏi.
+Đang chờ tới lượt, phía trước còn {1} câu hỏi.
 en: Waiting for your turn, {1} questions ahead of you.
 ja: 順番を待っています。前に{1}件の質問があります。
 
@@ -640,13 +656,21 @@ AI đang đọc kỹ khoảng 30 điều để chọn điều hợp câu hỏi n
 en: AI is reading about 30 articles closely to pick the ones that best fit your question; this takes a few seconds…
 ja: AIが約30か条を精読し、質問に最も合う条を選んでいます。数秒かかります…
 
-Mô hình {=1} đọc {2} điều đầu của kết quả trong <span>{3}</span> giây, chọn {4} điều hợp câu hỏi nhất.
-en: The {=1} model read the first {2} articles of the results in <span>{3}</span> seconds and picked the {4} that best fit the question.
-ja: {=1}モデルが結果の上位{2}か条を<span>{3}</span>秒で読み、質問に最も合う{4}か条を選びました。
+AI đã đọc {1} điều gần với câu hỏi trong <span>{2}</span> giây và chọn {3} điều phù hợp nhất.
+en: AI read {1} articles close to the question in <span>{2}</span> seconds and picked the {3} that fit best.
+ja: AIが質問に近い{1}か条を<span>{2}</span>秒で読み、最も合う{3}か条を選びました。
 
-Mô hình {=1} đọc {2} điều đầu trang và gần nghĩa nhất trong <span>{3}</span> giây, chọn {4} điều hợp câu hỏi nhất.
-en: The {=1} model read {2} articles, those at the top of the page and those closest in meaning, in <span>{3}</span> seconds and picked the {4} that best fit the question.
-ja: {=1}モデルが上位の条と意味が最も近い条の計{2}か条を<span>{3}</span>秒で読み、質問に最も合う{4}か条を選びました。
+Mô hình đang dùng: {=1}.
+en: Current model: {=1}.
+ja: 使用中のモデル: {=1}。
+
+Cách xem, sắp xếp
+en: View and sort
+ja: 表示と並べ替え
+
+Toàn văn {1}
+en: Full text of {1}
+ja: {1}の全文
 
 Mô hình đọc kỹ đang bận nên lượt này dùng mô hình nhỏ hơn.
 en: The close-reading model is busy, so a smaller model was used this time.

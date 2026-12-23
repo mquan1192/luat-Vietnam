@@ -692,7 +692,7 @@
       "ngay_ban_hanh": "2026-11-21",
       "ngay_hieu_luc": "2027-03-01",
       "trich_yeu": "Bộ luật Tố tụng hình sự",
-      "so_dieu": 222,
+      "so_dieu": 226,
       "kb_path": "kb/luat/van-ban/luat/50-2026-qh16.md",
       "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220663&classid=1",
       "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
@@ -15946,7 +15946,7 @@
         "Doanh nghiệp, đầu tư, thương mại",
         "Đất đai, xây dựng, giao thông"
       ],
-      "tinh_trang": "con_hieu_luc"
+      "tinh_trang": "het_hieu_luc"
     },
     {
       "id": "vbpl-185074",
@@ -15994,7 +15994,8 @@
       "linh_vuc": [
         "Doanh nghiệp, đầu tư, thương mại",
         "Y tế, dược, thực phẩm"
-      ]
+      ],
+      "tinh_trang": "het_hieu_luc"
     },
     {
       "id": "vanban-216314",
@@ -33422,7 +33423,7 @@
         "Doanh nghiệp, đầu tư, thương mại",
         "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
       ],
-      "tinh_trang": "con_hieu_luc"
+      "tinh_trang": "het_hieu_luc"
     },
     {
       "id": "congbao-43352",
@@ -36990,23 +36991,6 @@
       "tinh_trang": "con_hieu_luc"
     },
     {
-      "id": "congbao-41329",
-      "so_ky_hieu": "31/2024/QH15",
-      "loai": "Luật",
-      "co_quan": "QUỐC HỘI",
-      "ngay_ban_hanh": "2024-07-31",
-      "ngay_hieu_luc": "2024-08-01",
-      "trich_yeu": "Luật Đất đai",
-      "so_dieu": 260,
-      "kb_path": "kb/luat/van-ban/luat/31-2024-qh15.md",
-      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-31-2024-qh15-41329.htm",
-      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
-      "linh_vuc": [
-        "Đất đai, xây dựng, giao thông"
-      ],
-      "tinh_trang": "con_hieu_luc"
-    },
-    {
       "id": "congbao-42485",
       "so_ky_hieu": "102/2024/NĐ-CP",
       "loai": "Nghị định",
@@ -37571,23 +37555,6 @@
         "Bộ máy nhà nước, cán bộ, công chức"
       ],
       "tinh_trang": "het_hieu_luc"
-    },
-    {
-      "id": "congbao-41339",
-      "so_ky_hieu": "32/2024/QH15",
-      "loai": "Luật",
-      "co_quan": "QUỐC HỘI",
-      "ngay_ban_hanh": "2024-07-01",
-      "ngay_hieu_luc": "2024-07-01",
-      "trich_yeu": "luật Các tổ chức tín dụng.",
-      "so_dieu": 210,
-      "kb_path": "kb/luat/van-ban/luat/32-2024-qh15.md",
-      "nguon": "https://congbao.chinhphu.vn/van-ban/luat-so-32-2024-qh15-41339.htm",
-      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
-      "linh_vuc": [
-        "Tài chính, thuế, ngân hàng"
-      ],
-      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "congbao-42227",
@@ -39871,6 +39838,40 @@
       "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "linh_vuc": [
         "Doanh nghiệp, đầu tư, thương mại",
+        "Tài chính, thuế, ngân hàng"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "congbao-41329",
+      "so_ky_hieu": "31/2024/QH15",
+      "loai": "Luật",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2024-01-18",
+      "ngay_hieu_luc": "2024-08-01",
+      "trich_yeu": "Luật Đất đai",
+      "so_dieu": 260,
+      "kb_path": "kb/luat/van-ban/luat/31-2024-qh15.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-31-2024-qh15-41329.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Đất đai, xây dựng, giao thông"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "congbao-41339",
+      "so_ky_hieu": "32/2024/QH15",
+      "loai": "Luật",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2024-01-18",
+      "ngay_hieu_luc": "2024-07-01",
+      "trich_yeu": "luật Các tổ chức tín dụng.",
+      "so_dieu": 210,
+      "kb_path": "kb/luat/van-ban/luat/32-2024-qh15.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/luat-so-32-2024-qh15-41339.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
         "Tài chính, thuế, ngân hàng"
       ],
       "tinh_trang": "con_hieu_luc"
@@ -98207,16 +98208,17 @@
     },
     {
       "id": "vanban-171264",
-      "so_ky_hieu": ".",
+      "so_ky_hieu": "",
       "loai": "Hiến pháp",
       "co_quan": "Quốc hội",
       "ngay_ban_hanh": "2013-11-28",
       "ngay_hieu_luc": null,
       "trich_yeu": "Hiến pháp năm 2013",
       "so_dieu": 10,
-      "kb_path": "kb/luat/van-ban/hien-phap/-2013.md",
+      "kb_path": "kb/luat/van-ban/hien-phap/vanban-171264.md",
       "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=171264&classid=1",
-      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)"
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "vbpl-32650",
@@ -134291,7 +134293,8 @@
       "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
       "linh_vuc": [
         "Đối ngoại, hội nhập"
-      ]
+      ],
+      "tinh_trang": "het_hieu_luc"
     },
     {
       "id": "vanban-14763",
@@ -165959,7 +165962,8 @@
       "so_dieu": 147,
       "kb_path": "kb/luat/van-ban/hien-phap/68-lct-hdnn8-1992.md",
       "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=1671&classid=1",
-      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)"
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "tinh_trang": "het_hieu_luc"
     },
     {
       "id": "vbpl-10919",

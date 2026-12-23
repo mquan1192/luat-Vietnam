@@ -123,11 +123,15 @@ pub struct Numbering {
     started: std::collections::HashSet<String>,
 }
 
-fn attr(e: &quick_xml::events::BytesStart, name: &[u8]) -> Option<String> {
+fn attr(e: &quick_xml::events::BytesStart, name: &str) -> Option<String> {
     e.attributes()
         .flatten()
         .find(|a| a.key.local_name().as_ref() == name)
-        .and_then(|a| a.unescape_value().ok().map(|v| v.into_owned()))
+        .and_then(|a| {
+            a.normalized_value(quick_xml::XmlVersion::Implicit1_0)
+                .ok()
+                .map(|v| v.into_owned())
+        })
 }
 
 impl Numbering {
@@ -143,10 +147,10 @@ impl Numbering {
                 Event::Empty(e) => (e.clone(), false),
                 Event::End(e) => {
                     match e.local_name().as_ref() {
-                        b"abstractNum" => cur_abs = None,
-                        b"num" => cur_num = None,
-                        b"lvl" => cur_lvl = None,
-                        b"lvlOverride" => override_lvl = None,
+                        "abstractNum" => cur_abs = None,
+                        "num" => cur_num = None,
+                        "lvl" => cur_lvl = None,
+                        "lvlOverride" => override_lvl = None,
                         _ => {}
                     }
                     continue;
@@ -154,31 +158,31 @@ impl Numbering {
                 Event::Eof => break,
                 _ => continue,
             };
-            let v = || attr(&e, b"val");
+            let v = || attr(&e, "val");
             match e.local_name().as_ref() {
-                b"abstractNum" if is_start => cur_abs = attr(&e, b"abstractNumId"),
-                b"num" if is_start => {
-                    cur_num = attr(&e, b"numId");
+                "abstractNum" if is_start => cur_abs = attr(&e, "abstractNumId"),
+                "num" if is_start => {
+                    cur_num = attr(&e, "numId");
                 }
-                b"abstractNumId" => {
+                "abstractNumId" => {
                     if let (Some(n), Some(a)) = (&cur_num, v()) {
                         self.nums.entry(n.clone()).or_default().0 = a;
                     }
                 }
-                b"lvlOverride" if is_start => {
-                    override_lvl = attr(&e, b"ilvl").and_then(|x| x.parse().ok())
+                "lvlOverride" if is_start => {
+                    override_lvl = attr(&e, "ilvl").and_then(|x| x.parse().ok())
                 }
-                b"startOverride" => {
+                "startOverride" => {
                     if let (Some(n), Some(l), Some(x)) =
                         (&cur_num, override_lvl, v().and_then(|x| x.parse().ok()))
                     {
                         self.nums.entry(n.clone()).or_default().1.insert(l, x);
                     }
                 }
-                b"lvl" if is_start && cur_num.is_none() => {
+                "lvl" if is_start && cur_num.is_none() => {
                     if let (Some(a), Some(i)) = (
                         &cur_abs,
-                        attr(&e, b"ilvl").and_then(|x| x.parse::<u32>().ok()),
+                        attr(&e, "ilvl").and_then(|x| x.parse::<u32>().ok()),
                     ) {
                         let levels = self.abstracts.entry(a.clone()).or_default();
                         while levels.len() <= i as usize {
@@ -190,14 +194,14 @@ impl Numbering {
                         cur_lvl = Some(i);
                     }
                 }
-                name @ (b"start" | b"numFmt" | b"lvlText" | b"lvlRestart") if cur_num.is_none() => {
+                name @ ("start" | "numFmt" | "lvlText" | "lvlRestart") if cur_num.is_none() => {
                     if let (Some(a), Some(i)) = (&cur_abs, cur_lvl) {
                         let l = &mut self.abstracts.get_mut(a).unwrap()[i as usize];
                         let val = v().unwrap_or_default();
                         match name {
-                            b"start" => l.start = val.parse().unwrap_or(1),
-                            b"numFmt" => l.fmt = val,
-                            b"lvlText" => l.text = crate::tcvn3::convert_if_marked(&val),
+                            "start" => l.start = val.parse().unwrap_or(1),
+                            "numFmt" => l.fmt = val,
+                            "lvlText" => l.text = crate::tcvn3::convert_if_marked(&val),
                             _ => l.restart = val.parse().ok(),
                         }
                     }
@@ -214,17 +218,17 @@ impl Numbering {
         let (mut num, mut lvl): (Option<String>, u32) = (None, 0);
         loop {
             match r.read_event().context("styles.xml lỗi")? {
-                Event::Start(e) if e.local_name().as_ref() == b"style" => {
-                    cur = attr(&e, b"styleId");
+                Event::Start(e) if e.local_name().as_ref() == "style" => {
+                    cur = attr(&e, "styleId");
                     num = None;
                     lvl = 0;
                 }
                 Event::Empty(e) | Event::Start(e) => match e.local_name().as_ref() {
-                    b"numId" => num = attr(&e, b"val"),
-                    b"ilvl" => lvl = attr(&e, b"val").and_then(|x| x.parse().ok()).unwrap_or(0),
+                    "numId" => num = attr(&e, "val"),
+                    "ilvl" => lvl = attr(&e, "val").and_then(|x| x.parse().ok()).unwrap_or(0),
                     _ => {}
                 },
-                Event::End(e) if e.local_name().as_ref() == b"style" => {
+                Event::End(e) if e.local_name().as_ref() == "style" => {
                     if let (Some(s), Some(n)) = (cur.take(), num.take()) {
                         self.styles.insert(s, (n, lvl));
                     }
@@ -339,43 +343,47 @@ fn parse_with_numbering(xml: &str, mut num: Numbering) -> Result<Vec<Block>> {
     loop {
         match reader.read_event().context("XML docx lỗi")? {
             Event::Start(e) => match e.local_name().as_ref() {
-                b"t" => in_t = true,
-                b"p" => {
+                "t" => in_t = true,
+                "p" => {
                     para.clear();
                     (p_num, p_lvl, p_style) = (None, None, None);
                 }
-                b"pPr" => in_ppr = true,
-                b"oMath" => trong_math += 1,
-                b"den" if trong_math > 0 => para.push_str("/("),
-                b"num" if trong_math > 0 => para.push('('),
-                b"tbl" => tbl_depth += 1,
-                b"tr" if tbl_depth == 1 => row.clear(),
-                b"tc" if tbl_depth == 1 => cell.clear(),
+                "pPr" => in_ppr = true,
+                "oMath" => trong_math += 1,
+                "den" if trong_math > 0 => para.push_str("/("),
+                "num" if trong_math > 0 => para.push('('),
+                "tbl" => tbl_depth += 1,
+                "tr" if tbl_depth == 1 => row.clear(),
+                "tc" if tbl_depth == 1 => cell.clear(),
                 _ => {}
             },
             Event::Empty(e) => match e.local_name().as_ref() {
-                b"numId" if in_ppr => p_num = attr(&e, b"val"),
-                b"ilvl" if in_ppr => p_lvl = attr(&e, b"val").and_then(|x| x.parse().ok()),
-                b"pStyle" if in_ppr => p_style = attr(&e, b"val"),
-                b"tab" => para.push(' '),
+                "numId" if in_ppr => p_num = attr(&e, "val"),
+                "ilvl" if in_ppr => p_lvl = attr(&e, "val").and_then(|x| x.parse().ok()),
+                "pStyle" if in_ppr => p_style = attr(&e, "val"),
+                "tab" => para.push(' '),
                 // Gạch nối mềm: giữ lại dạng U+00AD; phông TCVN3 dùng mã này cho chữ "ư".
-                b"softHyphen" => para.push('\u{ad}'),
-                b"br" | b"cr" => para.push('\n'),
-                b"sym" if attr(&e, b"font").is_some_and(|f| f.eq_ignore_ascii_case("symbol")) => {
-                    para.extend(attr(&e, b"char").and_then(|m| ky_hieu(&m)));
+                "softHyphen" => para.push('\u{ad}'),
+                "br" | "cr" => para.push('\n'),
+                "sym" if attr(&e, "font").is_some_and(|f| f.eq_ignore_ascii_case("symbol")) => {
+                    para.extend(attr(&e, "char").and_then(|m| ky_hieu(&m)));
                 }
                 _ => {}
             },
             Event::Text(t) if in_t => {
-                let s = t.unescape().map(|c| c.into_owned()).unwrap_or_default();
-                para.push_str(&s);
+                para.push_str(&t);
             }
+            // "&amp;", "&#8211;" trong chữ đến thành sự kiện riêng.
+            Event::GeneralRef(r) if in_t => match r.resolve_char_ref() {
+                Ok(Some(c)) => para.push(c),
+                _ => para.push_str(quick_xml::escape::resolve_predefined_entity(&r).unwrap_or("")),
+            },
             Event::End(e) => match e.local_name().as_ref() {
-                b"t" => in_t = false,
-                b"pPr" => in_ppr = false,
-                b"oMath" => trong_math = trong_math.saturating_sub(1),
-                b"num" | b"den" if trong_math > 0 => para.push(')'),
-                b"p" => {
+                "t" => in_t = false,
+                "pPr" => in_ppr = false,
+                "oMath" => trong_math = trong_math.saturating_sub(1),
+                "num" | "den" if trong_math > 0 => para.push(')'),
+                "p" => {
                     let style_num = p_style.as_ref().and_then(|s| num.styles.get(s).cloned());
                     let (nid, lvl) = match (&p_num, style_num) {
                         (Some(n), _) => (Some(n.clone()), p_lvl.unwrap_or(0)),
@@ -402,13 +410,13 @@ fn parse_with_numbering(xml: &str, mut num: Numbering) -> Result<Vec<Block>> {
                     }
                     para.clear();
                 }
-                b"tc" if tbl_depth == 1 => row.push(cell.join(" ")),
-                b"tr" if tbl_depth == 1 => {
+                "tc" if tbl_depth == 1 => row.push(cell.join(" ")),
+                "tr" if tbl_depth == 1 => {
                     if row.iter().any(|c| !c.is_empty()) {
                         out.push(Block::Row(std::mem::take(&mut row)));
                     }
                 }
-                b"tbl" => tbl_depth = tbl_depth.saturating_sub(1),
+                "tbl" => tbl_depth = tbl_depth.saturating_sub(1),
                 _ => {}
             },
             Event::Eof => break,
@@ -458,6 +466,15 @@ mod tests {
                 Block::Para("Chương II X".into()),
                 Block::Para("Điều 2. Hiệu lực".into()),
             ]
+        );
+    }
+
+    #[test]
+    fn ky_tu_thoat_trong_chu() {
+        let xml = r#"<w:document xmlns:w="x"><w:body><w:p><w:r><w:t>A &amp; B &lt; 5 &#8211; &#x111;ất</w:t></w:r></w:p></w:body></w:document>"#;
+        assert_eq!(
+            parse_document_xml(xml).unwrap(),
+            vec![Block::Para("A & B < 5 – đất".into())]
         );
     }
 

@@ -1202,11 +1202,12 @@ fn nut(nn: Nn, base: &str, duong: &str) -> String {
         Nn::En => "Language",
         Nn::Ja => "言語",
     };
+    // Tên cho trình đọc màn hình bắt đầu bằng đúng chữ đang hiện trên nút ("VI").
+    let ma = nn.ma().to_uppercase();
     let mut s = format!(
-        r#"<details class="nn" translate="no"><summary aria-label="{nhan}: {}" title="{nhan}">{}<span>{}</span></summary><div>"#,
+        r#"<details class="nn" translate="no"><summary aria-label="{ma}, {nhan}: {}" title="{nhan}">{}<span>{ma}</span></summary><div>"#,
         nn.ten(),
         html::ICON_DIA_CAU,
-        nn.ma().to_uppercase()
     );
     for x in Nn::HET {
         let _ = write!(
@@ -1289,6 +1290,14 @@ fn hoan_tat(app: &App, nn: Nn, duong: &str, mut s: String) -> String {
     if nn != Nn::Vi {
         if let Some((a, ..)) = rieng {
             s.insert_str(a + goc.len(), nn.tien_to());
+        }
+        if let Some((_, _, path)) = rieng {
+            // Thẻ chia sẻ cũng trỏ về đúng bản ngôn ngữ đang xem.
+            s = s.replacen(
+                &format!(r#"og:url" content="{goc}{path}""#),
+                &format!(r#"og:url" content="{goc}{}{path}""#, nn.tien_to()),
+                1,
+            );
         }
         s = s.replacen(
             r#"og:locale" content="vi_VN""#,
@@ -1539,9 +1548,9 @@ mod tests {
     /// Câu chỉ hiện khi máy có mô hình AI hoặc bản scan có bảng, test trang web không dựng được.
     #[test]
     fn cau_hiem_du_ban_dich() {
-        let html = r##"<p><b>AI chọn</b><em>Khớp cao</em><span>Mô hình ViRanker đọc 31 điều đầu trang và gần nghĩa nhất trong <span class="num">4,2</span> giây, chọn 3 điều hợp câu hỏi nhất.</span></p>
-<p><b>AI chọn</b><em>AI chưa chắc</em><span>Mô hình mMiniLM đọc 20 điều đầu của kết quả trong <span class="num">0,8</span> giây, chọn 3 điều hợp câu hỏi nhất. Mô hình đọc kỹ đang bận nên lượt này dùng mô hình nhỏ hơn.</span></p>
-<p>Đang chờ tới lượt, trước bạn còn 2 câu hỏi. Kết quả bên dưới đã đủ để đọc trước.</p>
+        let html = r##"<p><b>AI chọn</b><em>Khớp cao</em><span>AI đã đọc 31 điều gần với câu hỏi trong <span class="num">4,2</span> giây và chọn 3 điều phù hợp nhất.</span></p>
+<p><b>AI chọn</b><em>AI chưa chắc</em><span>AI đã đọc 20 điều gần với câu hỏi trong <span class="num">0,8</span> giây và chọn 3 điều phù hợp nhất. Mô hình đọc kỹ đang bận nên lượt này dùng mô hình nhỏ hơn.</span></p>
+<p>Đang chờ tới lượt, phía trước còn 2 câu hỏi. Kết quả bên dưới đã đủ để đọc trước.</p>
 <p>AI đang đọc kỹ khoảng 30 điều để chọn điều hợp câu hỏi nhất, mất vài giây…</p>
 <h2>Ảnh trang gốc có bảng</h2><p>Bảng trong bản scan bị máy đọc sai số và vỡ cột. 5 trang dưới đây là ảnh chụp từ file gốc; bấm vào ảnh để xem to.</p>
 <img alt="Trang 3 của bản gốc, có bảng"><figcaption>Trang 3, <a href="#">mở file gốc</a></figcaption>

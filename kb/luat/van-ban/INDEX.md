@@ -1064,7 +1064,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 
 | Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |
 |---|---|---|---|---|
-| [.](hien-phap/-2013.md) | 28/11/2013 |  | Quốc hội | Hiến pháp năm 2013 |
+| [vanban-171264](hien-phap/vanban-171264.md) | 28/11/2013 |  | Quốc hội | Hiến pháp năm 2013 |
 | [68/LCT/HĐNN8](hien-phap/68-lct-hdnn8-1992.md) | 18/04/1992 |  | Quốc hội | Hiến pháp năm 1992 |
 
 ## Hướng dẫn
@@ -1243,8 +1243,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [48/2024/QH15](luat/48-2024-qh15.md) | 26/11/2024 | 01/07/2025 | QUỐC HỘI | luật Thuế giá trị gia tăng. |
 | [45/2024/QH15](luat/45-2024-qh15.md) | 23/11/2024 | 01/07/2025 | QUỐC HỘI | luật Di sản văn hóa. |
 | [44/2024/QH15](luat/44-2024-qh15.md) | 21/11/2024 | 01/07/2025 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Dược. |
-| [31/2024/QH15](luat/31-2024-qh15.md) | 31/07/2024 | 01/08/2024 | QUỐC HỘI | Luật Đất đai |
-| [32/2024/QH15](luat/32-2024-qh15.md) | 01/07/2024 | 01/07/2024 | QUỐC HỘI | luật Các tổ chức tín dụng. |
 | [41/2024/QH15](luat/41-2024-qh15.md) | 29/06/2024 | 01/07/2025 | QUỐC HỘI | luật Bảo hiểm xã hội. |
 | [42/2024/QH15](luat/42-2024-qh15.md) | 29/06/2024 | 01/01/2025 | QUỐC HỘI | luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ. |
 | [43/2024/QH15](luat/43-2024-qh15.md) | 29/06/2024 | 01/08/2024 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Đất đai số 31/2024/QH15, Luật Nhà ở số 27/2023/QH15, Luật kinh doanh bất động sản số 29/2023/QH15 và Luật Các tổ chức tín dụng số 32/2024/QH15. |
@@ -1257,6 +1255,8 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [34/2024/QH15](luat/34-2024-qh15.md) | 24/06/2024 | 01/01/2025 | QUỐC HỘI | luật Tổ chức Tòa án nhân dân. |
 | [số: 34/2024/QH15](luat/so-34-2024-qh15.md) | 24/06/2024 | 01/01/2025 | Quốc hội | Luật Tổ chức Toà án nhân dân số số: 34/2024/QH15 |
 | [33/2024/QH15](luat/33-2024-qh15.md) | 21/06/2024 | 01/07/2025 | QUỐC HỘI | luật Lưu trữ. |
+| [31/2024/QH15](luat/31-2024-qh15.md) | 18/01/2024 | 01/08/2024 | QUỐC HỘI | Luật Đất đai |
+| [32/2024/QH15](luat/32-2024-qh15.md) | 18/01/2024 | 01/07/2024 | QUỐC HỘI | luật Các tổ chức tín dụng. |
 | [29/2023/QH15](luat/29-2023-qh15.md) | 28/11/2023 | 01/01/2025 | QUỐC HỘI | luật Kinh doanh bất động sản. |
 | [30/2023/QH15](luat/30-2023-qh15.md) | 28/11/2023 | 01/07/2024 | QUỐC HỘI | luật Lực lượng tham gia bảo vệ an ninh, trật tự ở cơ sở. |
 | [26/2023/QH15](luat/26-2023-qh15.md) | 27/11/2023 | 01/07/2024 | QUỐC HỘI | luật Căn cước. |

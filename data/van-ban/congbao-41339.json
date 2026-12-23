@@ -3,7 +3,7 @@
   "so_ky_hieu": "32/2024/QH15",
   "loai": "Luật",
   "co_quan": "QUỐC HỘI",
-  "ngay_ban_hanh": "2024-07-01",
+  "ngay_ban_hanh": "2024-01-18",
   "ngay_hieu_luc": "2024-07-01",
   "trich_yeu": "luật Các tổ chức tín dụng.",
   "nguoi_ky": "VƯƠNG ĐÌNH HUỆ",
@@ -3554,5 +3554,10 @@
       "id": "congbao-45584"
     }
   ],
-  "tinh_trang": "con_hieu_luc"
+  "tinh_trang": "con_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het_mot_phan",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "166170"
+  }
 }

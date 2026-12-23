@@ -195,7 +195,36 @@ pub fn dien_viet_tat(q: &str) -> String {
         .split_whitespace()
         .map(|w| viet_du(w).unwrap_or_else(|| w.to_string()))
         .collect();
-    tu.join(" ")
+    doi_cach_noi(tu).join(" ")
+}
+
+/// Cách nói đời thường mà mô hình AI hiểu lệch: "nợ lương" bị kéo sang quản lý nợ công, công ty mua
+/// bán nợ. Đổi thành cách nói đủ nghĩa trước khi đưa cho mô hình (hai tiếng, không dấu).
+const NOI_LECH: [([&str; 2], &str); 2] = [
+    (["no", "luong"], "không trả lương"),
+    (["quyt", "luong"], "không trả lương"),
+];
+
+fn doi_cach_noi(tu: Vec<String>) -> Vec<String> {
+    let mut ra = Vec::with_capacity(tu.len());
+    let mut i = 0;
+    while i < tu.len() {
+        let khop = tu.get(i + 1).and_then(|sau| {
+            let (a, b) = (gap(&tu[i]), gap(sau));
+            NOI_LECH.iter().find(|(c, _)| a == c[0] && b == c[1])
+        });
+        match khop {
+            Some((_, moi)) => {
+                ra.push(moi.to_string());
+                i += 2;
+            }
+            None => {
+                ra.push(tu[i].clone());
+                i += 1;
+            }
+        }
+    }
+    ra
 }
 
 /// Phần truy vấn Tantivy cho một cụm khớp từ điển: nhóm `("gõ"^2 OR "văn bản" OR "rộng"^0.3)`,
@@ -250,6 +279,8 @@ const CUM_HOI: &[&str] = &[
     "gom nhung gi",
     "can nhung gi",
     "la gi",
+    "phai lam gi",
+    "lam gi",
     "gi",
     "khi nao",
     "luc nao",
@@ -487,6 +518,17 @@ pub use crate::build::la_tinh;
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn cach_noi_lech_nghia() {
+        assert_eq!(
+            dien_viet_tat("công ty nợ lương thì làm gì"),
+            "công ty không trả lương thì làm gì"
+        );
+        for q in ["giảm lương", "quản lý nợ công", "lương hưu"] {
+            assert_eq!(dien_viet_tat(q), q);
+        }
+    }
 
     #[test]
     fn viet_du_chu_viet_tat() {

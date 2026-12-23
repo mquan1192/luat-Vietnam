@@ -78,6 +78,8 @@ fn hang(s: &mut String, v: &[&str], cot: usize, the: &str) {
         } else {
             ""
         };
+        // Ô tiêu đề trống không phải là tiêu đề: để `td` cho trình đọc màn hình khỏi đọc cột không tên.
+        let the = if c.trim().is_empty() { "td" } else { the };
         let _ = write!(s, "<{the}{gop}{so}>{}</{the}>", esc(c));
     }
     s.push_str("</tr>");
@@ -352,7 +354,7 @@ pub fn trang(app: &App, d: &VanBan, q: &str, trang: usize) -> String {
     let mut s = format!(
         r#"<h1>Tra trong bảng</h1><p class="lede"><a href="{vb}">{}</a>: {}. {} bảng, {} dòng.</p>{}{}"#,
         esc(&ten),
-        esc(&d.trich_yeu),
+        esc(d.trich_yeu.trim().trim_end_matches('.')),
         fmt_num(ds.len()),
         fmt_num(tong),
         if d.tinh_trang == "het_hieu_luc" {
@@ -446,7 +448,7 @@ mod tests {
     fn dau_bang_va_o_gop() {
         let b = bang();
         let h = html(&b[0].hang, "b1");
-        assert!(h.contains(r#"<th colspan="2">Thuế suất (%)</th></tr><tr><th></th>"#));
+        assert!(h.contains(r#"<th colspan="2">Thuế suất (%)</th></tr><tr><td></td>"#));
         assert_eq!(h.matches("</thead>").count(), 1);
         assert!(h.contains(
             r#"<td class="ma">0101.29.00</td><td>- - Loại khác</td><td class="so">4,4</td>"#

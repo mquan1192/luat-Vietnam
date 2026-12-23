@@ -174,7 +174,14 @@
     "Doanh nghiệp, đầu tư, thương mại",
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
   ],
-  "tinh_trang": "con_hieu_luc",
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "46/2026/QH16",
+      "id": "vanban-219332"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",
     "ngay_chup": "2026-08-08",

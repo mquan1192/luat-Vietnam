@@ -70,6 +70,13 @@ pub struct CatItem {
     /// Văn bản mới có làm hết hiệu lực văn bản khác; chỉ tính cho văn bản gần đây.
     #[serde(skip)]
     pub thay_the: bool,
+    /// Văn bản đã ban hành nhưng chưa có hiệu lực sẽ thay văn bản này: (mã, ngày bắt đầu thay).
+    /// Tính lúc nạp danh mục từ quan hệ của các văn bản chưa có hiệu lực.
+    #[serde(skip)]
+    pub thay_boi: Option<(String, NaiveDate)>,
+    /// Văn bản chưa có hiệu lực: mã các văn bản đang áp dụng mà nó sẽ thay.
+    #[serde(skip)]
+    pub thay_cho: Vec<String>,
 }
 
 impl CatItem {
@@ -381,6 +388,48 @@ fn nhung_co_duong_lui(
     })
 }
 
+/// Nối văn bản chưa có hiệu lực với văn bản đang áp dụng mà nó sẽ thay, để trang tìm và trang văn
+/// bản nói rõ hiện áp dụng bản nào, tới ngày nào. Chỉ đọc file của văn bản chưa có hiệu lực (ít).
+fn ghi_sap_thay(root: &std::path::Path, ds: &mut [CatItem]) {
+    let vi_tri: HashMap<String, usize> = ds
+        .iter()
+        .enumerate()
+        .map(|(i, c)| (c.id.clone(), i))
+        .collect();
+    for i in 0..ds.len() {
+        if ds[i].tinh_trang != "chua_co_hieu_luc" {
+            continue;
+        }
+        let Some(ngay) = ds[i].ngay_hieu_luc else {
+            continue;
+        };
+        let Ok(d) = search::load_doc(root, &ds[i].id) else {
+            continue;
+        };
+        for q in d.quan_he.iter().filter(|q| q.loai == "thay_the") {
+            let Some(&j) = q.id.as_ref().and_then(|id| vi_tri.get(id)) else {
+                continue;
+            };
+            if j == i
+                || matches!(
+                    ds[j].tinh_trang.as_str(),
+                    "het_hieu_luc" | "chua_co_hieu_luc"
+                )
+            {
+                continue;
+            }
+            // Hai văn bản cùng thay một văn bản: lấy bản có hiệu lực sớm hơn.
+            if ds[j].thay_boi.as_ref().is_none_or(|x| ngay < x.1) {
+                ds[j].thay_boi = Some((ds[i].id.clone(), ngay));
+            }
+            let cu = ds[j].id.clone();
+            if !ds[i].thay_cho.contains(&cu) {
+                ds[i].thay_cho.push(cu);
+            }
+        }
+    }
+}
+
 impl App {
     pub fn load(cfg: Config) -> Result<Self> {
         let cat_path = cfg.data_root.join("data/catalog.json");
@@ -428,6 +477,7 @@ impl App {
                 c.thay_the = moi::doc_thay_the(&cfg.data_root, &c.id);
             }
         }
+        ghi_sap_thay(&cfg.data_root, &mut cat.van_ban);
         let mut counts: BTreeMap<String, usize> = BTreeMap::new();
         for c in &cat.van_ban {
             *counts.entry(c.loai.clone()).or_default() += 1;
@@ -851,7 +901,8 @@ fn loai_go(s: &str) -> Option<&'static str> {
 }
 
 /// Tìm văn bản theo cách gõ tắt: số hiệu đủ ("31/2024/QH15"), loại + số ("nghị định 43",
-/// "nđ 168/2024"), hoặc tên luật ("Luật Đất đai"). Nhiều bản trùng thì lấy bản mới nhất.
+/// "nđ 168/2024"), hoặc tên luật ("Luật Đất đai"). Nhiều bản trùng thì lấy bản
+/// đang áp dụng mới nhất; không có mới lấy bản chưa có hiệu lực, rồi bản đã hết hiệu lực.
 fn tim_van_ban(app: &App, ten: &str) -> Option<String> {
     if let Some(id) = exact_so(app, ten) {
         return Some(id);
@@ -864,7 +915,14 @@ fn tim_van_ban(app: &App, ten: &str) -> Option<String> {
     .ok()?;
     let moi = |v: Vec<&CatItem>| {
         v.into_iter()
-            .max_by_key(|c| c.ngay_ban_hanh)
+            .max_by_key(|c| {
+                let bac = match c.tinh_trang.as_str() {
+                    "het_hieu_luc" => 0,
+                    "chua_co_hieu_luc" => 1,
+                    _ => 2,
+                };
+                (bac, c.ngay_ban_hanh)
+            })
             .map(|c| c.id.clone())
     };
     if let Some(m) = re.captures(g) {
@@ -969,6 +1027,7 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
                 ("sx", &q.sx),
                 ("td", &q.td),
                 ("xem", &q.xem),
+                ("dung", &q.dung),
             ] {
                 if !v.is_empty() {
                     u.push_str(&format!("&{k}={}", html::qs(v)));
@@ -1072,7 +1131,8 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
         ))
         .into_response(),
         Ok(Err(e)) => {
-            eprintln!("Lỗi tìm kiếm ({query}): {e:#}");
+            // Không ghi câu tìm: nhật ký máy chủ không giữ chữ người dùng gõ.
+            eprintln!("Lỗi tìm kiếm ({} ký tự): {e:#}", query.chars().count());
             (
                 StatusCode::INTERNAL_SERVER_ERROR,
                 Html(html::server_error(&app)),
@@ -1105,7 +1165,7 @@ fn dang_dong(app: &App) -> Response {
 
 /// Khối "AI chọn" của một lượt tìm (trang `/tim` gọi sau khi đã hiện kết quả nhanh):
 /// - 200: mảnh HTML của khối;
-/// - 202: chưa xong, thân là câu trạng thái ("trước bạn còn 3 câu hỏi"); trình duyệt hỏi lại;
+/// - 202: chưa xong, thân là câu trạng thái ("phía trước còn 3 câu hỏi"); trình duyệt hỏi lại;
 /// - 204: không áp dụng (không có mô hình, câu một từ, có bộ sắp xếp khác...);
 /// - 503: hàng chờ đầy, thử lại sau; 500: mô hình lỗi.
 async fn tim_ai(State(app): St, Query(q): Query<ListQ>) -> Response {
@@ -1222,8 +1282,27 @@ struct PhanHoiQ {
     q: String,
 }
 
+/// Trần số lượt báo sai cả trang nhận mỗi phút: nhật ký nhỏ, một máy gửi dồn sẽ đẩy mất câu thật.
+/// Đếm chung, không theo địa chỉ, vì trang không giữ gì về người gửi.
+const PHAN_HOI_MOI_PHUT: u32 = 30;
+
+fn con_luot_phan_hoi() -> bool {
+    static DEM: std::sync::Mutex<Option<(std::time::Instant, u32)>> = std::sync::Mutex::new(None);
+    let mut g = DEM.lock().unwrap_or_else(|e| e.into_inner());
+    let nay = std::time::Instant::now();
+    let (tu, n) = match *g {
+        Some((tu, n)) if nay.duration_since(tu).as_secs() < 60 => (tu, n),
+        _ => (nay, 0),
+    };
+    *g = Some((tu, n.saturating_add(1)));
+    n < PHAN_HOI_MOI_PHUT
+}
+
 /// Nút "Kết quả này sai?" ở khối AI chọn: ghi câu tìm vào nhật ký (không ghi gì về người bấm).
 async fn phan_hoi(State(app): St, axum::Form(f): axum::Form<PhanHoiQ>) -> StatusCode {
+    if !con_luot_phan_hoi() {
+        return StatusCode::TOO_MANY_REQUESTS;
+    }
     let q = f.q.trim();
     if !q.is_empty() && q.chars().count() <= 300 {
         app.nhat_ky.ghi(nhat_ky::Loai::Sai, q);
@@ -1249,16 +1328,17 @@ async fn van_ban(
     if !app.ids.contains(&id) {
         return (StatusCode::NOT_FOUND, Html(html::not_found(&app))).into_response();
     }
-    let root = app.data_root.clone();
     let Some(phep) = app.cua_van_ban.vao().await else {
         return dang_dong(&app);
     };
-    let doc = tokio::task::spawn_blocking(move || {
+    // Dựng trang cũng nặng (văn bản dài hàng nghìn điều), nên làm luôn ngoài luồng async.
+    let app2 = app.clone();
+    let trang = tokio::task::spawn_blocking(move || {
         let _phep = phep;
-        search::load_doc(&root, &id)
+        search::load_doc(&app2.data_root, &id).map(|d| html::van_ban_nn(&app2, &d, nn))
     });
-    match doc.await {
-        Ok(Ok(d)) => Html(html::van_ban_nn(&app, &d, nn)).into_response(),
+    match trang.await {
+        Ok(Ok(h)) => Html(h).into_response(),
         r => {
             if let Ok(Err(e)) = r {
                 eprintln!("Không đọc được văn bản: {e:#}");
@@ -1350,8 +1430,12 @@ async fn trang_doi(
     if !app.ids.contains(&id) {
         return (StatusCode::NOT_FOUND, Html(html::not_found(&app))).into_response();
     }
+    let Some(phep) = app.cua_van_ban.vao().await else {
+        return dang_dong(&app);
+    };
     let a = app.clone();
     let r = tokio::task::spawn_blocking(move || {
+        let _phep = phep;
         search::load_doc(&a.data_root, &id).map(|d| dung(&a, &d))
     })
     .await;
@@ -1505,6 +1589,18 @@ async fn logo() -> Response {
             (header::CACHE_CONTROL, "public, max-age=86400"),
         ],
         LOGO_SVG,
+    )
+        .into_response()
+}
+
+/// Ảnh thẻ chia sẻ 1200 × 630 (og:image): nhiều mạng xã hội không nhận ảnh SVG.
+async fn og_png() -> Response {
+    (
+        [
+            (header::CONTENT_TYPE, "image/png"),
+            (header::CACHE_CONTROL, "public, max-age=86400"),
+        ],
+        &include_bytes!("og.png")[..],
     )
         .into_response()
 }
@@ -1991,6 +2087,7 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/static/dich-en.js", get(|| dich_js(da_ngu::Nn::En)))
         .route("/static/dich-ja.js", get(|| dich_js(da_ngu::Nn::Ja)))
         .route("/static/logo.svg", get(logo))
+        .route("/static/og.png", get(og_png))
         .route("/static/icons/{name}", get(icon))
         .route("/favicon.ico", get(favicon))
         .route("/manifest.webmanifest", get(manifest))

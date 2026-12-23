@@ -80,6 +80,28 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
   for (const f of $$('form.q')) f.addEventListener('submit', () => { const b = $('.btn', f); if (b) b.classList.add('busy'); });
   addEventListener('pageshow', () => { for (const b of $$('.btn.busy')) b.classList.remove('busy'); });
 
+  /* Màn hẹp: thu sơ đồ và phần "Cách xem, sắp xếp" để kết quả lên sớm; màn rộng luôn mở */
+  const hep = matchMedia('(max-width:760px)');
+  const thuGon = () => { for (const d of $$('.sodo-tim,.cxem')) d.open = !hep.matches || 'mo' in d.dataset; };
+  if (hep.matches) thuGon();
+  hep.addEventListener('change', thuGon);
+
+  /* Bảng rộng hơn khung: vào được bằng bàn phím để cuộn ngang */
+  const bangCuon = () => {
+    for (const el of $$('.tblw,main table')) {
+      const cuon = el.scrollWidth > el.clientWidth + 1;
+      if (cuon && !el.hasAttribute('tabindex')) {
+        el.tabIndex = 0;
+        if (el.tagName !== 'TABLE') el.setAttribute('role', 'region');
+        if (!el.hasAttribute('aria-label')) el.setAttribute('aria-label', T('Bảng cuộn ngang được'));
+      } else if (!cuon) el.removeAttribute('tabindex');
+    }
+  };
+  bangCuon();
+  /* Bề rộng bảng đổi khi nạp xong phông hoặc xoay máy. */
+  const doRong = new ResizeObserver(bangCuon);
+  for (const el of $$('.tblw,main table')) { doRong.observe(el); if (el.firstElementChild) doRong.observe(el.firstElementChild); }
+
   /* Kết quả vào lần lượt */
   for (const r of $$('.res')) r.classList.add('in');
 
@@ -111,7 +133,7 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
       if (!nut || nut.disabled) return;
       nut.disabled = true;
       fetch(box.dataset.ai.split('/tim/ai?')[0] + '/phan-hoi', { method: 'POST', body: new URLSearchParams({ q: nut.dataset.q }) })
-        .then(r => { if (!r.ok) throw r.status; nut.textContent = T('Đã ghi, cảm ơn bạn'); })
+        .then(r => { if (!r.ok) throw r.status; nut.textContent = T('Đã ghi, cảm ơn anh chị'); })
         .catch(() => { nut.disabled = false; nut.textContent = T('Chưa gửi được, bấm lại'); });
     });
   });

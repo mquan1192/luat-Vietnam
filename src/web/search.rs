@@ -192,10 +192,15 @@ const NGHIA_K: f32 = 10.0;
 const NGHIA_TRONG_SO: f32 = 2.0;
 /// Độ giống nghĩa (cosin, 0 đến 1) trừ đi chừng này với điều của văn bản đã hết hiệu lực.
 const NGHIA_PHAT_HET: f32 = 0.03;
+/// Như trên với văn bản đã ban hành nhưng chưa có hiệu lực: người hỏi cần quy định đang áp dụng.
+const NGHIA_PHAT_CHUA: f32 = 0.015;
 /// Độ giống nghĩa trừ tối đa chừng này theo tuổi văn bản (đủ mức với văn bản trước năm 2000).
 const NGHIA_PHAT_CU: f32 = 0.06;
 /// Chỉ lấy điều có độ giống nghĩa kém điều gần nhất không quá chừng này.
 const NGHIA_KHOANG: f32 = 0.08;
+/// Câu tiếng Việt không khớp từ nào: điều gần nhất phải giống nghĩa từ chừng này. Đo 23/12/2026: câu hỏi
+/// thật có dấu từ 0,853 (9 trên 10 câu từ 0,875), chữ gõ bừa tới 0,847.
+const NGHIA_SAN: f32 = 0.86;
 /// Họ văn bản đứng trong chừng này hạng đầu theo từ thì giữ thứ tự điều theo từ.
 const NGHIA_TU_DAN: usize = 3;
 /// Số vectơ câu hỏi giữ lại (sang trang, đổi bộ lọc không phải tính lại).
@@ -522,6 +527,28 @@ fn goi_ten(cau: &str, trich_yeu: &str) -> bool {
     }
     let (c, t) = (tu_noi_dung(cau), tu_noi_dung(trich_yeu));
     !c.is_empty() && c.iter().all(|x| t.contains(x)) && c.len() * 10 >= t.len() * 7
+}
+
+/// Bỏ dấu câu của câu hỏi ("... thì làm gì?", "bị phạt, có đi tù không"): dấu câu không phải toán tử
+/// tìm, để lại thì câu bị coi là truy vấn có toán tử và mất phần mở rộng từ, tìm theo nghĩa. Dấu phẩy
+/// trong số ("1,5") và câu có ngoặc kép giữ nguyên.
+fn bo_dau_cau(q: &str) -> String {
+    if q.contains('"') {
+        return q.to_string();
+    }
+    let c: Vec<char> = q.chars().collect();
+    let so = |i: Option<usize>| i.and_then(|i| c.get(i)).is_some_and(char::is_ascii_digit);
+    let s: String = c
+        .iter()
+        .enumerate()
+        .map(|(i, &x)| match x {
+            ',' if so(i.checked_sub(1)) && so(Some(i + 1)) => x,
+            ',' | ';' | '?' | '!' | '%' | '…' | '、' | '。' | '？' | '！' | '，' => ' ',
+            _ => x,
+        })
+        .collect();
+    s.trim_end_matches(|c: char| c == '.' || c.is_whitespace())
+        .to_string()
 }
 
 /// Văn bản mà câu tìm gọi tên, lấy trong ba họ văn bản đầu: còn hiệu lực trước, rồi mới nhất. Văn
@@ -1138,7 +1165,7 @@ impl Search {
     }
 
     /// Các điều gần nghĩa câu hỏi nhất cho "AI chọn": trong `n` điều đầu của kho vectơ, giữ điều
-    /// qua bộ lọc và chưa hết hiệu lực. Trả (mã văn bản, neo của điều, hạng từ 0). Rỗng khi không
+    /// qua bộ lọc của văn bản đang áp dụng (chưa hết hiệu lực, không phải chưa có hiệu lực). Trả (mã văn bản, neo của điều, hạng từ 0). Rỗng khi không
     /// tìm theo nghĩa được. `q` là câu đã thêm dấu. Điều ước quốc tế chỉ lấy khi người dùng lọc
     /// đúng loại đó: chúng viết gần giống nhau và sẽ lấn chỗ luật trong nước.
     pub fn dieu_gan(&self, q: &str, fl: &Filt, n: usize) -> Vec<(String, String, usize)> {
@@ -1165,7 +1192,8 @@ impl Search {
             .take(n)
             .enumerate()
             .filter(|&(_, (_, vb))| {
-                fl.tt == "het_hieu_luc" || self.meta[vb].tinh_trang != "het_hieu_luc"
+                let tt = self.meta[vb].tinh_trang.as_str();
+                fl.tt == tt || !matches!(tt, "het_hieu_luc" | "chua_co_hieu_luc")
             })
             .map(|(hang, (dong, _))| {
                 let m = &ng.kho.muc[dong];
@@ -1204,6 +1232,7 @@ impl Search {
     ) -> Result<Results> {
         let f = self.f;
         let q: String = super::tu_dien::la_tinh(&q.nfc().collect::<String>()).into_owned();
+        let q = if fl.dung { q } else { bo_dau_cau(&q) };
         // Câu gõ toàn không dấu: thêm dấu theo thống kê của kho rồi tìm như câu có dấu (trường
         // không dấu vẫn khớp nên thêm sai một âm tiết không làm mất kết quả đúng).
         // Câu tiếng Anh, tiếng Nhật: không khớp từ được với văn bản tiếng Việt, chỉ so theo nghĩa.
@@ -1234,7 +1263,8 @@ impl Search {
         qp.set_field_boost(f.vb_kd, 0.7);
         // Truy vấn thường (chỉ chữ, số): mở rộng cách nói đời thường, viết tắt theo từ điển, và bỏ
         // cụm hỏi ("cách", "như thế nào", "bao nhiêu") mà văn bản pháp luật không viết.
-        let thuong = q.chars().all(|c| c.is_alphanumeric() || c.is_whitespace());
+        // Câu tiếng Anh, tiếng Nhật chỉ so nghĩa, nên dấu nháy trong "someone else's" không tính là toán tử.
+        let thuong = tieng.is_some() || q.chars().all(|c| c.is_alphanumeric() || c.is_whitespace());
         let pt = if thuong && !fl.dung {
             super::tu_dien::phan_tich(&q)
         } else {
@@ -1354,6 +1384,9 @@ impl Search {
             // Văn bản đã hết hiệu lực xuống dưới văn bản đang áp dụng khớp ngang nhau.
             if m.tinh_trang == "het_hieu_luc" {
                 s *= 0.6;
+            } else if m.tinh_trang == "chua_co_hieu_luc" {
+                // Chưa áp dụng được: đứng sau văn bản đang áp dụng khớp ngang nhau.
+                s *= 0.85;
             }
             s *= self.goc[vb];
             if hoi_dieu_uoc && m.loai == crate::dieu_uoc::LOAI {
@@ -1419,7 +1452,10 @@ impl Search {
                 // (kho cũng chưa ghi nhận hết văn bản nào đã bị thay thế).
                 let gan_nhat = ng.kho.gan(&v, NGHIA_DONG);
                 // Điều kém điều gần nhất quá xa thì không coi là gần nghĩa (kho nhỏ, câu hỏi lạ).
-                let san = gan_nhat.first().map_or(0.0, |x| x.1) - NGHIA_KHOANG;
+                let dinh = gan_nhat.first().map_or(0.0, |x| x.1);
+                // Câu tiếng Việt không khớp từ nào mà điều gần nhất cũng không đủ gần: chữ gõ bừa.
+                let bua = tieng.is_none() && by_vb.is_empty() && dinh < NGHIA_SAN;
+                let san = if bua { f32::MAX } else { dinh - NGHIA_KHOANG };
                 let mut gan: Vec<(f32, usize, usize)> = gan_nhat
                     .into_iter()
                     .filter(|x| x.1 >= san)
@@ -1427,7 +1463,11 @@ impl Search {
                         let vb = ng.vb[dong] as usize;
                         (vb < n_vb).then(|| {
                             let m = &self.meta[vb];
-                            let het = m.tinh_trang == "het_hieu_luc";
+                            let phat = match m.tinh_trang.as_str() {
+                                "het_hieu_luc" => NGHIA_PHAT_HET,
+                                "chua_co_hieu_luc" => NGHIA_PHAT_CHUA,
+                                _ => 0.0,
+                            };
                             // Cùng thang với `he_so_moi`: 0 cho năm 2026 trở đi, 1 cho trước 2000.
                             // Luật, bộ luật dùng lâu dài (Bộ luật Dân sự 2015 vẫn là bản hiện hành);
                             // nghị định cũ phần lớn đã có nghị định khác thay, văn bản hợp nhất cũ
@@ -1441,8 +1481,7 @@ impl Search {
                             } else {
                                 NGHIA_PHAT_CU * (1.3 - he_so_moi(m.ngay_ban_hanh)) / 0.3
                             };
-                            let tru = if het { NGHIA_PHAT_HET } else { 0.0 } + cu;
-                            (giong - tru, dong, vb)
+                            (giong - phat - cu, dong, vb)
                         })
                     })
                     .collect();
@@ -1643,11 +1682,18 @@ impl Search {
         let mut ho_list: Vec<(f32, Vec<usize>)> = ho_map
             .into_values()
             .map(|mut v| {
-                // Mới trước; cùng ngày thì điểm cao trước.
+                // Bản đang áp dụng trước (khi xếp theo độ khớp), rồi mới trước; cùng ngày thì
+                // điểm cao trước. Xếp theo ngày thì giữ đúng thứ tự ngày.
+                let bac = |vb: usize| match self.meta[vb].tinh_trang.as_str() {
+                    _ if !fl.sx.is_empty() => 0u8,
+                    "chua_co_hieu_luc" => 1,
+                    "het_hieu_luc" => 2,
+                    _ => 0,
+                };
                 v.sort_by(|&a, &b| {
-                    self.meta[b]
-                        .ngay_ban_hanh
-                        .cmp(&self.meta[a].ngay_ban_hanh)
+                    bac(a)
+                        .cmp(&bac(b))
+                        .then(self.meta[b].ngay_ban_hanh.cmp(&self.meta[a].ngay_ban_hanh))
                         .then(by_score(by_vb[&a].best, by_vb[&b].best))
                         .then(a.cmp(&b))
                 });
@@ -1909,6 +1955,22 @@ mod tests {
             co_quan: "CHÍNH PHỦ".into(),
             trich_yeu: ty.into(),
             ..Default::default()
+        }
+    }
+
+    #[test]
+    fn dau_cau_trong_cau_hoi() {
+        for (a, b) in [
+            (
+                "công ty nợ lương thì làm gì?",
+                "công ty nợ lương thì làm gì",
+            ),
+            ("mức 1,5 triệu.", "mức 1,5 triệu"),
+            ("tỷ lệ 61%", "tỷ lệ 61"),
+            ("\"đất ở?\"", "\"đất ở?\""),
+            ("168/2024/NĐ-CP", "168/2024/NĐ-CP"),
+        ] {
+            assert_eq!(bo_dau_cau(a).trim(), b);
         }
     }
 
