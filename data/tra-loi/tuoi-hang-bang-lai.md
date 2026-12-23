@@ -10,7 +10,7 @@ can_cu: congbao-43733 18,32 | 7ef22c377ab1
 can_cu: congbao-469913 6 | 64862a91126f
 da_xem: 236/2026/NĐ-CP, 241/2026/NĐ-CP, 238/2026/NĐ-CP
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 | Tuổi | Hạng bằng | Được lái |

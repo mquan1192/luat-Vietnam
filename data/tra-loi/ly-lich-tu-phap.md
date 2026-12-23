@@ -10,7 +10,7 @@ can_cu: congbao-470081 12 | 82d51cc44f42
 can_cu: congbao-44782 4,5 | 44b281a8f9e1
 da_xem: 107/2025/QH15
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 | | |

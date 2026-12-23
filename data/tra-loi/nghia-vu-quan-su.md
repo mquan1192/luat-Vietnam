@@ -9,7 +9,7 @@ can_cu: vanban-195396 4 | a56accd0cafe
 can_cu: vanban-214707 1 | dbb72c817a21
 da_xem: 122/2006/NĐ-CP, 190-CP, 190/CP, 43/2005/QH11, 68/2025/TT-BQP
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 | | |

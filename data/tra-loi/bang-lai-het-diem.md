@@ -11,7 +11,7 @@ can_cu: congbao-470053 1,2,6 | 97ca1f8b40ab
 da_xem: 236/2026/NĐ-CP, 241/2026/NĐ-CP, 238/2026/NĐ-CP, 105/2026/TT-BCA
 moc: 01/07/2027 | Đề kiểm tra phục hồi điểm theo Thông tư 105/2026/TT-BCA thay cấu trúc đề cũ
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 Mỗi bằng lái có **12 điểm**, vi phạm thì bị trừ dần.

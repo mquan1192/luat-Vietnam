@@ -13,7 +13,7 @@ can_cu: congbao-38451 5 | 64b9c5035170
 can_cu: congbao-46543 10 | 5c9a410ac9fd
 da_xem: 58/2026/NĐ-CP, 17/2026/NĐ-CP, 59/2026/NĐ-CP, 347/2026/NĐ-CP, Luật số: 118/2025/QH15
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 | | Tạm trú | Thường trú |

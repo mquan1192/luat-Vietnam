@@ -9,7 +9,7 @@ can_cu: congbao-468680 3 | 7be1ffab53d6
 can_cu: congbao-469231 4 | 725eb77f31db
 da_xem: 23/2023/QH15, 81/2026/TT-BTC, Luật số: 118/2025/QH15
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 | | Người từ đủ 14 tuổi | Trẻ dưới 14 tuổi |

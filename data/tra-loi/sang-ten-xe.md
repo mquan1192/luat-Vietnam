@@ -14,7 +14,7 @@ can_cu: congbao-468559 4,5 | c075bc820988
 can_cu: congbao-43733 32,47 | f5a4beb8a02b
 da_xem: 236/2026/NĐ-CP, 241/2026/NĐ-CP, 51/2025/TT-BCA, 76/2025/TT-BCA, 175/2025/NĐ-CP, 202/2026/NĐ-CP, 51/2025/NĐ-CP, 238/2026/NĐ-CP
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 1. **Người bán** giữ lại đăng ký xe và biển số, làm thủ tục thu hồi trong **30 ngày** từ ngày ký giấy bán xe.

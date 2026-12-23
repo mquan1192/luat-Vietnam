@@ -9,7 +9,7 @@ can_cu: congbao-42136 21 | 9a0ef3a58d41
 can_cu: congbao-43012 4,5 | a516a26d5caf
 da_xem: 58/2026/NĐ-CP, Luật số: 118/2025/QH15
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 | Trường hợp | Lệ phí |
