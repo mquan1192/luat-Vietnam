@@ -114,7 +114,7 @@ pub fn trang(app: &App) -> String {
         r##"<section class="hero ve-hero"><div class="wrap"><div class="ht">
 <p class="ve-eye">Về QLaw</p>
 <h1><span>Hỏi bằng lời thường.</span><span>Nhận về đúng điều luật.</span></h1>
-<p class="lede">QLaw là trang tra cứu văn bản pháp luật Việt Nam do một cá nhân làm: miễn phí, không cần tài khoản, không quảng cáo. Trang này kể bằng lời dễ hiểu kho có gì, máy tìm chạy ra sao và khác gì so với các trang tìm luật khác.</p>
+<p class="lede">QLaw là trang tra cứu văn bản pháp luật Việt Nam do một cá nhân làm: miễn phí, không cần tài khoản, không quảng cáo. Trang này cho biết kho có gì, máy tìm chạy ra sao và khác gì so với các trang tìm luật khác.</p>
 <p class="ve-cta"><a class="a1" href="#nam-chang">Xem máy tìm chạy thế nào</a><a class="a2" href="#so-sanh">So với trang khác</a></p>
 <ul class="asof num"><li>{ICON_VB}<b>{nvb}</b>văn bản</li><li>{ICON_CAN}<b>{nd}</b>điều đã tách</li><li>{ICON_DIA_CAU}<b>{ndu}</b>điều ước quốc tế</li><li>{ICON_LICH}<b>{asof}</b>dữ liệu tổng hợp đến ngày</li></ul>
 </div><div class="vis">{VONG}</div></div></section>"##
@@ -156,7 +156,7 @@ pub fn trang(app: &App) -> String {
         3,
         "Tìm theo nghĩa: khác chữ vẫn ra",
         &format!(
-            r#"<p>Luật viết bằng chữ của luật, người hỏi nói bằng lời của mình. Một mô hình AI nhỏ đổi mỗi điều luật và mỗi câu hỏi thành một dãy 384 con số nói lên ý của nó. Câu nào gần nghĩa thì dãy số gần nhau.</p><p>Nhờ vậy câu như “bị công ty đuổi việc vô cớ” hay “hàng xóm lấn đất” vẫn ra điều luật viết bằng chữ khác hẳn. Kết quả theo nghĩa được trộn với kết quả theo từ.</p><ul class="kt"><li><b>Kỹ thuật</b> mô hình nhúng đa ngữ, chạy bằng CPU</li><li><b>Đo được</b> đúng văn bản tăng từ {VB_DUNG_TAT_NGHIA} lên {VB_DUNG} trên {SO_CAU} câu</li></ul>"#
+            r#"<p>Câu hỏi thường ngày hay dùng từ khác với từ trong luật. Một mô hình AI nhỏ đổi mỗi điều luật và mỗi câu hỏi thành một dãy 384 con số nói lên ý của nó. Câu nào gần nghĩa thì dãy số gần nhau.</p><p>Nhờ vậy câu như “bị công ty đuổi việc vô cớ” hay “hàng xóm lấn đất” vẫn ra điều luật viết bằng chữ khác hẳn. Kết quả theo nghĩa được trộn với kết quả theo từ.</p><ul class="kt"><li><b>Kỹ thuật</b> mô hình nhúng đa ngữ, chạy bằng CPU</li><li><b>Đo được</b> đúng văn bản tăng từ {VB_DUNG_TAT_NGHIA} lên {VB_DUNG} trên {SO_CAU} câu</li></ul>"#
         ),
         "Hình dung: mỗi chấm là một điều luật, chấm đỏ là câu hỏi",
         HINH_NGHIA,
@@ -190,7 +190,7 @@ pub fn trang(app: &App) -> String {
     let _ = write!(
         s,
         r#"<section class="ve-sec" id="kho"><h2>Kho được dựng thế nào</h2>
-<p class="ve-sub">Máy tìm chỉ tốt khi kho sạch. Trước khi có câu hỏi nào, văn bản đã đi qua mấy bước này.</p>
+<p class="ve-sub">Trước khi có câu hỏi nào, văn bản đã đi qua mấy bước này.</p>
 <div class="ve-grid">
 <article class="ve-card">{ICON_VB}<h3>Tự thu văn bản mới mỗi đêm</h3><p>Mỗi đêm chương trình tự ghé Công báo và Hệ thống văn bản Chính phủ. Mỗi tuần ghé thêm bản sao công khai của CSDL quốc gia về pháp luật, cổng điều ước của Bộ Ngoại giao và trang án lệ của Tòa án nhân dân tối cao. Trang nào chặn máy tự động thì không vượt.</p></article>
 <article class="ve-card">{ICON_KHIEN}<h3>Giữ nguyên bản gốc</h3><p>File Word, PDF tải về được giữ nguyên, ghi <b>ngày tải</b> và <b>mã SHA-256</b>. Chữ trên trang là trích từ file đó, không gõ lại bằng tay.</p></article>
@@ -247,7 +247,7 @@ pub fn trang(app: &App) -> String {
         &format!("Khi chưa có AI chọn: điều đúng nằm trong 3 điều đầu của danh sách thường. AI chọn nâng con số này lên {AI_DUNG}."),
     );
     s.push_str(
-        r#"<li><div class="ve-so num">0,2<small>giây</small></div><p>Thời gian một lượt tìm (trung vị). Khối AI về sau đó khoảng 3 đến 8 giây.</p></li></ul>
+        r#"<li><div class="ve-so num">0,2<small>giây</small></div><p>Thời gian một lượt tìm (trung vị). Khối AI hiện sau đó khoảng 3 đến 8 giây.</p></li></ul>
 <p class="ve-chu">Các thông số của máy tìm được chỉnh trên chính bộ câu này, nên với câu hỏi mới kết quả có thể thấp hơn. Bộ câu hỏi và lệnh đo nằm trong mã nguồn.</p></section>
 "#,
     );

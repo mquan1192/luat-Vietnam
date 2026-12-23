@@ -22,7 +22,7 @@ QLaw là trang tra cứu văn bản pháp luật Việt Nam do một cá nhân l
 en: QLaw is a search site for Vietnamese legal documents, built by one person: free, no account, no advertising.
 ja: QLawは、個人が作ったベトナム法令文書の検索サイトです。無料で、アカウントも広告もありません。
 
-Trang này kể bằng lời dễ hiểu kho có gì, máy tìm chạy ra sao và khác gì so với các trang tìm luật khác.
+Trang này cho biết kho có gì, máy tìm chạy ra sao và khác gì so với các trang tìm luật khác.
 en: This page explains in plain words what the collection holds, how the search works and how it differs from other law search sites.
 ja: このページでは、文書庫の内容、検索の仕組み、ほかの法令検索サイトとの違いをやさしい言葉で説明します。
 
@@ -202,9 +202,9 @@ Tìm theo nghĩa: khác chữ vẫn ra
 en: Search by meaning: different words still match
 ja: 意味で検索: 言葉が違っても見つかる
 
-Luật viết bằng chữ của luật, người hỏi nói bằng lời của mình.
-en: The law uses its own wording; people ask in theirs.
-ja: 法令は法令の言葉で書かれ、質問する人は自分の言葉で尋ねます。
+Câu hỏi thường ngày hay dùng từ khác với từ trong luật.
+en: Everyday questions often use different words from the law.
+ja: 日常の質問では、法律とは違う言葉がよく使われます。
 
 Một mô hình AI nhỏ đổi mỗi điều luật và mỗi câu hỏi thành một dãy 384 con số nói lên ý của nó.
 en: A small AI model turns each article and each question into a list of 384 numbers that stands for its meaning.
@@ -311,10 +311,6 @@ en: SHA-256 of the original file
 ja: 原本ファイルのSHA-256
 
 # Kho
-
-Máy tìm chỉ tốt khi kho sạch.
-en: Search is only as good as the collection behind it.
-ja: 検索の質は、文書庫の質で決まります。
 
 Trước khi có câu hỏi nào, văn bản đã đi qua mấy bước này.
 en: Before any question arrives, each document has gone through these steps.
@@ -510,7 +506,7 @@ Thời gian một lượt tìm (trung vị).
 en: Time for one search (median).
 ja: 検索1回の時間(中央値)。
 
-Khối AI về sau đó khoảng 3 đến 8 giây.
+Khối AI hiện sau đó khoảng 3 đến 8 giây.
 en: The AI block arrives about 3 to 8 seconds later.
 ja: AIの欄はその約3〜8秒後に表示されます。
 

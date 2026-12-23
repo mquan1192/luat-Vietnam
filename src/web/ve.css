@@ -172,7 +172,7 @@
  .ve-ss .ql{border-inline:0;border-left:3px solid var(--goldf)}
 }
 .ve-nguon{margin:16px 0 0;color:var(--mute);font-size:13.5px;line-height:1.6;max-width:110ch}
-.ve-nguon a{color:inherit}
+.ve-nguon a{color:inherit}.ve-nguon sup{font-size:12px}
 .ve-loi{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:8px;padding:clamp(20px,2.6vw,36px);border-radius:16px;color:var(--onslab);background:linear-gradient(160deg,var(--slab),var(--slab2));border:1px solid color-mix(in srgb,var(--star) 45%,transparent)}
 @media(min-width:1000px){.ve-loi{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center}}
 .ve-loi h2{margin:0 0 8px;font-size:clamp(22px,2.2vw,30px);line-height:1.15}

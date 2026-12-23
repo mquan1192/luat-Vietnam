@@ -36,10 +36,6 @@ Bỏ điều kiện này
 en: Remove this filter
 ja: この条件を外す
 
-Bỏ mọi bộ lọc
-en: Clear all filters
-ja: 絞り込みをすべて外す
-
 Xóa hết bộ lọc
 en: Clear all filters
 ja: 絞り込みをすべて外す
@@ -98,10 +94,6 @@ ja: 新しい順
 
 Cũ nhất
 en: Oldest
-ja: 古い順
-
-Cũ trước
-en: Oldest first
 ja: 古い順
 
 Theo tên A–Z
@@ -184,7 +176,7 @@ Thêm vào sổ
 en: Add to notebook
 ja: ノートに追加
 
-Đã trong sổ
+Đã có trong sổ
 en: In notebook
 ja: ノートに追加済み
 
@@ -396,7 +388,7 @@ ja: 交通違反の罰金
 
 # Không có kết quả
 
-<a>Bỏ bộ lọc</a> và tìm lại trong toàn kho.
+<a>Xóa hết bộ lọc</a> và tìm lại trong toàn kho.
 en: <a>Clear the filters</a> and search the whole collection again.
 ja: <a>絞り込みを外して</a>全文書から検索し直す。
 

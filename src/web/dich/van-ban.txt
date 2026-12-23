@@ -224,13 +224,13 @@ Khi cần căn cứ pháp lý, hãy dùng bản gốc ở nguồn ghi trên.
 en: If you need a legal basis, use the original at the source above.
 ja: 法的根拠として用いる場合は、上記の出典の原本を使用してください。
 
-<b>Nội dung nhận dạng từ bản scan, có thể sai chữ</b>Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số.
-en: <b>Text recognised from a scan, may contain errors</b>The source has only a scanned PDF; the text was read by OCR (tesseract), so letters and numbers may be wrong.
-ja: <b>スキャンから文字認識した本文のため、誤字の可能性があります</b>出典にはスキャンPDFしかなく、OCR(tesseract)で読み取ったため、文字や数字に誤りがある場合があります。
+<b>Nội dung nhận dạng từ bản scan, có thể sai chữ</b>Nguồn chỉ có bản PDF scan; chữ trên trang do máy đọc từ ảnh, có thể sai chữ, số.
+en: <b>Text recognised from a scan, may contain errors</b>The source has only a scanned PDF; the text here was read from images by software, so letters and numbers may be wrong.
+ja: <b>スキャンから文字認識した本文のため、誤字の可能性があります</b>出典にはスキャンPDFしかなく、本文は画像から機械で読み取ったため、文字や数字に誤りがある場合があります。
 
-Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số.
-en: The source has only a scanned PDF; the text was read by OCR (tesseract), so letters and numbers may be wrong.
-ja: 出典にはスキャンPDFしかなく、OCR(tesseract)で読み取ったため、文字や数字に誤りがある場合があります。
+Nguồn chỉ có bản PDF scan; chữ trên trang do máy đọc từ ảnh, có thể sai chữ, số.
+en: The source has only a scanned PDF; the text here was read from images by software, so letters and numbers may be wrong.
+ja: 出典にはスキャンPDFしかなく、本文は画像から機械で読み取ったため、文字や数字に誤りがある場合があります。
 
 Độ tin cậy máy báo: {=1}%.
 en: Confidence reported by the tool: {=1}%.
@@ -244,13 +244,13 @@ ja: 引用する前に原本PDFと照合してください。
 en: Check the original before citing.
 ja: 引用する前に原本と照合してください。
 
-Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.
-en: The source has only a PDF; the text was extracted with pdftotext, so line breaks or tables may be off.
-ja: 出典にはPDFしかなく、pdftotextで抽出したため、改行や表がずれている場合があります。
+Nguồn chỉ có bản PDF; chữ trên trang do máy trích ra, chỗ xuống dòng và bảng có thể lệch.
+en: The source has only a PDF; the text here was extracted by software, so line breaks and tables may be off.
+ja: 出典にはPDFしかなく、本文は機械で抽出したため、改行や表がずれている場合があります。
 
-Nguồn chỉ có bản .doc (Word {=1}); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
-en: The source has only a .doc file (Word {=1}); the text comes from a .docx converted with LibreOffice.
-ja: 出典には.doc(Word {=1})しかなく、LibreOfficeで.docxに変換して抽出しました。
+Nguồn chỉ có file Word đời cũ (.doc); chữ trên trang lấy từ bản đã chuyển định dạng.
+en: The source has only an old Word file (.doc); the text here comes from a converted copy.
+ja: 出典には旧形式のWordファイル(.doc)しかなく、本文は形式を変換したものから取っています。
 
 Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm.
 en: The text comes from a public copy of the National Database of Legal Documents (vbpl.vn), not the original in the Official Gazette; attached appendices may be missing.
@@ -296,25 +296,33 @@ Liên kết tới điểm {=1}
 en: Link to point {=1}
 ja: {=1}号へのリンク
 
-Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice.
-en: The source has only an .rtf file; the text comes from a .docx converted with LibreOffice.
-ja: 出典には.rtfしかなく、LibreOfficeで.docxに変換して抽出しました。
+Nguồn chỉ có file .rtf; chữ trên trang lấy từ bản đã chuyển định dạng.
+en: The source has only an .rtf file; the text here comes from a converted copy.
+ja: 出典には.rtfファイルしかなく、本文は形式を変換したものから取っています。
 
-File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.
-en: The original was typed in the TCVN3 font (.VnTime) and converted to Unicode.
-ja: 原本はTCVN3フォント(.VnTime)で入力されており、Unicodeに変換しました。
+File gốc dùng phông chữ cũ (TCVN3), chữ trên trang đã được chuyển mã.
+en: The original uses an old font encoding (TCVN3); the text here has been converted.
+ja: 原本は旧フォント(TCVN3)で作成されており、本文は文字コードを変換しています。
+
+File gốc khó đọc nên trang thiếu số thứ tự tự động và khung bảng, cần đối chiếu bản gốc.
+en: The original file is hard to read, so automatic numbering and table borders are missing here; check the original.
+ja: 原本ファイルの読み取りが難しいため、自動番号と表の枠が欠けています。原本と照合してください。
 
 Nguồn chỉ có bản HTML.
 en: The source has only an HTML version.
 ja: 出典にはHTML版しかありません。
 
-Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).
-en: The source has only a scanned PDF whose text has not been recognised yet.
-ja: 出典にはスキャンPDFしかなく、文字認識は未実施です。
+Nguồn chỉ có bản PDF scan, chưa có chữ để đọc trên trang này; xem bản gốc ở Phiếu nguồn.
+en: The source has only a scanned PDF, so there is no text to read on this page yet; see the original in the Source record.
+ja: 出典にはスキャンPDFしかなく、このページで読める本文はまだありません。出典票の原本をご覧ください。
 
-Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).
-en: The source has only a .doc/.rtf file that has not been converted yet.
-ja: 出典には.doc/.rtfしかなく、変換は未実施です。
+Nguồn chỉ có bản .doc/.rtf, chưa có chữ để đọc trên trang này; xem bản gốc ở Phiếu nguồn.
+en: The source has only a .doc/.rtf file, so there is no text to read on this page yet; see the original in the Source record.
+ja: 出典には.doc/.rtfしかなく、このページで読める本文はまだありません。出典票の原本をご覧ください。
+
+Nguồn chỉ có file Word đời cũ (.doc), chưa có chữ để đọc trên trang này; xem bản gốc ở Phiếu nguồn.
+en: The source has only an old Word file (.doc), so there is no text to read on this page yet; see the original in the Source record.
+ja: 出典には旧形式のWordファイル(.doc)しかなく、このページで読める本文はまだありません。出典票の原本をご覧ください。
 
 Nội dung nhận dạng từ bản scan, có thể sai chữ
 en: Text recognised from a scan; it may contain errors
