@@ -23,8 +23,11 @@ Environment=LUAT_THREADS=2
 # Địa chỉ công khai (canonical, Open Graph, sitemap.xml): lấy QHOME_URL_QLAW trong
 # /etc/qhome/sites.env. Máy không có sổ đăng ký trang thì đặt tay ở đây.
 #Environment=LUAT_SITE_URL=https://<tên miền>
-# Ghi câu tìm không có kết quả vào /var/lib/qlaw/index/nhat-ky (chỉ ngày và câu tìm, không ghi IP). Đặt 0 để tắt.
+# Ghi câu tìm không có kết quả vào /var/lib/qlaw/index/nhat-ky (chỉ ngày, loại và câu tìm, không ghi IP). Đặt 0 để tắt.
 #Environment=LUAT_NHAT_KY=0
+# Việc nền lúc AI rảnh: tính sẵn khối "AI chọn" cho câu hay hỏi, mỗi ngày soát câu tìm trượt và ghi
+# nhat-ky/can-xem.md. Đặt 0 để tắt.
+#Environment=LUAT_VIEC_NEN=0
 # Bật khi đã có kho bản gốc trên R2 (tên miền riêng), xem deploy/r2-dong-bo.sh
 #Environment=LUAT_GOC_BASE=https://vanban-luat.qhome.cloud
 # Tìm theo nghĩa: bật khi có mô hình ở thư mục này (deploy/tai-mo-hinh.sh) và kho vectơ ở

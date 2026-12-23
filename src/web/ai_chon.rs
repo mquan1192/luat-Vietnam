@@ -113,6 +113,9 @@ pub struct KetQua {
     pub chac: Chac,
     /// Điểm cao nhất trong các điều đã chấm.
     pub diem_cao: f32,
+    /// Lượt này thiếu một phần nguồn (không so nghĩa được, câu gắn sẵn chưa nạp xong): chỉ nhớ một
+    /// lúc như kết quả của mô hình dự phòng.
+    pub tam: bool,
 }
 
 /// Hàm chấm: câu hỏi và các đoạn, trả điểm từng đoạn.
@@ -310,7 +313,9 @@ impl AiChon {
         Ok(AiChon {
             nhanh,
             ky,
-            hang: HangCho::mo_voi("ai-chon", HANG, |kq: &Arc<KetQua>| kq.cach == Cach::DuPhong)?,
+            hang: HangCho::mo_voi("ai-chon", HANG, |kq: &Arc<KetQua>| {
+                kq.tam || kq.cach == Cach::DuPhong
+            })?,
         })
     }
 
@@ -400,6 +405,7 @@ fn chon_nhanh(
             Chac::Thuong
         },
         diem_cao,
+        tam: false,
     })
 }
 
@@ -536,6 +542,7 @@ fn chon_ky(cham: &Cham, data_root: &Path, q: &str, nguon: Nguon, kho: &mut Kho) 
         cach: Cach::Ky,
         chac,
         diem_cao,
+        tam: false,
     })
 }
 

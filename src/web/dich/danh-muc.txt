@@ -342,17 +342,25 @@ AI chỉ chọn trong các điều có sẵn, không tự viết câu trả lờ
 en: AI only picks from existing articles; it does not write answers.
 ja: AIは既存の条から選ぶだけで、回答は作成しません。
 
-Khi khối này chọn sai, bấm "Kết quả này sai?": trang chỉ ghi lại câu tìm và ngày, không ghi địa chỉ IP hay trình duyệt, để sửa máy tìm.
-en: If it picks wrongly, press "Is this wrong?": only the query and date are recorded, not your IP address or browser, to improve the search.
-ja: 選択が誤っている場合は「結果が違いますか?」を押してください。検索の改善のため検索語と日付だけを記録し、IPアドレスやブラウザは記録しません。
+Khi khối này chọn sai, bấm "Kết quả này sai?": trang chỉ ghi lại câu tìm và ngày, không ghi địa chỉ IP hay trình duyệt.
+en: If it picks wrongly, press "Is this wrong?": only the query and date are recorded, not your IP address or browser.
+ja: 選択が誤っている場合は「結果が違いますか?」を押してください。記録するのは検索語と日付だけで、IPアドレスやブラウザは記録しません。
+
+Lượt bấm không tự đổi kết quả: câu được nhiều lượt báo thì có người đọc lại điều luật rồi mới sửa.
+en: Reports never change the results by themselves: when a query is reported many times, a person rereads the law before anything is corrected.
+ja: 報告によって結果が自動的に変わることはありません。同じ質問への報告が重なると、担当者が条文を読み直したうえで修正します。
+
+Các câu hay hỏi được tính sẵn nên khối này có thể hiện ngay.
+en: Common questions are prepared in advance, so this block may appear at once.
+ja: よくある質問は事前に計算してあるため、この欄がすぐに表示されることがあります。
 
 Trang không cần tài khoản và không theo dõi người dùng.
 en: The site needs no account and does not track users.
 ja: 本サイトはアカウント不要で、利用者を追跡しません。
 
-Câu tìm không có kết quả được ghi lại để bổ sung từ điển và văn bản còn thiếu: chỉ ghi ngày và câu tìm, không ghi địa chỉ IP hay thông tin về người gõ; câu có thư điện tử hoặc dãy số dài thì không ghi.
-en: Queries with no results are recorded to add missing words and documents: only the date and query, not the IP address or anything about the person; queries containing an email address or a long number are not recorded.
-ja: 結果のなかった検索語は、辞書や不足文書を補うために記録します。記録するのは日付と検索語だけで、IPアドレスや入力者の情報は記録しません。メールアドレスや長い数字を含む検索語は記録しません。
+Câu tìm không có kết quả được ghi lại để bổ sung từ điển và văn bản còn thiếu: chỉ ghi ngày và câu tìm, không ghi địa chỉ IP hay thông tin về người gõ; câu có thư điện tử, liên kết hoặc dãy số dài thì không ghi.
+en: Queries with no results are recorded to add missing words and documents: only the date and query, not the IP address or anything about the person; queries containing an email address, a link or a long number are not recorded.
+ja: 結果のなかった検索語は、辞書や不足文書を補うために記録します。記録するのは日付と検索語だけで、IPアドレスや入力者の情報は記録しません。メールアドレス、リンク、長い数字を含む検索語は記録しません。
 
 Trong lúc đó một mô hình AI đọc 20 điều đầu, rồi điền ba điều hợp câu hỏi nhất vào khối "AI chọn" ở trên cùng sau khoảng một đến hai giây; cần gấp thì kéo xuống đọc danh sách bên dưới, thứ tự ở đó không đổi.
 en: Meanwhile an AI model reads the first 20 articles and, after about one to two seconds, fills "AI picks" at the top with the three that best fit the question; if you are in a hurry, scroll down to the list below, whose order does not change.
