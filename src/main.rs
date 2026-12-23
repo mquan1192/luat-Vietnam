@@ -34,6 +34,10 @@ enum Cmd {
         /// Ghi băm hiện tại của căn cứ vào file (chỉ chạy sau khi đã đọc lại căn cứ).
         #[arg(long)]
         ghi: bool,
+        /// Ghi báo cáo soát định kỳ (Markdown) vào file này: thẻ đang ẩn, mốc trong 30 ngày tới, thẻ
+        /// quá một quý chưa kiểm. Không có việc thì file trống. Luôn thoát mã 0.
+        #[arg(long, value_name = "FILE", conflicts_with = "ghi")]
+        bao_cao: Option<PathBuf>,
     },
     /// Lập bảng mức phạt giao thông (data/giao-thong/muc-phat.json) từ nghị định trong kho.
     MucPhat,
@@ -786,29 +790,37 @@ fn main() -> Result<()> {
             ..
         } => in_thay_the(&cli.root, van_ban.as_deref())?,
         Cmd::ThayDoi { van_ban, loi, .. } => in_thay_doi(&cli.root, van_ban.as_deref(), loi)?,
-        Cmd::TraLoi { ghi } => {
+        Cmd::TraLoi { ghi, bao_cao } => {
+            use luat::web::tra_loi::{self, THU_MUC, THU_MUC_TINH};
             if ghi {
-                use luat::web::tra_loi::{ghi_bam, THU_MUC, THU_MUC_TINH};
-                let n = ghi_bam(&cli.root, THU_MUC)? + ghi_bam(&cli.root, THU_MUC_TINH)?;
+                let n = tra_loi::ghi_bam(&cli.root, THU_MUC)?
+                    + tra_loi::ghi_bam(&cli.root, THU_MUC_TINH)?;
                 eprintln!("Đã ghi băm căn cứ vào {n} file.");
             }
+            let nay = tra_loi::hom_nay();
+            let ds = [THU_MUC, THU_MUC_TINH].map(|tm| (tm, tra_loi::nap(&cli.root, tm)));
+            if let Some(f) = bao_cao {
+                std::fs::write(&f, tra_loi::bao_cao(&ds, nay))?;
+                return Ok(());
+            }
             let mut soat = 0;
-            use luat::web::tra_loi::{nap, THU_MUC, THU_MUC_TINH};
-            let tinh = nap(&cli.root, THU_MUC_TINH).into_iter().map(|t| (true, t));
-            let the = nap(&cli.root, THU_MUC).into_iter().map(|t| (false, t));
-            for (la_tinh, t) in the.chain(tinh) {
-                let tt = if la_tinh {
+            for (tm, t) in ds
+                .iter()
+                .flat_map(|(tm, v)| v.iter().map(move |t| (*tm, t)))
+            {
+                let tt = if tm == THU_MUC_TINH {
                     "công cụ tính"
                 } else if t.duyet {
                     "đã duyệt"
                 } else {
                     "bản nháp"
                 };
-                if t.can_soat.is_empty() {
+                let l = t.ly_do_an(nay);
+                if l.is_empty() {
                     println!("{:<28} {tt}, còn khớp căn cứ", t.id);
                 } else {
                     soat += 1;
-                    println!("{:<28} {tt}, CẦN SOÁT: {}", t.id, t.can_soat.join("; "));
+                    println!("{:<28} {tt}, CẦN SOÁT: {}", t.id, l.join("; "));
                 }
             }
             if soat > 0 {

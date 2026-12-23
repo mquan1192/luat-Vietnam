@@ -2305,6 +2305,20 @@ fn md(app: &App, src: &str) -> String {
                 let _ = write!(s, "<li>{}</li>", md_dong(app, &l[2..]));
             }
             s.push_str("</ul>");
+        } else if dong
+            .iter()
+            .enumerate()
+            .all(|(i, l)| l.starts_with(&format!("{}. ", i + 1)))
+        {
+            s.push_str("<ol>");
+            for l in &dong {
+                let _ = write!(
+                    s,
+                    "<li>{}</li>",
+                    md_dong(app, l.split_once(". ").map_or("", |x| x.1))
+                );
+            }
+            s.push_str("</ol>");
         } else {
             let _ = write!(s, "<p>{}</p>", md_dong(app, &dong.join(" ")));
         }
@@ -2369,10 +2383,11 @@ fn soan_san(app: &App, q: &str) -> String {
 
 /// Trang liệt kê các thẻ trả lời soạn sẵn đang dùng.
 pub fn tra_loi(app: &App) -> String {
+    let nay = super::tra_loi::hom_nay();
     let ds: Vec<_> = app
         .tra_loi
         .iter()
-        .filter(|t| (t.duyet || app.tra_loi_nhap) && t.can_soat.is_empty())
+        .filter(|t| (t.duyet || app.tra_loi_nhap) && t.ly_do_an(nay).is_empty())
         .collect();
     let mut s = String::from("<h1>Trả lời nhanh</h1>");
     if ds.is_empty() {

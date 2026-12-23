@@ -8,6 +8,7 @@ can_cu: congbao-30232 112,113,114 | 97369a6670fb
 can_cu: congbao-32732 66,67 | 473a1c0b2462
 can_cu: vanban-220665 1 | 187657eedf5e
 da_xem: 52/2026/QH16
+moc: 01/03/2027 | Thêm hai ngày lễ 27/7 và 24/11, sửa tổng số ngày | da-ghi
 kiem_ngay: 22/12/2026
 trang_thai: da-duyet
 ---

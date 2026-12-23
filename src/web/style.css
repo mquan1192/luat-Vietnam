@@ -686,8 +686,8 @@ h2.sec .tag{margin-left:6px;padding:3px 8px;border:1.5px solid var(--pri);border
 .soan-nhap{color:var(--pri)}
 .soan h2{margin:0 0 10px;font:700 21px/1.35 var(--sans)}
 .soan-n{font-size:16px;line-height:1.6}
-.soan-n p,.soan-n ul{margin:0 0 12px;max-width:80ch}
-.soan-n ul{padding-left:20px}.soan-n li{margin:0 0 5px}
+.soan-n p,.soan-n ul,.soan-n ol{margin:0 0 12px;max-width:80ch}
+.soan-n ul,.soan-n ol{padding-left:20px}.soan-n li{margin:0 0 5px}
 .soan-n .tblw{margin:0 0 12px}
 .soan-n a{color:var(--pri);text-underline-offset:3px}
 .soan-b{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}
