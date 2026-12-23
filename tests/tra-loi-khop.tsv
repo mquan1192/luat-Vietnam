@@ -8,7 +8,6 @@ thue-ho-kinh-doanh	bán tạp hóa có phải nộp thuế không
 -	thủ tục đăng ký hộ kinh doanh
 thue-cho-thue-nha	cho thuê nhà có phải đóng thuế không
 thue-cho-thue-nha	cho thuê phòng trọ nộp thuế thế nào
--	hợp đồng thuê nhà
 thue-ban-hang-online	bán hàng online có phải nộp thuế không
 thue-ban-hang-online	shopee trừ thuế người bán bao nhiêu
 hoa-don-dien-tu	hộ kinh doanh có phải xuất hóa đơn điện tử không
@@ -40,3 +39,29 @@ luong-toi-thieu-vung	lương tối thiểu vùng 2027
 muc-dong-bao-hiem	tỷ lệ đóng bhxh
 thue-tncn-tien-luong	thuế thu nhập cá nhân tính thế nào
 cach-tinh-luong-huu	cách tính lương hưu
+thue-nha-o	hợp đồng thuê nhà
+thue-nha-o	chủ nhà đòi nhà trước hạn
+thue-nha-o	trả phòng trọ sớm có mất cọc không
+sang-ten-so-do	thủ tục sang tên sổ đỏ
+sang-ten-so-do	sang tên nhà đất mất bao lâu
+thue-phi-mua-ban-nha-dat	bán nhà phải nộp thuế gì
+thue-phi-mua-ban-nha-dat	phí sang tên sổ đỏ bao nhiêu
+thue-phi-mua-ban-nha-dat	bố mẹ cho con đất có mất thuế không
+-	sang tên xe máy
+dat-coc-mua-nha	đặt cọc mua đất rồi không mua nữa có đòi lại được không
+dat-coc-mua-nha	chủ nhà bẻ cọc phải đền bao nhiêu
+tach-thua-dat	diện tích tối thiểu để tách thửa
+tach-thua-dat	muốn tách sổ cho con cần điều kiện gì
+dat-khong-giay-to	đất không có giấy tờ có làm sổ đỏ được không
+dat-khong-giay-to	mua đất giấy viết tay có được cấp sổ đỏ không
+chuyen-dat-o	chuyển đất vườn lên thổ cư tốn bao nhiêu
+chuyen-dat-o	chuyển mục đích sử dụng đất nông nghiệp sang đất ở
+-	xử phạt tự ý chuyển mục đích sử dụng đất
+mua-nha-o-xa-hoi	điều kiện mua nhà ở xã hội
+mua-nha-o-xa-hoi	lương 20 triệu có được mua nhà ở xã hội không
+giay-phep-xay-dung	xây nhà cấp 4 có phải xin phép không
+giay-phep-xay-dung	sửa nhà có cần giấy phép không
+-	xây nhà không phép bị phạt bao nhiêu
+tranh-chap-dat	hàng xóm lấn đất phải làm sao
+tranh-chap-dat	tranh chấp đất đai kiện ở đâu
+mua-nha-o-xa-hoi	thuê nhà ở xã hội cần điều kiện gì
