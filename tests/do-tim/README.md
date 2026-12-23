@@ -32,3 +32,4 @@ cd tests/do-tim/doi-thuong
 - Nhãn: tra trong kho điều đang có hiệu lực trả lời câu hỏi, không chép điều luật mà bài báo dẫn. Một câu có thể có vài điều đúng. Nhãn chưa có luật sư xem.
 - `co-gan.tsv` (73 câu): ít nhất một điều đúng đã có câu gắn sẵn trong `data/cau-hoi.txt` lúc soạn bộ này. `chua-gan.tsv` (22 câu): không điều đúng nào được gắn. Đọc riêng hai số để thấy phần lợi từ câu gắn sẵn.
 - `data/cau-hoi.txt` được commit trước khi lấy bộ câu này, và bộ câu này được commit trước khi đo lần đầu.
+- Từ 23/12/2026 bộ này không còn kín hẳn: khi phân loại 39 câu mà khối "AI chọn" trượt, người soạn đợt câu gắn sẵn thứ hai đã đọc các câu đó. Không câu nào của bộ được chép vào `data/cau-hoi.txt`, nhưng số đo sau ngày này nên đọc là mức trên. Nhãn "đã gắn" của `co-gan.tsv` và `chua-gan.tsv` là theo `data/cau-hoi.txt` lúc soạn bộ.

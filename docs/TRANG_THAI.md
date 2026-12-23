@@ -64,7 +64,7 @@ Thêm ngày 23/12/2026, theo yêu cầu của chủ dự án:
 
 ### Câu hỏi đời thường gắn vào điều luật
 
-632 câu người dân hay hỏi được gắn vào 344 điều luật (`data/cau-hoi.txt`). Câu đang hỏi gần giống một câu đã gắn thì điều đó được đưa lên đầu và được mô hình "AI chọn" đọc. Cách hoạt động ở [WEB.md](WEB.md), mục "Tìm kiếm".
+2.046 câu người dân hay hỏi được gắn vào 1.248 điều luật (`data/cau-hoi.txt`); bản 0.1.11 có 632 câu cho 344 điều. Câu đang hỏi gần giống một câu đã gắn thì điều đó được đưa lên đầu và được mô hình "AI chọn" đọc. Cách hoạt động ở [WEB.md](WEB.md), mục "Tìm kiếm".
 
 Đo ngày 23/12/2026, hai bản chạy trên cùng một máy và cùng kho. "Trước" là bản đã gồm PR 59.
 
@@ -86,6 +86,25 @@ Thêm ngày 23/12/2026, theo yêu cầu của chủ dự án:
 - Trong 95 câu mới, 73 câu có điều đúng đã được gắn câu hỏi, 22 câu thì không. Khối "AI chọn" tăng từ 39 lên 42 câu ở nhóm đầu, giữ nguyên 14 câu ở nhóm sau.
 - Có câu kém đi: "làm giám đốc nhiều công ty cùng lúc có được không" nay ra điều về nhiều hợp đồng lao động đứng trước điều về giám đốc.
 - Thời gian một lượt tìm không đổi (trung vị 170 đến 187 ms). Khối "AI chọn" trung vị 2,7 giây ở cả hai bản, mô hình lớn chạy tại chỗ với 4 luồng.
+
+Đợt bổ sung sau bản 0.1.11 (đo ngày 23/12/2026 trên máy thử, kho của bản 0.1.11):
+
+- Xếp 39 câu đời thường mà khối "AI chọn" trượt thành hai loại: 27 câu có điều đúng không nằm trong khoảng 30 điều mô hình được đọc (22 câu trong đó điều đúng đã có câu gắn sẵn nhưng độ giống dưới 0,935), 12 câu có điều đúng trong nhóm nhưng mô hình chọn điều khác. Chỗ nghẽn chính là khâu gom điều cho mô hình đọc.
+- Thêm 1.414 câu cho 904 điều của tám luật: Bộ luật Dân sự, Bộ luật Hình sự, Luật Hôn nhân và gia đình, Bộ luật Lao động, Luật Đất đai 2024, Luật Bảo hiểm xã hội 2024, Luật Trật tự, an toàn giao thông đường bộ, Luật Cư trú. Câu do máy soạn theo tên từng điều. Máy đọc kỹ chấm lại 1.594 câu đã soạn qua hai vòng và loại 180 câu: vòng một chấm câu với đúng điều của nó; câu điểm thấp sang vòng hai, điều được gắn phải đứng nhất hoặc nhì khi so với năm điều gần nghĩa nhất trong cùng luật.
+- Mô hình "AI chọn" đọc thêm 10 điều có câu gắn sẵn gần câu hỏi nhất, không đòi đạt 0,935.
+
+| Phép đo | Bản 0.1.11 | Sau đợt này |
+|---|---:|---:|
+| Bộ 95 câu đời thường: khối "AI chọn" có điều đúng | 56/95 | 64/95 |
+| Bộ 95 câu đời thường: khối "AI chọn" đặt điều đúng ở đầu | 45/95 | 46/95 |
+| Bộ cũ 115 câu: khối "AI chọn" có điều đúng | 98/115 | 103/115 |
+| Bộ cũ 115 câu: khối "AI chọn" đặt điều đúng ở đầu | 90/115 | 86/115 |
+| Thời gian khối "AI chọn", trung vị | 3,4 giây | 3,9 đến 4,5 giây |
+
+- Trang kết quả thường không đổi ở bộ 95 câu (văn bản đúng trong 3 kết quả đầu 74/95, điều đúng 43/95): câu mới chỉ đổi thứ tự trên trang khi câu đang hỏi gần trùng một câu gắn sẵn.
+- Ở bộ cũ có 4 câu mà điều đúng lùi từ thứ nhất xuống thứ hai, ví dụ "cách tính lương hưu".
+- Bộ 95 câu không còn kín hẳn: người soạn câu mới đã xem 39 câu trượt của bộ này khi phân loại. Không chép câu nào của bộ đo vào `data/cau-hoi.txt` (công cụ gộp có kiểm), nhưng con số 64/95 nên đọc là mức trên. Muốn số sạch cần soạn một bộ câu mới.
+- Câu do máy soạn chưa có người duyệt từng câu. Máy chủ ở nhà chưa đo. Bảng "Số đo" ở dưới, README và trang Về QLaw vẫn ghi số của bản 0.1.11; đổi khi đo lại lúc chốt bản sau.
 
 ## Số văn bản
 
