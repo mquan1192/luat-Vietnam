@@ -47,6 +47,31 @@ Các mục trong báo cáo audit ngày 23/12/2026 ([PR 59](https://github.com/mq
 
 Cách nói "nợ lương" thêm vào từ điển lấy từ chính bộ câu này, nên với câu mới mức tăng có thể thấp hơn.
 
+### Câu hỏi đời thường gắn vào điều luật
+
+632 câu người dân hay hỏi được gắn vào 344 điều luật (`data/cau-hoi.txt`). Câu đang hỏi gần giống một câu đã gắn thì điều đó được đưa lên đầu và được mô hình "AI chọn" đọc. Cách hoạt động ở [WEB.md](WEB.md), mục "Tìm kiếm".
+
+Đo ngày 23/12/2026, hai bản chạy trên cùng một máy và cùng kho. "Trước" là bản đã gồm PR 59.
+
+| Phép đo | Trước | Sau |
+|---|---:|---:|
+| **Bộ mới, 95 câu thật từ mục hỏi đáp của báo** | | |
+| Văn bản đúng trong 3 kết quả đầu | 70/95 | 74/95 |
+| Điều đúng trong 3 điều đầu | 36/95 | 43/95 |
+| Khối "AI chọn" có điều đúng | 53/95 | 56/95 |
+| Khối "AI chọn" đặt điều đúng ở đầu | 39/95 | 45/95 |
+| **Bộ cũ, 115 câu** | | |
+| Văn bản đúng trong 3 kết quả đầu | 102/115 | 108/115 |
+| Điều đúng trong 3 điều đầu | 68/115 | 85/115 |
+| Khối "AI chọn" có điều đúng | 88/115 | 98/115 |
+| Câu không dấu: văn bản đúng trong 3 kết quả đầu | 93/111 | 99/111 |
+| Câu không dấu: điều đúng trong 3 điều đầu | 63/111 | 73/111 |
+
+- Số của bộ mới gần với thực tế hơn. Bộ cũ đã dùng để chọn ngưỡng khớp câu, và có 2 câu trùng nguyên văn với câu gắn sẵn.
+- Trong 95 câu mới, 73 câu có điều đúng đã được gắn câu hỏi, 22 câu thì không. Khối "AI chọn" tăng từ 39 lên 42 câu ở nhóm đầu, giữ nguyên 14 câu ở nhóm sau.
+- Có câu kém đi: "làm giám đốc nhiều công ty cùng lúc có được không" nay ra điều về nhiều hợp đồng lao động đứng trước điều về giám đốc.
+- Thời gian một lượt tìm không đổi (trung vị 170 đến 187 ms). Khối "AI chọn" trung vị 2,7 giây ở cả hai bản, mô hình lớn chạy tại chỗ với 4 luồng.
+
 ## Số văn bản
 
 Kho gồm hai phần: phần nằm trong git (`data/catalog.json`) và gói thông tư, quyết định phát hành riêng (`luat-du-lieu-goi.tar.gz`). Trang web gộp cả hai.
