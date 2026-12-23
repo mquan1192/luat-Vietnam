@@ -32,14 +32,14 @@
 
 | Bài toán | Cách làm | Kết quả đo được | Mã nguồn |
 |---|---|---|---|
-| 💬 **Người hỏi dùng chữ khác luật** | So nghĩa câu hỏi với từng điều bằng mô hình nhỏ chạy trên CPU, rồi trộn với hạng tìm theo từ | Văn bản đúng nằm trong 3 kết quả đầu ở 99/115 câu mẫu; chỉ tìm theo từ thì 80/115 | [`nghia.rs`](src/nghia.rs) |
-| ⌨️ **Gõ không dấu** | Khôi phục dấu theo thống kê cặp âm tiết của chính kho, không cần mô hình | Điều đúng trong 3 điều đầu ở 58/111 câu; không thêm dấu thì 7/111 | [`them_dau.rs`](src/web/them_dau.rs) |
-| 🤖 **Chọn điều hợp nhất** | Kết quả nhanh hiện trước; mô hình lớn đọc khoảng 30 điều rồi chọn 3, máy đông thì dùng mô hình nhỏ | Có điều đúng ở 87/115 câu; chỉ dùng mô hình nhỏ thì 73/115 | [`ai_chon.rs`](src/web/ai_chon.rs) |
+| 💬 **Người hỏi dùng chữ khác luật** | So nghĩa câu hỏi với từng điều bằng mô hình nhỏ chạy trên CPU, rồi trộn với hạng tìm theo từ | Văn bản đúng nằm trong 3 kết quả đầu ở 108/115 câu mẫu; chỉ tìm theo từ thì 83/115 | [`nghia.rs`](src/nghia.rs) |
+| ⌨️ **Gõ không dấu** | Khôi phục dấu theo thống kê cặp âm tiết của chính kho, không cần mô hình | Điều đúng trong 3 điều đầu ở 73/111 câu; không thêm dấu thì 7/111 | [`them_dau.rs`](src/web/them_dau.rs) |
+| 🤖 **Chọn điều hợp nhất** | Kết quả nhanh hiện trước; mô hình lớn đọc khoảng 30 điều rồi chọn 3, máy đông thì dùng mô hình nhỏ | Có điều đúng ở 98/115 câu, đứng đầu ở 90 câu | [`ai_chon.rs`](src/web/ai_chon.rs) |
 | 🚦 **Nhiều người hỏi AI cùng lúc** | AI chạy ở hàng chờ riêng, câu trùng chỉ tính một lần | 40 người cùng lúc: mở văn bản trung vị 7 ms (trước là 1.793 ms); đổi lại, khối AI chờ trung vị 28 giây | [`hang_cho.rs`](src/web/hang_cho.rs) |
 | 📜 **File cũ, nhiều định dạng** | Ghép văn bản đăng rải nhiều số Công báo, đổi phông TCVN3 sang Unicode, nhận dạng chữ bản scan | Mỗi lần dựng kho đều kiểm; CI không cho qua khi văn bản thiếu phần hoặc không tách được điều | [`kiem.rs`](src/kiem.rs) |
 | 🛡️ **Trang gọn và kín** | HTML dựng ở máy chủ, chữ nhúng sẵn, CSP chỉ cho tài nguyên cùng nguồn | Tắt JavaScript vẫn tìm, lọc và đọc được | [`mod.rs`](src/web/mod.rs) |
 
-<sub>Đo ngày 22/12/2026 trên bản v0.1.10, máy thử 4 nhân, kho 27.568 văn bản; riêng số 40 người cùng lúc và số của mô hình nhỏ đo trên kho 21.924 văn bản (<a href="https://github.com/mquan1192/luat-Vietnam/pull/27">PR 27</a>, <a href="https://github.com/mquan1192/luat-Vietnam/pull/40">PR 40</a>). Bộ câu hỏi và cách đo: <a href="tests/do-tim/README.md">tests/do-tim</a>; chi tiết: <a href="docs/TRANG_THAI.md">docs/TRANG_THAI.md</a>.</sub>
+<sub>Đo ngày 23/12/2026 trên bản v0.1.11, máy thử 4 nhân, kho 27.580 văn bản; riêng số 40 người cùng lúc đo trên kho 21.924 văn bản (<a href="https://github.com/mquan1192/luat-Vietnam/pull/27">PR 27</a>, <a href="https://github.com/mquan1192/luat-Vietnam/pull/40">PR 40</a>). Bộ câu hỏi và cách đo: <a href="tests/do-tim/README.md">tests/do-tim</a>; chi tiết: <a href="docs/TRANG_THAI.md">docs/TRANG_THAI.md</a>.</sub>
 
 ```mermaid
 flowchart LR
@@ -56,11 +56,11 @@ flowchart LR
 
 Tính năng gộp vào `main` rồi gom lại thành bản phát hành, nên trang đang mở có thể chậm hơn repo.
 
-| Mục | Hiện tại (đo ngày 22/12/2026) |
+| Mục | Hiện tại (đo ngày 23/12/2026) |
 |---|---|
 | Giai đoạn | Đang chạy |
-| Bản phát hành v0.1.10 | 27.568 văn bản, 383.903 điều, dữ liệu đến 20/12/2026 |
-| Mới ở v0.1.10 | Thêm dấu, AI chọn, giao diện và câu hỏi tiếng Anh, tiếng Nhật, trả lời soạn sẵn, sơ đồ quan hệ, văn bản mới 3 tháng, so sánh điều cũ và mới, luật Nhật, mục Quốc tế, tra mức phạt và biển báo giao thông, tra bảng, công cụ tính lương hưu, thuế, trợ cấp thôi việc, án lệ; thêm 7.463 văn bản so với v0.1.9 |
+| Bản phát hành v0.1.11 | 27.580 văn bản, 384.524 điều, dữ liệu đến 22/12/2026 |
+| Mới ở v0.1.11 | Câu hỏi đời thường gắn sẵn vào 344 điều luật, 50 thẻ trả lời ngắn, sáu công cụ tính (làm thêm giờ, thất nghiệp, thai sản, nhà đất, hộ kinh doanh, án phí), gợi ý khi gõ, nhớ kết quả AI, trang Về QLaw, Bộ luật Hình sự 36/2026/QH16 |
 | Chưa đủ | Điều ước quốc tế: 838 văn bản đọc được toàn văn, khoảng 1.080 văn bản mới có thông tin và liên kết nguồn |
 
 Từng tính năng nằm ở bản nào và cách đếm: [`docs/TRANG_THAI.md`](docs/TRANG_THAI.md).
@@ -95,7 +95,7 @@ Lần đầu máy dựng chỉ mục trước khi mở cổng. Bản clone chỉ
 
 | Việc | Lệnh hoặc nơi xem |
 |---|---|
-| Máy chạy | Linux x86_64, glibc từ 2.39 (Debian 13 trở lên); các bản sau v0.1.10 build trong container Debian 13 |
+| Máy chạy | Linux x86_64, glibc từ 2.39 (Debian 13 trở lên); từ v0.1.11 build trong container Debian 13 |
 | Cài lần đầu | [`deploy/cai-lan-dau.sh`](deploy/cai-lan-dau.sh) |
 | Cập nhật | `sudo deploy/cai-ban-phat-hanh.sh` (bản mới nhất) hoặc thêm tên tag |
 | Quay lại bản cũ | `sudo deploy/cai-ban-phat-hanh.sh --ve <tag>` |
