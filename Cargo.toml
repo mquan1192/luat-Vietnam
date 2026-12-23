@@ -1,8 +1,11 @@
+[workspace]
+members = ["cong-cu/canh-bao", "cong-cu/kho"]
+
 [package]
 name = "luat"
 version = "0.1.10"
 edition = "2021"
-rust-version = "1.87"
+rust-version = "1.88"
 default-run = "luat"
 description = "Thu thập văn bản pháp luật Việt Nam từ nguồn chính thống và tổng hợp thành KB tra cứu"
 license = "Apache-2.0"
@@ -17,6 +20,7 @@ anyhow = "1"
 axum = "0.8"
 chrono = { version = "0.4", default-features = false, features = ["clock", "std", "serde"] }
 clap = { version = "4", features = ["derive", "env"] }
+parquet = { version = "60.2.0", default-features = false, features = ["zstd"] }
 quick-xml = "0.43"
 regex = "1"
 reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls-native-roots", "gzip"] }
@@ -31,7 +35,7 @@ unicode-normalization = "0.1"
 url = "2"
 zip = { version = "7.3", default-features = false, features = ["deflate"] }
 # Tìm theo nghĩa: nạp libonnxruntime.so lúc chạy (không liên kết tĩnh) để file chạy
-# vẫn dùng được trên máy glibc 2.35.
+# vẫn dùng được trên máy không có thư viện này.
 ort = { version = "=2.0.0-rc.15", default-features = false, features = ["std", "load-dynamic", "api-22"], optional = true }
 tokenizers = { version = "1.0.0", default-features = false, features = ["unigram", "normalizers", "convert", "regex"], optional = true }
 

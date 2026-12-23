@@ -22,12 +22,17 @@ concurrency:
   cancel-in-progress: false
 jobs:
   build:
-    # Ubuntu 22.04 (glibc 2.35): file chạy được trên Ubuntu 22.04, Debian 12 và mới hơn.
-    runs-on: ubuntu-22.04
+    # Cùng hệ điều hành với máy nhà (Debian 13); ảnh luôn là bản vá mới nhất của 13.x.
+    runs-on: ubuntu-26.04
+    container: debian:13
     timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash -e {0}
     env:
       ASSET: luat-x86_64-linux
       TAG: ${{ inputs.tag || github.ref_name }}
+      LANG: C.UTF-8
     steps:
       - name: Kiểm tên tag
         run: |
@@ -35,6 +40,19 @@ jobs:
             v[0-9]*.[0-9]*.[0-9]*) ;;
             *) echo "Tên tag không hợp lệ: $TAG (cần dạng v0.3.0)" >&2; exit 1 ;;
           esac
+      # Ảnh debian:13 chỉ có phần tối thiểu. gh lấy từ kho của GitHub vì bản trong Debian đã cũ.
+      - name: Cài công cụ
+        run: |
+          apt-get update -q
+          apt-get install -y -q --no-install-recommends \
+            build-essential ca-certificates curl git jq tzdata zstd
+          install -d -m 755 /etc/apt/keyrings
+          curl -fsSL -o /etc/apt/keyrings/githubcli.gpg https://cli.github.com/packages/githubcli-archive-keyring.gpg
+          echo "deb [arch=amd64 signed-by=/etc/apt/keyrings/githubcli.gpg] https://cli.github.com/packages stable main" \
+            > /etc/apt/sources.list.d/github-cli.list
+          apt-get update -q
+          apt-get install -y -q gh
+          git config --global --add safe.directory "$PWD"
       # Repo dùng định dạng đối tượng SHA-256; actions/checkout tạo repo SHA-1 nên không fetch được.
       - name: Checkout (SHA-256)
         env:
@@ -45,14 +63,18 @@ jobs:
           auth=$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)
           git -c http.extraheader="AUTHORIZATION: basic $auth" fetch -q --depth=1 origin "$GITHUB_REF"
           git checkout -q FETCH_HEAD
-      # Lượt này có quyền ghi bản phát hành: không gọi action của bên thứ ba và không dùng bộ đệm
-      # của lượt khác, file chạy dựng mới hoàn toàn từ mã của tag.
+      # Rust lấy bằng rustup của Debian, không gọi action của bên thứ ba và không dùng bộ đệm
+      # của lượt khác, vì lượt này có quyền ghi vào repo.
       - name: Rust stable
         run: |
+          apt-get install -y -q --no-install-recommends rustup
           rustup toolchain install stable --profile minimal
           rustup default stable
       - name: Build
-        run: cargo build --release --locked --bins
+        run: |
+          cargo build --release --locked --bins
+          # Máy nhà cần glibc từ bản này trở lên.
+          objdump -T target/release/luat target/release/luat-web | grep -o 'GLIBC_[0-9.]*' | sort -uV | tail -n 1
       - name: Đóng gói
         run: |
           mkdir -p "dist/$ASSET"
@@ -90,7 +112,7 @@ jobs:
   du-lieu-r2:
     needs: build
     if: github.event_name == 'push' && github.ref_type == 'tag'
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-26.04
     timeout-minutes: 20
     environment: release
     env:

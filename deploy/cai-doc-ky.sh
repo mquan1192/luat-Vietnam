@@ -6,7 +6,7 @@
 #
 # Lấy từ bản phát hành (hoặc LUAT_RELEASE_BASE): luat-x86_64-linux.tar.gz và luat-doc-ky.tar, kèm
 # file .sha256. Đặt vào $LUAT_HOME/releases/<tag>, $LUAT_VAR/mo-hinh và /etc/systemd/system.
-# Yêu cầu: Linux x86_64, glibc >= 2.35, curl, tar, sha256sum; đĩa trống khoảng 1,3 GB lúc cài.
+# Yêu cầu: Linux x86_64, glibc >= 2.39 (Debian 13, Ubuntu 24.04 trở lên), curl, tar, sha256sum; đĩa trống khoảng 1,3 GB lúc cài.
 set -euo pipefail
 TAG="${1:?Cách dùng: $0 <tag>}"
 case "$TAG" in v[0-9]*) ;; *) echo "Tên bản không hợp lệ: $TAG" >&2; exit 2 ;; esac
@@ -32,6 +32,8 @@ tai() { # <tên file>: tải vào $TMP, so SHA-256
 
 tai luat-x86_64-linux.tar.gz
 tar -C "$TMP" -xzf "$TMP/luat-x86_64-linux.tar.gz"
+# File chạy build trên Debian 13. Máy quá cũ thì dừng ở đây, bản đang chạy còn nguyên.
+"$TMP/luat-x86_64-linux/luat" --version >/dev/null || { echo "Máy này không chạy được bản vừa tải, cần glibc từ 2.39 (Debian 13, Ubuntu 24.04 trở lên)." >&2; exit 1; }
 [ "$(cat "$TMP/luat-x86_64-linux/VERSION")" = "$TAG" ] || { echo "Gói không phải bản $TAG" >&2; exit 1; }
 mkdir -p "$HOME_DIR/releases/$TAG"
 install -m 0755 "$TMP/luat-x86_64-linux/luat-web" "$HOME_DIR/releases/$TAG/luat-web"

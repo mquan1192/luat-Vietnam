@@ -1,0 +1,27 @@
+[package]
+name = "cong-cu"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.88"
+description = "Công cụ chạy khi cần cho kho luật: ảnh bảng, biển báo, sửa dấu, logo, đo máy tìm"
+license = "Apache-2.0"
+publish = false
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+image = { version = "0.25.10", default-features = false, features = ["gif", "jpeg", "png", "pnm"] }
+indexmap = { version = "2.15.0", features = ["serde"] }
+regex = "1"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls-native-roots"] }
+resvg = { version = "0.51.0", default-features = false, features = ["raster-images"] }
+roxmltree = "0.21.3"
+serde = { version = "1", features = ["derive"] }
+# preserve_order: sua-dau ghi lại JSON của kho, giữ nguyên thứ tự khóa.
+serde_json = { version = "1", features = ["preserve_order"] }
+sha2 = "0.10"
+tempfile = "3"
+unicode-normalization = "0.1"
+url = "2"
+webp = { version = "0.3.1", default-features = false }
+zip = { version = "7.3", default-features = false, features = ["deflate"] }

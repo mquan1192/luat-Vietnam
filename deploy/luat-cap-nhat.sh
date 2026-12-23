@@ -61,11 +61,8 @@ if la tuan; then
   "$LUAT_BIN" nhat || rc=$?
 fi
 if la tuan vbpl; then
-  if python3 -c 'import duckdb' 2>/dev/null; then
-    python3 tools/vbpl_nap.py || rc=$?
-  else
-    echo "Bỏ qua bản sao vbpl.vn: chưa cài duckdb (pip install duckdb)" >&2
-  fi
+  # Bản sao công khai của vbpl.vn: tình trạng hiệu lực và văn bản kho chưa có.
+  "$LUAT_BIN" vbpl || rc=$?
 fi
 if la tuan; then
   # Nguồn hay đăng trang bìa trước, toàn văn sau: tra lại văn bản năm nay chưa có toàn văn.
@@ -97,6 +94,6 @@ if [ -z "${LUAT_KHONG_GIT:-}" ] && git status --porcelain raw data kb docs/KIEM_
 fi
 # Có cấu hình R2 thì đẩy bản gốc mới lên (xem deploy/r2-dong-bo.sh).
 if [ -n "${LUAT_R2_REMOTE:-}" ]; then
-  LUAT_REPO="$REPO" "$REPO/deploy/r2-dong-bo.sh" || rc=$?
+  LUAT_REPO="$REPO" LUAT_BIN="$LUAT_BIN" "$REPO/deploy/r2-dong-bo.sh" || rc=$?
 fi
 exit "${rc:-0}"

@@ -9,7 +9,7 @@ Trang này liệt kê các nguồn văn bản pháp luật công khai đã thử
 | Công báo, <https://congbao.chinhphu.vn> | Văn bản quy phạm có file `.docx`, `.pdf`; văn bản hợp nhất của Văn phòng Quốc hội | `luat crawl` | Hằng ngày |
 | Hệ thống văn bản Chính phủ, <https://vanban.chinhphu.vn> | Văn bản của Quốc hội, Chính phủ, Thủ tướng, bộ, ngành; đăng sớm hơn Công báo khoảng hai tuần | `luat vanban` | Hằng ngày |
 | Hệ thống văn bản Chính phủ, mục chỉ đạo điều hành | Số hiệu, ngày, trích yếu, liên kết của công điện, thông báo, quyết định cá biệt | `luat dieu-hanh` | Hằng ngày |
-| CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai [th1nhng0/vietnamese-legal-documents](https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents) | Tình trạng hiệu lực; toàn văn của văn bản trung ương mà hai nguồn trên không có | `tools/vbpl_nap.py` | Chủ nhật, khi bản sao đổi |
+| CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai [th1nhng0/vietnamese-legal-documents](https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents) | Tình trạng hiệu lực; toàn văn của văn bản trung ương mà hai nguồn trên không có | `luat vbpl` | Chủ nhật, khi bản sao đổi |
 | Trang án lệ của Tòa án nhân dân tối cao, <https://anle.toaan.gov.vn> | Toàn bộ án lệ, trạng thái áp dụng | `luat an-le` | Chủ nhật |
 | CSDL Điều ước quốc tế, <https://treaty.mofa.gov.vn> | Danh mục điều ước đa phương, song phương: ngày ký, ngày hiệu lực, tình trạng, liên kết; toàn văn (phần lớn là bản scan, có bản chỉ tiếng Anh) của nhóm ưu tiên: đa phương và song phương về thuế, tương trợ tư pháp, lao động, đầu tư, thương mại, thị thực... | `luat dieu-uoc --tai` | Chủ nhật |
 | e-Gov 法令検索 (Cơ quan Số Nhật Bản), <https://laws.e-gov.go.jp> | Nguyên văn luật Nhật Bản, kho riêng, xem [LUAT_NHAT.md](LUAT_NHAT.md) | `luat nhat` | Chủ nhật |
@@ -42,11 +42,11 @@ Nhóm ngắt kết nối có thể chỉ chặn địa chỉ ngoài Việt Nam. 
 
 ## Bản sao vbpl.vn
 
-Bộ dữ liệu do Thịnh Ngô tổng hợp từ vbpl.vn, giấy phép CC BY 4.0, bản đang dùng ghi trong `data/vbpl/nguon.json`. `tools/vbpl_nap.py` tải các tệp parquet đã công bố, không truy cập vbpl.vn.
+Bộ dữ liệu do Thịnh Ngô tổng hợp từ vbpl.vn, giấy phép CC BY 4.0, bản đang dùng ghi trong `data/vbpl/nguon.json`. `luat vbpl` tải các tệp parquet đã công bố, không truy cập vbpl.vn.
 
 - **Tình trạng hiệu lực** (`data/vbpl/tinh-trang.tsv`): khớp với kho theo số hiệu và ngày ban hành. vbpl.vn ghi "Hết hiệu lực toàn bộ" thì `luat build` ghi văn bản là hết hiệu lực. Nếu kho thấy văn bản đã bị thay thế mà vbpl.vn còn ghi "Còn hiệu lực" thì giữ kết quả của kho, vì văn bản thay thế có thể ra sau ngày chụp. vbpl.vn cũng có chỗ ghi sai, ví dụ Luật Bảo hiểm xã hội 41/2024/QH15 bị ghi hết hiệu lực từ 01/01/2026 dù còn được sửa đổi cuối năm 2026; văn bản được sửa đổi hoặc được hợp nhất sau ngày "hết hiệu lực" thì kho không theo vbpl.vn. Văn bản hợp nhất không có hiệu lực riêng: kho lấy tình trạng của văn bản gốc nêu ở câu đầu bản hợp nhất (`src/tinh_trang.rs`). Trang KB ghi riêng tình trạng của vbpl.vn kèm ngày chụp.
 - **Toàn văn** (`raw/vbpl/`): chỉ nạp văn bản trung ương còn hiệu lực mà kho chưa có, hoặc kho có số hiệu nhưng chưa có nội dung. Bỏ văn bản quá ngắn, sai bảng mã hoặc nhảy số điều. Nhiều văn bản thiếu phụ lục đính kèm, nên trang KB có ghi chú đối chiếu bản gốc.
-- **Quyết định** còn hiệu lực (khoảng 4.800 văn bản) chưa nạp để giữ bộ nhớ của máy nhà trong hạn mức. Cần thì chạy `python3 tools/vbpl_nap.py --ep --loai "Quyết định"`.
+- **Quyết định** còn hiệu lực (khoảng 4.800 văn bản) chưa nạp để giữ bộ nhớ của máy nhà trong hạn mức. Cần thì chạy `luat vbpl --ep --loai "Quyết định"`.
 
 Bản sao không cập nhật hằng ngày, vì vậy tình trạng của văn bản mới dựa vào điều khoản thi hành mà kho tự đọc. API chính thức của Bộ Tư pháp vẫn là hướng tốt nhất: Bộ có công bố tài liệu [mô tả API CSDLQG](https://www.moj.gov.vn/qt/tintuc/Lists/ChiDaoDieuHanh/Attachments/1931/PL%2001%20Phuong%20an%20trich%20xuat%20va%20mo%20ta%20API%20CSDLQG.doc), điều kiện cấp quyền hiện nay chưa rõ, cần hỏi Bộ.
 

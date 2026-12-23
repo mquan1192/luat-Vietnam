@@ -1,4 +1,4 @@
-//! `/trang-thai`: tình trạng của trang cho việc canh lỗi (`tools/canh_bao.py`).
+//! `/trang-thai`: tình trạng của trang cho việc canh lỗi (gói `canh-bao`).
 //!
 //! Trang này công khai nên chỉ nêu ngày dữ liệu, số văn bản và từng phần AI còn trả lời hay không:
 //! không có địa chỉ, tên máy hay nội dung lỗi.

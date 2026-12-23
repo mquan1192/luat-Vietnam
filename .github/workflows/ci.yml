@@ -11,8 +11,22 @@ concurrency:
   cancel-in-progress: true
 jobs:
   test:
-    runs-on: ubuntu-latest
+    # Cùng hệ điều hành với máy nhà (Debian 13); ảnh luôn là bản vá mới nhất của 13.x.
+    runs-on: ubuntu-26.04
+    container: debian:13
+    defaults:
+      run:
+        shell: bash -e {0}
+    env:
+      LANG: C.UTF-8
     steps:
+      # Ảnh debian:13 chỉ có phần tối thiểu.
+      - name: Cài công cụ
+        run: |
+          apt-get update -q
+          apt-get install -y -q --no-install-recommends \
+            build-essential ca-certificates curl git jq tzdata zstd
+          git config --global --add safe.directory "$PWD"
       # Repo dùng định dạng đối tượng SHA-256; actions/checkout tạo repo SHA-1 nên không fetch được.
       - name: Checkout (SHA-256)
         env:
@@ -23,15 +37,19 @@ jobs:
           auth=$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)
           git -c http.extraheader="AUTHORIZATION: basic $auth" fetch -q --depth=1 origin "$GITHUB_REF"
           git checkout -q FETCH_HEAD
-      # Dùng rustup có sẵn trên máy chạy, không gọi action của bên thứ ba.
+      # Rust lấy bằng rustup của Debian, không gọi action của bên thứ ba.
       - name: Rust stable
         run: |
+          apt-get install -y -q --no-install-recommends rustup
           rustup toolchain install stable --profile minimal --component rustfmt,clippy
           rustup default stable
-      - run: cargo fmt --check
-      - run: cargo clippy --all-targets -- -D warnings
-      - run: cargo test
-      - run: python3 -m unittest discover -s tools
+      - run: cargo fmt --all --check
+      # Gói công cụ chạy lệnh riêng: gộp với gói luat thì serde_json của trang bật thêm tính năng
+      # preserve_order mà bản phát hành không có.
+      - run: cargo clippy --locked --all-targets -- -D warnings
+      - run: cargo clippy --locked --all-targets -p cong-cu -p canh-bao -- -D warnings
+      - run: cargo test --locked
+      - run: cargo test --locked -p cong-cu -p canh-bao
       - name: KB khớp với raw/
         run: |
           cargo run --release --quiet -- build
