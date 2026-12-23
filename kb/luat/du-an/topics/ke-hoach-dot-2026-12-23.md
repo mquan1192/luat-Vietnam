@@ -11,7 +11,7 @@ Chủ dự án duyệt ngày 23/12/2026. Trang này ghi phạm vi đã duyệt, 
 
 | Phần | Nội dung |
 |---|---|
-| Nền | Cập nhật KB dự án (làm trước) |
+| Nền | Cập nhật KB dự án, rồi rà một lượt xem còn thẻ trả lời nào cần thêm; xong mới làm các phần dưới |
 | A. Thẻ trả lời | Khoảng 40 thẻ mới (lao động; nhà đất; gia đình, dân sự; kinh doanh), duyệt theo lô khoảng 10 |
 | B. Công cụ tính | Làm thêm giờ, trợ cấp thất nghiệp, thai sản, thuế phí nhà đất |
 | C. Tìm kiếm | Gợi ý khi gõ; nhớ kết quả AI, xóa khi dữ liệu đổi; nhận ý định (mức phạt, cách tính, thủ tục); gom câu tìm trượt và lượt "Kết quả này sai?" |

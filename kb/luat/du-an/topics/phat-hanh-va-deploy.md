@@ -15,7 +15,7 @@ verified: 2026-12-23
 - Phát hành theo tag, workflow `release`; cách cài, quay về bản cũ, bố trí thư mục: `docs/VAN_HANH.md`.
 - File lớn (gói dữ liệu, kho vectơ, mô hình đọc kỹ) không nằm trong git, ghim bằng SHA-256 ở `deploy/goi-nen.txt`.
 - Cảnh báo khi hỏng và trang `/trang-thai`: `docs/VAN_HANH.md`, `.github/workflows/canh-bao.yml`.
-- Deploy chỉ sau khi chủ dự án chốt. Máy chủ nhà do project hạ tầng QHome thực hiện: project này ghi yêu cầu vào hàng chờ của repo đó, không tự deploy. User (chat, 2026-12-23)
+- Deploy chỉ sau khi chủ dự án chốt. User (chat, 2026-12-23)
 
 ## Khi ra bản sau
 

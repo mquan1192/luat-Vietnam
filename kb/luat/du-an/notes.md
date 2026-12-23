@@ -17,7 +17,7 @@ Trang viết tay, ghi điều mã nguồn không tự nói ra. Sửa qua PR; `lu
 - 2026-12-22 · User (chat, 2026-12-22) · Duyệt phát hành v0.1.10 và deploy, tên miền `qlaw.qhome.cloud` → `topics/phat-hanh-va-deploy.md`
 - 2026-12-22 · User (chat, 2026-12-22) · Đợt lớn được chia nhiều PR, merge dần, chỉ deploy một lần ở cuối.
 - 2026-12-21 · User (chat, 2026-12-21) · Kết quả nhanh và phần AI tách nhau: khối AI đặt trên, nạp sau; chậm mà đúng vẫn chấp nhận → `topics/may-tim.md`
-- 2026-12-20 · User (chat, 2026-12-20) · QLaw dùng subdomain riêng; dịch vụ AI chạy máy riêng, dùng chung giữa các trang → `topics/phat-hanh-va-deploy.md`
+- 2026-12-20 · User (chat, 2026-12-20) · QLaw dùng subdomain riêng; dịch vụ AI dùng chung giữa các trang → `topics/phat-hanh-va-deploy.md`
 - 2026-12-17 · User (chat, 2026-12-17) · Tên hiển thị là QLaw, icon cán cân theo nét QHome.
 - 2026-12-14 · User (chat, 2026-12-14) · Thông tư, Quyết định phát hành qua GitHub Releases, không để trong git; giữ mọi thứ trong gói miễn phí (GitHub, Cloudflare R2) → `topics/thu-thap-du-lieu.md`
 - 2026-12-13 · User (chat, 2026-12-13) · Viết bằng Rust (axum, Tantivy); xem `../van-ban/notes.md`.
