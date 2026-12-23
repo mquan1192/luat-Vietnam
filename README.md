@@ -95,12 +95,14 @@ Lần đầu máy dựng chỉ mục trước khi mở cổng. Bản clone chỉ
 
 | Việc | Lệnh hoặc nơi xem |
 |---|---|
+| Máy chạy | Linux x86_64, glibc từ 2.39 (Debian 13 trở lên); các bản sau v0.1.10 build trong container Debian 13 |
 | Cài lần đầu | [`deploy/cai-lan-dau.sh`](deploy/cai-lan-dau.sh) |
 | Cập nhật | `sudo deploy/cai-ban-phat-hanh.sh` (bản mới nhất) hoặc thêm tên tag |
 | Quay lại bản cũ | `sudo deploy/cai-ban-phat-hanh.sh --ve <tag>` |
 | Log | `journalctl -u luat-web` |
 | Kiểm sống | `/healthz` |
-| Cập nhật dữ liệu | Workflow `cap-nhat` chạy hằng ngày và mở PR dữ liệu |
+| Cập nhật dữ liệu | Workflow `cap-nhat` chạy hằng ngày và mở PR dữ liệu; bấm chạy trên nhánh khác `main` là chạy thử, không lưu |
+| Báo khi hỏng | Workflow `canh-bao` mở issue nhãn `canh-bao` |
 | Cấu hình, bí mật | Biến môi trường trong [`luat-web.service`](deploy/luat-web.service); token đặt ở `/etc/qhome/qlaw.env` |
 
 ## 📁 Cấu trúc
