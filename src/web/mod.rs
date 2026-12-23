@@ -603,6 +603,7 @@ impl App {
                 }
             }
         }
+        nap_cau_hoi(&cfg.data_root, &search);
         let (ai_chon, do_doc_ky) = nap_ai_chon(&cfg);
         let do_ai = trang_thai::DoAi::moi(do_nhung, do_doc_ky);
         let tra_loi = tra_loi::nap(&cfg.data_root, tra_loi::THU_MUC);
@@ -735,6 +736,43 @@ impl App {
             search,
         })
     }
+}
+
+/// Nạp các câu hỏi đời thường gắn vào điều luật (`cau_hoi`). Vectơ tính ở luồng nền; trong lúc đó,
+/// hoặc khi lỗi, máy tìm chạy như không có chúng.
+fn nap_cau_hoi(data_root: &std::path::Path, search: &search::Search) {
+    let ds = match crate::cau_hoi::nap(data_root) {
+        Ok((ds, bo)) => {
+            if !bo.is_empty() {
+                eprintln!(
+                    "Câu hỏi gắn sẵn: bỏ {} điều cần soát lại (xem `luat cau-hoi`).",
+                    bo.len()
+                );
+            }
+            ds
+        }
+        Err(e) => {
+            eprintln!("Câu hỏi gắn sẵn: tắt ({e:#}).");
+            return;
+        }
+    };
+    let so_dieu = ds.len();
+    let Some(viec) = search
+        .viec_cau_hoi(ds, std::time::Duration::from_secs(30))
+        .filter(|_| so_dieu > 0)
+    else {
+        return;
+    };
+    std::thread::spawn(move || {
+        let t = std::time::Instant::now();
+        match viec() {
+            Ok(n) => eprintln!(
+                "Câu hỏi gắn sẵn: bật, {n} câu cho {so_dieu} điều, tính {:.1}s.",
+                t.elapsed().as_secs_f32()
+            ),
+            Err(e) => eprintln!("Câu hỏi gắn sẵn: tắt (không tính được vectơ: {e:#})."),
+        }
+    });
 }
 
 impl App {
