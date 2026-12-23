@@ -7,7 +7,8 @@ tru: ngân hàng nhà nước|nhà ở xã hội|sinh viên|thuế|tiết kiệm
 can_cu: congbao-18397 466,468 | ee8f55ce8500
 can_cu: congbao-18442 201 | b4463b592200
 can_cu: congbao-28517 5,7,9 | 98d97d4345f3
-da_xem: 01/2022/NQ-HĐTP, 12/2017/QH14, 144/2016/QH13, 37/2009/QH12, 41/2017/QH14, 86/2025/QH15, 04/L/CTN, Số: 01/2022/NQ-HĐTP
+da_xem: 01/2022/NQ-HĐTP, 12/2017/QH14, 144/2016/QH13, 37/2009/QH12, 41/2017/QH14, 86/2025/QH15, 04/L/CTN, Số: 01/2022/NQ-HĐTP, 36/2026/QH16
+moc: 01/03/2027 | Bộ luật Hình sự mới (36/2026/QH16) thay Bộ luật 2015, tội cho vay lãi nặng nằm ở Điều 184
 kiem_ngay: 23/12/2026
 trang_thai: da-duyet
 ---

@@ -9,8 +9,8 @@ can_cu: congbao-18397 579,580 | 922a560a9894
 can_cu: congbao-18442 174,176 | 82400ad13f46
 can_cu: congbao-18457 144,145,146,147 | 7e639478fdfe
 can_cu: congbao-41938 11 | 65c8c3a1080a
-da_xem: 01/2022/NQ-HĐTP, 04/L/CTN, 12/2017/QH14, 144/2016/QH13, 37/2009/QH12, 41/2017/QH14, 86/2025/QH15, 02/2021/QH15, 99/2025/QH15, 50/2026/QH16, 436/2026/NĐ-CP, Số: 01/2022/NQ-HĐTP, số 99/2025/QH15
-moc: 01/03/2027 | Bộ luật Tố tụng hình sự mới (50/2026/QH16) thay quy định về tố giác tội phạm
+da_xem: 01/2022/NQ-HĐTP, 04/L/CTN, 12/2017/QH14, 144/2016/QH13, 37/2009/QH12, 41/2017/QH14, 86/2025/QH15, 02/2021/QH15, 99/2025/QH15, 50/2026/QH16, 436/2026/NĐ-CP, Số: 01/2022/NQ-HĐTP, số 99/2025/QH15, 36/2026/QH16
+moc: 01/03/2027 | Bộ luật Tố tụng hình sự mới (50/2026/QH16) và Bộ luật Hình sự mới (36/2026/QH16) thay quy định về tố giác tội phạm và mức phạt
 kiem_ngay: 23/12/2026
 trang_thai: da-duyet
 ---

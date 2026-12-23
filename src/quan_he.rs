@@ -446,8 +446,9 @@ fn bac(d: &VanBan) -> u8 {
 }
 
 /// Sửa ngày hiệu lực khi thuộc tính của trang nguồn rõ ràng sai: để trống, ghi năm 1900, hoặc chép
-/// ngày ban hành trong khi điều hiệu lực của chính văn bản ghi một ngày sau đó. Các trường hợp lệch
-/// khác giữ theo nguồn (văn bản có thể có nhiều mốc hiệu lực, hoặc đã được luật khác đổi ngày).
+/// ngày ban hành, hoặc gõ nhầm thành một ngày trước đó, trong khi điều hiệu lực của chính văn bản ghi
+/// một ngày sau ngày ban hành. Nghị quyết áp dụng lùi ngày thì điều hiệu lực không ghi ngày sau, nên
+/// không đổi. Các trường hợp lệch khác giữ theo nguồn (văn bản có thể có nhiều mốc hiệu lực, hoặc đã được luật khác đổi ngày).
 pub fn sua_ngay_hieu_luc(d: &mut VanBan) {
     static R: OnceLock<regex::Regex> = OnceLock::new();
     let re = R.get_or_init(|| {
@@ -461,7 +462,7 @@ pub fn sua_ngay_hieu_luc(d: &mut VanBan) {
     // vào là văn bản bị ghi "Còn hiệu lực" (vd. Luật Đất đai 1993) trong khi thật ra chưa rõ.
     let nghi_sai = match (d.ngay_hieu_luc, d.ngay_ban_hanh) {
         (None, bh) => bh.is_some_and(|b| b.year() >= 2016),
-        (Some(h), bh) => h.year() < 1945 || Some(h) == bh,
+        (Some(h), bh) => h.year() < 1945 || bh.is_some_and(|b| h <= b),
     };
     if d.loai == "Văn bản hợp nhất" || !nghi_sai {
         return;
@@ -1067,14 +1068,25 @@ mod tests {
             d.ngay_hieu_luc
         };
         let cau = "1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025.";
-        // Nguồn chép ngày ban hành, ghi 1900 hoặc để trống: lấy ngày trong điều hiệu lực.
-        for hl in ["2024-06-29", "1900-01-01", ""] {
+        // Nguồn chép ngày ban hành, ghi 1900, để trống hoặc gõ nhầm năm (Bộ luật Hình sự
+        // 36/2026/QH16): lấy ngày trong điều hiệu lực.
+        for hl in ["2024-06-29", "1900-01-01", "", "2024-01-07"] {
             assert_eq!(
                 sua("Luật", "2024-06-29", hl, cau),
                 ngay("2025-07-01"),
                 "{hl}"
             );
         }
+        // Áp dụng lùi ngày thật: điều hiệu lực cũng ghi ngày trước ngày ban hành.
+        assert_eq!(
+            sua(
+                "Nghị quyết",
+                "2024-06-29",
+                "2024-06-01",
+                "Nghị quyết này có hiệu lực từ ngày 01 tháng 6 năm 2024."
+            ),
+            ngay("2024-06-01")
+        );
         // Nguồn ghi ngày khác: giữ theo nguồn. Không đọc được ngày: giữ nguyên.
         assert_eq!(
             sua("Luật", "2024-06-29", "2025-01-01", cau),

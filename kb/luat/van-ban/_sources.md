@@ -5895,6 +5895,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị định 430/2026/NĐ-CP](nghi-dinh/430-2026-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-430-2026-nd-cp-472070.htm> | 2026-12-16 06:09:44 | `fc42110b9c2ec158` |
 | [Nghị định 431/2026/NĐ-CP](nghi-dinh/431-2026-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-431-2026-nd-cp-472071.htm> | 2026-12-16 06:09:41 | `3a18ecd027abfd97` |
 | [Luật 35/2026/QH16](luat/35-2026-qh16.md) | <https://congbao.chinhphu.vn/van-ban/luat-so-35-2026-qh16-472085.htm> | 2026-12-22 01:45:31 | `49e7213edef9b1e4` |
+| [Luật 36/2026/QH16](luat/36-2026-qh16.md) | <https://congbao.chinhphu.vn/van-ban/luat-so-36-2026-qh16-472086.htm> | 2026-12-23 06:47:50 | `50708bef86562bd1` |
 | [Nghị định 435/2026/NĐ-CP](nghi-dinh/435-2026-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-435-2026-nd-cp-472098.htm> | 2026-12-19 16:21:26 | `b323441b8241228d` |
 | [Nghị quyết 418/NQ-CP](nghi-quyet/418-nq-cp-2026.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-418-nq-cp-472099.htm> | 2026-12-19 16:21:20 | `7b1b9393e36d9d8b` |
 | [Nghị định 49/2013/NĐ-CP](nghi-dinh/49-2013-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-49-2013-nd-cp-4721.htm> | 2026-12-13 14:22:45 | `4ad78a3e04c5f93e` |

@@ -1,6 +1,6 @@
 {
   "tong_hop_den": "2026-12-22T01:45:26.618854763Z",
-  "so_van_ban": 10087,
+  "so_van_ban": 10088,
   "van_ban": [
     {
       "id": "vanban-220731",
@@ -537,7 +537,7 @@
       "loai": "Nghị định",
       "co_quan": "CHÍNH PHỦ",
       "ngay_ban_hanh": "2026-11-23",
-      "ngay_hieu_luc": "2026-01-10",
+      "ngay_hieu_luc": "2027-01-10",
       "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 61/2023/NĐ-CP ngày 16 tháng 8 năm 2023 của Chính phủ về xây dựng và thực hiện hương ước, quy ước của cộng đồng dân cư",
       "so_dieu": 16,
       "kb_path": "kb/luat/van-ban/nghi-dinh/420-2026-nd-cp.md",
@@ -547,7 +547,7 @@
         "Bộ máy nhà nước, cán bộ, công chức",
         "Đất đai, xây dựng, giao thông"
       ],
-      "tinh_trang": "con_hieu_luc"
+      "tinh_trang": "chua_co_hieu_luc"
     },
     {
       "id": "congbao-471978",
@@ -1133,6 +1133,23 @@
       "so_dieu": 54,
       "kb_path": "kb/luat/van-ban/luat/35-2026-qh16.md",
       "nguon": "https://congbao.chinhphu.vn/van-ban/luat-so-35-2026-qh16-472085.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Hình sự, an ninh, quốc phòng"
+      ],
+      "tinh_trang": "chua_co_hieu_luc"
+    },
+    {
+      "id": "congbao-472086",
+      "so_ky_hieu": "36/2026/QH16",
+      "loai": "Luật",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2026-11-20",
+      "ngay_hieu_luc": "2027-03-01",
+      "trich_yeu": "Bộ luật Hình sự",
+      "so_dieu": 417,
+      "kb_path": "kb/luat/van-ban/luat/36-2026-qh16.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/luat-so-36-2026-qh16-472086.htm",
       "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "linh_vuc": [
         "Hình sự, an ninh, quốc phòng"
@@ -11993,7 +12010,7 @@
       "loai": "Nghị định",
       "co_quan": "CHÍNH PHỦ",
       "ngay_ban_hanh": "2026-03-19",
-      "ngay_hieu_luc": "2025-05-15",
+      "ngay_hieu_luc": "2026-05-15",
       "trich_yeu": "Quy định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường sắt",
       "so_dieu": 50,
       "kb_path": "kb/luat/van-ban/nghi-dinh/81-2026-nd-cp.md",
@@ -19172,7 +19189,7 @@
       "loai": "Nghị định",
       "co_quan": "CHÍNH PHỦ",
       "ngay_ban_hanh": "2025-09-29",
-      "ngay_hieu_luc": "2021-11-15",
+      "ngay_hieu_luc": "2025-11-15",
       "trich_yeu": "xác định các dân tộc còn gặp nhiều khó khăn, có khó khăn đặc thù giai đoạn 2026 - 2030.",
       "so_dieu": 9,
       "kb_path": "kb/luat/van-ban/nghi-dinh/255-2025-nd-cp.md",
@@ -22980,7 +22997,7 @@
       "loai": "Nghị định",
       "co_quan": "CHÍNH PHỦ",
       "ngay_ban_hanh": "2025-07-01",
-      "ngay_hieu_luc": "2015-07-01",
+      "ngay_hieu_luc": "2025-07-01",
       "trich_yeu": "quy định phân định thẩm quyền khi tổ chức chính quyền địa phương 02 cấp và sửa đổi, bổ sung một số điều của các Nghị định của Chính phủ trong lĩnh vực an ninh, trật tự.",
       "so_dieu": 28,
       "kb_path": "kb/luat/van-ban/nghi-dinh/184-2025-nd-cp.md",
@@ -23406,7 +23423,7 @@
       "loai": "Nghị định",
       "co_quan": "CHÍNH PHỦ",
       "ngay_ban_hanh": "2025-06-29",
-      "ngay_hieu_luc": "2025-01-07",
+      "ngay_hieu_luc": "2025-07-01",
       "trich_yeu": "quy định về giao dịch điện tử trong lĩnh vực bảo hiểm xã hội và Cơ sở dữ liệu quốc gia về bảo hiểm.",
       "so_dieu": 28,
       "kb_path": "kb/luat/van-ban/nghi-dinh/164-2025-nd-cp.md",
@@ -26050,7 +26067,7 @@
       "loai": "Nghị định",
       "co_quan": "CHÍNH PHỦ",
       "ngay_ban_hanh": "2025-06-14",
-      "ngay_hieu_luc": "2025-01-07",
+      "ngay_hieu_luc": "2025-07-01",
       "trich_yeu": "quy định về phân cấp, phân quyền trong lĩnh vực thi đua, khen thưởng; quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thi đua, khen thưởng.",
       "so_dieu": 61,
       "kb_path": "kb/luat/van-ban/nghi-dinh/152-2025-nd-cp.md",
@@ -26185,7 +26202,7 @@
       "loai": "Nghị định",
       "co_quan": "CHÍNH PHỦ",
       "ngay_ban_hanh": "2025-06-12",
-      "ngay_hieu_luc": "2025-01-07",
+      "ngay_hieu_luc": "2025-07-01",
       "trich_yeu": "quy định phân định thẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực quản lý nhà nước của Bộ Nông nghiệp và Môi trường.",
       "so_dieu": 49,
       "kb_path": "kb/luat/van-ban/nghi-dinh/131-2025-nd-cp.md",
@@ -50242,7 +50259,7 @@
       "loai": "Nghị định",
       "co_quan": "CHÍNH PHỦ",
       "ngay_ban_hanh": "2021-12-30",
-      "ngay_hieu_luc": "1945-01-01",
+      "ngay_hieu_luc": "2022-02-15",
       "trich_yeu": "quy định chi tiết và biện pháp thi hành Pháp lệnh Ưu đãi người có công với cách mạng.",
       "so_dieu": 185,
       "kb_path": "kb/luat/van-ban/nghi-dinh/131-2021-nd-cp.md",
@@ -52096,7 +52113,7 @@
       "loai": "Nghị định",
       "co_quan": "CHÍNH PHỦ",
       "ngay_ban_hanh": "2021-08-27",
-      "ngay_hieu_luc": "2015-10-02",
+      "ngay_hieu_luc": "2021-10-15",
       "trich_yeu": "quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo",
       "so_dieu": 33,
       "kb_path": "kb/luat/van-ban/nghi-dinh/81-2021-nd-cp.md",
@@ -66200,7 +66217,7 @@
       "loai": "Nghị định",
       "co_quan": "CHÍNH PHỦ",
       "ngay_ban_hanh": "2019-11-19",
-      "ngay_hieu_luc": "2014-07-01",
+      "ngay_hieu_luc": "2020-01-05",
       "trich_yeu": "về xử phạt vi phạm hành chính trong lĩnh vực đất đai.",
       "so_dieu": 44,
       "kb_path": "kb/luat/van-ban/nghi-dinh/91-2019-nd-cp.md",
