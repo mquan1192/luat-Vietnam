@@ -338,7 +338,7 @@ fn hiep_dinh(app: &App, q: &str) -> String {
     s
 }
 
-/// Dòng dẫn ở trang kết quả tìm: câu có mã CAS, mã hàng hoặc hỏi thuế xuất nhập khẩu.
+/// Bảng hợp câu hỏi: câu có mã CAS, mã hàng hoặc hỏi thuế xuất nhập khẩu.
 pub fn dan(app: &App, q: &str) -> Option<super::y_dinh::Dich> {
     static CAS: OnceLock<Regex> = OnceLock::new();
     static HS: OnceLock<Regex> = OnceLock::new();

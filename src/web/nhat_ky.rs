@@ -247,7 +247,11 @@ mod tests {
         assert_eq!(gon("tra cứu 0912 345 678"), None);
         assert_eq!(gon("mã số 012345678901"), None);
         // Liên kết, tên miền: không ghi. Dấu chấm trong câu thường thì không sao.
-        for q in ["xem https://a.b/c", "vay tiền nhanh tại abc.com", "www.abc.vn/x"] {
+        for q in [
+            "xem https://a.b/c",
+            "vay tiền nhanh tại abc.com",
+            "www.abc.vn/x",
+        ] {
             assert_eq!(gon(q), None, "{q}");
         }
         assert!(gon("lương 5.310.000 đồng. phạt thế nào").is_some());
@@ -275,7 +279,12 @@ mod tests {
         // Mỗi dòng đúng 3 cột: ngày, loại, câu tìm.
         assert!(dong.iter().all(|l| l.split('\t').count() == 3));
         // Gửi dồn một câu, đổi cách viết cho khác: vẫn tính là một câu, có trần mỗi ngày.
-        for q in ["mức phạt xây nhà", "XÂY NHÀ mức phạt", "muc phat xay nha", "phạt mức xây nhà"] {
+        for q in [
+            "mức phạt xây nhà",
+            "XÂY NHÀ mức phạt",
+            "muc phat xay nha",
+            "phạt mức xây nhà",
+        ] {
             nk.ghi(Loai::Noi, q);
         }
         assert_eq!(nk.doc().len(), 4);

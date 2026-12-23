@@ -277,7 +277,10 @@ mod tests {
         // Từ cuối mới gõ một phần, gõ không dấu, bỏ từ đệm, đảo thứ tự từ.
         assert_eq!(ra("công ty nợ lư"), ["bị công ty nợ lương thì làm gì"]);
         assert_eq!(ra("no luong"), ["bị công ty nợ lương thì làm gì"]);
-        assert_eq!(ra("bao nhiêu ngày phép"), ["nghỉ phép năm được bao nhiêu ngày"]);
+        assert_eq!(
+            ra("bao nhiêu ngày phép"),
+            ["nghỉ phép năm được bao nhiêu ngày"]
+        );
         // Hai câu của cùng một điều: chỉ hiện một câu, câu gõ đúng từ đầu đứng trước.
         assert_eq!(ra("công ty"), ["công ty chậm trả lương quá lâu"]);
         assert_eq!(ra("nghỉ").len(), 2);

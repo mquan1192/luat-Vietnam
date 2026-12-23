@@ -13,6 +13,9 @@ verified: 2026-12-23
 | Thêm dấu | Khôi phục dấu cho câu gõ không dấu theo thống kê cặp âm tiết | `src/web/them_dau.rs` |
 | Tìm theo nghĩa | `multilingual-e5-small` (ONNX 8 bit, CPU), trộn hạng với tìm theo từ | `src/nghia.rs` |
 | AI chọn | Mô hình đọc kỹ chọn 3 điều, có đường lùi về mô hình nhỏ | `src/web/ai_chon.rs`, `src/web/hang_cho.rs` |
+| Nhớ kết quả AI | Trong bộ nhớ, tự xóa khi máy chủ chạy lại; tính sẵn câu hay hỏi lúc AI rảnh | `src/web/luot_ai.rs`, `src/web/viec_nen.rs` |
+| Gợi ý khi gõ, nhận ý định | Dẫn tới thẻ, công cụ, bảng, câu có sẵn đáp án | `src/web/y_dinh.rs` |
+| Câu tìm trượt, báo sai | Nhật ký có trần, ngưỡng 3 lượt trong 2 ngày, máy kiểm lại | `src/web/nhat_ky.rs`, `src/web/phan_hoi.rs` |
 | Thẻ trả lời soạn sẵn | 11 thẻ | `data/tra-loi/`, `src/web/tra_loi.rs` |
 
 Chi tiết cách tìm: `docs/WEB.md`. Số đo của bản đã phát hành và của main: `docs/TRANG_THAI.md`. Cách đo: `tests/do-tim/README.md`.
@@ -21,6 +24,8 @@ Chi tiết cách tìm: `docs/WEB.md`. Số đo của bản đã phát hành và 
 
 - Ưu tiên đúng hơn nhanh; kết quả thường hiện trước, khối AI nạp sau. User (chat, 2026-12-21)
 - Tìm tên luật: luật đang có hiệu lực đứng trước luật mới ban hành chưa có hiệu lực; luật sắp bị thay có nhãn. `docs/TRANG_THAI.md`
+
+- Lượt báo "Kết quả này sai?" chỉ để người xem lại: không tự đổi kết quả, không tự sinh thẻ. Danh sách nằm trên máy chủ, không đưa nguyên văn lên GitHub. User (chat, 2026-12-23), `docs/WEB.md`
 
 ## Bẫy khi sửa và đo
 

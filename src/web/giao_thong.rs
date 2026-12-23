@@ -991,7 +991,10 @@ mod tests {
             assert!(!h.hoi_phat && !h.phat_chung, "{q}: {h:?}");
         }
         // Hỏi phạt khi đi đường mà không rõ lỗi: không hiện thẻ, chỉ dẫn tới cả bảng.
-        for q in ["xe tải không có phù hiệu bị phạt bao nhiêu tiền", "csgt phạt lỗi gì"] {
+        for q in [
+            "xe tải không có phù hiệu bị phạt bao nhiêu tiền",
+            "csgt phạt lỗi gì",
+        ] {
             let h = hieu(q);
             assert!(!h.hoi_phat && h.phat_chung, "{q}: {h:?}");
         }

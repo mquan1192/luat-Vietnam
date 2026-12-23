@@ -55,7 +55,7 @@ pub fn gom(ds: &[Dong]) -> (Vec<Nhom>, usize) {
         .filter_map(|v| {
             let ngay: BTreeSet<&str> = v.iter().map(|d| d.ngay.as_str()).collect();
             let dem = |n: &str, l: Loai| v.iter().filter(|d| d.ngay == n && d.loai == l).count();
-            let luot = ngay
+            let luot: usize = ngay
                 .iter()
                 .filter_map(|n| Loai::MOI.iter().map(|&l| dem(n, l)).max())
                 .sum();
