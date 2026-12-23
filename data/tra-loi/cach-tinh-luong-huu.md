@@ -3,7 +3,7 @@ id: cach-tinh-luong-huu
 tieu_de: Cách tính lương hưu (bảo hiểm xã hội bắt buộc)
 khop: lương hưu + tính|công thức|bao nhiêu|mức|tỷ lệ|phần trăm|điều kiện
 khop: hưu trí + tính|công thức|mức hưởng
-tru: quân nhân|sĩ quan|công an|tự nguyện|giáo viên|nhà giáo|tuất|trợ cấp hưu trí xã hội
+tru: quân nhân|sĩ quan|không có lương hưu|công an|tự nguyện|giáo viên|nhà giáo|tuất|trợ cấp hưu trí xã hội
 can_cu: congbao-42576 64,65,66,68,72 | 70384760c8fe
 can_cu: congbao-30232 169 | d4c06eea20c5
 can_cu: congbao-32525 4 | 691fc7a2deb8

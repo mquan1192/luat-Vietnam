@@ -556,11 +556,12 @@ pub fn trang(app: &App, khoa: &str, p: &HashMap<String, String>, nay: NaiveDate)
         c.ten, c.ten, k.lede
     );
     let goc = app.tinh.iter().find(|t| t.id == khoa);
-    if let Some(t) = goc.filter(|t| !t.can_soat.is_empty()) {
+    let can_soat = goc.map(|t| t.ly_do_an(nay)).unwrap_or_default();
+    if !can_soat.is_empty() {
         let _ = write!(
             s,
             r#"<div class="warn het"><div><p><b>Quy định dùng để tính có thể đã đổi.</b> Hãy mở điều luật ở cột Căn cứ để đối chiếu trước khi dùng kết quả.</p><p lang="vi">{}</p></div></div>"#,
-            esc(&t.can_soat.join("; "))
+            esc(&can_soat.join("; "))
         );
     }
     let _ = write!(
@@ -596,7 +597,7 @@ pub fn trang(app: &App, khoa: &str, p: &HashMap<String, String>, nay: NaiveDate)
     if app
         .tra_loi
         .iter()
-        .any(|t| t.id == c.the && t.duyet && t.can_soat.is_empty())
+        .any(|t| t.id == c.the && t.duyet && t.ly_do_an(nay).is_empty())
     {
         chan.push(format!(
             r#"<a href="{b}/tra-loi#{}">Đọc công thức và ví dụ</a>"#,

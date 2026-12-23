@@ -614,20 +614,27 @@ impl App {
         let (ai_chon, do_doc_ky) = nap_ai_chon(&cfg);
         let do_ai = trang_thai::DoAi::moi(do_nhung, do_doc_ky);
         let tra_loi = tra_loi::nap(&cfg.data_root, tra_loi::THU_MUC);
-        for t in tra_loi.iter().filter(|t| !t.can_soat.is_empty()) {
-            eprintln!(
-                "Trả lời soạn sẵn {}: ẩn, cần soát lại ({}).",
-                t.id,
-                t.can_soat.join("; ")
-            );
+        let nay = tra_loi::hom_nay();
+        for t in &tra_loi {
+            let l = t.ly_do_an(nay);
+            if !l.is_empty() {
+                eprintln!(
+                    "Trả lời soạn sẵn {}: ẩn, cần soát lại ({}).",
+                    t.id,
+                    l.join("; ")
+                );
+            }
         }
         let tinh = tra_loi::nap(&cfg.data_root, tra_loi::THU_MUC_TINH);
-        for t in tinh.iter().filter(|t| !t.can_soat.is_empty()) {
-            eprintln!(
-                "Công cụ tính {}: hiện cảnh báo, cần soát lại ({}).",
-                t.id,
-                t.can_soat.join("; ")
-            );
+        for t in &tinh {
+            let l = t.ly_do_an(nay);
+            if !l.is_empty() {
+                eprintln!(
+                    "Công cụ tính {}: hiện cảnh báo, cần soát lại ({}).",
+                    t.id,
+                    l.join("; ")
+                );
+            }
         }
         let muc_phat = if cfg.data_root.join(crate::muc_phat::FILE).exists() {
             match crate::muc_phat::nap(&cfg.data_root) {

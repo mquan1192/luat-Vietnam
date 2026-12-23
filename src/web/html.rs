@@ -2306,6 +2306,20 @@ fn md(app: &App, src: &str) -> String {
                 let _ = write!(s, "<li>{}</li>", md_dong(app, &l[2..]));
             }
             s.push_str("</ul>");
+        } else if dong
+            .iter()
+            .enumerate()
+            .all(|(i, l)| l.starts_with(&format!("{}. ", i + 1)))
+        {
+            s.push_str("<ol>");
+            for l in &dong {
+                let _ = write!(
+                    s,
+                    "<li>{}</li>",
+                    md_dong(app, l.split_once(". ").map_or("", |x| x.1))
+                );
+            }
+            s.push_str("</ol>");
         } else {
             let _ = write!(s, "<p>{}</p>", md_dong(app, &dong.join(" ")));
         }
@@ -2334,7 +2348,7 @@ fn bo_the(s: &str) -> String {
 /// Một thẻ soạn sẵn. `mo` = mở sẵn phần gập (trang liệt kê mọi thẻ).
 fn soan_the(app: &App, t: &super::tra_loi::The, mo: bool) -> String {
     let mut s = format!(
-        r#"<section class="soan" id="{}"><p class="soan-k"><b>Trả lời nhanh</b>{}</p><h2 data-ten>{}</h2><div class="soan-n" lang="vi">{}</div>"#,
+        r#"<section class="soan" id="{}"><p class="soan-k"><b>Trả lời nhanh</b>{}</p><h2 data-ten>{}</h2><p class="soan-ly">Phần này do AI tổng hợp. Hãy kiểm tra lại bằng các điều luật dẫn ở bên dưới trước khi dùng.</p><div class="soan-n" lang="vi">{}</div>"#,
         esc(&t.id),
         if t.duyet {
             ""
@@ -2355,7 +2369,7 @@ fn soan_the(app: &App, t: &super::tra_loi::The, mo: bool) -> String {
     s.push_str(&super::tinh::nut_cho_the(app, &t.id));
     let _ = write!(
         s,
-        r#"<p class="soan-ft">QLaw soạn từ các điều dẫn ở trên, đối chiếu ngày {}. Đây là bản tóm tắt, không thay cho văn bản gốc.</p></section>"#,
+        r#"<p class="soan-ft">QLaw soạn từ các điều dẫn ở trên, đối chiếu ngày {}.</p></section>"#,
         esc(&t.kiem_ngay)
     );
     s
@@ -2370,10 +2384,11 @@ fn soan_san(app: &App, q: &str) -> String {
 
 /// Trang liệt kê các thẻ trả lời soạn sẵn đang dùng.
 pub fn tra_loi(app: &App) -> String {
+    let nay = super::tra_loi::hom_nay();
     let ds: Vec<_> = app
         .tra_loi
         .iter()
-        .filter(|t| (t.duyet || app.tra_loi_nhap) && t.can_soat.is_empty())
+        .filter(|t| (t.duyet || app.tra_loi_nhap) && t.ly_do_an(nay).is_empty())
         .collect();
     let mut s = String::from("<h1>Trả lời nhanh</h1>");
     if ds.is_empty() {

@@ -3,9 +3,11 @@
 //! kho và ghi điều làm căn cứ; máy chủ chỉ hiện lại, không tự viết.
 //!
 //! Thẻ tự ẩn khi căn cứ đổi: điều được dẫn khác chữ (so băm), văn bản hết hiệu lực, hoặc có văn bản
-//! sửa đổi, thay thế mà người soạn chưa xem. `luat tra-loi` liệt kê thẻ cần soát lại.
+//! sửa đổi, thay thế mà người soạn chưa xem. Dòng `moc` ghi ngày quy định đổi đã biết trước: tới ngày
+//! đó mà thẻ chưa soát lại thì cũng ẩn. `luat tra-loi` liệt kê thẻ cần soát lại, nhắc trước mốc.
 
 use anyhow::{bail, Context, Result};
+use chrono::{Duration, FixedOffset, NaiveDate, Utc};
 use sha2::{Digest, Sha256};
 use std::fs;
 use std::path::{Path, PathBuf};
@@ -20,6 +22,31 @@ pub const THU_MUC: &str = "data/tra-loi";
 pub const THU_MUC_TINH: &str = "data/tinh";
 /// Dòng ngăn phần hiện ngay với phần gập lại ("Xem đủ").
 const NGAN: &str = "+++";
+/// Nhắc trước mốc đổi quy định ngần này ngày.
+const NHAC_TRUOC: i64 = 30;
+/// Thẻ quá ngần này ngày chưa kiểm thì đưa vào danh sách soát định kỳ (mỗi quý).
+const HAN_KIEM: i64 = 92;
+
+/// Hôm nay theo giờ Việt Nam.
+pub fn hom_nay() -> NaiveDate {
+    let vn = FixedOffset::east_opt(7 * 3600).expect("múi giờ +7 hợp lệ");
+    Utc::now().with_timezone(&vn).date_naive()
+}
+
+/// Ngày dạng dd/mm/yyyy, như ghi trong file thẻ.
+fn ngay(s: &str) -> Result<NaiveDate> {
+    NaiveDate::parse_from_str(s.trim(), "%d/%m/%Y")
+        .with_context(|| format!("ngày phải có dạng dd/mm/yyyy: {s}"))
+}
+
+/// Mốc đổi quy định đã biết trước: `moc: 01/01/2027 | việc phải soát`, thêm `| da-ghi` khi nội dung
+/// thẻ đã nêu sẵn quy định sau mốc (chỉ nhắc, không ẩn).
+#[derive(Debug, Clone, PartialEq)]
+pub struct Moc {
+    pub ngay: NaiveDate,
+    pub viec: String,
+    pub da_ghi: bool,
+}
 
 /// Một dòng căn cứ: văn bản, các điều, băm nội dung các điều đó lúc soạn.
 #[derive(Debug, Clone, PartialEq)]
@@ -40,6 +67,7 @@ pub struct The {
     pub can_cu: Vec<CanCu>,
     /// Số hiệu các văn bản sửa đổi, thay thế mà người soạn đã xem.
     da_xem: Vec<String>,
+    pub moc: Vec<Moc>,
     pub kiem_ngay: String,
     /// true = chủ trang đã duyệt; false = bản nháp, chỉ hiện khi bật `LUAT_TRA_LOI_NHAP`.
     pub duyet: bool,
@@ -48,6 +76,34 @@ pub struct The {
     pub them: String,
     /// Lý do thẻ bị ẩn (trống = dùng được).
     pub can_soat: Vec<String>,
+}
+
+impl The {
+    /// Lý do phải soát lại tính tới ngày `nay`: căn cứ đổi (`can_soat`) và mốc đã qua mà ngày kiểm
+    /// còn trước mốc. Trống = thẻ dùng được.
+    pub fn ly_do_an(&self, nay: NaiveDate) -> Vec<String> {
+        let kiem = ngay(&self.kiem_ngay).ok();
+        let mut ra = self.can_soat.clone();
+        ra.extend(
+            self.moc
+                .iter()
+                .filter(|m| !m.da_ghi && m.ngay <= nay && kiem.is_none_or(|k| k < m.ngay))
+                .map(|m| format!("đã qua mốc {}: {}", m.ngay.format("%d/%m/%Y"), m.viec)),
+        );
+        ra
+    }
+
+    /// Mốc rơi vào 30 ngày tới.
+    fn moc_sap_toi(&self, nay: NaiveDate) -> impl Iterator<Item = &Moc> {
+        self.moc
+            .iter()
+            .filter(move |m| nay < m.ngay && m.ngay <= nay + Duration::days(NHAC_TRUOC))
+    }
+
+    /// Đã quá một quý chưa kiểm lại.
+    fn qua_han_kiem(&self, nay: NaiveDate) -> bool {
+        ngay(&self.kiem_ngay).map_or(true, |k| nay - k > Duration::days(HAN_KIEM))
+    }
 }
 
 fn cac_cum(s: &str) -> Vec<String> {
@@ -76,7 +132,26 @@ pub fn doc(src: &str) -> Result<The> {
         match k.trim() {
             "id" => t.id = v.into(),
             "tieu_de" => t.tieu_de = v.into(),
-            "kiem_ngay" => t.kiem_ngay = v.into(),
+            "kiem_ngay" => {
+                ngay(v)?;
+                t.kiem_ngay = v.into();
+            }
+            "moc" => {
+                let mut p = v.split('|').map(str::trim);
+                let n = ngay(p.next().unwrap_or_default())?;
+                let viec = p.next().filter(|x| !x.is_empty());
+                t.moc.push(Moc {
+                    ngay: n,
+                    viec: viec
+                        .with_context(|| format!("moc cần ngày và việc phải soát: {v}"))?
+                        .into(),
+                    da_ghi: match p.next() {
+                        None => false,
+                        Some("da-ghi") => true,
+                        Some(x) => bail!("moc: phần thứ ba chỉ là da-ghi, không phải {x}"),
+                    },
+                });
+            }
             "trang_thai" => {
                 t.duyet = match v {
                     "da-duyet" => true,
@@ -251,6 +326,10 @@ pub fn dang_hien(ds: &[The], nhap: bool) -> impl Iterator<Item = &The> {
 /// Thẻ hợp câu hỏi: đủ mọi nhóm của một luật khớp, không có cụm loại trừ. Nhiều thẻ cùng khớp thì
 /// lấy thẻ có luật nhiều nhóm hơn (cụ thể hơn). `nhap` = cho cả bản nháp.
 pub fn tim<'a>(ds: &'a [The], q: &str, nhap: bool) -> Option<&'a The> {
+    tim_ngay(ds, q, nhap, hom_nay())
+}
+
+fn tim_ngay<'a>(ds: &'a [The], q: &str, nhap: bool, nay: NaiveDate) -> Option<&'a The> {
     let cau: String = gap(q)
         .chars()
         .map(|c| if c.is_alphanumeric() { c } else { ' ' })
@@ -259,7 +338,7 @@ pub fn tim<'a>(ds: &'a [The], q: &str, nhap: bool) -> Option<&'a The> {
     let co = |c: &String| cau.contains(&format!(" {c} "));
     let mut nhat: Option<(usize, &The)> = None;
     for t in ds {
-        if (!t.duyet && !nhap) || !t.can_soat.is_empty() || t.tru.iter().any(co) {
+        if (!t.duyet && !nhap) || !t.ly_do_an(nay).is_empty() || t.tru.iter().any(co) {
             continue;
         }
         let diem = t
@@ -275,6 +354,61 @@ pub fn tim<'a>(ds: &'a [The], q: &str, nhap: bool) -> Option<&'a The> {
         }
     }
     nhat.map(|x| x.1)
+}
+
+/// Báo cáo soát định kỳ dạng Markdown (thẻ đang ẩn, mốc trong 30 ngày tới, thẻ quá một quý chưa
+/// kiểm). Trống khi không có gì phải làm. `ds` là từng nhóm thẻ kèm thư mục của nhóm.
+pub fn bao_cao(ds: &[(&str, Vec<The>)], nay: NaiveDate) -> String {
+    let moi = |f: &dyn Fn(&The) -> Option<String>| -> String {
+        ds.iter()
+            .flat_map(|(tm, v)| v.iter().map(move |t| (*tm, t)))
+            .filter_map(|(tm, t)| {
+                f(t).map(|x| format!("- **{}** (`{tm}/{}.md`): {x}\n", t.tieu_de, t.id))
+            })
+            .collect()
+    };
+    let muc = [
+        (
+            "Đang tạm ẩn hoặc hiện cảnh báo, cần soát lại",
+            moi(&|t| {
+                let l = t.ly_do_an(nay);
+                (!l.is_empty()).then(|| l.join("; "))
+            }),
+        ),
+        (
+            "Sắp tới mốc đổi quy định (trong 30 ngày)",
+            moi(&|t| {
+                let l: Vec<String> = t
+                    .moc_sap_toi(nay)
+                    .map(|m| {
+                        format!(
+                            "{} {}{}",
+                            m.ngay.format("%d/%m/%Y"),
+                            m.viec,
+                            if m.da_ghi {
+                                " (thẻ đã ghi sẵn, không ẩn)"
+                            } else {
+                                " (tới ngày mà chưa soát thì thẻ tự ẩn)"
+                            }
+                        )
+                    })
+                    .collect();
+                (!l.is_empty()).then(|| l.join("; "))
+            }),
+        ),
+        (
+            "Đã quá một quý chưa kiểm lại",
+            moi(&|t| {
+                t.qua_han_kiem(nay)
+                    .then(|| format!("kiểm lần cuối ngày {}", t.kiem_ngay))
+            }),
+        ),
+    ];
+    muc.iter()
+        .filter(|(_, x)| !x.is_empty())
+        .map(|(ten, x)| format!("## {ten}\n\n{x}"))
+        .collect::<Vec<_>>()
+        .join("\n")
 }
 
 #[cfg(test)]
@@ -310,6 +444,62 @@ mod tests {
         assert!(tim(&ds, "cách tính lương hưu", true).is_some());
         ds[0].can_soat.push("đổi".into());
         assert!(tim(&ds, "cách tính lương hưu", true).is_none());
+    }
+
+    #[test]
+    fn moc_doi_quy_dinh() {
+        let d = |s| ngay(s).unwrap();
+        let co_moc =
+            |m: &str| doc(&MAU.replace("kiem_ngay", &format!("moc: {m}\nkiem_ngay"))).unwrap();
+        let ds = vec![co_moc("01/01/2027 | lương mới")];
+        let q = "cách tính lương hưu";
+        // Trước mốc: vẫn hiện, có nhắc trước 30 ngày. Từ ngày mốc: ẩn.
+        assert!(tim_ngay(&ds, q, false, d("31/12/2026")).is_some());
+        assert_eq!(ds[0].moc_sap_toi(d("02/12/2026")).count(), 1);
+        assert_eq!(ds[0].moc_sap_toi(d("01/12/2026")).count(), 0);
+        assert!(tim_ngay(&ds, q, false, d("01/01/2027")).is_none());
+        // Đã soát từ ngày mốc trở đi, hoặc thẻ ghi sẵn quy định mới: không ẩn.
+        let mut t = ds[0].clone();
+        t.kiem_ngay = "01/01/2027".into();
+        assert!(t.ly_do_an(d("05/01/2027")).is_empty());
+        let t = co_moc("01/01/2027 | lương mới | da-ghi");
+        assert!(t.ly_do_an(d("05/01/2027")).is_empty());
+        assert!(doc(&MAU.replace("kiem_ngay", "moc: 01/01/2027\nkiem_ngay")).is_err());
+        assert!(doc(&MAU.replace("22/12/2026", "2026-12-22")).is_err());
+    }
+
+    #[test]
+    fn bao_cao_dinh_ky() {
+        let d = |s| ngay(s).unwrap();
+        let nhom = [("data/tra-loi", vec![doc(MAU).unwrap()])];
+        assert_eq!(bao_cao(&nhom, d("23/12/2026")), "");
+        let quy = bao_cao(&nhom, d("25/03/2027"));
+        assert!(quy.contains("quá một quý") && quy.contains("data/tra-loi/luong-huu.md"));
+    }
+
+    /// Câu hỏi thường gặp ra đúng thẻ. Mỗi dòng của `tests/tra-loi-khop.tsv`: mã thẻ (hoặc `-` khi
+    /// không thẻ nào được hiện), tab, câu hỏi.
+    #[test]
+    fn cau_hoi_ra_dung_the() {
+        let goc = Path::new(env!("CARGO_MANIFEST_DIR"));
+        let ds: Vec<The> = cac_file(goc, THU_MUC)
+            .iter()
+            .map(|p| doc(&fs::read_to_string(p).unwrap()).unwrap())
+            .collect();
+        let nay = ngay("23/12/2026").unwrap();
+        let mut sai = Vec::new();
+        for l in fs::read_to_string(goc.join("tests/tra-loi-khop.tsv"))
+            .unwrap()
+            .lines()
+            .filter(|l| !l.is_empty() && !l.starts_with('#'))
+        {
+            let (can, q) = l.split_once('\t').expect("dòng cần có tab");
+            let ra = tim_ngay(&ds, q, true, nay).map_or("-", |t| t.id.as_str());
+            if ra != can {
+                sai.push(format!("{q}: ra {ra}, cần {can}"));
+            }
+        }
+        assert!(sai.is_empty(), "{}", sai.join("\n"));
     }
 
     /// Mọi thẻ trong repo đọc được, đường dẫn trong nội dung nằm trong căn cứ của thẻ.
