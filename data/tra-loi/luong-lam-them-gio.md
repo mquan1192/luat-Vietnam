@@ -8,7 +8,7 @@ can_cu: congbao-32732 55,56,57,60 | ee565c56d136
 can_cu: congbao-36956 1,2 | 72aa5c61b2b7
 da_xem: 52/2026/QH16
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 Mức ít nhất, so với tiền lương giờ của ngày làm việc bình thường:

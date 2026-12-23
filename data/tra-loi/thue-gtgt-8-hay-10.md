@@ -9,7 +9,7 @@ can_cu: vbpl-179386 1,2 | 41829600923c
 da_xem: 09/2026/QH16, 144/2026/NĐ-CP, 149/2025/QH15, 359/2025/NĐ-CP, 421/2026/NĐ-CP, 90/2025/QH15
 moc: 01/01/2027 | Hết hạn giảm 2% VAT, kiểm xem có văn bản gia hạn không
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 | Hàng hóa, dịch vụ | Đến hết 31/12/2026 | Từ 01/01/2027 |

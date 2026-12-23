@@ -8,7 +8,7 @@ can_cu: congbao-30232 35,94,97,187,188,190 | 1f1d499836fb
 can_cu: congbao-470103 7,23 | ff436bd9f4d5
 da_xem: 52/2026/QH16
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 Công ty phải trả lương đủ và đúng hạn. Chỉ khi bất khả kháng, đã tìm mọi cách mà không trả kịp, mới được chậm và **không quá 30 ngày**. Chậm **từ 15 ngày trở lên thì phải trả thêm tiền lãi**.

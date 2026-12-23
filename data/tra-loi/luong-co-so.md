@@ -7,7 +7,7 @@ can_cu: congbao-469550 2,3,6 | 1e3902d24038
 can_cu: congbao-45240 5 | 8511d7488298
 da_xem: 424/2026/NĐ-CP
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 **2.530.000 đồng/tháng**, áp dụng từ 01/07/2026.

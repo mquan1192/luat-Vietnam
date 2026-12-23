@@ -13,7 +13,7 @@ da_xem: 09/2026/QH16, 141/2026/NĐ-CP, 441/2026/NĐ-CP, 144/2026/NĐ-CP, 149/202
 moc: 01/01/2027 | Hết hạn giảm 20% tỷ lệ tính thuế giá trị gia tăng | da-ghi
 moc: 01/01/2028 | Hết kỳ giảm 30% thuế thu nhập cá nhân từ kinh doanh
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 **Doanh thu cả năm từ 1 tỷ đồng trở xuống: không phải nộp** thuế giá trị gia tăng và thuế thu nhập cá nhân.

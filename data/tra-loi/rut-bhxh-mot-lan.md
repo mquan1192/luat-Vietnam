@@ -7,7 +7,7 @@ can_cu: congbao-42576 70 | ab386ef013cd
 can_cu: congbao-45240 14 | 3185c901b17a
 da_xem: 53/2026/QH16, 424/2026/NĐ-CP
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 **Người đã đóng trước 01/07/2025** được rút khi đủ cả ba điều kiện:

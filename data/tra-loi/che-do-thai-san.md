@@ -12,7 +12,7 @@ can_cu: congbao-45240 5 | 8511d7488298
 can_cu: congbao-469550 3 | 0a54dac95368
 da_xem: 53/2026/QH16, 52/2026/QH16, 424/2026/NĐ-CP
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 | Trường hợp | Thời gian nghỉ |

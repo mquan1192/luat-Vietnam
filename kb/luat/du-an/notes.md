@@ -9,6 +9,8 @@ Trang viết tay, ghi điều mã nguồn không tự nói ra. Sửa qua PR; `lu
 
 ## Quyết định (mới nhất ở trên)
 
+- 2026-12-23 · User (chat, 2026-12-23) · Mọi thẻ trả lời nhanh có câu lưu ý ở đầu: do AI tổng hợp, phải kiểm lại bằng điều luật được dẫn.
+- 2026-12-23 · User (chat, 2026-12-23) · Soạn đủ 50 thẻ trả lời mới, duyệt theo 5 lô; thẻ chưa duyệt để `ban-nhap`, không hiện công khai → `topics/ke-hoach-dot-2026-12-23.md`
 - 2026-12-23 · User (chat, 2026-12-23) · Đợt mới gom vào một bản phát hành, hỏi trước khi deploy → `topics/ke-hoach-dot-2026-12-23.md`
 - 2026-12-23 · User (chat, 2026-12-23) · Phản hồi của người dùng không tự đổi kết quả hay tự sinh thẻ; phải lọc, kiểm lại và duyệt → `topics/ke-hoach-dot-2026-12-23.md`
 - 2026-12-23 · User (chat, 2026-12-23) · Trang Về QLaw không có mục riêng về điểm yếu; cột so sánh ghi "Trang khác", không nêu tên trang nào.

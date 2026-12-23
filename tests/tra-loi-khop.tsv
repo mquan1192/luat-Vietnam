@@ -5,7 +5,7 @@ thue-gtgt-8-hay-10	từ 2027 vat bao nhiêu
 -	hoàn thuế giá trị gia tăng
 thue-ho-kinh-doanh	hộ kinh doanh đóng thuế bao nhiêu
 thue-ho-kinh-doanh	bán tạp hóa có phải nộp thuế không
--	thủ tục đăng ký hộ kinh doanh
+mo-ho-kinh-doanh	thủ tục đăng ký hộ kinh doanh
 thue-cho-thue-nha	cho thuê nhà có phải đóng thuế không
 thue-cho-thue-nha	cho thuê phòng trọ nộp thuế thế nào
 thue-ban-hang-online	bán hàng online có phải nộp thuế không
@@ -112,3 +112,29 @@ sang-ten-xe	sang tên xe máy
 sang-ten-xe	không sang tên xe có bị phạt không
 sang-ten-xe	đi xe không chính chủ có sao không
 muc-phat-nong-do-con	uống rượu lái xe phạt bao nhiêu
+mo-ho-kinh-doanh	bán hàng rong có phải đăng ký không
+mo-ho-kinh-doanh	mở quán ăn cần giấy phép gì
+thanh-lap-cong-ty	thủ tục thành lập công ty
+thanh-lap-cong-ty	mở công ty cần bao nhiêu vốn
+-	giải thể công ty
+bhyt-trai-tuyen	khám trái tuyến được bảo hiểm trả bao nhiêu
+bhyt-trai-tuyen	thẻ bảo hiểm y tế khám ở tỉnh khác được không
+-	mua bảo hiểm y tế hộ gia đình
+tro-cap-xa-hoi	75 tuổi không có lương hưu được trợ cấp bao nhiêu
+tro-cap-xa-hoi	trợ cấp người khuyết tật nặng
+bi-duoi-viec	bị công ty đuổi việc không lý do
+bi-duoi-viec	công ty sa thải trái luật bồi thường mấy tháng lương
+nghi-om	nghỉ ốm có được hưởng lương không
+nghi-om	con ốm mẹ được nghỉ mấy ngày
+chuyen-khoan-nham-lua-dao	chuyển khoản nhầm người ta không trả
+chuyen-khoan-nham-lua-dao	bị lừa đảo qua mạng báo công an ở đâu
+thoi-hieu-khoi-kien	thời hiệu khởi kiện hợp đồng
+thoi-hieu-khoi-kien	nợ quá 3 năm còn kiện được không
+thoi-hieu-khoi-kien	khiếu nại trong bao lâu
+phat-tieng-on-cho-rac-phao	hàng xóm hát karaoke ồn phải làm gì
+phat-tieng-on-cho-rac-phao	thả rông chó bị phạt bao nhiêu
+phat-tieng-on-cho-rac-phao	đốt pháo ngày tết bị phạt bao nhiêu
+phat-tieng-on-cho-rac-phao	vứt rác ra đường phạt bao nhiêu
+quyet-toan-thue-tncn	hạn quyết toán thuế thu nhập cá nhân 2027
+quyet-toan-thue-tncn	có phải tự quyết toán thuế không
+-	hoàn thuế gtgt cho doanh nghiệp

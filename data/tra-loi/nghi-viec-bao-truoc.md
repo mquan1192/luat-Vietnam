@@ -7,7 +7,7 @@ can_cu: congbao-30232 35,40,48 | 902a5c62fc6f
 can_cu: congbao-32732 7 | 7dae2857e0b6
 da_xem: 52/2026/QH16
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 | Loại hợp đồng lao động | Người lao động báo trước ít nhất |

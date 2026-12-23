@@ -8,7 +8,7 @@ can_cu: congbao-469047 8 | c6da36c6d5ed
 can_cu: congbao-469455 1 | 8511008199bc
 da_xem: 141/2026/NĐ-CP, 441/2026/NĐ-CP
 kiem_ngay: 23/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 | Người bán | Có phải dùng hóa đơn điện tử không |

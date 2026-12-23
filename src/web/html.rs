@@ -2347,7 +2347,7 @@ fn bo_the(s: &str) -> String {
 /// Một thẻ soạn sẵn. `mo` = mở sẵn phần gập (trang liệt kê mọi thẻ).
 fn soan_the(app: &App, t: &super::tra_loi::The, mo: bool) -> String {
     let mut s = format!(
-        r#"<section class="soan" id="{}"><p class="soan-k"><b>Trả lời nhanh</b>{}</p><h2 data-ten>{}</h2><div class="soan-n" lang="vi">{}</div>"#,
+        r#"<section class="soan" id="{}"><p class="soan-k"><b>Trả lời nhanh</b>{}</p><h2 data-ten>{}</h2><p class="soan-ly">Phần này do AI tổng hợp. Hãy kiểm tra lại bằng các điều luật dẫn ở bên dưới trước khi dùng.</p><div class="soan-n" lang="vi">{}</div>"#,
         esc(&t.id),
         if t.duyet {
             ""
@@ -2368,7 +2368,7 @@ fn soan_the(app: &App, t: &super::tra_loi::The, mo: bool) -> String {
     s.push_str(&super::tinh::nut_cho_the(app, &t.id));
     let _ = write!(
         s,
-        r#"<p class="soan-ft">QLaw soạn từ các điều dẫn ở trên, đối chiếu ngày {}. Đây là bản tóm tắt, không thay cho văn bản gốc.</p></section>"#,
+        r#"<p class="soan-ft">QLaw soạn từ các điều dẫn ở trên, đối chiếu ngày {}.</p></section>"#,
         esc(&t.kiem_ngay)
     );
     s
