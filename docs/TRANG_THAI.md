@@ -4,32 +4,44 @@ Trang này ghi tính năng nào nằm ở bản phát hành nào, và các số 
 
 ## Tính năng theo bản
 
-| Tính năng | v0.1.10 | v0.1.11 |
-|---|:---:|:---:|
-| Tìm theo từ, bộ lọc, trang văn bản, Phiếu nguồn, Sổ ghi | ✅ | ✅ |
-| Tìm theo nghĩa, nhãn cho biết lượt tìm có dùng AI | ✅ | ✅ |
-| Thêm dấu cho câu gõ không dấu | ✅ | ✅ |
-| Khối "AI chọn", hàng chờ cho nhiều người dùng | ✅ | ✅ |
-| Thẻ trả lời soạn sẵn | 11 thẻ | 61 thẻ |
-| AI đọc kỹ bằng mô hình lớn; hỏi bằng tiếng Anh, tiếng Nhật | ✅ | ✅ |
-| Giao diện tiếng Anh, tiếng Nhật; bản dịch tham khảo 76 điều hay tra | ✅ | ✅ |
-| Sơ đồ quan hệ giữa các văn bản | ✅ | ✅ |
-| Văn bản mới 3 tháng theo tám nhóm | ✅ | ✅ |
-| Án lệ, tình trạng hiệu lực và văn bản thiếu từ bản sao vbpl.vn | ✅ | ✅ |
-| Mục Quốc tế: danh mục 1.923 điều ước, đọc và tìm trong toàn văn | ✅ Toàn văn đọc được ở 838 văn bản; còn lại có thông tin và liên kết nguồn | ✅ |
-| Luật Nhật cho người Việt | Có trang đọc và ô tìm riêng | ✅ |
-| Tra mức phạt giao thông theo lỗi và loại xe | ✅ | ✅ |
-| Tra biển báo, vạch kẻ đường bằng hình | ✅ | ✅ |
-| Tra trong bảng, tới từng dòng | ✅ | ✅ |
-| Trang Tra bảng: lương tối thiểu theo xã phường, thuế, hóa chất, phòng cháy | ✅ | ✅ |
-| Công cụ tính | Lương hưu, thuế thu nhập cá nhân, trợ cấp thôi việc | Thêm làm thêm giờ, thất nghiệp, thai sản, nhà đất, hộ kinh doanh, án phí |
-| Ảnh trang gốc cho bảng trong bản scan | ✅ | ✅ |
-| "Thay đổi gì?": điều cũ đặt cạnh điều mới, cho luật và nghị định | ✅ | ✅ |
-| Cảnh báo khi hỏng (lượt thu lỗi, dữ liệu cũ, trang hay AI ngừng), trang `/trang-thai` | ✅ | ✅ |
-| Câu hỏi đời thường gắn sẵn vào điều luật | | ✅ |
-| Gợi ý khi gõ, nhận ý định (mức phạt, cách tính), nhớ kết quả AI | | ✅ |
-| Trang "Về QLaw" | | ✅ |
-| Soát căn cứ của thẻ trả lời và công cụ tính sau mỗi lượt thu, thẻ có căn cứ đổi thì tạm ẩn | | ✅ |
+| Tính năng | v0.1.10 | v0.1.11 | v0.1.12 |
+|---|:---:|:---:|:---:|
+| Tìm theo từ, bộ lọc, trang văn bản, Phiếu nguồn, Sổ ghi | ✅ | ✅ | ✅ |
+| Tìm theo nghĩa, nhãn cho biết lượt tìm có dùng AI | ✅ | ✅ | ✅ |
+| Thêm dấu cho câu gõ không dấu | ✅ | ✅ | ✅ |
+| Khối "AI chọn", hàng chờ cho nhiều người dùng | ✅ | ✅ | ✅ |
+| Thẻ trả lời soạn sẵn | 11 thẻ | 61 thẻ | ✅ |
+| AI đọc kỹ bằng mô hình lớn; hỏi bằng tiếng Anh, tiếng Nhật | ✅ | ✅ | ✅ |
+| Giao diện tiếng Anh, tiếng Nhật; bản dịch tham khảo 76 điều hay tra | ✅ | ✅ | ✅ |
+| Sơ đồ quan hệ giữa các văn bản | ✅ | ✅ | ✅ |
+| Văn bản mới 3 tháng theo tám nhóm | ✅ | ✅ | ✅ |
+| Án lệ, tình trạng hiệu lực và văn bản thiếu từ bản sao vbpl.vn | ✅ | ✅ | ✅ |
+| Mục Quốc tế: danh mục 1.923 điều ước, đọc và tìm trong toàn văn | ✅ Toàn văn đọc được ở 838 văn bản; còn lại có thông tin và liên kết nguồn | ✅ | ✅ |
+| Luật Nhật cho người Việt | Có trang đọc và ô tìm riêng | ✅ | ✅ |
+| Tra mức phạt giao thông theo lỗi và loại xe | ✅ | ✅ | ✅ |
+| Tra biển báo, vạch kẻ đường bằng hình | ✅ | ✅ | ✅ |
+| Tra trong bảng, tới từng dòng | ✅ | ✅ | ✅ |
+| Trang Tra bảng: lương tối thiểu theo xã phường, thuế, hóa chất, phòng cháy | ✅ | ✅ | ✅ |
+| Công cụ tính | Lương hưu, thuế thu nhập cá nhân, trợ cấp thôi việc | Thêm làm thêm giờ, thất nghiệp, thai sản, nhà đất, hộ kinh doanh, án phí | ✅ |
+| Ảnh trang gốc cho bảng trong bản scan | ✅ | ✅ | ✅ |
+| "Thay đổi gì?": điều cũ đặt cạnh điều mới, cho luật và nghị định | ✅ | ✅ | ✅ |
+| Cảnh báo khi hỏng (lượt thu lỗi, dữ liệu cũ, trang hay AI ngừng), trang `/trang-thai` | ✅ | ✅ | ✅ |
+| Câu hỏi đời thường gắn sẵn vào điều luật | | 632 câu, 344 điều | 2.046 câu, 1.248 điều |
+| Gợi ý khi gõ, nhận ý định (mức phạt, cách tính), nhớ kết quả AI | | ✅ | ✅ |
+| Trang "Về QLaw" | | ✅ | ✅ |
+| Soát căn cứ của thẻ trả lời và công cụ tính sau mỗi lượt thu, thẻ có căn cứ đổi thì tạm ẩn | | ✅ | ✅ |
+| Lọc danh mục theo cơ quan ban hành | | | ✅ |
+| Ngày văn bản đổi trong sitemap | | | ✅ |
+
+## Mới ở v0.1.12
+
+Dữ liệu và kho vectơ giữ nguyên của v0.1.11.
+
+- Thêm 1.414 câu hỏi gắn sẵn, "AI chọn" đọc thêm tối đa 10 điều có câu gần nghĩa ([PR 70](https://github.com/mquan1192/luat-Vietnam/pull/70)): số đo ở mục "Đợt bổ sung sau bản 0.1.11".
+- Giao diện và câu chữ ([PR 71](https://github.com/mquan1192/luat-Vietnam/pull/71)): tương phản ở nền tối, menu trên điện thoại, thang văn bản ở trang chủ đếm đúng theo cơ quan ban hành, danh mục lọc được theo cơ quan.
+- Sitemap ghi `lastmod` cho từng văn bản: ngày nội dung đổi thật, từ `data/ngay-doi.tsv`. Văn bản trong gói phát hành riêng lấy ngày từ `data/ngay-doi-goi.tsv` khi gói chưa có file này.
+- Trang "Về QLaw": nói thêm về câu hỏi gắn sẵn và thẻ trả lời soạn trước.
+- Việc tính sẵn khối "AI chọn" lúc máy rảnh dừng ở 700 câu đầu của danh sách câu gắn sẵn, để không chiếm máy AI nhiều giờ sau mỗi lần khởi động.
 
 ## Mới ở v0.1.11
 
@@ -104,7 +116,7 @@ Thêm ngày 23/12/2026, theo yêu cầu của chủ dự án:
 - Trang kết quả thường không đổi ở bộ 95 câu (văn bản đúng trong 3 kết quả đầu 74/95, điều đúng 43/95): câu mới chỉ đổi thứ tự trên trang khi câu đang hỏi gần trùng một câu gắn sẵn.
 - Ở bộ cũ có 4 câu mà điều đúng lùi từ thứ nhất xuống thứ hai, ví dụ "cách tính lương hưu".
 - Bộ 95 câu không còn kín hẳn: người soạn câu mới đã xem 39 câu trượt của bộ này khi phân loại. Không chép câu nào của bộ đo vào `data/cau-hoi.txt` (công cụ gộp có kiểm), nhưng con số 64/95 nên đọc là mức trên. Muốn số sạch cần soạn một bộ câu mới.
-- Câu do máy soạn chưa có người duyệt từng câu. Máy chủ ở nhà chưa đo. Bảng "Số đo" ở dưới, README và trang Về QLaw vẫn ghi số của bản 0.1.11; đổi khi đo lại lúc chốt bản sau.
+- Câu do máy soạn chưa có người duyệt từng câu. Máy chủ ở nhà chưa đo. Bảng "Số đo" ở dưới, README và trang Về QLaw ghi số đo lại khi chốt bản 0.1.12.
 
 ## Số văn bản
 
@@ -115,28 +127,30 @@ Kho gồm hai phần: phần nằm trong git (`data/catalog.json`) và gói thô
 | v0.1.9 | 8.214 | 11.891 | 20.105 | 341.331 | 19/12/2026 |
 | v0.1.10 | 10.076 | 17.492 | 27.568 | 383.903 | 20/12/2026 |
 | v0.1.11 | 10.088 | 17.492 | 27.580 | 384.524 | 22/12/2026 |
+| v0.1.12 | 10.088 | 17.492 | 27.580 | 384.524 | 22/12/2026 |
 
-Số văn bản và số điều của v0.1.10 và v0.1.11 là số máy chủ in ra khi mở kho (`Chỉ mục sẵn sàng`, `Tìm theo nghĩa`).
+Số văn bản và số điều từ v0.1.10 trở đi là số máy chủ in ra khi mở kho (`Chỉ mục sẵn sàng`, `Tìm theo nghĩa`).
 
 ## Số đo máy tìm
 
-Đo ngày 23/12/2026 trên bản v0.1.11, kho 27.580 văn bản, máy thử 4 nhân. Máy tìm gọi dịch vụ nhúng và dịch vụ đọc kỹ qua cổng AI có token, như trên máy chủ. Bộ câu hỏi và lệnh đo ở [`tests/do-tim`](../tests/do-tim/README.md).
+Đo ngày 23/12/2026 trên bản v0.1.12, kho 27.580 văn bản, máy thử 4 nhân. Các mô hình chạy ngay trong `luat-web`; máy chủ thật gọi chúng qua cổng AI nên thời gian ở đó có thể khác. Hai dòng tiếng Anh, tiếng Nhật giữ số của v0.1.11, bản này không đo lại. Bộ câu hỏi và lệnh đo ở [`tests/do-tim`](../tests/do-tim/README.md).
 
 | Phép đo | Kết quả |
 |---|---|
 | Văn bản đúng trong 3 kết quả đầu, có tìm theo nghĩa | 108/115 câu |
 | Văn bản đúng trong 3 kết quả đầu, tắt tìm theo nghĩa (`LUAT_NGHIA=0`) | 83/115 câu |
 | Điều đúng trong 3 điều đầu của trang kết quả | 85/115 câu |
-| Câu không dấu: văn bản đúng trong 3 kết quả đầu | 99/111 câu |
-| Câu không dấu: điều đúng trong 3 điều đầu, có bảng thêm dấu | 73/111 câu |
+| Câu không dấu: văn bản đúng trong 3 kết quả đầu | 98/111 câu |
+| Câu không dấu: điều đúng trong 3 điều đầu, có bảng thêm dấu | 72/111 câu |
 | Câu không dấu: điều đúng trong 3 điều đầu, chưa có bảng thêm dấu | 7/111 câu |
-| Khối "AI chọn" có điều đúng, mô hình lớn | 98/115 câu, đứng đầu ở 90 câu |
-| Khối "AI chọn", hỏi bằng tiếng Anh | 18/30 câu |
-| Khối "AI chọn", hỏi bằng tiếng Nhật | 16/30 câu |
-| Thời gian một lượt tìm | trung vị 235 ms, p95 415 ms |
-| Thời gian khối "AI chọn", mô hình lớn 4 luồng | trung vị 3,3 giây, p95 4,7 giây |
+| Khối "AI chọn" có điều đúng, mô hình lớn | 103/115 câu, đứng đầu ở 86 câu |
+| Khối "AI chọn", hỏi bằng tiếng Anh | 18/30 câu (đo ở v0.1.11) |
+| Khối "AI chọn", hỏi bằng tiếng Nhật | 16/30 câu (đo ở v0.1.11) |
+| Thời gian một lượt tìm | trung vị 187 ms, p95 535 ms (việc nền đang chạy) |
+| Thời gian khối "AI chọn", mô hình lớn 4 luồng | trung vị 3,5 giây, p95 5,0 giây; bộ 95 câu đời thường: 3,8 và 6,5 giây (việc nền đang chạy) |
+| 20 người hỏi cùng lúc trong 90 giây, câu nào cũng mới | 0 lỗi trên 333 lượt; tìm trung vị 0,28 giây, mở văn bản 3 ms, khối "AI chọn" 15,7 giây (p95 25,1 giây) |
 
-Thông số trộn và ngưỡng khớp câu gắn sẵn được chọn trên chính 115 câu này nên với câu mới kết quả có thể thấp hơn. Bộ 95 câu đời thường không dùng để chỉnh: văn bản đúng trong 3 kết quả đầu ở 74 câu, điều đúng trong 3 điều đầu ở 43 câu, khối "AI chọn" có điều đúng ở 56 câu và đặt ở đầu 45 câu. Với mô hình nhỏ, khối "AI chọn" có điều đúng ở 73/115 câu (đo trên kho 21.924 văn bản).
+Thông số trộn và ngưỡng khớp câu gắn sẵn được chọn trên chính 115 câu này nên với câu mới kết quả có thể thấp hơn. Bộ 95 câu đời thường: văn bản đúng trong 3 kết quả đầu ở 74 câu, điều đúng trong 3 điều đầu ở 43 câu, khối "AI chọn" có điều đúng ở 64 câu và đặt ở đầu 46 câu; đây là mức trên, vì người soạn câu gắn sẵn đã xem các câu trượt của bộ này. Với mô hình nhỏ, khối "AI chọn" có điều đúng ở 73/115 câu (đo trên kho 21.924 văn bản).
 
 Số đo 40 người dùng cùng lúc lấy từ [PR 27](https://github.com/mquan1192/luat-Vietnam/pull/27), đo ngày 22/12/2026 với `LUAT_THREADS=2`: mở văn bản trung vị 1.793 ms trước khi có hàng chờ và 6 ms sau đó; khối AI (mô hình nhỏ) chờ trung vị 34 giây. Với mô hình lớn, [PR 40](https://github.com/mquan1192/luat-Vietnam/pull/40) đo 40 người hỏi liên tục: mở văn bản trung vị 7 ms, AI trung vị 28 giây.
 

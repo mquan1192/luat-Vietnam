@@ -17,7 +17,7 @@ pub const DUONG: &str = "/ve-qlaw";
 /// Ngày đo và bản được đo. Đổi bảng trong docs/TRANG_THAI.md thì đổi các hằng số này; test
 /// `ve_qlaw_khop_so_do` báo khi hai nơi lệch nhau.
 pub const NGAY_DO: &str = "23/12/2026";
-pub const BAN_DO: &str = "0.1.11";
+pub const BAN_DO: &str = "0.1.12";
 /// Số câu của bộ câu hỏi có đáp án, và của phần gõ không dấu.
 pub const SO_CAU: u32 = 115;
 pub const SO_CAU_KHONG_DAU: u32 = 111;
@@ -26,11 +26,12 @@ pub const VB_DUNG: u32 = 108;
 pub const VB_DUNG_TAT_NGHIA: u32 = 83;
 /// Điều đúng trong 3 điều đầu của danh sách thường.
 pub const DIEU_DUNG: u32 = 85;
-pub const KHONG_DAU_DUNG: u32 = 99;
+pub const KHONG_DAU_DUNG: u32 = 98;
 /// Khối "AI chọn": có điều đúng, và điều đúng đứng đầu.
-pub const AI_DUNG: u32 = 98;
-pub const AI_DUNG_DAU: u32 = 90;
-/// Hỏi bằng tiếng Anh, tiếng Nhật: số câu đúng trên `SO_CAU_NGOAI`.
+pub const AI_DUNG: u32 = 103;
+pub const AI_DUNG_DAU: u32 = 86;
+/// Hỏi bằng tiếng Anh, tiếng Nhật: số câu đúng trên `SO_CAU_NGOAI`, đo ở bản `BAN_DO_NGOAI`.
+pub const BAN_DO_NGOAI: &str = "0.1.11";
 pub const AI_DUNG_EN: u32 = 18;
 pub const AI_DUNG_JA: u32 = 16;
 pub const SO_CAU_NGOAI: u32 = 30;
@@ -156,7 +157,7 @@ pub fn trang(app: &App) -> String {
         3,
         "Tìm theo nghĩa: khác chữ vẫn ra",
         &format!(
-            r#"<p>Câu hỏi thường ngày hay dùng từ khác với từ trong luật. Một mô hình AI nhỏ đổi mỗi điều luật và mỗi câu hỏi thành một dãy 384 con số nói lên ý của nó. Câu nào gần nghĩa thì dãy số gần nhau.</p><p>Nhờ vậy câu như “bị công ty đuổi việc vô cớ” hay “hàng xóm lấn đất” vẫn ra điều luật viết bằng chữ khác hẳn. Kết quả theo nghĩa được trộn với kết quả theo từ.</p><ul class="kt"><li><b>Kỹ thuật</b> mô hình nhúng đa ngữ, chạy bằng CPU</li><li><b>Đo được</b> đúng văn bản tăng từ {VB_DUNG_TAT_NGHIA} lên {VB_DUNG} trên {SO_CAU} câu</li></ul>"#
+            r#"<p>Câu hỏi thường ngày hay dùng từ khác với từ trong luật. Một mô hình AI nhỏ đổi mỗi điều luật và mỗi câu hỏi thành một dãy 384 con số nói lên ý của nó. Câu nào gần nghĩa thì dãy số gần nhau.</p><p>Nhờ vậy câu như “bị công ty đuổi việc vô cớ” hay “hàng xóm lấn đất” vẫn ra điều luật viết bằng chữ khác hẳn. Kết quả theo nghĩa được trộn với kết quả theo từ.</p><p>Kho còn có hơn 2.000 câu hỏi thường gặp gắn sẵn vào điều luật, phần lớn do máy soạn. Câu đang hỏi gần giống câu nào thì điều gắn với câu đó được xét trước.</p><ul class="kt"><li><b>Kỹ thuật</b> mô hình nhúng đa ngữ, chạy bằng CPU</li><li><b>Đo được</b> đúng văn bản tăng từ {VB_DUNG_TAT_NGHIA} lên {VB_DUNG} trên {SO_CAU} câu</li></ul>"#
         ),
         "Hình dung: mỗi chấm là một điều luật, chấm đỏ là câu hỏi",
         HINH_NGHIA,
@@ -166,7 +167,7 @@ pub fn trang(app: &App) -> String {
         4,
         "AI đọc kỹ và chọn các điều hợp nhất",
         &format!(
-            r#"<p>Một mô hình lớn hơn đọc lại khoảng 30 điều đứng đầu, chấm từng điều với câu hỏi rồi đưa các điều hợp nhất lên khối “AI chọn” ở đầu trang. Việc này mất vài giây nên trang hiện kết quả nhanh trước, khối AI điền vào sau.</p><p><b>AI ở đây chỉ sắp xếp các điều có sẵn trong kho, không tự viết câu trả lời.</b> Vì vậy nó không bịa ra điều luật. Đổi lại, người tìm phải tự đọc điều được chọn.</p><ul class="kt"><li><b>Kỹ thuật</b> mô hình xếp lại (reranker) cho tiếng Việt</li><li><b>Đo được</b> có điều đúng ở {AI_DUNG}/{SO_CAU} câu, đứng đầu ở {AI_DUNG_DAU} câu</li></ul>"#
+            r#"<p>Một mô hình lớn hơn đọc lại khoảng 30 điều đứng đầu và tối đa 10 điều có câu hỏi gắn sẵn gần nghĩa, chấm từng điều với câu hỏi rồi đưa các điều hợp nhất lên khối “AI chọn” ở đầu trang. Việc này mất vài giây nên trang hiện kết quả nhanh trước, khối AI điền vào sau.</p><p><b>AI ở bước này chỉ sắp xếp các điều có sẵn trong kho, không tự viết câu trả lời.</b> Vì vậy nó không bịa ra điều luật. Đổi lại, người tìm phải tự đọc điều được chọn.</p><p>Riêng một số câu hay gặp có thẻ “Trả lời nhanh”. Thẻ do AI tổng hợp từ trước, chủ trang duyệt rồi mới đăng, luôn dẫn điều luật để kiểm lại. Luật làm căn cứ thay đổi thì thẻ tạm ẩn tới khi soát xong.</p><ul class="kt"><li><b>Kỹ thuật</b> mô hình xếp lại (reranker) cho tiếng Việt</li><li><b>Đo được</b> có điều đúng ở {AI_DUNG}/{SO_CAU} câu, đứng đầu ở {AI_DUNG_DAU} câu</li></ul>"#
         ),
         "Minh họa cách chấm điểm",
         r#"<ol class="ve-diem" lang="vi"><li class="c" style="--w:96%"><span>Điều 97. Kỳ hạn trả lương</span><i></i></li><li class="c" style="--w:91%"><span>Điều 94. Nguyên tắc trả lương</span><i></i></li><li class="c" style="--w:84%"><span>Điều 35. Quyền đơn phương chấm dứt hợp đồng</span><i></i></li><li style="--w:41%"><span>Điều 96. Hình thức trả lương</span><i></i></li><li style="--w:22%"><span>Điều 102. Khấu trừ tiền lương</span><i></i></li></ol>"#,
@@ -238,7 +239,7 @@ pub fn trang(app: &App) -> String {
         &mut s,
         AI_DUNG_EN,
         SO_CAU_NGOAI,
-        &format!("Hỏi bằng tiếng Anh, AI chọn được điều đúng. Tiếng Nhật: {AI_DUNG_JA} trên {SO_CAU_NGOAI}."),
+        &format!("Hỏi bằng tiếng Anh, AI chọn được điều đúng. Tiếng Nhật: {AI_DUNG_JA} trên {SO_CAU_NGOAI}. Hai số này đo ở bản {BAN_DO_NGOAI}."),
     );
     o_do(
         &mut s,
@@ -263,7 +264,7 @@ pub fn trang(app: &App) -> String {
 <tr><th scope="row">Giá trị pháp lý</th><td class="ql" data-c="QLaw">Không có. Trang cá nhân, chỉ để tra, cần đối chiếu bản gốc.</td><td data-c="Cổng của Nhà nước"><span class="hon">Nguồn chính thức.</span></td><td data-c="Trang khác">Không chính thức.</td></tr>
 <tr><th scope="row">Phí và tài khoản</th><td class="ql" data-c="QLaw"><span class="hon">Miễn phí toàn bộ, không cần tài khoản.</span></td><td data-c="Cổng của Nhà nước">Tra cứu miễn phí.</td><td data-c="Trang khác">Thường có gói trả phí cho các mục như tra hiệu lực, văn bản liên quan, lược đồ, tải file.</td></tr>
 <tr><th scope="row">Cách tìm</th><td class="ql" data-c="QLaw"><span class="hon">Theo từ, theo nghĩa, gõ không dấu, hỏi cả câu.</span> Trả về nguyên văn từng điều.</td><td data-c="Cổng của Nhà nước">vbpl.vn tìm theo từ trong toàn văn, tiêu đề, số ký hiệu; có tìm nâng cao.<sup>1</sup></td><td data-c="Trang khác">Tìm theo từ. Một số trang có thêm trợ lý AI hỏi đáp.</td></tr>
-<tr><th scope="row">AI làm gì</th><td class="ql" data-c="QLaw">Chỉ chọn và xếp điều có sẵn, <span class="hon">không tự viết nên không bịa điều luật.</span> Người tìm phải tự đọc điều.</td><td data-c="Cổng của Nhà nước và trang khác" colspan="2">Một số nơi có trợ lý AI viết sẵn câu trả lời.<sup>2</sup> <span class="hon">Tiện hơn</span>, nhưng câu trả lời do máy viết nên vẫn cần kiểm lại với văn bản.</td></tr>
+<tr><th scope="row">AI làm gì</th><td class="ql" data-c="QLaw">Chọn và xếp điều có sẵn, <span class="hon">không viết câu trả lời lúc người dùng hỏi.</span> Một số câu hay gặp có thẻ trả lời soạn trước, đã duyệt, kèm điều luật.</td><td data-c="Cổng của Nhà nước và trang khác" colspan="2">Một số nơi có trợ lý AI viết sẵn câu trả lời.<sup>2</sup> <span class="hon">Tiện hơn</span>, nhưng câu trả lời do máy viết nên vẫn cần kiểm lại với văn bản.</td></tr>
 <tr><th scope="row">Kiểm nguồn</th><td class="ql" data-c="QLaw"><span class="hon">Phiếu nguồn cho từng văn bản: nơi lấy, ngày tải, mã SHA-256 của file gốc.</span></td><td data-c="Cổng của Nhà nước">Chính là nguồn gốc.</td><td data-c="Trang khác">Tùy trang.</td></tr>
 <tr><th scope="row">Kho văn bản</th><td class="ql" data-c="QLaw">{nvb} văn bản của trung ương và {ndu} điều ước. Chưa có văn bản của tỉnh, thành phố; công văn rất ít.</td><td data-c="Cổng của Nhà nước"><span class="hon">Kho của Nhà nước, là nơi QLaw lấy dữ liệu.</span></td><td data-c="Trang khác"><span class="hon">Thường lớn hơn nhiều lần</span>, có công văn, bản tiếng Anh, bài phân tích.</td></tr>
 <tr><th scope="row">Người hỗ trợ</th><td class="ql" data-c="QLaw">Không có. Một người làm.</td><td data-c="Cổng của Nhà nước">Có kênh tiếp nhận phản ánh, kiến nghị.<sup>2</sup></td><td data-c="Trang khác"><span class="hon">Một số gói trả phí có kèm luật sư tư vấn.</span></td></tr>

@@ -82,6 +82,9 @@ pub struct CatItem {
     /// Văn bản chưa có hiệu lực: mã các văn bản đang áp dụng mà nó sẽ thay.
     #[serde(skip)]
     pub thay_cho: Vec<String>,
+    /// Ngày nội dung đổi lần cuối (`data/ngay-doi.tsv`); None = kho cũ chưa ghi.
+    #[serde(skip)]
+    pub ngay_doi: Option<NaiveDate>,
 }
 
 impl CatItem {
@@ -485,6 +488,13 @@ impl App {
             }
         }
         ghi_sap_thay(&cfg.data_root, &mut cat.van_ban);
+        let mut ngay_doi = crate::ngay_doi::doc(&cfg.data_root)?;
+        ngay_doi.extend(crate::ngay_doi::doc(
+            &cfg.data_root.join(crate::build::GOI_DIR),
+        )?);
+        for c in cat.van_ban.iter_mut() {
+            c.ngay_doi = ngay_doi.get(&c.id).copied();
+        }
         let mut counts: BTreeMap<String, usize> = BTreeMap::new();
         for c in &cat.van_ban {
             *counts.entry(c.loai.clone()).or_default() += 1;
@@ -1695,12 +1705,18 @@ async fn robots(State(app): St) -> Response {
 }
 
 /// sitemap.xml: các trang chính và mọi văn bản (dưới giới hạn 50.000 URL của một file).
-/// Cần `site_url` vì sitemap chỉ nhận URL tuyệt đối.
+/// Cần `site_url` vì sitemap chỉ nhận URL tuyệt đối. `lastmod` chỉ ghi ở trang biết chắc ngày đổi:
+/// trang văn bản, và ba trang liệt kê văn bản (lấy ngày của văn bản đổi gần nhất).
 async fn sitemap(State(app): St) -> Response {
     let Some(u) = &app.site_url else {
         return (StatusCode::NOT_FOUND, Html(html::not_found(&app))).into_response();
     };
-    let mut s = String::with_capacity(app.catalog.len() * 90 + 512);
+    let lastmod = |d: Option<NaiveDate>| {
+        d.map(|d| format!("<lastmod>{d}</lastmod>"))
+            .unwrap_or_default()
+    };
+    let moi_nhat = app.catalog.iter().filter_map(|c| c.ngay_doi).max();
+    let mut s = String::with_capacity(app.catalog.len() * 120 + 512);
     s.push_str(
         r#"<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -1716,7 +1732,14 @@ async fn sitemap(State(app): St) -> Response {
             "/huong-dan",
             ve::DUONG,
         ] {
-            s.push_str(&format!("<url><loc>{u}{}{p}</loc></url>\n", nn.tien_to()));
+            let ngay = matches!(p, "/" | "/danh-muc" | "/tong-hop")
+                .then_some(moi_nhat)
+                .flatten();
+            s.push_str(&format!(
+                "<url><loc>{u}{}{p}</loc>{}</url>\n",
+                nn.tien_to(),
+                lastmod(ngay)
+            ));
         }
     }
     if app.muc_phat.is_some() {
@@ -1768,8 +1791,9 @@ async fn sitemap(State(app): St) -> Response {
     }
     for c in &app.catalog {
         s.push_str(&format!(
-            "<url><loc>{u}/van-ban/{}</loc></url>\n",
-            html::esc(&c.id)
+            "<url><loc>{u}/van-ban/{}</loc>{}</url>\n",
+            html::esc(&c.id),
+            lastmod(c.ngay_doi)
         ));
     }
     s.push_str("</urlset>\n");

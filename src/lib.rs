@@ -13,6 +13,7 @@ pub mod hop_nhat;
 pub mod http;
 pub mod kiem;
 pub mod muc_phat;
+pub mod ngay_doi;
 pub mod nghia;
 pub mod nghia_xa;
 pub mod nhap;

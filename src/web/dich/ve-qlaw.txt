@@ -222,6 +222,14 @@ Kết quả theo nghĩa được trộn với kết quả theo từ.
 en: Results by meaning are merged with results by word.
 ja: 意味による結果は、語による結果と合わせて並べます。
 
+Kho còn có hơn 2.000 câu hỏi thường gặp gắn sẵn vào điều luật, phần lớn do máy soạn.
+en: The collection also has over 2,000 common questions attached to articles in advance, most of them written by machine.
+ja: さらに、2,000件以上のよくある質問（多くは機械が作成）を、あらかじめ条文に結び付けています。
+
+Câu đang hỏi gần giống câu nào thì điều gắn với câu đó được xét trước.
+en: When your question is close to one of them, the article attached to it is considered first.
+ja: 質問がそのどれかに近い場合、結び付けられた条を優先して検討します。
+
 <b>Kỹ thuật</b> mô hình nhúng đa ngữ, chạy bằng CPU
 en: <b>Technique</b> a multilingual embedding model, running on CPU
 ja: <b>技術</b> 多言語の埋め込みモデル(CPUで動作)
@@ -242,21 +250,33 @@ AI đọc kỹ và chọn các điều hợp nhất
 en: AI reads closely and picks the best articles
 ja: AIが精読して最も合う条を選ぶ
 
-Một mô hình lớn hơn đọc lại khoảng 30 điều đứng đầu, chấm từng điều với câu hỏi rồi đưa các điều hợp nhất lên khối “AI chọn” ở đầu trang.
-en: A larger model reads the top 30 or so articles again, scores each one against the question and puts the best ones in the “AI picks” block at the top of the page.
-ja: より大きなモデルが上位約30条を読み直し、質問に照らして1条ずつ採点し、最も合う条をページ上部の「AIの選択」に表示します。
+Một mô hình lớn hơn đọc lại khoảng 30 điều đứng đầu và tối đa 10 điều có câu hỏi gắn sẵn gần nghĩa, chấm từng điều với câu hỏi rồi đưa các điều hợp nhất lên khối “AI chọn” ở đầu trang.
+en: A larger model reads the top 30 or so articles again, plus up to 10 articles whose prepared questions are close in meaning, scores each one against the question and puts the best ones in the “AI picks” block at the top of the page.
+ja: より大きなモデルが、上位約30条と、用意された質問の意味が近い最大10条を読み直し、質問に照らして1条ずつ採点し、最も合う条をページ上部の「AIの選択」に表示します。
 
 Việc này mất vài giây nên trang hiện kết quả nhanh trước, khối AI điền vào sau.
 en: This takes a few seconds, so the page shows the fast results first and fills in the AI block afterwards.
 ja: これには数秒かかるので、ページは先に速い結果を表示し、AIの欄はあとから埋まります。
 
-<b>AI ở đây chỉ sắp xếp các điều có sẵn trong kho, không tự viết câu trả lời.</b> Vì vậy nó không bịa ra điều luật.
-en: <b>The AI here only ranks articles that are already in the collection; it does not write an answer.</b> So it cannot invent an article.
-ja: <b>ここでのAIは、文書庫にある条を並べ替えるだけで、回答文を書きません。</b>そのため、存在しない条文を作り出すことはありません。
+<b>AI ở bước này chỉ sắp xếp các điều có sẵn trong kho, không tự viết câu trả lời.</b> Vì vậy nó không bịa ra điều luật.
+en: <b>The AI at this step only ranks articles that are already in the collection; it does not write an answer.</b> So it cannot invent an article.
+ja: <b>この段階のAIは、文書庫にある条を並べ替えるだけで、回答文を書きません。</b>そのため、存在しない条文を作り出すことはありません。
 
 Đổi lại, người tìm phải tự đọc điều được chọn.
 en: In return, you have to read the chosen articles yourself.
 ja: その代わり、選ばれた条は自分で読む必要があります。
+
+Riêng một số câu hay gặp có thẻ “Trả lời nhanh”.
+en: Some common questions do have a “Quick answers” card.
+ja: ただし、よくある質問の一部には「早わかり」カードがあります。
+
+Thẻ do AI tổng hợp từ trước, chủ trang duyệt rồi mới đăng, luôn dẫn điều luật để kiểm lại.
+en: These cards were put together by AI beforehand, are published only after the site owner approves them, and always cite the articles so you can check.
+ja: カードはAIが事前にまとめ、サイト運営者が承認してから公開しており、確認できるよう必ず根拠条文を示します。
+
+Luật làm căn cứ thay đổi thì thẻ tạm ẩn tới khi soát xong.
+en: If the law behind a card changes, the card is hidden until it has been reviewed.
+ja: 根拠の法令が変わった場合、見直しが終わるまでカードは表示されません。
 
 <b>Kỹ thuật</b> mô hình xếp lại (reranker) cho tiếng Việt
 en: <b>Technique</b> a reranker model for Vietnamese
@@ -490,6 +510,10 @@ Tiếng Nhật: {1} trên {2}.
 en: In Japanese: {1} of {2}.
 ja: 日本語では{2}問中{1}問。
 
+Hai số này đo ở bản {=1}.
+en: Both figures were measured on version {=1}.
+ja: この2つの数値はバージョン{=1}で測定。
+
 Khi chưa có AI chọn: điều đúng nằm trong 3 điều đầu của danh sách thường.
 en: Without AI picks: the right article is among the first 3 articles of the ordinary list.
 ja: AIの選択なしの場合: 通常の一覧の上位3条に正しい条が入った質問。
@@ -612,9 +636,9 @@ AI làm gì
 en: What the AI does
 ja: AIの役割
 
-Chỉ chọn và xếp điều có sẵn, <span>không tự viết nên không bịa điều luật.</span> Người tìm phải tự đọc điều.
-en: Only picks and ranks existing articles; <span>it writes nothing, so it cannot invent an article.</span> You have to read the article yourself.
-ja: 既存の条を選んで並べるだけです。<span>文章を書かないので、存在しない条文を作り出しません。</span>条は自分で読む必要があります。
+Chọn và xếp điều có sẵn, <span>không viết câu trả lời lúc người dùng hỏi.</span> Một số câu hay gặp có thẻ trả lời soạn trước, đã duyệt, kèm điều luật.
+en: Picks and ranks existing articles; <span>it does not write an answer when you ask.</span> Some common questions have an answer card prepared beforehand, approved, with the articles cited.
+ja: 既存の条を選んで並べます。<span>質問を受けてその場で回答文を書くことはありません。</span>よくある質問の一部には、事前に用意し承認した、条文付きの回答カードがあります。
 
 Một số nơi có trợ lý AI viết sẵn câu trả lời.<sup>2</sup> <span>Tiện hơn</span>, nhưng câu trả lời do máy viết nên vẫn cần kiểm lại với văn bản.
 en: Some have an AI assistant that writes the answer for you.<sup>2</sup> <span>More convenient</span>, but the answer is written by a machine and still has to be checked against the document.
