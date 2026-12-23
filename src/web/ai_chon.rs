@@ -344,10 +344,12 @@ impl AiChon {
                 let ngoai = r.tieng.is_some();
                 let gan = search.dieu_gan(q, fl, if ngoai { SO_XA } else { SO_GAN });
                 let san = search.dieu_hoi(q, fl);
+                let rong = search.dieu_hoi_rong(q, fl);
                 let nguon = Nguon {
                     trang: trang.clone(),
                     gan,
                     san,
+                    rong,
                     ngoai,
                 };
                 match chon_ky(cham, data_root, &hoi, nguon, &mut kho) {
@@ -417,6 +419,8 @@ struct Nguon {
     gan: Vec<(String, String, usize)>,
     /// Điều có câu gắn sẵn giống câu hỏi: (mã văn bản, neo, câu gắn sẵn).
     san: Vec<(String, String, String)>,
+    /// Điều có câu gắn sẵn gần câu hỏi nhưng chưa đạt ngưỡng: chỉ để mô hình đọc thêm.
+    rong: Vec<(String, String, String)>,
     /// Câu hỏi tiếng nước ngoài: chỉ lấy `SO_GAN_NGOAI` điều đầu trong `gan`, hạng tính lại theo
     /// các điều được lấy.
     ngoai: bool,
@@ -428,6 +432,7 @@ fn chon_ky(cham: &Cham, data_root: &Path, q: &str, nguon: Nguon, kho: &mut Kho) 
         trang,
         gan,
         san,
+        rong,
         ngoai,
     } = nguon;
     // Điều gần nghĩa đã có trên trang thì thôi: hạng trên trang đã tính cả nghĩa.
@@ -441,8 +446,22 @@ fn chon_ky(cham: &Cham, data_root: &Path, q: &str, nguon: Nguon, kho: &mut Kho) 
         .enumerate()
         .map(|(i, (id, neo, _))| (id.clone(), neo.clone(), i))
         .collect();
-    let la_san = |id: &str, neo: &str| san.iter().find(|x| x.0 == id && x.1 == neo);
-    let gan = gan.into_iter().filter(|x| la_san(&x.0, &x.1).is_none());
+    // Điều gắn sẵn chưa đạt ngưỡng cũng kèm câu của nó cho mô hình đọc: thiếu câu này thì mô hình
+    // khó nhận ra điều luật viết bằng chữ khác hẳn câu hỏi.
+    let la_san = |id: &str, neo: &str| san.iter().chain(&rong).find(|x| x.0 == id && x.1 == neo);
+    // Điều gắn sẵn chưa đạt ngưỡng xếp sau mọi điều gần nghĩa: không được cộng hạng.
+    let cuoi = gan.iter().map(|x| x.2 + 1).max().unwrap_or(0).max(SO_GAN) + 20;
+    let rong_gan: Vec<(String, String, usize)> = rong
+        .iter()
+        .filter(|x| !san.iter().any(|s| s.0 == x.0 && s.1 == x.1))
+        .filter(|x| !gan.iter().any(|g| g.0 == x.0 && g.1 == x.1))
+        .enumerate()
+        .map(|(i, x)| (x.0.clone(), x.1.clone(), cuoi + i))
+        .collect();
+    let gan = gan
+        .into_iter()
+        .filter(|x| san.iter().all(|s| !(s.0 == x.0 && s.1 == x.1)))
+        .chain(rong_gan);
     let them: Vec<(Hit, usize)> = gan_san
         .into_iter()
         .chain(gan)

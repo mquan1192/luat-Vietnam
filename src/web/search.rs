@@ -208,6 +208,11 @@ const HOI_SAN: f32 = 0.935;
 const HOI_KHOANG: f32 = 0.02;
 /// Một câu hỏi lấy tối đa chừng này điều gắn sẵn.
 const HOI_TOI_DA: usize = 3;
+/// Điều có câu gắn sẵn chưa đạt `HOI_SAN` vẫn được đưa cho mô hình đọc kỹ xét (`dieu_hoi_rong`):
+/// lấy chừng này điều, độ giống từ `HOI_RONG_SAN`. Đo 23/12/2026 với 2.046 câu gắn sẵn: khối "AI
+/// chọn" đúng trong ba điều đầu 103/115 câu cũ, không lấy thêm thì 98.
+const HOI_RONG_SO: usize = 10;
+const HOI_RONG_SAN: f32 = 0.86;
 /// Trọng số của hạng theo câu gắn sẵn so với hạng theo từ.
 const HOI_TRONG_SO: f32 = 3.0;
 /// Số lần thử lại khi tính vectơ cho câu gắn sẵn mà dịch vụ nhúng lỗi.
@@ -283,6 +288,27 @@ impl KhoHoi {
         let dinh = ra.first().map_or(0.0, |x| x.1);
         ra.retain(|x| x.1 >= dinh - HOI_KHOANG);
         ra.truncate(HOI_TOI_DA);
+        ra
+    }
+
+    /// Các điều có câu gắn sẵn gần câu đang hỏi nhất, không cần đạt `HOI_SAN`: (dòng kho, độ giống,
+    /// câu). Dùng để mô hình đọc kỹ xét thêm, không đổi thứ tự trên trang.
+    fn gan(&self, v: &[f32], san: f32, toi_da: usize) -> Vec<(usize, f32, &str)> {
+        let mut nhat: HashMap<usize, (f32, &str)> = HashMap::new();
+        for (i, hoi, w) in &self.cau {
+            let s: f32 = w.iter().zip(v).map(|(a, b)| a * b).sum();
+            let x = nhat.entry(*i).or_insert((f32::MIN, hoi));
+            if s > x.0 {
+                *x = (s, hoi);
+            }
+        }
+        let mut ra: Vec<(usize, f32, &str)> = nhat
+            .into_iter()
+            .filter(|(_, (s, _))| *s >= san)
+            .map(|(i, (s, h))| (self.dieu[i], s, h))
+            .collect();
+        ra.sort_by(|a, b| b.1.total_cmp(&a.1).then(a.0.cmp(&b.0)));
+        ra.truncate(toi_da);
         ra
     }
 }
@@ -1330,6 +1356,33 @@ impl Search {
             .collect()
     }
 
+    /// Như `dieu_hoi` nhưng không đòi đạt `HOI_SAN`: `HOI_RONG_SO` điều có câu gắn sẵn gần câu hỏi
+    /// nhất. Chỉ để mô hình đọc kỹ xét thêm, không đổi thứ tự trên trang.
+    pub fn dieu_hoi_rong(&self, q: &str, fl: &Filt) -> Vec<(String, String, String)> {
+        let Some(ng) = self.nghia.as_ref().filter(|_| !fl.dung && !fl.td) else {
+            return Vec::new();
+        };
+        let Some(hoi) = ng.hoi.get() else {
+            return Vec::new();
+        };
+        let q = super::tu_dien::la_tinh(&q.nfc().collect::<String>()).into_owned();
+        let Some((v, _)) = ng.vec_cau_hoi(q.trim()) else {
+            return Vec::new();
+        };
+        hoi.gan(&v, HOI_RONG_SAN, HOI_RONG_SO * 2)
+            .into_iter()
+            .filter(|&(dong, _, _)| {
+                let vb = ng.vb[dong] as usize;
+                self.dang_ap_dung(vb) && self.qua(fl, vb).iter().all(|&x| x)
+            })
+            .take(HOI_RONG_SO)
+            .map(|(dong, _, cau)| {
+                let m = &ng.kho.muc[dong];
+                (m.id.clone(), m.anchor.clone(), cau.to_string())
+            })
+            .collect()
+    }
+
     /// Các điều có câu gắn sẵn giống câu hỏi `q`: (mã văn bản, neo, câu gắn sẵn), giống nhất trước.
     /// Chỉ trả điều của văn bản đang áp dụng và lọt bộ lọc.
     pub fn dieu_hoi(&self, q: &str, fl: &Filt) -> Vec<(String, String, String)> {
@@ -2170,6 +2223,23 @@ mod tests {
         let k = kho((0..6).map(|i| cau(i, 0.99)).collect());
         assert_eq!(k.khop(&v).len(), HOI_TOI_DA);
         assert!(KhoHoi::default().khop(&v).is_empty());
+    }
+
+    #[test]
+    fn gan_cau_gan_san_khong_can_dat_nguong() {
+        let cau = |i: usize, s: f32| (i, format!("{i}:{s}"), vec![s, 0.0]);
+        let k = KhoHoi {
+            dieu: (10..20).collect(),
+            cau: vec![cau(0, 0.88), cau(1, 0.91), cau(0, 0.9), cau(2, 0.5)],
+        };
+        let v = [1.0, 0.0];
+        // Dưới `HOI_SAN` vẫn lấy; mỗi điều một câu giống nhất; dưới sàn thì bỏ.
+        assert!(k.khop(&v).is_empty());
+        assert_eq!(
+            k.gan(&v, 0.86, 5),
+            [(11, 0.91, "1:0.91"), (10, 0.9, "0:0.9")]
+        );
+        assert_eq!(k.gan(&v, 0.86, 1).len(), 1);
     }
 
     #[test]
