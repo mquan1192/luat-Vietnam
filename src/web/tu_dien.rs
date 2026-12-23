@@ -49,6 +49,17 @@ fn tach(s: &str) -> Vec<String> {
         .collect()
 }
 
+/// Tách câu người dùng gõ thành từ: (đã gập dấu, đúng như gõ nhưng viết thường).
+pub fn tach_go(s: &str) -> Vec<(String, String)> {
+    s.nfc()
+        .collect::<String>()
+        .to_lowercase()
+        .split(|c: char| !c.is_alphanumeric())
+        .filter(|w| !w.is_empty())
+        .map(|w| (gap(w), w.to_string()))
+        .collect()
+}
+
 fn cum(s: &str) -> Vec<String> {
     s.split(',')
         .map(|x| x.trim().nfc().collect::<String>())

@@ -134,13 +134,19 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
       box.classList.add('aichon-loi');
       xong(`<p class="aichon-k"><b>${T('AI chọn')}</b><span>${T('AI chưa trả lời được câu này. Các kết quả bên dưới vẫn đủ.')}</span></p>`);
     };
-    hoi();
+    if (!('xong' in box.dataset)) hoi();
     box.addEventListener('click', e => {
       const nut = e.target.closest('.aichon-sai');
       if (!nut || nut.disabled) return;
       nut.disabled = true;
-      fetch(box.dataset.ai.split('/tim/ai?')[0] + '/phan-hoi', { method: 'POST', body: new URLSearchParams({ q: nut.dataset.q }) })
-        .then(r => { if (!r.ok) throw r.status; nut.textContent = T('Đã ghi, cảm ơn anh chị'); })
+      /* Gửi cả bộ lọc: máy chủ chỉ nhận câu mà nó vừa trả khối AI. 409 = khối này đã cũ. */
+      const [goc, cau] = box.dataset.ai.split('/tim/ai?');
+      fetch(goc + '/phan-hoi', { method: 'POST', body: new URLSearchParams(cau) })
+        .then(r => {
+          if (r.status === 409) { nut.textContent = T('Kết quả đã cũ, tải lại trang rồi bấm lại'); return; }
+          if (!r.ok) throw r.status;
+          nut.textContent = T('Đã ghi, cảm ơn anh chị');
+        })
         .catch(() => { nut.disabled = false; nut.textContent = T('Chưa gửi được, bấm lại'); });
     });
   });
@@ -252,32 +258,76 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
     ve();
   }
 
-  /* Gợi ý khi gõ: số hiệu, tên luật, cụm hay tìm; trình duyệt hiện trong <datalist> */
-  const gy = $('#gy');
-  if (gy && window.fetch) {
-    const nho = new Map();
-    let tm, cuoi = '';
-    const dien = (list) => gy.replaceChildren(...list.map(([v, l]) => Object.assign(document.createElement('option'), { value: v, label: l })));
-    for (const inp of $$('input[list="gy"]')) {
-      const url = inp.form.getAttribute('action').replace(/\/tim$/, '') + '/goi-y?q=';
-      inp.addEventListener('input', () => {
-        clearTimeout(tm);
-        const q = inp.value.trim();
-        if (q.length < 2 || q === cuoi) return;
-        tm = setTimeout(async () => {
-          cuoi = q;
-          if (nho.has(q)) return dien(nho.get(q));
-          try {
-            const r = await fetch(url + encodeURIComponent(q));
-            if (!r.ok) return;
-            const list = await r.json();
-            nho.set(q, list);
-            if (inp.value.trim() === q) dien(list);
-          } catch (_) { /* mất mạng: bỏ qua gợi ý */ }
-        }, 160);
-      });
-    }
-  }
+  /* Gợi ý khi gõ: thẻ trả lời, công cụ, câu hỏi có sẵn đáp án, số hiệu, tên luật. Bấm là mở thẳng.
+     Ô vẫn là ô tìm thường: không chọn gợi ý thì Enter tìm đúng chữ đã gõ. */
+  $$('input[data-gy]').forEach((inp, so) => {
+    const url = inp.form.getAttribute('action').replace(/\/tim$/, '') + '/goi-y?q=';
+    const o = inp.closest('.field') || inp.form, nho = new Map();
+    const hop = document.createElement('div');
+    hop.className = 'gyl'; hop.id = 'gy' + so; hop.hidden = true;
+    hop.setAttribute('role', 'listbox'); hop.setAttribute('aria-label', T('Gợi ý'));
+    /* Đặt ở cuối trang vì mảng tìm ở trang chủ cắt phần tràn ra ngoài. */
+    document.body.append(hop);
+    for (const [k, v] of [['role', 'combobox'], ['aria-autocomplete', 'list'], ['aria-expanded', 'false'], ['aria-controls', hop.id]]) inp.setAttribute(k, v);
+    let tm, dang = -1;
+    const dat = () => {
+      if (hop.hidden) return;
+      const r = o.getBoundingClientRect(), vv = window.visualViewport;
+      const day = vv ? vv.offsetTop + vv.height : innerHeight;
+      if (r.bottom < 0 || r.top > day) { dong(); return; }
+      hop.style.left = r.left + 'px'; hop.style.top = r.bottom + 6 + 'px'; hop.style.width = r.width + 'px';
+      hop.style.maxHeight = Math.max(120, day - r.bottom - 14) + 'px';
+    };
+    const chon = i => {
+      dang = i;
+      [...hop.children].forEach((a, k) => a.setAttribute('aria-selected', k === i));
+      if (i < 0) inp.removeAttribute('aria-activedescendant');
+      else { inp.setAttribute('aria-activedescendant', hop.children[i].id); hop.children[i].scrollIntoView({ block: 'nearest' }); }
+    };
+    const dong = () => { clearTimeout(tm); hop.hidden = true; inp.setAttribute('aria-expanded', 'false'); chon(-1); };
+    const ve = list => {
+      hop.replaceChildren(...list.filter(x => x[2] && x[2].startsWith('/')).map(([v, l, u], i) => {
+        const a = document.createElement('a'), b = document.createElement('b'), n = document.createElement('small');
+        a.id = hop.id + '-' + i; a.href = u; a.tabIndex = -1; a.setAttribute('role', 'option');
+        b.textContent = v; n.textContent = l; a.append(b, n);
+        return a;
+      }));
+      if (!hop.children.length || document.activeElement !== inp) { dong(); return; }
+      hop.hidden = false; inp.setAttribute('aria-expanded', 'true'); chon(-1); dat();
+    };
+    const lay = async () => {
+      const q = inp.value.trimStart();
+      if (q.trim().length < 2) { dong(); return; }
+      if (!nho.has(q)) {
+        try {
+          const r = await fetch(url + encodeURIComponent(q), { signal: AbortSignal.timeout(5000) });
+          if (!r.ok) return;
+          nho.set(q, await r.json());
+        } catch (_) { return; /* mất mạng: bỏ qua gợi ý */ }
+      }
+      if (inp.value.trimStart() === q) ve(nho.get(q));
+    };
+    inp.addEventListener('input', () => { clearTimeout(tm); if (inp.value.trim().length < 2) dong(); else tm = setTimeout(lay, 140); });
+    inp.addEventListener('keydown', e => {
+      /* Đang gõ dở bằng bộ gõ (tiếng Nhật, một số bộ gõ tiếng Việt): phím là của bộ gõ. */
+      if (e.isComposing) return;
+      const n = hop.children.length;
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+        if (hop.hidden) { if (e.key === 'ArrowDown') { e.preventDefault(); lay(); } return; }
+        e.preventDefault();
+        /* Đi hết danh sách thì về lại chữ đang gõ (-1). */
+        chon((dang + 1 + (e.key === 'ArrowDown' ? 1 : n)) % (n + 1) - 1);
+      } else if (e.key === 'Enter') {
+        if (!hop.hidden && dang >= 0) { e.preventDefault(); hop.children[dang].click(); } else dong();
+      } else if (e.key === 'Escape' && !hop.hidden) { e.preventDefault(); dong(); }
+    });
+    inp.addEventListener('blur', dong);
+    /* Bấm vào gợi ý không làm ô tìm mất con trỏ, để danh sách còn đó tới khi bấm xong. */
+    hop.addEventListener('mousedown', e => e.preventDefault());
+    hop.addEventListener('click', () => setTimeout(dong));
+    addEventListener('scroll', dat, { passive: true }); addEventListener('resize', dat);
+    window.visualViewport?.addEventListener('resize', dat);
+  });
 
   /* Bấm số khoản, điểm: chép đúng khoản / điểm kèm trích dẫn và nguồn (vẫn nhảy tới neo như liên kết thường) */
   document.addEventListener('click', async e => {

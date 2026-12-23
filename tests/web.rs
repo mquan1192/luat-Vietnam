@@ -1019,7 +1019,8 @@ fn trang_chu_theo_linh_vuc_va_du_lieu_cu() {
     assert!(home.find("Tra theo tình huống") < home.find("Bắt đầu từ đâu"));
     assert!(home.contains(r#"<a class="gh" href="https://github.com/mquan1192/luat-Vietnam""#));
     assert!(
-        home.contains(r#"list="gy" autocomplete="off""#) && home.contains(r#"<datalist id="gy">"#)
+        home.contains(r#"data-gy autocomplete="off""#) && !home.contains("<datalist"),
+        "danh sách gợi ý do app.js dựng, không dùng datalist"
     );
     let _ = fs::remove_dir_all(&root);
     // Dữ liệu cũ, không có ba trường mới: mọi trang vẫn dựng được và không có huy hiệu.
@@ -1118,9 +1119,10 @@ fn tim_mo_rong_dong_nghia() {
     // Gợi ý khi gõ: số hiệu (có chữ số), tên luật; quá ngắn thì không gợi ý.
     let g = luat::web::goi_y(&app, "31/20");
     assert_eq!(g[0].0, "31/2024/QH15");
+    assert_eq!(g[0].2, "/luat/van-ban/congbao-1");
     assert!(luat::web::goi_y(&app, "dat dai")
         .iter()
-        .any(|(v, l)| v == "31/2024/QH15" && l == "Luật Đất đai (2024)"));
+        .any(|(v, l, _)| v == "31/2024/QH15" && l == "Luật Đất đai (2024)"));
     assert!(luat::web::goi_y(&app, "d").is_empty());
     let _ = fs::remove_dir_all(&root);
 }
@@ -1387,21 +1389,15 @@ fn nhat_ky_cau_tim_khong_ra() {
     // Không có địa chỉ IP hay giờ phút trong nhật ký.
     assert!(!s.contains("203.0.113.9") && cot[0].len() == 10, "{s}");
 
-    // Nút "Kết quả này sai?": ghi loại "sai"; câu có thông tin cá nhân hoặc trống thì bỏ qua.
-    let sai = |q: &str| {
-        c.post(format!("http://{addr}/phan-hoi"))
-            .form(&[("q", q)])
-            .send()
-            .unwrap()
-            .status()
-    };
-    assert_eq!(sai("Ly hôn đơn phương"), 204);
-    assert_eq!(sai("số 0912 345 678"), 204);
-    assert_eq!(sai("  "), 204);
+    // Không có khối "AI chọn" thì không có gì để báo sai: gửi thẳng vào đường dẫn cũng không ghi.
+    let r = c
+        .post(format!("http://{addr}/phan-hoi"))
+        .form(&[("q", "Ly hôn đơn phương")])
+        .send()
+        .unwrap();
+    assert_eq!(r.status(), 409);
     let s = fs::read_to_string(index_dir.join("nhat-ky/tim-khong-ra.tsv")).unwrap();
-    let dong: Vec<&str> = s.lines().skip(1).collect();
-    assert_eq!(dong.len(), 1, "{s}");
-    assert!(dong[0].ends_with("\tsai\tly hôn đơn phương"), "{s}");
+    assert_eq!(s.lines().count(), 1, "{s}");
 
     // Không có mô hình xếp lại: đường dẫn trả 204, trang kết quả không có khung "AI chọn".
     let ai = c
@@ -1518,7 +1514,105 @@ fn ai_chon_xep_hang_khong_chan_trang_khac() {
     assert_eq!(r.status(), 503);
     assert_eq!(r.headers()["retry-after"], "5");
     drop(phep);
-    assert_eq!(goi("/tim", "thời hạn sử dụng đất").0, 200);
+    // Câu đã có kết quả nhớ sẵn: trang tìm gửi luôn khối AI, mô hình không phải chấm lại.
+    let (ma, trang) = goi("/tim", "thời hạn sử dụng đất");
+    assert_eq!(ma, 200);
+    assert!(trang.contains(r#"class="aichon aichon-san""#) && trang.contains("data-xong"));
+    assert!(trang.contains(r#"class="aichon-ds""#) && !trang.contains("aichon-buoc"));
+    // Câu lỗi thì không nhớ; đổi bộ lọc là câu khác.
+    assert!(goi("/tim", "đất nông nghiệp").1.contains("aichon-buoc"));
+    assert_eq!(so_cham.load(Ordering::SeqCst), 2);
+    let _ = fs::remove_dir_all(&root);
+}
+
+/// "Kết quả này sai?" chỉ nhận câu trang vừa trả khối AI, từ chính trang này; danh sách cần xem chỉ
+/// có câu đủ ngưỡng và không đổi gì ở kết quả tìm.
+#[test]
+fn bao_sai_va_danh_sach_can_xem() {
+    use luat::web::{ai_chon::AiChon, viec_nen};
+    let root = fixture("bao-sai");
+    let index_dir = root.join(".index");
+    let mut app = App::load(Config {
+        data_root: root.clone(),
+        index_dir: index_dir.clone(),
+        base: String::new(),
+        goc_base: None,
+        site_url: None,
+        nhat_ky: true,
+        mo_hinh_dir: None,
+        nhung_xa: None,
+        doc_ky_xa: None,
+        ai_chon_luong: 0,
+        tra_loi_nhap: false,
+    })
+    .unwrap();
+    app.ai_chon =
+        Some(AiChon::voi(Some(Box::new(|_, van| Ok(vec![1.0; van.len()]))), None).unwrap());
+    let app = Arc::new(app);
+    let std_listener = std::net::TcpListener::bind("127.0.0.1:0").unwrap();
+    std_listener.set_nonblocking(true).unwrap();
+    let addr = std_listener.local_addr().unwrap();
+    let app2 = app.clone();
+    std::thread::spawn(move || {
+        tokio::runtime::Builder::new_current_thread()
+            .enable_all()
+            .build()
+            .unwrap()
+            .block_on(async {
+                let l = tokio::net::TcpListener::from_std(std_listener).unwrap();
+                axum::serve(l, luat::web::router(app2)).await.unwrap();
+            });
+    });
+    let c = reqwest::blocking::Client::builder()
+        .no_proxy()
+        .build()
+        .unwrap();
+    let cau = "thời hạn sử dụng đất";
+    let bao = |o: &[(&str, &str)], noi: Option<&str>| {
+        let r = c.post(format!("http://{addr}/phan-hoi")).form(o);
+        match noi {
+            Some(n) => r.header("sec-fetch-site", n),
+            None => r,
+        }
+        .send()
+        .unwrap()
+        .status()
+        .as_u16()
+    };
+    assert_eq!(bao(&[("q", cau)], None), 409, "chưa ai hỏi AI câu này");
+    for _ in 0..200 {
+        let r = c
+            .get(format!("http://{addr}/tim/ai"))
+            .query(&[("q", cau)])
+            .send()
+            .unwrap();
+        if r.status() != 202 {
+            assert_eq!(r.status(), 200);
+            break;
+        }
+    }
+    assert_eq!(bao(&[("q", cau)], Some("cross-site")), 403);
+    assert_eq!(bao(&[("q", cau), ("loai", "Nghị định")], None), 409);
+    assert_eq!(bao(&[("q", cau)], Some("same-origin")), 204);
+    let nk = index_dir.join("nhat-ky/tim-khong-ra.tsv");
+    let s = fs::read_to_string(&nk).unwrap();
+    let sai: Vec<&str> = s.lines().filter(|l| l.contains("\tsai\t")).collect();
+    assert_eq!(sai.len(), 1, "{s}");
+    assert!(sai[0].ends_with("\tsai\tthời hạn sử dụng đất"), "{s}");
+
+    // Một lượt: chưa đủ ngưỡng. Ba lượt trong hai ngày: vào danh sách, kèm điều đang trả lời.
+    viec_nen::soat(&app).unwrap();
+    let xem = index_dir.join("nhat-ky/can-xem.md");
+    assert!(!fs::read_to_string(&xem).unwrap().contains("###"));
+    let truoc = "2026-12-01\tsai\tthời hạn sử dụng đất\n".repeat(2);
+    fs::write(&nk, format!("{truoc}{}\n", sai[0])).unwrap();
+    viec_nen::soat(&app).unwrap();
+    let ds = fs::read_to_string(&xem).unwrap();
+    assert!(
+        ds.contains("### “thời hạn sử dụng đất”") && ds.contains("báo sai 3"),
+        "{ds}"
+    );
+    assert!(ds.contains("31/2024/QH15"), "{ds}");
     let _ = fs::remove_dir_all(&root);
 }
 
@@ -2203,6 +2297,7 @@ fn so_do_quan_he() {
 #[test]
 fn muc_phat_giao_thong() {
     use luat::web::giao_thong::{the_tim, trang, Loc};
+    use luat::web::{da_ngu, y_dinh};
     let root = fixture("muc-phat");
     let repo = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
     let nay = chrono::NaiveDate::from_ymd_opt(2026, 12, 22).unwrap();
@@ -2235,6 +2330,21 @@ fn muc_phat_giao_thong() {
     let q = "vuot den do xe may phat bao nhieu";
     assert!(the_tim(&app, q, false, nay).contains("4.000.000 đến 6.000.000 đồng"));
     assert!(!the_tim(&app, q, true, nay).contains("<table"));
+    // Gợi ý khi gõ: mở thẳng nhóm lỗi; hỏi phạt mà chưa rõ lỗi thì mở cả bảng.
+    let g = luat::web::goi_y(&app, "vượt đèn đỏ xe máy phạt");
+    let d = g.iter().find(|x| x.1 == "Mức phạt giao thông").unwrap();
+    assert!(
+        d.2.starts_with("/luat/giao-thong/muc-phat?") && !d.2.contains("&amp;"),
+        "{d:?}"
+    );
+    let chung = "xe tải không có phù hiệu bị phạt bao nhiêu tiền";
+    let hang = y_dinh::hang(&app, chung);
+    assert!(hang.contains("Tra mức phạt giao thông"), "{hang}");
+    assert!(y_dinh::hang(&app, "mua xe máy bao nhiêu tiền thuế").is_empty());
+    for nn in [da_ngu::Nn::En, da_ngu::Nn::Ja] {
+        let thieu = da_ngu::dich_soat(nn, "/luat", &hang).1;
+        assert!(thieu.is_empty(), "câu chưa dịch: {thieu:?}");
+    }
 
     // Nghị định gốc đổi chữ: cảnh báo, không hiện thẻ.
     let f = root.join("data/van-ban/congbao-43733.json");
@@ -2348,7 +2458,7 @@ fn anh_bang_du_file() {
 
 #[test]
 fn tra_bang_va_luong_toi_thieu() {
-    use luat::web::{da_ngu, luong_vung, tra_bang};
+    use luat::web::{da_ngu, luong_vung, tra_bang, y_dinh};
     let root = fixture("tra-bang");
     let app = load_app(&root);
     let nay = chrono::NaiveDate::from_ymd_opt(2026, 12, 22).unwrap();
@@ -2412,7 +2522,18 @@ fn tra_bang_va_luong_toi_thieu() {
     let n = tra_bang::nhom(&app, "hoa-chat").unwrap();
     let p = tra_bang::trang(&app, n, "7664-41-7").unwrap();
     assert!(p.contains("7664-41-7</td>") && p.contains("NH3"));
-    assert!(tra_bang::the_tim(&app, "7664-41-7").contains("/tra-bang/hoa-chat?q=7664-41-7"));
+    let d = tra_bang::dan(&app, "7664-41-7").unwrap();
+    assert_eq!(d.url, "/luat/tra-bang/hoa-chat?q=7664-41-7");
+    // Hàng "Đi thẳng tới" ở trang kết quả và ô gợi ý cùng dẫn tới đó.
+    let hang = y_dinh::hang(&app, "7664-41-7");
+    assert!(
+        hang.contains(r#"href="/luat/tra-bang/hoa-chat?q=7664-41-7""#),
+        "{hang}"
+    );
+    assert!(luat::web::goi_y(&app, "7664-41-7")
+        .iter()
+        .any(|x| x.2 == d.url));
+    assert!(y_dinh::hang(&app, "thời hạn sử dụng đất").is_empty());
     // Bản tiếng Anh, tiếng Nhật: câu giao diện dịch đủ; bảng, địa danh, tên văn bản giữ nguyên.
     let pc = tra_bang::nhom(&app, "phong-chay").unwrap();
     for h in [
@@ -2426,7 +2547,7 @@ fn tra_bang_va_luong_toi_thieu() {
         luong_vung::trang(&app, "", "Cao Bằng", nay).unwrap(),
         luong_vung::trang(&app, "Bảo Lạc", "Cao Bằng", nay).unwrap(),
         luong_vung::trang(&app, "khongco", "", nay).unwrap(),
-        tra_bang::the_tim(&app, "7664-41-7"),
+        hang,
         luong_vung::the_tim(&app, "lương tối thiểu Thủ Đức", nay),
     ] {
         for nn in [da_ngu::Nn::En, da_ngu::Nn::Ja] {
@@ -2435,8 +2556,8 @@ fn tra_bang_va_luong_toi_thieu() {
         }
     }
     // Kho không có biểu thuế thì không dẫn tới trang trống; số hiệu văn bản không phải mã hàng.
-    assert!(tra_bang::the_tim(&app, "8703.23.61").is_empty());
-    assert!(tra_bang::the_tim(&app, "31/2024/QH15").is_empty());
+    assert!(tra_bang::dan(&app, "8703.23.61").is_none());
+    assert!(tra_bang::dan(&app, "31/2024/QH15").is_none());
     let _ = fs::remove_dir_all(&root);
 }
 
@@ -2831,6 +2952,15 @@ fn giao_dien_en_ja() {
     assert!(en.contains(r#"href="/luat/ja/van-ban/congbao-1""#));
     // Nội dung chưa dịch nên bản tiếng Việt là bản chính của trang này.
     assert!(en.contains(r#"<link rel="canonical" href="https://vd.test/van-ban/congbao-1">"#));
+
+    // Gợi ý khi gõ ở bản tiếng Anh, tiếng Nhật mở trang cùng thứ tiếng.
+    for nn in ["en", "ja"] {
+        let g = doc(&format!("/luat/{nn}/goi-y?q=dat+dai"));
+        assert!(
+            g.contains(&format!(r#""/luat/{nn}/van-ban/congbao-1""#)),
+            "{g}"
+        );
+    }
 
     // Số phiên bản đang chạy ở chân trang, đủ ba ngôn ngữ.
     for (p, nhan) in [

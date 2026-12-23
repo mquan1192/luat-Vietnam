@@ -287,12 +287,30 @@ impl KhoHoi {
     }
 }
 
+/// Cờ "đang nạp", tự hạ khi việc kết thúc theo bất kỳ cách nào.
+struct DangNap(std::sync::Arc<std::sync::atomic::AtomicBool>);
+
+impl DangNap {
+    fn bat(co: &std::sync::Arc<std::sync::atomic::AtomicBool>) -> Self {
+        co.store(true, std::sync::atomic::Ordering::Relaxed);
+        DangNap(co.clone())
+    }
+}
+
+impl Drop for DangNap {
+    fn drop(&mut self) {
+        self.0.store(false, std::sync::atomic::Ordering::Relaxed);
+    }
+}
+
 /// Phần tìm theo nghĩa của máy tìm.
 struct Nghia {
     kho: crate::nghia::Kho,
     nhung: std::sync::Arc<NhungCauHoi>,
     /// Câu hỏi gắn sẵn; trống tới khi luồng nền tính xong vectơ.
     hoi: std::sync::Arc<std::sync::OnceLock<KhoHoi>>,
+    /// Luồng nền đang tính vectơ cho câu hỏi gắn sẵn.
+    dang_nap_hoi: std::sync::Arc<std::sync::atomic::AtomicBool>,
     /// Số thứ tự văn bản (trong `meta`) của từng dòng kho; `u32::MAX` = văn bản không còn trong danh mục.
     vb: Vec<u32>,
     dem: std::sync::Mutex<DemNhung>,
@@ -475,6 +493,8 @@ pub struct Results {
     pub dieu_dau: Option<DieuDau>,
     /// Văn bản mà câu tìm gọi tên, để vẽ sơ đồ quan hệ (trang tìm điền bằng `van_ban_duoc_goi`).
     pub so_do: Option<Box<VanBan>>,
+    /// Khối "AI chọn" của câu này đã có sẵn trong bộ nhớ (trang tìm điền).
+    pub ai: Option<std::sync::Arc<super::ai_chon::KetQua>>,
     /// Số văn bản (trong `total`) không khớp từ đã gõ, có mặt nhờ tìm theo nghĩa.
     pub gan_nghia: usize,
     /// Lượt tìm này có so nghĩa không, câu hỏi được đổi thành vectơ ở đâu.
@@ -1025,6 +1045,7 @@ impl Search {
             kho,
             nhung: std::sync::Arc::new(nhung),
             hoi: Default::default(),
+            dang_nap_hoi: Default::default(),
             vb,
             dem: Default::default(),
             da_bao_loi: Default::default(),
@@ -1058,7 +1079,10 @@ impl Search {
             })
             .collect();
         let (nhung, hoi) = (ng.nhung.clone(), ng.hoi.clone());
+        // Bật cờ ngay ở đây chứ không đợi luồng nền chạy; hạ khi việc xong, lỗi hoặc bị bỏ.
+        let co = DangNap::bat(&ng.dang_nap_hoi);
         Some(move || {
+            let _co = co;
             let mut kho = KhoHoi::default();
             // Dịch vụ nhúng có thể khởi động sau trang web hoặc lỗi chốc lát: nghỉ rồi làm tiếp.
             let mut con_thu = HOI_THU_LAI;
@@ -1080,6 +1104,13 @@ impl Search {
             let _ = hoi.set(kho);
             Ok(n)
         })
+    }
+
+    /// Câu hỏi gắn sẵn còn đang tính vectơ: lượt chọn lúc này có thể thiếu điều đã gắn.
+    pub fn dang_nap_hoi(&self) -> bool {
+        self.nghia
+            .as_ref()
+            .is_some_and(|n| n.dang_nap_hoi.load(std::sync::atomic::Ordering::Relaxed))
     }
 
     /// Ghi rằng máy chủ gọi dịch vụ embedding dùng chung (gọi sau `bat_nghia`). Khi đó câu hỏi
@@ -1809,6 +1840,7 @@ impl Search {
                 hoi,
                 dieu_dau: None,
                 so_do: None,
+                ai: None,
                 gan_nghia,
                 cach,
             });
@@ -2037,6 +2069,7 @@ impl Search {
             hoi,
             dieu_dau: None,
             so_do: None,
+            ai: None,
             gan_nghia,
             cach,
         })
