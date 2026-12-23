@@ -188,6 +188,37 @@ impl<T: Clone + Send + 'static> HangCho<T> {
         }
     }
 
+    /// Kết quả đang nhớ của `khoa` (kết quả tạm thì chỉ khi chưa quá hạn), không xếp việc mới.
+    pub fn xem(&self, khoa: &str) -> Option<T> {
+        let mut t = self.chung.khoa();
+        t.dem += 1;
+        let dem = t.dem;
+        let x = t.xong.get_mut(khoa)?;
+        let kq = x.kq.as_ref()?;
+        if (self.chung.la_tam)(kq) && x.luc.elapsed() > self.chung.muc.nho_loi {
+            return None;
+        }
+        x.dung = dem;
+        Some(kq.clone())
+    }
+
+    /// Hàng đã từng làm xong `khoa` và còn nhớ, kể cả kết quả tạm đã quá hạn.
+    pub fn da_lam(&self, khoa: &str) -> bool {
+        let t = self.chung.khoa();
+        t.xong.get(khoa).is_some_and(|x| x.kq.is_some())
+    }
+
+    /// Không có việc nào đang chạy hay đứng chờ.
+    pub fn ranh(&self) -> bool {
+        let t = self.chung.khoa();
+        t.chay.is_none() && t.cho.is_empty()
+    }
+
+    /// Đang dừng, không nhận việc nữa.
+    pub fn da_dung(&self) -> bool {
+        self.chung.khoa().dung
+    }
+
     /// Số việc đang đứng chờ, không tính việc đang chạy.
     pub fn so_cho(&self) -> usize {
         self.chung.khoa().cho.len()
@@ -346,7 +377,10 @@ mod tests {
         assert_eq!(toi_xong(&h, "that"), TrangThai::Xong(1));
         std::thread::sleep(Duration::from_millis(60));
         assert_eq!(toi_xong(&h, "that"), TrangThai::Xong(1));
-        // Kết quả tạm đã quá hạn: làm lại.
+        // Kết quả tạm đã quá hạn: không đưa ra nữa, nhưng vẫn biết là đã làm.
+        assert_eq!((h.xem("tam"), h.xem("that")), (None, Some(1)));
+        assert!(h.da_lam("tam") && !h.da_lam("la") && h.ranh());
+        // Hỏi lại thì làm lại.
         h.hoi("tam", || Box::new(|| Ok(2)));
         assert_eq!(toi_xong(&h, "tam"), TrangThai::Xong(2));
     }
