@@ -92,7 +92,8 @@ fn goi_trang(site_url: &str, nghi: Duration) -> Result<Trang> {
 }
 
 fn thu_thap(gh: &GitHub, site_url: Option<&str>) -> Result<DuKien> {
-    let runs = gh.lay("/actions/workflows/cap-nhat.yml/runs?per_page=20")?;
+    // Lượt chạy thử từ nhánh khác không tính là lượt thu.
+    let runs = gh.lay("/actions/workflows/cap-nhat.yml/runs?branch=main&per_page=20")?;
     let den_main = std::fs::read("data/catalog.json")
         .ok()
         .and_then(|b| serde_json::from_slice::<Value>(&b).ok())
