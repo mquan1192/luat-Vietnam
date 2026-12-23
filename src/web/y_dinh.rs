@@ -125,7 +125,7 @@ fn hop(go: &[Tu], xong_tu_cuoi: bool, cau: &[Tu]) -> Option<(usize, bool, bool)>
     let la_dem = |i: usize| DEM.contains(&go[i].0.as_str());
     let toan_dem = (0..=cuoi).all(la_dem);
     let mut dung_dau = 0;
-    for i in 0..=cuoi {
+    for (i, tu) in go.iter().enumerate() {
         if !toan_dem && la_dem(i) && (i != cuoi || xong_tu_cuoi) {
             continue;
         }
@@ -133,7 +133,7 @@ fn hop(go: &[Tu], xong_tu_cuoi: bool, cau: &[Tu]) -> Option<(usize, bool, bool)>
             return None;
         }
         // Từ gõ có dấu và đã gõ xong: câu viết đúng dấu đó thì hơn.
-        if i != cuoi && go[i].0 != go[i].1 && cau.iter().any(|t| t.1 == go[i].1) {
+        if i != cuoi && tu.0 != tu.1 && cau.iter().any(|t| t.1 == tu.1) {
             dung_dau += 1;
         }
     }
@@ -182,6 +182,8 @@ pub fn goi_y(app: &App, q: &str) -> Vec<Dich> {
     let dung = the(app, q);
     let mut out: Vec<Dich> = dung.map(ra_the).into_iter().collect();
     out.extend(giao_thong::dan(app, q));
+    // Thẻ có nút mở công cụ, nhưng đang gõ thì mở thẳng công cụ nhanh hơn.
+    out.extend(tinh::dan(app, q, None));
     out.extend(cho_trang_tim(app, q));
     if !bien_bao::the_tim(app, q).is_empty() {
         out.push(Dich {

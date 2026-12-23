@@ -1859,7 +1859,9 @@ pub fn goi_y(app: &App, go: &str) -> Vec<(String, String, String)> {
         };
         them(c.so_ky_hieu.clone(), l, mo(c), &mut out);
     }
-    for t in tu_dien::goi_y(q, 5) {
+    // Cụm trùng chữ đang gõ thì bấm vào cũng như Enter: bỏ.
+    let cum = tu_dien::goi_y(q, 5);
+    for t in cum.into_iter().filter(|t| !y_dinh::trung(t, q)) {
         let u = format!("{}/tim?q={}", app.base, html::qs(&t));
         them(t, "Cụm hay tìm".into(), u, &mut out);
     }
