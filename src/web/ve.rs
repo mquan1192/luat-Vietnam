@@ -113,7 +113,7 @@ pub fn trang(app: &App) -> String {
     let hero = format!(
         r##"<section class="hero ve-hero"><div class="wrap"><div class="ht">
 <p class="ve-eye">Về QLaw</p>
-<h1><span>Hỏi bằng lời thường.</span><span>Nhận về đúng điều luật.</span></h1>
+<h1><span>Hỏi bằng lời thường.</span><span>Tìm ra điều luật liên quan.</span></h1>
 <p class="lede">QLaw là trang tra cứu văn bản pháp luật Việt Nam do một cá nhân làm: miễn phí, không cần tài khoản, không quảng cáo. Trang này cho biết kho có gì, máy tìm chạy ra sao và khác gì so với các trang tìm luật khác.</p>
 <p class="ve-cta"><a class="a1" href="#nam-chang">Xem máy tìm chạy thế nào</a><a class="a2" href="#so-sanh">So với trang khác</a></p>
 <ul class="asof num"><li>{ICON_VB}<b>{nvb}</b>văn bản</li><li>{ICON_CAN}<b>{nd}</b>điều đã tách</li><li>{ICON_DIA_CAU}<b>{ndu}</b>điều ước quốc tế</li><li>{ICON_LICH}<b>{asof}</b>dữ liệu tổng hợp đến ngày</li></ul>
