@@ -6,7 +6,13 @@ use std::sync::Arc;
 
 /// Mỗi test dùng một thư mục riêng (`ten`) vì các test chạy song song trong cùng tiến trình.
 fn fixture(ten: &str) -> std::path::PathBuf {
-    let root = std::env::temp_dir().join(format!("luat-web-test-{ten}-{}", std::process::id()));
+    // Hai bài kiểm chạy song song có thể gọi cùng một trang: số thứ tự giữ cho mỗi lần một thư mục.
+    static STT: std::sync::atomic::AtomicUsize = std::sync::atomic::AtomicUsize::new(0);
+    let stt = STT.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
+    let root = std::env::temp_dir().join(format!(
+        "luat-web-test-{ten}-{}-{stt}",
+        std::process::id()
+    ));
     let _ = fs::remove_dir_all(&root);
     fs::create_dir_all(root.join("data/van-ban")).unwrap();
     let doc = serde_json::json!({
