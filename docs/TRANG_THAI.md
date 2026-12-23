@@ -47,6 +47,11 @@ Các mục trong báo cáo audit ngày 23/12/2026 ([PR 59](https://github.com/mq
 
 Cách nói "nợ lương" thêm vào từ điển lấy từ chính bộ câu này, nên với câu mới mức tăng có thể thấp hơn.
 
+Thêm ngày 23/12/2026, theo yêu cầu của chủ dự án:
+
+- Trang "Về QLaw" (`/ve-qlaw`), có bản tiếng Anh và tiếng Nhật: máy tìm chạy thế nào, kho dựng ra sao, số đo, so với các trang tìm luật khác. Số đo trên trang là số của bản v0.1.10 ở bảng "Số đo máy tìm" bên dưới; khi đo lại cho bản mới thì sửa cả bảng và các hằng số ở đầu `src/web/ve.rs`.
+- Khung chờ của khối "AI chọn" đổi sang kiểu vệt sáng quét, chậm bằng nửa kiểu cũ (3,2 giây một vòng so với 1,6 giây) và có dòng ba bước. Đo 5 giây trên Chromium: kiểu cũ làm trình duyệt vẽ lại 603 lần, kiểu mới 4 lần.
+
 ## Số văn bản
 
 Kho gồm hai phần: phần nằm trong git (`data/catalog.json`) và gói thông tư, quyết định phát hành riêng (`luat-du-lieu-goi.tar.gz`). Trang web gộp cả hai.
