@@ -32,6 +32,8 @@ Workflow `canh-bao` chạy 4 lần một ngày và ngay sau mỗi lượt `cap-n
 | Trang | Ba lần gọi `/trang-thai` liền đều không được |
 | AI | Một phần AI không trả lời, hoặc phần bắt buộc đang tắt |
 
+Riêng thẻ trả lời soạn sẵn do workflow `cap-nhat` soát sau mỗi lượt thu. Kết quả nằm ở một issue tên "Thẻ trả lời cần soát", giao cho chủ repo, gồm thẻ đang tự ẩn vì căn cứ đổi, mốc luật trong 30 ngày tới và thẻ quá một quý chưa kiểm. Hết việc thì issue tự đóng. Cách soát: `docs/WEB.md`.
+
 Trang tự nêu tình trạng ở `/trang-thai` (công khai): ngày dữ liệu, số văn bản, và `tim_nghia`, `nhung`, `doc_ky` là `ok`, `loi`, `tat` hoặc `chua-kiem`. Trang không nêu địa chỉ, tên máy hay nội dung lỗi.
 
 Đặt ở Settings, Secrets and variables, Actions, Variables:

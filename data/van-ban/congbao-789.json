@@ -1,11 +1,11 @@
 {
   "id": "congbao-789",
   "so_ky_hieu": "49/2010/QH12",
-  "loai": "Luật",
+  "loai": "Nghị quyết",
   "co_quan": "CHỦ TỊCH NƯỚC",
   "ngay_ban_hanh": "2010-06-19",
   "ngay_hieu_luc": "2010-08-01",
-  "trich_yeu": "Luật Bưu chính.",
+  "trich_yeu": "về dự án, công trình quan trọng quốc gia trình Quốc hội quyết định chủ trương đầu tư.",
   "nguoi_ky": "NGUYỄN PHÚ TRỌNG",
   "nguon": {
     "ten": "Công báo (congbao.chinhphu.vn)",
@@ -25,7 +25,7 @@
       }
     ]
   },
-  "kb_path": "kb/luat/van-ban/luat/49-2010-qh12-congbao-789.md",
+  "kb_path": "kb/luat/van-ban/nghi-quyet/49-2010-qh12.md",
   "so_dieu": 10,
   "cau_truc": [
     {
@@ -164,18 +164,47 @@
         "3. Dự án thành phần trong dự án, công trình quan trọng quốc gia trình Quốc hội quyết định chủ trương đầu tư; dự án, công trình khác đang trong quá trình triển khai thực hiện mà phát sinh vấn đề thuộc một trong các tiêu chí quy định tại Điều 3 và",
         "Điều 4 của Nghị quyết này cũng phải trình Quốc hội xem xét, quyết định phù hợp với thực tế.",
         "Những dự án, công trình quan trọng quốc gia đã được Quốc hội quyết định chủ trương đầu tư trước ngày Nghị quyết này có hiệu lực được tiếp tục thực hiện theo Nghị quyết của Quốc hội về dự án, công trình đó.",
-        "4. Chính phủ quy định chi tiết và hướng dẫn thi hành Nghị quyết này./.",
-        "__________________________"
+        "4. Chính phủ quy định chi tiết và hướng dẫn thi hành Nghị quyết này./."
       ]
     },
     {
       "kind": "cuoi",
       "noi_dung": [
+        "__________________________",
         "Nghị quyết này đã được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XII, kỳ họp thứ 7 thông qua ngày 19 tháng 6 năm 2010.",
         "CHỦ TỊCH QUỐC HỘI",
         "Nguyễn Phú Trọng"
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "66/2006/QH11"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "131/2015/NĐ-CP",
+      "id": "congbao-18517"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "67/2014/QH13",
+      "id": "congbao-6861"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
+  "hieu_luc_vbpl": {
+    "ma": "het",
+    "het_tu": "2015-07-01",
+    "ngay_chup": "2026-08-08",
+    "vbpl": "25684"
+  }
 }

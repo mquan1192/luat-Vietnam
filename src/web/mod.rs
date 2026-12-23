@@ -24,6 +24,7 @@ pub mod tra_bang;
 pub mod tra_loi;
 pub mod trang_thai;
 pub mod tu_dien;
+pub mod ve;
 
 use crate::store::Manifest;
 use anyhow::{Context, Result};
@@ -603,23 +604,31 @@ impl App {
                 }
             }
         }
+        nap_cau_hoi(&cfg.data_root, &search);
         let (ai_chon, do_doc_ky) = nap_ai_chon(&cfg);
         let do_ai = trang_thai::DoAi::moi(do_nhung, do_doc_ky);
         let tra_loi = tra_loi::nap(&cfg.data_root, tra_loi::THU_MUC);
-        for t in tra_loi.iter().filter(|t| !t.can_soat.is_empty()) {
-            eprintln!(
-                "Trả lời soạn sẵn {}: ẩn, cần soát lại ({}).",
-                t.id,
-                t.can_soat.join("; ")
-            );
+        let nay = tra_loi::hom_nay();
+        for t in &tra_loi {
+            let l = t.ly_do_an(nay);
+            if !l.is_empty() {
+                eprintln!(
+                    "Trả lời soạn sẵn {}: ẩn, cần soát lại ({}).",
+                    t.id,
+                    l.join("; ")
+                );
+            }
         }
         let tinh = tra_loi::nap(&cfg.data_root, tra_loi::THU_MUC_TINH);
-        for t in tinh.iter().filter(|t| !t.can_soat.is_empty()) {
-            eprintln!(
-                "Công cụ tính {}: hiện cảnh báo, cần soát lại ({}).",
-                t.id,
-                t.can_soat.join("; ")
-            );
+        for t in &tinh {
+            let l = t.ly_do_an(nay);
+            if !l.is_empty() {
+                eprintln!(
+                    "Công cụ tính {}: hiện cảnh báo, cần soát lại ({}).",
+                    t.id,
+                    l.join("; ")
+                );
+            }
         }
         let muc_phat = if cfg.data_root.join(crate::muc_phat::FILE).exists() {
             match crate::muc_phat::nap(&cfg.data_root) {
@@ -735,6 +744,43 @@ impl App {
             search,
         })
     }
+}
+
+/// Nạp các câu hỏi đời thường gắn vào điều luật (`cau_hoi`). Vectơ tính ở luồng nền; trong lúc đó,
+/// hoặc khi lỗi, máy tìm chạy như không có chúng.
+fn nap_cau_hoi(data_root: &std::path::Path, search: &search::Search) {
+    let ds = match crate::cau_hoi::nap(data_root) {
+        Ok((ds, bo)) => {
+            if !bo.is_empty() {
+                eprintln!(
+                    "Câu hỏi gắn sẵn: bỏ {} điều cần soát lại (xem `luat cau-hoi`).",
+                    bo.len()
+                );
+            }
+            ds
+        }
+        Err(e) => {
+            eprintln!("Câu hỏi gắn sẵn: tắt ({e:#}).");
+            return;
+        }
+    };
+    let so_dieu = ds.len();
+    let Some(viec) = search
+        .viec_cau_hoi(ds, std::time::Duration::from_secs(30))
+        .filter(|_| so_dieu > 0)
+    else {
+        return;
+    };
+    std::thread::spawn(move || {
+        let t = std::time::Instant::now();
+        match viec() {
+            Ok(n) => eprintln!(
+                "Câu hỏi gắn sẵn: bật, {n} câu cho {so_dieu} điều, tính {:.1}s.",
+                t.elapsed().as_secs_f32()
+            ),
+            Err(e) => eprintln!("Câu hỏi gắn sẵn: tắt (không tính được vectơ: {e:#})."),
+        }
+    });
 }
 
 impl App {
@@ -1266,7 +1312,8 @@ async fn tim_ai(State(app): St, Query(q): Query<ListQ>) -> Response {
         hang_cho::TrangThai::DangChay => 0,
         hang_cho::TrangThai::Cho(n) => n,
     };
-    // Còn đứng sau người khác thì 2 giây nữa hỏi lại là đủ.
+    // Còn đứng sau người khác thì 2 giây nữa hỏi lại là đủ. app.js dựa vào Retry-After lớn hơn 0
+    // để biết câu hỏi còn xếp hàng và cho khung chờ đứng yên.
     let hoi_lai = if cho == 0 { "0" } else { "2" };
     (
         StatusCode::ACCEPTED,
@@ -1455,7 +1502,11 @@ async fn trang_doi(
     }
 }
 
-pub(crate) const STYLE_CSS: &str = concat!(include_str!("style.css"), include_str!("nhat.css"));
+pub(crate) const STYLE_CSS: &str = concat!(
+    include_str!("style.css"),
+    include_str!("nhat.css"),
+    include_str!("ve.css")
+);
 pub(crate) const APP_JS: &str = include_str!("app.js");
 /// Logo động (SVG tự chạy khi nhúng bằng thẻ ảnh); trang nhà cũng lấy file này cho thẻ dẫn.
 /// Phát ở /static/logo.svg, không kèm mã phiên bản nên chỉ cache 1 ngày (không dùng CACHE_LONG).
@@ -1686,6 +1737,7 @@ async fn sitemap(State(app): St) -> Response {
             "/thay-doi",
             "/quoc-te",
             "/huong-dan",
+            ve::DUONG,
         ] {
             s.push_str(&format!("<url><loc>{u}{}{p}</loc></url>\n", nn.tien_to()));
         }
@@ -1850,6 +1902,10 @@ async fn healthz() -> &'static str {
 
 async fn huong_dan(State(app): St) -> Response {
     Html(html::huong_dan(&app)).into_response()
+}
+
+async fn ve_qlaw(State(app): St) -> Response {
+    Html(ve::trang(&app)).into_response()
 }
 
 #[derive(Deserialize, Default)]
@@ -2057,6 +2113,7 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/dieu-hanh", get(dieu_hanh))
         .route("/quoc-te", get(quoc_te_trang))
         .route("/huong-dan", get(huong_dan))
+        .route(ve::DUONG, get(ve_qlaw))
         .route("/tra-loi", get(tra_loi_trang))
         .route(giao_thong::DUONG, get(muc_phat_trang))
         .route(bien_bao::DUONG, get(bien_bao_trang))

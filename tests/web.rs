@@ -6,7 +6,11 @@ use std::sync::Arc;
 
 /// Mỗi test dùng một thư mục riêng (`ten`) vì các test chạy song song trong cùng tiến trình.
 fn fixture(ten: &str) -> std::path::PathBuf {
-    let root = std::env::temp_dir().join(format!("luat-web-test-{ten}-{}", std::process::id()));
+    // Hai bài kiểm chạy song song có thể gọi cùng một trang: số thứ tự giữ cho mỗi lần một thư mục.
+    static STT: std::sync::atomic::AtomicUsize = std::sync::atomic::AtomicUsize::new(0);
+    let stt = STT.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
+    let root =
+        std::env::temp_dir().join(format!("luat-web-test-{ten}-{}-{stt}", std::process::id()));
     let _ = fs::remove_dir_all(&root);
     fs::create_dir_all(root.join("data/van-ban")).unwrap();
     let doc = serde_json::json!({
@@ -504,6 +508,130 @@ fn huong_dan_route() {
         assert!(body.contains(&want), "{path}: thiếu nút ?");
         assert!(body.contains(r#"<dialog id="helpDlg""#));
     }
+}
+
+/// Trang "Về QLaw": có ở cả hai kiểu đường dẫn, chân trang dẫn tới, không nêu tên trang tìm luật
+/// nào khác và không có mục tự kể điểm yếu (chủ dự án quyết ngày 23/12/2026).
+#[test]
+fn ve_qlaw_route() {
+    for (base, path) in [("", "/ve-qlaw"), ("/luat", "/luat/ve-qlaw")] {
+        let res = get(base, path);
+        assert_eq!(res.status(), 200, "{path}");
+        let body = res.text().unwrap();
+        assert!(body.contains("<span>Hỏi bằng lời thường.</span>"), "{path}");
+        assert!(
+            body.contains(r#"<th scope="col">Trang khác</th>"#),
+            "{path}"
+        );
+        // Thanh đầu trang vẫn có ô tìm dù trang có phần đầu lớn.
+        assert!(body.contains(r#"<form class="hq""#), "{path}");
+        // Năm chặng đọc được khi không có JavaScript: mỗi ô số là liên kết tới một chặng.
+        for n in 1..=5 {
+            assert!(
+                body.contains(&format!(r##"<a href="#chang-{n}">"##)),
+                "{path}"
+            );
+            assert!(
+                body.contains(&format!(r#"<div class="ve-pane" id="chang-{n}">"#)),
+                "{path}"
+            );
+        }
+        let thap = body.to_lowercase();
+        for cam in [
+            "thư viện pháp luật",
+            "luatvietnam",
+            "thuvienphapluat",
+            "còn yếu",
+        ] {
+            assert!(!thap.contains(cam), "{path}: có chữ không được nêu: {cam}");
+        }
+        // Chân trang của mọi trang dẫn tới đây.
+        let chan = format!(r#"<a href="{base}/ve-qlaw">Về QLaw</a>"#);
+        assert!(body.contains(&chan), "{path}");
+        assert!(get(base, &format!("{base}/huong-dan"))
+            .text()
+            .unwrap()
+            .contains(&chan));
+    }
+    // Sitemap cần địa chỉ công khai của trang.
+    let sm = get_site(
+        "/luat",
+        "/luat/sitemap.xml",
+        Some("https://example.org/luat"),
+    )
+    .text()
+    .unwrap();
+    assert!(sm.contains("<loc>https://example.org/luat/ve-qlaw</loc>"));
+    assert!(sm.contains("<loc>https://example.org/luat/en/ve-qlaw</loc>"));
+}
+
+/// Số đo ghi trên trang "Về QLaw" phải khớp bảng "Số đo máy tìm" của docs/TRANG_THAI.md.
+/// Đổi số ở một nơi thì đổi nơi kia.
+#[test]
+fn ve_qlaw_khop_so_do() {
+    use luat::web::ve::*;
+    let repo = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    let md = std::fs::read_to_string(repo.join("docs/TRANG_THAI.md")).unwrap();
+    let bang = md
+        .split("## Số đo máy tìm")
+        .nth(1)
+        .expect("thiếu mục Số đo máy tìm");
+    let bang = bang.split("\n## ").next().unwrap();
+    assert!(
+        bang.contains(&format!("Đo ngày {NGAY_DO} trên bản v{BAN_DO}")),
+        "ngày đo hoặc bản đo trên trang lệch với docs/TRANG_THAI.md"
+    );
+    let dong = |dau: &str| {
+        bang.lines()
+            .find(|l| l.starts_with(&format!("| {dau} |")))
+            .unwrap_or_else(|| panic!("docs/TRANG_THAI.md thiếu dòng: {dau}"))
+    };
+    for (dau, so) in [
+        (
+            "Văn bản đúng trong 3 kết quả đầu, có tìm theo nghĩa",
+            format!("{VB_DUNG}/{SO_CAU} câu"),
+        ),
+        (
+            "Văn bản đúng trong 3 kết quả đầu, tắt tìm theo nghĩa (`LUAT_NGHIA=0`)",
+            format!("{VB_DUNG_TAT_NGHIA}/{SO_CAU} câu"),
+        ),
+        (
+            "Điều đúng trong 3 điều đầu của trang kết quả",
+            format!("{DIEU_DUNG}/{SO_CAU} câu"),
+        ),
+        (
+            "Câu không dấu: văn bản đúng trong 3 kết quả đầu",
+            format!("{KHONG_DAU_DUNG}/{SO_CAU_KHONG_DAU} câu"),
+        ),
+        (
+            "Khối \"AI chọn\" có điều đúng, mô hình lớn",
+            format!("{AI_DUNG}/{SO_CAU} câu, đứng đầu ở {AI_DUNG_DAU} câu"),
+        ),
+        (
+            "Khối \"AI chọn\", hỏi bằng tiếng Anh",
+            format!("{AI_DUNG_EN}/{SO_CAU_NGOAI} câu"),
+        ),
+        (
+            "Khối \"AI chọn\", hỏi bằng tiếng Nhật",
+            format!("{AI_DUNG_JA}/{SO_CAU_NGOAI} câu"),
+        ),
+        // Trang ghi "khoảng 0,2 giây" và "khoảng 3 đến 8 giây".
+        ("Thời gian một lượt tìm", "trung vị 215 ms".to_string()),
+        (
+            "Thời gian khối \"AI chọn\", mô hình lớn 4 luồng",
+            "trung vị 3,3 giây, p95 7,7 giây".to_string(),
+        ),
+    ] {
+        let l = dong(dau);
+        assert!(
+            l.contains(&so),
+            "trang Về QLaw ghi {so}, docs/TRANG_THAI.md ghi: {l}"
+        );
+    }
+    // Trang dùng đúng các hằng số đó.
+    let trang = luat::web::ve::trang(&load_app(&fixture("ve")));
+    assert!(trang.contains(&format!("{VB_DUNG}<small>trên {SO_CAU} câu</small>")));
+    assert!(trang.contains(&format!("Số đo ngày {NGAY_DO} trên bản {BAN_DO}")));
 }
 
 #[test]
@@ -1361,6 +1489,11 @@ fn ai_chon_xep_hang_khong_chan_trang_khac() {
     let (ma, trang) = goi("/tim", "thời hạn sử dụng đất");
     assert_eq!(ma, 200);
     assert!(trang.contains(r#"class="aichon""#));
+    // Khung chờ có dòng ba bước và ba ô giữ chỗ; hai thứ này ẩn với trình đọc màn hình.
+    assert!(trang.contains(r#"<ol class="aichon-buoc" aria-hidden="true"><li class="xong">"#));
+    assert!(
+        trang.contains(r#"<div class="aichon-sk" aria-hidden="true"><i></i><i></i><i></i></div>"#)
+    );
     assert_eq!(goi("/van-ban/congbao-1", "").0, 200);
 
     mo.send(true).unwrap();
@@ -1602,6 +1735,7 @@ fn chi_dao_dieu_hanh() {
 fn tim_theo_nghia() {
     use luat::nghia::{luong_tu, Kho, Muc, CHIEU, THU_MUC};
     use luat::web::search::{dieu_dau, CachTim, Filt, NguonNhung, Xem};
+    use std::sync::atomic::Ordering;
     let root = fixture("nghia");
     let _ = fs::remove_file(root.join("data/van-ban/congbao-1.json"));
     let nguon = serde_json::json!({"ten": "Công báo", "url": "https://congbao.chinhphu.vn/van-ban/x.htm",
@@ -1706,6 +1840,7 @@ fn tim_theo_nghia() {
 
     // Hàm nhúng giả: câu nói về đuổi việc gần Điều 41 Bộ luật Lao động; câu có chữ "hỏng" thì lỗi.
     let kho = Kho::doc(&kho_dir).unwrap();
+    let da_loi = std::sync::atomic::AtomicBool::new(false);
     let n = app.search.bat_nghia(
         kho,
         Box::new(move |q: &str| {
@@ -1716,6 +1851,13 @@ fn tim_theo_nghia() {
             if q.contains("đuổi việc") {
                 v[0] = 0.995;
                 v[1] = 0.1;
+            } else if q.contains("đi trễ") {
+                // Hai câu hỏi về đi trễ giống nhau, không gần điều luật nào. Câu gắn sẵn lỗi ở lần
+                // nhúng đầu: phải được thử lại.
+                if q.contains("trừ lương") && !da_loi.swap(true, Ordering::SeqCst) {
+                    anyhow::bail!("dịch vụ chưa sẵn sàng");
+                }
+                v[7] = 1.0;
             } else {
                 v[3] = 1.0;
             }
@@ -1859,6 +2001,71 @@ fn tim_theo_nghia() {
         assert!(r.total <= 1);
     }
     assert_eq!(tim(&app, "\"đuổi việc\"", khong, Xem::VanBan).gan_nghia, 0);
+    // Câu hỏi gắn sẵn vào điều luật: chưa tính xong vectơ thì chưa có tác dụng.
+    let gan = |id: &str, so: &str, hoi: &str| luat::cau_hoi::DieuHoi {
+        id: id.into(),
+        so: so.into(),
+        so_ky_hieu: String::new(),
+        ten: String::new(),
+        hoi: vec![hoi.into()],
+    };
+    let tre = "đi trễ có sao không";
+    let viec = app.search.viec_cau_hoi(
+        vec![
+            gan("ld", "1", "đi trễ bị trừ lương à"),
+            // Điều không có trong kho vectơ và văn bản không còn trong danh mục: bỏ qua.
+            gan("kd", "5", "đi trễ một"),
+            gan("khong-con", "9", "đi trễ hai"),
+        ],
+        std::time::Duration::ZERO,
+    );
+    assert_eq!(tim(&app, tre, khong, Xem::VanBan).total, 0);
+    assert!(app.search.dieu_hoi(tre, &khong).is_empty());
+    assert_eq!(viec.unwrap()().unwrap(), 1);
+    let r = tim(&app, tre, khong, Xem::VanBan);
+    assert_eq!((r.total, r.gan_nghia), (1, 1));
+    let d = &r.nhom[0].dau;
+    assert_eq!((d.id.as_str(), d.hits[0].anchor.as_str()), ("ld", "dieu-1"));
+    assert_eq!(
+        app.search.dieu_hoi(tre, &khong),
+        [(
+            "ld".to_string(),
+            "dieu-1".to_string(),
+            "đi trễ bị trừ lương à".to_string()
+        )]
+    );
+    // Bộ lọc và kiểu tìm đúng từ vẫn áp cho điều gắn sẵn; câu khác nghĩa thì không khớp.
+    let nd = Filt {
+        loai: "Nghị định",
+        ..khong
+    };
+    assert_eq!(tim(&app, tre, nd, Xem::VanBan).total, 0);
+    assert!(app.search.dieu_hoi(tre, &nd).is_empty());
+    assert_eq!(tim(&app, tre, fd, Xem::VanBan).total, 0);
+    assert!(app.search.dieu_hoi(q, &khong).is_empty());
+    // Khối "AI chọn": mô hình lớn được đọc điều gắn sẵn dù nó không có trên trang.
+    let trong = luat::web::search::Results {
+        nhom: Vec::new(),
+        ..tim(&app, tre, khong, Xem::VanBan)
+    };
+    let ai = luat::web::ai_chon::AiChon::voi(
+        None,
+        Some(Box::new(|_, d| {
+            let diem = |x: &String| {
+                if x.contains("Điều 1. Phạm vi") {
+                    4.0
+                } else {
+                    -4.0
+                }
+            };
+            Ok(d.iter().map(diem).collect())
+        })),
+    )
+    .unwrap();
+    let kq = ai
+        .chon(&app.data_root, &app.search, tre, &khong, &trong)
+        .unwrap();
+    assert_eq!(kq.chon[0].hit.id, "ld");
     // Mô hình lỗi: vẫn trả kết quả theo từ.
     let r = tim(&app, "đuổi việc hỏng", khong, Xem::VanBan);
     assert_eq!((r.total, r.gan_nghia), (0, 0));
@@ -2599,6 +2806,7 @@ fn giao_dien_en_ja() {
         "/luat/danh-muc?kieu=bang",
         "/luat/tong-hop",
         "/luat/huong-dan",
+        "/luat/ve-qlaw",
         "/luat/tra-loi",
         "/luat/thay-doi",
         "/luat/thay-doi?loai=nghi-dinh",

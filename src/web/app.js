@@ -65,7 +65,7 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
   }, { passive: true });
 
   /* Hiện dần khi cuộn tới: vạch vàng dưới tiêu đề mục, thẻ số liệu, nhãn loại văn bản */
-  const rv = $$('h2.sec,.facts,.chips');
+  const rv = $$('h2.sec,.facts,.chips,.ve-do');
   for (const c of $$('.chips')) $$('.chip', c).forEach((x, i) => x.style.setProperty('--i', i));
   if ('IntersectionObserver' in window) {
     const ro = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) { e.target.classList.add('seen'); ro.unobserve(e.target); } }, { rootMargin: '0px 0px -8% 0px' });
@@ -125,6 +125,8 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
       } catch (e) { ma = 0; }
       if (ma === 200) { xong(chu); box.classList.add('aichon-co'); return; }
       if (Date.now() < het && [0, 202, 429, 502, 503, 504].includes(ma)) {
+        /* 202 kèm Retry-After lớn hơn 0 = còn đứng sau người khác: khung đứng yên cho tới lượt */
+        box.classList.toggle('aichon-xep', ma === 202 && lai > 0);
         bao(ma === 202 ? chu : ma ? T('Máy chủ đang đông, trang sẽ tự thử lại…') : T('Mất kết nối, trang đang tự nối lại…'));
         setTimeout(hoi, ma === 202 ? Math.max(400, lai * 1000) : 3000 + Math.random() * 2000);
         return;
@@ -900,4 +902,58 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
       if (/^[1-9]\d{3,14}$/.test(s)) o.value = (+s).toLocaleString('vi-VN');
     });
   }
+})();
+
+/* ---------- Trang "Về QLaw": năm chặng thành thẻ, mục lục bên trái tô mục đang đọc ---------- */
+(() => {
+  const khung = document.querySelector('.ve-chang');
+  if (!khung) return;
+  const tabs = [...khung.querySelectorAll('.ve-tabs a')];
+  const pane = t => document.getElementById(t.getAttribute('href').slice(1));
+  const dung = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const ds = khung.querySelector('.ve-tabs');
+  let tu = 0;
+  /* Không có JavaScript thì năm chặng xếp nối nhau và các ô số là liên kết; ở đây đổi thành thẻ. */
+  khung.classList.add('js');
+  ds.setAttribute('role', 'tablist');
+  const chon = (i, focus) => {
+    tabs.forEach((t, k) => {
+      t.setAttribute('aria-selected', k === i); t.tabIndex = k === i ? 0 : -1;
+      pane(t).hidden = k !== i;
+    });
+    if (focus) tabs[i].focus();
+  };
+  const thoi = () => { clearInterval(tu); tu = 0; ds.classList.remove('tu'); };
+  tabs.forEach((t, i) => {
+    const p = pane(t);
+    t.parentElement.setAttribute('role', 'presentation');
+    t.setAttribute('role', 'tab'); t.id = 've-tab-' + (i + 1); t.setAttribute('aria-controls', p.id);
+    p.setAttribute('role', 'tabpanel'); p.setAttribute('aria-labelledby', t.id);
+    t.addEventListener('click', e => { e.preventDefault(); thoi(); chon(i); });
+    t.addEventListener('keydown', e => {
+      const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (e.key === ' ') { e.preventDefault(); thoi(); chon(i); }
+      if (!d) return;
+      e.preventDefault(); thoi(); chon((i + d + tabs.length) % tabs.length, true);
+    });
+  });
+  /* Địa chỉ trỏ thẳng vào một chặng (#chang-3) thì mở chặng đó. */
+  const dau = Math.max(0, tabs.findIndex(t => t.getAttribute('href') === location.hash));
+  chon(dau);
+  if (!('IntersectionObserver' in window)) return;
+  /* Cuộn tới lần đầu: tự đi qua năm chặng một lượt, bấm vào là dừng. */
+  if (!dung && !dau) {
+    const io = new IntersectionObserver(es => {
+      if (!es.some(e => e.isIntersecting)) return;
+      io.disconnect();
+      let i = 0; ds.classList.add('tu');
+      tu = setInterval(() => { i += 1; if (i >= tabs.length) { thoi(); return; } chon(i); }, 4200);
+    }, { threshold: .6 });
+    io.observe(khung);
+  }
+  const muc = new Map([...document.querySelectorAll('.ve-toc a')].map(a => [a.getAttribute('href').slice(1), a]));
+  const spy = new IntersectionObserver(es => {
+    for (const e of es) if (e.isIntersecting) for (const [id, a] of muc) a.classList.toggle('on', id === e.target.id);
+  }, { rootMargin: '-25% 0px -60% 0px' });
+  for (const id of muc.keys()) { const el = document.getElementById(id); if (el) spy.observe(el); }
 })();

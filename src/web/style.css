@@ -685,9 +685,10 @@ h2.sec .tag{margin-left:6px;padding:3px 8px;border:1.5px solid var(--pri);border
 .soan-k{display:flex;flex-wrap:wrap;gap:4px 12px;margin:0 0 6px;font:600 13px/1.5 var(--sans);color:var(--gold)}
 .soan-nhap{color:var(--pri)}
 .soan h2{margin:0 0 10px;font:700 21px/1.35 var(--sans)}
+.soan-ly{margin:0 0 14px;padding:8px 12px;border-radius:8px;background:color-mix(in srgb,var(--goldf) 14%,transparent);font-size:14px;line-height:1.5;max-width:80ch}
 .soan-n{font-size:16px;line-height:1.6}
-.soan-n p,.soan-n ul{margin:0 0 12px;max-width:80ch}
-.soan-n ul{padding-left:20px}.soan-n li{margin:0 0 5px}
+.soan-n p,.soan-n ul,.soan-n ol{margin:0 0 12px;max-width:80ch}
+.soan-n ul,.soan-n ol{padding-left:20px}.soan-n li{margin:0 0 5px}
 .soan-n .tblw{margin:0 0 12px}
 .soan-n a{color:var(--pri);text-underline-offset:3px}
 .soan-b{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}
@@ -733,14 +734,39 @@ h2.sec .tag{margin-left:6px;padding:3px 8px;border:1.5px solid var(--pri);border
 .aichon-sai{min-height:36px;padding:4px 14px;border:1px solid var(--edge);border-radius:999px;background:transparent;color:var(--ink);font:600 13.5px/1.4 var(--sans);cursor:pointer}
 .aichon-sai:hover{border-color:var(--pri);color:var(--pri)}
 .aichon-sai:disabled{cursor:default;opacity:.75}
-.aichon-sk i{display:block;height:92px;margin:0 0 14px;border-radius:10px;background:var(--wash)}
+/* Lúc chờ, kiểu "tia quét": dòng ba bước, ba ô đứng yên có dáng ba kết quả, một vệt sáng đi từ trên xuống.
+   Chỉ đổi transform và opacity nên trình duyệt không phải vẽ lại. Một vòng 3,2 giây. */
+.aichon[aria-busy]{display:flex;flex-direction:column;overflow:hidden;--nhip:3.2s}
+.aichon[aria-busy] .aichon-k b{display:inline-flex;align-items:center;gap:6px}
+.aichon[aria-busy] .aichon-k b::before{content:"";flex:none;width:5px;height:5px;border-radius:50%;background:currentColor;box-shadow:0 0 0 2px var(--pri),0 0 0 3.5px currentColor;margin-inline:3px 2px}
+.aichon-buoc{display:flex;flex-wrap:wrap;gap:6px 0;list-style:none;margin:0 0 14px;padding:0;counter-reset:buoc;font:500 13.5px/1.4 var(--sans);color:var(--mute)}
+.aichon-buoc li{counter-increment:buoc;display:flex;align-items:center;gap:8px}
+.aichon-buoc li+li::before{content:"";width:clamp(14px,3vw,44px);height:1px;margin-inline:10px 2px;background:var(--line)}
+.aichon-buoc li>span{display:flex;align-items:center;gap:8px}
+.aichon-buoc li>span::before{content:counter(buoc);display:grid;place-items:center;flex:none;width:20px;height:20px;border-radius:50%;border:1.5px solid var(--edge);font:700 12px/1 var(--sans)}
+.aichon-buoc .xong>span{color:var(--ink)}
+.aichon-buoc .xong>span::before{content:"\2713";border-color:var(--gold);background:var(--gold);color:var(--paper)}
+.aichon-buoc .dang>span{color:var(--ink);font-weight:600}
+.aichon-buoc .dang>span::before{border-color:var(--pri);color:var(--pri)}
+.aichon-buoc .dang>span::after{content:"";flex:none;width:18px;height:4px;background:radial-gradient(circle at 2px 2px,var(--pri) 1.9px,transparent 2.1px) 0 0/7px 4px repeat-x}
+.aichon-sk{position:relative;flex:1;min-height:0;display:grid;gap:12px;overflow:hidden;border-radius:10px}
+.aichon-sk i{display:block;border:1px solid var(--line);border-radius:10px;--v:color-mix(in srgb,var(--edge) 32%,transparent);background:linear-gradient(var(--v),var(--v)) 16px 18px/44% 12px no-repeat,linear-gradient(var(--v),var(--v)) 16px 42px/62% 8px no-repeat,linear-gradient(var(--v),var(--v)) 16px 60px/86% 8px no-repeat,color-mix(in srgb,var(--wash) 50%,transparent)}
+.aichon-sk::after{content:"";position:absolute;inset:0;pointer-events:none;transform:translateY(-100%);opacity:0;background:linear-gradient(to bottom,transparent calc(100% - 74px),color-mix(in srgb,var(--goldf) 16%,transparent) calc(100% - 3px),var(--goldf) calc(100% - 2px),var(--goldf))}
+/* Còn đứng sau người khác: mọi thứ đứng yên, mờ bớt */
+.aichon-xep .aichon-sk{opacity:.55}
 @media(prefers-reduced-motion:no-preference){
- .aichon-sk i{background:linear-gradient(100deg,var(--wash) 30%,color-mix(in srgb,var(--goldf) 22%,var(--wash)) 50%,var(--wash) 70%) 0 0/250% 100%;animation:aicho 1.6s linear infinite}
- .aichon-sk i:nth-child(2){animation-delay:.15s}.aichon-sk i:nth-child(3){animation-delay:.3s}
- .aichon-co{animation:aihien .35s ease-out}
+ .aichon[aria-busy]:not(.aichon-xep) .aichon-sk::after{animation:aitia var(--nhip) cubic-bezier(.45,.05,.3,1) infinite}
+ .aichon[aria-busy]:not(.aichon-xep) .aichon-sk i{animation:aisang var(--nhip) ease-in-out infinite}
+ .aichon-sk i:nth-child(2){animation-delay:calc(var(--nhip)*.27)}.aichon-sk i:nth-child(3){animation-delay:calc(var(--nhip)*.54)}
+ .aichon[aria-busy]:not(.aichon-xep) .aichon-buoc .dang>span::after{animation:ainhay 1.4s ease-in-out infinite}
+ /* Kết quả về: các điều vào lần lượt */
+ .aichon-co .aichon-ds li{animation:aihien .34s ease-out both}
+ .aichon-co .aichon-ds li:nth-child(2){animation-delay:.09s}.aichon-co .aichon-ds li:nth-child(3){animation-delay:.18s}
 }
-@keyframes aicho{from{background-position:120% 0}to{background-position:-120% 0}}
-@keyframes aihien{from{opacity:.4}to{opacity:1}}
+@keyframes aitia{0%{transform:translateY(-100%);opacity:0}7%{opacity:1}82%{transform:translateY(0);opacity:1}92%,100%{transform:translateY(0);opacity:0}}
+@keyframes aisang{0%,34%,100%{opacity:.62}14%{opacity:1}}
+@keyframes ainhay{0%,60%,100%{opacity:.3}30%{opacity:1}}
+@keyframes aihien{from{opacity:0;transform:translateY(8px)}}
 /* Sơ đồ quan hệ: trái (có trước) → giữa (văn bản đang xem) → phải (ra sau); đường nối là viền CSS */
 .sodo{box-sizing:border-box;margin:0 0 18px;padding:16px 20px;border:1px solid var(--line);border-radius:12px;background:var(--paper);container-type:inline-size}
 .sodo summary h2{display:inline;margin:0;font:700 17px/1.4 var(--sans)}.sodo-tim>.sodo-l{margin-top:12px}
@@ -781,6 +807,7 @@ details.sodo{padding:12px 20px}
 @media print{.aichon,.sodo{display:none}}
 @media(min-width:761px){.aichon-ds h3{-webkit-line-clamp:1}}
 @media(max-width:760px){.aichon{padding:14px}.aichon:not(.aichon-co,.aichon-loi){height:664px}}
+@media(max-width:620px){.aichon-buoc{flex-direction:column;align-items:flex-start;gap:5px}.aichon-buoc li+li::before{display:none}}
 .dhl{margin:18px 0 0;padding:12px 14px;border:1px dashed var(--edge);border-radius:10px;color:var(--mute);font-size:14.5px;line-height:1.55}
 .dhl a{color:var(--pri);font-weight:600}
 .tbl.dh{min-width:640px}

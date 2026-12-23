@@ -1,5 +1,5 @@
 {
-  "so_van_ban": 10076,
+  "so_van_ban": 10087,
   "so_loi": 0,
   "so_canh_bao": 298,
   "van_de": [
@@ -324,9 +324,17 @@
       "chi_tiet": "điều đầu tiên là Điều 2"
     },
     {
+      "id": "vanban-220462",
+      "so_ky_hieu": "53/2026/QH16",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/53-2026-qh16.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 2"
+    },
+    {
       "id": "vanban-220523",
       "so_ky_hieu": "57/2026/QH16",
-      "kb_path": "kb/luat/van-ban/luat/57-2026-qh16.md",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/57-2026-qh16.md",
       "muc": "khong_bat_dau_dieu_1",
       "loi": false,
       "chi_tiet": "điều đầu tiên là Điều 2"
@@ -2252,22 +2260,6 @@
       "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 27)"
     },
     {
-      "id": "vanban-220405",
-      "so_ky_hieu": "62/2026/QH16",
-      "kb_path": "kb/luat/van-ban/luat/62-2026-qh16.md",
-      "muc": "thieu_cau_ket",
-      "loi": false,
-      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 3)"
-    },
-    {
-      "id": "vanban-220523",
-      "so_ky_hieu": "57/2026/QH16",
-      "kb_path": "kb/luat/van-ban/luat/57-2026-qh16.md",
-      "muc": "thieu_cau_ket",
-      "loi": false,
-      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 5)"
-    },
-    {
       "id": "vanban-220643",
       "so_ky_hieu": "31/2026/QH16",
       "kb_path": "kb/luat/van-ban/luat/31-2026-qh16.md",
@@ -2362,6 +2354,14 @@
       "muc": "thieu_cau_ket",
       "loi": false,
       "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 59)"
+    },
+    {
+      "id": "vanban-220676",
+      "so_ky_hieu": "62/2026/QH16",
+      "kb_path": "kb/luat/van-ban/luat/62-2026-qh16.md",
+      "muc": "thieu_cau_ket",
+      "loi": false,
+      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 4)"
     },
     {
       "id": "vbpl-1032",

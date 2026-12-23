@@ -20,6 +20,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  issues: write
 concurrency:
   group: cap-nhat
   cancel-in-progress: false
@@ -154,6 +155,34 @@ jobs:
           [ "$rc" = 0 ] || echo "::warning::Có bước thu thập hoặc dựng báo lỗi (mã $rc), xem log"
       - name: Kho không có văn bản bị cắt, thiếu điều
         run: ./target/release/luat kiem-tra
+      # Thẻ trả lời soạn sẵn: căn cứ đổi thì trang tự ẩn thẻ. Báo cáo (thẻ đang ẩn, mốc luật trong 30
+      # ngày tới, thẻ quá một quý chưa kiểm) nằm ở một issue duy nhất, hết việc thì tự đóng.
+      - name: Soát thẻ trả lời
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          f="$RUNNER_TEMP/the-tra-loi.md"
+          ./target/release/luat tra-loi --bao-cao "$f"
+          cat "$f" >> "$GITHUB_STEP_SUMMARY"
+          [ -z "$CHAY_THU" ] || exit 0
+          ten="Thẻ trả lời cần soát"
+          so=$(gh api "repos/${GITHUB_REPOSITORY}/issues?state=open&creator=github-actions%5Bbot%5D&per_page=100" \
+            | jq -r --arg t "$ten" '[.[] | select(.title == $t and (.pull_request | not)) | .number][0] // empty')
+          if [ ! -s "$f" ]; then
+            [ -z "$so" ] || gh api -X PATCH "repos/${GITHUB_REPOSITORY}/issues/$so" -f state=closed >/dev/null
+            exit 0
+          fi
+          {
+            cat "$f"
+            printf '\nCách soát: đọc lại điều luật, sửa file thẻ, ghi `kiem_ngay` mới, chạy `luat tra-loi --ghi`. Thẻ sửa nội dung thì để `trang_thai: ban-nhap` tới khi chủ trang duyệt.\n'
+          } > "$f.day-du"
+          if [ -n "$so" ]; then
+            gh api -X PATCH "repos/${GITHUB_REPOSITORY}/issues/$so" -F body=@"$f.day-du" >/dev/null
+          else
+            gh api "repos/${GITHUB_REPOSITORY}/issues" -f title="$ten" -F body=@"$f.day-du" \
+              -f "assignees[]=${GITHUB_REPOSITORY_OWNER}" >/dev/null
+          fi
       - name: Commit
         run: |
           git add raw data kb docs/KIEM_TRA.md docs/CAN_BO_SUNG.md

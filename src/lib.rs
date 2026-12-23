@@ -3,6 +3,7 @@
 pub mod an_le;
 pub mod ban_dich;
 pub mod build;
+pub mod cau_hoi;
 pub mod congbao;
 pub mod dieu_hanh;
 pub mod dieu_uoc;
@@ -16,6 +17,7 @@ pub mod nghia;
 pub mod nghia_xa;
 pub mod nhap;
 pub mod nhat;
+pub mod noi_cong_bao;
 pub mod ocr;
 pub mod quan_he;
 pub mod r2;

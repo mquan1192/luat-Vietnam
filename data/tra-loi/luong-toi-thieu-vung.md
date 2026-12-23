@@ -6,6 +6,7 @@ tru: phạt|lương cơ sở
 can_cu: congbao-46568 3,4,5 | bf5621cebc08
 can_cu: congbao-470908 3,4,5 | 5d0794b7bc24
 da_xem: 399/2026/NĐ-CP
+moc: 01/01/2027 | Lương tối thiểu mới, bỏ cột mức cũ | da-ghi
 kiem_ngay: 22/12/2026
 trang_thai: da-duyet
 ---

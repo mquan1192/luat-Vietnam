@@ -1027,6 +1027,15 @@ fn build_set(
                     so_slug(&d.so_ky_hieu, &d.id, d.ngay_ban_hanh)
                 );
             }
+            // Loại ghi tay phải áp cả vào bản trích sẵn, vì máy dựng thường không giữ file gốc.
+            if let Some(loai) = dinh_chinh.loai(&d.id).filter(|l| *l != d.loai) {
+                d.loai = loai.to_string();
+                d.kb_path = format!(
+                    "{KB_PART}/{}/{}.md",
+                    slugify(&d.loai),
+                    so_slug(&d.so_ky_hieu, &d.id, d.ngay_ban_hanh)
+                );
+            }
             // Bản trích trước khi đổi chữ Kirin trong số hiệu, trích yếu: đổi ngay, đặt lại tên file KB.
             if let std::borrow::Cow::Owned(so) = la_tinh(&d.so_ky_hieu) {
                 d.so_ky_hieu = so;
@@ -1099,6 +1108,7 @@ fn build_set(
                 d.so_dieu = d.cau_truc.iter().filter(|n| n.kind == Kind::Dieu).count();
             }
         }
+        crate::noi_cong_bao::go(&mut d.cau_truc);
         crate::quan_he::sua_ngay_hieu_luc(d);
     }
     // Cùng số hiệu từ nhiều nguồn: giữ bản có toàn văn, rồi theo thứ tự Công báo (có Word) >
@@ -1298,14 +1308,10 @@ fn nghi_quyet_trung_so(
     }
     let la_mot = |nq: &VanBan, l: &VanBan| {
         let ty = nq.trich_yeu.trim().to_lowercase();
-        let gan = match (nq.ngay_ban_hanh, l.ngay_ban_hanh) {
-            (Some(a), Some(b)) => (a - b).num_days().abs() <= 3,
-            _ => true,
-        };
+        // Không xét ngày: Quốc hội thông qua luật và nghị quyết trùng số ngay trong một ngày (57/2026/QH16).
         // Công báo từng ghi sai cả ngày lẫn trích yếu của Luật Đất đai 2024: số điều vẫn khớp.
         ty.starts_with("luật")
             || ty.starts_with("bộ luật")
-            || gan
             || (l.so_dieu >= 20 && nq.so_dieu == l.so_dieu)
     };
     docs.iter()
@@ -1819,6 +1825,13 @@ mod tests {
                 8,
             ),
             vb(
+                "nq-cung-ngay",
+                "Nghị quyết",
+                "2026-11-20",
+                "Về chủ trương đầu tư đường bộ cao tốc",
+                4,
+            ),
+            vb(
                 "nham-muc",
                 "Nghị quyết",
                 "2026-11-20",
@@ -1834,7 +1847,9 @@ mod tests {
             ),
         ];
         let r = super::nghi_quyet_trung_so(&docs, |d| d.so_ky_hieu.clone());
-        assert_eq!(r.into_iter().collect::<Vec<_>>(), ["nq"]);
+        let mut r: Vec<_> = r.into_iter().collect();
+        r.sort();
+        assert_eq!(r, ["nq", "nq-cung-ngay"]);
     }
 
     #[test]

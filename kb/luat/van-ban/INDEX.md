@@ -11,10 +11,10 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Hướng dẫn](#huong-dan) | 1 |
 | [Luật](#luat) | 618 |
 | [Lệnh](#lenh) | 1 |
-| [Nghị quyết](#nghi-quyet) | 2781 |
+| [Nghị quyết](#nghi-quyet) | 2789 |
 | [Nghị quyết liên tịch](#nghi-quyet-lien-tich) | 29 |
 | [Nghị định](#nghi-dinh) | 4721 |
-| [Pháp lệnh](#phap-lenh) | 56 |
+| [Pháp lệnh](#phap-lenh) | 59 |
 | [Quyết định](#quyet-dinh) | 3 |
 | [Thông báo](#thong-bao) | 7 |
 | [Thông tư](#thong-tu) | 9 |
@@ -1090,11 +1090,11 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [54/2026/QH16](luat/54-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Trẻ em, Luật Người khuyết tật, Luật Khám bệnh, chữa bệnh, Luật Dược, Luật Người cao tuổi và Luật Bảo hiểm y tế |
 | [55/2026/QH16](luat/55-2026-qh16.md) | 21/11/2026 | 01/07/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Phòng, chống tác hại của thuốc lá |
 | [56/2026/QH16](luat/56-2026-qh16.md) | 21/11/2026 | 01/07/2027 | Quốc hội | Luật Nhà ở |
-| [57/2026/QH16](luat/57-2026-qh16.md) | 21/11/2026 |  | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật An toàn, vệ sinh lao động |
+| [57/2026/QH16](luat/57-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật An toàn, vệ sinh lao động |
 | [58/2026/QH16](luat/58-2026-qh16.md) | 21/11/2026 | 01/01/2028 | Quốc hội | Luật Hiến, lấy, ghép mô, bộ phận cơ thể người và hiến, lấy xác |
 | [60/2026/QH16](luat/60-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật Đấu thầu |
 | [61/2026/QH16](luat/61-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ |
-| [62/2026/QH16](luat/62-2026-qh16.md) | 21/11/2026 | 01/01/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Kế toán và Luật Kiểm toán độc lập |
+| [62/2026/QH16](luat/62-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Kế toán và Luật Kiểm toán độc lập |
 | [30/2026/QH16](luat/30-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật Luật sư |
 | [31/2026/QH16](luat/31-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật Nuôi con nuôi |
 | [32/2026/QH16](luat/32-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật Văn bản quy phạm pháp luật |
@@ -1712,9 +1712,18 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [404/NQ-CP](nghi-quyet/404-nq-cp-2026.md) | 23/11/2026 | 23/11/2026 | CHÍNH PHỦ | Về việc chuyển giao, sắp xếp các đơn vị sự nghiệp công lập đang tạm giao Tập đoàn Dệt may Việt Nam quản lý |
 | [402/NQ-CP](nghi-quyet/402-nq-cp-2026.md) | 21/11/2026 | 21/11/2026 | CHÍNH PHỦ | Chương trình hành động của Chính phủ thực hiện Nghị quyết số 81/2023/QH15 ngày 09 tháng 01 năm 2023 của Quốc hội về Quy hoạch tổng thể quốc gia thời kỳ 2021 - 2030, tầm nhìn đến năm 2050 và Nghị quyết số 252/2025/QH15 ngày 10 tháng 12 năm 2025 của Quốc hội sửa đổi, bổ sung một số điều của Nghị quyết số 81/2023/QH15 |
 | [403/NQ-CP](nghi-quyet/403-nq-cp-2026.md) | 21/11/2026 | 21/11/2026 | CHÍNH PHỦ | Ban hành Kế hoạch tổng thể quản trị xuất siêu và phòng tránh các rủi ro trong hoạt động thương mại quốc tế giai đoạn 2026–2030 |
+| [55/2026/QH16](nghi-quyet/55-2026-qh16.md) | 21/11/2026 |  | Quốc hội | Về chất vấn tại Kỳ họp thứ 2, Quốc hội khóa XVI |
+| [56/2026/QH16](nghi-quyet/56-2026-qh16.md) | 21/11/2026 |  | Quốc hội | Về chủ trương đầu tư Dự án đầu tư xây dựng đường bộ cao tốc Bảo Hà - Lai Châu, đoạn Bảo Hà - Tân Phong |
+| [57/2026/QH16](nghi-quyet/57-2026-qh16.md) | 21/11/2026 |  | Quốc hội | Về chủ trương đầu tư Dự án đầu tư xây dựng đường bộ cao tốc Quảng Ngãi - Kon Tum |
+| [58/2026/QH16](nghi-quyet/58-2026-qh16.md) | 21/11/2026 |  | Quốc hội | Về chủ trương đầu tư Dự án đầu tư xây dựng đường bộ cao tốc Mộc Châu - Sơn La - Điện Biên, địa phận tỉnh Sơn La |
 | [59/2026/QH16](nghi-quyet/59-2026-qh16.md) | 21/11/2026 | 01/01/2027 | Quốc hội | Về một số cơ chế, chính sách đặc thù phát triển du lịch Việt Nam |
+| [60/2026/QH16](nghi-quyet/60-2026-qh16.md) | 21/11/2026 | 03/12/2026 | Quốc hội | Về việc thi hành Bộ luật Tố tụng hình sự số 50/2026/QH16 |
+| [61/2026/QH16](nghi-quyet/61-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Thực hiện thí điểm cơ chế thu hồi và xử lý tài sản liên quan đến tội phạm không qua kết tội |
+| [62/2026/QH16](nghi-quyet/62-2026-qh16.md) | 21/11/2026 | 01/01/2027 | Quốc hội | Về việc điều chỉnh địa giới đơn vị hành chính giữa thành phố Hà Nội và tỉnh Phú Thọ |
 | [63/2026/QH16](nghi-quyet/63-2026-qh16.md) | 21/11/2026 | 21/11/2026 | Quốc hội | Về chính sách đặc thù xử lý nợ lệ phí môn bài và tiền chậm nộp để tháo gỡ khó khăn cho người nộp thuế |
 | [64/2026/QH16](nghi-quyet/64-2026-qh16.md) | 21/11/2026 |  | Quốc hội | Kỳ họp thứ 2, Quốc hội khóa XVI |
+| [53/2026/QH16](nghi-quyet/53-2026-qh16.md) | 20/11/2026 | 20/11/2026 | Quốc hội | Phê duyệt chủ trương đầu tư Chương trình mục tiêu quốc gia phòng, chống ma túy và tội phạm giai đoạn 2026 - 2035 |
+| [54/2026/QH16](nghi-quyet/54-2026-qh16.md) | 20/11/2026 | 03/12/2026 | Quốc hội | Về việc thi hành Bộ luật Hình sự số 36/2026/QH16 |
 | [50/2026/QH16](nghi-quyet/50-2026-qh16.md) | 13/11/2026 |  | Quốc hội | Phê chuẩn quyết toán ngân sách nhà nước năm 2025 |
 | [51/2026/QH16](nghi-quyet/51-2026-qh16.md) | 13/11/2026 |  | Quốc hội | Về việc kết thúc thực hiện Nghị quyết số 38/2004/QH11 và Nghị quyết số 66/2013/QH13 của Quốc hội về chủ trương đầu tư xây dựng đường Hồ Chí Minh |
 | [52/2026/QH16](nghi-quyet/52-2026-qh16.md) | 13/11/2026 | 13/11/2026 | Quốc hội | Cho thôi làm nhiệm vụ đại biểu Quốc hội khóa XVI đối với ông Hồ Sỹ Hùng |
@@ -2565,7 +2574,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [37/NQ-CP](nghi-quyet/37-nq-cp-2023.md) | 17/03/2023 | 17/03/2023 | CHÍNH PHỦ | ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 18-NQ/TW ngày 16 tháng 6 năm 2022 của Hội nghị lần thứ năm Ban Chấp hành Trung ương Đảng khóa XIII về “Tiếp tục đổi mới, hoàn thiện thể chế, chính sách, nâng cao hiệu lực, hiệu quả quản lý và sử dụng đất, tạo động lực đưa nước ta trở thành nước phát triển có thu nhập cao”. |
 | [33/NQ-CP](nghi-quyet/33-nq-cp-2023.md) | 11/03/2023 | 11/03/2023 | CHÍNH PHỦ | về một số giải pháp tháo gỡ và thúc đẩy thị trường bất động sản phát triển an toàn, lành mạnh, bền vững. |
 | [31/NQ-CP](nghi-quyet/31-nq-cp-2023.md) | 07/03/2023 | 07/03/2023 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 02 năm 2023. |
-| [04/2023/UBTVQH15](nghi-quyet/04-2023-ubtvqh15.md) | 28/02/2023 | 01/05/2023 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | xử phạt vi phạm hành chính trong lĩnh vực kiểm toán nhà nước. |
 | [26/NQ-CP](nghi-quyet/26-nq-cp-2023.md) | 27/02/2023 | 27/02/2023 | CHÍNH PHỦ | ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 19-NQ/TW ngày 16 tháng 6 năm 2022 của Ban Chấp hành Trung ương Đảng (khóa XIII) về nông nghiệp, nông dân, nông thôn đến năm 2030, tầm nhìn đến năm 2045. |
 | [23/NQ-CP](nghi-quyet/23-nq-cp-2023.md) | 23/02/2023 | 23/02/2023 | CHÍNH PHỦ | về việc thí điểm cho phép tác động vào rừng tự nhiên để làm một số công trình tạm (đường công vụ, bãi tập kết vật liệu) phục vụ thi công Dự án đường dây 500kV Monsoon - Thạnh Mỹ trên địa bàn huyện Nam Giang, tỉnh Quảng Nam. |
 | [20/NQ-CP](nghi-quyet/20-nq-cp-2023.md) | 17/02/2023 | 17/02/2023 | CHÍNH PHỦ | về một số nhiệm vụ, giải pháp triển khai sắp xếp tổ chức bộ máy của các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ. |
@@ -2628,7 +2636,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [121/NQ-CP](nghi-quyet/121-nq-cp-2022.md) | 11/09/2022 | 11/09/2022 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 8 năm 2022. |
 | [115/NQ-CP](nghi-quyet/115-nq-cp-2022.md) | 05/09/2022 | 05/09/2022 | CHÍNH PHỦ | ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 39/2021/QH15. |
 | [116/NQ-CP](nghi-quyet/116-nq-cp-2022.md) | 05/09/2022 | 05/09/2022 | CHÍNH PHỦ | về phương án phân loại tự chủ tài chính của đơn vị sự nghiệp công lập trong năm 2022. |
-| [02/2022/UBTVQH15](nghi-quyet/02-2022-ubtvqh15.md) | 18/08/2022 | 01/09/2022 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | xử phạt vi phạm hành chính đối với hành vi cản trở hoạt động tố tụng. |
 | [572/NQ-UBTVQH15](nghi-quyet/572-nq-ubtvqh15-2022.md) | 18/08/2022 | 18/08/2022 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về hoạt động chất vấn tại phiên họp thứ 14 của Ủy ban Thường vụ Quốc hội khóa XV. |
 | [25/2022/UBTVQH15](nghi-quyet/25-2022-ubtvqh15.md) | 17/08/2022 | 17/08/2022 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2022. |
 | [104/NQ-CP](nghi-quyet/104-nq-cp-2022.md) | 15/08/2022 | 15/08/2022 | CHÍNH PHỦ | về Lộ trình tăng số lượng vắc xin trong Chương trình Tiêm chủng mở rộng giai đoạn 2021 - 2030. |
@@ -2906,7 +2913,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [1117/NQ-UBTVQH14](nghi-quyet/1117-nq-ubtvqh14-2020.md) | 14/12/2020 | 01/01/1900 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | phê chuẩn kết quả miễn nhiệm chức vụ Phó Chủ tịch Hội đồng nhân dân tỉnh Vĩnh Phúc khóa XVI, nhiệm kỳ 2016 - 2021. |
 | [178/NQ-CP](nghi-quyet/178-nq-cp-2020.md) | 12/12/2020 | 12/12/2020 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 11 năm 2020. |
 | [1112/NQ-UBTVQH14](nghi-quyet/1112-nq-ubtvqh14-2020.md) | 11/12/2020 | 01/01/1900 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về việc phê chuẩn kết quả bầu Phó Trưởng Đoàn đại biểu Quốc hội chuyên trách khóa XIV tỉnh Tiền Giang |
-| [02/2020/UBTVQH14](nghi-quyet/02-2020-ubtvqh14.md) | 09/12/2020 | 01/07/2021 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | pháp lệnh Ưu đãi người có công với cách mạng. |
 | [1105/NQ-UBTVQH14](nghi-quyet/1105-nq-ubtvqh14-2020.md) | 09/12/2020 | 01/01/1900 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | phê chuẩn kết quả bầu chức vụ Phó Chủ tịch Hội đồng nhân dân tỉnh Hưng Yên khóa XVI, nhiệm kỳ 2016 - 2021. |
 | [1107/NQ-UBTVQH14](nghi-quyet/1107-nq-ubtvqh14-2020.md) | 09/12/2020 | 01/02/2021 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về việc thành lập thị trấn Vĩnh Thạnh Trung thuộc huyện Châu Phú, thị trấn Cô Tô thuộc huyện Tri Tôn và thị trấn Vĩnh Bình thuộc huyện Châu Thành, tỉnh An Giang. |
 | [1108/NQ-UBTVQH14](nghi-quyet/1108-nq-ubtvqh14-2020.md) | 09/12/2020 | 01/02/2021 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về việc thành lập các phường thuộc thành phố Thanh Hóa, tỉnh Thanh Hóa. |
@@ -4039,6 +4045,8 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [29/NQ-CP](nghi-quyet/29-nq-cp-2010.md) | 07/07/2010 | 07/07/2010 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 6 năm 2010. |
 | [28/NQ-CP](nghi-quyet/28-nq-cp-2010.md) | 06/07/2010 | 06/07/2010 | CHÍNH PHỦ | về việc giải thể xã Đắk Plao, điều chỉnh địa giới hành chính xã, tái lập xã Đắk Plao thuộc huyện Đắk Glong, tỉnh Đắk Nông. |
 | [27/NQ-CP](nghi-quyet/27-nq-cp-2010.md) | 02/07/2010 | 02/07/2010 | CHÍNH PHỦ | về việc thành lập thành phố Tuyên Quang thuộc tỉnh Tuyên Quang. |
+| [48/2010/QH12](nghi-quyet/48-2010-qh12.md) | 19/06/2010 | 19/06/2010 | QUỐC HỘI | Chương trình xây dựng luật, pháp lệnh năm 2011, điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2010 và bổ sung Chương trình xây dựng luật, pháp lệnh của Quốc hội nhiệm kỳ khóa XII. |
+| [49/2010/QH12](nghi-quyet/49-2010-qh12.md) | 19/06/2010 | 01/08/2010 | CHỦ TỊCH NƯỚC | về dự án, công trình quan trọng quốc gia trình Quốc hội quyết định chủ trương đầu tư. |
 | [44/2010/QH12](nghi-quyet/44-2010-qh12.md) | 16/06/2010 | 16/06/2010 | QUỐC HỘI | phê chuẩn quyết toán ngân sách nhà nước năm 2008. |
 | [25/NQ-CP](nghi-quyet/25-nq-cp-2010.md) | 02/06/2010 | 02/06/2010 | Chính phủ | Về việc đơn giản hóa 258 thủ tục hành chính thuộc phạm vi chức năng quản lý của Bộ, ngành |
 | [927/2010/UBTVQH12](nghi-quyet/927-2010-ubtvqh12.md) | 19/04/2010 | 19/04/2010 | Uỷ ban Thường vụ Quốc hội | Về việc ban hành Chiến lược phát triển kiểm toán nhà nước đến năm 2020 |
@@ -9263,8 +9271,11 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [06/2025/UBTVQH15](phap-lenh/06-2025-ubtvqh15.md) | 13/03/2025 | 19/05/2025 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | quản lý, bảo vệ Khu Di tích Lăng Chủ tịch Hồ Chí Minh. |
 | [05/2024/UBTVQH15](phap-lenh/05-2024-ubtvqh15.md) | 11/12/2024 | 01/07/2025 | Uỷ ban Thường vụ Quốc hội | CHI PHÍ TỐ TỤNG |
 | [04/2023/UBTVQH](phap-lenh/04-2023-ubtvqh.md) | 28/02/2023 | 01/05/2023 | Uỷ ban Thường vụ Quốc hội | Xử phạt vi phạm hành chính trong lĩnh vực kiểm toán nhà nước |
+| [04/2023/UBTVQH15](phap-lenh/04-2023-ubtvqh15.md) | 28/02/2023 | 01/05/2023 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | xử phạt vi phạm hành chính trong lĩnh vực kiểm toán nhà nước. |
 | [03/2022/UBTVQH15](phap-lenh/03-2022-ubtvqh15.md) | 13/12/2022 | 01/02/2023 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | trình tự, thủ tục xem xét, quyết định áp dụng các biện pháp xử lý hành chính tại tòa án nhân dân. |
+| [02/2022/UBTVQH15](phap-lenh/02-2022-ubtvqh15.md) | 18/08/2022 | 01/09/2022 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | xử phạt vi phạm hành chính đối với hành vi cản trở hoạt động tố tụng. |
 | [01/2022/UBTVQH15](phap-lenh/01-2022-ubtvqh15.md) | 24/03/2022 | 24/03/2022 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | pháp lệnh Trình tự, thủ tục Tòa án nhân dân xem xét, quyết định việc đưa người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi vào cơ sở cai nghiện bắt buộc. |
+| [02/2020/UBTVQH14](phap-lenh/02-2020-ubtvqh14.md) | 09/12/2020 | 01/07/2021 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | pháp lệnh Ưu đãi người có công với cách mạng. |
 | [01/2018/UBTVQH14](phap-lenh/01-2018-ubtvqh14.md) | 22/12/2018 | 01/01/2019 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | sửa đổi, bổ sung một số điều của 04 pháp lệnh có liên quan đến quy hoạch. |
 | [11/2016/UBTVQH13](phap-lenh/11-2016-ubtvqh13.md) | 08/03/2016 | 01/09/2016 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Quản lý thị trường. |
 | [11/2016/UBTVQH13.](phap-lenh/11-2016-ubtvqh13-vbpl-181765.md) | 08/03/2016 | 01/09/2016 | Uỷ ban Thường vụ Quốc hội | Quản lý thị trường |

@@ -1,0 +1,759 @@
+# Từ điển giao diện, phần "ve-qlaw" (trang Về QLaw, src/web/ve.rs). Cách viết: docs/NGON_NGU.md.
+
+Về QLaw
+en: About QLaw
+ja: QLawについて
+
+QLaw tìm điều luật thế nào, kho được dựng ra sao, đo được bao nhiêu và khác gì so với các trang tìm luật khác.
+en: How QLaw finds an article of law, how the collection is built, what the measurements show and how it differs from other law search sites.
+ja: QLawが条文を探す仕組み、文書庫の作り方、測定結果、ほかの法令検索サイトとの違い。
+
+# Đầu trang
+
+Hỏi bằng lời thường.
+en: Ask in plain words.
+ja: ふだんの言葉で質問。
+
+Nhận về đúng điều luật.
+en: Get the right article.
+ja: 該当する条文が見つかる。
+
+QLaw là trang tra cứu văn bản pháp luật Việt Nam do một cá nhân làm: miễn phí, không cần tài khoản, không quảng cáo.
+en: QLaw is a search site for Vietnamese legal documents, built by one person: free, no account, no advertising.
+ja: QLawは、個人が作ったベトナム法令文書の検索サイトです。無料で、アカウントも広告もありません。
+
+Trang này kể bằng lời dễ hiểu kho có gì, máy tìm chạy ra sao và khác gì so với các trang tìm luật khác.
+en: This page explains in plain words what the collection holds, how the search works and how it differs from other law search sites.
+ja: このページでは、文書庫の内容、検索の仕組み、ほかの法令検索サイトとの違いをやさしい言葉で説明します。
+
+Xem máy tìm chạy thế nào
+en: See how the search works
+ja: 検索の仕組みを見る
+
+So với trang khác
+en: Compared with other sites
+ja: ほかのサイトとの比較
+
+điều ước quốc tế
+en: treaties
+ja: 件の条約
+
+Năm chặng của một lượt tìm: thêm dấu, tìm theo từ, tìm theo nghĩa, AI đọc kỹ, trả về kèm nguồn
+en: The five stages of a search: add accents, search by word, search by meaning, AI reads closely, results with sources
+ja: 検索の5段階: 声調記号の補完、語による検索、意味による検索、AIの精読、出典つきの結果
+
+Kèm nguồn
+en: With sources
+ja: 出典つき
+
+# Mục lục
+
+Trên trang này
+en: On this page
+ja: このページの内容
+
+Năm chặng của một câu hỏi
+en: Five stages of a question
+ja: 質問がたどる5段階
+
+Kho được dựng thế nào
+en: How the collection is built
+ja: 文書庫の作り方
+
+Đo được bao nhiêu
+en: What the measurements show
+ja: 測定結果
+
+Ngoài tìm kiếm còn gì
+en: Beyond search
+ja: 検索以外の機能
+
+Lời dặn
+en: A reminder
+ja: ご注意
+
+# Năm chặng
+
+Một câu hỏi đi qua năm chặng
+en: A question goes through five stages
+ja: 質問は5つの段階を通ります
+
+Lấy ví dụ một câu gõ vội, không dấu, hỏi về việc bị công ty nợ lương.
+en: Take a question typed in a hurry, without accents, about an employer who owes wages.
+ja: 例として、声調記号なしで急いで入力した、会社の賃金未払いについての質問を使います。
+
+Mỗi chặng dưới đây cho thấy máy làm gì với câu này.
+en: Each stage below shows what the search does with it.
+ja: 以下の各段階で、検索がこの質問をどう処理するかを示します。
+
+Thêm dấu
+en: Add accents
+ja: 声調記号の補完
+
+hiểu cả chữ viết tắt
+en: abbreviations too
+ja: 略語にも対応
+
+Tìm theo từ
+en: Search by word
+ja: 語で検索
+
+khớp từng chữ, rất nhanh
+en: exact words, very fast
+ja: 語が一致、とても速い
+
+Tìm theo nghĩa
+en: Search by meaning
+ja: 意味で検索
+
+khác chữ vẫn ra
+en: different words still match
+ja: 言葉が違っても見つかる
+
+AI đọc kỹ
+en: AI reads closely
+ja: AIが精読
+
+chọn các điều hợp nhất
+en: picks the best articles
+ja: 最も合う条を選ぶ
+
+Trả về kèm nguồn
+en: Results with sources
+ja: 出典つきで表示
+
+ai cũng kiểm lại được
+en: anyone can check
+ja: だれでも確認できる
+
+Thêm dấu cho câu gõ vội
+en: Adding accents to a question typed in a hurry
+ja: 急いで入力した質問に声調記号を補う
+
+Nhiều người gõ không dấu, nhất là trên điện thoại.
+en: Many people type Vietnamese without accents, especially on a phone.
+ja: 声調記号なしで入力する人は多く、スマートフォンでは特にそうです。
+
+Máy thêm dấu trước khi tìm, dựa trên thống kê các cặp chữ hay đi liền nhau trong chính kho luật.
+en: The search adds the accents first, using statistics on which pairs of syllables go together in the collection itself.
+ja: 検索の前に声調記号を補います。文書庫の中で隣り合うことの多い音節の組の統計を使います。
+
+Chữ viết tắt quen như “tncn”, “bhxh” cũng được viết đủ ra.
+en: Common abbreviations such as “tncn” and “bhxh” are also written out in full.
+ja: 「tncn」「bhxh」のようなよく使う略語も、元の語に展開します。
+
+Trang luôn ghi rõ “Đã thêm dấu” kèm câu đã sửa, để người tìm biết máy hiểu câu thế nào.
+en: The page always shows “Accents added” with the corrected question, so you can see how it was understood.
+ja: ページには必ず「声調記号を補いました」と補正後の質問を表示するので、どう解釈されたかがわかります。
+
+<b>Kỹ thuật</b> bảng thống kê cặp âm tiết dựng từ kho
+en: <b>Technique</b> a table of syllable pairs built from the collection
+ja: <b>技術</b> 文書庫から作った音節の組の統計表
+
+<b>Đo được</b> {1}/{2} câu không dấu ra đúng văn bản
+en: <b>Measured</b> {1}/{2} unaccented questions find the right document
+ja: <b>測定</b> 声調記号なしの質問{2}問中{1}問で正しい文書が出る
+
+Tìm theo từ: khớp từng chữ trong mọi điều
+en: Search by word: matching words in every article
+ja: 語で検索: すべての条で語を照合
+
+Kho được tách sẵn thành từng điều, nên máy so câu hỏi với từng điều chứ không chỉ với tên văn bản.
+en: The collection is already split into articles, so the question is compared with each article and not only with document titles.
+ja: 文書庫はあらかじめ条ごとに分けてあるので、質問は文書名だけでなく、条の一つひとつと照合されます。
+
+Từ đứng liền nhau đúng thứ tự, từ nằm ngay trong tên điều và văn bản còn hiệu lực được xếp trên.
+en: Words that appear together in the same order, words in the article heading and documents still in force rank higher.
+ja: 語が同じ順で続いている場合、語が条の見出しにある場合、文書が有効である場合に、上位になります。
+
+Cách nói đời thường được tìm thêm theo cách viết của luật.
+en: Everyday wording is also searched in the way the law phrases it.
+ja: ふだんの言い方は、法令での書き方でも検索します。
+
+Từ chỉ để hỏi như “làm gì”, “thế nào” thì không bắt buộc phải có.
+en: Question words such as “làm gì” (what to do) and “thế nào” (how) do not have to appear.
+ja: 「làm gì」(どうする)、「thế nào」(どのように)のような質問の語は、含まれていなくてもかまいません。
+
+<b>Kỹ thuật</b> Tantivy, thư viện tìm toàn văn viết bằng Rust
+en: <b>Technique</b> Tantivy, a full-text search library written in Rust
+ja: <b>技術</b> Tantivy(Rust製の全文検索ライブラリ)
+
+<b>Đo được</b> một lượt tìm khoảng 0,2 giây
+en: <b>Measured</b> about 0.2 seconds per search
+ja: <b>測定</b> 検索1回あたり約0.2秒
+
+Máy tìm những gì
+en: What is searched
+ja: 検索する語
+
+Viền đỏ là chữ người tìm gõ.
+en: Red border: the words typed.
+ja: 赤い枠は入力した語です。
+
+Viền vàng là cách viết trong văn bản mà máy tìm thêm.
+en: Gold border: the wording used in the law, searched as well.
+ja: 金色の枠は、追加で検索する法令での書き方です。
+
+Chữ gạch là từ hỏi, không bắt buộc.
+en: Struck through: question words, not required.
+ja: 取り消し線は質問の語で、必須ではありません。
+
+Tìm theo nghĩa: khác chữ vẫn ra
+en: Search by meaning: different words still match
+ja: 意味で検索: 言葉が違っても見つかる
+
+Luật viết bằng chữ của luật, người hỏi nói bằng lời của mình.
+en: The law uses its own wording; people ask in theirs.
+ja: 法令は法令の言葉で書かれ、質問する人は自分の言葉で尋ねます。
+
+Một mô hình AI nhỏ đổi mỗi điều luật và mỗi câu hỏi thành một dãy 384 con số nói lên ý của nó.
+en: A small AI model turns each article and each question into a list of 384 numbers that stands for its meaning.
+ja: 小さなAIモデルが、条文と質問のそれぞれを、意味を表す384個の数値の列に変換します。
+
+Câu nào gần nghĩa thì dãy số gần nhau.
+en: Texts close in meaning get lists that are close to each other.
+ja: 意味が近い文は、数値の列も近くなります。
+
+Nhờ vậy câu như “bị công ty đuổi việc vô cớ” hay “hàng xóm lấn đất” vẫn ra điều luật viết bằng chữ khác hẳn.
+en: So a question such as “bị công ty đuổi việc vô cớ” (dismissed for no reason) or “hàng xóm lấn đất” (a neighbour encroaching on land) still finds articles written in quite different words.
+ja: そのため、「bị công ty đuổi việc vô cớ」(理由なく解雇された)や「hàng xóm lấn đất」(隣人が土地を侵している)のような質問でも、まったく違う言葉で書かれた条文が見つかります。
+
+Kết quả theo nghĩa được trộn với kết quả theo từ.
+en: Results by meaning are merged with results by word.
+ja: 意味による結果は、語による結果と合わせて並べます。
+
+<b>Kỹ thuật</b> mô hình nhúng đa ngữ, chạy bằng CPU
+en: <b>Technique</b> a multilingual embedding model, running on CPU
+ja: <b>技術</b> 多言語の埋め込みモデル(CPUで動作)
+
+<b>Đo được</b> đúng văn bản tăng từ {1} lên {2} trên {3} câu
+en: <b>Measured</b> right document for {2} of {3} questions, up from {1}
+ja: <b>測定</b> 正しい文書が出た質問は{3}問中{1}問から{2}問に増加
+
+Hình dung: mỗi chấm là một điều luật, chấm đỏ là câu hỏi
+en: Picture it: each dot is an article, the red dot is the question
+ja: イメージ: 点は条文、赤い点は質問
+
+Câu hỏi nằm gần một nhóm điều luật cùng nghĩa
+en: The question sits close to a group of articles with the same meaning
+ja: 質問は、同じ意味の条文のまとまりの近くにあります
+
+AI đọc kỹ và chọn các điều hợp nhất
+en: AI reads closely and picks the best articles
+ja: AIが精読して最も合う条を選ぶ
+
+Một mô hình lớn hơn đọc lại khoảng 30 điều đứng đầu, chấm từng điều với câu hỏi rồi đưa các điều hợp nhất lên khối “AI chọn” ở đầu trang.
+en: A larger model reads the top 30 or so articles again, scores each one against the question and puts the best ones in the “AI picks” block at the top of the page.
+ja: より大きなモデルが上位約30条を読み直し、質問に照らして1条ずつ採点し、最も合う条をページ上部の「AIの選択」に表示します。
+
+Việc này mất vài giây nên trang hiện kết quả nhanh trước, khối AI điền vào sau.
+en: This takes a few seconds, so the page shows the fast results first and fills in the AI block afterwards.
+ja: これには数秒かかるので、ページは先に速い結果を表示し、AIの欄はあとから埋まります。
+
+<b>AI ở đây chỉ sắp xếp các điều có sẵn trong kho, không tự viết câu trả lời.</b> Vì vậy nó không bịa ra điều luật.
+en: <b>The AI here only ranks articles that are already in the collection; it does not write an answer.</b> So it cannot invent an article.
+ja: <b>ここでのAIは、文書庫にある条を並べ替えるだけで、回答文を書きません。</b>そのため、存在しない条文を作り出すことはありません。
+
+Đổi lại, người tìm phải tự đọc điều được chọn.
+en: In return, you have to read the chosen articles yourself.
+ja: その代わり、選ばれた条は自分で読む必要があります。
+
+<b>Kỹ thuật</b> mô hình xếp lại (reranker) cho tiếng Việt
+en: <b>Technique</b> a reranker model for Vietnamese
+ja: <b>技術</b> ベトナム語用の再順位付けモデル(リランカー)
+
+<b>Đo được</b> có điều đúng ở {1}/{2} câu, đứng đầu ở {3} câu
+en: <b>Measured</b> the right article appears for {1}/{2} questions and comes first for {3}
+ja: <b>測定</b> {2}問中{1}問で正しい条が入り、{3}問では先頭
+
+Minh họa cách chấm điểm
+en: How the scoring looks (illustration)
+ja: 採点のイメージ
+
+Trả về đúng điều, kèm nguồn để kiểm
+en: The right article, with a source to check
+ja: 該当する条を、確認できる出典つきで表示
+
+Mỗi kết quả dẫn thẳng tới điều, khoản trong văn bản, ghi tình trạng hiệu lực và văn bản nào đã sửa, thay nó.
+en: Each result links straight to the article or clause in the document and shows whether it is in force and which documents amended or replaced it.
+ja: それぞれの結果は文書内の条・項に直接リンクし、効力の状態と、改正・置き換えをした文書を表示します。
+
+Mỗi văn bản có một Phiếu nguồn: lấy từ trang nào, tải ngày nào, kèm mã SHA-256 của file gốc.
+en: Every document has a Source record: which site it came from, when it was downloaded and the SHA-256 of the original file.
+ja: どの文書にも出典票があり、取得元のサイト、ダウンロード日、原本ファイルのSHA-256を記載しています。
+
+Mã này như dấu vân tay của file: ai tải bản gốc về cũng tính lại được và so xem QLaw có giữ đúng bản đó không.
+en: This code is like a fingerprint of the file: anyone who downloads the original can compute it again and check that QLaw holds the same file.
+ja: この値はファイルの指紋のようなものです。原本をダウンロードすればだれでも計算し直せ、QLawが同じファイルを保持しているか確認できます。
+
+<b>Kỹ thuật</b> giữ file gốc, mã băm SHA-256
+en: <b>Technique</b> original files kept, SHA-256 hashes
+ja: <b>技術</b> 原本ファイルの保存、SHA-256ハッシュ
+
+<b>Nguồn</b> Công báo, Hệ thống văn bản Chính phủ, CSDL quốc gia về pháp luật
+en: <b>Sources</b> Official Gazette, Government Document System, National Database of Legal Documents
+ja: <b>出典</b> 官報、政府文書システム、国家法令データベース
+
+Một kết quả trông thế này
+en: What a result looks like
+ja: 結果の表示例
+
+Công báo điện tử
+en: Official Gazette online
+ja: 電子官報
+
+Mã đối chiếu
+en: Check code
+ja: 照合コード
+
+SHA-256 của file gốc
+en: SHA-256 of the original file
+ja: 原本ファイルのSHA-256
+
+# Kho
+
+Máy tìm chỉ tốt khi kho sạch.
+en: Search is only as good as the collection behind it.
+ja: 検索の質は、文書庫の質で決まります。
+
+Trước khi có câu hỏi nào, văn bản đã đi qua mấy bước này.
+en: Before any question arrives, each document has gone through these steps.
+ja: 質問が来る前に、文書は次の手順で処理されています。
+
+Tự thu văn bản mới mỗi đêm
+en: New documents collected every night
+ja: 新しい文書を毎晩自動で収集
+
+Mỗi đêm chương trình tự ghé Công báo và Hệ thống văn bản Chính phủ.
+en: Every night the program visits the Official Gazette and the Government Document System.
+ja: プログラムが毎晩、官報と政府文書システムを巡回します。
+
+Mỗi tuần ghé thêm bản sao công khai của CSDL quốc gia về pháp luật, cổng điều ước của Bộ Ngoại giao và trang án lệ của Tòa án nhân dân tối cao.
+en: Every week it also visits a public copy of the National Database of Legal Documents, the treaty database of the Ministry of Foreign Affairs and the case law site of the Supreme People's Court.
+ja: 毎週、国家法令データベースの公開コピー、外務省の条約データベース、最高人民裁判所の判例サイトも巡回します。
+
+Trang nào chặn máy tự động thì không vượt.
+en: Sites that block automated access are left alone.
+ja: 自動アクセスを拒否するサイトには、回避してまでアクセスしません。
+
+Giữ nguyên bản gốc
+en: Originals kept as they are
+ja: 原本をそのまま保存
+
+File Word, PDF tải về được giữ nguyên, ghi <b>ngày tải</b> và <b>mã SHA-256</b>.
+en: The Word and PDF files are kept unchanged, with the <b>download date</b> and the <b>SHA-256</b> recorded.
+ja: ダウンロードしたWord・PDFファイルはそのまま保存し、<b>ダウンロード日</b>と<b>SHA-256</b>を記録します。
+
+Chữ trên trang là trích từ file đó, không gõ lại bằng tay.
+en: The text on the site is extracted from those files, not retyped by hand.
+ja: サイト上の本文はそのファイルから抽出したもので、手で打ち直してはいません。
+
+Tách tới từng điều, khoản
+en: Split down to articles and clauses
+ja: 条・項まで分割
+
+Mỗi văn bản được tách theo chương, mục, điều, khoản, điểm.
+en: Each document is split into chapters, sections, articles, clauses and points.
+ja: 各文書を章、節、条、項、号に分けています。
+
+Nhờ vậy tìm ra đúng điều và gửi được đường dẫn tới đúng khoản.
+en: That is how the search finds the exact article and how a link can point to the exact clause.
+ja: そのため、該当する条を検索でき、該当する項へのリンクを送れます。
+
+Bảng biểu giữ dạng bảng, tra được theo dòng.
+en: Tables stay as tables and can be searched row by row.
+ja: 表は表のまま保持し、行単位で検索できます。
+
+Bản scan thì đọc bằng máy, có cảnh báo
+en: Scans are read by machine, with a warning
+ja: スキャン文書は機械で読み取り、注意を表示
+
+Văn bản chỉ có bản chụp được nhận dạng chữ (OCR).
+en: Documents that exist only as scans go through character recognition (OCR).
+ja: スキャン画像しかない文書は、文字認識(OCR)で読み取ります。
+
+Trang ghi rõ đây là chữ máy đọc, có thể sai, và kèm ảnh trang gốc cho các bảng.
+en: The page says clearly that the text was read by machine and may contain errors, and shows images of the original pages for tables.
+ja: ページには、機械で読み取った文字で誤りがありうることを明記し、表には原本ページの画像を添えます。
+
+Nối các văn bản với nhau
+en: Documents linked to each other
+ja: 文書どうしをつなぐ
+
+Luật nào sửa, thay, hướng dẫn luật nào đều được nối lại.
+en: Which law amends, replaces or implements which is all linked up.
+ja: どの法令がどの法令を改正・置き換え・施行細則化したかを、すべてつないでいます。
+
+Từ đó có nhãn <b>còn hiệu lực</b>, <b>hết hiệu lực</b>, sơ đồ quan hệ và trang “Thay đổi gì?” đặt điều cũ cạnh điều mới.
+en: From these links come the <b>in force</b> and <b>no longer in force</b> labels, the relationship diagram and the “What changed?” page, which puts the old article next to the new one.
+ja: そこから、<b>有効</b>・<b>失効</b>のラベル、関係図、旧条文と新条文を並べる「何が変わった?」のページを作っています。
+
+Không theo dõi người dùng
+en: No user tracking
+ja: 利用者を追跡しません
+
+Không tài khoản, không quảng cáo.
+en: No accounts, no advertising.
+ja: アカウントも広告もありません。
+
+Sổ ghi nằm trong trình duyệt của người dùng.
+en: The Notebook is stored in your own browser.
+ja: ノートは利用者のブラウザ内に保存されます。
+
+Câu hỏi được xử lý trên máy chủ của trang, <b>không gửi cho dịch vụ AI bên ngoài</b>.
+en: Questions are processed on the site's own server and are <b>not sent to any outside AI service</b>.
+ja: 質問はこのサイトのサーバーで処理し、<b>外部のAIサービスには送信しません</b>。
+
+Câu tìm không ra kết quả được ghi lại để sửa máy tìm, không kèm địa chỉ IP.
+en: Searches that return nothing are logged to improve the search, without the IP address.
+ja: 結果がなかった検索語は検索の改善のために記録しますが、IPアドレスは記録しません。
+
+Rust<small>ngôn ngữ lập trình</small>
+en: Rust<small>programming language</small>
+ja: Rust<small>プログラミング言語</small>
+
+Cả trang là một chương trình duy nhất, ít tốn bộ nhớ, chạy bền trên máy nhỏ.
+en: The whole site is a single program that uses little memory and runs steadily on a small machine.
+ja: サイト全体が1つのプログラムで、メモリ消費が少なく、小さなマシンでも安定して動きます。
+
+Tantivy<small>máy tìm theo từ</small>
+en: Tantivy<small>word search engine</small>
+ja: Tantivy<small>語による検索エンジン</small>
+
+Làm mục lục cho mọi điều để tìm trong vài phần mười giây.
+en: Indexes every article so that a search takes a few tenths of a second.
+ja: すべての条に索引を作り、コンマ数秒で検索できるようにします。
+
+Mô hình nhúng<small>tìm theo nghĩa</small>
+en: Embedding model<small>search by meaning</small>
+ja: 埋め込みモデル<small>意味で検索</small>
+
+Đổi câu chữ thành dãy số để so nghĩa.
+en: Turns text into lists of numbers so that meanings can be compared.
+ja: 文を数値の列に変換して、意味を比べられるようにします。
+
+Chạy bằng CPU, không cần card đồ họa.
+en: Runs on CPU; no graphics card needed.
+ja: CPUで動作し、GPUは不要です。
+
+Mô hình xếp lại<small>AI đọc kỹ</small>
+en: Reranker model<small>AI reads closely</small>
+ja: 再順位付けモデル<small>AIが精読</small>
+
+Đọc từng điều cùng câu hỏi và cho điểm.
+en: Reads each article together with the question and gives it a score.
+ja: 条を質問と合わせて1条ずつ読み、点数をつけます。
+
+Chậm hơn nên có hàng chờ riêng.
+en: It is slower, so it has its own queue.
+ja: 時間がかかるため、専用の待ち行列があります。
+
+HTML dựng ở máy chủ<small>giao diện</small>
+en: Server-rendered HTML<small>interface</small>
+ja: サーバーで生成するHTML<small>画面</small>
+
+Trang nhẹ, mở nhanh trên điện thoại, tắt JavaScript vẫn đọc và tìm được.
+en: Pages are light, open fast on a phone and can be read and searched with JavaScript turned off.
+ja: ページは軽く、スマートフォンでもすぐ開き、JavaScriptを切っても閲覧と検索ができます。
+
+Mã nguồn mở<small>Apache-2.0</small>
+en: Open source<small>Apache-2.0</small>
+ja: オープンソース<small>Apache-2.0</small>
+
+Toàn bộ mã và cách đo nằm trên <a>GitHub</a>, ai cũng xem và kiểm lại được.
+en: All the code and the measurement method are on <a>GitHub</a> for anyone to read and check.
+ja: コードと測定方法はすべて<a>GitHub</a>にあり、だれでも見て確認できます。
+
+# Số đo
+
+Số đo ngày {1} trên bản {=2}, với bộ câu hỏi có sẵn đáp án.
+en: Measured on {1} on version {=2}, with a set of questions that have known answers.
+ja: {1}にバージョン{=2}で、正解のわかっている質問セットを使って測定。
+
+trên {1} câu
+en: of {1} questions
+ja: /{1}問
+
+Văn bản đúng nằm trong 3 kết quả đầu.
+en: The right document is among the first 3 results.
+ja: 正しい文書が上位3件に入った質問。
+
+Khối “AI chọn” đưa được điều đúng vào các điều được chọn.
+en: The “AI picks” block includes the right article among its picks.
+ja: 「AIの選択」に正しい条が入った質問。
+
+Câu gõ không dấu vẫn ra đúng văn bản.
+en: Questions typed without accents still find the right document.
+ja: 声調記号なしで入力しても正しい文書が出た質問。
+
+Hỏi bằng tiếng Anh, AI chọn được điều đúng.
+en: Asked in English, the AI picks the right article.
+ja: 英語で質問して、AIが正しい条を選んだ質問。
+
+Tiếng Nhật: {1} trên {2}.
+en: In Japanese: {1} of {2}.
+ja: 日本語では{2}問中{1}問。
+
+Khi chưa có AI chọn: điều đúng nằm trong 3 điều đầu của danh sách thường.
+en: Without AI picks: the right article is among the first 3 articles of the ordinary list.
+ja: AIの選択なしの場合: 通常の一覧の上位3条に正しい条が入った質問。
+
+AI chọn nâng con số này lên {1}.
+en: AI picks raise this figure to {1}.
+ja: AIの選択を使うと、この数は{1}に増えます。
+
+giây
+en: seconds
+ja: 秒
+
+Thời gian một lượt tìm (trung vị).
+en: Time for one search (median).
+ja: 検索1回の時間(中央値)。
+
+Khối AI về sau đó khoảng 3 đến 8 giây.
+en: The AI block arrives about 3 to 8 seconds later.
+ja: AIの欄はその約3〜8秒後に表示されます。
+
+Các thông số của máy tìm được chỉnh trên chính bộ câu này, nên với câu hỏi mới kết quả có thể thấp hơn.
+en: The search settings were tuned on this same set of questions, so results for new questions may be lower.
+ja: 検索の設定はこの質問セット自体で調整したので、新しい質問では結果が下がる可能性があります。
+
+Bộ câu hỏi và lệnh đo nằm trong mã nguồn.
+en: The questions and the measurement commands are in the source code.
+ja: 質問セットと測定コマンドはソースコードに含まれています。
+
+# So sánh
+
+So với các trang tìm luật khác
+en: Compared with other law search sites
+ja: ほかの法令検索サイトとの比較
+
+QLaw không thay được cổng của Nhà nước hay các trang lớn.
+en: QLaw does not replace the State portals or the large sites.
+ja: QLawは、国のポータルや大手サイトの代わりにはなりません。
+
+Nó làm kỹ một việc: từ câu hỏi đời thường ra đúng điều luật, kèm nguồn kiểm được.
+en: It does one thing carefully: from an everyday question to the right article, with a source you can check.
+ja: 一つのことを丁寧に行います。ふだんの言葉の質問から、確認できる出典つきで、該当する条文を示すことです。
+
+Tiêu chí
+en: Criterion
+ja: 項目
+
+Cổng của Nhà nước<small>vbpl.vn, Cổng Pháp luật quốc gia</small>
+en: State portals<small>vbpl.vn, National Law Portal</small>
+ja: 国のポータル<small>vbpl.vn、国家法律ポータル</small>
+
+Cổng của Nhà nước
+en: State portals
+ja: 国のポータル
+
+Cổng của Nhà nước và trang khác
+en: State portals and other sites
+ja: 国のポータルとほかのサイト
+
+Trang khác
+en: Other sites
+ja: ほかのサイト
+
+Giá trị pháp lý
+en: Legal standing
+ja: 法的な位置づけ
+
+Không có.
+en: None.
+ja: ありません。
+
+Trang cá nhân, chỉ để tra, cần đối chiếu bản gốc.
+en: A personal site, for lookup only; check against the original.
+ja: 個人のサイトで、調べるためのものです。原本と照合してください。
+
+Nguồn chính thức.
+en: The official source.
+ja: 公式の情報源。
+
+Không chính thức.
+en: Not official.
+ja: 公式ではありません。
+
+Phí và tài khoản
+en: Fees and accounts
+ja: 料金とアカウント
+
+Miễn phí toàn bộ, không cần tài khoản.
+en: Entirely free, no account needed.
+ja: すべて無料、アカウント不要。
+
+Tra cứu miễn phí.
+en: Free to search.
+ja: 検索は無料。
+
+Thường có gói trả phí cho các mục như tra hiệu lực, văn bản liên quan, lược đồ, tải file.
+en: Often have paid plans for features such as validity status, related documents, relationship charts and file downloads.
+ja: 効力の確認、関連文書、関係図、ファイルのダウンロードなどは、有料プランになっていることが多い。
+
+Cách tìm
+en: How to search
+ja: 検索方法
+
+<span>Theo từ, theo nghĩa, gõ không dấu, hỏi cả câu.</span> Trả về nguyên văn từng điều.
+en: <span>By word, by meaning, without accents, as a full question.</span> Returns the text of each article.
+ja: <span>語、意味、声調記号なしの入力、文での質問に対応。</span>条文の原文を表示します。
+
+vbpl.vn tìm theo từ trong toàn văn, tiêu đề, số ký hiệu; có tìm nâng cao.<sup>1</sup>
+en: vbpl.vn searches by word in the full text, title or document number, with an advanced search.<sup>1</sup>
+ja: vbpl.vnは全文・題名・文書番号を語で検索でき、詳細検索もあります。<sup>1</sup>
+
+Tìm theo từ.
+en: Search by word.
+ja: 語で検索。
+
+Một số trang có thêm trợ lý AI hỏi đáp.
+en: Some sites also have an AI question-and-answer assistant.
+ja: AIの質問応答アシスタントがあるサイトもあります。
+
+AI làm gì
+en: What the AI does
+ja: AIの役割
+
+Chỉ chọn và xếp điều có sẵn, <span>không tự viết nên không bịa điều luật.</span> Người tìm phải tự đọc điều.
+en: Only picks and ranks existing articles; <span>it writes nothing, so it cannot invent an article.</span> You have to read the article yourself.
+ja: 既存の条を選んで並べるだけです。<span>文章を書かないので、存在しない条文を作り出しません。</span>条は自分で読む必要があります。
+
+Một số nơi có trợ lý AI viết sẵn câu trả lời.<sup>2</sup> <span>Tiện hơn</span>, nhưng câu trả lời do máy viết nên vẫn cần kiểm lại với văn bản.
+en: Some have an AI assistant that writes the answer for you.<sup>2</sup> <span>More convenient</span>, but the answer is written by a machine and still has to be checked against the document.
+ja: AIアシスタントが回答文を書くところもあります。<sup>2</sup> <span>より便利</span>ですが、機械が書いた回答なので、文書と照らして確認する必要があります。
+
+Phiếu nguồn cho từng văn bản: nơi lấy, ngày tải, mã SHA-256 của file gốc.
+en: A Source record for every document: where it came from, the download date, the SHA-256 of the original file.
+ja: 文書ごとに出典票があり、取得元、ダウンロード日、原本ファイルのSHA-256を記載。
+
+Chính là nguồn gốc.
+en: They are the original source.
+ja: それ自体が原典です。
+
+Tùy trang.
+en: Varies by site.
+ja: サイトによります。
+
+Kho văn bản
+en: Collection
+ja: 文書庫
+
+{1} văn bản của trung ương và {2} điều ước.
+en: {1} central-level documents and {2} treaties.
+ja: 中央機関の文書{1}件と条約{2}件。
+
+Chưa có văn bản của tỉnh, thành phố; công văn rất ít.
+en: No provincial or city documents yet; very few official letters.
+ja: 省・市の文書はまだなく、公文(công văn)はごくわずかです。
+
+Kho của Nhà nước, là nơi QLaw lấy dữ liệu.
+en: The State's own collection, from which QLaw takes its data.
+ja: 国の文書庫で、QLawのデータの取得元です。
+
+<span>Thường lớn hơn nhiều lần</span>, có công văn, bản tiếng Anh, bài phân tích.
+en: <span>Usually many times larger</span>, with official letters, English versions and analysis articles.
+ja: <span>多くは何倍も大きく</span>、公文、英語版、解説記事があります。
+
+Người hỗ trợ
+en: Human support
+ja: 人によるサポート
+
+Một người làm.
+en: Made by one person.
+ja: 1人で作っています。
+
+Có kênh tiếp nhận phản ánh, kiến nghị.<sup>2</sup>
+en: Has a channel for feedback and petitions.<sup>2</sup>
+ja: 意見・要望の受付窓口があります。<sup>2</sup>
+
+Một số gói trả phí có kèm luật sư tư vấn.
+en: Some paid plans include advice from a lawyer.
+ja: 弁護士の相談がつく有料プランもあります。
+
+Nguồn so sánh, xem ngày {1}.
+en: Sources for the comparison, viewed on {1}.
+ja: 比較の出典({1}閲覧)。
+
+<sup>2</sup> Bài <a>hướng dẫn sử dụng Cổng Pháp luật quốc gia</a> của Báo Pháp luật Việt Nam (03/06/2025).
+en: <sup>2</sup> The article <a>on how to use the National Law Portal</a> in Báo Pháp luật Việt Nam (3 June 2025).
+ja: <sup>2</sup> Báo Pháp luật Việt Nam紙の記事<a>「国家法律ポータルの使い方」</a>(2025年6月3日)。
+
+Cột “Trang khác” là nhận xét chung, không nói về một trang cụ thể.
+en: The “Other sites” column is a general observation and does not refer to any particular site.
+ja: 「ほかのサイト」の列は一般的な傾向であり、特定のサイトについて述べたものではありません。
+
+# Công cụ khác, lời dặn
+
+Các công cụ nhỏ dựng trên cùng một kho, đều dẫn về điều luật làm căn cứ.
+en: Small tools built on the same collection, each leading back to the article it relies on.
+ja: 同じ文書庫をもとにした小さなツールで、どれも根拠となる条文につながります。
+
+điều cũ đặt cạnh điều mới
+en: old article next to the new one
+ja: 旧条文と新条文を並べて表示
+
+tra bằng hình
+en: look up by picture
+ja: 絵で調べる
+
+lương hưu, thuế thu nhập cá nhân, trợ cấp thôi việc
+en: pension, personal income tax, severance allowance
+ja: 年金、個人所得税、退職手当
+
+Luật quốc tế
+en: International law
+ja: 国際法
+
+điều ước Việt Nam tham gia
+en: treaties Viet Nam is party to
+ja: ベトナムが締結した条約
+
+lao động, cư trú, bảo hiểm
+en: work, residence, insurance
+ja: 労働、在留、保険
+
+English, 日本語
+en: =
+ja: =
+
+giao diện và bản dịch tham khảo
+en: interface and reference translations
+ja: 画面表示と参考訳
+
+kho có gì, mới thêm gì
+en: what the collection holds, what is new
+ja: 文書庫の内容と新着
+
+tìm, đọc, kiểm nguồn, Sổ ghi
+en: search, read, check sources, Notebook
+ja: 検索、閲覧、出典の確認、ノート
+
+Dùng QLaw để tìm cho nhanh, dùng bản gốc để làm căn cứ
+en: Use QLaw to find things fast; use the original as your legal basis
+ja: 探すときはQLaw、根拠にするときは原本
+
+QLaw là trang tra cứu cá nhân, không phải cổng thông tin của Nhà nước và không thay cho luật sư.
+en: QLaw is a personal lookup site, not a State information portal and not a substitute for a lawyer.
+ja: QLawは個人の検索サイトです。国の情報ポータルではなく、弁護士の代わりにもなりません。
+
+Nội dung được trích tự động.
+en: The content is extracted automatically.
+ja: 内容は自動で抽出したものです。
+
+Khi cần căn cứ pháp lý, hãy mở Phiếu nguồn và đối chiếu với bản gốc.
+en: If you need a legal basis, open the Source record and check against the original.
+ja: 法的根拠として用いる場合は、出典票を開いて原本と照合してください。
+
+Thử tìm một câu
+en: Try a question
+ja: 質問を試す
+
+Thử hỏi: nghỉ thai sản được bao nhiêu tháng
+en: Try: nghỉ thai sản được bao nhiêu tháng
+ja: 例: nghỉ thai sản được bao nhiêu tháng
+
+Câu hỏi
+en: Question
+ja: 質問
