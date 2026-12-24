@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220842",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220842&classid=1",
+  "fetched_at": "2026-12-24T23:25:56.034775272Z",
+  "page_sha256": "dfd20d8263aec0a6993442f7ec597e6adf5a4665062ce476be1a7f057ff179d6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/12/2026",
+    "Ngày hiệu lực": "05/02/2027",
+    "Người ký": "Nguyễn Thị Bích Ngọc",
+    "Số, ký hiệu": "182/2026/TT-BTC",
+    "Trích yếu": "Quy định quản lý, sử dụng kinh phí chi thường xuyên từ nguồn ngân sách nhà nước thực hiện hoạt động khuyến nông"
+  },
+  "files": [
+    {
+      "name": "182-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/182-btc.signed.pdf",
+      "path": "raw/vanban/220842/182-btc.signed.pdf",
+      "sha256": "cfff194af4924b6ea527b8b29e59848fb5fa615142691ee7359c25585ed8ad42",
+      "bytes": 5569383,
+      "content_type": "application/pdf"
+    }
+  ]
+}

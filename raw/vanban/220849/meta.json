@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "220849",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220849&classid=1",
+  "fetched_at": "2026-12-24T23:25:48.604301256Z",
+  "page_sha256": "d498164647a129da6f89635206bff5ab1e8f5680e1fd097386128bdd9872f01a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/12/2026",
+    "Ngày hiệu lực": "01/07/2027",
+    "Người ký": "Nguyễn Tường Văn",
+    "Số, ký hiệu": "91/2026/TT-BXD",
+    "Trích yếu": "Ban hành Quy chuẩn kỹ thuật quốc gia về Công viên, cây xanh"
+  },
+  "files": [
+    {
+      "name": "91-bxd.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/91-bxd.signed.pdf",
+      "path": "raw/vanban/220849/91-bxd.signed.pdf",
+      "sha256": "18a9a3a5cb4d3c1e58a8aa74103693321cb2280d4fd5e1cac78ef023e75b4c4b",
+      "bytes": 579911,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "91-bxd-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/91-bxd-kem.pdf",
+      "path": "raw/vanban/220849/91-bxd-kem.pdf",
+      "sha256": "8db95a84398aeb675cf55cb46c76993849daf7b7e45be402ab9428a7fbf4af14",
+      "bytes": 524616,
+      "content_type": "application/pdf"
+    }
+  ]
+}

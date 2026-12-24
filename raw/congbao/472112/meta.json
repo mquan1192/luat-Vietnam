@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "472112",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2026-tt-bvhttdl-472112.htm",
+  "fetched_at": "2026-12-24T23:23:23.481958310Z",
+  "page_sha256": "18385b939de3966078ebdd703d37e4c13f0167325ba5b8b66f74fee8dc3c1c27",
+  "attrs": {
+    "Công báo": "656",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/12/2026",
+    "Ngày hiệu lực": "01/02/2027",
+    "Người ký": "Lâm Thị Phương Thanh",
+    "Số, ký hiệu": "29/2026/TT-BVHTTDL",
+    "Trích yếu": "Quy định tiêu chí phân loại và tiêu chí, điều kiện thành lập, tổ chức lại, giải thể đơn vị sự nghiệp công lập theo ngành, lĩnh vực thuộc phạm vi quản lý nhà nước của Bộ Văn hóa, Thể thao và Du lịch"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/656-47689.htm",
+  "cong_bao_title": "Công báo số 656 ngày 2026-12-24",
+  "files": [
+    {
+      "name": "2026_656_29/2026/TT-BVHTTDL.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwffDJMYgswx8Lsq2OXau_BP3mca8R4jiqwdwkq2maCLMz3Z7VP8CFUw8Ssh9SsObulOiQ1PkxGLpOysvI0_iw6g~~&file_name=2026_656_29%2f2026%2fTT-BVHTTDL.docx",
+      "path": "raw/congbao/472112/2026_656_29-2026-TT-BVHTTDL.docx",
+      "sha256": "ed18a48fb578d7c9704e88c2f225338dc936d88fd4cdd319c16930e317b2b28a",
+      "bytes": 112937,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_656_29/2026/TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwffDJMYgswx8Lsq2OXau_BBq5YtL8NUUXDDpx5g9E5D2k4NtlD0_a0L7IwXR9DpNXRJ9uXWsxSZxMUS3TSwZ_DA~~&file_name=2026_656_29%2f2026%2fTT-BVHTTDL.pdf"
+    }
+  ]
+}

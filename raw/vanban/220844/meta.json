@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220844",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220844&classid=1",
+  "fetched_at": "2026-12-24T23:25:20.637630127Z",
+  "page_sha256": "ef0e097e9f3d42517535ca89e991ccf3e13249438606f8d81197a1ce64566251",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/12/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Nguyễn Đức Chi",
+    "Số, ký hiệu": "184/2026/TT-BTC",
+    "Trích yếu": "Quy định về tổ chức thực hiện dự toán ngân sách nhà nước năm 2027"
+  },
+  "files": [
+    {
+      "name": "184-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/184-btc.signed.pdf",
+      "path": "raw/vanban/220844/184-btc.signed.pdf",
+      "sha256": "252985e82ae273d16caa7388e1c4c37e760089df288723906a35eaefd23555c0",
+      "bytes": 12703065,
+      "content_type": "application/pdf"
+    }
+  ]
+}

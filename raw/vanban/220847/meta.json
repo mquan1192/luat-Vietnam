@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220847",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220847&classid=1",
+  "fetched_at": "2026-12-24T23:25:30.309381405Z",
+  "page_sha256": "21781a37cabb2249eb99f51b492ac2f0a519105e842524f4c80570e352b64180",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/12/2026",
+    "Ngày hiệu lực": "10/02/2027",
+    "Người ký": "Đoàn Thái Sơn",
+    "Số, ký hiệu": "62/2026/TT-NHNN",
+    "Trích yếu": "Quy định xếp hạng quỹ tín dụng nhân dân"
+  },
+  "files": [
+    {
+      "name": "62-nhnn.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/62-nhnn.signed.pdf",
+      "path": "raw/vanban/220847/62-nhnn.signed.pdf",
+      "sha256": "40a487070797db7b42061cfc54a31c27b83f76488d9813110e0a731e2e39a66b",
+      "bytes": 8820067,
+      "content_type": "application/pdf"
+    }
+  ]
+}

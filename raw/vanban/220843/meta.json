@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220843",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220843&classid=1",
+  "fetched_at": "2026-12-24T23:25:23.325476681Z",
+  "page_sha256": "7e808842b60a76aaabe3fdbd2264afd49359dc05dc159df0afdd6f9b2cd291b0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Nguyễn Thị Bích Ngọc",
+    "Số, ký hiệu": "183/2026/TT-BTC",
+    "Trích yếu": "Quy định yêu cầu kỹ thuật, cấu trúc, định dạng dữ liệu phục vụ kết nối, chia sẻ dữ liệu với Cơ sở dữ liệu quốc gia về giá"
+  },
+  "files": [
+    {
+      "name": "183-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/183-btc.signed.pdf",
+      "path": "raw/vanban/220843/183-btc.signed.pdf",
+      "sha256": "03d406d98403f94a8533f9254461313a8ec943b2427088f077d3a2aeee9acb49",
+      "bytes": 4775467,
+      "content_type": "application/pdf"
+    }
+  ]
+}

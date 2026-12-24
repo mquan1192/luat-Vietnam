@@ -1,0 +1,67 @@
+{
+  "source": "vanban",
+  "id": "220836",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220836&classid=1",
+  "fetched_at": "2026-12-24T23:25:36.569072250Z",
+  "page_sha256": "760ea1dfa2cc972d0787db489e88af3c083d39d30c141837caa283919b69c3e5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Ngoại giao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/12/2026",
+    "Ngày hiệu lực": "06/02/2027",
+    "Người ký": "Lê Thị Thu Hằng",
+    "Số, ký hiệu": "16/2026/TT-BNG",
+    "Trích yếu": "Quy định thủ tục cấp Giấy phép nhập cảnh thi thể, hài cốt, tro cốt về Việt Nam"
+  },
+  "files": [
+    {
+      "name": "16-bng.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/16-bng.signed.pdf",
+      "path": "raw/vanban/220836/16-bng.signed.pdf",
+      "sha256": "50b58bf24680cebdb8e9df2d4f79d87f1797a8f68911f90af0b6c1e4232705ca",
+      "bytes": 872823,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.1._mau_so_01-ng-ls-33493b20ef6f41dba4cc7c35bdcd66.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.1._mau_so_01-ng-ls-33493b20ef6f41dba4cc7c35bdcd66.pdf",
+      "path": "raw/vanban/220836/2.1._mau_so_01-ng-ls-33493b20ef6f41dba4cc7c35bdcd66.pdf",
+      "sha256": "4642f68a911a8f54bb1dfa01575a95ec51eb557d1330163234ddecf8167d3e29",
+      "bytes": 212487,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.2._mau_so_02-ng-ls-2b3f41530059404790a91699e01a1be4.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.2._mau_so_02-ng-ls-2b3f41530059404790a91699e01a1be4.pdf",
+      "path": "raw/vanban/220836/2.2._mau_so_02-ng-ls-2b3f41530059404790a91699e01a1be4.pdf",
+      "sha256": "fccc89726b1985b4e8418d32826325402077376382f51344b73acf0995806272",
+      "bytes": 158042,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.3._mau_so_03-ng-ls-ba41d0cd44b3465da9bf13351aa75afa.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.3._mau_so_03-ng-ls-ba41d0cd44b3465da9bf13351aa75afa.pdf",
+      "path": "raw/vanban/220836/2.3._mau_so_03-ng-ls-ba41d0cd44b3465da9bf13351aa75afa.pdf",
+      "sha256": "0ec19232f998bd4a44d7f01b5846c193d25e83c1aef01cd55743176b6b75f25d",
+      "bytes": 218294,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.4._mau_so_04-ng-ls-9714e21cfec445228041ab3e6682ffc9.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.4._mau_so_04-ng-ls-9714e21cfec445228041ab3e6682ffc9.pdf",
+      "path": "raw/vanban/220836/2.4._mau_so_04-ng-ls-9714e21cfec445228041ab3e6682ffc9.pdf",
+      "sha256": "86f8b2cd52f6710a519a427b70688ab035d607633432bb4a8f7e4811a9c4559b",
+      "bytes": 86668,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.5._mau_so_05-ng-ls-3eea1e4d24434c1cb054420eb20afb2a.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.5._mau_so_05-ng-ls-3eea1e4d24434c1cb054420eb20afb2a.pdf",
+      "path": "raw/vanban/220836/2.5._mau_so_05-ng-ls-3eea1e4d24434c1cb054420eb20afb2a.pdf",
+      "sha256": "afb1f9915b26c59e0c5d47f5ab44d7f2eea3bbe819045ebe1f8a928481357f05",
+      "bytes": 146832,
+      "content_type": "application/pdf"
+    }
+  ]
+}
