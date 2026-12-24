@@ -2,21 +2,13 @@
 
 # Câu trong app.js, gọi bằng T('câu tiếng Việt', giá trị của {1}, {2}...).
 
-Tự động
-en: Auto
-ja: 自動
+Tự đổi sáng tối theo mặt trời mọc, lặn. Gạt để đổi.
+en: Follows sunrise and sunset. Flip to change.
+ja: 日の出と日の入りに合わせて切り替わります。スイッチで変更できます。
 
-Sáng
-en: Light
-ja: ライト
-
-Tối
-en: Dark
-ja: ダーク
-
-Chế độ màu: {1}. Bấm để đổi.
-en: Colour mode: {1}. Press to change.
-ja: 配色: {1}。押すと切り替わります。
+Đang giữ màu đã chọn. Gạt để đổi.
+en: Keeping the colour mode you chose. Flip to change.
+ja: 選んだ配色を保っています。スイッチで変更できます。
 
 Máy chủ đang đông, trang sẽ tự thử lại…
 en: The server is busy; the page will try again…

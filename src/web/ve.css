@@ -188,3 +188,7 @@
 @media print{.ve-toc,.ve-cta,.ve-loi form{display:none}.ve-chang .ve-pane[hidden]{display:grid}}
 .ve-pane .ve-ghi{margin:12px 0 0;color:var(--mute)}
 .ve-trich{font-family:var(--serif);font-size:15px;line-height:1.55}
+
+/* Đoạn văn đọc liền theo mức giãn dòng chung của trang */
+.ve-pane p,.ve-sub,.ve-card p,.ve-loi p,.ve-chu,.ve-nguon{line-height:var(--dong)}
+.ve-nguon{max-width:80ch}
