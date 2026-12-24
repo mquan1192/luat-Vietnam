@@ -4167,7 +4167,7 @@ pub fn huong_dan(app: &App) -> String {
         } else {
             crate::nghia::XEP_LAI_TEN
         });
-        s.push_str(r#". Khi khối này chọn sai, bấm "Kết quả này sai?": trang chỉ ghi lại câu tìm và ngày, không ghi địa chỉ IP hay trình duyệt. Lượt bấm không tự đổi kết quả: câu được nhiều lượt báo thì có người đọc lại điều luật rồi mới sửa.</p></div></section>"#);
+        s.push_str(r#". Khi khối này chọn sai, bấm "Kết quả này sai?": trang mở hộp để anh chị viết góp ý, kéo thanh sang phải mới gửi. Trang chỉ ghi lại câu tìm, góp ý và ngày, không ghi địa chỉ IP hay trình duyệt. Lượt bấm không tự đổi kết quả: câu được nhiều lượt báo thì có người đọc lại điều luật rồi mới sửa.</p></div></section>"#);
     }
     if app.muc_phat.is_some() {
         let _ = write!(

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220775",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220775&classid=1",
+  "fetched_at": "2026-12-23T23:42:30.856535772Z",
+  "page_sha256": "db560bdf1a8f41b5a620a0e4e98590d3c7f84874d68b007dfc276fefdae05b5a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/12/2026",
+    "Ngày hiệu lực": "05/02/2027",
+    "Người ký": "Phạm Quang Hưng",
+    "Số, ký hiệu": "111/2026/TT-BGDĐT",
+    "Trích yếu": "Quy định chi tiết một số điều của Nghị định số 88/2026/NĐ-CР ngày 28 tháng 3 năm 2026 của Chính phủ quy định quản lý dữ liệu giáo dục và đào tạo"
+  },
+  "files": [
+    {
+      "name": "111-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/111-bgddt.signed.pdf",
+      "path": "raw/vanban/220775/111-bgddt.signed.pdf",
+      "sha256": "598548654b882359ec164456883ba98bb480257616d7c164b4c87e66fb629311",
+      "bytes": 10116453,
+      "content_type": "application/pdf"
+    }
+  ]
+}

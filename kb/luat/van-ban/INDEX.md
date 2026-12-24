@@ -13,7 +13,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Lệnh](#lenh) | 1 |
 | [Nghị quyết](#nghi-quyet) | 2789 |
 | [Nghị quyết liên tịch](#nghi-quyet-lien-tich) | 29 |
-| [Nghị định](#nghi-dinh) | 4721 |
+| [Nghị định](#nghi-dinh) | 4725 |
 | [Pháp lệnh](#phap-lenh) | 59 |
 | [Quyết định](#quyet-dinh) | 3 |
 | [Thông báo](#thong-bao) | 7 |
@@ -4535,8 +4535,12 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 
 | Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |
 |---|---|---|---|---|
+| [449/2026/NĐ-CP](nghi-dinh/449-2026-nd-cp.md) | 22/12/2026 | 01/07/2027 | Chính phủ | Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý ngoại thương về xuất xứ hàng hóa |
+| [451/2026/NĐ-CP](nghi-dinh/451-2026-nd-cp.md) | 22/12/2026 | 22/12/2026 | Chính phủ | Quy định về giải quyết khiếu nại trong lĩnh vực lao động, an toàn, vệ sinh lao động, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng |
 | [445/2026/NĐ-CP](nghi-dinh/445-2026-nd-cp.md) | 18/12/2026 | 01/02/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 110/2024/NĐ-CP ngày 30 tháng 8 năm 2024 của Chính phủ về công tác xã hội và Nghị định số 162/2025/NĐ-CP ngày 29 tháng 6 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Phòng, chống mua bán người |
 | [447/2026/NĐ-CP](nghi-dinh/447-2026-nd-cp.md) | 18/12/2026 | 01/01/2027 | Chính phủ | Về quản lý cán cân thanh toán quốc tế và trạng thái đầu tư quốc tế của Việt Nam |
+| [448/2026/NĐ-CP](nghi-dinh/448-2026-nd-cp.md) | 18/12/2026 | 01/02/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 26/2023/NĐ-CP của Chính phủ về Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập khẩu ngoài hạn ngạch thuế quan, được sửa đổi, bổ sung bởi Nghị định số 21/2025/NĐ-CP, Nghị định số 199/2025/NĐ-CP và Nghị định số 201/2026/NĐ-CP |
+| [444/2026/NĐ-CP](nghi-dinh/444-2026-nd-cp.md) | 17/12/2026 | 01/02/2027 | Chính phủ | Quy định xử phạt vi phạm hành chính trong hoạt động thương mại, sản xuất, buôn bán hàng giả, hàng cấm và bảo vệ quyền lợi người tiêu dùng |
 | [442/2026/NĐ-CP](nghi-dinh/442-2026-nd-cp.md) | 15/12/2026 | 30/01/2027 | Chính phủ | Quy định chức năng, nhiệm vụ và quyền hạn của đại học quốc gia |
 | [443/2026/NĐ-CP](nghi-dinh/443-2026-nd-cp.md) | 15/12/2026 | 01/02/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 105/2020/NĐ-CP ngày 08 tháng 9 năm 2020 của Chính phủ quy định chính sách phát triển giáo dục mầm non |
 | [441/2026/NĐ-CP](nghi-dinh/441-2026-nd-cp.md) | 14/12/2026 | 14/12/2026 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 320/2025/NĐ-CP ngày 15 tháng 12 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp được sửa đổi, bổ sung bởi Nghị định số 141/2026/NĐ-CP |

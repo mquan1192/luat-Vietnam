@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220759",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220759&classid=1",
+  "fetched_at": "2026-12-23T23:42:21.784479962Z",
+  "page_sha256": "0136d586244d353bac05b983069ef28f778bb6530d2daf0ada6f22ec8e7b5d33",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/12/2026",
+    "Ngày hiệu lực": "18/12/2026",
+    "Người ký": "Nguyễn Tân Cương",
+    "Số, ký hiệu": "231/2026/TT-BQP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của 08 Thông tư của Bộ trưởng Bộ Quốc phòng về dân quân tự vệ, khám sức khỏe, phòng không nhân dân, khu vực phòng thủ và xử lý kỷ luật trong Quân đội nhân dân Việt Nam"
+  },
+  "files": [
+    {
+      "name": "231-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/231-bqp.signed.pdf",
+      "path": "raw/vanban/220759/231-bqp.signed.pdf",
+      "sha256": "fd2b16f256bff0c4780c9a0dea243db7261f8a82fd6d61c5c5da4ec753e4ad6e",
+      "bytes": 622626,
+      "content_type": "application/pdf"
+    }
+  ]
+}

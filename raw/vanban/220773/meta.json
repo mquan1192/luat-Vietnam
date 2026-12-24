@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220773",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220773&classid=1",
+  "fetched_at": "2026-12-23T23:42:36.211083273Z",
+  "page_sha256": "7043fc9be45410179b1c44f033b411b70e9d57476e626e81fb1ae09f7cffed64",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/12/2026",
+    "Ngày hiệu lực": "03/02/2027",
+    "Người ký": "Nguyễn Hoàng Hiệp",
+    "Số, ký hiệu": "85/2026/TT-BNNMT",
+    "Trích yếu": "Hướng dẫn chức năng, nhiệm vụ, quyền hạn của cơ quan chuyên môn về Nông nghiệp và Môi trường thuộc Ủy ban nhân dân cấp tỉnh, cấp xã"
+  },
+  "files": [
+    {
+      "name": "85-bnnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/85-bnnmt.signed.pdf",
+      "path": "raw/vanban/220773/85-bnnmt.signed.pdf",
+      "sha256": "c2629f3996fa1ddea3b294516bdb0ff1b3e41cbc5ec6aff858efe447f119ae98",
+      "bytes": 1514503,
+      "content_type": "application/pdf"
+    }
+  ]
+}

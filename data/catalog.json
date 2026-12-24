@@ -1,7 +1,41 @@
 {
-  "tong_hop_den": "2026-12-22T01:45:26.618854763Z",
-  "so_van_ban": 10088,
+  "tong_hop_den": "2026-12-23T23:39:40.102748969Z",
+  "so_van_ban": 10092,
   "van_ban": [
+    {
+      "id": "vanban-220819",
+      "so_ky_hieu": "449/2026/NĐ-CP",
+      "loai": "Nghị định",
+      "co_quan": "Chính phủ",
+      "ngay_ban_hanh": "2026-12-22",
+      "ngay_hieu_luc": "2027-07-01",
+      "trich_yeu": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý ngoại thương về xuất xứ hàng hóa",
+      "so_dieu": 27,
+      "kb_path": "kb/luat/van-ban/nghi-dinh/449-2026-nd-cp.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220819&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Doanh nghiệp, đầu tư, thương mại"
+      ],
+      "tinh_trang": "chua_co_hieu_luc"
+    },
+    {
+      "id": "vanban-220795",
+      "so_ky_hieu": "451/2026/NĐ-CP",
+      "loai": "Nghị định",
+      "co_quan": "Chính phủ",
+      "ngay_ban_hanh": "2026-12-22",
+      "ngay_hieu_luc": "2026-12-22",
+      "trich_yeu": "Quy định về giải quyết khiếu nại trong lĩnh vực lao động, an toàn, vệ sinh lao động, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng",
+      "so_dieu": 38,
+      "kb_path": "kb/luat/van-ban/nghi-dinh/451-2026-nd-cp.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220795&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Lao động, việc làm, an sinh xã hội"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
     {
       "id": "vanban-220731",
       "so_ky_hieu": "445/2026/NĐ-CP",
@@ -30,6 +64,41 @@
       "so_dieu": 23,
       "kb_path": "kb/luat/van-ban/nghi-dinh/447-2026-nd-cp.md",
       "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220730&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Doanh nghiệp, đầu tư, thương mại"
+      ],
+      "tinh_trang": "chua_co_hieu_luc"
+    },
+    {
+      "id": "vanban-220805",
+      "so_ky_hieu": "448/2026/NĐ-CP",
+      "loai": "Nghị định",
+      "co_quan": "Chính phủ",
+      "ngay_ban_hanh": "2026-12-18",
+      "ngay_hieu_luc": "2027-02-01",
+      "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 26/2023/NĐ-CP của Chính phủ về Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập khẩu ngoài hạn ngạch thuế quan, được sửa đổi, bổ sung bởi Nghị định số 21/2025/NĐ-CP, Nghị định số 199/2025/NĐ-CP và Nghị định số 201/2026/NĐ-CP",
+      "so_dieu": 6,
+      "kb_path": "kb/luat/van-ban/nghi-dinh/448-2026-nd-cp.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220805&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Doanh nghiệp, đầu tư, thương mại",
+        "Bộ máy nhà nước, cán bộ, công chức"
+      ],
+      "tinh_trang": "chua_co_hieu_luc"
+    },
+    {
+      "id": "vanban-220768",
+      "so_ky_hieu": "444/2026/NĐ-CP",
+      "loai": "Nghị định",
+      "co_quan": "Chính phủ",
+      "ngay_ban_hanh": "2026-12-17",
+      "ngay_hieu_luc": "2027-02-01",
+      "trich_yeu": "Quy định xử phạt vi phạm hành chính trong hoạt động thương mại, sản xuất, buôn bán hàng giả, hàng cấm và bảo vệ quyền lợi người tiêu dùng",
+      "so_dieu": 92,
+      "kb_path": "kb/luat/van-ban/nghi-dinh/444-2026-nd-cp.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220768&classid=1",
       "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
       "linh_vuc": [
         "Doanh nghiệp, đầu tư, thương mại"
@@ -76481,7 +76550,7 @@
         "Lao động, việc làm, an sinh xã hội",
         "Giáo dục, khoa học, thông tin"
       ],
-      "tinh_trang": "con_hieu_luc"
+      "tinh_trang": "het_hieu_luc"
     },
     {
       "id": "congbao-25969",

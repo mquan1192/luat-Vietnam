@@ -857,6 +857,9 @@ struct ListQ {
     moi: Option<usize>,
     #[serde(default)]
     trang: Option<usize>,
+    /// Chỉ `/phan-hoi`: góp ý viết kèm lượt báo sai.
+    #[serde(default)]
+    noi_dung: String,
 }
 
 const PER_PAGE: usize = 20;
@@ -1314,7 +1317,8 @@ fn con_luot_phan_hoi() -> bool {
     n < PHAN_HOI_MOI_PHUT
 }
 
-/// Nút "Kết quả này sai?" ở khối AI chọn: ghi câu tìm vào nhật ký (không ghi gì về người bấm).
+/// Nút "Kết quả này sai?" ở khối AI chọn: ghi câu tìm và góp ý (không ghi gì về người gửi).
+/// Góp ý là bắt buộc, để một cú bấm nhầm hay lệnh gửi trống không thành lượt báo sai: thiếu thì 422.
 /// Chỉ nhận câu mà máy chủ vừa trả khối AI, từ nút trên chính trang này: gửi bừa câu bất kỳ thì
 /// không vào được nhật ký. Lượt báo chỉ để người xem lại (`phan_hoi`), không đổi kết quả tìm.
 async fn phan_hoi(
@@ -1327,6 +1331,9 @@ async fn phan_hoi(
     if noi.is_some_and(|v| v != b"same-origin") {
         return StatusCode::FORBIDDEN;
     }
+    let Some(gop_y) = nhat_ky::gop_y_sach(&q.noi_dung) else {
+        return StatusCode::UNPROCESSABLE_ENTITY;
+    };
     if !con_luot_phan_hoi() {
         return StatusCode::TOO_MANY_REQUESTS;
     }
@@ -1336,7 +1343,7 @@ async fn phan_hoi(
     };
     match luot_ai::LuotAi::tu(&q).filter(co) {
         Some(l) => {
-            app.nhat_ky.ghi(nhat_ky::Loai::Sai, &l.cau);
+            app.nhat_ky.bao_sai(&l.cau, &gop_y);
             StatusCode::NO_CONTENT
         }
         // Khối trên trang đã cũ (máy chủ vừa chạy lại) hoặc câu gửi bừa.
@@ -2124,7 +2131,10 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/", get(home))
         .route("/tim", get(tim))
         .route("/tim/ai", get(tim_ai))
-        .route("/phan-hoi", axum::routing::post(phan_hoi))
+        .route(
+            "/phan-hoi",
+            axum::routing::post(phan_hoi).layer(axum::extract::DefaultBodyLimit::max(16 * 1024)),
+        )
         .route("/danh-muc", get(danh_muc))
         .route("/tong-hop", get(tong_hop))
         .route("/dieu-hanh", get(dieu_hanh))

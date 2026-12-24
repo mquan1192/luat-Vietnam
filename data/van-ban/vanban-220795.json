@@ -1,0 +1,645 @@
+{
+  "id": "vanban-220795",
+  "so_ky_hieu": "451/2026/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2026-12-22",
+  "ngay_hieu_luc": "2026-12-22",
+  "trich_yeu": "Quy định về giải quyết khiếu nại trong lĩnh vực lao động, an toàn, vệ sinh lao động, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng",
+  "nguoi_ky": "Phạm Thị Thanh Trà",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220795&classid=1",
+    "fetched_at": "2026-12-23T23:41:08.005757383Z",
+    "page_sha256": "a667cc7f5171a20e0f0f83983a079d54f2b0076ea9eccead09e1f0839b20f402",
+    "files": [
+      {
+        "name": "451_2026_ndcp_22122026-signed.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/451_2026_ndcp_22122026-signed.signed.pdf",
+        "path": "raw/vanban/220795/451_2026_ndcp_22122026-signed.signed.pdf",
+        "sha256": "3fe163f739db832ab3bbb993eadd2952ecbb8e3371f4bda0194b775e8ed062f3",
+        "bytes": 9934302,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/451-2026-nd-cp.md",
+  "so_dieu": 38,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "«. Cơ quan phát hành: VĂN PHÒNG CHÍNH PHỦ _ 0)... on Sh CHÍNH PHỦ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Số: 451/2026/NĐ-CP Hà Nội, ngày 22 tháng 12 năm 2026 NGHỊ ĐỊNH Quy định về giải quyết khiếu nại trong lĩnh vực lao động, an toàn, vệ sinh lao động, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng Căn cứ Luật Tổ chức Chính phủ số 63/2025/QH15;",
+        "Căn cứ Bộ luật Lao động số 45/2019/QH14;",
+        "Căn cứ Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng số 69/2020/0H14;",
+        "Căn cứ Luật Án toàn, vệ sinh lao động số 84/201 ⁄QH¡3, Theo đề nghị của Bộ trưởng Bộ Nội vụ, Chính phủ ban hành Nghị định quy định về giải quyết khiếu nại trong nh vực lao động, an toàn, vệ sinh lao động, người lao động Việt Nam ải làm việc ở nước ngoài theo hợp đồng.",
+        ": Chương ÏI NHỮNG QUY ĐỊNH CHUNG"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Phạm vi điều chỉnh _1. Nghị định này quy định về khiếu nại và giải quyết khiếu nại đối với quyết định, hành vi về lao động; an toàn, vệ sinh lao động; người lao động -",
+      "noi_dung": [
+        "Việt Nam đi làm việc ở nước ngoài theo hợp đồng.",
+        "2. Nghị định này không điều chỉnh đối với quyết định hành chính, hành vi hành chính theo quy định của pháp luật về khiếu nại.",
+        "3, Khiếu nại liên quan đến hoạt động điều tra tai nạn lao động và việc xem xét, điều tra lại tai nạn lao động khi có khiếu nại thực hiện theo quy định của pháp luật về an toàn, vệ sinh lao động.",
+        "4. Việc giải quyết tranh chấp lao động được thực hiện theo quy định của Bộ luật Lao động và pháp luật liên quan."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Đối tượng áp dụng",
+      "noi_dung": [
+        "Nghị định này áp dụng đối với đối tượng sau đây:",
+        "1. Người lao động, người học nghè, tập nghề để làm việc cho người sử dụng lao động, người thử việc, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng.",
+        "2. Người sử dụng lao động.",
+        "3. Doanh nghiệp, đơn vị sự nghiệp công lập đưa người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng; tô chức, cá nhân đầu tư ra nước ngoài trong hoạt động đưa người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng.",
+        "- 4. Cơ quan, tổ chức, cá nhân khác liên quan đến các nội dung quy định tại Điều I Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Giải thích từ ngữ",
+      "noi_dung": [
+        "Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau:",
+        "1. Khiếu nại về lao động, an toàn, vệ sinh lao động là việc người lao động, người học nghề, tập nghê đề làm việc cho người sử dụng lao động, người thử việc theo thủ tục quy định tại Nghị định này yêu cầu người có thẩm quyền giải quyết khiếu nại về lao động, an toàn, vệ sinh lao động xem xét lại quyết định, hành vi về lao động, an toàn, vệ sinh lao động của người sử dụng lao động hoặc người được người sử dụng lao động phân công, bố trí theo quy định của pháp luật khi có căn cứ cho răng quyết định, hành vi đó vi phạm pháp luật về lao động, an toàn, vệ sinh lao động, xâm phạm quyền và lợi ích hợp pháp của mình.",
+        "2. Khiếu nại về người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng là việc người lao động Việt Nam đi làm việc ở nước ngoài theo thủ tục quy định tại Nghị định này yêu cầu người có thẩm quyền giải quyết khiếu nại về hoạt động đưa người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng xem xét lại quyết định, hành vi của tô chức, cá nhân đưa người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng khi có căn cứ cho rằng quyết định, hành vi đó vi phạm pháp luật về người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng, xâm phạm quyền và lợi ích hợp pháp của mình.",
+        "3. Người khiếu nại về lao động, an toàn, vệ sinh lao động, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng là người lao động, người học nghê, tập nghê đê làm việc cho người sử dụng lao động, người thử việc, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng thực hiện quyền khiếu nại.",
+        "4. Người bị khiếu nại về lao động, an toàn, vệ sinh lao động, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng là người sử dụng lao động, doanh nghiệp, đơn vị sự nghiệp công lập đưa người Việt Nam đi làm việc ở nước ngoài theo hợp đồng và tô chức, cá nhân đầu tư ra nước ngoài đưa người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng.",
+        "5. Người giải quyết khiếu nại về lao động, an toàn, vệ sinh lao động, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng là cơ quan, tô chức, cá nhân có thẩm quyền giải quyết khiếu nại theo quy định tại Nghị định này.",
+        "6. Giải quyết khiếu nại về lao động, an toàn, vệ sinh lao động, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng là việc thụ lý, xác minh, kết luận và ra quyết định giải quyết khiếu nại của người giải quyết khiếu nại.",
+        "7. Rút khiếu nại là việc người khiếu nại tự nguyện chấm dứt việc khiếu nại đối với toàn bộ hoặc một phân nội dung khiếu nại đã được cơ quan, tô chức, cá nhân có thẩm quyền tiếp nhận hoặc đang giải quyết.",
+        "8. Quyết định về lao động là quyết định bằng văn bản của người sử dụng lao động được áp dụng đổi với người lao động, người học nghê, tập nghê đê làm việc cho người sử dụng lao động, người thử việc trong quan hệ lao động.",
+        "9. Hành vi về lao động là hành vi của người sử dụng lao động phát sinh trong việc thuê mướn, sử dụng, trả lương giữa người lao động và người sử dụng lao động.",
+        "10. Quyết định về người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng là quyết định bằng văn bản của doanh nghiệp, đơn vị sự nghiệp công lập đưa người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng hoặc tô chức, cá nhân đầu tư ra nước ngoài trong hoạt động đưa người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng.",
+        "11. Hành vi về người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng là hành vi của doanh nghiệp, đơn vị sự nghiệp công lập hoặc tổ chức, cá nhân đầu tư ra nước ngoài trong hoạt động đưa người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng.",
+        "12. Quyết định về an toàn, vệ sinh lao động là quyết định bằng văn bản của người sử dụng lao động hoặc người được người sử dụng lao động phân công, bố trí liên quan đến trách nhiệm của người sử dụng lao động về an toàn, vệ sinh lao động theo quy định của pháp luật.",
+        "13. Hành vi vệ an toàn, vệ sinh lao động là hành vi của người sử dụng lao động hoặc người được người sử dụng lao động phân công, bố trí liên quan đến trách nhiệm của người sử dụng lao động về an toàn, vệ sinh lao động theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "Nguyên tắc giải quyết khiếu nại về lao động, người lao động",
+      "noi_dung": [
+        "Việt Nam đi làm việc ở nước ngoài theo hợp đồng, an toàn, vệ sinh lao động",
+        "1. Kịp thời, khách quan, công khai, dân chủ và theo quy định của pháp luật.",
+        "2. Bảo đảm quyền và lợi ích hợp pháp của người khiếu nại, người bị khiếu nại.",
+        "3. Bảo đảm bí mật nhà nước, bí mật kinh doanh, bí mật cá nhân theo quy định của pháp luật.",
+        "4. Giữ vững an ninh chính trị nội bộ, trật tự, an toàn xã hội trong quá trình tiếp nhận, xử lý và giải quyết khiếu nại.",
+        "5. Khiếu nại, giải quyết khiếu nại theo quy định tại Nghị định này không làm đình chỉ, kéo dài hoặc thay đổi thời hiệu yêu cầu giải quyết tranh chấp lao động theo quy định của pháp luật lao động và khởi kiện vụ án tại Tòa án theo quy định của pháp luật tố tụng dân sự.",
+        ". Chương II ' - KHIẾU NẠI VÀ GIẢI QUYẾT KHIẾU NẠI"
+      ]
+    },
+    {
+      "kind": "muc",
+      "so": "1",
+      "tieu_de": "KHIU NẠI"
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "Trình tự khiếu nại",
+      "vi_tri": "Mục 1",
+      "noi_dung": [
+        "1. Khi có căn cứ cho rằng quyết định, hành vi về lao động, an toàn, vệ sinh lao động, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng theo quy định tại Điều 3 Nghị định này là trái pháp luật, xâm phạm trực tiếp đến quyền, lợi ích hợp pháp của mình thì người bị xâm phạm thực hiện khiếu nại đến người giải quyết khiếu nại lần đầu theo quy định tại khoản 1 Điều 15 và khoản 1 Điều 1ó Nghị định này hoặc khởi kiện tại Tòa án theo quy định tại khoản 2 Điều 10 Nghị định này.",
+        ".S Trường hợp người khiếu nại không đồng ý với quyết định giải quyết khiếu nại lần đầu theo quy định tại Điều 21 Nghị định này hoặc quá thời hạn quy định tại Điều 18 Nghị định này mà khiếu nại không được giải quyết thì người khiếu nại có quyền khởi kiện tại Tòa án theo quy định tại khoản 2 Điều 10 Nghị định này hoặc khiếu nại lần hai theo quy định sau đây:",
+        "a) Đối với khiếu nại về lao động, an toàn, vệ sinh lao động, người khiếu nại thực hiện khiếu nại đến người giải quyết khiếu nại quy định tại khoản 2",
+        "Điều 15 Nghị định này;",
+        "b) Đối với khiếu nại về người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng, người khiếu nại thực hiện khiếu nại đến người giải quyết khiếu nại quy định tại khoản 2 Điều 16 Nghị định này.",
+        "3. Trường hợp người khiếu nại không đồng ý với quyết định giải quyết khiếu nại lần hai theo quy định tại Điều 29 Nghị định này hoặc quá thời hạn quy định tại Điều 26 Nghị định này mà khiếu nại không được giải quyết thì người khiếu nại có quyền khởi kiện vụ án tại Tòa án theo quy định tại khoản 2 Điều 10 Nghị định này.",
+        "4. Trường hợp người bị khiếu nại không đồng ý với quyết định giải quyết khiếu nại lần hai theo quy định tại Điều 29 Nghị định này thì có quyền khởi kiện vụ án tại Tòa án theo quy định tại điểm đ khoản I Điêu I1 Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "tieu_de": "Hình thức khiếu nại",
+      "vi_tri": "Mục 1",
+      "noi_dung": [
+        "1. Khiếu nại thực hiện bằng đơn khiếu nại hoặc khiếu nại trực tiếp, được quy định như sau:",
+        "a) Khiếu nại bằng đơn thì đơn khiếu nại ghi rõ nội dung sau đây: ngày, tháng, năm khiếu nại; tên, địa chỉ, sô căn cước của người khiếu nại; tên, địa chỉ của cơ quan, tô chức, cá nhân bị khiếu nại; nội dung, lý do khiếu nại, tài liệu liên quan đến nội dung khiếu nại (nêu có) và yêu cầu giải quyết khiếu nại;",
+        "trường hợp được người khiếu nại ủy quyền thì phải có văn bản ủy quyền hợp pháp; đơn khiếu nại do người khiếu nại ký tên hoặc điểm chỉ. Đơn khiếu nại được gửi trực tiếp hoặc qua dịch vụ bưu chính đến người có thẩm quyền giải quyết khiếu nại theo quy định tại Điều 15 và Điều 16 Nghị định này.",
+        "b) Khiếu nại trực tiếp thì người tiếp nhận khiếu nại hướng dẫn người khiếu nại việt đơn khiếu nại hoặc người tiếp nhận khiếu nại ghi lại đây đủ nội dung khiếu nại theo quy định tại điểm a khoản 1 Điều này và yêu cầu người khiếu nại ký tên hoặc điểm chỉ vào văn bản.",
+        "2. Trường hợp nhiều người cùng khiếu nại về một nội dung thì thực hiện như sau:",
+        "._ 8) Khiếu nại bằng hình thức đơn thì đơn ghi đầy đủ nội dung quy định tại điểm a khoản 1 Điều này, có chữ ký hoặc điểm chỉ của những người khiếu nại và cử người đại diện đê trình bày khi có yêu cầu của người giải quyết khiếu nại;",
+        "b) Khiếu nại trực tiếp thì cơ quan có thẩm quyền tổ chức tiếp và đề nghị cử người đại diện đê trình bày nội dung khiếu nại; người tiếp nhận khiếu nại ghi lại đây đủ nội dung khiếu nại theo quy định tại điểm a khoản I Điều này và yêu cầu người đại diện ký tên hoặc điểm chỉ vào văn bản;",
+        "c) Việc cử người đại diện thực hiện theo quy định tại Điều 29 Luật Tiếp công dân số 42/2013/QH13.",
+        "3. Trường hợp khiếu nại được thực hiện thông qua người đại diện thì người đại diện phải c©Ó giấy tờ chứng minh tính hợp pháp của việc đại diện và thực hiện khiếu nại theo quy định của Nghị định này.",
+        "4. Việc ủy quyền thực hiện khiếu nại phải được lập thành văn bản. Văn bản ủy quyền khiếu nại phải được công chứng hoặc chứng thực theo quy định của pháp luật về công chứng, chứng thực.",
+        "Người khiếu nại được ủy quyền khiếu nại cho một người hoặc nhiều người vê các nội dung ủy quyền khác nhau nhưng không được ủy quyền một nội dung cho nhiều người thực hiện."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "tieu_de": "Thời hiệu khiếu nại",
+      "vi_tri": "Mục 1",
+      "noi_dung": [
+        "1. Thời hiệu khiếu nại lần đầu là 90 ngày, kể từ ngày người khiếu nại nhận được hoặc biêt được quyết định, hành vi về lao động, an toàn, vệ sinh lao động, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng theo quy định tại Điều 3 Nghị định này bị khiếu nại.",
+        "2. Trường hợp người khiếu nại không thực hiện được quyền khiếu nại theo đúng thời hiệu quy định tại khoản 1 Điều này vì ốm đau, thiên tai, địch họa, đi công tác, học tập ở nơi xa hoặc vì những trở ngại khách quan khác thì thời gian trở ngại đó không tính vào thời hiệu khiếu nại."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "tieu_de": "Rút khiếu nại",
+      "vi_tri": "Mục 1",
+      "noi_dung": [
+        "1. Người khiếu nại có thể rút toàn bộ nội dung khiếu nại hoặc một phần nội dung khiếu nại tại bất cứ thời điểm nào trong quá trình khiếu nại và giải quyết khiếu nại. Việc rút khiếu nại được thực hiện bằng đơn rút khiếu nại hoặc biên bản ghi nhận ý kiến rút khiếu nại của người khiếu nại khi làm việc với người giải quyết khiếu nại hoặc người xác minh nội dung khiếu nại.",
+        "Đơn rút khiếu nại, biên bản ghi nhận ý kiến rút khiếu nại phải có chữ ký hoặc điểm chỉ của người khiếu nại và gửi đến người có thẩm quyền giải quyết khiếu nại.",
+        "2. Trường hợp người khiếu nại rút một phần nội dung khiếu nại hoặc trường hợp nhiêu người cùng khiếu nại về một nội dung mà có một hoặc một số người khiếu nại rút khiếu nại thì nội dung khiếu nại còn lại tiếp tục được giải quyết theo quy định; trường hợp người khiếu nại rút toàn bộ nội dung khiếu nại thì người có thẩm quyền giải quyết khiếu nại đình chỉ giải quyết khiếu nại.",
+        "3. Nội dung khiếu nại đã rút sẽ không được xem xét, giải quyết lại, trừ trường hợp có căn cứ xác định người khiếu nại rút khiếu nại là do bị ép buộc, đe dọa hoặc việc khắc phục quyền lợi không được thực hiện hoặc phát hiện tình tiết mới có căn cứ cho thấy quyền, lợi ích hợp pháp tiếp tục bị xâm phạm."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "tieu_de": "Khiếu nại không được thụ lý giải quyết theo Nghị định này",
+      "vi_tri": "Mục 1",
+      "noi_dung": [
+        "1. Quyết định, hành vi bị khiếu nại không liên quan trực tiếp đến quyền, lợi ích hợp pháp của người khiếu nại.",
+        "2. Người khiếu nại không có năng lực hành vi dân sự đầy đủ mà không có người đại diện hợp pháp.",
+        "3. Người đại diện không hợp pháp thực hiện khiếu nại.",
+        "4. Đơn khiếu nại không có chữ ký hoặc điểm chỉ của người khiếu nại.",
+        "5. Thời hiệu, thời hạn khiếu nại đã hết mà không có lý do quy định tại khoản 2 Điều 7 Nghị định này.",
+        "6. Có văn bản của cơ quan có thẩm quyền thông báo đình chỉ việc giải quyết khiếu nại mà sau 30 ngày kể từ ngày có văn bản thông báo người khiếu nại không tiếp tục khiếu nại.",
+        "7. Khiếu nại đã có quyết định giải quyết khiếu nại lần hai.",
+        "8. Nội dung tranh chấp đã được giải quyết hoặc đang giải quyết theo trình tự thủ tục hòa giải, trọng tài lao động.",
+        "9. Khiếu nại đã được Tòa án thụ lý hoặc đã được giải quyết bằng bản án, quyết định của Tòa án, trừ quyết định đình chỉ giải quyết vụ án của Tòa án."
+      ]
+    },
+    {
+      "kind": "muc",
+      "so": "2",
+      "tieu_de": ": - QUYEN, NGHĨA VỤ CUA NGƯỜI KHIẾU NẠI, NGƯỜI BỊ KHIẾU NẠI, N GƯƠI GIẢI QUYẾT KHIẾU NẠI, LUẬT SU, TRỢ GIÚP VIÊN PHÁP LY VÀ NGƯỜI THAM GIA TRỢ GIÚP PHÁP LÝ"
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "tieu_de": "Quyền, nghĩa vụ của người khiếu nại",
+      "vi_tri": "Mục 2",
+      "noi_dung": [
+        "1. Người khiếu nại có quyền sau đây:",
+        "a) Tự mình khiếu nại hoặc ủy quyền cho người khác khiếu nại;",
+        "__ b) Tham gia đối thoại hoặc ủy quyền cho người đại diện hợp pháp tham gia đối thoại;",
+        "e) Được biết, đọc, Sao chụp, Sao chép tài liệu, chứng cứ do người giải quyết khiếu nại thu thập đề giải quyết khiếu nại, trừ thông tin, tài liệu thuộc bí mật nhà nước, bí mật kinh doanh, bí mật cá nhân theo quy định của pháp luật;",
+        "d) Yêu cầu cá nhân, cơ quan, tỔ chức có liên quan đang lưu giữ, quản lý thông tin, tài liệu liên quan tới nội dung khiếu nại cung cấp nội dung thông tin, tài liệu đó cho mình trong thời hạn 05 ngày làm việc, kể từ ngày có yêu cầu và giao cho người giải quyết khiếu nại để giải quyết khiếu nại, trừ thông tin, tài liệu thuộc bí mật nhà nước, bí mật kinh doanh, bí mật cá nhân theo quy định của pháp luật;",
+        "đ) Yêu cầu người giải quyết khiếu nại áp dụng biện pháp để ngăn chặn hậu quả có thể xảy ra do việc thi hành quyết định, hành vi bị khiếu nại;",
+        "e) Đưa ra chứng cứ về việc khiếu nại và giải trình ý kiến của mình về chứng cứ đó;",
+        "§",
+        "_ø) Được khôi phục quyền, lợi ích hợp pháp đã bị xâm hại do việc thi hành quyết định, hành vi bị khiếu nại;",
+        "h) Được bồi thường thiệt hại theo quy định của pháp luật;",
+        "¡) Rút khiếu nại theo quy định tại Điều 8 Nghị định này;",
+        "k) Khiếu nại lần hai;",
+        "L) Khởi kiện vụ án tại Tòa án theo quy định tại khoản 2 Điều này;",
+        "m) Trường hợp người khiếu nại là người chưa thành niên, chết, người mất năng lực hành vi dân sự, sông thực vật thì thân nhân hoặc người đại diện theo pháp luật của họ thực hiện việc khiếu nại theo quy định tại Nghị định này.",
+        "2. Người khiếu nại có quyền khởi kiện vụ án tại Tòa án theo quy định của pháp luật tố tụng dân sự trong trường hợp sau đây:",
+        "a) Có căn cứ cho rằng quyết định, hành vi về lao động, an toàn, vệ sinh lao động, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng theo quy định tại Điều 3 Nghị định này là trái pháp luật, xâm phạm trực tiếp đền quyên, lợi ích hợp pháp của mình;",
+        "b) Không đồng ý với quyết định giải quyết khiếu nại lần đầu theo quy định tại Điều 21 Nghị định này hoặc quyết định giải quyết khiếu nại lần hai theo quy định tại Điều 29 Nghị định này;",
+        "c) Đã hết thời hạn quy định tại Điều 18 Nghị định này mà khiếu nại lần đầu không được giải quyết hoặc hết thời hạn quy định tại Điều 26 Nghị định này mà khiếu nại lần hai không được giải quyết.",
+        "3. Người khiếu nại có nghĩa vụ sau đây:",
+        "a) Thực hiện khiếu nại theo đúng trình tự, thủ tục quy định tại Nghị định này;",
+        "__ b) Trình bày trung thực sự việc, đưa ra chứng cứ về việc khiếu nại; cung cấp thông tin, tài liệu liên quan cho người giải quyết khiếu nại; chịu trách nhiệm trước pháp luật về nội dung trình bày và việc cung cấp thông tin, tài liệu đó;",
+        "c) Chấp hành nghiêm chỉnh quyết định giải quyết khiếu nại có hiệu lực pháp luật.",
+        "4. Người khiếu nại thực hiện quyền và nghĩa vụ khác theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "11",
+      "tieu_de": "Quyền, nghĩa vụ của người bị khiếu nại",
+      "vi_tri": "Mục 2",
+      "noi_dung": [
+        "1. Người bị khiếu nại có quyền sau đây:",
+        "a) Đưa ra chứng cứ về tính hợp pháp của quyết định, hành vi bị khiếu nại;",
+        "b) Được biết, đọc, sao chụp, Sao chép tài liệu, chứng cứ do người giải quyết khiếu nại lần hai thu thập đề giải quyết khiếu nại, trừ thông tin, tài liệu thuộc bí mật nhà nước, bí mật kinh doanh, bí mật cá nhân theo quy định của pháp luật;",
+        "c) Yêu cầu cá nhân, cơ quan, tổ chức có liên quan đang lưu giữ, quản lý thông tin, tài liệu liên quan tới nội dung khiếu nại cung cấp nội dung thông tin, tài liệu đó cho mình trong thời hạn 05 ngày làm việc, kể từ ngày có yêu cầu và giao cho người giải quyết khiếu nại lần hai đề giải quyết khiếu nại, trừ thông tin, tài liệu thuộc bí mật nhà nước, bí mật kinh doanh, bí mật cá nhân theo quy định của pháp luật;",
+        "d) Nhận quyết định giải quyết khiếu nại lần hai;",
+        "đ) Khởi kiện vụ án tại Tòa án theo quy định của pháp luật tố tụng dân sự trong trường hợp không đồng ý với nội dung quyết định giải quyết khiếu nại lần hai theo quy định tại Điều 29 Nghị định này.",
+        "2. Người bị khiếu nại có nghĩa vụ sau đây:",
+        "a) Thực hiện việc giải quyết khiếu nại lần đầu theo thẩm quyền quy định tại khoản 1 Điều 15 và khoản 1 Điều 16 Nghị định này;",
+        "__ b) Tham gia đối thoại hoặc ủy quyền cho người đại diện hợp pháp tham gia đối thoại;",
+        "c) Chấp hành quyết định xác minh nội dung khiếu nại của cá nhân, cơ quan có thẩm quyền giải quyết khiếu nại lần hai;",
+        "d) Cung cấp thông tin, tài liệu liên quan đến nội dung khiếu nại trong thời hạn 05 ngày làm việc, kể từ khi người có thẩm quyền giải quyết khiếu nại lần hai yêu cầu;",
+        ".„# Giải trình về tính hợp pháp, đúng đắn của quyết định, hành vi bị khiếu nại khi người có thẩm quyền giải quyết khiếu nại lần hai yêu cầu;",
+        "e) Chấp hành nghiêm chỉnh quyết định giải quyết khiếu nại có hiệu lực pháp luật.",
+        "3. Người bị khiếu nại thực hiện quyền và nghĩa vụ khác theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "tieu_de": "Quyền, nghĩa vụ của người giải quyết khiếu nại lần đầu",
+      "vi_tri": "Mục 2",
+      "noi_dung": [
+        "1. Người giải quyết khiếu nại lần đầu có quyền sau đây:",
+        "a) Yêu cầu người khiếu nại, những người có liên quan đến việc khiếu nại cung cấp thông tin, tài liệu, chứng cứ trong thời hạn 05 ngày làm việc, kể từ ngày có yêu cầu làm cơ sở đề giải quyết khiếu nại;",
+        "b) Quyết định áp dụng, hủy bỏ biện pháp cần thiết theo quy định tại",
+        "Điều 24 Nghị định này.",
+        "2. Người giải quyết khiếu nại lần đầu có nghĩa vụ sau đây:",
+        "a) Tiếp nhận khiếu nại và thông báo bằng văn bản về việc thụ lý giải quyết khiếu nại cho cá nhân, cơ quan, tổ chức theo quy định tại Điều 17 Nghị định này;",
+        "b) Giải quyết khiếu nại đối với quyết định, hành vi của mình, của người có trách nhiệm do mình phân công, bố trí bị khiếu nại;",
+        "c) Tổ chức đối thoại với người khiếu nại và cơ quan, tổ chức, cá nhân có liên quan;",
+        "d) Gửi quyết định giải quyết khiếu nại cho cá nhân, cơ quan, tổ chức theo quy định tại Điều 22 Nghị định này;",
+        "đ) Chịu trách nhiệm trước pháp luật về việc giải quyết khiếu nại của mình;",
+        "e) Cung cấp thông tin, tài liệu, chứng cứ liên quan đến nội dung khiếu nại khi người khiếu nại yêu cầu;",
+        "ø) Cung cấp hồ sơ giải quyết khiếu nại khi người giải quyết khiếu nại lần hai hoặc Tòa án yêu cầu.",
+        "3. Người giải quyết khiếu nại lần đầu thực hiện quyền, nghĩa vụ khác theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "13",
+      "tieu_de": "Quyền, nghĩa vụ của người giải quyết khiếu nại lần hai",
+      "vi_tri": "Mục 2",
+      "noi_dung": [
+        "1. Người giải quyết khiếu nại lần hai có quyền sau đây:",
+        "a) Yêu cầu người khiếu nại, người bị khiếu nại, cơ quan, tổ chức, cá nhân có liên quan cung cấp thông tin, tài liệu, chứng cứ trong thời hạn 05 ngày làm việc, kể từ ngày có yêu cầu làm cơ sở để giải quyết khiếu nại;",
+        "- b) Quyết định áp dụng, hủy bỏ biện pháp cần thiết theo quy định tại Điều 24 Nghị định này;",
+        "c) Trưng cầu giám định làm căn cứ giải quyết khiếu nại.",
+        "2. Người giải quyết khiếu nại lần hai có nghĩa vụ sau đây:",
+        "a) Tiếp nhận, thụ lý, lập hồ sơ vụ việc khiếu nại thuộc thẩm quyền giải quyết;",
+        "b) Kiểm tra, xác minh nội dung khiếu nại;",
+        "I1",
+        "c) Tổ chức đối thoại giữa người khiếu nại, người bị khiếu nại và cơ quan, tô chức, cá nhân có liên quan;",
+        "d) Ra quyết định và công bố quyết định giải quyết khiếu nại;",
+        "đ) Cung cấp thông tin, tài liệu liên quan đến nội dung khiếu nại khi người khiếu nại, người bị khiếu nại yêu cầu;",
+        "e) Cung cấp thông tin, tài liệu liên quan đến nội dung khiếu nại, hồ sơ giải quyết khiếu nại lần hai khi Tòa án yêu cầu.",
+        "3. Người giải quyết khiếu nại lần hai thực hiện quyên, nghĩa vụ khác theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "14",
+      "tieu_de": "Quyền, nghĩa vụ của trợ giúp viên pháp lý, luật sư, tư vấn viên pháp luật, cộng tác viên trợ giúp pháp lý tham gia trợ giúp pháp lý cho người khiếu nại",
+      "vi_tri": "Mục 2",
+      "noi_dung": [
+        "1. Trợ giúp viên pháp lý, luật sư, tư vấn viên pháp luật, cộng tác viên trợ giúp pháp lý tham gia trợ giúp pháp lý có quyền sau đây:",
+        "_a) Thực hiện quyền, nghĩa vụ của người khiếu nại khi đã nhận được ủy quyền hợp pháp;",
+        "b) Xác minh, thu thập chứng cứ có liên quan đến nội dung khiếu nại theo yêu cầu của người khiếu nại và cung cấp chứng cứ cho người giải quyết khiếu nại;",
+        "c) Nghiên cứu hồ SƠ vụ Việc, sao chụp, sao chép tài liệu, chứng cứ có liên quan đến nội dung khiếu nại đê bảo vệ quyền, lợi ích hợp pháp của người khiếu nại, trừ thông tin, tài liệu thuộc bí mật nhà nước, bí mật kinh doanh, bí mật cá nhân theo quy định của pháp luật;",
+        "d) Có các quyền theo quy định của Luật Trợ giúp pháp lý và pháp luật có liên quan.",
+        "2. Trợ giúp viên pháp lý, luật sư, tư vấn viên pháp luật, cộng tác viên trợ giúp pháp lý tham gia trợ giúp pháp lý có nghĩa vụ sau đây:",
+        "a) Xuất trình thẻ luật sư, thẻ trợ giúp viên pháp lý, giấy tờ pháp lý chứng nhận được tham gia trợ giúp pháp lý, quyết định phân công trợ giúp pháp lý, lây ủy quyền của người khiếu nại;",
+        "b) Chỉ được tham gia thực hiện đúng nội dung, phạm vi khiếu nại khi có căn cứ ủy quyền hợp pháp;",
+        "c) Thực hiện các nghĩa vụ khác theo quy định của Luật Trợ giúp pháp lý và pháp luật có liên quan."
+      ]
+    },
+    {
+      "kind": "muc",
+      "so": "3",
+      "tieu_de": "` h THAM QUYEN GIẢI QUYẾT KHIẾU NẠI"
+    },
+    {
+      "kind": "dieu",
+      "so": "15",
+      "tieu_de": "Thẩm quyền giải quyết khiếu nại về lao động, an toàn, vệ sinh lao động",
+      "vi_tri": "Mục 3",
+      "noi_dung": [
+        "1. Người sử dụng lao động có thẩm quyền giải quyết khiếu nại lần đầu đối với quyết định, hành vi về lao động, an toàn, vệ sinh lao động của mình;",
+        "quyết định, hành vi của người có trách nhiệm do mình phân công, bố trí liên quan đến công tác an toàn, vệ sinh lao động bị khiếu nại.",
+        "__ 2. Người đứng đầu cơ quan chuyên môn tham mưu, giúp Ủy ban nhân dân cấp tỉnh thực hiện quản lý nhà nước về lao động nơi phát sinh quyết định, hành vi bị khiếu nại có thẩm quyền giải quyết khiếu nại lần hai đối với khiếu nại về lao động, an toàn, vệ sinh lao động khi người khiếu nại không đồng ý với quyết định giải quyết lân đầu theo quy định tại Điều 21 Nghị định này hoặc đã hết thời hạn giải quyết khiếu nại lần đầu quy định tại Điều 1§ Nghị định này mà khiếu nại không được giải quyết."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "16",
+      "tieu_de": "Thẩm quyền giải quyết khiếu nại về người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng",
+      "vi_tri": "Mục 3",
+      "noi_dung": [
+        "1. Người đại diện theo pháp luật của doanh nghiệp, người đứng đầu đơn VỊ Sự nghiệp công lập đưa người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng; người đứng đầu tô chức, cá nhân đầu tư ra nước ngoài có thẩm quyền giải quyết khiếu nại lần đầu đối với quyết định, hành vi của tô chức, cá nhân mình bị khiếu nại:",
+        "2. Cục trưởng Cục Quản lý lao động ngoài nước thuộc Bộ Nội vụ có thẩm quyền giải quyết khiếu nại lần hai đối với khiếu nại về người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng khi người khiếu nại không đồng ý với quyết định giải quyết lân đâu theo quy định tại Điều 2l Nghị định này hoặc đã hết thời hạn giải quyết khiếu nại lần đầu quy định tại Điều 18 Nghị định này mà khiếu nại không được giải quyết.",
+        "‹ - Mục 4 TRÌNH TỰ, THỦ TỤC, THỜI HẠN GIẢI QUYẾT KHIẾU NẠI LÀN ĐẦU"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "17",
+      "tieu_de": "Thụ lý giải quyết khiếu nại lần đầu",
+      "vi_tri": "Mục 3",
+      "noi_dung": [
+        "1. Thụ lý giải quyết khiếu nại về lao động, an toàn, vệ sinh lao động",
+        "a) Trong thời hạn 07 ngày làm việc, kế từ ngày nhận được khiếu nại thuộc phạm vi, thẩm quyền giải quyết của mình, người giải quyết khiếu nại lần đầu phải thụ lý giải quyết và thông báo bằng văn bản về việc thụ lý giải quyết khiếu nại cho người khiếu nại và người đứng đầu cơ quan chuyên môn thuộc Ủy ban nhân dân cấp tỉnh được giao tham mưu, giúp Ủy ban nhân dân cấp tỉnh quản lý nhà nước về lao động, nơi người sử dụng lao động đặt trụ sở chính và nơi phát sinh quyết định, hành vi bị khiếu nại.",
+        "b) Trường hợp khiếu nại do cơ quan, tổ chức, cá nhân khác chuyển đến, ngoài việc thông báo theo quy định tại điểm a khoản 1 Điều này, người giải quyết khiếu nại lần đầu phải thông báo bằng văn bản vệ việc thụ lý giải quyết khiếu nại cho cơ quan, tô chức, cá nhân đã chuyên khiếu nại đến.",
+        "2. Thụ lý giải quyết khiếu nại về hoạt động đưa người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng",
+        "a) Trong thời hạn 07 ngày làm việc, kể từ ngày nhận được khiếu nại thuộc phạm vi, thẩm quyền giải quyết của mình, người giải quyết khiếu nại lần đầu phải thụ lý giải quyết và thông báo bằng văn bản về việc thụ lý giải quyết khiếu nại cho người khiếu nại và Cục trưởng Cục Quản lý lao động ngoài nước thuộc Bộ Nội vụ.",
+        "b) Trường hợp khiếu nại do cơ quan, tổ chức, cá nhân khác chuyền đến, ngoài việc thông báo theo quy định tại điểm a khoản 2 Điều này, người giải quyết khiếu nại lần đầu phải thông báo bằng văn bản về việc thụ lý giải quyết khiếu nại cho cơ quan, tô chức, cá nhân đã chuyên khiếu nại đến."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "18",
+      "tieu_de": "Thời hạn giải quyết khiếu nại lần đầu",
+      "vi_tri": "Mục 3",
+      "noi_dung": [
+        "1. Thời hạn giải quyết khiếu nại lần đầu không quá 30 ngày, kể từ ngày thụ lý; đối với vụ việc phức tạp thì thời hạn giải quyết không quá 45 ngày, kể từ ngày thụ lý.",
+        "2. Ở vùng sâu, vùng xa đi lại khó khăn thì thời hạn giải quyết khiếu nại không quá 45 ngày, kề từ ngày thụ lý; đối với vụ việc phức tạp thì thời hạn giải quyết không quá 60 ngày, kể từ ngày thụ lý.",
+        "3. Vụ việc phức tạp trong giải quyết khiếu nại được xác định theo quy định tại Điều 2 Nghị định số 155/2026/NĐ-CP ngày 15 tháng 5 năm 2026 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Khiếu nại."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "19",
+      "vi_tri": "Mục 3",
+      "noi_dung": [
+        "Kiểm tra, xác minh nội dung khiếu nại lần đầu : lu Trong thời hạn quy định tại Điều 18 Nghị định này, người giải quyết khiếu nại lần đầu tự mình hoặc giao cho bộ phận chuyên môn tiến hành kiểm tra, xác minh nội dung khiếu nại.",
+        "2, Việc kiểm tra, xác minh nội dung khiếu nại phải bảo đảm khách quan, chính xác, kịp thời.",
+        "3. Người có trách nhiệm kiểm tra, xác minh nội dung khiếu nại có quyền, nghĩa vụ sau đây:",
+        "a) Yêu cầu người khiếu nại, tô chức, cá nhân có liên quan cung cấp thông tin, tài liệu và chứng cứ về nội dung khiếu nại;",
+        "b) Yêu cầu người khiếu nại, tô chức, cá nhân có liên quan giải trình băng văn bản về nội dung khiếu nại;",
+        "c) Yêu cầu người khiếu nại, tô chức, cá nhân có liên quan tiến hành làm việc;",
+        "d) Trưng cầu giám định làm căn cứ giải quyết khiếu nại;",
+        "đ) Tiến hành biện pháp kiểm tra, xác minh khác theo quy định của pháp luật;",
+        "e) Báo cáo kết quả kiểm tra, xác minh và chịu trách nhiệm về kết quả xác minh.",
+        "4. Báo cáo kết quả kiểm tra, xác minh gỗm nội dung chính sau đây:",
+        "a) Đối tượng kiểm tra, xác minh;",
+        "b) Thời gian tiến hành kiểm tra, xác minh;",
+        "c©) Người tiến hành kiểm tra, xác minh;",
+        "đ) Nội dung kiểm tra, xác minh;",
+        "đ) Kêt quả kiểm tra, xác minh;",
+        "e) Kết luận và kiến nghị nội dung giải quyết khiếu nại;",
+        "ø) Nội dung khác (nêu có).",
+        ".+À Ả r Ã« + xÀ À"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "20",
+      "tieu_de": "Tô chức đối thoại lần đầu",
+      "vi_tri": "Mục 3",
+      "noi_dung": [
+        "I. Trong quá trình giải quyết khiếu nại lần đầu nếu yêu cầu của người khiếu nại và kết quả xác minh nội dung khiếu nại còn khác nhau thì người giải quyết khiếu nại tô chức đối thoại với người khiếu nại, người bị khiếu nại, người có quyền và nghĩa vụ liên quan, cơ quan, tổ chức, cá nhân có liên quan đê làm rõ nội dung khiếu nại, yêu cầu của người khiếu nại và hướng giải quyết khiếu nại; việc đối thoại phải tiến hành công khai, dân chủ.",
+        "2. Khi đối thoại, người giải quyết khiếu nại phải nêu rõ nội dung cần đối thoại; kêt quả kiểm tra, xác minh nội dung khiếu nại; người tham gia đối thoại có quyền trình bày ý kiến, đưa ra chứng cứ liên quan đến khiếu nại và yêu cầu của mình.",
+        "3. Việc đối thoại phải được lập thành biên bản; biên bản phải ghi rõ ý kiến của những người tham gia, kêt quả đối thoại, có chữ ký hoặc điểm chỉ của người tham gia; trường hợp người tham gia đối thoại không ký, điểm chỉ xác nhận phải ghi rõ lý do; biên bản đối thoại được lưu vào hồ sơ giải quyết khiếu nại.",
+        "4. Kết quả đối thoại là một trong các căn cứ để giải quyết khiếu nại.",
+        "5. Trường hợp người khiếu nại đã được mời đối thoại nhưng không tham gia đối thoại mà không có lý do chính đáng theo quy định của pháp luật về khiếu nại thì người giải quyết khiếu nại vân tiếp tục giải quyết khiếu nại."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "21",
+      "tieu_de": "Quyết định giải quyết khiếu nại lần đầu",
+      "vi_tri": "Mục 3",
+      "noi_dung": [
+        "1. Người giải quyết khiếu nại lần đầu phải ra quyết định giải quyết khiếu nại.",
+        "2. Quyết định giải quyết khiếu nại lần đầu phải có nội dung chính sau đây:",
+        "a) Ngày, tháng, năm ra quyết định;",
+        "b) Tên, địa chỉ người khiếu nại, người bị khiếu nại;",
+        "c) Nội dung khiếu nại;",
+        "d) Kết quả kiểm tra, xác minh nội dung khiếu nại;",
+        "đ) Kết quả đối thoại (nếu có);",
+        "e) Căn cứ pháp luật để giải quyết khiếu nại;",
+        "_) Kết luận nội dung khiếu nại; giải quyết vấn đề cụ thể trong nội dung khiếu nại;",
+        "h) Việc bồi thường thiệt hại cho người bị thiệt hại (nếu có);",
+        "¡) Quyền khiếu nại lần hai, quyền khởi kiện vụ án tại Tòa án.",
+        "l 3. Trường hợp nhiều người cùng khiếu nại về một nội dung thì người giải quyết khiếu nại lần đầu căn cứ vào kết luận nội dung khiếu nại đề ra quyết định giải quyết khiếu nại cho từng người hoặc ra quyết định giải quyết khiếu nại kèm theo danh sách những người khiếu nại."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "22",
+      "vi_tri": "Mục 3",
+      "noi_dung": [
+        "Gửi quyết định giải quyết khiếu nại lần đầu : 1. Trong thời hạn 03 ngày làm việc, kế từ ngày ra quyết định giải quyết khiếu nại, người giải quyết khiếu nại lần đầu có trách nhiệm gửi quyết định giải quyết khiếu nại theo quy định sau:",
+        "l6",
+        "a) Đối với quyết định giải quyết khiếu nại về lao động, an toàn, vệ sinh lao động: gửi người khiếu nại, người đứng đầu cơ quan chuyên môn thuộc Ủy ban nhân dân cấp tỉnh được giao tham mưu, giúp Ủy ban nhân dân cấp tỉnh quản lý nhà nước về lao động, nơi người sử dụng lao động bị khiếu nại đặt trụ sở chính, nơi phát sinh quyết định, hành vi bị khiếu nại và cơ quan, tổ chức, cá nhân có liên quan;",
+        "b) Đối với quyết định giải quyết khiếu nại về người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng: gửi người khiếu nại, Cục trưởng Cục Quản lý lao động ngoài nước thuộc Bộ Nội vụ và cơ quan, tổ chức, cá nhân có liên quan.",
+        "2. Trường hợp khiếu nại do cơ quan, tổ chức, cá nhân khác chuyền đến, ngoài việc gửi quyết định giải quyết khiếu nại theo khoản 1 Điều này, người giải quyết khiếu nại phải gửi quyết định giải quyết khiếu nại cho cơ quan, tô chức, cá nhân đã chuyên khiếu nại đến."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "23",
+      "tieu_de": "Hồ sơ giải quyết khiếu nại lần đầu",
+      "vi_tri": "Mục 3",
+      "noi_dung": [
+        "1. Việc giải quyết khiếu nại phải được lập thành hồ sơ. Hồ sơ giải quyết khiếu nại bao gồm:",
+        "a) Đơn khiếu nại hoặc văn bản ghi nội dung khiếu nại;",
+        "b) Thông báo thụ lý giải quyết khiếu nại;",
+        "c) Tài liệu, chứng cứ thu thập trong quá trình giải quyết khiếu nại;",
+        "d) Báo cáo kết quả kiểm tra, xác minh nội dung khiếu nại;",
+        "đ) Kết quả giám định (nếu có);",
+        "e) Biên bản tổ chức đối thoại (nếu có);",
+        "ø) Quyết định giải quyết khiếu nại;",
+        "h) Tài liệu khác có liên quan.",
+        "2. Hồ sơ giải quyết khiếu nại phải được đánh số theo trình tự thời gian và được lưu giữ theo quy định của pháp luật.",
+        "_-.. Hồ sơ giải quyết khiếu nại quy định tại khoản 1 Điều này được chuyển đến người có thẩm quyền giải quyết khiếu nại lần hai hoặc Tòa án có thẩm quyền giải quyết khi có yêu cầu."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "24",
+      "tieu_de": "Áp dụng biện pháp cần thiết",
+      "vi_tri": "Mục 3",
+      "noi_dung": [
+        "Trong quá trình giải quyết khiếu nại, nếu xét thấy việc thi hành quyết định, hành vi bị khiếu nại sẽ gây hậu quả khó khắc phục, thì người giải quyết khiếu nại phải ra quyết định tạm đình chỉ việc thi hành quyết định, hành vi đó. Thời hạn",
+        "L7",
+        "tạm đình chỉ không vượt quá thời gian còn lại của thời hạn giải quyết khiếu nại.",
+        "Quyết định tạm đình chỉ phải được gửi cho người khiếu nại, người có quyền, nghĩa vụ liên quan và những người có trách nhiệm thi hành khác. Khi xét thấy lý do của việc tạm đình chỉ không còn thì phải hủy bỏ ngay quyết định tạm đình chỉ đó.",
+        "kÀ Mục 5 £ 3 ^ TRÌNH TỰ, THỦ TỤC GIẢI QUYET KHIẾU NẠI LAN HAI"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "25",
+      "tieu_de": "Khiếu nại và thụ lý giải quyết khiếu nại lần hai",
+      "vi_tri": "Mục 3",
+      "noi_dung": [
+        "1. Trong thời hạn 30 ngày, kế từ ngày hết thời hạn giải quyết khiếu nại quy định tại Điều 18 của Nghị định này mà khiếu nại lần đầu không được giải quyết hoặc kể từ ngày nhận được quyết định giải quyết khiếu nại lần đầu mà người khiếu nại không đồng ý thì có quyền khiếu nại đến người có thẩm quyền giải quyết khiếu nại lần hai; đối với vùng sâu, vùng xa đi lại khó khăn thì thời hạn có thể kéo dài hơn nhưng không quá 45 ngày.",
+        "2. Trong thời hạn 07 ngày làm việc, kể từ ngày nhận được đơn khiếu nại thuộc thẩm quyền giải quyết của mình, người giải quyết khiếu nại lần hai phải thụ lý giải quyết và thông báo bằng văn bản về việc thụ lý giải quyết khiếu nại cho người khiếu nại.",
+        "3. Trường hợp khiếu nại do cơ quan, tổ chức, cá nhân khác chuyển đến, ngoài việc thông báo cho người khiếu nại theo quy định tại khoản 2 Điều này, người giải quyết khiếu nại lần hai phải thông báo bằng văn bản về việc thụ lý giải quyết khiếu nại cho cơ quan, tô chức, cá nhân đã chuyền khiếu nại đến.",
+        "4. Trường hợp không thụ lý giải quyết thì phải nêu rõ lý do."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "26",
+      "tieu_de": "Thời hạn giải quyết khiếu nại lần hai",
+      "vi_tri": "Mục 3",
+      "noi_dung": [
+        "1. Thời hạn giải quyết khiếu nại lần hai không quá 45 ngày, kể từ ngày thụ lý; đối với vụ việc phức tạp thì thời hạn giải quyết khiếu nại không quá 60 ngày, kể từ ngày thụ lý.",
+        "2. Ở vùng sâu, vùng xa đi lại khó khăn thì thời hạn giải quyết khiếu nại không quá 60 ngày, kể từ ngày thụ lý; đối với vụ việc phức tạp thì thời hạn giải quyết khiếu nại không quá 70 ngày, kể từ ngày thụ lý."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "27",
+      "tieu_de": "Kiểm tra, xác minh nội dung khiếu nại lần hai",
+      "vi_tri": "Mục 3",
+      "noi_dung": [
+        "Ụ L. Trong thời hạn quy định tại Điều 26 Nghị định này, người giải quyết khiếu nại lần hai tự mình hoặc giao cho bộ phận chuyên môn tiến hành kiểm tra, xác minh nội dung khiếu nại. Việc kiểm tra, xác minh nội dung khiếu nại thực hiện theo quy định tại khoản 2, khoản 3 và khoản 4 Điều 19 Nghị định này.",
+        "2. Ngoài quyền và nghĩa vụ của người có trách nhiệm kiểm tra, xác minh nội dung khiếu nại quy định tại khoản 3 Điều 19 Nghị định này, người có trách nhiệm kiểm tra, xác minh nội dung khiếu nại lần hai có quyền, nghĩa vụ yêu cầu người bị khiếu nại cung cấp thông tin, tài liệu và chứng cứ về nội dung khiếu nại; giải trình băng văn bản về nội dung khiếu nại."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "28",
+      "tieu_de": "Tổ chức đối thoại lần hai",
+      "vi_tri": "Mục 3",
+      "noi_dung": [
+        "1. Trong quá trình giải quyết khiếu nại lần hai, người giải quyết khiếu nại tô chức đối thoại giữa người khiếu nại, người bị khiếu nại, người có quyền và nghĩa vụ liên quan, cơ quan, tổ chức, cá nhân có liên quan.",
+        "2. Việc tô chức đối thoại lần hai thực hiện theo quy định tại khoản 2 và khoản 3 Điều 20 Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "29",
+      "tieu_de": "Quyết định giải quyết khiếu nại lần hai",
+      "vi_tri": "Mục 3",
+      "noi_dung": [
+        "1. Người giải quyết khiếu nại lần hai phải ra quyết định giải quyết khiếu nại.",
+        "2. Ngoài nội dung quy định tại khoản 2 Điều 21 Nghị định này, quyết định giải quyết khiếu nại lần hai phải có nội dung:",
+        "a) Kết quả giải quyết khiếu nại của người giải quyết khiếu nại lần đầu (nếu có);",
+        "b) Kết luận nội dung khiếu nại là đúng, đúng một phần hoặc sai toàn bộ.",
+        "Trường hợp khiếu nại là đúng hoặc đúng một phân thì yêu cầu người có quyết định, hành vi về lao động, an toàn, vệ sinh lao động, hoạt động đưa người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng bị khiếu nại sửa đổi, hủy bỏ một phân hay toàn bộ quyết định, chấm dứt hành vi bị khiếu nại. Trường hợp kết luận nội dung khiếu nại là sai toàn bộ thì yêu cầu người khiếu nại, người có quyền, nghĩa vụ liên quan thực hiện nghiêm chỉnh quyết định, hành vi lao động:",
+        "c) Việc bồi thường cho người bị thiệt hại (nếu có);",
+        "d) Quyền khởi kiện vụ án tại Tòa án.",
+        "3. Trường hợp nhiều người cùng khiếu nại về một nội dung thì người giải quyết khiếu nại lần hai căn cứ vào kết luận nội dung khiếu nại đề ra quyết định giải quyết khiếu nại cho từng người hoặc ra quyết định giải quyết khiếu nại kèm theo danh sách những người khiếu nại."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "30",
+      "tieu_de": "Gửi quyết định giải quyết khiếu nại lần hai",
+      "vi_tri": "Mục 3",
+      "noi_dung": [
+        "Trong thời hạn 03 ngày làm việc, kể từ ngày ra quyết định giải quyết khiếu nại, người giải quyết khiếu nại lần hai phải gửi quyết định giải quyết khiếu nại cho người khiếu nại, người bị khiếu nại, người có quyền, nghĩa vụ liên quan, cơ quan, tô chức, cá nhân chuyền khiếu nại đến.",
+        "I9"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "31",
+      "tieu_de": "Hồ sơ giải quyết khiếu nại lần hai",
+      "vi_tri": "Mục 3",
+      "noi_dung": [
+        "Hồ sơ giải quyết khiếu nại lần hai được lập theo quy định tại Điều SẮC, Nghị định này, trong đó bao gồm cả hồ sơ giải quyết khiếu nại lần đầu (nêu có)."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "32",
+      "tieu_de": "Ứng dụng công nghệ thông tin, chuyển đổi số trong giải quyết khiếu nại",
+      "vi_tri": "Mục 3",
+      "noi_dung": [
+        "1. Cơ quan thực hiện quản lý nhà nước về lao động, an toàn, vệ sinh lao động, người Việt Nam đi làm việc ở nước ngoài theo hợp đồng ứng dụng công nghệ thông tin, chuyển đổi số để cập nhật, theo dõi, quản lý, lưu trữ dữ liệu giải quyết khiếu nại về lao động, an toàn, vệ sinh lao động, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng; kết nối, chia sẻ dữ liệu với các cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành có liên quan.",
+        "2. Việc ứng dụng công nghệ thông tin, chuyển đổi số trong giải quyết khiếu nại phải bảo đảm tính công khai, minh bạch, bảo đảm an ninh mạng, bảo vệ dữ liệu cá nhân và tuân thủ các quy định về bảo vệ bí mật nhà nước."
+      ]
+    },
+    {
+      "kind": "muc",
+      "so": "6",
+      "tieu_de": "QUYẾT ĐỊNH GIAI QUYET KHIẾU NẠI. CÓ HIỆU LỰC PHÁP LUẬT VÀ VIỆC THI HÀNH"
+    },
+    {
+      "kind": "dieu",
+      "so": "33",
+      "tieu_de": "Quyết định giải quyết khiếu nại có hiệu lực pháp luật",
+      "vi_tri": "Mục 6",
+      "noi_dung": [
+        "1. Quyết định giải quyết khiếu nại lần đầu có hiệu lực pháp luật được quy định như sau:",
+        "8) Sau 30 ngày, kế từ ngày ban hành quyết định mà người khiếu nại không khiếu nại lần hai hoặc không khởi kiện vụ án tại Tòa án theo quy định tại khoản 2 Điều 10 Nghị định này;",
+        "b) Đối với vùng sâu, vùng xa đi lại khó khăn thì sau 45 ngày, kể từ ngày ra quyết định mà người khiếu nại không khiếu nại lần hai hoặc không khởi kiện vụ án tại Tòa án theo quy định tại khoản 2 Điều 10 Nghị định này.",
+        "2. Quyết định giải quyết khiếu nại lần hai có hiệu lực pháp luật được quy định như sau:",
+        "a) Sau 30 ngày, kể từ ngày ra quyết định mà người khiếu nại không khởi kiện vụ án tại Tòa án theo quy định tại khoản 2 Điều 10 Nghị định này hoặc người bị khiếu nại không khởi kiện vụ án tại Tòa án theo quy định tại điểm đ khoản I Điêu I1 Nghị định này;",
+        "b) Đối với vùng sâu, vùng xa đi lại khó khăn thì sau 45 ngày, kể từ ngày ra quyết định mà người khiếu nại không khởi kiện vụ án tại Tòa án theo quy định tại khoản 2 Điều 10 Nghị định này hoặc người bị khiếu nại không khởi kiện vụ án tại Tòa án theo quy định tại điểm đ khoản 1 Điều 11 Nghị định này.",
+        "3. Quyết định giải quyết khiếu nại được thi hành ngay khi có hiệu lực pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "34",
+      "tieu_de": "Người có nghĩa vụ, trách nhiệm thực hiện quyết định giải quyết khiếu nại có hiệu lực pháp luật",
+      "vi_tri": "Mục 6",
+      "noi_dung": [
+        "1. Người giải quyết khiếu nại.",
+        "2. Người khiếu nại.",
+        "3. Người bị khiếu nại.",
+        "4. Người có quyền, nghĩa vụ liên quan.",
+        "5. Cơ quan, tổ chức, cá nhân có liên quan."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "35",
+      "tieu_de": "Thi hành quyết định giải quyết khiếu nại có hiệu lực pháp luật",
+      "vi_tri": "Mục 6",
+      "noi_dung": [
+        "1. Người giải quyết khiếu nại trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm tổ chức, chỉ đạo và theo dõi việc thi hành quyết định giải quyết khiếu nại đã có hiệu lực pháp luật; yêu cầu cơ quan, tô chức, cá nhân có liên quan thực hiện đây đủ nội dung của quyết định giải quyết khiếu nại theo quy định của pháp luật.",
+        "2. Người có trách nhiệm thi hành quyết định giải quyết khiếu nại có hiệu lực pháp luật có trách nhiệm chấp hành đây đủ, kịp thời nội dung của quyết định; thực hiện các biện pháp cần thiết để khôi phục quyền, lợi ích hợp pháp của người khiếu nại theo nội dung quyết định giải quyết khiếu nại.",
+        "3. Trong quá trình tổ chức thi hành, người giải quyết khiếu nại có trách nhiệm kiểm tra, đôn đồc việc thi hành quyết định giải quyết khiếu nại; trường hợp phát hiện cơ quan, tô chức, cá nhân không chấp hành hoặc chấp hành không đây đủ quyết định giải quyết khiếu nại thì yêu cầu thực hiện theo quy định của pháp luật và kiến nghị cơ quan có thẩm quyền xem xét, xử lý trách nhiệm theo quy định.",
+        "4. Cơ quan, tổ chức, cá nhân có liên quan trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm phối hợp với người giải quyết khiếu nại trong việc tô chức thi hành quyết định giải quyết khiếu nại; cung cấp thông tin, tài liệu, báo cáo kết quả thực hiện khi có yêu cầu.",
+        "5. Kết quả thi hành quyết định giải quyết khiếu nại phải được theo dõi, tổng hợp và báo cáo theo quy định của pháp luật về công tác giải quyết khiếu nại.",
+        ". ChươngHI ĐIPU KHOẢN THI HÀNH"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "36",
+      "vi_tri": "Mục 6",
+      "noi_dung": [
+        "Điều khoản chuyển tiếp b1, Các khiếu nại đã được thụ lý trước ngày Nghị định này có hiệu lực thì tiếp tục áp dụng trình tự, thủ tục và quy định tại Nghị định số 24/2018/NĐ-CP ngày 27 tháng-02năm 2018 và các quy định pháp luật có liên quan để giải quyết;",
+        "vụ việc khiếu nại chữa ban hành thông báo thụ lý thì áp dụng quy định tại Nghị định này đề giải quyết.",
+        "2: Trường hợp khiếu nại đã được thụ lý trước ngày Nghị định này có hiệu lực mà cơ quan, chức danh đã thụ lý vụ việc không còn tồn tại do thực hiện sắp xếp tô chức bộ máy thì cơ quan, chức danh được giao tiếp nhận chức năng, nhiệm vụ, quyền hạn của cơ quan, chức. danh đó có trách nhiệm tiếp tục giải quyết vụ việc theo quy định của pháp luật về khiếu nại.",
+        "3. Giá trị pháp lý của các quyết định, báo cáo, văn bản trong quá trình giải quyết khiếu nại đã được ban hành theo Nghị định số 24/2018/NĐ-CP ngày 27 tháng 02 năm 2018 được giữ nguyên.",
+        "4. Khiếu nại, giải quyết khiếu nại về giáo dục nghề nghiệp kế từ ngày Nghị định này có hiệu lực thực hiện theo quy định của pháp luật về khiếu nại và pháp luật về giáo dục và các văn bản quy phạm pháp luật có liên quan.",
+        "5. Khiếu nại lần hai phát sinh từ ngày 01 tháng 7 năm 2025 đến ngày Nghị định này có hiệu lực mà chưa được thụ lý do không xác định được chủ thể có thẩm quyền thì thời gian này không tính vào thời hiệu khiếu nại."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "37",
+      "tieu_de": "Hiệu lực thi hành",
+      "vi_tri": "Mục 6",
+      "noi_dung": [
+        "1. Nghị định này có hiệu lực thi hành kể từ ngày ký ban hành.",
+        "2. Nghị định sỐ 24/2018/NĐ-CP ngày 27 tháng 02 năm 2018 của Chính phủ quy định về giải quyết khiếu nại, tố cáo trong lĩnh vực lao động, giáo dục nghề nghiệp, hoạt động đưa người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng, việc làm, an toàn, vệ sinh lao động hết hiệu lực thi hành kể từ ngày Nghị định này có hiệu lực thi hành.",
+        "3. Trường hợp các văn bản quy phạm pháp luật dẫn chiếu tại Nghị định này được sửa đổi, bổ sung hoặc thay thế băng văn bản quy phạm pháp luật khác thì áp dụng quy định tại văn bản sửa đối, bổ sung hoặc thay thế đó."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "38",
+      "vi_tri": "Mục 6",
+      "noi_dung": [
+        "Trách nhiệm thi hành .... 1, Bộ trưởng Bộ Nội vụ chịu trách nhiệm tổ chức thực hiện và kiểm tra việc chấp hành quy định tại Nghị định này, tổng hợp, báo cáo kết quả giải quyết khiếu nại về lao động gửi Thanh tra Chính phủ.",
+        "S4",
+        "2. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố và tô ức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
+        "bá Ko ma ¬ TM. CHINH PHU",
+        "- Ban Bí thư Trung ương Đảng; %",
+        "- Thủ tướng, các Phó Thủ tướng Chính phủ; _ —. TƯỚNG",
+        "- Các bộ, cơ quan ngang bộ; Z lủó: Lj zà NU TƯƠNG",
+        "- HĐND, UBND các tỉnh, thành phố; c2£z+",
+        "- Văn phòng Trung ương và các Ban của Đảng; ỹ CS * ý",
+        "- Văn phòng Tổng Bí thư; ị^ ý, Ấ)",
+        "- Văn phòng Chủ tịch nước; L2 . ẢA^.⁄ Z2 An",
+        "- Hội đồng Dân tộc và các Ủy ban của Quốc hội; \\<~ ` th Hà cĩ,",
+        "-#ế/",
+        "- Văn phòng Quốc hội; xà t —- Z",
+        "- Tòa án nhân dân tối cao; À 2ph amThƒ Thanh Trà",
+        "- Viện kiểm sát nhân dân tối cao;",
+        "- Kiểm toán nhà nước;",
+        "- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;",
+        "- Cơ quan trung ương của các tổ chức chính trị - xã hội;",
+        "- VPCP: BTCN, các PCN, Trợ lý TTg, các Vụ, Cục, Công báo;",
+        "- Lưu: VT, KGVX (2)."
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Độ tin cậy máy báo: 95%. Đối chiếu bản PDF gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "24/2018/NĐ-CP",
+      "id": "congbao-26043"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
+}

@@ -1,0 +1,155 @@
+{
+  "source": "vanban",
+  "id": "220761",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220761&classid=1",
+  "fetched_at": "2026-12-23T23:43:06.122391566Z",
+  "page_sha256": "4a9430cb55645451cc3d73b354af4785aee7d27f43fad9baf8ed686cf856222b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "01/12/2026",
+    "Ngày hiệu lực": "15/12/2027",
+    "Người ký": "Nguyễn Quốc Trị",
+    "Số, ký hiệu": "79/2026/TT-BNNMT",
+    "Trích yếu": "Quy định kiến trúc dữ liệu, khung quản trị, quản lý dữ liệu và từ điển dữ liệu lĩnh vực chăn nuôi và thú y"
+  },
+  "files": [
+    {
+      "name": "79-bnnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/79-bnnmt.signed.pdf",
+      "path": "raw/vanban/220761/79-bnnmt.signed.pdf",
+      "sha256": "2e012920fd93a2471985cea2b03d7ed90bafcd2605ed6d2faacdccf7782525e7",
+      "bytes": 1556532,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "01.phuluci.tuviettatthuatngukythuatvathuatngunghiepvudulieu_261219101611_21122026095050_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/01.phuluci.tuviettatthuatngukythuatvathuatngunghiepvudulieu_261219101611_21122026095050_signed.pdf",
+      "path": "raw/vanban/220761/01.phuluci.tuviettatthuatngukythuatvathuatngunghiepvudulieu_261219101611_21122026095050_signed.pdf",
+      "sha256": "1b845ff9b68a93c346511ea8a8d063182c9b19cb8d2f0ac05d15d50398130101",
+      "bytes": 1062603,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "02.phulucii.sodokientructongthedulieulinhvucchannuoivathuy_261219101842_21122026095059_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/02.phulucii.sodokientructongthedulieulinhvucchannuoivathuy_261219101842_21122026095059_signed.pdf",
+      "path": "raw/vanban/220761/02.phulucii.sodokientructongthedulieulinhvucchannuoivathuy_261219101842_21122026095059_signed.pdf",
+      "sha256": "8856352c5f47aaec26d1d90772743b38463dfe634e834417c2ef16095449e315",
+      "bytes": 1714512,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "03.phuluciii.sodomohinhdulieuthamchieulinhvucchannuoivathuy_261219101913_21122026095107_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/03.phuluciii.sodomohinhdulieuthamchieulinhvucchannuoivathuy_261219101913_21122026095107_signed.pdf",
+      "path": "raw/vanban/220761/03.phuluciii.sodomohinhdulieuthamchieulinhvucchannuoivathuy_261219101913_21122026095107_signed.pdf",
+      "sha256": "ff53fd97043240ab7cd88d2dd681f2411996c00a40bef9915ce8a4edbb664ddf",
+      "bytes": 1190033,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "04.phuluciv.mohinhdulieumuckhainiemlinhvucchannuoivathuy_261219101951_21122026095115_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/04.phuluciv.mohinhdulieumuckhainiemlinhvucchannuoivathuy_261219101951_21122026095115_signed.pdf",
+      "path": "raw/vanban/220761/04.phuluciv.mohinhdulieumuckhainiemlinhvucchannuoivathuy_261219101951_21122026095115_signed.pdf",
+      "sha256": "003635b694ceb9708fabfd04c440de421d573261ee66e6a79583e017ed949f88",
+      "bytes": 1166925,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "05.phulucv.mohinhdulieumuclogiclinhvucchannuoivathuy_261219102026_21122026095125_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/05.phulucv.mohinhdulieumuclogiclinhvucchannuoivathuy_261219102026_21122026095125_signed.pdf",
+      "path": "raw/vanban/220761/05.phulucv.mohinhdulieumuclogiclinhvucchannuoivathuy_261219102026_21122026095125_signed.pdf",
+      "sha256": "2d31acee4b127a05943f6c11e87852514a3028bd58df5c1014b21da572b1054c",
+      "bytes": 1241350,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "06.phulucvi.mohinhnghiepvulinhvucchannuoivathuy_261219102046_21122026095137_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/06.phulucvi.mohinhnghiepvulinhvucchannuoivathuy_261219102046_21122026095137_signed.pdf",
+      "path": "raw/vanban/220761/06.phulucvi.mohinhnghiepvulinhvucchannuoivathuy_261219102046_21122026095137_signed.pdf",
+      "sha256": "2486b394ad015f1bf7e3a72a1972b60815a6fd3b18d78d94d62633b21146c352",
+      "bytes": 1421091,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "07.phulucvii.mohinhungdunglinhvucchannuoivathuy_261219102144_21122026095146_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/07.phulucvii.mohinhungdunglinhvucchannuoivathuy_261219102144_21122026095146_signed.pdf",
+      "path": "raw/vanban/220761/07.phulucvii.mohinhungdunglinhvucchannuoivathuy_261219102144_21122026095146_signed.pdf",
+      "sha256": "9c2761a6faea3e72a7c7288b311f79acb1d64f0ae1c2fabcf9215e4d8d12e379",
+      "bytes": 1270231,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "08.phulucviii.danhmuctapdulieulinhvucchannuoivathuy_261219102238_21122026095156_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/08.phulucviii.danhmuctapdulieulinhvucchannuoivathuy_261219102238_21122026095156_signed.pdf",
+      "path": "raw/vanban/220761/08.phulucviii.danhmuctapdulieulinhvucchannuoivathuy_261219102238_21122026095156_signed.pdf",
+      "sha256": "de2a90a92bca61c3cbe9c68a7f6afd573452806d83513f010c7594da50efe4ee",
+      "bytes": 1207231,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "09.phulucix.sodomohinhtrienkhaikientrucdulieuvahatangdungchung_261219102302_21122026095205_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/09.phulucix.sodomohinhtrienkhaikientrucdulieuvahatangdungchung_261219102302_21122026095205_signed.pdf",
+      "path": "raw/vanban/220761/09.phulucix.sodomohinhtrienkhaikientrucdulieuvahatangdungchung_261219102302_21122026095205_signed.pdf",
+      "sha256": "e0cbf9d2ed6ea9046adf1edd3d0a837492040f52a26bc4e94f07f7583c82ab25",
+      "bytes": 1217458,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "10.phulucx.khungquantriquanlydulieulinhvucchannuoivathuy_261219102324_21122026095213_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/10.phulucx.khungquantriquanlydulieulinhvucchannuoivathuy_261219102324_21122026095213_signed.pdf",
+      "path": "raw/vanban/220761/10.phulucx.khungquantriquanlydulieulinhvucchannuoivathuy_261219102324_21122026095213_signed.pdf",
+      "sha256": "e9403325714d7174dd3ffe4192d0c24295e0310d3f953861a003fe44140002ff",
+      "bytes": 1133975,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "11.phulucxi.trachnhiemquantriquanlydulieutheotungcaptungdonvi_261219102342_21122026095222_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/11.phulucxi.trachnhiemquantriquanlydulieutheotungcaptungdonvi_261219102342_21122026095222_signed.pdf",
+      "path": "raw/vanban/220761/11.phulucxi.trachnhiemquantriquanlydulieutheotungcaptungdonvi_261219102342_21122026095222_signed.pdf",
+      "sha256": "da5263a6fc0c9386827a1c7ca0cb04e43e7b6295e0eb510f27ea0da48c7cf538",
+      "bytes": 1068592,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "12.phulucxii.quytrinhquanlyvongdoidulieu_261219102413_21122026095231_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/12.phulucxii.quytrinhquanlyvongdoidulieu_261219102413_21122026095231_signed.pdf",
+      "path": "raw/vanban/220761/12.phulucxii.quytrinhquanlyvongdoidulieu_261219102413_21122026095231_signed.pdf",
+      "sha256": "07f6f391a4a25071130374847b70d13b6fd49dd54db9d1c741cf37f94239ed47",
+      "bytes": 1045936,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "13.phulucxiii.bangdanhgiachisohieusuatdulieuvalotrinhtrienkhai_261219102431_21122026095240_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/13.phulucxiii.bangdanhgiachisohieusuatdulieuvalotrinhtrienkhai_261219102431_21122026095240_signed.pdf",
+      "path": "raw/vanban/220761/13.phulucxiii.bangdanhgiachisohieusuatdulieuvalotrinhtrienkhai_261219102431_21122026095240_signed.pdf",
+      "sha256": "d6eb8f5d05690c5682777582958e0fb8cda88de0df6a96cf1d50e998e816d3c6",
+      "bytes": 1070183,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "14.phulucxiv.sodotongquattudiendulieulinhvucchannuoivathuy_261219102450_21122026095250_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/14.phulucxiv.sodotongquattudiendulieulinhvucchannuoivathuy_261219102450_21122026095250_signed.pdf",
+      "path": "raw/vanban/220761/14.phulucxiv.sodotongquattudiendulieulinhvucchannuoivathuy_261219102450_21122026095250_signed.pdf",
+      "sha256": "2b65302f1fbc4071d951fa8e90b2498dfb44a34022fb3f9a3aa94e16b006ba33",
+      "bytes": 1292694,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "15_phuluc_xvbangtudiendulieulinhvucchannuoivathuy_261219102622_21122026095308_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/15_phuluc_xvbangtudiendulieulinhvucchannuoivathuy_261219102622_21122026095308_signed.pdf",
+      "path": "raw/vanban/220761/15_phuluc_xvbangtudiendulieulinhvucchannuoivathuy_261219102622_21122026095308_signed.pdf",
+      "sha256": "42cb9cb22fb0a08baefc9e755b0b05e7cf05aaa44077873399d3ef1fe7ece712",
+      "bytes": 10549863,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "16.phulucxvi.cautrucsieudulieulinhvucchannuoivathuy_261219102646_21122026095317_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/16.phulucxvi.cautrucsieudulieulinhvucchannuoivathuy_261219102646_21122026095317_signed.pdf",
+      "path": "raw/vanban/220761/16.phulucxvi.cautrucsieudulieulinhvucchannuoivathuy_261219102646_21122026095317_signed.pdf",
+      "sha256": "2bcf5556c8182944182f1f9a7495259991ee13055ea3365154c0e93b18ae644f",
+      "bytes": 1204614,
+      "content_type": "application/pdf"
+    }
+  ]
+}

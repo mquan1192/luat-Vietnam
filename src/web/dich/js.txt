@@ -26,14 +26,6 @@ AI chưa trả lời được câu này. Các kết quả bên dưới vẫn đ�
 en: AI could not answer this one. The results below are still complete.
 ja: AIはこの質問に回答できませんでした。下の検索結果はすべて表示されています。
 
-Đã ghi, cảm ơn anh chị
-en: Recorded, thank you
-ja: 記録しました。ありがとうございます
-
-Chưa gửi được, bấm lại
-en: Not sent, press again
-ja: 送信できませんでした。もう一度押してください
-
 Đã chép
 en: Copied
 ja: コピーしました
@@ -226,6 +218,66 @@ Gợi ý
 en: Suggestions
 ja: 候補
 
-Kết quả đã cũ, tải lại trang rồi bấm lại
-en: These results are out of date; reload the page and try again
-ja: 結果が古くなりました。再読み込みしてからもう一度押してください
+Báo kết quả sai
+en: Report a wrong result
+ja: 誤った結果を報告
+
+Góp ý được gửi cho người phụ trách trang để đọc lại điều luật. Kết quả không tự đổi.
+en: Your comment goes to the site's maintainer, who rereads the law. Results do not change by themselves.
+ja: コメントはサイトの担当者に送られ、担当者が条文を読み直します。結果が自動で変わることはありません。
+
+Câu tìm
+en: Query
+ja: 検索語
+
+Sai ở chỗ nào? (bắt buộc)
+en: What is wrong? (required)
+ja: どこが違いますか?(必須)
+
+Ví dụ: điều này đã hết hiệu lực, hoặc phải là Luật Đất đai 2024
+en: Example: this article is no longer in force, or it should be the 2024 Land Law
+ja: 例: この条は失効している、正しくは2024年土地法である
+
+Không ghi số điện thoại, thư điện tử, liên kết.
+en: Do not include phone numbers, email addresses or links.
+ja: 電話番号、メールアドレス、リンクは書かないでください。
+
+Cần thêm {1} ký tự
+en: {1} more characters needed
+ja: あと{1}文字必要です
+
+Viết góp ý trước, rồi kéo để gửi
+en: Write a comment first, then drag
+ja: 先にコメントを入力してください
+
+Kéo sang phải để gửi
+en: Drag right to send
+ja: 右へ動かして送信
+
+Đang gửi…
+en: Sending…
+ja: 送信中…
+
+Không gửi, đóng lại
+en: Close without sending
+ja: 送信せずに閉じる
+
+Đã gửi góp ý, cảm ơn anh chị
+en: Comment sent, thank you
+ja: 送信しました。ありがとうございます
+
+Kết quả này đã cũ. Chép lại góp ý, tải lại trang rồi gửi.
+en: These results are out of date. Copy your comment, reload the page, then send it.
+ja: 結果が古くなりました。コメントを控えてからページを再読み込みし、送信してください。
+
+Góp ý quá ngắn, hoặc có số điện thoại, thư điện tử, liên kết. Sửa lại rồi kéo.
+en: The comment is too short, or contains a phone number, email address or link. Edit it, then drag again.
+ja: コメントが短すぎるか、電話番号、メールアドレス、リンクが含まれています。修正してからもう一度動かしてください。
+
+Đang có nhiều người gửi. Chờ một phút rồi kéo lại.
+en: Many people are sending. Wait a minute, then drag again.
+ja: 送信が集中しています。1分ほど待ってからもう一度動かしてください。
+
+Chưa gửi được. Kiểm tra mạng rồi kéo lại.
+en: Not sent. Check your connection, then drag again.
+ja: 送信できませんでした。接続を確認してからもう一度動かしてください。

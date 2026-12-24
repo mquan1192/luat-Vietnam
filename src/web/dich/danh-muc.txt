@@ -342,9 +342,13 @@ AI chỉ chọn trong các điều có sẵn, không tự viết câu trả lờ
 en: AI only picks from existing articles; it does not write answers.
 ja: AIは既存の条から選ぶだけで、回答は作成しません。
 
-Khi khối này chọn sai, bấm "Kết quả này sai?": trang chỉ ghi lại câu tìm và ngày, không ghi địa chỉ IP hay trình duyệt.
-en: If it picks wrongly, press "Is this wrong?": only the query and date are recorded, not your IP address or browser.
-ja: 選択が誤っている場合は「結果が違いますか?」を押してください。記録するのは検索語と日付だけで、IPアドレスやブラウザは記録しません。
+Khi khối này chọn sai, bấm "Kết quả này sai?": trang mở hộp để anh chị viết góp ý, kéo thanh sang phải mới gửi.
+en: If it picks wrongly, press "Is this wrong?": a box opens for your comment, and it is sent only after you drag the slider to the right.
+ja: 選択が誤っている場合は「結果が違いますか?」を押してください。コメント欄が開き、つまみを右端まで動かすと送信されます。
+
+Trang chỉ ghi lại câu tìm, góp ý và ngày, không ghi địa chỉ IP hay trình duyệt.
+en: Only the query, your comment and the date are recorded, not your IP address or browser.
+ja: 記録するのは検索語、コメント、日付だけで、IPアドレスやブラウザは記録しません。
 
 Lượt bấm không tự đổi kết quả: câu được nhiều lượt báo thì có người đọc lại điều luật rồi mới sửa.
 en: Reports never change the results by themselves: when a query is reported many times, a person rereads the law before anything is corrected.
