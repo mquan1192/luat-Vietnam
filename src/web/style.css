@@ -743,9 +743,40 @@ h2.sec .tag{margin-left:6px;padding:3px 8px;border:1.5px solid var(--pri);border
 .aichon-ds .snip{margin:0;max-width:none;font-size:15.5px;line-height:1.55;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .aichon-ft{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:space-between;margin:8px 0 0;font-size:13.5px;line-height:1.5;color:var(--mute)}
 .aichon-ft span{flex:1 1 320px}
-.aichon-sai{min-height:36px;padding:4px 14px;border:1px solid var(--edge);border-radius:999px;background:transparent;color:var(--ink);font:600 13.5px/1.4 var(--sans);cursor:pointer}
-.aichon-sai:hover{border-color:var(--pri);color:var(--pri)}
-.aichon-sai:disabled{cursor:default;opacity:.75}
+/* Nút báo sai: dáng cảnh báo (vàng, tam giác chấm than), khác nút thường. Hộp mở ra ở moBaoSai trong app.js. */
+.aichon-sai{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 16px;border:1.5px solid var(--gold);border-radius:8px;background:color-mix(in srgb,var(--goldf) 16%,var(--paper));color:var(--ink);font:600 14px/1.4 var(--sans);cursor:pointer}
+.aichon-sai::before,.baosai h2::before{content:"";flex:none;width:18px;height:18px;background:var(--gold);-webkit-mask:var(--tamgiac) center/contain no-repeat;mask:var(--tamgiac) center/contain no-repeat;--tamgiac:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill-rule='evenodd' d='M12 2 1 21.5h22zM10.9 9h2.2v6.5h-2.2zM10.9 17h2.2v2.2h-2.2z'/%3E%3C/svg%3E")}
+.aichon-sai:hover{background:color-mix(in srgb,var(--goldf) 30%,var(--paper))}
+.aichon-sai[aria-disabled=true]{border-color:var(--line);background:transparent;color:var(--mute);cursor:default}
+.aichon-sai[aria-disabled=true]::before{display:none}
+.baosai{box-sizing:border-box;width:min(480px,calc(100% - 24px));max-height:calc(100dvh - 24px);padding:20px;overflow:auto;border:1px solid var(--line);border-top:6px solid var(--gold);border-radius:14px;background:var(--paper);color:var(--ink);font:400 15px/1.55 var(--sans);box-shadow:0 40px 80px -30px rgb(0 0 0/.6)}
+.baosai::backdrop{background:rgb(20 6 8/.55)}
+.baosai h2{display:flex;align-items:center;gap:10px;margin:0 0 6px;font:700 20px/1.3 var(--sans)}
+.baosai h2::before{width:24px;height:24px}
+.baosai p{margin:0 0 12px}
+.baosai .bs-q{padding:8px 12px;border-radius:8px;background:var(--wash);overflow-wrap:anywhere}
+.bs-q span{color:var(--mute)}
+.baosai label{display:block;margin:0 0 6px;font-weight:600}
+.baosai textarea{box-sizing:border-box;display:block;width:100%;min-height:96px;padding:10px 12px;border:1px solid var(--edge);border-radius:8px;background:var(--bg);color:var(--ink);font:400 16px/1.5 var(--sans);resize:vertical}
+.baosai textarea::placeholder{color:var(--mute);opacity:1}
+.baosai .bs-g{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;margin:6px 0 14px;font-size:13.5px;color:var(--mute)}
+.baosai .bs-loi{color:var(--pri);font-weight:600}.baosai .bs-loi:empty{display:none}
+.keo{--v:0;position:relative;height:56px;border:1.5px solid var(--gold);border-radius:12px;overflow:hidden;background:linear-gradient(var(--keo),var(--keo)) 0 0/calc(28px + (100% - 56px)*var(--v)) 100% no-repeat,var(--bg);--keo:color-mix(in srgb,var(--goldf) 38%,transparent)}
+.keo-chu{position:absolute;inset:0 8px 0 60px;display:grid;place-items:center;text-align:center;font-weight:600;font-size:14.5px;line-height:1.3}
+.keo i{position:absolute;top:0;left:calc((100% - 56px)*var(--v));width:56px;height:100%;display:grid;place-items:center;border-radius:10px;background:var(--gold);transition:left var(--t2) ease-out}
+.keo i::before{content:"";width:11px;height:11px;margin-left:-5px;border:solid var(--paper);border-width:3px 3px 0 0;transform:rotate(45deg)}
+.keo.keo-nam i{transition:none}
+.keo input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:grab;touch-action:pan-y;-webkit-appearance:none;appearance:none}
+.keo input::-webkit-slider-runnable-track{height:100%}
+.keo input::-webkit-slider-thumb{-webkit-appearance:none;width:56px;height:56px}
+.keo input::-moz-range-thumb{width:56px;height:56px;border:0;border-radius:0}
+.keo.keo-nam input{cursor:grabbing}
+.keo:focus-within{outline:3px solid var(--pri);outline-offset:3px}
+.keo.keo-khoa{border-color:var(--edge);border-style:dashed}.keo.keo-khoa i{background:var(--edge)}.keo.keo-khoa .keo-chu{color:var(--mute);font-weight:500}.keo.keo-khoa input{cursor:not-allowed}
+.bs-huy{display:block;width:100%;min-height:44px;margin:12px 0 0;border:1px solid var(--edge);border-radius:8px;background:transparent;color:var(--ink);font:600 14.5px/1.4 var(--sans);cursor:pointer}
+.bs-huy:hover{background:var(--wash)}
+@media(prefers-reduced-motion:reduce){.keo i{transition:none}}
+@media(forced-colors:active){.keo i,.aichon-sai::before,.baosai h2::before{forced-color-adjust:none;background:Highlight}}
 /* Lúc chờ, kiểu "tia quét": dòng ba bước, ba ô đứng yên có dáng ba kết quả, một vệt sáng đi từ trên xuống.
    Chỉ đổi transform và opacity nên trình duyệt không phải vẽ lại. Một vòng 3,2 giây. */
 .aichon[aria-busy]{display:flex;flex-direction:column;overflow:hidden;--nhip:3.2s}

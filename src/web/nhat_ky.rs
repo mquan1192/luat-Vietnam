@@ -14,6 +14,12 @@ use std::sync::Mutex;
 /// Thư mục con trong thư mục chỉ mục; `search::clear_dir` giữ lại khi dựng lại chỉ mục.
 pub const THU_MUC: &str = "nhat-ky";
 const TEN_FILE: &str = "tim-khong-ra.tsv";
+/// Nội dung góp ý kèm lượt báo sai: `ngày<TAB>câu tìm<TAB>góp ý`. File riêng để dạng ba cột của nhật ký giữ nguyên.
+const TEN_GOP_Y: &str = "gop-y.tsv";
+/// Góp ý ngắn hơn chừng này ký tự (không kể khoảng trắng) thì không đủ để người xem lại hiểu.
+/// `app.js` dùng cùng hai số này.
+const GOP_Y_IT_NHAT: usize = 10;
+const GOP_Y_NHIEU_NHAT: usize = 500;
 /// Quá cỡ này thì file đang ghi thành `.cu` (đè bản cũ trước đó): tổng dung lượng không quá 2 lần.
 const TRAN_BYTE: u64 = 1024 * 1024;
 const TRAN_KY_TU: usize = 160;
@@ -32,7 +38,7 @@ pub enum Loai {
     Noi,
     /// AI xếp lại thấy cả các điều đầu đều không hợp câu hỏi (điểm thấp).
     Kem,
-    /// Người dùng bấm "Kết quả này sai?" ở khối AI chọn.
+    /// Người dùng bấm "Kết quả này sai?" ở khối AI chọn, viết góp ý rồi kéo để gửi.
     Sai,
 }
 
@@ -55,6 +61,25 @@ pub struct Dong {
     pub ngay: String,
     pub loai: Loai,
     pub cau: String,
+}
+
+/// Một góp ý kèm lượt báo sai.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct GopY {
+    pub ngay: String,
+    pub cau: String,
+    pub noi_dung: String,
+}
+
+/// Góp ý đã gọn về một dòng. None = quá ngắn, gõ bừa một hai ký tự, hoặc có liên kết hay thông tin cá nhân.
+pub fn gop_y_sach(s: &str) -> Option<String> {
+    let s = mot_dong(s);
+    if co_rieng_tu(&s.to_lowercase()) {
+        return None;
+    }
+    let chu = s.chars().filter(|c| !c.is_whitespace()).count();
+    let khac: std::collections::HashSet<char> = s.chars().filter(|c| c.is_alphanumeric()).collect();
+    (chu >= GOP_Y_IT_NHAT && khac.len() >= 4).then(|| s.chars().take(GOP_Y_NHIEU_NHAT).collect())
 }
 
 fn doc_dong(l: &str) -> Option<Dong> {
@@ -132,6 +157,16 @@ impl NhatKy {
 
     /// Ghi một dòng `ngày<TAB>loại<TAB>câu tìm`. Lỗi ghi không làm hỏng trang kết quả.
     pub fn ghi(&self, loai: Loai, q: &str) {
+        self.ghi_kem(loai, q, None);
+    }
+
+    /// Ghi một lượt báo sai cùng góp ý (đã qua `gop_y_sach`). Chung trần với lượt báo: lượt không
+    /// được ghi thì góp ý cũng không.
+    pub fn bao_sai(&self, q: &str, gop_y: &str) {
+        self.ghi_kem(Loai::Sai, q, Some(gop_y));
+    }
+
+    fn ghi_kem(&self, loai: Loai, q: &str, gop_y: Option<&str>) {
         let Some(p) = &self.duong else { return };
         let Some(q) = gon(q) else { return };
         let khoa = khoa_cau(&q);
@@ -151,6 +186,9 @@ impl NhatKy {
         }
         if dem.them(loai, khoa) {
             let _ = ghi_dong(p, &format!("{ngay}\t{}\t{q}\n", loai.ma()));
+            if let Some(g) = gop_y {
+                let _ = ghi_dong(&p.with_file_name(TEN_GOP_Y), &format!("{ngay}\t{q}\t{g}\n"));
+            }
         }
     }
 
@@ -159,17 +197,37 @@ impl NhatKy {
         let Some(p) = &self.duong else {
             return Vec::new();
         };
-        [p.with_extension("tsv.cu"), p.clone()]
-            .iter()
-            .filter_map(|p| fs::read(p).ok())
-            .flat_map(|b| {
-                String::from_utf8_lossy(&b)
-                    .lines()
-                    .filter_map(doc_dong)
-                    .collect::<Vec<_>>()
-            })
-            .collect()
+        doc_file(p, doc_dong)
     }
+
+    /// Mọi góp ý còn giữ, cũ trước.
+    pub fn doc_gop_y(&self) -> Vec<GopY> {
+        let Some(p) = &self.duong else {
+            return Vec::new();
+        };
+        doc_file(&p.with_file_name(TEN_GOP_Y), |l| {
+            let mut o = l.splitn(3, '\t');
+            Some(GopY {
+                ngay: o.next()?.into(),
+                cau: o.next()?.into(),
+                noi_dung: o.next()?.into(),
+            })
+        })
+    }
+}
+
+/// Đọc file `.cu` rồi file đang ghi.
+fn doc_file<T>(p: &Path, dong: impl Fn(&str) -> Option<T>) -> Vec<T> {
+    [p.with_extension("tsv.cu"), p.to_path_buf()]
+        .iter()
+        .filter_map(|p| fs::read(p).ok())
+        .flat_map(|b| {
+            String::from_utf8_lossy(&b)
+                .lines()
+                .filter_map(&dong)
+                .collect::<Vec<_>>()
+        })
+        .collect()
 }
 
 /// Câu có liên kết hoặc tên miền: quảng cáo, không phải câu hỏi luật.
@@ -202,31 +260,42 @@ fn ghi_dong(p: &Path, dong: &str) -> std::io::Result<()> {
         .write_all(dong.as_bytes())
 }
 
-/// Gọn câu tìm về một dòng: bỏ ký tự điều khiển, gộp khoảng trắng, viết thường, cắt độ dài.
-/// Câu có vẻ là thông tin cá nhân (thư điện tử, dãy số dài như số điện thoại, số định danh)
-/// hoặc có liên kết thì không ghi.
-fn gon(q: &str) -> Option<String> {
-    let s: String = q
-        .chars()
+/// Bỏ ký tự điều khiển, gộp khoảng trắng về một dòng.
+fn mot_dong(s: &str) -> String {
+    s.chars()
         .map(|c| if c.is_control() { ' ' } else { c })
         .collect::<String>()
         .split_whitespace()
         .collect::<Vec<_>>()
         .join(" ")
-        .to_lowercase();
-    if s.is_empty() || s.contains('@') || co_lien_ket(&s) {
-        return None;
+}
+
+/// Có vẻ là thông tin cá nhân (thư điện tử, dãy số dài như số điện thoại, số định danh) hoặc có
+/// liên kết. Nhận chữ đã viết thường.
+fn co_rieng_tu(s: &str) -> bool {
+    if s.contains('@') || co_lien_ket(s) {
+        return true;
     }
     let mut lien = 0;
     for c in s.chars() {
         if c.is_ascii_digit() {
             lien += 1;
             if lien >= 9 {
-                return None;
+                return true;
             }
         } else if !matches!(c, ' ' | '.' | '-') {
             lien = 0;
         }
+    }
+    false
+}
+
+/// Gọn câu tìm về một dòng, viết thường, cắt độ dài. Câu rỗng hoặc có thông tin cá nhân, liên kết
+/// thì không ghi.
+fn gon(q: &str) -> Option<String> {
+    let s = mot_dong(q).to_lowercase();
+    if s.is_empty() || co_rieng_tu(&s) {
+        return None;
     }
     Some(s.chars().take(TRAN_KY_TU).collect())
 }
@@ -261,6 +330,47 @@ mod tests {
             Some("nghị định 168/2024/nđ-cp")
         );
         assert_eq!(gon(&"a".repeat(500)).unwrap().chars().count(), TRAN_KY_TU);
+    }
+
+    #[test]
+    fn gop_y_phai_co_noi_dung() {
+        assert_eq!(
+            gop_y_sach("  Phải là\tLuật Đất đai\n2024 ").as_deref(),
+            Some("Phải là Luật Đất đai 2024")
+        );
+        for s in [
+            "",
+            "sai rồi",
+            "aaaaaaaaaaaaaaaa",
+            "..........................",
+            "gọi tôi số 0912 345 678 nhé",
+            "xem trang www.abc.vn/x nhé",
+            "thư về A@example.com giúp",
+        ] {
+            assert_eq!(gop_y_sach(s), None, "{s}");
+        }
+        let dai = gop_y_sach(&"điều luật ".repeat(200)).unwrap();
+        assert_eq!(dai.chars().count(), GOP_Y_NHIEU_NHAT);
+    }
+
+    #[test]
+    fn gop_y_chung_tran_voi_luot_bao() {
+        let d = std::env::temp_dir().join(format!("luat-gop-y-{}", std::process::id()));
+        let _ = fs::remove_dir_all(&d);
+        let nk = NhatKy::mo(&d);
+        for i in 0..TRAN_CAU + 2 {
+            nk.bao_sai("Tuổi nghỉ hưu", &format!("góp ý thứ {i}"));
+        }
+        let g = nk.doc_gop_y();
+        assert_eq!(
+            (g.len(), nk.doc().len()),
+            (TRAN_CAU as usize, TRAN_CAU as usize)
+        );
+        assert_eq!(
+            (g[0].cau.as_str(), g[0].noi_dung.as_str()),
+            ("tuổi nghỉ hưu", "góp ý thứ 0")
+        );
+        let _ = fs::remove_dir_all(&d);
     }
 
     #[test]
