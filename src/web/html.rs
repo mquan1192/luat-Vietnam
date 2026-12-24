@@ -35,14 +35,17 @@ pub fn qs(s: &str) -> String {
 }
 
 /// Đặt chế độ sáng / tối trước khi vẽ để không nháy sai màu. Không có JavaScript thì trang dùng bản sáng.
-/// Ở chế độ tự động, `toi()` trả lời "có gì đang đòi nền tối không": máy đặt nền tối, trình duyệt tự ép
-/// nền tối (nền `canvas` của phần tử khai sáng không còn trắng), hoặc Dark Reader đang bật cho trang.
+/// Ở chế độ tự động, trang sáng từ lúc mặt trời mọc tới lúc lặn ở TP.HCM (`qlawTroi`), không theo cài đặt
+/// sáng tối của máy: cùng công thức, tọa độ và cách làm với Khảo Huyền Kinh (web/giao-dien/boot.js).
+/// `toi()` trả lời "có gì đang ép nền tối không": trình duyệt tự ép nền tối (nền `canvas` của phần tử
+/// khai sáng không còn trắng), hoặc Dark Reader đang bật cho trang.
 /// Dark Reader xóa dấu của nó khi thấy trang đã tối, nên `luat-ep` giữ câu trả lời tới khi đóng thẻ;
 /// thiếu nó trang sẽ đổi qua lại giữa sáng và tối.
 /// `chan()` tắt tấm phủ của Dark Reader ở kiểu Filter và Static, hai kiểu này không đọc `darkreader-lock`.
-pub(crate) const HEAD_JS: &str = r#"(function(){var d=document.documentElement,m='auto';try{m=localStorage.getItem('luat-mode')||'auto'}catch(e){}if(!/^(auto|light|dark)$/.test(m))m='auto';var ep=false;try{var t=document.createElement('i');t.style.cssText='display:none;color-scheme:light;background-color:canvas';d.appendChild(t);ep=getComputedStyle(t).backgroundColor!=='rgb(255, 255, 255)';t.remove()}catch(e){}function toi(){if(ep||matchMedia('(prefers-color-scheme:dark)').matches)return true;try{var k=sessionStorage;if(k.getItem('__darkreader__wasEnabledForHost')==='true')k.setItem('luat-ep','1');return k.getItem('luat-ep')==='1'}catch(e){return false}}window.qlawToi=toi;function dat(){var h=new Date().getHours();d.dataset.mode=m==='auto'?(toi()||h<6||h>=18?'dark':'light'):m}d.dataset.pref=m;dat();function chan(){var s=document.getElementById('dark-reader-style');if(s&&s.media!=='not all'){s.media='not all';ep=true;try{sessionStorage.setItem('luat-ep','1')}catch(e){}if(d.dataset.pref==='auto')d.dataset.mode='dark'}}chan();new MutationObserver(chan).observe(document.head,{childList:true});try{var c=localStorage.getItem('luat-co');if(/^[1-5]$/.test(c))d.dataset.co=c;if(localStorage.getItem('luat-kinh')==='dac')d.setAttribute('data-lg-solid','')}catch(e){}})()"#;
+pub(crate) const HEAD_JS: &str = r#"(function(){var d=document.documentElement,m='auto';try{m=localStorage.getItem('luat-mode')||'auto'}catch(e){}if(!/^(auto|light|dark)$/.test(m))m='auto';var ep=false;try{var t=document.createElement('i');t.style.cssText='display:none;color-scheme:light;background-color:canvas';d.appendChild(t);ep=getComputedStyle(t).backgroundColor!=='rgb(255, 255, 255)';t.remove()}catch(e){}function toi(){if(ep)return true;try{var k=sessionStorage;if(k.getItem('__darkreader__wasEnabledForHost')==='true')k.setItem('luat-ep','1');return k.getItem('luat-ep')==='1'}catch(e){return false}}window.qlawToi=toi;window.qlawTroi=function(t){var R=Math.PI/180,P=2*Math.PI,s=Math.sin,lw=-106.7009*R,phi=10.7769*R,n=Math.round(t/864e5-10957.5-9e-4-lw/P);for(var k=n-1;k<n+2;k++){var j=9e-4+lw/P+k,m=R*(357.5291+.98560028*j),l=m+R*(1.9148*s(m)+.02*s(2*m)+3e-4*s(3*m)+102.9372)+Math.PI,D=Math.asin(s(l)*s(R*23.4397)),w=Math.acos((s(-.833*R)-s(phi)*s(D))/(Math.cos(phi)*Math.cos(D)))/P,g=(j+.0053*s(m)-.0069*s(2*l)+10957.5)*864e5;if(t>=g-w*864e5&&t<g+w*864e5)return true}return false};function dat(){d.dataset.mode=m==='auto'?(toi()||!qlawTroi(Date.now())?'dark':'light'):m}d.dataset.pref=m;dat();function chan(){var s=document.getElementById('dark-reader-style');if(s&&s.media!=='not all'){s.media='not all';ep=true;try{sessionStorage.setItem('luat-ep','1')}catch(e){}if(d.dataset.pref==='auto')d.dataset.mode='dark'}}chan();new MutationObserver(chan).observe(document.head,{childList:true});try{var c=localStorage.getItem('luat-co');if(/^[1-5]$/.test(c))d.dataset.co=c;if(localStorage.getItem('luat-kinh')==='dac')d.setAttribute('data-lg-solid','')}catch(e){}})()"#;
 
-const ICON_MODE: &str = r#"<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg>"#;
+/// Mặt trời và mặt trăng trên công tắc sáng tối; núm gạt nằm dưới hình đang chọn.
+const ICON_MODE: &str = r#"<svg class="mt" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6" fill="currentColor"/><path d="M12 2.2v2.6M12 19.2v2.6M2.2 12h2.6M19.2 12h2.6M5.1 5.1l1.8 1.8M17.1 17.1l1.8 1.8M18.9 5.1l-1.8 1.8M6.9 17.1l-1.8 1.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><svg class="mg" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 14.6A9 9 0 0 1 9.4 3.4a9 9 0 1 0 11.2 11.2z" fill="currentColor"/></svg>"#;
 pub(crate) const ICON_WARN: &str = r#"<svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 2 16.5 15.5h-15z" stroke-linejoin="round"/><path d="M9 7.2v4M9 13.2v.4" stroke-linecap="round"/></svg>"#;
 const ICON_COPY: &str = r#"<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path pathLength="1" d="M4.5 4.5v-3h8v8h-3M1.5 4.5h8v8h-8z"/></svg>"#;
 /// Biểu tượng nét mảnh 24 x 24, dùng màu chữ hiện tại.
@@ -271,7 +274,7 @@ pub fn layout(app: &App, p: Page) -> String {
 <button class="sobtn" id="soBtn" type="button" hidden aria-haspopup="dialog" aria-controls="soDrawer">{ICON_SOGHI}<span>Sổ ghi</span><b class="num" id="soN">0</b></button>
 <a class="helpbtn" id="helpBtn" href="{b}/huong-dan" aria-label="Hướng dẫn sử dụng" title="Hướng dẫn sử dụng">?</a>
 {cho_nut}
-<button class="modebtn" id="modeBtn" type="button" hidden>{ICON_MODE}<span id="modeTxt">Tự động</span></button>
+<button class="modebtn" id="modeBtn" type="button" role="switch" aria-checked="false" aria-label="Giao diện tối" hidden>{ICON_MODE}</button>
 </div></header>
 <main>{hero}<div class="wrap page">{body}</div></main>
 <footer><div class="wrap"><span class="fmark">{ICON_CAN}</span><div><p>Dữ liệu tổng hợp đến ngày {asof}. Nguồn và bản gốc của từng văn bản ghi ở Phiếu nguồn trên trang văn bản đó.</p><p>Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Nội dung trích tự động; khi cần căn cứ pháp lý, hãy đối chiếu bản gốc. <a href="{b}{ve}">Về QLaw</a> <a href="{b}/huong-dan">Hướng dẫn sử dụng</a><a class="gh" href="{REPO}" rel="noopener" title="Mã nguồn trên GitHub">{ICON_GH}<span>Mã nguồn</span></a><span class="ver">Phiên bản {ban}</span></p></div></div></footer>
@@ -3192,6 +3195,109 @@ impl Ngu<'_> {
     }
 }
 
+/// Dòng viết hoa toàn bộ, đủ ngắn để là tên cơ quan, loại văn bản, chức danh.
+fn viet_hoa(l: &str) -> bool {
+    l.chars().filter(|c| c.is_alphabetic()).count() >= 3
+        && !l.chars().any(char::is_lowercase)
+        && !l.starts_with(|c: char| c.is_ascii_digit())
+        && l.chars().count() <= 160
+}
+
+/// Dòng chỉ gồm nét kẻ ("_______", "-----", "****") ở bản gốc.
+fn net_ke(l: &str) -> bool {
+    l.chars().count() >= 3 && l.chars().all(|c| "_-*–— ".contains(c))
+}
+
+/// Class trình bày cho từng dòng của phần mở đầu và phần ký: tên văn bản ở giữa, các dòng căn cứ sát
+/// nhau, chữ ký về nửa phải như bản giấy. Chữ giữ nguyên; dòng không rõ vai trò thì không có class.
+fn trinh_bay(kind: Kind, dong: &[String]) -> Vec<&'static str> {
+    let la_bang = |l: &str| super::bang::o_dong(l).is_some();
+    let can_cu = |l: &str| {
+        l.trim_start_matches(['-', '–', ' '])
+            .to_lowercase()
+            .starts_with("căn cứ ")
+    };
+    let mut out = vec![""; dong.len()];
+    match kind {
+        Kind::MoDau => {
+            let cc = dong.iter().position(|l| can_cu(l));
+            // Dòng tên nằm giữa chữ "NGHỊ ĐỊNH" và dòng căn cứ đầu tiên; dài hoặc quá xa thì là nội dung.
+            let mut ten = false;
+            for (i, l) in dong.iter().enumerate() {
+                if la_bang(l) {
+                    ten = false;
+                } else if can_cu(l) {
+                    out[i] = "vb-cc";
+                } else if viet_hoa(l) {
+                    out[i] = "vb-ten";
+                    ten = cc.is_some_and(|c| c > i && c - i <= 8);
+                } else if ten && cc.is_some_and(|c| i < c) && l.chars().count() <= 220 {
+                    out[i] = "vb-vv";
+                } else {
+                    ten = false;
+                }
+            }
+        }
+        Kind::Cuoi => {
+            let mut ky = false;
+            for (i, l) in dong.iter().enumerate() {
+                let ten_nguoi = ky
+                    && l.chars().count() <= 40
+                    && !l.ends_with([':', ';', '.'])
+                    && !l.starts_with('-');
+                ky = !la_bang(l) && (viet_hoa(l) || ten_nguoi);
+                if ky {
+                    out[i] = "vb-ky";
+                }
+            }
+        }
+        _ => {}
+    }
+    out
+}
+
+/// Bảng hai cột ở đầu và cuối văn bản (cơ quan và quốc hiệu, nơi nhận và người ký) chỉ để dàn trang.
+/// Bản trích gộp các dòng trong ô, nên ngắt lại ở chỗ chắc chắn là hết dòng.
+fn bang_dan_trang(b: &[Vec<&str>], id: &str) -> String {
+    static R: std::sync::OnceLock<[regex::Regex; 4]> = std::sync::OnceLock::new();
+    let [ke, hoa, truoc, gach] = R.get_or_init(|| {
+        [
+            r"\s*(?:[_*]{3,}|-{4,})\s*",
+            r"(\p{Lu}{2,}) (\p{Lu}\p{Ll}|\()",
+            r"([^\s>]) (KT\. |PHÓ |TL\. |Độc lập|Hà Nội, ngày|Số ?:)",
+            r"([;:,.]) ?(- ?\p{Lu})",
+        ]
+        .map(|r| regex::Regex::new(r).expect("regex cố định"))
+    });
+    let mut s = format!(r#"<table id="{id}" class="vb-dt" role="presentation">"#);
+    let trong = |c: &str| c.is_empty() || net_ke(c);
+    // Cột đệm ở giữa không có chữ thì bỏ; cột đầu giữ lại để chữ ký vẫn nằm bên phải.
+    let cot = b.iter().map(Vec::len).max().unwrap_or(0);
+    let co_chu: Vec<bool> = (0..cot)
+        .map(|k| k == 0 || b.iter().any(|v| v.get(k).is_some_and(|c| !trong(c))))
+        .collect();
+    for v in b.iter().filter(|v| !v.iter().all(|c| trong(c))) {
+        s.push_str("<tr>");
+        for (_, c) in v.iter().enumerate().filter(|(k, _)| co_chu[*k]) {
+            let c = esc(c);
+            let c = ke.replace_all(&c, "<br>");
+            let c = hoa.replace_all(&c, "$1<br>$2");
+            let c = truoc.replace_all(&c, "$1<br>$2");
+            let c = gach.replace_all(&c, "$1<br>$2");
+            let c = c.trim_start_matches("<br>").trim_end_matches("<br>");
+            let nn = if c.to_lowercase().starts_with("nơi nhận") {
+                r#" class="vb-nn""#
+            } else {
+                ""
+            };
+            let _ = write!(s, "<td{nn}>{c}</td>");
+        }
+        s.push_str("</tr>");
+    }
+    s.push_str("</table>");
+    s
+}
+
 /// Mọi neo điều, khoản, điểm của văn bản (để chỉ nối liên kết tới chỗ có thật).
 fn neo_van_ban(d: &VanBan) -> std::collections::HashSet<String> {
     let mut out = std::collections::HashSet::new();
@@ -3506,7 +3612,11 @@ pub fn van_ban_nn(app: &App, d: &VanBan, nn: super::da_ngu::Nn) -> String {
     let mut body = String::new();
     let mut so_bang = 0;
     let la_ocr = super::anh_bang::la_ocr(d);
-    let xa_bang = |body: &mut String, ngu: &mut Ngu, bang: &mut Vec<Vec<&str>>, so: &mut usize| {
+    let xa_bang = |body: &mut String,
+                   ngu: &mut Ngu,
+                   bang: &mut Vec<Vec<&str>>,
+                   so: &mut usize,
+                   kind: Kind| {
         if bang.is_empty() {
             return;
         }
@@ -3518,7 +3628,22 @@ pub fn van_ban_nn(app: &App, d: &VanBan, nn: super::da_ngu::Nn) -> String {
             body.push_str(&vo);
         } else {
             *so += 1;
-            body.push_str(&super::bang::html(bang, &format!("b{so}")));
+            let id = format!("b{so}");
+            // Bảng số liệu lẫn trong phần mở đầu, phần ký thì vẫn kẻ ô như bảng thường.
+            let dan_trang = bang.len() <= 6
+                && bang.iter().all(|v| v.len() <= 4)
+                && match kind {
+                    Kind::MoDau => bang[0]
+                        .iter()
+                        .any(|c| c.to_lowercase().contains("xã hội chủ nghĩa")),
+                    Kind::Cuoi => true,
+                    _ => false,
+                };
+            body.push_str(&if dan_trang {
+                bang_dan_trang(bang, &id)
+            } else {
+                super::bang::html(bang, &id)
+            });
         }
         bang.clear();
     };
@@ -3658,6 +3783,7 @@ pub fn van_ban_nn(app: &App, d: &VanBan, nn: super::da_ngu::Nn) -> String {
             .flatten();
         // Bảng đã dịch đặt ngay trên bảng nguyên văn.
         let mut bang_dich: Vec<Vec<&str>> = vec![];
+        let lop = trinh_bay(n.kind, &n.noi_dung);
         for (i, line) in n.noi_dung.iter().enumerate() {
             let o = if la_ocr {
                 super::anh_bang::o_vo(line)
@@ -3672,18 +3798,29 @@ pub fn van_ban_nn(app: &App, d: &VanBan, nn: super::da_ngu::Nn) -> String {
                 continue;
             }
             xa_bang_dich(&mut body, &dich, &mut bang_dich, so_bang);
-            xa_bang(&mut body, &mut ngu, &mut bang, &mut so_bang);
+            xa_bang(&mut body, &mut ngu, &mut bang, &mut so_bang, n.kind);
             match dich.as_ref().map(|x| x.doan(i, line)) {
                 Some(t) if !t.is_empty() => {
                     let _ = write!(body, r#"<div class="bd">{t}<div class="bdo">"#);
                     ngu.dong(&mut body, line);
                     body.push_str("</div></div>");
                 }
+                _ if lv == 0 && n.kind != Kind::Dieu && net_ke(line) => {
+                    body.push_str(r#"<hr class="vb-ke">"#)
+                }
+                _ if !lop[i].is_empty() => {
+                    let _ = write!(
+                        body,
+                        r#"<p class="{}">{}</p>"#,
+                        lop[i],
+                        ngu.lien_ket(&esc(line))
+                    );
+                }
                 _ => ngu.dong(&mut body, line),
             }
         }
         xa_bang_dich(&mut body, &dich, &mut bang_dich, so_bang);
-        xa_bang(&mut body, &mut ngu, &mut bang, &mut so_bang);
+        xa_bang(&mut body, &mut ngu, &mut bang, &mut so_bang, n.kind);
     }
     if in_art {
         body.push_str("</section>");
@@ -4058,6 +4195,7 @@ pub fn huong_dan(app: &App) -> String {
         r#"<section class="hd-s"><h2><b class="num">+</b>Công cụ tính</h2><div><p>Trang <a href="{b}{}">Công cụ tính</a> tính lương hưu, thuế, tiền làm thêm giờ, trợ cấp thất nghiệp, thôi việc, thai sản, thuế phí nhà đất và án phí từ số anh chị nhập. Mỗi bước ghi kết quả, cách tính và điều luật để mở ra đối chiếu. Số tiền ghi như 15.000.000 hoặc 15,5 triệu đều được. Khi điều luật làm căn cứ thay đổi mà công thức chưa được soát lại, trang hiện cảnh báo.</p></div></section>"#,
         super::tinh::DUONG
     );
+    s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>Giao diện sáng, tối</h2><div><p>Trang tự sáng khi mặt trời mọc và tối khi mặt trời lặn, tính theo TP.HCM. Công tắc mặt trời, mặt trăng ở đầu trang đổi ngay sang màu kia và giữ màu đó. Gạt về màu đúng với giờ mặt trời thì trang lại tự đổi.</p></div></section>"#);
     s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>Sơ đồ quan hệ</h2><div><p>Tìm đúng tên một văn bản (ví dụ "luật bảo hiểm xã hội") thì trang kết quả có thêm sơ đồ: bên trái là văn bản mà nó thay thế, sửa đổi hoặc hướng dẫn, bên phải là văn bản ra sau tác động tới nó. Viền nét đứt là văn bản đã hết hiệu lực; bấm vào ô để mở văn bản. Ở trang văn bản, sơ đồ nằm trong mục "Sơ đồ quan hệ" thu gọn đầu trang. Quan hệ do máy tự nhận từ điều khoản thi hành, nên có thể thiếu.</p></div></section>"#);
     let _ = write!(
         s,
@@ -4347,4 +4485,65 @@ pub fn server_error(app: &App) -> String {
             canon: None,
         },
     )
+}
+
+#[cfg(test)]
+mod kiem_trinh_bay {
+    use super::*;
+
+    #[test]
+    fn ngat_dong_bang_dan_trang() {
+        let h = bang_dan_trang(
+            &[
+                vec![
+                    "CHÍNH PHỦ _______",
+                    "",
+                    "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc",
+                ],
+                vec!["Số: 35/2006/NĐ-CP", "", "-------------"],
+                vec!["", "", "Hà Nội, ngày 31 tháng 3 năm 2006"],
+            ],
+            "b1",
+        );
+        assert!(h.contains(
+            "<td>CHÍNH PHỦ</td><td>CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM<br>Độc lập - Tự do - Hạnh phúc</td>"
+        ), "{h}");
+        assert!(!h.contains("---") && h.matches("<td>").count() == 6, "{h}");
+        let h = bang_dan_trang(
+            &[vec![
+                "Nơi nhận: - Thủ tướng; - Lưu: VT.",
+                "TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Lê Minh Khái",
+            ]],
+            "b2",
+        );
+        assert!(
+            h.contains(r#"<td class="vb-nn">Nơi nhận:<br>- Thủ tướng;<br>- Lưu: VT.</td>"#),
+            "{h}"
+        );
+        assert!(
+            h.contains("TM. CHÍNH PHỦ<br>KT. THỦ TƯỚNG<br>PHÓ THỦ TƯỚNG<br>Lê Minh Khái"),
+            "{h}"
+        );
+    }
+
+    #[test]
+    fn vai_tro_dong_mo_dau_va_ky() {
+        let v = |x: &[&str]| x.iter().map(|s| s.to_string()).collect::<Vec<_>>();
+        let md = v(&[
+            "NGHỊ ĐỊNH",
+            "Quy định chi tiết Luật Thương mại",
+            "Căn cứ Luật Thương mại;",
+            "Chính phủ ban hành Nghị định.",
+        ]);
+        assert_eq!(
+            trinh_bay(Kind::MoDau, &md),
+            ["vb-ten", "vb-vv", "vb-cc", ""]
+        );
+        // Không có dòng căn cứ: câu sau tên là nội dung, không canh giữa.
+        let ct = v(&["CHỈ THỊ", "Thời gian qua, các bộ đã triển khai."]);
+        assert_eq!(trinh_bay(Kind::MoDau, &ct), ["vb-ten", ""]);
+        let ky = v(&["TM. CHÍNH PHỦ", "Phan Văn Khải", "Nơi nhận:", "- Lưu: VT."]);
+        assert_eq!(trinh_bay(Kind::Cuoi, &ky), ["vb-ky", "vb-ky", "", ""]);
+        assert!(net_ke("_______") && !net_ke("- a"));
+    }
 }

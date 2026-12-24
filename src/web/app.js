@@ -11,26 +11,32 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
   const still = matchMedia('(prefers-reduced-motion: reduce)');
   d.classList.add('js');
 
-  /* Sáng tối tự động: tối khi máy, trình duyệt hoặc Dark Reader đòi nền tối (qlawToi ở đầu trang);
-     còn lại sáng từ 06:00, tối từ 18:00 theo giờ máy người xem. Nút đổi vòng: tự động, sáng, tối. */
-  const MODE = { auto: T('Tự động'), light: T('Sáng'), dark: T('Tối') };
-  const tuDong = () => { const h = new Date().getHours(); return window.qlawToi?.() || h < 6 || h >= 18 ? 'dark' : 'light'; };
-  let pref = d.dataset.pref in MODE ? d.dataset.pref : 'auto';
-  const btn = $('#modeBtn'), txt = $('#modeTxt');
+  /* Sáng tối theo mặt trời: sáng từ lúc mọc tới lúc lặn (qlawTroi ở đầu trang), tối khi trình duyệt hoặc
+     Dark Reader ép nền tối (qlawToi). Công tắc có hai vị trí. Gạt sang màu khác với màu theo mặt trời thì
+     giữ màu đó; gạt về đúng màu theo mặt trời thì trang lại tự đổi. */
+  const tuDong = () => (window.qlawToi?.() || !window.qlawTroi(Date.now()) ? 'dark' : 'light');
+  const CHON = ['auto', 'light', 'dark'];
+  let pref = CHON.includes(d.dataset.pref) ? d.dataset.pref : 'auto';
+  const btn = $('#modeBtn');
   function apply(anim) {
     const m = pref === 'auto' ? tuDong() : pref;
     const set = () => { d.dataset.mode = m; d.dataset.pref = pref; };
+    if (btn) {
+      btn.setAttribute('aria-checked', m === 'dark');
+      btn.title = pref === 'auto' ? T('Tự đổi sáng tối theo mặt trời mọc, lặn. Gạt để đổi.') : T('Đang giữ màu đã chọn. Gạt để đổi.');
+    }
     if (anim && m !== d.dataset.mode && document.startViewTransition && !still.matches) {
       d.classList.add('wipe');
-      document.startViewTransition(set).finished.finally(() => d.classList.remove('wipe'));
+      const vt = document.startViewTransition(set);
+      vt.ready.catch(() => {}); /* gạt liên tiếp: lần trước bị bỏ hiệu ứng, màu vẫn đổi đúng */
+      vt.finished.catch(() => {}).finally(() => d.classList.remove('wipe'));
     } else set();
-    if (txt) txt.textContent = MODE[pref];
-    if (btn) btn.title = T('Chế độ màu: {1}. Bấm để đổi.', MODE[pref]);
   }
   if (btn) {
     btn.hidden = false;
     btn.addEventListener('click', () => {
-      pref = { auto: 'light', light: 'dark', dark: 'auto' }[pref];
+      const moi = btn.getAttribute('aria-checked') === 'true' ? 'light' : 'dark';
+      pref = moi === tuDong() ? 'auto' : moi;
       try { localStorage.setItem('luat-mode', pref); } catch (e) { /* không lưu được thì vẫn đổi trong phiên */ }
       apply(true);
     });
@@ -38,10 +44,9 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
   apply(false);
   const xemLai = () => { if (pref === 'auto') apply(true); };
   setInterval(xemLai, 60000);
-  matchMedia('(prefers-color-scheme:dark)').addEventListener('change', xemLai);
   /* Dark Reader bật sau khi trang đã vẽ và không báo gì cho trang, nên xem lại hai lần. */
   for (const ms of [300, 1500]) setTimeout(xemLai, ms);
-  addEventListener('storage', e => { if (e.key === 'luat-mode' && e.newValue in MODE) { pref = e.newValue; apply(false); } });
+  addEventListener('storage', e => { if (e.key === 'luat-mode' && CHON.includes(e.newValue)) { pref = e.newValue; apply(false); } });
 
   /* Chiều cao thanh đầu trang, để mục lục dính và điểm nhảy không bị che */
   const top = $('.top');
