@@ -1,0 +1,139 @@
+{
+  "source": "vanban",
+  "id": "220762",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220762&classid=1",
+  "fetched_at": "2026-12-23T23:42:16.576898255Z",
+  "page_sha256": "f1dd4a683978c791a2d374be1409404f5eac7bb39833e9f6926aca4c3585ebc5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Nguyễn Quốc Trị",
+    "Số, ký hiệu": "87/2026/TT-BNNMT",
+    "Trích yếu": "Ban hành Định mức kinh tế - kỹ thuật lĩnh vực chăn nuôi và thú y"
+  },
+  "files": [
+    {
+      "name": "87-bnnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/87-bnnmt.signed.pdf",
+      "path": "raw/vanban/220762/87-bnnmt.signed.pdf",
+      "sha256": "51afc4aaa4d08e7f27162945599c782cf59413b49704d91df8af91b183182751",
+      "bytes": 1352565,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "pl1_quydinhchung_261220071319_21122026095951_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/pl1_quydinhchung_261220071319_21122026095951_signed.pdf",
+      "path": "raw/vanban/220762/pl1_quydinhchung_261220071319_21122026095951_signed.pdf",
+      "sha256": "9de4b02495396c7c01cf23ea727b3665829723199d33e6fe3442a4de159530c3",
+      "bytes": 1257321,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "pl2_tiemphongtieudockhutrung_261220071351_21122026100000_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/pl2_tiemphongtieudockhutrung_261220071351_21122026100000_signed.pdf",
+      "path": "raw/vanban/220762/pl2_tiemphongtieudockhutrung_261220071351_21122026100000_signed.pdf",
+      "sha256": "cb09389c1428fe5b85eda149363f5556b211e56a30713330dab3d291d202913a",
+      "bytes": 674874,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "pl3-p1_cdxn_laymaumokham_261220071502_21122026100009_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/pl3-p1_cdxn_laymaumokham_261220071502_21122026100009_signed.pdf",
+      "path": "raw/vanban/220762/pl3-p1_cdxn_laymaumokham_261220071502_21122026100009_signed.pdf",
+      "sha256": "f1b5c3a8c7e4bf83a6f0699eea6034ee97b28d401b452f32dcf7390a8f89235c",
+      "bytes": 1177376,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "pl3-p2_cdxn_kysinhtrung_261220071748_21122026100020_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/pl3-p2_cdxn_kysinhtrung_261220071748_21122026100020_signed.pdf",
+      "path": "raw/vanban/220762/pl3-p2_cdxn_kysinhtrung_261220071748_21122026100020_signed.pdf",
+      "sha256": "7bb2769e3a8bdc27c0556628a4918535245858c469fa0d0bef1db9be6569c2fe",
+      "bytes": 1647312,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "pl3-p3_cdxn_virutgaybenhdongvat_261220071921_21122026100035_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/pl3-p3_cdxn_virutgaybenhdongvat_261220071921_21122026100035_signed.pdf",
+      "path": "raw/vanban/220762/pl3-p3_cdxn_virutgaybenhdongvat_261220071921_21122026100035_signed.pdf",
+      "sha256": "51553e11d312eae7ecada5aeb6d3f038a2fc3203e28a9edb2a9e451005bcefb1",
+      "bytes": 3212828,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "pl3-p4_cdxn_vikhuannammoconhiemkhangthuoc_261220072027_21122026100045_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/pl3-p4_cdxn_vikhuannammoconhiemkhangthuoc_261220072027_21122026100045_signed.pdf",
+      "path": "raw/vanban/220762/pl3-p4_cdxn_vikhuannammoconhiemkhangthuoc_261220072027_21122026100045_signed.pdf",
+      "sha256": "4679ddcabef24aa5e0e231de314b69fd631f35b1fbec21ca53050323be227700",
+      "bytes": 3807864,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "pl3-p5_cdxn_tonduchatdochaivaxnkhac_261220072059_21122026100052_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/pl3-p5_cdxn_tonduchatdochaivaxnkhac_261220072059_21122026100052_signed.pdf",
+      "path": "raw/vanban/220762/pl3-p5_cdxn_tonduchatdochaivaxnkhac_261220072059_21122026100052_signed.pdf",
+      "sha256": "8d9c890df4cf09f385475608c526a30eb96fac9226d2c46f8c79accf9bd1ba3e",
+      "bytes": 1639187,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "pl3-p6_cdxn_kiemtrachitieuvemoitruong_261220072126_21122026100100_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/pl3-p6_cdxn_kiemtrachitieuvemoitruong_261220072126_21122026100100_signed.pdf",
+      "path": "raw/vanban/220762/pl3-p6_cdxn_kiemtrachitieuvemoitruong_261220072126_21122026100100_signed.pdf",
+      "sha256": "0d81e87c9f2921f03464f39957c611714efd1c4eb3a062aac4f1206170a8bf37",
+      "bytes": 1325068,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "pl4-p1_knkntty_knduocpham_261220072214_21122026100111_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/pl4-p1_knkntty_knduocpham_261220072214_21122026100111_signed.pdf",
+      "path": "raw/vanban/220762/pl4-p1_knkntty_knduocpham_261220072214_21122026100111_signed.pdf",
+      "sha256": "973993ebadd00f35ce3919c1448924a3954feaeb46a72025f5138536e07124f8",
+      "bytes": 3169921,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "pl4-p2_knkntty_knknvacxinkhangthecpsh_virut_261220072254_21122026100119_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/pl4-p2_knkntty_knknvacxinkhangthecpsh_virut_261220072254_21122026100119_signed.pdf",
+      "path": "raw/vanban/220762/pl4-p2_knkntty_knknvacxinkhangthecpsh_virut_261220072254_21122026100119_signed.pdf",
+      "sha256": "bfa9162e1bd44ba9966ef14d498a51a8ab5b6d4633c2249fa2201ef944705e0c",
+      "bytes": 2142218,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "pl4-p3_knkntty_knknvacxinkhangthecpsh_vikhuan_261220072355_21122026100128_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/pl4-p3_knkntty_knknvacxinkhangthecpsh_vikhuan_261220072355_21122026100128_signed.pdf",
+      "path": "raw/vanban/220762/pl4-p3_knkntty_knknvacxinkhangthecpsh_vikhuan_261220072355_21122026100128_signed.pdf",
+      "sha256": "b986cd84bd70b756cbefb636c0b6fbfe80a45a137df5e5167df1e61d6e494824",
+      "bytes": 2856139,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "pl4-p4_knkntty_knknkitelisaphathienkhangthe_261220072430_21122026100136_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/pl4-p4_knkntty_knknkitelisaphathienkhangthe_261220072430_21122026100136_signed.pdf",
+      "path": "raw/vanban/220762/pl4-p4_knkntty_knknkitelisaphathienkhangthe_261220072430_21122026100136_signed.pdf",
+      "sha256": "1154fd61cadbab21ba09d8e23f8496efd54123fba0603cafc2b105495a556dfd",
+      "bytes": 881924,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "pl4-p5_knkntty_khaonghiemvacxincpsh_261220072518_21122026100144_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/pl4-p5_knkntty_khaonghiemvacxincpsh_261220072518_21122026100144_signed.pdf",
+      "path": "raw/vanban/220762/pl4-p5_knkntty_khaonghiemvacxincpsh_261220072518_21122026100144_signed.pdf",
+      "sha256": "0e9dea4c542c61488edfb47f183b7195adf6ec4cef0385c634c0a2a2159e6b40",
+      "bytes": 1689124,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "pl5_khaonghiemkiemnghiemkiemdinhchannuoi_261220072555_21122026100200_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/pl5_khaonghiemkiemnghiemkiemdinhchannuoi_261220072555_21122026100200_signed.pdf",
+      "path": "raw/vanban/220762/pl5_khaonghiemkiemnghiemkiemdinhchannuoi_261220072555_21122026100200_signed.pdf",
+      "sha256": "784bd975406baca2bbfc921178730b465a32c48b27322775f6f9c1cab68500b6",
+      "bytes": 2131127,
+      "content_type": "application/pdf"
+    }
+  ]
+}

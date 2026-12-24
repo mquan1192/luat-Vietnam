@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220805",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220805&classid=1",
+  "fetched_at": "2026-12-23T23:41:18.627439439Z",
+  "page_sha256": "325bf9be25c0fb8c4b00477d5411e766f1cfbc176659879fd327add9b493e878",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/12/2026",
+    "Ngày hiệu lực": "01/02/2027",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "448/2026/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 26/2023/NĐ-CP của Chính phủ về Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập khẩu ngoài hạn ngạch thuế quan, được sửa đổi, bổ sung bởi Nghị định số 21/2025/NĐ-СР, Nghị định số 199/2025/NĐ-CP và Nghị định số 201/2026/NĐ-СР"
+  },
+  "files": [
+    {
+      "name": "448_2026_ndcp_18122026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/448_2026_ndcp_18122026-signed.signed.pdf",
+      "path": "raw/vanban/220805/448_2026_ndcp_18122026-signed.signed.pdf",
+      "sha256": "1af63a31a09070390395f7898900166a5167f1b0f044b14a34f07cd05b1171d5",
+      "bytes": 29777045,
+      "content_type": "application/pdf"
+    }
+  ]
+}

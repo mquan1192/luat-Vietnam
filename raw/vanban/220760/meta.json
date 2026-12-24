@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220760",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220760&classid=1",
+  "fetched_at": "2026-12-23T23:42:42.072008210Z",
+  "page_sha256": "7a69ffa8d1e81a70478b0297f675f61c354e48229f477dd12ec93c22553886b4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/12/2026",
+    "Ngày hiệu lực": "01/02/2027",
+    "Người ký": "Vũ Hải Quân",
+    "Số, ký hiệu": "75/2026/TT-BKHCN",
+    "Trích yếu": "Quy định về đào tạo an toàn bức xạ đối với nhân viên bức xạ, người phụ trách an toàn bức xạ; đào tạo, bồi dưỡng chuyên môn, nghiệp vụ đối với nhân viên hành nghề dịch vụ hỗ trợ ứng dụng năng lượng nguyên tử"
+  },
+  "files": [
+    {
+      "name": "75-bkhcn.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/75-bkhcn.signed.pdf",
+      "path": "raw/vanban/220760/75-bkhcn.signed.pdf",
+      "sha256": "b99884617c068da2016ba983ce410c1c4645513177e259402ee9eb7c424733de",
+      "bytes": 2105114,
+      "content_type": "application/pdf"
+    }
+  ]
+}

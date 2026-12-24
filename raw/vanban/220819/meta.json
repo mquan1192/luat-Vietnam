@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220819",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220819&classid=1",
+  "fetched_at": "2026-12-23T23:41:10.738157145Z",
+  "page_sha256": "1700eec02070f5427fdd4aff6fa749bfd65cbf8e1d4a53d78d96cb69ac8ffca7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/12/2026",
+    "Ngày hiệu lực": "01/07/2027",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "449/2026/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý ngoại thương về xuất xứ hàng hóa"
+  },
+  "files": [
+    {
+      "name": "449_2026_ndcp_22122026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/449_2026_ndcp_22122026-signed.signed.pdf",
+      "path": "raw/vanban/220819/449_2026_ndcp_22122026-signed.signed.pdf",
+      "sha256": "ed9257a3d4e9b10b35e6dd6ccd9983d633aebab2b2531649e653867284ae2199",
+      "bytes": 10072244,
+      "content_type": "application/pdf"
+    }
+  ]
+}

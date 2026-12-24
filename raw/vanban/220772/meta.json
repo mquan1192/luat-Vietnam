@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220772",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220772&classid=1",
+  "fetched_at": "2026-12-23T23:42:38.061251575Z",
+  "page_sha256": "1a984ca06d58d4d8f7892acdeb9fd5e44f74aea9e74e414ba8373381025ca112",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Nguyễn Quốc Trị",
+    "Số, ký hiệu": "84/2026/TT-BNNMT",
+    "Trích yếu": "Quy định về phòng, chống dịch bệnh động vật"
+  },
+  "files": [
+    {
+      "name": "84-bnnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/84-bnnmt.signed.pdf",
+      "path": "raw/vanban/220772/84-bnnmt.signed.pdf",
+      "sha256": "9f0ef19cbe453e05c0d81feac8f4459c31595fb929177bbfc424f4609c2bfac1",
+      "bytes": 2510983,
+      "content_type": "application/pdf"
+    }
+  ]
+}

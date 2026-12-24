@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220820",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220820&classid=1",
+  "fetched_at": "2026-12-23T23:41:56.717859607Z",
+  "page_sha256": "3937076b78f2a09b08b4c1b2c1a8dd507003b684b197d6a3170d3cdcde05eb31",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/12/2026",
+    "Ngày hiệu lực": "06/02/2027",
+    "Người ký": "Phạm Ngọc Thưởng",
+    "Số, ký hiệu": "113/2026/TT-BGDĐT",
+    "Trích yếu": "Ban hành Quy chế tiếp nhận học sinh đầu cấp giáo dục phổ thông"
+  },
+  "files": [
+    {
+      "name": "113-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/113-bgddt.signed.pdf",
+      "path": "raw/vanban/220820/113-bgddt.signed.pdf",
+      "sha256": "9451878936243ef20cff40ea3be63c848cbdbfcab329b02c78e54269bee5e57c",
+      "bytes": 9097710,
+      "content_type": "application/pdf"
+    }
+  ]
+}

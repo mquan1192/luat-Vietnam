@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220768",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220768&classid=1",
+  "fetched_at": "2026-12-23T23:41:31.727201853Z",
+  "page_sha256": "96913d2ae3de14c8c1948086dc861e678f28de8f1c97b1554d8abcdea461afb6",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/12/2026",
+    "Ngày hiệu lực": "01/02/2027",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "444/2026/NĐ-CP",
+    "Trích yếu": "Quy định xử phạt vi phạm hành chính trong hoạt động thương mại, sản xuất, buôn bán hàng giả, hàng cấm và bảo vệ quyền lợi người tiêu dùng"
+  },
+  "files": [
+    {
+      "name": "444_2026_ndcp_17122026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/444_2026_ndcp_17122026-signed.signed.pdf",
+      "path": "raw/vanban/220768/444_2026_ndcp_17122026-signed.signed.pdf",
+      "sha256": "295e1a429f863d9c586d1400a4d9b26b2020cda1f873891a776679dd0ae3864e",
+      "bytes": 60105262,
+      "content_type": "application/pdf"
+    }
+  ]
+}

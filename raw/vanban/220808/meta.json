@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220808",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220808&classid=1",
+  "fetched_at": "2026-12-23T23:42:45.649918844Z",
+  "page_sha256": "db9413ba3aa66d0faa61de9e1fb5f9b55ff1b90c850c9f64173adbff04dce7ad",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "14/12/2026",
+    "Ngày hiệu lực": "01/02/2027",
+    "Người ký": "Trần Quốc Phương",
+    "Số, ký hiệu": "178/2026/TT-BTC",
+    "Trích yếu": "Quy định quản lý, sử dụng và quyết toán kinh phí chi thường xuyên thực hiện duy tu, bảo dưỡng đê điều và xử lý đột xuất (khẩn cấp, cấp bách) sự cố đê điều"
+  },
+  "files": [
+    {
+      "name": "178-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/178-btc.signed.pdf",
+      "path": "raw/vanban/220808/178-btc.signed.pdf",
+      "sha256": "67507323fc5199b925541ab689ac82df8635c75a7411f63f8d2965d0713ee15b",
+      "bytes": 3945574,
+      "content_type": "application/pdf"
+    }
+  ]
+}

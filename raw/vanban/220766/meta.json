@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220766",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220766&classid=1",
+  "fetched_at": "2026-12-23T23:41:58.552799737Z",
+  "page_sha256": "c901c3acfa8ee4d614750e874fd1e4911b589d7ef6adbd9936d16d2e6bfd3cc4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Nguyễn Quốc Trị",
+    "Số, ký hiệu": "89/2026/TT-BNNMT",
+    "Trích yếu": "Quy định về quản lý thuốc thú y"
+  },
+  "files": [
+    {
+      "name": "89-bnnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/89-bnnmt.signed.pdf",
+      "path": "raw/vanban/220766/89-bnnmt.signed.pdf",
+      "sha256": "3c9d5e463746a0ebeb02af1e1b30b7934062b1aaef3a12a3ab50c5ac3a7d76f5",
+      "bytes": 2216244,
+      "content_type": "application/pdf"
+    }
+  ]
+}

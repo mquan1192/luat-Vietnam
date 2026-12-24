@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220764",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220764&classid=1",
+  "fetched_at": "2026-12-23T23:42:34.471289339Z",
+  "page_sha256": "9850bcf9722c2f6d4550a826aa8499da06fa0edadca3a5d6f72119b0a66dc7d2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Nguyễn Quốc Trị",
+    "Số, ký hiệu": "86/2026/TT-BNNMT",
+    "Trích yếu": "Quy định về quản lý thức ăn chăn nuôi"
+  },
+  "files": [
+    {
+      "name": "86-bnnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/86-bnnmt.signed.pdf",
+      "path": "raw/vanban/220764/86-bnnmt.signed.pdf",
+      "sha256": "573b834d62516850677df7631cdd14b474afa02b16e79ca08a52b3997748f960",
+      "bytes": 2149552,
+      "content_type": "application/pdf"
+    }
+  ]
+}

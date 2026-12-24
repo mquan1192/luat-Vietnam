@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220809",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220809&classid=1",
+  "fetched_at": "2026-12-23T23:41:52.125944879Z",
+  "page_sha256": "5db3942df743916645df67cfb971249069c616a4c24c7b1ac72e682769b1c0b5",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công an",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/12/2026",
+    "Ngày hiệu lực": "22/06/2027",
+    "Người ký": "Lương Tam Quang",
+    "Số, ký hiệu": "194/2026/TT-BCA",
+    "Trích yếu": "Ban hành quy chuẩn kỹ thuật quốc gia về an toàn trong sản xuất, kinh doanh, bảo quản, vận chuyển, sử dụng và tiêu hủy pháo hoa, pháo hoa nổ; danh mục pháo hoa, pháo hoa nổ"
+  },
+  "files": [
+    {
+      "name": "194-bca.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/194-bca.signed.pdf",
+      "path": "raw/vanban/220809/194-bca.signed.pdf",
+      "sha256": "49ef76724cddaeec7ae767d8cc0605aa864e315b2a2d60a8bcabb8f6f768e23a",
+      "bytes": 15885441,
+      "content_type": "application/pdf"
+    }
+  ]
+}
