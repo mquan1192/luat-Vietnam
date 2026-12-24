@@ -91,5 +91,5 @@ cargo build --release
 
 ## Tài nguyên
 
-- Lần đầu chạy dựng chỉ mục vào `<data>/.index`; dữ liệu đổi thì tự dựng lại. Với kho v0.1.12 (27.580 văn bản) mất khoảng 2 phút rưỡi trên máy thử 4 nhân.
+- Lần đầu chạy dựng chỉ mục vào `<data>/.index`; dữ liệu đổi thì tự dựng lại. Với kho v0.1.13 (27.584 văn bản) mất khoảng 2 phút rưỡi trên máy thử 4 nhân.
 - Thời gian một lượt tìm, khối "AI chọn" và số người dùng cùng lúc: xem [TRANG_THAI.md](TRANG_THAI.md). Bộ nhớ khi có và không có mô hình tại chỗ ghi ở mục Tìm kiếm phía trên.

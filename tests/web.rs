@@ -619,10 +619,10 @@ fn ve_qlaw_khop_so_do() {
             format!("{AI_DUNG_JA}/{SO_CAU_NGOAI} câu (đo ở v{BAN_DO_NGOAI})"),
         ),
         // Trang ghi "khoảng 0,2 giây" và "khoảng 3 đến 8 giây".
-        ("Thời gian một lượt tìm", "trung vị 187 ms".to_string()),
+        ("Thời gian một lượt tìm", "trung vị 225 ms".to_string()),
         (
             "Thời gian khối \"AI chọn\", mô hình lớn 4 luồng",
-            "trung vị 3,5 giây, p95 5,0 giây".to_string(),
+            "trung vị 3,3 giây, p95 4,8 giây".to_string(),
         ),
     ] {
         let l = dong(dau);
