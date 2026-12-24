@@ -9,6 +9,7 @@ Trang viết tay, ghi điều mã nguồn không tự nói ra. Sửa qua PR; `lu
 
 ## Quyết định (mới nhất ở trên)
 
+- 2026-12-24 · User (chat, 2026-12-24) · Web luôn có giao diện sáng và tối; nút chuyển có ba nấc: tự đổi theo mặt trời, sáng, tối. Merge PR 80, phát hành v0.1.14 và đưa vào hàng chờ deploy → `topics/phat-hanh-va-deploy.md`
 - 2026-12-24 · User (chat, 2026-12-24) · Chốt bản v0.1.13 và cho deploy, báo qua hàng chờ của QHome Network → `topics/phat-hanh-va-deploy.md`
 - 2026-12-24 · User (chat, 2026-12-24) · Soạn tiếp câu hỏi đời thường cho các luật ngoài tám luật đã làm, làm hai nhóm trong một lần (39 luật hay hỏi, rồi 30 luật ít hỏi hơn và 16 nghị định); đo riêng từng nhóm → `docs/TRANG_THAI.md`
 - 2026-12-23 · User (chat, 2026-12-23) · Sau bản 0.1.11 làm ba việc cho tìm kiếm: phân loại câu "AI chọn" trượt, máy soạn câu hỏi cho từng điều của nhóm luật hay tra, đo thử mô hình hiểu nghĩa chuyên luật trên máy thử. Huấn luyện thêm mô hình để sau. RAM của máy AI ở nhà không tăng được → `docs/TRANG_THAI.md`
@@ -30,8 +31,8 @@ Trang viết tay, ghi điều mã nguồn không tự nói ra. Sửa qua PR; `lu
 
 ## Điểm còn mở
 
-- **OPEN-004** · Trạng thái: mở · Ảnh hưởng: bản phát hành · Nguồn: `docs/TRANG_THAI.md` · v0.1.13 gom PR 74 đến 77, chờ cài lên máy chủ. v0.1.11 và v0.1.12 đã cài.
+- **OPEN-004** · Trạng thái: mở · Ảnh hưởng: bản phát hành · Nguồn: `docs/TRANG_THAI.md` · v0.1.14 gồm PR 80, chờ cài lên máy chủ. v0.1.13 đã cài ngày 24/12/2026.
 - **OPEN-005** · Trạng thái: mở · Ảnh hưởng: dữ liệu · Nguồn: `docs/TRANG_THAI.md` · 77 văn bản hợp nhất chưa tìm được văn bản gốc; vài điều ước nhận dạng chữ còn kém.
-- **OPEN-006** · Trạng thái: mở · Ảnh hưởng: khối "AI chọn" · Nguồn: báo cáo cài v0.1.12, 24/12/2026 · Trên máy chủ thật mới đo một câu: lần đầu 7,8 giây, hỏi lại 0,01 giây; chưa đo cả bộ câu.
+- **OPEN-006** · Trạng thái: mở · Ảnh hưởng: khối "AI chọn" · Nguồn: báo cáo cài v0.1.12 và v0.1.13, 24/12/2026 · Trên máy chủ thật mỗi bản mới đo một câu: lần đầu 7,8 giây (v0.1.12) và 10,4 giây (v0.1.13, câu khác), hỏi lại 0,01 giây; chưa đo cả bộ câu.
 - **OPEN-007** · Trạng thái: đóng 24/12/2026 · Ảnh hưởng: lượt thu đêm · Nguồn: PR 74 · Lượt theo lịch rạng sáng 24/12/2026 chạy đạt sau khi sửa ở PR 60.
 - **OPEN-008** · Trạng thái: mở · Ảnh hưởng: câu hỏi gắn sẵn · Nguồn: `docs/TRANG_THAI.md` · 1.414 câu do máy soạn (23/12/2026) và 3.135 câu soạn thêm cho 85 văn bản (24/12/2026) đã qua máy kiểm, chưa có người duyệt từng câu; bộ đo 95 câu đời thường không còn kín hẳn, cần bộ câu mới để có số sạch.
