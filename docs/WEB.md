@@ -65,10 +65,10 @@ cargo build --release
 ## Giao diện
 
 - HTML dựng ở máy chủ, nén gzip, in được. Tắt JavaScript trang vẫn tìm, lọc, đọc và mở nguồn bình thường; `src/web/app.js` chỉ thêm phần tăng cường (sáng / tối tự động, chép trích dẫn kèm nguồn, vạch mục lục, hiệu ứng).
-- Giao diện "Sơn mài, ấn son" (`src/web/style.css`): đỏ son và vàng, sáng từ lúc mặt trời mọc tới lúc lặn ở TP.HCM, tối trong thời gian còn lại, không theo cài đặt sáng tối của máy (cùng công thức với Khảo Huyền Kinh, `qlawTroi` trong `HEAD_JS`). Trên thanh đầu trang là công tắc hai vị trí mặt trời, mặt trăng: gạt sang màu khác thì trang giữ màu đó, gạt về màu đúng với giờ mặt trời thì trang lại tự đổi. Chữ Be Vietnam Pro và Source Serif 4 nhúng sẵn trong file chạy (`src/web/fonts/`, giấy phép OFL), không gọi máy chủ ngoài.
+- Giao diện "Sơn mài, ấn son" (`src/web/style.css`): đỏ son và vàng, sáng từ lúc mặt trời mọc tới lúc lặn ở TP.HCM, tối trong thời gian còn lại, không theo cài đặt sáng tối của máy (cùng công thức với Khảo Huyền Kinh, `qlawTroi` trong `HEAD_JS`). Trên thanh đầu trang là công tắc ba nấc: Auto (theo mặt trời, mặc định), luôn sáng, luôn tối. Chữ Be Vietnam Pro và Source Serif 4 nhúng sẵn trong file chạy (`src/web/fonts/`, giấy phép OFL), không gọi máy chủ ngoài.
 - Giãn dòng: biến `--dong` trong `style.css`, 1,7 cho đoạn văn đọc liền (bản tiếng Anh 1,65); bảng, nút, thẻ và danh sách ngắn 1,5. Đoạn luật rộng tối đa 74ch. Từ 2200 px chữ luật lên 20 px, Phiếu nguồn và Văn bản liên quan thành hai cột; từ 1700 px thẻ trả lời nhanh đứng cạnh điều khớp nhất.
 - Phần mở đầu và phần cuối văn bản (`trinh_bay`, `bang_dan_trang` ở `html.rs`): quốc hiệu, tên văn bản canh giữa, căn cứ sát nhau, chữ ký về bên phải, ngắt dòng lại trong ô bảng dàn trang. Chỉ đổi cách hiện, dữ liệu giữ nguyên.
-- Plugin và trình duyệt ép nền tối: trang giữ bảng màu của mình, và khi đang tự đổi theo mặt trời thì chuyển sang bản tối. Người xem đã gạt công tắc để chọn màu thì trang giữ đúng lựa chọn đó. Mã ở `HEAD_JS` (`src/web/html.rs`). Thử ngày 23/12/2026 trên Chromium:
+- Plugin và trình duyệt ép nền tối: trang giữ bảng màu của mình, và khi công tắc ở Auto thì chuyển sang bản tối. Người xem đã chọn luôn sáng hoặc luôn tối thì trang giữ đúng lựa chọn đó. Mã ở `HEAD_JS` (`src/web/html.rs`). Thử ngày 23/12/2026 trên Chromium:
 
   | Nguồn ép nền tối | Kết quả | Cách làm |
   |---|---|---|

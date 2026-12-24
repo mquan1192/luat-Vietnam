@@ -386,6 +386,6 @@ Giao diện sáng, tối
 en: Light and dark mode
 ja: ライトとダークの切り替え
 
-Trang tự sáng khi mặt trời mọc và tối khi mặt trời lặn, tính theo TP.HCM. Công tắc mặt trời, mặt trăng ở đầu trang đổi ngay sang màu kia và giữ màu đó. Gạt về màu đúng với giờ mặt trời thì trang lại tự đổi.
-en: The site turns light at sunrise and dark at sunset, based on Ho Chi Minh City. The sun and moon switch at the top changes to the other mode at once and keeps it. Flip back to the mode that matches the sun and the site follows sunrise and sunset again.
-ja: ホーチミン市の日の出に合わせて明るく、日の入りに合わせて暗く切り替わります。画面上部の太陽と月のスイッチを押すと、すぐにもう一方の配色に変わり、そのまま保たれます。太陽の時刻に合った配色に戻すと、再び自動で切り替わります。
+Công tắc ở đầu trang có ba nấc. Auto: trang tự sáng khi mặt trời mọc và tối khi mặt trời lặn, tính theo TP.HCM. Hình mặt trời: luôn sáng. Hình mặt trăng: luôn tối.
+en: The switch at the top has three positions. Auto: the site turns light at sunrise and dark at sunset, based on Ho Chi Minh City. Sun: always light. Moon: always dark.
+ja: 画面上部のスイッチは3段階です。Auto: ホーチミン市の日の出で明るく、日の入りで暗くなります。太陽: 常にライト。月: 常にダーク。
