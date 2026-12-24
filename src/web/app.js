@@ -11,9 +11,8 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
   const still = matchMedia('(prefers-reduced-motion: reduce)');
   d.classList.add('js');
 
-  /* Sáng tối theo mặt trời: sáng từ lúc mọc tới lúc lặn (qlawTroi ở đầu trang), tối khi trình duyệt hoặc
-     Dark Reader ép nền tối (qlawToi). Công tắc có hai vị trí. Gạt sang màu khác với màu theo mặt trời thì
-     giữ màu đó; gạt về đúng màu theo mặt trời thì trang lại tự đổi. */
+  /* Sáng tối, công tắc ba nấc: auto (sáng từ lúc mặt trời mọc tới lúc lặn, qlawTroi ở đầu trang; tối khi
+     trình duyệt hoặc Dark Reader ép nền tối, qlawToi), luôn sáng, luôn tối. */
   const tuDong = () => (window.qlawToi?.() || !window.qlawTroi(Date.now()) ? 'dark' : 'light');
   const CHON = ['auto', 'light', 'dark'];
   let pref = CHON.includes(d.dataset.pref) ? d.dataset.pref : 'auto';
@@ -21,22 +20,18 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
   function apply(anim) {
     const m = pref === 'auto' ? tuDong() : pref;
     const set = () => { d.dataset.mode = m; d.dataset.pref = pref; };
-    if (btn) {
-      btn.setAttribute('aria-checked', m === 'dark');
-      btn.title = pref === 'auto' ? T('Tự đổi sáng tối theo mặt trời mọc, lặn. Gạt để đổi.') : T('Đang giữ màu đã chọn. Gạt để đổi.');
-    }
+    if (btn) $(`input[value=${pref}]`, btn).checked = true;
     if (anim && m !== d.dataset.mode && document.startViewTransition && !still.matches) {
       d.classList.add('wipe');
       const vt = document.startViewTransition(set);
-      vt.ready.catch(() => {}); /* gạt liên tiếp: lần trước bị bỏ hiệu ứng, màu vẫn đổi đúng */
+      vt.ready.catch(() => {}); /* đổi liên tiếp: lần trước bị bỏ hiệu ứng, màu vẫn đổi đúng */
       vt.finished.catch(() => {}).finally(() => d.classList.remove('wipe'));
     } else set();
   }
   if (btn) {
     btn.hidden = false;
-    btn.addEventListener('click', () => {
-      const moi = btn.getAttribute('aria-checked') === 'true' ? 'light' : 'dark';
-      pref = moi === tuDong() ? 'auto' : moi;
+    btn.addEventListener('change', e => {
+      pref = e.target.value;
       try { localStorage.setItem('luat-mode', pref); } catch (e) { /* không lưu được thì vẫn đổi trong phiên */ }
       apply(true);
     });
