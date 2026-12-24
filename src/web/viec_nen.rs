@@ -131,7 +131,7 @@ pub fn soat(app: &Arc<App>) -> anyhow::Result<()> {
     if ds.is_empty() {
         return Ok(());
     }
-    let s = phan_hoi::bao_cao(app, &ds, |c| {
+    let s = phan_hoi::bao_cao(app, &ds, &app.nhat_ky.doc_gop_y(), |c| {
         html::ai_chon_ap_dung(c, false, "")
             .then(|| hoi(app, &LuotAi::cau(c)))
             .flatten()

@@ -1401,7 +1401,10 @@ fn nhat_ky_cau_tim_khong_ra() {
     // Không có khối "AI chọn" thì không có gì để báo sai: gửi thẳng vào đường dẫn cũng không ghi.
     let r = c
         .post(format!("http://{addr}/phan-hoi"))
-        .form(&[("q", "Ly hôn đơn phương")])
+        .form(&[
+            ("q", "Ly hôn đơn phương"),
+            ("noi_dung", "Điều này không nói về ly hôn"),
+        ])
         .send()
         .unwrap();
     assert_eq!(r.status(), 409);
@@ -1577,8 +1580,13 @@ fn bao_sai_va_danh_sach_can_xem() {
         .build()
         .unwrap();
     let cau = "thời hạn sử dụng đất";
+    let gop_y = "Phải là Điều 172, mục [đất ở] mới đúng";
     let bao = |o: &[(&str, &str)], noi: Option<&str>| {
-        let r = c.post(format!("http://{addr}/phan-hoi")).form(o);
+        let mut o = o.to_vec();
+        if !o.iter().any(|x| x.0 == "noi_dung") {
+            o.push(("noi_dung", gop_y));
+        }
+        let r = c.post(format!("http://{addr}/phan-hoi")).form(&o);
         match noi {
             Some(n) => r.header("sec-fetch-site", n),
             None => r,
@@ -1602,6 +1610,10 @@ fn bao_sai_va_danh_sach_can_xem() {
     }
     assert_eq!(bao(&[("q", cau)], Some("cross-site")), 403);
     assert_eq!(bao(&[("q", cau), ("loai", "Nghị định")], None), 409);
+    // Không có góp ý, góp ý quá ngắn hoặc có số điện thoại: không thành lượt báo.
+    for x in ["", "sai", "gọi tôi số 0912 345 678 nhé"] {
+        assert_eq!(bao(&[("q", cau), ("noi_dung", x)], None), 422, "{x}");
+    }
     assert_eq!(bao(&[("q", cau)], Some("same-origin")), 204);
     let nk = index_dir.join("nhat-ky/tim-khong-ra.tsv");
     let s = fs::read_to_string(&nk).unwrap();
@@ -1622,6 +1634,14 @@ fn bao_sai_va_danh_sach_can_xem() {
         "{ds}"
     );
     assert!(ds.contains("31/2024/QH15"), "{ds}");
+    // Góp ý đi kèm câu, đã bỏ ký tự có nghĩa trong Markdown.
+    let g = fs::read_to_string(index_dir.join("nhat-ky/gop-y.tsv")).unwrap();
+    assert_eq!(g.lines().count(), 1, "{g}");
+    assert!(g.ends_with(&format!("\t{cau}\t{gop_y}\n")), "{g}");
+    assert!(
+        ds.contains("“Phải là Điều 172, mục đất ở mới đúng”"),
+        "{ds}"
+    );
     let _ = fs::remove_dir_all(&root);
 }
 

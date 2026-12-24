@@ -137,19 +137,103 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
     if (!('xong' in box.dataset)) hoi();
     box.addEventListener('click', e => {
       const nut = e.target.closest('.aichon-sai');
-      if (!nut || nut.disabled) return;
-      nut.disabled = true;
-      /* Gửi cả bộ lọc: máy chủ chỉ nhận câu mà nó vừa trả khối AI. 409 = khối này đã cũ. */
-      const [goc, cau] = box.dataset.ai.split('/tim/ai?');
-      fetch(goc + '/phan-hoi', { method: 'POST', body: new URLSearchParams(cau) })
-        .then(r => {
-          if (r.status === 409) { nut.textContent = T('Kết quả đã cũ, tải lại trang rồi bấm lại'); return; }
-          if (!r.ok) throw r.status;
-          nut.textContent = T('Đã ghi, cảm ơn anh chị');
-        })
-        .catch(() => { nut.disabled = false; nut.textContent = T('Chưa gửi được, bấm lại'); });
+      if (nut && nut.getAttribute('aria-disabled') !== 'true') moBaoSai(box, nut);
     });
   });
+
+  /* Hộp báo kết quả sai: phải viết góp ý rồi kéo thanh từ trái sang phải mới gửi, để không gửi nhầm.
+     Thanh kéo là <input type=range> trong suốt phủ lên hình vẽ, nên bàn phím và trình đọc màn hình dùng được. */
+  function moBaoSai(box, nut) {
+    if (box.hopBaoSai) { box.hopBaoSai.showModal(); return; }
+    const IT = 10, NHIEU = 500; /* trùng GOP_Y_IT_NHAT, GOP_Y_NHIEU_NHAT ở nhat_ky.rs */
+    const [goc, cau] = box.dataset.ai.split('/tim/ai?');
+    const hop = document.createElement('dialog');
+    hop.className = 'baosai';
+    hop.setAttribute('aria-labelledby', 'bsT');
+    hop.setAttribute('aria-describedby', 'bsM');
+    hop.innerHTML = `<h2 id="bsT">${T('Báo kết quả sai')}</h2>
+<p id="bsM">${T('Góp ý được gửi cho người phụ trách trang để đọc lại điều luật. Kết quả không tự đổi.')}</p>
+<p class="bs-q"><span>${T('Câu tìm')}</span> <b translate="no"></b></p>
+<label for="bsN">${T('Sai ở chỗ nào? (bắt buộc)')}</label>
+<textarea id="bsN" rows="4" maxlength="${NHIEU}" aria-describedby="bsG" placeholder="${T('Ví dụ: điều này đã hết hiệu lực, hoặc phải là Luật Đất đai 2024')}"></textarea>
+<p class="bs-g" id="bsG"><span>${T('Không ghi số điện thoại, thư điện tử, liên kết.')}</span><span class="num bs-n"></span></p>
+<p class="bs-loi" role="alert"></p>
+<div class="keo"><span class="keo-chu" aria-hidden="true"></span><i aria-hidden="true"></i><input type="range" min="0" max="100" value="0" aria-label="${T('Kéo sang phải để gửi')}"></div>
+<button type="button" class="bs-huy">${T('Không gửi, đóng lại')}</button>`;
+    $('.bs-q b', hop).textContent = new URLSearchParams(cau).get('q') || '';
+    const o = $('textarea', hop), keo = $('.keo', hop), thanh = $('input', hop), chu = $('.keo-chu', hop);
+    const loi = $('.bs-loi', hop), dem = $('.bs-n', hop);
+    let dangGui = false, chuot = null; /* chuot: null = không có ngón tay hay chuột; true = nắm đúng núm */
+    const dat = v => { thanh.value = v; keo.style.setProperty('--v', v / 100); };
+    const xem = () => {
+      const n = o.value.replace(/\s/g, '').length, du = n >= IT;
+      thanh.disabled = !du || dangGui;
+      keo.classList.toggle('keo-khoa', !du);
+      if (!du) dat(0);
+      dem.textContent = du ? o.value.length + '/' + NHIEU : T('Cần thêm {1} ký tự', IT - n);
+      chu.textContent = dangGui ? T('Đang gửi…') : du ? T('Kéo sang phải để gửi') : T('Viết góp ý trước, rồi kéo để gửi');
+    };
+    const gui = async () => {
+      if (dangGui) return;
+      dangGui = true; loi.textContent = ''; dat(100); xem();
+      let ma = 0;
+      try {
+        /* Gửi cả bộ lọc: máy chủ chỉ nhận câu mà nó vừa trả khối AI. 409 = khối này đã cũ. */
+        const than = new URLSearchParams(cau);
+        than.set('noi_dung', o.value);
+        ma = (await fetch(goc + '/phan-hoi', { method: 'POST', body: than, signal: AbortSignal.timeout(15000) })).status;
+      } catch (e) { ma = 0; }
+      dangGui = false;
+      if (ma === 204) {
+        /* Không dùng disabled: đóng hộp thì con trỏ bàn phím về lại nút này. */
+        nut.setAttribute('aria-disabled', 'true');
+        nut.textContent = T('Đã gửi góp ý, cảm ơn anh chị');
+        hop.close(); hop.remove();
+        return;
+      }
+      dat(0); xem();
+      loi.textContent = ma === 409 ? T('Kết quả này đã cũ. Chép lại góp ý, tải lại trang rồi gửi.')
+        : ma === 422 ? T('Góp ý quá ngắn, hoặc có số điện thoại, thư điện tử, liên kết. Sửa lại rồi kéo.')
+          : ma === 429 ? T('Đang có nhiều người gửi. Chờ một phút rồi kéo lại.')
+            : T('Chưa gửi được. Kiểm tra mạng rồi kéo lại.');
+      thanh.focus();
+    };
+    o.addEventListener('input', () => { loi.textContent = ''; xem(); });
+    /* Chạm vào giữa thanh làm núm nhảy tới đó: chỉ nhận khi nắm đúng núm (rộng 56px). */
+    thanh.addEventListener('pointerdown', e => {
+      const r = thanh.getBoundingClientRect(), x = e.clientX - r.left - thanh.value / 100 * (r.width - 56);
+      chuot = x >= 0 && x <= 56;
+      keo.classList.toggle('keo-nam', chuot);
+    });
+    thanh.addEventListener('input', () => dat(chuot === false ? 0 : +thanh.value));
+    const tha = () => {
+      if (chuot === null) return;
+      const du = chuot && +thanh.value >= 97;
+      chuot = null; keo.classList.remove('keo-nam');
+      if (du) gui(); else if (!dangGui) dat(0);
+    };
+    /* Đợi trình duyệt cập nhật giá trị cuối rồi mới xét. */
+    for (const t of ['pointerup', 'pointercancel']) addEventListener(t, () => setTimeout(tha));
+    /* Trình đọc màn hình trên điện thoại tăng thanh bằng cử chỉ, không có pointer. */
+    thanh.addEventListener('change', () => { if (chuot === null && +thanh.value >= 100) gui(); });
+    /* Bàn phím: mỗi lần bấm mũi tên đi 10%, phím End không nhảy thẳng tới cuối. */
+    thanh.addEventListener('keydown', e => {
+      const b = { ArrowRight: 10, ArrowUp: 10, PageUp: 10, End: 10, ArrowLeft: -10, ArrowDown: -10, PageDown: -10, Home: -100 }[e.key];
+      if (!b) return;
+      e.preventDefault();
+      dat(Math.max(0, Math.min(100, +thanh.value + b)));
+      if (+thanh.value === 100) gui();
+    });
+    thanh.addEventListener('blur', () => { if (!dangGui) dat(0); });
+    $('.bs-huy', hop).addEventListener('click', () => hop.close());
+    /* Đóng rồi mở lại thì chữ đã viết còn nguyên. */
+    hop.addEventListener('close', () => { if (!dangGui) dat(0); nut.focus(); });
+    document.body.append(hop);
+    box.hopBaoSai = hop;
+    xem();
+    hop.showModal();
+    o.focus();
+  }
 
   /* Mục lục: vạch đỏ trượt tới Điều đang đọc */
   const toc = $('.toc');
