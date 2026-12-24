@@ -32,13 +32,13 @@ Trang này ghi tính năng nào nằm ở bản phát hành nào, và các số 
 | Soát căn cứ của thẻ trả lời và công cụ tính sau mỗi lượt thu, thẻ có căn cứ đổi thì tạm ẩn | ✅ | ✅ | ✅ |
 | Lọc danh mục theo cơ quan ban hành | | ✅ | ✅ |
 | Ngày văn bản đổi trong sitemap | | ✅ | ✅ |
-| Bốn nghị định 444, 448, 449, 451/2026/NĐ-CP | | | ✅ |
+| Bốn nghị định 444, 448, 449, 451/2026/NĐ-CP và 18 thông tư mới | | | ✅ |
 | Báo kết quả sai phải viết góp ý và kéo thanh mới gửi | | | ✅ |
 | Sáng tối theo giờ mặt trời, công tắc hai vị trí, dàn trang màn rộng | | | ✅ |
 
 ## Mới ở v0.1.13
 
-Gói thông tư, quyết định và kho vectơ kèm bản phát hành giữ nguyên của v0.1.11. Máy đã cài thì kéo `main` rồi tính thêm vectơ cho 163 điều mới (`deploy/luat-keo-du-lieu.sh`).
+Gói thông tư, quyết định là gói của lượt thu rạng sáng 24/12/2026 (thêm 18 thông tư). Kho vectơ kèm bản phát hành vẫn là của v0.1.11; `deploy/luat-keo-du-lieu.sh` tính thêm 441 điều mới hoặc đổi chữ, khoảng nửa phút trên máy thử.
 
 - Dữ liệu ([PR 74](https://github.com/mquan1192/luat-Vietnam/pull/74)): thêm nghị định 444/2026/NĐ-CP (xử phạt trong thương mại, hàng giả, bảo vệ người tiêu dùng), 448/2026/NĐ-CP (sửa biểu thuế xuất nhập khẩu), 449/2026/NĐ-CP (xuất xứ hàng hóa) và 451/2026/NĐ-CP (khiếu nại về lao động).
 - Báo kết quả sai ([PR 75](https://github.com/mquan1192/luat-Vietnam/pull/75)): nút mở hộp thoại, phải viết góp ý rồi kéo thanh mới gửi, để bấm nhầm không thành lượt báo.
@@ -159,13 +159,13 @@ Kho gồm hai phần: phần nằm trong git (`data/catalog.json`) và gói thô
 | v0.1.10 | 10.076 | 17.492 | 27.568 | 383.903 | 20/12/2026 |
 | v0.1.11 | 10.088 | 17.492 | 27.580 | 384.524 | 22/12/2026 |
 | v0.1.12 | 10.088 | 17.492 | 27.580 | 384.524 | 22/12/2026 |
-| v0.1.13 | 10.092 | 17.492 | 27.584 | 384.687 | 24/12/2026 |
+| v0.1.13 | 10.092 | 17.510 | 27.602 | 384.962 | 24/12/2026 |
 
 Số văn bản và số điều từ v0.1.10 trở đi là số máy chủ in ra khi mở kho (`Chỉ mục sẵn sàng`, `Tìm theo nghĩa`).
 
 ## Số đo máy tìm
 
-Đo ngày 24/12/2026 trên bản v0.1.13, kho 27.584 văn bản, máy thử 4 nhân. Các mô hình chạy ngay trong `luat-web`; máy chủ thật gọi chúng qua cổng AI nên thời gian ở đó có thể khác. Hai dòng tiếng Anh, tiếng Nhật giữ số của v0.1.11, bản này không đo lại. Bộ câu hỏi và lệnh đo ở [`tests/do-tim`](../tests/do-tim/README.md).
+Đo ngày 24/12/2026 trên bản v0.1.13, kho 27.584 văn bản (chưa có 18 thông tư của lượt thu 24/12), máy thử 4 nhân. Các mô hình chạy ngay trong `luat-web`; máy chủ thật gọi chúng qua cổng AI nên thời gian ở đó có thể khác. Hai dòng tiếng Anh, tiếng Nhật giữ số của v0.1.11, bản này không đo lại. Bộ câu hỏi và lệnh đo ở [`tests/do-tim`](../tests/do-tim/README.md).
 
 | Phép đo | Kết quả |
 |---|---|

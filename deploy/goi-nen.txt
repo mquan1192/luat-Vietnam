@@ -7,10 +7,11 @@
 #   <tên file> <mã>    SHA-256 của file
 # deploy/phat-hanh-du-lieu.sh đọc file này. Với tag khác dòng "ban", nó chép file từ bản phát hành
 # "du-lieu" hoặc bản phát hành trước.
-ban v0.1.13
-# v0.1.13 dùng lại đúng ba file dữ liệu của v0.1.11: gói thông tư, quyết định không đổi; bốn nghị định
-# mới nằm trong git, máy nhà tự tính thêm vectơ cho chúng (deploy/luat-keo-du-lieu.sh). Workflow release tự chép từ
-# bản phát hành đó và so mã, không cần R2 hay tải tay.
+ban v0.1.12
+# v0.1.12 dùng lại đúng ba file dữ liệu của v0.1.11. v0.1.13 cố ý không ghim: gói thông tư, quyết định
+# lấy từ bản "du-lieu" do lượt thu đêm cập nhật, kho vectơ và mô hình đọc kỹ chép từ bản trước. Đừng
+# ghim một gói cũ hơn gói đang có ở bản "du-lieu": deploy/phat-hanh-du-lieu.sh sẽ chép đè gói cũ sang
+# đó, và lượt kéo kế tiếp của máy nhà mất văn bản mới.
 url https://github.com/mquan1192/luat-Vietnam/releases/download/v0.1.11
 luat-du-lieu-goi.tar.gz 5f663fefedf69bd2fc99a49a9176482144e5b805c888455aaa0ce93f389a6ee4
 luat-kho-vecto.tar 1bde568cd17b851040eed81a4009a7a6aaf4392a000664aacee7c91d3e000262
