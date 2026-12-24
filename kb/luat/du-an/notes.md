@@ -9,6 +9,7 @@ Trang viết tay, ghi điều mã nguồn không tự nói ra. Sửa qua PR; `lu
 
 ## Quyết định (mới nhất ở trên)
 
+- 2026-12-24 · User (chat, 2026-12-24) · Soạn tiếp câu hỏi đời thường cho các luật ngoài tám luật đã làm, làm hai nhóm trong một lần (39 luật hay hỏi, rồi 30 luật ít hỏi hơn và 16 nghị định); đo riêng từng nhóm → `docs/TRANG_THAI.md`
 - 2026-12-23 · User (chat, 2026-12-23) · Sau bản 0.1.11 làm ba việc cho tìm kiếm: phân loại câu "AI chọn" trượt, máy soạn câu hỏi cho từng điều của nhóm luật hay tra, đo thử mô hình hiểu nghĩa chuyên luật trên máy thử. Huấn luyện thêm mô hình để sau. RAM của máy AI ở nhà không tăng được → `docs/TRANG_THAI.md`
 - 2026-12-23 · User (chat, 2026-12-23) · Merge toàn bộ PR của đợt, chốt bản v0.1.11, dự tính deploy trong ngày → `topics/phat-hanh-va-deploy.md`
 - 2026-12-23 · User (chat, 2026-12-23) · Mọi thẻ trả lời nhanh có câu lưu ý ở đầu: do AI tổng hợp, phải kiểm lại bằng điều luật được dẫn.
@@ -32,4 +33,4 @@ Trang viết tay, ghi điều mã nguồn không tự nói ra. Sửa qua PR; `lu
 - **OPEN-005** · Trạng thái: mở · Ảnh hưởng: dữ liệu · Nguồn: `docs/TRANG_THAI.md` · 77 văn bản hợp nhất chưa tìm được văn bản gốc; vài điều ước nhận dạng chữ còn kém.
 - **OPEN-006** · Trạng thái: mở · Ảnh hưởng: khối "AI chọn" · Nguồn: `docs/TRANG_THAI.md` · Chưa đo trên máy chủ thật.
 - **OPEN-007** · Trạng thái: mở · Ảnh hưởng: lượt thu đêm · Nguồn: User (chat, 2026-12-23), `.github/workflows/cap-nhat.yml` · Lượt theo lịch ngày 22/12/2026 (UTC) hỏng do phiên bản Python; đã sửa ở PR 60 và chạy thử đạt, chờ lượt theo lịch kế tiếp xác nhận.
-- **OPEN-008** · Trạng thái: mở · Ảnh hưởng: câu hỏi gắn sẵn · Nguồn: `docs/TRANG_THAI.md` · 1.414 câu do máy soạn (23/12/2026) đã qua máy kiểm, chưa có người duyệt từng câu; bộ đo 95 câu đời thường không còn kín hẳn, cần bộ câu mới để có số sạch.
+- **OPEN-008** · Trạng thái: mở · Ảnh hưởng: câu hỏi gắn sẵn · Nguồn: `docs/TRANG_THAI.md` · 1.414 câu do máy soạn (23/12/2026) và 3.135 câu soạn thêm cho 85 văn bản (24/12/2026) đã qua máy kiểm, chưa có người duyệt từng câu; bộ đo 95 câu đời thường không còn kín hẳn, cần bộ câu mới để có số sạch.

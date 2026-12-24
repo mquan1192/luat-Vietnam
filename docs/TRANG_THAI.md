@@ -118,6 +118,25 @@ Thêm ngày 23/12/2026, theo yêu cầu của chủ dự án:
 - Bộ 95 câu không còn kín hẳn: người soạn câu mới đã xem 39 câu trượt của bộ này khi phân loại. Không chép câu nào của bộ đo vào `data/cau-hoi.txt` (công cụ gộp có kiểm), nhưng con số 64/95 nên đọc là mức trên. Muốn số sạch cần soạn một bộ câu mới.
 - Câu do máy soạn chưa có người duyệt từng câu. Máy chủ ở nhà chưa đo. Bảng "Số đo" ở dưới, README và trang Về QLaw ghi số đo lại khi chốt bản 0.1.12.
 
+Đợt câu hỏi ngày 24/12/2026 (đo trên máy thử, kho của bản 0.1.12, mã nguồn không đổi):
+
+- Thêm 3.135 câu cho 2.571 điều của 85 văn bản, nâng `data/cau-hoi.txt` lên 5.181 câu cho 3.819 điều. Máy soạn 3.322 câu theo tên từng điều, chỉ soạn cho điều người dân có thể hỏi; máy kiểm hai vòng như đợt trước và công cụ gộp loại 187 câu.
+- Nhóm A, 1.672 câu cho 39 luật: tố tụng dân sự, tố tụng hình sự, doanh nghiệp, nhà ở, kinh doanh bất động sản, bảo hiểm y tế, việc làm, an toàn vệ sinh lao động, căn cước, hộ tịch, công chứng, trẻ em, phòng chống bạo lực gia đình, nuôi con nuôi, nghĩa vụ quân sự, xử lý vi phạm hành chính, khiếu nại, tố cáo, bảo vệ người tiêu dùng, các luật thuế, đường bộ, khám chữa bệnh, giáo dục, nhà giáo, thi hành án dân sự, xuất nhập cảnh, viên chức, cán bộ công chức, phòng cháy chữa cháy, dữ liệu cá nhân, thương mại điện tử, quốc tịch, người cao tuổi, người khuyết tật.
+- Nhóm B, 1.463 câu cho 30 luật ít hỏi hơn (tố tụng hành chính, thương mại, sở hữu trí tuệ, phòng chống ma túy, luật sư, trợ giúp pháp lý, an toàn thực phẩm, xây dựng, phá sản, môi trường, giao dịch điện tử và các luật khác) và 16 nghị định hay tra về lao động, hộ tịch, chứng thực, đất đai, bảo hiểm, thuế, hộ kinh doanh, trợ giúp xã hội.
+
+| Phép đo (khối "AI chọn") | Trước | Thêm nhóm A | Thêm cả nhóm B |
+|---|---:|---:|---:|
+| Bộ 95 câu đời thường: có điều đúng | 64/95 | 70/95 | 67/95 |
+| Bộ 95 câu đời thường: điều đúng ở đầu | 46/95 | 46/95 | 49/95 |
+| Bộ cũ 115 câu: có điều đúng | 103/115 | 104/115 | 104/115 |
+| Bộ cũ 115 câu: điều đúng ở đầu | 86/115 | 86/115 | 86/115 |
+| 40 câu thử về chủ đề nhóm B: có điều đúng | | 19/40 | 23/40 |
+| 40 câu thử về chủ đề nhóm B: điều đúng ở đầu | | 13/40 | 17/40 |
+
+- Nhóm A giúp rõ ở bộ đời thường. Nhóm B gần như không thuộc chủ đề của hai bộ đo chính: ở bộ 95 câu nó làm 4 câu mất điều đúng và 1 câu có lại, đồng thời đưa 3 câu lên đứng đầu. Để biết nhóm B có ích ở chính chủ đề của nó, rút ngẫu nhiên 40 điều của nhóm B và soạn mỗi điều một câu hỏi mới; bộ này do cùng người soạn câu gắn sẵn viết nên số đo nghiêng về phía đẹp, không đưa vào `tests/do-tim`.
+- Thời gian khối "AI chọn" trên máy thử không đổi đáng kể (trung vị 8,5 đến 9,7 giây trước, 9,1 đến 9,3 giây sau; máy thử chậm hơn máy chủ). Tính vectơ lúc khởi động tăng từ khoảng 13 giây lên khoảng 42 giây.
+- Giới hạn như đợt trước: câu do máy soạn chưa có người duyệt từng câu, bộ 95 câu không còn kín, máy chủ ở nhà chưa đo. Bảng "Số đo", README và trang Về QLaw ghi số mới khi chốt bản kế tiếp.
+
 ## Số văn bản
 
 Kho gồm hai phần: phần nằm trong git (`data/catalog.json`) và gói thông tư, quyết định phát hành riêng (`luat-du-lieu-goi.tar.gz`). Trang web gộp cả hai.
