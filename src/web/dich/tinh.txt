@@ -2250,3 +2250,619 @@ ja: 「事業」タブの「サービスの売上」欄を使ってください�
 Chưa xét mức tối đa, vì kho luật không có mức lương tối thiểu của tháng này.
 en: The cap has not been applied, because the law store has no minimum wage for this month.
 ja: この月の最低賃金がデータにないため、上限額は反映していません。
+
+# --- Chú thích ở từng ô (src/web/tinh/chu_thich.rs) ---
+
+Tuổi nghỉ hưu và tỷ lệ hưởng của nam và nữ khác nhau. Chọn theo giấy tờ tùy thân.
+en: Retirement age and pension rate differ for men and women. Choose as shown on your identity document.
+ja: 定年年齢と給付率は男女で異なります。身分証明書のとおりに選んでください。
+
+Chị Lan chọn Nữ.
+en: Ms Lan chooses Female.
+ja: 女性のランさんは「女性」を選びます。
+
+Chọn tháng và ghi đủ bốn chữ số của năm sinh, theo sổ bảo hiểm xã hội.
+en: Choose the month and enter all four digits of the birth year, as in your social insurance book.
+ja: 社会保険手帳のとおりに月を選び、生まれた年を4桁で入力してください。
+
+Sinh ngày 12/03/1966: chọn tháng 3, ghi năm 1966.
+en: Born on 12/03/1966: choose month 3, enter year 1966.
+ja: 1966年3月12日生まれ：月は3、年は1966。
+
+Ghi số năm ở ô đầu, số tháng lẻ ở ô sau. Xem trên sổ bảo hiểm xã hội hoặc ứng dụng VssID, rồi cộng phần sẽ đóng tới lúc nghỉ.
+en: Enter years in the first box and remaining months in the second. Check your social insurance book or the VssID app, then add what you will still pay until retirement.
+ja: 最初の欄に年数、次の欄に端数の月数を入力します。社会保険手帳又はVssIDアプリで確認し、退職までに納付する分を加えてください。
+
+Đã đóng 30 năm 4 tháng, còn đóng thêm 2 năm: ghi 32 năm 4 tháng.
+en: 30 years 4 months paid, 2 more years to pay: enter 32 years 4 months.
+ja: 納付済み30年4か月、あと2年納付：32年4か月と入力。
+
+Không phải lương tháng cuối. Đây là mức bình quân của cả quá trình đóng, cơ quan bảo hiểm xã hội tính giúp khi hỏi.
+en: This is not your last monthly salary. It is the average over your whole contribution period, which the social insurance office works out on request.
+ja: 最後の月給ではありません。全納付期間の平均額で、社会保険機関に問い合わせると計算してもらえます。
+
+Bình quân mỗi tháng 10 triệu đồng: ghi 10.000.000.
+en: Average of 10 million VND per month: enter 10.000.000.
+ja: 月平均1,000万ドン：10.000.000と入力。
+
+Chọn Bình thường nếu không làm nghề nặng nhọc, độc hại và không có kết luận giám định suy giảm khả năng lao động.
+en: Choose Normal if you have not done arduous or hazardous work and have no assessment of reduced working capacity.
+ja: 重労働・有害業務の経験がなく、労働能力低下の鑑定結果もない場合は「通常」を選んでください。
+
+Có 16 năm làm nghề trong danh mục nặng nhọc: chọn mục thứ hai.
+en: 16 years in a job on the arduous work list: choose the second option.
+ja: 重労働の職種一覧にある仕事を16年：2番目を選択。
+
+Tháng làm việc cuối cùng trước khi nghỉ hưu. Có thể để trống.
+en: Your last working month before retirement. May be left blank.
+ja: 退職前の最後の勤務月です。空欄でもかまいません。
+
+Muốn nghỉ hết tháng 12/2028: chọn tháng 12, ghi năm 2028.
+en: Retiring at the end of 12/2028: choose month 12, enter year 2028.
+ja: 2028年12月末に退職：月は12、年は2028。
+
+Tổng lương, phụ cấp, thưởng chịu thuế trong tháng, còn gọi là lương gross. Lấy ở phiếu lương, trước khi trừ bảo hiểm và thuế.
+en: Total taxable salary, allowances and bonus for the month, also called gross salary. Take it from your payslip, before insurance and tax.
+ja: その月の課税対象となる給与、手当、賞与の合計(グロス給与)です。給与明細の、保険料と税を引く前の額を使います。
+
+Lương 28 triệu đồng, phụ cấp chịu thuế 2 triệu đồng: ghi 30.000.000.
+en: Salary 28 million VND, taxable allowance 2 million VND: enter 30.000.000.
+ja: 給与2,800万ドン、課税手当200万ドン：30.000.000と入力。
+
+Số người anh chị đã đăng ký giảm trừ: con dưới 18 tuổi, con đang học, cha mẹ hết tuổi lao động không có hoặc có ít thu nhập.
+en: The number of people you have registered for the deduction: children under 18, children in education, parents past working age with little or no income.
+ja: 控除を登録した人数です。18歳未満の子、在学中の子、労働年齢を過ぎ収入がないか少ない父母など。
+
+Nuôi hai con nhỏ, vợ hoặc chồng không đăng ký hai con đó: ghi 2.
+en: Raising two young children whom your spouse has not registered: enter 2.
+ja: 幼い子が2人いて、配偶者がその2人を登録していない：2と入力。
+
+Mức lương ghi ở phần đóng bảo hiểm trong hợp đồng. Nhiều nơi đóng theo mức thấp hơn tổng thu nhập.
+en: The salary stated for insurance contributions in your contract. Many employers contribute on less than total income.
+ja: 契約書に記載された保険料算定用の賃金です。総所得より低い額で納付する会社も多くあります。
+
+Thu nhập 30 triệu đồng nhưng đóng bảo hiểm trên 20 triệu đồng: ghi 20.000.000.
+en: Income 30 million VND but contributions based on 20 million VND: enter 20.000.000.
+ja: 所得3,000万ドン、保険料の算定は2,000万ドン：20.000.000と入力。
+
+Vùng của nơi làm việc, dùng để tính mức trần bảo hiểm thất nghiệp. Lương dưới 74 triệu đồng thì chọn vùng nào kết quả cũng như nhau.
+en: The region of your workplace, used for the unemployment insurance cap. Below a salary of 74 million VND, the region makes no difference.
+ja: 勤務地の地域区分で、失業保険の上限計算に使います。賃金が7,400万ドン未満なら、どの地域を選んでも結果は同じです。
+
+Làm việc ở trung tâm Hà Nội hoặc TP.HCM: chọn Vùng I.
+en: Working in central Hanoi or Ho Chi Minh City: choose Region I.
+ja: ハノイ又はホーチミン市の中心部で勤務：第1地域を選択。
+
+Tổng số tiền đóng trong tháng cho hưu trí bổ sung, hưu trí tự nguyện, bảo hiểm nhân thọ, gồm cả phần công ty đóng thay.
+en: Total paid in the month for supplementary pension, voluntary pension and life insurance, including any part your employer pays for you.
+ja: 補足年金、任意年金、生命保険にその月に払った合計額です。会社が代わりに払った分も含みます。
+
+Phí bảo hiểm nhân thọ 24 triệu đồng một năm: ghi 2.000.000.
+en: Life insurance premium of 24 million VND a year: enter 2.000.000.
+ja: 生命保険料が年2,400万ドン：2.000.000と入力。
+
+Cộng thu nhập chịu thuế của cả 12 tháng, gồm thưởng tết. Lấy ở chứng từ khấu trừ thuế do công ty cấp.
+en: Add up taxable income for all 12 months, including the Tet bonus. Take it from the tax withholding certificate your employer issues.
+ja: 12か月分の課税所得を、テト賞与も含めて合計します。会社が発行する源泉徴収証明書の額を使います。
+
+Mỗi tháng 30 triệu đồng, thưởng tết 40 triệu đồng: ghi 400.000.000.
+en: 30 million VND per month and a Tet bonus of 40 million VND: enter 400.000.000.
+ja: 月3,000万ドン、テト賞与4,000万ドン：400.000.000と入力。
+
+Phần trừ vào lương của anh chị, thường bằng 10,5% lương đóng bảo hiểm. Không tính phần công ty đóng.
+en: The part deducted from your salary, usually 10,5% of the insured salary. Do not include the employer's share.
+ja: 給与から差し引かれた分で、通常は保険料算定賃金の10,5%です。会社負担分は含みません。
+
+Lương đóng bảo hiểm 20 triệu đồng: 10,5% × 20.000.000 × 12 tháng, ghi 25.200.000.
+en: Insured salary 20 million VND: 10,5% × 20.000.000 × 12 months, enter 25.200.000.
+ja: 保険料算定賃金2,000万ドン：10,5% × 20.000.000 × 12か月で、25.200.000と入力。
+
+Lấy số tháng được giảm trừ của từng người rồi cộng lại. Con sinh trong năm tính từ tháng sinh.
+en: Take the months of deduction for each person and add them up. A child born during the year counts from the month of birth.
+ja: 1人ごとの控除月数を合計します。年の途中で生まれた子は、生まれた月から数えます。
+
+Một con cả năm là 12 tháng, một con sinh tháng 10 là 3 tháng: ghi 15.
+en: One child for the full year is 12 months, one born in October is 3 months: enter 15.
+ja: 1人は1年間で12か月、もう1人は10月生まれで3か月：15と入力。
+
+Tổng số tiền đóng cả năm cho hưu trí bổ sung, hưu trí tự nguyện, bảo hiểm nhân thọ, gồm cả phần công ty đóng thay.
+en: Total paid in the year for supplementary pension, voluntary pension and life insurance, including any part your employer pays for you.
+ja: 補足年金、任意年金、生命保険にその年に払った合計額です。会社が代わりに払った分も含みます。
+
+Phí bảo hiểm nhân thọ 24 triệu đồng một năm: ghi 24.000.000.
+en: Life insurance premium of 24 million VND a year: enter 24.000.000.
+ja: 生命保険料が年2,400万ドン：24.000.000と入力。
+
+Cộng tiền trên các hóa đơn khám, chữa bệnh trong nước, thuộc danh mục bảo hiểm y tế. Không tính phần bảo hiểm đã chi trả.
+en: Add up the invoices for medical care in Vietnam that is on the health insurance list. Leave out what insurance has paid.
+ja: 国内で受けた、医療保険の対象一覧にある診療の請求書を合計します。保険が支払った分は除きます。
+
+Hóa đơn 12 triệu đồng, bảo hiểm trả 4 triệu đồng: ghi 8.000.000.
+en: Invoice of 12 million VND, insurance paid 4 million VND: enter 8.000.000.
+ja: 請求書1,200万ドン、保険の支払い400万ドン：8.000.000と入力。
+
+Cộng tiền trên các hóa đơn học phí, đào tạo ở cơ sở trong nước. Không tính phần đã có nơi khác chi trả.
+en: Add up the invoices for tuition and training at institutions in Vietnam. Leave out what someone else has paid.
+ja: 国内の教育・研修機関の学費の請求書を合計します。他から支払われた分は除きます。
+
+Học phí của con 2 triệu đồng mỗi tháng trong 10 tháng: ghi 20.000.000.
+en: Child's tuition of 2 million VND a month for 10 months: enter 20.000.000.
+ja: 子の学費が月200万ドンで10か月：20.000.000と入力。
+
+Số tiền ghi trên chứng từ của tổ chức, quỹ nhận đóng góp. Tiền cho tặng riêng cá nhân thì không tính.
+en: The amount on the receipt from the organisation or fund. Money given directly to individuals does not count.
+ja: 寄付を受けた団体・基金の証明書にある額です。個人に直接渡したお金は対象外です。
+
+Ủng hộ quỹ khuyến học 5 triệu đồng, có phiếu thu: ghi 5.000.000.
+en: Donated 5 million VND to a study promotion fund, with a receipt: enter 5.000.000.
+ja: 奨学基金に500万ドンを寄付し、領収書がある：5.000.000と入力。
+
+Lấy ở phiếu lương của tháng có làm thêm, sau khi bỏ các khoản không tính.
+en: Take it from the payslip of the month with overtime, after removing the items that do not count.
+ja: 時間外労働をした月の給与明細から、対象外の項目を除いた額を入力します。
+
+Lương 10 triệu đồng, phụ cấp chức vụ 400 nghìn đồng, ăn ca 700 nghìn đồng: ghi 10.400.000.
+en: Salary 10 million VND, position allowance 400 thousand VND, meals 700 thousand VND: enter 10.400.000.
+ja: 給与1,000万ドン、役職手当40万ドン、食事代70万ドン：10.400.000と入力。
+
+Số giờ phải làm trong tháng theo lịch của công ty, chưa kể giờ làm thêm.
+en: The hours you must work in the month under the company schedule, without overtime.
+ja: 会社の予定でその月に働くべき時間数です。時間外労働は含みません。
+
+Tháng có 22 ngày công, mỗi ngày 8 giờ: ghi 176.
+en: 22 working days in the month, 8 hours each: enter 176.
+ja: 月22日勤務、1日8時間：176と入力。
+
+Cộng số giờ làm thêm của các ngày thường trong tháng, tách ban ngày và ban đêm. Giờ lẻ ghi bằng dấu phẩy.
+en: Add up the overtime on ordinary days in the month, split into day and night. Use a comma for part hours.
+ja: その月の通常日の時間外労働を、昼と夜に分けて合計します。端数はコンマで入力します。
+
+Năm buổi, mỗi buổi 2 giờ 30 phút, xong trước 22 giờ: ghi 12,5 ở ô ban ngày.
+en: Five evenings of 2 hours 30 minutes, finished before 22:00: enter 12,5 in the daytime box.
+ja: 1回2時間30分を5回、22時前に終了：昼の欄に12,5と入力。
+
+Đánh dấu khi cùng một ngày đã làm thêm trước 22 giờ rồi làm tiếp sau 22 giờ. Khi đó giờ đêm được trả cao hơn.
+en: Tick if, on the same day, you worked overtime before 22:00 and carried on after 22:00. Night hours are then paid at a higher rate.
+ja: 同じ日に22時前から時間外労働をし、22時以降も続けた場合に選びます。このとき夜間の割増率が高くなります。
+
+Làm thêm từ 18 giờ đến 24 giờ: đánh dấu.
+en: Overtime from 18:00 to 24:00: tick.
+ja: 18時から24時まで時間外労働：選択。
+
+Cộng số giờ làm vào ngày nghỉ hằng tuần của anh chị, thường là chủ nhật.
+en: Add up the hours worked on your weekly day off, usually Sunday.
+ja: 週休日(通常は日曜日)に働いた時間を合計します。
+
+Làm một chủ nhật, 8 giờ ban ngày: ghi 8 ở ô ban ngày.
+en: Worked one Sunday, 8 daytime hours: enter 8 in the daytime box.
+ja: 日曜日に1回、昼に8時間勤務：昼の欄に8と入力。
+
+Cộng số giờ làm vào ngày lễ, tết được nghỉ hưởng nguyên lương.
+en: Add up the hours worked on public holidays and Tet, when you are entitled to paid leave.
+ja: 有給で休める祝日・テトに働いた時間を合計します。
+
+Làm ngày 02/9 từ 8 giờ đến 12 giờ: ghi 4 ở ô ban ngày.
+en: Worked on 2 September from 8:00 to 12:00: enter 4 in the daytime box.
+ja: 9月2日の8時から12時まで勤務：昼の欄に4と入力。
+
+Dành cho người làm ca đêm: số giờ trong ca chính rơi vào khoảng 22 giờ đến 6 giờ.
+en: For night shift workers: hours of the regular shift that fall between 22:00 and 6:00.
+ja: 夜勤の方向けです。通常の勤務のうち22時から6時までに当たる時間数を入力します。
+
+Năm ca đêm, mỗi ca có 7 giờ sau 22 giờ: ghi 35.
+en: Five night shifts with 7 hours after 22:00 each: enter 35.
+ja: 夜勤5回、1回につき22時以降が7時間：35と入力。
+
+Xem lý do ghi ở quyết định thôi việc hoặc thông báo chấm dứt hợp đồng.
+en: Check the reason stated in the termination decision or the notice ending your contract.
+ja: 退職決定書又は契約終了通知に書かれた理由を確認してください。
+
+Hết hạn hợp đồng một năm và không ký tiếp: chọn mục đầu.
+en: A one-year contract expired and was not renewed: choose the first option.
+ja: 1年契約が満了し、更新しなかった：最初の項目を選択。
+
+Ghi số năm ở ô đầu, số tháng lẻ ở ô sau. Đã từng hưởng trợ cấp thì chỉ tính từ sau lần hưởng đó.
+en: Enter years in the first box and remaining months in the second. If you have received the benefit before, count only from after that time.
+ja: 最初の欄に年数、次の欄に端数の月数を入力します。以前に手当を受けた場合は、その後の期間だけを数えます。
+
+Đóng từ tháng 1/2021 đến hết tháng 5/2026, chưa hưởng lần nào: ghi 5 năm 5 tháng.
+en: Paid from 1/2021 to the end of 5/2026, never received the benefit: enter 5 years 5 months.
+ja: 2021年1月から2026年5月末まで納付し、受給なし：5年5か月と入力。
+
+Cộng mức lương đóng bảo hiểm thất nghiệp của 6 tháng rồi chia 6.
+en: Add up the insured salary of the 6 months and divide by 6.
+ja: 失業保険の算定賃金を6か月分合計し、6で割ります。
+
+Ba tháng đóng ở mức 9 triệu đồng, ba tháng ở mức 11 triệu đồng: ghi 10.000.000.
+en: Three months at 9 million VND and three at 11 million VND: enter 10.000.000.
+ja: 900万ドンが3か月、1,100万ドンが3か月：10.000.000と入力。
+
+Vùng của nơi làm việc cuối cùng, không phải nơi ở.
+en: The region of your last workplace, not your home.
+ja: 最後の勤務地の地域区分です。住所ではありません。
+
+Tháng cuối cùng có đóng bảo hiểm thất nghiệp trên sổ. Có thể để trống.
+en: The last month with unemployment insurance paid in your book. May be left blank.
+ja: 手帳で失業保険を納付した最後の月です。空欄でもかまいません。
+
+Nghỉ việc cuối tháng 11/2026: chọn tháng 11, ghi năm 2026.
+en: Left the job at the end of 11/2026: choose month 11, enter year 2026.
+ja: 2026年11月末に退職：月は11、年は2026。
+
+Công ty giải thể phòng ban và cho nghỉ: chọn mục thứ hai.
+en: The company closed your department and let you go: choose the second option.
+ja: 会社が部署を廃止して解雇した：2番目を選択。
+
+Tính từ ngày bắt đầu làm tới ngày nghỉ. Ghi số năm ở ô đầu, số tháng lẻ ở ô sau.
+en: Count from the day you started to the day you left. Enter years in the first box and remaining months in the second.
+ja: 入社日から退職日までを数えます。最初の欄に年数、次の欄に端数の月数を入力します。
+
+Vào làm tháng 8/2010, nghỉ hết tháng 11/2026: ghi 16 năm 4 tháng.
+en: Started in 8/2010, left at the end of 11/2026: enter 16 years 4 months.
+ja: 2010年8月入社、2026年11月末退職：16年4か月と入力。
+
+Chỉ tính thời gian đóng ở công ty này. Xem trên sổ bảo hiểm xã hội.
+en: Count only contributions made at this company. Check your social insurance book.
+ja: この会社で納付した期間だけを数えます。社会保険手帳で確認してください。
+
+Công ty đóng bảo hiểm thất nghiệp 10 năm: ghi 10 năm, ô tháng để trống.
+en: The company paid unemployment insurance for 10 years: enter 10 years and leave months blank.
+ja: 会社が失業保険を10年間納付：10年と入力し、月は空欄。
+
+Thời gian công ty này đã trả trợ cấp thôi việc hoặc mất việc trước đây.
+en: The period for which this company has already paid you severance or job-loss allowance.
+ja: この会社が過去に退職手当又は失職手当を支払った期間です。
+
+Năm 2015 đã nhận trợ cấp cho 3 năm đầu: ghi 3 năm.
+en: Received an allowance in 2015 for the first 3 years: enter 3 years.
+ja: 2015年に最初の3年分の手当を受領：3年と入力。
+
+Cộng tiền lương theo hợp đồng của 6 tháng rồi chia 6. Gồm mức lương, phụ cấp và khoản bổ sung trả đều mỗi kỳ.
+en: Add up the contract salary of the 6 months and divide by 6. Include base salary, allowances and supplements paid every period.
+ja: 契約上の賃金を6か月分合計し、6で割ります。基本給、手当、毎期支払われる補足額を含みます。
+
+Ba tháng 11 triệu đồng, ba tháng 13 triệu đồng: ghi 12.000.000.
+en: Three months at 11 million VND and three at 13 million VND: enter 12.000.000.
+ja: 1,100万ドンが3か月、1,300万ドンが3か月：12.000.000と入力。
+
+Đánh dấu khi đã đủ tuổi nghỉ hưu và đủ số năm đóng bảo hiểm xã hội.
+en: Tick if you have reached retirement age and have enough years of social insurance.
+ja: 定年年齢に達し、社会保険の納付年数も足りている場合に選びます。
+
+Đủ tuổi nghỉ hưu, đã đóng 20 năm: đánh dấu.
+en: At retirement age with 20 years paid: tick.
+ja: 定年年齢に達し、20年納付済み：選択。
+
+Đếm số tháng mẹ có đóng bảo hiểm xã hội trong khoảng thời gian trước tháng sinh.
+en: Count the months the mother paid social insurance in the period before the month of birth.
+ja: 出産月より前の期間に、母が社会保険を納付した月数を数えます。
+
+Sinh tháng 12, đã đóng liên tục từ tháng 3: chọn mục đầu.
+en: Birth in December, paid continuously since March: choose the first option.
+ja: 12月に出産、3月から継続して納付：最初の項目を選択。
+
+Chọn tháng và ghi năm con sinh. Mức hưởng phụ thuộc quy định áp dụng tại thời điểm này.
+en: Choose the month and enter the year of birth. The benefit depends on the rules in force at that time.
+ja: 出産の月を選び、年を入力します。給付額はその時点の規定で決まります。
+
+Dự sinh ngày 05/02/2027: chọn tháng 2, ghi năm 2027.
+en: Due on 05/02/2027: choose month 2, enter year 2027.
+ja: 出産予定日が2027年2月5日：月は2、年は2027。
+
+Số con sinh ra trong lần sinh này, không tính con đã có trước.
+en: The number of children born this time, not counting earlier children.
+ja: 今回生まれた子の数です。すでにいる子は含みません。
+
+Sinh đôi: ghi 2.
+en: Twins: enter 2.
+ja: 双子：2と入力。
+
+Đánh dấu khi đây là lần sinh con thứ hai. Từ 01/07/2026, lần sinh này được nghỉ dài hơn.
+en: Tick if this is the birth of a second child. From 01/07/2026, leave for this birth is longer.
+ja: 2人目の出産の場合に選びます。2026年7月1日から、この出産の休業期間が長くなりました。
+
+Đã có một con 3 tuổi, nay sinh thêm một con: đánh dấu.
+en: You have a 3-year-old and now have another baby: tick.
+ja: 3歳の子がいて、もう1人出産：選択。
+
+Đánh dấu khi sinh mổ. Xem ở giấy ra viện.
+en: Tick for a caesarean birth. Check the hospital discharge paper.
+ja: 帝王切開の場合に選びます。退院証明書で確認してください。
+
+Sinh mổ theo chỉ định của bác sĩ: đánh dấu.
+en: Caesarean on a doctor's advice: tick.
+ja: 医師の指示による帝王切開：選択。
+
+Đánh dấu khi con sinh trước tuần thai thứ 32. Xem ở giấy ra viện.
+en: Tick if the baby was born before week 32 of pregnancy. Check the hospital discharge paper.
+ja: 妊娠32週より前に生まれた場合に選びます。退院証明書で確認してください。
+
+Sinh ở tuần thai thứ 30: đánh dấu.
+en: Born in week 30 of pregnancy: tick.
+ja: 妊娠30週で出生：選択。
+
+Đánh dấu khi chỉ chồng đủ điều kiện, để tính thêm trợ cấp một lần cho mỗi con.
+en: Tick if only the husband qualifies, to add the one-time allowance for each child.
+ja: 夫だけが受給条件を満たす場合に選ぶと、子1人ごとの一時金が加わります。
+
+Vợ làm nội trợ, chồng đóng bảo hiểm xã hội đều: đánh dấu.
+en: The wife is a homemaker, the husband pays social insurance regularly: tick.
+ja: 妻は専業主婦、夫は社会保険を継続して納付：選択。
+
+Cộng mức lương đóng bảo hiểm xã hội của các tháng đó rồi chia cho số tháng.
+en: Add up the insured salary of those months and divide by the number of months.
+ja: その期間の社会保険の算定賃金を合計し、月数で割ります。
+
+Sáu tháng đều đóng ở mức 10 triệu đồng: ghi 10.000.000.
+en: Six months all at 10 million VND: enter 10.000.000.
+ja: 6か月とも1,000万ドン：10.000.000と入力。
+
+Giá mua bán ghi trong hợp đồng công chứng. Ghi thấp hơn giá thật là khai sai thuế.
+en: The price in the notarised contract. Entering less than the real price is a false tax declaration.
+ja: 公証契約書に書かれた売買価格です。実際より低く書くと税の虚偽申告になります。
+
+Mua bán căn hộ 3 tỷ đồng: ghi 3.000.000.000.
+en: Buying a flat for 3 billion VND: enter 3.000.000.000.
+ja: 30億ドンのマンションを売買：3.000.000.000と入力。
+
+Lấy giá mỗi mét vuông ở bảng giá đất của tỉnh nhân diện tích, cộng giá trị nhà nếu có.
+en: Take the price per square metre in the province's land price table, multiply by the area, and add the value of the house if any.
+ja: 省の土地価格表の1平方メートル当たりの価格に面積を掛け、家があればその価値を加えます。
+
+Đất 60 m², bảng giá 30 triệu đồng mỗi mét vuông: ghi 1.800.000.000.
+en: 60 m² of land, 30 million VND per square metre in the table: enter 1.800.000.000.
+ja: 土地60 m²、価格表で1平方メートル3,000万ドン：1.800.000.000と入力。
+
+Chọn theo thứ được mua bán, ghi ở giấy chứng nhận.
+en: Choose by what is being sold, as stated on the certificate.
+ja: 証明書の記載に従い、売買する物で選びます。
+
+Mua lô đất trống: chọn Chỉ có đất.
+en: Buying an empty plot: choose Land only.
+ja: 更地を購入：「土地のみ」を選択。
+
+Hai trường hợp miễn thuế hay gặp. Không chắc thì chọn Không để biết mức cao nhất.
+en: Two common tax-exempt cases. If unsure, choose No to see the highest amount.
+ja: よくある2つの非課税の場合です。分からないときは「いいえ」を選ぶと最も高い額が分かります。
+
+Mẹ bán nhà cho con ruột: chọn mục thứ hai.
+en: A mother sells a house to her own child: choose the second option.
+ja: 母が実の子に家を売る：2番目を選択。
+
+Quan hệ giữa người cho hoặc người để lại di sản với người nhận.
+en: The relationship between the giver or the deceased and the recipient.
+ja: 贈与者又は被相続人と受取人の関係です。
+
+Cha tặng đất cho con gái: chọn mục đầu.
+en: A father gives land to his daughter: choose the first option.
+ja: 父が娘に土地を贈与：最初の項目を選択。
+
+Tổng tiền bán hàng cả năm, chưa trừ tiền vốn. Gồm cả bán tại chỗ và bán trên mạng.
+en: Total sales for the year, before subtracting the cost of goods. Include both shop and online sales.
+ja: 年間の売上の合計で、仕入れ値を引く前の額です。店頭とオンラインの両方を含みます。
+
+Mỗi tháng bán 150 triệu đồng: ghi 1.800.000.000.
+en: Sales of 150 million VND per month: enter 1.800.000.000.
+ja: 月の売上1億5,000万ドン：1.800.000.000と入力。
+
+Tổng tiền công, tiền dịch vụ thu của khách cả năm, chưa trừ chi phí.
+en: Total fees and service charges received from customers in the year, before costs.
+ja: 客から年間に受け取った工賃・サービス料の合計で、経費を引く前の額です。
+
+Tiệm tóc thu 60 triệu đồng mỗi tháng: ghi 720.000.000.
+en: A hair salon takes 60 million VND per month: enter 720.000.000.
+ja: 理髪店の売上が月6,000万ドン：720.000.000と入力。
+
+Tổng tiền thu cả năm của quán ăn, xưởng sản xuất, xe chở khách, chở hàng.
+en: Total takings for the year of an eatery, a workshop, or passenger or goods transport.
+ja: 飲食店、製造所、旅客・貨物運送の年間収入の合計です。
+
+Quán phở thu 5 triệu đồng mỗi ngày, bán 300 ngày: ghi 1.500.000.000.
+en: A pho shop takes 5 million VND a day, open 300 days: enter 1.500.000.000.
+ja: フォー店の売上が1日500万ドン、300日営業：1.500.000.000と入力。
+
+Tổng tiền thu cả năm từ nội dung số hoặc cho thuê tài sản không phải nhà đất.
+en: Total received in the year from digital content or from renting out assets other than property.
+ja: デジタルコンテンツ又は不動産以外の資産の賃貸で年間に得た合計額です。
+
+Kênh video thu 100 triệu đồng mỗi tháng: ghi 1.200.000.000.
+en: A video channel earns 100 million VND per month: enter 1.200.000.000.
+ja: 動画チャンネルの収入が月1億ドン：1.200.000.000と入力。
+
+Doanh thu cả năm của việc kinh doanh không thuộc bốn ô trên. Không có thì để trống.
+en: Yearly revenue from business not covered by the four boxes above. Leave blank if none.
+ja: 上の4つの欄に当たらない事業の年間売上です。なければ空欄にします。
+
+Thu thêm 200 triệu đồng từ hoạt động khác: ghi 200.000.000.
+en: Another 200 million VND from other activities: enter 200.000.000.
+ja: その他の活動で2億ドン：200.000.000と入力。
+
+Tiền nhập hàng, thuê mặt bằng, lương nhân viên, điện nước trong năm.
+en: Goods purchased, shop rent, staff wages, electricity and water during the year.
+ja: 年間の仕入れ、店舗の賃料、従業員の賃金、電気・水道代です。
+
+Nhập hàng 1,5 tỷ đồng, thuê mặt bằng 240 triệu đồng: ghi 1.740.000.000.
+en: Goods 1,5 billion VND, shop rent 240 million VND: enter 1.740.000.000.
+ja: 仕入れ15億ドン、賃料2億4,000万ドン：1.740.000.000と入力。
+
+Phần lớn hàng hóa, dịch vụ được giảm. Viễn thông, tài chính, ngân hàng, bất động sản, kim loại, khoáng sản và hàng chịu thuế tiêu thụ đặc biệt thì không; riêng than và xăng vẫn được giảm.
+en: Most goods and services qualify. Telecoms, finance, banking, real estate, metals, minerals and goods subject to special consumption tax do not; coal and petrol still do.
+ja: ほとんどの商品・サービスが対象です。通信、金融、銀行、不動産、金属、鉱物、特別消費税の対象品は対象外ですが、石炭とガソリンは減税されます。
+
+Bán quần áo trong năm 2026: đánh dấu.
+en: Selling clothes in 2026: tick.
+ja: 2026年に衣料品を販売：選択。
+
+Ghi tổng tiền thuê nhận trong năm, kể cả tiền khách trả trước cho năm đó.
+en: Enter all rent received in the year, including rent paid in advance for that year.
+ja: 年間に受け取った賃料の合計です。その年の分として前払いされた賃料も含みます。
+
+Cho thuê hai căn, mỗi căn 50 triệu đồng một tháng: ghi 1.200.000.000.
+en: Two homes rented out at 50 million VND a month each: enter 1.200.000.000.
+ja: 2戸を1戸月5,000万ドンで賃貸：1.200.000.000と入力。
+
+Chọn theo điều đang tranh chấp. Mỗi loại có bảng mức án phí riêng.
+en: Choose by what is in dispute. Each type has its own table of court fees.
+ja: 争っている内容で選びます。種類ごとに訴訟費用の表が異なります。
+
+Đòi bạn trả khoản vay 500 triệu đồng: chọn Dân sự.
+en: Claiming repayment of a 500 million VND loan from a friend: choose Civil.
+ja: 友人に貸した5億ドンの返済を請求：「民事」を選択。
+
+Tổng số tiền hoặc giá trị tài sản mà hai bên đang tranh chấp.
+en: The total money or value of property in dispute between the parties.
+ja: 当事者間で争っている金額又は財産の価値の合計です。
+
+Đòi nợ gốc 450 triệu đồng và lãi 50 triệu đồng: ghi 500.000.000.
+en: Claiming 450 million VND principal and 50 million VND interest: enter 500.000.000.
+ja: 元本4億5,000万ドンと利息5,000万ドンを請求：500.000.000と入力。
+
+Phần yêu cầu của nguyên đơn mà Tòa án đồng ý. Chưa xử thì ghi số dự đoán để xem trước.
+en: The part of the claimant's demand that the court accepts. Before the ruling, enter your estimate to preview.
+ja: 原告の請求のうち裁判所が認めた額です。判決前は見込み額を入れて試算できます。
+
+Đòi 500 triệu đồng, Tòa án buộc trả 300 triệu đồng: ghi 300.000.000.
+en: Claimed 500 million VND, the court awards 300 million VND: enter 300.000.000.
+ja: 5億ドンを請求し、裁判所が3億ドンの支払いを命令：300.000.000と入力。
+
+Đánh dấu khi Tòa án đã có quyết định giải quyết vụ án theo thủ tục rút gọn.
+en: Tick if the court has decided to use the simplified procedure for the case.
+ja: 裁判所が簡易手続による解決を決定した場合に選びます。
+
+Vụ đòi nợ có giấy vay rõ ràng, Tòa án ra quyết định rút gọn: đánh dấu.
+en: A debt case with a clear loan note, where the court ordered the simplified procedure: tick.
+ja: 明確な借用書がある貸金の事件で、裁判所が簡易手続を決定：選択。
+
+# --- Trang thuế thu nhập cá nhân, bảng căn cứ, lối tắt ---
+
+Cách điền ô này
+en: How to fill in this field
+ja: この欄の入力方法
+
+Bảo hiểm y tế
+en: Health insurance
+ja: 医療保険
+
+Bảo hiểm thất nghiệp
+en: Unemployment insurance
+ja: 失業保険
+
+Cách tính từng bước
+en: Step-by-step calculation
+ja: 計算の手順
+
+Trừ bảo hiểm bắt buộc
+en: Less compulsory insurance
+ja: 強制保険料の控除
+
+Trừ giảm trừ gia cảnh
+en: Less personal and dependant deductions
+ja: 本人・扶養控除
+
+Trừ các khoản khác
+en: Less other deductions
+ja: その他の控除
+
+Thực nhận
+en: Take-home pay
+ja: 手取り額
+
+Bản thân
+en: Yourself
+ja: 本人
+
+Người phụ thuộc
+en: Dependants
+ja: 扶養親族
+
+Bảo hiểm và khoản trừ khác
+en: Insurance and other deductions
+ja: 保険とその他の控除
+
+Khi đóng bảo hiểm trên mức lương khác, hoặc có bảo hiểm nhân thọ
+en: If contributions use a different salary, or you have life insurance
+ja: 保険料の算定賃金が異なる場合や、生命保険がある場合
+
+Các khoản được trừ thêm
+en: More deductions
+ja: 追加の控除
+
+Bảo hiểm nhân thọ, y tế, học phí, từ thiện
+en: Life insurance, medical costs, tuition, donations
+ja: 生命保険、医療費、学費、寄付
+
+Mỗi tháng, trước khi trừ bảo hiểm và thuế.
+en: Per month, before insurance and tax.
+ja: 月額。保険料と税の控除前。
+
+Cả năm, trước khi trừ bảo hiểm và thuế.
+en: For the full year, before insurance and tax.
+ja: 年額。保険料と税の控除前。
+
+Phần trừ vào lương của anh chị.
+en: The part deducted from your salary.
+ja: 給与から差し引かれた分です。
+
+Được trừ tối đa {1} đồng mỗi tháng.
+en: Up to {1} VND per month is deductible.
+ja: 控除できるのは月{1}ドンまでです。
+
+Bảo hiểm xã hội, y tế tính trên mức trần {1} đồng, bằng 20 × {2} đồng mức tham chiếu.
+en: Social and health insurance use the cap of {1} VND, 20 × the reference level of {2} VND.
+ja: 社会保険と医療保険は上限{1}ドン(参照額{2}ドンの20倍)で計算します。
+
+Bảo hiểm thất nghiệp tính trên mức trần {1} đồng, bằng 20 lần lương tối thiểu vùng theo Nghị định {2}.
+en: Unemployment insurance uses the cap of {1} VND, 20 times the regional minimum wage under Decree {2}.
+ja: 失業保険は上限{1}ドン(政令{2}による地域別最低賃金の20倍)で計算します。
+
+Luật có hiệu lực từ {1}, riêng phần thuế từ tiền lương áp dụng cho cả năm 2026.
+en: The law took effect on {1}, but its rules on salary tax apply to the whole of 2026.
+ja: 法律の施行は{1}ですが、給与の税に関する部分は2026年の全期間に適用されます。
+
+Căn cứ pháp luật
+en: Legal basis
+ja: 法的根拠
+
+Đối chiếu công thức với các văn bản dưới đây lần gần nhất: <b>{1}</b>
+en: Formula last checked against the documents below: <b>{1}</b>
+ja: 計算式を下の文書と最後に照合した日：<b>{1}</b>
+
+Điều đã dùng
+en: Articles used
+ja: 使用した条
+
+Có hiệu lực
+en: In force from
+ja: 施行日
+
+Đã được sửa đổi bởi
+en: Amended by
+ja: 改正した文書
+
+Chưa có
+en: None yet
+ja: なし
+
+Kho văn bản tổng hợp đến ngày {1}.
+en: Documents collected up to {1}.
+ja: 文書の収録は{1}までです。
+
+Khi một điều trong bảng thay đổi, trang hiện cảnh báo cho tới khi công thức được soát lại.
+en: If an article in the table changes, this page shows a warning until the formula is reviewed.
+ja: 表の条が変わると、計算式を見直すまでこのページに警告が表示されます。
+
+Nhập số để tính
+en: Enter figures
+ja: 数字を入れて計算
+
+Tính nhanh
+en: Quick calculators
+ja: かんたん計算
+
+Xem cả {1} công cụ
+en: See all {1} calculators
+ja: 全{1}種の計算ツールを見る
+
+Thất nghiệp, thôi việc, nhà đất, hộ kinh doanh, án phí
+en: Unemployment, severance, property, household business, court fees
+ja: 失業、退職、不動産、個人事業、訴訟費用

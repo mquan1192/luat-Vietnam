@@ -125,7 +125,12 @@ pub(super) const DM_AI: &str = ic!(
     r#"<rect x="5" y="8" width="14" height="11"/><path d="M12 8V4M9 12.5v2M15 12.5v2"/>"#
 );
 pub(super) const DM_KQ: &str = ic!("", r#"<path d="M4 6h16M4 12h16M4 18h10"/>"#);
-const DM_I: &str = ic!(
+/// Máy tính cầm tay: lối vào các công cụ tính.
+pub(super) const ICON_TINH: &str = ic!(
+    "",
+    r#"<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 7h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16.5h.01M12 16.5h.01M15.5 16.5h.01"/>"#
+);
+pub(super) const DM_I: &str = ic!(
     "",
     r#"<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v.5"/>"#
 );
@@ -706,12 +711,6 @@ fn tinh_huong(app: &App) -> String {
             super::tra_bang::DUONG
         );
     }
-    let _ = write!(
-        s,
-        r#"<a href="{}{}"><b>Công cụ tính</b><small>lương hưu, thuế, làm thêm giờ, thai sản, nhà đất</small></a>"#,
-        app.base,
-        super::tinh::DUONG
-    );
     s.push_str("</div></section>");
     s
 }
@@ -1207,7 +1206,12 @@ pub fn home_at(app: &App, today: chrono::NaiveDate) -> String {
             super::ban_dich::DUONG
         )
     };
-    let s = format!("{ban_dich}{}{}", tinh_huong(app), overview(app, today));
+    let s = format!(
+        "{ban_dich}{}{}{}",
+        super::tinh::loi_tat(app),
+        tinh_huong(app),
+        overview(app, today)
+    );
     layout(
         app,
         Page {
@@ -2532,7 +2536,7 @@ fn soan_the(app: &App, t: &super::tra_loi::The, mo: bool) -> String {
             String::new()
         } else {
             format!("<h3 data-ten>{ten}</h3>")
-        },
+        } + &super::tinh::nut_cho_the(app, &t.id),
         md(app, &t.than)
     );
     if !t.them.is_empty() {
@@ -2543,7 +2547,6 @@ fn soan_the(app: &App, t: &super::tra_loi::The, mo: bool) -> String {
             md(app, &t.them)
         );
     }
-    s.push_str(&super::tinh::nut_cho_the(app, &t.id));
     let _ = write!(
         s,
         r#"<p class="soan-ft">QLaw soạn từ các điều dẫn ở trên, đối chiếu ngày {}.</p></div></section>"#,
@@ -2896,6 +2899,7 @@ pub fn results_ex(
     if page == 0 && !f.td && f.sx.is_empty() {
         let cau = r.them_dau.as_deref().unwrap_or(q);
         s.push_str(&super::luong_vung::the_tim(app, cau, today_vn()));
+        s.push_str(&super::tinh::dai_tim(app, cau));
         let the = soan_san(app, cau);
         s.push_str(&the);
         s.push_str(&super::giao_thong::the_tim(

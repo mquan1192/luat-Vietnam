@@ -3262,8 +3262,22 @@ fn cong_cu_tinh_theo_van_ban_trong_repo() {
                 "60.243.550 đồng",
                 "trần 74.000.000 đồng",
                 "184.209.450 đồng",
+                "Ban hành",
+                "10/12/2025",
             ],
         ),
+        // Gõ kiểu nào cũng viết lại thành 50.000.000; đủ năm bậc, phép tính viết ra số.
+        (
+            "thue-tncn",
+            "tn=50tr&pt=1",
+            &[
+                r#"value="50.000.000""#,
+                "1.805.000 đồng",
+                "50.000.000 − 5.250.000 − 21.700.000 = <b>23.050.000</b>",
+                "Trên 100.000.000 đồng",
+            ],
+        ),
+        ("thue-tncn", "tn=15tr", &["nên không phải nộp thuế"]),
         (
             "thue-tncn",
             "ky=nam&tn=600.000.000&bh=55.000.000&pt=12&yt=28.000.000&gd=20.000.000&hn=50tr",
@@ -3442,6 +3456,11 @@ fn cong_cu_tinh_theo_van_ban_trong_repo() {
             assert!(h.contains(c), "{khoa}?{q}: thiếu {c:?}\n{h}");
         }
         assert!(!h.contains("có thể đã đổi"), "{khoa}: căn cứ cần soát lại");
+        // Ô nào cũng có chú thích; bảng căn cứ có ngày ban hành.
+        let o = h.matches(r#"class="ct-o"#).count();
+        assert_eq!(h.matches(r#"class="ct-i""#).count(), o, "{khoa}?{q}");
+        assert!(h.contains("Căn cứ pháp luật"), "{khoa}");
+        assert!(!h.contains(r#"data-c="Ban hành"><span></span>"#), "{khoa}");
         for x in h.split("/luat/van-ban/").skip(1) {
             let Some((id, neo)) = x.split('"').next().and_then(|u| u.split_once('#')) else {
                 continue;

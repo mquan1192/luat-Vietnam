@@ -123,6 +123,7 @@ pub(super) fn trang(app: &App, n: &mut Nhap) -> Khung {
         } else {
             "hh=2.000.000.000&cp=1.950.000.000"
         },
+        them_vb: None,
         gioi_han: &[
             "Người vừa kinh doanh vừa cho thuê nhà đất.",
             "Đại lý bảo hiểm, xổ số, bán hàng đa cấp.",

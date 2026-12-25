@@ -122,6 +122,7 @@ pub(super) fn trang(app: &App, n: &mut Nhap, nay: NaiveDate) -> Khung {
         } else {
             "dk=6&ts=12&ns=2026&con=1&hai=1&bq=10.000.000"
         },
+        them_vb: None,
         gioi_han: &[
             "Sảy thai, phá thai, thai chết, tránh thai, nhận con nuôi và mang thai hộ.",
             "Trường hợp mẹ hoặc con chết sau khi sinh.",

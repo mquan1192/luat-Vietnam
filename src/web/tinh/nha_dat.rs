@@ -106,6 +106,7 @@ pub(super) fn trang(app: &App, n: &mut Nhap) -> Khung {
         } else {
             "gia=3.000.000.000&bang=1.800.000.000&co=nha&mien=khong"
         },
+        them_vb: None,
         gioi_han: &[
             "Phí thẩm định hồ sơ và lệ phí cấp giấy chứng nhận: mỗi tỉnh quy định một mức.",
             "Thù lao công chứng, phí đo đạc và tiền môi giới.",

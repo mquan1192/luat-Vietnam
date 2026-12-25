@@ -140,21 +140,20 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
     });
   });
 
-  /* Dòng cách tìm: rê chuột vào chữ i thì mở ô ghi chú, bấm hoặc chạm thì ghim lại; Esc, bấm ra ngoài hoặc rời ô thì đóng.
+  /* Dòng cách tìm và từng ô ở công cụ tính: rê chuột vào chữ i thì mở ô ghi chú, bấm hoặc chạm thì ghim lại; Esc, bấm ra ngoài hoặc rời ô thì đóng.
      Tắt JavaScript thì CSS tự mở khi rê chuột hoặc đưa tiêu điểm vào. */
-  const ct = $('.ctim');
-  if (ct) {
+  document.querySelectorAll('.ctim,.ct-i').forEach(ct => {
     const nut = $('button', ct);
     let ghim = false, hen = 0;
     const mo = v => { clearTimeout(hen); ct.classList.toggle('mo', v); nut.setAttribute('aria-expanded', v); if (!v) ghim = false; };
-    ct.addEventListener('pointerover', e => { if (e.pointerType === 'mouse' && e.target.closest('button,.ctim-n')) mo(true); });
+    ct.addEventListener('pointerover', e => { if (e.pointerType === 'mouse' && e.target.closest('button,.ctim-n,.ct-in')) mo(true); });
     ct.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse' && !ghim) hen = setTimeout(mo, 180, false); });
     nut.addEventListener('click', () => { const g = !ghim; mo(g); ghim = g; });
     nut.addEventListener('focus', () => { if (nut.matches(':focus-visible')) mo(true); });
     ct.addEventListener('focusout', e => { if (!ct.contains(e.relatedTarget)) mo(false); });
     addEventListener('pointerdown', e => { if (!ct.contains(e.target)) mo(false); });
     addEventListener('keydown', e => { if (e.key === 'Escape') mo(false); });
-  }
+  });
 
   /* Hộp báo kết quả sai: phải viết góp ý rồi kéo thanh từ trái sang phải mới gửi, để không gửi nhầm.
      Thanh kéo là <input type=range> trong suốt phủ lên hình vẽ, nên bàn phím và trình đọc màn hình dùng được. */
@@ -1043,13 +1042,76 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
   }
 })();
 
-/* ---------- Công cụ tính: thêm dấu ngăn hàng nghìn khi rời ô số tiền ---------- */
+/* ---------- Công cụ tính ---------- */
 (() => {
+  /* Số tiền viết kiểu Việt Nam: dấu chấm ngăn hàng nghìn, thêm ngay lúc gõ. Gõ chữ ("15,5 triệu", "15tr") thì để yên
+     và đổi ra số đồng khi rời ô. Cách đọc giống `doc_tien` ở src/web/tinh.rs. */
+  const cham = n => String(n).replace(/\B(?=(\d{3})+$)/g, '.');
+  const doc = s => {
+    s = s.trim().toLowerCase().replace(/\u00a0/g, ' ').replace(/\s*(đồng|vnd|vnđ|đ|₫)$/, '');
+    /* Trước "triệu", "tỷ", dấu chấm đứng trước đúng ba số vẫn là ngăn hàng nghìn: "1.500 triệu" là 1,5 tỷ. */
+    s = s.replace(/^\d{1,3}(\.\d{3})+(?=[, a-zỷỉ])/, x => x.replace(/\./g, ''));
+    const m = s.match(/^(\d{1,6})(?:[.,](\d{1,6}))?\s*(triệu|trieu|million|tr|tỷ|tỉ)$/);
+    if (m) {
+      const nhan = /^t[ỷỉ]$/.test(m[3]) ? 1e9 : 1e6;
+      return +m[1] * nhan + +(m[2] || '').padEnd(6, '0') * (nhan / 1e6);
+    }
+    return /^\d+$|^\d{1,3}([., ]\d{3})+$/.test(s) ? +s.replace(/\D/g, '') : NaN;
+  };
+  const chu = n => {
+    const v = [[Math.floor(n / 1e9), 'tỷ'], [Math.floor(n / 1e6) % 1e3, 'triệu'], [Math.floor(n / 1e3) % 1e3, 'nghìn'], [n % 1e3, '']];
+    return v.filter(x => x[0]).map(x => (x[1] === 'tỷ' ? cham(x[0]) : x[0]) + (x[1] && ' ' + x[1])).join(' ') + ' đồng';
+  };
+  /* Chỉ bản tiếng Việt đọc lại bằng chữ: "triệu", "tỷ" không có cách nói tương đương ở hai thứ tiếng kia. */
+  const viet = document.documentElement.lang === 'vi';
   for (const o of document.querySelectorAll('[data-tien]')) {
-    o.addEventListener('blur', () => {
-      const s = o.value.trim();
-      if (/^[1-9]\d{3,14}$/.test(s)) o.value = (+s).toLocaleString('vi-VN');
+    const hien = document.createElement('p');
+    hien.className = 'ct-doc num';
+    o.parentElement.after(hien);
+    /* Người gõ tự chấm: chờ tới khi đúng nhóm ba số rồi mới sửa, để "15.5 triệu" không thành "155 triệu". */
+    let tuCham = false;
+    const doi = () => {
+      const n = doc(o.value);
+      hien.textContent = viet && n >= 1e4 && n <= 1e11 ? chu(n) : '';
+    };
+    o.addEventListener('input', e => {
+      const v = o.value;
+      if (e.data === '.' || e.data === ',') tuCham = true;
+      if (!/[.,]/.test(v) || /^\d{1,3}(\.\d{3})+$/.test(v)) tuCham = false;
+      if (!e.isComposing && !tuCham && /^[\d.]+$/.test(v)) {
+        const truoc = v.slice(0, o.selectionStart).replace(/\D/g, '').length;
+        const moi = cham(v.replace(/\D/g, '').replace(/^0+(?=\d)/, ''));
+        if (moi !== v) {
+          o.value = moi;
+          let k = 0;
+          for (let so = 0; k < moi.length && so < truoc; k++) if (moi[k] !== '.') so++;
+          o.setSelectionRange(k, k);
+        }
+      }
+      doi();
     });
+    o.addEventListener('blur', () => {
+      const n = doc(o.value);
+      if (n >= 0) o.value = cham(n);
+      tuCham = false;
+      doi();
+    });
+    doi();
+  }
+  /* Nút bớt, thêm một cho ô đếm người. */
+  for (const o of document.querySelectorAll('[data-dem]')) {
+    const nut = (ten, dau, buoc) => {
+      const b = document.createElement('button');
+      b.type = 'button'; b.className = 'ct-bu'; b.textContent = dau;
+      b.setAttribute('aria-label', ten);
+      b.addEventListener('click', () => { o.value = Math.min(20, Math.max(0, (+o.value || 0) + buoc)); khoa(); });
+      return b;
+    };
+    const bot = nut(T('Bớt một'), '−', -1), them = nut(T('Thêm một'), '+', 1);
+    const khoa = () => { bot.disabled = !(+o.value > 0); them.disabled = +o.value >= 20; };
+    o.before(bot); o.after(them);
+    o.addEventListener('input', khoa);
+    khoa();
   }
 })();
 
