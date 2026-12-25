@@ -129,7 +129,9 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
         return;
       }
       box.classList.add('aichon-loi');
-      xong(`<p class="aichon-k"><b>${T('AI chọn')}</b><span>${T('AI chưa trả lời được câu này. Các kết quả bên dưới vẫn đủ.')}</span></p>`);
+      $('.kd-p', box)?.remove();
+      $('.kd-n', box).innerHTML = `<p class="aichon-k"><span>${T('AI chưa trả lời được câu này. Các kết quả bên dưới vẫn đủ.')}</span></p>`;
+      box.removeAttribute('aria-busy');
     };
     if (!('xong' in box.dataset)) hoi();
     box.addEventListener('click', e => {
@@ -137,6 +139,22 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
       if (nut && nut.getAttribute('aria-disabled') !== 'true') moBaoSai(box, nut);
     });
   });
+
+  /* Dòng cách tìm: rê chuột vào chữ i thì mở ô ghi chú, bấm hoặc chạm thì ghim lại; Esc, bấm ra ngoài hoặc rời ô thì đóng.
+     Tắt JavaScript thì CSS tự mở khi rê chuột hoặc đưa tiêu điểm vào. */
+  const ct = $('.ctim');
+  if (ct) {
+    const nut = $('button', ct);
+    let ghim = false, hen = 0;
+    const mo = v => { clearTimeout(hen); ct.classList.toggle('mo', v); nut.setAttribute('aria-expanded', v); if (!v) ghim = false; };
+    ct.addEventListener('pointerover', e => { if (e.pointerType === 'mouse' && e.target.closest('button,.ctim-n')) mo(true); });
+    ct.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse' && !ghim) hen = setTimeout(mo, 180, false); });
+    nut.addEventListener('click', () => { const g = !ghim; mo(g); ghim = g; });
+    nut.addEventListener('focus', () => { if (nut.matches(':focus-visible')) mo(true); });
+    ct.addEventListener('focusout', e => { if (!ct.contains(e.relatedTarget)) mo(false); });
+    addEventListener('pointerdown', e => { if (!ct.contains(e.target)) mo(false); });
+    addEventListener('keydown', e => { if (e.key === 'Escape') mo(false); });
+  }
 
   /* Hộp báo kết quả sai: phải viết góp ý rồi kéo thanh từ trái sang phải mới gửi, để không gửi nhầm.
      Thanh kéo là <input type=range> trong suốt phủ lên hình vẽ, nên bàn phím và trình đọc màn hình dùng được. */
