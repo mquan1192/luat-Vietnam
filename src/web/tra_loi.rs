@@ -74,6 +74,8 @@ pub struct The {
     /// Phần hiện ngay, và phần gập lại (có thể trống).
     pub than: String,
     pub them: String,
+    /// Văn bản sửa đổi, bãi bỏ một phần căn cứ: (mã căn cứ, số hiệu, mã văn bản nếu kho có).
+    pub tac_dong: Vec<(String, String, Option<String>)>,
     /// Lý do thẻ bị ẩn (trống = dùng được).
     pub can_soat: Vec<String>,
 }
@@ -215,8 +217,9 @@ fn bam(d: &crate::build::VanBan, dieu: &[String]) -> Result<String> {
 }
 
 /// Soát căn cứ của một thẻ với kho; trả các lý do phải soát lại.
-fn soat(t: &The, data_root: &Path) -> Vec<String> {
+fn soat(t: &mut The, data_root: &Path) -> Vec<String> {
     let mut ra = Vec::new();
+    let mut tac_dong = Vec::new();
     for c in &t.can_cu {
         let d = match load_doc(data_root, &c.id) {
             Ok(d) => d,
@@ -237,8 +240,9 @@ fn soat(t: &The, data_root: &Path) -> Vec<String> {
             )),
             Err(e) => ra.push(format!("{e:#}")),
         }
-        for q in &d.bi_tac_dong {
-            if q.loai != "huong_dan" && !t.da_xem.contains(&q.so_ky_hieu) {
+        for q in d.bi_tac_dong.iter().filter(|q| q.loai != "huong_dan") {
+            tac_dong.push((c.id.clone(), q.so_ky_hieu.clone(), q.id.clone()));
+            if !t.da_xem.contains(&q.so_ky_hieu) {
                 ra.push(format!(
                     "{} bị {} tác động, chưa xem",
                     d.so_ky_hieu, q.so_ky_hieu
@@ -246,6 +250,7 @@ fn soat(t: &The, data_root: &Path) -> Vec<String> {
             }
         }
     }
+    t.tac_dong = tac_dong;
     ra
 }
 
@@ -271,7 +276,7 @@ pub fn nap(data_root: &Path, thu_muc: &str) -> Vec<The> {
             .and_then(|s| doc(&s))
         {
             Ok(mut t) => {
-                t.can_soat = soat(&t, data_root);
+                t.can_soat = soat(&mut t, data_root);
                 ra.push(t);
             }
             Err(e) => eprintln!("{thu_muc}: bỏ qua {}: {e:#}", p.display()),

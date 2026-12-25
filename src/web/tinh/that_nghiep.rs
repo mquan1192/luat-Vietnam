@@ -72,6 +72,7 @@ pub(super) fn trang(app: &App, n: &mut Nhap, nay: NaiveDate) -> Khung {
         form: f,
         kq,
         vi_du: "ly=dung&dn=5&dt=5&bq=10.000.000&vung=1",
+        them_vb: None,
         gioi_han: &[
             "Trường hợp bị tạm dừng, chấm dứt hưởng giữa chừng hoặc được bổ sung thời gian đóng sau khi đã hưởng.",
             "Hỗ trợ học nghề và các chế độ khác của bảo hiểm thất nghiệp.",

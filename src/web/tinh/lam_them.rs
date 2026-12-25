@@ -93,6 +93,7 @@ pub(super) fn trang(app: &App, n: &mut Nhap) -> Khung {
         form: f,
         kq,
         vi_du: "luong=10.400.000&gc=208&tn=10&td=4&nn=8",
+        them_vb: None,
         gioi_han: &[
             "Người hưởng lương theo sản phẩm: cùng tỷ lệ, nhưng tính trên đơn giá sản phẩm.",
             "Mức cao hơn luật ghi trong hợp đồng, thỏa ước lao động tập thể hoặc quy chế công ty.",

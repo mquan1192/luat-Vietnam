@@ -309,6 +309,19 @@ const BIEU: [(Option<i64>, i64); 5] = [
     (None, 35),
 ];
 
+/// Đủ các bậc của biểu thuế trong kỳ: (mức dưới, mức trên, thuế suất phần trăm).
+pub fn cac_bac(ky: Ky) -> Vec<(i64, Option<i64>, i64)> {
+    let mut tu = 0;
+    BIEU.iter()
+        .map(|&(den, suat)| {
+            let den = den.map(|d| d * ky.so_thang());
+            let bac = (tu, den, suat);
+            tu = den.unwrap_or(tu);
+            bac
+        })
+        .collect()
+}
+
 /// Phần thu nhập rơi vào một bậc thuế.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct Bac {

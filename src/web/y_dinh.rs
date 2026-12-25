@@ -48,7 +48,9 @@ pub fn noi_tra_loi(app: &App, q: &str) -> Vec<String> {
 
 /// Hàng "Đi thẳng tới" ở đầu trang kết quả; trống khi không có gì hợp.
 pub fn hang(app: &App, q: &str) -> String {
-    let ds = cho_trang_tim(app, q);
+    // Công cụ tính có dải riêng ở đầu trang (`tinh::dai_tim`).
+    let mut ds = cho_trang_tim(app, q);
+    ds.retain(|d| d.loai != tinh::LOAI);
     if ds.is_empty() {
         return String::new();
     }

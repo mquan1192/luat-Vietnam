@@ -95,6 +95,7 @@ pub(super) fn trang(app: &App, n: &mut Nhap) -> Khung {
         form: f,
         kq,
         vi_du: "loai=ds&gia=500.000.000&duoc=300.000.000",
+        them_vb: None,
         gioi_han: &[
             "Yêu cầu phản tố của bị đơn và yêu cầu độc lập của người liên quan.",
             "Vụ án có nhiều nguyên đơn, nhiều bị đơn hoặc nhiều người được chia tài sản.",
