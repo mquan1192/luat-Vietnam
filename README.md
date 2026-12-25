@@ -59,8 +59,8 @@ Tính năng gộp vào `main` rồi gom lại thành bản phát hành, nên tra
 | Mục | Hiện tại (đo ngày 25/12/2026) |
 |---|---|
 | Giai đoạn | Đang chạy |
-| Bản phát hành v0.1.16 | 27.623 văn bản, 385.398 điều, dữ liệu đến 25/12/2026 |
-| Mới ở v0.1.16 | Trang kết quả tìm xếp lại: Trả lời nhanh, AI chọn, Điều gần nghĩa nhất rồi tới danh sách; đầu mục đỏ thẫm, robot lúc chờ AI, nền tối than ấm. Thêm sáu văn bản, trong đó có Luật Thực hiện dân chủ ở cơ sở. Máy tìm giữ như v0.1.13 |
+| Bản phát hành v0.1.17 | 27.623 văn bản, 385.398 điều, dữ liệu đến 25/12/2026 |
+| Mới ở v0.1.17 | Trang tính làm lại: thuế thu nhập cá nhân chỉ còn hai ô chính, kết quả chia thực nhận, bảo hiểm, thuế và sáu bước tính kèm điều luật; cả chín công cụ có chú thích từng ô, ví dụ và bảng căn cứ pháp luật. Dữ liệu và máy tìm giữ như v0.1.16 |
 | Chưa đủ | Điều ước quốc tế: 838 văn bản đọc được toàn văn, khoảng 1.080 văn bản mới có thông tin và liên kết nguồn |
 
 Từng tính năng nằm ở bản nào và cách đếm: [`docs/TRANG_THAI.md`](docs/TRANG_THAI.md).
