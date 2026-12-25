@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220833",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220833&classid=1",
+  "fetched_at": "2026-12-24T23:24:37.877508752Z",
+  "page_sha256": "c96b15b29a5a7ab50ee50b7c4e8312a1f3e31b45df1667a6e19e0313340721f3",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "452/2026/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực đường bộ"
+  },
+  "files": [
+    {
+      "name": "452_2026_ndcp_23122026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/452_2026_ndcp_23122026-signed.signed.pdf",
+      "path": "raw/vanban/220833/452_2026_ndcp_23122026-signed.signed.pdf",
+      "sha256": "07075f64ef9e58289d44a2ccc010d09ab5d5807c37c4867e1c5d519dec9ab49e",
+      "bytes": 15264903,
+      "content_type": "application/pdf"
+    }
+  ]
+}

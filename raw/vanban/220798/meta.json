@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "220798",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220798&classid=1",
+  "fetched_at": "2026-12-24T23:24:41.840016884Z",
+  "page_sha256": "56a55f4226196711c1463b26dda651aa546c1888b2eced145bc9bbdf4ff424ed",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/12/2026",
+    "Ngày hiệu lực": "01/03/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "450/2026/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 23/2025/NĐ-CP, Nghị định số 332/2025/NĐ-CP và Nghị định số 101/2026/NĐ-CP để phân cấp, cắt giảm, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh thuộc phạm vi quản lý nhà nước của Bộ Khoa học và Công nghệ"
+  },
+  "files": [
+    {
+      "name": "450_2026_ndcp_22122026_3-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/450_2026_ndcp_22122026_3-signed.signed.pdf",
+      "path": "raw/vanban/220798/450_2026_ndcp_22122026_3-signed.signed.pdf",
+      "sha256": "9056cf4d24e4b047610d65178205440cfae5327bcc4928c5a927f07118b44758",
+      "bytes": 345310,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "450_2026_ndcp_22122026_5-signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/450_2026_ndcp_22122026_5-signed.pdf",
+      "path": "raw/vanban/220798/450_2026_ndcp_22122026_5-signed.pdf",
+      "sha256": "08da5b761827d4fade5d543bbfd9286d610236c8e53244a05bf408831a25c35d",
+      "bytes": 263027,
+      "content_type": "application/pdf"
+    }
+  ]
+}

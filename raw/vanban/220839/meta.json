@@ -1,0 +1,43 @@
+{
+  "source": "vanban",
+  "id": "220839",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220839&classid=1",
+  "fetched_at": "2026-12-24T23:25:27.361199806Z",
+  "page_sha256": "5104873a653471df56fce1bdbae9a990608005a6b4033714bb63d1356b052b13",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "23/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Vũ Hải Quân",
+    "Số, ký hiệu": "77/2026/TT-BKHCN",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 47/2025/TT-BKHCN ngày 24 tháng 12 năm 2025 của Bộ trưởng Bộ Khoa học và Công nghệ quy định chế độ báo cáo định kỳ thuộc phạm vi quản lý nhà nước của Bộ Khoa học và Công nghệ"
+  },
+  "files": [
+    {
+      "name": "77-bkhcn.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/77-bkhcn.signed.pdf",
+      "path": "raw/vanban/220839/77-bkhcn.signed.pdf",
+      "sha256": "14506e81c98f148779bc96ae600a68f67369d73b25d52accabefe5d3327371db",
+      "bytes": 2470428,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "77-bkhcn-pl1.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/77-bkhcn-pl1.pdf",
+      "path": "raw/vanban/220839/77-bkhcn-pl1.pdf",
+      "sha256": "2541adefc7e656d50f2cc504108b9b08edbc4d9339a6b399e4cf3f43caea0107",
+      "bytes": 1738088,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "77-bkhcn-pl2.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/77-bkhcn-pl2.pdf",
+      "path": "raw/vanban/220839/77-bkhcn-pl2.pdf",
+      "sha256": "334ee0da891052f374dab84d8b11b6076e3ab48b66d978ed79e7b4f6efa1d15f",
+      "bytes": 3837628,
+      "content_type": "application/pdf"
+    }
+  ]
+}

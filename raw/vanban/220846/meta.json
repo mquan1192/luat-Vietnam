@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220846",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220846&classid=1",
+  "fetched_at": "2026-12-24T23:25:57.801914535Z",
+  "page_sha256": "c635e8524feaa6c8a107c31cc4cb835abdf6a763977f0e476fc2efe08f1444aa",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Ngoại giao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/12/2026",
+    "Ngày hiệu lực": "21/12/2026",
+    "Người ký": "Lê Hoài Trung",
+    "Số, ký hiệu": "15/2026/TT-BNG",
+    "Trích yếu": "Quy định về phân cấp quản lý trong công tác tổ chức, cán bộ của Bộ Ngoại giao"
+  },
+  "files": [
+    {
+      "name": "15-bng.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/15-bng.signed.pdf",
+      "path": "raw/vanban/220846/15-bng.signed.pdf",
+      "sha256": "39e083cb1573775407c3c2252463d602c768dee6f4035bfc8d31c38ef0848844",
+      "bytes": 754294,
+      "content_type": "application/pdf"
+    }
+  ]
+}

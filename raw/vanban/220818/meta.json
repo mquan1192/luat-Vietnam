@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220818",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220818&classid=1",
+  "fetched_at": "2026-12-24T23:24:44.000194992Z",
+  "page_sha256": "9d2b43aaa289d3b05c5247bd6995c329bf6d60c4689c9646b3138a01db6d4eae",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "21/12/2026",
+    "Ngày hiệu lực": "21/12/2026",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "50/2026/NQ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị quyết số 26/2026/NQ-CP ngày 06 tháng 5 năm 2026 của Chính phủ về cơ chế, chính sách đặc thù nhằm tháo gỡ khó khăn trong tổ chức lấy mẫu, giám định và xác định danh tính hài cốt liệt sĩ còn thiếu thông tin bằng phương pháp giám định ADN"
+  },
+  "files": [
+    {
+      "name": "50_2026_nq-cp_21122026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/50_2026_nq-cp_21122026-signed.signed.pdf",
+      "path": "raw/vanban/220818/50_2026_nq-cp_21122026-signed.signed.pdf",
+      "sha256": "b7f75a6315ae862c3212c10410b7a047145e6ddc9cb9decafc9ecede52d9b03a",
+      "bytes": 1767180,
+      "content_type": "application/pdf"
+    }
+  ]
+}

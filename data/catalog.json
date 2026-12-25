@@ -1,7 +1,24 @@
 {
-  "tong_hop_den": "2026-12-23T23:39:40.102748969Z",
-  "so_van_ban": 10092,
+  "tong_hop_den": "2026-12-24T23:22:28.293117727Z",
+  "so_van_ban": 10098,
   "van_ban": [
+    {
+      "id": "vanban-220833",
+      "so_ky_hieu": "452/2026/NĐ-CP",
+      "loai": "Nghị định",
+      "co_quan": "Chính phủ",
+      "ngay_ban_hanh": "2026-12-23",
+      "ngay_hieu_luc": "2027-02-15",
+      "trich_yeu": "Sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực đường bộ",
+      "so_dieu": 32,
+      "kb_path": "kb/luat/van-ban/nghi-dinh/452-2026-nd-cp.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220833&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Đất đai, xây dựng, giao thông"
+      ],
+      "tinh_trang": "chua_co_hieu_luc"
+    },
     {
       "id": "vanban-220819",
       "so_ky_hieu": "449/2026/NĐ-CP",
@@ -15,6 +32,24 @@
       "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220819&classid=1",
       "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
       "linh_vuc": [
+        "Doanh nghiệp, đầu tư, thương mại"
+      ],
+      "tinh_trang": "chua_co_hieu_luc"
+    },
+    {
+      "id": "vanban-220798",
+      "so_ky_hieu": "450/2026/NĐ-CP",
+      "loai": "Nghị định",
+      "co_quan": "Chính phủ",
+      "ngay_ban_hanh": "2026-12-22",
+      "ngay_hieu_luc": "2027-03-01",
+      "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 23/2025/NĐ-CP, Nghị định số 332/2025/NĐ-CP và Nghị định số 101/2026/NĐ-CP để phân cấp, cắt giảm, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh thuộc phạm vi quản lý nhà nước của Bộ Khoa học và Công nghệ",
+      "so_dieu": 23,
+      "kb_path": "kb/luat/van-ban/nghi-dinh/450-2026-nd-cp.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220798&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Giáo dục, khoa học, thông tin",
         "Doanh nghiệp, đầu tư, thương mại"
       ],
       "tinh_trang": "chua_co_hieu_luc"
@@ -37,6 +72,24 @@
       "tinh_trang": "con_hieu_luc"
     },
     {
+      "id": "vanban-220818",
+      "so_ky_hieu": "50/2026/NQ-CP",
+      "loai": "Nghị quyết",
+      "co_quan": "Chính phủ",
+      "ngay_ban_hanh": "2026-12-21",
+      "ngay_hieu_luc": "2026-12-21",
+      "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị quyết số 26/2026/NQ-CP ngày 06 tháng 5 năm 2026 của Chính phủ về cơ chế, chính sách đặc thù nhằm tháo gỡ khó khăn trong tổ chức lấy mẫu, giám định và xác định danh tính hài cốt liệt sĩ còn thiếu thông tin bằng phương pháp giám định ADN",
+      "so_dieu": 5,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/50-2026-nq-cp.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220818&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức",
+        "Giáo dục, khoa học, thông tin"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
       "id": "vanban-220731",
       "so_ky_hieu": "445/2026/NĐ-CP",
       "loai": "Nghị định",
@@ -47,6 +100,23 @@
       "so_dieu": 6,
       "kb_path": "kb/luat/van-ban/nghi-dinh/445-2026-nd-cp.md",
       "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220731&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức"
+      ],
+      "tinh_trang": "chua_co_hieu_luc"
+    },
+    {
+      "id": "vanban-220797",
+      "so_ky_hieu": "446/2026/NĐ-CP",
+      "loai": "Nghị định",
+      "co_quan": "Chính phủ",
+      "ngay_ban_hanh": "2026-12-18",
+      "ngay_hieu_luc": "2027-03-01",
+      "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 141/2024/NĐ-CP ngày 28 tháng 10 năm 2024 của Chính phủ quy định chi tiết một số điều của Luật Phòng, chống nhiễm vi rút gây ra hội chứng suy giảm miễn dịch mắc phải ở người (HIV/AIDS) và Nghị định số 24/2020/NĐ-CP ngày 24 tháng 02 năm 2020 của Chính phủ quy định chi tiết một số điều của Luật Phòng, chống tác hại của rượu, bia",
+      "so_dieu": 29,
+      "kb_path": "kb/luat/van-ban/nghi-dinh/446-2026-nd-cp.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220797&classid=1",
       "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
       "linh_vuc": [
         "Bộ máy nhà nước, cán bộ, công chức"
@@ -194,17 +264,34 @@
       "tinh_trang": "chua_co_hieu_luc"
     },
     {
-      "id": "vanban-220580",
+      "id": "vanban-220834",
+      "so_ky_hieu": "26/2026/UBTVQH16",
+      "loai": "Nghị quyết",
+      "co_quan": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+      "ngay_ban_hanh": "2026-12-12",
+      "ngay_hieu_luc": "2027-01-01",
+      "trich_yeu": "Quy định về chế độ, chính sách và các điều kiện bảo đảm hoạt động của đại biểu Hội đồng nhân dân các cấp",
+      "so_dieu": 7,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/26-2026-ubtvqh16.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220834&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức"
+      ],
+      "tinh_trang": "chua_co_hieu_luc"
+    },
+    {
+      "id": "congbao-472157",
       "so_ky_hieu": "439/2026/NĐ-CP",
       "loai": "Nghị định",
-      "co_quan": "Chính phủ",
+      "co_quan": "CHÍNH PHỦ",
       "ngay_ban_hanh": "2026-12-11",
       "ngay_hieu_luc": "2027-02-01",
       "trich_yeu": "Quy định việc thành lập và hoạt động kho, bãi, địa điểm tập kết, kiểm tra, giám sát hàng hóa xuất khẩu, nhập khẩu",
       "so_dieu": 13,
       "kb_path": "kb/luat/van-ban/nghi-dinh/439-2026-nd-cp.md",
-      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220580&classid=1",
-      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-439-2026-nd-cp-472157.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "linh_vuc": [
         "Doanh nghiệp, đầu tư, thương mại"
       ],
@@ -909,6 +996,23 @@
       "tinh_trang": "chua_co_hieu_luc"
     },
     {
+      "id": "congbao-472151",
+      "so_ky_hieu": "57/2026/QH16",
+      "loai": "Luật",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2026-11-21",
+      "ngay_hieu_luc": "2027-03-01",
+      "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật An toàn, vệ sinh lao động",
+      "so_dieu": 2,
+      "kb_path": "kb/luat/van-ban/luat/57-2026-qh16.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/luat-so-57-2026-qh16-472151.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Lao động, việc làm, an sinh xã hội"
+      ],
+      "tinh_trang": "chua_co_hieu_luc"
+    },
+    {
       "id": "vanban-220523",
       "so_ky_hieu": "57/2026/QH16",
       "loai": "Nghị quyết",
@@ -924,23 +1028,6 @@
         "Đất đai, xây dựng, giao thông",
         "Doanh nghiệp, đầu tư, thương mại"
       ]
-    },
-    {
-      "id": "vanban-220671",
-      "so_ky_hieu": "57/2026/QH16",
-      "loai": "Luật",
-      "co_quan": "Quốc hội",
-      "ngay_ban_hanh": "2026-11-21",
-      "ngay_hieu_luc": "2027-03-01",
-      "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật An toàn, vệ sinh lao động",
-      "so_dieu": 2,
-      "kb_path": "kb/luat/van-ban/luat/57-2026-qh16.md",
-      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220671&classid=1",
-      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
-      "linh_vuc": [
-        "Lao động, việc làm, an sinh xã hội"
-      ],
-      "tinh_trang": "chua_co_hieu_luc"
     },
     {
       "id": "vanban-220525",
@@ -1029,6 +1116,23 @@
       "tinh_trang": "chua_co_hieu_luc"
     },
     {
+      "id": "congbao-472155",
+      "so_ky_hieu": "61/2026/QH16",
+      "loai": "Luật",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2026-11-21",
+      "ngay_hieu_luc": "2027-03-01",
+      "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ",
+      "so_dieu": 3,
+      "kb_path": "kb/luat/van-ban/luat/61-2026-qh16.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/luat-so-61-2026-qh16-472155.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
+      "linh_vuc": [
+        "Giáo dục, khoa học, thông tin"
+      ],
+      "tinh_trang": "chua_co_hieu_luc"
+    },
+    {
       "id": "vanban-220460",
       "so_ky_hieu": "61/2026/QH16",
       "loai": "Nghị quyết",
@@ -1040,23 +1144,6 @@
       "kb_path": "kb/luat/van-ban/nghi-quyet/61-2026-qh16.md",
       "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220460&classid=1",
       "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
-      "tinh_trang": "chua_co_hieu_luc"
-    },
-    {
-      "id": "vanban-220675",
-      "so_ky_hieu": "61/2026/QH16",
-      "loai": "Luật",
-      "co_quan": "Quốc hội",
-      "ngay_ban_hanh": "2026-11-21",
-      "ngay_hieu_luc": "2027-03-01",
-      "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ",
-      "so_dieu": 3,
-      "kb_path": "kb/luat/van-ban/luat/61-2026-qh16.md",
-      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220675&classid=1",
-      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
-      "linh_vuc": [
-        "Giáo dục, khoa học, thông tin"
-      ],
       "tinh_trang": "chua_co_hieu_luc"
     },
     {
@@ -1240,6 +1327,20 @@
       "linh_vuc": [
         "Đối ngoại, hội nhập"
       ],
+      "tinh_trang": "chua_co_hieu_luc"
+    },
+    {
+      "id": "congbao-472132",
+      "so_ky_hieu": "38/2026/QH16",
+      "loai": "Luật",
+      "co_quan": "QUỐC HỘI",
+      "ngay_ban_hanh": "2026-11-20",
+      "ngay_hieu_luc": "2027-03-01",
+      "trich_yeu": "Luật Thực hiện dân chủ ở cơ sở",
+      "so_dieu": 69,
+      "kb_path": "kb/luat/van-ban/luat/38-2026-qh16.md",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/luat-so-38-2026-qh16-472132.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "tinh_trang": "chua_co_hieu_luc"
     },
     {
@@ -1481,51 +1582,51 @@
       "tinh_trang": "con_hieu_luc"
     },
     {
-      "id": "vanban-220637",
+      "id": "congbao-472121",
       "so_ky_hieu": "25/2026/QH16",
       "loai": "Luật",
-      "co_quan": "Quốc hội",
+      "co_quan": "QUỐC HỘI",
       "ngay_ban_hanh": "2026-11-13",
       "ngay_hieu_luc": "2027-03-01",
       "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật Đo lường",
       "so_dieu": 3,
       "kb_path": "kb/luat/van-ban/luat/25-2026-qh16.md",
-      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220637&classid=1",
-      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/luat-so-25-2026-qh16-472121.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "linh_vuc": [
         "Giáo dục, khoa học, thông tin"
       ],
       "tinh_trang": "chua_co_hieu_luc"
     },
     {
-      "id": "vanban-220638",
+      "id": "congbao-472122",
       "so_ky_hieu": "26/2026/QH16",
       "loai": "Luật",
-      "co_quan": "Quốc hội",
+      "co_quan": "QUỐC HỘI",
       "ngay_ban_hanh": "2026-11-13",
       "ngay_hieu_luc": "2027-03-01",
       "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật Chứng khoán",
       "so_dieu": 3,
       "kb_path": "kb/luat/van-ban/luat/26-2026-qh16.md",
-      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220638&classid=1",
-      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/luat-so-26-2026-qh16-472122.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "linh_vuc": [
         "Tài chính, thuế, ngân hàng"
       ],
       "tinh_trang": "chua_co_hieu_luc"
     },
     {
-      "id": "vanban-220639",
+      "id": "congbao-472123",
       "so_ky_hieu": "27/2026/QH16",
       "loai": "Luật",
-      "co_quan": "Quốc hội",
+      "co_quan": "QUỐC HỘI",
       "ngay_ban_hanh": "2026-11-13",
       "ngay_hieu_luc": "2027-07-01",
       "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương và Luật Bảo vệ quyền lợi người tiêu dùng",
       "so_dieu": 6,
       "kb_path": "kb/luat/van-ban/luat/27-2026-qh16.md",
-      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220639&classid=1",
-      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/luat-so-27-2026-qh16-472123.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "linh_vuc": [
         "Doanh nghiệp, đầu tư, thương mại"
       ],
@@ -1767,7 +1868,7 @@
       "linh_vuc": [
         "Đất đai, xây dựng, giao thông"
       ],
-      "tinh_trang": "chua_co_hieu_luc"
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "congbao-470945",

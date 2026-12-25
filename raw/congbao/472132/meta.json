@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "472132",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-38-2026-qh16-472132.htm",
+  "fetched_at": "2026-12-24T23:22:44.572903984Z",
+  "page_sha256": "664a9b343b6cb298106d4533c8cf7dfdb5df155307ce5080996d2f0431169590",
+  "attrs": {
+    "Công báo": "657",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "20/11/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "38/2026/QH16",
+    "Trích yếu": "Luật Thực hiện dân chủ ở cơ sở"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/657-47692.htm",
+  "cong_bao_title": "Công báo số 657 ngày 2026-12-24",
+  "files": [
+    {
+      "name": "2026_657_38/2026/QH16.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwffDJMYgswx8Lsq2OXau_BDV_-1FiYlmuICmjCdmTORcTVm0Ty1c0Tfcv2yG5p9iiJMi3dT0YCUDwMlcSqi3fXg~~&file_name=2026_657_38%2f2026%2fQH16.docx",
+      "path": "raw/congbao/472132/2026_657_38-2026-QH16.docx",
+      "sha256": "0c76d097e1fa4aa5b7a137c5c6806a3cdc1a2e438384827a0471fc3c4ad56a21",
+      "bytes": 113923,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_657_38/2026/QH16.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwffDJMYgswx8Lsq2OXau_BBRHzkgnra2cGVLSmKRjXzUT2IbvxVdZbLUeG--7E6nmKBzp33J7Yf14xQ9Tf5Zpcw~~&file_name=2026_657_38%2f2026%2fQH16.pdf"
+    }
+  ]
+}

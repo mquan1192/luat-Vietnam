@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220850",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220850&classid=1",
+  "fetched_at": "2026-12-24T23:25:09.888075459Z",
+  "page_sha256": "7bc451d4a316dbc21b7abe0309db09ce7606156106e4a0f682723b1fdd3df5ac",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/12/2026",
+    "Ngày hiệu lực": "08/02/2027",
+    "Người ký": "Lê Quân",
+    "Số, ký hiệu": "117/2026/TT-BGDĐT",
+    "Trích yếu": "Ban hành Danh mục ngành, nghề đào tạo nặng nhọc, độc hại, nguy hiểm và Danh mục ngành, nghề đào tạo khó tuyển sinh nhưng xã hội có nhu cầu"
+  },
+  "files": [
+    {
+      "name": "117-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/117-bgddt.signed.pdf",
+      "path": "raw/vanban/220850/117-bgddt.signed.pdf",
+      "sha256": "9abed20b1c145f31df61cd152fe3f7a5eec2c7c85ff205f10925314f2574f28a",
+      "bytes": 5028503,
+      "content_type": "application/pdf"
+    }
+  ]
+}
