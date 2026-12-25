@@ -323,8 +323,8 @@ en: Pressing "Search exactly what I typed", using quotation marks, viewing by ar
 ja: 「入力した語のとおりに検索」を押す、引用符で囲む、条ごとに表示する、日付順に並べる場合は、語が一致する結果だけになります。
 
 Đầu trang kết quả có một dòng mờ cho biết lượt tìm có dùng AI không: "AI hiểu câu hỏi" khi câu hỏi được so nghĩa, "AI dự phòng hiểu câu hỏi" khi dịch vụ AI dùng chung không trả lời và mô hình trên máy chủ này làm thay, "Chỉ tìm theo từ" khi không so nghĩa được, "Tìm theo từ" khi kiểu tìm đó không dùng AI.
-en: A faint line at the top of the results says whether the search used AI: "AI understood the question" when the question was compared by meaning, "Backup AI understood the question" when the shared AI service did not respond and the model on this server took over, "Words only" when meaning search was not possible, and "Searched by words" when that kind of search does not use AI.
-ja: 結果の先頭の淡い行は、検索にAIを使ったかどうかを示します。意味で比較したときは「AIが質問を解釈」、共用サービスが応答せずこのサーバーのモデルが代わったときは「予備AIが質問を解釈」、意味検索ができなかったときは「語句検索のみ」、AIを使わない検索のときは「語句で検索」です。
+en: A faint line at the top of the results says whether the search used AI: "AI understood the question" when the question was compared by meaning, "Backup AI understood the question" when the shared AI service did not respond and the model on this server took over, "Words only" when meaning search was not possible, and "Search by word" when that kind of search does not use AI.
+ja: 結果の先頭の淡い行は、検索にAIを使ったかどうかを示します。意味で比較したときは「AIが質問を解釈」、共用サービスが応答せずこのサーバーのモデルが代わったときは「予備AIが質問を解釈」、意味検索ができなかったときは「語句検索のみ」、AIを使わない検索のときは「語で検索」です。
 
 Rê chuột hoặc chạm vào chữ i để xem tên mô hình, các từ đã tìm thêm và nút "Tìm đúng từ đã gõ".
 en: Hover over or tap the "i" to see the model name, the extra words searched and the "Search exactly what I typed" link.
