@@ -56,11 +56,11 @@ flowchart LR
 
 Tính năng gộp vào `main` rồi gom lại thành bản phát hành, nên trang đang mở có thể chậm hơn repo.
 
-| Mục | Hiện tại (đo ngày 24/12/2026) |
+| Mục | Hiện tại (đo ngày 25/12/2026) |
 |---|---|
 | Giai đoạn | Đang chạy |
-| Bản phát hành v0.1.14 | 27.602 văn bản, 384.962 điều, dữ liệu đến 24/12/2026 |
-| Mới ở v0.1.14 | Công tắc sáng tối ba nấc: Auto theo giờ mặt trời, luôn sáng, luôn tối. Dữ liệu và máy tìm giữ như v0.1.13 |
+| Bản phát hành v0.1.15 | 27.617 văn bản, 385.233 điều, dữ liệu đến 25/12/2026 |
+| Mới ở v0.1.15 | Nấc Auto chỉ theo giờ mặt trời: ban ngày trang vẫn sáng khi Chrome hoặc Dark Reader ép tối. Thêm 15 văn bản của lượt thu 25/12/2026; máy tìm giữ như v0.1.13 |
 | Chưa đủ | Điều ước quốc tế: 838 văn bản đọc được toàn văn, khoảng 1.080 văn bản mới có thông tin và liên kết nguồn |
 
 Từng tính năng nằm ở bản nào và cách đếm: [`docs/TRANG_THAI.md`](docs/TRANG_THAI.md).

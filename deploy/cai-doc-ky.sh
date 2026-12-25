@@ -2,7 +2,7 @@
 # Cài dịch vụ đọc kỹ (khối "AI chọn") lên máy AI: file chạy, mô hình và đơn vị systemd. Máy này
 # không cần kho văn bản, chỉ mục hay mô hình khác. Chạy lại để lên bản mới.
 #
-#   sudo deploy/cai-doc-ky.sh v0.1.14
+#   sudo deploy/cai-doc-ky.sh v0.1.15
 #
 # Lấy từ bản phát hành (hoặc LUAT_RELEASE_BASE): luat-x86_64-linux.tar.gz và luat-doc-ky.tar, kèm
 # file .sha256. Đặt vào $LUAT_HOME/releases/<tag>, $LUAT_VAR/mo-hinh và /etc/systemd/system.
