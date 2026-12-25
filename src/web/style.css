@@ -955,9 +955,9 @@ details.sodo{padding:12px 20px}
 .kd-n>h3{margin:0 0 8px;font:600 18px/1.4 var(--sans)}
 .kd-n>:last-child{margin-bottom:0}
 /* Trang liệt kê mọi thẻ: đầu mục là tên thẻ, có thể dài hai dòng, nên nền đặc và không dính */
-.kd-dai::before{display:none}.kd-dai>.kd-h{position:static;padding-block:9px;background:var(--kd-d)}.kd-dai .lg__lens{display:none}.kd-dai h2{white-space:normal}.kd-dai .kd-p{flex:0 0 auto}
+.kd-dai::before{display:none}.kd.kd-dai>.kd-h.lg{position:static;padding-block:9px;background:var(--kd-d)}.kd-dai .lg__lens{display:none}.kd-dai h2{white-space:normal}.kd-dai .kd-p{flex:0 0 auto;margin-left:auto}
 html:has(.kd){scroll-padding-top:calc(var(--topH) + 60px)}
-@media(max-width:760px){.kd>.kd-h{top:0;padding-inline:14px}.kd-n{padding:14px}html:has(.kd){scroll-padding-top:60px}.kd-dai>.kd-h{flex-wrap:wrap}.kd-dai .kd-p{flex-basis:100%;text-align:left}}
+@media(max-width:760px){.kd>.kd-h{top:0;padding-inline:14px}.kd-n{padding:14px}html:has(.kd){scroll-padding-top:60px}.kd-dai>.kd-h{display:grid;grid-template-columns:20px 1fr;gap:2px 9px}.kd-dai .kd-p{grid-column:2;margin-left:0;text-align:left}}
 @media(max-width:360px){.kd-h h2{font-size:15px}.kd-p{font-size:12px}}
 @media(forced-colors:active){.kd-h svg{stroke:CanvasText}.kd-p{color:CanvasText}}
 @media print{.kd::before,.lg__lens{display:none}.kd>.kd-h{position:static;background:none;color:inherit}.kd-p{color:inherit}}
