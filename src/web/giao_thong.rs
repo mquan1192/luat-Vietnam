@@ -656,7 +656,8 @@ pub fn the_tim(app: &App, q: &str, co_the: bool, nay: NaiveDate) -> String {
     }
     let chon = chon_the(&k);
     let mut s = format!(
-        r#"<section class="soan gt-the" aria-labelledby="gt-h"><p class="soan-k"><span>Mức phạt giao thông</span></p><h2 id="gt-h">{}</h2><div class="soan-n">{DAU_BANG}"#,
+        r#"<section class="kd soan">{}<div class="kd-n"><h3>{}</h3><div class="soan-n">{DAU_BANG}"#,
+        super::html::dau_muc(super::html::DM_TL, "Mức phạt giao thông", ""),
         esc(&ten)
     );
     for l in &chon {
@@ -664,7 +665,7 @@ pub fn the_tim(app: &App, q: &str, co_the: bool, nay: NaiveDate) -> String {
     }
     let _ = write!(
         s,
-        r#"</tbody></table></div><p><a href="{du}">{}</a></p></div><p class="soan-ft">Tách từ {}. Hãy đối chiếu điều khoản gốc trước khi dùng làm căn cứ.</p></section>"#,
+        r#"</tbody></table></div><p><a href="{du}">{}</a></p></div><p class="soan-ft">Tách từ {}. Hãy đối chiếu điều khoản gốc trước khi dùng làm căn cứ.</p></div></section>"#,
         if k.loi.len() > chon.len() {
             format!("Xem đủ {} hành vi", k.loi.len())
         } else {

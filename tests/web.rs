@@ -1098,7 +1098,7 @@ fn tim_mo_rong_dong_nghia() {
     assert_eq!(r.total, 1);
     assert_eq!(r.mo_rong[0].go, "sổ đỏ");
     let page = html::results_ex(&app, "sổ đỏ", Default::default(), "", 0, &r, 20);
-    assert!(page.contains(r#"class="morong""#) && page.contains("dung=1"));
+    assert!(page.contains(r#"<div class="ctim-n" id="ctim">"#) && page.contains("dung=1"));
     // Tìm đúng từ đã gõ: không mở rộng, không ra.
     let f = luat::web::search::Filt {
         dung: true,
@@ -1425,7 +1425,7 @@ fn nhat_ky_cau_tim_khong_ra() {
         .unwrap()
         .text()
         .unwrap();
-    assert!(!trang.contains(r#"class="aichon""#));
+    assert!(!trang.contains(r#"class="kd aichon""#));
     let _ = fs::remove_dir_all(&root);
 }
 
@@ -1496,11 +1496,12 @@ fn ai_chon_xep_hang_khong_chan_trang_khac() {
     // AI đang bận: trang tìm và trang văn bản vẫn trả lời.
     let (ma, trang) = goi("/tim", "thời hạn sử dụng đất");
     assert_eq!(ma, 200);
-    assert!(trang.contains(r#"class="aichon""#));
-    // Khung chờ có dòng ba bước và ba ô giữ chỗ; hai thứ này ẩn với trình đọc màn hình.
+    assert!(trang.contains(r#"class="kd aichon""#));
+    // Khung chờ có dòng ba bước, robot và hai ô giữ chỗ; ba thứ này ẩn với trình đọc màn hình.
     assert!(trang.contains(r#"<ol class="aichon-buoc" aria-hidden="true"><li class="xong">"#));
     assert!(
-        trang.contains(r#"<div class="aichon-sk" aria-hidden="true"><i></i><i></i><i></i></div>"#)
+        trang.contains(r#"<div class="rb" aria-hidden="true">"#)
+            && trang.contains(r#"<div class="aichon-sk" aria-hidden="true"><i></i><i></i></div>"#)
     );
     assert_eq!(goi("/van-ban/congbao-1", "").0, 200);
 
@@ -1529,7 +1530,7 @@ fn ai_chon_xep_hang_khong_chan_trang_khac() {
     // Câu đã có kết quả nhớ sẵn: trang tìm gửi luôn khối AI, mô hình không phải chấm lại.
     let (ma, trang) = goi("/tim", "thời hạn sử dụng đất");
     assert_eq!(ma, 200);
-    assert!(trang.contains(r#"class="aichon aichon-san""#) && trang.contains("data-xong"));
+    assert!(trang.contains(r#"class="kd aichon aichon-san""#) && trang.contains("data-xong"));
     assert!(trang.contains(r#"class="aichon-ds""#) && !trang.contains("aichon-buoc"));
     // Câu lỗi thì không nhớ; đổi bộ lọc là câu khác.
     assert!(goi("/tim", "đất nông nghiệp").1.contains("aichon-buoc"));
@@ -1750,7 +1751,7 @@ fn the_dieu_khop_nhat() {
     assert!(d.con_nua && d.dong.len() == 4, "{:?}", d.dong.len());
     r.dieu_dau = Some(d);
     let page = html::results_ex(&app, q, Default::default(), "", 0, &r, 20);
-    assert!(page.contains("Điều khớp nhất với câu hỏi"), "{page}");
+    assert!(page.contains("<h2>Điều khớp nhất</h2>"), "{page}");
     assert!(
         page.contains("1. Chấm dứt hợp đồng lao động theo quy định của pháp luật;"),
         "{page}"
@@ -1959,7 +1960,7 @@ fn tim_theo_nghia() {
     assert_eq!(r.nhom[0].dau.id, "kd");
     // Chưa bật thì trang kết quả không có dòng nhãn cách tìm.
     assert_eq!(r.cach, CachTim::Tu);
-    assert!(!html::results_ex(&app, q, khong, "", 0, &r, 20).contains("aitag"));
+    assert!(!html::results_ex(&app, q, khong, "", 0, &r, 20).contains("AI hiểu câu hỏi"));
 
     // Hàm nhúng giả: câu nói về đuổi việc gần Điều 41 Bộ luật Lao động; câu có chữ "hỏng" thì lỗi.
     let kho = Kho::doc(&kho_dir).unwrap();
@@ -2032,7 +2033,7 @@ fn tim_theo_nghia() {
         r.cach
     );
     assert!(
-        page.contains(r#"<p class="aitag aitag-dv"><b>AI</b>"#)
+        page.contains(r#"<span class="ctim-c">AI hiểu câu hỏi"#)
             && page.contains(
                 "Sử dụng mô hình multilingual-e5-small trên máy chủ này để hiểu câu hỏi trong "
             )
@@ -2060,10 +2061,10 @@ fn tim_theo_nghia() {
     let rd = tim(&app, q, fd, Xem::VanBan);
     let pd = html::results_ex(&app, q, fd, "", 0, &rd, 20);
     assert!(pd.contains("Đang tìm đúng từ đã gõ"), "{pd}");
-    // Kiểu tìm không dùng AI: nhãn "Theo từ".
+    // Tìm đúng từ đã gõ thì không dùng AI, dòng cách tìm nói rõ.
     assert_eq!(rd.cach, CachTim::KhongAp);
     assert!(
-        pd.contains(r#"<p class="aitag aitag-tu"><b>Theo từ</b>"#),
+        pd.contains(r#"<span class="ctim-c">Đang tìm đúng từ đã gõ"#),
         "{pd}"
     );
     assert!(html::huong_dan(&app).contains("Hỏi bằng lời thường"));
@@ -2073,7 +2074,7 @@ fn tim_theo_nghia() {
     assert!(dd.nghia && dd.anchor == "dieu-41");
     r.dieu_dau = Some(dd);
     let page = html::results_ex(&app, q, khong, "", 0, &r, 20);
-    assert!(page.contains("Điều gần nghĩa câu hỏi nhất"), "{page}");
+    assert!(page.contains("<h2>Điều gần nghĩa nhất</h2>"), "{page}");
     assert!(
         page.contains("Máy chọn điều theo nghĩa của câu hỏi"),
         "{page}"
@@ -2101,7 +2102,7 @@ fn tim_theo_nghia() {
     );
     // Câu này được nhúng ở dịch vụ dùng chung.
     assert!(
-        page.contains(r#"<p class="aitag aitag-dv"><b>AI</b>"#)
+        page.contains(r#"<span class="ctim-c">AI hiểu câu hỏi"#)
             && page.contains("<span>Sử dụng mô hình multilingual-e5-small để hiểu câu hỏi trong "),
         "{page}"
     );
@@ -2195,7 +2196,7 @@ fn tim_theo_nghia() {
     assert_eq!(r.cach, CachTim::Lui);
     let page = html::results_ex(&app, "đuổi việc hỏng", khong, "", 0, &r, 20);
     assert!(
-        page.contains(r#"<p class="aitag aitag-lui"><b>Chỉ theo từ</b>"#)
+        page.contains(r#"<span class="ctim-c">Chỉ tìm theo từ"#)
             && page.contains("Mô hình so nghĩa gặp lỗi"),
         "{page}"
     );
@@ -2206,7 +2207,7 @@ fn tim_theo_nghia() {
     let r = tim(&app, q, khong, Xem::VanBan);
     let page = html::results_ex(&app, q, khong, "", 0, &r, 20);
     assert!(
-        page.contains(r#"<p class="aitag aitag-dp"><b>AI dự phòng</b>"#)
+        page.contains(r#"<span class="ctim-c">AI dự phòng hiểu câu hỏi"#)
             && page.contains(
                 "Dịch vụ AI dùng chung không trả lời. Sử dụng mô hình multilingual-e5-small dự phòng trên máy chủ này để hiểu câu hỏi (dùng lại lần tìm trước). So nghĩa"
             ),
@@ -2215,7 +2216,7 @@ fn tim_theo_nghia() {
     let r = tim(&app, q0, khong, Xem::VanBan);
     let page = html::results_ex(&app, q0, khong, "", 0, &r, 20);
     assert!(
-        page.contains(r#"<p class="aitag aitag-dv"><b>AI</b>"#)
+        page.contains(r#"<span class="ctim-c">AI hiểu câu hỏi"#)
             && page.contains("<span>Sử dụng mô hình multilingual-e5-small để hiểu câu hỏi (dùng lại lần tìm trước)"),
         "{page}"
     );
@@ -2281,7 +2282,7 @@ fn trang_tim_khong_in_ten_may_dich_vu_ai() {
     assert_eq!(r.cach, CachTim::Lui);
     let page = html::results_ex(&app, q, Filt::default(), "", 0, &r, 20);
     assert!(
-        page.contains(r#"<p class="aitag aitag-lui"><b>Chỉ theo từ</b>"#)
+        page.contains(r#"<span class="ctim-c">Chỉ tìm theo từ"#)
             && page.contains("Dịch vụ AI dùng chung không trả lời"),
         "{page}"
     );

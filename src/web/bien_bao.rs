@@ -609,12 +609,13 @@ pub fn the_tim(app: &App, q: &str) -> String {
             return String::new();
         }
     }
-    let mut s = String::from(
-        r#"<section class="soan gt-the" aria-labelledby="bb-h"><p class="soan-k"><span>Biển báo, vạch kẻ đường</span></p>"#,
+    let mut s = format!(
+        r#"<section class="kd soan">{}<div class="kd-n">"#,
+        super::html::dau_muc(super::html::DM_TL, "Biển báo, vạch kẻ đường", "")
     );
     let _ = write!(
         s,
-        r#"<h2 id="bb-h" data-ten>{}</h2><div class="soan-n"><ul class="bb">"#,
+        r#"<h3 data-ten>{}</h3><div class="soan-n"><ul class="bb">"#,
         if v.len() == 1 {
             esc(&format!("{}: {}", v[0].ma, thuong_dau(&v[0].ten)))
         } else {
@@ -636,7 +637,7 @@ pub fn the_tim(app: &App, q: &str) -> String {
     }
     let _ = write!(
         s,
-        r#"</div><p class="soan-ft">Hình và tên theo {}.</p></section>"#,
+        r#"</div><p class="soan-ft">Hình và tên theo {}.</p></div></section>"#,
         nguon(app, b)
     );
     s

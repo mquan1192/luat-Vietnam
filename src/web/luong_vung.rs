@@ -202,7 +202,8 @@ pub fn the_tim(app: &App, q: &str, nay: NaiveDate) -> String {
         );
     }
     let mut s = format!(
-        r#"<section class="soan gt-the" aria-labelledby="lv-h"><p class="soan-k"><span>Lương tối thiểu</span></p><h2 id="lv-h">Mức theo địa bàn</h2><div class="soan-n">{}"#,
+        r#"<section class="kd soan">{}<div class="kd-n"><h3>Mức theo địa bàn</h3><div class="soan-n">{}"#,
+        super::html::dau_muc(super::html::DM_TL, "Lương tối thiểu", ""),
         dau_bang(app, ds, nay, "Địa bàn")
     );
     for x in &v {
@@ -210,7 +211,7 @@ pub fn the_tim(app: &App, q: &str, nay: NaiveDate) -> String {
     }
     let _ = write!(
         s,
-        r#"</tbody></table></div></div><p class="soan-ft"><a href="{}{DUONG}">Tra xã, phường khác</a></p></section>"#,
+        r#"</tbody></table></div></div><p class="soan-ft"><a href="{}{DUONG}">Tra xã, phường khác</a></p></div></section>"#,
         app.base
     );
     s

@@ -310,9 +310,9 @@ Nhờ vậy câu nói đời thường (ví dụ "bị công ty đuổi việc v
 en: So everyday Vietnamese (e.g. "bị công ty đuổi việc vô cớ", "hàng xóm lấn đất") still finds articles worded differently.
 ja: そのため日常的なベトナム語(例: 「bị công ty đuổi việc vô cớ」「hàng xóm lấn đất」)でも、別の言葉で書かれた条文が見つかります。
 
-Văn bản có mặt nhờ cách này ghi "gần nghĩa câu hỏi, không chứa đủ từ đã gõ"; thẻ đầu trang ghi "Điều gần nghĩa câu hỏi nhất" khi điều được chọn theo nghĩa.
-en: Documents found this way are marked "similar in meaning; does not contain every word typed"; the top card says "Article closest in meaning to the question" when it was chosen by meaning.
-ja: この方法で見つかった文書には「質問と意味が近い(入力した語をすべては含まない)」と表示し、意味で選んだ場合は先頭のカードに「質問と意味が最も近い条」と表示します。
+Văn bản có mặt nhờ cách này ghi "gần nghĩa câu hỏi, không chứa đủ từ đã gõ"; khung trích điều ghi "Điều gần nghĩa nhất" khi điều được chọn theo nghĩa.
+en: Documents found this way are marked "similar in meaning; does not contain every word typed"; the quoted article is headed "Closest in meaning" when it was chosen by meaning.
+ja: この方法で見つかった文書には「質問と意味が近い(入力した語をすべては含まない)」と表示し、意味で選んだ場合は条文の引用欄に「意味が最も近い条」と表示します。
 
 Máy so nghĩa có thể chọn nhầm điều nói về việc gần giống, nên hãy đọc cả điều.
 en: Meaning search may pick an article about something merely similar, so read the whole article.
@@ -322,9 +322,13 @@ Bấm "Tìm đúng từ đã gõ", đặt cụm từ trong ngoặc kép, xem t�
 en: Pressing "Search exactly what I typed", using quotation marks, viewing by article or sorting by date leaves only word matches.
 ja: 「入力した語のとおりに検索」を押す、引用符で囲む、条ごとに表示する、日付順に並べる場合は、語が一致する結果だけになります。
 
-Đầu trang kết quả có một dòng nhãn: "AI" khi câu hỏi được so nghĩa (ghi tên mô hình, mô hình chạy ở dịch vụ AI dùng chung hay trên máy chủ này, hiểu câu hỏi mất bao lâu), "AI dự phòng" khi dịch vụ AI dùng chung không trả lời và mô hình trên máy chủ này làm thay, "Chỉ theo từ" khi không so nghĩa được, "Theo từ" khi kiểu tìm đó không dùng AI.
-en: A label at the top of the results reads "AI" when the question was compared by meaning (with the model name, whether it ran on the shared AI service or this server, and how long it took), "Backup AI" when the shared service did not respond and the model on this server took over, "Words only" when meaning search was not possible, and "By words" when that kind of search does not use AI.
-ja: 結果の先頭に表示されるラベルは、意味で比較したときは「AI」(モデル名、共用AIサービスとこのサーバーのどちらで動いたか、所要時間)、共用サービスが応答せずこのサーバーのモデルが代わったときは「予備AI」、意味検索ができなかったときは「語句検索のみ」、AIを使わない検索のときは「語句検索」です。
+Đầu trang kết quả có một dòng mờ cho biết lượt tìm có dùng AI không: "AI hiểu câu hỏi" khi câu hỏi được so nghĩa, "AI dự phòng hiểu câu hỏi" khi dịch vụ AI dùng chung không trả lời và mô hình trên máy chủ này làm thay, "Chỉ tìm theo từ" khi không so nghĩa được, "Tìm theo từ" khi kiểu tìm đó không dùng AI.
+en: A faint line at the top of the results says whether the search used AI: "AI understood the question" when the question was compared by meaning, "Backup AI understood the question" when the shared AI service did not respond and the model on this server took over, "Words only" when meaning search was not possible, and "Searched by words" when that kind of search does not use AI.
+ja: 結果の先頭の淡い行は、検索にAIを使ったかどうかを示します。意味で比較したときは「AIが質問を解釈」、共用サービスが応答せずこのサーバーのモデルが代わったときは「予備AIが質問を解釈」、意味検索ができなかったときは「語句検索のみ」、AIを使わない検索のときは「語句で検索」です。
+
+Rê chuột hoặc chạm vào chữ i để xem tên mô hình, các từ đã tìm thêm và nút "Tìm đúng từ đã gõ".
+en: Hover over or tap the "i" to see the model name, the extra words searched and the "Search exactly what I typed" link.
+ja: 「i」にカーソルを合わせるかタップすると、モデル名、追加で検索した語、「入力した語のとおりに検索」のリンクが表示されます。
 
 Văn bản hoặc điều do AI đưa lên có nhãn "AI" cạnh tên.
 en: Documents or articles brought up by AI carry an "AI" label next to the title.
@@ -366,13 +370,13 @@ Câu tìm không có kết quả được ghi lại để bổ sung từ điển
 en: Queries with no results are recorded to add missing words and documents: only the date and query, not the IP address or anything about the person; queries containing an email address, a link or a long number are not recorded.
 ja: 結果のなかった検索語は、辞書や不足文書を補うために記録します。記録するのは日付と検索語だけで、IPアドレスや入力者の情報は記録しません。メールアドレス、リンク、長い数字を含む検索語は記録しません。
 
-Trong lúc đó một mô hình AI đọc 20 điều đầu, rồi điền ba điều hợp câu hỏi nhất vào khối "AI chọn" ở trên cùng sau khoảng một đến hai giây; cần gấp thì kéo xuống đọc danh sách bên dưới, thứ tự ở đó không đổi.
-en: Meanwhile an AI model reads the first 20 articles and, after about one to two seconds, fills "AI picks" at the top with the three that best fit the question; if you are in a hurry, scroll down to the list below, whose order does not change.
-ja: その間にAIモデルが上位20か条を読み、約1~2秒後に質問に最も合う3か条を一番上の「AIの選択」に表示します。お急ぎの場合は下の一覧をご覧ください。一覧の順序は変わりません。
+Trong lúc đó một mô hình AI đọc 20 điều đầu, rồi điền ba điều hợp câu hỏi nhất vào khung "AI chọn" ở gần đầu trang sau khoảng một đến hai giây; cần gấp thì kéo xuống đọc danh sách bên dưới, thứ tự ở đó không đổi.
+en: Meanwhile an AI model reads the first 20 articles and, after about one to two seconds, fills "AI picks" near the top of the page with the three that best fit the question; if you are in a hurry, scroll down to the list below, whose order does not change.
+ja: その間にAIモデルが上位20か条を読み、約1~2秒後に質問に最も合う3か条をページ上部の「AIの選択」に表示します。お急ぎの場合は下の一覧をご覧ください。一覧の順序は変わりません。
 
-Trong lúc đó một mô hình AI chuyên tiếng Việt đọc 20 điều đầu cùng các điều gần nghĩa nhất trong cả kho, rồi điền ba điều hợp câu hỏi nhất vào khối "AI chọn" ở trên cùng sau vài giây.
-en: Meanwhile an AI model specialised in Vietnamese reads the first 20 articles together with the articles closest in meaning across the whole collection and, after a few seconds, fills "AI picks" at the top with the three that best fit the question.
-ja: その間にベトナム語に特化したAIモデルが、上位20か条と全収録文書の中で意味が最も近い条を読み、数秒後に質問に最も合う3か条を一番上の「AIの選択」に表示します。
+Trong lúc đó một mô hình AI chuyên tiếng Việt đọc 20 điều đầu cùng các điều gần nghĩa nhất trong cả kho, rồi điền ba điều hợp câu hỏi nhất vào khung "AI chọn" ở gần đầu trang sau vài giây.
+en: Meanwhile an AI model specialised in Vietnamese reads the first 20 articles together with the articles closest in meaning across the whole collection and, after a few seconds, fills "AI picks" near the top of the page with the three that best fit the question.
+ja: その間にベトナム語に特化したAIモデルが、上位20か条と全収録文書の中で意味が最も近い条を読み、数秒後に質問に最も合う3か条をページ上部の「AIの選択」に表示します。
 
 Nhãn "Khớp cao" nghĩa là mô hình rất chắc (khi đo thử, khoảng 8 trên 10 câu có nhãn này được chọn đúng điều); nhãn "AI chưa chắc" nghĩa là chưa thấy điều nào hợp hẳn.
 en: "Strong match" means the model is very confident (in our tests, about 8 in 10 questions with this label got the right article); "AI not sure" means no article fits well.

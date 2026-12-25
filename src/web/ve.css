@@ -169,7 +169,7 @@
  .ve-ss td{padding-top:6px;border-bottom:0}
  .ve-ss td::before{content:attr(data-c);display:block;color:var(--mute);font:600 12px/1.5 var(--sans);letter-spacing:.06em;text-transform:uppercase}
  .ve-ss tr{border-bottom:1px solid var(--line);padding-bottom:8px}
- .ve-ss .ql{border-inline:0;border-left:3px solid var(--goldf)}
+ .ve-ss .ql{border-inline:0}
 }
 .ve-nguon{margin:16px 0 0;color:var(--mute);font-size:13.5px;line-height:1.6;max-width:110ch}
 .ve-nguon a{color:inherit}.ve-nguon sup{font-size:12px}
