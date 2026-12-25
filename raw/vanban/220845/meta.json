@@ -1,0 +1,59 @@
+{
+  "source": "vanban",
+  "id": "220845",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220845&classid=1",
+  "fetched_at": "2026-12-24T23:25:15.452762978Z",
+  "page_sha256": "8cbcb194f227a72f78c791bae4d4f74a2e567861150694e723ea3109469858be",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/12/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Vũ Mạnh Hà",
+    "Số, ký hiệu": "63/2026/TT-BYT",
+    "Trích yếu": "Quy định Thực hành tốt nuôi trồng, thu hái dược liệu và các nguyên tắc, tiêu chuẩn khai thác dược liệu tự nhiên"
+  },
+  "files": [
+    {
+      "name": "63-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/63-byt.signed.pdf",
+      "path": "raw/vanban/220845/63-byt.signed.pdf",
+      "sha256": "f2979341b9f5c0a242a38f935b79f7c881ad1de065bc62b02ce988fbc5fa8b27",
+      "bytes": 832179,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.1.phulucigacpvn.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.1.phulucigacpvn.signed.pdf",
+      "path": "raw/vanban/220845/2.1.phulucigacpvn.signed.pdf",
+      "sha256": "7db230125f815519631273924ef1f1ba602e77d5e990fbef7322f48b2bd08084",
+      "bytes": 623425,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.2.phuluciigacp-whof.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.2.phuluciigacp-whof.signed.pdf",
+      "path": "raw/vanban/220845/2.2.phuluciigacp-whof.signed.pdf",
+      "sha256": "f3cd8142c13b1da031610ad8bfc5aa3ea9c8bec078a92ee9d57c9ef1fb71e4cf",
+      "bytes": 1134794,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.3.phuluciiibsbieumauf.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.3.phuluciiibsbieumauf.signed.pdf",
+      "path": "raw/vanban/220845/2.3.phuluciiibsbieumauf.signed.pdf",
+      "sha256": "8f0b49c19568de0d0c7fb4050b4e435d5f4e192bf5f601dd0c6bb18dc7f49dcc",
+      "bytes": 861227,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.4.phulucivmucdotuanthu.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.4.phulucivmucdotuanthu.signed.pdf",
+      "path": "raw/vanban/220845/2.4.phulucivmucdotuanthu.signed.pdf",
+      "sha256": "89caa3cbc0175ff805b4a6f4b47cd041a1c30ccba348a2dc9f3b2dd76a98ceb3",
+      "bytes": 499777,
+      "content_type": "application/pdf"
+    }
+  ]
+}

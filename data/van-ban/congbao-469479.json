@@ -133,6 +133,13 @@
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "50/2026/NQ-CP",
+      "id": "vanban-220818"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",

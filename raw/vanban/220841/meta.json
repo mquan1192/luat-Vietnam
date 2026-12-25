@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220841",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220841&classid=1",
+  "fetched_at": "2026-12-24T23:25:41.295091954Z",
+  "page_sha256": "2d91cdc0d7aa982ec955e1b51b71c76c2ed3dfc7fa75ab33120b9bd2b3dc085f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/12/2026",
+    "Ngày hiệu lực": "01/02/2027",
+    "Người ký": "Phạm Quang Hưng",
+    "Số, ký hiệu": "116/2026/TT-BGDĐT",
+    "Trích yếu": "Quy định tiêu chuẩn, điều kiện và quy trình bổ nhiệm, miễn nhiệm chức danh giáo sư, phó giáo sư"
+  },
+  "files": [
+    {
+      "name": "116-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/116-bgddt.signed.pdf",
+      "path": "raw/vanban/220841/116-bgddt.signed.pdf",
+      "sha256": "915f389d00e5f21aa480caee60035222e46eafe1d47f855c36e4cfb32186e642",
+      "bytes": 17188480,
+      "content_type": "application/pdf"
+    }
+  ]
+}

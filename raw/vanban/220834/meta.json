@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220834",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220834&classid=1",
+  "fetched_at": "2026-12-24T23:26:01.941063958Z",
+  "page_sha256": "4249b99b788a192968ad5f9422be9bd9441b36a4373249660d2d8c17ea465e57",
+  "attrs": {
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/12/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "26/2026/UBTVQH16",
+    "Trích yếu": "Quy định về chế độ, chính sách và các điều kiện bảo đảm hoạt động của đại biểu Hội đồng nhân dân các cấp"
+  },
+  "files": [
+    {
+      "name": "nq26quydinhdieukienhoatdongcuadaibieuhdnd.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/nq26quydinhdieukienhoatdongcuadaibieuhdnd.signed.pdf",
+      "path": "raw/vanban/220834/nq26quydinhdieukienhoatdongcuadaibieuhdnd.signed.pdf",
+      "sha256": "e9c757a3b0403773078b23accd9bbcc08ed851512a4d51a7c18a5015e9fe24fe",
+      "bytes": 2027357,
+      "content_type": "application/pdf"
+    }
+  ]
+}

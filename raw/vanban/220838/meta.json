@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "220838",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220838&classid=1",
+  "fetched_at": "2026-12-24T23:25:52.412485273Z",
+  "page_sha256": "5c1e8fd59df878fe88f83ac752d4ed7ee819472258cae18b1f3cde903158a39d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/12/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Vũ Hải Quân",
+    "Số, ký hiệu": "76/2026/TT-BKHCN",
+    "Trích yếu": "Quy định về an ninh vật liệu hạt nhân, thiết bị hạt nhân, cơ sở hạt nhân và thanh sát hạt nhân"
+  },
+  "files": [
+    {
+      "name": "76-bkhcn.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/76-bkhcn.signed.pdf",
+      "path": "raw/vanban/220838/76-bkhcn.signed.pdf",
+      "sha256": "5572a235c6b35f49ecf593a88f80df58c204b93251cd2238c751189d05e78d30",
+      "bytes": 2425959,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "76-bkhcn-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/76-bkhcn-kem.pdf",
+      "path": "raw/vanban/220838/76-bkhcn-kem.pdf",
+      "sha256": "489a924afac1bb61c03c65267e01c658b86e4615b8752531dc7c87eb4cbe5370",
+      "bytes": 3888606,
+      "content_type": "application/pdf"
+    }
+  ]
+}

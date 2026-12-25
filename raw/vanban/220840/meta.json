@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220840",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220840&classid=1",
+  "fetched_at": "2026-12-24T23:25:46.059460343Z",
+  "page_sha256": "00dd5e3b38d057ce7417a36bdea39793cbd3d0e9293c3e974e3e147f4022de71",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/12/2026",
+    "Ngày hiệu lực": "06/02/2027",
+    "Người ký": "Phạm Quang Hưng",
+    "Số, ký hiệu": "115/2026/TT-BGDĐT",
+    "Trích yếu": "Quy định quản lý nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo trong khuôn khổ hợp tác quốc tế theo hình thức hợp tác song phương do Bộ Giáo dục và Đào tạo tài trợ, đặt hàng"
+  },
+  "files": [
+    {
+      "name": "115-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/115-bgddt.signed.pdf",
+      "path": "raw/vanban/220840/115-bgddt.signed.pdf",
+      "sha256": "1e977a295122627e03725b6b9dd9c1610c3afff3cde01599eaaac0cb08418cfb",
+      "bytes": 13665544,
+      "content_type": "application/pdf"
+    }
+  ]
+}

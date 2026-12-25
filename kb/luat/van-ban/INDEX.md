@@ -9,11 +9,11 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Công điện](#cong-dien) | 3 |
 | [Hiến pháp](#hien-phap) | 2 |
 | [Hướng dẫn](#huong-dan) | 1 |
-| [Luật](#luat) | 619 |
+| [Luật](#luat) | 620 |
 | [Lệnh](#lenh) | 1 |
-| [Nghị quyết](#nghi-quyet) | 2789 |
+| [Nghị quyết](#nghi-quyet) | 2791 |
 | [Nghị quyết liên tịch](#nghi-quyet-lien-tich) | 29 |
-| [Nghị định](#nghi-dinh) | 4725 |
+| [Nghị định](#nghi-dinh) | 4728 |
 | [Pháp lệnh](#phap-lenh) | 59 |
 | [Quyết định](#quyet-dinh) | 3 |
 | [Thông báo](#thong-bao) | 7 |
@@ -1090,10 +1090,10 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [54/2026/QH16](luat/54-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Trẻ em, Luật Người khuyết tật, Luật Khám bệnh, chữa bệnh, Luật Dược, Luật Người cao tuổi và Luật Bảo hiểm y tế |
 | [55/2026/QH16](luat/55-2026-qh16.md) | 21/11/2026 | 01/07/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Phòng, chống tác hại của thuốc lá |
 | [56/2026/QH16](luat/56-2026-qh16.md) | 21/11/2026 | 01/07/2027 | Quốc hội | Luật Nhà ở |
-| [57/2026/QH16](luat/57-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật An toàn, vệ sinh lao động |
+| [57/2026/QH16](luat/57-2026-qh16.md) | 21/11/2026 | 01/03/2027 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật An toàn, vệ sinh lao động |
 | [58/2026/QH16](luat/58-2026-qh16.md) | 21/11/2026 | 01/01/2028 | Quốc hội | Luật Hiến, lấy, ghép mô, bộ phận cơ thể người và hiến, lấy xác |
 | [60/2026/QH16](luat/60-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật Đấu thầu |
-| [61/2026/QH16](luat/61-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ |
+| [61/2026/QH16](luat/61-2026-qh16.md) | 21/11/2026 | 01/03/2027 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ |
 | [62/2026/QH16](luat/62-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Kế toán và Luật Kiểm toán độc lập |
 | [30/2026/QH16](luat/30-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật Luật sư |
 | [31/2026/QH16](luat/31-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật Nuôi con nuôi |
@@ -1102,14 +1102,15 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [35/2026/QH16](luat/35-2026-qh16.md) | 20/11/2026 | 01/03/2027 | QUỐC HỘI | Luật Tổ chức cơ quan điều tra hình sự |
 | [36/2026/QH16](luat/36-2026-qh16.md) | 20/11/2026 | 01/03/2027 | QUỐC HỘI | Bộ luật Hình sự |
 | [37/2026/QH16](luat/37-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật Thỏa thuận quốc tế |
+| [38/2026/QH16](luat/38-2026-qh16.md) | 20/11/2026 | 01/03/2027 | QUỐC HỘI | Luật Thực hiện dân chủ ở cơ sở |
 | [39/2026/QH16](luat/39-2026-qh16.md) | 20/11/2026 | 01/07/2027 | Quốc hội | Luật An ninh dữ liệu |
 | [40/2026/QH16](luat/40-2026-qh16.md) | 20/11/2026 | 01/01/2028 | Quốc hội | Luật Xử lý vi phạm hành chính |
 | [41/2026/QH16](luat/41-2026-qh16.md) | 20/11/2026 | 01/07/2027 | Quốc hội | Luật Bảo vệ công trình quan trọng liên quan đến an ninh quốc gia |
 | [42/2026/QH16](luat/42-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ, Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ |
 | [43/2026/QH16](luat/43-2026-qh16.md) | 20/11/2026 | 01/07/2027 | Quốc hội | Luật Định danh và xác thực điện tử |
-| [25/2026/QH16](luat/25-2026-qh16.md) | 13/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Đo lường |
-| [26/2026/QH16](luat/26-2026-qh16.md) | 13/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Chứng khoán |
-| [27/2026/QH16](luat/27-2026-qh16.md) | 13/11/2026 | 01/07/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương và Luật Bảo vệ quyền lợi người tiêu dùng |
+| [25/2026/QH16](luat/25-2026-qh16.md) | 13/11/2026 | 01/03/2027 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Đo lường |
+| [26/2026/QH16](luat/26-2026-qh16.md) | 13/11/2026 | 01/03/2027 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Chứng khoán |
+| [27/2026/QH16](luat/27-2026-qh16.md) | 13/11/2026 | 01/07/2027 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương và Luật Bảo vệ quyền lợi người tiêu dùng |
 | [16/2026/QH16](luat/16-2026-qh16.md) | 24/08/2026 | 01/03/2027 | QUỐC HỘI | Luật Hòa giải ở cơ sở |
 | [17/2026/QH16](luat/17-2026-qh16.md) | 24/08/2026 | 01/03/2027 | QUỐC HỘI | Luật Sửa đổi, bổ sung một số điều của Luật Xuất bản |
 | [18/2026/QH16](luat/18-2026-qh16.md) | 24/08/2026 | 01/10/2026 | QUỐC HỘI | Luật Phát triển đô thị |
@@ -1707,7 +1708,9 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 
 | Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |
 |---|---|---|---|---|
+| [50/2026/NQ-CP](nghi-quyet/50-2026-nq-cp.md) | 21/12/2026 | 21/12/2026 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị quyết số 26/2026/NQ-CP ngày 06 tháng 5 năm 2026 của Chính phủ về cơ chế, chính sách đặc thù nhằm tháo gỡ khó khăn trong tổ chức lấy mẫu, giám định và xác định danh tính hài cốt liệt sĩ còn thiếu thông tin bằng phương pháp giám định ADN |
 | [49/2026/NQ-CP](nghi-quyet/49-2026-nq-cp.md) | 16/12/2026 | 16/12/2026 | Chính phủ | Về tháo gỡ khó khăn, vướng mắc về cửa khẩu đối với hàng hóa phục vụ các dự án đầu tư và hàng hóa là sản phẩm đầu ra của các dự án đầu tư của nhà đầu tư Việt Nam tại Lào |
+| [26/2026/UBTVQH16](nghi-quyet/26-2026-ubtvqh16.md) | 12/12/2026 | 01/01/2027 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Quy định về chế độ, chính sách và các điều kiện bảo đảm hoạt động của đại biểu Hội đồng nhân dân các cấp |
 | [418/NQ-CP](nghi-quyet/418-nq-cp-2026.md) | 04/12/2026 |  | CHÍNH PHỦ | Phiên họp Chính phủ thường kỳ tháng 11 năm 2026 (trực tuyến với địa phương) |
 | [25/2026/UBTVQH16](nghi-quyet/25-2026-ubtvqh16.md) | 25/11/2026 | 25/11/2026 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Sửa đổi, bổ sung một số nội dung của Nghị quyết số 730/2004/NQ-UBTVQH11 ngày 30 tháng 9 năm 2004 của Ủy ban Thường vụ Quốc hội về việc phê chuẩn bảng lương chức vụ, bảng phụ cấp chức vụ đối với cán bộ lãnh đạo của Nhà nước; bảng lương chuyên môn, nghiệp vụ ngành Tòa án, ngành Kiểm sát đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 823/2009/UBTVQH12, Nghị quyết số 888NQ/2010/UBTVQH12, Nghị quyết số 973/2015/UBTVQH13, Nghị quyết số 1212/2016/UBTVQH13, Nghị quyết số 66/2025/UBTVQH15 và Nghị quyết số 122/2026/UBTVQH15 |
 | [404/NQ-CP](nghi-quyet/404-nq-cp-2026.md) | 23/11/2026 | 23/11/2026 | CHÍNH PHỦ | Về việc chuyển giao, sắp xếp các đơn vị sự nghiệp công lập đang tạm giao Tập đoàn Dệt may Việt Nam quản lý |
@@ -4535,9 +4538,12 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 
 | Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |
 |---|---|---|---|---|
+| [452/2026/NĐ-CP](nghi-dinh/452-2026-nd-cp.md) | 23/12/2026 | 15/02/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực đường bộ |
 | [449/2026/NĐ-CP](nghi-dinh/449-2026-nd-cp.md) | 22/12/2026 | 01/07/2027 | Chính phủ | Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý ngoại thương về xuất xứ hàng hóa |
+| [450/2026/NĐ-CP](nghi-dinh/450-2026-nd-cp.md) | 22/12/2026 | 01/03/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 23/2025/NĐ-CP, Nghị định số 332/2025/NĐ-CP và Nghị định số 101/2026/NĐ-CP để phân cấp, cắt giảm, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh thuộc phạm vi quản lý nhà nước của Bộ Khoa học và Công nghệ |
 | [451/2026/NĐ-CP](nghi-dinh/451-2026-nd-cp.md) | 22/12/2026 | 22/12/2026 | Chính phủ | Quy định về giải quyết khiếu nại trong lĩnh vực lao động, an toàn, vệ sinh lao động, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng |
 | [445/2026/NĐ-CP](nghi-dinh/445-2026-nd-cp.md) | 18/12/2026 | 01/02/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 110/2024/NĐ-CP ngày 30 tháng 8 năm 2024 của Chính phủ về công tác xã hội và Nghị định số 162/2025/NĐ-CP ngày 29 tháng 6 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Phòng, chống mua bán người |
+| [446/2026/NĐ-CP](nghi-dinh/446-2026-nd-cp.md) | 18/12/2026 | 01/03/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 141/2024/NĐ-CP ngày 28 tháng 10 năm 2024 của Chính phủ quy định chi tiết một số điều của Luật Phòng, chống nhiễm vi rút gây ra hội chứng suy giảm miễn dịch mắc phải ở người (HIV/AIDS) và Nghị định số 24/2020/NĐ-CP ngày 24 tháng 02 năm 2020 của Chính phủ quy định chi tiết một số điều của Luật Phòng, chống tác hại của rượu, bia |
 | [447/2026/NĐ-CP](nghi-dinh/447-2026-nd-cp.md) | 18/12/2026 | 01/01/2027 | Chính phủ | Về quản lý cán cân thanh toán quốc tế và trạng thái đầu tư quốc tế của Việt Nam |
 | [448/2026/NĐ-CP](nghi-dinh/448-2026-nd-cp.md) | 18/12/2026 | 01/02/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 26/2023/NĐ-CP của Chính phủ về Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập khẩu ngoài hạn ngạch thuế quan, được sửa đổi, bổ sung bởi Nghị định số 21/2025/NĐ-CP, Nghị định số 199/2025/NĐ-CP và Nghị định số 201/2026/NĐ-CP |
 | [444/2026/NĐ-CP](nghi-dinh/444-2026-nd-cp.md) | 17/12/2026 | 01/02/2027 | Chính phủ | Quy định xử phạt vi phạm hành chính trong hoạt động thương mại, sản xuất, buôn bán hàng giả, hàng cấm và bảo vệ quyền lợi người tiêu dùng |
@@ -4545,7 +4551,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [443/2026/NĐ-CP](nghi-dinh/443-2026-nd-cp.md) | 15/12/2026 | 01/02/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 105/2020/NĐ-CP ngày 08 tháng 9 năm 2020 của Chính phủ quy định chính sách phát triển giáo dục mầm non |
 | [441/2026/NĐ-CP](nghi-dinh/441-2026-nd-cp.md) | 14/12/2026 | 14/12/2026 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 320/2025/NĐ-CP ngày 15 tháng 12 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp được sửa đổi, bổ sung bởi Nghị định số 141/2026/NĐ-CP |
 | [440/2026/NĐ-CP](nghi-dinh/440-2026-nd-cp.md) | 13/12/2026 | 01/02/2027 | Chính phủ | Quy định chi tiết một số điều của Luật Hợp tác xã |
-| [439/2026/NĐ-CP](nghi-dinh/439-2026-nd-cp.md) | 11/12/2026 | 01/02/2027 | Chính phủ | Quy định việc thành lập và hoạt động kho, bãi, địa điểm tập kết, kiểm tra, giám sát hàng hóa xuất khẩu, nhập khẩu |
+| [439/2026/NĐ-CP](nghi-dinh/439-2026-nd-cp.md) | 11/12/2026 | 01/02/2027 | CHÍNH PHỦ | Quy định việc thành lập và hoạt động kho, bãi, địa điểm tập kết, kiểm tra, giám sát hàng hóa xuất khẩu, nhập khẩu |
 | [437/2026/NĐ-CP](nghi-dinh/437-2026-nd-cp.md) | 08/12/2026 | 01/03/2027 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 46/2020/NĐ-CP ngày 9 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan. |
 | [438/2026/NĐ-CP](nghi-dinh/438-2026-nd-cp.md) | 08/12/2026 | 01/02/2027 | CHÍNH PHỦ | Quy định Cơ sở dữ liệu về di cư |
 | [435/2026/NĐ-CP](nghi-dinh/435-2026-nd-cp.md) | 05/12/2026 | 01/02/2027 | CHÍNH PHỦ | Sửa đổi, bổ sung Nghị định số 130/2024/NĐ-CP ngày 10 tháng 10 năm 2024 của Chính phủ quy định về thu phí sử dụng đường bộ cao tốc đối với phương tiện lưu thông trên tuyến đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực tiếp quản lý, khai thác |

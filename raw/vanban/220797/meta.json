@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220797",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220797&classid=1",
+  "fetched_at": "2026-12-24T23:24:49.805430835Z",
+  "page_sha256": "b3d9b10721b050081ea7fd4a3f21d8ce0c8d6d192a0a3815bc2aa419ab1295fb",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/12/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "446/2026/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 141/2024/NĐ-CP ngày 28 tháng 10 năm 2024 của Chính phủ quy định chi tiết một số điều của Luật Phòng, chống nhiễm vi rút gây ra hội chứng suy giảm miễn dịch mắc phải ở người (HIV/AIDS) và Nghị định số 24/2020/NĐ-CP ngày 24 tháng 02 năm 2020 của Chính phủ quy định chi tiết một số điều của Luật Phòng, chống tác hại của rượu, bia"
+  },
+  "files": [
+    {
+      "name": "446_2026_ndcp_18122026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/446_2026_ndcp_18122026-signed.signed.pdf",
+      "path": "raw/vanban/220797/446_2026_ndcp_18122026-signed.signed.pdf",
+      "sha256": "90be26df88d7a701ad79d7c5cb3920a7ff8182f04eda2ca7eb3158a34d95adc8",
+      "bytes": 8532333,
+      "content_type": "application/pdf"
+    }
+  ]
+}

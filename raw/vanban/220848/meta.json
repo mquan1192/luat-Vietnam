@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220848",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220848&classid=1",
+  "fetched_at": "2026-12-24T23:25:59.549232221Z",
+  "page_sha256": "c8ee2c3fcf3036c4049b3b2bbb36256e59748496e7d19604add604ea8bf44d0d",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/12/2026",
+    "Ngày hiệu lực": "05/02/2027",
+    "Người ký": "Lê Anh Tuấn",
+    "Số, ký hiệu": "90/2026/TT-BXD",
+    "Trích yếu": "Quy định cơ chế, chính sách quản lý giá dịch vụ kiểm định khí thải xe mô tô, xe gắn máy"
+  },
+  "files": [
+    {
+      "name": "90-bxd.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/90-bxd.signed.pdf",
+      "path": "raw/vanban/220848/90-bxd.signed.pdf",
+      "sha256": "f6247c3a3bbfa37e7ef2ab219ef971b7c4770d657b73852bd327d8e66e82c073",
+      "bytes": 579247,
+      "content_type": "application/pdf"
+    }
+  ]
+}

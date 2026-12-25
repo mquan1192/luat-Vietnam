@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220837",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220837&classid=1",
+  "fetched_at": "2026-12-24T23:26:03.665262937Z",
+  "page_sha256": "0bfe92c808512f45ced98fd339c96b6f89afd0f8cd92e9d4bc50942ffb00eb5c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Ngoại giao",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "08/12/2026",
+    "Ngày hiệu lực": "08/12/2026",
+    "Người ký": "Lê Thị Thu Hằng",
+    "Số, ký hiệu": "14/2026/TT-BNG",
+    "Trích yếu": "Bãi bỏ Thông tư liên ngành số 1665/TTLN-NG-NV-DL-VKTW ngày 22 tháng 12 năm 1988 của Bộ Ngoại giao, Bộ Nội vụ, Tổng cục Du lịch, Ban Việt kiều Trung ương về giải quyết cho người nước ngoài và người Việt Nam định cư ở nước ngoài vào Việt Nam du lịch"
+  },
+  "files": [
+    {
+      "name": "14-bng.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/14-bng.signed.pdf",
+      "path": "raw/vanban/220837/14-bng.signed.pdf",
+      "sha256": "acdadf3a48fda0692e10d76f5ad57949cba7d36b98691be6637bc9a0aa79f446",
+      "bytes": 559677,
+      "content_type": "application/pdf"
+    }
+  ]
+}
