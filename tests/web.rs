@@ -2103,7 +2103,7 @@ fn tim_theo_nghia() {
     // Câu này được nhúng ở dịch vụ dùng chung.
     assert!(
         page.contains(r#"<span class="ctim-c">AI hiểu câu hỏi"#)
-            && page.contains("<span>Sử dụng mô hình multilingual-e5-small để hiểu câu hỏi trong "),
+            && page.contains("<p>Sử dụng mô hình multilingual-e5-small để hiểu câu hỏi trong "),
         "{page}"
     );
     // Tìm đúng từ đã gõ, xem từng điều, sắp theo ngày, một từ: không dùng nghĩa.
@@ -2217,7 +2217,9 @@ fn tim_theo_nghia() {
     let page = html::results_ex(&app, q0, khong, "", 0, &r, 20);
     assert!(
         page.contains(r#"<span class="ctim-c">AI hiểu câu hỏi"#)
-            && page.contains("<span>Sử dụng mô hình multilingual-e5-small để hiểu câu hỏi (dùng lại lần tìm trước)"),
+            && page.contains(
+                "<p>Sử dụng mô hình multilingual-e5-small để hiểu câu hỏi (dùng lại lần tìm trước)"
+            ),
         "{page}"
     );
     let r = tim(&app, "đuổi việc hỏng", khong, Xem::VanBan);
