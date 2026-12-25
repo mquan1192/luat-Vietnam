@@ -454,21 +454,9 @@ ja: {1}文書、{2}か条が一致。ほかに質問と意味が近い文書{3}�
 en: {1} documents with a matching title; {2} results after grouping documents on the same subject.
 ja: 名称が一致する文書{1}件。同じ主題の文書をまとめて{2}件の結果。
 
-Theo từ
-en: By words
-ja: 語句検索
-
-Chỉ theo từ
-en: Words only
-ja: 語句検索のみ
-
 AI
 en: =
 ja: =
-
-AI dự phòng
-en: Backup AI
-ja: 予備AI
 
 Lượt này chỉ tìm theo từ đã gõ.
 en: This search used only the words typed.
@@ -578,13 +566,9 @@ ja: 用意された回答はまだありません。
 en: Best matching article
 ja: 最も一致する条
 
-Điều khớp nhất với câu hỏi
-en: Article that best matches the question
-ja: 質問に最も一致する条
-
-Điều gần nghĩa câu hỏi nhất
-en: Article closest in meaning to the question
-ja: 質問と意味が最も近い条
+Điều gần nghĩa nhất
+en: Closest in meaning
+ja: 意味が最も近い条
 
 Đọc tiếp cả điều
 en: Read the whole article
@@ -713,3 +697,65 @@ ja: 最も合う条を選ぶ
 Cụm hay tìm
 en: Common search
 ja: よく検索される語
+
+# Dòng cách tìm, đầu mục các khung
+
+Chỉ tìm theo từ
+en: Words only
+ja: 語句検索のみ
+
+Đã tìm thêm từ liên quan
+en: Related words also searched
+ja: 関連する語も検索
+
+Đang tìm đúng từ đã gõ
+en: Searching the exact words typed
+ja: 入力した語だけで検索中
+
+AI hiểu câu hỏi
+en: AI understood the question
+ja: AIが質問を解釈
+
+AI hiểu câu hỏi trong <span>{=1} ms</span>
+en: AI understood the question in <span>{=1} ms</span>
+ja: AIが質問を<span>{=1}ミリ秒</span>で解釈
+
+AI dự phòng hiểu câu hỏi
+en: Backup AI understood the question
+ja: 予備AIが質問を解釈
+
+AI dự phòng hiểu câu hỏi trong <span>{=1} ms</span>
+en: Backup AI understood the question in <span>{=1} ms</span>
+ja: 予備AIが質問を<span>{=1}ミリ秒</span>で解釈
+
+Xem cách tìm
+en: How this search worked
+ja: 検索方法を見る
+
+Đang đọc
+en: Reading
+ja: 読み取り中
+
+Bỏ qua
+en: Skipped
+ja: 対象外
+
+Liên quan
+en: Relevant
+ja: 関連あり
+
+Đối chiếu ngày {1}
+en: Checked on {1}
+ja: {1}照合
+
+Trích nguyên văn
+en: Quoted verbatim
+ja: 原文引用
+
+Danh sách kết quả
+en: All results
+ja: 検索結果一覧
+
+{1} kết quả
+en: {1} results
+ja: {1}件

@@ -30,7 +30,7 @@
 .jart h4{margin-bottom:2px}
 .jbody .jso{margin:0 0 10px;font-size:14px;color:var(--mute)}
 .jbody .jnote{margin:0 0 10px;font-size:14px;color:var(--mute)}
-.jbody .jnote.cu{padding:8px 12px;border-left:4px solid var(--gold);background:var(--wash);color:var(--ink)}
+.jbody .jnote.cu{padding:8px 12px;border:1px solid var(--gold);border-radius:8px;background:var(--wash);color:var(--ink)}
 .jr{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:4px 28px;padding:7px 0}
 .jchua .jr{grid-template-columns:minmax(0,1fr)}
 .jbody .jr p{margin:0;max-width:none}
@@ -51,7 +51,7 @@
 /* ---------- Bản dịch tham khảo cạnh nguyên văn tiếng Việt (src/web/ban_dich.rs) ---------- */
 .bdt{margin:0 0 10px;font:600 18px/1.45 var(--sans);color:var(--ink)}
 .body p.bdt{margin:0 0 12px;font:600 17px/1.5 var(--sans)}
-.bdcu,.body p.bdcu{max-width:none;margin:0 0 10px;padding:8px 12px;border-left:4px solid var(--gold);background:var(--wash);font:400 15px/1.55 var(--sans)}
+.bdcu,.body p.bdcu{max-width:none;margin:0 0 10px;padding:8px 12px;border:1px solid var(--gold);border-radius:8px;background:var(--wash);font:400 15px/1.55 var(--sans)}
 .bd{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:4px 28px;padding:7px 0}
 .body .bd p{margin:0;max-width:none}
 .bd .bdo p{font-size:15px;color:var(--mute)}
