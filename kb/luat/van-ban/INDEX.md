@@ -9,7 +9,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Công điện](#cong-dien) | 3 |
 | [Hiến pháp](#hien-phap) | 2 |
 | [Hướng dẫn](#huong-dan) | 1 |
-| [Luật](#luat) | 620 |
+| [Luật](#luat) | 624 |
 | [Lệnh](#lenh) | 1 |
 | [Nghị quyết](#nghi-quyet) | 2791 |
 | [Nghị quyết liên tịch](#nghi-quyet-lien-tich) | 29 |
@@ -1082,32 +1082,36 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [46/2026/QH16](luat/46-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Bảo vệ môi trường |
 | [47/2026/QH16](luat/47-2026-qh16.md) | 21/11/2026 | 01/07/2027 | Quốc hội | Luật Đất đai |
 | [48/2026/QH16](luat/48-2026-qh16.md) | 21/11/2026 | 01/07/2027 | Quốc hội | Luật Kinh doanh bất động sản |
-| [49/2026/QH16](luat/49-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật Trưng mua, trưng dụng tài sản |
-| [50/2026/QH16](luat/50-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Bộ luật Tố tụng hình sự |
+| [49/2026/QH16](luat/49-2026-qh16.md) | 21/11/2026 | 01/03/2027 | QUỐC HỘI | Luật Trưng mua, trưng dụng tài sản |
+| [50/2026/QH16](luat/50-2026-qh16.md) | 21/11/2026 | 01/03/2027 | QUỐC HỘI | Bộ luật Tố tụng hình sự |
 | [51/2026/QH16](luat/51-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Thể dục, thể thao, Luật Du lịch, Luật Thư viện, Luật Điện ảnh, Luật Di sản văn hóa, Luật Quảng cáo, Luật Báo chí |
-| [52/2026/QH16](luat/52-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Bộ luật Lao động, Luật Lưu trữ, Luật Bình đẳng giới, Luật Hoạt động chữ thập đỏ và Luật Việc làm |
+| [52/2026/QH16](luat/52-2026-qh16.md) | 21/11/2026 | 01/03/2027 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Bộ luật Lao động, Luật Lưu trữ, Luật Bình đẳng giới, Luật Hoạt động chữ thập đỏ và Luật Việc làm |
 | [53/2026/QH16](luat/53-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Bảo hiểm xã hội |
 | [54/2026/QH16](luat/54-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Trẻ em, Luật Người khuyết tật, Luật Khám bệnh, chữa bệnh, Luật Dược, Luật Người cao tuổi và Luật Bảo hiểm y tế |
 | [55/2026/QH16](luat/55-2026-qh16.md) | 21/11/2026 | 01/07/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Phòng, chống tác hại của thuốc lá |
 | [56/2026/QH16](luat/56-2026-qh16.md) | 21/11/2026 | 01/07/2027 | Quốc hội | Luật Nhà ở |
 | [57/2026/QH16](luat/57-2026-qh16.md) | 21/11/2026 | 01/03/2027 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật An toàn, vệ sinh lao động |
 | [58/2026/QH16](luat/58-2026-qh16.md) | 21/11/2026 | 01/01/2028 | Quốc hội | Luật Hiến, lấy, ghép mô, bộ phận cơ thể người và hiến, lấy xác |
-| [60/2026/QH16](luat/60-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật Đấu thầu |
+| [60/2026/QH16](luat/60-2026-qh16.md) | 21/11/2026 | 01/03/2027 | QUỐC HỘI | Luật Đấu thầu |
 | [61/2026/QH16](luat/61-2026-qh16.md) | 21/11/2026 | 01/03/2027 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ |
-| [62/2026/QH16](luat/62-2026-qh16.md) | 21/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Kế toán và Luật Kiểm toán độc lập |
-| [30/2026/QH16](luat/30-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật Luật sư |
-| [31/2026/QH16](luat/31-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật Nuôi con nuôi |
-| [32/2026/QH16](luat/32-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật Văn bản quy phạm pháp luật |
-| [34/2026/QH16](luat/34-2026-qh16.md) | 20/11/2026 | 31/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Đầu tư |
+| [62/2026/QH16](luat/62-2026-qh16.md) | 21/11/2026 | 01/03/2027 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Kế toán và Luật Kiểm toán độc lập |
+| [28/2026/QH16](luat/28-2026-qh16.md) | 20/11/2026 | 01/07/2027 | QUỐC HỘI | Luật Phát triển doanh nghiệp nhỏ và vừa |
+| [29/2026/QH16](luat/29-2026-qh16.md) | 20/11/2026 | 01/07/2027 | QUỐC HỘI | Luật Đấu giá tài sản |
+| [30/2026/QH16](luat/30-2026-qh16.md) | 20/11/2026 | 01/03/2027 | QUỐC HỘI | Luật Luật sư |
+| [31/2026/QH16](luat/31-2026-qh16.md) | 20/11/2026 | 01/03/2027 | QUỐC HỘI | Luật Nuôi con nuôi |
+| [32/2026/QH16](luat/32-2026-qh16.md) | 20/11/2026 | 01/03/2027 | QUỐC HỘI | Luật Văn bản quy phạm pháp luật |
+| [33/2026/QH16](luat/33-2026-qh16.md) | 20/11/2026 | 01/01/2027 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Thuế thu nhập doanh nghiệp, Luật Thuế sử dụng đất phi nông nghiệp, Luật Thuế thu nhập cá nhân |
+| [34/2026/QH16](luat/34-2026-qh16.md) | 20/11/2026 | 31/03/2027 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Đầu tư |
 | [35/2026/QH16](luat/35-2026-qh16.md) | 20/11/2026 | 01/03/2027 | QUỐC HỘI | Luật Tổ chức cơ quan điều tra hình sự |
 | [36/2026/QH16](luat/36-2026-qh16.md) | 20/11/2026 | 01/03/2027 | QUỐC HỘI | Bộ luật Hình sự |
 | [37/2026/QH16](luat/37-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật Thỏa thuận quốc tế |
 | [38/2026/QH16](luat/38-2026-qh16.md) | 20/11/2026 | 01/03/2027 | QUỐC HỘI | Luật Thực hiện dân chủ ở cơ sở |
 | [39/2026/QH16](luat/39-2026-qh16.md) | 20/11/2026 | 01/07/2027 | Quốc hội | Luật An ninh dữ liệu |
-| [40/2026/QH16](luat/40-2026-qh16.md) | 20/11/2026 | 01/01/2028 | Quốc hội | Luật Xử lý vi phạm hành chính |
+| [40/2026/QH16](luat/40-2026-qh16.md) | 20/11/2026 | 01/01/2028 | QUỐC HỘI | Luật Xử lý vi phạm hành chính |
 | [41/2026/QH16](luat/41-2026-qh16.md) | 20/11/2026 | 01/07/2027 | Quốc hội | Luật Bảo vệ công trình quan trọng liên quan đến an ninh quốc gia |
+| [42/1016/QH16](luat/42-1016-qh16-2026.md) | 20/11/2026 | 01/03/2027 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ, Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ |
 | [42/2026/QH16](luat/42-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ, Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ |
-| [43/2026/QH16](luat/43-2026-qh16.md) | 20/11/2026 | 01/07/2027 | Quốc hội | Luật Định danh và xác thực điện tử |
+| [43/2026/QH16](luat/43-2026-qh16.md) | 20/11/2026 | 01/07/2027 | QUỐC HỘI | Luật Định danh và xác thực điện tử |
 | [25/2026/QH16](luat/25-2026-qh16.md) | 13/11/2026 | 01/03/2027 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Đo lường |
 | [26/2026/QH16](luat/26-2026-qh16.md) | 13/11/2026 | 01/03/2027 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Chứng khoán |
 | [27/2026/QH16](luat/27-2026-qh16.md) | 13/11/2026 | 01/07/2027 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương và Luật Bảo vệ quyền lợi người tiêu dùng |

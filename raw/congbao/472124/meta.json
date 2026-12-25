@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "472124",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-28-2026-qh16-472124.htm",
+  "fetched_at": "2026-12-25T23:20:48.461174153Z",
+  "page_sha256": "7d6fd89385fdd19bbd344f940caf09265b756d7df3f7bbc6469d3c96956f5e35",
+  "attrs": {
+    "Công báo": "660",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "20/11/2026",
+    "Ngày hiệu lực": "01/07/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "28/2026/QH16",
+    "Trích yếu": "Luật Phát triển doanh nghiệp nhỏ và vừa"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/660-47695.htm",
+  "cong_bao_title": "Công báo số 660 ngày 2026-12-26",
+  "files": [
+    {
+      "name": "2026_660_28/2026/QH16.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwVeQv2NnQmMLnp6YHVvJ1x3A7ClO1aWOixYZoG-BrzTl91t8lHQNMXimz4UIBn50PU4_ETSbq2oKCNlTiT6XijQ~~&file_name=2026_660_28%2f2026%2fQH16.docx",
+      "path": "raw/congbao/472124/2026_660_28-2026-QH16.docx",
+      "sha256": "c43920dd2d52ff257702447bc144bb4e850d74d0777d6677a52d6dada7c25d0f",
+      "bytes": 74014,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_660_28/2026/QH16.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwVeQv2NnQmMLnp6YHVvJ1x2fZ3Bw9jTqxNbcKkQSGBxhA1JW84-IrX7ap9V0Xd-Jvug72FqoiyraD7Y5gJuCJ9w~~&file_name=2026_660_28%2f2026%2fQH16.pdf"
+    }
+  ]
+}
