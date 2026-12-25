@@ -7,8 +7,8 @@ can_cu: congbao-43576 9 | b5b8b8eb751c
 can_cu: congbao-45374 1,2 | b3d5fa9b30b1
 can_cu: vbpl-179386 1,2 | 41829600923c
 da_xem: 09/2026/QH16, 144/2026/NĐ-CP, 149/2025/QH15, 359/2025/NĐ-CP, 421/2026/NĐ-CP, 90/2025/QH15
-moc: 01/01/2027 | Hết hạn giảm 2% VAT, kiểm xem có văn bản gia hạn không
-kiem_ngay: 23/12/2026
+moc: 01/01/2027 | Hết hạn giảm 2% VAT, kiểm xem có văn bản gia hạn không | da-ghi
+kiem_ngay: 25/12/2026
 trang_thai: da-duyet
 ---
 
@@ -18,7 +18,7 @@ trang_thai: da-duyet
 | Nhóm không được giảm (xem dưới) | 10% | 10% |
 | Nhóm 5%: nước sạch, thuốc chữa bệnh, thiết bị y tế, phân bón, nông sản chưa chế biến | 5% | 5% |
 
-Đến ngày 23/12/2026, kho chưa có văn bản nào kéo dài việc giảm 2% sang năm 2027.
+Đến ngày 25/12/2026, kho chưa có văn bản nào kéo dài việc giảm 2% sang năm 2027.
 
 Căn cứ: [Điều 9](congbao-43576#dieu-9) Luật Thuế giá trị gia tăng 2024; [Điều 1](vbpl-179386#dieu-1), [Điều 2](vbpl-179386#dieu-2) Nghị quyết 204/2025/QH15; [Điều 1](congbao-45374#dieu-1), [Điều 2](congbao-45374#dieu-2) Nghị định 174/2025/NĐ-CP.
 
