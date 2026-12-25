@@ -3013,6 +3013,12 @@ fn giao_dien_en_ja() {
         let khoa = h.find(r#"<meta name="darkreader-lock">"#).unwrap();
         assert!(khoa < h.find("<script>").unwrap(), "{p}");
         assert!(h.contains(r#"<meta name="color-scheme" content="light dark">"#));
+        // Nấc Auto chỉ theo mặt trời, không dò xem trình duyệt có ép tối hay không.
+        assert!(
+            h.contains("m==='auto'?(qlawTroi(Date.now())?'light':'dark'):m"),
+            "{p}"
+        );
+        assert!(!h.contains("__darkreader__"), "{p}");
     }
     let css = doc("/luat/static/style.css");
     assert!(css.contains("color-scheme:only light") && css.contains("color-scheme:only dark"));
