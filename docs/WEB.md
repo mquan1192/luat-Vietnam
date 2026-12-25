@@ -68,7 +68,7 @@ cargo build --release
 - Giao diện "Sơn mài, ấn son" (`src/web/style.css`): đỏ son và vàng, sáng từ lúc mặt trời mọc tới lúc lặn ở TP.HCM, tối trong thời gian còn lại, không theo cài đặt sáng tối của máy (cùng công thức với Khảo Huyền Kinh, `qlawTroi` trong `HEAD_JS`). Trên thanh đầu trang là công tắc ba nấc: Auto (theo mặt trời, mặc định), luôn sáng, luôn tối. Chữ Be Vietnam Pro và Source Serif 4 nhúng sẵn trong file chạy (`src/web/fonts/`, giấy phép OFL), không gọi máy chủ ngoài.
 - Giãn dòng: biến `--dong` trong `style.css`, 1,7 cho đoạn văn đọc liền (bản tiếng Anh 1,65); bảng, nút, thẻ và danh sách ngắn 1,5. Đoạn luật rộng tối đa 74ch. Từ 2200 px chữ luật lên 20 px, Phiếu nguồn và Văn bản liên quan thành hai cột; từ 1700 px thẻ trả lời nhanh đứng cạnh điều khớp nhất.
 - Phần mở đầu và phần cuối văn bản (`trinh_bay`, `bang_dan_trang` ở `html.rs`): quốc hiệu, tên văn bản canh giữa, căn cứ sát nhau, chữ ký về bên phải, ngắt dòng lại trong ô bảng dàn trang. Chỉ đổi cách hiện, dữ liệu giữ nguyên.
-- Plugin và trình duyệt ép nền tối: trang giữ bảng màu của mình, và khi công tắc ở Auto thì chuyển sang bản tối. Người xem đã chọn luôn sáng hoặc luôn tối thì trang giữ đúng lựa chọn đó. Mã ở `HEAD_JS` (`src/web/html.rs`). Thử ngày 23/12/2026 trên Chromium:
+- Plugin và trình duyệt ép nền tối: trang giữ bảng màu của mình và chỉ theo công tắc. Ở Auto, giờ mặt trời quyết định: ban ngày trang vẫn sáng dù trình duyệt đang ép tối (từ 25/12/2026; trước đó trang tự chuyển sang bản tối). Mã ở `HEAD_JS` (`src/web/html.rs`). Thử ngày 23/12/2026 trên Chromium, thử lại Chrome và Dark Reader ngày 25/12/2026, cả giờ ban ngày lẫn ban đêm:
 
   | Nguồn ép nền tối | Kết quả | Cách làm |
   |---|---|---|
@@ -78,7 +78,6 @@ cargo build --release
   | Night Eye 6.1.1, Midnight Lizard 11.0.0, Dark Mode 0.5.9 | Chưa chặn được | Không thấy cách khai báo để trang từ chối; người xem tắt plugin cho trang này |
   | Samsung Internet, Firefox, Safari | Chưa thử | Đã khai `<meta name="color-scheme" content="light dark">` theo hướng dẫn của Samsung |
 
-  Dark Reader không báo gì cho trang khi bị khóa, nên trang đọc dấu `__darkreader__wasEnabledForHost` của nó trong `sessionStorage`. Dấu này không có trong tài liệu của Dark Reader; nếu họ đổi tên thì trang vẫn giữ màu, chỉ không tự chuyển tối ban ngày. Ở thẻ mới mở, lần đầu có thể thấy bản sáng khoảng 0,3 giây rồi mới chuyển.
 - Kính lỏng (liquid glass, theo skill `design-liquid-glass` của Q Kit) chỉ dùng cho ba lớp nổi: thanh "Tìm trong văn bản này", nút lên đầu trang và thanh tác vụ ở đáy màn điện thoại (Tìm, Bộ lọc hoặc Mục lục, Sổ ghi, Đầu trang). Chrome, Edge, Cốc Cốc bẻ cong viền kính; trình duyệt khác thấy kính mờ; giảm trong suốt, tương phản cao hoặc ô "Tắt hiệu ứng kính" trong hộp Hướng dẫn thì dùng nền đặc. Chữ luật, Phiếu nguồn, bảng không phủ kính.
 - Logo QLaw theo nét logo QHome: chữ Q là kính lúp vàng nét mảnh (cán kính là đuôi Q) soi cán cân bạc bên trong, trên ô đỏ son sẫm. Logo động `src/web/logo.svg` (ấn nện, cán cân lắc rồi tự cân bằng) phát ở `/static/logo.svg`; nhúng bằng thẻ ảnh là chạy, tự đứng yên khi máy bật "giảm chuyển động". Mọi file logo, favicon, icon PWA sinh bằng lệnh: `cargo run --release -p cong-cu -- logo` (SVG, thông số ở đầu `cong-cu/kho/src/logo.rs`) rồi `cargo run --release -p cong-cu -- icon` (PNG, `favicon.ico`, ảnh xem trước `docs/anh/icon-qlaw-xem-truoc.png`).
 

@@ -11,9 +11,9 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
   const still = matchMedia('(prefers-reduced-motion: reduce)');
   d.classList.add('js');
 
-  /* Sáng tối, công tắc ba nấc: auto (sáng từ lúc mặt trời mọc tới lúc lặn, qlawTroi ở đầu trang; tối khi
-     trình duyệt hoặc Dark Reader ép nền tối, qlawToi), luôn sáng, luôn tối. */
-  const tuDong = () => (window.qlawToi?.() || !window.qlawTroi(Date.now()) ? 'dark' : 'light');
+  /* Sáng tối, công tắc ba nấc: auto (sáng từ lúc mặt trời mọc tới lúc lặn, qlawTroi ở đầu trang; trình
+     duyệt hoặc Dark Reader ép nền tối cũng không đổi), luôn sáng, luôn tối. */
+  const tuDong = () => (window.qlawTroi(Date.now()) ? 'light' : 'dark');
   const CHON = ['auto', 'light', 'dark'];
   let pref = CHON.includes(d.dataset.pref) ? d.dataset.pref : 'auto';
   const btn = $('#modeBtn');
@@ -37,10 +37,7 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
     });
   }
   apply(false);
-  const xemLai = () => { if (pref === 'auto') apply(true); };
-  setInterval(xemLai, 60000);
-  /* Dark Reader bật sau khi trang đã vẽ và không báo gì cho trang, nên xem lại hai lần. */
-  for (const ms of [300, 1500]) setTimeout(xemLai, ms);
+  setInterval(() => { if (pref === 'auto') apply(true); }, 60000);
   addEventListener('storage', e => { if (e.key === 'luat-mode' && CHON.includes(e.newValue)) { pref = e.newValue; apply(false); } });
 
   /* Chiều cao thanh đầu trang, để mục lục dính và điểm nhảy không bị che */
