@@ -1683,3 +1683,66 @@ html .hero.nha .field input,:root[data-mode=dark] .hero.nha .field input{flex:1;
  .nh-ds{grid-template-columns:minmax(0,1fr)}.nh-ds a{grid-template-columns:minmax(0,1fr);gap:2px}
 }
 @media(forced-colors:active){.nha .field{border:2px solid ButtonText}.nh-tab button[aria-selected=true]{border-color:Highlight}}
+
+/* ---------- Màn 1920 x 1080 phóng 150% (trình duyệt còn khoảng 1280 x 600) ----------
+   Chỉ bớt khoảng trống và xếp lại cột, không thu nhỏ chữ. Sửa cho màn này thì sửa trong khối dưới đây;
+   phần còn lại của file không biết tới nó, nên các cỡ màn khác giữ nguyên. */
+@media (min-width: 1000px) and (max-height: 699px) and (hover: hover) and (pointer: fine) {
+ /* Khung chung: lề trên gọn, câu dẫn trải hết một dòng, ô tìm ở đầu trang đủ chỗ cho chữ gợi ý */
+ .page{padding-block:22px 48px}
+ .page>.lede{max-width:none;margin-bottom:16px}
+ .top .wrap{gap:8px}
+ .top nav{gap:11px}
+ .top .brand{gap:9px}
+ .top .sobtn{padding:0 8px}
+ .top .hq input{padding:0 4px 0 10px}
+ .top .hq button{padding:0 10px}
+ /* Nút lên đầu trang nằm trong lề phải, không đè lên nút của cột bên */
+ .totop{right:4px;bottom:12px;width:36px;height:44px}
+ /* Trang chủ (.nha) đã gọn sẵn, chỉ bớt khoảng trống để hàng thẻ lên trong màn đầu */
+ .hero.nha .wrap{padding-block:22px 24px}
+ .nha h1{margin-bottom:22px}
+ .nha .try{margin-top:22px}
+ .nha-so{margin-top:14px}
+ .hero.nha+.page{padding-top:18px}
+ /* Trang Về QLaw: tiêu đề trải ngang, hình thu vào cột phải, số liệu một hàng */
+ .ve-hero .ht{display:contents}
+ .hero.ve-hero .wrap{grid-template-columns:minmax(0,1fr) minmax(0,320px);grid-template-rows:repeat(3,auto) minmax(0,1fr) auto;gap:0 40px;padding-block:18px 20px}
+ .ve-hero .ve-eye{grid-column:1;justify-self:start;margin:0 0 8px}
+ .ve-hero h1{grid-column:1;max-width:none;margin:0 0 8px}
+ .ve-hero h1 span{display:inline-block;margin-right:.24em}
+ .ve-hero .lede{grid-column:1;max-width:none;margin:0 0 14px}
+ .ve-hero .ve-cta{grid-column:1;margin:0}
+ .ve-hero .vis{grid-column:2;grid-row:1/5;align-self:stretch;min-height:0}
+ .ve-hero .asof{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:14px 0 0}
+ .ve-hero .asof li{min-width:0;padding-block:8px}
+ .ve-hero .asof .ic{top:11px}
+ .ve-hero .ve-vong li:nth-child(2){translate:-30% 30%}.ve-hero .ve-vong li:nth-child(5){translate:-70% 30%}
+ .ve-hero .ve-vong li:nth-child(3){translate:-38% -50%}.ve-hero .ve-vong li:nth-child(4){translate:-62% -50%}
+ /* Trang văn bản: ô "Tìm trong văn bản" thành một hàng để bớt che chữ luật khi cuộn */
+ .tvb:not([hidden]){display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;padding:8px 12px}
+ .tvb label{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .tvb p{margin:0;min-height:0}.tvb p:not(:empty){grid-column:1/-1;margin-top:4px}
+ html:has(.tvb:not([hidden])){scroll-padding-top:calc(var(--topH,64px) + 100px)}
+ /* Chú thích chữ i ở trang tính: ô nằm sát đáy màn thì chú thích mở ngược lên, không bị cắt */
+ @supports (anchor-scope:--cti){
+  .ct-i{anchor-scope:--cti}
+  .ct-i>button{anchor-name:--cti}
+  .ct-in{position:fixed;position-anchor:--cti;top:calc(anchor(top) + 5px);left:calc(anchor(right) + 4px);margin-bottom:8px;position-try-fallbacks:--cti-len}
+  @position-try --cti-len{top:auto;bottom:anchor(bottom)}
+ }
+ /* Nút "Chữ to" (Aa) ở đầu trang: chỉ có ở màn này, mặc định tắt */
+ .js .chuto{display:inline-grid;place-items:center;width:40px;height:40px;padding:0;border:1px solid var(--gline);border-radius:8px;background:var(--glass2);color:var(--ink);font:700 17px var(--serif);cursor:pointer}
+ .js .chuto:hover{border-color:var(--pri);color:var(--pri)}
+ .js .chuto[aria-pressed=true]{background:var(--pri);border-color:var(--pri);color:var(--onpri)}
+ /* Bật "Chữ to": phần dưới đầu trang phóng 1,15 lần. Chiều cao tính theo màn phải chia lại cho 1,15 */
+ html[data-chu-to="1"] :is(main,footer,dialog#helpDlg){zoom:1.15}
+ html[data-chu-to="1"] main{--topH:57px;--cao:calc(100dvh / 1.15)}
+ html[data-chu-to="1"] .ve-hero h1{font-size:calc(clamp(34px,5.6vw,62px) / 1.15)} /* tiêu đề đã đủ to: giữ cỡ cũ sau khi phóng */
+ html[data-chu-to="1"] .toc nav{max-height:calc(var(--cao) - var(--topH) - 90px)}
+ html[data-chu-to="1"] :is(.fac,.side.hasrel){max-height:calc(var(--cao) - var(--topH) - 28px)}
+ html[data-chu-to="1"] dialog#helpDlg{max-height:calc(100dvh / 1.15 - 24px)}
+ html[data-chu-to="1"] .gyl b{font-size:17px}
+ html[data-chu-to="1"] .gyl small{font-size:15px}
+ html[data-chu-to="1"]:has(.tvb:not([hidden])){scroll-padding-top:calc(var(--topH,64px) + 116px)}
+}
