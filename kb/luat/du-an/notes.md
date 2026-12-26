@@ -9,6 +9,7 @@ Trang viết tay, ghi điều mã nguồn không tự nói ra. Sửa qua PR; `lu
 
 ## Quyết định (mới nhất ở trên)
 
+- 2026-12-26 · User (chat, 2026-12-26) · Merge trang chủ gọn (PR 91), trang tính (PR 90), bố cục màn 150%, gộp dữ liệu 26/12 (PR 89), phát hành v0.1.18 và cài luôn nếu ổn → `topics/phat-hanh-va-deploy.md`
 - 2026-12-26 · User (chat, 2026-12-26) · Trang chủ gọn: ô tìm to, bản đồ bên phải, bốn khối gom vào một hàng thẻ; phần tổng quan chuyển sang trang Tổng hợp, mở từ menu "Văn bản" → `docs/WEB.md`
 - 2026-12-25 · User (chat, 2026-12-25) · Merge PR 87 (làm lại trang tính thuế và chú thích cho chín công cụ), phát hành v0.1.17 và cài luôn → `topics/phat-hanh-va-deploy.md`
 - 2026-12-25 · User (chat, 2026-12-25) · Trang kết quả tìm: đầu mục đỏ thẫm trong và mỏng, làm hết danh sách mong muốn về giao diện, phát hành v0.1.16 và cài luôn → `topics/phat-hanh-va-deploy.md`
@@ -35,7 +36,7 @@ Trang viết tay, ghi điều mã nguồn không tự nói ra. Sửa qua PR; `lu
 
 ## Điểm còn mở
 
-- **OPEN-004** · Trạng thái: mở · Ảnh hưởng: bản phát hành · Nguồn: `docs/TRANG_THAI.md` · v0.1.17 gồm PR 87, v0.1.16 gồm PR 85, 86; cả hai chờ cài lên máy chủ. v0.1.15 đã cài ngày 25/12/2026.
+- **OPEN-004** · Trạng thái: mở · Ảnh hưởng: bản phát hành · Nguồn: `docs/TRANG_THAI.md` · v0.1.18 gồm PR 89, 90, 91 và bố cục màn 150%, chờ cài lên máy chủ. v0.1.17 đã cài ngày 25/12/2026.
 - **OPEN-005** · Trạng thái: mở · Ảnh hưởng: dữ liệu · Nguồn: `docs/TRANG_THAI.md` · 77 văn bản hợp nhất chưa tìm được văn bản gốc; vài điều ước nhận dạng chữ còn kém.
 - **OPEN-006** · Trạng thái: mở · Ảnh hưởng: khối "AI chọn" · Nguồn: báo cáo cài v0.1.12 và v0.1.13, 24/12/2026 · Trên máy chủ thật mỗi bản mới đo một câu: lần đầu 7,8 giây (v0.1.12) và 10,4 giây (v0.1.13, câu khác), hỏi lại 0,01 giây; chưa đo cả bộ câu.
 - **OPEN-007** · Trạng thái: đóng 24/12/2026 · Ảnh hưởng: lượt thu đêm · Nguồn: PR 74 · Lượt theo lịch rạng sáng 24/12/2026 chạy đạt sau khi sửa ở PR 60.

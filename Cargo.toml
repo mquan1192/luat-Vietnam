@@ -3,7 +3,7 @@ members = ["cong-cu/canh-bao", "cong-cu/kho"]
 
 [package]
 name = "luat"
-version = "0.1.17"
+version = "0.1.18"
 edition = "2021"
 rust-version = "1.88"
 default-run = "luat"
