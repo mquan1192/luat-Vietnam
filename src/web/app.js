@@ -666,7 +666,41 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
   }
 })();
 
-/* ---------- Tổng quan ở trang chủ: số đếm lên, ô nghiêng theo con trỏ, cột năm, thẻ nhóm, đổi Thẻ / Bảng ---------- */
+/* ---------- Menu thả ở thanh đầu trang: bấm ra ngoài hoặc Esc thì đóng, mỗi lúc chỉ mở một menu ---------- */
+(() => {
+  const mn = [...document.querySelectorAll('.mnu')];
+  const dong = tru => { for (const d of mn) if (d !== tru) d.open = false; };
+  document.addEventListener('click', e => dong(e.target.closest('.mnu-p a') ? null : e.target.closest('.mnu')));
+  for (const d of mn) {
+    d.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && d.open) { d.open = false; d.querySelector('summary').focus(); }
+    });
+    d.addEventListener('focusout', e => { if (e.relatedTarget && !d.contains(e.relatedTarget)) d.open = false; });
+  }
+})();
+
+/* ---------- Trang chủ: bốn thẻ dưới ô tìm, phím mũi tên đổi thẻ ---------- */
+(() => {
+  const tb = [...document.querySelectorAll('.nh-tab [role=tab]')];
+  const chon = (b, tieuDiem) => {
+    for (const x of tb) {
+      const s = x === b;
+      x.setAttribute('aria-selected', s); x.tabIndex = s ? 0 : -1;
+      document.getElementById(x.getAttribute('aria-controls')).classList.toggle('mo', s);
+    }
+    b.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    if (tieuDiem) b.focus();
+  };
+  tb.forEach((b, i) => {
+    b.addEventListener('click', () => chon(b));
+    b.addEventListener('keydown', e => {
+      const n = { ArrowRight: i + 1, ArrowLeft: i - 1 + tb.length, Home: 0, End: tb.length - 1 }[e.key];
+      if (n !== undefined) { e.preventDefault(); chon(tb[n % tb.length], true); }
+    });
+  });
+})();
+
+/* ---------- Tổng quan ở trang Tổng hợp: số đếm lên, cột năm, nhóm văn bản mới ---------- */
 (() => {
   const ov = document.querySelector('.ov');
   if (!ov) return;
@@ -683,38 +717,16 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
     })(s);
   };
 
-  /* Mỗi khối hiện dần khi cuộn tới; số trong khối đếm lên, hình ở sáu ô diễn một lượt */
+  /* Mỗi khối hiện dần khi cuộn tới; số trong khối đếm lên */
   if ('IntersectionObserver' in window) {
     const io = new IntersectionObserver(es => {
       for (const e of es) if (e.isIntersecting) {
         const b = e.target; b.classList.add('seen'); io.unobserve(b);
         for (const d of $$('[data-count]', b)) count(d, +d.dataset.count, 1000);
-        $$('.tile', b).forEach((t, i) => setTimeout(() => {
-          t.classList.add('play'); setTimeout(() => t.classList.remove('play'), 1000);
-        }, 350 + i * 90));
       }
     }, { rootMargin: '0px 0px -10% 0px' });
     $$('.blk', ov).forEach(b => io.observe(b));
   } else $$('.blk', ov).forEach(b => b.classList.add('seen'));
-  for (const b of $$('.asof b')) {
-    const raw = b.textContent.trim();
-    if (/^[\d.,]+$/.test(raw)) count(b, +raw.replace(/[.,]/g, ''), 1200);
-  }
-
-  /* Ô lối vào nghiêng nhẹ theo con trỏ; ô "Tìm điều luật" đưa con trỏ vào ô tìm */
-  if (!calm && matchMedia('(hover:hover)').matches) for (const t of $$('.tile', ov)) {
-    t.addEventListener('pointermove', e => {
-      const r = t.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
-      t.style.setProperty('--ry', ((x - .5) * 7).toFixed(2) + 'deg');
-      t.style.setProperty('--rx', ((.5 - y) * 7).toFixed(2) + 'deg');
-      t.style.setProperty('--mx', x * 100 + '%'); t.style.setProperty('--my', y * 100 + '%');
-    });
-    t.addEventListener('pointerleave', () => { t.style.removeProperty('--rx'); t.style.removeProperty('--ry'); });
-  }
-  const tim = document.getElementById('tim'), toTim = ov.querySelector('.tile[data-k=tim]');
-  if (tim && toTim) toTim.addEventListener('click', e => {
-    e.preventDefault(); tim.scrollIntoView({ block: 'center' }); tim.focus({ preventScroll: true });
-  });
 
   /* Văn bản mới: nút nhóm chỉ để lại thẻ của nhóm đang chọn (kèm thêm văn bản), "Tất cả" hiện lại mọi nhóm */
   const nmf = ov.querySelector('.nmf'), nmg = ov.querySelector('.nmg');
@@ -760,39 +772,6 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
       a.addEventListener('pointerenter', on); a.addEventListener('focus', on); a.addEventListener('blur', off);
     }
     nam.addEventListener('pointerleave', off);
-  }
-
-  /* Ba nhóm văn bản thành thẻ: vệt mực trượt theo thẻ đang chọn, phím mũi tên đổi thẻ */
-  const bar = ov.querySelector('.tabbar'), tabs = ov.querySelector('.tabs'), panes = ov.querySelector('.panes');
-  const tb = tabs ? $$('[role=tab]', tabs) : [];
-  if (bar && panes && tb.length) {
-    bar.hidden = false;
-    const place = () => {
-      const c = tabs.querySelector('[aria-selected=true]');
-      tabs.style.setProperty('--x', c.offsetLeft + 'px'); tabs.style.setProperty('--w', c.offsetWidth + 'px');
-    };
-    const pick = (b, focus) => {
-      for (const x of tb) {
-        const s = x === b, p = document.getElementById(x.getAttribute('aria-controls'));
-        x.setAttribute('aria-selected', s); x.tabIndex = s ? 0 : -1; p.hidden = !s;
-        if (s) { p.classList.remove('swap'); void p.offsetWidth; p.classList.add('swap'); }
-      }
-      place(); if (focus) b.focus();
-    };
-    tb.forEach((b, i) => {
-      b.addEventListener('click', () => pick(b));
-      b.addEventListener('keydown', e => {
-        const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
-        if (d) { e.preventDefault(); pick(tb[(i + d + tb.length) % tb.length], true); }
-      });
-    });
-    pick(tb[0]);
-    addEventListener('resize', place);
-    if (document.fonts) document.fonts.ready.then(place);
-    for (const b of $$('.view button', bar)) b.addEventListener('click', () => {
-      const go = () => { panes.dataset.v = b.dataset.v; for (const x of $$('.view button', bar)) x.setAttribute('aria-pressed', x === b); };
-      if (document.startViewTransition && !calm) document.startViewTransition(go); else go();
-    });
   }
 })();
 

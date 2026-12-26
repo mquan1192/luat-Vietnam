@@ -4,10 +4,6 @@ Tra đúng điều luật.
 en: Find the exact article.
 ja: 条文まで正確に。
 
-Tìm tới từng điều.
-en: Search down to the article.
-ja: 条単位で探せる。
-
 Thấy rõ nguồn gốc.
 en: See where it comes from.
 ja: 出典がはっきり。
@@ -23,14 +19,6 @@ ja: 検索例 <a>{=1}</a><a>{=2}</a><a>{=3}</a>
 <b>{1}</b> văn bản ban hành từ <span>{2}</span> đến nay.
 en: <b>{1}</b> documents issued since <span>{2}</span>.
 ja: <span>{2}</span>以降に公布された<b>{1}</b>件。
-
-Bắt đầu từ đâu
-en: Where to start
-ja: はじめに
-
-Gõ từ khóa hoặc số hiệu, ra tới từng điều
-en: Type a keyword or number, get the article
-ja: キーワードや番号から条文へ
 
 tìm ra cả <mark>{=1}</mark>
 en: also finds <mark>{=1}</mark>
@@ -143,26 +131,6 @@ ja: グループを選ぶ
 Nhóm văn bản
 en: Document groups
 ja: 文書グループ
-
-Danh sách văn bản
-en: Document list
-ja: 文書リスト
-
-Văn bản vừa được công bố, mới nhất xếp trước
-en: Just published, newest first
-ja: 公布されたばかりの文書(新しい順)
-
-Văn bản sắp có hiệu lực, còn bao nhiêu ngày
-en: Taking effect soon, with days remaining
-ja: まもなく施行される文書と残り日数
-
-Bộ luật lớn
-en: Major codes
-ja: 主要法典
-
-Dân sự, Hình sự, Lao động, Tố tụng, Hàng hải
-en: Civil, Penal, Labour, Procedure, Maritime
-ja: 民法、刑法、労働、訴訟、海事
 
 ngày nữa
 en: days left
@@ -279,3 +247,107 @@ ja: {1}以降に公布された文書はまだ収録されていません。
 <a>Xem các văn bản mới nhất trong Danh mục</a>.
 en: <a>See the newest documents in the Catalogue</a>.
 ja: <a>一覧で最新の文書を見る</a>。
+
+Tính toán
+en: Calculators
+ja: 計算
+
+Mới 3 tháng qua
+en: New in the last 3 months
+ja: 直近3か月の新着
+
+Theo loại và thứ bậc
+en: By type and rank
+ja: 種類・階層別
+
+Theo năm ban hành
+en: By year of issue
+ja: 公布年別
+
+Luật cũ và luật mới khác gì
+en: Old law and new law compared
+ja: 新旧の法律の違い
+
+Nguồn dữ liệu
+en: Data sources
+ja: データの出典
+
+Toàn bộ danh mục
+en: Full catalogue
+ja: 全文書の一覧
+
+Tra bảng lương, thuế suất
+en: Wage and tax rate tables
+ja: 賃金・税率の表
+
+Lương hưu
+en: Pension
+ja: 老齢年金
+
+Tiền làm thêm giờ
+en: Overtime pay
+ja: 残業代
+
+Tiền thai sản
+en: Maternity pay
+ja: 出産手当
+
+Trợ cấp thất nghiệp
+en: Unemployment benefit
+ja: 失業手当
+
+Trợ cấp thôi việc, mất việc
+en: Severance and job-loss pay
+ja: 退職・失職手当
+
+Thuế, phí nhà đất
+en: Property taxes and fees
+ja: 不動産の税金・手数料
+
+Thuế hộ kinh doanh
+en: Household business tax
+ja: 個人事業の税金
+
+Án phí
+en: Court fees
+ja: 訴訟費用
+
+Lối vào nhanh
+en: Quick access
+ja: クイックアクセス
+
+Việc hay tra
+en: Common topics
+ja: よく調べる事柄
+
+Xem các mốc hiệu lực sắp tới
+en: See upcoming effective dates
+ja: 今後の施行日を見る
+
+Xem văn bản mới 3 tháng qua
+en: See new documents from the last 3 months
+ja: 直近3か月の新しい文書を見る
+
+Xem mọi văn bản chưa có hiệu lực
+en: See all documents not yet in force
+ja: 未施行の文書をすべて見る
+
+Gõ câu hỏi hoặc số hiệu
+en: Type a question or number
+ja: 質問又は番号を入力
+
+Câu hỏi, từ khóa, số hiệu hoặc tên văn bản
+en: Question, keyword, number or document title
+ja: 質問、キーワード、番号又は文書名
+
+<b>{1}</b> văn bản, <b>{2}</b> điều, cập nhật đến <b>{3}</b>
+en: <b>{1}</b> documents, <b>{2}</b> articles, updated to <b>{3}</b>
+ja: 文書<b>{1}</b>件、条文<b>{2}</b>か条、<b>{3}</b>時点
+
+Văn bản mới, sắp có hiệu lực, theo lĩnh vực, thứ bậc, năm ban hành và nguồn, kèm mốc dữ liệu tổng hợp đến ngày.
+en: New and upcoming documents, by field, rank, year of issue and source, with the date the data was compiled.
+ja: 新着・施行予定の文書、分野、階層、公布年、出典別の件数と、データの集計時点。
+
+Danh sách văn bản
+en: Document list
+ja: 文書リスト
