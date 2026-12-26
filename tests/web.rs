@@ -116,19 +116,36 @@ fn search_and_render() {
     assert!(!page.contains("Mở trang nguồn"));
 
     assert!(html::home(&app).contains(r#"<svg class="logo" viewBox="0 0 128 128""#));
-    // Trang chủ: sáu mục tổng quan dựng từ danh mục.
     let today = chrono::NaiveDate::from_ymd_opt(2026, 12, 13).unwrap();
+    // Trang chủ gọn: ô tìm và bốn thẻ, phần tổng quan nằm ở trang Tổng hợp.
     let page = html::home_at(&app, today);
+    for k in ["tinh", "viec", "sap", "moi"] {
+        assert!(page.contains(&format!(r#"aria-controls="nh-{k}""#)));
+        assert!(page.contains(&format!(r#"id="nh-{k}" role="tabpanel""#)));
+    }
+    assert_eq!(page.matches(r#"class="nh-k mo""#).count(), 1);
+    assert!(page.contains("không có văn bản nào đang chờ ngày có hiệu lực"));
+    assert!(!page.contains(r#"class="ov""#));
+
+    // Trang Tổng hợp: các mục dựng từ danh mục; mọi neo trong menu đều có chỗ tới.
+    let page = html::tong_hop_at(&app, today);
     for must in [
         "Sắp có hiệu lực",
-        "Bắt đầu từ đâu",
         "Thang văn bản pháp luật",
         r#"data-y="2024" data-n="1""#,
-        "Danh sách văn bản",
         "Nguồn của kho",
         r#"href="/luat/danh-muc?loai=Lu%E1%BA%ADt""#,
     ] {
-        assert!(page.contains(must), "trang chủ thiếu: {must}");
+        assert!(page.contains(must), "trang Tổng hợp thiếu: {must}");
+    }
+    let neo: Vec<&str> = page
+        .split(r#"href="/luat/tong-hop#"#)
+        .skip(1)
+        .filter_map(|x| x.split('"').next())
+        .collect();
+    assert_eq!(neo.len(), 6);
+    for id in neo {
+        assert!(page.contains(&format!(r#"id="{id}""#)), "thiếu mục #{id}");
     }
     assert!(page.contains("không có văn bản nào đang chờ ngày có hiệu lực"));
     // Dòng thời gian: kho chưa có văn bản năm 2026 nên đánh dấu năm mới nhất có văn bản.
@@ -1015,17 +1032,16 @@ fn van_ban_lien_quan_va_het_hieu_luc() {
 }
 
 #[test]
-fn trang_chu_theo_linh_vuc_va_du_lieu_cu() {
+fn tong_hop_theo_linh_vuc_va_du_lieu_cu() {
     let root = fixture_lv("lv-home");
     let app = load_app(&root);
+    let th = html::tong_hop(&app);
+    assert!(th.contains(r#"<section id="linh-vuc""#));
+    assert_eq!(th.matches(r#"class="g lvc"#).count(), 13);
+    assert!(th.contains(r#"href="/luat/danh-muc?lv=-""#));
+    // Lối vào theo tình huống nằm ở thẻ của trang chủ; chân trang có liên kết mã nguồn.
     let home = html::home(&app);
-    assert!(home.contains("Theo lĩnh vực"));
-    assert!(home.find("Bắt đầu từ đâu") < home.find("Theo lĩnh vực"));
-    assert_eq!(home.matches(r#"class="g lvc"#).count(), 13);
-    assert!(home.contains(r#"href="/luat/danh-muc?lv=-""#));
-    // Lối vào theo tình huống đứng trước phần tổng quan; chân trang có liên kết mã nguồn.
-    assert!(home.contains(r#"<h2 id="tinhT">Tra theo tình huống</h2>"#));
-    assert!(home.find("Tra theo tình huống") < home.find("Bắt đầu từ đâu"));
+    assert!(home.contains(r#"<h2>Việc hay tra</h2>"#) && home.contains("Đăng kiểm ô tô"));
     assert!(home.contains(r#"<a class="gh" href="https://github.com/mquan1192/luat-Vietnam""#));
     assert!(
         home.contains(r#"data-gy autocomplete="off""#) && !home.contains("<datalist"),
@@ -2617,7 +2633,7 @@ fn van_ban_moi_ba_thang() {
     fs::write(root.join("data/catalog.json"), cat.to_string()).unwrap();
     let app = load_app(&root);
     let today = chrono::NaiveDate::from_ymd_opt(2026, 12, 22).unwrap();
-    let page = html::home_at(&app, today);
+    let page = html::tong_hop_at(&app, today);
     let khoi = page
         .split(r#"id="vb-moi""#)
         .nth(1)
@@ -2649,7 +2665,7 @@ fn van_ban_moi_ba_thang() {
 
     // Kho cũ hơn 3 tháng: nói rõ, không để khối trống.
     let sau = chrono::NaiveDate::from_ymd_opt(2027, 6, 1).unwrap();
-    assert!(html::home_at(&app, sau).contains("Kho chưa có văn bản nào ban hành từ 01/03/2027"));
+    assert!(html::tong_hop_at(&app, sau).contains("Kho chưa có văn bản nào ban hành từ 01/03/2027"));
     let _ = fs::remove_dir_all(&root);
 }
 
@@ -3539,7 +3555,7 @@ fn thang_van_ban_dem_theo_co_quan() {
         app.catalog[i].loai = loai.into();
         app.catalog[i].co_quan = cq.into();
     }
-    let p = html::home(&app);
+    let p = html::tong_hop(&app);
     let url = |loai: &str, cq: &str| {
         format!(
             "/luat/danh-muc?loai={}&amp;cq={}",

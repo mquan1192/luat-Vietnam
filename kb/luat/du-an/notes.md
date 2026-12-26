@@ -9,6 +9,7 @@ Trang viết tay, ghi điều mã nguồn không tự nói ra. Sửa qua PR; `lu
 
 ## Quyết định (mới nhất ở trên)
 
+- 2026-12-26 · User (chat, 2026-12-26) · Trang chủ gọn: ô tìm to, bản đồ bên phải, bốn khối gom vào một hàng thẻ; phần tổng quan chuyển sang trang Tổng hợp, mở từ menu "Văn bản" → `docs/WEB.md`
 - 2026-12-25 · User (chat, 2026-12-25) · Merge PR 87 (làm lại trang tính thuế và chú thích cho chín công cụ), phát hành v0.1.17 và cài luôn → `topics/phat-hanh-va-deploy.md`
 - 2026-12-25 · User (chat, 2026-12-25) · Trang kết quả tìm: đầu mục đỏ thẫm trong và mỏng, làm hết danh sách mong muốn về giao diện, phát hành v0.1.16 và cài luôn → `topics/phat-hanh-va-deploy.md`
 - 2026-12-25 · User (chat, 2026-12-25) · Nấc Auto luôn theo giờ mặt trời, kể cả khi Chrome ép tối. Merge PR 83, phát hành v0.1.15 và cài luôn lên máy chủ → `topics/phat-hanh-va-deploy.md`
