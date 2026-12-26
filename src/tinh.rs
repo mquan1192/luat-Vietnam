@@ -445,6 +445,35 @@ pub fn thue_tncn(v: &ThueVao) -> ThueRa {
     }
 }
 
+/// Tìm ngược thu nhập chịu thuế để sau bảo hiểm và thuế còn lại `nhan` đồng (khoản 4 Điều 46 Nghị định
+/// 253/2026/NĐ-CP). `v` giữ các khoản giảm trừ, `bao_hiem` cho tiền bảo hiểm theo thu nhập. Thuế làm
+/// tròn tới đồng nên có số không khớp tuyệt đối; khi đó lấy thu nhập nhỏ nhất đủ `nhan`.
+pub fn tu_thuc_nhan(nhan: i64, v: &ThueVao, bao_hiem: impl Fn(i64) -> i64) -> i64 {
+    let con = |thu_nhap| {
+        let v = ThueVao {
+            thu_nhap,
+            bao_hiem: bao_hiem(thu_nhap),
+            ..*v
+        };
+        thue_tncn(&v).con_lai
+    };
+    // Thêm một đồng thu nhập thì còn lại thêm ít nhất nửa đồng, nên nhân đôi vài lần là đủ.
+    let (mut thieu, mut du) = (0, nhan.max(1));
+    while con(du) < nhan {
+        thieu = du;
+        du *= 2;
+    }
+    while du - thieu > 1 {
+        let giua = thieu + (du - thieu) / 2;
+        if con(giua) < nhan {
+            thieu = giua;
+        } else {
+            du = giua;
+        }
+    }
+    (du - 3..=du + 3).find(|&x| con(x) == nhan).unwrap_or(du)
+}
+
 // ---------- Trợ cấp thôi việc, mất việc làm ----------
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -739,6 +768,49 @@ mod tests {
         assert_eq!((b.tinh_thue, b.thue), (29_250_000, 2_425_000));
         let c = thue_thang(15_000_000, 0);
         assert_eq!((c.tinh_thue, c.thue, c.bac.len()), (0, 0, 0));
+    }
+
+    /// Đi từ thu nhập ra thực nhận rồi quy ngược lại phải về đúng chỗ cũ, qua đủ các bậc và mức trần.
+    #[test]
+    fn quy_nguoc_tu_thuc_nhan() {
+        for phu_thuoc in [0, 2] {
+            let v = ThueVao {
+                ky: Ky::Thang,
+                thu_nhap: 0,
+                bao_hiem: 0,
+                phu_thuoc,
+                tu_nguyen: 0,
+                y_te: 0,
+                giao_duc: 0,
+                tu_thien: 0,
+            };
+            for luong in [None, Some(0), Some(6_000_000)] {
+                let bh = |t: i64| bao_hiem(luong.unwrap_or(t), 2_530_000, Some(5_310_000)).tong();
+                for i in 1..400 {
+                    let nhan = i * 777_777;
+                    let thu_nhap = tu_thuc_nhan(nhan, &v, bh);
+                    let r = thue_tncn(&ThueVao {
+                        thu_nhap,
+                        bao_hiem: bh(thu_nhap),
+                        ..v
+                    });
+                    assert!((r.con_lai - nhan).abs() <= 1, "{nhan}: {}", r.con_lai);
+                }
+            }
+        }
+        // 30 triệu đồng thu nhập, một người phụ thuộc: ví dụ ở thẻ trả lời.
+        let v = ThueVao {
+            ky: Ky::Thang,
+            thu_nhap: 0,
+            bao_hiem: 0,
+            phu_thuoc: 1,
+            tu_nguyen: 0,
+            y_te: 0,
+            giao_duc: 0,
+            tu_thien: 0,
+        };
+        let bh = |t| bao_hiem(t, 2_530_000, None).tong();
+        assert_eq!(tu_thuc_nhan(26_592_500, &v, bh), 30_000_000);
     }
 
     /// Thuế ở mép bậc bằng công thức "tính nhanh" trong thẻ.

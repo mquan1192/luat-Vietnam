@@ -9,6 +9,7 @@ use std::collections::HashMap;
 use std::fmt::Write;
 
 use chrono::{Datelike, NaiveDate};
+use unicode_normalization::UnicodeNormalization;
 
 use super::html::{esc, layout, ten_gon, Page, DM_I, ICON_TINH};
 use super::{luong_vung, tra_loi, App};
@@ -208,62 +209,23 @@ const LOI_GIO: &str = "Chỉ nhập số giờ, như 8 hoặc 2,5.";
 const LOI_THANG: &str = "Số tháng từ 0 đến 11.";
 const LOI_CHON: &str = "Chưa chọn mục này.";
 
-/// "15.000.000", "15 000 000", "15,5 triệu", "15tr" thành số đồng.
+const TRAN: i64 = 100_000_000_000;
+
+/// "15.000.000", "15 000 000", "15,5 triệu", "15tr5", "1 tỷ 200 triệu", "1.234.567,89" thành số đồng.
+/// `doc` trong app.js đọc cùng một cách.
 fn doc_tien(s: &str) -> Result<i64, &'static str> {
-    let s = s.trim().to_lowercase().replace('\u{a0}', " ");
+    let s: String = s.nfc().collect::<String>().to_lowercase();
+    let s = s.replace(['\u{a0}', '\u{202f}'], " ");
+    let s = s.trim();
     let s = ["đồng", "vnd", "vnđ", "đ", "₫"]
         .iter()
         .find_map(|d| s.strip_suffix(d))
-        .unwrap_or(&s)
+        .unwrap_or(s)
         .trim();
-    let don_vi = [
-        ("triệu", 1_000_000),
-        ("trieu", 1_000_000),
-        ("million", 1_000_000),
-        ("tr", 1_000_000),
-        ("tỷ", 1_000_000_000),
-        ("tỉ", 1_000_000_000),
-    ]
-    .iter()
-    .find_map(|(d, n)| Some((s.strip_suffix(d)?.trim(), *n)));
-    const TRAN: i64 = 100_000_000_000;
-    let n = if let Some((so, nhan)) = don_vi {
-        // "1.500 triệu": dấu chấm đứng trước đúng ba số vẫn là ngăn hàng nghìn, chỉ dấu phẩy là lẻ.
-        let (nguyen, le) = so.split_once(',').unwrap_or((so, ""));
-        let v: Vec<&str> = nguyen.split('.').collect();
-        let nghin =
-            v.len() > 1 && (1..=3).contains(&v[0].len()) && v[1..].iter().all(|x| x.len() == 3);
-        let gop = match (nghin, le) {
-            (true, "") => v.concat(),
-            (true, le) => format!("{},{le}", v.concat()),
-            _ => so.to_string(),
-        };
-        let so = gop.as_str();
-        let (a, b) = so.split_once([',', '.']).unwrap_or((so, ""));
-        if a.is_empty() || a.len() > 6 || b.len() > 6 {
-            return Err(LOI_TIEN);
-        }
-        let so = |x: &str| match x {
-            "" => Ok(0),
-            _ if x.bytes().all(|c| c.is_ascii_digit()) => x.parse::<i64>().map_err(|_| LOI_TIEN),
-            _ => Err(LOI_TIEN),
-        };
-        so(a)? * nhan + so(&format!("{b:0<6}"))? * (nhan / 1_000_000)
+    let n = if s.chars().any(char::is_alphabetic) {
+        doc_don_vi(s)?
     } else {
-        // Dấu chấm, dấu phẩy, dấu cách chỉ nhận khi ngăn đúng hàng nghìn: "15.5" không rõ nghĩa.
-        let v: Vec<&str> = s.split(['.', ',', ' ']).collect();
-        let dung = v.iter().all(|x| x.bytes().all(|c| c.is_ascii_digit()))
-            && !v[0].is_empty()
-            && (v.len() == 1 || v[0].len() <= 3)
-            && v[1..].iter().all(|x| x.len() == 3);
-        if !dung {
-            return Err(LOI_TIEN);
-        }
-        let so = v.concat();
-        if so.len() > 15 {
-            return Err(LOI_TIEN_LON);
-        }
-        so.parse::<i64>().map_err(|_| LOI_TIEN)?
+        doc_dong(s)?
     };
     match n {
         0 => Ok(0),
@@ -272,6 +234,96 @@ fn doc_tien(s: &str) -> Result<i64, &'static str> {
         n => Ok(n),
     }
 }
+
+fn la_so(s: &str) -> bool {
+    !s.is_empty() && s.bytes().all(|c| c.is_ascii_digit())
+}
+
+/// Số viết đủ từng đồng. Dấu chấm, dấu phẩy, dấu cách chỉ nhận khi ngăn đúng hàng nghìn; một hoặc hai
+/// chữ số lẻ ở cuối ("1.234.567,89") thì làm tròn. "15.5" không rõ nghĩa nên báo lỗi.
+fn doc_dong(s: &str) -> Result<i64, &'static str> {
+    if let Some(i) = s.rfind(['.', ',']) {
+        let (nguyen, le) = (&s[..i], &s[i + 1..]);
+        if la_so(le) && le.len() <= 2 && !nguyen.contains(&s[i..=i]) {
+            return match doc_dong(nguyen)? {
+                n if n < 10_000 => Err(LOI_TIEN),
+                n => Ok(n + i64::from(le.as_bytes()[0] >= b'5')),
+            };
+        }
+    }
+    let v: Vec<&str> = s.split(['.', ',', ' ']).collect();
+    let dung = v.iter().all(|x| la_so(x))
+        && (v.len() == 1 || v[0].len() <= 3)
+        && v[1..].iter().all(|x| x.len() == 3);
+    if !dung {
+        return Err(LOI_TIEN);
+    }
+    let so = v.concat();
+    if so.len() > 15 {
+        return Err(LOI_TIEN_LON);
+    }
+    so.parse().map_err(|_| LOI_TIEN)
+}
+
+/// Số đi với "tỷ", "triệu", "nghìn", ghép được từ lớn tới nhỏ: "1 tỷ 200 triệu", "15tr5".
+fn doc_don_vi(s: &str) -> Result<i64, &'static str> {
+    let (mut con, mut tong, mut truoc) = (s, 0, i64::MAX);
+    while !con.is_empty() {
+        let het = |f: &dyn Fn(char) -> bool, s: &str| s.find(|c| !f(c)).unwrap_or(s.len());
+        let i = het(&|c| c.is_ascii_digit() || matches!(c, '.' | ',' | ' '), con);
+        let (so, sau) = (con[..i].trim(), &con[i..]);
+        let j = het(&char::is_alphabetic, sau);
+        let don_vi = &sau[..j];
+        con = sau[j..].trim_start();
+        let nhan = match don_vi {
+            "tỷ" | "tỉ" => 1_000_000_000,
+            "triệu" | "trieu" | "million" | "tr" => 1_000_000,
+            "nghìn" | "nghin" | "ngàn" | "ngan" | "k" => 1_000,
+            // Phần đuôi không ghi đơn vị: "15tr5" là 15 triệu 500 nghìn.
+            "" if con.is_empty() && truoc < i64::MAX => {
+                let duoi = if la_so(so) && so.len() <= 3 {
+                    format!("{so:0<3}").parse::<i64>().map_err(|_| LOI_TIEN)? * (truoc / 1000)
+                } else {
+                    doc_dong(so)?
+                };
+                return if duoi < truoc {
+                    Ok(tong + duoi)
+                } else {
+                    Err(LOI_TIEN)
+                };
+            }
+            _ => return Err(LOI_TIEN),
+        };
+        let n = so_le(so, nhan)?;
+        if nhan >= truoc || (truoc < i64::MAX && n >= truoc) {
+            return Err(LOI_TIEN);
+        }
+        tong += n;
+        truoc = nhan;
+    }
+    Ok(tong)
+}
+
+/// Số đứng trước đơn vị, nhân ra đồng. "1.500": dấu chấm trước đúng ba số vẫn là ngăn hàng nghìn, còn
+/// lại là phần lẻ; dấu phẩy luôn là phần lẻ.
+fn so_le(so: &str, nhan: i64) -> Result<i64, &'static str> {
+    let (nguyen, le) = so.split_once(',').unwrap_or((so, ""));
+    let v: Vec<&str> = nguyen.split('.').collect();
+    let nghin = v.len() > 1 && (1..=3).contains(&v[0].len()) && v[1..].iter().all(|x| x.len() == 3);
+    let (a, b) = match (nghin, nguyen.split_once('.')) {
+        (true, _) => (v.concat(), le),
+        (false, Some((a, b))) if le.is_empty() => (a.to_string(), b),
+        _ => (nguyen.to_string(), le),
+    };
+    if !la_so(&a) || a.len() > 6 || b.len() > 6 || !(b.is_empty() || la_so(b)) {
+        return Err(LOI_TIEN);
+    }
+    let so = |x: &str| x.parse::<i64>().map_err(|_| LOI_TIEN);
+    Ok(so(&a)? * nhan + so(&format!("{b:0<6}"))? * nhan / 1_000_000)
+}
+
+/// Ô nhận số lẻ: bàn phím điện thoại có dấu phẩy, app.js đổi dấu chấm thành dấu phẩy ngay khi gõ.
+const LE: &str = r#" inputmode="decimal" data-le"#;
 
 /// Số đã nhập và lỗi của từng ô.
 struct Nhap<'a> {
@@ -463,18 +515,37 @@ impl<'a> Nhap<'a> {
     }
 
     fn o_so(&self, k: &str, nhan: &str, don_vi: &str, goi_y: &str) -> String {
+        // Đếm người thì có nút bớt, thêm (app.js).
+        let them = if matches!(don_vi, "người" | "con") {
+            r#" inputmode="numeric" data-dem"#
+        } else {
+            r#" inputmode="numeric""#
+        };
+        self.o_ngan(k, nhan, don_vi, goi_y, them)
+    }
+
+    /// Số giờ, có phần lẻ sau dấu phẩy.
+    fn o_gio(&self, k: &str, nhan: &str, goi_y: &str) -> String {
+        self.o_ngan(k, nhan, "giờ", goi_y, LE)
+    }
+
+    fn o_ngan(&self, k: &str, nhan: &str, don_vi: &str, goi_y: &str, them: &str) -> String {
         let (tt, sau) = self.mo_ta(k, goi_y);
+        let go = if them == LE {
+            self.le(k)
+        } else {
+            self.chu(k).to_string()
+        };
         format!(
-            r#"<div class="ct-o"><label for="{k}">{nhan}</label><span class="ct-dv ngan"><input id="{k}" name="{k}" value="{}" inputmode="numeric" autocomplete="off" maxlength="6"{}{tt}><span>{don_vi}</span></span>{}{sau}</div>"#,
-            esc(self.chu(k)),
-            // Đếm người thì có nút bớt, thêm (app.js).
-            if matches!(don_vi, "người" | "con") {
-                " data-dem"
-            } else {
-                ""
-            },
+            r#"<div class="ct-o"><label for="{k}">{nhan}</label><span class="ct-dv ngan"><input id="{k}" name="{k}" value="{}"{them} autocomplete="off" maxlength="6"{tt}><span>{don_vi}</span></span>{}{sau}</div>"#,
+            esc(&go),
             self.chu_i(k)
         )
+    }
+
+    /// Số lẻ viết lại bằng dấu phẩy: "2.5" thành "2,5".
+    fn le(&self, k: &str) -> String {
+        self.chu(k).replace('.', ",")
     }
 
     fn o_nam_thang(&self, kn: &str, kt: &str, nhan: &str, goi_y: &str) -> String {
@@ -524,8 +595,8 @@ impl<'a> Nhap<'a> {
         let (td, sau_d) = self.mo_ta(kd, "");
         let o = |k: &str, truoc: &str, tt: &str| {
             format!(
-                r#"<label class="ct-dv ngan"><span>{truoc}</span><input id="{k}" name="{k}" value="{}" inputmode="decimal" autocomplete="off" maxlength="6"{tt}><span>giờ</span></label>"#,
-                esc(self.chu(k))
+                r#"<label class="ct-dv ngan"><span>{truoc}</span><input id="{k}" name="{k}" value="{}"{LE} autocomplete="off" maxlength="6"{tt}><span>giờ</span></label>"#,
+                esc(&self.le(k))
             )
         };
         format!(
@@ -1569,6 +1640,19 @@ mod tests {
             ("1.500 triệu", 1_500_000_000),
             ("1.500,5 triệu", 1_500_500_000),
             ("0", 0),
+            ("15tr5", 15_500_000),
+            ("15 triệu 250", 15_250_000),
+            ("1 tỷ 200 triệu", 1_200_000_000),
+            ("1 tỷ 2", 1_200_000_000),
+            ("15 triệu 500 nghìn đồng", 15_500_000),
+            ("15 triệu 500.000", 15_500_000),
+            ("500k", 500_000),
+            ("500 ngàn", 500_000),
+            ("1.234.567,89", 1_234_568),
+            ("1,234,567.4", 1_234_567),
+            ("15500000,5", 15_500_001),
+            // Chữ có dấu tách rời, như khi dán từ máy Mac.
+            ("15 trie\u{323}\u{302}u", 15_000_000),
         ] {
             assert_eq!(doc_tien(s), Ok(n), "{s}");
         }
@@ -1576,6 +1660,12 @@ mod tests {
             ("15.5", LOI_TIEN),
             ("15.00.000", LOI_TIEN),
             ("abc", LOI_TIEN),
+            ("15,5", LOI_TIEN),
+            ("1.234.56", LOI_TIEN),
+            ("200 triệu 1 tỷ", LOI_TIEN),
+            ("1 triệu 2000 nghìn", LOI_TIEN),
+            ("15 triệu 5 cái", LOI_TIEN),
+            ("5k", LOI_TIEN_NHO),
             ("-5000000", LOI_TIEN),
             ("triệu", LOI_TIEN),
             (".000", LOI_TIEN),

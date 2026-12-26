@@ -3294,6 +3294,50 @@ fn cong_cu_tinh_theo_van_ban_trong_repo() {
             ],
         ),
         ("thue-tncn", "tn=15tr", &["nên không phải nộp thuế"]),
+        // Bốn cách nhập cùng ra một kết quả. Số ở cách khác gửi kèm thì bỏ qua.
+        (
+            "thue-tncn",
+            "co=tong&tg=53tr&mt=3tr&pt=1&tn=abc",
+            &[
+                "1.805.000 đồng",
+                "53.000.000 − 3.000.000 = <b>50.000.000</b>",
+                "50.000.000 − 5.250.000 − 1.805.000 + 3.000.000 = <b>45.945.000</b>",
+            ],
+        ),
+        (
+            "thue-tncn",
+            "co=bh&lb=20tr&pc=30tr&pt=1",
+            &[
+                "20.000.000 + 30.000.000 = <b>50.000.000</b>",
+                "8% × 20.000.000",
+            ],
+        ),
+        (
+            "thue-tncn",
+            "co=nhan&nh=42.945.000&pt=1",
+            &[
+                "1.805.000 đồng",
+                "42.945.000 + 5.250.000 + 1.805.000 = <b>50.000.000</b>",
+                "Tính trên thu nhập chịu thuế 50.000.000 đồng",
+            ],
+        ),
+        (
+            "thue-tncn",
+            "co=nhan&nh=43.945.000&mt=1tr&pt=1",
+            &["42.945.000 + 5.250.000 + 1.805.000 = <b>50.000.000</b>"],
+        ),
+        (
+            "thue-tncn",
+            "co=tong&tg=10tr&mt=10tr",
+            &["Chưa tính được", "Phải nhỏ hơn số tiền ở ô trên."],
+        ),
+        (
+            "thue-tncn",
+            "co=bh&lb=1tr",
+            &["Chưa tính được", "thấp nhất là 2.530.000 đồng"],
+        ),
+        // Liên kết mở sẵn một cách nhập, chưa có số thì chưa báo lỗi.
+        ("thue-tncn", "co=nhan", &["Điền các ô rồi bấm Tính."]),
         (
             "thue-tncn",
             "ky=nam&tn=600.000.000&bh=55.000.000&pt=12&yt=28.000.000&gd=20.000.000&hn=50tr",
@@ -3324,6 +3368,12 @@ fn cong_cu_tinh_theo_van_ban_trong_repo() {
             "lam-them",
             "luong=10.400.000&gc=208&tn=30&td=4&truoc=1&nn=8&nd=2&ln=1,5&ld=1&dc=16",
             &["4.400.000 đồng", "210%", "là 46,5 giờ, vượt mức 40 giờ"],
+        ),
+        // Giờ lẻ gõ dấu chấm thì viết lại bằng dấu phẩy.
+        (
+            "lam-them",
+            "luong=10tr&gc=208&tn=2.5&dc=1.5",
+            &[r#"value="2,5""#, r#"value="1,5""#],
         ),
         (
             "lam-them",

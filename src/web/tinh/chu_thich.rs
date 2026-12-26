@@ -45,6 +45,42 @@ const CHU: &[Dong] = &[
     // Thuế thu nhập cá nhân, theo tháng
     (
         "thue-tncn",
+        "co",
+        "Chọn con số dễ tìm nhất trên phiếu lương, hợp đồng hoặc tài khoản ngân hàng. Trang tự quy đổi ra thu nhập chịu thuế.",
+        "Chỉ nhớ mỗi tháng tài khoản nhận 25 triệu đồng: chọn Lương thực nhận.",
+    ),
+    (
+        "thue-tncn",
+        "tg",
+        "Dòng tổng thu nhập trên phiếu lương, gồm lương, phụ cấp, thưởng, tiền làm thêm giờ và tiền ăn.",
+        "Lương 20 triệu đồng, làm thêm giờ 3 triệu đồng, tiền ăn 1 triệu đồng: ghi 24.000.000.",
+    ),
+    (
+        "thue-tncn",
+        "mt",
+        "Tiền làm thêm giờ, làm đêm trả đúng mức luật định và tiền ăn ca, tối đa 1.200.000 đồng mỗi tháng.",
+        "Làm thêm giờ 3 triệu đồng, tiền ăn 1 triệu đồng: ghi 4.000.000.",
+    ),
+    (
+        "thue-tncn",
+        "lb",
+        "Xem ở hợp đồng lao động, ứng dụng VssID, hoặc lấy tiền bảo hiểm xã hội bị trừ mỗi tháng chia cho 8%.",
+        "Phiếu lương trừ 1.600.000 đồng bảo hiểm xã hội: 1.600.000 ÷ 8%, ghi 20.000.000.",
+    ),
+    (
+        "thue-tncn",
+        "pc",
+        "Các khoản chịu thuế trong tháng nhưng không đóng bảo hiểm, như thưởng, hoa hồng.",
+        "Thưởng doanh số 5 triệu đồng: ghi 5.000.000.",
+    ),
+    (
+        "thue-tncn",
+        "nh",
+        "Số tiền công ty chuyển vào tài khoản mỗi tháng, còn gọi là lương net. Đã tạm ứng thì cộng lại phần tạm ứng.",
+        "Tài khoản nhận 25 triệu đồng, trước đó đã ứng 2 triệu đồng: ghi 27.000.000.",
+    ),
+    (
+        "thue-tncn",
         "tn",
         "Tổng lương, phụ cấp, thưởng chịu thuế trong tháng, còn gọi là lương gross. Lấy ở phiếu lương, trước khi trừ bảo hiểm và thuế.",
         "Lương 28 triệu đồng, phụ cấp chịu thuế 2 triệu đồng: ghi 30.000.000.",
