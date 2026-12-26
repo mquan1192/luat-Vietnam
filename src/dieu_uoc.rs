@@ -3,7 +3,7 @@
 //! `--tai` lấy thêm toàn văn vào `raw/dieuuoc/`; bản đã trích nằm trong gói `goi/`.
 
 use crate::docx::Block;
-use crate::http::Fetcher;
+use crate::http::{Fetcher, KhongCon};
 use crate::store::{sha256_hex, write_if_changed, FileRef, Manifest, RawMeta, Store};
 use crate::structure::{Kind, Node};
 use anyhow::{bail, Context, Result};
@@ -14,6 +14,7 @@ use std::collections::BTreeMap;
 use std::fmt::Write as _;
 use std::io::Read as _;
 use std::sync::LazyLock;
+use std::time::Duration;
 
 const BASE: &str = "https://treaty.mofa.gov.vn";
 pub const FILE: &str = "data/dieu-uoc.json";
@@ -457,8 +458,13 @@ pub struct TaiStats {
     pub can: usize,
     pub moi: usize,
     pub doi: usize,
+    /// Danh mục nguồn còn ghi nhưng máy chủ trả 404: chỉ ghi vào log, không tính là lượt thu hỏng.
+    pub mat: Vec<String>,
     pub errors: Vec<String>,
 }
+
+/// Thời gian chờ một file: có bản scan 66 MB, máy chủ nguồn gửi khoảng 0,5 MB/giây.
+const CHO_FILE: Duration = Duration::from_secs(600);
 
 fn co_dau_viet(c: char) -> bool {
     "ăâđêôơưàáảãạằắẳẵặầấẩẫậèéẻẽẹềếểễệìíỉĩịòóỏõọồốổỗộờớởỡợùúủũụừứửữựỳýỷỹỵ"
@@ -881,10 +887,15 @@ pub fn tai(f: &mut Fetcher, store: &Store, tat_ca: bool, limit: Option<usize>) -
         let mut hash = Vec::new();
         let mut xong = 0;
         for t in &d.files {
-            let r = match f.get(&t.url) {
+            let r = match f.get_cho(&t.url, CHO_FILE) {
                 Ok(r) => r,
                 Err(e) => {
-                    st.errors.push(format!("{}: {e:#}", d.ma));
+                    let ds = if e.is::<KhongCon>() {
+                        &mut st.mat
+                    } else {
+                        &mut st.errors
+                    };
+                    ds.push(format!("{}: {e:#}", d.ma));
                     break;
                 }
             };
