@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB1651",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB1651/hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-u-crai-na-ve",
+  "fetched_at": "2026-12-26T22:44:41.215029728Z",
+  "page_sha256": "2679e146684f09bcc390fa8020d9309eeb8b33f909e03b9fd1e7769fbb47fc7b",
+  "attrs": {
+    "Chủ đề": "Thuế",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB1651",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "08/04/1996",
+    "Ngày hiệu lực": "22/11/1996",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước U-crai-na về tránh đánh thuế hai lần và ngăn ngừa việc trốn lậu thuế đối với các loại thuế đánh vào thu nhập và vào tài sản",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB1651-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/40c945c4-9f1f-4aff-8a3b-230786465069",
+      "path": "raw/dieuuoc/HB1651/HB1651-1.pdf",
+      "sha256": "2e259bd9f4dcdb74f395f31f22086f6bfe0b70434e82290961621722df730c0c",
+      "bytes": 42306105,
+      "content_type": "application/pdf"
+    }
+  ]
+}
