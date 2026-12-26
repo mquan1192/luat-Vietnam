@@ -963,6 +963,19 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
     });
   }
 
+  /* Nút "Chữ to" (Aa): chỉ hiện ở màn 1920 x 1080 phóng 150%, CSS quyết định; mặc định tắt, nhớ theo từng máy */
+  const chuTo = $('#chuTo');
+  if (chuTo) {
+    const ve = () => chuTo.setAttribute('aria-pressed', d.dataset.chuTo === '1');
+    chuTo.addEventListener('click', () => {
+      const bat = d.dataset.chuTo !== '1';
+      if (bat) d.dataset.chuTo = '1'; else delete d.dataset.chuTo;
+      try { if (bat) localStorage.setItem('luat-chu-to', '1'); else localStorage.removeItem('luat-chu-to'); } catch (e) { /* chế độ riêng tư */ }
+      ve();
+    });
+    ve();
+  }
+
   /* Thanh tác vụ nổi ở đáy màn hẹp (≤760px, CSS quyết định hiện): Tìm · Lọc hoặc Mục lục · Sổ ghi · Đầu trang */
   const ICO = {
     tim: '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/>',
