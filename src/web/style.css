@@ -1572,6 +1572,17 @@ h3 .nml-moi,.tbl .nml-moi{display:inline-block;margin-left:8px;font-style:normal
 .ct-bu{display:grid;place-items:center;flex:none;width:48px;height:48px;padding:0;border:1px solid var(--edge);border-radius:10px;background:var(--paper);color:var(--pri);font:600 22px/1 var(--sans);cursor:pointer}
 .ct-bu:disabled{color:var(--mute);cursor:default;opacity:.55}.ct-dv.ngan .ct-bu~input{width:64px;text-align:center}
 @media(hover:hover){.ct-bu:not(:disabled):hover{border-color:var(--pri);background:var(--wash)}}
+/* Gợi ý khi gõ số quá nhỏ: "Đổi thành 15.000.000" */
+.ct-gy{display:block;min-height:44px;margin:8px 0 0;padding:8px 14px;border:1.5px solid var(--pri);border-radius:10px;background:var(--paper);color:var(--pri);font:600 15px/1.4 var(--sans);cursor:pointer}.ct-gy[hidden]{display:none}
+/* Chọn con số đang có: bốn ô, chọn ô nào thì chỉ hiện các ô nhập của cách đó */
+.ct-co-t{margin:0 0 6px;padding-right:44px;font-weight:600;line-height:1.4}
+.ct-co{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.ct-co label{position:relative;display:flex;padding:10px 12px;border:1px solid var(--edge);border-radius:10px;background:var(--paper);line-height:1.4;cursor:pointer}
+.ct-co input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.ct-co b{display:block;font-size:15px;font-weight:600}.ct-co small{display:block;margin:2px 0 0;color:var(--mute);font-size:14px}
+.ct-co label:has(:checked){border-color:var(--pri);background:var(--wash);box-shadow:inset 0 0 0 1px var(--pri)}.ct-co label:has(:checked) b{color:var(--pri)}
+.ct-co label:has(:focus-visible){outline:3px solid var(--pri);outline-offset:2px}
+.ct-f:has([name=co][value=thue]:checked) .ct-m:not([data-co~=thue]),.ct-f:has([name=co][value=tong]:checked) .ct-m:not([data-co~=tong]),.ct-f:has([name=co][value=bh]:checked) .ct-m:not([data-co~=bh]),.ct-f:has([name=co][value=nhan]:checked) .ct-m:not([data-co~=nhan]){display:none}
 .ct-them{margin:0 0 20px;border:1px solid var(--gline);border-radius:10px}.ct-them summary{padding:12px 16px;cursor:pointer;line-height:1.45}.ct-them summary b{font-weight:600}
 .ct-them summary small{display:block;margin:2px 0 0 18px;color:var(--mute);font-size:14px}.ct-them>div{padding:10px 16px 0}
 .ct-them[open] summary{border-bottom:1px solid var(--gline)}.ct-them[open]>div{padding-top:18px}

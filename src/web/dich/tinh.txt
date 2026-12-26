@@ -589,10 +589,6 @@ Tiền lương đóng bảo hiểm
 en: Salary for insurance contributions
 ja: 保険料の算定に用いる賃金
 
-Để trống nếu bằng thu nhập ở trên.
-en: Leave blank if it equals the income above.
-ja: 上の所得と同じ場合は空欄にしてください。
-
 Số người phụ thuộc
 en: Number of dependants
 ja: 扶養親族の数
@@ -2866,3 +2862,141 @@ ja: 全{1}種の計算ツールを見る
 Thất nghiệp, thôi việc, nhà đất, hộ kinh doanh, án phí
 en: Unemployment, severance, property, household business, court fees
 ja: 失業、退職、不動産、個人事業、訴訟費用
+
+# --- Thuế TNCN: bốn cách nhập ---
+
+Anh chị đang có con số nào?
+en: Which figure do you have?
+ja: お手元にある金額はどれですか？
+
+Lương chịu thuế
+en: Taxable pay
+ja: 課税対象の給与
+
+Trước khi trừ bảo hiểm và thuế
+en: Before insurance and tax
+ja: 保険料と税金を引く前
+
+Tổng lương
+en: Total pay
+ja: 総支給額
+
+Gồm cả tiền ăn, tiền làm thêm giờ
+en: Including meals and overtime
+ja: 食事代、残業代を含む
+
+Lương đóng bảo hiểm
+en: Insured pay
+ja: 保険料の算定賃金
+
+Ghi trong hợp đồng, sổ bảo hiểm
+en: In your contract or insurance book
+ja: 契約書、保険手帳に記載
+
+Lương thực nhận
+en: Take-home salary
+ja: 手取り給与
+
+Số tiền về tài khoản
+en: What reaches your account
+ja: 口座に振り込まれる額
+
+Tổng lương trong tháng
+en: Total pay for the month
+ja: 当月の総支給額
+
+Trong đó, khoản không tính thuế
+en: Of which, not taxed
+ja: うち非課税の額
+
+Phụ cấp, thưởng chịu thuế ngoài lương đóng bảo hiểm
+en: Taxable allowances and bonuses outside insured pay
+ja: 保険料の算定賃金に含まれない課税対象の手当、賞与
+
+Mỗi tháng, số dùng để tính 8% bảo hiểm xã hội.
+en: Per month: the figure the 8% social insurance is based on.
+ja: 月額。社会保険料8%の計算に使う額です。
+
+Mỗi tháng, sau khi trừ bảo hiểm và thuế.
+en: Per month, after insurance and tax.
+ja: 月額。保険料と税金を引いた後の額です。
+
+Tiền làm thêm giờ, làm đêm, tiền ăn ca. Để trống nếu không có.
+en: Overtime, night work and meal money. Leave blank if none.
+ja: 残業代、深夜勤務手当、食事代。なければ空欄にしてください。
+
+Để trống nếu bằng thu nhập chịu thuế. Không đóng bảo hiểm thì ghi 0.
+en: Leave blank if equal to taxable income. Enter 0 if you pay no insurance.
+ja: 課税所得と同額なら空欄、保険に加入していなければ0と入力してください。
+
+Phải nhỏ hơn số tiền ở ô trên.
+en: Must be less than the amount in the box above.
+ja: 上の欄の金額より小さくしてください。
+
+Tính trên thu nhập chịu thuế {1} đồng
+en: Based on taxable income of {1} VND
+ja: 課税所得{1}ドンで計算
+
+Khoản không tính thuế được cộng lại vì vẫn trả cho anh chị
+en: The untaxed amount is added back because you still receive it
+ja: 非課税の額も支給されるため、足し戻しています
+
+Quy đổi ngược: lương thực nhận cộng bảo hiểm và thuế ở các bước dưới
+en: Worked backwards: take-home salary plus the insurance and tax in the steps below
+ja: 逆算：手取り給与に、下の手順の保険料と税金を加えます
+
+Quy đổi ngược: lương thực nhận sau khi bỏ khoản không tính thuế, cộng bảo hiểm và thuế ở các bước dưới
+en: Worked backwards: take-home salary without the untaxed amount, plus the insurance and tax in the steps below
+ja: 逆算：非課税の額を除いた手取り給与に、下の手順の保険料と税金を加えます
+
+Tiền thuê nhà, điện nước và khoản khác công ty trả thay cho người lao động.
+en: Rent, utilities and other costs the company pays on the employee's behalf.
+ja: 会社が従業員に代わって支払う家賃、光熱費などの費用。
+
+Chọn con số dễ tìm nhất trên phiếu lương, hợp đồng hoặc tài khoản ngân hàng. Trang tự quy đổi ra thu nhập chịu thuế.
+en: Pick the figure that is easiest to find on your payslip, contract or bank account. The page converts it to taxable income.
+ja: 給与明細、契約書、銀行口座のうち、見つけやすい金額を選んでください。課税所得への換算は自動で行います。
+
+Chỉ nhớ mỗi tháng tài khoản nhận 25 triệu đồng: chọn Lương thực nhận.
+en: You only know that 25 million VND reaches your account each month: choose Take-home salary.
+ja: 毎月2,500万ドンが口座に入ることだけ分かる場合：「手取り給与」を選択。
+
+Dòng tổng thu nhập trên phiếu lương, gồm lương, phụ cấp, thưởng, tiền làm thêm giờ và tiền ăn.
+en: The total income line on your payslip: salary, allowances, bonuses, overtime and meals.
+ja: 給与明細の総支給額の欄。給与、手当、賞与、残業代、食事代を含みます。
+
+Lương 20 triệu đồng, làm thêm giờ 3 triệu đồng, tiền ăn 1 triệu đồng: ghi 24.000.000.
+en: Salary 20 million VND, overtime 3 million VND, meals 1 million VND: enter 24.000.000.
+ja: 給与2,000万ドン、残業代300万ドン、食事代100万ドン：24.000.000と入力。
+
+Tiền làm thêm giờ, làm đêm trả đúng mức luật định và tiền ăn ca, tối đa 1.200.000 đồng mỗi tháng.
+en: Overtime and night pay within the legal rates, and meal money up to 1.200.000 VND per month.
+ja: 法定の範囲内の残業代、深夜勤務手当と、月1.200.000ドンまでの食事代。
+
+Làm thêm giờ 3 triệu đồng, tiền ăn 1 triệu đồng: ghi 4.000.000.
+en: Overtime 3 million VND, meals 1 million VND: enter 4.000.000.
+ja: 残業代300万ドン、食事代100万ドン：4.000.000と入力。
+
+Xem ở hợp đồng lao động, ứng dụng VssID, hoặc lấy tiền bảo hiểm xã hội bị trừ mỗi tháng chia cho 8%.
+en: See your labour contract or the VssID app, or divide the social insurance deducted each month by 8%.
+ja: 労働契約書かVssIDアプリで確認するか、毎月控除される社会保険料を8%で割ってください。
+
+Phiếu lương trừ 1.600.000 đồng bảo hiểm xã hội: 1.600.000 ÷ 8%, ghi 20.000.000.
+en: Payslip deducts 1.600.000 VND for social insurance: 1.600.000 ÷ 8%, enter 20.000.000.
+ja: 給与明細の社会保険料が1.600.000ドン：1.600.000 ÷ 8%で、20.000.000と入力。
+
+Các khoản chịu thuế trong tháng nhưng không đóng bảo hiểm, như thưởng, hoa hồng.
+en: Amounts taxed this month but not insured, such as bonuses and commission.
+ja: 当月の課税対象だが保険料の対象外の額。賞与、歩合など。
+
+Thưởng doanh số 5 triệu đồng: ghi 5.000.000.
+en: Sales bonus of 5 million VND: enter 5.000.000.
+ja: 販売賞与500万ドン：5.000.000と入力。
+
+Số tiền công ty chuyển vào tài khoản mỗi tháng, còn gọi là lương net. Đã tạm ứng thì cộng lại phần tạm ứng.
+en: The amount your employer transfers each month, also called net salary. Add back any advance you already took.
+ja: 会社が毎月口座に振り込む額（ネット給与）。前払いを受けた分は足し戻してください。
+
+Tài khoản nhận 25 triệu đồng, trước đó đã ứng 2 triệu đồng: ghi 27.000.000.
+en: 25 million VND received, after a 2 million VND advance: enter 27.000.000.
+ja: 振込額2,500万ドン、前払い200万ドン：27.000.000と入力。
