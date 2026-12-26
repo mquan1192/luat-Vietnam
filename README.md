@@ -56,11 +56,11 @@ flowchart LR
 
 Tính năng gộp vào `main` rồi gom lại thành bản phát hành, nên trang đang mở có thể chậm hơn repo.
 
-| Mục | Hiện tại (đo ngày 25/12/2026) |
+| Mục | Hiện tại (đo ngày 26/12/2026) |
 |---|---|
 | Giai đoạn | Đang chạy |
-| Bản phát hành v0.1.17 | 27.623 văn bản, 385.398 điều, dữ liệu đến 25/12/2026 |
-| Mới ở v0.1.17 | Trang tính làm lại: thuế thu nhập cá nhân chỉ còn hai ô chính, kết quả chia thực nhận, bảo hiểm, thuế và sáu bước tính kèm điều luật; cả chín công cụ có chú thích từng ô, ví dụ và bảng căn cứ pháp luật. Dữ liệu và máy tìm giữ như v0.1.16 |
+| Bản phát hành v0.1.18 | 27.631 văn bản, 385.831 điều, dữ liệu đến 26/12/2026 |
+| Mới ở v0.1.18 | Trang chủ gọn với ô tìm to và hai menu Văn bản, Tính toán; thuế thu nhập cá nhân có bốn cách nhập, thuế hộ kinh doanh tính được cho năm 2027; bố cục cho màn thấp và nút Chữ to. Thêm ba luật mới, trong đó có Luật 33/2026/QH16 sửa ba luật thuế. Máy tìm giữ như v0.1.13 |
 | Chưa đủ | Điều ước quốc tế: 838 văn bản đọc được toàn văn, khoảng 1.080 văn bản mới có thông tin và liên kết nguồn |
 
 Từng tính năng nằm ở bản nào và cách đếm: [`docs/TRANG_THAI.md`](docs/TRANG_THAI.md).
@@ -69,7 +69,7 @@ Từng tính năng nằm ở bản nào và cách đếm: [`docs/TRANG_THAI.md`]
 
 <table>
 <tr>
-<td width="50%"><img src="docs/anh/trang-chu.webp" alt="Trang tổng quan: ô tìm, số văn bản, số điều"><br><sub><b>Trang tổng quan</b>: ô tìm, số văn bản và ngày tổng hợp dữ liệu.</sub></td>
+<td width="50%"><img src="docs/anh/trang-chu.webp" alt="Trang chủ: ô tìm to và bốn thẻ"><br><sub><b>Trang chủ</b>: ô tìm to, bốn thẻ và hai menu Văn bản, Tính toán.</sub></td>
 <td width="50%"><img src="docs/anh/tim-kiem.webp" alt="Kết quả tìm cho câu nghỉ thai sản được mấy tháng"><br><sub><b>Tìm "nghỉ thai sản được mấy tháng"</b>: AI chọn 3 điều, danh sách đầy đủ nằm dưới.</sub></td>
 </tr>
 <tr>

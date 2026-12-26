@@ -1,7 +1,7 @@
 {
-  "so_van_ban": 10098,
+  "so_van_ban": 10101,
   "so_loi": 0,
-  "so_canh_bao": 298,
+  "so_canh_bao": 288,
   "van_de": [
     {
       "id": "congbao-19024",
@@ -1964,14 +1964,6 @@
       "chi_tiet": "thiếu Điều 5"
     },
     {
-      "id": "vanban-220653",
-      "so_ky_hieu": "40/2026/QH16",
-      "kb_path": "kb/luat/van-ban/luat/40-2026-qh16.md",
-      "muc": "nhay_coc",
-      "loi": false,
-      "chi_tiet": "thiếu Điều 86, thiếu Điều 88"
-    },
-    {
       "id": "vanban-220660",
       "so_ky_hieu": "47/2026/QH16",
       "kb_path": "kb/luat/van-ban/luat/47-2026-qh16.md",
@@ -1986,14 +1978,6 @@
       "muc": "nhay_coc",
       "loi": false,
       "chi_tiet": "thiếu Điều 15, thiếu Điều 26, thiếu Điều 48, thiếu Điều 59"
-    },
-    {
-      "id": "vanban-220663",
-      "so_ky_hieu": "50/2026/QH16",
-      "kb_path": "kb/luat/van-ban/luat/50-2026-qh16.md",
-      "muc": "nhay_coc",
-      "loi": false,
-      "chi_tiet": "thiếu Điều 18, thiếu Điều 23, thiếu Điều 28, thiếu Điều 40–41, thiếu Điều 66, thiếu Điều 72, thiếu Điều 77, thiếu Điều 87, thiếu Điều 90, thiếu Điều 97, thiếu Điều 99, thiếu Điều 122, thiếu Điều 139, thiếu Điều 147, thiếu Điều 150, thiếu Điều 152, thiếu Điều 156, thiếu Điều 159–160, thiếu Điều 167, thiếu Điều 179, thiếu Điều 186, thiếu Điều 188, thiếu Điều 192, thiếu Điều 194, thiếu Điều 199, thiếu Điều 201, thiếu Điều 209, thiếu Điều 213, thiếu Điều 216, thiếu Điều 221, thiếu Điều 223, thiếu Điều 227–228, thiếu Điều 235, thiếu Điều 239–240, thiếu Điều 251, thiếu Điều 262"
     },
     {
       "id": "vanban-2428",
@@ -2260,22 +2244,6 @@
       "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 27)"
     },
     {
-      "id": "vanban-220643",
-      "so_ky_hieu": "31/2026/QH16",
-      "kb_path": "kb/luat/van-ban/luat/31-2026-qh16.md",
-      "muc": "thieu_cau_ket",
-      "loi": false,
-      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 31)"
-    },
-    {
-      "id": "vanban-220646",
-      "so_ky_hieu": "34/2026/QH16",
-      "kb_path": "kb/luat/van-ban/luat/34-2026-qh16.md",
-      "muc": "thieu_cau_ket",
-      "loi": false,
-      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 3)"
-    },
-    {
       "id": "vanban-220650",
       "so_ky_hieu": "37/2026/QH16",
       "kb_path": "kb/luat/van-ban/luat/37-2026-qh16.md",
@@ -2292,44 +2260,12 @@
       "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 28)"
     },
     {
-      "id": "vanban-220653",
-      "so_ky_hieu": "40/2026/QH16",
-      "kb_path": "kb/luat/van-ban/luat/40-2026-qh16.md",
-      "muc": "thieu_cau_ket",
-      "loi": false,
-      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 131)"
-    },
-    {
-      "id": "vanban-220655",
-      "so_ky_hieu": "42/2026/QH16",
-      "kb_path": "kb/luat/van-ban/luat/42-2026-qh16.md",
-      "muc": "thieu_cau_ket",
-      "loi": false,
-      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 4)"
-    },
-    {
-      "id": "vanban-220656",
-      "so_ky_hieu": "43/2026/QH16",
-      "kb_path": "kb/luat/van-ban/luat/43-2026-qh16.md",
-      "muc": "thieu_cau_ket",
-      "loi": false,
-      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 45)"
-    },
-    {
       "id": "vanban-220661",
       "so_ky_hieu": "48/2026/QH16",
       "kb_path": "kb/luat/van-ban/luat/48-2026-qh16.md",
       "muc": "thieu_cau_ket",
       "loi": false,
       "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 63)"
-    },
-    {
-      "id": "vanban-220662",
-      "so_ky_hieu": "49/2026/QH16",
-      "kb_path": "kb/luat/van-ban/luat/49-2026-qh16.md",
-      "muc": "thieu_cau_ket",
-      "loi": false,
-      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 33)"
     },
     {
       "id": "vanban-220667",
@@ -2346,22 +2282,6 @@
       "muc": "thieu_cau_ket",
       "loi": false,
       "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 1)"
-    },
-    {
-      "id": "vanban-220674",
-      "so_ky_hieu": "60/2026/QH16",
-      "kb_path": "kb/luat/van-ban/luat/60-2026-qh16.md",
-      "muc": "thieu_cau_ket",
-      "loi": false,
-      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 59)"
-    },
-    {
-      "id": "vanban-220676",
-      "so_ky_hieu": "62/2026/QH16",
-      "kb_path": "kb/luat/van-ban/luat/62-2026-qh16.md",
-      "muc": "thieu_cau_ket",
-      "loi": false,
-      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 4)"
     },
     {
       "id": "vbpl-1032",

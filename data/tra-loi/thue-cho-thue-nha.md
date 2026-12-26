@@ -9,7 +9,7 @@ can_cu: congbao-469455 1 | 8511008199bc
 can_cu: congbao-43576 12 | 12c01a2be236
 can_cu: congbao-470896 2 | 895c8d4c3485
 can_cu: congbao-469957 7 | 5bfcbf478e68
-da_xem: 09/2026/QH16, 141/2026/NĐ-CP, 441/2026/NĐ-CP, 144/2026/NĐ-CP, 149/2025/QH15, 359/2025/NĐ-CP, 421/2026/NĐ-CP, 90/2025/QH15
+da_xem: 09/2026/QH16, 141/2026/NĐ-CP, 441/2026/NĐ-CP, 144/2026/NĐ-CP, 149/2025/QH15, 359/2025/NĐ-CP, 421/2026/NĐ-CP, 90/2025/QH15, 33/2026/QH16
 moc: 01/01/2028 | Hết kỳ giảm 30% thuế thu nhập cá nhân từ kinh doanh
 kiem_ngay: 23/12/2026
 trang_thai: da-duyet

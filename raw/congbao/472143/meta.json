@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "472143",
+  "url": "https://congbao.chinhphu.vn/van-ban/luat-so-49-2026-qh16-472143.htm",
+  "fetched_at": "2026-12-25T23:19:53.754137689Z",
+  "page_sha256": "a0d9386a2bc52a4b6a49d09342a315f02a0709de7d3e007d641de24f84f7257f",
+  "attrs": {
+    "Công báo": "658",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Luật",
+    "Ngày ban hành": "21/11/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "49/2026/QH16",
+    "Trích yếu": "Luật Trưng mua, trưng dụng tài sản"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/658-47693.htm",
+  "cong_bao_title": "Công báo số 658 ngày 2026-12-25",
+  "files": [
+    {
+      "name": "2026_658_49/2026/QH16.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwVeQv2NnQmMLnp6YHVvJ1x9uDgyfSutbjLyjZZKvNvReP24SgTQPCFF_WbJuzpCvfiq8DEnVLhA26XstYF8pBPA~~&file_name=2026_658_49%2f2026%2fQH16.docx",
+      "path": "raw/congbao/472143/2026_658_49-2026-QH16.docx",
+      "sha256": "128bf9b9114a8079db0195066bcd8364f63fa2d9ae0bf3e19bfedea5282f5aed",
+      "bytes": 94035,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_658_49/2026/QH16.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwVeQv2NnQmMLnp6YHVvJ1xxrtyGMIYaBQR9CQvNQ2x9HKxybccGZBv1fjinlZEEaPEHbeRYxRaOJMCYpPQwGiPQ~~&file_name=2026_658_49%2f2026%2fQH16.pdf"
+    }
+  ]
+}

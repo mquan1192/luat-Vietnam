@@ -2,7 +2,7 @@
 
 use super::*;
 use crate::tinh::ho_kinh_doanh::{
-    cho_thue, tinh, Ra, Tncn, CHO_THUE, NGUONG, NGUONG_LOI_NHUAN, NHOM,
+    cho_thue, nguong_loi_nhuan, tinh, Ra, Tncn, CHO_THUE, NGUONG, NHOM,
 };
 
 const GTGT: Vb = Vb {
@@ -24,6 +24,10 @@ const ND174: Vb = Vb {
 const ND398: Vb = Vb {
     id: "congbao-470896",
     ten: "Nghị định 398/2026/NĐ-CP",
+};
+const L33: Vb = Vb {
+    id: "congbao-472129",
+    ten: "Luật 33/2026/QH16",
 };
 const CHI_PHI: &str = "Chi phí kinh doanh cả năm";
 const TIEN_THUE: &str = "Tiền cho thuê thu được cả năm";
@@ -53,8 +57,14 @@ const O: [(&str, &str, &str); 5] = [
     ("kh", "Doanh thu hoạt động khác", ""),
 ];
 
-pub(super) fn trang(app: &App, n: &mut Nhap) -> Khung {
+pub(super) fn trang(app: &App, n: &mut Nhap, nay: NaiveDate) -> Khung {
     let thue = n.chu("loai") == "thue";
+    let nam_nay = if nay.year() >= 2027 { "2027" } else { "2026" };
+    let nam = match n.chu("nam") {
+        "2026" => 2026,
+        "2027" => 2027,
+        _ => nay.year().clamp(2026, 2027),
+    };
     let kq =
         n.p.keys()
             .any(|k| k != "loai")
@@ -69,16 +79,21 @@ pub(super) fn trang(app: &App, n: &mut Nhap) -> Khung {
                     n.sai(O[0].0, O[0].1, "Nhập doanh thu ở ít nhất một ô.");
                 }
                 let chi_phi = n.tien("cp", CHI_PHI);
-                if tong > NGUONG_LOI_NHUAN && chi_phi.is_none() && n.loi.is_empty() {
+                if tong > nguong_loi_nhuan(nam) && chi_phi.is_none() && n.loi.is_empty() {
                     n.sai(
                     "cp",
                     CHI_PHI,
-                    "Doanh thu trên 3 tỷ đồng phải tính thuế theo lợi nhuận nên cần nhập chi phí.",
+                    if nam >= 2027 {
+                        "Doanh thu trên 10 tỷ đồng phải tính thuế theo lợi nhuận nên cần nhập chi phí."
+                    } else {
+                        "Doanh thu trên 3 tỷ đồng phải tính thuế theo lợi nhuận nên cần nhập chi phí."
+                    },
                 );
                 }
-                let giam = n.co("giam");
-                match tinh(dt, chi_phi, giam) {
-                    Some(r) => kq_kinh_doanh(app, &r, giam),
+                // Mức giảm thuế giá trị gia tăng chỉ có đến hết năm 2026.
+                let giam = nam == 2026 && n.co("giam");
+                match tinh(nam, dt, chi_phi, giam) {
+                    Some(r) => kq_kinh_doanh(app, &r, nam, giam),
                     None => khong_phai_nop(app, tong),
                 }
             })
@@ -91,13 +106,19 @@ pub(super) fn trang(app: &App, n: &mut Nhap) -> Khung {
             "Cộng tiền thuê của mọi nhà, đất, mặt bằng cho thuê trong năm. Không gồm tiền điện, nước thu hộ.",
         ));
     } else {
+        f.push_str(&n.chon(
+            "nam",
+            "Năm tính thuế",
+            &[("2026", "2026"), ("2027", "2027")],
+            nam_nay,
+        ));
         for (k, ten, goi_y) in O {
             f.push_str(&n.o_tien(k, ten, goi_y));
         }
         f.push_str(&n.o_tien(
             "cp",
             CHI_PHI,
-            "Chỉ tính chi phí có hóa đơn, chứng từ. Bắt buộc khi doanh thu trên 3 tỷ đồng, còn lại để trống được.",
+            "Chỉ tính chi phí có hóa đơn, chứng từ. Bắt buộc khi doanh thu trên 3 tỷ đồng (năm 2026) hoặc trên 10 tỷ đồng (năm 2027), còn lại để trống được.",
         ));
         f.push_str(&n.o_danh_dau(
             "giam",
@@ -121,7 +142,7 @@ pub(super) fn trang(app: &App, n: &mut Nhap) -> Khung {
         vi_du: if thue {
             "loai=thue&tt=1.200.000.000"
         } else {
-            "hh=2.000.000.000&cp=1.950.000.000"
+            "nam=2026&hh=2.000.000.000&cp=1.950.000.000"
         },
         them_vb: None,
         gioi_han: &[
@@ -209,7 +230,7 @@ fn kq_thue(app: &App, dt: i64) -> String {
     s
 }
 
-fn kq_kinh_doanh(app: &App, r: &Ra, giam_gtgt: bool) -> String {
+fn kq_kinh_doanh(app: &App, r: &Ra, nam: i32, giam_gtgt: bool) -> String {
     let (dt, ln) = (r.theo_doanh_thu.as_ref(), r.theo_loi_nhuan.as_ref());
     let thue_dt = dt.map(|t| t.thue);
     let thue_ln = ln.map(|l| l.thue.thue);
@@ -258,6 +279,13 @@ fn kq_kinh_doanh(app: &App, r: &Ra, giam_gtgt: bool) -> String {
             r#"<h3 class="ct-h3">Thuế thu nhập cá nhân theo doanh thu: {}</h3>"#,
             dong(t.thue)
         );
+        let mut can_cu_dt = vec![
+            cc(app, &THUE, "Khoản 3 Điều 7"),
+            cc(app, &ND68, "Khoản 3 Điều 4"),
+        ];
+        if nam >= 2027 {
+            can_cu_dt.push(cc(app, &L33, "Khoản 2 Điều 3"));
+        }
         let mut b = Bang::new();
         for &i in &co {
             let d = &r.dong[i];
@@ -274,10 +302,7 @@ fn kq_kinh_doanh(app: &App, r: &Ra, giam_gtgt: bool) -> String {
                         so(d.tru)
                     )
                 },
-                &[
-                    cc(app, &THUE, "Khoản 3 Điều 7"),
-                    cc(app, &ND68, "Khoản 3 Điều 4"),
-                ],
+                &can_cu_dt,
             );
         }
         dong_giam(app, &mut b, t);
@@ -323,14 +348,16 @@ fn kq_kinh_doanh(app: &App, r: &Ra, giam_gtgt: bool) -> String {
             ));
             l.push("Chọn cách tính theo lợi nhuận thì phải giữ cách này trong 2 năm liên tục.".into());
         }
+        (Some(_), None) if nam >= 2027 => l.push("Doanh thu từ 10 tỷ đồng trở xuống được chọn tính theo lợi nhuận. Nhập thêm chi phí để so sánh hai cách.".into()),
         (Some(_), None) => l.push("Doanh thu từ 3 tỷ đồng trở xuống được chọn tính theo lợi nhuận. Nhập thêm chi phí để so sánh hai cách.".into()),
+        _ if nam >= 2027 => l.push("Doanh thu trên 10 tỷ đồng bắt buộc tính thuế thu nhập cá nhân theo lợi nhuận, và giữ cách này trong 2 năm liên tục.".into()),
         _ => l.push("Doanh thu trên 3 tỷ đồng bắt buộc tính thuế thu nhập cá nhân theo lợi nhuận, và giữ cách này trong 2 năm liên tục.".into()),
     }
     if dt.is_some() && co.len() > 1 {
         l.push(format!("Mức trừ 1 tỷ đồng được trừ vào ngành có thuế suất cao trước, là cách có lợi nhất.<br>{}", cc(app, &ND68, "Khoản 3 Điều 4")));
     }
     if giam_gtgt {
-        l.push(format!("Giảm thuế giá trị gia tăng chỉ áp dụng đến hết ngày 31/12/2026. Tính cho năm 2027 thì bỏ đánh dấu ô này.<br>{}", cc(app, &ND174, "Điều 2")));
+        l.push(format!("Giảm thuế giá trị gia tăng chỉ áp dụng đến hết ngày 31/12/2026. Tính cho năm 2027 thì chọn lại năm tính thuế.<br>{}", cc(app, &ND174, "Điều 2")));
     }
     s.push_str(&luu_y(&l));
     s

@@ -6,8 +6,18 @@ use super::phan;
 const TY: i64 = 1_000_000_000;
 /// Doanh thu năm từ mức này trở xuống không phải nộp hai loại thuế (Nghị định 141/2026/NĐ-CP).
 pub const NGUONG: i64 = TY;
-/// Trên mức này phải tính thuế thu nhập cá nhân theo lợi nhuận.
-pub const NGUONG_LOI_NHUAN: i64 = 3 * TY;
+/// Trên mức này thuế suất theo lợi nhuận là 17%, và đến hết năm 2026 phải tính theo lợi nhuận.
+const NGUONG_SUAT_15: i64 = 3 * TY;
+
+/// Trên mức này phải tính thuế thu nhập cá nhân theo lợi nhuận. Luật 33/2026/QH16 (khoản 2 Điều 3,
+/// khoản 2 Điều 4) nâng lên 10 tỷ đồng từ kỳ tính thuế 2027; thuế suất theo lợi nhuận giữ nguyên.
+pub fn nguong_loi_nhuan(nam: i32) -> i64 {
+    if nam >= 2027 {
+        10 * TY
+    } else {
+        NGUONG_SUAT_15
+    }
+}
 /// Doanh thu năm không quá mức này được giảm 30% thuế thu nhập cá nhân của năm 2026, 2027.
 pub const NGUONG_GIAM: i64 = 10 * TY;
 
@@ -70,7 +80,7 @@ pub struct Ra {
     pub tong: i64,
     pub dong: [Dong; 5],
     pub gtgt: i64,
-    /// Theo tỷ lệ trên doanh thu; `None` khi doanh thu trên 3 tỷ đồng.
+    /// Theo tỷ lệ trên doanh thu; `None` khi doanh thu trên `nguong_loi_nhuan` của năm.
     pub theo_doanh_thu: Option<Tncn>,
     /// Theo lợi nhuận; `None` khi không nhập chi phí.
     pub theo_loi_nhuan: Option<LoiNhuan>,
@@ -84,9 +94,9 @@ pub struct LoiNhuan {
     pub thue: Tncn,
 }
 
-/// `giam_gtgt`: hàng hóa, dịch vụ được giảm 20% tỷ lệ tính thuế giá trị gia tăng.
+/// `nam`: năm tính thuế. `giam_gtgt`: hàng hóa, dịch vụ được giảm 20% tỷ lệ tính thuế giá trị gia tăng.
 /// `None` khi doanh thu chưa vượt mức phải nộp thuế.
-pub fn tinh(doanh_thu: [i64; 5], chi_phi: Option<i64>, giam_gtgt: bool) -> Option<Ra> {
+pub fn tinh(nam: i32, doanh_thu: [i64; 5], chi_phi: Option<i64>, giam_gtgt: bool) -> Option<Ra> {
     let tong: i64 = doanh_thu.iter().sum();
     if tong <= NGUONG {
         return None;
@@ -113,11 +123,11 @@ pub fn tinh(doanh_thu: [i64; 5], chi_phi: Option<i64>, giam_gtgt: bool) -> Optio
         };
     }
     let theo_doanh_thu =
-        (tong <= NGUONG_LOI_NHUAN).then(|| Tncn::new(dong.iter().map(|d| d.tncn).sum(), tong));
+        (tong <= nguong_loi_nhuan(nam)).then(|| Tncn::new(dong.iter().map(|d| d.tncn).sum(), tong));
     let theo_loi_nhuan = chi_phi.map(|c| {
         let thu_nhap = (tong - c).max(0);
         let suat = match tong {
-            ..=NGUONG_LOI_NHUAN => 15,
+            ..=NGUONG_SUAT_15 => 15,
             t if t <= 50 * TY => 17,
             _ => 20,
         };
@@ -154,14 +164,14 @@ mod tests {
 
     #[test]
     fn duoi_nguong() {
-        assert_eq!(tinh([1_000 * TR, 0, 0, 0, 0], Some(0), true), None);
+        assert_eq!(tinh(2026, [1_000 * TR, 0, 0, 0, 0], Some(0), true), None);
         assert_eq!(cho_thue(1_000 * TR), None);
     }
 
     /// Tạp hóa bán 2 tỷ đồng, chi phí 1,8 tỷ: 5 triệu theo doanh thu, 30 triệu theo lợi nhuận.
     #[test]
     fn mot_nganh() {
-        let r = tinh([2_000 * TR, 0, 0, 0, 0], Some(1_800 * TR), false).unwrap();
+        let r = tinh(2026, [2_000 * TR, 0, 0, 0, 0], Some(1_800 * TR), false).unwrap();
         assert_eq!(r.gtgt, 20 * TR);
         let d = r.theo_doanh_thu.unwrap();
         assert_eq!(
@@ -171,14 +181,14 @@ mod tests {
         let l = r.theo_loi_nhuan.unwrap();
         assert_eq!((l.suat, l.thu_nhap, l.thue.thue), (15, 200 * TR, 21 * TR));
         // Giảm 20% tỷ lệ tính thuế giá trị gia tăng: 0,8% thay cho 1%.
-        let g = tinh([2_000 * TR, 0, 0, 0, 0], None, true).unwrap();
+        let g = tinh(2026, [2_000 * TR, 0, 0, 0, 0], None, true).unwrap();
         assert_eq!((g.gtgt, g.theo_loi_nhuan), (16 * TR, None));
     }
 
     /// Hàng hóa 1,2 tỷ và dịch vụ 800 triệu: trừ hết 800 triệu dịch vụ, còn 200 triệu trừ vào hàng hóa.
     #[test]
     fn tru_nganh_thue_cao_truoc() {
-        let r = tinh([1_200 * TR, 800 * TR, 0, 0, 0], None, false).unwrap();
+        let r = tinh(2026, [1_200 * TR, 800 * TR, 0, 0, 0], None, false).unwrap();
         assert_eq!((r.dong[1].tru, r.dong[0].tru), (800 * TR, 200 * TR));
         assert_eq!((r.dong[1].tncn, r.dong[0].tncn), (0, 5 * TR));
         assert_eq!(r.gtgt, 52 * TR);
@@ -186,16 +196,33 @@ mod tests {
 
     #[test]
     fn theo_loi_nhuan() {
-        let r = tinh([0, 0, 5_000 * TR, 0, 0], Some(4_000 * TR), false).unwrap();
+        let r = tinh(2026, [0, 0, 5_000 * TR, 0, 0], Some(4_000 * TR), false).unwrap();
         assert_eq!(r.theo_doanh_thu, None);
         let l = r.theo_loi_nhuan.unwrap();
         assert_eq!((l.suat, l.thue.thue), (17, 119 * TR));
         // Trên 10 tỷ đồng: không giảm 30%. Lỗ thì không có thuế thu nhập cá nhân.
-        let r = tinh([60_000 * TR, 0, 0, 0, 0], Some(50_000 * TR), false).unwrap();
+        let r = tinh(2026, [60_000 * TR, 0, 0, 0, 0], Some(50_000 * TR), false).unwrap();
         let l = r.theo_loi_nhuan.unwrap();
         assert_eq!((l.suat, l.thue.giam, l.thue.thue), (20, 0, 2_000 * TR));
-        let r = tinh([4_000 * TR, 0, 0, 0, 0], Some(5_000 * TR), false).unwrap();
+        let r = tinh(2026, [4_000 * TR, 0, 0, 0, 0], Some(5_000 * TR), false).unwrap();
         assert_eq!(r.theo_loi_nhuan.unwrap().thue.thue, 0);
+    }
+
+    /// Từ kỳ tính thuế 2027, doanh thu đến 10 tỷ đồng được chọn tính theo doanh thu.
+    #[test]
+    fn nam_2027() {
+        let r = tinh(2027, [5_000 * TR, 0, 0, 0, 0], Some(4_000 * TR), false).unwrap();
+        assert_eq!(r.theo_doanh_thu.unwrap().thue, 14 * TR);
+        let l = r.theo_loi_nhuan.unwrap();
+        assert_eq!((l.suat, l.thue.thue), (17, 119 * TR));
+        let co = |tong| {
+            tinh(2027, [tong, 0, 0, 0, 0], None, false)
+                .unwrap()
+                .theo_doanh_thu
+                .is_some()
+        };
+        assert!(co(10_000 * TR));
+        assert!(!co(10_000 * TR + 1));
     }
 
     #[test]

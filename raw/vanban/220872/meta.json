@@ -1,0 +1,67 @@
+{
+  "source": "vanban",
+  "id": "220872",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220872&classid=1",
+  "fetched_at": "2026-12-25T23:22:57.106318392Z",
+  "page_sha256": "0cb494b2c3e3a95c998ae2565db606c32d2addef32b6cc2967b16eb93572b1c3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/12/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Vũ Mạnh Hà",
+    "Số, ký hiệu": "65/2026/TT-BYT",
+    "Trích yếu": "Quy định tiêu chuẩn chế biến dược liệu, bào chế thuốc cổ truyền trong cơ sở khám bệnh, chữa bệnh bằng y học cổ truyền"
+  },
+  "files": [
+    {
+      "name": "65-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/65-byt.signed.pdf",
+      "path": "raw/vanban/220872/65-byt.signed.pdf",
+      "sha256": "d75989e2b83902f1e959e23f5021c8cdfdf0bbb99309176bf66bb28eb71d6148",
+      "bytes": 818642,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "65-byt-pl1.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/65-byt-pl1.pdf",
+      "path": "raw/vanban/220872/65-byt-pl1.pdf",
+      "sha256": "4a2deda570eb782de5d904b6afcab797e641227437153b6c084dec6fe5964b6e",
+      "bytes": 652573,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "65-byt-pl2.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/65-byt-pl2.pdf",
+      "path": "raw/vanban/220872/65-byt-pl2.pdf",
+      "sha256": "d093b5bca2b2c90e0c40fa452f2fbed70711cb4e13f4688d4b254f55c31d013e",
+      "bytes": 690435,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "65-byt-pl3.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/65-byt-pl3.pdf",
+      "path": "raw/vanban/220872/65-byt-pl3.pdf",
+      "sha256": "56da101ce15d2c166626a0684a23d25933bfa5bd015f2d2fc1764644b08d013f",
+      "bytes": 761705,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "65-byt-pl4.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/65-byt-pl4.pdf",
+      "path": "raw/vanban/220872/65-byt-pl4.pdf",
+      "sha256": "1bb55d3cbd74a2a57c64a8a4279be9db0e10c6fc347cb267a9ad40fd780b64d4",
+      "bytes": 903528,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "65-byt-pl5.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/65-byt-pl5.pdf",
+      "path": "raw/vanban/220872/65-byt-pl5.pdf",
+      "sha256": "27ed5aff1cc24e0e350d1880f221ef8889c80aecd3f815fb454770bd839f0900",
+      "bytes": 653085,
+      "content_type": "application/pdf"
+    }
+  ]
+}

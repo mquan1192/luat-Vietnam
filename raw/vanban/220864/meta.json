@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220864",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220864&classid=1",
+  "fetched_at": "2026-12-25T23:23:01.678047175Z",
+  "page_sha256": "bd9e01f7937c3f3464e3572cc245e4bbfbfa574d2f89d1cf49bedc8e9e0b8e5c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "22/12/2026",
+    "Ngày hiệu lực": "22/12/2026",
+    "Người ký": "Nguyễn Quang Ngọc",
+    "Số, ký hiệu": "234/2026/TT-BQP",
+    "Trích yếu": "Về phân cấp và thực hiện quyền, trách nhiệm của đại diện chủ sở hữu nhà nước đối với phần vốn nhà nước tại doanh nghiệp do Bộ Quốc phòng là cơ quan đại diện chủ sở hữu"
+  },
+  "files": [
+    {
+      "name": "234-tt-bqp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/234-tt-bqp.signed.pdf",
+      "path": "raw/vanban/220864/234-tt-bqp.signed.pdf",
+      "sha256": "ea5712673e4ddd434f92e4058cff1e1bb81c93405e00ec2e94f9b63d26041295",
+      "bytes": 647743,
+      "content_type": "application/pdf"
+    }
+  ]
+}

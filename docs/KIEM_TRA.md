@@ -2,16 +2,16 @@
 
 Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 
-Đã kiểm 10.098 văn bản: **0 lỗi**, 298 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
+Đã kiểm 10.101 văn bản: **0 lỗi**, 288 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
 
 | Mục | Mức | Số văn bản |
 |---|---|---|
 | Thiếu phần file nguồn (văn bản chia nhiều số Công báo) | Lỗi | 1 |
 | Còn dòng "Xem tiếp Công báo": nội dung chưa ghép đủ | Lỗi | 0 |
 | Có nội dung nhưng không tách được điều | Lỗi | 0 |
-| Số điều nhảy cóc | Cảnh báo | 68 |
+| Số điều nhảy cóc | Cảnh báo | 66 |
 | Không bắt đầu từ Điều 1 | Cảnh báo | 45 |
-| Không thấy câu kết "... thông qua" | Cảnh báo | 19 |
+| Không thấy câu kết "... thông qua" | Cảnh báo | 11 |
 | File nguồn chỉ có trang bìa / lệnh công bố | Cảnh báo | 163 |
 | Chưa có toàn văn | Cảnh báo | 2 |
 
@@ -56,10 +56,8 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [](../kb/luat/van-ban/hien-phap/vanban-171264.md) (vanban-171264): thiếu Điều 3–4
 - [37/2026/QH16](../kb/luat/van-ban/nghi-quyet/37-2026-qh16.md) (vanban-219326): thiếu Điều 8
 - [46/2026/QH16](../kb/luat/van-ban/nghi-quyet/46-2026-qh16.md) (vanban-219332): thiếu Điều 5
-- [40/2026/QH16](../kb/luat/van-ban/luat/40-2026-qh16.md) (vanban-220653): thiếu Điều 86, thiếu Điều 88
 - [47/2026/QH16](../kb/luat/van-ban/luat/47-2026-qh16.md) (vanban-220660): thiếu Điều 58, thiếu Điều 68
 - [48/2026/QH16](../kb/luat/van-ban/luat/48-2026-qh16.md) (vanban-220661): thiếu Điều 15, thiếu Điều 26, thiếu Điều 48, thiếu Điều 59
-- [50/2026/QH16](../kb/luat/van-ban/luat/50-2026-qh16.md) (vanban-220663): thiếu Điều 18, thiếu Điều 23, thiếu Điều 28, thiếu Điều 40–41, thiếu Điều 66, thiếu Điều 72, thiếu Điều 77, thiếu Điều 87, thiếu Điều 90, thiếu Điều 97, thiếu Điều 99, thiếu Điều 122, thiếu Điều 139, thiếu Điều 147, thiếu Điều 150, thiếu Điều 152, thiếu Điều 156, thiếu Điều 159–160, thiếu Điều 167, thiếu Điều 179, thiếu Điều 186, thiếu Điều 188, thiếu Điều 192, thiếu Điều 194, thiếu Điều 199, thiếu Điều 201, thiếu Điều 209, thiếu Điều 213, thiếu Điều 216, thiếu Điều 221, thiếu Điều 223, thiếu Điều 227–228, thiếu Điều 235, thiếu Điều 239–240, thiếu Điều 251, thiếu Điều 262
 - [519/TTg](../kb/luat/van-ban/nghi-dinh/519-ttg-1957.md) (vanban-2428): thiếu Điều 15
 - [151/TTg](../kb/luat/van-ban/nghi-dinh/151-ttg-1959.md) (vanban-2478): thiếu Điều 2
 - [389/TTg](../kb/luat/van-ban/nghi-dinh/389-ttg-1959.md) (vanban-2485): thiếu Điều 10
@@ -144,19 +142,11 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [12/2017/QH14](../kb/luat/van-ban/luat/12-2017-qh14.md) (vanban-190507): không thấy câu "... thông qua ngày ..." (Điều cuối: 3)
 - [81/2025/QH15](../kb/luat/van-ban/luat/81-2025-qh15.md) (vanban-214577): không thấy câu "... thông qua ngày ..." (Điều cuối: 3)
 - [92/2025/QH15](../kb/luat/van-ban/luat/92-2025-qh15.md) (vanban-214589): không thấy câu "... thông qua ngày ..." (Điều cuối: 27)
-- [31/2026/QH16](../kb/luat/van-ban/luat/31-2026-qh16.md) (vanban-220643): không thấy câu "... thông qua ngày ..." (Điều cuối: 31)
-- [34/2026/QH16](../kb/luat/van-ban/luat/34-2026-qh16.md) (vanban-220646): không thấy câu "... thông qua ngày ..." (Điều cuối: 3)
 - [37/2026/QH16](../kb/luat/van-ban/luat/37-2026-qh16.md) (vanban-220650): không thấy câu "... thông qua ngày ..." (Điều cuối: 47)
 - [39/2026/QH16](../kb/luat/van-ban/luat/39-2026-qh16.md) (vanban-220652): không thấy câu "... thông qua ngày ..." (Điều cuối: 28)
-- [40/2026/QH16](../kb/luat/van-ban/luat/40-2026-qh16.md) (vanban-220653): không thấy câu "... thông qua ngày ..." (Điều cuối: 131)
-- [42/2026/QH16](../kb/luat/van-ban/luat/42-2026-qh16.md) (vanban-220655): không thấy câu "... thông qua ngày ..." (Điều cuối: 4)
-- [43/2026/QH16](../kb/luat/van-ban/luat/43-2026-qh16.md) (vanban-220656): không thấy câu "... thông qua ngày ..." (Điều cuối: 45)
 - [48/2026/QH16](../kb/luat/van-ban/luat/48-2026-qh16.md) (vanban-220661): không thấy câu "... thông qua ngày ..." (Điều cuối: 63)
-- [49/2026/QH16](../kb/luat/van-ban/luat/49-2026-qh16.md) (vanban-220662): không thấy câu "... thông qua ngày ..." (Điều cuối: 33)
 - [54/2026/QH16](../kb/luat/van-ban/luat/54-2026-qh16.md) (vanban-220667): không thấy câu "... thông qua ngày ..." (Điều cuối: 8)
 - [55/2026/QH16](../kb/luat/van-ban/luat/55-2026-qh16.md) (vanban-220669): không thấy câu "... thông qua ngày ..." (Điều cuối: 1)
-- [60/2026/QH16](../kb/luat/van-ban/luat/60-2026-qh16.md) (vanban-220674): không thấy câu "... thông qua ngày ..." (Điều cuối: 59)
-- [62/2026/QH16](../kb/luat/van-ban/luat/62-2026-qh16.md) (vanban-220676): không thấy câu "... thông qua ngày ..." (Điều cuối: 4)
 - [101-SL/L003](../kb/luat/van-ban/luat/101-sl-l003-1957.md) (vbpl-1032): không thấy câu "... thông qua ngày ..." (Điều cuối: 10)
 - [Không số](../kb/luat/van-ban/luat/khong-so-1953.md) (vbpl-1105): không thấy câu "... thông qua ngày ..." (Điều cuối: 38)
 

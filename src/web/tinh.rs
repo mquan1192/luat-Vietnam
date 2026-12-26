@@ -937,7 +937,7 @@ pub fn trang(app: &App, khoa: &str, p: &HashMap<String, String>, nay: NaiveDate)
         "that-nghiep" => that_nghiep::trang(app, &mut n, nay),
         "thai-san" => thai_san::trang(app, &mut n, nay),
         "nha-dat" => nha_dat::trang(app, &mut n),
-        "ho-kinh-doanh" => ho_kinh_doanh::trang(app, &mut n),
+        "ho-kinh-doanh" => ho_kinh_doanh::trang(app, &mut n, nay),
         "an-phi" => an_phi::trang(app, &mut n),
         _ => trang_thoi(app, &mut n),
     };

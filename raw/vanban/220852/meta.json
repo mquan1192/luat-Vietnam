@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220852",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220852&classid=1",
+  "fetched_at": "2026-12-25T23:22:59.686541240Z",
+  "page_sha256": "8c051b9ccfdba98b2d364b32c871b07c0b9e4382ce707c8c96e0a6f86dc56d07",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Vũ Mạnh Hà",
+    "Số, ký hiệu": "64/2026/TT-BYT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 16/2020/TT-BYT ngày 29 tháng 10 năm 2020 của Bộ trưởng Bộ Y tế ban hành tiêu chuẩn và hướng dẫn xét tặng giải thưởng Hải Thượng Lãn Ông về công tác y dược cổ truyền đã được sửa đổi, bổ sung tại Thông tư số 24/2024/TT-BYT"
+  },
+  "files": [
+    {
+      "name": "64-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/64-byt.signed.pdf",
+      "path": "raw/vanban/220852/64-byt.signed.pdf",
+      "sha256": "8d49004bcdfd4b6642a5850f9c04e782d80f63b1922647b4d99aaf6039f735e9",
+      "bytes": 1105690,
+      "content_type": "application/pdf"
+    }
+  ]
+}
