@@ -235,6 +235,70 @@ fn seo_head(app: &App, p: &Page) -> String {
     h
 }
 
+/// Hai menu thả trên thanh đầu trang: các lối xem văn bản và các công cụ tính.
+/// Dùng `<details>` nên tắt JavaScript vẫn mở được; app.js đóng lại khi bấm ra ngoài hoặc bấm Esc.
+fn menu(app: &App, cur: &str) -> String {
+    let b = &app.base;
+    let today = today_vn();
+    let n_moi = super::moi::trong_khung(app, today).len();
+    let n_sap = app
+        .catalog
+        .iter()
+        .filter(|c| c.ngay_hieu_luc.is_some_and(|d| d > today))
+        .count();
+    let on = |co: bool| if co { r#" aria-current="true""# } else { "" };
+    let mut s = format!(
+        r#"<details class="mnu" name="mnu"><summary{}>{ICON_COT}Văn bản</summary><div class="mnu-p">"#,
+        on(matches!(cur, "danh-muc" | "tong-hop" | "dieu-hanh"))
+    );
+    let dem = |n: usize| {
+        if n > 0 {
+            format!(r#"<small class="num">{} văn bản</small>"#, fmt_num(n))
+        } else {
+            String::new()
+        }
+    };
+    for (duong, ten, phu) in [
+        ("/tong-hop#vb-moi", "Mới 3 tháng qua", dem(n_moi)),
+        ("/tong-hop#sap", "Sắp có hiệu lực", dem(n_sap)),
+        ("/tong-hop#linh-vuc", "Theo lĩnh vực", String::new()),
+        ("/tong-hop#thang", "Theo loại và thứ bậc", String::new()),
+        ("/tong-hop#nam", "Theo năm ban hành", String::new()),
+        ("/thay-doi", "Luật cũ và luật mới khác gì", String::new()),
+        ("/tong-hop#nguon", "Nguồn dữ liệu", String::new()),
+    ] {
+        let _ = write!(s, r#"<a href="{b}{duong}"><span>{ten}</span>{phu}</a>"#);
+    }
+    let _ = write!(
+        s,
+        r#"<a class="het" href="{b}/danh-muc"{}><span>Toàn bộ danh mục</span>{}</a></div></details>"#,
+        if cur == "danh-muc" {
+            r#" aria-current="page""#
+        } else {
+            ""
+        },
+        dem(app.catalog.len())
+    );
+    let _ = write!(
+        s,
+        r#"<details class="mnu" name="mnu"><summary{}>{}Tính toán</summary><div class="mnu-p doi">"#,
+        on(matches!(cur, "tinh" | "tra-bang")),
+        ICON_TINH
+    );
+    for (duong, ten) in super::tinh::loi_vao() {
+        let _ = write!(s, r#"<a href="{b}{duong}">{ten}</a>"#);
+    }
+    if !super::tra_bang::cac_trang(app).is_empty() {
+        let _ = write!(
+            s,
+            r#"<a href="{b}{}">Tra bảng lương, thuế suất</a>"#,
+            super::tra_bang::DUONG
+        );
+    }
+    s.push_str("</div></details>");
+    s
+}
+
 pub fn layout(app: &App, p: Page) -> String {
     let b = &app.base;
     let asof = app
@@ -290,7 +354,7 @@ pub fn layout(app: &App, p: Page) -> String {
 <div class="bar" aria-hidden="true"></div>
 <header class="top"><div class="wrap">
 <a class="brand" href="{b}/">{DAU_TRANG}{SITE}</a>
-<nav aria-label="Chính"><a href="{b}/"{c0}>{ICON_TIM}Tìm kiếm</a><a href="{b}/danh-muc"{c1}>{ICON_COT}Danh mục</a><a href="{b}/tong-hop"{c2}>{ICON_SO}Tổng hợp</a>{gt}<a href="{b}/quoc-te"{qt}>{ICON_DIA_CAU}Quốc tế</a></nav>
+<nav aria-label="Chính"><a href="{b}/"{c0}>{ICON_TIM}Tìm kiếm</a>{menu}{gt}<a href="{b}/quoc-te"{qt}>{ICON_DIA_CAU}Quốc tế</a></nav>
 {search}
 <button class="sobtn" id="soBtn" type="button" hidden aria-haspopup="dialog" aria-controls="soDrawer">{ICON_SOGHI}<span>Sổ ghi</span><b class="num" id="soN">0</b></button>
 <a class="helpbtn" id="helpBtn" href="{b}/huong-dan" aria-label="Hướng dẫn sử dụng" title="Hướng dẫn sử dụng">?</a>
@@ -320,8 +384,7 @@ pub fn layout(app: &App, p: Page) -> String {
         seo = seo_head(app, &p),
         v = asset_v(),
         c0 = cur("tim"),
-        c1 = cur("danh-muc"),
-        c2 = cur("tong-hop"),
+        menu = menu(app, p.cur),
         gt = if app.muc_phat.is_some() {
             format!(
                 r#"<a href="{b}{}"{}>{ICON_XE}Giao thông</a>"#,
@@ -526,43 +589,14 @@ fn item_link(app: &App, it: &CatItem) -> String {
     )
 }
 
-/// Hình 48 x 48 cho sáu lối vào ở trang chủ; mỗi hình có vài nét mang lớp riêng để diễn một lượt khi rê.
-macro_rules! ti {
-    ($body:literal) => {
-        concat!(
-            r#"<svg class="ti" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">"#,
-            $body,
-            "</svg>"
-        )
-    };
-}
-const T_TIM: &str = ti!(
-    r#"<circle class="a" cx="21" cy="21" r="11"/><path class="a" d="M29.5 29.5 40 40"/><path d="M16 21h10M21 16v10" opacity=".55"/>"#
-);
-const T_BO: &str = ti!(
-    r#"<path d="M8 10h12a4 4 0 0 1 4 4v26a4 4 0 0 0-4-4H8z"/><path class="pg" d="M40 10H28a4 4 0 0 0-4 4v26a4 4 0 0 1 4-4h12z"/><path d="M13 17h6M13 23h6M29 17h6M29 23h6" opacity=".55"/>"#
-);
-const T_MOI: &str = ti!(
-    r#"<path d="M12 6h18l8 8v28H12z"/><path d="M30 6v8h8"/><path class="st" d="m24 21 2 4.4 4.8.5-3.6 3.2 1 4.7-4.2-2.4-4.2 2.4 1-4.7-3.6-3.2 4.8-.5z"/>"#
-);
-const T_HL: &str = ti!(
-    r#"<circle cx="24" cy="26" r="15"/><path d="M19 5h10M24 5v6"/><path class="kim" d="M24 26V16"/><path class="kim2" d="M24 26l7 4"/>"#
-);
-const T_LOAI: &str = ti!(
-    r#"<path class="l1" d="M24 8 42 17 24 26 6 17z"/><path d="m6 24 18 9 18-9"/><path class="l3" d="m6 31 18 9 18-9"/>"#
-);
-const T_NAM: &str = ti!(
-    r#"<path d="M6 40h36"/><path class="c1" d="M12 40V28"/><path class="c2" d="M20 40V20"/><path class="c3" d="M28 40V24"/><path class="c4" d="M36 40V10"/>"#
-);
+/// Một loại văn bản trong một bậc: (loại trong danh mục, cơ quan ban hành đã chuẩn hóa hoặc "" = mọi
+/// cơ quan, chữ đứng sau số đếm).
+type LoaiBac = (&'static str, &'static str, &'static str);
+
 const ICON_THANG: &str = ic!(
     "",
     r#"<path d="M12 3 21 8l-9 5-9-5zM3 13l9 5 9-5M3 17.5l9 5 9-5"/>"#
 );
-const ICON_DONG: &str = ic!("", r#"<path d="M4 6h16M4 12h16M4 18h10"/>"#);
-
-/// Một loại văn bản trong một bậc: (loại trong danh mục, cơ quan ban hành đã chuẩn hóa hoặc "" = mọi
-/// cơ quan, chữ đứng sau số đếm).
-type LoaiBac = (&'static str, &'static str, &'static str);
 
 /// Thang văn bản quy phạm pháp luật ở trung ương, theo Điều 4 Luật Ban hành văn bản quy phạm
 /// pháp luật (bản hợp nhất 54/VBHN-VPQH). "Nghị quyết", "Quyết định" có ở nhiều bậc nên phải kèm cơ quan.
@@ -658,7 +692,6 @@ pub(super) fn hoa_dau(t: &str) -> String {
     }
 }
 
-/// Phần tổng quan dưới ô tìm ở trang chủ: sáu mục, số liệu lấy từ danh mục.
 /// Lối vào theo tình huống thường gặp (kế toán, nhân sự, người dân): nhãn đời thường, truy vấn đã thử.
 const TINH_HUONG: [(&str, &str); 10] = [
     ("Đăng kiểm ô tô", "đăng kiểm ô tô"),
@@ -676,42 +709,103 @@ const TINH_HUONG: [(&str, &str); 10] = [
     ),
 ];
 
-fn tinh_huong(app: &App) -> String {
-    let mut s = String::from(
-        r#"<section class="tinh" aria-labelledby="tinhT"><h2 id="tinhT">Tra theo tình huống</h2><div class="tinh-l">"#,
-    );
-    for (nhan, q) in TINH_HUONG {
-        if app.muc_phat.is_some() && nhan == "Phạt lỗi giao thông" {
+/// Bốn thẻ dưới ô tìm ở trang chủ. Không có JavaScript thì cả bốn khối hiện nối tiếp nhau.
+fn bon_the(app: &App, today: chrono::NaiveDate) -> String {
+    let b = &app.base;
+    let nut = |ds: &[(String, &str)]| {
+        let mut s = String::from(r#"<div class="nh-nut">"#);
+        for (duong, ten) in ds {
+            let _ = write!(s, r#"<a href="{b}{duong}">{ten}</a>"#);
+        }
+        s.push_str("</div>");
+        s
+    };
+    let tinh: Vec<(String, &str)> = super::tinh::loi_vao().collect();
+
+    let mut viec: Vec<(String, &str)> = TINH_HUONG
+        .iter()
+        .map(|&(nhan, q)| {
+            if app.muc_phat.is_some() && nhan == "Phạt lỗi giao thông" {
+                (super::giao_thong::DUONG.to_string(), nhan)
+            } else {
+                (format!("/tim?q={}", qs(q)), nhan)
+            }
+        })
+        .collect();
+    if !super::tra_bang::cac_trang(app).is_empty() {
+        viec.push((super::tra_bang::DUONG.to_string(), "Tra bảng"));
+    }
+    viec.push(("/thay-doi".to_string(), "Luật cũ và luật mới khác gì"));
+
+    let dong = |ds: &[(Option<chrono::NaiveDate>, &CatItem)]| {
+        let mut s = String::from(r#"<ul class="nh-ds">"#);
+        for (ngay, c) in ds {
             let _ = write!(
                 s,
-                r#"<a href="{}{}"><b>{nhan}</b><small>theo lỗi và loại xe</small></a>"#,
-                app.base,
-                super::giao_thong::DUONG
+                r#"<li><a href="{b}/van-ban/{}"><b class="num">{}</b><span><span data-ten>{}</span><small class="num">{}</small></span></a></li>"#,
+                esc(&c.id),
+                ngay.as_ref().map(vn_date).unwrap_or_default(),
+                esc(&ten_gon(c)),
+                esc(&c.so_ky_hieu)
             );
-            continue;
         }
+        s.push_str("</ul>");
+        s
+    };
+    const SO_DONG: usize = 6;
+    let mut sap: Vec<_> = app
+        .catalog
+        .iter()
+        .filter(|c| c.ngay_hieu_luc.is_some_and(|d| d > today))
+        .map(|c| (c.ngay_hieu_luc, c))
+        .collect();
+    sap.sort_by(|x, y| (x.0, &x.1.so_ky_hieu).cmp(&(y.0, &y.1.so_ky_hieu)));
+    sap.truncate(SO_DONG);
+    let moi: Vec<_> = app
+        .catalog
+        .iter()
+        .take(SO_DONG)
+        .map(|c| (c.ngay_ban_hanh, c))
+        .collect();
+    let khoi_sap = if sap.is_empty() {
+        r#"<p class="note">Hiện kho không có văn bản nào đang chờ ngày có hiệu lực.</p>"#
+            .to_string()
+    } else {
+        format!(
+            r#"{}<p class="nh-het"><a href="{b}/tong-hop#sap">Xem các mốc hiệu lực sắp tới</a></p>"#,
+            dong(&sap)
+        )
+    };
+    let khoi_moi = format!(
+        r#"{}<p class="nh-het"><a href="{b}/tong-hop#vb-moi">Xem văn bản mới 3 tháng qua</a></p>"#,
+        dong(&moi)
+    );
+    let the = [
+        ("tinh", "Tính nhanh", nut(&tinh)),
+        ("viec", "Việc hay tra", nut(&viec)),
+        ("sap", "Sắp có hiệu lực", khoi_sap),
+        ("moi", "Mới ban hành", khoi_moi),
+    ];
+    let mut s = String::from(
+        r#"<div class="nh"><div class="nh-tab" role="tablist" aria-label="Lối vào nhanh">"#,
+    );
+    for (i, (k, ten, _)) in the.iter().enumerate() {
         let _ = write!(
             s,
-            r#"<a href="{}/tim?q={}"><b>{}</b>"#,
-            app.base,
-            qs(q),
-            esc(nhan)
+            r#"<button type="button" role="tab" id="nh-t-{k}" aria-controls="nh-{k}" aria-selected="{}"{}>{ten}</button>"#,
+            i == 0,
+            if i == 0 { "" } else { r#" tabindex="-1""# }
         );
-        // Dòng phụ nói câu sẽ tìm; trùng với nhãn thì bỏ.
-        if nhan.to_lowercase() != q {
-            let _ = write!(s, r#"<small lang="vi">{}</small>"#, esc(q));
-        }
-        s.push_str("</a>");
     }
-    if !super::tra_bang::cac_trang(app).is_empty() {
+    s.push_str("</div>");
+    for (i, (k, ten, noi)) in the.iter().enumerate() {
         let _ = write!(
             s,
-            r#"<a href="{}{}"><b>Tra bảng</b><small>lương tối thiểu, thuế suất, hóa chất</small></a>"#,
-            app.base,
-            super::tra_bang::DUONG
+            r#"<section class="nh-k{}" id="nh-{k}" role="tabpanel" aria-labelledby="nh-t-{k}"><h2>{ten}</h2>{noi}</section>"#,
+            if i == 0 { " mo" } else { "" }
         );
     }
-    s.push_str("</div></section>");
+    s.push_str("</div>");
     s
 }
 
@@ -782,6 +876,7 @@ fn khong_co(app: &App, q: &str, f: Filt, xem: &str) -> String {
     s
 }
 
+/// Phần tổng quan ở trang Tổng hợp, số liệu lấy từ danh mục. Mỗi mục có `id` để menu nhảy tới.
 fn overview(app: &App, today: chrono::NaiveDate) -> String {
     let b = &app.base;
     let loai_n = |l: &str| {
@@ -847,92 +942,17 @@ fn overview(app: &App, today: chrono::NaiveDate) -> String {
             }
             s.push_str("</ul></div></article>");
         }
-        s.push_str("</div>");
+        let _ = write!(
+            s,
+            r#"</div><p class="all"><a class="btn2" href="{b}/danh-muc?tt=chua_co_hieu_luc">Xem mọi văn bản chưa có hiệu lực</a></p>"#
+        );
     }
     s.push_str("</section>");
 
     // 1b. Văn bản mới 3 tháng gần đây, theo tám nhóm.
     s.push_str(&super::moi::khoi(app, today, ICON_VB));
 
-    // 2. Sáu lối vào.
-    let bo: Vec<&CatItem> = app
-        .catalog
-        .iter()
-        .filter(|c| fold(&c.trich_yeu).starts_with("bo luat"))
-        .collect();
-    let total_dieu: usize = app.catalog.iter().map(|c| c.so_dieu).sum();
-    let nam_moi = app.years.iter().max().cloned().unwrap_or_default();
-    let n_moi = app.catalog.iter().filter(|c| c.nam() == nam_moi).count();
-    let nam_cu = app
-        .years
-        .iter()
-        .filter(|y| !y.is_empty())
-        .min()
-        .cloned()
-        .unwrap_or_default();
-    let tiles = [
-        (
-            "tim",
-            "Tìm điều luật",
-            "Gõ từ khóa hoặc số hiệu, ra tới từng điều",
-            T_TIM,
-            "#tim".to_string(),
-            format!("{} điều", fmt_num(total_dieu)),
-        ),
-        (
-            "bo",
-            "Bộ luật lớn",
-            "Dân sự, Hình sự, Lao động, Tố tụng, Hàng hải",
-            T_BO,
-            format!("{b}/danh-muc?q=b%E1%BB%99+lu%E1%BA%ADt"),
-            format!("{} văn bản", fmt_num(bo.len())),
-        ),
-        (
-            "moi",
-            "Mới ban hành",
-            "Văn bản vừa được công bố, mới nhất xếp trước",
-            T_MOI,
-            "#vb-moi".to_string(),
-            format!("{} văn bản năm {nam_moi}", fmt_num(n_moi)),
-        ),
-        (
-            "hl",
-            "Sắp có hiệu lực",
-            "Văn bản sắp có hiệu lực, còn bao nhiêu ngày",
-            T_HL,
-            "#sap".to_string(),
-            format!("{} văn bản", fmt_num(sap.len())),
-        ),
-        (
-            "loai",
-            "Theo loại văn bản",
-            "Hiến pháp, luật, nghị định, thông tư",
-            T_LOAI,
-            "#thang".to_string(),
-            format!("{} loại", app.loai_counts.len()),
-        ),
-        (
-            "nam",
-            "Theo năm",
-            "Dòng thời gian ban hành qua từng năm",
-            T_NAM,
-            "#nam".to_string(),
-            format!("{nam_cu} đến {nam_moi}"),
-        ),
-    ];
-    let _ = write!(
-        s,
-        r#"<section class="blk"><h2 class="sec">{ICON_DONG}Bắt đầu từ đâu</h2><nav class="tiles" aria-label="Lối vào chính">"#
-    );
-    for (k, t, sub, ic, href, n) in &tiles {
-        let _ = write!(
-            s,
-            r#"<a class="tile g" data-k="{k}" href="{href}">{ic}<span class="tt"><strong>{t}</strong><small>{sub}</small></span><em class="num">{n}</em></a>"#
-        );
-    }
-    s.push_str("</nav></section>");
-
-    // 2b. Theo lĩnh vực: số văn bản theo từng nhóm; văn bản có hai nhóm được tính ở cả hai.
+    // 2. Theo lĩnh vực: số văn bản theo từng nhóm; văn bản có hai nhóm được tính ở cả hai.
     let (lvs, lv_none) = lv_stats(app);
     let lv_max = lvs
         .iter()
@@ -1075,49 +1095,7 @@ fn overview(app: &App, today: chrono::NaiveDate) -> String {
         s.push_str(r#"</div><button class="namb" type="button" data-d="1" aria-label="Xem các năm sau" hidden>›</button></div></div></section>"#);
     }
 
-    // 5. Danh sách văn bản: ba nhóm, xem dạng thẻ hoặc bảng. Không có JavaScript thì hiện lần lượt cả ba nhóm dạng thẻ.
-    let groups: [(&str, &str, Vec<&CatItem>); 3] = [
-        ("moi", "Mới ban hành", app.catalog.iter().take(6).collect()),
-        (
-            "sap",
-            "Sắp có hiệu lực",
-            sap.iter().copied().take(6).collect(),
-        ),
-        ("bo", "Bộ luật", bo.iter().copied().take(6).collect()),
-    ];
-    let _ = write!(
-        s,
-        r##"<section id="ds" class="blk"><h2 class="sec">{ICON_VB}Danh sách văn bản</h2><div class="tabbar" hidden><div class="tabs" role="tablist" aria-label="Nhóm văn bản">"##
-    );
-    for (id, t, ls) in groups.iter().filter(|g| !g.2.is_empty()) {
-        let _ = write!(
-            s,
-            r#"<button type="button" role="tab" id="t-{id}" aria-controls="p-{id}">{t}<small class="num">{}</small></button>"#,
-            ls.len()
-        );
-    }
-    s.push_str(r#"<i class="ink" aria-hidden="true"></i></div><div class="view" role="group" aria-label="Kiểu hiển thị"><button type="button" aria-pressed="true" data-v="the">Thẻ</button><button type="button" aria-pressed="false" data-v="bang">Bảng</button></div></div><div class="panes" data-v="the">"#);
-    for (id, t, ls) in groups.iter().filter(|g| !g.2.is_empty()) {
-        let _ = write!(
-            s,
-            r#"<div class="pane" id="p-{id}" role="tabpanel" aria-labelledby="t-{id}"><h3 class="pt">{t}</h3><ol class="res">"#
-        );
-        for it in ls {
-            s.push_str(&item_link(app, it));
-        }
-        s.push_str(r#"</ol><div class="tblw"><table class="tbl"><thead><tr><th>Số hiệu</th><th>Tên văn bản</th><th>Loại</th><th>Ban hành</th><th>Số điều</th><th>Nguồn</th></tr></thead><tbody>"#);
-        for it in ls {
-            s.push_str(&table_row(app, it));
-        }
-        s.push_str("</tbody></table></div></div>");
-    }
-    let _ = write!(
-        s,
-        r#"</div><p class="all"><a class="btn2" href="{b}/danh-muc">Xem toàn bộ {} văn bản</a></p></section>"#,
-        fmt_num(app.catalog.len())
-    );
-
-    // 6. Nguồn của kho.
+    // 5. Nguồn của kho.
     let mut ng = std::collections::BTreeMap::<String, usize>::new();
     for c in &app.catalog {
         *ng.entry(nguon_label(c)).or_default() += 1;
@@ -1130,7 +1108,7 @@ fn overview(app: &App, today: chrono::NaiveDate) -> String {
         .unwrap_or_else(|| "chưa xác định".into());
     let _ = write!(
         s,
-        r#"<section class="blk"><h2 class="sec">{ICON_KHIEN}Nguồn của kho</h2><p class="note">Mỗi văn bản giữ đường dẫn trang nguồn, ngày tải và mã đối chiếu với bản gốc. Dữ liệu tổng hợp đến ngày <b class="num">{asof}</b>.</p><div class="ngus">"#
+        r#"<section id="nguon" class="blk"><h2 class="sec">{ICON_KHIEN}Nguồn của kho</h2><p class="note">Mỗi văn bản giữ đường dẫn trang nguồn, ngày tải và mã đối chiếu với bản gốc. Dữ liệu tổng hợp đến ngày <b class="num">{asof}</b>.</p><div class="ngus">"#
     );
     let total = app.catalog.len().max(1);
     for (name, n) in &ng {
@@ -1163,39 +1141,25 @@ pub fn home_at(app: &App, today: chrono::NaiveDate) -> String {
         .map(|t| vn_datetime(&t).split(' ').next().unwrap_or("").to_string())
         .unwrap_or_else(|| "chưa xác định".into());
     let total_dieu: usize = app.catalog.iter().map(|c| c.so_dieu).sum();
-    let mut scope = String::from(
-        r#"<input class="vh" type="radio" name="loai" id="s0" value="" checked><label for="s0">Tất cả</label>"#,
-    );
-    for (i, (l, _)) in app.loai_counts.iter().take(3).enumerate() {
-        let _ = write!(
-            scope,
-            r#"<input class="vh" type="radio" name="loai" id="s{n}" value="{v}"><label for="s{n}">{v}</label>"#,
-            n = i + 1,
-            v = esc(l)
-        );
-    }
     let mut tries = String::new();
     for q in [
+        "tiền làm thêm giờ ngày lễ",
         "thời hạn sử dụng đất",
-        "hành vi bị nghiêm cấm",
         "bảo hiểm thất nghiệp",
     ] {
         let _ = write!(tries, r#"<a href="{b}/tim?q={}">{}</a>"#, qs(q), esc(q));
     }
     let hero = format!(
-        r#"<section class="hero"><div class="wrap"><div class="ht">
+        r#"<section class="hero nha"><div class="wrap"><div class="ht">
 <h1><span>Tra đúng điều luật.</span><span>Thấy rõ nguồn gốc.</span></h1>
-<p class="lede">Tìm tới từng điều. Mỗi văn bản ghi rõ lấy từ đâu, tải ngày nào và mã đối chiếu với bản gốc.</p>
 <form class="q" action="{b}/tim" method="get" role="search" aria-label="Tìm trong kho văn bản">
-<div class="scope" role="radiogroup" aria-label="Phạm vi tìm">{scope}</div>
-<div class="row"><div class="field"><input id="tim" type="search" name="q" required placeholder="Từ khóa hoặc số hiệu" aria-label="Từ khóa, số hiệu hoặc tên văn bản" data-gy autocomplete="off"></div><button class="btn">{ICON_BUA}<span>Tìm điều luật</span></button></div>
+<div class="field">{ICON_TIM}<input id="tim" type="search" name="q" required placeholder="Gõ câu hỏi hoặc số hiệu" aria-label="Câu hỏi, từ khóa, số hiệu hoặc tên văn bản" data-gy autocomplete="off"><button class="btn">{ICON_BUA}<span>Tìm</span></button></div>
 </form>
 <p class="try">Thử nhanh {tries}</p>
-<ul class="asof num"><li>{ICON_LICH}<b>{asof}</b>dữ liệu tổng hợp đến ngày</li><li>{ICON_VB}<b>{nvb}</b>văn bản</li><li>{ICON_CAN}<b>{nd}</b>điều đã tách</li><li>{ICON_COT}<b>{nl}</b>loại văn bản</li></ul>
+<p class="nha-so num"><b>{nvb}</b> văn bản, <b>{nd}</b> điều, cập nhật đến <b>{asof}</b></p>
 </div><div class="vis">{BAN_DO}</div></div></section>"#,
         nvb = fmt_num(app.catalog.len()),
         nd = fmt_num(total_dieu),
-        nl = app.loai_counts.len(),
     );
     // Lối vào các luật có bản dịch; CSS chỉ hiện ở bản tiếng Anh, tiếng Nhật.
     let ban_dich = if app.ban_dich.is_empty() {
@@ -1206,12 +1170,7 @@ pub fn home_at(app: &App, today: chrono::NaiveDate) -> String {
             super::ban_dich::DUONG
         )
     };
-    let s = format!(
-        "{ban_dich}{}{}{}",
-        super::tinh::loi_tat(app),
-        tinh_huong(app),
-        overview(app, today)
-    );
+    let s = format!("{ban_dich}{}", bon_the(app, today));
     layout(
         app,
         Page {
@@ -4239,7 +4198,7 @@ pub fn huong_dan(app: &App) -> String {
         6,
         "Danh mục và Tổng hợp",
         &format!(
-            "<a href=\"{b}/danh-muc\">Danh mục</a> liệt kê toàn bộ văn bản trong kho, lọc theo loại, năm, lĩnh vực và tình trạng hiệu lực (hai mục sau do máy tự phân loại, nên đối chiếu văn bản gốc), tìm theo tên hoặc số hiệu, xem dạng thẻ hoặc bảng.</p><p>Trang chủ có mục \"Theo lĩnh vực\" để vào thẳng từng nhóm, và mục \"Văn bản mới 3 tháng gần đây\". Từ lần ghé thứ hai, mục này đánh dấu văn bản mới có thêm từ lần xem trước; danh sách đã xem chỉ lưu trong trình duyệt này. <a href=\"{b}/tong-hop\">Tổng hợp</a> cho biết kho có bao nhiêu văn bản theo loại và theo năm, dữ liệu tổng hợp đến ngày nào.</p><p>Công điện, thông báo, quyết định cá biệt của Chính phủ, Thủ tướng Chính phủ và Văn phòng Chính phủ nằm ở trang riêng <a href=\"{b}/dieu-hanh\">Văn bản chỉ đạo điều hành</a>: kho chỉ giữ số hiệu, ngày và trích yếu, nội dung đọc tại nguồn."
+            "<a href=\"{b}/danh-muc\">Danh mục</a> liệt kê toàn bộ văn bản trong kho, lọc theo loại, năm, lĩnh vực và tình trạng hiệu lực (hai mục sau do máy tự phân loại, nên đối chiếu văn bản gốc), tìm theo tên hoặc số hiệu, xem dạng thẻ hoặc bảng.</p><p>Trang <a href=\"{b}/tong-hop\">Tổng hợp</a>, mở từ menu \"Văn bản\", có mục \"Theo lĩnh vực\" để vào thẳng từng nhóm, và mục \"Văn bản mới 3 tháng gần đây\". Từ lần ghé thứ hai, mục này đánh dấu văn bản mới có thêm từ lần xem trước; danh sách đã xem chỉ lưu trong trình duyệt này. Trang này cũng cho biết kho có bao nhiêu văn bản theo loại và theo năm, dữ liệu tổng hợp đến ngày nào.</p><p>Công điện, thông báo, quyết định cá biệt của Chính phủ, Thủ tướng Chính phủ và Văn phòng Chính phủ nằm ở trang riêng <a href=\"{b}/dieu-hanh\">Văn bản chỉ đạo điều hành</a>: kho chỉ giữ số hiệu, ngày và trích yếu, nội dung đọc tại nguồn."
         ),
         "",
     );
@@ -4455,6 +4414,11 @@ pub(super) fn ngay_dh(iso: &str) -> String {
 }
 
 pub fn tong_hop(app: &App) -> String {
+    tong_hop_at(app, today_vn())
+}
+
+/// Trang Tổng hợp tính theo một ngày cho trước (kiểm thử dùng ngày cố định).
+pub fn tong_hop_at(app: &App, today: chrono::NaiveDate) -> String {
     let mut s = String::from("<h1>Tổng hợp kho dữ liệu</h1>");
     let asof = app
         .as_of
@@ -4464,9 +4428,10 @@ pub fn tong_hop(app: &App) -> String {
         s,
         r#"<p class="lede num">Dữ liệu tổng hợp đến {asof}. Các loại văn bản dưới đây đã được đối chiếu với nguồn tại thời điểm trên; văn bản đăng sau thời điểm này chưa có trong kho.</p>"#
     );
+    s.push_str(&overview(app, today));
     let _ = write!(
         s,
-        r#"<h2 class="sec" style="margin-top:0">{ICON_COT}Số văn bản theo loại</h2><div class="chips">"#
+        r#"<h2 class="sec">{ICON_COT}Số văn bản theo loại</h2><div class="chips">"#
     );
     for (l, n) in &app.loai_counts {
         let _ = write!(
@@ -4476,20 +4441,6 @@ pub fn tong_hop(app: &App) -> String {
             qs(l),
             esc(l),
             fmt_num(*n)
-        );
-    }
-    s.push_str("</div>");
-    let _ = write!(
-        s,
-        r#"<h2 class="sec">{ICON_LICH}Số văn bản theo năm ban hành</h2><div class="chips">"#
-    );
-    for y in &app.years {
-        let n = app.catalog.iter().filter(|c| &c.nam() == y).count();
-        let _ = write!(
-            s,
-            r#"<a class="chip" href="{}/danh-muc?nam={y}">{y}<small>{}</small></a>"#,
-            app.base,
-            fmt_num(n)
         );
     }
     s.push_str("</div>");
@@ -4515,7 +4466,7 @@ pub fn tong_hop(app: &App) -> String {
             hero: None,
             body: s,
             desc:
-                "Số văn bản trong kho theo loại và năm ban hành, kèm mốc dữ liệu tổng hợp đến ngày."
+                "Văn bản mới, sắp có hiệu lực, theo lĩnh vực, thứ bậc, năm ban hành và nguồn, kèm mốc dữ liệu tổng hợp đến ngày."
                     .into(),
             canon: Some("/tong-hop".into()),
         },

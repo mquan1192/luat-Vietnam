@@ -278,13 +278,13 @@ ja: ページ上部の「ノート」で右側のパネルが開きます。項�
 en: The <a>Catalogue</a> lists every document, with filters by type, year, field and validity (the last two are classified by machine; check against the original), search by title or number, and card or table view.
 ja: <a>一覧</a>には全文書を掲載しています。種類、年、分野、効力の状態で絞り込み(後の2つは機械による分類なので原本と照合してください)、名称や番号で検索し、カードまたは表で表示できます。
 
-<a>Tổng hợp</a> cho biết kho có bao nhiêu văn bản theo loại và theo năm, dữ liệu tổng hợp đến ngày nào.
-en: The <a>Overview</a> shows how many documents there are by type and year, and the date the data was compiled to.
-ja: <a>概況</a>では、種類別・年別の文書数と、データの集計時点を確認できます。
+Trang này cũng cho biết kho có bao nhiêu văn bản theo loại và theo năm, dữ liệu tổng hợp đến ngày nào.
+en: This page also shows how many documents there are by type and year, and the date the data was compiled to.
+ja: このページでは、種類別・年別の文書数と、データの集計時点を確認できます。
 
-Trang chủ có mục "Theo lĩnh vực" để vào thẳng từng nhóm, và mục "Văn bản mới {=1} tháng gần đây".
-en: The home page has "By field" for going straight to a group, and "New documents in the last {=1} months".
-ja: ホームには、各グループへ直接進む「分野別」と、「直近{=1}か月の新しい文書」があります。
+Trang <a>Tổng hợp</a>, mở từ menu "Văn bản", có mục "Theo lĩnh vực" để vào thẳng từng nhóm, và mục "Văn bản mới {=1} tháng gần đây".
+en: The <a>Overview</a> page, opened from the "Document" menu, has "By field" for going straight to a group, and "New documents in the last {=1} months".
+ja: 「文書」メニューから開く<a>概況</a>ページには、各グループへ直接進む「分野別」と、「直近{=1}か月の新しい文書」があります。
 
 Công điện, thông báo, quyết định cá biệt của Chính phủ, Thủ tướng Chính phủ và Văn phòng Chính phủ nằm ở trang riêng <a>Văn bản chỉ đạo điều hành</a>: kho chỉ giữ số hiệu, ngày và trích yếu, nội dung đọc tại nguồn.
 en: Dispatches, notices and individual decisions of the Government, the Prime Minister and the Government Office are on a separate page, <a>Administrative documents</a>: only number, date and abstract are kept; read the text at the source.

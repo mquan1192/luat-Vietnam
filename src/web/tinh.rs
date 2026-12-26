@@ -145,27 +145,21 @@ pub fn dai_tim(app: &App, q: &str) -> String {
         .unwrap_or_default()
 }
 
-/// Bốn công cụ hay dùng và lối vào cả trang, đặt ngay dưới ô tìm ở trang chủ.
-pub fn loi_tat(app: &App) -> String {
-    let b = &app.base;
-    let mut s = format!(
-        r#"<section class="tinh ct-nha" aria-labelledby="tinhN"><h2 id="tinhN">{ICON_TINH}Tính nhanh</h2><div class="tinh-l">"#
-    );
-    for khoa in ["thue-tncn", "luong-huu", "lam-them", "thai-san"] {
-        if let Some(c) = CONG_CU.iter().find(|c| c.khoa == khoa) {
-            let _ = write!(
-                s,
-                r#"<a href="{b}{DUONG}/{khoa}"><b>{}</b><small>{}</small></a>"#,
-                c.ten, c.ta
-            );
-        }
-    }
-    let _ = write!(
-        s,
-        r#"<a href="{b}{DUONG}"><b>Xem cả {} công cụ</b><small>Thất nghiệp, thôi việc, nhà đất, hộ kinh doanh, án phí</small></a></div></section>"#,
-        CONG_CU.len()
-    );
-    s
+/// Đường dẫn và tên ngắn của mọi công cụ, việc hay dùng đứng trước; dùng ở menu và trang chủ.
+pub fn loi_vao() -> impl Iterator<Item = (String, &'static str)> {
+    [
+        ("thue-tncn", "Thuế thu nhập cá nhân"),
+        ("luong-huu", "Lương hưu"),
+        ("lam-them", "Tiền làm thêm giờ"),
+        ("thai-san", "Tiền thai sản"),
+        ("that-nghiep", "Trợ cấp thất nghiệp"),
+        ("thoi-viec", "Trợ cấp thôi việc, mất việc"),
+        ("nha-dat", "Thuế, phí nhà đất"),
+        ("ho-kinh-doanh", "Thuế hộ kinh doanh"),
+        ("an-phi", "Án phí"),
+    ]
+    .into_iter()
+    .map(|(khoa, ten)| (format!("{DUONG}/{khoa}"), ten))
 }
 
 /// Các ô dẫn tới công cụ, dùng ở `/tinh` và `/tra-bang`.
@@ -1549,6 +1543,17 @@ fn kq_duoc_thoi(
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    /// Menu và trang chủ dẫn tới đủ mọi công cụ, mỗi công cụ một lần.
+    #[test]
+    fn loi_vao_du_cong_cu() {
+        let mut vao: Vec<String> = loi_vao().map(|(d, _)| d).collect();
+        let mut co = cac_trang();
+        co.retain(|d| d != DUONG);
+        vao.sort();
+        co.sort();
+        assert_eq!(vao, co);
+    }
 
     #[test]
     fn doc_so_tien() {

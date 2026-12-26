@@ -274,7 +274,7 @@ pub fn nhan(c: &CatItem) -> (&'static str, &'static str) {
 }
 
 /// Văn bản ban hành trong khung 3 tháng, mới nhất trước (theo thứ tự danh mục).
-fn trong_khung(app: &App, today: NaiveDate) -> Vec<&CatItem> {
+pub(super) fn trong_khung(app: &App, today: NaiveDate) -> Vec<&CatItem> {
     let tu = tu_ngay(today);
     app.catalog
         .iter()
