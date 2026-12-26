@@ -47,7 +47,7 @@ Máy tìm giữ như v0.1.13, nên bản này không đo lại độ đúng.
 
 - Trang chủ ([PR 91](https://github.com/mquan1192/luat-Vietnam/pull/91)): ô tìm to, bên dưới còn bốn thẻ. Tra theo lĩnh vực, loại, năm và các công cụ tính chuyển lên hai menu "Văn bản", "Tính toán"; phần tổng quan sang trang Tổng hợp.
 - Trang tính ([PR 90](https://github.com/mquan1192/luat-Vietnam/pull/90)): thuế thu nhập cá nhân theo tháng có bốn cách nhập (lương chịu thuế, tổng lương, lương đóng bảo hiểm, lương thực nhận); sửa cách gõ số ở cả chín công cụ.
-- @@150@@
+- Màn thấp như 1920 x 1080 phóng 150% ([PR 92](https://github.com/mquan1192/luat-Vietnam/pull/92)): trang chủ và Về QLaw vừa màn đầu, ô tìm hiện đủ chữ gợi ý, thanh "Tìm trong văn bản" còn một hàng. Đầu trang có nút "Chữ to" (Aa), mặc định tắt, nhớ theo từng máy. Các cỡ màn khác giữ nguyên.
 - Dữ liệu ([PR 89](https://github.com/mquan1192/luat-Vietnam/pull/89)): thêm Luật Phát triển doanh nghiệp nhỏ và vừa 28/2026/QH16, Luật Đấu giá tài sản 29/2026/QH16, Luật 33/2026/QH16 sửa ba luật thuế; một số luật tháng 11/2026 thay bằng bản đăng Công báo. Công báo ghi Luật 42/2026/QH16 thành 42/1016/QH16, đã sửa ở `data/dinh-chinh.tsv`.
 - Công cụ tính thuế hộ kinh doanh và hai thẻ trả lời: từ kỳ tính thuế 2027, doanh thu đến 10 tỷ đồng (trước là 3 tỷ đồng) được chọn tính theo doanh thu, theo Điều 3, Điều 4 Luật 33/2026/QH16.
 

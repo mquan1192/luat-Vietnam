@@ -8,7 +8,7 @@ verified: 2026-12-26
 ## Hiện trạng
 
 - Bản phát hành mới nhất: v0.1.18 (26/12/2026). Trang công khai: `qlaw.qhome.cloud`. `docs/TRANG_THAI.md`
-- v0.1.18 gồm PR 91 (trang chủ), PR 90 (trang tính), bố cục màn 150% và PR 89 (dữ liệu 26/12/2026); chờ cài lên máy chủ (OPEN-004). v0.1.17 đã cài ngày 25/12/2026. `docs/TRANG_THAI.md`
+- v0.1.18 gồm PR 91 (trang chủ), PR 90 (trang tính), PR 92 (bố cục màn 150%) và PR 89 (dữ liệu 26/12/2026); chờ cài lên máy chủ (OPEN-004). v0.1.17 đã cài ngày 25/12/2026. `docs/TRANG_THAI.md`
 
 ## Cách làm
 
