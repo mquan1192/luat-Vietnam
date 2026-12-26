@@ -117,6 +117,10 @@ ja: 通達{2} {1}
 en: {1}, Resolution {2}
 ja: 決議{2} {1}
 
+{1} Luật 33/2026/QH16
+en: {1}, Law 33/2026/QH16
+ja: 法律33/2026/QH16 {1}
+
 {1} Nghị định {2}
 en: {1}, Decree {2}
 ja: 政令{2} {1}
@@ -2095,9 +2099,25 @@ Chỉ tính chi phí có hóa đơn, chứng từ.
 en: Count only costs with invoices or supporting documents.
 ja: 請求書・証憑のある経費だけを数えます。
 
-Bắt buộc khi doanh thu trên 3 tỷ đồng, còn lại để trống được.
-en: Required when revenue is above 3 billion VND, otherwise optional.
-ja: 売上が30億ドンを超える場合は必須、それ以外は空欄でもかまいません。
+Bắt buộc khi doanh thu trên 3 tỷ đồng (năm 2026) hoặc trên 10 tỷ đồng (năm 2027), còn lại để trống được.
+en: Required when revenue is above 3 billion VND (2026) or 10 billion VND (2027), otherwise optional.
+ja: 売上が30億ドン（2026年）または100億ドン（2027年）を超える場合は必須、それ以外は空欄でもかまいません。
+
+Năm tính thuế
+en: Tax year
+ja: 課税年度
+
+Chọn năm có doanh thu cần tính.
+en: Choose the year the revenue belongs to.
+ja: 計算する売上の年を選んでください。
+
+Từ năm 2027, doanh thu đến 10 tỷ đồng được chọn tính thuế theo doanh thu; năm 2026 chỉ đến 3 tỷ đồng.
+en: From 2027, revenue up to 10 billion VND may be taxed on revenue; in 2026 the limit is 3 billion VND.
+ja: 2027年からは売上100億ドンまで売上に基づく課税を選べます。2026年は30億ドンまでです。
+
+Tính cho tiền bán hàng của năm 2027: chọn 2027.
+en: For sales made in 2027: choose 2027.
+ja: 2027年の売上を計算する場合：2027を選択。
 
 Năm 2026, hàng hóa, dịch vụ thuộc diện được giảm thuế giá trị gia tăng
 en: Year 2026, and the goods or services qualify for the value-added tax cut
@@ -2142,6 +2162,10 @@ ja: 少なくとも一つの欄に売上を入力してください。
 Doanh thu trên 3 tỷ đồng phải tính thuế theo lợi nhuận nên cần nhập chi phí.
 en: Revenue above 3 billion VND is taxed on profit, so the costs are needed.
 ja: 売上が30億ドンを超える場合は利益に基づいて課税されるため、経費の入力が必要です。
+
+Doanh thu trên 10 tỷ đồng phải tính thuế theo lợi nhuận nên cần nhập chi phí.
+en: Revenue above 10 billion VND is taxed on profit, so the costs are needed.
+ja: 売上が100億ドンを超える場合は利益に基づいて課税されるため、経費の入力が必要です。
 
 Không phải nộp hai loại thuế này
 en: Neither tax is due
@@ -2211,6 +2235,10 @@ Doanh thu từ 3 tỷ đồng trở xuống được chọn tính theo lợi nhu
 en: With revenue of 3 billion VND or less, you may choose the tax on profit instead.
 ja: 売上が30億ドン以下の場合は、利益に基づく方法も選べます。
 
+Doanh thu từ 10 tỷ đồng trở xuống được chọn tính theo lợi nhuận.
+en: With revenue of 10 billion VND or less, you may choose the tax on profit instead.
+ja: 売上が100億ドン以下の場合は、利益に基づく方法も選べます。
+
 Nhập thêm chi phí để so sánh hai cách.
 en: Enter your costs to compare the two methods.
 ja: 経費を入力すると二つの方法を比べられます。
@@ -2218,6 +2246,10 @@ ja: 経費を入力すると二つの方法を比べられます。
 Doanh thu trên 3 tỷ đồng bắt buộc tính thuế thu nhập cá nhân theo lợi nhuận, và giữ cách này trong 2 năm liên tục.
 en: With revenue above 3 billion VND, personal income tax must be based on profit, and this method is kept for 2 years in a row.
 ja: 売上が30億ドンを超える場合、個人所得税は利益に基づいて計算し、2年続けてその方法を使う必要があります。
+
+Doanh thu trên 10 tỷ đồng bắt buộc tính thuế thu nhập cá nhân theo lợi nhuận, và giữ cách này trong 2 năm liên tục.
+en: With revenue above 10 billion VND, personal income tax must be based on profit, and this method is kept for 2 years in a row.
+ja: 売上が100億ドンを超える場合、個人所得税は利益に基づいて計算し、2年続けてその方法を使う必要があります。
 
 Mức trừ 1 tỷ đồng được trừ vào ngành có thuế suất cao trước, là cách có lợi nhất.
 en: The 1 billion VND deduction is applied to the highest-taxed activities first, which is the most favourable way.
@@ -2231,9 +2263,9 @@ Giảm thuế giá trị gia tăng chỉ áp dụng đến hết ngày 31/12/202
 en: The value-added tax cut only applies until the end of 31 December 2026.
 ja: 付加価値税の減税は2026年12月31日までです。
 
-Tính cho năm 2027 thì bỏ đánh dấu ô này.
-en: Untick this box when calculating for 2027.
-ja: 2027年分を計算する場合は、このチェックを外してください。
+Tính cho năm 2027 thì chọn lại năm tính thuế.
+en: To calculate for 2027, change the tax year.
+ja: 2027年分を計算する場合は、課税年度を選び直してください。
 
 Khai một lần, chậm nhất ngày 31/01 năm sau, hoặc hai lần, chậm nhất ngày 31/07 và ngày 31/01 năm sau.
 en: File once, by 31 January of the next year, or twice, by 31 July and by 31 January of the next year.

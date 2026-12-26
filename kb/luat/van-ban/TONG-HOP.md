@@ -8,8 +8,8 @@ Nghĩa là: các loại văn bản liệt kê dưới đây đã được đối
 
 - Văn bản ban hành gần nhất trong kho: 23/12/2026
 - Văn bản ban hành sớm nhất trong kho: 01/10/1945
-- Tổng số văn bản: 10.102
-- Tổng số điều đã tách: 214.326
+- Tổng số văn bản: 10.101
+- Tổng số điều đã tách: 214.322
 - Văn bản chưa có toàn văn (chỉ có thuộc tính + nguồn): 164
 
 ## Trạng thái theo nguồn và loại
@@ -19,7 +19,7 @@ Nghĩa là: các loại văn bản liệt kê dưới đây đã được đối
 | anle | Án lệ | chưa đủ | 22/12/2026 08:18 (giờ VN) | 90 |
 | congbao | Chỉ thị | 26/12/2026 06:21 (giờ VN) | 26/12/2026 06:21 (giờ VN) | 1003 |
 | congbao | Hiến pháp | 26/12/2026 06:19 (giờ VN) | 26/12/2026 06:19 (giờ VN) | 2 |
-| congbao | Luật | 26/12/2026 06:19 (giờ VN) | 26/12/2026 06:19 (giờ VN) | 624 |
+| congbao | Luật | 26/12/2026 06:19 (giờ VN) | 26/12/2026 06:19 (giờ VN) | 623 |
 | congbao | Nghị định | 26/12/2026 06:20 (giờ VN) | 26/12/2026 06:20 (giờ VN) | 4728 |
 | congbao | Nghị quyết | 26/12/2026 06:20 (giờ VN) | 26/12/2026 06:20 (giờ VN) | 2791 |
 | congbao | Nghị quyết liên tịch | 26/12/2026 06:20 (giờ VN) | 26/12/2026 06:20 (giờ VN) | 29 |

@@ -9,16 +9,17 @@ can_cu: congbao-469455 1 | 8511008199bc
 can_cu: congbao-43576 12 | 12c01a2be236
 can_cu: congbao-470896 2 | 895c8d4c3485
 can_cu: congbao-45374 1,2 | b3d5fa9b30b1
-da_xem: 09/2026/QH16, 141/2026/NĐ-CP, 441/2026/NĐ-CP, 144/2026/NĐ-CP, 149/2025/QH15, 359/2025/NĐ-CP, 421/2026/NĐ-CP, 90/2025/QH15
+can_cu: congbao-472129 3,4 | 878d231df20e
+da_xem: 09/2026/QH16, 141/2026/NĐ-CP, 441/2026/NĐ-CP, 144/2026/NĐ-CP, 149/2025/QH15, 359/2025/NĐ-CP, 421/2026/NĐ-CP, 90/2025/QH15, 33/2026/QH16
 moc: 01/01/2027 | Hết hạn giảm 20% tỷ lệ tính thuế giá trị gia tăng | da-ghi
 moc: 01/01/2028 | Hết kỳ giảm 30% thuế thu nhập cá nhân từ kinh doanh
-kiem_ngay: 23/12/2026
+kiem_ngay: 26/12/2026
 trang_thai: da-duyet
 ---
 
 **Doanh thu cả năm từ 1 tỷ đồng trở xuống: không phải nộp** thuế giá trị gia tăng và thuế thu nhập cá nhân.
 
-Doanh thu trên 1 tỷ đến 3 tỷ đồng một năm, tính theo doanh thu:
+Doanh thu trên 1 tỷ đến 3 tỷ đồng một năm (từ năm 2027: đến **10 tỷ đồng**), được tính theo doanh thu:
 
 | Ngành | Thuế giá trị gia tăng, trên toàn bộ doanh thu | Thuế thu nhập cá nhân, trên phần vượt 1 tỷ |
 |---|---|---|
@@ -29,7 +30,7 @@ Doanh thu trên 1 tỷ đến 3 tỷ đồng một năm, tính theo doanh thu:
 
 Năm 2026 và 2027, doanh thu không quá 10 tỷ đồng một năm thì được **giảm 30%** thuế thu nhập cá nhân.
 
-Căn cứ: [Điều 7](congbao-468671#dieu-7) Luật Thuế thu nhập cá nhân 2025; [Điều 12](congbao-43576#dieu-12) Luật Thuế giá trị gia tăng 2024; [Điều 3](congbao-469047#dieu-3), [Điều 4](congbao-469047#dieu-4) Nghị định 68/2026/NĐ-CP, ngưỡng 1 tỷ theo [Điều 1](congbao-469455#dieu-1) Nghị định 141/2026/NĐ-CP; [Điều 2](congbao-470896#dieu-2) Nghị định 398/2026/NĐ-CP.
+Căn cứ: [Điều 7](congbao-468671#dieu-7) Luật Thuế thu nhập cá nhân 2025; [Điều 12](congbao-43576#dieu-12) Luật Thuế giá trị gia tăng 2024; [Điều 3](congbao-469047#dieu-3), [Điều 4](congbao-469047#dieu-4) Nghị định 68/2026/NĐ-CP, ngưỡng 1 tỷ theo [Điều 1](congbao-469455#dieu-1) Nghị định 141/2026/NĐ-CP; [Điều 2](congbao-470896#dieu-2) Nghị định 398/2026/NĐ-CP; mức 10 tỷ theo [Điều 3](congbao-472129#dieu-3), [Điều 4](congbao-472129#dieu-4) Luật 33/2026/QH16.
 
 +++
 
@@ -45,7 +46,7 @@ Với hàng hóa, dịch vụ thuộc nhóm được giảm, tỷ lệ thuế gi
 | Doanh thu một năm | Thuế suất | Có bắt buộc cách này không |
 |---|---|---|
 | Trên 1 tỷ đến 3 tỷ | 15% | Được chọn cách này hoặc cách theo doanh thu |
-| Trên 3 tỷ đến 50 tỷ | 17% | Bắt buộc |
+| Trên 3 tỷ đến 50 tỷ | 17% | Bắt buộc; từ năm 2027, đến 10 tỷ thì được chọn |
 | Trên 50 tỷ | 20% | Bắt buộc |
 
 **Khai và nộp** ([Điều 8](congbao-469047#dieu-8), [Điều 10](congbao-469047#dieu-10) Nghị định 68/2026/NĐ-CP)

@@ -1,7 +1,7 @@
 {
-  "so_van_ban": 10102,
+  "so_van_ban": 10101,
   "so_loi": 0,
-  "so_canh_bao": 289,
+  "so_canh_bao": 288,
   "van_de": [
     {
       "id": "congbao-19024",
@@ -2258,14 +2258,6 @@
       "muc": "thieu_cau_ket",
       "loi": false,
       "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 28)"
-    },
-    {
-      "id": "vanban-220655",
-      "so_ky_hieu": "42/2026/QH16",
-      "kb_path": "kb/luat/van-ban/luat/42-2026-qh16.md",
-      "muc": "thieu_cau_ket",
-      "loi": false,
-      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 4)"
     },
     {
       "id": "vanban-220661",

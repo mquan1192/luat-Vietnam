@@ -9,7 +9,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Công điện](#cong-dien) | 3 |
 | [Hiến pháp](#hien-phap) | 2 |
 | [Hướng dẫn](#huong-dan) | 1 |
-| [Luật](#luat) | 624 |
+| [Luật](#luat) | 623 |
 | [Lệnh](#lenh) | 1 |
 | [Nghị quyết](#nghi-quyet) | 2791 |
 | [Nghị quyết liên tịch](#nghi-quyet-lien-tich) | 29 |
@@ -1109,8 +1109,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [39/2026/QH16](luat/39-2026-qh16.md) | 20/11/2026 | 01/07/2027 | Quốc hội | Luật An ninh dữ liệu |
 | [40/2026/QH16](luat/40-2026-qh16.md) | 20/11/2026 | 01/01/2028 | QUỐC HỘI | Luật Xử lý vi phạm hành chính |
 | [41/2026/QH16](luat/41-2026-qh16.md) | 20/11/2026 | 01/07/2027 | Quốc hội | Luật Bảo vệ công trình quan trọng liên quan đến an ninh quốc gia |
-| [42/1016/QH16](luat/42-1016-qh16-2026.md) | 20/11/2026 | 01/03/2027 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ, Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ |
-| [42/2026/QH16](luat/42-2026-qh16.md) | 20/11/2026 | 01/03/2027 | Quốc hội | Luật sửa đổi, bổ sung một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ, Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ |
+| [42/2026/QH16](luat/42-2026-qh16.md) | 20/11/2026 | 01/03/2027 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ, Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ |
 | [43/2026/QH16](luat/43-2026-qh16.md) | 20/11/2026 | 01/07/2027 | QUỐC HỘI | Luật Định danh và xác thực điện tử |
 | [25/2026/QH16](luat/25-2026-qh16.md) | 13/11/2026 | 01/03/2027 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Đo lường |
 | [26/2026/QH16](luat/26-2026-qh16.md) | 13/11/2026 | 01/03/2027 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Chứng khoán |

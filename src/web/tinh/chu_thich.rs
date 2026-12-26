@@ -310,6 +310,12 @@ const CHU: &[Dong] = &[
     // Hộ kinh doanh, cho thuê
     (
         "ho-kinh-doanh",
+        "nam",
+        "Chọn năm có doanh thu cần tính. Từ năm 2027, doanh thu đến 10 tỷ đồng được chọn tính thuế theo doanh thu; năm 2026 chỉ đến 3 tỷ đồng.",
+        "Tính cho tiền bán hàng của năm 2027: chọn 2027.",
+    ),
+    (
+        "ho-kinh-doanh",
         "hh",
         "Tổng tiền bán hàng cả năm, chưa trừ tiền vốn. Gồm cả bán tại chỗ và bán trên mạng.",
         "Mỗi tháng bán 150 triệu đồng: ghi 1.800.000.000.",

@@ -2,7 +2,7 @@
 
 Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 
-Đã kiểm 10.102 văn bản: **0 lỗi**, 289 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
+Đã kiểm 10.101 văn bản: **0 lỗi**, 288 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
 
 | Mục | Mức | Số văn bản |
 |---|---|---|
@@ -11,7 +11,7 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 | Có nội dung nhưng không tách được điều | Lỗi | 0 |
 | Số điều nhảy cóc | Cảnh báo | 66 |
 | Không bắt đầu từ Điều 1 | Cảnh báo | 45 |
-| Không thấy câu kết "... thông qua" | Cảnh báo | 12 |
+| Không thấy câu kết "... thông qua" | Cảnh báo | 11 |
 | File nguồn chỉ có trang bìa / lệnh công bố | Cảnh báo | 163 |
 | Chưa có toàn văn | Cảnh báo | 2 |
 
@@ -144,7 +144,6 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [92/2025/QH15](../kb/luat/van-ban/luat/92-2025-qh15.md) (vanban-214589): không thấy câu "... thông qua ngày ..." (Điều cuối: 27)
 - [37/2026/QH16](../kb/luat/van-ban/luat/37-2026-qh16.md) (vanban-220650): không thấy câu "... thông qua ngày ..." (Điều cuối: 47)
 - [39/2026/QH16](../kb/luat/van-ban/luat/39-2026-qh16.md) (vanban-220652): không thấy câu "... thông qua ngày ..." (Điều cuối: 28)
-- [42/2026/QH16](../kb/luat/van-ban/luat/42-2026-qh16.md) (vanban-220655): không thấy câu "... thông qua ngày ..." (Điều cuối: 4)
 - [48/2026/QH16](../kb/luat/van-ban/luat/48-2026-qh16.md) (vanban-220661): không thấy câu "... thông qua ngày ..." (Điều cuối: 63)
 - [54/2026/QH16](../kb/luat/van-ban/luat/54-2026-qh16.md) (vanban-220667): không thấy câu "... thông qua ngày ..." (Điều cuối: 8)
 - [55/2026/QH16](../kb/luat/van-ban/luat/55-2026-qh16.md) (vanban-220669): không thấy câu "... thông qua ngày ..." (Điều cuối: 1)

@@ -9,9 +9,10 @@ can_cu: congbao-469455 1 | 8511008199bc
 can_cu: congbao-43576 12 | 12c01a2be236
 can_cu: congbao-468671 7 | b3441a965426
 can_cu: congbao-470896 2 | 895c8d4c3485
-da_xem: 09/2026/QH16, 141/2026/NĐ-CP, 441/2026/NĐ-CP, 144/2026/NĐ-CP, 149/2025/QH15, 359/2025/NĐ-CP, 421/2026/NĐ-CP, 90/2025/QH15
+can_cu: congbao-472129 3,4 | 878d231df20e
+da_xem: 09/2026/QH16, 141/2026/NĐ-CP, 441/2026/NĐ-CP, 144/2026/NĐ-CP, 149/2025/QH15, 359/2025/NĐ-CP, 421/2026/NĐ-CP, 90/2025/QH15, 33/2026/QH16
 moc: 01/01/2028 | Hết kỳ giảm 30% thuế thu nhập cá nhân từ kinh doanh
-kiem_ngay: 23/12/2026
+kiem_ngay: 26/12/2026
 trang_thai: da-duyet
 ---
 
@@ -36,6 +37,6 @@ Căn cứ: [Điều 43](congbao-469958#dieu-43), [Điều 44](congbao-469958#die
 
 - Sàn không xác định được đơn đó là hàng hóa hay dịch vụ thì trừ theo tỷ lệ cao nhất ([Điều 44](congbao-469958#dieu-44)).
 - Sàn trừ thuế lúc xác nhận giao dịch thành công và chấp nhận thanh toán.
-- Tổng doanh thu cả năm trên 3 tỷ đồng, hoặc trên 1 tỷ và chọn tính thuế theo lãi, thì phải quyết toán năm; số sàn đã trừ được trừ vào số phải nộp ([Điều 11](congbao-469047#dieu-11)).
+- Tổng doanh thu cả năm trên 3 tỷ đồng, hoặc trên 1 tỷ và chọn tính thuế theo lãi, thì phải quyết toán năm; số sàn đã trừ được trừ vào số phải nộp ([Điều 11](congbao-469047#dieu-11)). Từ năm 2027, doanh thu đến 10 tỷ đồng được chọn tính theo doanh thu thay cho theo lãi ([Điều 3](congbao-472129#dieu-3), [Điều 4](congbao-472129#dieu-4) Luật 33/2026/QH16); nghị định hướng dẫn chưa sửa mức 3 tỷ phải quyết toán.
 - Năm 2026 và 2027, doanh thu không quá 10 tỷ đồng một năm thì được giảm 30% thuế thu nhập cá nhân ([Điều 2](congbao-470896#dieu-2) Nghị định 398/2026/NĐ-CP).
 - Vừa bán ở cửa hàng vừa bán trên sàn thì cộng cả hai để xét mức 1 tỷ ([Điều 8](congbao-469047#dieu-8)).

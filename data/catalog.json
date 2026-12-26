@@ -1,6 +1,6 @@
 {
   "tong_hop_den": "2026-12-25T23:19:36.832736214Z",
-  "so_van_ban": 10102,
+  "so_van_ban": 10101,
   "van_ban": [
     {
       "id": "vanban-220833",
@@ -1483,33 +1483,16 @@
     },
     {
       "id": "congbao-472136",
-      "so_ky_hieu": "42/1016/QH16",
+      "so_ky_hieu": "42/2026/QH16",
       "loai": "Luật",
       "co_quan": "QUỐC HỘI",
       "ngay_ban_hanh": "2026-11-20",
       "ngay_hieu_luc": "2027-03-01",
       "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ, Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ",
       "so_dieu": 4,
-      "kb_path": "kb/luat/van-ban/luat/42-1016-qh16-2026.md",
+      "kb_path": "kb/luat/van-ban/luat/42-2026-qh16.md",
       "nguon": "https://congbao.chinhphu.vn/van-ban/luat-so-42-1016-qh16-472136.htm",
       "nguon_ten": "Công báo (congbao.chinhphu.vn)",
-      "linh_vuc": [
-        "Hình sự, an ninh, quốc phòng"
-      ],
-      "tinh_trang": "chua_co_hieu_luc"
-    },
-    {
-      "id": "vanban-220655",
-      "so_ky_hieu": "42/2026/QH16",
-      "loai": "Luật",
-      "co_quan": "Quốc hội",
-      "ngay_ban_hanh": "2026-11-20",
-      "ngay_hieu_luc": "2027-03-01",
-      "trich_yeu": "Luật sửa đổi, bổ sung một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ, Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ",
-      "so_dieu": 4,
-      "kb_path": "kb/luat/van-ban/luat/42-2026-qh16.md",
-      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220655&classid=1",
-      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
       "linh_vuc": [
         "Hình sự, an ninh, quốc phòng"
       ],

@@ -3408,23 +3408,33 @@ fn cong_cu_tinh_theo_van_ban_trong_repo() {
         ("ho-kinh-doanh", "loai=thue", &["Tiền cho thuê thu được"]),
         (
             "ho-kinh-doanh",
-            "hh=2.000.000.000&cp=1.999.000.000",
+            "nam=2026&hh=2.000.000.000&cp=1.999.000.000",
             &["20.105.000 đồng", "theo lợi nhuận, ít hơn cách kia"],
         ),
         (
             "ho-kinh-doanh",
-            "hh=1.200.000.000&dv=800.000.000&giam=1",
+            "nam=2026&hh=1.200.000.000&dv=800.000.000&giam=1",
             &["45.100.000 đồng", "1% × 80% × 1.200.000.000 đồng"],
         ),
         (
             "ho-kinh-doanh",
-            "sx=5.000.000.000&cp=4 tỷ",
+            "nam=2026&sx=5.000.000.000&cp=4 tỷ",
             &["269.000.000 đồng", "17% × 1.000.000.000 đồng"],
         ),
         (
             "ho-kinh-doanh",
-            "hh=4.000.000.000",
+            "nam=2026&hh=4.000.000.000",
             &["Chưa tính được", "cần nhập chi phí"],
+        ),
+        (
+            "ho-kinh-doanh",
+            "nam=2027&hh=4.000.000.000&giam=1",
+            &["50.500.000 đồng", "Luật 33/2026/QH16"],
+        ),
+        (
+            "ho-kinh-doanh",
+            "nam=2027&hh=10.000.000.001",
+            &["Chưa tính được", "Doanh thu trên 10 tỷ đồng"],
         ),
         (
             "ho-kinh-doanh",

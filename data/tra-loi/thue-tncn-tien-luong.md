@@ -5,7 +5,7 @@ khop: thuế thu nhập cá nhân|thuế tncn|tncn + tính|biểu thuế|công t
 khop: giảm trừ gia cảnh
 tru: bán nhà|nhà đất|chuyển nhượng|bất động sản|chứng khoán|cổ phần|trúng thưởng|thừa kế|quà tặng|hộ kinh doanh|cho thuê|hoàn thuế|quyết toán|không cư trú
 can_cu: congbao-468671 8,9,10,29 | 89b06db08cc9
-da_xem: 09/2026/QH16
+da_xem: 09/2026/QH16, 33/2026/QH16
 kiem_ngay: 22/12/2026
 trang_thai: da-duyet
 ---
