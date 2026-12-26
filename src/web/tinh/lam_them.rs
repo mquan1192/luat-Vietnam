@@ -80,12 +80,7 @@ pub(super) fn trang(app: &App, n: &mut Nhap) -> Khung {
         NGAY_LE,
         "Ngày lễ trùng ngày nghỉ hằng tuần thì ghi ở đây. Làm vào ngày nghỉ bù thì ghi ở ô ngày nghỉ hằng tuần.",
     ));
-    f.push_str(&n.o_so(
-        "dc",
-        DEM,
-        "giờ",
-        "Không phải giờ làm thêm. Để trống nếu không có.",
-    ));
+    f.push_str(&n.o_gio("dc", DEM, "Không phải giờ làm thêm. Để trống nếu không có."));
     Khung {
         lede: "Tính số tiền ít nhất người sử dụng lao động phải trả cho giờ làm thêm và giờ làm đêm trong một tháng, theo Bộ luật Lao động 2019.",
         tab: String::new(),

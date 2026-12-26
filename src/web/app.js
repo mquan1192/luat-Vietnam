@@ -1023,19 +1023,43 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
 
 /* ---------- Công cụ tính ---------- */
 (() => {
-  /* Số tiền viết kiểu Việt Nam: dấu chấm ngăn hàng nghìn, thêm ngay lúc gõ. Gõ chữ ("15,5 triệu", "15tr") thì để yên
-     và đổi ra số đồng khi rời ô. Cách đọc giống `doc_tien` ở src/web/tinh.rs. */
+  /* Số tiền viết kiểu Việt Nam: dấu chấm ngăn hàng nghìn, thêm ngay lúc gõ; dấu phẩy là phần lẻ. Gõ chữ ("15,5 triệu",
+     "15tr5") thì để yên và đổi ra số đồng khi rời ô. Cách đọc giống `doc_tien` ở src/web/tinh.rs. */
   const cham = n => String(n).replace(/\B(?=(\d{3})+$)/g, '.');
-  const doc = s => {
-    s = s.trim().toLowerCase().replace(/\u00a0/g, ' ').replace(/\s*(đồng|vnd|vnđ|đ|₫)$/, '');
-    /* Trước "triệu", "tỷ", dấu chấm đứng trước đúng ba số vẫn là ngăn hàng nghìn: "1.500 triệu" là 1,5 tỷ. */
-    s = s.replace(/^\d{1,3}(\.\d{3})+(?=[, a-zỷỉ])/, x => x.replace(/\./g, ''));
-    const m = s.match(/^(\d{1,6})(?:[.,](\d{1,6}))?\s*(triệu|trieu|million|tr|tỷ|tỉ)$/);
-    if (m) {
-      const nhan = /^t[ỷỉ]$/.test(m[3]) ? 1e9 : 1e6;
-      return +m[1] * nhan + +(m[2] || '').padEnd(6, '0') * (nhan / 1e6);
+  const NHAN = { 'tỷ': 1e9, 'tỉ': 1e9, 'triệu': 1e6, 'trieu': 1e6, 'million': 1e6, 'tr': 1e6, 'nghìn': 1e3, 'nghin': 1e3, 'ngàn': 1e3, 'ngan': 1e3, 'k': 1e3 };
+  /* Số viết đủ từng đồng; một, hai chữ số lẻ ở cuối thì làm tròn. */
+  const docDong = s => {
+    const m = s.match(/^(.*)([.,])(\d{1,2})$/);
+    if (m && !m[1].includes(m[2])) {
+      const n = docDong(m[1]);
+      return n >= 1e4 ? n + (m[3][0] >= '5' ? 1 : 0) : NaN;
     }
-    return /^\d+$|^\d{1,3}([., ]\d{3})+$/.test(s) ? +s.replace(/\D/g, '') : NaN;
+    return /^\d{1,15}$|^\d{1,3}([., ]\d{3}){1,4}$/.test(s) ? +s.replace(/\D/g, '') : NaN;
+  };
+  /* Số đứng trước đơn vị: "1.500" vẫn là ngăn hàng nghìn, "15.5" và "15,5" là phần lẻ. */
+  const soLe = (s, nhan) => {
+    s = s.replace(/^\d{1,3}(\.\d{3})+(?=,|$)/, x => x.replace(/\./g, ''));
+    const m = s.match(/^(\d{1,6})(?:[.,](\d{1,6}))?$/);
+    return m ? +m[1] * nhan + Math.floor(+(m[2] || '').padEnd(6, '0') * nhan / 1e6) : NaN;
+  };
+  const doc = s => {
+    s = s.normalize('NFC').toLowerCase().replace(/[\u00a0\u202f]/g, ' ').trim().replace(/\s*(đồng|vnd|vnđ|đ|₫)$/, '');
+    if (!/\p{L}/u.test(s)) return docDong(s);
+    let tong = 0, truoc = 0;
+    while (s) {
+      const m = s.match(/^([\d., ]+)(\p{L}*)\s*/u);
+      if (!m) return NaN;
+      const so = m[1].trim(), nhan = NHAN[m[2]];
+      s = s.slice(m[0].length);
+      if (!m[2] && !s && truoc) {
+        const n = /^\d{1,3}$/.test(so) ? +so.padEnd(3, '0') * truoc / 1e3 : docDong(so);
+        return n < truoc ? tong + n : NaN;
+      }
+      const n = nhan ? soLe(so, nhan) : NaN;
+      if (truoc && !(nhan < truoc && n < truoc)) return NaN;
+      tong += n; truoc = nhan;
+    }
+    return tong;
   };
   const chu = n => {
     const v = [[Math.floor(n / 1e9), 'tỷ'], [Math.floor(n / 1e6) % 1e3, 'triệu'], [Math.floor(n / 1e3) % 1e3, 'nghìn'], [n % 1e3, '']];
@@ -1046,21 +1070,43 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
   for (const o of document.querySelectorAll('[data-tien]')) {
     const hien = document.createElement('p');
     hien.className = 'ct-doc num';
-    o.parentElement.after(hien);
+    /* Gõ "15" hay "15,5" thường là số triệu: hỏi lại bằng một nút, không tự đổi. */
+    const goiY = document.createElement('button');
+    goiY.type = 'button'; goiY.className = 'ct-gy num'; goiY.hidden = true;
+    o.parentElement.after(hien, goiY);
     /* Người gõ tự chấm: chờ tới khi đúng nhóm ba số rồi mới sửa, để "15.5 triệu" không thành "155 triệu". */
-    let tuCham = false;
+    let tuCham = false, cu = o.value, cho = 0;
+    const hoi = () => {
+      const n = /^\d{1,3}([.,]\d{1,2})?$/.test(o.value.trim()) ? soLe(o.value.trim(), 1e6) : 0;
+      goiY.hidden = !n;
+      goiY.value = n;
+      goiY.textContent = n ? T('Đổi thành {1}', cham(n)) : '';
+    };
     const doi = () => {
       const n = doc(o.value);
       hien.textContent = viet && n >= 1e4 && n <= 1e11 ? chu(n) : '';
+      cu = o.value;
+      clearTimeout(cho);
+      if (!goiY.hidden) hoi();
     };
-    o.addEventListener('input', e => {
-      const v = o.value;
-      if (e.data === '.' || e.data === ',') tuCham = true;
-      if (!/[.,]/.test(v) || /^\d{1,3}(\.\d{3})+$/.test(v)) tuCham = false;
-      if (!e.isComposing && !tuCham && /^[\d.]+$/.test(v)) {
-        const truoc = v.slice(0, o.selectionStart).replace(/\D/g, '').length;
-        const moi = cham(v.replace(/\D/g, '').replace(/^0+(?=\d)/, ''));
-        if (moi !== v) {
+    goiY.addEventListener('click', () => { o.value = cham(goiY.value); doi(); o.focus(); });
+    const viet_lai = (e, xong) => {
+      let v = o.value, tro = o.selectionStart;
+      if (e.data === '.') tuCham = true;
+      /* Đã đủ nhóm ba số, ngăn bằng dấu nào cũng được: "15,000,000", "15 000 000". */
+      const nhom = /^\d{1,3}([. ]\d{3})+$|^\d{1,3}(,\d{3}){2,}$/.test(v);
+      if (!v.includes('.') || nhom) tuCham = false;
+      /* Xóa trúng dấu chấm thì xóa luôn chữ số bên cạnh; nếu không, dấu chấm hiện lại và con trỏ đứng yên. */
+      if (!tuCham && /^[\d.]+$/.test(v) && cu.length === v.length + 1 && cu.replace(/\./g, '') === v.replace(/\./g, '')) {
+        if (e.inputType === 'deleteContentBackward' && tro) { tro--; v = v.slice(0, tro) + v.slice(tro + 1); }
+        if (e.inputType === 'deleteContentForward') v = v.slice(0, tro) + v.slice(tro + 1);
+      }
+      if ((xong || !e.isComposing) && !tuCham && (nhom || /^[\d.]+(,\d*)?$/.test(v))) {
+        const [a, b] = nhom ? [v] : v.split(',');
+        const bo = x => (nhom ? x.replace(/\D/g, '') : x.replace(/\./g, '')).length;
+        const truoc = bo(v.slice(0, tro));
+        const moi = cham(a.replace(/\D/g, '').replace(/^0+(?=\d)/, '')) + (b === undefined ? '' : ',' + b);
+        if (moi !== o.value) {
           o.value = moi;
           let k = 0;
           for (let so = 0; k < moi.length && so < truoc; k++) if (moi[k] !== '.') so++;
@@ -1068,14 +1114,27 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
         }
       }
       doi();
-    });
+      cho = setTimeout(hoi, 700);
+    };
+    o.addEventListener('input', e => viet_lai(e));
+    /* Bộ gõ tiếng Việt, bàn phím Android gõ số ở dạng đang ghép chữ: ghép xong mới viết lại. */
+    o.addEventListener('compositionend', e => viet_lai(e, true));
     o.addEventListener('blur', () => {
       const n = doc(o.value);
       if (n >= 0) o.value = cham(n);
       tuCham = false;
       doi();
     });
-    doi();
+    doi(); hoi();
+  }
+  /* Số giờ: dấu chấm thành dấu phẩy ngay khi gõ. */
+  for (const o of document.querySelectorAll('[data-le]')) {
+    o.addEventListener('input', () => {
+      if (!o.value.includes('.')) return;
+      const k = o.selectionStart;
+      o.value = o.value.replace(/\./g, ',');
+      o.setSelectionRange(k, k);
+    });
   }
   /* Nút bớt, thêm một cho ô đếm người. */
   for (const o of document.querySelectorAll('[data-dem]')) {
