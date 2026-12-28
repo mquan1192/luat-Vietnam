@@ -4,7 +4,7 @@
 
 **QLaw** là web tra cứu văn bản pháp luật Việt Nam, giúp người đọc tìm tới đúng điều, khoản, điểm và thấy rõ văn bản lấy từ đâu. Viết bằng Rust, chạy trên máy chủ nhà.
 
-[![Mở web](https://img.shields.io/badge/M%E1%BB%9F_web-qlaw.qhome.cloud-b91c1c?style=for-the-badge)](https://qlaw.qhome.cloud/)
+[![Mở web](https://img.shields.io/badge/M%E1%BB%9F_web-law.qhome.cloud-b91c1c?style=for-the-badge)](https://law.qhome.cloud/)
 [![Phát hành](https://img.shields.io/github/v/release/mquan1192/luat-Vietnam?style=for-the-badge&color=d9a520&label=b%E1%BA%A3n)](https://github.com/mquan1192/luat-Vietnam/releases)
 [![Giấy phép](https://img.shields.io/badge/Gi%E1%BA%A5y_ph%C3%A9p-Apache_2.0-555?style=for-the-badge)](LICENSE)
 
