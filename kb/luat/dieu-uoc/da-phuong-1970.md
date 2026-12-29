@@ -28,3 +28,8 @@
 - Danh nghĩa: Chính phủ; Cơ quan đề xuất: Bộ Nông nghiệp và Môi trường.
 - Văn bản: [NB179](https://treaty.mofa.gov.vn/content/api/files/attachment/820ede59-566e-452d-b760-b2cd5db9997d).
 
+## Công ước Berne về bảo hộ các tác phẩm văn học và nghệ thuật, Đạo luật Paris năm 1971 (gia nhập 2004)
+
+- Mã hồ sơ [BS-BERNE](https://cov.gov.vn/van-ban-phap-luat.html?id=13); ký 24/07/1971; hiệu lực 26/10/2004; tình trạng: Đang hiệu lực.
+- Văn bản: [vankienconguocberne_HUJH.pdf](https://static.cov.gov.vn/Uploaded/minhhoang/2025_10_08/vankienconguocberne_HUJH.pdf).
+

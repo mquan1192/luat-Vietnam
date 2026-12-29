@@ -9,11 +9,11 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Công điện](#cong-dien) | 3 |
 | [Hiến pháp](#hien-phap) | 2 |
 | [Hướng dẫn](#huong-dan) | 1 |
-| [Luật](#luat) | 623 |
+| [Luật](#luat) | 624 |
 | [Lệnh](#lenh) | 1 |
-| [Nghị quyết](#nghi-quyet) | 2791 |
+| [Nghị quyết](#nghi-quyet) | 2792 |
 | [Nghị quyết liên tịch](#nghi-quyet-lien-tich) | 29 |
-| [Nghị định](#nghi-dinh) | 4728 |
+| [Nghị định](#nghi-dinh) | 4731 |
 | [Pháp lệnh](#phap-lenh) | 59 |
 | [Quyết định](#quyet-dinh) | 3 |
 | [Thông báo](#thong-bao) | 7 |
@@ -1092,6 +1092,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [56/2026/QH16](luat/56-2026-qh16.md) | 21/11/2026 | 01/07/2027 | Quốc hội | Luật Nhà ở |
 | [57/2026/QH16](luat/57-2026-qh16.md) | 21/11/2026 | 01/03/2027 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật An toàn, vệ sinh lao động |
 | [58/2026/QH16](luat/58-2026-qh16.md) | 21/11/2026 | 01/01/2028 | Quốc hội | Luật Hiến, lấy, ghép mô, bộ phận cơ thể người và hiến, lấy xác |
+| [59/2026/QH16](luat/59-2026-qh16.md) | 21/11/2026 | 01/01/2027 | QUỐC HỘI | Luật Ngân sách nhà nước |
 | [60/2026/QH16](luat/60-2026-qh16.md) | 21/11/2026 | 01/03/2027 | QUỐC HỘI | Luật Đấu thầu |
 | [61/2026/QH16](luat/61-2026-qh16.md) | 21/11/2026 | 01/03/2027 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ |
 | [62/2026/QH16](luat/62-2026-qh16.md) | 21/11/2026 | 01/03/2027 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Kế toán và Luật Kiểm toán độc lập |
@@ -1711,6 +1712,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 
 | Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |
 |---|---|---|---|---|
+| [51/2026/NQ-CP](nghi-quyet/51-2026-nq-cp.md) | 25/12/2026 | 25/12/2026 | Chính phủ | Về chính sách đặc thù trong thực hiện pháp luật quản lý thuế để tháo gỡ khó khăn cho người nộp thuế |
 | [50/2026/NQ-CP](nghi-quyet/50-2026-nq-cp.md) | 21/12/2026 | 21/12/2026 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị quyết số 26/2026/NQ-CP ngày 06 tháng 5 năm 2026 của Chính phủ về cơ chế, chính sách đặc thù nhằm tháo gỡ khó khăn trong tổ chức lấy mẫu, giám định và xác định danh tính hài cốt liệt sĩ còn thiếu thông tin bằng phương pháp giám định ADN |
 | [49/2026/NQ-CP](nghi-quyet/49-2026-nq-cp.md) | 16/12/2026 | 16/12/2026 | Chính phủ | Về tháo gỡ khó khăn, vướng mắc về cửa khẩu đối với hàng hóa phục vụ các dự án đầu tư và hàng hóa là sản phẩm đầu ra của các dự án đầu tư của nhà đầu tư Việt Nam tại Lào |
 | [26/2026/UBTVQH16](nghi-quyet/26-2026-ubtvqh16.md) | 12/12/2026 | 01/01/2027 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Quy định về chế độ, chính sách và các điều kiện bảo đảm hoạt động của đại biểu Hội đồng nhân dân các cấp |
@@ -4541,6 +4543,9 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 
 | Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |
 |---|---|---|---|---|
+| [453/2026/NĐ-CP](nghi-dinh/453-2026-nd-cp.md) | 25/12/2026 | 15/02/2027 | Chính phủ | Quy định về xử phạt vi phạm hành chính trong lĩnh vực hàng không dân dụng |
+| [455/2026/NĐ-CP](nghi-dinh/455-2026-nd-cp.md) | 25/12/2026 | 01/01/2027 | Chính phủ | Về cơ chế tài chính và đánh giá hiệu quả hoạt động đối với Ngân hàng Chính sách xã hội |
+| [457/2026/NĐ-CP](nghi-dinh/457-2026-nd-cp.md) | 25/12/2026 | 01/03/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 181/2024/NĐ-CP ngày 31 tháng 12 năm 2024 của Chính phủ quy định chi tiết một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ về vật liệu nổ công nghiệp và tiền chất thuốc nổ |
 | [452/2026/NĐ-CP](nghi-dinh/452-2026-nd-cp.md) | 23/12/2026 | 15/02/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực đường bộ |
 | [449/2026/NĐ-CP](nghi-dinh/449-2026-nd-cp.md) | 22/12/2026 | 01/07/2027 | Chính phủ | Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý ngoại thương về xuất xứ hàng hóa |
 | [450/2026/NĐ-CP](nghi-dinh/450-2026-nd-cp.md) | 22/12/2026 | 01/03/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 23/2025/NĐ-CP, Nghị định số 332/2025/NĐ-CP và Nghị định số 101/2026/NĐ-CP để phân cấp, cắt giảm, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh thuộc phạm vi quản lý nhà nước của Bộ Khoa học và Công nghệ |

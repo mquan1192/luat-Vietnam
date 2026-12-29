@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220895",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220895&classid=1",
+  "fetched_at": "2026-12-29T02:30:44.535477516Z",
+  "page_sha256": "453791d5234ed730085ea1d89b8b6d14884a4998627ff3fd1f5c5889185339e0",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/12/2026",
+    "Ngày hiệu lực": "01/06/2027",
+    "Người ký": "Vũ Hải Quân",
+    "Số, ký hiệu": "79/2026/TT-BKHCN",
+    "Trích yếu": "Quy định về kiểm tra và quản lý đo lường, chất lượng đối với vàng trang sức, mỹ nghệ, vàng miếng và vàng nguyên liệu trong sản xuất, nhập khẩu và lưu thông trên thị trường"
+  },
+  "files": [
+    {
+      "name": "79-bkhcn.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/79-bkhcn.signed.pdf",
+      "path": "raw/vanban/220895/79-bkhcn.signed.pdf",
+      "sha256": "8d39d1ab19e384d41e7e7fd7c07bc16bfba962ea0e1910d667ae9813ff7acde3",
+      "bytes": 11030751,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -29,10 +29,21 @@
 - Danh nghĩa: Chính phủ; Cơ quan đề xuất: Bộ Khoa học và Công nghệ.
 - Văn bản: [NB182](https://treaty.mofa.gov.vn/content/api/files/attachment/a16001dd-7390-42d9-9dac-738173a7518f).
 
+## Công ước của Liên hợp quốc về Luật Biển năm 1982 (UNCLOS)
+
+- Mã hồ sơ [BS-UNCLOS](https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXI-6&chapter=21&clang=_en); ký 10/12/1982; hiệu lực 16/11/1994; tình trạng: Đang hiệu lực.
+- Văn bản: [toanvanconguoccualhqveluatbien-1982.doc](https://www.qui.edu.vn/uploads/news/2014_07/toanvanconguoccualhqveluatbien-1982.doc).
+
 ## Công ước quốc tế về các quyền kinh tế, xã hội và văn hóa (gia nhập 1982)
 
 - Mã hồ sơ [NB37](https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB37/cong-uoc-quoc-te-ve-cac-quyen-kinh-te-xa-hoi-va-van-hoa-gia-nhap-1982); ký 20/08/1982; hiệu lực 24/12/1982; tình trạng: Đang hiệu lực.
 - Danh nghĩa: Nhà nước; Cơ quan đề xuất: Bộ Văn hóa, Thể thao và Du lịch.
+- Văn bản: [Ch_IV_03.pdf](https://treaties.un.org/doc/Treaties/1976/01/19760103%2009-57%20PM/Ch_IV_03.pdf).
+
+## Công ước về xóa bỏ mọi hình thức phân biệt đối xử với phụ nữ (CEDAW)
+
+- Mã hồ sơ [BS-CEDAW](https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=IV-8&chapter=4&clang=_en); ký 29/07/1980; hiệu lực không ghi; tình trạng: Đang hiệu lực.
+- Văn bản: [Cong%20uoc%20ve%20xoa%20bo%20moi%20hinh%20thuc%20phan%20biet%20doi%20xu%20chong%20lai%20phu%20nu,%201979.pdf](https://trungtamnuoc.snnmt.daklak.gov.vn/V%C4%83n%20b%E1%BA%A3n%20tuy%C3%AAn%20truy%E1%BB%81n/Cong%20uoc%20ve%20xoa%20bo%20moi%20hinh%20thuc%20phan%20biet%20doi%20xu%20chong%20lai%20phu%20nu,%201979.pdf).
 
 ## Hiệp ước về những nguyên tắc hoạt động của các quốc gia trong việc nghiên cứu và sử dụng vũ trụ, kể cả mặt trăng và các thiên thể khác (gia nhập) [dịch không chính thức]
 

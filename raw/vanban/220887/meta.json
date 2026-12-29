@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220887",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220887&classid=1",
+  "fetched_at": "2026-12-29T02:31:07.871731368Z",
+  "page_sha256": "39dbdb80e00f3f4684bc8496e7466c74b227761afae6b847998bfb2ca4b3e8b4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Quốc phòng, Bộ Công an, Bộ Tư pháp, Bộ Tài chính, Tòa án nhân dân tối cao, Viện Kiểm sát nhân dân tối cao",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "12/11/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Tạ Anh Tuấn, Nguyễn Thanh Ngọc, Hồ Đức Anh, Nguyễn Văn Gấu, Nguyễn Văn Tiến, Lê Văn Tuyến",
+    "Số, ký hiệu": "16/2026/TTLT-BTP-BCA-BQP-BTC-TANDTC-VKSNDTC",
+    "Trích yếu": "Quy định về phối hợp thực hiện trợ giúp pháp lý trong hoạt động tố tụng"
+  },
+  "files": [
+    {
+      "name": "16-ttlt-btp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/16-ttlt-btp.signed.pdf",
+      "path": "raw/vanban/220887/16-ttlt-btp.signed.pdf",
+      "sha256": "4bf6427c1d11522cee7022fa378b436b989a91a1c6c44cb3df11ba0196032c29",
+      "bytes": 32370634,
+      "content_type": "application/pdf"
+    }
+  ]
+}

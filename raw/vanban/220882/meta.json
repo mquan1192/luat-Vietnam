@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220882",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220882&classid=1",
+  "fetched_at": "2026-12-29T02:30:15.124417383Z",
+  "page_sha256": "8aef228a757758f78895588be15c8b7f4843ae859facbed93589b97d1e0e0290",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/12/2026",
+    "Ngày hiệu lực": "25/12/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "51/2026/NQ-CP",
+    "Trích yếu": "Về chính sách đặc thù trong thực hiện pháp luật quản lý thuế để tháo gỡ khó khăn cho người nộp thuế"
+  },
+  "files": [
+    {
+      "name": "51_2026_nq-cp_25122026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/51_2026_nq-cp_25122026-signed.signed.pdf",
+      "path": "raw/vanban/220882/51_2026_nq-cp_25122026-signed.signed.pdf",
+      "sha256": "027551ea8b52863baa164391a571f585310e9256ec19351ed89b5c5950d07fc4",
+      "bytes": 3550872,
+      "content_type": "application/pdf"
+    }
+  ]
+}

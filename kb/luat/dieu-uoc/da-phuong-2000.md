@@ -689,6 +689,11 @@
 - Danh nghĩa: Chính phủ; Cơ quan đề xuất: Bộ Xây dựng.
 - Văn bản: [NB129](https://treaty.mofa.gov.vn/content/api/files/attachment/8e489ad2-b433-4ca5-9886-f992f4b8fd87).
 
+## Công ước của Liên hợp quốc về chống tham nhũng (UNCAC)
+
+- Mã hồ sơ [BS-UNCAC](https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XVIII-14&chapter=18&clang=_en); ký 10/12/2003; hiệu lực không ghi; tình trạng: Đang hiệu lực.
+- Văn bản: [Corruption_E.pdf](https://treaties.un.org/doc/source/RecentTexts/Corruption_E.pdf).
+
 ## Hiệp định đa biên về dịch vụ hàng không giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam, Vương quốc Cam-pu-chia, Cộng hòa dân chủ nhân dân Lào và Liên bang Mi-an-ma (CLMV) [dịch không chính thức]
 
 - Mã hồ sơ [NB280](https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB280/hiep-dinh-da-bien-ve-dich-vu-hang-khong-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-vuong); ký 04/12/2003; hiệu lực 23/04/2007; tình trạng: Đang hiệu lực.

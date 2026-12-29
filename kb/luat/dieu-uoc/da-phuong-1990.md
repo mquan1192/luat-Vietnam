@@ -131,6 +131,7 @@
 
 - Mã hồ sơ [NB28](https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB28/cong-uoc-ve-cong-nhan-va-thi-hanh-quyet-dinh-cua-trong-tai-nuoc-ngoai-dich-khong-chinh-thuc); ký 12/09/1995; hiệu lực 11/12/1995; tình trạng: Đang hiệu lực.
 - Danh nghĩa: Nhà nước; Cơ quan đề xuất: Bộ Tư pháp.
+- Văn bản: [4408_vietnamese-translation-of-the-new-york-convention.pdf](https://www.newyorkconvention.org/media/uploads/pdf/4/4/4408_vietnamese-translation-of-the-new-york-convention.pdf).
 
 ## Tuyên bố về việc nước Cộng hòa xã hội chủ nghĩa Việt Nam gia nhập Hiệp hội các quốc gia Đông Nam Á (ASEAN) [dịch không chính thức]
 
@@ -179,6 +180,11 @@
 - Mã hồ sơ [NB123](https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB123/cong-uoc-so-155-cua-to-chuc-lao-dong-quoc-te-ilo-cong-uoc-ve-an-toan-lao-dong-ve-sinh-lao-dong-va); ký 03/10/1994; hiệu lực 03/10/1994; tình trạng: Đang hiệu lực.
 - Danh nghĩa: Nhà nước; Cơ quan đề xuất: Bộ Nội vụ.
 
+## Hiệp định về các khía cạnh liên quan tới thương mại của quyền sở hữu trí tuệ (TRIPS)
+
+- Mã hồ sơ [BS-TRIPS](https://cov.gov.vn/van-ban-phap-luat.html?id=12); ký 15/04/1994; hiệu lực 11/01/2007; tình trạng: Đang hiệu lực.
+- Văn bản: [hiepdinhtrips_UIWR.doc](https://static.cov.gov.vn/Uploaded/minhhoang/2025_10_08/hiepdinhtrips_UIWR.doc).
+
 ## Công ước về đa dạng sinh học [dịch không chính thức]
 
 - Mã hồ sơ [NB193](https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB193/cong-uoc-ve-da-dang-sinh-hoc-dich-khong-chinh-thuc); ký 28/05/1993; hiệu lực 14/02/1995; tình trạng: Đang hiệu lực.
@@ -206,4 +212,5 @@
 
 - Mã hồ sơ [NB35](https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-da-phuong/NB35/cong-uoc-cua-lien-hop-quoc-ve-quyen-tre-em); ký 26/01/1990; hiệu lực 02/09/1990; tình trạng: Đang hiệu lực.
 - Danh nghĩa: Nhà nước; Cơ quan đề xuất: Bộ Y tế.
+- Văn bản: [Ch_IV_11p.pdf](https://treaties.un.org/doc/Treaties/1990/09/19900902%2003-14%20AM/Ch_IV_11p.pdf).
 

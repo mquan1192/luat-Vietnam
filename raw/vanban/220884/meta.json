@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220884",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220884&classid=1",
+  "fetched_at": "2026-12-29T02:30:06.348505349Z",
+  "page_sha256": "62ce36ab7dc3d4c6100e4192a91b467e7231f78d9f55a79b7469792997bc218f",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/12/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "455/2026/NĐ-CP",
+    "Trích yếu": "Về cơ chế tài chính và đánh giá hiệu quả hoạt động đối với Ngân hàng Chính sách xã hội"
+  },
+  "files": [
+    {
+      "name": "455_2026_ndcp_25122026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/455_2026_ndcp_25122026-signed.signed.pdf",
+      "path": "raw/vanban/220884/455_2026_ndcp_25122026-signed.signed.pdf",
+      "sha256": "34ca271d5a19c65a2d8223980810d19d1cf522f1e9fb3aad862f0b963908eaa9",
+      "bytes": 18374800,
+      "content_type": "application/pdf"
+    }
+  ]
+}
