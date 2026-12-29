@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "220894",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220894&classid=1",
+  "fetched_at": "2026-12-29T02:30:57.077326311Z",
+  "page_sha256": "a5a1b1c0bdeb77c92147946ad0eddb78309fb34f23ddedc5f2b73de4664613f4",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Khoa học và Công nghệ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Vũ Hải Quân",
+    "Số, ký hiệu": "78/2026/TT-BKHCN",
+    "Trích yếu": "Quy định bảo đảm an toàn bức xạ, an toàn hạt nhân đối với nhà máy điện hạt nhân sử dụng công nghệ lò phản ứng hạt nhân mô-đun nhỏ và trình tự, thủ tục, biểu mẫu trong hoạt động cấp phép nhà máy điện hạt nhân"
+  },
+  "files": [
+    {
+      "name": "78-bkhcn.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/78-bkhcn.signed.pdf",
+      "path": "raw/vanban/220894/78-bkhcn.signed.pdf",
+      "sha256": "5d68eaf9c2ce9b45dbc1742caafa7adf487d9c9dd6f34f71e426061abea66f87",
+      "bytes": 2671214,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "78-bkhcn-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/78-bkhcn-kem.pdf",
+      "path": "raw/vanban/220894/78-bkhcn-kem.pdf",
+      "sha256": "f964739c9e220f8a05cf4402be762b0677aeb5a852ecbb6e7c6001de9b82188a",
+      "bytes": 3221061,
+      "content_type": "application/pdf"
+    }
+  ]
+}

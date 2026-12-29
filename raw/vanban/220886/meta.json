@@ -1,0 +1,59 @@
+{
+  "source": "vanban",
+  "id": "220886",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220886&classid=1",
+  "fetched_at": "2026-12-29T02:30:53.654650998Z",
+  "page_sha256": "e3715e94f130d6135d559b1c494c2239f47b3f978452323eb59dc061ecfac9d1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/12/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Vũ Mạnh Hà",
+    "Số, ký hiệu": "66/2026/TT-BYT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 32/2025/TT-BYT ngày 01 tháng 7 năm 2025 của Bộ trưởng Bộ Y tế quy định quản lý về chất lượng thuốc cổ truyền, vị thuốc cổ truyền, dược liệu"
+  },
+  "files": [
+    {
+      "name": "66-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/66-byt.signed.pdf",
+      "path": "raw/vanban/220886/66-byt.signed.pdf",
+      "sha256": "8c6ccc1f73ad1253e8df4f6209b4b2357d2f3283b739515cfd09b3429a6d65b2",
+      "bytes": 1047716,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.2.phuluci.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.2.phuluci.signed.pdf",
+      "path": "raw/vanban/220886/2.2.phuluci.signed.pdf",
+      "sha256": "e1222e33e76a28fb7633a758bbe54537b361355e76cf09cae133007bc06cba31",
+      "bytes": 730457,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.3.phulucii.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.3.phulucii.signed.pdf",
+      "path": "raw/vanban/220886/2.3.phulucii.signed.pdf",
+      "sha256": "05925a041d62929c66cee53cc39fb714e6250c5609409a9397e43d8f7d523668",
+      "bytes": 686996,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.4.phuluciii.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.4.phuluciii.signed.pdf",
+      "path": "raw/vanban/220886/2.4.phuluciii.signed.pdf",
+      "sha256": "e3d12caa5c4c3548f6d5492488d13c9bd94c24fe6fa1da58dab1826a829c75b6",
+      "bytes": 680337,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.5.phuluciv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.5.phuluciv.signed.pdf",
+      "path": "raw/vanban/220886/2.5.phuluciv.signed.pdf",
+      "sha256": "8c880633b2176416306a32d1136d89ee602829c4646e04bd95f4137afedf3e57",
+      "bytes": 650992,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -2,18 +2,18 @@
 
 Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 
-Đã kiểm 10.101 văn bản: **0 lỗi**, 288 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
+Đã kiểm 10.106 văn bản: **0 lỗi**, 290 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
 
 | Mục | Mức | Số văn bản |
 |---|---|---|
 | Thiếu phần file nguồn (văn bản chia nhiều số Công báo) | Lỗi | 1 |
 | Còn dòng "Xem tiếp Công báo": nội dung chưa ghép đủ | Lỗi | 0 |
 | Có nội dung nhưng không tách được điều | Lỗi | 0 |
-| Số điều nhảy cóc | Cảnh báo | 66 |
+| Số điều nhảy cóc | Cảnh báo | 67 |
 | Không bắt đầu từ Điều 1 | Cảnh báo | 45 |
 | Không thấy câu kết "... thông qua" | Cảnh báo | 11 |
 | File nguồn chỉ có trang bìa / lệnh công bố | Cảnh báo | 163 |
-| Chưa có toàn văn | Cảnh báo | 2 |
+| Chưa có toàn văn | Cảnh báo | 3 |
 
 ## Thiếu phần file nguồn (văn bản chia nhiều số Công báo)
 
@@ -58,6 +58,7 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [46/2026/QH16](../kb/luat/van-ban/nghi-quyet/46-2026-qh16.md) (vanban-219332): thiếu Điều 5
 - [47/2026/QH16](../kb/luat/van-ban/luat/47-2026-qh16.md) (vanban-220660): thiếu Điều 58, thiếu Điều 68
 - [48/2026/QH16](../kb/luat/van-ban/luat/48-2026-qh16.md) (vanban-220661): thiếu Điều 15, thiếu Điều 26, thiếu Điều 48, thiếu Điều 59
+- [51/2026/NQ-CP](../kb/luat/van-ban/nghi-quyet/51-2026-nq-cp.md) (vanban-220882): thiếu Điều 5
 - [519/TTg](../kb/luat/van-ban/nghi-dinh/519-ttg-1957.md) (vanban-2428): thiếu Điều 15
 - [151/TTg](../kb/luat/van-ban/nghi-dinh/151-ttg-1959.md) (vanban-2478): thiếu Điều 2
 - [389/TTg](../kb/luat/van-ban/nghi-dinh/389-ttg-1959.md) (vanban-2485): thiếu Điều 10
@@ -320,3 +321,4 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 
 - [41/NQ-HĐBCQG](../kb/luat/van-ban/nghi-quyet/41-nq-hdbcqg-2016.md) (congbao-19024): Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).
 - [228/2025/NĐ-CP](../kb/luat/van-ban/nghi-dinh/228-2025-nd-cp.md) (congbao-45973): Nguồn chỉ có bản .doc (Word 97), chưa tải hoặc chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice).
+- [59/2026/QH16](../kb/luat/van-ban/luat/59-2026-qh16.md) (congbao-472153): Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).
