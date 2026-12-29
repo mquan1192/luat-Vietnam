@@ -1,28 +1,30 @@
-//! Vẽ PNG và favicon.ico từ các file SVG do lệnh `logo` sinh, nền trong suốt, kèm ảnh xem trước.
+//! Vẽ PNG và favicon.ico từ các file SVG do lệnh `logo` sinh, góc trong suốt (trừ bản nền tràn), kèm ảnh xem trước.
 
 use anyhow::{Context, Result};
 use image::{imageops, ImageFormat, Rgba, RgbaImage};
 use resvg::{tiny_skia, usvg};
 use std::path::Path;
 
-/// (file nguồn, cạnh px, file đích)
-const VIEC: [(&str, u32, &str); 7] = [
-    ("o-nho.svg", 16, "favicon-16.png"),
-    ("o-nho.svg", 32, "favicon-32.png"),
-    ("o-nho.svg", 48, "favicon-48.png"),
-    ("o.svg", 180, "apple-touch-icon.png"),
-    ("o.svg", 192, "icon-192.png"),
-    ("o.svg", 512, "icon-512.png"),
-    ("maskable.svg", 512, "icon-maskable-512.png"),
+/// (file nguồn, cạnh px, phóng quanh tâm, file đích)
+const VIEC: [(&str, u32, f32, &str); 7] = [
+    ("o-nho.svg", 16, 1.0, "favicon-16.png"),
+    ("o-nho.svg", 32, 1.0, "favicon-32.png"),
+    ("o-nho.svg", 48, 1.0, "favicon-48.png"),
+    // iOS tự bo góc và tô đen chỗ trong suốt: dùng nền tràn, huy hiệu to hơn bản maskable.
+    ("maskable.svg", 180, 1.2, "apple-touch-icon.png"),
+    ("o.svg", 192, 1.0, "icon-192.png"),
+    ("o.svg", 512, 1.0, "icon-512.png"),
+    ("maskable.svg", 512, 1.0, "icon-maskable-512.png"),
 ];
 
-fn ve(svg: &[u8], canh: u32) -> Result<Vec<u8>> {
+fn ve(svg: &[u8], canh: u32, phong: f32) -> Result<Vec<u8>> {
     let cay = usvg::Tree::from_data(svg, &usvg::Options::default(), &usvg::Resolvers::default())?;
     let mut anh = tiny_skia::Pixmap::new(canh, canh).context("cạnh ảnh bằng 0")?;
-    let ty_le = canh as f32 / cay.size().width();
+    let ty_le = canh as f32 / cay.size().width() * phong;
+    let le = canh as f32 * (1.0 - phong) / 2.0;
     resvg::render(
         &cay,
-        tiny_skia::Transform::from_scale(ty_le, ty_le),
+        tiny_skia::Transform::from_row(ty_le, 0.0, 0.0, ty_le, le, le),
         &mut anh.as_mut(),
     );
     Ok(anh.encode_png()?)
@@ -76,10 +78,10 @@ fn xem_truoc(lon: &[u8], c32: &[u8], c16: &[u8]) -> Result<RgbaImage> {
 pub fn chay(root: &Path) -> Result<()> {
     let icons = root.join("src/web/icons");
     let mut ra = Vec::new();
-    for (nguon, canh, dich) in VIEC {
+    for (nguon, canh, phong, dich) in VIEC {
         let p = root.join("cong-cu/kho/icon").join(nguon);
         let b = std::fs::read(&p).with_context(|| format!("đọc {}", p.display()))?;
-        let png = ve(&b, canh).with_context(|| format!("vẽ {nguon}"))?;
+        let png = ve(&b, canh, phong).with_context(|| format!("vẽ {nguon}"))?;
         std::fs::write(icons.join(dich), &png)?;
         println!("{dich} {canh}x{canh} {} B", png.len());
         ra.push(png);
