@@ -22,8 +22,8 @@ const BAC: Mau = &[
 ];
 /// Đuôi Q: vàng sáng sang vàng sẫm.
 const DUOI: Mau = &[("0", "#FFF1B8"), ("0.45", "#F6C552"), ("1", "#8F520C")];
-/// Nền ô ứng dụng: đỏ son sẫm, màu chủ của trang (theme_color #7C0B13).
-const NEN: Mau = &[("0", "#6E0C15"), ("0.55", "#3E060C"), ("1", "#1E0306")];
+/// Nền ô ứng dụng: đỏ son (dải màu QLaw chốt 29/12/2026, bảng màu chung ở qhome-network `logo/README.md`).
+const NEN: Mau = &[("0", "#9C2020"), ("0.55", "#560305"), ("1", "#240102")];
 
 // Hình học chữ Q kính lúp, tính theo bán kính ngoài của vành kính R = 1.
 /// Vành kính mảnh (dày 9 % R).
@@ -318,7 +318,7 @@ enum Kieu {
     Tran,
 }
 
-/// Ô vuông bo góc nền đỏ son sẫm, viền vàng mảnh, huy hiệu ở giữa. Trả (defs, thân).
+/// Ô vuông bo góc nền đỏ son, viền vàng mảnh, huy hiệu ở giữa. Trả (defs, thân).
 fn o_ung_dung(s: f64, kieu: Kieu, lop: &Lop) -> (String, String) {
     let nho = kieu == Kieu::Nho;
     let canh = f(s);
