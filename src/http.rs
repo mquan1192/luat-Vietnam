@@ -14,6 +14,22 @@ pub struct Fetcher {
     pub requests: u64,
 }
 
+/// Nguồn trả 404 hoặc 410: địa chỉ không còn file. Tách khỏi lỗi khác (`Error::is::<KhongCon>()`)
+/// vì thử lại hay chạy lại đều không lấy được.
+#[derive(Debug)]
+pub struct KhongCon {
+    status: u16,
+    url: String,
+}
+
+impl std::fmt::Display for KhongCon {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        write!(f, "HTTP {} khi tải {}", self.status, self.url)
+    }
+}
+
+impl std::error::Error for KhongCon {}
+
 pub struct Response {
     pub status: u16,
     pub content_type: String,
@@ -61,6 +77,11 @@ impl Fetcher {
         self.send(url, |c| c.get(url))
     }
 
+    /// Như `get` nhưng tự đặt thời gian chờ, cho file lớn ở máy chủ chậm.
+    pub fn get_cho(&mut self, url: &str, cho: Duration) -> Result<Response> {
+        self.send(url, |c| c.get(url).timeout(cho))
+    }
+
     /// POST form (vd. trang ASP.NET dùng __VIEWSTATE), cùng chính sách giãn cách / thử lại.
     pub fn post_form(&mut self, url: &str, form: &[(String, String)]) -> Result<Response> {
         self.send(url, |c| c.post(url).form(form))
@@ -97,6 +118,12 @@ impl Fetcher {
                     }
                     if status == 429 || status >= 500 {
                         format!("HTTP {status}")
+                    } else if status == 404 || status == 410 {
+                        return Err(KhongCon {
+                            status,
+                            url: url.to_string(),
+                        }
+                        .into());
                     } else {
                         bail!("HTTP {status} khi tải {url}");
                     }
@@ -122,5 +149,56 @@ impl Fetcher {
     pub fn get_text(&mut self, url: &str) -> Result<String> {
         let r = self.get(url)?;
         String::from_utf8(r.body).with_context(|| format!("{url} không phải UTF-8"))
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::io::{Read as _, Write as _};
+
+    /// Máy chủ thử: trả đúng một phản hồi, thân gửi sau `tre`.
+    fn may_chu(dau: &'static str, than: &'static str, tre: Duration) -> String {
+        let l = std::net::TcpListener::bind("127.0.0.1:0").expect("mở cổng");
+        let url = format!("http://{}/f", l.local_addr().expect("cổng"));
+        std::thread::spawn(move || {
+            let (mut s, _) = l.accept().expect("nhận kết nối");
+            let _ = s.read(&mut [0; 4096]);
+            let n = than.len();
+            let _ = write!(
+                s,
+                "HTTP/1.1 {dau}\r\nContent-Length: {n}\r\nConnection: close\r\n\r\n"
+            );
+            sleep(tre);
+            let _ = s.write_all(than.as_bytes());
+        });
+        url
+    }
+
+    #[test]
+    fn phan_biet_file_nguon_da_mat() {
+        let mut f = Fetcher::new(Duration::ZERO).unwrap();
+        for (dau, mat) in [
+            ("404 Not Found", true),
+            ("410 Gone", true),
+            ("403 Forbidden", false),
+        ] {
+            let url = may_chu(dau, "", Duration::ZERO);
+            let e = f.get(&url).err().expect("phải lỗi");
+            assert_eq!(e.is::<KhongCon>(), mat, "{dau}");
+            assert_eq!(e.to_string(), format!("HTTP {} khi tải {url}", &dau[..3]));
+        }
+        assert_eq!(f.requests, 3, "4xx không thử lại");
+    }
+
+    #[test]
+    fn get_cho_dung_thoi_gian_cho_rieng() {
+        let mut f = Fetcher::new(Duration::ZERO).unwrap();
+        let tre = Duration::from_millis(400);
+        let url = may_chu("200 OK", "abc", tre);
+        assert!(f.get_cho(&url, Duration::from_millis(100)).is_err());
+        let url = may_chu("200 OK", "abc", tre);
+        let r = f.get_cho(&url, Duration::from_secs(10)).unwrap();
+        assert_eq!(r.body, b"abc");
     }
 }
