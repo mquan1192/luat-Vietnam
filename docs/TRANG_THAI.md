@@ -46,7 +46,8 @@ Trang này ghi tính năng nào nằm ở bản phát hành nào, và các số 
 Bản này chỉ đổi icon. Máy tìm giữ như v0.1.13 nên không đo lại độ đúng.
 
 - Logo và icon ([PR 98](https://github.com/mquan1192/luat-Vietnam/pull/98)): nền đỏ son `#9C2020`, `#560305`, `#240102` theo bảng màu chung các trang QHome, hình cán cân giữ nguyên. Áp dụng cho logo đầu trang, favicon, icon khi thêm vào màn hình chính và ảnh khi chia sẻ link. Icon cho iPhone, iPad dùng nền tràn.
-- Dữ liệu trong git như v0.1.18. Gói thông tư, quyết định lấy từ lượt thu ngày 29/12/2026, thêm 17 văn bản.
+- Dữ liệu đến 29/12/2026: thêm 17 thông tư, quyết định trong gói và năm văn bản trong git ([PR 94](https://github.com/mquan1192/luat-Vietnam/pull/94)): Luật Ngân sách nhà nước 59/2026/QH16, nghị định 453, 455, 457/2026/NĐ-CP, nghị quyết 51/2026/NQ-CP. Luật 59/2026/QH16 mới có thông tin và liên kết nguồn, chưa có toàn văn. Phần trong git gộp vào `main` sau khi gắn tag; máy chủ kéo từ `main` nên vẫn có đủ.
+- Lượt thu Chủ nhật không báo hỏng vì file điều ước nguồn đã mất ([PR 96](https://github.com/mquan1192/luat-Vietnam/pull/96)); phần này chạy trên Actions, không nằm trong bản cài.
 
 ## Mới ở v0.1.18
 
@@ -217,7 +218,7 @@ Kho gồm hai phần: phần nằm trong git (`data/catalog.json`) và gói thô
 | v0.1.16 | 10.098 | 17.525 | 27.623 | 385.398 | 25/12/2026 |
 | v0.1.17 | 10.098 | 17.525 | 27.623 | 385.398 | 25/12/2026 |
 | v0.1.18 | 10.101 | 17.530 | 27.631 | 385.831 | 26/12/2026 |
-| v0.1.19 | 10.101 | 17.547 | 27.648 | 386.054 | 29/12/2026 (gói), 26/12/2026 (git) |
+| v0.1.19 | 10.106 | 17.547 | 27.653 | 386.151 | 29/12/2026 |
 
 Số văn bản và số điều từ v0.1.10 đến v0.1.14 là số máy chủ in ra khi mở kho (`Chỉ mục sẵn sàng`, `Tìm theo nghĩa`). Số điều từ v0.1.15 là số trên trang Về QLaw, vì máy đo không nạp mô hình; cách đếm này ra nhiều hơn khoảng 10 điều (v0.1.14: 384.972).
 

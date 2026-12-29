@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220898",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220898&classid=1",
+  "fetched_at": "2026-12-29T02:30:39.812941786Z",
+  "page_sha256": "5d977d064824533bb5d1cbf76a80d521e041a9e16004e3acac147a30e711dfd1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/12/2026",
+    "Ngày hiệu lực": "08/02/2027",
+    "Người ký": "Nguyễn Thị Bích Ngọc",
+    "Số, ký hiệu": "187/2026/TT-BTC",
+    "Trích yếu": "Quy định nội dung và mức chi xây dựng danh mục thiết bị đào tạo trình độ sơ cấp, trung cấp và cao đẳng"
+  },
+  "files": [
+    {
+      "name": "187-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/187-btc.signed.pdf",
+      "path": "raw/vanban/220898/187-btc.signed.pdf",
+      "sha256": "3d020c35c97cd65e2fbef1008f82e754ccfaf3f9cfa2344b08deacef5846a577",
+      "bytes": 1224057,
+      "content_type": "application/pdf"
+    }
+  ]
+}

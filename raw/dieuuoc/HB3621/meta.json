@@ -1,0 +1,28 @@
+{
+  "source": "dieuuoc",
+  "id": "HB3621",
+  "url": "https://treaty.mofa.gov.vn/vi-vn/dieu-uoc/dieu-uoc-song-phuong/HB3621/hiep-dinh-thuong-mai-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong",
+  "fetched_at": "2026-12-26T22:43:28.229475515Z",
+  "page_sha256": "37de1fa7ed921f94fc02f113dac392ce7fe0fffc2400c808bba379de29247f7d",
+  "attrs": {
+    "Chủ đề": "Thương mại",
+    "Loại văn bản": "Điều ước quốc tế",
+    "Mã hồ sơ": "HB3621",
+    "Nguồn": "Cơ sở dữ liệu Điều ước quốc tế, Bộ Ngoại giao (treaty.mofa.gov.vn)",
+    "Ngày ban hành": "09/11/2018",
+    "Ngày hiệu lực": "01/04/2020",
+    "Nhóm": "song_phuong",
+    "Trích yếu": "Hiệp định thương mại giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Cu-ba",
+    "Trạng thái": "Đang hiệu lực"
+  },
+  "files": [
+    {
+      "name": "HB3621-1.pdf",
+      "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/ad914deb-253d-4a71-8591-3c78f8296f1d",
+      "path": "raw/dieuuoc/HB3621/HB3621-1.pdf",
+      "sha256": "63452ae95e8b141f05e62dc6bc52110e35238154c44a59743ba88723ddbdd59f",
+      "bytes": 46417779,
+      "content_type": "application/pdf"
+    }
+  ]
+}

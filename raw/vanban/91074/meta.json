@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "91074",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=91074&classid=1",
+  "fetched_at": "2026-12-26T22:46:22.880514680Z",
+  "page_sha256": "1899fe615cd07241315859a1f33d9b2c7f1ffd8086e92511616121c966709fed",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "16/10/2009",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "1624/QĐ-TTG",
+    "Trích yếu": "V/v tặng thưởng Bằng khen của Thủ tướng Chính phủ"
+  },
+  "files": [
+    {
+      "name": "94560_qd1624ttg.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/10/94560_qd1624ttg.pdf",
+      "path": "raw/vanban/91074/94560_qd1624ttg.pdf",
+      "sha256": "be50b2d5cc597aedf090ca865569257d1ea21201c148259d62b3bfaa91706bfe",
+      "bytes": 109735,
+      "content_type": "application/pdf"
+    }
+  ]
+}

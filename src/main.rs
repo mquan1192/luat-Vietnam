@@ -558,13 +558,17 @@ fn main() -> Result<()> {
             if tai {
                 let st = luat::dieu_uoc::tai(&mut f, &store, tat_ca, limit)?;
                 eprintln!(
-                    "Toàn văn điều ước: cần {}, {} mới, {} đổi thuộc tính, {} lỗi, {} yêu cầu HTTP.",
+                    "Toàn văn điều ước: cần {}, {} mới, {} đổi thuộc tính, {} nguồn không còn file, {} lỗi, {} yêu cầu HTTP.",
                     st.can,
                     st.moi,
                     st.doi,
+                    st.mat.len(),
                     st.errors.len(),
                     f.requests
                 );
+                for e in &st.mat {
+                    eprintln!("  nguồn không còn file: {e}");
+                }
                 for e in &st.errors {
                     eprintln!("  lỗi: {e}");
                 }

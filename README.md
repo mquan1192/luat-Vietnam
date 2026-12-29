@@ -59,7 +59,7 @@ Tính năng gộp vào `main` rồi gom lại thành bản phát hành, nên tra
 | Mục | Hiện tại (đo ngày 29/12/2026) |
 |---|---|
 | Giai đoạn | Đang chạy |
-| Bản phát hành v0.1.19 | 27.648 văn bản, 386.054 điều; thông tư, quyết định đến 29/12/2026, luật và nghị định đến 26/12/2026 |
+| Bản phát hành v0.1.19 | 27.653 văn bản, 386.151 điều, dữ liệu đến 29/12/2026 |
 | Mới ở v0.1.19 | Logo và icon nền đỏ son mới |
 | Mới ở v0.1.18 | Trang chủ gọn với ô tìm to và hai menu Văn bản, Tính toán; thuế thu nhập cá nhân có bốn cách nhập, thuế hộ kinh doanh tính được cho năm 2027; bố cục cho màn thấp và nút Chữ to. Thêm ba luật mới, trong đó có Luật 33/2026/QH16 sửa ba luật thuế. Máy tìm giữ như v0.1.13 |
 | Chưa đủ | Điều ước quốc tế: 838 văn bản đọc được toàn văn, khoảng 1.080 văn bản mới có thông tin và liên kết nguồn |

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220896",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220896&classid=1",
+  "fetched_at": "2026-12-29T02:30:38.013862995Z",
+  "page_sha256": "a0ed77740f930c4024d8d1605eede3051cbf81822363741401c3e4575093f5e3",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/12/2026",
+    "Ngày hiệu lực": "31/12/2026",
+    "Người ký": "Phan Thị Thắng",
+    "Số, ký hiệu": "82/2026/TT-BCT",
+    "Trích yếu": "Bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Công Thương ban hành thuộc lĩnh vực tổ chức cán bộ"
+  },
+  "files": [
+    {
+      "name": "82-bct.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/82-bct.signed.pdf",
+      "path": "raw/vanban/220896/82-bct.signed.pdf",
+      "sha256": "b88d13d7b29bceefc9afc2bf86fe5d52f88b3e41390f2f5cc2020b1625737a1c",
+      "bytes": 977763,
+      "content_type": "application/pdf"
+    }
+  ]
+}

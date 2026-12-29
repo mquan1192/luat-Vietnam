@@ -2,40 +2,40 @@
 
 _Trang sinh tự động bởi `luat build`; không sửa tay._
 
-**Dữ liệu tổng hợp đến ngày 26/12/2026.**
+**Dữ liệu tổng hợp đến ngày 29/12/2026.**
 
-Nghĩa là: các loại văn bản liệt kê dưới đây đã được đối chiếu với nguồn lúc 26/12/2026 06:19 (giờ VN); văn bản đăng sau thời điểm này chưa có trong kho.
+Nghĩa là: các loại văn bản liệt kê dưới đây đã được đối chiếu với nguồn lúc 29/12/2026 09:10 (giờ VN); văn bản đăng sau thời điểm này chưa có trong kho.
 
-- Văn bản ban hành gần nhất trong kho: 23/12/2026
+- Văn bản ban hành gần nhất trong kho: 25/12/2026
 - Văn bản ban hành sớm nhất trong kho: 01/10/1945
-- Tổng số văn bản: 10.101
-- Tổng số điều đã tách: 214.322
-- Văn bản chưa có toàn văn (chỉ có thuộc tính + nguồn): 164
+- Tổng số văn bản: 10.106
+- Tổng số điều đã tách: 214.419
+- Văn bản chưa có toàn văn (chỉ có thuộc tính + nguồn): 165
 
 ## Trạng thái theo nguồn và loại
 
 | Nguồn | Loại | Đã thu đủ tới | Lần chạy gần nhất | Số văn bản |
 |---|---|---|---|---|
-| anle | Án lệ | chưa đủ | 22/12/2026 08:18 (giờ VN) | 90 |
-| congbao | Chỉ thị | 26/12/2026 06:21 (giờ VN) | 26/12/2026 06:21 (giờ VN) | 1003 |
-| congbao | Hiến pháp | 26/12/2026 06:19 (giờ VN) | 26/12/2026 06:19 (giờ VN) | 2 |
-| congbao | Luật | 26/12/2026 06:19 (giờ VN) | 26/12/2026 06:19 (giờ VN) | 623 |
-| congbao | Nghị định | 26/12/2026 06:20 (giờ VN) | 26/12/2026 06:20 (giờ VN) | 4728 |
-| congbao | Nghị quyết | 26/12/2026 06:20 (giờ VN) | 26/12/2026 06:20 (giờ VN) | 2791 |
-| congbao | Nghị quyết liên tịch | 26/12/2026 06:20 (giờ VN) | 26/12/2026 06:20 (giờ VN) | 29 |
-| congbao | Pháp lệnh | 26/12/2026 06:20 (giờ VN) | 26/12/2026 06:20 (giờ VN) | 59 |
-| congbao | Quyết định | chưa đủ | 26/12/2026 06:20 (giờ VN) | 3 |
-| congbao | Thông tư | 26/12/2026 06:21 (giờ VN) | 26/12/2026 06:21 (giờ VN) | 9 |
-| congbao | Thông tư liên tịch | 26/12/2026 06:21 (giờ VN) | 26/12/2026 06:21 (giờ VN) | 0 |
-| congbao | Văn bản hợp nhất (chỉ `vbhn-vpqh`) | 26/12/2026 06:21 (giờ VN) | 26/12/2026 06:21 (giờ VN) | 612 |
-| dieu-uoc | Điều ước quốc tế | chưa đủ | 22/12/2026 08:08 (giờ VN) | 0 |
-| vanban | Chính phủ | chưa đủ | 26/12/2026 06:22 (giờ VN) | 0 |
-| vanban | Chính phủ | 26/12/2026 06:22 (giờ VN) | 20/12/2026 06:57 (giờ VN) | 0 |
-| vanban | Hội đồng Chính phủ | 26/12/2026 06:22 (giờ VN) | 14/12/2026 02:40 (giờ VN) | 0 |
-| vanban | Mọi cơ quan trung ương | chưa đủ | 26/12/2026 06:22 (giờ VN) | 0 |
-| vanban | Quốc hội | 26/12/2026 06:22 (giờ VN) | 26/12/2026 06:22 (giờ VN) | 0 |
-| vanban | Thủ tướng Chính phủ | chưa đủ | 26/12/2026 06:22 (giờ VN) | 0 |
-| vanban | Ủy ban Thường vụ Quốc hội | chưa đủ | 26/12/2026 06:22 (giờ VN) | 0 |
+| anle | Án lệ | chưa đủ | 27/12/2026 05:37 (giờ VN) | 90 |
+| congbao | Chỉ thị | 29/12/2026 09:26 (giờ VN) | 29/12/2026 09:26 (giờ VN) | 1003 |
+| congbao | Hiến pháp | 29/12/2026 09:10 (giờ VN) | 29/12/2026 09:10 (giờ VN) | 2 |
+| congbao | Luật | 29/12/2026 09:10 (giờ VN) | 29/12/2026 09:10 (giờ VN) | 624 |
+| congbao | Nghị định | 29/12/2026 09:20 (giờ VN) | 29/12/2026 09:20 (giờ VN) | 4731 |
+| congbao | Nghị quyết | 29/12/2026 09:19 (giờ VN) | 29/12/2026 09:19 (giờ VN) | 2792 |
+| congbao | Nghị quyết liên tịch | 29/12/2026 09:20 (giờ VN) | 29/12/2026 09:20 (giờ VN) | 29 |
+| congbao | Pháp lệnh | 29/12/2026 09:19 (giờ VN) | 29/12/2026 09:19 (giờ VN) | 59 |
+| congbao | Quyết định | chưa đủ | 29/12/2026 09:22 (giờ VN) | 3 |
+| congbao | Thông tư | 29/12/2026 09:26 (giờ VN) | 29/12/2026 09:26 (giờ VN) | 9 |
+| congbao | Thông tư liên tịch | 29/12/2026 09:28 (giờ VN) | 29/12/2026 09:28 (giờ VN) | 0 |
+| congbao | Văn bản hợp nhất (chỉ `vbhn-vpqh`) | 29/12/2026 09:28 (giờ VN) | 29/12/2026 09:28 (giờ VN) | 612 |
+| dieu-uoc | Điều ước quốc tế | chưa đủ | 27/12/2026 05:40 (giờ VN) | 0 |
+| vanban | Chính phủ | chưa đủ | 29/12/2026 09:29 (giờ VN) | 0 |
+| vanban | Chính phủ | 29/12/2026 09:30 (giờ VN) | 20/12/2026 06:57 (giờ VN) | 0 |
+| vanban | Hội đồng Chính phủ | 29/12/2026 09:30 (giờ VN) | 14/12/2026 02:40 (giờ VN) | 0 |
+| vanban | Mọi cơ quan trung ương | chưa đủ | 29/12/2026 09:30 (giờ VN) | 0 |
+| vanban | Quốc hội | 29/12/2026 09:30 (giờ VN) | 29/12/2026 09:29 (giờ VN) | 0 |
+| vanban | Thủ tướng Chính phủ | chưa đủ | 29/12/2026 09:30 (giờ VN) | 0 |
+| vanban | Ủy ban Thường vụ Quốc hội | chưa đủ | 29/12/2026 09:29 (giờ VN) | 0 |
 
 ## Nguồn dữ liệu
 

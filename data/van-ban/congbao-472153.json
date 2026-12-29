@@ -1,0 +1,43 @@
+{
+  "id": "congbao-472153",
+  "so_ky_hieu": "59/2026/QH16",
+  "loai": "Luật",
+  "co_quan": "QUỐC HỘI",
+  "ngay_ban_hanh": "2026-11-21",
+  "ngay_hieu_luc": "2027-01-01",
+  "trich_yeu": "Luật Ngân sách nhà nước",
+  "nguoi_ky": "Trần Thanh Mẫn",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/luat-so-59-2026-qh16-472153.htm",
+    "fetched_at": "2026-12-29T02:10:48.062826536Z",
+    "page_sha256": "0926faa0238d209ad62c34076b9c2e6940d4241cda4d1f9bca637d3f26067b15",
+    "cong_bao": "Công báo số 663 ngày 2026-12-28",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/663-47699.htm",
+    "files": [
+      {
+        "name": "2026_663_59/2026/QH16.docx",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwog5HHOaKwgw-W1tiDZE3CRdHimihRSWkLstVjBwczUD7Z4QRrPXI8KTffovX9oxTr-YzkjoqxChktDyijNd_SQ~~&file_name=2026_663_59%2f2026%2fQH16.docx"
+      },
+      {
+        "name": "2026_663_59/2026/QH16.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwog5HHOaKwgw-W1tiDZE3CXwXS99Ky7QwPVm2_xb4NUFlf-gwyBko6mU4CJ9qDUZ5V_BocO46f0sxXHHIZcwnYQ~~&file_name=2026_663_59%2f2026%2fQH16.pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/luat/59-2026-qh16.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "89/2025/QH15",
+      "id": "congbao-45572"
+    }
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
+}

@@ -1,0 +1,26 @@
+{
+  "source": "vanban",
+  "id": "90678",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=90678&classid=1",
+  "fetched_at": "2026-12-26T22:46:28.803745600Z",
+  "page_sha256": "8c269e5a66bd161fed54d46fd4612663290d36e5802879a3945d79cce18d54ea",
+  "attrs": {
+    "Cơ quan ban hành": "Thủ tướng Chính phủ",
+    "Loại văn bản": "Quyết định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "17/09/2009",
+    "Người ký": "Nguyễn Sinh Hùng",
+    "Số, ký hiệu": "1482/QĐ-TTG",
+    "Trích yếu": "Về việc tặng Kỷ niệm chương Chiến sỹ Cách mạng bị địch bắt tù, đày"
+  },
+  "files": [
+    {
+      "name": "94072_qd1482ttg.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/09/94072_qd1482ttg.pdf",
+      "path": "raw/vanban/90678/94072_qd1482ttg.pdf",
+      "sha256": "c0923abd53762cd002f7f82610312e6b29b230ba90a6007b65734231fd0be927",
+      "bytes": 178291,
+      "content_type": "application/pdf"
+    }
+  ]
+}

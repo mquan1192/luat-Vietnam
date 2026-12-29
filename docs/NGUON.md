@@ -74,6 +74,11 @@ Ghi nhận khi đọc (bộ đọc `luat vanban`):
 - Một số file của nguồn chỉ có trang đầu hoặc lệnh công bố, không có toàn văn; trang KB ghi chú để đối chiếu PDF.
 - Một file đính kèm trả HTTP 404 (Văn bản hợp nhất 03/VBHN-VPQH năm 2023); công cụ ghi URL và giữ văn bản, không bỏ cả văn bản.
 
+## Ghi nhận khi đọc CSDL Điều ước quốc tế
+
+- Danh mục có những file mà máy chủ trả HTTP 404. Lượt Chủ nhật 27/12/2026 gặp 8 file: NB578, NB791, NB892, NB981, HB1399, HB4441, HB4588, HB5493. Công cụ ghi vào log "nguồn không còn file", tuần sau thử lại, không tính là lượt thu hỏng.
+- Máy chủ gửi khoảng 0,5 MB/giây; file HB5784 nặng 66 MB nên mỗi file được chờ tối đa 10 phút.
+
 ## Chất lượng trích toàn văn (lần thu 13/12/2026)
 
 | Đường trích | Số văn bản | Ghi chú |
