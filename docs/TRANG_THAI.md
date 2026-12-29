@@ -1,45 +1,52 @@
 # Trạng thái
 
-Trang này ghi tính năng nào nằm ở bản phát hành nào, và các số đo trong README lấy từ đâu. Đo ngày 26/12/2026. Khi gắn tag bản mới, cập nhật trang này cùng bảng "Trạng thái" và cột "Kết quả đo được" của [README](../README.md).
+Trang này ghi tính năng nào nằm ở bản phát hành nào, và các số đo trong README lấy từ đâu. Đo ngày 29/12/2026. Khi gắn tag bản mới, cập nhật trang này cùng bảng "Trạng thái" và cột "Kết quả đo được" của [README](../README.md).
 
 ## Tính năng theo bản
 
-| Tính năng | v0.1.11 | v0.1.12 | v0.1.13 | v0.1.14 | v0.1.15 | v0.1.16 | v0.1.17 | v0.1.18 |
-|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Tìm theo từ, bộ lọc, trang văn bản, Phiếu nguồn, Sổ ghi | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Tìm theo nghĩa, nhãn cho biết lượt tìm có dùng AI | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Thêm dấu cho câu gõ không dấu | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Khối "AI chọn", hàng chờ cho nhiều người dùng | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Thẻ trả lời soạn sẵn | 61 thẻ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| AI đọc kỹ bằng mô hình lớn; hỏi bằng tiếng Anh, tiếng Nhật | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Giao diện tiếng Anh, tiếng Nhật; bản dịch tham khảo 76 điều hay tra | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Sơ đồ quan hệ giữa các văn bản | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Văn bản mới 3 tháng theo tám nhóm | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Án lệ, tình trạng hiệu lực và văn bản thiếu từ bản sao vbpl.vn | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Mục Quốc tế: danh mục 1.923 điều ước, đọc và tìm trong toàn văn | ✅ Toàn văn đọc được ở 838 văn bản; còn lại có thông tin và liên kết nguồn | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Luật Nhật cho người Việt | Có trang đọc và ô tìm riêng | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Tra mức phạt giao thông theo lỗi và loại xe | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Tra biển báo, vạch kẻ đường bằng hình | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Tra trong bảng, tới từng dòng | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Trang Tra bảng: lương tối thiểu theo xã phường, thuế, hóa chất, phòng cháy | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Công cụ tính | Thêm làm thêm giờ, thất nghiệp, thai sản, nhà đất, hộ kinh doanh, án phí | ✅ | ✅ | ✅ | ✅ | ✅ | Làm lại trang thuế thu nhập cá nhân; chú thích từng ô, bảng căn cứ ở cả chín công cụ | Bốn cách nhập cho thuế thu nhập cá nhân; thuế hộ kinh doanh chọn năm 2026 hoặc 2027 |
-| Ảnh trang gốc cho bảng trong bản scan | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| "Thay đổi gì?": điều cũ đặt cạnh điều mới, cho luật và nghị định | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Cảnh báo khi hỏng (lượt thu lỗi, dữ liệu cũ, trang hay AI ngừng), trang `/trang-thai` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Câu hỏi đời thường gắn sẵn vào điều luật | 632 câu, 344 điều | 2.046 câu, 1.248 điều | 5.181 câu, 3.819 điều | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Gợi ý khi gõ, nhận ý định (mức phạt, cách tính), nhớ kết quả AI | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Trang "Về QLaw" | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Soát căn cứ của thẻ trả lời và công cụ tính sau mỗi lượt thu, thẻ có căn cứ đổi thì tạm ẩn | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Lọc danh mục theo cơ quan ban hành | | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Ngày văn bản đổi trong sitemap | | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Bốn nghị định 444, 448, 449, 451/2026/NĐ-CP và 18 thông tư mới | | | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Báo kết quả sai phải viết góp ý và kéo thanh mới gửi | | | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Sáng tối theo giờ mặt trời, dàn trang màn rộng | | | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Công tắc sáng tối | | | Hai vị trí | Ba nấc: Auto, luôn sáng, luôn tối | ✅ | ✅ | ✅ | ✅ |
-| Nấc Auto giữ bản sáng ban ngày khi trình duyệt hoặc Dark Reader ép tối | | | | | ✅ | ✅ | ✅ | ✅ |
-| Trang kết quả xếp theo thứ tự mới, đầu mục đỏ thẫm, robot lúc chờ AI, nền tối than ấm | | | | | | ✅ | ✅ | ✅ |
-| Trang chủ gọn: ô tìm to, bốn thẻ, menu Văn bản và Tính toán | | | | | | | ✅ |
-| Bố cục cho màn thấp (1920 x 1080 phóng 150%), nút Chữ to | | | | | | | ✅ |
+| Tính năng | v0.1.11 | v0.1.12 | v0.1.13 | v0.1.14 | v0.1.15 | v0.1.16 | v0.1.17 | v0.1.18 | v0.1.19 |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Tìm theo từ, bộ lọc, trang văn bản, Phiếu nguồn, Sổ ghi | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Tìm theo nghĩa, nhãn cho biết lượt tìm có dùng AI | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Thêm dấu cho câu gõ không dấu | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Khối "AI chọn", hàng chờ cho nhiều người dùng | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Thẻ trả lời soạn sẵn | 61 thẻ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| AI đọc kỹ bằng mô hình lớn; hỏi bằng tiếng Anh, tiếng Nhật | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Giao diện tiếng Anh, tiếng Nhật; bản dịch tham khảo 76 điều hay tra | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Sơ đồ quan hệ giữa các văn bản | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Văn bản mới 3 tháng theo tám nhóm | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Án lệ, tình trạng hiệu lực và văn bản thiếu từ bản sao vbpl.vn | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Mục Quốc tế: danh mục 1.923 điều ước, đọc và tìm trong toàn văn | ✅ Toàn văn đọc được ở 838 văn bản; còn lại có thông tin và liên kết nguồn | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Luật Nhật cho người Việt | Có trang đọc và ô tìm riêng | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Tra mức phạt giao thông theo lỗi và loại xe | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Tra biển báo, vạch kẻ đường bằng hình | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Tra trong bảng, tới từng dòng | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Trang Tra bảng: lương tối thiểu theo xã phường, thuế, hóa chất, phòng cháy | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Công cụ tính | Thêm làm thêm giờ, thất nghiệp, thai sản, nhà đất, hộ kinh doanh, án phí | ✅ | ✅ | ✅ | ✅ | ✅ | Làm lại trang thuế thu nhập cá nhân; chú thích từng ô, bảng căn cứ ở cả chín công cụ | Bốn cách nhập cho thuế thu nhập cá nhân; thuế hộ kinh doanh chọn năm 2026 hoặc 2027 | ✅ |
+| Ảnh trang gốc cho bảng trong bản scan | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| "Thay đổi gì?": điều cũ đặt cạnh điều mới, cho luật và nghị định | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Cảnh báo khi hỏng (lượt thu lỗi, dữ liệu cũ, trang hay AI ngừng), trang `/trang-thai` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Câu hỏi đời thường gắn sẵn vào điều luật | 632 câu, 344 điều | 2.046 câu, 1.248 điều | 5.181 câu, 3.819 điều | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Gợi ý khi gõ, nhận ý định (mức phạt, cách tính), nhớ kết quả AI | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Trang "Về QLaw" | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Soát căn cứ của thẻ trả lời và công cụ tính sau mỗi lượt thu, thẻ có căn cứ đổi thì tạm ẩn | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Lọc danh mục theo cơ quan ban hành | | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Ngày văn bản đổi trong sitemap | | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Bốn nghị định 444, 448, 449, 451/2026/NĐ-CP và 18 thông tư mới | | | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Báo kết quả sai phải viết góp ý và kéo thanh mới gửi | | | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Sáng tối theo giờ mặt trời, dàn trang màn rộng | | | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Công tắc sáng tối | | | Hai vị trí | Ba nấc: Auto, luôn sáng, luôn tối | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Nấc Auto giữ bản sáng ban ngày khi trình duyệt hoặc Dark Reader ép tối | | | | | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Trang kết quả xếp theo thứ tự mới, đầu mục đỏ thẫm, robot lúc chờ AI, nền tối than ấm | | | | | | ✅ | ✅ | ✅ | ✅ |
+| Trang chủ gọn: ô tìm to, bốn thẻ, menu Văn bản và Tính toán | | | | | | | | ✅ | ✅ |
+| Bố cục cho màn thấp (1920 x 1080 phóng 150%), nút Chữ to | | | | | | | | ✅ | ✅ |
+
+## Mới ở v0.1.19
+
+Bản này chỉ đổi icon. Máy tìm giữ như v0.1.13 nên không đo lại độ đúng.
+
+- Logo và icon ([PR 98](https://github.com/mquan1192/luat-Vietnam/pull/98)): nền đỏ son `#9C2020`, `#560305`, `#240102` theo bảng màu chung các trang QHome, hình cán cân giữ nguyên. Áp dụng cho logo đầu trang, favicon, icon khi thêm vào màn hình chính và ảnh khi chia sẻ link. Icon cho iPhone, iPad dùng nền tràn.
+- Dữ liệu trong git như v0.1.18. Gói thông tư, quyết định lấy từ lượt thu ngày 29/12/2026, thêm 17 văn bản.
 
 ## Mới ở v0.1.18
 
@@ -210,6 +217,7 @@ Kho gồm hai phần: phần nằm trong git (`data/catalog.json`) và gói thô
 | v0.1.16 | 10.098 | 17.525 | 27.623 | 385.398 | 25/12/2026 |
 | v0.1.17 | 10.098 | 17.525 | 27.623 | 385.398 | 25/12/2026 |
 | v0.1.18 | 10.101 | 17.530 | 27.631 | 385.831 | 26/12/2026 |
+| v0.1.19 | 10.101 | 17.547 | 27.648 | 386.054 | 29/12/2026 (gói), 26/12/2026 (git) |
 
 Số văn bản và số điều từ v0.1.10 đến v0.1.14 là số máy chủ in ra khi mở kho (`Chỉ mục sẵn sàng`, `Tìm theo nghĩa`). Số điều từ v0.1.15 là số trên trang Về QLaw, vì máy đo không nạp mô hình; cách đếm này ra nhiều hơn khoảng 10 điều (v0.1.14: 384.972).
 
