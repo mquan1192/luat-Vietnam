@@ -12,7 +12,7 @@ can_cu: congbao-41938 11 | 65c8c3a1080a
 da_xem: 436/2026/NĐ-CP
 tu_ngay: 01/03/2027
 kiem_ngay: 30/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 **Chuyển nhầm**

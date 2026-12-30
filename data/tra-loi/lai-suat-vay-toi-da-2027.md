@@ -9,7 +9,7 @@ can_cu: congbao-472086 7,184 | 4388deae86a2
 can_cu: congbao-28517 5,7,9 | 98d97d4345f3
 tu_ngay: 01/03/2027
 kiem_ngay: 30/12/2026
-trang_thai: ban-nhap
+trang_thai: da-duyet
 ---
 
 Cá nhân cho nhau vay được thỏa thuận lãi, nhưng **không quá 20% một năm** (khoảng 1,67% một tháng). Phần vượt **không có hiệu lực**, người vay không phải trả.
