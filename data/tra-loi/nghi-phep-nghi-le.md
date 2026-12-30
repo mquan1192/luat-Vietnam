@@ -6,10 +6,10 @@ khop: nghỉ lễ|nghỉ tết|ngày lễ|lễ tết|ngày nghỉ lễ + mấy n
 tru: làm thêm|tăng ca|công chức|viên chức|cán bộ|quân nhân|công an|thai sản|việc riêng|lương ngày lễ|đi làm ngày
 can_cu: congbao-30232 112,113,114 | 97369a6670fb
 can_cu: congbao-32732 66,67 | 473a1c0b2462
-can_cu: vanban-220665 1 | 187657eedf5e
+can_cu: congbao-472146 1 | 1e1a9777c767
 da_xem: 52/2026/QH16
 moc: 01/03/2027 | Thêm hai ngày lễ 27/7 và 24/11, sửa tổng số ngày | da-ghi
-kiem_ngay: 22/12/2026
+kiem_ngay: 30/12/2026
 trang_thai: da-duyet
 ---
 
@@ -31,7 +31,7 @@ trang_thai: da-duyet
 | **Tổng hiện nay** | **11** |
 | Từ 01/03/2027 thêm: ngày 27/7 và ngày 24/11 | 2 |
 
-Căn cứ: [Điều 112](congbao-30232#dieu-112), [Điều 113](congbao-30232#dieu-113), [Điều 114](congbao-30232#dieu-114) Bộ luật Lao động 2019; [Điều 1](vanban-220665#dieu-1) Luật 52/2026/QH16.
+Căn cứ: [Điều 112](congbao-30232#dieu-112), [Điều 113](congbao-30232#dieu-113), [Điều 114](congbao-30232#dieu-114) Bộ luật Lao động 2019; [Điều 1](congbao-472146#dieu-1) Luật 52/2026/QH16.
 
 +++
 
