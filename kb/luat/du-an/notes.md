@@ -9,6 +9,7 @@ Trang viết tay, ghi điều mã nguồn không tự nói ra. Sửa qua PR; `lu
 
 ## Quyết định (mới nhất ở trên)
 
+- 2026-12-30 · User (chat, 2026-12-30) · Merge PR 102 và PR 103, phát hành v0.1.20 rồi đưa vào hàng chờ deploy; đăng nhập vẫn tắt → `topics/phat-hanh-va-deploy.md`
 - 2026-12-30 · User (chat, 2026-12-30) · Sửa toàn bộ 32 mục của báo cáo audit bản 0.1.19 (giao diện, màu, chuyển động, dữ liệu, KB) → `topics/giao-dien.md`, `topics/thu-thap-du-lieu.md`
 - 2026-12-29 · User (chat, 2026-12-29) · Icon QLaw đổi sang nền đỏ son mới theo bảng màu chung các trang QHome, hình giữ nguyên; phát hành v0.1.19. Merge phần còn mở nếu ổn và cần thiết (PR 94, PR 96) rồi deploy luôn → `docs/WEB.md`, `topics/phat-hanh-va-deploy.md`
 - 2026-12-26 · User (chat, 2026-12-26) · Merge trang chủ gọn (PR 91), trang tính (PR 90), bố cục màn 150% (PR 92), gộp dữ liệu 26/12 (PR 89), phát hành v0.1.18 và cài luôn nếu ổn → `topics/phat-hanh-va-deploy.md`
@@ -38,7 +39,7 @@ Trang viết tay, ghi điều mã nguồn không tự nói ra. Sửa qua PR; `lu
 
 ## Điểm còn mở
 
-- **OPEN-004** · Trạng thái: mở · Ảnh hưởng: bản phát hành · Nguồn: `docs/TRANG_THAI.md` · v0.1.19 (PR 98, dữ liệu PR 94) đã cài lên máy chủ. Đăng nhập và sổ ghi theo tài khoản nằm ở bản sau, mặc định tắt.
+- **OPEN-004** · Trạng thái: mở · Ảnh hưởng: bản phát hành · Nguồn: `docs/TRANG_THAI.md` · v0.1.20 (PR 102, PR 103) chờ cài lên máy chủ; đăng nhập và sổ ghi theo tài khoản mặc định tắt, bật ở bước riêng. v0.1.19 đã cài ngày 29/12/2026.
 - **OPEN-005** · Trạng thái: mở · Ảnh hưởng: dữ liệu · Nguồn: `docs/TRANG_THAI.md` · 77 văn bản hợp nhất chưa tìm được văn bản gốc; vài điều ước nhận dạng chữ còn kém.
 - **OPEN-006** · Trạng thái: mở · Ảnh hưởng: khối "AI chọn" · Nguồn: báo cáo cài v0.1.12 và v0.1.13, 24/12/2026 · Trên máy chủ thật mỗi bản mới đo một câu: lần đầu 7,8 giây (v0.1.12) và 10,4 giây (v0.1.13, câu khác), hỏi lại 0,01 giây; chưa đo cả bộ câu.
 - **OPEN-008** · Trạng thái: mở · Ảnh hưởng: câu hỏi gắn sẵn · Nguồn: `docs/TRANG_THAI.md` · 1.414 câu do máy soạn (23/12/2026) và 3.135 câu soạn thêm cho 85 văn bản (24/12/2026) đã qua máy kiểm, chưa có người duyệt từng câu; bộ đo 95 câu đời thường không còn kín hẳn, cần bộ câu mới để có số sạch.
