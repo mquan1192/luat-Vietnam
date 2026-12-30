@@ -83,6 +83,8 @@ khai-nhan-thua-ke-nha-dat	bố mất sang tên sổ đỏ cho con thế nào
 khai-nhan-thua-ke-nha-dat	thủ tục khai nhận di sản thừa kế
 lai-suat-vay-toi-da	cho vay lãi 3% một tháng có vi phạm không
 lai-suat-vay-toi-da	vay nặng lãi bị xử lý thế nào
+lai-suat-vay-toi-da	vay nặng lãi bị xử lý thế nào	28/02/2027
+lai-suat-vay-toi-da-2027	vay nặng lãi bị xử lý thế nào	01/03/2027
 kien-doi-no	cho bạn mượn tiền không trả kiện ở đâu
 kien-doi-no	đòi nợ mà người vay trốn thì làm sao
 -	lãi suất vay ngân hàng nhà nước
@@ -128,6 +130,8 @@ nghi-om	nghỉ ốm có được hưởng lương không
 nghi-om	con ốm mẹ được nghỉ mấy ngày
 chuyen-khoan-nham-lua-dao	chuyển khoản nhầm người ta không trả
 chuyen-khoan-nham-lua-dao	bị lừa đảo qua mạng báo công an ở đâu
+chuyen-khoan-nham-lua-dao-2027	bị lừa đảo qua mạng báo công an ở đâu	01/03/2027
+chuyen-khoan-nham-lua-dao-2027	chuyển khoản nhầm người ta không trả	01/03/2027
 thoi-hieu-khoi-kien	thời hiệu khởi kiện hợp đồng
 thoi-hieu-khoi-kien	nợ quá 3 năm còn kiện được không
 thoi-hieu-khoi-kien	khiếu nại trong bao lâu

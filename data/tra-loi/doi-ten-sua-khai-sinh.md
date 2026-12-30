@@ -8,10 +8,10 @@ can_cu: congbao-18397 27,28 | 640c3e355643
 can_cu: congbao-5264 11,26,28 | 49676adf4c8c
 can_cu: congbao-18108 7 | 0cd98e53bbc1
 can_cu: congbao-45062 4,5 | 5897586b7a26
-can_cu: congbao-469530 19 | 27d2cf539da8
+can_cu: congbao-469530 8,19 | 38bbe3bd5fbc
 da_xem: 03/2026/QH16, 87/2020/NĐ-CP, 280/2025/NĐ-CP
 moc: 01/03/2027 | Luật Hộ tịch 03/2026/QH16 thay Luật Hộ tịch 2014, kiểm lại hồ sơ theo nghị định hướng dẫn
-kiem_ngay: 23/12/2026
+kiem_ngay: 30/12/2026
 trang_thai: da-duyet
 ---
 
@@ -37,4 +37,4 @@ Căn cứ: [Điều 27](congbao-18397#dieu-27), [Điều 28](congbao-18397#dieu-
 - **Lệ phí** theo mức của từng địa phương. Người thuộc gia đình có công, hộ nghèo, người khuyết tật được miễn ([Điều 11](congbao-5264#dieu-11)).
 - **Sau khi đổi,** cần cập nhật căn cước, bằng lái, sổ bảo hiểm và giấy tờ nhà đất.
 
-**Từ 01/03/2027,** Luật Hộ tịch 2026 cho đổi thêm quê quán theo yêu cầu của người thành niên, hoặc của cha mẹ đẻ đối với con chưa thành niên ([Điều 19](congbao-469530#dieu-19)).
+**Từ 01/03/2027,** Luật Hộ tịch 2026 cho làm ở **UBND cấp xã nào cũng được**, không phụ thuộc nơi cư trú ([Điều 8](congbao-469530#dieu-8)), và cho đổi thêm quê quán theo yêu cầu của người thành niên, hoặc của cha mẹ đẻ đối với con chưa thành niên ([Điều 19](congbao-469530#dieu-19)).

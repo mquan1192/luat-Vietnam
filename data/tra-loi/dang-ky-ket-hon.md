@@ -11,9 +11,9 @@ can_cu: congbao-43907 2 | 9ab3d29bef0c
 can_cu: congbao-468765 13 | 2dca2c93afb0
 can_cu: congbao-45062 4,5 | 5897586b7a26
 can_cu: congbao-469530 8,16 | 27f81afefe3d
-da_xem: 03/2026/QH16, 87/2020/NĐ-CP, 191/2025/NĐ-CP, 280/2025/NĐ-CP, 151/2026/NĐ-CP, 409/2026/NĐ-CP, 65/2026/NĐ-CP
+da_xem: 03/2026/QH16, 87/2020/NĐ-CP, 191/2025/NĐ-CP, 280/2025/NĐ-CP, 151/2026/NĐ-CP, 409/2026/NĐ-CP, 65/2026/NĐ-CP, 456/2026/NĐ-CP
 moc: 01/03/2027 | Luật Hộ tịch 03/2026/QH16 thay Luật Hộ tịch 2014, kiểm lại hồ sơ theo nghị định hướng dẫn
-kiem_ngay: 23/12/2026
+kiem_ngay: 30/12/2026
 trang_thai: da-duyet
 ---
 
@@ -46,4 +46,4 @@ Nhà nước không thừa nhận hôn nhân giữa những người cùng giớ
 
 **Kết hôn với người nước ngoài:** giải quyết trong 5 ngày làm việc kể từ khi đủ hồ sơ, cần xác minh thì không quá 10 ngày làm việc (phụ lục Nghị định 120/2025/NĐ-CP).
 
-**Từ 01/03/2027:** Luật Hộ tịch 2026 có hiệu lực, hai người vẫn phải có mặt để ký ([Điều 16](congbao-469530#dieu-16)).
+**Từ 01/03/2027:** Luật Hộ tịch 2026 cho đăng ký ở **UBND cấp xã nào cũng được**, không phụ thuộc nơi cư trú ([Điều 8](congbao-469530#dieu-8)). Hai người vẫn phải có mặt để ký ([Điều 16](congbao-469530#dieu-16)).
