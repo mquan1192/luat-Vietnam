@@ -467,6 +467,18 @@
       "so_ky_hieu": "22/2006/QĐ-TT"
     }
   ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "48/2013/NĐ-CP",
+      "id": "congbao-4903"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "92/2017/NĐ-CP",
+      "id": "congbao-24442"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "het_mot_phan",

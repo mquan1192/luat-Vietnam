@@ -1443,9 +1443,19 @@
       "loai": "sua_doi",
       "so_ky_hieu": "130/2022/NĐ-CP",
       "id": "congbao-38436"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "33/2026/NĐ-CP",
+      "id": "congbao-468837"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "136/2025/NĐ-CP",
+      "id": "congbao-45098"
     }
   ],
-  "tinh_trang": "con_hieu_luc",
+  "tinh_trang": "het_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",
     "ngay_chup": "2026-08-08",

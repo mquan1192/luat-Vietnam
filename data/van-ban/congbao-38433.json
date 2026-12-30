@@ -103,6 +103,92 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "01/2012/NĐ-CP",
+      "id": "congbao-14023"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "66/2016/NĐ-CP",
+      "id": "congbao-20027"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "07/CP",
+      "id": "vbpl-9367"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "08/2004/NQ-CP",
+      "id": "vbpl-19681"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "08/NĐ-CP",
+      "id": "vbpl-13683"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "112-HĐBT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "115/2014/NĐ-CP",
+      "id": "congbao-11186"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "119/1999/NĐ-CP",
+      "id": "vbpl-6937"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "13/2002/NQ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "153-HĐBT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "159-HĐBT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "19/2014/NĐ-CP",
+      "id": "congbao-8047"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "52-HĐBT/NĐ"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "55/2016/NĐ-CP",
+      "id": "congbao-19883"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "71/2000/NĐ-CP",
+      "id": "vbpl-5916"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "76/2017/NĐ-CP",
+      "id": "congbao-24115"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "87-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "88/2018/NĐ-CP",
+      "id": "congbao-27025"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",

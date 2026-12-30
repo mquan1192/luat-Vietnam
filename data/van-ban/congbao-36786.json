@@ -1772,6 +1772,28 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "134/2013/NĐ-CP",
+      "id": "congbao-8829"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "71/2019/NĐ-CP",
+      "id": "congbao-29640"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "98/2020/NĐ-CP",
+      "id": "congbao-31986"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "99/2020/NĐ-CP",
+      "id": "congbao-31974"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",

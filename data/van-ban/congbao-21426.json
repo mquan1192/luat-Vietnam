@@ -124,6 +124,11 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "quan_he": [
     {
+      "loai": "huong_dan",
+      "so_ky_hieu": "27/2005/PL-UBTVQH11",
+      "id": "vbpl-17456"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "150/2006/NĐ-CP",
       "id": "vanban-18535"

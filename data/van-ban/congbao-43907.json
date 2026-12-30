@@ -727,6 +727,28 @@
   "linh_vuc": [
     "Dân sự, gia đình, tư pháp"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "123/2015/NĐ-CP",
+      "id": "congbao-18108"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "16/2020/NĐ-CP",
+      "id": "congbao-30687"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "23/2015/NĐ-CP",
+      "id": "congbao-7659"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "87/2020/NĐ-CP",
+      "id": "congbao-31814"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",

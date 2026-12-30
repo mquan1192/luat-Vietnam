@@ -178,6 +178,28 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "209/2013/NĐ-CP",
+      "id": "congbao-601"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "218/2013/NĐ-CP",
+      "id": "congbao-1737"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "65/2013/NĐ-CP",
+      "id": "congbao-4403"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "83/2013/NĐ-CP",
+      "id": "congbao-950"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",

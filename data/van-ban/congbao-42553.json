@@ -2222,12 +2222,52 @@
   ],
   "quan_he": [
     {
+      "loai": "sua_doi",
+      "so_ky_hieu": "101/2015/QH13",
+      "id": "congbao-18457"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "77/2015/QH13",
+      "id": "congbao-15267"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "92/2015/QH13",
+      "id": "congbao-18411"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "93/2015/QH13",
+      "id": "congbao-18405"
+    },
+    {
       "loai": "thay_the",
       "so_ky_hieu": "62/2014/QH13",
       "id": "congbao-12678"
     }
   ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "116/2025/QH15",
+      "id": "congbao-468678"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "150/2025/QH15",
+      "id": "congbao-468710"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "106/2025/QH15",
+      "id": "congbao-468668"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "142/2025/QH15",
+      "id": "congbao-468702"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "225/2025/QH15",

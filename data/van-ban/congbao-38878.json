@@ -2946,9 +2946,24 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "08/2022/NĐ-CP",
+      "id": "congbao-36666"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "17/2012/QH13",
       "id": "congbao-4797"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "41/2021/NĐ-CP",
+      "id": "congbao-33561"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "82/2017/NĐ-CP",
+      "id": "congbao-24293"
     },
     {
       "loai": "thay_the",

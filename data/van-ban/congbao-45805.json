@@ -539,6 +539,52 @@
     "Hình sự, an ninh, quốc phòng",
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "13/2014/NĐ-CP",
+      "id": "congbao-6302"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "13/2016/NĐ-CP",
+      "id": "congbao-19138"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "14/2016/NĐ-CP",
+      "id": "congbao-19276"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "164/2018/NĐ-CP",
+      "id": "congbao-27931"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "168/2018/NĐ-CP",
+      "id": "congbao-27999"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "21/2019/NĐ-CP"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "22/2021/NĐ-CP",
+      "id": "congbao-33489"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "61/2019/NĐ-CP",
+      "id": "congbao-29240"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "72/2020/NĐ-CP",
+      "id": "congbao-31579"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",

@@ -91,6 +91,56 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "42/2009/NĐ-CP",
+      "id": "vanban-86490"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "10/2006/NĐ-CP",
+      "id": "vanban-15117"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "134/2007/NĐ-CP",
+      "id": "vanban-35816"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "14/2011/NĐ-CP",
+      "id": "congbao-7838"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "164/2004/NĐ-CP",
+      "id": "vanban-13416"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "173/2004/NĐ-CP",
+      "id": "vanban-13456"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "30/2006/NĐ-CP",
+      "id": "vanban-15191"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "33/2008/NQ-CP",
+      "id": "vanban-91275"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "48/1999/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "50/2001/NĐ-CP"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",

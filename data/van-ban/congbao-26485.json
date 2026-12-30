@@ -1001,6 +1001,11 @@
   ],
   "quan_he": [
     {
+      "loai": "huong_dan",
+      "so_ky_hieu": "05/2007/QH12",
+      "id": "vanban-51259"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "132/2008/NĐ-CP",
       "id": "vanban-82467"
@@ -1011,6 +1016,11 @@
       "loai": "sua_doi",
       "so_ky_hieu": "13/2022/NĐ-CP",
       "id": "congbao-36738"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "154/2018/NĐ-CP",
+      "id": "congbao-27627"
     },
     {
       "loai": "thay_the",

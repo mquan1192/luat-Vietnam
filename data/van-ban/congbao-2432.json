@@ -597,8 +597,8 @@
   "quan_he": [
     {
       "loai": "huong_dan",
-      "so_ky_hieu": "105/2025/QH15",
-      "id": "congbao-468667"
+      "so_ky_hieu": "13/2012/QH13",
+      "id": "congbao-2305"
     }
   ],
   "bi_tac_dong": [
@@ -606,6 +606,11 @@
       "loai": "sua_doi",
       "so_ky_hieu": "157/2020/NĐ-CP",
       "id": "congbao-32857"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "18/2026/NĐ-CP",
+      "id": "congbao-468765"
     },
     {
       "loai": "thay_the",
@@ -618,6 +623,7 @@
     "ma": "het",
     "het_tu": "2022-08-15",
     "ngay_chup": "2026-08-08",
-    "vbpl": "31558"
+    "vbpl": "31558",
+    "trai_voi": "18/2026/NĐ-CP"
   }
 }

@@ -970,8 +970,23 @@
   "bi_tac_dong": [
     {
       "loai": "sua_doi",
+      "so_ky_hieu": "31/2021/NĐ-CP",
+      "id": "congbao-33579"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "392/2026/NĐ-CP",
+      "id": "congbao-470847"
+    },
+    {
+      "loai": "sua_doi",
       "so_ky_hieu": "56/2023/NĐ-CP",
       "id": "congbao-39902"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "58/2026/NĐ-CP",
+      "id": "congbao-468975"
     }
   ],
   "tinh_trang": "con_hieu_luc",

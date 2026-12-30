@@ -918,6 +918,43 @@
     "Bộ máy nhà nước, cán bộ, công chức",
     "Hình sự, an ninh, quốc phòng"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "106/2021/NĐ-CP",
+      "id": "congbao-34911"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "112/2014/NĐ-CP",
+      "id": "congbao-9948"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "114/2017/NĐ-CP",
+      "id": "congbao-24887"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "34/2014/NĐ-CP",
+      "id": "congbao-9715"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "34/2023/NĐ-CP",
+      "id": "congbao-39612"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "71/2015/NĐ-CP",
+      "id": "congbao-16740"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "77/2017/NĐ-CP",
+      "id": "congbao-24146"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",

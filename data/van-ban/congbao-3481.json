@@ -134,6 +134,28 @@
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "125/2008/NĐ-CP",
+      "id": "vanban-81315"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "142/2003/NĐ-CP",
+      "id": "vanban-12379"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "66/2009/NĐ-CP",
+      "id": "vanban-89842"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "76/2003/NĐ-CP",
+      "id": "vanban-12005"
+    }
+  ],
   "tinh_trang": "het_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "het",

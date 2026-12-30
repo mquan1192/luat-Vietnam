@@ -856,6 +856,23 @@
     "Đất đai, xây dựng, giao thông",
     "Giáo dục, khoa học, thông tin"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "10/2020/NĐ-CP",
+      "id": "congbao-30576"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "119/2021/NĐ-CP",
+      "id": "congbao-36408"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "65/2016/NĐ-CP",
+      "id": "congbao-20023"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",

@@ -618,6 +618,23 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "181/2012/TT-BTC",
+      "id": "congbao-3312"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "196/2004/NĐ-CP",
+      "id": "vanban-13572"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "43/2012/NĐ-CP",
+      "id": "congbao-1518"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",

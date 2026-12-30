@@ -2111,6 +2111,16 @@
     },
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "14/2026/NĐ-CP",
+      "id": "congbao-468762"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "16/2026/NĐ-CP",
+      "id": "congbao-468792"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "207/2026/NĐ-CP",
       "id": "congbao-469769"
     },
@@ -2138,6 +2148,16 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "35/2026/NĐ-CP",
       "id": "congbao-468845"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "452/2026/NĐ-CP",
+      "id": "vanban-220833"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "54/2026/NĐ-CP",
+      "id": "congbao-468940"
     }
   ],
   "tinh_trang": "con_hieu_luc",

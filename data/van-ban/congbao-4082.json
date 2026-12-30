@@ -925,6 +925,10 @@
     {
       "loai": "thay_the",
       "so_ky_hieu": "32/2003/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "32/2003/QĐ-TTg"
     }
   ],
   "bi_tac_dong": [
@@ -932,6 +936,11 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "137/2021/NĐ-CP",
       "id": "congbao-36442"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "151/2018/NĐ-CP",
+      "id": "congbao-27596"
     },
     {
       "loai": "sua_doi",

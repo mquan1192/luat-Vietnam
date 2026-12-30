@@ -435,11 +435,21 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "103/2009/NĐ-CP",
+      "id": "vanban-91461"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "92/2007/NĐ-CP",
       "id": "vanban-26935"
     }
   ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "110/2022/NĐ-CP",
+      "id": "congbao-38433"
+    },
     {
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "168/2017/NĐ-CP",
@@ -454,6 +464,11 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "93/2020/NĐ-CP",
       "id": "congbao-31929"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "11/2019/NĐ-CP",
+      "id": "congbao-28357"
     },
     {
       "loai": "sua_doi",

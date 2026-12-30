@@ -3851,8 +3851,13 @@
     },
     {
       "loai": "huong_dan",
-      "so_ky_hieu": "80/2015/QH13",
-      "id": "congbao-15326"
+      "so_ky_hieu": "64/2025/QH15",
+      "id": "congbao-44584"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "63/2010/NĐ-CP",
+      "id": "vanban-95074"
     },
     {
       "loai": "thay_the",
@@ -3875,6 +3880,11 @@
       "loai": "sua_doi",
       "so_ky_hieu": "187/2025/NĐ-CP",
       "id": "congbao-45623"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "385/2026/NĐ-CP",
+      "id": "congbao-470800"
     }
   ],
   "tinh_trang": "con_hieu_luc",

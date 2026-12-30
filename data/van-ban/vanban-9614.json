@@ -219,6 +219,12 @@
     "Doanh nghiệp, đầu tư, thương mại",
     "Đất đai, xây dựng, giao thông"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "16/CP"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "thay_the",

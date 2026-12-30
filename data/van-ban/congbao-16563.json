@@ -116,6 +116,13 @@
     "Bộ máy nhà nước, cán bộ, công chức",
     "Đất đai, xây dựng, giao thông"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "175/2013/NĐ-CP",
+      "id": "congbao-9895"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",

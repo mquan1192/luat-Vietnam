@@ -202,6 +202,18 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "45/2014/NĐ-CP",
+      "id": "congbao-5393"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "46/2014/NĐ-CP",
+      "id": "congbao-5394"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",

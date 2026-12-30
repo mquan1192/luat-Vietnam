@@ -633,6 +633,38 @@
     "Đất đai, xây dựng, giao thông",
     "Doanh nghiệp, đầu tư, thương mại"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "100/2024/NĐ-CP",
+      "id": "congbao-42431"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "140/2025/NĐ-CP",
+      "id": "congbao-45089"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "144/2025/NĐ-CP",
+      "id": "congbao-45101"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "95/2024/NĐ-CP",
+      "id": "congbao-42427"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "96/2024/NĐ-CP",
+      "id": "congbao-42491"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "98/2024/NĐ-CP",
+      "id": "congbao-42422"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "sua_doi",

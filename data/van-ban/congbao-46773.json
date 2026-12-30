@@ -1355,9 +1355,21 @@
   ],
   "quan_he": [
     {
+      "loai": "sua_doi",
+      "so_ky_hieu": "32/2017/NĐ-CP",
+      "id": "congbao-22628"
+    },
+    {
       "loai": "thay_the",
       "so_ky_hieu": "28/2021/NĐ-CP",
       "id": "congbao-33530"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "377/2026/NĐ-CP",
+      "id": "congbao-470643"
     }
   ],
   "tinh_trang": "con_hieu_luc",

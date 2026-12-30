@@ -370,6 +370,37 @@
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "02/2007/NĐ-CP",
+      "id": "vanban-19416"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "119/2008/NĐ-CP",
+      "id": "vanban-81059"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "23/2006/NĐ-CP",
+      "id": "vanban-15168"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "58/2002/NĐ-CP",
+      "id": "vanban-10685"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "82/2006/NĐ-CP"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "88/2010/NĐ-CP",
+      "id": "congbao-2036"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",

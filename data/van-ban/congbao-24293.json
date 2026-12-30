@@ -575,6 +575,12 @@
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "201/2013/NĐ-CP"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
@@ -585,6 +591,11 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "41/2021/NĐ-CP",
       "id": "congbao-33561"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "02/2023/NĐ-CP",
+      "id": "congbao-38878"
     },
     {
       "loai": "sua_doi",

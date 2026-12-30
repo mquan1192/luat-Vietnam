@@ -739,5 +739,32 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "108/2007/NĐ-CP",
+      "id": "vanban-30661"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "141/2024/NĐ-CP",
+      "id": "congbao-43066"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "446/2026/NĐ-CP",
+      "id": "vanban-220797"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "63/2021/NĐ-CP",
+      "id": "congbao-33970"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "71/2020/QH14",
+      "id": "congbao-32693"
+    }
+  ]
 }

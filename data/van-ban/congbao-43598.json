@@ -2933,7 +2933,49 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "100/2015/QH13",
+      "id": "congbao-18442"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "101/2015/QH13",
+      "id": "congbao-18457"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "102/2016/QH13",
+      "id": "congbao-19611"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "11/2017/QH14",
+      "id": "congbao-24282"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "26/2008/QH12",
+      "id": "vanban-81143"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "41/2019/QH14",
+      "id": "congbao-29273"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "68/2020/QH14",
+      "id": "congbao-32684"
+    }
+  ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "05/2026/QH16",
+      "id": "congbao-469532"
+    },
     {
       "loai": "huong_dan",
       "so_ky_hieu": "131/2026/NĐ-CP",
@@ -2943,6 +2985,11 @@
       "loai": "huong_dan",
       "so_ky_hieu": "355/2025/NĐ-CP",
       "id": "congbao-468565"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "36/2026/QH16",
+      "id": "congbao-472086"
     },
     {
       "loai": "sua_doi",

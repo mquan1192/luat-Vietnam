@@ -984,8 +984,43 @@
   "quan_he": [
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "11/2013/NĐ-CP",
+      "id": "congbao-1530"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "24a/2016/NĐ-CP",
+      "id": "congbao-19463"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "59/2015/NĐ-CP",
       "id": "congbao-13646"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "64/2010/NĐ-CP",
+      "id": "vanban-95117"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "79/2009/NĐ-CP",
+      "id": "vbpl-23603"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "42/2017/NĐ-CP",
+      "id": "congbao-22682"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "59/2015/NĐ-CP",
+      "id": "congbao-13646"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "79/2016/NĐ-CP",
+      "id": "congbao-20307"
     }
   ],
   "bi_tac_dong": [

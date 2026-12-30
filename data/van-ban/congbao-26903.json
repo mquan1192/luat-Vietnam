@@ -286,6 +286,63 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "06/2007/QH12",
+      "id": "vanban-51260"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "09/2012/QH13",
+      "id": "congbao-1875"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "102/2016/QH13",
+      "id": "congbao-19611"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "105/2016/QH13",
+      "id": "congbao-19626"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "28/2004/QH11",
+      "id": "vanban-13657"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "29/2013/QH13",
+      "id": "congbao-2426"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "49/2014/QH13",
+      "id": "congbao-3728"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "50/2010/QH12",
+      "id": "congbao-2959"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "53/2014/QH13",
+      "id": "congbao-8751"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "55/2010/QH12",
+      "id": "congbao-562"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "67/2014/QH13",
+      "id": "congbao-6861"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "het_mot_phan",

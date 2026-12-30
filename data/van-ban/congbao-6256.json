@@ -1362,6 +1362,16 @@
   ],
   "quan_he": [
     {
+      "loai": "sua_doi",
+      "so_ky_hieu": "08/2012/QH13",
+      "id": "congbao-109"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "38/2005/QH11",
+      "id": "vanban-14756"
+    },
+    {
       "loai": "thay_the",
       "so_ky_hieu": "76/2006/QH11",
       "id": "vanban-29575"
@@ -1377,6 +1387,16 @@
       "loai": "huong_dan",
       "so_ky_hieu": "48/2015/NĐ-CP",
       "id": "congbao-12080"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "21/2017/QH14",
+      "id": "congbao-25327"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "43/2019/QH14",
+      "id": "congbao-29267"
     },
     {
       "loai": "thay_the",

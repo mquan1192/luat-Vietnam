@@ -3402,9 +3402,31 @@
       "id": "congbao-39855"
     },
     {
+      "loai": "sua_doi",
+      "so_ky_hieu": "32/2019/NĐ-CP",
+      "id": "congbao-28852"
+    },
+    {
       "loai": "thay_the",
       "so_ky_hieu": "24/2024/NĐ-CP",
       "id": "congbao-41437"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "165/2026/NĐ-CP",
+      "id": "congbao-469583"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "170/2026/NĐ-CP",
+      "id": "congbao-469562"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "349/2026/NĐ-CP",
+      "id": "congbao-470424"
     }
   ],
   "tinh_trang": "con_hieu_luc",

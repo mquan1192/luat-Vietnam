@@ -295,6 +295,18 @@
     "Đất đai, xây dựng, giao thông",
     "Tài nguyên, môi trường, nông nghiệp"
   ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "35/NQ-CP",
+      "id": "congbao-2158"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "110/2021/NĐ-CP",
+      "id": "congbao-34951"
+    }
+  ],
   "tinh_trang": "het_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "het",

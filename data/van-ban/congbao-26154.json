@@ -80,6 +80,36 @@
     "Bộ máy nhà nước, cán bộ, công chức",
     "Tài chính, thuế, ngân hàng"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "05/2010/NĐ-CP",
+      "id": "vanban-92824"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "14/CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "22/2006/NĐ-CP",
+      "id": "vanban-15165"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "48/2001/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "59/2009/NĐ-CP",
+      "id": "vanban-89209"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "69/2005/NĐ-CP",
+      "id": "vanban-14562"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",

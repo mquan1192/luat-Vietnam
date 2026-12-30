@@ -607,6 +607,36 @@
       "id": "congbao-41329"
     },
     {
+      "loai": "sua_doi",
+      "so_ky_hieu": "101/2024/NĐ-CP",
+      "id": "congbao-42434"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "102/2024/NĐ-CP",
+      "id": "congbao-42485"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "112/2024/NĐ-CP",
+      "id": "vbpl-169866"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "151/2025/NĐ-CP",
+      "id": "congbao-45191"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "71/2024/NĐ-CP",
+      "id": "congbao-42155"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "88/2024/NĐ-CP",
+      "id": "congbao-42343"
+    },
+    {
       "loai": "thay_the",
       "so_ky_hieu": "26/2021/NĐ-CP",
       "id": "congbao-33515"
@@ -615,6 +645,13 @@
       "loai": "thay_the",
       "so_ky_hieu": "96/2019/NĐ-CP",
       "id": "congbao-30272"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "33/2026/NĐ-CP",
+      "id": "congbao-468837"
     }
   ],
   "tinh_trang": "con_hieu_luc",

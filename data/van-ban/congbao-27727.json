@@ -551,6 +551,23 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "24/2010/NĐ-CP",
+      "id": "vanban-93783"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "29/2012/NĐ-CP",
+      "id": "congbao-49"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "68/2000/NĐ-CP",
+      "id": "vbpl-5919"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
@@ -566,6 +583,11 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "138/2020/NĐ-CP",
       "id": "congbao-32591"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "107/2024/NĐ-CP",
+      "id": "congbao-42615"
     }
   ],
   "tinh_trang": "het_hieu_luc",

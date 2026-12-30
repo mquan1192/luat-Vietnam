@@ -438,6 +438,33 @@
     "Tài chính, thuế, ngân hàng",
     "Doanh nghiệp, đầu tư, thương mại"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "125/2020/NĐ-CP",
+      "id": "congbao-32305"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "128/2020/NĐ-CP",
+      "id": "congbao-32316"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "41/2018/NĐ-CP",
+      "id": "congbao-26145"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "63/2019/NĐ-CP",
+      "id": "congbao-29305"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "98/2013/NĐ-CP",
+      "id": "congbao-7760"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",

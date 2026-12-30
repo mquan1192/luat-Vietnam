@@ -885,6 +885,28 @@
     "Tài nguyên, môi trường, nông nghiệp",
     "Đất đai, xây dựng, giao thông"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "173/2013/NĐ-CP",
+      "id": "congbao-9910"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "18/2020/NĐ-CP",
+      "id": "congbao-30708"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "36/2020/NĐ-CP",
+      "id": "congbao-31030"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "91/2019/NĐ-CP",
+      "id": "congbao-30005"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",

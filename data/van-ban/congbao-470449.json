@@ -239,5 +239,52 @@
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "16/1999/QH10",
+      "id": "vanban-7231"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "18/2023/QH15",
+      "id": "congbao-39841"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "22/2018/QH14",
+      "id": "congbao-26886"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "48/2019/QH14",
+      "id": "congbao-30243"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "49/2024/QH15",
+      "id": "congbao-43581"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "53/2019/QH14",
+      "id": "congbao-30256"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "66/2020/QH14",
+      "id": "congbao-32682"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "78/2015/QH13",
+      "id": "congbao-15264"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "98/2015/QH13",
+      "id": "congbao-18432"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

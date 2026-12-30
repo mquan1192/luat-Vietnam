@@ -5,7 +5,9 @@
 //! Kết quả chỉ phụ thuộc dữ liệu trong kho (không dùng ngày chạy) để CI dựng lại ra y hệt.
 
 use crate::build::VanBan;
+use crate::dich_sua::{self, Viec};
 use crate::structure::Kind;
+use crate::sua_doi::gap;
 use chrono::{Datelike, NaiveDate};
 use serde::{Deserialize, Serialize};
 use std::collections::HashMap;
@@ -360,7 +362,26 @@ fn re_mot_phan() -> &'static regex::Regex {
 /// Một bản của văn bản mang tên: (ngày ban hành, mã, số hiệu).
 type Ban = (Option<NaiveDate>, String, String);
 
-/// Tên Luật, Bộ luật, Pháp lệnh trong kho (chữ thường) → các văn bản mang tên đó.
+/// Tên để tra của một luật, bộ luật, pháp lệnh: chữ thường, bỏ dấu, luôn mở đầu bằng loại văn bản, bỏ
+/// phần trong ngoặc ở cuối. Luật sửa đổi có tên dài, hiếm khi được nhắc lại đúng nguyên văn: bỏ qua.
+fn ten_luat(loai: &str, trich_yeu: &str) -> Option<String> {
+    static R: OnceLock<regex::Regex> = OnceLock::new();
+    let r = R.get_or_init(|| {
+        regex::Regex::new(r"\s*\([^)]*\)$|^(?:bo luat|luat|phap lenh)\s+so:?\s+\d\S*\s+").unwrap()
+    });
+    const DAU: [&str; 3] = ["luat ", "bo luat ", "phap lenh "];
+    let loai = gap(loai);
+    let g = gap(trich_yeu.trim().trim_end_matches('.'));
+    let g = r.replace_all(&g, "").into_owned();
+    let co_dau = DAU.iter().any(|p| g.starts_with(p));
+    if !co_dau && !DAU.iter().any(|p| p.trim_end() == loai) {
+        return None;
+    }
+    let g = if co_dau { g } else { format!("{loai} {g}") };
+    (!g.contains("sua đoi") && !g.contains("bo sung") && g.chars().count() <= 130).then_some(g)
+}
+
+/// Tên Luật, Bộ luật, Pháp lệnh trong kho (xem `ten_luat`) → các văn bản mang tên đó.
 struct TenLuat {
     ten: Vec<(String, Vec<Ban>)>,
 }
@@ -369,14 +390,9 @@ impl TenLuat {
     fn new(docs: &[&VanBan]) -> Self {
         let mut m: HashMap<String, Vec<Ban>> = HashMap::new();
         for d in docs {
-            let t = d.trich_yeu.trim().trim_end_matches('.').to_lowercase();
-            let la_ten = ["luật ", "bộ luật ", "pháp lệnh "]
-                .iter()
-                .any(|p| t.starts_with(p));
-            // Luật sửa đổi có tên dài, hiếm khi được nhắc lại đúng nguyên văn: bỏ qua.
-            if !la_ten || t.contains("sửa đổi") || t.chars().count() > 80 {
+            let Some(t) = ten_luat(&d.loai, &d.trich_yeu) else {
                 continue;
-            }
+            };
             m.entry(t)
                 .or_default()
                 .push((d.ngay_ban_hanh, d.id.clone(), d.so_ky_hieu.clone()));
@@ -396,10 +412,11 @@ impl TenLuat {
     }
 
     /// Văn bản được nhắc tên trong `s`, lấy bản ban hành gần nhất không sau `ngay`.
+    /// Xếp theo thứ tự xuất hiện trong câu.
     fn tim(&self, s: &str, ngay: Option<NaiveDate>, bo_qua: &str) -> Vec<(String, String)> {
-        let t = s.to_lowercase();
+        let t = gap(s);
         let mut da: Vec<(usize, usize)> = Vec::new();
-        let mut out = Vec::new();
+        let mut out: Vec<(usize, (String, String))> = Vec::new();
         for (ten, ban) in &self.ten {
             let mut from = 0;
             while let Some(p) = t[from..].find(ten.as_str()) {
@@ -421,11 +438,12 @@ impl TenLuat {
                     })
                     .or_else(|| ban.iter().find(|(_, id, _)| id != bo_qua));
                 if let Some((_, id, so)) = chon {
-                    out.push((id.clone(), so.clone()));
+                    out.push((start, (id.clone(), so.clone())));
                 }
             }
         }
-        out
+        out.sort_by_key(|x| x.0);
+        out.into_iter().map(|x| x.1).collect()
     }
 }
 
@@ -893,6 +911,12 @@ pub fn dien(
         .map(|d| (d.id.clone(), bac(d)))
         .collect();
 
+    let ngay_id: HashMap<String, NaiveDate> = ngoai
+        .iter()
+        .chain(docs.iter())
+        .filter_map(|d| Some((d.id.clone(), d.ngay_ban_hanh?)))
+        .collect();
+
     // (văn bản mới, văn bản cũ) → ngày hết hiệu lực ghi riêng cho văn bản cũ.
     let mut het_rieng: HashMap<(String, String), NaiveDate> = HashMap::new();
     let mut tu_het_ds: Vec<Option<NaiveDate>> = Vec::with_capacity(docs.len());
@@ -960,6 +984,44 @@ pub fn dien(
                 if het.is_some() {
                     tu_het = het;
                 }
+            }
+            // Tên điều và câu lệnh: "Điều 3. Sửa đổi, bổ sung một số điều của Luật ...", danh sách văn
+            // bản bị bãi bỏ. Chỉ thêm khi câu trên chưa cho biết quan hệ với văn bản đó.
+            for x in dich_sua::doc(&d.cau_truc) {
+                let (so, id) = if x.so.is_empty() {
+                    match ten.tim(&x.truoc, d.ngay_ban_hanh, &d.id).into_iter().next() {
+                        Some((id, so)) => (so, Some(id)),
+                        None => continue,
+                    }
+                } else {
+                    let id = tra_so(
+                        &x.so,
+                        nam_sau(&x.sau),
+                        la_nghi_quyet(&x.truoc.to_lowercase()),
+                    );
+                    (x.so, id)
+                };
+                // Không sửa, bãi bỏ được văn bản ban hành sau mình: số hiệu bị đọc sai.
+                if id.as_ref().and_then(|i| ngay_id.get(i)) > d.ngay_ban_hanh.as_ref() {
+                    continue;
+                }
+                let khoa = crate::thieu::norm(&so);
+                let co = |ds: &[&str]| {
+                    qh.iter().any(|q| {
+                        ds.contains(&q.loai.as_str())
+                            && (id.is_some() && q.id == id
+                                || crate::thieu::norm(&q.so_ky_hieu) == khoa)
+                    })
+                };
+                let loai = match x.viec {
+                    Viec::Sua if !co(&["sua_doi", "thay_the"]) => "sua_doi",
+                    Viec::BoMotPhan if !co(&["sua_doi", "thay_the", "bai_bo_mot_phan"]) => {
+                        "bai_bo_mot_phan"
+                    }
+                    Viec::BoCa if !co(&["thay_the"]) => "thay_the",
+                    _ => continue,
+                };
+                them(loai, so, id, &mut qh);
             }
         }
         // Văn bản cấp dưới không sửa, không bãi bỏ được luật hay nghị định. Trích yếu dạng "sửa đổi

@@ -83,5 +83,22 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "27/2025/NĐ-CP",
+      "id": "congbao-44271"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "46/2025/NĐ-CP",
+      "id": "congbao-44448"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "47/2025/NĐ-CP",
+      "id": "congbao-44411"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }
