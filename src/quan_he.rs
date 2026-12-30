@@ -1095,6 +1095,45 @@ mod tests {
         assert!(linh_vuc("về việc phê chuẩn kết quả").is_empty());
     }
 
+    /// Nghị định nhắc tên luật trong trích yếu thì hướng dẫn luật đó, không phải sửa luật.
+    #[test]
+    fn nghi_dinh_khong_sua_luat() {
+        let vb = |id: &str, so: &str, loai: &str, ty: &str| -> VanBan {
+            serde_json::from_value(serde_json::json!({
+                "id": id, "so_ky_hieu": so, "loai": loai, "co_quan": "", "trich_yeu": ty,
+                "nguoi_ky": "", "kb_path": "", "so_dieu": 0, "cau_truc": [],
+                "nguon": {"ten": "", "url": "", "fetched_at": "2026-01-01T00:00:00Z", "page_sha256": "", "files": []},
+            }))
+            .unwrap()
+        };
+        let mut ds = vec![
+            vb("l", "31/2024/QH15", "Luật", "Luật Đất đai"),
+            vb("l2", "43/2024/QH15", "Luật", "Luật sửa đổi, bổ sung một số điều của Luật số 31/2024/QH15"),
+            vb("n1", "102/2024/NĐ-CP", "Nghị định", "Nghị định quy định về đất"),
+            vb(
+                "n2",
+                "49/2026/NĐ-CP",
+                "Nghị định",
+                "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 102/2024/NĐ-CP quy định chi tiết Luật số 31/2024/QH15",
+            ),
+            vb("n3", "50/2026/NĐ-CP", "Nghị định", "Nghị định sửa đổi thủ tục nêu tại Luật số 31/2024/QH15"),
+        ];
+        super::dien(&mut ds, &[], None);
+        let qh = |i: usize| -> Vec<(&str, &str)> {
+            ds[i]
+                .quan_he
+                .iter()
+                .map(|q| (q.loai.as_str(), q.so_ky_hieu.as_str()))
+                .collect()
+        };
+        assert_eq!(qh(1), [("sua_doi", "31/2024/QH15")]);
+        assert_eq!(
+            qh(3),
+            [("huong_dan", "31/2024/QH15"), ("sua_doi", "102/2024/NĐ-CP")]
+        );
+        assert!(qh(4).is_empty());
+    }
+
     #[test]
     fn sua_ngay_hieu_luc_theo_dieu_cuoi() {
         let ngay = |s: &str| s.parse::<NaiveDate>().ok();

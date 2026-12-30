@@ -2,7 +2,7 @@
 
 Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 
-Đã kiểm 10.111 văn bản: **0 lỗi**, 290 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
+Đã kiểm 10.111 văn bản: **0 lỗi**, 289 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
 
 | Mục | Mức | Số văn bản |
 |---|---|---|
@@ -13,7 +13,7 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 | Không bắt đầu từ Điều 1 | Cảnh báo | 45 |
 | Không thấy câu kết "... thông qua" | Cảnh báo | 11 |
 | File nguồn chỉ có trang bìa / lệnh công bố | Cảnh báo | 163 |
-| Chưa có toàn văn | Cảnh báo | 3 |
+| Chưa có toàn văn | Cảnh báo | 2 |
 
 ## Thiếu phần file nguồn (văn bản chia nhiều số Công báo)
 
@@ -321,4 +321,3 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 
 - [41/NQ-HĐBCQG](../kb/luat/van-ban/nghi-quyet/41-nq-hdbcqg-2016.md) (congbao-19024): Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).
 - [228/2025/NĐ-CP](../kb/luat/van-ban/nghi-dinh/228-2025-nd-cp.md) (congbao-45973): Nguồn chỉ có bản .doc (Word 97), chưa tải hoặc chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice).
-- [59/2026/QH16](../kb/luat/van-ban/luat/59-2026-qh16.md) (congbao-472153): Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).

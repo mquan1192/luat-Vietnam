@@ -16,5 +16,8 @@
 ## Điểm còn mở
 
 - **OPEN-1** · Trạng thái: mở · Ảnh hưởng: nguồn vbpl.vn · Nguồn: `docs/NGUON.md` · vbpl.vn chặn truy cập tự động; cần API chính thức hoặc thử từ IP Việt Nam.
-- **OPEN-2** · Trạng thái: closed · Ảnh hưởng: tình trạng hiệu lực · Nguồn: `docs/NGUON.md` · Đã lấy tình trạng từ bản sao công khai của vbpl.vn (`luat vbpl`), cộng với suy ra từ điều khoản thi hành; bản sao không cập nhật hằng ngày.
 - **OPEN-3** · Trạng thái: mở · Ảnh hưởng: văn bản trích từ PDF · Nguồn: `docs/NGUON.md` · Số chú thích có thể dính vào số điều; cần đối chiếu bản gốc khi trích dẫn.
+
+## Điểm đã đóng
+
+- **OPEN-2** · Trạng thái: đóng · Ảnh hưởng: tình trạng hiệu lực · Nguồn: `docs/NGUON.md` · Đã lấy tình trạng từ bản sao công khai của vbpl.vn (`luat vbpl`), cộng với suy ra từ điều khoản thi hành; bản sao không cập nhật hằng ngày.

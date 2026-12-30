@@ -256,6 +256,15 @@ enum Cmd {
     R2DanhSach { file: PathBuf },
     /// Tải PDF cho các văn bản chưa có file gốc (nguồn không có bản Word), rồi dựng lại KB.
     BoSungPdf {
+        /// Chỉ xét văn bản ban hành năm này
+        #[arg(long)]
+        nam: Option<i32>,
+        /// Chỉ xét đúng mã này (vd. congbao-472153)
+        #[arg(long)]
+        ma: Option<String>,
+        /// Không dựng lại KB sau khi tải
+        #[arg(long)]
+        no_build: bool,
         #[arg(long, default_value_t = 1000)]
         delay_ms: u64,
     },
@@ -699,14 +708,21 @@ fn main() -> Result<()> {
             }
             eprintln!("Tiếp theo: `luat chuyen-doc --no-build`, `luat ocr`.");
         }
-        Cmd::BoSungPdf { delay_ms } => {
+        Cmd::BoSungPdf {
+            nam,
+            ma,
+            no_build,
+            delay_ms,
+        } => {
             if delay_ms < 1000 {
                 bail!("--delay-ms phải từ 1000 trở lên");
             }
             let mut f = Fetcher::new(Duration::from_millis(delay_ms))?;
-            let n = congbao::backfill_pdf(&mut f, &store)?;
-            eprintln!("Đã tải {n} PDF.");
-            run_build(&store)?;
+            let n = congbao::backfill_pdf(&mut f, &store, nam, ma.as_deref())?;
+            eprintln!("Đã tải {n} file.");
+            if !no_build {
+                run_build(&store)?;
+            }
         }
         Cmd::ChuyenDoc { no_build } => {
             let n = build::convert_docs(&store)?;

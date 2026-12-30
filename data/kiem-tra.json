@@ -1,7 +1,7 @@
 {
   "so_van_ban": 10111,
   "so_loi": 0,
-  "so_canh_bao": 290,
+  "so_canh_bao": 289,
   "van_de": [
     {
       "id": "congbao-19024",
@@ -18,14 +18,6 @@
       "muc": "chua_co_toan_van",
       "loi": false,
       "chi_tiet": "Nguồn chỉ có bản .doc (Word 97), chưa tải hoặc chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice)."
-    },
-    {
-      "id": "congbao-472153",
-      "so_ky_hieu": "59/2026/QH16",
-      "kb_path": "kb/luat/van-ban/luat/59-2026-qh16.md",
-      "muc": "chua_co_toan_van",
-      "loi": false,
-      "chi_tiet": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF)."
     },
     {
       "id": "congbao-10279",

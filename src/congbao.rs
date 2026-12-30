@@ -98,7 +98,12 @@ pub fn parse_detail(html: &str) -> Detail {
     let name = Selector::parse(".name").unwrap();
     let value = Selector::parse(".value").unwrap();
     let a = Selector::parse("a").unwrap();
-    let dl = Selector::parse(r#"a[href*="cdnchinhphu.vn/api/download"]"#).unwrap();
+    // Từ cuối tháng 12/2026 file nằm ở congbaocdn.chinhphu.vn, tên file ở `data-file`; trước đó là
+    // g7.cdnchinhphu.vn, tên file ở tham số `file_name`.
+    let dl = Selector::parse(
+        r#"a[href*="cdnchinhphu.vn/api/download"], a[data-atc="download"][data-file][href^="https://"]"#,
+    )
+    .unwrap();
     let mut d = Detail::default();
     for r in doc.select(&row) {
         let (Some(n), Some(v)) = (r.select(&name).next(), r.select(&value).next()) else {
@@ -118,12 +123,17 @@ pub fn parse_detail(html: &str) -> Detail {
         let Some(href) = link.value().attr("href") else {
             continue;
         };
-        let fname = url::Url::parse(href)
-            .ok()
-            .and_then(|u| {
-                u.query_pairs()
-                    .find(|(k, _)| k == "file_name")
-                    .map(|(_, v)| v.into_owned())
+        let fname = link
+            .value()
+            .attr("data-file")
+            .map(norm_ws)
+            .filter(|n| !n.is_empty())
+            .or_else(|| {
+                url::Url::parse(href).ok().and_then(|u| {
+                    u.query_pairs()
+                        .find(|(k, _)| k == "file_name")
+                        .map(|(_, v)| v.into_owned())
+                })
             })
             .unwrap_or_else(|| norm_ws(&link.text().collect::<String>()));
         if !d.downloads.iter().any(|(_, u)| u == href) {
@@ -135,11 +145,20 @@ pub fn parse_detail(html: &str) -> Detail {
 
 /// Tải bổ sung file gốc còn thiếu: văn bản chưa có file nào trên máy (thu trước khi có quy tắc tải
 /// PDF), hoặc văn bản bị chia nhiều số Công báo mà mới có phần đầu. Có bản Word thì bổ sung các
-/// phần Word, không thì các phần PDF.
-pub fn backfill_pdf(f: &mut Fetcher, store: &Store) -> Result<usize> {
+/// phần Word, không thì các phần PDF. `nam`: chỉ văn bản ban hành năm này; `ma`: chỉ đúng mã này.
+pub fn backfill_pdf(
+    f: &mut Fetcher,
+    store: &Store,
+    nam: Option<i32>,
+    ma: Option<&str>,
+) -> Result<usize> {
     let mut n = 0;
     for mut m in store.all_raw()? {
-        if m.source != SOURCE {
+        if m.source != SOURCE || ma.is_some_and(|x| x.trim_start_matches("congbao-") != m.id) {
+            continue;
+        }
+        let nam_bh = m.attrs.get("Ngày ban hành").map_or("", String::as_str);
+        if nam.is_some_and(|n| !nam_bh.ends_with(&format!("/{n}"))) {
             continue;
         }
         let is_word = |x: &FileRef| {
@@ -162,6 +181,20 @@ pub fn backfill_pdf(f: &mut Fetcher, store: &Store) -> Result<usize> {
             .collect();
         if want.is_empty() {
             continue;
+        }
+        // Nguồn có lúc đổi chỗ chứa file, địa chỉ ghi lần trước không còn dùng được: đọc lại trang
+        // để lấy địa chỉ mới của file cùng tên. Đọc không được thì thử địa chỉ cũ.
+        match f.get(&m.url) {
+            Ok(p) => {
+                let d = parse_detail(&String::from_utf8_lossy(&p.body));
+                for &i in &want {
+                    let x = &mut m.files[i];
+                    if let Some((_, u)) = d.downloads.iter().find(|(n, _)| *n == x.name) {
+                        x.url.clone_from(u);
+                    }
+                }
+            }
+            Err(e) => eprintln!("  ! {} không đọc lại được trang: {e:#}", m.id),
         }
         for i in want {
             let (name, furl) = (m.files[i].name.clone(), m.files[i].url.clone());
@@ -447,6 +480,19 @@ mod tests {
             Some("https://congbao.chinhphu.vn/cong-bao/519-47470.htm")
         );
         assert_eq!(d.downloads[0].0, "2026_519_24/2026/QH16.docx");
+
+        // Trang từ cuối tháng 12/2026: tên file ở data-file, ảnh cùng máy chủ không tính.
+        let moi = r##"<a href="https://congbaocdn.chinhphu.vn/1/2026/12/28/472153_signed.docx?download=1" data-atc="download" data-file="2026_663_59/2026/QH16.docx" target="_blank">2026_663_59/2026/QH16.docx</a>
+            <a data-tepid="1" data-href="https://congbaocdn.chinhphu.vn/1/472153_signed.pdf">663</a><a data-atc="download" href="#">Tải về</a><img src="https://congbaocdn.chinhphu.vn/2/a.png">"##;
+        let d = parse_detail(moi);
+        assert_eq!(
+            d.downloads,
+            [(
+                "2026_663_59/2026/QH16.docx".to_string(),
+                "https://congbaocdn.chinhphu.vn/1/2026/12/28/472153_signed.docx?download=1"
+                    .to_string()
+            )]
+        );
         assert_eq!(loai_slug("luat").unwrap(), "luat-l13");
     }
 

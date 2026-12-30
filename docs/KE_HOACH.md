@@ -17,7 +17,7 @@ Trang này giữ mục tiêu ban đầu. Tính năng nào nằm ở bản nào, 
 
 - [x] `luat-web`: tìm kiếm Tantivy (có dấu / không dấu), lọc loại / năm, danh mục, trang văn bản, trang tổng hợp.
 - [x] Mẫu systemd, link bản gốc cấu hình được (R2).
-- [x] Triển khai lên máy nhà, tên miền riêng `qlaw.qhome.cloud`.
+- [x] Triển khai lên máy nhà, tên miền riêng `law.qhome.cloud` (tên cũ `qlaw.qhome.cloud` chuyển hướng sang).
 - [x] Tình trạng hiệu lực, liên kết giữa văn bản sửa đổi và văn bản gốc.
 - [x] Lọc theo cơ quan ban hành, sắp xếp theo ngày.
 
