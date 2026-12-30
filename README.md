@@ -25,7 +25,7 @@
 | 🎯 **Tới thẳng chỗ cần đọc** | Gõ `Điều 5 Luật Đất đai` hay số hiệu `31/2024/QH15` là mở đúng văn bản, nhảy tới điều. |
 | 📖 **Đọc dễ** | Khoản, điểm tách dòng; chỗ dẫn chiếu bấm được; có mục lục, Đọc nhanh, ô tìm trong văn bản (phím `/`) và nút chỉnh cỡ chữ. |
 | 🧾 **Rõ nguồn gốc** | Mỗi văn bản có Phiếu nguồn: lấy từ đâu, số Công báo, mã SHA-256 của file gốc, ngày tải. Chép một điều là có sẵn dòng trích dẫn. |
-| 🗂️ **Sổ ghi cho AI** | Gom các điều cần dùng, thêm ghi chú, xuất Markdown hoặc prompt "chỉ dựa vào các điều này". Bản sau v0.1.19: đăng nhập QHome để mở cùng một sổ trên mọi máy. |
+| 🗂️ **Sổ ghi cho AI** | Gom các điều cần dùng, thêm ghi chú, xuất Markdown hoặc prompt "chỉ dựa vào các điều này". Khi bật đăng nhập QHome (đang tắt), cùng một sổ mở được trên mọi máy. |
 | 🏷️ **Lọc và theo dõi** | Lọc theo loại, năm, lĩnh vực, tình trạng hiệu lực; xem văn bản sắp có hiệu lực và dòng thời gian ban hành. |
 
 ## 🧠 Kỹ thuật nổi bật
@@ -56,11 +56,11 @@ flowchart LR
 
 Tính năng gộp vào `main` rồi gom lại thành bản phát hành, nên trang đang mở có thể chậm hơn repo.
 
-| Mục | Hiện tại (đo ngày 29/12/2026) |
+| Mục | Hiện tại (đo ngày 30/12/2026) |
 |---|---|
 | Giai đoạn | Đang chạy |
-| Bản phát hành v0.1.19 | 27.653 văn bản, 386.151 điều, dữ liệu đến 29/12/2026 |
-| Mới ở v0.1.19 | Logo và icon nền đỏ son mới |
+| Bản phát hành v0.1.20 | 27.666 văn bản, 386.453 điều, dữ liệu đến 30/12/2026 |
+| Mới ở v0.1.20 | Trang không giật khi tải, tìm tên luật có dòng mở thẳng văn bản, trang Trả lời nhanh gập theo lĩnh vực, đọc văn bản trên điện thoại gọn hơn. Sửa quan hệ giữa nghị định và luật bị ghi nhầm. Có toàn văn Luật Ngân sách nhà nước 59/2026/QH16. Đăng nhập và sổ ghi theo tài khoản đã có trong bản này nhưng mặc định tắt |
 | Mới ở v0.1.18 | Trang chủ gọn với ô tìm to và hai menu Văn bản, Tính toán; thuế thu nhập cá nhân có bốn cách nhập, thuế hộ kinh doanh tính được cho năm 2027; bố cục cho màn thấp và nút Chữ to. Thêm ba luật mới, trong đó có Luật 33/2026/QH16 sửa ba luật thuế. Máy tìm giữ như v0.1.13 |
 | Chưa đủ | Điều ước quốc tế: 838 văn bản đọc được toàn văn, khoảng 1.080 văn bản mới có thông tin và liên kết nguồn |
 
