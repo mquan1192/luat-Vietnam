@@ -7231,7 +7231,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị định 141/2006/NĐ-CP](nghi-dinh/141-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=17995&classid=1> | 2026-12-20 00:21:52 | `f9216dbbaa461d8c` |
 | [Nghị định 142/2006/NĐ-CP](nghi-dinh/142-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=17996&classid=1> | 2026-12-20 00:21:50 | `7e865f4ee7cb7eba` |
 | [Nghị định 143/2006/NĐ-CP](nghi-dinh/143-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=17997&classid=1> | 2026-12-20 00:21:46 | `ae4e8b4ab8674a05` |
-| [Luật 06/CTN](luat/06-ctn-1993.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=1801&classid=1> | 2026-12-13 09:03:53 | `506e2175444179fa` |
 | [Công văn 155/TTR-CP](cong-van/155-ttr-cp-2006.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=18015&classid=1> | 2026-12-20 00:21:48 | `b176c25f1b8b068c` |
 | [Nghị định 144/2006/NĐ-CP](nghi-dinh/144-2006-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=18075&classid=1> | 2026-12-20 00:21:43 | `499bd5b1d7f2ee05` |
 | [Luật 23/L/CTN](luat/23-l-ctn-1993.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=1811&classid=1> | 2026-12-13 09:03:36 | `ad756fbc6c148f2c` |
@@ -7574,7 +7573,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị định 59/CP](nghi-dinh/59-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2721&classid=1> | 2026-12-13 19:34:34 | `5ad3db144ff949d1` |
 | [Luật 43/CTN](luat/43-ctn-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2723&classid=1> | 2026-12-13 09:03:14 | `48cf6d1532c5204a` |
 | [Nghị định 97/CP](nghi-dinh/97-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2741&classid=1> | 2026-12-13 19:34:18 | `7c4a0ae4a8ab4846` |
-| [Nghị định 85/NĐ-CP](nghi-dinh/85-nd-cp-2007.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=27495&classid=1> | 2026-12-20 00:16:51 | `b49c0526e9bdfc14` |
 | [Nghị định 98/2007/NĐ-CP](nghi-dinh/98-2007-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=27555&classid=1> | 2026-12-20 00:16:14 | `0ed0baad3b604f6c` |
 | [Nghị định 100/2007/NĐ-CP](nghi-dinh/100-2007-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=27735&classid=1> | 2026-12-20 00:16:10 | `fceb47064357560b` |
 | [Nghị định 98/CP](nghi-dinh/98-cp-1995.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=2780&classid=1> | 2026-12-13 19:34:16 | `179691f05f698509` |
@@ -7716,8 +7714,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị định 117/2007/NĐ-CP](nghi-dinh/117-2007-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=33015&classid=1> | 2026-12-20 00:14:48 | `8f2ac09b74f222e9` |
 | [Nghị định 119/2007/NĐ-CP](nghi-dinh/119-2007-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=33075&classid=1> | 2026-12-20 00:14:44 | `6f34be0efa4e7cfa` |
 | [Luật 07/1997/QHX](luat/07-1997-qhx.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3327&classid=1> | 2026-12-13 09:02:33 | `b54fb40b6fab8622` |
-| [Luật 01/1997/QHIX](luat/01-1997-qhix.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3328&classid=1> | 2026-12-13 09:02:52 | `410f0d792ef0ae4c` |
-| [Luật 02/1997/QHIX](luat/02-1997-qhix.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3329&classid=1> | 2026-12-13 09:02:48 | `f96c7dfeea51018a` |
 | [Luật 06/1997/QHX](luat/06-1997-qhx.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3330&classid=1> | 2026-12-13 09:02:35 | `9caf8c338d120d12` |
 | [Nghị định 02/CP](nghi-dinh/02-cp-1997.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=3331&classid=1> | 2026-12-13 19:31:42 | `34823589ddfd729a` |
 | [Nghị định 118/2007/NĐ-CP](nghi-dinh/118-2007-nd-cp.md) | <https://vanban.chinhphu.vn/?pageid=27160&docid=33316&classid=1> | 2026-12-20 00:14:46 | `56527a1c2783d68c` |
@@ -8342,7 +8338,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Chỉ thị 1106/CT-CC](chi-thi/1106-ct-cc-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10016> | 2026-08-08 12:13:09 | `bf805e6055efa334` |
 | [Chỉ thị 08-BYT/CT](chi-thi/08-byt-ct-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10022> | 2026-08-08 12:13:09 | `3211ee6c0f6498ae` |
 | [Chỉ thị 06/BYT-CT](chi-thi/06-byt-ct-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10023> | 2026-08-08 12:13:09 | `495bfda4becbc4ac` |
-| [Chỉ thị 07-BNV(12)](chi-thi/07-bnv-12-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10050> | 2026-08-08 12:13:09 | `5b7f47a03f440b39` |
+| [Chỉ thị 07-BNV](chi-thi/07-bnv-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10050> | 2026-08-08 12:13:09 | `5b7f47a03f440b39` |
 | [Nghị quyết Không số](nghi-quyet/khong-so-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10056> | 2026-08-08 12:13:09 | `a3e6a75a4b634c59` |
 | [Nghị quyết Không số](nghi-quyet/khong-so-1994-vbpl-10083.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10083> | 2026-08-08 12:13:09 | `d1769f7834a80d01` |
 | [Nghị quyết 953/NQ-UBTVQH13](nghi-quyet/953-nq-ubtvqh13-2015.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=100872> | 2026-08-08 12:13:09 | `b2cb82e92b341f95` |
@@ -8353,21 +8349,15 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị quyết 127/2016/QH13](nghi-quyet/127-2016-qh13.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=101687> | 2026-08-08 12:13:09 | `2747a4ce169438ce` |
 | [Nghị quyết 128/2016/QH13](nghi-quyet/128-2016-qh13.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=101690> | 2026-08-08 12:13:09 | `d75a2210f2b68c6c` |
 | [Chỉ thị 683-TTg](chi-thi/683-ttg-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10181> | 2026-08-08 12:13:09 | `76153a40f14e9bb2` |
-| [Nghị định 193-CP](nghi-dinh/193-cp-1994-vbpl-10185.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10185> | 2026-08-08 12:13:09 | `295caad58089c1e4` |
 | [Chỉ thị 05/2007/CT-NHNN](chi-thi/05-2007-ct-nhnn.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=101856> | 2026-08-08 12:13:09 | `44acbb8155dc4c8a` |
 | [Chỉ thị 04/2004/CT-NHNN](chi-thi/04-2004-ct-nhnn.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=101859> | 2026-08-08 12:13:09 | `ad355f507ce2de4c` |
 | [Nghị quyết 287-QĐ/CTN](nghi-quyet/287-qd-ctn-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10187> | 2026-08-08 12:13:09 | `de05ece01004f5ba` |
 | [Chỉ thị 08/2003/CT-NHNN](chi-thi/08-2003-ct-nhnn.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=101924> | 2026-08-08 12:13:09 | `3ba2a23eadcb6ef3` |
 | [Chỉ thị 753-TTg](chi-thi/753-ttg-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10194> | 2026-08-08 12:13:09 | `28b93f84e82e1d2d` |
-| [Nghị định 192-CP](nghi-dinh/192-cp-1994-vbpl-10198.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10198> | 2026-08-08 12:13:09 | `c799447bfa342f9a` |
-| [Nghị định 191-CP](nghi-dinh/191-cp-1994-vbpl-10199.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10199> | 2026-08-08 12:13:09 | `fb5596fc7bca9623` |
-| [Nghị định 190-CP](nghi-dinh/190-cp-1994-vbpl-10200.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10200> | 2026-08-08 12:13:09 | `86eeef7702f9b15f` |
-| [Nghị định 188-CP](nghi-dinh/188-cp-1994-vbpl-10202.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10202> | 2026-08-08 12:13:09 | `c3c02cec967671e6` |
 | [Nghị định 185-CP](nghi-dinh/185-cp-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10205> | 2026-08-08 12:13:09 | `6d7be163c2d89317` |
 | [Nghị định 183-CP](nghi-dinh/183-cp-1994-vbpl-10207.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10207> | 2026-08-08 12:13:09 | `c31b33ef606a0a09` |
 | [Nghị định 86-CP](nghi-dinh/86-cp-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10208> | 2026-08-08 12:13:09 | `70ef8780112e58bb` |
 | [Chỉ thị 701-TTg](chi-thi/701-ttg-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10211> | 2026-08-08 12:13:09 | `58e47a12b812346e` |
-| [Nghị định 182-CP](nghi-dinh/182-cp-1994-vbpl-10218.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10218> | 2026-08-08 12:13:09 | `dc3d2d8e0364aedc` |
 | [Nghị định 53-CP](nghi-dinh/53-cp-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10222> | 2026-08-08 12:13:09 | `d9b4766b3e4c60ad` |
 | [Pháp lệnh Không số](phap-lenh/khong-so-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10225> | 2026-08-08 12:13:09 | `009986fca61d476f` |
 | [Nghị quyết Không số](nghi-quyet/khong-so-1994-vbpl-10227.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10227> | 2026-08-08 12:13:09 | `d57e84fa32b4f676` |
@@ -8375,17 +8365,11 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Chỉ thị 644-TTg](chi-thi/644-ttg-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10231> | 2026-08-08 12:13:09 | `07adcdb0f72b274a` |
 | [Chỉ thị 633-TTg](chi-thi/633-ttg-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10233> | 2026-08-08 12:13:09 | `38af9baa1468ffcb` |
 | [Nghị định 1790-CP](nghi-dinh/1790-cp-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10238> | 2026-08-08 12:13:09 | `2da8ac6209740fa4` |
-| [Nghị định 177-CP](nghi-dinh/177-cp-1994-vbpl-10239.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10239> | 2026-08-08 12:13:09 | `ab8f078a80cfd64f` |
 | [Chỉ thị 528-TTg](chi-thi/528-ttg-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10243> | 2026-08-08 12:13:09 | `b1c4cd1d6473024f` |
 | [Chỉ thị 504-TTg](chi-thi/504-ttg-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10245> | 2026-08-08 12:13:09 | `1ec94113783106c6` |
 | [Chỉ thị 482-TTg](chi-thi/482-ttg-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10246> | 2026-08-08 12:13:09 | `373e9adb5dc83152` |
-| [Nghị định 174-CP](nghi-dinh/174-cp-1994-vbpl-10249.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10249> | 2026-08-08 12:13:09 | `67064f672be48236` |
-| [Nghị định 119-CP](nghi-dinh/119-cp-1994-vbpl-10251.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10251> | 2026-08-08 12:13:09 | `cc9f4e914a048bb6` |
-| [Nghị định 118-CP](nghi-dinh/118-cp-1994-vbpl-10256.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10256> | 2026-08-08 12:13:09 | `29df705fcb086cde` |
 | [Pháp lệnh Không số](phap-lenh/khong-so-1994-vbpl-10261.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10261> | 2026-08-08 12:13:09 | `85458c71a2d99b57` |
 | [Chỉ thị 422-TTg](chi-thi/422-ttg-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10268> | 2026-08-08 12:13:09 | `7076272887e6be44` |
-| [Nghị định 113-CP](nghi-dinh/113-cp-1994-vbpl-10272.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10272> | 2026-08-08 12:13:09 | `4b5a01d2e288bd92` |
-| [Nghị định 100-CP](nghi-dinh/100-cp-1994-vbpl-10273.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10273> | 2026-08-08 12:13:09 | `5efd140356ccd9a3` |
 | [Nghị định 89-CP](nghi-dinh/89-cp-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10279> | 2026-08-08 12:13:09 | `1ffb69a0e43174c0` |
 | [Chỉ thị 407-TTg](chi-thi/407-ttg-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10285> | 2026-08-08 12:13:09 | `0a6d41d50fddc56b` |
 | [Chỉ thị 406-TTg](chi-thi/406-ttg-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10286> | 2026-08-08 12:13:09 | `b7069f2e584b7264` |
@@ -8394,7 +8378,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị định 84-CP](nghi-dinh/84-cp-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10292> | 2026-08-08 12:13:09 | `7643ec8e469a9704` |
 | [Nghị định 83-CP](nghi-dinh/83-cp-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10293> | 2026-08-08 12:13:09 | `8024ad03739ac0e8` |
 | [Nghị định 81-CP](nghi-dinh/81-cp-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10295> | 2026-08-08 12:13:09 | `4a0a1e5b20951cd5` |
-| [Nghị định 73-CP](nghi-dinh/73-cp-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10297> | 2026-08-08 12:13:09 | `48f00b0081af8a5c` |
 | [Nghị định 68-CP](nghi-dinh/68-cp-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10309> | 2026-08-08 12:13:09 | `c2dc2618b8a3a10e` |
 | [Nghị định 65-CP](nghi-dinh/65-cp-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10310> | 2026-08-08 12:13:09 | `8fb91b5b45604b6f` |
 | [Nghị định 63-CP](nghi-dinh/63-cp-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=10311> | 2026-08-08 12:13:09 | `75d1c5c4387ec263` |
@@ -8573,7 +8556,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị quyết Không số](nghi-quyet/khong-so-1991-vbpl-11329.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11329> | 2026-08-08 12:13:09 | `d0dc5c1d02664ea4` |
 | [Nghị quyết Không số](nghi-quyet/khong-so-1991-vbpl-11331.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11331> | 2026-08-08 12:13:09 | `636255960525e04c` |
 | [Luật 19/2012/QhH13](luat/19-2012-qhh13.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=113342> | 2026-08-08 12:13:09 | `db529ff2b43a0ee4` |
-| [Chỉ thị 38/2004/CT-TTg](chi-thi/38-2004-ct-ttg.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=113660> | 2026-08-08 12:13:09 | `eeeb92bd2c9473ba` |
 | [Nghị định 03/1999/NĐ-CP](nghi-dinh/03-1999-nd-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=114039> | 2026-08-08 12:13:09 | `d199c0d52a5b9fc8` |
 | [Nghị định 05/NĐ-CP](nghi-dinh/05-nd-cp-2008.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11621> | 2026-08-08 12:13:09 | `799da3b5fdaad6fa` |
 | [Chỉ thị 04/2008/CT-TTg](chi-thi/04-2008-ct-ttg.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=11624> | 2026-08-08 12:13:09 | `edb64a70b11cd513` |
@@ -8616,7 +8598,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị quyết 18/NQ-CP](nghi-quyet/18-nq-cp-2009.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12195> | 2026-08-08 12:13:09 | `3540580d009d52b9` |
 | [Nghị định 37/2009/NĐ-CP](nghi-dinh/37-2009-nd-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12214> | 2026-08-08 12:13:09 | `36693264de1307bc` |
 | [Nghị định 73-CP](nghi-dinh/73-cp-1994-vbpl-122393.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=122393> | 2026-08-08 12:13:09 | `8a57d70652f437dc` |
-| [Pháp lệnh Số hiệu:17/LCT](phap-lenh/so-hieu-17-lct-1970.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1224> | 2026-08-08 12:13:09 | `8955e83ed42b27bc` |
+| [Pháp lệnh 17/LCT](phap-lenh/17-lct-1970.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1224> | 2026-08-08 12:13:09 | `8955e83ed42b27bc` |
 | [Chỉ thị 334/CT-TTg](chi-thi/334-ct-ttg-2009.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12292> | 2026-08-08 12:13:09 | `00ac27f8ee3ccf2f` |
 | [Nghị quyết 09/NQ-CP](nghi-quyet/09-nq-cp-2009.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12314> | 2026-08-08 12:13:09 | `196922ce17fb36d2` |
 | [Nghị quyết 770/2009/UBTVQH12](nghi-quyet/770-2009-ubtvqh12.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12350> | 2026-08-08 12:13:09 | `99f2c8ef98af1201` |
@@ -8624,12 +8606,10 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị quyết 01/NQ-CP](nghi-quyet/01-nq-cp-2009.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12434> | 2026-08-08 12:13:09 | `f145b042ebc56668` |
 | [Nghị định 03/2009/NĐ-CP](nghi-dinh/03-2009-nd-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12441> | 2026-08-08 12:13:09 | `4b305769b3846a7c` |
 | [Chỉ thị 36/2008/CT-TTg](chi-thi/36-2008-ct-ttg.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12444> | 2026-08-08 12:13:09 | `074fbc751529e127` |
-| [Nghị quyết 30a/2008/NQ-CP](nghi-quyet/30a-2008-nq-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12462> | 2026-08-08 12:13:09 | `804b97f9fddb6950` |
 | [Nghị quyết 06/NQ-CP](nghi-quyet/06-nq-cp-2009.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12506> | 2026-08-08 12:13:09 | `ecdc5c6addc89b37` |
 | [Nghị định 02/2009/NĐ-CP](nghi-dinh/02-2009-nd-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12524> | 2026-08-08 12:13:09 | `bf65f8bac41af002` |
 | [Nghị quyết 720/2008/UBTVQH12](nghi-quyet/720-2008-ubtvqh12.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12525> | 2026-08-08 12:13:09 | `663f772b1b39a5fd` |
 | [Nghị quyết 379/2017/UBTVQH14](nghi-quyet/379-2017-ubtvqh14.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=125278> | 2026-08-08 12:13:09 | `d82ddd8cc67585fa` |
-| [Nghị định 84-CP (1)](nghi-dinh/84-cp-1-1994.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=125639> | 2026-08-08 12:13:09 | `becaf443fe998938` |
 | [Nghị định 119/NĐ-CP](nghi-dinh/119-nd-cp-2017.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=125653> | 2026-08-08 12:13:09 | `204e9827ada7fa45` |
 | [Nghị quyết 724/2009/UBTVQH12](nghi-quyet/724-2009-ubtvqh12.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12566> | 2026-08-08 12:13:09 | `edd9a6e0f1347319` |
 | [Chỉ thị 36/2008/CT-BNN](chi-thi/36-2008-ct-bnn.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=125887> | 2026-08-08 12:13:09 | `68a16264cc7f0817` |
@@ -8653,10 +8633,8 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Chỉ thị 02/2007/CT-CA](chi-thi/02-2007-ct-ca.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12728> | 2026-08-08 12:13:09 | `be774f57214e61b6` |
 | [Chỉ thị 01/2008/CT-CA](chi-thi/01-2008-ct-ca.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12729> | 2026-08-08 12:13:09 | `871b09050bd7d0b2` |
 | [Chỉ thị 02/2008/CT-NHNN](chi-thi/02-2008-ct-nhnn.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12730> | 2026-08-08 12:13:09 | `58bd343fc43e0cfc` |
-| [Nghị quyết 07/2008/NQ-CP](nghi-quyet/07-2008-nq-cp-vbpl-12782.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12782> | 2026-08-08 12:13:09 | `721b238e03828bf3` |
-| [Nghị quyết Nghị quyết số: 528/2018/UBTVQH14](nghi-quyet/nghi-quyet-so-528-2018-ubtvqh14.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=129213> | 2026-08-08 12:13:09 | `d8c57d3df46e1adc` |
 | [Nghị định 87/2018/NĐ-CP](nghi-dinh/87-2018-nd-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=129477> | 2026-08-08 12:13:09 | `113df5957a8739e2` |
-| [Chỉ thị Số hiệu: 117-TTg](chi-thi/so-hieu-117-ttg-1963.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1297> | 2026-08-08 12:13:09 | `66cda8e2fa5dbf6e` |
+| [Chỉ thị 117-TTg](chi-thi/117-ttg-1963.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1297> | 2026-08-08 12:13:09 | `66cda8e2fa5dbf6e` |
 | [Chỉ thị 32/2007/CT-TTg](chi-thi/32-2007-ct-ttg.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=12985> | 2026-08-08 12:13:09 | `4e96b37fd3471eab` |
 | [Nghị quyết 09/2007/QH12](nghi-quyet/09-2007-qh12.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13001> | 2026-08-08 12:13:09 | `0b82ece21b753c79` |
 | [Nghị quyết 545/2007/UBTVQH12](nghi-quyet/545-2007-ubtvqh12.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=13014> | 2026-08-08 12:13:09 | `974aafaddd072b7c` |
@@ -8705,7 +8683,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Chỉ thị 291/TTg](chi-thi/291-ttg-1980.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1403> | 2026-08-08 12:13:09 | `6f05c013da835d79` |
 | [Chỉ thị 278/TTg](chi-thi/278-ttg-1980.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1404> | 2026-08-08 12:13:09 | `c24f79b522e5e1a2` |
 | [Nghị định 103/2007](nghi-dinh/103-2007.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14043> | 2026-08-08 12:13:09 | `35e0bd3af876b11a` |
-| [Nghị quyết 1126/2007/NQ-UBTVQH11](nghi-quyet/1126-2007-nq-ubtvqh11.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14044> | 2026-08-08 12:13:09 | `c49b2441dc7ea2d0` |
 | [Chỉ thị 277/TTg](chi-thi/277-ttg-1980.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1407> | 2026-08-08 12:13:09 | `daa6870a4818b7dc` |
 | [Chỉ thị 251/TTg](chi-thi/251-ttg-1980.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1408> | 2026-08-08 12:13:09 | `4171965645e978fa` |
 | [Chỉ thị 07/2007/CT-BGTVT](chi-thi/07-2007-ct-bgtvt.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14095> | 2026-08-08 12:13:09 | `0f4f51be092f3206` |
@@ -8718,10 +8695,8 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Chỉ thị 184/TTg](chi-thi/184-ttg-1980.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1422> | 2026-08-08 12:13:09 | `da1c9604fc81aa65` |
 | [Chỉ thị 01/2007/CT-CA](chi-thi/01-2007-ct-ca.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14237> | 2026-08-08 12:13:09 | `6cc6667e54a1f31e` |
 | [Chỉ thị 151/TTg](chi-thi/151-ttg-1980.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1425> | 2026-08-08 12:13:09 | `ca0413f02dc7a862` |
-| [Nghị định 24/2020/NĐ-CP.](nghi-dinh/24-2020-nd-cp-vbpl-142561.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=142561> | 2026-08-08 12:13:09 | `5d7bc2a87ecbe9ef` |
 | [Chỉ thị 03/2007/CT-BBCVT](chi-thi/03-2007-ct-bbcvt.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14266> | 2026-08-08 12:13:09 | `8781d02381182dfe` |
 | [Nghị định 64/2020/NĐ-CP](nghi-dinh/64-2020-nd-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=142822> | 2026-08-08 12:13:09 | `5b79e401cde6408c` |
-| [Nghị định 25/2019/NĐ-CP.](nghi-dinh/25-2019-nd-cp-vbpl-143058.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=143058> | 2026-08-08 12:13:09 | `0611ef79e9d7fad5` |
 | [Chỉ thị 12/2007/CT-TTg](chi-thi/12-2007-ct-ttg.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14334> | 2026-08-08 12:13:09 | `331f93200b21d9a0` |
 | [Chỉ thị 05/2007/CT-TTg](chi-thi/05-2007-ct-ttg.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=14344> | 2026-08-08 12:13:09 | `1b8db92a6bfc7a39` |
 | [Nghị định 34/2020/NĐ-CP](nghi-dinh/34-2020-nd-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=143481> | 2026-08-08 12:13:09 | `0f464f1319a39df6` |
@@ -8797,12 +8772,10 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị quyết 22/2006/NQ-CP](nghi-quyet/22-2006-nq-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15349> | 2026-08-08 12:13:09 | `f93897b66da32a2d` |
 | [Nghị quyết 1039/2006/NQ-UBTVQH11](nghi-quyet/1039-2006-nq-ubtvqh11.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15360> | 2026-08-08 12:13:09 | `ea1d73511d04f18e` |
 | [Pháp lệnh 05/2008/UBTVQH12](phap-lenh/05-2008-ubtvqh12.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=153609> | 2026-08-08 12:13:09 | `646c90acd426f9d2` |
-| [Nghị định 98/2021/NĐ-CP](nghi-dinh/98-2021-nd-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=153631> | 2026-08-08 12:13:09 | `d36c0ca1c92b778b` |
 | [Nghị quyết 04/2016/NQ-HĐTP](nghi-quyet/04-2016-nq-hdtp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=153919> | 2026-08-08 12:13:09 | `1b8dbbfb8149b7cf` |
 | [Nghị quyết 01/2017/NQ-HĐTP](nghi-quyet/01-2017-nq-hdtp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=153920> | 2026-08-08 12:13:09 | `feead7ff9bbe883a` |
 | [Nghị quyết 04/2018/NQ-HĐTP](nghi-quyet/04-2018-nq-hdtp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=153951> | 2026-08-08 12:13:09 | `42dedb3440acc682` |
 | [Nghị quyết 02/2017/NQ-HĐTP](nghi-quyet/02-2017-nq-hdtp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=153953> | 2026-08-08 12:13:09 | `45673644320c10ec` |
-| [Nghị quyết liên tịch 01/2005/NQLT/HPN-BTNMT](nghi-quyet-lien-tich/01-2005-nqlt-hpn-btnmt-vbpl-15415.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15415> | 2026-08-08 12:13:09 | `2fdb17b72b16eb07` |
 | [Nghị quyết 751/2005/NQ-UBTVQH11](nghi-quyet/751-2005-nq-ubtvqh11.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15418> | 2026-08-08 12:13:09 | `6eea4eb03bb41747` |
 | [Chỉ thị 69/TATC](chi-thi/69-tatc-1979.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1543> | 2026-08-08 12:13:09 | `158981ee6e05bb43` |
 | [Nghị quyết 03/2005/NQ-CP](nghi-quyet/03-2005-nq-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15430> | 2026-08-08 12:13:09 | `b65f361d2197324a` |
@@ -8814,7 +8787,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Chỉ thị 31/2006/CT-TTg](chi-thi/31-2006-ct-ttg.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15447> | 2026-08-08 12:13:09 | `0269bbc260e3f2ef` |
 | [Chỉ thị 08/2006/CT-BBCVT](chi-thi/08-2006-ct-bbcvt.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15455> | 2026-08-08 12:13:09 | `13e2b48c8db9e5b8` |
 | [Chỉ thị 04/2005/CT-BGTVT](chi-thi/04-2005-ct-bgtvt.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15456> | 2026-08-08 12:13:09 | `bdf7f27554007b53` |
-| [Nghị quyết Nghị quyết số: 24/2021/QH15](nghi-quyet/nghi-quyet-so-24-2021-qh15.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=154573> | 2026-08-08 12:13:09 | `f511355304adea25` |
 | [Nghị quyết liên tịch 05/2006/NQLT/HND-BNN](nghi-quyet-lien-tich/05-2006-nqlt-hnd-bnn.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15458> | 2026-08-08 12:13:09 | `5fd796203b2ca252` |
 | [Chỉ thị 03/2005/CT-TTg](chi-thi/03-2005-ct-ttg.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15470> | 2026-08-08 12:13:09 | `80ed67aa7e25e3eb` |
 | [Chỉ thị 29/2006/CT-TTg](chi-thi/29-2006-ct-ttg.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15493> | 2026-08-08 12:13:09 | `a370c48b28f2ac9a` |
@@ -8823,7 +8795,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị định 135/2021/NĐ-CP](nghi-dinh/135-2021-nd-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=154993> | 2026-08-08 12:13:09 | `5781856619483716` |
 | [Nghị quyết 14/2006/NQ-CP](nghi-quyet/14-2006-nq-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15502> | 2026-08-08 12:13:09 | `7874140ccd50d172` |
 | [Nghị quyết 1037/2006/NQ-UBTVQH11](nghi-quyet/1037-2006-nq-ubtvqh11.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15517> | 2026-08-08 12:13:09 | `4bf75a68081860c9` |
-| [Nghị định 50/2022/NĐ_CP](nghi-dinh/50-2022-nd-cp-vbpl-155221.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=155221> | 2026-08-08 12:13:09 | `8e7d5878fa2e97aa` |
 | [Nghị định 83/2006/NĐ-CP](nghi-dinh/83-2006-nd-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15525> | 2026-08-08 12:13:09 | `65df206d20077318` |
 | [Nghị quyết 15/2006/NQ-CP](nghi-quyet/15-2006-nq-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15527> | 2026-08-08 12:13:09 | `9e26d7f7fc9eca3e` |
 | [Chỉ thị 30/2006/CT-TTg](chi-thi/30-2006-ct-ttg.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=15529> | 2026-08-08 12:13:09 | `8407b4d6c50f0451` |
@@ -8897,11 +8868,9 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị quyết 29/2023/UBTVQH13](nghi-quyet/29-2023-ubtvqh13.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=165687> | 2026-08-08 12:13:09 | `cef61d53f0d5446e` |
 | [Nghị quyết liên tịch 09/2021/NQLT-UBTVQH14- CP-ĐCTUBTWMTTQVN](nghi-quyet-lien-tich/09-2021-nqlt-ubtvqh14-cp-dctubtwmttqvn.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=166371> | 2026-08-08 12:13:09 | `e511929b375d15c4` |
 | [Nghị định 26/2024/NĐ-CP](nghi-dinh/26-2024-nd-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=166392> | 2026-08-08 12:13:09 | `2a4ce15e208e97f0` |
-| [Nghị định 22/2023/NĐ-CP (1)](nghi-dinh/22-2023-nd-cp-1.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=166741> | 2026-08-08 12:13:09 | `c30f9515956f22d9` |
-| [Nghị quyết Số: 01/2022/NQ-HĐTP](nghi-quyet/so-01-2022-nq-hdtp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=167686> | 2026-08-08 12:13:09 | `07373cf41404f4c2` |
 | [Nghị quyết 02/2024/NQ-HĐTP](nghi-quyet/02-2024-nq-hdtp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=167693> | 2026-08-08 12:13:09 | `75da16bf451c2d4a` |
 | [Chỉ thị 03/2006/CT-TTg](chi-thi/03-2006-ct-ttg.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16792> | 2026-08-08 12:13:09 | `a8f96a4873a7981f` |
-| [Nghị quyết 1126/2007/NQ-UBTVQH11 (1)](nghi-quyet/1126-2007-nq-ubtvqh11-1.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=168004> | 2026-08-08 12:13:09 | `fee5fe6d0b573e98` |
+| [Nghị quyết 1126/2007/NQ-UBTVQH11](nghi-quyet/1126-2007-nq-ubtvqh11.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=168004> | 2026-08-08 12:13:09 | `fee5fe6d0b573e98` |
 | [Chỉ thị 01/2006/CT-TTg](chi-thi/01-2006-ct-ttg.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16834> | 2026-08-08 12:13:09 | `e7082bf8ca5d84ba` |
 | [Nghị quyết 17/2005/NQ-CP](nghi-quyet/17-2005-nq-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16850> | 2026-08-08 12:13:09 | `70548486734d883e` |
 | [Chỉ thị 41/2005/CT-TTg](chi-thi/41-2005-ct-ttg.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=16853> | 2026-08-08 12:13:09 | `7b9f4af53eda78d7` |
@@ -8920,7 +8889,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị quyết 16/2005/NQ-CP](nghi-quyet/16-2005-nq-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17013> | 2026-08-08 12:13:09 | `3f8ae5bf077ccb44` |
 | [Nghị quyết 03/2024/NQ-HĐTP](nghi-quyet/03-2024-nq-hdtp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=170130> | 2026-08-08 12:13:09 | `187f703233392851` |
 | [Nghị định 127/2024/NĐ-CP](nghi-dinh/127-2024-nd-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=170381> | 2026-08-08 12:13:09 | `ae3294411beff72b` |
-| [Luật số: 34/2024/QH15](luat/so-34-2024-qh15.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=170570> | 2026-08-08 12:13:09 | `17bab2e63475e3e4` |
 | [Nghị quyết 15/2005/NQ-CP](nghi-quyet/15-2005-nq-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17098> | 2026-08-08 12:13:09 | `fe8d3b17a3894588` |
 | [Nghị định 141/2005/NĐ-CP](nghi-dinh/141-2005-nd-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17168> | 2026-08-08 12:13:09 | `149cb919ce5d6b30` |
 | [Chỉ thị 14/2005/CT-BGTVT](chi-thi/14-2005-ct-bgtvt.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17189> | 2026-08-08 12:13:09 | `98624f23b6c5da91` |
@@ -8928,9 +8896,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Chỉ thị 75/2005/CT-BNN](chi-thi/75-2005-ct-bnn.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17215> | 2026-08-08 12:13:09 | `b74fd054ded93b21` |
 | [Nghị quyết 14/2005/NQ-CP](nghi-quyet/14-2005-nq-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17240> | 2026-08-08 12:13:09 | `a14fe39a7a1ce161` |
 | [Nghị quyết 13/2005/NQ-CP](nghi-quyet/13-2005-nq-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17241> | 2026-08-08 12:13:09 | `a455ab4390154c59` |
-| [Nghị định Số: 154/2024/NĐ-CP](nghi-dinh/so-154-2024-nd-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=172423> | 2026-08-08 12:13:09 | `f7b8436db2b14520` |
 | [Chỉ thị 37/2005/CT-TTg](chi-thi/37-2005-ct-ttg.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17244> | 2026-08-08 12:13:09 | `4543ec71d6a9951e` |
-| [Luật Luật số 51/2024/QH15](luat/luat-so-51-2024-qh15.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=172923> | 2026-08-08 12:13:09 | `055b62bc6c527acf` |
 | [Chỉ thị 36/2005/CT-TTg](chi-thi/36-2005-ct-ttg.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17298> | 2026-08-08 12:13:09 | `e80b3390ef64a227` |
 | [Chỉ thị 35/2005/CT-TTg](chi-thi/35-2005-ct-ttg.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17299> | 2026-08-08 12:13:09 | `c9a22f18afd24321` |
 | [Chỉ thị 34/2005/CT-TTg](chi-thi/34-2005-ct-ttg.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17301> | 2026-08-08 12:13:09 | `0d04e454d2241321` |
@@ -8983,7 +8949,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị định 94/2005/NĐ-CP](nghi-dinh/94-2005-nd-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17924> | 2026-08-08 12:13:09 | `3dee6bbe5d27bbbd` |
 | [Nghị quyết 204/2025/QH15](nghi-quyet/204-2025-qh15.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=179386> | 2026-08-08 12:13:09 | `b40e712cbba967fe` |
 | [Chỉ thị 07/2005/CT-BXD](chi-thi/07-2005-ct-bxd.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17939> | 2026-08-08 12:13:09 | `1af90847bd43284f` |
-| [Luật số 99/2025/QH15](luat/so-99-2025-qh15.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=179428> | 2026-08-08 12:13:09 | `f5b7ebebcad7d076` |
 | [Nghị định 204/2025/NĐ-CP](nghi-dinh/204-2025-nd-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=179579> | 2026-08-08 12:13:09 | `9a848c5b6d9a9784` |
 | [Nghị định 98/2005/NĐ-CP](nghi-dinh/98-2005-nd-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17966> | 2026-08-08 12:13:09 | `84a15caf1f79b549` |
 | [Nghị định 97/2005/NĐ-CP](nghi-dinh/97-2005-nd-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=17967> | 2026-08-08 12:13:09 | `e24b2e133b69cbb6` |
@@ -9017,7 +8982,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Chỉ thị 14/2008/CT-BGTVT](chi-thi/14-2008-ct-bgtvt.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=181617> | 2026-08-08 12:13:09 | `98799dd795307aea` |
 | [Chỉ thị 11/2007/CT-BGTVT](chi-thi/11-2007-ct-bgtvt.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=181639> | 2026-08-08 12:13:09 | `1543301247f1ef3b` |
 | [Chỉ thị 22/2005/CT-TTg](chi-thi/22-2005-ct-ttg.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=18164> | 2026-08-08 12:13:09 | `750a4b4a71ccbfc5` |
-| [Pháp lệnh 11/2016/UBTVQH13.](phap-lenh/11-2016-ubtvqh13-vbpl-181765.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=181765> | 2026-08-08 12:13:09 | `46bd13b4d55a47a3` |
 | [Chỉ thị 34/2005/CT-BNN](chi-thi/34-2005-ct-bnn.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=18181> | 2026-08-08 12:13:09 | `1d506c3dbb5223ed` |
 | [Nghị quyết 1132/UBTVQH13](nghi-quyet/1132-ubtvqh13-2016.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=181879> | 2026-08-08 12:13:09 | `29dcbd70dba78e46` |
 | [Nghị quyết 36/2004/QH11](nghi-quyet/36-2004-qh11.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=18188> | 2026-08-08 12:13:09 | `e0e2e12bb89ab45b` |
@@ -9052,7 +9016,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị quyết 111/2025/UBTVQH15](nghi-quyet/111-2025-ubtvqh15.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=185716> | 2026-08-08 12:13:09 | `50eb924fbd153867` |
 | [Nghị quyết Không số](nghi-quyet/khong-so-1990.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1858> | 2026-08-08 12:13:09 | `d6016f3ed7c69ace` |
 | [Nghị quyết Không số](nghi-quyet/khong-so-1990-vbpl-1859.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1859> | 2026-08-08 12:13:09 | `830c8334bbe26053` |
-| [Luật Luật số: 118/2025/QH15](luat/luat-so-118-2025-qh15.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=185923> | 2026-08-08 12:13:09 | `190296eb29f6bf69` |
 | [Nghị quyết 250/2025/QH15](nghi-quyet/250-2025-qh15.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=185981> | 2026-08-08 12:13:09 | `baea2faf57af4d2a` |
 | [Nghị quyết 253/2025/QH15](nghi-quyet/253-2025-qh15.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=186009> | 2026-08-08 12:13:09 | `bd9ab172ecec165f` |
 | [Nghị quyết Không số](nghi-quyet/khong-so-1990-vbpl-1861.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=1861> | 2026-08-08 12:13:09 | `d269c43cd6ca70c4` |
@@ -9069,7 +9032,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị quyết 104/2025/UBTVQH15](nghi-quyet/104-2025-ubtvqh15.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=186781> | 2026-08-08 12:13:09 | `de068440b2a6e137` |
 | [Nghị quyết 106/2025/UBTVQH15](nghi-quyet/106-2025-ubtvqh15.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=186783> | 2026-08-08 12:13:09 | `436456f84649374d` |
 | [Nghị quyết 108/2025/UBTVQH15](nghi-quyet/108-2025-ubtvqh15.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=186784> | 2026-08-08 12:13:09 | `1976f356f7a74c72` |
-| [Nghị định Số: 273/2025/NĐ-CP](nghi-dinh/so-273-2025-nd-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=186854> | 2026-08-08 12:13:09 | `9f4232d821acfc69` |
 | [Chỉ thị 42/2004/CT-TTg](chi-thi/42-2004-ct-ttg.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=18716> | 2026-08-08 12:13:09 | `b02704d2e684d8dd` |
 | [Nghị quyết 103/2025/UBTVQH15](nghi-quyet/103-2025-ubtvqh15.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=187189> | 2026-08-08 12:13:09 | `6ee1ddba501d9c73` |
 | [Nghị định 327/2025/NĐ-CP](nghi-dinh/327-2025-nd-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=187272> | 2026-08-08 12:13:09 | `04993ccf9d4175d8` |
@@ -9127,7 +9089,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị quyết 06/2004/NQ-CP](nghi-quyet/06-2004-nq-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19663> | 2026-08-08 12:13:09 | `039f05da2a9d87ae` |
 | [Nghị quyết 07/2004/NQ-CP](nghi-quyet/07-2004-nq-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19672> | 2026-08-08 12:13:09 | `89679923798196a8` |
 | [Nghị quyết 08/2004/NQ-CP](nghi-quyet/08-2004-nq-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19681> | 2026-08-08 12:13:09 | `bff5c1ad7dadaf04` |
-| [Chỉ thị 04/2004/CT-BTC](chi-thi/04-2004-ct-btc-vbpl-19691.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19691> | 2026-08-08 12:13:09 | `c2c22fe9ab0ecbc4` |
 | [Nghị quyết 354/2003/NQ-UBTVQH11](nghi-quyet/354-2003-nq-ubtvqh11.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19708> | 2026-08-08 12:13:09 | `87aea7dc2aeb3e96` |
 | [Nghị quyết 353/2003/NQ-UBTVQH11](nghi-quyet/353-2003-nq-ubtvqh11.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19710> | 2026-08-08 12:13:09 | `9832466d82d3f357` |
 | [Chỉ thị 08/2003/CT-TTg](chi-thi/08-2003-ct-ttg.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=19712> | 2026-08-08 12:13:09 | `c696546017c35917` |
@@ -9243,13 +9204,11 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị định 19/2002/NĐ-CP](nghi-dinh/19-2002-nd-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22454> | 2026-08-08 12:13:09 | `a99e9ed2d77ccb3e` |
 | [Chỉ thị 12/2002/CT-TTg](chi-thi/12-2002-ct-ttg.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22455> | 2026-08-08 12:13:09 | `5cee074a734baddd` |
 | [Chỉ thị 05/2002/CT-TTg](chi-thi/05-2002-ct-ttg.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22457> | 2026-08-08 12:13:09 | `e7c20144bf223f3d` |
-| [Nghị định 55/2002/NĐ-CP](nghi-dinh/55-2002-nd-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22478> | 2026-08-08 12:13:09 | `ba773cc74e9c49fe` |
 | [Nghị quyết 06/2002/NQ-CP](nghi-quyet/06-2002-nq-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22496> | 2026-08-08 12:13:09 | `74716f740348b19a` |
 | [Chỉ thị 10/2002/CT-TTg](chi-thi/10-2002-ct-ttg.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22501> | 2026-08-08 12:13:09 | `2d896cb4de075d62` |
 | [Chỉ thị 11/2002/CT-TTg](chi-thi/11-2002-ct-ttg.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22516> | 2026-08-08 12:13:09 | `01ed328957ccb07f` |
 | [Nghị quyết 05/2002/NQ-CP](nghi-quyet/05-2002-nq-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22517> | 2026-08-08 12:13:09 | `6c1aa90e0278ab94` |
 | [Nghị quyết 04/2002/NQ-CP](nghi-quyet/04-2002-nq-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22518> | 2026-08-08 12:13:09 | `dc65ffbee8d91572` |
-| [Chỉ thị 22/2002/TT-BTC](chi-thi/22-2002-tt-btc.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22546> | 2026-08-08 12:13:09 | `ed969e2401a405a9` |
 | [Chỉ thị 02/2002/CT-BTC](chi-thi/02-2002-ct-btc-vbpl-22586.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22586> | 2026-08-08 12:13:09 | `399418b80b88fdec` |
 | [Nghị quyết 03/2002/NQ-CP](nghi-quyet/03-2002-nq-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22608> | 2026-08-08 12:13:09 | `74122d74619e1e54` |
 | [Nghị định 21/2002/NĐ-CP](nghi-dinh/21-2002-nd-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=22609> | 2026-08-08 12:13:09 | `18661c5a518e0470` |
@@ -9347,7 +9306,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị quyết 44/2001/NQ-QH10](nghi-quyet/44-2001-nq-qh10.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=24955> | 2026-08-08 12:13:09 | `800c2c9bda4cac79` |
 | [Chỉ thị 21/2008/CT-TTg](chi-thi/21-2008-ct-ttg.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25095> | 2026-08-08 12:13:09 | `3d6c8316743af815` |
 | [Nghị quyết 830/2009/UBTVQH12](nghi-quyet/830-2009-ubtvqh12.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25123> | 2026-08-08 12:13:09 | `6cafdef97816f689` |
-| [Nghị quyết liên tịch 09/2008/NQLT-CP-UBTWMTTQVN](nghi-quyet-lien-tich/09-2008-nqlt-cp-ubtwmttqvn-vbpl-25195.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25195> | 2026-08-08 12:13:09 | `ea5092c087f3d10e` |
 | [Nghị quyết liên tịch 01/2010/NQLT-CP-HCCBVN](nghi-quyet-lien-tich/01-2010-nqlt-cp-hccbvn.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25270> | 2026-08-08 12:13:09 | `b22b31d9e81fccb4` |
 | [Nghị quyết 927/2010/UBTVQH12](nghi-quyet/927-2010-ubtvqh12.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25295> | 2026-08-08 12:13:09 | `5d9847680654d9ea` |
 | [Nghị quyết 725/2009/UBTVQH12](nghi-quyet/725-2009-ubtvqh12.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25325> | 2026-08-08 12:13:09 | `f41a71c7e15f1cd8` |
@@ -9357,14 +9315,12 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Chỉ thị 02/CT-BQP](chi-thi/02-ct-bqp-2009.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25603> | 2026-08-08 12:13:09 | `b0aab57f17586892` |
 | [Chỉ thị 01/NCPL](chi-thi/01-ncpl-1987.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2567> | 2026-08-08 12:13:09 | `aee8411a87be0d9f` |
 | [Nghị định 205/2004/NĐ-CP](nghi-dinh/205-2004-nd-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25698> | 2026-08-08 12:13:09 | `5bb12faa376d5d4a` |
-| [Nghị quyết 01/NQ-CP](nghi-quyet/01-nq-cp-2009-vbpl-25722.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=25722> | 2026-08-08 12:13:09 | `2f67ee8e60de0e51` |
 | [Chỉ thị 43-LN/KL](chi-thi/43-ln-kl-1987.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2651> | 2026-08-08 12:13:09 | `1029b781c5c73194` |
 | [Nghị quyết 01/2001/NQ-HĐTP](nghi-quyet/01-2001-nq-hdtp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=26862> | 2026-08-08 12:13:09 | `461fc1cf514896f5` |
 | [Chỉ thị 01/CT-BTP](chi-thi/01-ct-btp-2009.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=26952> | 2026-08-08 12:13:09 | `4cf1d9e5f63dec47` |
 | [Nghị quyết 10/2011/QH13](nghi-quyet/10-2011-qh13.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=27120> | 2026-08-08 12:13:09 | `04ec1f7a87349a57` |
 | [Nghị quyết 35/2000/NQ-QH10](nghi-quyet/35-2000-nq-qh10.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=27343> | 2026-08-08 12:13:09 | `6f1f81179f08c9ac` |
 | [Nghị quyết Không số](nghi-quyet/khong-so-1986.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=2801> | 2026-08-08 12:13:09 | `098f37b703526df2` |
-| [Nghị quyết liên tịch 01/2012/NQLT-CP-BCHTWĐTN](nghi-quyet-lien-tich/01-2012-nqlt-cp-bchtwdtn-vbpl-28083.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=28083> | 2026-08-08 12:13:09 | `ca204169d937f1d4` |
 | [Nghị định 20/NĐ](nghi-dinh/20-nd-1948.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3> | 2026-08-08 12:13:09 | `dacdd389de3d15c8` |
 | [Nghị quyết 10/NQ-CP](nghi-quyet/10-nq-cp-2012.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=30515> | 2026-08-08 12:13:09 | `3ed7f719753e50ba` |
 | [Nghị quyết 06/NQ-CP](nghi-quyet/06-nq-cp-2012.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=30516> | 2026-08-08 12:13:09 | `2013c059038b789f` |
@@ -9389,7 +9345,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Chỉ thị 1/VVT](chi-thi/1-vvt-1983.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3586> | 2026-08-08 12:13:09 | `328e058222c9e322` |
 | [Nghị quyết liên tịch 01/1999/NQLT-TP-VHTT-NNPTNT-DTMN-ND](nghi-quyet-lien-tich/01-1999-nqlt-tp-vhtt-nnptnt-dtmn-nd.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=36508> | 2026-08-08 12:13:09 | `f14cbb3d2b766071` |
 | [Pháp lệnh 11/2010/UBTVQH12](phap-lenh/11-2010-ubtvqh12.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=37087> | 2026-08-08 12:13:09 | `fcd0b4af701212e8` |
-| [Nghị quyết liên tịch 01/2014/NQLT/CP-UBTƯMTTQVN](nghi-quyet-lien-tich/01-2014-nqlt-cp-ubtumttqvn-vbpl-37906.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=37906> | 2026-08-08 12:13:09 | `3e0e6dddd1495ddb` |
 | [Chỉ thị 144-TTg](chi-thi/144-ttg-1981.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3876> | 2026-08-08 12:13:09 | `739dd7b0b6bba46b` |
 | [Chỉ thị 138-TTg](chi-thi/138-ttg-1981.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3898> | 2026-08-08 12:13:09 | `a66853cc1e78163a` |
 | [Chỉ thị 113-TTg](chi-thi/113-ttg-1981.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=3904> | 2026-08-08 12:13:09 | `464508f5b77a17b5` |
@@ -9403,8 +9358,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Chỉ thị 39/1998/CT-TTg](chi-thi/39-1998-ct-ttg.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=4160> | 2026-08-08 12:13:09 | `0f635defa3583bbe` |
 | [Nghị quyết 29/NQ-CP](nghi-quyet/29-nq-cp-2013.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=42238> | 2026-08-08 12:13:09 | `f33eefae5fa303cd` |
 | [Chỉ thị 1284/CT-BNN-KL](chi-thi/1284-ct-bnn-kl-2007.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=42289> | 2026-08-08 12:13:09 | `9a98b34c4b4dc94c` |
-| [Chỉ thị 19/2004/CT-TTg](chi-thi/19-2004-ct-ttg-vbpl-42582.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=42582> | 2026-08-08 12:13:09 | `42e1203439390279` |
-| [Nghị định 73-CP](nghi-dinh/73-cp-1993-vbpl-43110.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=43110> | 2026-08-08 12:13:09 | `fb192791e012378f` |
 | [Chỉ thị 05/1998/CT-BVHTT](chi-thi/05-1998-ct-bvhtt.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=43515> | 2026-08-08 12:13:09 | `3f2fbd1a1d988ea7` |
 | [Chỉ thị 04/2008/CT-BTTTT](chi-thi/04-2008-ct-btttt.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=44876> | 2026-08-08 12:13:09 | `63ee993e40dcd679` |
 | [Nghị quyết 18/NQ-CP](nghi-quyet/18-nq-cp-2010.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=45927> | 2026-08-08 12:13:09 | `9b2556b61e351e8d` |
@@ -9855,7 +9808,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị định 19/NĐ](nghi-dinh/19-nd-1954.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=828> | 2026-08-08 12:13:09 | `eaa10988c3e81449` |
 | [Chỉ thị 820/TTg](chi-thi/820-ttg-1997.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8284> | 2026-08-08 12:13:09 | `b6290922bd15ad8c` |
 | [Chỉ thị 06/CT-LĐTBXH](chi-thi/06-ct-ldtbxh-1997.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8290> | 2026-08-08 12:13:09 | `2170438afe742e53` |
-| [Nghị định 89-CP](nghi-dinh/89-cp-1997-vbpl-82969.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=82969> | 2026-08-08 12:13:09 | `8ece3f2d73c0ca9c` |
 | [Nghị định 327/NĐ](nghi-dinh/327-nd-1952.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=830> | 2026-08-08 12:13:09 | `fce088fafee61ae9` |
 | [Nghị định 100/CP](nghi-dinh/100-cp-1997.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8301> | 2026-08-08 12:13:09 | `8356a4f1380f5fee` |
 | [Nghị định 102/CP](nghi-dinh/102-cp-1997.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8302> | 2026-08-08 12:13:09 | `7d6cbbc0bef11345` |
@@ -9892,7 +9844,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị định 53/CP](nghi-dinh/53-cp-1997.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8514> | 2026-08-08 12:13:09 | `c1699b7a0e31b9dc` |
 | [Nghị định 54/CP](nghi-dinh/54-cp-1997.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8515> | 2026-08-08 12:13:09 | `224afedf95c52941` |
 | [Nghị định 55/CP](nghi-dinh/55-cp-1997.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8516> | 2026-08-08 12:13:09 | `2a7f41359cac8555` |
-| [Chỉ thị 39-TTg](chi-thi/39-ttg-1997.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=85191> | 2026-08-08 12:13:09 | `a28edcf42836acb7` |
 | [Chỉ thị 04/2006/CT-BCN](chi-thi/04-2006-ct-bcn.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=85280> | 2026-08-08 12:13:09 | `9d5a09be413be7ab` |
 | [Chỉ thị 342/TTg](chi-thi/342-ttg-1997.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8531> | 2026-08-08 12:13:09 | `210d604247cebc1f` |
 | [Nghị quyết 02/1997/QH9](nghi-quyet/02-1997-qh9.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8536> | 2026-08-08 12:13:09 | `c42881c1dec6c4e1` |
@@ -9923,12 +9874,10 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị quyết 26/CP](nghi-quyet/26-cp-1997.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8633> | 2026-08-08 12:13:09 | `3feeb594ddaab57f` |
 | [Chỉ thị 206/TTg](chi-thi/206-ttg-1997.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8634> | 2026-08-08 12:13:09 | `d9d45ef076ec5157` |
 | [Chỉ thị 03/CT-NH7](chi-thi/03-ct-nh7-1997.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8642> | 2026-08-08 12:13:09 | `ce9bffe98100556d` |
-| [Chỉ thị 166-TTg](chi-thi/166-ttg-1996.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=86710> | 2026-08-08 12:13:09 | `dc56dcc425c94a77` |
 | [Chỉ thị 365/CT-TTg](chi-thi/365-ct-ttg-2011.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=86747> | 2026-08-08 12:13:09 | `be91c716c3986305` |
 | [Chỉ thị 135/TTg](chi-thi/135-ttg-1997.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8675> | 2026-08-08 12:13:09 | `a45ae5e222f8f2f4` |
 | [Chỉ thị 96-TTg](chi-thi/96-ttg-1979.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=86847> | 2026-08-08 12:13:09 | `d9594b758e53dd8f` |
 | [Chỉ thị 96-TTg](chi-thi/96-ttg-1963.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=86848> | 2026-08-08 12:13:09 | `0ca4be888955757f` |
-| [Nghị định 179-CP](nghi-dinh/179-cp-1994-vbpl-86868.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=86868> | 2026-08-08 12:13:09 | `e00bd04d20cb1c2f` |
 | [Chỉ thị 189-TTg](chi-thi/189-ttg-1972.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=86873> | 2026-08-08 12:13:09 | `3a9c9f1b4455fb3e` |
 | [Chỉ thị 355-TTg](chi-thi/355-ttg-1979.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=86893> | 2026-08-08 12:13:09 | `36589ab02e399cc3` |
 | [Chỉ thị 07/NN-QLN-CT](chi-thi/07-nn-qln-ct-1997.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8690> | 2026-08-08 12:13:09 | `1dcc2e22c5486aac` |
@@ -9947,14 +9896,14 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Chỉ thị 91/TTg](chi-thi/91-ttg-1997.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8734> | 2026-08-08 12:13:09 | `bb12c70d182f4372` |
 | [Nghị quyết 06/NQ-CP](nghi-quyet/06-nq-cp-2013.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=87369> | 2026-08-08 12:13:09 | `a6bc88db5bcd60b4` |
 | [Nghị quyết 08-NQ/TW](nghi-quyet/08-nq-tw-2007.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=87374> | 2026-08-08 12:13:09 | `ffeb87f80667e53f` |
-| [Nghị quyết 10/NQ-CP (1)](nghi-quyet/10-nq-cp-1-2010.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=87381> | 2026-08-08 12:13:09 | `4e7fe361c12c0f62` |
+| [Nghị quyết 10/NQ-CP](nghi-quyet/10-nq-cp-2010.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=87381> | 2026-08-08 12:13:09 | `4e7fe361c12c0f62` |
 | [Nghị quyết 10/CP](nghi-quyet/10-cp-1997.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8739> | 2026-08-08 12:13:09 | `7dd84d2b23701e12` |
 | [Chỉ thị 04/NN-KH-CT](chi-thi/04-nn-kh-ct-1997.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8742> | 2026-08-08 12:13:09 | `b9af5008ea9d5990` |
 | [Nghị định 08/CP](nghi-dinh/08-cp-1997.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8746> | 2026-08-08 12:13:09 | `f3c85e40ed0900c1` |
 | [Nghị quyết 06/NQ-CP](nghi-quyet/06-nq-cp-2010.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=87473> | 2026-08-08 12:13:09 | `5265c9e63443435c` |
 | [Nghị quyết 10/1997/NQ-CP](nghi-quyet/10-1997-nq-cp.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=87483> | 2026-08-08 12:13:09 | `2349c2723b6d9535` |
 | [Nghị định 09/CP](nghi-dinh/09-cp-1997.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8749> | 2026-08-08 12:13:09 | `23b603283f5a043d` |
-| [Nghị quyết 10/NQ-CP (2)](nghi-quyet/10-nq-cp-2-2013.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=87503> | 2026-08-08 12:13:09 | `45ef24702e7fe680` |
+| [Nghị quyết 10/NQ-CP](nghi-quyet/10-nq-cp-2013.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=87503> | 2026-08-08 12:13:09 | `45ef24702e7fe680` |
 | [Nghị quyết 10/NQ-CP](nghi-quyet/10-nq-cp-2014.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=87504> | 2026-08-08 12:13:09 | `9a3c8a8f229220b8` |
 | [Chỉ thị 51/TTg](chi-thi/51-ttg-1997.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8753> | 2026-08-08 12:13:09 | `20e461a2b4524672` |
 | [Nghị quyết 25/NQ-CP](nghi-quyet/25-nq-cp-2010.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=87574> | 2026-08-08 12:13:09 | `0a590352737d4c15` |
@@ -9975,8 +9924,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị định 83-CP](nghi-dinh/83-cp-1996-vbpl-8884.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8884> | 2026-08-08 12:13:09 | `bf7a7b83d5e41ee5` |
 | [Nghị định 87-CP](nghi-dinh/87-cp-1996-vbpl-8885.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8885> | 2026-08-08 12:13:09 | `3a938b338916fe04` |
 | [Chỉ thị 952/TTg](chi-thi/952-ttg-1996.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8888> | 2026-08-08 12:13:09 | `d1f7d8c387b5e71e` |
-| [Nghị định 81-CP](nghi-dinh/81-cp-1996-vbpl-8911.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8911> | 2026-08-08 12:13:09 | `d364909ae163e935` |
-| [Nghị định 79-CP](nghi-dinh/79-cp-1996-vbpl-8913.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8913> | 2026-08-08 12:13:09 | `a1ea0319438b6c89` |
 | [Chỉ thị 882/TTg](chi-thi/882-ttg-1996.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8918> | 2026-08-08 12:13:09 | `6722c094206b99a8` |
 | [Chỉ thị 4139-TC/TCT](chi-thi/4139-tc-tct-1996.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8921> | 2026-08-08 12:13:09 | `2b84412e220b55ac` |
 | [Nghị định 66-CP](nghi-dinh/66-cp-1996.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8923> | 2026-08-08 12:13:09 | `fd8389f321c4c0a0` |
@@ -9989,7 +9936,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Chỉ thị 14/CT-NH1](chi-thi/14-ct-nh1-1996.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8935> | 2026-08-08 12:13:09 | `852cef5c2ddbf880` |
 | [Chỉ thị 13/CT-NH14](chi-thi/13-ct-nh14-1996.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8937> | 2026-08-08 12:13:09 | `0e616587a746be03` |
 | [Chỉ thị 398/BVN](chi-thi/398-bvn-1996.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8954> | 2026-08-08 12:13:09 | `c6a7f97f9797c0a4` |
-| [Nghị định 60-CP](nghi-dinh/60-cp-1996-vbpl-8981.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8981> | 2026-08-08 12:13:09 | `50baeaae7aaed4a4` |
 | [Chỉ thị 09/BYT-CT](chi-thi/09-byt-ct-1996.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8982> | 2026-08-08 12:13:09 | `d53a5ddbe68af112` |
 | [Chỉ thị 748-TTg](chi-thi/748-ttg-1996.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8990> | 2026-08-08 12:13:09 | `b5cae0d03cef303c` |
 | [Nghị định 61-CP](nghi-dinh/61-cp-1996-vbpl-8999.md) | <https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=8999> | 2026-08-08 12:13:09 | `37d6f6828c0a0429` |

@@ -70,6 +70,7 @@ linh_vuc: ["Tài chính, thuế, ngân hàng"]
   - Điều 29. Cung cấp thông tin
   - Điều 30. Xử lý vi phạm
 - **Chương VI. ĐIỀU KHOẢN THI HÀNH15**
+  - Điều 32. Hiệu lực thi hành
   - Điều 33. Tổ chức thực hiện
 - **Phụ lục 17. (Kèm theo Thông tư số 30/2016/TT-NHNN ngày 14 tháng 10 năm 2016 của Thống đốc Ngân hàng Nhà nước sửa đổi, bổ sung một số Thông tư quy định về hoạt động cung ứng dịch vụ thanh toán và dịch vụ trung gian thanh toán) TÊN TỔ CHỨC PHÁT HÀNH THẺ**
 
@@ -697,7 +698,9 @@ b)16 Tiếp nhận và theo dõi thông báo về mẫu thẻ phát hành, thôn
 
 2. Cơ quan Thanh tra, giám sát ngân hàng; Ngân hàng Nhà nước chi nhánh tỉnh, thành phố trực thuộc Trung ương Thực hiện thanh tra, kiểm tra, giám sát việc tuân thủ các quy định tại Thông tư này, xử lý các trường hợp vi phạm theo thẩm quyền và thông báo kết quả cho Vụ Thanh toán, các đơn vị có liên quan.
 
-Điều 32. Hiệu lực thi hành
+##### Điều 32. Hiệu lực thi hành
+
+_46/VBHN-NHNN · Chương VI_
 
 1. Thông tư này có hiệu lực thi hành kể từ ngày 15/8/2016, trừ quy định tại khoản 2 Điều này.
 

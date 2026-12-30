@@ -17,11 +17,15 @@
     "files": [
       {
         "name": "2025_1557 + 1558_1877-NQ-UBTVQH15.pdf",
-        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTBSBaldgwf-f20Q022Fnb-mfPUyRdmr7iBueRyx6BOI-A-pP02yydWmaJkYAvO3kUmzYmKEJ45tCZ9HrpuiFBQ~~&file_name=2025_1557+%2b+1558_1877-NQ-UBTVQH15.pdf"
+        "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/10/46513/59580-1-20251557-15581877-nq-ubtvqh15.pdf?download=1",
+        "path": "raw/congbao/46513/2025_1557---1558_1877-NQ-UBTVQH15.pdf",
+        "sha256": "740d35747633c103a3277c453fe1968ee6ce22cdf3b68d53fca84d1c6538edb6",
+        "bytes": 414840,
+        "content_type": "application/pdf; charset=utf-8"
       },
       {
         "name": "2025_1557 + 1558_1877-NQ-UBTVQH15.doc",
-        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTBSBaldgwf-f20Q022Fnbycw4iL5sxFxpT3VyquLbu9dnb57oFU6ovJZ454VqCMm2TMyadvyhXef3mnUlgimGw~~&file_name=2025_1557+%2b+1558_1877-NQ-UBTVQH15.doc",
+        "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/10/46513/59581-1-20251557-15581877-nq-ubtvqh15.doc?download=1",
         "path": "raw/congbao/46513/2025_1557---1558_1877-NQ-UBTVQH15.doc",
         "sha256": "75cf00c4c910667920eb71cf52e2d1cab1a0126e8f0355860e7ee747a969ca4b",
         "bytes": 3171328,
@@ -30,16 +34,42 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-quyet/1877-nq-ubtvqh15-2025.md",
-  "so_dieu": 0,
+  "so_dieu": 2,
   "cau_truc": [
     {
       "kind": "mo_dau",
       "noi_dung": [
-        "|  | TM. UỶ BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH Trần Thanh Mẫn |"
+        "ỦY BAN THƯỜNG VỤ QUỐC HỘI ˆ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "—————— Độc lập - Tự do - Hạnh phúc Số:463#?/NQ-UBTVQHI5 Hà Nội, ngày.2⁄4 tháng 10 năm 2025 NGHỊ QUYẾT Phê chuẩn kết quả bầu Phó Chủ tịch Hội đồng nhân dân tỉnh Sơn La, nhiệm kỳ 2021-2026 ỦY BAN THƯỜNG VỤ QUỐC HỘI Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 203/⁄2025/QH15;",
+        "Căn cứ Luật Tổ chức Quốc hội số 57/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 65/2020/QH14 và Luật số 62/2025/QH15, Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;",
+        "Xét đề nghị của Thường trực Hội đồng nhân dân tỉnh Sơn La tại Tờ trình số 02/TTr-HĐND ngày 20/10/2025;",
+        "Xét đề nghị của Thường trực Ủy ban Công tác đại biểu tại Tờ trình số 1065/TTr-UBCTĐB15 ngày 23/10/2025, QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Phê chuẩn kết quả bầu ông Vi Đức Thọ, Ủy viên Ban Thường vụ",
+      "noi_dung": [
+        "Tỉnh ủy, Chủ tịch Ủy ban Mặt trận Tổ quốc tỉnh Sơn La, đại biểu Hội đồng nhân dân tỉnh khóa XV, nhiệm kỳ 2021-2026 giữ chức Phó Chủ tịch Hội đồng nhân dân tỉnh Sơn La, nhiệm kỳ 2021 - 2026 kể từ ngày 18 tháng 10 năm 2025."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Chủ nhiệm Ủy ban Công tác đại biểu, Thường trực Hội đồng nhân dân tỉnh Sơn La và ông Vi Đức Thọ theo trách nhiệm thi hành Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. UỶ BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH",
+        "Trần Thanh Mẫn"
       ]
     }
   ],
-  "ghi_chu": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.",
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Độ tin cậy máy báo: 92%. Đối chiếu bản PDF gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],

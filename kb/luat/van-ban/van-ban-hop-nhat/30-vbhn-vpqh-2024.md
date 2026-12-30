@@ -35,7 +35,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-30-vbhn-vpqh-42972.htm> (tải lúc 13/12/2026 12:50 (giờ VN))
 - Đăng trên: [Công báo số 1185 + 1186 ngày 30/10/2024](https://congbao.chinhphu.vn/cong-bao/1185-1186-42971.htm)
-- Bản gốc `2024_1185 + 1186_30-VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
+- Bản gốc `2024_1185 + 1186_30-VBHN-VPQH.pdf`: lưu tại `raw/congbao/42972/2024_1185---1186_30-VBHN-VPQH.pdf`, sha256 `38fc4e2d3f3ac1b8c2ee323c3341600980347d099208773e6f3e1b94be101b5e`
 - Bản gốc `2024_1185 + 1186_30-VBHN-VPQH.doc`: lưu tại `raw/congbao/42972/2024_1185---1186_30-VBHN-VPQH.doc`, sha256 `2ff5198f432c627a7bd553ad1cebee830ce9972f93ff895a98d27eddab8f3c9f`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
@@ -266,7 +266,7 @@ III/ Thành phố thuộc tỉnh, quận, huyện, thị xã (cấp huyện)
 
 Ghi chú: Các chức danh lãnh đạo ngoài quy định ở bảng phụ cấp chức vụ này thuộc Hội đồng nhân dân, Tòa án nhân dân và Viện kiểm sát nhân dân cấp huyện hưởng phụ cấp chức vụ bằng mức phụ cấp chức vụ của các chức danh lãnh đạo tương ứng thuộc phòng của cấp huyện do Chính phủ quy định.
 
-BẢNG LƯƠNG CHUYẤN MỄN, NGHIỆP VỤ NGÀNH TỀA ÁN, NGÀNH KIỂM SÁT
+BẢNG LƯƠNG CHUYÊN MÔN, NGHIỆP VỤ NGÀNH TÒA ÁN, NGÀNH KIỂM SÁT
 
 (Ban hành kèm theo Nghị quyết số 730/2004/NQ-UBTVQH11 ngày 30/9/2004 của Ủy ban Thường vụ Quốc hội)
 

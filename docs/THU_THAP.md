@@ -11,13 +11,13 @@ Cách lấy văn bản từ nguồn nhà nước, trích chữ, tách điều v�
 | Nguồn Bộ pháp điển (phapdien.moj.gov.vn) | Chưa dùng được: máy chủ ngắt kết nối từ môi trường thu thập. |
 | Văn bản chỉ đạo điều hành (vanban.chinhphu.vn, `classid=2`) | Đang dùng từ năm 2025: công điện, thông báo, quyết định cá biệt, công văn của Chính phủ, Thủ tướng Chính phủ, Văn phòng Chính phủ. Không phải văn bản quy phạm nên không vào KB và chỉ mục toàn văn; `data/dieu-hanh/<năm>.json` chỉ giữ số hiệu, ngày, trích yếu và liên kết nguồn, không tải file. |
 | Bộ KB | `kb/luat/van-ban/`, một trang cho mỗi văn bản, tách Phần / Chương / Mục / Điều. Thông tư, Thông tư liên tịch, Quyết định nằm trong gói `goi/` (xem dưới). |
-| Trường suy ra | `linh_vuc` (12 nhóm gom từ chủ đề Bộ pháp điển, theo từ khóa trích yếu), `quan_he` / `bi_tac_dong` (sửa đổi, hướng dẫn, làm hết hiệu lực, bãi bỏ một phần; nhận từ trích yếu, điều "Hiệu lực thi hành" và điều khoản thi hành ở cuối văn bản), `tinh_trang` (còn / chưa có / hết hiệu lực theo dữ liệu trong kho, tính tới mốc tổng hợp; văn bản ghi rõ thời hạn áp dụng thì hết hiệu lực khi qua ngày đó; văn bản cấp dưới không làm văn bản cấp trên hết hiệu lực). Đều là phân loại tự động, phải đối chiếu văn bản gốc. |
+| Trường suy ra | `linh_vuc` (12 nhóm gom từ chủ đề Bộ pháp điển, theo từ khóa trích yếu), `quan_he` / `bi_tac_dong` (sửa đổi, hướng dẫn, làm hết hiệu lực, bãi bỏ một phần; nhận từ trích yếu, tên điều và câu lệnh sửa đổi, bãi bỏ trong điều (`src/dich_sua.rs`), điều "Hiệu lực thi hành" và điều khoản thi hành ở cuối văn bản), `tinh_trang` (còn / chưa có / hết hiệu lực theo dữ liệu trong kho, tính tới mốc tổng hợp; văn bản ghi rõ thời hạn áp dụng thì hết hiệu lực khi qua ngày đó; văn bản cấp dưới không làm văn bản cấp trên hết hiệu lực). Đều là phân loại tự động, phải đối chiếu văn bản gốc. |
 
 ## Bản gốc và thứ tự trích chữ
 
 File gốc không đưa lên git vì có file tới hàng trăm MB (bản .doc chứa ảnh scan) và tổng dung lượng lên tới hàng GB. Bản gốc lưu trên máy thu thập (máy nhà), git giữ `meta.json` có sha256 để đối chiếu, cùng phần đã trích trong `data/` và `kb/`. Clone mới chạy `luat build` vẫn ra cùng KB vì dùng lại `data/van-ban/*.json`.
 
-Thứ tự lấy toàn văn: `.docx` gốc → `.doc` chuyển sang `.docx` bằng LibreOffice → PDF trích bằng `pdftotext`. PDF chỉ tải khi nguồn không có bản Word (hoặc chạy với `--pdf`). Bản PDF scan ảnh không có lớp chữ thì trang KB ghi chú "chưa có toàn văn".
+Thứ tự lấy toàn văn: `.docx` gốc → `.doc` chuyển sang `.docx` bằng LibreOffice → PDF trích bằng `pdftotext`. PDF chỉ tải khi nguồn không có bản Word (hoặc chạy với `--pdf`). Bản PDF scan ảnh không có lớp chữ thì trang KB ghi chú "chưa có toàn văn". File Word chỉ có trang bìa hoặc lệnh công bố thì lấy chữ từ PDF. Trang PDF có lớp chữ hỏng (máy scan nhận dạng bằng tiếng Anh nên mất dấu, hoặc phông không có bảng mã) cũng được `luat ocr` đọc lại.
 
 ## Cách chạy
 
@@ -92,11 +92,15 @@ OCR ghi độ tin cậy vào ghi chú của văn bản. Trang có độ tin cậ
 Có hai cách chạy hằng ngày, chọn một:
 
 - GitHub Actions (workflow `cap-nhat`, đặt lịch 01:47 giờ Việt Nam, GitHub có thể trễ vài giờ; hoặc bấm "Run workflow" rồi chọn đợt): chạy script trên máy của GitHub, đẩy lên nhánh `du-lieu/cap-nhat-<ngày>` và mở một PR dữ liệu; PR còn mở thì các ngày sau cộng dồn vào PR đó. Gói Thông tư, Quyết định đưa lên bản phát hành `du-lieu`. Lần chạy đầu lấy gói nền `luat-du-lieu-goi.tar.gz` ở bản phát hành chính thức mới nhất, nên bản đó phải có gói của đúng bản đang dùng; gói nền ít văn bản hơn `GOI_TOI_THIEU` trong workflow thì workflow dừng. Máy nhà chỉ cần `deploy/luat-keo-du-lieu.timer` (05:30) để kéo `main` và gói về rồi khởi động lại `luat-web`. Để workflow tự mở PR, bật "Allow GitHub Actions to create and approve pull requests" trong Settings, Actions, General; chưa bật thì nhánh vẫn được đẩy, các ngày sau cộng dồn vào nhánh đó, và mở PR bằng tay. Muốn PR dữ liệu tự gộp thì đặt biến `LUAT_TU_GOP` = `1` (Settings, Secrets and variables, Actions, Variables): workflow chỉ gộp khi thu thập không lỗi, thay đổi chỉ nằm ở phần dữ liệu và số văn bản không giảm. CI không tự chạy trên PR do Actions mở, nên workflow tự chạy `luat build` và `luat kiem-tra` trước khi đẩy. Bấm "Run workflow" trên nhánh khác `main` là chạy thử mã của nhánh đó: đủ các bước thu và dựng, nhưng không lưu, không mở PR.
+Công báo đổi máy chủ file nên địa chỉ cũ trong `meta.json` không tải được. `tai-goc` đọc lại trang của văn bản để lấy địa chỉ mới rồi mới tải.
+
+Tải file gốc về mà chưa chạy `chuyen-doc` và `ocr` thì `luat build` ghi đè bản trích đang có bằng bản thiếu chữ. File gốc không dùng tới thì xóa khỏi `raw/` (giữ `meta.json`) trước khi dựng.
+
 - Máy nhà (`deploy/luat-cap-nhat.timer`): thu thập và OCR tại chỗ, cần tesseract, LibreOffice và quyền push.
 
-File của nguồn này là PDF, .doc hoặc .rtf; bản .doc / .rtf chuyển bằng `luat chuyen-doc`, bản PDF scan nhận dạng bằng OCR và trang KB ghi rõ "có thể sai chữ, số, đối chiếu bản PDF gốc". Khi một số hiệu có ở nhiều nguồn, kho giữ một bản theo thứ tự Công báo, vanban.chinhphu.vn, rồi các nguồn còn lại.
+File của nguồn này là PDF, .doc hoặc .rtf; bản .doc / .rtf chuyển bằng `luat chuyen-doc`, bản PDF scan nhận dạng bằng OCR và trang KB ghi rõ "có thể sai chữ, số, đối chiếu bản PDF gốc". Khi một số hiệu có ở nhiều nguồn, kho giữ một bản theo thứ tự Công báo, vanban.chinhphu.vn, rồi các nguồn còn lại. Số hiệu của nguồn được bỏ phần gõ thừa ("Luật số: 118/2025/QH15" thành "118/2025/QH15"). Bản sao vbpl.vn cùng loại, cùng ngày, số hiệu chỉ khác dấu câu và trích yếu gần giống một văn bản đã có thì được coi là trùng và bỏ.
 
-Luật và nghị quyết của Quốc hội có thể trùng số (34/2026/QH16, 57/2026/QH16 là cả hai, có khi thông qua cùng ngày), nên kho giữ riêng từng bản. Chỗ nguồn gõ nhầm số hiệu hoặc gắn nhầm file thì ghi vào `data/dinh-chinh.tsv` kèm lý do (sửa được số hiệu, loại văn bản, ngày ban hành, người ký, tình trạng và văn bản gốc của bản hợp nhất); `raw/` vẫn giữ đúng những gì nguồn ghi.
+Luật và nghị quyết của Quốc hội có thể trùng số (34/2026/QH16, 57/2026/QH16 là cả hai, có khi thông qua cùng ngày), nên kho giữ riêng từng bản. Chỗ nguồn gõ nhầm số hiệu hoặc gắn nhầm file thì ghi vào `data/dinh-chinh.tsv` kèm lý do (sửa được số hiệu, loại văn bản, trích yếu, ngày ban hành, người ký, tình trạng và văn bản gốc của bản hợp nhất). File duy nhất của nguồn lại chứa chữ của văn bản khác thì ghi `nham-noi-dung`: kho giữ số hiệu, trích yếu, bỏ phần chữ sai; `raw/` vẫn giữ đúng những gì nguồn ghi.
 
 Văn bản được viện dẫn mà kho chưa có:
 
@@ -125,6 +129,7 @@ Quy tắc thu thập:
 ## Văn bản dài, phông cũ và kiểm tra độ đầy đủ
 
 - Văn bản dài bị Công báo chia qua nhiều số ("Xem tiếp Công báo số ..."), mỗi số một file. `luat` tải và ghép mọi phần theo thứ tự trên trang nguồn, bỏ đoạn nối giữa hai số (chữ ký số, đầu trang). Kho cũ thiếu phần thì chạy `luat bo-sung-pdf`.
+- Điều in lẫn trong điều trước, hoặc nguồn quên in chữ "Điều N." thì `structure::va_khoang` tách lại khi số điều bị nhảy và chỗ tách khớp với điều liền sau. Nguồn tự đánh số nhảy thì để nguyên, `docs/KIEM_TRA.md` vẫn cảnh báo.
 - Văn bản cũ gõ phông TCVN3 (.VnTime) được chuyển sang Unicode khi dựng (`src/tcvn3.rs`). File .rtf của nguồn thiếu ngoặc đóng được sửa trên bản sao trước khi LibreOffice chuyển.
 - Bản chuyển phông trước 22/12/2026 làm hỏng dấu ở đoạn có chữ hoa Unicode ("không" thành "khụng"). Lỗi đã sửa trong `src/tcvn3.rs`; văn bản đã dựng mà không còn file gốc thì `cargo run --release -p cong-cu -- sua-dau` khôi phục dấu theo tần suất từ trong kho (`--do` để đo, `--ghi` để ghi) và ghi chú ở văn bản. Đoạn không đủ chứng cứ là hỏng thì để nguyên, nên vài bảng danh mục thiết bị vẫn còn chữ như "Dựng cho" (đúng là "Dùng cho"). Sau khi chạy phải chạy lại `luat muc-phat`, `luat ban-dich`, `luat tra-loi`.
 - Văn bản nhận dạng bằng OCR hay mất dấu ("người su dụng dat"). `src/sua_ocr.rs` thay theo bảng `src/sua-ocr.txt`, mỗi dòng gồm từ sai, từ đúng, từ đứng trước, từ đứng sau: chỉ sửa khi từ đứng ngay cạnh có trong bảng. Văn bản được sửa có thêm ghi chú nhắc đối chiếu bản gốc. Chữ của điều luật đổi thì vectơ của điều đó phải tính lại bằng `luat nhung`.

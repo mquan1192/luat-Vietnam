@@ -17,11 +17,15 @@
     "files": [
       {
         "name": "2025_1557 + 1558_1879-NQ-UBTVQH15.pdf",
-        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRN1-UuoFioI2i_kNhY4lC9vd142_mQC1yN47BI4SQeebiYecaEq6hjIoqsDhviemh59AnwwsYuR9bDy3gu6K_w~~&file_name=2025_1557+%2b+1558_1879-NQ-UBTVQH15.pdf"
+        "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/10/46515/59584-1-20251557-15581879-nq-ubtvqh15.pdf?download=1",
+        "path": "raw/congbao/46515/2025_1557---1558_1879-NQ-UBTVQH15.pdf",
+        "sha256": "d37411bd3ec2ca50f21bbba67f77eaec81c32c557550aa2830ef2fe582a3dcc1",
+        "bytes": 422121,
+        "content_type": "application/pdf; charset=utf-8"
       },
       {
         "name": "2025_1557 + 1558_1879-NQ-UBTVQH15.doc",
-        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRN1-UuoFioI2i_kNhY4lC4Fl2ZIm70NqfO31fA2uxaQPDdTQnve8-tfEjQS5CLRnF2yUDf6F2mCakQT3-vHQoA~~&file_name=2025_1557+%2b+1558_1879-NQ-UBTVQH15.doc",
+        "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/10/46515/59585-1-20251557-15581879-nq-ubtvqh15.doc?download=1",
         "path": "raw/congbao/46515/2025_1557---1558_1879-NQ-UBTVQH15.doc",
         "sha256": "3f48984255610af83e994e7c972359fe6ae600552b4842f31696408a371459cb",
         "bytes": 3084288,
@@ -30,16 +34,44 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-quyet/1879-nq-ubtvqh15-2025.md",
-  "so_dieu": 0,
+  "so_dieu": 2,
   "cau_truc": [
     {
       "kind": "mo_dau",
       "noi_dung": [
-        "|  | TM. UỶ BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH Trần Thanh Mẫn |"
+        "ỦY BAN THƯỜNG VỤ QUỐC HỘI CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập - Tự do - Hạnh phúc Số: 4É /NQ-UBTVQHI5 Hà Nội, ngày,2# tháng 10 năm 2025 ¬ NGHỊ QUYẾT Phê chuẩn kết quả bầu Phó Chủ tịch Hội đồng nhân dân tỉnh Lạng Sơn, nhiệm kỳ 2021 - 2026 ỦY BAN THƯỜNG VỤ QUỐC HỘI __ Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam đã được sửa đối, bổ sung một số điều theo Nghị quyết số 203/2025/QH15;",
+        "Căn cứ Luật Tổ chức Quốc hội số 57/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 65/2020/QH14 và Luật số 62/2025/QH15;",
+        "Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15, Xét đề nghị của Thường trực Hội đông nhân dân tỉnh Lạng Sơn tại Tờ trình số 1552/TTr-HĐND ngày 20/10/2025;",
+        "Xét đề nghị của Thường trực Ủy ban Công tác đại biểu tại Tờ trình số 1065/TTr-UBCTĐB15 ngày 23/10/2025,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Phê chuẩn kết quả bầu ông Dương Xuân Huyền, Ủy viên",
+      "noi_dung": [
+        "Ban Thường vụ Tỉnh ủy, đại biểu Hội đồng nhân dân tỉnh Lạng Sơn khóa XVII, nhiệm kỳ 2021-2026 giữ chức Phó Chủ tịch Hội đồng nhân dân tỉnh Lạng Sơn, nhiệm kỳ 2021-2026 kể từ ngày 20 tháng 10 năm 2025."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Chủ nhiệm Ủy ban Công tác đại biểu, Thường trực Hội đồng nhân dân tỉnh Lạng Sơn và ông Dương Xuân Huyên theo trách nhiệm thi hành",
+      "noi_dung": [
+        "Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. UỶ BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH",
+        "Trần Thanh Mẫn"
       ]
     }
   ],
-  "ghi_chu": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.",
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Độ tin cậy máy báo: 92%. Đối chiếu bản PDF gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],

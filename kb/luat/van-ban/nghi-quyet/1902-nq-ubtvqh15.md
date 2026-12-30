@@ -29,7 +29,7 @@ tinh_trang: con_hieu_luc
 
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1902-nq-ubtvqh15-46699.htm> (tải lúc 14/12/2026 05:39 (giờ VN))
 - Đăng trên: [Công báo số 1655 + 1656 ngày 08/12/2025](https://congbao.chinhphu.vn/cong-bao/1655-1656-46692.htm)
-- Bản gốc `2025_1655 + 1656_1902-NQ-UBTVQH15.pdf`: chưa lưu, tải tại nguồn
+- Bản gốc `2025_1655 + 1656_1902-NQ-UBTVQH15.pdf`: lưu tại `raw/congbao/46699/2025_1655---1656_1902-NQ-UBTVQH15.pdf`, sha256 `ad096a3992a61cb578342dcdf360a95bfa4690ea8c12d37bc6c537f630426049`
 - Bản gốc `2025_1655 + 1656_1902-NQ-UBTVQH15.doc`: lưu tại `raw/congbao/46699/2025_1655---1656_1902-NQ-UBTVQH15.doc`, sha256 `bd3d348bf8f3019958f8100eeedda5d55c9be2fbacfb51ad54fa5cb69232cf0a`
 - Ghi chú: nội dung dưới đây trích tự động từ file gốc của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 

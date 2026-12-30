@@ -19,7 +19,7 @@
   "files": [
     {
       "name": "2026_560_325/NQ-CP.docx",
-      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw9PYgTKA7dIXOZCdQzgTP--VzWX5BDam1qHqpE21BfvOKCrfDHkiYhONynvB1N4KsBn4yarWGPpRH5tQxHzbtcA~~&file_name=2026_560_325%2fNQ-CP.docx",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/10/23/470803-1792401717_1792717468_signed.docx?download=1",
       "path": "raw/congbao/470803/2026_560_325-NQ-CP.docx",
       "sha256": "7f83588908fb35b69ba436cc156eb212f44634f809a1c7ca8ceef1af3a04610a",
       "bytes": 1161119,
@@ -27,7 +27,11 @@
     },
     {
       "name": "2026_560_325/NQ-CP.pdf",
-      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw9PYgTKA7dIXOZCdQzgTP-6zeBvnOBzt18uqMxY9HIet7VxWvqMAjtUuYX0gVgBZEULG-xRKP9yeCMa6-71nShw~~&file_name=2026_560_325%2fNQ-CP.pdf"
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/10/23/470803-1792401717_v1_1792717480_signed.pdf?download=1",
+      "path": "raw/congbao/470803/2026_560_325-NQ-CP.pdf",
+      "sha256": "5c0758c0e93db438a70f971ccafcf63c828d69196554b2bfa753a5e744f0c3dc",
+      "bytes": 1452200,
+      "content_type": "application/pdf; charset=utf-8"
     }
   ]
 }

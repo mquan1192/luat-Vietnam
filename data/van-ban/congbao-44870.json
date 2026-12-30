@@ -17,11 +17,15 @@
     "files": [
       {
         "name": "2025_705 + 706_1619-NQ-UBTVQH15.pdf",
-        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLWKXCl7h1bKXOg220-gsMOZI_hNwHi6g3p-A9-vK9wyelEx00JkJWKxU2CrZUH9oId505y-SiAa6GNC8MN4Zow~~&file_name=2025_705+%2b+706_1619-NQ-UBTVQH15.pdf"
+        "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/5/44870/56296-1-2025705-7061619-nq-ubtvqh15.pdf?download=1",
+        "path": "raw/congbao/44870/2025_705---706_1619-NQ-UBTVQH15.pdf",
+        "sha256": "3b36eb09b07365eda4e15a8638850d05067f44ae1d174ed53298b56f4e27a7ef",
+        "bytes": 1149501,
+        "content_type": "application/pdf; charset=utf-8"
       },
       {
         "name": "2025_705 + 706_1619-NQ-UBTVQH15.doc",
-        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLWKXCl7h1bKXOg220-gsMOab6RhkR0JFlNFJx-MzJTQYZmuYZgLTvLSsBzdhAxVWRm9AMHwctl7uHHs7IiMMyg~~&file_name=2025_705+%2b+706_1619-NQ-UBTVQH15.doc",
+        "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/5/44870/56297-1-2025705-7061619-nq-ubtvqh15.doc?download=1",
         "path": "raw/congbao/44870/2025_705---706_1619-NQ-UBTVQH15.doc",
         "sha256": "a6d5df13ea42338fb3e95655b9b45c9f39666fac3351bbede790642f7d9481b6",
         "bytes": 917504,
@@ -30,17 +34,42 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-quyet/1619-nq-ubtvqh15-2025.md",
-  "so_dieu": 0,
+  "so_dieu": 2,
   "cau_truc": [
     {
       "kind": "mo_dau",
       "noi_dung": [
-        "| ỦY BAN THƯỜNG VỤ QUỐC HỘI Số: 1619/NQ-UBTVQH15 | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Hà Nội, ngày 08 tháng 5 năm 2025 |",
-        "|  | TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH Trần Thanh Mẫn |"
+        "ỦY BAN THƯỜNG VỤ QUỐC HỘI CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Số: 1619/NQ-UBTVQHI5 Hà Nội, ngày 08 tháng 5 năm 2025 NGHỊ QUYẾT Phê chuẩn kết quả miễn nhiệm Chủ tịch Hội đồng nhân dân tỉnh Hà Tĩnh, nhiệm kỳ 2021 - 2026 ỦY BAN THƯỜNG VỤ QUỐC HỘI Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;",
+        "Căn cứ Luật Tổ chức Quốc hội số 57/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 65/2020/QH14 và Luật số 62/2025/QH15;",
+        "Căn cứ Luật Tổ chức chính quyền địa phương số 65/2025/QH15;",
+        "Xét đề nghị của Thường trực Hội đông nhân dân tỉnh Hà Tĩnh tại Tờ trình số 173/TT1r-HĐND ngày 23 tháng 4 năm 2025;",
+        "Xét đề nghị của Thường trực Ủy ban Công tác đại biểu tại Tờ trình số 283/TTr- UBCTĐBI15 ngày 05 tháng 5 năm 20235,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Phê chuẩn kết quả miễn nhiệm Chủ tịch Hội đồng nhân dân tỉnh",
+      "noi_dung": [
+        "Hà Tĩnh, nhiệm kỳ 2021 - 2026 đối với ông Hoàng Trung Dũng kể từ ngày 18 tháng 4 năm 2025 do chuyên công tác."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Chủ nhiệm Ủy ban Công tác đại biểu, Thường trực Hội đồng nhân dân tỉnh Hà Tĩnh và ông Hoàng Trung Dũng theo trách nhiệm thi hành Nghị quyết này"
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH",
+        "Trần Thanh Mẫn"
       ]
     }
   ],
-  "ghi_chu": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.",
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Độ tin cậy máy báo: 94%. Đối chiếu bản PDF gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],

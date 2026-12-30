@@ -30,7 +30,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/213-2025-nd-cp.md",
-  "so_dieu": 23,
+  "so_dieu": 24,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -305,8 +305,15 @@
       "kind": "chuong",
       "so": "V",
       "noi_dung": [
-        "CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI ĐỊA PHƯƠNG, TỔ CHỨC, HỘ GIA ĐÌNH, CÁ NHÂN BỊ TÁC ĐỘNG BỞI HOẠT ĐỘNG QUẢN LÝ, BẢO VỆ CÔNG TRÌNH QUỐC PHÒNG VÀ KHU QUÂN SỰ",
-        "Điều 15 Chế độ, chính sách đối với địa phương cấp xã, thôn trong phạm vi bảo vệ công trình quốc phòng và khu quân sự Nhóm đặc biệt",
+        "CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI ĐỊA PHƯƠNG, TỔ CHỨC, HỘ GIA ĐÌNH, CÁ NHÂN BỊ TÁC ĐỘNG BỞI HOẠT ĐỘNG QUẢN LÝ, BẢO VỆ CÔNG TRÌNH QUỐC PHÒNG VÀ KHU QUÂN SỰ"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "15",
+      "tieu_de": "Chế độ, chính sách đối với địa phương cấp xã, thôn trong phạm vi bảo vệ công trình quốc phòng và khu quân sự Nhóm đặc biệt",
+      "vi_tri": "Chương V",
+      "noi_dung": [
         "1. Các địa phương cấp xã, thôn trong phạm vi bảo vệ công trình quốc phòng và khu quân sự Nhóm đặc biệt được ưu tiên đầu tư phát triển kinh tế - xã hội để thực hiện các dự án:",
         "a) Xây dựng mới hoặc nâng cấp, sửa chữa, cứng hóa đường giao thông từ trung tâm xã đến các thôn, đường nội bộ thôn, liên thôn;",
         "b) Xây dựng các trạm biến áp và lưới điện đến các hộ dân;",
