@@ -188,6 +188,11 @@ pub fn trang(app: &App) -> String {
     } else {
         ""
     };
+    let so_ghi = if app.tai_khoan.is_some() {
+        "Tra cứu không cần tài khoản, không quảng cáo. Khách thì sổ ghi nằm trong trình duyệt; đăng nhập thì sổ nằm trên máy chủ của trang, tải về và xóa hết được."
+    } else {
+        "Không tài khoản, không quảng cáo. Sổ ghi nằm trong trình duyệt của người dùng."
+    };
     let _ = write!(
         s,
         r#"<section class="ve-sec" id="kho"><h2>Kho được dựng thế nào</h2>
@@ -198,7 +203,7 @@ pub fn trang(app: &App) -> String {
 <article class="ve-card">{ICON_SACH}<h3>Tách tới từng điều, khoản</h3><p>Mỗi văn bản được tách theo chương, mục, điều, khoản, điểm. Nhờ vậy tìm ra đúng điều và gửi được đường dẫn tới đúng khoản. Bảng biểu giữ dạng bảng, tra được theo dòng.</p></article>
 <article class="ve-card">{ICON_QUET}<h3>Bản scan thì đọc bằng máy, có cảnh báo</h3><p>Văn bản chỉ có bản chụp được nhận dạng chữ (OCR). Trang ghi rõ đây là chữ máy đọc, có thể sai, và kèm ảnh trang gốc cho các bảng.</p></article>
 <article class="ve-card">{ICON_NOI}<h3>Nối các văn bản với nhau</h3><p>Luật nào sửa, thay, hướng dẫn luật nào đều được nối lại. Từ đó có nhãn <b>còn hiệu lực</b>, <b>hết hiệu lực</b>, sơ đồ quan hệ và trang “Thay đổi gì?” đặt điều cũ cạnh điều mới.</p></article>
-<article class="ve-card">{ICON_KHOA}<h3>Không theo dõi người dùng</h3><p>Không tài khoản, không quảng cáo. Sổ ghi nằm trong trình duyệt của người dùng. Câu hỏi được xử lý trên máy chủ của trang, <b>không gửi cho dịch vụ AI bên ngoài</b>.{rieng_tu}</p></article>
+<article class="ve-card">{ICON_KHOA}<h3>Không theo dõi người dùng</h3><p>{so_ghi} Câu hỏi được xử lý trên máy chủ của trang, <b>không gửi cho dịch vụ AI bên ngoài</b>.{rieng_tu}</p></article>
 </div>
 <dl class="ve-may">
 <div><dt>Rust<small>ngôn ngữ lập trình</small></dt><dd>Cả trang là một chương trình duy nhất, ít tốn bộ nhớ, chạy bền trên máy nhỏ.</dd></div>

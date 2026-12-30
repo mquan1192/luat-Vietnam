@@ -8,7 +8,7 @@ File chạy (`luat`, `luat-web`) do GitHub Actions build, máy nhà chỉ tải 
 2. Trên máy nhà: `sudo deploy/cai-ban-phat-hanh.sh` (bản mới nhất) hoặc `sudo deploy/cai-ban-phat-hanh.sh v0.3.0`. Script so SHA-256, giải nén vào `/opt/qlaw/releases/<tag>/`, trỏ `/opt/qlaw/current` sang bản mới rồi khởi động lại `luat-web`. Máy mới: tải `deploy/cai-lan-dau.sh` của đúng tag về (`https://raw.githubusercontent.com/mquan1192/luat-Vietnam/<tag>/deploy/cai-lan-dau.sh`), chạy `sudo bash cai-lan-dau.sh` (tạo user, thư mục, clone repo dữ liệu, cài unit), rồi `sudo /var/lib/qlaw/repo/deploy/cai-ban-phat-hanh.sh <tag>`: script tải cả gói Thông tư, Quyết định và, khi máy chưa có kho vectơ, `luat-kho-vecto.tar` của bản đó (tắt bằng `LUAT_KHONG_TAI_KHO=1`). Máy đã có kho vectơ thì script giữ nguyên; bản mới đổi nhiều điều thì chuyển `/var/lib/qlaw/index/nghia` sang chỗ khác trước khi chạy, để script tải kho mới thay vì phải tính lại. Bản phát hành không kèm hai file này thì script thử địa chỉ công khai ở dòng `url` của `deploy/goi-nen.txt` hoặc ở `LUAT_DU_LIEU_BASE`, nếu có. File tải về nằm tạm trong `$TMPDIR` (khoảng 650 MB); máy có `/tmp` nằm trong RAM thì đặt `TMPDIR=/var/tmp`.
 3. Quay về bản trước: `sudo deploy/cai-ban-phat-hanh.sh --ve v0.2.0`.
 
-- Bố trí theo hợp đồng trang của QHome (repo `qhome-network`, `contracts/site.md`): file chạy ở `/opt/qlaw/releases/<tag>/` và `/opt/qlaw/current` (chỉ đọc lúc chạy); dữ liệu ở `/var/lib/qlaw/` gồm `repo/` (repo dữ liệu và `goi/`), `index/` (chỉ mục, kho vectơ, nhật ký câu tìm) và `mo-hinh/`. Dịch vụ chạy bằng user `luat` và chỉ ghi được vào `/var/lib/qlaw/index`. `deploy/cai-lan-dau.sh` tạo user, thư mục, clone repo dữ liệu và cài unit trên máy mới. Các script đọc `LUAT_HOME` (mặc định `/opt/qlaw`) và `LUAT_VAR` (mặc định `/var/lib/qlaw`); máy cài kiểu cũ đặt cả hai là `/opt/luat`.
+- Bố trí theo hợp đồng trang của QHome (repo `qhome-network`, `contracts/site.md`): file chạy ở `/opt/qlaw/releases/<tag>/` và `/opt/qlaw/current` (chỉ đọc lúc chạy); dữ liệu ở `/var/lib/qlaw/` gồm `repo/` (repo dữ liệu và `goi/`), `index/` (chỉ mục, kho vectơ, nhật ký câu tìm) và `mo-hinh/`, `so-ghi/` (sổ ghi theo tài khoản). Dịch vụ chạy bằng user `luat` và chỉ ghi được vào `/var/lib/qlaw/index` và `/var/lib/qlaw/so-ghi`. `deploy/cai-lan-dau.sh` tạo user, thư mục, clone repo dữ liệu và cài unit trên máy mới. Các script đọc `LUAT_HOME` (mặc định `/opt/qlaw`) và `LUAT_VAR` (mặc định `/var/lib/qlaw`); máy cài kiểu cũ đặt cả hai là `/opt/luat`.
 - `deploy/luat-web.service` chỉ nghe `127.0.0.1:8092` (`LUAT_LISTEN`), sau Caddy cùng máy, và chạy ở gốc `/` của subdomain riêng (`LUAT_BASE` trống). Kiểm sống: `http://127.0.0.1:8092/healthz`, trả 200 khi chỉ mục đã dựng xong; trước đó cổng chưa mở. Địa chỉ công khai lấy từ `LUAT_SITE_URL`, không đặt thì lấy `QHOME_URL_QLAW` trong `/etc/qhome/sites.env` (drop-in `qhome.conf` của `qhome-network` nạp file này và đặt `MemoryMax`, `CPUWeight`). Chạy dưới tiền tố thì đặt `LUAT_BASE=/luat` và `LUAT_SITE_URL` có cả tiền tố.
 - Logo: `/static/logo.svg` (`image/svg+xml`, cache 1 ngày, URL cố định không kèm mã phiên bản) để trang nhà nhúng bằng thẻ ảnh.
 - Chỉ mục ở `/var/lib/qlaw/index` (`LUAT_INDEX`, nằm trong `ReadWritePaths`). Khi dữ liệu đổi, `luat-web` chỉ dọn nội dung bên trong thư mục này rồi dựng lại, không xóa chính thư mục, nên chạy được với `ProtectSystem=strict`.
@@ -20,6 +20,26 @@ File chạy (`luat`, `luat-web`) do GitHub Actions build, máy nhà chỉ tải 
 - Yêu cầu máy nhà: Linux x86_64, glibc từ 2.39 (Debian 13, Ubuntu 24.04 trở lên), có `git`, `curl`, `tar`. File chạy được build trong container `debian:13`, cùng hệ điều hành với máy nhà; script cài thử chạy file trước, máy quá cũ thì dừng và giữ nguyên bản đang dùng. Máy khác thì build tại chỗ bằng `cargo build --release`.
 - Tiết kiệm phút Actions: `release` chỉ chạy theo tag, `ci` chỉ chạy khi có pull request, `cap-nhat` mỗi ngày một lần. Repo public nên Actions hiện không tính phút; nếu sau này chuyển private và hết phút free thì build ở máy nhà như cũ, `deploy/luat-cap-nhat.sh` tự dùng `cargo` khi không thấy `/opt/qlaw/current/luat`.
 - Triển khai: `deploy/luat-web.service` (systemd, giới hạn 1.536 MB). File chạy build sẵn: xem mục "Phát hành và cài trên máy nhà". Bản gốc trên Cloudflare R2: `deploy/r2-dong-bo.sh`, rồi đặt `LUAT_GOC_BASE`.
+
+## Đăng nhập và sổ ghi theo tài khoản
+
+Trang nối vào nơi đăng nhập chung `id.qhome.cloud` bằng thư viện `qid-client` ở `vendor/`. Muốn cập nhật thư viện thì chạy `tools/chep-client.sh <repo này>` trong repo `qid`, không sửa tay.
+
+Chưa có cấu hình thì phần tài khoản tắt và trang chạy như trước. Để bật, thêm vào `/etc/qhome/qlaw.env` (quyền 600, không commit) rồi khởi động lại `luat-web`:
+
+| Biến | Giá trị |
+|---|---|
+| `QID_CLIENT_ID` | `qlaw` |
+| `QID_CLIENT_SECRET` | Khóa của client `qlaw` do nơi đăng nhập sinh, chép thẳng trên máy |
+| `QID_REDIRECT_URL` | `https://law.qhome.cloud/auth/callback` |
+| `QID_IDP_HINT` | Tùy chọn: mã nhà cung cấp Google, để đi thẳng tới Google |
+
+- `LUAT_NUT_DANG_NHAP=1` hiện nút Đăng nhập cho khách. Mặc định tắt, chờ QHome mở đăng ký. Khi còn tắt, mở `https://law.qhome.cloud/auth/login` để đăng nhập; người đã đăng nhập ở trang QHome khác thì được nhận ra ngay.
+- Log lúc khởi động ghi "Tài khoản: bật" hoặc "Tài khoản: tắt" kèm lý do. Phần tài khoản chỉ chạy khi trang ở gốc tên miền (`LUAT_BASE` trống).
+- Sổ nằm ở `LUAT_SO_GHI` (`/var/lib/qlaw/so-ghi`): mỗi người một file `nguoi/<mã người dùng>.json`, không có email. Mỗi ngày chép vào `chep/<ngày>/`, giữ bảy bản. Phục hồi một người: dừng dịch vụ, chép file từ `chep/` về `nguoi/`, chạy lại. Các bản chép nằm cùng đĩa, nên hỏng đĩa là mất cả hai.
+- Mỗi sổ tối đa 1.000 mục, mỗi ghi chú 10.000 chữ, mỗi file 4 MB. Nội dung ghi chú không vào log, không gửi cho dịch vụ AI.
+- Phiên đăng nhập giữ trong RAM. Khởi động lại thì người dùng được tự vào lại ở lần mở trang kế tiếp.
+- Tắt phần này: bỏ `QID_CLIENT_ID` rồi khởi động lại. File sổ vẫn còn.
 
 ## Cảnh báo khi hỏng
 

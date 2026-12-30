@@ -1286,7 +1286,7 @@ footer .ver{display:block;margin-top:4px;color:var(--mute);font-size:13px;font-v
 @media print{
  /* Phần hiện dần khi cuộn: in ra phải thấy ngay dù chưa cuộn tới */
  .js .ov :is(.moc,.thang li,.ngu),.js .facts>div,.js .chips .chip{opacity:1!important;translate:none!important;transform:none!important;transition:none!important}
- .td-vao,.nn,.top,.toc,.bar,.toast,.acts,.so-add,.sobtn,.drawer,.fac,footer,.totop,body::before,.tvb,.dnhanh,.vbt,.hb,.rel,.legal,.stamp,.views,.pager,.art h4 .p{display:none!important}
+ .td-vao,.nn,.top,.toc,.bar,.toast,.acts,.so-add,.gtc,.sobtn,.drawer,.fac,footer,.totop,body::before,.tvb,.dnhanh,.vbt,.hb,.rel,.legal,.stamp,.views,.pager,.art h4 .p{display:none!important}
  body{background:#fff;color:#000}
  .doc{display:block}
  .side{position:static;margin-top:24px}
@@ -1785,6 +1785,35 @@ html .hero.nha .field input,:root[data-mode=dark] .hero.nha .field input{flex:1;
  html[data-chu-to="1"] .gyl small{font-size:15px}
  html[data-chu-to="1"]:has(.tvb:not([hidden])){scroll-padding-top:calc(var(--topH,64px) + 116px)}
 }
+
+/* ---------- Sổ ghi theo tài khoản: cờ, ghi chú cạnh điều luật, bộ lọc trong ngăn sổ ---------- */
+.dnbtn{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--gline);border-radius:8px;background:var(--glass2);color:var(--ink);font-weight:500;text-decoration:none;white-space:nowrap}
+/* Giữ sẵn chỗ cho tới khi biết ai đang xem, để đầu trang không giật */
+.dnbtn[hidden]{visibility:hidden}
+@media (max-width:1499px){.dnbtn{display:none}}
+.gvao{margin:0;color:var(--mute);font-size:14px}
+.dnbtn:hover{border-color:var(--pri);color:var(--pri)}
+.gtc{margin:10px 0 16px;padding:10px 14px 8px;border:1px solid var(--line);border-radius:10px;background:var(--wash);font-family:var(--sans)}
+.gtc>b{font-size:13px;color:var(--mute)}
+.gn textarea{width:100%;margin-top:8px;min-height:60px;padding:8px 10px;border:1px solid var(--edge);border-radius:8px;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans);resize:vertical;field-sizing:content;max-height:40dvh}
+.gco,.gloc{display:flex;flex-wrap:wrap;gap:6px}
+.gco{margin-top:8px}
+.gco .pill,.gloc .pill{min-height:36px;padding:0 12px;font-size:13px}
+.gloc{padding:12px 18px;border-bottom:1px solid var(--line)}
+.gloc input{flex:1 1 100%;min-height:40px;padding:0 12px;border:1px solid var(--edge);border-radius:8px;background:var(--bg);color:var(--ink);font:16px var(--sans)}
+.gtt{margin:4px 0 0;min-height:1.4em;color:var(--mute);font-size:13px}
+.gtt.hong{color:var(--pri);font-weight:600}
+.glech,.gmoi{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0;padding:12px;border:1px solid var(--pri);border-radius:8px;background:var(--paper);font:14px/1.5 var(--sans)}
+.glech p,.gmoi p,.glech blockquote{flex:1 1 100%;margin:0;overflow-wrap:anywhere}
+.glech blockquote{max-height:30dvh;overflow:auto;padding:8px 10px;border-radius:6px;background:var(--bg);white-space:pre-wrap}
+.mi h3 a{color:var(--ink);text-underline-offset:3px}
+.mi h3 a:hover{color:var(--pri)}
+.gmat{margin:6px 0 0;color:var(--pri);font-size:13px;font-weight:600}
+.gtk summary{min-height:36px;padding:8px 0;color:var(--mute);font-size:14px;cursor:pointer;overflow-wrap:anywhere}
+.gtk .row{align-items:center}
+.gtk form{margin:0}
+@media (max-height:700px){.drawer[data-tk] pre{max-height:9dvh}}
+.gtk p{margin:8px 0 0;color:var(--mute);font-size:13px}
 
 /* ---------- Trang văn bản trên điện thoại: tới chữ luật sớm hơn ---------- */
 @media(max-width:760px){

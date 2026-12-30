@@ -584,29 +584,232 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
     hd.addEventListener('close', () => hb.focus());
   }
 
-  /* Sổ ghi: lưu các điều đã chọn trên máy này (localStorage), xuất Markdown hoặc câu lệnh cho AI */
-  const KEY = 'luat-so-ghi';
+  /* Sổ ghi. Khách: lưu trên máy này (localStorage). Người đã đăng nhập (chỉ khi máy chủ bật tài khoản, drawer có
+     data-tk): lưu theo tài khoản qua /api/so-ghi, không ghi gì của tài khoản xuống máy. Xuất Markdown hoặc câu lệnh cho AI. */
+  const KEY = 'luat-so-ghi', KEY_HOI = 'luat-so-ghi-hoi';
   const load = () => {
     try { const a = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(a) ? a.filter(m => m && typeof m.url === 'string') : []; } catch (e) { return []; }
   };
-  const store = () => { try { localStorage.setItem(KEY, JSON.stringify(memo)); } catch (e) { /* chế độ riêng tư: giữ trong phiên */ } };
+  const storeMay = ds => { try { localStorage.setItem(KEY, JSON.stringify(ds)); } catch (e) { /* chế độ riêng tư: giữ trong phiên */ } };
+  const store = () => storeMay(memo);
   let memo = load(), kieu = 'md';
+  let tk = null; /* người đang đăng nhập; null = khách */
+  const loc = new Set(); let tu = ''; /* bộ lọc cờ và ô tìm trong sổ, chỉ dùng khi đăng nhập */
   const soBtn = $('#soBtn'), drawer = $('#soDrawer');
+  const CO = [['quan-trong', T('Quan trọng')], ['doc-lai', T('Cần đọc lại')], ['ap-dung', T('Đang áp dụng')]];
+  const NGON = { en: '/en', ja: '/ja' }[d.lang] || '';
   const abs = u => location.origin + u;
   const cut = m => (m.snip || '').replace(/\s+/g, ' ').trim();
   const ten = m => (m.dieu ? T('Điều {1}', m.dieu) + '. ' : '') + m.title;
   const head = (m, i) => '### ' + (i + 1) + '. ' + ten(m);
+  const boDau = s => s.normalize('NFD').replace(/\p{M}/gu, '').replace(/đ/gi, 'd').toLowerCase();
+  const hien = () => {
+    if (!tk) return memo;
+    const w = boDau(tu).split(/\s+/).filter(Boolean);
+    return memo.filter(m => [...loc].every(c => m.co.includes(c)) && (!w.length || (h => w.every(x => h.includes(x)))(boDau(m.note + ' ' + ten(m) + ' ' + m.vb))));
+  };
   const out = () => {
-    if (!memo.length) return '';
-    const items = memo.map((m, i) => [head(m, i), '- ' + T('Văn bản') + ': ' + m.vb]
+    const ds = hien();
+    if (!ds.length) return '';
+    const items = ds.map((m, i) => [head(m, i), '- ' + T('Văn bản') + ': ' + m.vb]
       .concat(m.q ? ['- ' + T('Tìm bằng') + ': "' + m.q + '"'] : [], cut(m) ? ['- ' + T('Trích') + ': "' + cut(m) + '"'] : [],
-        ['- ' + T('Đường dẫn') + ': ' + abs(m.url)], m.note ? ['- ' + T('Ghi chú của tôi') + ': ' + m.note.replace(/\n+/g, ' ')] : []).join('\n')).join('\n\n');
+        m.url ? ['- ' + T('Đường dẫn') + ': ' + abs(m.url)] : [],
+        tk && m.co.length ? ['- ' + T('Cờ') + ': ' + CO.filter(c => m.co.includes(c[0])).map(c => c[1]).join(', ')] : [],
+        m.note ? ['- ' + T('Ghi chú của tôi') + ': ' + m.note.replace(/\n+/g, ' ')] : []).join('\n')).join('\n\n');
     if (kieu === 'md') return items;
     const day = new Date().toLocaleDateString(LOC);
     return T('Bạn là trợ lý pháp lý. Chỉ dựa vào các điều luật tôi cung cấp dưới đây, không tự thêm điều luật khác. Nếu thông tin chưa đủ để kết luận, hãy nói rõ còn thiếu gì. Khi trả lời, dẫn số điều và số hiệu văn bản.')
       + '\n\n' + T('Câu hỏi của tôi: [viết câu hỏi vào đây]') + '\n\n' + T('Các điều luật tôi đã tra ({1}):', day) + '\n\n' + items;
   };
   const el = (tag, props, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+  const nut = (chu, viec, cls = 'pill') => { const b = el('button', { type: 'button', className: cls, textContent: chu }); b.addEventListener('click', viec); return b; };
+  /* Nút xóa bấm hai lần: lần đầu đổi chữ để hỏi, sau 4 giây tự trở lại */
+  const haiLan = (b, hoi, viec) => {
+    if (b.dataset.hoi) { delete b.dataset.hoi; b.textContent = b.dataset.cu; viec(); return; }
+    b.dataset.cu = b.textContent; b.dataset.hoi = 1; b.textContent = hoi;
+    setTimeout(() => { if (b.dataset.hoi) { delete b.dataset.hoi; b.textContent = b.dataset.cu; } }, 4000);
+  };
+
+  /* ----- Phần theo tài khoản ----- */
+  const goi = (cach, duong, than, them) => fetch('/api/so-ghi' + duong, {
+    method: cach, cache: 'no-store', headers: than ? { 'content-type': 'application/json' } : {}, body: than && JSON.stringify(than), ...them
+  }).catch(() => null);
+  const oCua = m => $$('.gn[data-k="' + m.khoa + '"]');
+  const bao = (m, chu, hong) => { m.tt = chu; m.hong = !!hong; for (const o of oCua(m)) { const p = $('.gtt', o); p.textContent = chu; p.classList.toggle('hong', m.hong); } };
+  const viSao = r => !r ? T('Chưa lưu được: mất kết nối. Trang sẽ thử lại.')
+    : r.status === 401 ? T('Chưa lưu được: phiên đăng nhập đã hết. Đăng nhập lại ở thẻ khác rồi quay về đây.')
+      : r.status === 413 ? T('Chưa lưu được: ghi chú dài quá 10.000 chữ.')
+        : r.status === 507 ? T('Chưa lưu được: sổ đã đầy.') : T('Chưa lưu được. Trang sẽ thử lại.');
+  /* Nhận danh sách từ máy chủ; mục đang sửa dở trên trang này thì giữ nguyên chữ đang gõ */
+  const nhan = ds => {
+    const cu = new Map(memo.filter(m => m.khoa).map(m => [m.khoa, m]));
+    memo = ds.map(n => { const m = cu.get(n.khoa); return !m ? n : m.sua || m.dang || m.lech ? Object.assign(m, { url: n.url }) : Object.assign(m, n); });
+    for (const m of cu.values()) if (m.sua && !memo.includes(m)) { m.lech = 'xoa'; memo.push(m); }
+  };
+  async function luu(m, them) {
+    clearTimeout(m.hen);
+    if (m.dang || !m.sua || m.lech) return;
+    m.dang = true; m.sua = false;
+    const r = await goi('PUT', '/' + m.khoa, { ban: m.ban, note: m.note, co: m.co }, them);
+    const tra = r && (r.ok || r.status === 409) ? await r.json().catch(() => null) : null;
+    m.dang = false;
+    if (tra && r.ok) {
+      m.ban = tra.ban;
+      if (m.sua) luu(m); else bao(m, T('Đã lưu'));
+    } else if (tra) {
+      m.sua = true; m.lech = tra.muc || 'xoa';
+      for (const o of oCua(m)) o.replaceWith(oGhi(m));
+    } else { m.sua = true; bao(m, viSao(r), true); }
+  }
+  const sua = (m, doi, tru) => {
+    Object.assign(m, doi); m.sua = true;
+    for (const o of oCua(m)) {
+      const ta = $('textarea', o);
+      if (ta !== tru) ta.value = m.note;
+      for (const b of $$('.gco button', o)) b.setAttribute('aria-pressed', m.co.includes(b.dataset.co));
+    }
+    bao(m, T('Đang lưu…'));
+    clearTimeout(m.hen); m.hen = setTimeout(() => luu(m), doi.co ? 0 : 700);
+  };
+  async function themVao(ds) {
+    const r = await goi('POST', '', { muc: ds.map(({ url, dieu, title, vb, q, snip, note }) => ({ url, dieu, title, vb, q, snip, note })) });
+    if (!r || !r.ok) { toast(viSao(r)); return null; }
+    const j = await r.json(); nhan(j.muc); veHet();
+    return j.loi;
+  }
+  async function boMuc(m) {
+    clearTimeout(m.hen);
+    const r = m.lech === 'xoa' ? { ok: true } : await goi('DELETE', '/' + m.khoa + '?ban=' + (m.lech ? m.lech.ban : m.ban));
+    if (r && r.ok) { memo = memo.filter(x => x !== m); veHet(); return; }
+    toast(r && r.status === 409 ? T('Mục này vừa được sửa ở máy khác nên chưa bỏ. Xem lại rồi bấm Bỏ lần nữa.') : viSao(r));
+    if (r && r.status === 409) taiLai();
+  }
+  /* Ghi chú và cờ của một mục; dùng chung cho ngăn sổ và chỗ cạnh điều luật */
+  function oGhi(m) {
+    const o = el('div', { className: 'gn' }); o.dataset.k = m.khoa;
+    const co = el('div', { className: 'gco' }); co.setAttribute('role', 'group'); co.setAttribute('aria-label', T('Cờ'));
+    for (const [k, chu] of CO) {
+      const b = nut(chu, () => sua(m, { co: m.co.includes(k) ? m.co.filter(x => x !== k) : [...m.co, k] }));
+      b.dataset.co = k; b.setAttribute('aria-pressed', m.co.includes(k)); co.append(b);
+    }
+    const ta = el('textarea', { placeholder: T('Ghi chú riêng cho mục này'), value: m.note, maxLength: 10000 });
+    ta.setAttribute('aria-label', T('Ghi chú cho {1}', m.dieu ? T('Điều {1}', m.dieu) : m.title));
+    ta.addEventListener('input', () => { sua(m, { note: ta.value }, ta); if (drawer.classList.contains('open')) paint(false); });
+    ta.addEventListener('blur', () => luu(m));
+    const tt = el('p', { className: 'gtt' + (m.hong ? ' hong' : ''), textContent: m.tt || '' }); tt.setAttribute('role', 'status');
+    o.append(co, ta, tt);
+    if (m.lech) {
+      const kia = m.lech, xong = doi => { delete m.lech; Object.assign(m, doi); veHet(); };
+      tt.textContent = '';
+      o.append(el('div', { className: 'glech' }, ...(kia === 'xoa'
+        ? [el('p', { textContent: T('Mục này đã bị bỏ ở máy khác. Phần đang viết ở đây chưa được lưu.') }),
+          nut(T('Thêm lại'), async () => {
+            const { url, dieu, title, vb, q, snip, note, co } = m;
+            if (!url) { toast(T('Không tìm thấy điều này nữa')); return; }
+            memo = memo.filter(x => x !== m);
+            const loi = await themVao([{ url, dieu, title, vb, q, snip, note }]);
+            if (!loi || loi.length) { memo.push(m); veHet(); return; }
+            const moi = memo.find(x => x.url === url); if (moi && co.length) sua(moi, { co });
+          }), nut(T('Bỏ luôn'), () => { m.sua = false; boMuc(m); })]
+        : [el('p', { textContent: T('Mục này vừa được sửa ở máy khác. Ghi chú bên đó:') }), el('blockquote', { textContent: kia.note || T('(trống)') }),
+          nut(T('Giữ cả hai'), () => {
+            const a = kia.note.trim(), b = m.note.trim();
+            xong({ ban: kia.ban });
+            sua(m, { note: a.includes(b) ? a : b.includes(a) ? b : a + '\n\n---\n\n' + b, co: [...new Set([...kia.co, ...m.co])] });
+          }), nut(T('Lấy bản của máy kia'), () => { m.sua = false; m.tt = ''; xong(kia); })])));
+    }
+    return o;
+  }
+  /* Cờ và ghi chú cạnh đúng điều đang đọc */
+  function veTaiCho() {
+    $$('.gtc').forEach(x => x.remove());
+    if (!tk) return;
+    for (const b of $$('article button.so-add')) {
+      const m = memo.find(x => x.url === b.dataset.url), cho = b.closest('.art');
+      if (!m) continue;
+      const o = el('div', { className: 'gtc' }, el('b', { textContent: T('Ghi chú của tôi') }), oGhi(m));
+      if (cho) $('h4', cho).after(o); else b.closest('article').querySelector('.sub').after(o);
+    }
+  }
+  const veHet = () => { paintBtns(); veTaiCho(); paint(); };
+  async function taiLai() {
+    const r = await goi('GET', '');
+    if (!r || !r.ok) return false;
+    nhan((await r.json()).muc); veHet(); return true;
+  }
+  /* Sổ của khách còn trên máy: mời đưa lên tài khoản, không tự đưa */
+  function moiDua() {
+    const may = load();
+    if (!may.length) return [];
+    const daHoi = localStorage.getItem(KEY_HOI);
+    return [el('div', { className: 'gmoi' },
+      el('p', { textContent: T('Máy này còn {1} mục ghi lúc chưa đăng nhập. Đưa lên tài khoản {2}?', may.length, tk.email) }),
+      nut(T('Đưa lên tài khoản'), async e => {
+        e.target.disabled = true;
+        const loi = await themVao(may);
+        if (!loi) { e.target.disabled = false; return; }
+        storeMay(loi.map(([i]) => may[i])); paint();
+        toast(loi.length ? T('Đã đưa lên {1} mục. {2} mục chưa đưa lên được, vẫn còn trên máy.', may.length - loi.length, loi.length) : T('Đã đưa lên {1} mục', may.length));
+      }),
+      ...(daHoi ? [] : [nut(T('Để lại trên máy'), () => { localStorage.setItem(KEY_HOI, '1'); paint(); })]))];
+  }
+  function dauSo() {
+    const o = $('#soLoc');
+    if (!tk || o) return;
+    const inp = el('input', { type: 'search', placeholder: T('Tìm trong sổ'), autocomplete: 'off' });
+    inp.setAttribute('aria-label', T('Tìm trong sổ'));
+    inp.addEventListener('input', () => { tu = inp.value; paint(); });
+    const h = el('div', { id: 'soLoc', className: 'gloc' }, inp);
+    for (const [k, chu] of CO) {
+      const b = nut(chu, () => { loc.has(k) ? loc.delete(k) : loc.add(k); b.setAttribute('aria-pressed', loc.has(k)); paint(); });
+      b.setAttribute('aria-pressed', false); h.append(b);
+    }
+    $('#soList').before(h);
+    const thoat = el('form', { method: 'post', action: '/auth/logout' }, el('button', { className: 'pill', textContent: T('Đăng xuất') }));
+    thoat.addEventListener('submit', async e => {
+      const do_ = () => memo.filter(m => m.sua || m.dang);
+      if (!do_().length) return;
+      e.preventDefault();
+      await Promise.all(do_().map(m => luu(m)));
+      if (do_().length) toast(T('Còn ghi chú chưa lưu nên chưa đăng xuất.')); else thoat.submit();
+    });
+    const tai = el('a', { className: 'pill', href: '/api/so-ghi/tai-ve', textContent: T('Tải dữ liệu về') }); tai.setAttribute('download', '');
+    $('footer', drawer).append(el('details', { className: 'gtk' }, el('summary', { textContent: T('Tài khoản {1}', tk.email) }),
+      el('div', { className: 'row' }, tai, thoat),
+      el('p', { textContent: T('Sổ này nằm trên máy chủ của QLaw; người vận hành trang đọc được. Xóa hết thì mất ngay khỏi sổ, bản chép hằng ngày tự xóa sau 7 ngày.') })));
+    $('h2', drawer).textContent = T('Sổ của tôi');
+    $('span', soBtn).textContent = T('Sổ của tôi');
+  }
+  if (drawer && drawer.dataset.tk !== undefined && window.qid) window.qid.then(async nguoi => {
+    if (!nguoi.signed_in) {
+      const dn = $('#dnBtn');
+      if (dn) {
+        dn.href = '/auth/login?next=' + encodeURIComponent(location.pathname + location.search + location.hash); dn.hidden = false;
+        /* Màn hẹp không đủ chỗ ở đầu trang (style.css ẩn nút đó) nên trong ngăn sổ cũng có */
+        $('footer', drawer).append(el('p', { className: 'gvao' }, el('a', { href: dn.href, textContent: T('Đăng nhập') }), ' ' + T('để mở được sổ này trên mọi máy.')));
+      }
+      return;
+    }
+    $('#dnBtn')?.remove();
+    const r = await goi('GET', '');
+    if (!r || !r.ok) { toast(T('Chưa mở được sổ theo tài khoản. Tải lại trang để thử lại.')); return; }
+    const ds = (await r.json()).muc;
+    memo = []; tk = nguoi; nhan(ds); dauSo(); veHet();
+    if (location.hash) { const x = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (x && scrollY && $('.gtc')) x.scrollIntoView(); }
+    let hoi = true; try { hoi = !localStorage.getItem(KEY_HOI); } catch (e) { hoi = false; }
+    if (hoi && load().length && !drawer.classList.contains('open')) soBtn.click();
+    const lai = async () => {
+      if (document.visibilityState !== 'visible') return;
+      await Promise.all(memo.filter(m => m.sua).map(m => luu(m)));
+      if (!(document.activeElement && document.activeElement.closest('.gn'))) taiLai();
+    };
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible') lai(); else for (const m of memo) luu(m, { keepalive: true });
+    });
+    addEventListener('online', lai);
+    addEventListener('beforeunload', e => { if (memo.some(m => m.sua && (m.hong || m.lech))) e.preventDefault(); });
+  });
+
   function paintBtns() {
     for (const b of $$('button.so-add')) {
       const on = memo.some(m => m.url === b.dataset.url);
@@ -615,22 +818,30 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
     }
   }
   function paint(list) {
-    const n = memo.length, c = $('#soN');
+    const n = memo.length, c = $('#soN'), ds = hien();
     if (c) { c.textContent = n; c.dataset.n = n; }
-    $('#soCount').textContent = n ? T('{1} mục', n) : '';
+    $('#soCount').textContent = !n ? '' : ds.length < n ? T('{1}/{2} mục', ds.length, n) : T('{1} mục', n);
     $('#soOut').textContent = out() || T('Chưa có gì để xuất.');
-    $('#soCopy').disabled = !n; $('#soClear').disabled = !n;
-    if (list === false) return;
-    $('#soList').replaceChildren(...(n ? memo.map((m, i) => {
+    $('#soCopy').disabled = !ds.length; $('#soClear').disabled = !n;
+    if (list === false || tk && !drawer.classList.contains('open')) return;
+    const trong = n ? T('Không có mục nào khớp bộ lọc.') : T('Sổ đang trống. Bấm "Thêm vào sổ" ở các điều cần giữ lại.');
+    $('#soList').replaceChildren(...(tk ? moiDua() : []), ...(ds.length ? ds.map((m, i) => {
       const x = el('button', { className: 'x', type: 'button', textContent: T('Bỏ') });
       x.setAttribute('aria-label', T('Bỏ khỏi sổ: {1}', head(m, i).replace(/^### /, '')));
-      x.addEventListener('click', () => { memo.splice(i, 1); store(); paintBtns(); paint(); });
+      x.addEventListener('click', () => {
+        if (tk) { if (m.note) haiLan(x, T('Bỏ cả ghi chú?'), () => boMuc(m)); else boMuc(m); return; }
+        memo.splice(i, 1); store(); paintBtns(); paint();
+      });
+      const small = el('small', { textContent: m.vb + (m.q ? ' · ' + T('tìm bằng "{1}"', m.q) : '') });
+      if (tk) {
+        const h = m.url ? el('a', { href: NGON + m.url, textContent: ten(m) }) : ten(m);
+        return el('div', { className: 'mi' }, x, el('h3', {}, h), small, ...(m.url ? [] : [el('p', { className: 'gmat', textContent: T('Không tìm thấy điều này nữa') })]), oGhi(m));
+      }
       const ta = el('textarea', { placeholder: T('Ghi chú riêng cho mục này'), value: m.note || '' });
       ta.setAttribute('aria-label', T('Ghi chú cho {1}', m.dieu ? T('Điều {1}', m.dieu) : m.title));
       ta.addEventListener('input', () => { m.note = ta.value; store(); paint(false); });
-      return el('div', { className: 'mi' }, x, el('h3', { textContent: ten(m) }),
-        el('small', { textContent: m.vb + (m.q ? ' · ' + T('tìm bằng "{1}"', m.q) : '') }), ta);
-    }) : [el('p', { className: 'empty', textContent: T('Sổ đang trống. Bấm "Thêm vào sổ" ở các điều cần giữ lại.') })]));
+      return el('div', { className: 'mi' }, x, el('h3', { textContent: ten(m) }), small, ta);
+    }) : [el('p', { className: 'empty', textContent: trong })]));
   }
   if (soBtn && drawer) {
     soBtn.hidden = false; drawer.hidden = false;
@@ -646,9 +857,19 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
     const setFmt = f => { kieu = f; $('#soMd').setAttribute('aria-pressed', f === 'md'); $('#soPr').setAttribute('aria-pressed', f === 'pr'); paint(false); };
     $('#soMd').addEventListener('click', () => setFmt('md'));
     $('#soPr').addEventListener('click', () => setFmt('pr'));
-    $('#soClear').addEventListener('click', () => { memo = []; store(); paintBtns(); paint(); });
+    $('#soClear').addEventListener('click', () => {
+      if (tk) {
+        haiLan($('#soClear'), T('Bấm lần nữa để xóa cả {1} mục', memo.length), async () => {
+          memo.forEach(m => clearTimeout(m.hen));
+          const r = await goi('DELETE', '');
+          if (r && r.ok) { memo = []; veHet(); toast(T('Đã xóa hết sổ của tài khoản')); } else toast(viSao(r));
+        });
+        return;
+      }
+      memo = []; store(); paintBtns(); paint();
+    });
     $('#soCopy').addEventListener('click', async () => {
-      try { await navigator.clipboard.writeText(out()); toast(T('Đã chép {1} mục', memo.length)); }
+      try { await navigator.clipboard.writeText(out()); toast(T('Đã chép {1} mục', hien().length)); }
       catch (e) {
         const r = document.createRange(); r.selectNodeContents($('#soOut')); const s = getSelection(); s.removeAllRanges(); s.addRange(r);
         toast(T('Đã bôi đen, bấm Ctrl+C để chép'));
@@ -656,19 +877,26 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
     });
     for (const b of $$('button.so-add')) {
       b.hidden = false;
-      b.addEventListener('click', () => {
-        const i = memo.findIndex(m => m.url === b.dataset.url);
-        if (i >= 0) memo.splice(i, 1);
-        else {
-          const dd = b.dataset, n = $('#soN');
-          memo.push({ url: dd.url, dieu: dd.dieu || '', title: dd.title, vb: dd.vb, q: dd.q || '', snip: (dd.snip || '').slice(0, 300), note: '' });
+      b.addEventListener('click', async () => {
+        const i = memo.findIndex(m => m.url === b.dataset.url), dd = b.dataset, n = $('#soN');
+        const them = { url: dd.url, dieu: dd.dieu || '', title: dd.title, vb: dd.vb, q: dd.q || '', snip: (dd.snip || '').slice(0, 300), note: '' };
+        if (tk) {
+          const m = memo[i];
+          /* Đã có ghi chú hoặc cờ thì nút này không bỏ mục, chỉ mở sổ: tránh mất chữ vì một cú bấm */
+          if (m) { if (m.note || m.co.length) soBtn.click(); else boMuc(m); return; }
+          b.disabled = true; const loi = await themVao([them]); b.disabled = false;
+          if (!loi) return;
+          if (loi.length) { toast(loi[0][1] === 'day' ? T('Chưa lưu được: sổ đã đầy.') : T('Chưa thêm được mục này.')); return; }
+        } else if (i >= 0) memo.splice(i, 1);
+        else memo.push(them);
+        if (i < 0) {
           n.classList.remove('pop'); void n.offsetWidth; n.classList.add('pop');
           toast(dd.dieu ? T('Đã thêm vào sổ: {1}', T('Điều {1}', dd.dieu)) : T('Đã thêm vào sổ'));
         }
-        store(); paintBtns(); paint();
+        if (!tk) { store(); paintBtns(); paint(); }
       });
     }
-    addEventListener('storage', e => { if (e.key === KEY) { memo = load(); paintBtns(); paint(); } });
+    addEventListener('storage', e => { if (e.key === KEY && !tk) { memo = load(); paintBtns(); paint(); } });
     paintBtns(); paint();
   }
 })();

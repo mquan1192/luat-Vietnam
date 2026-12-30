@@ -963,6 +963,23 @@ fn clear_dir(dir: &Path, fp_path: &Path) -> Result<()> {
 }
 
 impl Search {
+    /// Văn bản `id` có mục mang neo này (`dieu-5`) không.
+    pub fn co_neo(&self, id: &str, neo: &str) -> bool {
+        let tq = |fd: Field, v: &str| -> Box<dyn Query> {
+            Box::new(TermQuery::new(
+                Term::from_field_text(fd, v),
+                IndexRecordOption::Basic,
+            ))
+        };
+        let q = BooleanQuery::new(vec![
+            (Occur::Must, tq(self.f.id, id)),
+            (Occur::Must, tq(self.f.anchor, neo)),
+        ]);
+        let s = self.reader.searcher();
+        s.search(&q, &tantivy::collector::Count)
+            .is_ok_and(|n| n > 0)
+    }
+
     /// Mở chỉ mục ở `index_dir`; dựng lại nếu dữ liệu hoặc schema đổi.
     /// `meta` theo đúng thứ tự danh mục: vị trí trong `meta` là số thứ tự văn bản trong chỉ mục.
     pub fn open_or_build(data_root: &Path, index_dir: &Path, meta: Vec<DocMeta>) -> Result<Self> {

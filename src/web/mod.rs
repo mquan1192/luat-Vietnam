@@ -20,6 +20,7 @@ pub mod nhat_ky;
 pub mod phan_hoi;
 pub mod quoc_te;
 pub mod search;
+pub mod so_ghi;
 pub mod them_dau;
 pub mod tinh;
 pub mod tra_bang;
@@ -159,6 +160,10 @@ pub struct App {
     pub search: search::Search,
     /// Số ký hiệu (chuẩn hóa bằng `thieu::norm`) → mã văn bản, để nối các số hiệu nhắc trong nội dung.
     pub so_map: HashMap<String, String>,
+    /// Số hiệu đã chuẩn hóa → mọi văn bản mang số đó. Chỉ sổ ghi theo tài khoản cần, dựng lúc dùng.
+    theo_so: std::sync::OnceLock<HashMap<String, Vec<usize>>>,
+    /// Đăng nhập và sổ ghi theo tài khoản; None = trang chạy không có tài khoản.
+    pub tai_khoan: Option<so_ghi::TaiKhoan>,
     /// Nhật ký câu tìm không ra kết quả (không ghi thông tin người gõ).
     pub nhat_ky: nhat_ky::NhatKy,
     /// Văn bản chỉ đạo điều hành (chỉ có số hiệu, ngày, trích yếu, liên kết nguồn), mới trước.
@@ -740,6 +745,8 @@ impl App {
             as_of,
             ids: id_list.into_iter().collect(),
             by_id,
+            theo_so: std::sync::OnceLock::new(),
+            tai_khoan: None,
             so_map: {
                 // Danh mục xếp mới trước: số hiệu trùng thì giữ bản đầu (mới nhất). Luật và nghị
                 // quyết của Quốc hội trùng số thì lấy Luật.
@@ -806,6 +813,20 @@ fn nap_cau_hoi(
 }
 
 impl App {
+    /// Vị trí trong danh mục của mọi văn bản mang số hiệu `so` (đã chuẩn hóa).
+    fn theo_so(&self, so: &str) -> &[usize] {
+        let m = self.theo_so.get_or_init(|| {
+            let mut m: HashMap<String, Vec<usize>> = HashMap::new();
+            for (i, c) in self.catalog.iter().enumerate() {
+                m.entry(crate::thieu::norm(&c.so_ky_hieu))
+                    .or_default()
+                    .push(i);
+            }
+            m
+        });
+        m.get(so).map_or(&[], Vec::as_slice)
+    }
+
     /// Gốc cho liên kết tuyệt đối: `site_url` nếu có, nếu không thì `base` (liên kết tương đối).
     pub fn site_origin(&self) -> &str {
         self.site_url.as_deref().unwrap_or(&self.base)
@@ -2192,9 +2213,16 @@ pub fn router(app: Arc<App>) -> Router {
             .nest(&app.base, inner)
     };
     // Lớp ngôn ngữ đổi đường dẫn (/en/tim → /tim) nên phải nằm ngoài bộ định tuyến.
-    Router::new()
+    let mut trang = Router::new()
         .fallback_service(r)
-        .layer(axum::middleware::from_fn_with_state(app, da_ngu::lop))
+        .layer(axum::middleware::from_fn_with_state(
+            app.clone(),
+            da_ngu::lop,
+        ));
+    if let Some(tk) = app.tai_khoan.clone() {
+        trang = trang.merge(so_ghi::duong(app, tk));
+    }
+    trang
         .layer(tower_http::compression::CompressionLayer::new())
         .layer(SetResponseHeaderLayer::if_not_present(
             header::CONTENT_SECURITY_POLICY,

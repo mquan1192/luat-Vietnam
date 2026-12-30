@@ -285,3 +285,167 @@ ja: 1つ増やす
 Đổi thành {1}
 en: Change to {1}
 ja: {1}に変更
+
+Quan trọng
+en: Important
+ja: 重要
+
+Cần đọc lại
+en: Read again
+ja: 要再読
+
+Đang áp dụng
+en: In use
+ja: 適用中
+
+Cờ
+en: Flags
+ja: 印
+
+Chưa lưu được: mất kết nối. Trang sẽ thử lại.
+en: Not saved: no connection. The page will try again.
+ja: 保存できません:接続が切れました。自動で再試行します。
+
+Chưa lưu được: phiên đăng nhập đã hết. Đăng nhập lại ở thẻ khác rồi quay về đây.
+en: Not saved: your session has ended. Sign in again in another tab, then come back here.
+ja: 保存できません:ログインの有効期限が切れました。別のタブでログインし直してから、ここに戻ってください。
+
+Chưa lưu được: ghi chú dài quá 10.000 chữ.
+en: Not saved: the note is longer than 10,000 characters.
+ja: 保存できません:メモが10,000文字を超えています。
+
+Chưa lưu được: sổ đã đầy.
+en: Not saved: the notebook is full.
+ja: 保存できません:ノートがいっぱいです。
+
+Chưa lưu được. Trang sẽ thử lại.
+en: Not saved. The page will try again.
+ja: 保存できませんでした。自動で再試行します。
+
+Đã lưu
+en: Saved
+ja: 保存しました
+
+Đang lưu…
+en: Saving…
+ja: 保存中…
+
+Mục này vừa được sửa ở máy khác nên chưa bỏ. Xem lại rồi bấm Bỏ lần nữa.
+en: This item was just edited on another device, so it was not removed. Check it, then press Remove again.
+ja: この項目は別の端末で編集されたため、削除していません。確認してからもう一度「外す」を押してください。
+
+Mục này đã bị bỏ ở máy khác. Phần đang viết ở đây chưa được lưu.
+en: This item was removed on another device. What you are writing here has not been saved.
+ja: この項目は別の端末で外されました。ここに書いている内容は保存されていません。
+
+Thêm lại
+en: Add again
+ja: もう一度追加
+
+Bỏ luôn
+en: Remove
+ja: 外す
+
+Không tìm thấy điều này nữa
+en: This article can no longer be found
+ja: この条は見つからなくなりました
+
+Mục này vừa được sửa ở máy khác. Ghi chú bên đó:
+en: This item was just edited on another device. The note there:
+ja: この項目は別の端末で編集されました。そちらのメモ:
+
+(trống)
+en: (empty)
+ja: (空)
+
+Giữ cả hai
+en: Keep both
+ja: 両方残す
+
+Lấy bản của máy kia
+en: Use the other version
+ja: 別の端末の内容にする
+
+Máy này còn {1} mục ghi lúc chưa đăng nhập. Đưa lên tài khoản {2}?
+en: This device still has {1} items saved before you signed in. Move them to {2}?
+ja: この端末には、ログイン前に保存した項目が{1}件あります。アカウント{2}に移しますか。
+
+Đưa lên tài khoản
+en: Move to account
+ja: アカウントに移す
+
+Để lại trên máy
+en: Leave on this device
+ja: この端末に残す
+
+Đã đưa lên {1} mục. {2} mục chưa đưa lên được, vẫn còn trên máy.
+en: Moved {1} items. {2} could not be moved and are still on this device.
+ja: {1}件を移しました。{2}件は移せず、この端末に残っています。
+
+Đã đưa lên {1} mục
+en: Moved {1} items
+ja: {1}件を移しました
+
+Tìm trong sổ
+en: Search the notebook
+ja: ノート内を検索
+
+Đăng xuất
+en: Sign out
+ja: ログアウト
+
+Còn ghi chú chưa lưu nên chưa đăng xuất.
+en: Some notes are not saved yet, so you are still signed in.
+ja: 未保存のメモがあるため、ログアウトしていません。
+
+Tải dữ liệu về
+en: Download data
+ja: データをダウンロード
+
+Tài khoản {1}
+en: Account {1}
+ja: アカウント {1}
+
+Sổ này nằm trên máy chủ của QLaw; người vận hành trang đọc được. Xóa hết thì mất ngay khỏi sổ, bản chép hằng ngày tự xóa sau 7 ngày.
+en: This notebook is kept on QLaw's server; the site operator can read it. Clearing it removes it from the notebook at once; the daily copies are deleted after 7 days.
+ja: このノートはQLawのサーバーに保存され、サイトの運営者は読むことができます。全削除するとノートからはすぐに消え、毎日の控えは7日後に自動で削除されます。
+
+Sổ của tôi
+en: My notebook
+ja: マイノート
+
+Chưa mở được sổ theo tài khoản. Tải lại trang để thử lại.
+en: Could not open your account notebook. Reload the page to try again.
+ja: アカウントのノートを開けませんでした。ページを再読み込みしてください。
+
+{1}/{2} mục
+en: {1}/{2} items
+ja: {2}件中{1}件
+
+Không có mục nào khớp bộ lọc.
+en: No items match the filter.
+ja: 条件に合う項目はありません。
+
+Bỏ cả ghi chú?
+en: Remove with its note?
+ja: メモごと外す?
+
+Bấm lần nữa để xóa cả {1} mục
+en: Press again to delete all {1} items
+ja: もう一度押すと{1}件すべて削除
+
+Đã xóa hết sổ của tài khoản
+en: Your account notebook is now empty
+ja: アカウントのノートをすべて削除しました
+
+Chưa thêm được mục này.
+en: This item could not be added.
+ja: この項目を追加できませんでした。
+
+Đăng nhập
+en: Sign in
+ja: ログイン
+
+để mở được sổ này trên mọi máy.
+en: to open this notebook on all your devices.
+ja: すると、このノートをすべての端末で開けます。

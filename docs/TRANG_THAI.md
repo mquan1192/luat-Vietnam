@@ -41,6 +41,12 @@ Trang này ghi tính năng nào nằm ở bản phát hành nào, và các số 
 | Trang chủ gọn: ô tìm to, bốn thẻ, menu Văn bản và Tính toán | | | | | | | | ✅ | ✅ |
 | Bố cục cho màn thấp (1920 x 1080 phóng 150%), nút Chữ to | | | | | | | | ✅ | ✅ |
 
+## Đã merge, chờ bản sau v0.1.19
+
+- Đăng nhập chung QHome, sổ ghi và cờ theo tài khoản. Mặc định tắt; cách bật ở [VAN_HANH.md](VAN_HANH.md).
+- Đo ngày 30/12/2026 trên máy thử với 10.106 văn bản trong git, tắt tìm theo nghĩa, mỗi trang 150 lượt, lượt đo thứ hai. Bản cũ và bản mới bật tài khoản: trang Bộ luật Lao động 8,1 và 8,5 ms, tìm "nghi viec" 53,8 và 54,6 ms, trang chủ 1,2 và 1,2 ms (trung vị). `app.js` nén gzip từ 22,7 lên khoảng 27 KB.
+- Bộ skill Q Kit 4.2.0.
+
 ## Mới ở v0.1.19
 
 Bản này chỉ đổi icon. Máy tìm giữ như v0.1.13 nên không đo lại độ đúng.

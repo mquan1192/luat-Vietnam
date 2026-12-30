@@ -5,7 +5,7 @@ members = ["cong-cu/canh-bao", "cong-cu/kho"]
 name = "luat"
 version = "0.1.19"
 edition = "2021"
-rust-version = "1.88"
+rust-version = "1.97"
 default-run = "luat"
 description = "Thu thập văn bản pháp luật Việt Nam từ nguồn chính thống và tổng hợp thành KB tra cứu"
 license = "Apache-2.0"
@@ -21,6 +21,8 @@ axum = "0.8"
 chrono = { version = "0.4", default-features = false, features = ["clock", "std", "serde"] }
 clap = { version = "4", features = ["derive", "env"] }
 parquet = { version = "60.2.0", default-features = false, features = ["zstd"] }
+# Đăng nhập chung QHome. Chép nguyên từ repo qid (vendor/qid-client/NGUON.txt), không sửa ở đây.
+qid-client = { path = "vendor/qid-client" }
 quick-xml = "0.43"
 regex = "1"
 reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls-native-roots", "gzip"] }
