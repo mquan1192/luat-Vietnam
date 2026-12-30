@@ -64,6 +64,15 @@ cargo build --release
 - Nguồn: mỗi kết quả tìm và mỗi dòng danh mục có dòng nguồn; trang văn bản có Phiếu nguồn (tên nguồn theo `nguon.ten`, số Công báo nếu có, file gốc kèm SHA-256, ngày tải). Ấn "Đã đối chiếu nguồn" chỉ hiện khi nội dung trích thẳng từ file gốc có SHA-256 và không có `ghi_chu`. Văn bản có `ghi_chu` chứa "OCR" hiện cảnh báo nổi bật ở đầu trang.
 - Văn bản mới 3 tháng ở trang Tổng hợp (`src/web/moi.rs`): tám nhóm, xếp theo trích yếu, không gợi ra nhóm nào thì theo bộ ban hành; `/danh-muc?gan=3t&nhom=<khóa>` là danh sách đầy đủ. Dấu "Mới thêm" so với danh sách mã lưu trong `localStorage` (`luat-da-xem`) của trình duyệt, máy chủ không ghi gì.
 
+## Sổ ghi
+
+- Khách: sổ nằm trong `localStorage` (`luat-so-ghi`) của trình duyệt, máy chủ không nhận gì.
+- Người đã đăng nhập (khi máy chủ bật tài khoản, xem [VAN_HANH.md](VAN_HANH.md)): sổ nằm trên máy chủ, mở máy nào cũng thấy. Mỗi mục có ghi chú và ba cờ Quan trọng, Cần đọc lại, Đang áp dụng, sửa được ngay cạnh điều luật. "Sổ của tôi" lọc theo cờ, tìm trong ghi chú, xuất Markdown, tải về và xóa hết.
+- Lần đăng nhập đầu, trang hỏi có đưa sổ đang nằm trên máy lên tài khoản không. Điều đã có ghi chú thì giữ cả hai. Đăng xuất thì máy không còn gì của tài khoản.
+- Mục nhận ra điều luật bằng số hiệu, ngày, loại văn bản và số điều (`src/web/so_ghi.rs`), nên mã văn bản đổi vẫn về đúng chỗ. Điều không còn trong kho thì ghi chú vẫn hiện kèm dòng "Không tìm thấy điều này nữa".
+- Mỗi mục có số bản. Hai máy cùng sửa một mục thì máy lưu sau được hỏi: giữ cả hai, hoặc lấy bản của máy kia.
+- HTML giống nhau cho mọi người. Trạng thái đăng nhập và ghi chú do `app.js` hỏi `/api/me`, `/api/so-ghi`; các đường này có `Cache-Control: no-store`.
+
 ## Giao diện
 
 - HTML dựng ở máy chủ, nén gzip, in được. Tắt JavaScript trang vẫn tìm, lọc, đọc và mở nguồn bình thường; `src/web/app.js` chỉ thêm phần tăng cường (sáng / tối tự động, chép trích dẫn kèm nguồn, vạch mục lục, hiệu ứng).

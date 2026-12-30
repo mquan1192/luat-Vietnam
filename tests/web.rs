@@ -3695,3 +3695,95 @@ fn khong_ket_qua_khong_hien_bo_loc() {
     let p = html::results_ex(&app, "zzkhongco", co, "", 0, &r, 20);
     assert!(p.contains(r#"id="loc""#));
 }
+
+/// Tài khoản: tắt thì trang không có dấu vết nào; bật thì HTML vẫn không phụ thuộc người xem, và API sổ ghi đòi
+/// đăng nhập, không cho lưu đệm.
+#[test]
+fn tai_khoan_tat_bat() {
+    let phuc_vu = |bat: Option<bool>| {
+        let root = fixture("tai-khoan");
+        let mut app = App::load(Config {
+            data_root: root.clone(),
+            index_dir: root.join(".index"),
+            base: String::new(),
+            goc_base: None,
+            site_url: None,
+            nhat_ky: false,
+            mo_hinh_dir: None,
+            nhung_xa: None,
+            doc_ky_xa: None,
+            ai_chon_luong: 0,
+            tra_loi_nhap: false,
+        })
+        .unwrap();
+        app.tai_khoan = bat.map(|nut| {
+            let bien = |k: &str| {
+                let v = match k {
+                    "QID_CLIENT_ID" => "qlaw",
+                    "QID_CLIENT_SECRET" => "chi-de-thu",
+                    "QID_REDIRECT_URL" => "https://law.example.com/auth/callback",
+                    "QID_ISSUER" => "https://id.example.invalid/auth/v1/",
+                    _ => return None,
+                };
+                Some(v.to_string())
+            };
+            let c =
+                qid_client::Config::from_lookup("qlaw", qid_client::Access::OpenByDefault, bien);
+            luat::web::so_ghi::TaiKhoan::moi(c.unwrap(), &root.join("so-ghi"), nut).unwrap()
+        });
+        let l = std::net::TcpListener::bind("127.0.0.1:0").unwrap();
+        l.set_nonblocking(true).unwrap();
+        let addr = l.local_addr().unwrap();
+        std::thread::spawn(move || {
+            let rt = tokio::runtime::Builder::new_current_thread()
+                .enable_all()
+                .build()
+                .unwrap();
+            rt.block_on(async move {
+                let l = tokio::net::TcpListener::from_std(l).unwrap();
+                axum::serve(l, luat::web::router(Arc::new(app)))
+                    .await
+                    .unwrap();
+            });
+        });
+        format!("http://{addr}")
+    };
+    let c = reqwest::blocking::Client::builder()
+        .no_proxy()
+        .redirect(reqwest::redirect::Policy::none())
+        .build()
+        .unwrap();
+    let doc = |u: String| c.get(u).send().unwrap().text().unwrap();
+    let trang = "/van-ban/congbao-1";
+
+    let tat = phuc_vu(None);
+    let html = doc(format!("{tat}{trang}"));
+    for dau in ["qid.js", "dnBtn", "data-tk"] {
+        assert!(!html.contains(dau), "{dau}");
+    }
+    let r = c.get(format!("{tat}/api/so-ghi")).send().unwrap();
+    assert_eq!(r.status(), 404);
+
+    // Nút đăng nhập chỉ hiện khi được bật riêng.
+    let bat = phuc_vu(Some(false));
+    let html = doc(format!("{bat}{trang}"));
+    assert!(html.contains("/auth/qid.js") && html.contains("data-tk") && !html.contains("dnBtn"));
+    assert!(doc(format!("{}{trang}", phuc_vu(Some(true)))).contains("dnBtn"));
+
+    let api = format!("{bat}/api/so-ghi");
+    for r in [
+        c.post(&api).json(&serde_json::json!({"muc": []})),
+        c.delete(&api),
+        c.put(format!("{api}/1"))
+            .json(&serde_json::json!({"ban": 1, "note": "", "co": []})),
+        c.delete(format!("{api}/1?ban=1")),
+    ] {
+        let r = r.send().unwrap();
+        assert!(r.status().is_client_error(), "{}", r.status());
+    }
+    let r = c.get(format!("{api}/tai-ve")).send().unwrap();
+    assert!(r.status().is_redirection());
+    let me = c.get(format!("{bat}/api/me")).send().unwrap();
+    assert_eq!(me.headers()["cache-control"], "no-store");
+    assert!(me.text().unwrap().contains("\"signed_in\":false"));
+}

@@ -5,7 +5,7 @@ Wants=network-online.target
 
 [Service]
 # Theo hợp đồng trang của QHome (repo qhome-network, contracts/site.md): user riêng, chỉ nghe
-# 127.0.0.1, file chạy ở /opt/qlaw (chỉ đọc), chỉ ghi vào /var/lib/qlaw/index. MemoryMax,
+# 127.0.0.1, file chạy ở /opt/qlaw (chỉ đọc), chỉ ghi vào /var/lib/qlaw/index và so-ghi. MemoryMax,
 # CPUWeight và /etc/qhome/sites.env do drop-in qhome.conf của qhome-network đặt (gen/systemd.md);
 # hai giá trị dưới đây là mặc định khi chưa có drop-in. Cài lần đầu: deploy/cai-lan-dau.sh.
 User=luat
@@ -28,6 +28,12 @@ Environment=LUAT_THREADS=2
 # Việc nền lúc AI rảnh: tính sẵn khối "AI chọn" cho câu hay hỏi, mỗi ngày soát câu tìm trượt và ghi
 # nhat-ky/can-xem.md. Đặt 0 để tắt.
 #Environment=LUAT_VIEC_NEN=0
+# Đăng nhập chung QHome và sổ ghi theo tài khoản: tự bật khi có QID_CLIENT_ID, QID_CLIENT_SECRET,
+# QID_REDIRECT_URL trong /etc/qhome/qlaw.env; thiếu thì trang chạy như chưa có tài khoản. Sổ của mỗi
+# người và bảy bản chép hằng ngày nằm ở thư mục này (StateDirectory tạo sẵn, chỉ user luat đọc được).
+Environment=LUAT_SO_GHI=/var/lib/qlaw/so-ghi
+# Hiện nút Đăng nhập cho khách. Chỉ đặt 1 khi QHome đã mở đăng ký.
+#Environment=LUAT_NUT_DANG_NHAP=1
 # Bật khi đã có kho bản gốc trên R2 (tên miền riêng), xem deploy/r2-dong-bo.sh
 #Environment=LUAT_GOC_BASE=https://vanban-luat.qhome.cloud
 # Tìm theo nghĩa: bật khi có mô hình ở thư mục này (deploy/tai-mo-hinh.sh) và kho vectơ ở
@@ -54,6 +60,8 @@ NoNewPrivileges=true
 ProtectSystem=strict
 ProtectHome=true
 ReadWritePaths=/var/lib/qlaw/index
+StateDirectory=qlaw/so-ghi
+StateDirectoryMode=0700
 PrivateTmp=true
 
 [Install]

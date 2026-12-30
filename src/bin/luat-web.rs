@@ -2,6 +2,7 @@
 
 use anyhow::{Context, Result};
 use clap::Parser;
+use luat::web::so_ghi::TaiKhoan;
 use luat::web::{cua_tim, router, search, App, Config, LUOT_VAN_BAN};
 use std::path::PathBuf;
 use std::sync::Arc;
@@ -95,6 +96,14 @@ struct Cli {
     /// và mỗi ngày soát câu tìm trượt thành <index>/nhat-ky/can-xem.md.
     #[arg(long, default_value = "1", env = "LUAT_VIEC_NEN")]
     viec_nen: String,
+    /// Thư mục sổ ghi theo tài khoản (ghi chú và cờ của người đăng nhập). Mặc định <data>/.so-ghi.
+    /// Chỉ dùng khi có QID_CLIENT_ID, QID_CLIENT_SECRET, QID_REDIRECT_URL (đăng nhập chung QHome);
+    /// không có thì trang chạy không có tài khoản, sổ ghi nằm trong trình duyệt.
+    #[arg(long, env = "LUAT_SO_GHI")]
+    so_ghi: Option<PathBuf>,
+    /// Đặt 1 để hiện nút Đăng nhập cho khách. Tắt thì chỉ người đã đăng nhập ở trang QHome khác tự vào.
+    #[arg(long, default_value = "0", env = "LUAT_NUT_DANG_NHAP")]
+    nut_dang_nhap: String,
     /// Với --nhung: chỉ tính luật, pháp lệnh, nghị định, nghị quyết, văn bản hợp nhất.
     #[arg(long, requires = "nhung")]
     chi_goc: bool,
@@ -173,6 +182,7 @@ fn main() -> Result<()> {
         tra_loi_nhap: !tat(&cli.tra_loi_nhap),
     })?;
     app.cua_tim = cua_tim(luong * 2);
+    app.tai_khoan = tai_khoan(&cli);
     let app = Arc::new(app);
     if !tat(&cli.viec_nen) {
         if let Err(e) = luat::web::viec_nen::bat(app.clone()) {
@@ -217,6 +227,32 @@ fn main() -> Result<()> {
     }
     rt.shutdown_timeout(Duration::from_secs(5));
     r
+}
+
+/// Đăng nhập và sổ ghi theo tài khoản. Cấu hình sai thì báo ra nhật ký và chạy không có tài khoản:
+/// tra cứu luật không được dừng vì phần này.
+fn tai_khoan(cli: &Cli) -> Option<TaiKhoan> {
+    let thu_muc = cli
+        .so_ghi
+        .clone()
+        .unwrap_or_else(|| cli.data.join(".so-ghi"));
+    let tk = match TaiKhoan::tu_bien(&thu_muc, !tat(&cli.nut_dang_nhap)) {
+        Ok(tk) => tk?,
+        Err(e) => {
+            eprintln!("Tài khoản: tắt ({e:#}).");
+            return None;
+        }
+    };
+    if !cli.base.trim_end_matches('/').is_empty() {
+        eprintln!("Tài khoản: tắt (chỉ dùng được khi trang chạy ở gốc tên miền).");
+        return None;
+    }
+    if let Err(e) = tk.bat_chep() {
+        eprintln!("Tài khoản: tắt (không chạy được việc chép sổ hằng ngày: {e}).");
+        return None;
+    }
+    eprintln!("Tài khoản: bật, sổ ghi ở {}.", thu_muc.display());
+    Some(tk)
 }
 
 /// Dịch vụ đọc kỹ (`--dich-vu-xep-lai`): chỉ nạp mô hình lớn, không đụng tới kho văn bản.

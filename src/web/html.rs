@@ -349,7 +349,7 @@ pub fn layout(app: &App, p: Page) -> String {
 <meta name="theme-color" content="{mau}">
 <link rel="stylesheet" href="{b}/static/style.css?v={v}">
 {cho_dau}
-<script src="{b}/static/app.js?v={v}" defer></script>
+{tk_js}<script src="{b}/static/app.js?v={v}" defer></script>
 </head><body>
 <div class="bar" aria-hidden="true"></div>
 <header class="top"><div class="wrap">
@@ -357,7 +357,7 @@ pub fn layout(app: &App, p: Page) -> String {
 <nav aria-label="Chính"><a href="{b}/"{c0}>{ICON_TIM}Tìm kiếm</a>{menu}{gt}<a href="{b}/quoc-te"{qt}>{ICON_DIA_CAU}Quốc tế</a></nav>
 {search}
 <button class="sobtn" id="soBtn" type="button" hidden aria-haspopup="dialog" aria-controls="soDrawer">{ICON_SOGHI}<span>Sổ ghi</span><b class="num" id="soN">0</b></button>
-<button class="chuto" id="chuTo" type="button" aria-pressed="false" aria-label="Chữ to" title="Chữ to" hidden>Aa</button>
+{tk_nut}<button class="chuto" id="chuTo" type="button" aria-pressed="false" aria-label="Chữ to" title="Chữ to" hidden>Aa</button>
 <a class="helpbtn" id="helpBtn" href="{b}/huong-dan" aria-label="Hướng dẫn sử dụng" title="Hướng dẫn sử dụng">?</a>
 {cho_nut}
 {CONG_TAC_MAU}
@@ -369,15 +369,36 @@ pub fn layout(app: &App, p: Page) -> String {
 <ol class="steps"><li><div><strong>Tìm</strong><span>Gõ từ khóa, số hiệu (ví dụ 31/2024/QH15) hoặc tên văn bản, có dấu hay không dấu. Gõ đúng số hiệu sẽ mở thẳng văn bản; khi đang gõ, ô tìm gợi ý câu hỏi có sẵn đáp án, công cụ tính, số hiệu và tên luật, bấm là mở luôn.</span></div></li>
 <li><div><strong>Thu hẹp</strong><span>Kết quả nhiều thì chọn loại văn bản, năm ở bộ lọc, hoặc đổi cách xem: gom theo văn bản, từng điều.</span></div></li>
 <li><div><strong>Đọc và kiểm nguồn</strong><span>Dùng mục lục, thẻ Đọc nhanh và ô tìm trong văn bản để tới đúng điều. Phiếu nguồn cho biết văn bản lấy từ đâu, ngày tải và mã SHA-256 của bản gốc.</span></div></li>
-<li><div><strong>Ghi vào sổ</strong><span>Bấm "Thêm vào sổ" ở điều cần giữ. Sổ nằm trong trình duyệt này, đổi máy sẽ không thấy.</span></div></li>
+<li><div><strong>Ghi vào sổ</strong><span>Bấm "Thêm vào sổ" ở điều cần giữ. {so_o_dau}</span></div></li>
 <li><div><strong>Xuất ra</strong><span>Trong Sổ ghi, chọn Markdown hoặc Prompt cho AI rồi chép.</span></div></li></ol>
 <p class="kinh" hidden><label><input type="checkbox" id="kinhDac"> Tắt hiệu ứng kính (nền đặc, dễ đọc hơn)</label></p>
 <p class="more"><a href="{b}/huong-dan">Xem hướng dẫn đầy đủ</a></p></dialog>
-<aside class="drawer" id="soDrawer" role="dialog" aria-label="Sổ ghi" aria-hidden="true" hidden><header><h2>Sổ ghi</h2><span class="num" id="soCount"></span><button class="tbtn" type="button" id="soClose" aria-label="Đóng sổ ghi">Đóng</button></header>
+<aside class="drawer" id="soDrawer" role="dialog" aria-label="Sổ ghi" aria-hidden="true"{tk_dau} hidden><header><h2>Sổ ghi</h2><span class="num" id="soCount"></span><button class="tbtn" type="button" id="soClose" aria-label="Đóng sổ ghi">Đóng</button></header>
 <div class="list" id="soList"></div>
 <footer><div class="row"><button class="pill" type="button" id="soMd" aria-pressed="true">Markdown</button><button class="pill" type="button" id="soPr" aria-pressed="false">Prompt cho AI</button><button class="pill clr" type="button" id="soClear">Xóa hết</button></div><pre id="soOut" tabindex="0" aria-label="Bản xem trước"></pre><button class="pbtn" type="button" id="soCopy">Chép vào bộ nhớ tạm</button></footer></aside>
 </body></html>"#,
         mau = "#7C0B13",
+        // Trang giống nhau cho mọi người; ai đang đăng nhập thì qid.js mới biết.
+        tk_js = if app.tai_khoan.is_some() {
+            "<script src=\"/auth/qid.js\" defer></script>\n"
+        } else {
+            ""
+        },
+        tk_nut = if app.tai_khoan.as_ref().is_some_and(|t| t.nut_dang_nhap) {
+            "<a class=\"dnbtn\" id=\"dnBtn\" hidden>Đăng nhập</a>\n"
+        } else {
+            ""
+        },
+        tk_dau = if app.tai_khoan.is_some() {
+            " data-tk"
+        } else {
+            ""
+        },
+        so_o_dau = if app.tai_khoan.is_some() {
+            "Khi chưa đăng nhập, sổ nằm trong trình duyệt này; đăng nhập thì sổ theo tài khoản, mở máy nào cũng thấy."
+        } else {
+            "Sổ nằm trong trình duyệt này, đổi máy sẽ không thấy."
+        },
         ve = super::ve::DUONG,
         cho_dau = super::da_ngu::CHO_DAU,
         cho_nut = super::da_ngu::CHO_NUT,
@@ -4081,8 +4102,23 @@ pub fn van_ban_nn(app: &App, d: &VanBan, nn: super::da_ngu::Nn) -> String {
         (String::new(), "doc notoc")
     };
     let s = format!(
-        r##"<div class="{cls}">{toc_html}<article data-cite="{cite}"><div class="khead"><p class="kind">{loai}{cq}</p><div class="vbt"><a class="tonguon" href="#nguon">{ICON_KHIEN}Phiếu nguồn</a><span class="cochu" role="group" aria-label="Cỡ chữ" hidden><button type="button" data-c="-1" aria-label="A−, chữ nhỏ hơn" title="Chữ nhỏ hơn">A−</button><button type="button" data-c="1" aria-label="A+, chữ lớn hơn" title="Chữ lớn hơn">A+</button></span><button class="inb inall" type="button" hidden title="In văn bản kèm nguồn">{ICON_IN}<span>In</span></button></div></div><h1 class="title">{t}{tt}</h1><p class="sub" {ten_la}>{ty}</p>{bd}{facts}{lvs}{het}{note}{doi}{sodo}{nhanh}<div class="body" lang="vi">{body}</div></article><aside class="side{hasrel}" aria-label="Nguồn của văn bản"><div class="box" id="nguon">{stamp}<h2>{ICON_KHIEN}Phiếu nguồn</h2>{src}</div>{rel}<p class="legal">Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Khi cần căn cứ pháp lý, hãy dùng bản gốc ở nguồn ghi trên.</p></aside></div>"##,
+        r##"<div class="{cls}">{toc_html}<article data-cite="{cite}"><div class="khead"><p class="kind">{loai}{cq}</p><div class="vbt"><a class="tonguon" href="#nguon">{ICON_KHIEN}Phiếu nguồn</a><span class="cochu" role="group" aria-label="Cỡ chữ" hidden><button type="button" data-c="-1" aria-label="A−, chữ nhỏ hơn" title="Chữ nhỏ hơn">A−</button><button type="button" data-c="1" aria-label="A+, chữ lớn hơn" title="Chữ lớn hơn">A+</button></span>{so_vb}<button class="inb inall" type="button" hidden title="In văn bản kèm nguồn">{ICON_IN}<span>In</span></button></div></div><h1 class="title">{t}{tt}</h1><p class="sub" {ten_la}>{ty}</p>{bd}{facts}{lvs}{het}{note}{doi}{sodo}{nhanh}<div class="body" lang="vi">{body}</div></article><aside class="side{hasrel}" aria-label="Nguồn của văn bản"><div class="box" id="nguon">{stamp}<h2>{ICON_KHIEN}Phiếu nguồn</h2>{src}</div>{rel}<p class="legal">Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Khi cần căn cứ pháp lý, hãy dùng bản gốc ở nguồn ghi trên.</p></aside></div>"##,
         cite = esc(&cite),
+        so_vb = if app.tai_khoan.is_some() {
+            let vb = if dieu_uoc { "" } else { d.trich_yeu.trim() };
+            let url = format!("{}/van-ban/{}", app.base, d.id);
+            so_btn(
+                "",
+                "",
+                &title,
+                if vb.is_empty() { &title } else { vb },
+                &url,
+                "",
+                "",
+            )
+        } else {
+            String::new()
+        },
         loai = esc(&d.loai),
         cq = if dieu_uoc {
             String::new()
@@ -4187,11 +4223,17 @@ pub fn huong_dan(app: &App) -> String {
         "Mỗi văn bản có Phiếu nguồn ở cột bên phải: lấy từ đâu, ngày tải, liên kết về trang nguồn và về các bản gốc đã lưu, kèm mã SHA-256 của từng bản gốc để đối chiếu. Ấn \"Đã đối chiếu nguồn\" xuất hiện khi nội dung được trích thẳng từ bản gốc có mã SHA-256. Văn bản chuyển đổi từ bản scan hoặc nhập tay có cảnh báo riêng, hãy đối chiếu kỹ hơn với bản gốc.",
         "",
     );
+    let so = "Bấm \"Thêm vào sổ\" ở kết quả tìm hoặc ở từng điều trong trang văn bản. Nút \"Sổ ghi\" trên đầu trang mở ngăn bên phải: anh chị viết ghi chú cho từng mục, bỏ mục không cần, rồi chọn Markdown hoặc Prompt cho AI và chép vào bộ nhớ tạm. ";
+    let o_dau = if app.tai_khoan.is_some() {
+        "Khi chưa đăng nhập, sổ chỉ lưu trong trình duyệt này; đổi máy hoặc xóa dữ liệu trình duyệt thì sẽ không còn. Khi đăng nhập, sổ lưu theo tài khoản trên máy chủ của trang, gắn được cờ, và ghi chú hiện ngay cạnh điều luật đang đọc."
+    } else {
+        "Sổ chỉ lưu trong trình duyệt này, không cần tài khoản; đổi máy hoặc xóa dữ liệu trình duyệt thì sẽ không còn."
+    };
     sec(
         &mut s,
         5,
         "Sổ ghi",
-        "Bấm \"Thêm vào sổ\" ở kết quả tìm hoặc ở từng điều trong trang văn bản. Nút \"Sổ ghi\" trên đầu trang mở ngăn bên phải: anh chị viết ghi chú cho từng mục, bỏ mục không cần, rồi chọn Markdown hoặc Prompt cho AI và chép vào bộ nhớ tạm. Sổ chỉ lưu trong trình duyệt này, không cần tài khoản; đổi máy hoặc xóa dữ liệu trình duyệt thì sẽ không còn.",
+        &format!("{so}{o_dau}"),
         r#"<div class="hd-demo"><span class="so-add hd-fake"><span>Thêm vào sổ</span></span><span class="so-add hd-fake" aria-hidden="true"><span>Đã có trong sổ</span></span></div>"#,
     );
     sec(

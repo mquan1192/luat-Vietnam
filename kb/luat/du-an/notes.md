@@ -37,7 +37,7 @@ Trang viết tay, ghi điều mã nguồn không tự nói ra. Sửa qua PR; `lu
 
 ## Điểm còn mở
 
-- **OPEN-004** · Trạng thái: mở · Ảnh hưởng: bản phát hành · Nguồn: `docs/TRANG_THAI.md` · v0.1.19 gồm PR 98 (icon) và dữ liệu PR 94, chờ cài lên máy chủ. v0.1.18 đã cài ngày 26/12/2026.
+- **OPEN-004** · Trạng thái: mở · Ảnh hưởng: bản phát hành · Nguồn: `docs/TRANG_THAI.md` · v0.1.19 (PR 98, dữ liệu PR 94) đã cài lên máy chủ. Đăng nhập và sổ ghi theo tài khoản nằm ở bản sau, mặc định tắt.
 - **OPEN-005** · Trạng thái: mở · Ảnh hưởng: dữ liệu · Nguồn: `docs/TRANG_THAI.md` · 77 văn bản hợp nhất chưa tìm được văn bản gốc; vài điều ước nhận dạng chữ còn kém.
 - **OPEN-006** · Trạng thái: mở · Ảnh hưởng: khối "AI chọn" · Nguồn: báo cáo cài v0.1.12 và v0.1.13, 24/12/2026 · Trên máy chủ thật mỗi bản mới đo một câu: lần đầu 7,8 giây (v0.1.12) và 10,4 giây (v0.1.13, câu khác), hỏi lại 0,01 giây; chưa đo cả bộ câu.
 - **OPEN-007** · Trạng thái: đóng 24/12/2026 · Ảnh hưởng: lượt thu đêm · Nguồn: PR 74 · Lượt theo lịch rạng sáng 24/12/2026 chạy đạt sau khi sửa ở PR 60.

@@ -10,7 +10,7 @@
 # Việc làm:
 #   1. Tạo user hệ thống `luat` (không đăng nhập được).
 #   2. Tạo /opt/qlaw/releases (file chạy, chỉ đọc lúc chạy) và /var/lib/qlaw/{index,mo-hinh}.
-#      Chỉ /var/lib/qlaw/index thuộc user luat: đó là chỗ duy nhất dịch vụ ghi.
+#      Dịch vụ chỉ ghi vào /var/lib/qlaw/index và so-ghi (systemd tạo so-ghi lúc chạy).
 #   3. Clone repo dữ liệu (nhánh main, chỉ commit mới nhất) vào /var/lib/qlaw/repo.
 #   4. Cài unit luat-web.service và bật khởi động cùng máy. Chưa chạy dịch vụ: bước sau là
 #      deploy/cai-ban-phat-hanh.sh (cài file chạy, gói Thông tư, Quyết định, rồi khởi động).

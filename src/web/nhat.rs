@@ -432,6 +432,17 @@ fn trich(d: &Dieu, dd: Option<&DichDieu>, q: &str) -> (String, bool) {
     (x.map(|x| cat(&x.chu)).unwrap_or_default(), true)
 }
 
+/// Đường dẫn của một điều đã lưu trong sổ ghi (`neo` dạng `d-36`); None khi luật, điều không còn.
+pub(super) fn duong_dan_neo(app: &App, luat: &str, neo: &str) -> Option<String> {
+    let m = app.nhat.as_ref()?.muc.iter().find(|x| x.m.khoa == luat)?;
+    if neo.is_empty() {
+        return Some(format!("{}/luat-nhat/{luat}", app.base));
+    }
+    let khoa = neo.strip_prefix("d-")?;
+    let co = m.luat.dieu().any(|d| d.khoa == khoa);
+    co.then(|| duong_dan(app, m, khoa))
+}
+
 fn duong_dan(app: &App, m: &Muc, khoa: &str) -> String {
     let xem = if m.dich.dieu.contains_key(khoa) || m.dich.dieu.is_empty() {
         ""
