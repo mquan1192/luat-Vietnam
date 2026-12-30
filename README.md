@@ -8,7 +8,7 @@
 [![Phát hành](https://img.shields.io/github/v/release/mquan1192/luat-Vietnam?style=for-the-badge&color=d9a520&label=b%E1%BA%A3n)](https://github.com/mquan1192/luat-Vietnam/releases)
 [![Giấy phép](https://img.shields.io/badge/Gi%E1%BA%A5y_ph%C3%A9p-Apache_2.0-555?style=for-the-badge)](LICENSE)
 
-<img src="docs/anh/demo.webp" width="270" alt="Ảnh động trên điện thoại: gõ câu hỏi nghỉ thai sản được mấy tháng, xem 3 điều AI chọn, mở văn bản tới đúng điều" />
+<img src="docs/anh/demo.webp" width="270" alt="Ảnh động trên điện thoại: gõ câu hỏi nghỉ thai sản được mấy tháng, xem câu trả lời kèm căn cứ, mở văn bản tới đúng điều" />
 
 <sub>Trang thật trên khung điện thoại, quay ngày 22/12/2026.</sub>
 
@@ -71,15 +71,15 @@ Từng tính năng nằm ở bản nào và cách đếm: [`docs/TRANG_THAI.md`]
 <table>
 <tr>
 <td width="50%"><img src="docs/anh/trang-chu.webp" alt="Trang chủ: ô tìm to và bốn thẻ"><br><sub><b>Trang chủ</b>: ô tìm to, bốn thẻ và hai menu Văn bản, Tính toán.</sub></td>
-<td width="50%"><img src="docs/anh/tim-kiem.webp" alt="Kết quả tìm cho câu nghỉ thai sản được mấy tháng"><br><sub><b>Tìm "nghỉ thai sản được mấy tháng"</b>: AI chọn 3 điều, danh sách đầy đủ nằm dưới.</sub></td>
+<td width="50%"><img src="docs/anh/tim-kiem.webp" alt="Kết quả tìm cho câu nghỉ thai sản được mấy tháng"><br><sub><b>Tìm "nghỉ thai sản được mấy tháng"</b>: trả lời nhanh kèm căn cứ, bên dưới là điều khớp nhất và danh sách đầy đủ.</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/anh/van-ban.webp" alt="Trang văn bản Luật Đất đai"><br><sub><b>Trang văn bản</b>: mục lục, Đọc nhanh, tìm trong văn bản, Phiếu nguồn.</sub></td>
+<td width="50%"><img src="docs/anh/van-ban.webp" alt="Trang văn bản Luật Đất đai"><br><sub><b>Trang văn bản</b>: mục lục, tình trạng hiệu lực, so với văn bản cũ và mới, Phiếu nguồn.</sub></td>
 <td width="50%"><img src="docs/anh/toi.webp" alt="Danh mục văn bản ở giao diện tối"><br><sub><b>Danh mục, giao diện tối</b>: lọc theo loại, năm, tình trạng hiệu lực.</sub></td>
 </tr>
 </table>
 
-<sub>Chụp ngày 22/12/2026.</sub>
+<sub>Chụp ngày 30/12/2026 trên máy thử không bật AI, nên không có khối "AI chọn".</sub>
 
 ## 🚀 Chạy thử
 

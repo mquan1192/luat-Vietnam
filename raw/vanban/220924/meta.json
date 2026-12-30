@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "220924",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220924&classid=1",
+  "fetched_at": "2026-12-30T00:07:53.595713987Z",
+  "page_sha256": "b562dadbf5f539adfcd8ec668c2b9f9255255dd8bcc8d146bfd379d02889783b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/12/2026",
+    "Ngày hiệu lực": "01/07/2027",
+    "Người ký": "Lê Anh Tuấn",
+    "Số, ký hiệu": "92/2026/TT-BXD",
+    "Trích yếu": "Ban hành Quy chuẩn kỹ thuật quốc gia về sai số cho phép và làm tròn số đối với kích thước, khối lượng của xe cơ giới, xe máy chuyên dùng"
+  },
+  "files": [
+    {
+      "name": "92-bxd.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/92-bxd.signed.pdf",
+      "path": "raw/vanban/220924/92-bxd.signed.pdf",
+      "sha256": "36bd97ccf0609eac87c541ca6859fd7b6f043d0529710621cb7279118ee1f727",
+      "bytes": 616277,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "92-bxd-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/92-bxd-kem.pdf",
+      "path": "raw/vanban/220924/92-bxd-kem.pdf",
+      "sha256": "d36bc7cabb30ba3704ac341314d297b49dedf9ad0dfcdcd71566811590fa7d36",
+      "bytes": 489186,
+      "content_type": "application/pdf"
+    }
+  ]
+}

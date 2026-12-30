@@ -1815,6 +1815,11 @@
       "id": "congbao-46726"
     },
     {
+      "loai": "huong_dan",
+      "so_ky_hieu": "98/2010/NĐ-CP",
+      "id": "congbao-1251"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "32/2009/QH12",
       "id": "vanban-91024"
@@ -1823,11 +1828,6 @@
       "loai": "sua_doi",
       "so_ky_hieu": "51/2026/QH16",
       "id": "vanban-220664"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "98/2010/NĐ-CP",
-      "id": "congbao-1251"
     }
   ],
   "tinh_trang": "con_hieu_luc",

@@ -30,8 +30,6 @@ tinh_trang: con_hieu_luc
 
 Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
 
-- Làm hết hiệu lực: 525/2012/NQLT/UBTVQH13 (kho chưa có)
-- Làm hết hiệu lực: 753/2005/UBTVQH11 (kho chưa có)
 - Được sửa đổi, bổ sung bởi: 100/2025/NQLT/UBTVQH15-CP- ĐCTUBTWMTTQVN
 
 ## Nguồn

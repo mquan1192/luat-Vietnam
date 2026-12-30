@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220919",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220919&classid=1",
+  "fetched_at": "2026-12-30T00:07:10.905973040Z",
+  "page_sha256": "2df2e6856551f7a41a92dc5889813343e03abc86c5e19da7e883704a5a106193",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/12/2026",
+    "Ngày hiệu lực": "01/07/2027",
+    "Người ký": "Lê Tiến Châu",
+    "Số, ký hiệu": "456/2026/NĐ-CР",
+    "Trích yếu": "Về đăng ký biện pháp bảo đảm"
+  },
+  "files": [
+    {
+      "name": "456_2026_ndcp_25122026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/456_2026_ndcp_25122026-signed.signed.pdf",
+      "path": "raw/vanban/220919/456_2026_ndcp_25122026-signed.signed.pdf",
+      "sha256": "144a791098b00a91c0587c7a5c1664bd50ff4e9541b90d07ddd83b7bbd77ac03",
+      "bytes": 80432323,
+      "content_type": "application/pdf"
+    }
+  ]
+}

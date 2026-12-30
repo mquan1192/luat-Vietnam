@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220916",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220916&classid=1",
+  "fetched_at": "2026-12-30T00:06:55.903941246Z",
+  "page_sha256": "605ab4dde44ae68842ebf47865a8ad37aac41a0a5925e9fc38d0dcc69e678082",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/12/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "460/2026/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết một số điều và biện pháp thi hành Luật Dự trữ quốc gia về quản lý, sử dụng hàng dự trữ chiến lược"
+  },
+  "files": [
+    {
+      "name": "460_2026_ndcp_28122026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/460_2026_ndcp_28122026-signed.signed.pdf",
+      "path": "raw/vanban/220916/460_2026_ndcp_28122026-signed.signed.pdf",
+      "sha256": "bfc7cce754257829aec5217bccf8ec6a6d92fa761d25a0bec837652806929d0c",
+      "bytes": 8181100,
+      "content_type": "application/pdf"
+    }
+  ]
+}

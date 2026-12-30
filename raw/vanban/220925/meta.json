@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220925",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220925&classid=1",
+  "fetched_at": "2026-12-30T00:07:49.555525601Z",
+  "page_sha256": "6d41bfc0206e79194307662d3b2daf36ca74d4db478b2d03543b9673569de069",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/12/2026",
+    "Ngày hiệu lực": "08/02/2027",
+    "Người ký": "Nguyễn Thị Bích Ngọc",
+    "Số, ký hiệu": "189/2026/TT-BTC",
+    "Trích yếu": "Quy định nội dung, mức chi tổ chức Hội giảng nhà giáo giáo dục nghề nghiệp và Hội thi thiết bị đào tạo tự làm"
+  },
+  "files": [
+    {
+      "name": "189-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/189-btc.signed.pdf",
+      "path": "raw/vanban/220925/189-btc.signed.pdf",
+      "sha256": "730332cafde744d63e0461372e320823be99de6c1d4c1c7a2e207ec23fc3164c",
+      "bytes": 2018720,
+      "content_type": "application/pdf"
+    }
+  ]
+}

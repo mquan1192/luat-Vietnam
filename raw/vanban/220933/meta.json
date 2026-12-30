@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220933",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220933&classid=1",
+  "fetched_at": "2026-12-30T00:07:01.859574315Z",
+  "page_sha256": "6ccdcf70c4930192c76f482dac4c8fdc77b42703741efda07187763da2755198",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "27/12/2026",
+    "Ngày hiệu lực": "27/12/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "52/2026/NQ-CP",
+    "Trích yếu": "Về việc kéo dài thời hạn hiệu lực Giấy phép kinh doanh xuất khẩu, nhập khẩu xăng dầu và Giấy xác nhận đủ điều kiện làm thương nhân đầu mối kinh doanh xăng dầu trong thời gian chuyển tiếp"
+  },
+  "files": [
+    {
+      "name": "52_2026_nq-cp_27122026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/52_2026_nq-cp_27122026-signed.signed.pdf",
+      "path": "raw/vanban/220933/52_2026_nq-cp_27122026-signed.signed.pdf",
+      "sha256": "ba7b35ed91605c9457663bf284ce652e4fd8f55c0061df535039666abb9c7ca1",
+      "bytes": 2803295,
+      "content_type": "application/pdf"
+    }
+  ]
+}

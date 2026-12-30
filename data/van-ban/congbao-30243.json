@@ -852,13 +852,13 @@
   "bi_tac_dong": [
     {
       "loai": "huong_dan",
-      "so_ky_hieu": "72/2020/NĐ-CP",
-      "id": "congbao-31579"
-    },
-    {
-      "loai": "sua_doi",
       "so_ky_hieu": "16/2025/NĐ-CP",
       "id": "congbao-44106"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "72/2020/NĐ-CP",
+      "id": "congbao-31579"
     }
   ],
   "tinh_trang": "con_hieu_luc",

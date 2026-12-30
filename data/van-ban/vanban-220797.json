@@ -491,6 +491,11 @@
   ],
   "quan_he": [
     {
+      "loai": "huong_dan",
+      "so_ky_hieu": "44/2019/QH14",
+      "id": "congbao-29251"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "141/2024/NĐ-CP",
       "id": "congbao-43066"
@@ -499,11 +504,6 @@
       "loai": "sua_doi",
       "so_ky_hieu": "24/2020/NĐ-CP",
       "id": "congbao-30796"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "44/2019/QH14",
-      "id": "congbao-29251"
     }
   ],
   "tinh_trang": "chua_co_hieu_luc"

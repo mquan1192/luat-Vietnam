@@ -3407,6 +3407,11 @@
   "bi_tac_dong": [
     {
       "loai": "huong_dan",
+      "so_ky_hieu": "05/2025/NĐ-CP",
+      "id": "congbao-43838"
+    },
+    {
+      "loai": "huong_dan",
       "so_ky_hieu": "08/2022/NĐ-CP",
       "id": "congbao-36666"
     },
@@ -3416,19 +3421,14 @@
       "id": "congbao-469301"
     },
     {
-      "loai": "sua_doi",
-      "so_ky_hieu": "05/2025/NĐ-CP",
-      "id": "congbao-43838"
+      "loai": "huong_dan",
+      "so_ky_hieu": "48/2026/NĐ-CP",
+      "id": "congbao-468907"
     },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "46/2026/QH16",
       "id": "vanban-220659"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "48/2026/NĐ-CP",
-      "id": "congbao-468907"
     }
   ],
   "tinh_trang": "con_hieu_luc",

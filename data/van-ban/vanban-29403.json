@@ -2276,13 +2276,13 @@
   "bi_tac_dong": [
     {
       "loai": "huong_dan",
-      "so_ky_hieu": "80/NĐ-CP",
-      "id": "vanban-15380"
-    },
-    {
-      "loai": "sua_doi",
       "so_ky_hieu": "21/2008/NĐ-CP",
       "id": "vanban-60195"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "80/NĐ-CP",
+      "id": "vanban-15380"
     },
     {
       "loai": "thay_the",

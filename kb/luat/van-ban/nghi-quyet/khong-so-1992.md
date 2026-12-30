@@ -25,12 +25,6 @@ tinh_trang: con_hieu_luc
 | Lĩnh vực (tự phân loại) | Đất đai, xây dựng, giao thông |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
-## Văn bản liên quan
-
-Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
-
-- Sửa đổi, bổ sung: 24/L/CTN
-
 ## Nguồn
 
 - Nguồn: CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face

@@ -68,6 +68,10 @@ if la tuan; then
   # Nguồn hay đăng trang bìa trước, toàn văn sau: tra lại văn bản năm nay chưa có toàn văn.
   "$LUAT_BIN" vanban-bu --nam "$(TZ=Asia/Ho_Chi_Minh date +%Y)" --limit "${LUAT_BU:-100}" || rc=$?
 fi
+if la tuan; then
+  # Công báo đăng trang trước, file tải được sau (hoặc đổi máy chủ chứa file): lấy file còn thiếu của năm nay.
+  "$LUAT_BIN" bo-sung-pdf --nam "$(TZ=Asia/Ho_Chi_Minh date +%Y)" --no-build || rc=$?
+fi
 if la tuan ocr; then
   # Phần tồn đang chờ nhận dạng chữ hoặc chuyển Word, mỗi đợt một ít để không quá giờ.
   "$LUAT_BIN" tai-goc --limit "${LUAT_OCR_TON:-60}" || rc=$?

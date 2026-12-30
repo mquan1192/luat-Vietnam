@@ -2134,6 +2134,11 @@
       "id": "congbao-23714"
     },
     {
+      "loai": "huong_dan",
+      "so_ky_hieu": "88/2023/NĐ-CP",
+      "id": "congbao-40616"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "44/2024/QH15",
       "id": "congbao-43548"
@@ -2142,11 +2147,6 @@
       "loai": "sua_doi",
       "so_ky_hieu": "54/2026/QH16",
       "id": "vanban-220667"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "88/2023/NĐ-CP",
-      "id": "congbao-40616"
     }
   ],
   "tinh_trang": "con_hieu_luc",

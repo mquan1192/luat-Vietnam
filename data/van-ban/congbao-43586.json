@@ -1710,8 +1710,23 @@
   "bi_tac_dong": [
     {
       "loai": "huong_dan",
+      "so_ky_hieu": "100/2025/NĐ-CP",
+      "id": "congbao-44835"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "128/2026/NĐ-CP",
+      "id": "congbao-469347"
+    },
+    {
+      "loai": "huong_dan",
       "so_ky_hieu": "18/2025/NĐ-CP",
       "id": "congbao-44134"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "243/2026/NĐ-CP",
+      "id": "congbao-469889"
     },
     {
       "loai": "huong_dan",
@@ -1732,21 +1747,6 @@
       "loai": "huong_dan",
       "so_ky_hieu": "62/2025/NĐ-CP",
       "id": "congbao-44564"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "100/2025/NĐ-CP",
-      "id": "congbao-44835"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "128/2026/NĐ-CP",
-      "id": "congbao-469347"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "243/2026/NĐ-CP",
-      "id": "congbao-469889"
     },
     {
       "loai": "sua_doi",

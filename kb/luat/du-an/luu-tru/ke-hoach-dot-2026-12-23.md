@@ -1,9 +1,12 @@
 ---
 type: topic
 owner: chủ dự án
-verified: 2026-12-23
+verified: 2026-12-30
+state: archived
 ---
-# Kế hoạch đợt mới (một bản phát hành)
+# Kế hoạch đợt 23/12/2026 (đã xong)
+
+Đã làm xong và phát hành trong v0.1.11. Các quy tắc còn dùng nằm ở `../notes.md` và `../topics/may-tim.md`; trang này chỉ để xem lại.
 
 Chủ dự án duyệt ngày 23/12/2026. Trang này ghi phạm vi đã duyệt, không ghi tiến độ; tiến độ xem ở các PR. User (chat, 2026-12-23)
 

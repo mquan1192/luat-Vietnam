@@ -450,10 +450,37 @@ fn thanh_dong(dong: &[String], blocks: &mut Vec<Block>) {
     ));
 }
 
+/// OCR đọc nhầm số điều thành chữ ("Điều ã." thay vì "Điều 5.") nên điều đó dính vào điều trước. Chỉ
+/// sửa khi giữa hai điều liền nhau thiếu đúng một số và dòng viết như tiêu đề điều.
+fn sua_so_dieu_ocr(nodes: &mut [Node]) {
+    static R: OnceLock<Regex> = OnceLock::new();
+    let r = R.get_or_init(|| Regex::new(r"^Điều\s+(\p{L}{1,2})\.\s+(\p{Lu}.*)$").unwrap());
+    let dieu: Vec<(usize, u32)> = nodes
+        .iter()
+        .enumerate()
+        .filter(|(_, n)| n.kind == Kind::Dieu)
+        .filter_map(|(i, n)| Some((i, n.so.parse().ok()?)))
+        .collect();
+    for w in dieu.windows(2) {
+        let ((i, truoc), (_, sau)) = (w[0], w[1]);
+        if sau != truoc + 2 {
+            continue;
+        }
+        let dong = &mut nodes[i].noi_dung;
+        let mut khop = (0..dong.len()).filter(|&k| r.is_match(&dong[k]));
+        if let (Some(k), None) = (khop.next(), khop.next()) {
+            dong[k] = r
+                .replace(&dong[k], format!("Điều {}. $2", truoc + 1))
+                .into_owned();
+        }
+    }
+}
+
 /// Bản đã trích lúc trước còn điều nằm lẫn trong điều khác (thường do một ngoặc kép không đóng làm
 /// cả phần sau bị coi là đoạn trích): ghép lại thành dòng rồi tách lại phần trước chữ ký.
 /// Chỉ nhận khi số điều tăng và mọi điều cũ vẫn còn nguyên thứ tự; trả về true khi có đổi.
 pub fn tach_sot(nodes: &mut Vec<Node>) -> bool {
+    sua_so_dieu_ocr(nodes);
     let het = nodes
         .iter()
         .position(|n| matches!(n.kind, Kind::Cuoi | Kind::PhuLuc))
@@ -789,6 +816,37 @@ mod tests {
         let mut n = Node::new(Kind::Dieu, so, ten, "");
         n.noi_dung = dong.iter().map(|x| x.to_string()).collect();
         n
+    }
+
+    #[test]
+    fn so_dieu_doc_nham_thanh_chu() {
+        let dieu = |so: &str, dong: &[&str]| {
+            let mut n = Node::new(Kind::Dieu, so, "Tên điều", "");
+            n.noi_dung = dong.iter().map(|l| l.to_string()).collect();
+            n
+        };
+        let mut v = vec![
+            dieu(
+                "4",
+                &[
+                    "1. Nội dung.",
+                    "Điều ã. Tạm ngưng áp dụng",
+                    "1. Cơ quan thuế.",
+                ],
+            ),
+            dieu("6", &["1. Nội dung."]),
+        ];
+        assert!(tach_sot(&mut v));
+        let so: Vec<&str> = v.iter().map(|n| n.so.as_str()).collect();
+        assert_eq!(so, ["4", "5", "6"]);
+        assert_eq!(v[1].tieu_de, "Tạm ngưng áp dụng");
+        // Không thiếu số thì giữ nguyên.
+        let mut v = vec![
+            dieu("4", &["Điều ã. Tạm ngưng áp dụng"]),
+            dieu("5", &["1. Nội dung."]),
+        ];
+        assert!(!tach_sot(&mut v));
+        assert_eq!(v[0].noi_dung.len(), 1);
     }
 
     #[test]
