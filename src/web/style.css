@@ -65,7 +65,7 @@ button,input,select{font:inherit;color:inherit}
 main:focus{outline:none}
 /* Các nút do app.js bật: giữ sẵn chỗ từ lúc trang vẽ, để thanh đầu trang và tiêu đề điều không nhảy */
 @media screen{
- .cho-js :is(.modebtn,.cochu,.inall,.hb button)[hidden]{display:inline-flex;visibility:hidden}
+ .cho-js :is(.cochu,.inall,.hb button)[hidden]{display:inline-flex;visibility:hidden}
  .cho-js .modebtn[hidden]{display:inline-grid}
  .cho-js .tvb[hidden]{display:block;visibility:hidden}
  @media(min-width:761px){.cho-js .top .sobtn[hidden]{display:inline-flex;visibility:hidden}}
@@ -1786,7 +1786,10 @@ html .hero.nha .field input,:root[data-mode=dark] .hero.nha .field input{flex:1;
  .doc>article{display:flex;flex-direction:column}
  .doc>article>*{order:3}
  .doc>article>:is(.khead,.title,.sub){order:0}
- .doc>article>.tvb{order:1}
+ .doc>article>:is(.tvb,.dnhanh){order:1}
+ .doc>article>.dnhanh{margin-block:0 14px}
+ .doc>article>.td-vao{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:4px 12px;margin:0 0 8px;font-size:13px;line-height:1.4}
+ .doc>article>.td-vao>a:first-child{padding:0 12px;font-size:14px}
  .doc>article>.warn:not(.nhe){order:2}
  .facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px;margin-bottom:14px;padding:4px 14px;border:1px solid var(--gline);border-radius:10px;background:var(--glass)}
  .facts>div{padding:8px 0;border:0;border-radius:0;background:none;box-shadow:none}
@@ -1831,7 +1834,8 @@ html .hero.nha .field input,:root[data-mode=dark] .hero.nha .field input{flex:1;
 
 /* Điện thoại: năm mục menu nằm một hàng, nút chuyển sáng tối giữ sẵn chỗ */
 @media(max-width:760px){
- .top nav a,.mnu>summary{font-size:14px;letter-spacing:-.01em}
- .top nav{gap:4px;justify-content:space-between}
+ .top .wrap nav{gap:0 2px;justify-content:space-between;font-size:14px;letter-spacing:-.01em}
+ .top .wrap .mnu>summary::after{margin-right:0}
  .toc{margin-bottom:0}
 }
+@media(max-width:374px){.top .wrap nav{font-size:13px}}
