@@ -1092,6 +1092,11 @@
   "bi_tac_dong": [
     {
       "loai": "huong_dan",
+      "so_ky_hieu": "40/2023/NĐ-CP",
+      "id": "congbao-39688"
+    },
+    {
+      "loai": "huong_dan",
       "so_ky_hieu": "40/2026/NĐ-CP",
       "id": "congbao-468866"
     },
@@ -1099,11 +1104,6 @@
       "loai": "huong_dan",
       "so_ky_hieu": "67/2018/NĐ-CP",
       "id": "congbao-26481"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "40/2023/NĐ-CP",
-      "id": "congbao-39688"
     }
   ],
   "tinh_trang": "con_hieu_luc",

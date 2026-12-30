@@ -167,6 +167,11 @@
   ],
   "quan_he": [
     {
+      "loai": "huong_dan",
+      "so_ky_hieu": "51/2005/QH11",
+      "id": "vanban-29675"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "106/2011/NĐ-CP",
       "id": "congbao-4047"
@@ -175,11 +180,6 @@
       "loai": "sua_doi",
       "so_ky_hieu": "26/2007/NĐ-CP",
       "id": "vanban-20537"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "51/2005/QH11",
-      "id": "vanban-29675"
     }
   ],
   "tinh_trang": "het_hieu_luc",

@@ -1693,23 +1693,23 @@
   "bi_tac_dong": [
     {
       "loai": "huong_dan",
+      "so_ky_hieu": "07/2013/NĐ-CP",
+      "id": "congbao-1105"
+    },
+    {
+      "loai": "huong_dan",
       "so_ky_hieu": "139/2006/NĐ-CP",
       "id": "vanban-18675"
     },
     {
       "loai": "huong_dan",
-      "so_ky_hieu": "75/NĐ-CP",
-      "id": "vanban-15371"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "07/2013/NĐ-CP",
-      "id": "congbao-1105"
-    },
-    {
-      "loai": "sua_doi",
       "so_ky_hieu": "31/2011/NĐ-CP",
       "id": "congbao-23"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "75/NĐ-CP",
+      "id": "vanban-15371"
     },
     {
       "loai": "sua_doi",

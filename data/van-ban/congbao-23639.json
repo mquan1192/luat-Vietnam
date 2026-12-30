@@ -225,6 +225,11 @@
   ],
   "quan_he": [
     {
+      "loai": "huong_dan",
+      "so_ky_hieu": "41/2009/QH12",
+      "id": "vanban-92518"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "174/2013/NĐ-CP",
       "id": "congbao-9920"
@@ -233,11 +238,6 @@
       "loai": "sua_doi",
       "so_ky_hieu": "25/2011/NĐ-CP",
       "id": "congbao-2061"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "41/2009/QH12",
-      "id": "vanban-92518"
     }
   ],
   "bi_tac_dong": [

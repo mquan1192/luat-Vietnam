@@ -603,13 +603,13 @@
   "bi_tac_dong": [
     {
       "loai": "huong_dan",
-      "so_ky_hieu": "175/CP",
-      "id": "vanban-2296"
-    },
-    {
-      "loai": "sua_doi",
       "so_ky_hieu": "143/2004/NĐ-CP",
       "id": "vanban-14072"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "175/CP",
+      "id": "vanban-2296"
     }
   ],
   "tinh_trang": "het_hieu_luc"

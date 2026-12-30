@@ -775,23 +775,23 @@
   "bi_tac_dong": [
     {
       "loai": "huong_dan",
+      "so_ky_hieu": "426/2026/NĐ-CP",
+      "id": "congbao-472045"
+    },
+    {
+      "loai": "huong_dan",
       "so_ky_hieu": "49/2019/NĐ-CP",
       "id": "congbao-29080"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "57/2023/NĐ-CP",
+      "id": "congbao-39995"
     },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "21/2023/QH15",
       "id": "congbao-39831"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "426/2026/NĐ-CP",
-      "id": "congbao-472045"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "57/2023/NĐ-CP",
-      "id": "congbao-39995"
     }
   ],
   "tinh_trang": "con_hieu_luc",

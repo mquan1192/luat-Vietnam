@@ -474,23 +474,28 @@
     },
     {
       "loai": "huong_dan",
+      "so_ky_hieu": "149/2003/NĐ-CP",
+      "id": "vanban-12400"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "156/2005/NĐ-CP",
+      "id": "vanban-15064"
+    },
+    {
+      "loai": "huong_dan",
       "so_ky_hieu": "84/1998/NĐ-CP",
       "id": "vanban-5381"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "97/CP",
+      "id": "vanban-2741"
     },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "08/2003/QH11",
       "id": "vanban-93621"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "149/2003/NĐ-CP",
-      "id": "vanban-12400"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "156/2005/NĐ-CP",
-      "id": "vanban-15064"
     },
     {
       "loai": "sua_doi",
@@ -506,11 +511,6 @@
       "loai": "sua_doi",
       "so_ky_hieu": "57/2005/QH11",
       "id": "vanban-55855"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "97/CP",
-      "id": "vanban-2741"
     }
   ],
   "tinh_trang": "het_hieu_luc",

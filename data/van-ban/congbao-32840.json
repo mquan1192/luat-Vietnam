@@ -1041,6 +1041,11 @@
       "id": "vanban-15258"
     },
     {
+      "loai": "huong_dan",
+      "so_ky_hieu": "89/2008/NĐ-CP",
+      "id": "vanban-74441"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "04/2012/UBTVQH13",
       "id": "congbao-16447"
@@ -1049,11 +1054,6 @@
       "loai": "sua_doi",
       "so_ky_hieu": "05/2026/UBTVQH16",
       "id": "congbao-470184"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "89/2008/NĐ-CP",
-      "id": "vanban-74441"
     }
   ],
   "tinh_trang": "con_hieu_luc",

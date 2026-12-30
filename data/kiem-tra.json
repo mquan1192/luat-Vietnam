@@ -1,7 +1,7 @@
 {
   "so_van_ban": 10111,
   "so_loi": 0,
-  "so_canh_bao": 291,
+  "so_canh_bao": 290,
   "van_de": [
     {
       "id": "congbao-19024",
@@ -1986,14 +1986,6 @@
       "muc": "nhay_coc",
       "loi": false,
       "chi_tiet": "thiếu Điều 15, thiếu Điều 26, thiếu Điều 48, thiếu Điều 59"
-    },
-    {
-      "id": "vanban-220882",
-      "so_ky_hieu": "51/2026/NQ-CP",
-      "kb_path": "kb/luat/van-ban/nghi-quyet/51-2026-nq-cp.md",
-      "muc": "nhay_coc",
-      "loi": false,
-      "chi_tiet": "thiếu Điều 5"
     },
     {
       "id": "vanban-220917",

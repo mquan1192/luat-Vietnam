@@ -3272,8 +3272,23 @@
     },
     {
       "loai": "huong_dan",
+      "so_ky_hieu": "109/2002/NĐ-CP",
+      "id": "vanban-11376"
+    },
+    {
+      "loai": "huong_dan",
       "so_ky_hieu": "11/2016/NĐ-CP",
       "id": "congbao-19031"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "110/2002/NĐ-CP",
+      "id": "vanban-11371"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "116/2004/NĐ-CP",
+      "id": "vanban-13127"
     },
     {
       "loai": "huong_dan",
@@ -3287,6 +3302,11 @@
     },
     {
       "loai": "huong_dan",
+      "so_ky_hieu": "121/2018/NĐ-CP",
+      "id": "congbao-27301"
+    },
+    {
+      "loai": "huong_dan",
       "so_ky_hieu": "139/2006/NĐ-CP",
       "id": "vanban-18675"
     },
@@ -3294,6 +3314,11 @@
       "loai": "huong_dan",
       "so_ky_hieu": "145/2004/NĐ-CP",
       "id": "vanban-13096"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "148/2018/NĐ-CP",
+      "id": "congbao-27544"
     },
     {
       "loai": "huong_dan",
@@ -3334,6 +3359,11 @@
       "loai": "huong_dan",
       "so_ky_hieu": "29/2019/NĐ-CP",
       "id": "congbao-28751"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "33/2003/NĐ-CP",
+      "id": "vanban-11722"
     },
     {
       "loai": "huong_dan",
@@ -3387,6 +3417,11 @@
     },
     {
       "loai": "huong_dan",
+      "so_ky_hieu": "73/2014/NĐ-CP",
+      "id": "congbao-12121"
+    },
+    {
+      "loai": "huong_dan",
       "so_ky_hieu": "75/2014/NĐ-CP",
       "id": "congbao-10445"
     },
@@ -3394,6 +3429,11 @@
       "loai": "huong_dan",
       "so_ky_hieu": "81/2003/NĐ-CP",
       "id": "vanban-12085"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "81/2012/NĐ-CP",
+      "id": "congbao-4847"
     },
     {
       "loai": "huong_dan",
@@ -3407,48 +3447,18 @@
     },
     {
       "loai": "huong_dan",
+      "so_ky_hieu": "93/2002/NĐ-CP",
+      "id": "vanban-11207"
+    },
+    {
+      "loai": "huong_dan",
       "so_ky_hieu": "96/2006/NĐ-CP",
       "id": "vanban-15916"
     },
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "109/2002/NĐ-CP",
-      "id": "vanban-11376"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "110/2002/NĐ-CP",
-      "id": "vanban-11371"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "116/2004/NĐ-CP",
-      "id": "vanban-13127"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "121/2018/NĐ-CP",
-      "id": "congbao-27301"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "148/2018/NĐ-CP",
-      "id": "congbao-27544"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "33/2003/NĐ-CP",
-      "id": "vanban-11722"
-    },
-    {
-      "loai": "sua_doi",
       "so_ky_hieu": "35/2002-QH10",
       "id": "vanban-10793"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "73/2014/NĐ-CP",
-      "id": "congbao-12121"
     },
     {
       "loai": "sua_doi",
@@ -3462,18 +3472,8 @@
     },
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "81/2012/NĐ-CP",
-      "id": "congbao-4847"
-    },
-    {
-      "loai": "sua_doi",
       "so_ky_hieu": "84/2007/QH11",
       "id": "vanban-80046"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "93/2002/NĐ-CP",
-      "id": "vanban-11207"
     },
     {
       "loai": "thay_the",
