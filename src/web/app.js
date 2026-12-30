@@ -258,6 +258,7 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
 
   /* Mục lục: vạch đỏ trượt tới Điều đang đọc */
   const toc = $('.toc');
+  let toDang = () => {}; /* tô lại mục đang đọc; `den` gọi khi cuộn xong */
   if (toc) {
     const nav = $('nav', toc), links = new Map($$('a.lv3', toc).map(a => [a.getAttribute('href').slice(1), a]));
     if (matchMedia('(max-width:1080px)').matches) toc.open = false;
@@ -289,8 +290,19 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
       if (toc.open && (a.offsetTop < nav.scrollTop || a.offsetTop > nav.scrollTop + nav.clientHeight - 40)) nav.scrollTo({ top: t, behavior: still.matches ? 'auto' : 'smooth' });
     };
     if ('IntersectionObserver' in window) {
-      const spy = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) mark(e.target.id); }, { rootMargin: '-20% 0px -65% 0px' });
-      for (const el of $$('.art[id]')) spy.observe(el);
+      /* Vùng đọc thường chạm hai điều cùng lúc, mỗi trình duyệt báo theo thứ tự khác nhau (Firefox tô nhầm điều
+         trước): lấy điều cuối cùng đã bắt đầu ở phía trên vùng đọc. */
+      const arts = $$('.art[id]'), thay = new Set();
+      toDang = () => {
+        const ds = arts.filter(a => thay.has(a)), moc = Math.max(innerHeight * .2, pad() + 8);
+        const el = ds.filter(a => a.getBoundingClientRect().top <= moc).pop() || ds[0];
+        if (el) mark(el.id);
+      };
+      const spy = new IntersectionObserver(es => {
+        for (const e of es) { if (e.isIntersecting) thay.add(e.target); else thay.delete(e.target); }
+        toDang();
+      }, { rootMargin: '-20% 0px -65% 0px' });
+      for (const el of arts) spy.observe(el);
     }
     toc.addEventListener('toggle', () => { if (cur) { nav.style.setProperty('--y', cur.offsetTop + 'px'); nav.style.setProperty('--h', cur.offsetHeight + 'px'); } });
     if (location.hash) mark(decodeURIComponent(location.hash.slice(1)));
@@ -304,6 +316,9 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
     // Gồm cả đích nằm sau phần nội dung dài (vd. nút Phiếu nguồn trên màn hẹp).
     if (el.closest('.body') || el.closest('.doc')) {
       e.preventDefault();
+      /* Nhớ điều đang đọc để nút Quay lại về đúng chỗ. */
+      const dang = $$('.body .art[id]').find(x => x.getBoundingClientRect().bottom > pad());
+      history.replaceState(dang ? { cho: [dang.id, dang.getBoundingClientRect().top] } : null, '');
       history.pushState(null, '', '#' + id);
       den(el, pad());
     }
@@ -453,19 +468,30 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
   });
 
   /* Cuộn cửa sổ để `el` nằm cách mép trên `off` px. Nội dung dài dùng content-visibility: các khối
-     phía trên được dựng thật khi cuộn qua và đổi chiều cao (trình duyệt còn tự neo cuộn), nên kiểm
-     lại sau mỗi nhịp tới khi đúng chỗ. Không dùng scrollIntoView vì nó cuộn cả khối cha. */
+     phía trên được dựng thật khi cuộn qua và đổi chiều cao, nên kiểm lại tới khi đứng yên bốn nhịp
+     liền (Safari không tự neo cuộn, đúng chỗ rồi vẫn có thể trôi). Người đọc cuộn, bấm hay gõ phím
+     thì thôi. Không dùng scrollIntoView vì nó cuộn cả khối cha. */
   const pad = () => parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 80;
+  let henDen;
   const den = (el, off) => {
-    let n = 0;
+    clearTimeout(henDen);
+    let n = 0, yen = 0;
     const fix = () => {
       const t = el.getBoundingClientRect().top;
-      if (Math.abs(t - off) <= 2 || n++ > 10) return;
-      scrollTo({ top: t + scrollY - off, behavior: 'instant' });
-      setTimeout(fix, 90);
+      if (Math.abs(t - off) > 2) { yen = 0; scrollTo({ top: t + scrollY - off, behavior: 'instant' }); }
+      else if (++yen > 3) { toDang(); return; }
+      if (n++ < 14) henDen = setTimeout(fix, 90);
     };
     fix();
   };
+  for (const t of ['wheel', 'touchstart', 'pointerdown', 'keydown']) addEventListener(t, () => clearTimeout(henDen), { capture: true, passive: true });
+  /* Quay lại, đi tới, hoặc sửa neo trên thanh địa chỉ: trình duyệt tự cuộn theo chiều cao ước lượng
+     nên lệch cả nghìn px ở văn bản dài. */
+  addEventListener('popstate', e => {
+    const [id, off] = (e.state && e.state.cho) || [decodeURIComponent(location.hash.slice(1)), pad()];
+    const el = id && document.getElementById(id);
+    if (el && el.closest('.doc')) requestAnimationFrame(() => den(el, off));
+  });
 
   /* Rê chuột hoặc focus vào "khoản 2 Điều 5": xem trước nội dung chỗ được trỏ tới */
   const peek = e => {
@@ -849,7 +875,9 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
     const open = o => {
       drawer.classList.toggle('open', o); drawer.setAttribute('aria-hidden', !o);
       soBtn.setAttribute('aria-expanded', o);
-      if (o) { opener = document.activeElement || soBtn; paint(); $('#soClose').focus(); } else opener.focus();
+      /* Safari không đưa tiêu điểm vào nút khi bấm chuột: khi đó activeElement là body. */
+      const dang = document.activeElement;
+      if (o) { opener = dang && dang !== document.body ? dang : soBtn; paint(); $('#soClose').focus(); } else opener.focus();
     };
     soBtn.addEventListener('click', () => open(true));
     $('#soClose').addEventListener('click', () => open(false));
