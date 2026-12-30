@@ -6,7 +6,7 @@ Labels: **OBSERVED** = value measured on the five reference demos (the study mat
 
 Short names: **E-out** = `--q-ease-out-quint` (`cubic-bezier(.22,1,.36,1)`, OBSERVED on Cirrel, Fernly, Prism); **E-inout** = `--q-ease-in-out` (`cubic-bezier(.65,0,.35,1)`, OBSERVED on Cirrel); **E-over** = `--q-ease-overshoot` (`cubic-bezier(.34,1.56,.64,1)`, OBSERVED on Ledge, allowed only for E-SW-1). Durations default to the starter scale 120 / 180 / 280 / 420 ms (PROPOSED). **RM** = behaviour under `prefers-reduced-motion: reduce`. **Cost**: Low = compositor only; Mid = small repaint; High = layout or large blur.
 
-This file holds the measured values (§ 1), page and theme transitions (§ 3) and how to use an effect (§ 4). Component effects (§ 2) are in [effects components](effects-components.md); landing effects (§ 5) are in [effects landing](effects-landing.md).
+This file holds the measured values (§ 1), page and theme transitions (§ 3) and how to use an effect (§ 4). Component effects (§ 2) are in [effects components](effects-components.md); landing effects (§ 5) are in [effects landing](effects-landing.md). Action and form effects (§ 6) are in [effects actions](effects-actions.md); status and assistant effects (§ 7) are in [effects status](effects-status.md).
 
 
 ## 1. Measured effects of the reference demos
@@ -28,7 +28,7 @@ This file holds the measured values (§ 1), page and theme transitions (§ 3) an
 | M-14 | Prism | Ping dot | scale 1 → 3.2, opacity .85 → 0, 1.6–1.8 s `cubic-bezier(.2,.6,.3,1)` loop |
 | M-15 | Prism | Theme switch | WAAPI 380 ms `cubic-bezier(.4,0,.2,1)` + view-transition group 250 ms |
 | M-16 | Prism | Card / legend fade; gauge stroke | opacity 250 ms; `stroke` 400 ms |
-| M-17 | Prism | Card glow element | 360×360 round element; behaviour not recorded (INFERRED pointer spotlight) |
+| M-17 | Prism | Card glow element | 360×360 round element; behaviour not recorded (INFERRED light under the pointer); a finding only, not used |
 | M-18 | Ledge | Topbar glass | `blur(16px) saturate(1.3)`; bg alpha .82 |
 | M-19 | Ledge | Switch with slight overshoot | knob transform 350 ms E-over; track 250 ms |
 | M-20 | Ledge | New-row flash; beacon | `newrow` 2.4 s ease-out (colour not recorded); beacon scale 1 → 3.2, opacity .6 → 0, 1.8 s loop |
@@ -50,7 +50,7 @@ What the numbers say: three demos share E-out; four of five keep glass on the to
 
 ## 4. Using an effect
 
-1. Pick the effect by purpose (feedback, orientation, state change), not by looks. One expressive effect per view at most (sheen, spotlight, stamp, ping).
+1. Pick the effect by purpose (feedback, orientation, state change), not by looks. One expressive effect per view at most (sheen, stamp, ping).
 2. Check the budget in [performance](performance.md) § 3 and the glass tier in [glass](glass.md).
 3. Glass tiers use `.q-glass--solid|frosted|clear`; the controlled backdrop behind `clear` glass is `.q-wall`.
 4. Keep the RM column: final content visible, no loop, no delay.
