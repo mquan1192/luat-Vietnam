@@ -3995,6 +3995,16 @@
     },
     {
       "loai": "huong_dan",
+      "so_ky_hieu": "120/2011/NĐ-CP",
+      "id": "congbao-3679"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "128/2024/NĐ-CP",
+      "id": "congbao-42886"
+    },
+    {
+      "loai": "huong_dan",
       "so_ky_hieu": "140/2007/NĐ-CP",
       "id": "vanban-38341"
     },
@@ -4002,6 +4012,11 @@
       "loai": "huong_dan",
       "so_ky_hieu": "158/2006/NĐ-CP",
       "id": "vanban-19097"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "173/2024/NĐ-CP",
+      "id": "congbao-43637"
     },
     {
       "loai": "huong_dan",
@@ -4017,6 +4032,11 @@
       "loai": "huong_dan",
       "so_ky_hieu": "23/2007/NĐ-CP",
       "id": "vanban-20475"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "239/2026/NĐ-CP",
+      "id": "congbao-469871"
     },
     {
       "loai": "huong_dan",
@@ -4040,6 +4060,16 @@
     },
     {
       "loai": "huong_dan",
+      "so_ky_hieu": "43/2009/NĐ-CP",
+      "id": "vanban-86502"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "51/2018/NĐ-CP",
+      "id": "congbao-26276"
+    },
+    {
+      "loai": "huong_dan",
       "so_ky_hieu": "59/2006/NĐ-CP",
       "id": "vbpl-16019"
     },
@@ -4047,6 +4077,11 @@
       "loai": "huong_dan",
       "so_ky_hieu": "59/NĐ-CP",
       "id": "vanban-15310"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "68/2009/NĐ-CP",
+      "id": "vbpl-11681"
     },
     {
       "loai": "huong_dan",
@@ -4060,48 +4095,8 @@
     },
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "120/2011/NĐ-CP",
-      "id": "congbao-3679"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "128/2024/NĐ-CP",
-      "id": "congbao-42886"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "141/NQ-CP",
-      "id": "congbao-469678"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "173/2024/NĐ-CP",
-      "id": "congbao-43637"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "239/2026/NĐ-CP",
-      "id": "congbao-469871"
-    },
-    {
-      "loai": "sua_doi",
       "so_ky_hieu": "27/2026/QH16",
       "id": "congbao-472123"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "43/2009/NĐ-CP",
-      "id": "vanban-86502"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "51/2018/NĐ-CP",
-      "id": "congbao-26276"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "68/2009/NĐ-CP",
-      "id": "vbpl-11681"
     }
   ]
 }

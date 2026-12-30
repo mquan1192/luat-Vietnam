@@ -850,13 +850,13 @@
   "bi_tac_dong": [
     {
       "loai": "huong_dan",
-      "so_ky_hieu": "70/2024/NĐ-CP",
-      "id": "congbao-42136"
-    },
-    {
-      "loai": "sua_doi",
       "so_ky_hieu": "58/2026/NĐ-CP",
       "id": "congbao-468975"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "70/2024/NĐ-CP",
+      "id": "congbao-42136"
     }
   ],
   "tinh_trang": "con_hieu_luc",

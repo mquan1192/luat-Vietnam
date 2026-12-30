@@ -47,20 +47,6 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
     new ResizeObserver(() => d.style.setProperty('--topH', top.offsetHeight + 'px')).observe(top);
   }
 
-  /* Ánh sáng trên tấm kính đi theo con trỏ (gộp theo khung hình để nhẹ máy) */
-  const GLASS = '.hit,.box,.toc,.filters,.empty,.facts>div,.chip,.pager a';
-  let glEl = null, glX = 0, glY = 0, glRaf = 0;
-  if (matchMedia('(hover:hover)').matches) document.addEventListener('pointermove', e => {
-    const el = e.target.closest && e.target.closest(GLASS);
-    if (glEl && glEl !== el) { glEl.style.removeProperty('--px'); glEl.style.removeProperty('--py'); }
-    glEl = el; glX = e.clientX; glY = e.clientY;
-    if (el && !glRaf) glRaf = requestAnimationFrame(() => {
-      glRaf = 0; if (!glEl) return;
-      const r = glEl.getBoundingClientRect();
-      glEl.style.setProperty('--px', glX - r.left + 'px'); glEl.style.setProperty('--py', glY - r.top + 'px');
-    });
-  }, { passive: true });
-
   /* Hiện dần khi cuộn tới: vạch vàng dưới tiêu đề mục, thẻ số liệu, nhãn loại văn bản */
   const rv = $$('h2.sec,.facts,.chips,.ve-do');
   for (const c of $$('.chips')) $$('.chip', c).forEach((x, i) => x.style.setProperty('--i', i));
@@ -82,11 +68,32 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
   for (const f of $$('form.q')) f.addEventListener('submit', () => { const b = $('.btn', f); if (b) b.classList.add('busy'); });
   addEventListener('pageshow', () => { for (const b of $$('.btn.busy')) b.classList.remove('busy'); });
 
-  /* Màn hẹp: thu sơ đồ và phần "Cách xem, sắp xếp" để kết quả lên sớm; màn rộng luôn mở */
+  /* Màn hẹp: thu phần "Cách xem, sắp xếp" để kết quả lên sớm; màn rộng luôn mở */
   const hep = matchMedia('(max-width:760px)');
-  const thuGon = () => { for (const d of $$('.sodo-tim,.cxem')) d.open = !hep.matches || 'mo' in d.dataset; };
+  const thuGon = () => { for (const d of $$('.cxem')) d.open = !hep.matches || 'mo' in d.dataset; };
   if (hep.matches) thuGon();
   hep.addEventListener('change', thuGon);
+
+  /* Màn 2K: phần ví dụ của thẻ trả lời đứng ở cột phải nên mở sẵn */
+  if (matchMedia('(min-width:2200px)').matches) for (const x of $$('.srr>.soan>.kd-n>details')) x.open = true;
+
+  /* Trang liệt kê các câu trả lời: mở đúng thẻ mà địa chỉ trỏ tới */
+  if ($('.kd-dai')) {
+    const moThe = () => {
+      const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (el && el.matches('details.kd-dai')) { el.open = true; el.scrollIntoView(); }
+    };
+    addEventListener('hashchange', moThe); moThe();
+    document.addEventListener('click', e => {
+      const a = e.target.closest('.soan-ml a');
+      if (a && a.getAttribute('href') === location.hash) moThe();
+    });
+  }
+
+  /* Robot chờ "AI chọn": cuộn khuất thì dừng */
+  if ('IntersectionObserver' in window) for (const rb of $$('.rb')) {
+    new IntersectionObserver(es => { for (const e of es) rb.classList.toggle('nghi', !e.isIntersecting); }).observe(rb);
+  }
 
   /* Bảng rộng hơn khung: vào được bằng bàn phím để cuộn ngang */
   const bangCuon = () => {

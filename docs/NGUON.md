@@ -68,7 +68,7 @@ Ghi nhận khi đọc (bộ đọc `luat vanban`):
 
 - Trang danh sách: `/van-ban-dang-cong-bao/<loại>.htm`, trang tiếp theo `/<loại>/trang-N.htm`; tổng số trang nằm trong biến `totalPageSodo`.
 - Trang văn bản: thuộc tính trong khối `.popup__detail--thuoctinh` (Loại, Số ký hiệu, Cơ quan, Ngày ban hành, Trích yếu, Người ký, Ngày hiệu lực, Công báo số).
-- Toàn văn không có trong HTML; nằm trong file `.docx` / `.pdf` qua `g7.cdnchinhphu.vn/api/download/stream`.
+- Toàn văn không có trong HTML; nằm trong file `.docx` / `.pdf`. Kiểm ngày 30/12/2026: trang dẫn tới `congbaocdn.chinhphu.vn`, tên file ở thuộc tính `data-file`; địa chỉ cũ `g7.cdnchinhphu.vn/api/download/stream` trả HTTP 503. Văn bản thu ngày 29 và 30/12/2026 bị thiếu file vì vậy, `luat bo-sung-pdf` đọc lại trang và lấy bù (tự chạy trong đợt Chủ nhật).
 - File `.docx` của Công báo dùng dấu `\` trong tên mục zip (`word\document.xml`); bộ đọc đã xử lý.
 - Văn bản trước khoảng năm 2020 thường chỉ có `.doc` (Word 97) hoặc chỉ có `.pdf`. Một số file `.doc` chứa ảnh scan, nặng tới gần 200 MB.
 - Một số file của nguồn chỉ có trang đầu hoặc lệnh công bố, không có toàn văn; trang KB ghi chú để đối chiếu PDF.

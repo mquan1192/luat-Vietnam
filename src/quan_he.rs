@@ -445,6 +445,20 @@ fn bac(d: &VanBan) -> u8 {
     }
 }
 
+/// Bậc suy từ số hiệu, dùng khi văn bản được nhắc không có trong kho; không rõ thì coi là thấp nhất.
+fn bac_theo_so(so: &str) -> u8 {
+    let so = so.to_uppercase();
+    if so.contains("UBTVQH") {
+        2
+    } else if so.contains("/QH") {
+        1
+    } else if so.contains("NĐ-CP") {
+        3
+    } else {
+        5
+    }
+}
+
 /// Sửa ngày hiệu lực khi thuộc tính của trang nguồn rõ ràng sai: để trống, ghi năm 1900, hoặc chép
 /// ngày ban hành, hoặc gõ nhầm thành một ngày trước đó, trong khi điều hiệu lực của chính văn bản ghi
 /// một ngày sau ngày ban hành. Nghị quyết áp dụng lùi ngày thì điều hiệu lực không ghi ngày sau, nên
@@ -873,6 +887,12 @@ pub fn dien(
         ds.find(|x| x.1 == Some(nam)).map(|x| x.0.clone())
     };
 
+    let bac_id: HashMap<String, u8> = ngoai
+        .iter()
+        .chain(docs.iter())
+        .map(|d| (d.id.clone(), bac(d)))
+        .collect();
+
     // (văn bản mới, văn bản cũ) → ngày hết hiệu lực ghi riêng cho văn bản cũ.
     let mut het_rieng: HashMap<(String, String), NaiveDate> = HashMap::new();
     let mut tu_het_ds: Vec<Option<NaiveDate>> = Vec::with_capacity(docs.len());
@@ -942,7 +962,31 @@ pub fn dien(
                 }
             }
         }
+        // Văn bản cấp dưới không sửa, không bãi bỏ được luật hay nghị định. Trích yếu dạng "sửa đổi
+        // nghị định quy định chi tiết Luật X" nhắc tên luật mà nghị định hướng dẫn, không phải sửa luật.
+        let huong_dan = ["chi tiết", "hướng dẫn"]
+            .iter()
+            .any(|k| d.trich_yeu.to_lowercase().contains(k));
+        let bac_d = bac(d);
+        let mut qh: Vec<QuanHe> = qh
+            .into_iter()
+            .filter_map(|mut q| {
+                let cao_hon = match q.id.as_ref().and_then(|id| bac_id.get(id)) {
+                    Some(b) => *b,
+                    None => bac_theo_so(&q.so_ky_hieu),
+                };
+                if q.loai == "huong_dan" || bac_d < 3 || cao_hon > 3 || cao_hon >= bac_d {
+                    return Some(q);
+                }
+                if q.loai == "sua_doi" && huong_dan {
+                    q.loai = "huong_dan".into();
+                    return Some(q);
+                }
+                None
+            })
+            .collect();
         qh.sort();
+        qh.dedup();
         d.quan_he = qh;
         d.bi_tac_dong.clear();
         tu_het_ds.push(tu_het);
@@ -1049,6 +1093,45 @@ mod tests {
         assert!(linh_vuc("Nghị định quy định về thuế giá trị gia tăng")
             .contains(&"Tài chính, thuế, ngân hàng".to_string()));
         assert!(linh_vuc("về việc phê chuẩn kết quả").is_empty());
+    }
+
+    /// Nghị định nhắc tên luật trong trích yếu thì hướng dẫn luật đó, không phải sửa luật.
+    #[test]
+    fn nghi_dinh_khong_sua_luat() {
+        let vb = |id: &str, so: &str, loai: &str, ty: &str| -> VanBan {
+            serde_json::from_value(serde_json::json!({
+                "id": id, "so_ky_hieu": so, "loai": loai, "co_quan": "", "trich_yeu": ty,
+                "nguoi_ky": "", "kb_path": "", "so_dieu": 0, "cau_truc": [],
+                "nguon": {"ten": "", "url": "", "fetched_at": "2026-01-01T00:00:00Z", "page_sha256": "", "files": []},
+            }))
+            .unwrap()
+        };
+        let mut ds = vec![
+            vb("l", "31/2024/QH15", "Luật", "Luật Đất đai"),
+            vb("l2", "43/2024/QH15", "Luật", "Luật sửa đổi, bổ sung một số điều của Luật số 31/2024/QH15"),
+            vb("n1", "102/2024/NĐ-CP", "Nghị định", "Nghị định quy định về đất"),
+            vb(
+                "n2",
+                "49/2026/NĐ-CP",
+                "Nghị định",
+                "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 102/2024/NĐ-CP quy định chi tiết Luật số 31/2024/QH15",
+            ),
+            vb("n3", "50/2026/NĐ-CP", "Nghị định", "Nghị định sửa đổi thủ tục nêu tại Luật số 31/2024/QH15"),
+        ];
+        super::dien(&mut ds, &[], None);
+        let qh = |i: usize| -> Vec<(&str, &str)> {
+            ds[i]
+                .quan_he
+                .iter()
+                .map(|q| (q.loai.as_str(), q.so_ky_hieu.as_str()))
+                .collect()
+        };
+        assert_eq!(qh(1), [("sua_doi", "31/2024/QH15")]);
+        assert_eq!(
+            qh(3),
+            [("huong_dan", "31/2024/QH15"), ("sua_doi", "102/2024/NĐ-CP")]
+        );
+        assert!(qh(4).is_empty());
     }
 
     #[test]

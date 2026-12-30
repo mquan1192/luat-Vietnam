@@ -524,13 +524,13 @@
   "bi_tac_dong": [
     {
       "loai": "huong_dan",
-      "so_ky_hieu": "30/1998/NĐ-CP",
-      "id": "vanban-5264"
-    },
-    {
-      "loai": "sua_doi",
       "so_ky_hieu": "26/2001/NĐ-CP",
       "id": "vanban-9086"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "30/1998/NĐ-CP",
+      "id": "vanban-5264"
     }
   ],
   "tinh_trang": "het_hieu_luc"

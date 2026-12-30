@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220923",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220923&classid=1",
+  "fetched_at": "2026-12-30T00:07:33.466457517Z",
+  "page_sha256": "8ae263e3e47e87602822e27bee3973a7cf5ac1b02d1b4d4dda07a0193889622e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/12/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Nguyễn Việt Sơn",
+    "Số, ký hiệu": "83/2026/TT-BCT",
+    "Trích yếu": "Quy định đặc điểm kinh tế - kỹ thuật của dịch vụ vận chuyển khí thiên nhiên bằng đường ống và dịch vụ tồn trữ, tái hóa, vận chuyển và phân phối khí thiên nhiên hóa lỏng cho sản xuất điện"
+  },
+  "files": [
+    {
+      "name": "83-bct.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/83-bct.signed.pdf",
+      "path": "raw/vanban/220923/83-bct.signed.pdf",
+      "sha256": "354a292e6d9882c1e4d60954257e73483bd15c7b9df8db853216897c8450fe94",
+      "bytes": 1295238,
+      "content_type": "application/pdf"
+    }
+  ]
+}

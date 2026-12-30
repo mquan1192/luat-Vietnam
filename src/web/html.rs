@@ -39,7 +39,7 @@ pub fn qs(s: &str) -> String {
 /// sáng tối của máy: cùng công thức, tọa độ và cách làm với Khảo Huyền Kinh (web/giao-dien/boot.js).
 /// Trình duyệt hoặc Dark Reader ép nền tối cũng không đổi được kết quả: ban ngày trang vẫn sáng.
 /// `chan()` tắt tấm phủ của Dark Reader ở kiểu Filter và Static, hai kiểu này không đọc `darkreader-lock`.
-pub(crate) const HEAD_JS: &str = r#"(function(){var d=document.documentElement,m='auto';try{m=localStorage.getItem('luat-mode')||'auto'}catch(e){}if(!/^(auto|light|dark)$/.test(m))m='auto';window.qlawTroi=function(t){var R=Math.PI/180,P=2*Math.PI,s=Math.sin,lw=-106.7009*R,phi=10.7769*R,n=Math.round(t/864e5-10957.5-9e-4-lw/P);for(var k=n-1;k<n+2;k++){var j=9e-4+lw/P+k,m=R*(357.5291+.98560028*j),l=m+R*(1.9148*s(m)+.02*s(2*m)+3e-4*s(3*m)+102.9372)+Math.PI,D=Math.asin(s(l)*s(R*23.4397)),w=Math.acos((s(-.833*R)-s(phi)*s(D))/(Math.cos(phi)*Math.cos(D)))/P,g=(j+.0053*s(m)-.0069*s(2*l)+10957.5)*864e5;if(t>=g-w*864e5&&t<g+w*864e5)return true}return false};function dat(){d.dataset.mode=m==='auto'?(qlawTroi(Date.now())?'light':'dark'):m}d.dataset.pref=m;dat();function chan(){var s=document.getElementById('dark-reader-style');if(s&&s.media!=='not all')s.media='not all'}chan();new MutationObserver(chan).observe(document.head,{childList:true});try{var c=localStorage.getItem('luat-co');if(/^[1-5]$/.test(c))d.dataset.co=c;if(localStorage.getItem('luat-chu-to')==='1')d.dataset.chuTo=1;if(localStorage.getItem('luat-kinh')==='dac')d.setAttribute('data-lg-solid','')}catch(e){}})()"#;
+pub(crate) const HEAD_JS: &str = r#"(function(){var d=document.documentElement,m='auto';try{m=localStorage.getItem('luat-mode')||'auto'}catch(e){}if(!/^(auto|light|dark)$/.test(m))m='auto';window.qlawTroi=function(t){var R=Math.PI/180,P=2*Math.PI,s=Math.sin,lw=-106.7009*R,phi=10.7769*R,n=Math.round(t/864e5-10957.5-9e-4-lw/P);for(var k=n-1;k<n+2;k++){var j=9e-4+lw/P+k,m=R*(357.5291+.98560028*j),l=m+R*(1.9148*s(m)+.02*s(2*m)+3e-4*s(3*m)+102.9372)+Math.PI,D=Math.asin(s(l)*s(R*23.4397)),w=Math.acos((s(-.833*R)-s(phi)*s(D))/(Math.cos(phi)*Math.cos(D)))/P,g=(j+.0053*s(m)-.0069*s(2*l)+10957.5)*864e5;if(t>=g-w*864e5&&t<g+w*864e5)return true}return false};function dat(){d.dataset.mode=m==='auto'?(qlawTroi(Date.now())?'light':'dark'):m}d.dataset.pref=m;dat();function chan(){var s=document.getElementById('dark-reader-style');if(s&&s.media!=='not all')s.media='not all'}chan();new MutationObserver(chan).observe(document.head,{childList:true});try{var c=localStorage.getItem('luat-co');if(/^[1-5]$/.test(c))d.dataset.co=c;if(localStorage.getItem('luat-chu-to')==='1')d.dataset.chuTo=1;if(localStorage.getItem('luat-kinh')==='dac')d.setAttribute('data-lg-solid','')}catch(e){}d.classList.add('cho-js');addEventListener('load',function(){if(!d.classList.contains('js'))d.classList.remove('cho-js')})})()"#;
 
 /// Công tắc ba nấc ở đầu trang: tự đổi theo mặt trời, luôn sáng, luôn tối. Là nhóm ô chọn nên phím mũi
 /// tên và trình đọc màn hình dùng được ngay; app.js hiện ra và đánh dấu nấc đang chọn.
@@ -331,7 +331,7 @@ pub fn layout(app: &App, p: Page) -> String {
     // Lấy từ Cargo.toml để chân trang luôn khớp với bản đang chạy.
     let ban = env!("CARGO_PKG_VERSION");
     format!(
-        r#"<!doctype html>
+        r##"<!doctype html>
 <html lang="vi"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}{DUOI_TIEU_DE}</title>
@@ -342,6 +342,9 @@ pub fn layout(app: &App, p: Page) -> String {
 <meta name="color-scheme" content="light dark">
 <script>{HEAD_JS}</script>
 <link rel="preload" href="{b}/static/fonts/be-vietnam-pro-vietnamese-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{b}/static/fonts/be-vietnam-pro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{b}/static/fonts/source-serif-4-vietnamese-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{b}/static/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="{b}/static/icons/favicon.ico?v={v}" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="{b}/static/icons/favicon.svg?v={v}">
 <link rel="apple-touch-icon" href="{b}/static/icons/apple-touch-icon.png?v={v}">
@@ -351,6 +354,7 @@ pub fn layout(app: &App, p: Page) -> String {
 {cho_dau}
 <script src="{b}/static/app.js?v={v}" defer></script>
 </head><body>
+<a class="toi-nd" href="#noi-dung">Tới nội dung</a>
 <div class="bar" aria-hidden="true"></div>
 <header class="top"><div class="wrap">
 <a class="brand" href="{b}/">{DAU_TRANG}{SITE}</a>
@@ -362,7 +366,7 @@ pub fn layout(app: &App, p: Page) -> String {
 {cho_nut}
 {CONG_TAC_MAU}
 </div></header>
-<main>{hero}<div class="wrap page">{body}</div></main>
+<main id="noi-dung" tabindex="-1">{hero}<div class="wrap page">{body}</div></main>
 <footer><div class="wrap"><span class="fmark">{ICON_CAN}</span><div><p>Dữ liệu tổng hợp đến ngày {asof}. Nguồn và bản gốc của từng văn bản ghi ở Phiếu nguồn trên trang văn bản đó.</p><p>Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Nội dung trích tự động; khi cần căn cứ pháp lý, hãy đối chiếu bản gốc. <a href="{b}{ve}">Về QLaw</a> <a href="{b}/huong-dan">Hướng dẫn sử dụng</a><a class="gh" href="{REPO}" rel="noopener" title="Mã nguồn trên GitHub">{ICON_GH}<span>Mã nguồn</span></a><span class="ver">Phiên bản {ban}</span></p></div></div></footer>
 <button class="totop lg" type="button" aria-label="Lên đầu trang" hidden><span class="lg__lens" aria-hidden="true"></span>{ICON_LEN}</button>
 <dialog id="helpDlg" aria-labelledby="helpT"><header><h2 id="helpT">Hướng dẫn nhanh</h2><button class="tbtn" type="button" id="helpClose">Đóng</button></header>
@@ -376,7 +380,7 @@ pub fn layout(app: &App, p: Page) -> String {
 <aside class="drawer" id="soDrawer" role="dialog" aria-label="Sổ ghi" aria-hidden="true" hidden><header><h2>Sổ ghi</h2><span class="num" id="soCount"></span><button class="tbtn" type="button" id="soClose" aria-label="Đóng sổ ghi">Đóng</button></header>
 <div class="list" id="soList"></div>
 <footer><div class="row"><button class="pill" type="button" id="soMd" aria-pressed="true">Markdown</button><button class="pill" type="button" id="soPr" aria-pressed="false">Prompt cho AI</button><button class="pill clr" type="button" id="soClear">Xóa hết</button></div><pre id="soOut" tabindex="0" aria-label="Bản xem trước"></pre><button class="pbtn" type="button" id="soCopy">Chép vào bộ nhớ tạm</button></footer></aside>
-</body></html>"#,
+</body></html>"##,
         mau = "#7C0B13",
         ve = super::ve::DUONG,
         cho_dau = super::da_ngu::CHO_DAU,
@@ -2474,8 +2478,8 @@ fn bo_the(s: &str) -> String {
         .collect()
 }
 
-/// Một thẻ soạn sẵn. `mo` = mở sẵn phần gập (trang liệt kê mọi thẻ; ở đó đầu mục là tên thẻ, không
-/// lặp lại chữ "Trả lời nhanh").
+/// Một thẻ soạn sẵn. `mo` = trang liệt kê mọi thẻ: cả thẻ gập lại, đầu mục là tên thẻ, không lặp lại
+/// chữ "Trả lời nhanh", và phần ví dụ mở sẵn bên trong.
 fn soan_the(app: &App, t: &super::tra_loi::The, mo: bool) -> String {
     let phu = if t.duyet {
         format!("Đối chiếu ngày {}", esc(&t.kiem_ngay))
@@ -2483,12 +2487,15 @@ fn soan_the(app: &App, t: &super::tra_loi::The, mo: bool) -> String {
         "Bản nháp, chưa duyệt".into()
     };
     let ten = esc(&t.tieu_de);
+    let the = if mo { "details" } else { "section" };
     let mut s = format!(
-        r#"<section class="kd{} soan" id="{}">{}<div class="kd-n">{}<p class="soan-ly">Phần này do AI tổng hợp. Hãy kiểm tra lại bằng các điều luật dẫn ở bên dưới trước khi dùng.</p><div class="soan-n" lang="vi">{}</div>"#,
+        r#"<{the} class="kd{} soan" id="{}">{}<div class="kd-n">{}<p class="soan-ly">Phần này do AI tổng hợp. Hãy kiểm tra lại bằng các điều luật dẫn ở bên dưới trước khi dùng.</p><div class="soan-n" lang="vi">{}</div>"#,
         if mo { " kd-dai" } else { "" },
         esc(&t.id),
         if mo {
             dau_muc(DM_TL, &format!("<span data-ten>{ten}</span>"), &phu)
+                .replacen("<header", "<summary", 1)
+                .replacen("</header>", "</summary>", 1)
         } else {
             dau_muc(DM_TL, "Trả lời nhanh", &phu)
         },
@@ -2509,7 +2516,7 @@ fn soan_the(app: &App, t: &super::tra_loi::The, mo: bool) -> String {
     }
     let _ = write!(
         s,
-        r#"<p class="soan-ft">QLaw soạn từ các điều dẫn ở trên, đối chiếu ngày {}.</p></div></section>"#,
+        r#"<p class="soan-ft">QLaw soạn từ các điều dẫn ở trên, đối chiếu ngày {}.</p></div></{the}>"#,
         esc(&t.kiem_ngay)
     );
     s
@@ -2535,17 +2542,35 @@ pub fn tra_loi(app: &App) -> String {
         s.push_str(r#"<p class="lede">Chưa có câu trả lời soạn sẵn nào.</p>"#);
     } else {
         s.push_str(r#"<p class="lede">Công thức và bảng tổng hợp cho các câu hay hỏi, soạn từ văn bản trong kho và dẫn tới từng điều.</p><ul class="soan-ml">"#);
+        // Xếp theo lĩnh vực của văn bản làm căn cứ chính, lĩnh vực nhiều thẻ đứng trước.
+        let mut nhom: Vec<(&str, Vec<&super::tra_loi::The>)> = Vec::new();
         for t in &ds {
+            let lv = t
+                .can_cu
+                .iter()
+                .filter_map(|c| app.by_id.get(&c.id))
+                .find_map(|&i| app.catalog[i].linh_vuc.first())
+                .map_or("Lĩnh vực khác", String::as_str);
+            match nhom.iter_mut().find(|n| n.0 == lv) {
+                Some(n) => n.1.push(t),
+                None => nhom.push((lv, vec![t])),
+            }
+        }
+        nhom.sort_by_key(|n| std::cmp::Reverse(n.1.len()));
+        for (k, (lv, ds)) in nhom.iter().enumerate() {
             let _ = write!(
                 s,
-                r##"<li><a href="#{}" data-ten>{}</a></li>"##,
-                esc(&t.id),
-                esc(&t.tieu_de)
+                r##"<li><a href="#cd-{k}">{}</a> <span class="num">({})</span></li>"##,
+                esc(lv),
+                ds.len()
             );
         }
         s.push_str("</ul>");
-        for t in ds {
-            s.push_str(&soan_the(app, t, true));
+        for (k, (lv, ds)) in nhom.iter().enumerate() {
+            let _ = write!(s, r#"<h2 class="soan-cd" id="cd-{k}">{}</h2>"#, esc(lv));
+            for t in ds {
+                s.push_str(&soan_the(app, t, true));
+            }
         }
     }
     layout(
@@ -2854,6 +2879,9 @@ pub fn results_ex(
         }
     );
     // Thứ tự trên trang: dòng cách tìm, trả lời nhanh, AI chọn, điều gần nghĩa, kết quả.
+    if let Some(d) = r.so_do.as_ref().filter(|_| page == 0) {
+        s.push_str(&mo_van_ban(app, d));
+    }
     s.push_str(&cach_tim_line(app, q, f, xem, r));
     s.push_str(tieng_line(r));
     if page == 0 && !f.td && f.sx.is_empty() {
@@ -3081,7 +3109,7 @@ struct Ngu<'a> {
     id: &'a str,
     /// Neo của điều đang dựng (rỗng ngoài điều).
     art: String,
-    khoan: Option<String>,
+    trong_khoan: bool,
     trong_diem: bool,
     neo: std::collections::HashSet<String>,
 }
@@ -3198,28 +3226,26 @@ impl Ngu<'_> {
         out
     }
 
-    /// Một dòng nội dung ngoài bảng; trong điều thì tách khoản, điểm, gạch đầu dòng.
-    fn dong(&mut self, s: &mut String, line: &str) {
+    /// Một dòng nội dung ngoài bảng; trong điều thì tách khoản, điểm, gạch đầu dòng. `ma` là mã neo
+    /// của dòng, lấy từ `neo_dong`.
+    fn dong(&mut self, s: &mut String, line: &str, ma: Option<&str>) {
         if self.art.is_empty() {
             let _ = write!(s, "<p>{}</p>", self.lien_ket(&esc(line)));
             return;
         }
         match dong_loai(line) {
             Dong::Khoan(k, rest) => {
-                let id = format!("{}-k{k}", self.art);
+                let id = ma.unwrap_or_default();
                 let _ = write!(
                     s,
                     r##"<p class="k" id="{id}"><a class="kn" href="#{id}" title="Liên kết tới khoản {k}">{k}.</a> {}</p>"##,
                     self.lien_ket(&esc(rest))
                 );
-                self.khoan = Some(k.to_string());
+                self.trong_khoan = true;
                 self.trong_diem = false;
             }
             Dong::Diem(x, rest) => {
-                let id = match &self.khoan {
-                    Some(k) => format!("{}-k{k}-{x}", self.art),
-                    None => format!("{}-{x}", self.art),
-                };
+                let id = ma.unwrap_or_default();
                 let _ = write!(
                     s,
                     r##"<p class="d" id="{id}"><a class="kn" href="#{id}" title="Liên kết tới điểm {x}">{x})</a> {}</p>"##,
@@ -3233,7 +3259,7 @@ impl Ngu<'_> {
                     r#"<p class="g{}">{}</p>"#,
                     if self.trong_diem {
                         " gd"
-                    } else if self.khoan.is_some() {
+                    } else if self.trong_khoan {
                         " gk"
                     } else {
                         ""
@@ -3351,27 +3377,72 @@ fn bang_dan_trang(b: &[Vec<&str>], id: &str) -> String {
     s
 }
 
+/// Dòng nào nằm trong đoạn trích “...” của điều sửa đổi luật khác. Dấu mở không có dấu đóng (hay gặp ở
+/// bản scan) thì không tính, để phần sau của điều không bị coi nhầm là đoạn trích.
+fn trong_trich(dong: &[String]) -> Vec<bool> {
+    let mut out = vec![false; dong.len()];
+    let mut mo: Option<usize> = None;
+    for (i, l) in dong.iter().enumerate() {
+        for c in l.chars() {
+            match c {
+                '“' if mo.is_none() => mo = Some(i),
+                '”' => {
+                    if let Some(tu) = mo.take() {
+                        // Dòng có dấu mở vẫn là của điều; các dòng sau nó mới nằm trong đoạn trích.
+                        out[tu + 1..=i.max(tu)].fill(true);
+                    }
+                }
+                _ => {}
+            }
+        }
+    }
+    out
+}
+
+/// Mã neo của từng dòng khoản, điểm trong điều `a`, mỗi mã một lần. Khoản, điểm của chính điều được
+/// giữ mã gọn (`dieu-5-k2-a`); dòng trong đoạn trích mà trùng thì thêm số thứ tự (`dieu-5-k2-a-2`).
+fn neo_dong(a: &str, dong: &[String]) -> Vec<Option<String>> {
+    let trich = trong_trich(dong);
+    let mut out = vec![None; dong.len()];
+    let mut da = std::collections::HashSet::new();
+    for luot_trich in [false, true] {
+        let mut khoan: Option<&str> = None;
+        for (i, l) in dong.iter().enumerate() {
+            if trich[i] && !luot_trich {
+                continue;
+            }
+            let goc = match dong_loai(l) {
+                Dong::Khoan(k, _) => {
+                    khoan = Some(k);
+                    format!("{a}-k{k}")
+                }
+                Dong::Diem(x, _) => match khoan {
+                    Some(k) => format!("{a}-k{k}-{x}"),
+                    None => format!("{a}-{x}"),
+                },
+                _ => continue,
+            };
+            if trich[i] != luot_trich {
+                continue;
+            }
+            let mut ma = goc.clone();
+            let mut lan = 2;
+            while !da.insert(ma.clone()) {
+                ma = format!("{goc}-{lan}");
+                lan += 1;
+            }
+            out[i] = Some(ma);
+        }
+    }
+    out
+}
+
 /// Mọi neo điều, khoản, điểm của văn bản (để chỉ nối liên kết tới chỗ có thật).
 fn neo_van_ban(d: &VanBan) -> std::collections::HashSet<String> {
     let mut out = std::collections::HashSet::new();
     for n in d.cau_truc.iter().filter(|n| n.kind == Kind::Dieu) {
         let a = super::search::anchor_of(&n.so);
-        let mut khoan: Option<&str> = None;
-        for l in &n.noi_dung {
-            match dong_loai(l) {
-                Dong::Khoan(k, _) => {
-                    out.insert(format!("{a}-k{k}"));
-                    khoan = Some(k);
-                }
-                Dong::Diem(x, _) => {
-                    out.insert(match khoan {
-                        Some(k) => format!("{a}-k{k}-{x}"),
-                        None => format!("{a}-{x}"),
-                    });
-                }
-                _ => {}
-            }
-        }
+        out.extend(neo_dong(&a, &n.noi_dung).into_iter().flatten());
         out.insert(a);
     }
     out
@@ -3510,6 +3581,8 @@ const SO_DO_IT_NHAT: usize = 2;
 pub fn so_do(app: &App, d: &VanBan, trang_tim: bool) -> String {
     // Mỗi loại quan hệ hiện tối đa chừng này văn bản.
     let cap = if trang_tim { 3 } else { 6 };
+    // Trang tìm có h2 ở tên khối; trang văn bản thì nhóm quan hệ nằm ngay dưới h1.
+    let h = if trang_tim { "h3" } else { "h2" };
     let tong = d.quan_he.len() + d.bi_tac_dong.len();
     if tong < SO_DO_IT_NHAT {
         return String::new();
@@ -3565,7 +3638,7 @@ pub fn so_do(app: &App, d: &VanBan, trang_tim: bool) -> String {
             let nh = crate::quan_he::nhan(l);
             let _ = write!(
                 o,
-                r#"<div class="sodo-n"><h3>{} <span class="num">({})</span></h3><ul>"#,
+                r#"<div class="sodo-n"><{h}>{} <span class="num">({})</span></{h}><ul>"#,
                 if ve { nh.1 } else { nh.0 },
                 nhom.len()
             );
@@ -3590,7 +3663,7 @@ pub fn so_do(app: &App, d: &VanBan, trang_tim: bool) -> String {
     // Trang văn bản: thu gọn, để không đẩy nội dung văn bản xuống.
     let mut s = if trang_tim {
         format!(
-            r#"<details class="sodo sodo-tim" open><summary><h2>Sơ đồ quan hệ: {}</h2></summary>"#,
+            r#"<details class="sodo sodo-tim"><summary><h2>Sơ đồ quan hệ: {}</h2></summary>"#,
             esc(&ten)
         )
     } else {
@@ -3617,6 +3690,22 @@ pub fn so_do(app: &App, d: &VanBan, trang_tim: bool) -> String {
     }
     let _ = write!(s, r#"</div><p class="fnote">{LV_NOTE}</p></details>"#);
     s
+}
+
+/// Lối mở thẳng văn bản khi câu tìm trùng tên hoặc số hiệu của nó.
+fn mo_van_ban(app: &App, d: &VanBan) -> String {
+    let Some(&i) = app.by_id.get(&d.id) else {
+        return String::new();
+    };
+    let c = &app.catalog[i];
+    format!(
+        r#"<a class="mo-vb" href="{}/van-ban/{}">{ICON_VB}<span><b data-ten>{}</b><small class="num">{}</small></span>{}<i>Mở văn bản</i></a>"#,
+        app.base,
+        esc(&d.id),
+        esc(&hoa_dau(d.trich_yeu.trim().trim_end_matches('.'))),
+        esc(&loai_so(c)),
+        tt_nhan(c)
+    )
 }
 
 /// Khối "Văn bản liên quan" ở cột bên; rỗng khi văn bản không có quan hệ nào.
@@ -3676,7 +3765,7 @@ pub fn van_ban_nn(app: &App, d: &VanBan, nn: super::da_ngu::Nn) -> String {
         if la_ocr {
             let (doan, vo) = super::anh_bang::doan(app, d, bang);
             for l in &doan {
-                ngu.dong(body, l);
+                ngu.dong(body, l, None);
             }
             body.push_str(&vo);
         } else {
@@ -3719,7 +3808,7 @@ pub fn van_ban_nn(app: &App, d: &VanBan, nn: super::da_ngu::Nn) -> String {
         app,
         id: &d.id,
         art: String::new(),
-        khoan: None,
+        trong_khoan: false,
         trong_diem: false,
         neo: neo_van_ban(d),
     };
@@ -3828,7 +3917,7 @@ pub fn van_ban_nn(app: &App, d: &VanBan, nn: super::da_ngu::Nn) -> String {
         } else {
             String::new()
         };
-        ngu.khoan = None;
+        ngu.trong_khoan = false;
         ngu.trong_diem = false;
         let mut bang: Vec<Vec<&str>> = vec![];
         let dich = (n.kind == Kind::Dieu)
@@ -3837,6 +3926,11 @@ pub fn van_ban_nn(app: &App, d: &VanBan, nn: super::da_ngu::Nn) -> String {
         // Bảng đã dịch đặt ngay trên bảng nguyên văn.
         let mut bang_dich: Vec<Vec<&str>> = vec![];
         let lop = trinh_bay(n.kind, &n.noi_dung);
+        let ma = if ngu.art.is_empty() {
+            Vec::new()
+        } else {
+            neo_dong(&ngu.art, &n.noi_dung)
+        };
         for (i, line) in n.noi_dung.iter().enumerate() {
             let o = if la_ocr {
                 super::anh_bang::o_vo(line)
@@ -3855,7 +3949,7 @@ pub fn van_ban_nn(app: &App, d: &VanBan, nn: super::da_ngu::Nn) -> String {
             match dich.as_ref().map(|x| x.doan(i, line)) {
                 Some(t) if !t.is_empty() => {
                     let _ = write!(body, r#"<div class="bd">{t}<div class="bdo">"#);
-                    ngu.dong(&mut body, line);
+                    ngu.dong(&mut body, line, ma.get(i).and_then(Option::as_deref));
                     body.push_str("</div></div>");
                 }
                 _ if lv == 0 && n.kind != Kind::Dieu && net_ke(line) => {
@@ -3869,7 +3963,7 @@ pub fn van_ban_nn(app: &App, d: &VanBan, nn: super::da_ngu::Nn) -> String {
                         ngu.lien_ket(&esc(line))
                     );
                 }
-                _ => ngu.dong(&mut body, line),
+                _ => ngu.dong(&mut body, line, ma.get(i).and_then(Option::as_deref)),
             }
         }
         xa_bang_dich(&mut body, &dich, &mut bang_dich, so_bang);
@@ -4535,6 +4629,38 @@ pub fn server_error(app: &App) -> String {
 #[cfg(test)]
 mod kiem_trinh_bay {
     use super::*;
+
+    #[test]
+    fn neo_doan_trich_khong_trung() {
+        let d: Vec<String> = [
+            "2. Sửa đổi một số khoản của Điều 25 như sau:",
+            "a) Sửa đổi đoạn mở đầu khoản 4 như sau:",
+            "“4. Quy hoạch sử dụng tài nguyên quốc gia.”.",
+            "b) Bổ sung khoản 4a như sau:",
+            "“4a. Quy hoạch gồm:",
+            "a) Định hướng sử dụng đất;",
+            "b) Xác định nhu cầu.”.",
+            "c) Bãi bỏ khoản 7.",
+            "3. Mở ngoặc “mà không đóng",
+            "a) Điểm này vẫn của khoản 3.",
+        ]
+        .map(String::from)
+        .to_vec();
+        let ma: Vec<String> = neo_dong("dieu-243", &d).into_iter().flatten().collect();
+        assert_eq!(
+            ma,
+            [
+                "dieu-243-k2",
+                "dieu-243-k2-a",
+                "dieu-243-k2-b",
+                "dieu-243-k2-a-2",
+                "dieu-243-k2-b-2",
+                "dieu-243-k2-c",
+                "dieu-243-k3",
+                "dieu-243-k3-a",
+            ]
+        );
+    }
 
     #[test]
     fn ngat_dong_bang_dan_trang() {

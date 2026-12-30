@@ -1226,6 +1226,16 @@
   "bi_tac_dong": [
     {
       "loai": "huong_dan",
+      "so_ky_hieu": "14/2006/CT-TTg",
+      "id": "vbpl-16371"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "161/2005/NĐ-CP",
+      "id": "vanban-15085"
+    },
+    {
+      "loai": "huong_dan",
       "so_ky_hieu": "91//2006/NĐ-CP",
       "id": "vanban-15761"
     },
@@ -1233,16 +1243,6 @@
       "loai": "sua_doi",
       "so_ky_hieu": "02/2002/QH11",
       "id": "vanban-80238"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "14/2006/CT-TTg",
-      "id": "vbpl-16371"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "161/2005/NĐ-CP",
-      "id": "vanban-15085"
     }
   ],
   "tinh_trang": "het_hieu_luc"

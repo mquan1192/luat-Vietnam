@@ -11,9 +11,9 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Hướng dẫn](#huong-dan) | 1 |
 | [Luật](#luat) | 624 |
 | [Lệnh](#lenh) | 1 |
-| [Nghị quyết](#nghi-quyet) | 2792 |
+| [Nghị quyết](#nghi-quyet) | 2793 |
 | [Nghị quyết liên tịch](#nghi-quyet-lien-tich) | 29 |
-| [Nghị định](#nghi-dinh) | 4731 |
+| [Nghị định](#nghi-dinh) | 4735 |
 | [Pháp lệnh](#phap-lenh) | 59 |
 | [Quyết định](#quyet-dinh) | 3 |
 | [Thông báo](#thong-bao) | 7 |
@@ -1712,6 +1712,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 
 | Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |
 |---|---|---|---|---|
+| [52/2026/NQ-CP](nghi-quyet/52-2026-nq-cp.md) | 27/12/2026 | 27/12/2026 | Chính phủ | Về việc kéo dài thời hạn hiệu lực Giấy phép kinh doanh xuất khẩu, nhập khẩu xăng dầu và Giấy xác nhận đủ điều kiện làm thương nhân đầu mối kinh doanh xăng dầu trong thời gian chuyển tiếp |
 | [51/2026/NQ-CP](nghi-quyet/51-2026-nq-cp.md) | 25/12/2026 | 25/12/2026 | Chính phủ | Về chính sách đặc thù trong thực hiện pháp luật quản lý thuế để tháo gỡ khó khăn cho người nộp thuế |
 | [50/2026/NQ-CP](nghi-quyet/50-2026-nq-cp.md) | 21/12/2026 | 21/12/2026 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị quyết số 26/2026/NQ-CP ngày 06 tháng 5 năm 2026 của Chính phủ về cơ chế, chính sách đặc thù nhằm tháo gỡ khó khăn trong tổ chức lấy mẫu, giám định và xác định danh tính hài cốt liệt sĩ còn thiếu thông tin bằng phương pháp giám định ADN |
 | [49/2026/NQ-CP](nghi-quyet/49-2026-nq-cp.md) | 16/12/2026 | 16/12/2026 | Chính phủ | Về tháo gỡ khó khăn, vướng mắc về cửa khẩu đối với hàng hóa phục vụ các dự án đầu tư và hàng hóa là sản phẩm đầu ra của các dự án đầu tư của nhà đầu tư Việt Nam tại Lào |
@@ -4543,8 +4544,12 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 
 | Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |
 |---|---|---|---|---|
+| [458/2026/NĐ-CP](nghi-dinh/458-2026-nd-cp.md) | 28/12/2026 | 01/01/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 27/2026/NĐ-CP ngày 19 tháng 01 năm 2026 của Chính phủ quy định về Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức |
+| [460/2026/NĐ-CP](nghi-dinh/460-2026-nd-cp.md) | 28/12/2026 | 01/01/2027 | Chính phủ | Quy định chi tiết một số điều và biện pháp thi hành Luật Dự trữ quốc gia về quản lý, sử dụng hàng dự trữ chiến lược |
 | [453/2026/NĐ-CP](nghi-dinh/453-2026-nd-cp.md) | 25/12/2026 | 15/02/2027 | Chính phủ | Quy định về xử phạt vi phạm hành chính trong lĩnh vực hàng không dân dụng |
+| [454/2026/NĐ-CP](nghi-dinh/454-2026-nd-cp.md) | 25/12/2026 | 01/03/2027 | Chính phủ | Về tiêu chuẩn, điều kiện lựa chọn, thủ tục xem xét, chấp thuận đối với kiểm toán viên hành nghề, tổ chức kiểm toán được thực hiện kiểm toán báo cáo tài chính của đơn vị có lợi ích công chúng |
 | [455/2026/NĐ-CP](nghi-dinh/455-2026-nd-cp.md) | 25/12/2026 | 01/01/2027 | Chính phủ | Về cơ chế tài chính và đánh giá hiệu quả hoạt động đối với Ngân hàng Chính sách xã hội |
+| [456/2026/NĐ-CP](nghi-dinh/456-2026-nd-cp.md) | 25/12/2026 | 01/07/2027 | Chính phủ | Về đăng ký biện pháp bảo đảm |
 | [457/2026/NĐ-CP](nghi-dinh/457-2026-nd-cp.md) | 25/12/2026 | 01/03/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 181/2024/NĐ-CP ngày 31 tháng 12 năm 2024 của Chính phủ quy định chi tiết một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ về vật liệu nổ công nghiệp và tiền chất thuốc nổ |
 | [452/2026/NĐ-CP](nghi-dinh/452-2026-nd-cp.md) | 23/12/2026 | 15/02/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực đường bộ |
 | [449/2026/NĐ-CP](nghi-dinh/449-2026-nd-cp.md) | 22/12/2026 | 01/07/2027 | Chính phủ | Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý ngoại thương về xuất xứ hàng hóa |

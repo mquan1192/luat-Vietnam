@@ -1,7 +1,7 @@
 ---
 type: topic
 owner: chủ dự án
-verified: 2026-12-23
+verified: 2026-12-30
 ---
 # Máy tìm và khối AI
 
@@ -16,7 +16,8 @@ verified: 2026-12-23
 | Nhớ kết quả AI | Trong bộ nhớ, tự xóa khi máy chủ chạy lại; tính sẵn câu hay hỏi lúc AI rảnh | `src/web/luot_ai.rs`, `src/web/viec_nen.rs` |
 | Gợi ý khi gõ, nhận ý định | Dẫn tới thẻ, công cụ, bảng, câu có sẵn đáp án | `src/web/y_dinh.rs` |
 | Câu tìm trượt, báo sai | Nhật ký có trần, ngưỡng 3 lượt trong 2 ngày, máy kiểm lại | `src/web/nhat_ky.rs`, `src/web/phan_hoi.rs` |
-| Thẻ trả lời soạn sẵn | 11 thẻ | `data/tra-loi/`, `src/web/tra_loi.rs` |
+| Câu hỏi gắn sẵn | 5.181 câu đời thường gắn vào 3.819 điều; câu người dùng gõ gần giống thì điều đó được đẩy lên | `data/cau-hoi.txt`, `luat cau-hoi` |
+| Thẻ trả lời soạn sẵn | 61 thẻ; thẻ có căn cứ bị văn bản mới tác động thì tự ẩn tới khi soát lại | `data/tra-loi/`, `src/web/tra_loi.rs` |
 
 Chi tiết cách tìm: `docs/WEB.md`. Số đo của bản đã phát hành và của main: `docs/TRANG_THAI.md`. Cách đo: `tests/do-tim/README.md`.
 
@@ -24,8 +25,9 @@ Chi tiết cách tìm: `docs/WEB.md`. Số đo của bản đã phát hành và 
 
 - Ưu tiên đúng hơn nhanh; kết quả thường hiện trước, khối AI nạp sau. User (chat, 2026-12-21)
 - Tìm tên luật: luật đang có hiệu lực đứng trước luật mới ban hành chưa có hiệu lực; luật sắp bị thay có nhãn. `docs/TRANG_THAI.md`
-
 - Lượt báo "Kết quả này sai?" chỉ để người xem lại: không tự đổi kết quả, không tự sinh thẻ. Danh sách nằm trên máy chủ, không đưa nguyên văn lên GitHub. User (chat, 2026-12-23), `docs/WEB.md`
+- Sau mỗi lượt thu đêm phải soát căn cứ của thẻ; nhắc trước 30 ngày khi có mốc hiệu lực mới, mỗi quý soát toàn bộ. User (chat, 2026-12-23), `luat tra-loi`
+- Câu tìm trùng tên hoặc số hiệu một văn bản: dòng mở thẳng văn bản đứng đầu, sơ đồ quan hệ gập lại. `docs/WEB.md`
 
 ## Bẫy khi sửa và đo
 

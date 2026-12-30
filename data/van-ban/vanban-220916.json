@@ -1,0 +1,439 @@
+{
+  "id": "vanban-220916",
+  "so_ky_hieu": "460/2026/NĐ-CP",
+  "loai": "Nghị định",
+  "co_quan": "Chính phủ",
+  "ngay_ban_hanh": "2026-12-28",
+  "ngay_hieu_luc": "2027-01-01",
+  "trich_yeu": "Quy định chi tiết một số điều và biện pháp thi hành Luật Dự trữ quốc gia về quản lý, sử dụng hàng dự trữ chiến lược",
+  "nguoi_ky": "Nguyễn Văn Thắng",
+  "nguon": {
+    "ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220916&classid=1",
+    "fetched_at": "2026-12-30T00:06:55.903941246Z",
+    "page_sha256": "605ab4dde44ae68842ebf47865a8ad37aac41a0a5925e9fc38d0dcc69e678082",
+    "files": [
+      {
+        "name": "460_2026_ndcp_28122026-signed.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/460_2026_ndcp_28122026-signed.signed.pdf",
+        "path": "raw/vanban/220916/460_2026_ndcp_28122026-signed.signed.pdf",
+        "sha256": "bfc7cce754257829aec5217bccf8ec6a6d92fa761d25a0bec837652806929d0c",
+        "bytes": 8181100,
+        "content_type": "application/pdf"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-dinh/460-2026-nd-cp.md",
+  "so_dieu": 20,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "«@ Cơ quan phát hành: VĂN PHÒNG CHÍNH PHỦ 1190111118 CHÍNH PHỦ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM sa Độc lập - Tự do - Hạnh phúc Số: 460/2026/NĐ-CP Hà Nội, ngày 28 tháng 12 năm 2026",
+        "NGHỊ ĐỊNH",
+        "Quy định chi tiết một số điều và biện pháp thi hành Luật Dự trữ quốc gia về quản lý, sử dụng hàng dự trữ chiến lược Căn cứ Luật Tổ chức Chính phủ số 63/2025/QH15, Căn cứ Luật Dự trữ quốc gia số 145/2025/QH15, Theo đề nghị của Bộ trưởng Bộ Tài chính;",
+        "Chính phủ ban hành Nghị định quy định chi tiết một số điều và biện pháp thì hành Luật Dự trữ quốc gia về quản lý, sử dụng hàng dự trữ chiến lược.",
+        "Chương ] QUY ĐỊNH CHUNG"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Phạm vi điều chỉnh 1, Quy định chi tiết các điều, khoản trong Luật Dự trữ quốc gia, bao sồm:",
+        "Điểm đ khoản 2 và khoản 3 Điều 7 về hàng dự trữ chiến lược; Điều 3] về quản lý hàng dự trữ chiến lược; Điều 32 về mua, bán hàng dự trữ chiến lược; Điều 33 về bảo quản hàng dự trữ chiến lược.",
+        "2. Biện pháp thi hành Luật Dự trữ quốc gia, bao gồm: Khoản 5 Điều 4 về cơ chế, chính sách huy động nguồn lực xã hội; Điều 11 về trách nhiệm của đơn vị, tô chức, doanh nghiệp nhận hợp đồng thuê bảo quản hàng dự trữ chiến lược."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Đối tượng áp dụng",
+      "noi_dung": [
+        "Cơ quan, tổ chức, đơn vị, doanh nghiệp, cá nhân có liên quan đến VIỆC hình thành, quản lý, sử dụng hàng dự trữ chiến lược."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Giải thích từ ngữ",
+      "noi_dung": [
+        "Trong Nghị định này, từ ngữ dưới đây được hiểu như sau:",
+        "Xuất có hoàn trả là việc xuất hàng dự trữ chiến lược cho đơn vị, tỔ chức, doanh nghiệp đang quản lý, bảo quản hàng dự trữ chiến lược sử dụng đê thực hiện mục tiêu dự trữ quốc gia quy định tại khoản 2 Điều 2 Luật Dự trữ quốc gia sau đó được hoàn trả bằng vật tư, thiết bị, hàng hóa, tài nguyên, khoáng sản",
+        ": 2",
+        "chiến lược, quan trọng, năng lượng quốc gia, sản phẩm công nghệ cao bảo đảm cùng loại, đủ số lượng, chất lượng tương đương hoặc cao hơn trong thời hạn xác định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "Nguyên tắc quản lý, sử dụng hàng dự trữ chiến lược",
+      "noi_dung": [
+        "1. Bảo đảm tuân thủ nguyên tắc và yêu cầu quản lý quy định tại Điều §, khoản I Điều 31 của Luật Dự trữ quốc gia.",
+        "2. Hàng dự trữ chiến lược không được cầm có, thế chấp, chuyển nhượng hoặc dùng để bảo đảm thực hiện các nghĩa vụ khác ngoài quy định trong hợp đồng, thỏa thuận.",
+        "3. Việc nhập, xuất, luân phiên, đồi hàng, hoán dồi hàng thực hiện theo kế hoạch hàng dự trữ chiến lược và được tổng hợp chung trong kế hoạch dự trữ quốc gia hăng năm được duyệt. Việc xuất có hoàn trả hàng dự trữ chiến lược thực hiện theo quyết định của cấp có thâm quyên.",
+        "4. Hàng dự trữ chiến lược được quản lý, hạch toán, kế toán, thống kê và báo cáo theo nguôn hình thành; tách biệt với hàng tôn kho kinh doanh của đơn vị, tô chức, doanh nghiệp."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "Xác định hàng dự trữ chiến lược",
+      "noi_dung": [
+        "Hàng dự trữ chiến lược đáp ứng một trong các tiêu chí quy định tại điểm a, điểm b, điểm c và điểm d khoản 2 Điều 7 của Luật Dự trữ quốc gia hoặc đáp ứng một trong các tiêu chí sau đây:",
+        "1. Là vật tư, thiết bị, hàng hóa có tính đặc thù, chuyên dùng, cần phải bảo đảm tính đông bộ; sản phẩm công nghệ cao thuộc danh mục do cấp có thẩm quyền ban hành.",
+        "2. Là nguyên liệu, vật tư, năng lượng đầu vào thiết yếu của các ngành công nghiệp nền tảng, công nghệ cao, năng lượng, chuyên đôi sô, chuyền đôi xanh, phục vụ nhiệm vụ quốc phòng, an ninh, đôi ngoại.",
+        "3. Nguồn cung cấp trong nước chưa đáp ứng yêu cầu, nhu cầu sản xuất, kinh doanh của xã hội hoặc phụ thuộc vào nhập khẩu từ một hoặc một số thị trường có nguy cơ bị gián đoạn khi xảy ra tình huống bất thường, khủng hoảng, đứt gãy nguồn cung cấp làm ảnh hướng, tác động đến phát triển kinh tế - xã hội.",
+        "Chương H QUY ĐỊNH CỤ THE"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "tieu_de": "Quản lý hàng dự trữ chiến lược",
+      "noi_dung": [
+        "I. Hàng dự trữ chiến lược phải được quản lý theo yêu cầu quy định tại khoản 1 Điều 31 Luật Dự trữ quốc gia.",
+        "2. Hàng dự trữ chiến lược được quản lý, theo dõi theo nguồn hình thành;",
+        "Nhà nước thực hiện xác định số lượng, chất lượng hàng dự trữ chiến lược tham gia dự trữ quốc gia và chỉ hạch toán phân vỗn ngân sách nhà nước trong giá trị hàng dự trữ chiến lược; không thực hiện thủ tục xác lập sở hữu tài sản công.",
+        "3. Việc nhập, báo quản, luân phiên, đối hàng, hoán đổi hàng, xuất cấp, xuât bán hàng dự trữ chiến lược được áp dụng theo quy định tại Nghị định số 345/2026/NĐ-CP ngày 04 tháng 9 năm 2026 của Chính phủ quy định chi tiết một số điều, biện pháp thi hành Luật Dự trữ quốc gia về dự trữ quốc gia và quản lý, sử dụng hàng dự trữ quốc gia và việc xuất có hoàn trả thực hiện theo quy định tại Nghị định này.",
+        "4. Chế độ báo cáo quản lý hàng dự trữ chiến lược thực hiện theo quy định tại khoản 7 Điều 20 Nghị định số 345/2026/NĐ-CP."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "7",
+      "tieu_de": "Danh mục hàng dự trữ chiến lược",
+      "noi_dung": [
+        "I. Danh mục hàng dự trữ chiến lược và phân công quản lý hàng dự trữ chiến lược được quy định tại Phụ lục I ban hành kèm theo Nghị định này.",
+        "2. Trường hợp cần ban hành mới, sửa đổi, bổ sung Danh mục hàng dự trữ chiến lược được thực hiện như sau:",
+        "a) Nội dung, hồ sơ đề xuất gồm: Cơ sớ chính trị, cơ sở pháp lý; sự cần thiết ban hành mới, sửa đổi, bổ sung Danh mục hàng dự trữ chiến lược; thực trạng công tác quản lý, sử dụng hàng dự trữ chiến lược (nêu có); sửa đối, bố sung Danh mục hàng dự trữ chiến lược; đề xuất cơ chế quản lý, sử dụng, dự kiến đơn vị tham gia thực hiện dự trữ chiến lược; giải pháp tổ chức triển khai thực hiện; nguồn kinh phí thực hiện;",
+        "b) Trình tự, thủ tục: Bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh được phân công quản lý hàng dự trữ chiến lược có văn bản đê xuât gửi Bộ Tài chính;",
+        "tối đa 10 ngày làm việc kể từ ngày nhận được đề nghị, Bộ Tài chính lấy ý kiến tham gia của các cơ quan có liên quan; cơ quan được lấy ý kiến có trách nhiệm trả lời trong thời hạn 05 ngày làm việc kể từ ngày nhận được đề nghị tham gia ý kiến; trong thời hạn 10 ngày làm việc kể từ ngày nhận được văn bản tham gia ý kiến, Bộ Tài chính tổng hợp, trình Chính phủ xem xét, quyết định.",
+        "3. Trường hợp đề xuất điều chỉnh phân công quản lý hàng dự trữ chiến lược được thực hiện như sau:",
+        "a) Nội dung, hồ sơ để xuất gồm: Thực trạng công tác quản lý, sử dụng hàng dự trữ chiến lược đang được phân công quản lý; sự cần thiết, đề xuất điều chỉnh phân công quản lý Danh mục hàng dự trữ chiến lược; giải pháp tổ chức triển khai thực hiện; nguồn kinh phí thực hiện;",
+        ": Ị",
+        "b) Trình tự, thủ tục: Bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tính đang quản lý hàng dự trữ chiến lược lấy ý kiến của bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh dự kiến phân công quản lý hàng dự trữ chiến lược; cơ quan được lấy ý kiến có trách nhiệm trả lời trong thời hạn 05 ngày làm việc kể từ ngày nhận được đề nghị tham gia ý kiến; trong thời hạn 10 ngày làm việc kể từ ngày nhận được văn bản tham gia ý kiến, bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh đang quản lý hàng dự trữ chiến lược tổng hợp, có văn bản đề xuất gửi Bộ Tài chính; trong thời hạn 10 ngày làm việc kể từ ngày nhận được văn bản đề xuất, Bộ Tài chính tổng hợp, trình Chính phủ xem xét, quyết định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "8",
+      "tieu_de": "Danh mục chỉ tiết hàng dự trữ chiến lược",
+      "noi_dung": [
+        "1. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân cấp tỉnh được phân công quản lý hàng dự trữ chiến lược theo quy định tại khoản 1 Điều 7 Nghị định này ban hành, sửa đổi, bố sung Danh mục chỉ tiết hàng dự trữ chiến lược được phân công quản lý.",
+        "2. Việc ban hành, sửa đổi, bổ sung anh mục chi tiết hàng dự trữ chiến lược bảo đảm phù hợp với Danh mục hàng dự trữ chiến lược được phân công quản lý, yêu cầu dự trữ quốc gia trong từng thời kỳ, điều kiện hạ tầng, khả năng nguồn lực, quản lý, bảo quản. Bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh được phân công quản lý hàng dự trữ chiến lược lấy ý kiến của bộ, cơ quan ngang bộ quản lý ngành, lĩnh vực có liên quan và Bộ Tài chính trước khi quyết định ban hành, sửa đổi, bổ sung Danh mục chỉ tiết hàng dự trữ chiến lược và chịu trách nhiệm về quyết định của mình. Sau khi ban hành, sửa đổi, bổ sung Danh mục chỉ tiết hàng dự trữ chiến lược gửi Bộ Tài chính để theo dõi, quản lý.",
+        "3. Việc ban hành, sửa đổi, bổ sung Danh mục chỉ tiết hàng dự trữ chiến lược phải gồm đầy đủ các nội dung: Cơ sở chính trị, cơ sở pháp lý; sự cần thiết ban hành, sửa đổi, bổ sung Danh mục chi tiết hàng dự trữ chiến lược; thực trạng công tác quản lý, sử dụng hàng dự trữ chiến lược (nếu có); đề xuất cơ chế quản lý, sử dụng, dự kiến đơn vị tham gia thực hiện hàng dự trữ chiến lược; giải pháp tổ chức triển khai thực hiện; nguồn kinh phí thực hiện.",
+        "Đối với hàng dự trữ chiến lược là tài nguyên, khoáng sản chiến lược, quan trọng chưa khai thác phải bao gồm thêm các nội dung chính: Loại khoáng sản;",
+        "tọa độ, tích lượng, diện tích, độ sâu; tình trạng tài nguyên, trữ lượng đã được công nhận và cấp độ tin cậy; tình trạng pháp lý và quan hệ với khu vực dự trữ khoáng sản quốc gia; thời gian dự trữ, xác định phù hợp với pháp luật về địa chất và khoáng sán; mức tài nguyên, trữ lượng phải bảo vệ tối thiểu; phương án bảo vệ, giám sát.",
+        ": 5"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "tieu_de": "Kế hoạch hàng dự trữ chiến lược",
+      "noi_dung": [
+        "1. Căn cứ xây dựng kế hoạch hàng dự trữ chiến lược:",
+        "a) Chiến lược dự trữ quốc gia;",
+        "b) Mục tiêu quy định tại khoản 2 Điều 2 của Luật Dự trữ quốc gia;",
+        "e) Danh mục chỉ tiết hàng dự trữ chiến lược;",
+        "d) Khả năng cân đối ngân sách nhà nước và các nguồn lực hợp pháp khác.",
+        "2. Kế hoạch hàng dự trữ chiến lược được tổng hợp chung trong kế hoạch dự trữ quốc gia hắng năm và được áp dụng thực hiện theo quy định tại Điều 6 Nghị định số 345/2026/NĐ-CP.",
+        "3. Kế hoạch hàng dự trữ chiến lược được lập theo Mẫu số 01 tại Phụ lục II ban hành kèm theo Nghị định này; bao gồm các nội dung chủ yếu: Số lượng hàng dự trữ chiến lược tham gia dự trữ quốc gia; nguồn vốn của đơn vị, tổ chức, doanh nghiệp; chi phí quản lý, bảo vệ cho các bộ phận có liên quan, chỉ phí bảo quản, chỉ phí vận hành, bảo dưỡng, chỉ phí đánh giá sự phù hợp, kiểm tra chất lượng và các chi phí khác (nêu có). Kế hoạch hàng dự trữ chiến lược không bao gồm hình thức xuất có hoàn trả theo quy định tại khoản 2 Điều 15 Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "tieu_de": "Tham gia thực hiện dự trữ chiến lược",
+      "noi_dung": [
+        "I. Đơn vị, tổ chức thực hiện nhiệm vụ quản lý hàng dự trữ chiến lược thuộc các bộ, cơ quan ngang bộ, Uy ban nhân dân cấp tỉnh theo chức năng, nhiệm vụ được giao, phân công của cấp có thẩm quyền theo quy định của pháp luật.",
+        "2. Đơn vị, tổ chức, doanh nghiệp được lựa chọn tham gia thực hiện dự trữ chiến lược phải đáp ứng tiêu chí quy định tại Điều 28 của Luật Dự trữ quốc gia và các tiêu chí sau đây:",
+        "a) Không đang trong quá trình giải thể, phá sản; không bị cấm tham gia hoạt động đâu thâu; có ngành, nghề kinh doanh các sản phẩm, hàng hóa, dịch vụ phù hợp với Danh mục chỉ tiết hàng dự trữ chiến lược;",
+        "b) Có năng lực để thực hiện nghĩa vụ mua, nhập, bảo quản, xuất, bán, hoàn trả, bồi thường phù hợp với hàng dự trữ chiến lược tham gia dự trữ quốc g1;",
+        "c) Có hệ thống quản lý tồn kho, truy xuất dữ liệu và khả năng kết nối với Hệ thông thông tin, cơ sở dữ liệu về dự trữ quốc gia.",
+        "- 6"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "11",
+      "tieu_de": "Đơn vị, t chức, doanh nghiệp tham gia thực hiện dự trữ chiến lược",
+      "noi_dung": [
+        "1. Bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh được phân công quản lý hàng dự trữ chiến lược theo quy dịnh tại khoản [ Điều 7 Nghị định này quyết định hoặc giao nhiệm vụ cho đơn vị thuộc bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh quyết định đơn vị, tô chức, doanh nghiệp tham gia thực hiện dự trữ chiến lược và chịu trách nhiệm về quyết định của mình. Sau khi ban hành quyết định đơn vị, tô chức, doanh nghiệp tham gia thực hiện dự trữ chiến lược, gửi Bộ Tài chính để quản lý, theo dõi.",
+        "Việc quyết định đơn vị, tô chức, doanh nghiệp tham gia thực hiện dự trữ chiến lược phải bảo đảm các tiêu chí quy định tại khoản 2 Điều 10 Nghị định này và phù hợp với Danh mục chi tiết hàng dự trữ chiến lược quy định tại Điều 8 Nghị định này.",
+        "2. Việc thuê đơn vị, tô chức, doanh nghiệp bảo quản hàng dự trữ chiến lược sử dụng từ nguồn ngân sách nhà nước, có sử dụng từ nguồn ngân sách nhà nước và nguồn ngoài ngân sách nhà nước được áp dụng thực hiện theo quy định tại Điều 13 Nghị định số 345/2026/NĐ-CP; trường hợp sử dụng từ nguồn hợp pháp của đơn vị, tô chức, doanh nghiệp do đơn vị, tô chức, doanh nghiệp tô chức thực hiện bảo quản theo quy định tại khoản I Điều 17 Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "tieu_de": "Hợp đồng thực hiện dự trữ chiến lược",
+      "noi_dung": [
+        "1. Hợp đồng thực hiện dự trữ chiến lược được ký kết giữa bộ, cơ quan ngang bộ, Uy ban nhân dân cấp tỉnh được phân công quản lý hàng dự trữ chiến lược với đơn vị, tô chức, doanh nghiệp tham gia thực hiện dự trữ chiến lược bảo đảm các nội dung chủ yếu sau đây:",
+        "-a) Mặt hàng; số lượng; yêu cầu chất lượng, tiêu chuẩn áp dụng, quy chuẩn kỹ thuật tương ứng (nêu có); nguôn vôn; chủ sở hữu; địa điểm và thời hạn dự trữ;",
+        "b) Phương thức bảo quản, luân phiên, đổi hàng, hoán đồi hàng: phương thức lầy mâu, kiểm tra, giám định chất lượng khi nhập, bảo quản, khi xuất phù hợp với từng mặt hàng; phương thức mua, bán hàng dự trữ chiến lược; cơ chế xác định giá mua, giá bán hàng dự trữ chiến lược;",
+        "c) Thuê bảo quản hàng dự trữ chiến lược được áp dụng thực hiện theo quy định tại khoản 3 Điều 13 Nghị định số 345/2026/NĐ-CP;",
+        "d) Nghĩa vụ không hủy ngang việc nhập, xuất, giao nhận, vận chuyền theo quyết định của cấp có thẩm quyền; thời hạn đáp ứng khi huy động; giá; mức hỗ trợ, cách thức tính và hồ sơ thanh toán khoản hỗ trợ;",
+        ": 7",
+        "đ) Cam kết không cầm có, thế chấp, chuyển nhượng hoặc tạo lập quyền của bên thứ ba;",
+        "__©) Biện pháp bảo đảm thực hiện hợp đồng; phân chia rủi ro, tổn thất, bảo hiểm; xử lý khi tổ chức lại, không còn đáp ứng điều kiện, giải thể, phá sản;",
+        "ø) Quyền kiểm tra, đối chiếu dữ liệu; trách nhiệm hoàn trả kinh phí, phạt vi phạm, bồi thường thiệt hại; chấm dứt hợp đồng và giải quyết tranh chấp.",
+        "2. Hợp đồng thực hiện dự trữ chiến lược phải quy định cụ thể thời hạn hợp đồng và được đánh giá hăng năm. Việc gia hạn, điều chỉnh được thực hiện bằng văn bản sau khi xác nhận đơn vị, tô chức, doanh nghiệp tiếp tục đáp ứng điều kiện; không điều chỉnh làm giảm số lượng, chất lượng hoặc thời hạn đáp ứng khi huy động trong thời gian chưa có hàng thay thế.",
+        "3. Hợp đồn g thực hiện dự trữ chiến lược phải được quy định cụ thể cơ chế thu hồi khoản hỗ trợ và xử lý biện pháp bảo đảm khi có vi phạm; không thỏa thuận miễn trách nhiệm đối với hành vi gian lận, sử dụng hàng sai mục đích hoặc không chấp hành quyết định của cấp có thâm quyên."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "13",
+      "tieu_de": "Chính sách ưu đãi, hỗ trợ, miễn trừ trách nhiệm tham gia thực hiện dự trữ chiến lược",
+      "noi_dung": [
+        "1. Được ưu đãi về thuế theo quy định của pháp luật về thuế.",
+        "2. Được áp dụng cơ chế, chính sách ưu đãi về tín dụng đầu tư của Nhà nước theo quy định của pháp luật.",
+        "3. Được ngân sách nhà nước chi hỗ trợ công tác quản lý, bảo quản hàng dự trữ chiến lược cho tổ chức, doanh nghiệp tham gia dự trữ chiến lược ôm:",
+        "Chi phí quản lý, bảo vệ cho các bộ phận có liên quan; chi phí bảo quản; chỉ phí vận hành, bảo dưỡng, kiểm tra; chỉ phí đánh giá sự phù hợp, kiểm tra chất lượng và các chi phí khác (nêu có). Việc đầu tư cơ sở hạ tầng đề thực hiện bảo quản hàng dự trữ chiến lược thực hiện theo quy định của pháp luật về đầu tư, đầu tư công và pháp luật có liên quan.",
+        "4. Được ưu tiên giao đất, cho thuê đất để xây dựng kho dự trữ quốc gia theo quy định của pháp luật về đất đai.",
+        "5. Miễn trừ trách nhiệm đối với rủi ro mang tính khách quan khi thực hiện điều tiệt thị trường theo quyết định của cấp có thâm quyên; thực hiện bảo quản hàng dự trữ chiến lược các mặt hàng công nghệ cao, đặc thù mà sau thời Ølan dự trữ không đáp ứng yêu cầu về hàng dự trữ chiến lược cần thực hiện xuât bán, xuât câp, xuất có hoàn trả khi đã thực hiện đây đủ quy trình ra quyết định, quản trị rủi ro, công khai, minh bạch.",
+        ": §"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "14",
+      "tieu_de": "Nhập hàng dự trữ chiến lược",
+      "noi_dung": [
+        "1. Bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh được phân công quản lý hàng dự trữ chiến lược quyết định và được áp dụng thực hiện nhập hàng dự trữ chiến lược theo quy định tại Điều § Nghị định số 345/2026/NĐ-CP.",
+        "2. Việc nhập hàng dự trữ chiến lược từ nguồn hợp pháp của đơn vị, tổ chức, doanh nghiệp do đơn vị, tổ chức, doanh nghiệp tổ chức thực hiện theo quy định của pháp luật; hồ sơ nhập hàng dự trữ chiến lược phải có tài liệu chứng minh sự phù hợp của hàng dự trữ chiến lược với tiêu chuẩn áp dụng, quy chuẩn kỹ thuật tương ứng (nếu có). Khi thực hiện nhập hàng phải thông báo kế hoạch nhập hàng cho bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh được phân công quản lý hàng dự trữ chiến lược và Bộ Tài chính theo Mẫu số 02 quy định tại",
+        "Phụ lục II ban hành kèm theo Nghị định này tối thiểu 05 ngày làm việc trước ngày bắt đầu nhập hàng để phối hợp; báo cáo Bộ Tài chính kết quả thực hiện theo Mẫu số 03 quy định tại Phụ lục II ban hành kèm theo Nghị định này trong thời hạn tối đa 03 ngày làm việc kể từ ngày hoàn thành việc nhập hàng dự trữ chiến lược để quản lý, theo dõi.",
+        "3. Việc nhập hàng dự trữ chiến lược sau khi thực hiện hình thức xuất có hoàn trả được thực hiện theo quyết định xuất có hoàn trả của cấp có thầm quyên."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "15",
+      "tieu_de": "Xuất hàng dự trữ chiến lược",
+      "noi_dung": [
+        "1. Bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh được phân công quản lý hàng dự trữ chiến lược quyết định và được áp dụng thực hiện xuất hàng dự trữ chiến lược theo quy định tại Điều 9 Nghị định số 345/2026/NĐ-CP.",
+        "2. Xuất hàng dự trữ chiến lược theo hình thức xuất có hoàn trả thực hiện trong tình huống xử lý gián đoạn nguồn cung đối với vật tư, thiết bị, hàng hóa, tài nguyên, khoáng sản chiến lược, quan trọng, năng lượng quốc gia, sản phẩm công nghệ cao do Nhà nước quản lý làm ảnh hưởng đến an ninh kinh tế, điều hành kinh tế vĩ mô, quốc phòng, an ninh, trật tự, an toàn xã hội. Việc xuất hàng dự trữ chiến lược theo hình thức xuất có hoàn trả được thực hiện như sau:",
+        "a) Đơn vị, tổ chức, doanh nghiệp đang quản lý, bảo quản hàng dự trữ chiến lược được lựa chọn là đơn vị thực hiện xuất hàng có hoàn trả. Việc xuất có hoàn trả phải bảo đảm có phương án sử dụng, tiến độ hoàn trả, nguồn hàng hoàn trả, năng lực tài chính khả thi, đúng địa điểm xuất hàng: hàng dự trữ chiến lược hoàn trả bảo đảm cùng loại, đủ số lượng, chất lượng tương đương hoặc cao hơn hàng đã xuất; việc xác định chất lượng hàng dự trữ chiến lược hoàn trả căn cứ vào tiêu chuẩn áp dụng, quy chuẩn kỹ thuật tương ứng (nếu có) và kết quả thử nghiệm, giám định hoặc kiểm định phù hợp với từng mặt hàng: đối với sản phẩm công nghệ cao, trường hợp cần thiết thực hiện đánh giá, thẩm định công nghệ theo quy định của pháp luật. Toàn bộ số tiền thu được từ việc bán hàng",
+        "- 9",
+        "dự trữ chiến lược phải được nộp vào một tài khoản riêng và chỉ được sử dụng để mua, nhập hoàn trả hàng dự trữ chiến lược cho đến khi hoàn thành nghĩa vụ hoàn trả; sau khi hoàn thành nghĩa vụ hoàn trả hàng dự trữ chiến lược, số tiền còn dư được sử dụng theo quy định của pháp luật;",
+        "b) Bộ, cơ quan ngang bộ quản lý ngành, lĩnh vực, Ủy ban nhân dân cấp tỉnh có văn bản đề nghị xuất hàng dự trữ chiến lược thuộc Danh mục chỉ tiết hàng dự trữ chiến lược gửi Bộ Tài chính theo Mẫu số 04 quy định tại Phụ lục II ban hành kèm theo Nghị định này và chịu trách nhiệm về nội dung đề nghị của mình;",
+        "c) Tối đa 05 ngày kể từ ngày nhận được đề nghị, Bộ Tài chính lấy ý kiến tham gia của các bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh quản lý hàng dự trữ chiến lược và các cơ quan có liên quan; cơ quan được lấy ý kiến có trách nhiệm trả lời trong thời hạn 03 ngày kể từ ngày nhận được đề nghị tham gia ý kiến. Trong thời hạn 03 ngày kể từ ngày nhận được đầy đủ ý kiến tham gia, Bộ Tài chính tổng hợp, ban hành quyết định xuất hàng dự trữ chiến lược;",
+        "d) Bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh quản lý hàng dự trữ chiến lược tổ chức thực hiện xuất hàng dự trữ chiến lược và báo cáo kết quả thực hiện về Bộ Tài chính theo Mẫu số 05 quy định tại Phụ lục II ban hành kèm theo Nghị định này trong thời hạn tối đa 03 ngày kế từ ngày hoàn thành nhiệm vụ xuất hàng dự trữ chiến lược. Sau khi hoàn thành nghĩa vụ hoàn trả hàng dự trữ chiến lược, báo cáo kết quả thực hiện về Bộ Tài chính theo Mẫu số 03 quy định tại Phụ lục II ban hành kèm theo Nghị định này trong thời hạn tối đa 05 ngày làm việc kể từ ngày hoàn thành việc nhập hàng dự trữ chiến lược để quản lý, theo dõi."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "16",
+      "tieu_de": "Mua, bán hàng dự trữ chiến lược",
+      "noi_dung": [
+        "1. Mua, bán hàng dự trữ chiến lược thực hiện theo kế hoạch hàng dự trữ chiến lược quy định tại Điều 9 Nghị định này.",
+        "2. Trình tự, thủ tục và phương thức mua, bán hàng dự trữ chiến lược sử dụng từ nguồn ngân sách nhà nước được áp dụng thực hiện theo quy định tại"
+      ]
+    },
+    {
+      "kind": "muc",
+      "so": "5",
+      "tieu_de": "Chương II Nghị định số 345/2026/NĐ-CP. Trường hợp áp dụng phương thức mua, bán trực tiếp rộng rãi cho mọi đối tượng, bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh quản lý hàng dự trữ chiến lược quyết định giá mua, giá bán hàng dự trữ chiến lược trên cơ sở hồ sơ, tài liệu, thông tin thị trường có liên quan, kết quả thẩm định giá (nếu có) và chịu trách nhiệm về quyết định của mình. Kết quả thẩm định giá là một trong những cơ sở đề xem xét, quyết định giá mua, giá bán hàng dự trữ chiến lược trong trường hợp thuê doanh nghiệp thẩm định giá đủ điều kiện kinh doanh dịch vụ thẩm định giá, bảo đảm phạm vi, điều kiện, trình tự theo quy định của pháp luật về giá.",
+      "noi_dung": [
+        ": I0",
+        "3. Trình tự, thủ tục và phương thức mua, bán hàng dự trữ chiến lược có sử dụng từ nguồn ngân sách nhà nước và nguồn ngoài ngân sách nhà nước được thực hiện theo hợp đồng quy định tại Điều 12 Nghị định này. Bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh quản lý hàng dự trữ chiến lược quyết định giá mua, g1lá bán hàng dự trữ chiến lược trên cơ sở hồ sơ, tài liệu, thông tin thị trường có liên quan, kết quả thẩm định giá (nếu có) và chịu trách nhiệm về quyết định của mình. Kết quả thẩm định giá là một trong những cơ sở để xem xét, quyết định giá mua, giá bán hàng dự trữ chiến lược trong trường hợp thuê doanh nghiệp thẩm định giá đủ điều kiện kinh doanh dịch vụ thẩm định giá, bảo đảm phạm vị, điều kiện, trình tự theo quy định của pháp luật về giá.",
+        "4. Mua, bán hàng dự trữ chiến lược từ nguồn hợp pháp của đơn vị, tô chức, doanh nghiệp thực hiện theo kế hoạch dự trữ quốc gia hằng năm và quyết định của cấp có thẩm quyền về nhập, luân phiên, đổi hàng, hoán đổi hàng, xuất bán, xuất có hoàn trả hàng dự trữ chiến lược và đơn vị, tô chức, doanh nghiệp tự tô chức thực hiện theo quy định của pháp luật.",
+        "5. Nguồn tiền xuất bán hàng dự trữ chiến lược, bao gồm cả nguồn hợp pháp của đơn vị, tô chức, doanh nghiệp hình thành hàng dự trữ chiến lược tham gia dự trữ quốc gia được giữ lại và phải được nộp vào một tài khoản riêng mở tại Kho bạc Nhà nước đề thực hiện nhập, mua bổ sung, hỗ trợ các khoản chỉ phí quản lý, bảo quản hàng dự trữ chiến lược theo kế hoạch hàng dự trữ chiến lược; trừ trường hợp quy định tại điểm a khoản 2 Điều 15 Nghị định này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "17",
+      "tieu_de": "Bảo quản hàng dự trữ chiến lược",
+      "vi_tri": "Mục 5",
+      "noi_dung": [
+        "1. Hàng dự trữ chiến lược thực hiện bảo quản theo đúng yêu cầu, trách nhiệm quy định tại Điều 26, Điều 27 Luật Dự trữ quốc gia và phù hợp với đặc tính của từng mặt hàng dự trữ chiến lược. Định mức kinh tế - kỹ thuật nhập, xuất, bảo quản hàng dự trữ chiến lược và xử lý hàng dự trữ chiến lược hao hụt được áp dụng thực hiện theo quy định tại Điều 12, Điều 15 Nghị định số 345/2026/NĐ-CP.",
+        "2. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân cấp tỉnh quản lý hàng dự trữ chiến lược ban hành quy định về bảo quản hàng dự trữ chiến lược; định mức kinh tế - kỹ thuật nhập, xuất, bảo quản hàng dự trữ chiến lược được phân công quản lý.",
+        "3. Nội dung, trình tự, thủ tục quy định về bảo quản hàng dự trữ chiến lược",
+        "a) Nội dung quy định về bảo quản hàng dự trữ chiến lược phải tuân thủ quy định của Luật Dự trữ quốc gia; tuân thủ quy chuẩn kỹ thuật quốc gia tương ứng (nếu có); căn cứ vào tiêu chuẩn quốc gia, tiêu chuẩn quốc tế, tiêu chuẩn khu vực, tiêu chuẩn nước ngoài, tiêu chuẩn cơ sở và tài liệu kỹ thuật của nhà",
+        ". II",
+        "sản xuất phù hợp với đặc điểm, tính chất của từng mặt hàng; phù hợp với điều kiện cơ sở vật chất, kho tàng, khu vực dự trữ, đặc tính của mặt hàng, trang thiết bị và khả năng cân đối của ngân sách nhà nước;",
+        "b) Quy định về bảo quản hàng dự trữ chiến lược gồm các nội dung chính sau: Yêu cầu về kho, khu vực bảo quản; phương thức bảo quản; quy trình nhập, xuât, bảo quản; thời hạn bảo quản; kiểm tra, theo dõi trong quá trình nhập, xuất, bảo quản; yêu cậu về vật‡u, trang thiết bị, công cụ phục vụ công tác nhập, xuất, bảo quản; trách nhiệm của bợ quan, đơn vị, tô chức, doanh nghiệp, cá nhân trong quá trình nhập, xuât, bảo:quản hàng dự trữ chiến lược; chế độ báo cáo;",
+        "c) Hàng dự trữ chiến lược/mới được bổ sung vào Danh mục chỉ tiết hàng dự trữ chiến lược hoặc hàng dự trữ chiến lược đang bảo quản có thay đổi về yêu cầu kỹ thuật, công nghệ bảo quản, Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban-nhân dân cấp tỉnh quản lý hàng dự trữ chiến lược phải tổ chức bảo quản hàng dự trữ chiến lược bảo đảm số lượng, chất lượng. Trong thời hạn tối đa 18 tháng, Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân cấp tỉnh quản lý hàng dự trữ chiến lược phải ban hành quy định về bảo quản hàng dự trữ chiến lược;",
+        "d) Trước khi ban hành quy định về bảo quản hàng dự trữ chiến lược, bộ, cơ quan ngang bộ, Uy ban nhân dân cấp tỉnh quản lý hàng dự trữ chiến lược có trách nhiệm lấy ý kiến tham gia của các bộ, cơ quan ngang bộ quản lý ngành, lĩnh vực và Bộ Tài chính.",
+        "Chương THỊ ĐIÊEU KHOAN THỊ HANH"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "18",
+      "tieu_de": "Điều khoản chuyển tiếp",
+      "vi_tri": "Mục 5",
+      "noi_dung": [
+        "Hàng dự trữ quốc gia đang quản lý, báo quản không thuộc Danh mục chi tiết hàng dự trữ quốc gia nhưng đáp ứng tiêu chí hàng dự trữ chiến lược theo quy định tại Nghị định này được tiếp tục quản lý, báo quản theo quy định tại Nghị định số 345/2026/NĐ-CP cho đến khi cấp có thẩm quyền quyết định chuyên sang hàng dự trữ chiến lược."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "19",
+      "tieu_de": "Hiệu lực thi hành",
+      "vi_tri": "Mục 5",
+      "noi_dung": [
+        "1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2027.",
+        "2. Trường hợp văn bản quy phạm pháp luật được dẫn chiếu tại Nghị định này được sửa đổi, bổ sung hoặc thay thế thì áp dụng theo văn bản sửa đổi, bổ sung hoặc thay thế đó."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "20",
+      "tieu_de": "Trách nhiệm thi hành",
+      "vi_tri": "Mục 5",
+      "noi_dung": [
+        "I. Bộ trưởng Bộ Tài chính hướng dẫn và tổ chức thực hiện Nghị định này.",
+        "* 12",
+        "2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố và cơ quan, đơn vị, tô chức, doanh nghiệp, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Nơi nhận: TM. CHÍNH PHỦ 5 nh Bí thư bi bàn, Đảng: Đhnh dã KT. THỦ TƯỚNG",
+        "- Thủ tướng, các Phó Thủ tướng Chính phủ; \" F vP 2 cử",
+        "- Các bộ, cơ quan ngang bộ; : ZZĐĐNG : {O THU TƯƠNG",
+        "- HĐND, UBND các tỉnh, thành phố; c=",
+        "- Văn phòng Trung ương và các Ban của Đảng; Á ⁄.- _.`^",
+        "- Văn phòng Tổng Bí thư; ^ \" X Ồ ! \\ ⁄",
+        "- Văn phòng Chủ tịch nước; = 2 \"Ã",
+        "- Hội đồng Dân tộc và các Ủy ban của Quốc hội; ® N2 vớ ) Ỉ",
+        "- Văn phòng Quốc hội; \\ ‹ €7 Ệ : :",
+        "- Tòa án nhân dân tôi cao; - x uyên Văn Thăng",
+        "- Viện kiểm sát nhân dân tôi cao;",
+        "- Kiểm toán nhà nước;",
+        "- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;",
+        "- Cơ quan trung ương của các tố chức chính trị - xã hội;",
+        "- Đài Truyền hình Việt Nam;",
+        "- Đài Tiếng nói Việt Nam;",
+        "- VPCP: BTCN, các PCN, Trợ lý TTg, các Vụ, Cục, Công báo;",
+        "- Lưu: VT, KTTH (20) ì ⁄Z lS \\ ._ 4 ,DAIHMWŒC-IÀNG HJỤ TRỮ CHIẾN LUỢỌC VA PHAN CÔNGKEU QUAN O2 LÝ HÀNG DỤ TRỮ CHIẾN LƯỢC (Kầẩế hoo_Ngĩ, 'b/\"hh số 460/2026/NĐ-CP ngày 23*háng \"T2 năm 2026 của Chính phủ) Danh mục hàng dự trữ chiến lược Cơ quan quản lý I Vật tư, thiệt bị, hàng hóa và sản phẩm công nghệ cao Bộ Quốc phòng phục vụ nhiệm vụ quốc phòng.",
+        "H Vật tư, thiệt bị, hàng hóa và sản phẩm công nghệ cao Bộ Công an phục vụ nhiệm vụ an ninh.",
+        "1. Lương thực và thực phẩm;",
+        "2. Vật tư, thiệt bị, hàng hóa thiệt yêu;",
+        "IH |3. Sản phẩm công nghệ cao được khuyến khích phát | Bộ Tài chính triền;",
+        "4. Sản phẩm nông, lâm, thủy sản.",
+        "1. Năng lượng;",
+        "2. Hóa chất công nghiệp;"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "noi_dung": [
+        "IV |3.Tãải nguyên; khoáng sản chiến lược, quan trọng; Bộ Công Thương",
+        "4. Sản phầm công nghệ cao được khuyến khích phát triển thuộc phạm vi quản lý nhà nước của Bộ Công Thương.",
+        "1. Giống cây trồng, vật nuôi;",
+        "2. Vắc xin và thuốc sát trùng dùng trong thú y; ` B8. s V |3. Sản phẩm công nghệ cao được khuyến khích phát triển \"ga ĐIEME HGUÊp Hà 4 IWefs.+: free ‹^_.x | Môi trường thuộc phạm vi quản lý nhà nước của Bộ Nông nghiệp và Môi trường.",
+        "R Thuốc, nguyên liệu làm thuốc;",
+        "VI |2. Thiệt bị y tế; Bộ Y tế",
+        "3. Sản phẩm công nghệ y - sinh học tiên tiến.",
+        "Sản phẩm công nghệ cao được khuyến khích phát triển Đồ Khoa hợc và VII | thuộc phạm vi quản lý nhà nước của Bộ Khoa học và | ~` ' š 4 Công nghệ Công nphệ.",
+        "Z20NG HO",
+        "k AX/ 4% ty xà \" eè : v14) Si Q2) Si ⁄ kĐwÀ\\fliềØ3VđHdiall só 460/2026/NĐ-CP nbằ3Š Tung Ì 19/ 2026 của Chính phủ) Mẫu s01 |Kế hoạch hàng dự trữ chiến lược Mẫu số 02 | Thông báo kế hoạch nhập hàng dự trữ chiến lược Báo cáo kết quả thực hiện nhập hàng dự trữ chiến lược Mẫu số 04 | Văn bản đề nghị xuất hàng dự trữ chiến lược theo hình thức xuất có hoàn trả Mẫu số 05 | Báo cáo kết quả thực hiện xuất hàng dự trữ chiến lược theo hình thức xuất có hoàn trả",
+        "| ỨA",
+        "- Mẫu số 01 TÊN CƠ QUAN CHỦ QUẢN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM TEN ĐƠN VỊ TRÌNH Độc lập - Tự do - Hạnh phúc SỐ: ¬_ (Địa danh), ngày ... tháng ... năm...",
+        "Xệ Việc...",
+        "Kính gửi: Bộ Tài chính.",
+        "Căn cứ Luật Dự trữ quốc gia SỐ 145/2025/QH15;",
+        "Căn cứ Nghị định số .../2026/NĐ-CP ngày .../.../2026 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Dự trữ quốc gia về quản lý, sử dụng hàng dự trữ chiến lược;",
+        "...(tên đơn vị) báo cáo Bộ Tài chính kế hoạch hàng dự trữ chiến lược, nội dung cụ thể như sau:",
+        "1. Căn cứ xây dựng kế hoạch quy định tại khoản 1 Điều 9 Nghị định này.",
+        "2. Tôn kho đầu kỳ; nhập tăng, nhập bù, nhập bố sung; xuất cấp, xuất bán;",
+        "luân phiên, đổi hàng, hoán đổi hàng; điêu chuyên (nêu có); số lượng tham gia dự trữ quốc gia; tôn kho cuối kỳ theo từng nguồn hình thành.",
+        "3. Mặt hàng, SỐ lượng, chất lượng, địa điểm và thời hạn nhập bù; mức tồn kho cân khôi phục.",
+        "4. Phương thức mua, bán, nguồn cung: dự kiến giá và thời điểm mua, bán;",
+        "đánh giá biến động thị trường.",
+        "5. Dự toán và nguồn tiền: ngân sách, nguồn vốn của đơn vị, tổ chức, doanh nghiệp và nguồn hợp pháp khác.",
+        "6. Tiến độ, đơn vị thực hiện, cơ chế kiểm tra, nghiệm thu; rủi ro và phương án xử lý chậm tiến độ.",
+        "7. Các khoản hỗ trợ chi phí quản lý, bảo quản, bảo vệ, giám sát, chi phí đánh giá sự phù hợp, kiểm tra chất lượng và chi khác (nêu có) của nhà nước.",
+        "Kính đề nghị Bộ Tài chính xem xét, trình cấp có thẩm quyền hoặc quyết định theo thâm quyên.",
+        "Hồ sơ gửi kèm theo: (liệt kê các tài liệu có liên quan).",
+        "Nơi nhận: QUYÈN HẠN, CHỨC VỤ CỦA NGƯỜI KÝ : CV TẾ, (Chữ ký của người có thâm quyên, Ý , tu dáu/chữ ký sô của cơ quan, tô chức) Họ và tên",
+        ": 3",
+        ", Mẫu số 02 TÊN ĐƠN VỊ, TÔ CHỨC, CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM DOANH NGHIỆP Độc lập - Tự do - Hạnh phúc Số: cà se (Địa danh), ngày ... tháng ... năm...",
+        "V/v thông báo kế hoạch nhập hàng dự trữ chiến lược Kính gửi:",
+        "- ... (tên bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh quản lý hàng dự trữ chiến lược) ...;",
+        "- Bộ Tài chính.",
+        "Căn cứ quy định của pháp luật về dự trữ quốc gia; Quyết định kế hoạch dự trữ quốc gia hăng năm; Hợp đồng sô .... ngày... tháng... năm ... ký giữa... và...",
+        "...(tên đơn vị, tổ chức, doanh nghiệp)... thông báo kế hoạch nhập hàng dự trữ chiến lược như sau:",
+        "1. Nội dung kế hoạch nhập hàng dự trữ chiến lược",
+        "- Tên hàng dự trữ chiến lược, số lượng, chất lượng, giá trị, nguồn hàng.",
+        "- Địa điểm nhập hàng.",
+        "- Thời gian nhập: Từ ngày ... tháng ... năm ... đến ngày ... tháng ... năm...",
+        "2. Phương thức nhập hàng.",
+        "3. Thông tin khác có liên quan (nếu có).",
+        "...(tên đơn vị, tổ chức, doanh nghiệp)... thông báo đề bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh được phân công quản lý hàng dự trữ chiến lược và Bộ Tài chính được biết, phối hợp theo dõi.",
+        "Nơi nhận: QUYỀN HẠN, CHỨC VỤ CỦA NGƯỜI KÝ ~ Như trên, (Chữ ký của người có thâm quyên, l ' án À AÁNob 1 kiaA Sĩ ng dau/chữ ký sô của cơ quan, tô chức) Họ và tên : Mẫu số 03",
+        "TÊN ĐƠN VỊ, TÔ CHỨC, CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "DOANH NGHIỆP/ TÊN BỘ, CƠ Độc lập - Tự do - Hạnh phúc QUAN NGANG BỌ, UY BAN #8H88t2ttotEo<sscikiPiidioGERSCciilicsliliorrt-tczcEifcke= NHÂN DÂN CẤP TÍNH ® (Địa danh), ngày ... tháng ... năm ...",
+        "Bột ...Í... : :",
+        "BAO CAO",
+        "Kết quả thực hiện nhập hàng dự trữ chiến lược Kính gửi: Bộ Tài chính.",
+        "Căn cứ quy định của pháp luật về dự trữ quốc gia; Hợp đồng số .... ngày...",
+        "tháng ... năm ... ký giữa...",
+        "...(tên đơn VỊ, tô chức, doanh nghiệp/ tên bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh)... báo cáo kết quả thực hiện nhập hàng dự trữ chiến lược như sau:",
+        "[. Tình hình thực hiện",
+        "1. Căn cứ, nội dung kế hoạch nhập hàng",
+        "2. Kết quả thực hiện nhập hàng",
+        "- Tên hàng dự trữ chiến lược, số lượng, chất lượng, giá trị, nguồn hàng.",
+        "- Địa điểm nhập hàng.",
+        "- Thời gian nhập: Từ ngày ... tháng ... năm ... đến ngày ... tháng ... năm...",
+        "- Các tài liệu có liên quan.",
+        "II. Đánh giá kết quả nhập hàng",
+        "1. Kết quả nhập hàng so với kế hoạch đã thông báo.",
+        "2. Hồ sơ, chứng từ liên quan đến hàng hóa.",
+        "_3. Thông tin về kết quả đánh giá sự phù hợp hàng dự trữ chiến lược với tiêu chuẩn áp dụng, quy chuẩn kỹ thuật tương ứng (nêu có). Kêt quả đánh giá chất lượng hàng dự trữ chiến lược hoàn trả.",
+        "4. Các nội dung khác (nếu €Ó): ......................--¿:- 22¿+22++2223+222+2EEEtEEELecrrkrerrke IH. Đề xuất, kiến nghị (nếu có) ... (tên đơn VỊ, tố chức, doanh nghiệp/ tên bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh)... chịu trách nhiệm về tính chính xác, trung thực của thông tin, số liệu báo cáo và việc quản lý, bảo quản hàng dự trữ chiến lược sau khi hoàn thành nhập hàng.",
+        "Nơi nhận: QUYÈN HẠN, CHỨC VỤ CỦA NGƯỜI KÝ ` tiên Bồ ng t0) 1 ƯỜEnE ( Chữ ký của người có thẩm quyền, hàng dự trữ chiến tượ€T: dáu/chữ ký số của cơ quan, tô chức) Họ và tên : Đơn vị, tô chức, doanh nghiệp báo cáo theo quy định tại khoản 2 Điều {4 Nghị định này; bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh báo cáo theo quy định tại điểm d khoản 2 Điều 15 Nghị định này.",
+        "Mẫu số 04 TÊN CƠ QUAN CHỦ QUẢN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM TÊN ĐƠN VITRIÌNH _ Độc lập - Tự do - Hạnh phúc Số: ` (Địa danh), ngày ... tháng ... nắm ...",
+        "Về việc...",
+        "| Kính gửi: Bộ Tài chính.",
+        "Căn cứ Luật Dự trữ quốc gia số 145/2025/QH15;",
+        "Căn cứ Nghị định số .../2026/NĐ-CP ngày .../.../2026 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Dự trữ quốc gia về quản lý, sử dụng hàng dự trữ chiến lược;",
+        "...(tên đơn vị)... đề nghị Bộ Tài chính xem xét quyết định xuất hàng dự trữ chiến lược theo hình thức xuất có hoàn trả, nội dung cụ thể như sau:",
+        "1. Địa bàn, thời gian và dự kiến phạm vi tác động.",
+        "2. Tình hình giá, cung - cầu, sản xuất, nhập khẩu, tồn kho trong thời gian 12 tháng gân nhât; nguôn dữ liệu.",
+        "3. Các biện pháp đã áp dụng; nguyên nhân, lý do, đánh giá các biện pháp áp dụng không đủ hiệu lực, hiệu quả hoặc không đáp ứng kịp thời.",
+        "4. Mặt hàng, SỐ lượng theo nguồn hình thành; số lượng có thể sử dụng; mức tôn kho sau can thiệp.",
+        "5. Dự kiến giá, địa bàn, đối tượng, thời hạn; đơn vị thực hiện, nhà phân phối;",
+        "cơ chế lựa chọn và giám sát; nguồn kinh phí, mức hỗ trợ; phương án nhập bù.",
+        "6. Dự kiến rủi ro thực hiện, phương án dừng hoặc điều chỉnh; trách nhiệm cơ quan, đơn vị liên quan.",
+        "7. Các nội dung theo quy định tại điểm a khoản 2 Điều 15 Nghị định này.",
+        "Kính đề nghị Bộ Tài chính xem xét, quyết định theo thầm quyên.",
+        "Hồ sơ gửi kèm theo: (liệt kê các tài liệu có liên quan).",
+        "Nơi nhận: QUYỀN HẠN, CHỨC VỤ CỦA NGƯỜI KÝ Ẹ nà. Dhớ (Chữ ký của người có thâm quyên, `. * dáw/chữ ký sô của cơ quan, tô chức) Họ và tên",
+        ": 6",
+        ". Mẫu số 05 TÊN BỘ, CƠ QUAN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM NGANG BỌ, UY BAN Độc lập - Tự do - Hạnh phúc NHAN ĐAN CÁP TINH SE SesbibcoupreiSEniiiidsllessesreevi-l.szEEEE lan (Địa danh), ngày ... tháng... năm...",
+        "Số:......",
+        "BÁO CÁO",
+        "Kết quả thực hiện xuất hàng dự trữ chiến lược theo hình thức xuất có hoàn trả Kính gửi: Bộ Tài chính.",
+        "I. Tình hình thực hiện I. Căn cứ, thời gian và phạm vi thực hiện.",
+        "2. Mặt hàng, số lượng, chất lượng hàng hóa, giá trị đã xuất theo từng nguồn hình thành; đối tượng nhận và kênh phân phối.",
+        "3. Phương án sử dụng, tiến độ hoàn trả, nguồn hàng hoàn trả.",
+        "4. Giá bán, giá tham chiều; giá trị đã xuất bán theo từng nguồn hình thành.",
+        "5. Mức độ tuân thủ về địa bàn, đối tượng, giá, thời hạn; kết quả kiểm tra và xử lý vi phạm.",
+        "6. Dự kiến tác động đến giá, quan hệ cung cầu sau 7 ngày, 30 ngày và 90 ngày tính từ thời điểm xuất hàng; so sánh với mục tiêu (nêu có).",
+        "7. Lượng tồn kho và mức tồn kho tối thiểu; kiến nghị tiếp tục, điều chỉnh hoặc dừng (nêu có).",
+        "II. Đánh giá chung",
+        "1. Kết quả đạt được",
+        "2. Tồn tại, hạn chế, nguyên nhân II. Đề xuất, kiến nghị (nếu có) Nơi nhận: QUYỀN HẠN, CHỨC VỤ CỦA NGƯỜI KÝ : Như x (Chữ ký của người có thâm quyên, _ dáau/chữ ký số của cơ quan, tô chức) Họ và tên"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Độ tin cậy máy báo: 93%. Đối chiếu bản PDF gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "145/2025/QH15",
+      "id": "congbao-468705"
+    }
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
+}

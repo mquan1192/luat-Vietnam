@@ -30,8 +30,8 @@ tinh_trang: con_hieu_luc
 
 Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
 
+- Hướng dẫn, quy định chi tiết: 100/2015/QH13
 - Sửa đổi, bổ sung: 02/2018/NQ-HĐTP
-- Sửa đổi, bổ sung: 100/2015/QH13
 
 ## Nguồn
 

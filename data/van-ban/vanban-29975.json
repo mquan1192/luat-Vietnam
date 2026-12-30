@@ -1765,6 +1765,21 @@
     },
     {
       "loai": "huong_dan",
+      "so_ky_hieu": "100/2016/NĐ-CP",
+      "id": "congbao-20531"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "106/2010/NĐ-CP",
+      "id": "congbao-149"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "83/2013/NĐ-CP",
+      "id": "congbao-950"
+    },
+    {
+      "loai": "huong_dan",
       "so_ky_hieu": "85/2007/NĐ-CP",
       "id": "vanban-75058"
     },
@@ -1775,16 +1790,6 @@
     },
     {
       "loai": "sua_doi",
-      "so_ky_hieu": "100/2016/NĐ-CP",
-      "id": "congbao-20531"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "106/2010/NĐ-CP",
-      "id": "congbao-149"
-    },
-    {
-      "loai": "sua_doi",
       "so_ky_hieu": "106/2016/QH13",
       "id": "congbao-19620"
     },
@@ -1792,11 +1797,6 @@
       "loai": "sua_doi",
       "so_ky_hieu": "21/2012/QH13",
       "id": "congbao-952"
-    },
-    {
-      "loai": "sua_doi",
-      "so_ky_hieu": "83/2013/NĐ-CP",
-      "id": "congbao-950"
     },
     {
       "loai": "thay_the",

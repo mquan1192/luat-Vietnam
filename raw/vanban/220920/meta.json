@@ -1,0 +1,91 @@
+{
+  "source": "vanban",
+  "id": "220920",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220920&classid=1",
+  "fetched_at": "2026-12-30T00:07:43.450001687Z",
+  "page_sha256": "19771a2492015c40c7e09018929e46d2b45b574b5124db89d97de278da921b59",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/12/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Vũ Mạnh Hà",
+    "Số, ký hiệu": "68/2026/TT-BYT",
+    "Trích yếu": "Quy định về việc đăng ký lưu hành thuốc cổ truyền, dược liệu"
+  },
+  "files": [
+    {
+      "name": "68-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/68-byt.signed.pdf",
+      "path": "raw/vanban/220920/68-byt.signed.pdf",
+      "sha256": "91e57fe280cc420c5a9120d36b77da7da1670180c65e16f82b4b1a7be373840f",
+      "bytes": 1051179,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.1.phuluci.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.1.phuluci.signed.pdf",
+      "path": "raw/vanban/220920/2.1.phuluci.signed.pdf",
+      "sha256": "0e8c78e4f4472e394bcf7c714ac282f1287e245481cbfcebe7a21a887a4c4d63",
+      "bytes": 541085,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.2.phulucii.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.2.phulucii.signed.pdf",
+      "path": "raw/vanban/220920/2.2.phulucii.signed.pdf",
+      "sha256": "8df4a45a2634e5f5d7c08b8f2f7e6fee1686e0ce4b36da24633a59b1fa168341",
+      "bytes": 282729,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.3.phuluciii.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.3.phuluciii.signed.pdf",
+      "path": "raw/vanban/220920/2.3.phuluciii.signed.pdf",
+      "sha256": "76d757934938467003ce78ff416e60d27fa6a3e977e6610eec7646c04058c792",
+      "bytes": 276226,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.4.phuluciv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.4.phuluciv.signed.pdf",
+      "path": "raw/vanban/220920/2.4.phuluciv.signed.pdf",
+      "sha256": "1bf7cfa37a1a164d8bd3fe2679ee129788a88044df9b9fda01e4e5145ec08aaf",
+      "bytes": 289667,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.5.phulucv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.5.phulucv.signed.pdf",
+      "path": "raw/vanban/220920/2.5.phulucv.signed.pdf",
+      "sha256": "9ebe3dc26706c19dd8f52611a7bd8a1c9d3a7be8d58b17264575063a8813ea52",
+      "bytes": 331804,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.6.phulucvi.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.6.phulucvi.signed.pdf",
+      "path": "raw/vanban/220920/2.6.phulucvi.signed.pdf",
+      "sha256": "ea87d3db3789b9e167ef8ebd75d7c62d290c87ac1216dfe980b8901f003dfecc",
+      "bytes": 332960,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.7.phulucvii.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.7.phulucvii.signed.pdf",
+      "path": "raw/vanban/220920/2.7.phulucvii.signed.pdf",
+      "sha256": "c969ac8752315fe9a7b169e43b22e8bb768273a14d890286af53ed695f429d48",
+      "bytes": 320070,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2.8.phulucviii.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2.8.phulucviii.signed.pdf",
+      "path": "raw/vanban/220920/2.8.phulucviii.signed.pdf",
+      "sha256": "2e0ab6780f866aa5dce0cf0dc2df415588399364af6a3bea2a095158822c5e30",
+      "bytes": 329868,
+      "content_type": "application/pdf"
+    }
+  ]
+}

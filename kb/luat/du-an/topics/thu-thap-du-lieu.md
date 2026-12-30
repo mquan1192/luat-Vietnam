@@ -1,7 +1,7 @@
 ---
 type: topic
 owner: chủ dự án
-verified: 2026-12-23
+verified: 2026-12-30
 ---
 # Thu thập và dựng dữ liệu
 
@@ -23,6 +23,8 @@ verified: 2026-12-23
 
 ## Giới hạn và bẫy
 
+- Từ cuối tháng 12/2026 Công báo phát file ở `congbaocdn.chinhphu.vn`; máy chủ cũ `g7.cdnchinhphu.vn` trả lỗi 503. Bộ đọc nhận cả hai; `luat bo-sung-pdf` đọc lại trang để lấy địa chỉ mới. `src/congbao.rs`
+- Nghị định, thông tư nhắc tên luật trong trích yếu là hướng dẫn luật đó, không phải sửa luật; văn bản cấp dưới không được ghi là sửa, bãi bỏ văn bản cấp trên. `src/quan_he.rs`
 - Nguồn chặn truy cập tự động thì không vượt. `docs/NGUON.md`
 - Tình trạng hiệu lực lấy từ bản sao vbpl.vn có chỗ sai; kho có quy tắc không theo khi văn bản còn được sửa đổi. `docs/NGUON.md`
 - `kb/luat/van-ban/` và `docs/KIEM_TRA.md` do `luat build` sinh, không sửa tay. `docs/THU_THAP.md`
