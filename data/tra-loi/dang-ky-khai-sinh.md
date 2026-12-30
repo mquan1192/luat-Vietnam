@@ -9,10 +9,10 @@ can_cu: congbao-43907 2 | 9ab3d29bef0c
 can_cu: congbao-45062 5 | 89e4e46b54c5
 can_cu: congbao-42050 6,7,8 | 3b6f0b19e2d9
 can_cu: congbao-470197 4,5,6 | 01e921325968
-can_cu: congbao-469530 15 | 0bf6fdad6ec3
+can_cu: congbao-469530 8,15 | ba67ba97b40f
 da_xem: 03/2026/QH16, 87/2020/NĐ-CP, 191/2025/NĐ-CP, 280/2025/NĐ-CP, 301/2026/NĐ-CP
 moc: 01/03/2027 | Luật Hộ tịch 03/2026/QH16 thay Luật Hộ tịch 2014, kiểm lại hồ sơ theo nghị định hướng dẫn
-kiem_ngay: 23/12/2026
+kiem_ngay: 30/12/2026
 trang_thai: da-duyet
 ---
 
@@ -40,4 +40,4 @@ Căn cứ: [Điều 11](congbao-5264#dieu-11), [Điều 13](congbao-5264#dieu-13
 - **Không cần quay lại ký sổ** khi đăng ký khai sinh ([Điều 5](congbao-45062#dieu-5) Nghị định 120/2025/NĐ-CP).
 - **Quá 60 ngày** vẫn phải đăng ký, nhưng không còn thuộc diện miễn lệ phí đúng hạn ([Điều 11](congbao-5264#dieu-11)).
 
-**Từ 01/03/2027,** Luật Hộ tịch 2026 vẫn giữ hạn 60 ngày. Trẻ sinh tại bệnh viện có kết nối dữ liệu sẽ dần được UBND cấp xã chủ động đăng ký theo lộ trình ([Điều 15](congbao-469530#dieu-15)).
+**Từ 01/03/2027,** Luật Hộ tịch 2026 cho đăng ký ở **UBND cấp xã nào cũng được**, không phụ thuộc nơi cư trú ([Điều 8](congbao-469530#dieu-8)), vẫn giữ hạn 60 ngày. Trẻ sinh tại bệnh viện có kết nối dữ liệu sẽ dần được UBND cấp xã chủ động đăng ký theo lộ trình ([Điều 15](congbao-469530#dieu-15)).

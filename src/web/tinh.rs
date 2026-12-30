@@ -992,7 +992,7 @@ pub fn trang(app: &App, khoa: &str, p: &HashMap<String, String>, nay: NaiveDate)
     if app
         .tra_loi
         .iter()
-        .any(|t| t.id == c.the && t.duyet && t.ly_do_an(nay).is_empty())
+        .any(|t| t.id == c.the && t.hien(nay, false))
     {
         chan.push(format!(
             r#"<a href="{b}/tra-loi#{}">Đọc công thức và ví dụ</a>"#,

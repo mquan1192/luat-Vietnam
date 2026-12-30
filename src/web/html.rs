@@ -2556,7 +2556,7 @@ pub fn tra_loi(app: &App) -> String {
     let ds: Vec<_> = app
         .tra_loi
         .iter()
-        .filter(|t| (t.duyet || app.tra_loi_nhap) && t.ly_do_an(nay).is_empty())
+        .filter(|t| t.hien(nay, app.tra_loi_nhap))
         .collect();
     let mut s = String::from("<h1>Trả lời nhanh</h1>");
     if ds.is_empty() {
