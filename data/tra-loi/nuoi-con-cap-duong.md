@@ -8,7 +8,7 @@ can_cu: congbao-6127 81,82,84,110,116,117 | e8aebf2a2bfd
 can_cu: congbao-41972 6,7 | 1b4262d441b4
 can_cu: congbao-46568 3 | 8972148d0038
 can_cu: congbao-470908 3 | 23bab3b50d8f
-da_xem: 399/2026/NĐ-CP
+da_xem: 399/2026/NĐ-CP, 81/2025/QH15
 moc: 01/01/2027 | Lương tối thiểu vùng mới, mức cấp dưỡng tối thiểu tăng theo | da-ghi
 kiem_ngay: 23/12/2026
 trang_thai: da-duyet

@@ -6,7 +6,7 @@ tru: thất nghiệp|công chức|viên chức|cán bộ
 can_cu: congbao-30232 34,36,40,42,43,46,47,48,125,169 | ec376d875e8f
 can_cu: congbao-32732 8 | d3829df85c72
 can_cu: congbao-469959 8 | cac9d7d83b37
-da_xem: 52/2026/QH16
+da_xem: 52/2026/QH16, 35/2022/NĐ-CP, 10/2024/NĐ-CP, 124/2025/QH15, 71/2025/QH15
 kiem_ngay: 22/12/2026
 ---
 

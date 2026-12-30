@@ -7,7 +7,7 @@ tru: quân nhân|sĩ quan|không có lương hưu|công an|tự nguyện|giáo v
 can_cu: congbao-42576 64,65,66,68,72 | 70384760c8fe
 can_cu: congbao-30232 169 | d4c06eea20c5
 can_cu: congbao-32525 4 | 691fc7a2deb8
-da_xem: 53/2026/QH16, 52/2026/QH16, 158/2025/NĐ-CP
+da_xem: 53/2026/QH16, 52/2026/QH16, 158/2025/NĐ-CP, 124/2025/QH15, 142/2025/QH15, 71/2025/QH15, 73/2025/QH15
 kiem_ngay: 22/12/2026
 trang_thai: da-duyet
 ---

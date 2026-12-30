@@ -6,7 +6,7 @@ tru: phạt|thu hồi|thừa kế|ly hôn|cấp sổ
 can_cu: congbao-41329 235,236 | 37b826686187
 can_cu: congbao-42485 105 | c615a513612d
 can_cu: congbao-45191 5 | 955d7f7cac48
-da_xem: 146/2025/QH15, 12/2024/NĐ-CP, 226/2025/NĐ-CP, 229/NQ-CP, 43/2024/QH15, 47/2026/QH16, 175/2024/NĐ-CP, 49/2026/NĐ-CP, 33/2026/NĐ-CP
+da_xem: 146/2025/QH15, 12/2024/NĐ-CP, 226/2025/NĐ-CP, 229/NQ-CP, 43/2024/QH15, 47/2026/QH16, 175/2024/NĐ-CP, 49/2026/NĐ-CP, 33/2026/NĐ-CP, 47/2024/QH15, 58/2024/QH15, 130/2025/QH15, 147/2025/QH15, 84/2025/QH15, 93/2025/QH15, 95/2025/QH15
 moc: 01/03/2027 | Nghị định 151/2025/NĐ-CP hết thời hạn áp dụng, kiểm lại ai giải quyết ở cấp xã
 moc: 01/07/2027 | Luật Đất đai 47/2026/QH16 thay Luật Đất đai 2024
 kiem_ngay: 23/12/2026

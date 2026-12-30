@@ -9,7 +9,7 @@ can_cu: congbao-45505 1 | dd0cfacef73e
 can_cu: congbao-45354 24 | bccf9aa39d6f
 can_cu: congbao-470177 7 | 920ca1391503
 can_cu: congbao-29441 5 | 3a2a95f5ed72
-da_xem: 03/2022/QH15, 16/2023/NĐ-CP, 76/2025/QH15, 296/2026/NĐ-CP
+da_xem: 03/2022/QH15, 16/2023/NĐ-CP, 76/2025/QH15, 296/2026/NĐ-CP, 177/2026/TT-BTC
 kiem_ngay: 23/12/2026
 trang_thai: da-duyet
 ---
