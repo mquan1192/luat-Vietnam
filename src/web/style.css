@@ -937,6 +937,11 @@ summary.kd-h::after{content:"";flex:none;width:8px;height:8px;margin:-4px 4px 0 
 .kd[open]>summary.kd-h::after{margin-top:4px;rotate:225deg}
 summary.kd-h:focus-visible{outline-color:var(--kd-i);outline-offset:-5px}
 .kd-dai{margin:0 0 10px;scroll-margin-top:calc(var(--topH) + 12px)}
+/* Đang gập thì nền giấy như các thẻ khác, mở ra mới lên dải đỏ thẫm */
+.kd.kd-dai:not([open])>.kd-h.lg{background:var(--paper);color:var(--ink);text-shadow:none}
+.kd-dai:not([open])>.kd-h :is(h2,h2 span){color:var(--ink)}.kd-dai:not([open])>.kd-h .kd-p{color:var(--mute)}
+.kd-dai:not([open])>.kd-h svg{stroke:var(--pri)}.kd-dai:not([open])>summary.kd-h::after{border-color:var(--pri)}
+@media(hover:hover){.kd.kd-dai:not([open])>.kd-h.lg:hover{background:var(--wash)}}
 .soan-cd{margin:32px 0 12px;font-size:22px}
 /* Trang liệt kê mọi thẻ: đầu mục là tên thẻ, có thể dài hai dòng, nên nền đặc và không dính */
 .kd-dai::before{display:none}.kd.kd-dai>.kd-h.lg{position:static;padding-block:9px;background:var(--kd-d)}.kd-dai .lg__lens{display:none}.kd-dai h2{white-space:normal}.kd-dai .kd-p{flex:0 0 auto;margin-left:auto}
