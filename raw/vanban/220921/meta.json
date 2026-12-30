@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220921",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220921&classid=1",
+  "fetched_at": "2026-12-30T00:07:47.932296553Z",
+  "page_sha256": "837115bc80f4405dec4f89c60120c7169bd16168a5797c7616aea2a38aca0068",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/12/2026",
+    "Ngày hiệu lực": "28/12/2026",
+    "Người ký": "Nguyễn Thị Liên Hương",
+    "Số, ký hiệu": "67/2026/TT-BYT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 52/2024/TT-BYT ngày 31 tháng 12 năm 2024 của Bộ trưởng Bộ Y tế ban hành quy chuẩn kỹ thuật quốc gia và quy định kiểm tra, giám sát chất lượng nước sạch sử dụng cho mục đích sinh hoạt"
+  },
+  "files": [
+    {
+      "name": "67-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/67-byt.signed.pdf",
+      "path": "raw/vanban/220921/67-byt.signed.pdf",
+      "sha256": "3860300219bde34be31e15ce435094ea2705f881e1df306e82633f48456b9048",
+      "bytes": 10577901,
+      "content_type": "application/pdf"
+    }
+  ]
+}

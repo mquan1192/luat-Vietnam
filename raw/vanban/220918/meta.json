@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220918",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220918&classid=1",
+  "fetched_at": "2026-12-30T00:07:14.871933425Z",
+  "page_sha256": "0692bcec1feccd74c8b733999ef9bd56d434abe7ad4b458f8aac3f31ba35fa0c",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/12/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "454/2026/NĐ-CР",
+    "Trích yếu": "Về tiêu chuẩn, điều kiện lựa chọn, thủ tục xem xét, chấp thuận đối với kiểm toán viên hành nghề, tổ chức kiểm toán được thực hiện kiểm toán báo cáo tài chính của đơn vị có lợi ích công chúng"
+  },
+  "files": [
+    {
+      "name": "454_2026_ndcp_25122026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/454_2026_ndcp_25122026-signed.signed.pdf",
+      "path": "raw/vanban/220918/454_2026_ndcp_25122026-signed.signed.pdf",
+      "sha256": "c6baa3558668582d567118c8b6796eb949200759bcbc6e94324e3c429c711a4b",
+      "bytes": 6823957,
+      "content_type": "application/pdf"
+    }
+  ]
+}

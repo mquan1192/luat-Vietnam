@@ -2,14 +2,14 @@
 
 Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 
-Đã kiểm 10.106 văn bản: **0 lỗi**, 290 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
+Đã kiểm 10.111 văn bản: **0 lỗi**, 291 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
 
 | Mục | Mức | Số văn bản |
 |---|---|---|
 | Thiếu phần file nguồn (văn bản chia nhiều số Công báo) | Lỗi | 1 |
 | Còn dòng "Xem tiếp Công báo": nội dung chưa ghép đủ | Lỗi | 0 |
 | Có nội dung nhưng không tách được điều | Lỗi | 0 |
-| Số điều nhảy cóc | Cảnh báo | 67 |
+| Số điều nhảy cóc | Cảnh báo | 68 |
 | Không bắt đầu từ Điều 1 | Cảnh báo | 45 |
 | Không thấy câu kết "... thông qua" | Cảnh báo | 11 |
 | File nguồn chỉ có trang bìa / lệnh công bố | Cảnh báo | 163 |
@@ -59,6 +59,7 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [47/2026/QH16](../kb/luat/van-ban/luat/47-2026-qh16.md) (vanban-220660): thiếu Điều 58, thiếu Điều 68
 - [48/2026/QH16](../kb/luat/van-ban/luat/48-2026-qh16.md) (vanban-220661): thiếu Điều 15, thiếu Điều 26, thiếu Điều 48, thiếu Điều 59
 - [51/2026/NQ-CP](../kb/luat/van-ban/nghi-quyet/51-2026-nq-cp.md) (vanban-220882): thiếu Điều 5
+- [458/2026/NĐ-CP](../kb/luat/van-ban/nghi-dinh/458-2026-nd-cp.md) (vanban-220917): thiếu Điều 4
 - [519/TTg](../kb/luat/van-ban/nghi-dinh/519-ttg-1957.md) (vanban-2428): thiếu Điều 15
 - [151/TTg](../kb/luat/van-ban/nghi-dinh/151-ttg-1959.md) (vanban-2478): thiếu Điều 2
 - [389/TTg](../kb/luat/van-ban/nghi-dinh/389-ttg-1959.md) (vanban-2485): thiếu Điều 10

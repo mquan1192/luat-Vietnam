@@ -754,6 +754,13 @@
     "Bộ máy nhà nước, cán bộ, công chức",
     "Giáo dục, khoa học, thông tin"
   ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "458/2026/NĐ-CP",
+      "id": "vanban-220917"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",

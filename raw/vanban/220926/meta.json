@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220926",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220926&classid=1",
+  "fetched_at": "2026-12-30T00:07:32.016707458Z",
+  "page_sha256": "fbbcfbe665328b1583b085ff7546357baad395c5b3427c74d002dc4063c02c4c",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/12/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Nguyễn Đức Chi",
+    "Số, ký hiệu": "193/2026/TT-BTC",
+    "Trích yếu": "Hướng dẫn việc trích lập và xử lý các khoản dự phòng tại doanh nghiệp"
+  },
+  "files": [
+    {
+      "name": "193-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/193-btc.signed.pdf",
+      "path": "raw/vanban/220926/193-btc.signed.pdf",
+      "sha256": "aa1905c576246f733b7664b1944fa51dcb3c1bc65012efceb7fa53e3986b0abd",
+      "bytes": 11555020,
+      "content_type": "application/pdf"
+    }
+  ]
+}

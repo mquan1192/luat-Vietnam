@@ -1,7 +1,59 @@
 {
-  "tong_hop_den": "2026-12-29T02:10:45.016815493Z",
-  "so_van_ban": 10106,
+  "tong_hop_den": "2026-12-30T00:02:18.455485452Z",
+  "so_van_ban": 10111,
   "van_ban": [
+    {
+      "id": "vanban-220917",
+      "so_ky_hieu": "458/2026/NĐ-CP",
+      "loai": "Nghị định",
+      "co_quan": "Chính phủ",
+      "ngay_ban_hanh": "2026-12-28",
+      "ngay_hieu_luc": "2027-01-01",
+      "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 27/2026/NĐ-CP ngày 19 tháng 01 năm 2026 của Chính phủ quy định về Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức",
+      "so_dieu": 18,
+      "kb_path": "kb/luat/van-ban/nghi-dinh/458-2026-nd-cp.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220917&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức",
+        "Giáo dục, khoa học, thông tin"
+      ],
+      "tinh_trang": "chua_co_hieu_luc"
+    },
+    {
+      "id": "vanban-220916",
+      "so_ky_hieu": "460/2026/NĐ-CP",
+      "loai": "Nghị định",
+      "co_quan": "Chính phủ",
+      "ngay_ban_hanh": "2026-12-28",
+      "ngay_hieu_luc": "2027-01-01",
+      "trich_yeu": "Quy định chi tiết một số điều và biện pháp thi hành Luật Dự trữ quốc gia về quản lý, sử dụng hàng dự trữ chiến lược",
+      "so_dieu": 20,
+      "kb_path": "kb/luat/van-ban/nghi-dinh/460-2026-nd-cp.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220916&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Tài chính, thuế, ngân hàng"
+      ],
+      "tinh_trang": "chua_co_hieu_luc"
+    },
+    {
+      "id": "vanban-220933",
+      "so_ky_hieu": "52/2026/NQ-CP",
+      "loai": "Nghị quyết",
+      "co_quan": "Chính phủ",
+      "ngay_ban_hanh": "2026-12-27",
+      "ngay_hieu_luc": "2026-12-27",
+      "trich_yeu": "Về việc kéo dài thời hạn hiệu lực Giấy phép kinh doanh xuất khẩu, nhập khẩu xăng dầu và Giấy xác nhận đủ điều kiện làm thương nhân đầu mối kinh doanh xăng dầu trong thời gian chuyển tiếp",
+      "so_dieu": 5,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/52-2026-nq-cp.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220933&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Doanh nghiệp, đầu tư, thương mại"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
     {
       "id": "vanban-220878",
       "so_ky_hieu": "453/2026/NĐ-CP",
@@ -20,6 +72,24 @@
       "tinh_trang": "chua_co_hieu_luc"
     },
     {
+      "id": "vanban-220918",
+      "so_ky_hieu": "454/2026/NĐ-CP",
+      "loai": "Nghị định",
+      "co_quan": "Chính phủ",
+      "ngay_ban_hanh": "2026-12-25",
+      "ngay_hieu_luc": "2027-03-01",
+      "trich_yeu": "Về tiêu chuẩn, điều kiện lựa chọn, thủ tục xem xét, chấp thuận đối với kiểm toán viên hành nghề, tổ chức kiểm toán được thực hiện kiểm toán báo cáo tài chính của đơn vị có lợi ích công chúng",
+      "so_dieu": 14,
+      "kb_path": "kb/luat/van-ban/nghi-dinh/454-2026-nd-cp.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220918&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Tài chính, thuế, ngân hàng",
+        "Giáo dục, khoa học, thông tin"
+      ],
+      "tinh_trang": "chua_co_hieu_luc"
+    },
+    {
       "id": "vanban-220884",
       "so_ky_hieu": "455/2026/NĐ-CP",
       "loai": "Nghị định",
@@ -34,6 +104,20 @@
       "linh_vuc": [
         "Tài chính, thuế, ngân hàng"
       ],
+      "tinh_trang": "chua_co_hieu_luc"
+    },
+    {
+      "id": "vanban-220919",
+      "so_ky_hieu": "456/2026/NĐ-CP",
+      "loai": "Nghị định",
+      "co_quan": "Chính phủ",
+      "ngay_ban_hanh": "2026-12-25",
+      "ngay_hieu_luc": "2027-07-01",
+      "trich_yeu": "Về đăng ký biện pháp bảo đảm",
+      "so_dieu": 68,
+      "kb_path": "kb/luat/van-ban/nghi-dinh/456-2026-nd-cp.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220919&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
       "tinh_trang": "chua_co_hieu_luc"
     },
     {
