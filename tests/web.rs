@@ -3047,7 +3047,14 @@ fn giao_dien_en_ja() {
         ja.contains(r#"hreflang="en" href="https://vd.test/en/""#),
         "{ja}"
     );
-    assert!(ja.contains("/luat/static/dich-ja.js"));
+    // Script đứng cuối trang, không defer (Safari chạy defer trước khi có CSS); từ điển trước app.js.
+    let cho = |f: &str| {
+        ja.find(&format!(r#"<script src="/luat/static/{f}?v="#))
+            .unwrap_or_else(|| panic!("thiếu {f}"))
+    };
+    assert!(cho("dich-ja.js") < cho("app.js"));
+    assert!(ja.find("</aside>").is_some_and(|p| p < cho("dich-ja.js")));
+    assert!(!ja.contains(" defer"));
     let js = doc("/luat/static/dich-ja.js");
     assert!(js.starts_with("window.QLAW_DICH={"));
     // Gõ đúng số hiệu ở bản tiếng Anh vẫn mở bản tiếng Anh.

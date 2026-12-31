@@ -77,6 +77,8 @@ main:focus{outline:none}
 }
 .num{font-variant-numeric:tabular-nums}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+/* Chữ gợi ý trong ô: Safari tự vẽ #a9a9a9 (2,3:1), Firefox làm mờ còn 54%, nên đặt một màu chung */
+::placeholder{color:var(--mute);opacity:1}
 h1,h2{font-family:var(--serif);font-weight:800;letter-spacing:-.015em;text-wrap:balance}
 .page>h1{margin:0 0 6px;font-size:clamp(28px,3.6vw,40px);line-height:1.25}
 .lede{margin:0 0 24px;max-width:66ch;text-wrap:pretty;line-height:var(--dong);color:var(--mute)}
@@ -457,7 +459,7 @@ footer .wrap{display:flex;gap:16px;align-items:flex-start}
 .pager a[aria-current]{background:var(--pri);border-color:var(--pri);color:var(--onpri)}
 .pager .gap{display:grid;place-items:center;min-width:24px;color:var(--mute)}
 .goto{display:flex;align-items:center;gap:8px;flex-basis:100%;justify-content:center;margin-top:6px}
-.goto input{width:76px;min-height:40px;margin-left:6px;padding:0 8px;border:1px solid var(--edge);border-radius:8px;background:var(--paper);color:var(--ink);font:inherit;text-align:center}
+.goto input{width:76px;min-height:40px;margin-left:6px;padding:0 8px;border:1px solid var(--edge);border-radius:8px;background:var(--paper);color:var(--ink);font:inherit;font-size:16px;text-align:center} /* dưới 16px thì iPhone tự phóng to trang khi chạm vào ô */
 .goto input:focus{outline:0;border-color:var(--pri);box-shadow:0 0 0 3px color-mix(in srgb,var(--pri) 22%,transparent)}
 .goto button{min-height:40px;padding:0 14px;border:1px solid var(--ink);border-radius:8px;background:none;color:var(--ink);font-weight:600;cursor:pointer;transition:background var(--t1),color var(--t1)}
 .goto button:hover{background:var(--ink);color:var(--bg)}
@@ -561,6 +563,8 @@ h2.sec .tag{margin-left:6px;padding:3px 8px;border:1.5px solid var(--pri);border
 @media(prefers-reduced-motion:no-preference){
  @view-transition{navigation:auto}
  ::view-transition-old(root),::view-transition-new(root){animation-duration:var(--t2)}
+ /* Bấm trong lúc chuyển cảnh vẫn tới được nút bên dưới */
+ ::view-transition{pointer-events:none}
  html.wipe::view-transition-old(root){animation:none}
  html.wipe::view-transition-new(root){animation:blade var(--t4) cubic-bezier(.7,0,.2,1)}
  @keyframes blade{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
@@ -898,12 +902,12 @@ details.sodo{padding:12px 20px}
 }
 @media print{.aichon,.sodo,.dthang,.gyl{display:none}}
 @media(min-width:761px){.aichon-ds h3{-webkit-line-clamp:1}}
-@media(max-width:560px){.aichon{--giu:570px}}@media(max-width:340px){.aichon{--giu:660px}}
+@media(max-width:560px){.aichon{--giu:635px}}@media(max-width:340px){.aichon{--giu:700px}}
 @media(max-width:620px){.aichon-buoc{flex-direction:column;align-items:flex-start;gap:5px}.aichon-buoc li+li::before{display:none}}
 .dhl{margin:18px 0 0;padding:12px 14px;border:1px dashed var(--edge);border-radius:10px;color:var(--mute);font-size:15px;line-height:1.55}
 .dhl a{color:var(--pri);font-weight:600}
 .tbl.dh{min-width:640px}
-.tbl.dh td:first-child{white-space:nowrap}
+.tbl.dh td:first-child,.tbl.dh td:last-child a{white-space:nowrap}
 /* Khung chung của trang kết quả: dải đầu mục kính đỏ thẫm vừa khít khung, dính đầu màn khi cuộn trong khung.
    Màu sau kính là lớp ::before; chữ trên dải đạt 4,5:1 dù phía sau là đen hay trắng */
 :root{--kd-k:rgb(88 6 12/.78);--kd-d:#58060C;--kd-s:#A31C28;--kd-n:#2C0205;--kd-c:#FFF7EE;--kd-p:#F6DCD2;--kd-i:#EBC672;--kd-v:rgb(255 225 205/.2)}
@@ -1142,7 +1146,7 @@ dialog#helpDlg::backdrop{background:var(--backdrop)}
 .tvb p{margin:6px 0 0;min-height:1em;color:var(--mute);font-size:13px}
 .toc a.tvb-an{display:none}
 .art.tvb-on h4>span:first-child{text-decoration:underline;text-decoration-color:var(--goldf);text-decoration-thickness:3px;text-underline-offset:4px}
-@media(min-width:761px){html:has(.tvb:not([hidden])){scroll-padding-top:calc(var(--topH,64px) + 128px)}}
+@media(min-width:761px){html.js:has(.tvb){scroll-padding-top:calc(var(--topH,64px) + 128px)}}
 @media(max-width:760px){.tvb{position:relative;top:auto}}
 
 /* ---------- 12. Đợt UI 16/12: hàng nút gọn, đầu văn bản, mục lục thu theo chương, tình huống, in ---------- */
@@ -1750,7 +1754,7 @@ html .hero.nha .field input,:root[data-mode=dark] .hero.nha .field input{flex:1;
  .tvb:not([hidden]){display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;padding:8px 12px}
  .tvb label{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
  .tvb p{margin:0;min-height:0}.tvb p:not(:empty){grid-column:1/-1;margin-top:4px}
- html:has(.tvb:not([hidden])){scroll-padding-top:calc(var(--topH,64px) + 100px)}
+ html.js:has(.tvb){scroll-padding-top:calc(var(--topH,64px) + 100px)}
  /* Chú thích chữ i ở trang tính: ô nằm sát đáy màn thì chú thích mở ngược lên, không bị cắt */
  @supports (anchor-scope:--cti){
   .ct-i{anchor-scope:--cti}
@@ -1771,7 +1775,7 @@ html .hero.nha .field input,:root[data-mode=dark] .hero.nha .field input{flex:1;
  html[data-chu-to="1"] dialog#helpDlg{max-height:calc(100dvh / 1.15 - 24px)}
  html[data-chu-to="1"] .gyl b{font-size:17px}
  html[data-chu-to="1"] .gyl small{font-size:15px}
- html[data-chu-to="1"]:has(.tvb:not([hidden])){scroll-padding-top:calc(var(--topH,64px) + 116px)}
+ html.js[data-chu-to="1"]:has(.tvb){scroll-padding-top:calc(var(--topH,64px) + 116px)}
 }
 
 /* ---------- Sổ ghi theo tài khoản: cờ, ghi chú cạnh điều luật, bộ lọc trong ngăn sổ ---------- */
