@@ -352,7 +352,7 @@ pub fn layout(app: &App, p: Page) -> String {
 <meta name="theme-color" content="{mau}">
 <link rel="stylesheet" href="{b}/static/style.css?v={v}">
 {cho_dau}
-{tk_js}<script src="{b}/static/app.js?v={v}" defer></script>
+<link rel="preload" href="{b}/static/app.js?v={v}" as="script">
 </head><body>
 <a class="toi-nd" href="#noi-dung">Tới nội dung</a>
 <div class="bar" aria-hidden="true"></div>
@@ -380,11 +380,15 @@ pub fn layout(app: &App, p: Page) -> String {
 <aside class="drawer" id="soDrawer" role="dialog" aria-label="Sổ ghi" aria-hidden="true"{tk_dau} hidden><header><h2>Sổ ghi</h2><span class="num" id="soCount"></span><button class="tbtn" type="button" id="soClose" aria-label="Đóng sổ ghi">Đóng</button></header>
 <div class="list" id="soList"></div>
 <footer><div class="row"><button class="pill" type="button" id="soMd" aria-pressed="true">Markdown</button><button class="pill" type="button" id="soPr" aria-pressed="false">Prompt cho AI</button><button class="pill clr" type="button" id="soClear">Xóa hết</button></div><pre id="soOut" tabindex="0" aria-label="Bản xem trước"></pre><button class="pbtn" type="button" id="soCopy">Chép vào bộ nhớ tạm</button></footer></aside>
+{tk_js}{cho_js}<script src="{b}/static/app.js?v={v}"></script>
 </body></html>"##,
         mau = "#7C0B13",
+        // Script đứng cuối trang, không dùng defer: Safari chạy script defer khi CSS chưa nạp xong nên app.js đo
+        // sai chiều cao đầu trang, mở thẳng một điều thì rơi sai chỗ. Script thường luôn chờ CSS đứng trước nó.
+        cho_js = super::da_ngu::CHO_JS,
         // Trang giống nhau cho mọi người; ai đang đăng nhập thì qid.js mới biết.
         tk_js = if app.tai_khoan.is_some() {
-            "<script src=\"/auth/qid.js\" defer></script>\n"
+            "<script src=\"/auth/qid.js\"></script>\n"
         } else {
             ""
         },

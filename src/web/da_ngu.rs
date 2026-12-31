@@ -23,6 +23,7 @@ use std::sync::{Arc, OnceLock};
 /// đang mở.
 pub const CHO_NUT: &str = "<!--nn:nut-->";
 pub const CHO_DAU: &str = "<!--nn:dau-->";
+pub const CHO_JS: &str = "<!--nn:js-->";
 
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
 pub enum Nn {
@@ -1254,6 +1255,20 @@ fn hoan_tat(app: &App, nn: Nn, duong: &str, mut s: String) -> String {
     if let Some(p) = s.find(CHO_NUT) {
         s.replace_range(p..p + CHO_NUT.len(), &nut(nn, &app.base, duong));
     }
+    if let Some(p) = s.rfind(CHO_JS) {
+        // Từ điển của app.js phải chạy trước app.js.
+        let js = if nn == Nn::Vi {
+            String::new()
+        } else {
+            format!(
+                r#"<script src="{}/static/dich-{}.js?v={}"></script>"#,
+                app.base,
+                nn.ma(),
+                html::asset_v()
+            )
+        };
+        s.replace_range(p..p + CHO_JS.len(), &js);
+    }
     let Some(p) = s.find(CHO_DAU) else { return s };
     let mut dau = String::new();
     const CAN: &str = r#"<link rel="canonical" href=""#;
@@ -1263,16 +1278,6 @@ fn hoan_tat(app: &App, nn: Nn, duong: &str, mut s: String) -> String {
         let path = s[a..a + l].strip_prefix(goc)?.to_string();
         Some((a, l, path))
     });
-    if nn != Nn::Vi {
-        // Từ điển của app.js phải chạy trước app.js (cả hai đều defer, chạy theo thứ tự).
-        let _ = write!(
-            dau,
-            r#"<script src="{}/static/dich-{}.js?v={}" defer></script>"#,
-            app.base,
-            nn.ma(),
-            html::asset_v()
-        );
-    }
     let rieng = can.as_ref().filter(|c| co_ban_rieng(app, &c.2));
     if let Some((_, _, path)) = rieng {
         for x in Nn::HET {

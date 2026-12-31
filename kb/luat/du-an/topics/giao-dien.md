@@ -36,3 +36,5 @@ Mô tả từng phần của trang: `docs/WEB.md`, mục Giao diện. Trang này
 - Tên lớp ngắn (`.ct`, `.kd`, `.mo`) đã dùng; tìm trong `style.css` trước khi đặt tên mới. `.stt-*`, `.lv*`, `.jr.c*` do mã ghép tên, đừng xóa vì tưởng thừa.
 - Công cụ đo tương phản báo sai ở `.kd-h`: nền nằm ở lớp `::before`.
 - Chuỗi giao diện mới phải có trong `src/web/dich/`, không thì test web đỏ.
+- Script đặt cuối `<body>`, không dùng `defer`: WebKit (Safari) có thể chạy script `defer` khi CSS chưa nạp xong, `app.js` đo sai chiều cao đầu trang và mở thẳng một điều thì rơi sai chỗ. Thử trên WebKit 26.6 ngày 30/12/2026.
+- Không viết `html:has(... [hidden])` hay `:has()` ở gốc trang dựa vào thuộc tính mà `app.js` đổi hàng loạt: WebKit tính lại cả trang sau mỗi lần đổi, văn bản 688 điều chậm thêm khoảng 1,5 giây.
