@@ -6,10 +6,11 @@ tru: chủ đầu tư|quỹ đất|phạt|lãi suất|dự án|nộp thuế|ph�
 can_cu: congbao-40856 76,77,78,89 | 80dd8746f460
 can_cu: congbao-42431 29,30 | 4beb464aafb7
 can_cu: congbao-46375 1 | 242bebee633f
+can_cu: congbao-468675 29 | 6d0d18d4e86e
 can_cu: congbao-469355 1 | 193a41fbea16
-da_xem: 90/2025/QH15, 136/2026/NĐ-CP, 43/2024/QH15, 56/2026/QH16, 261/2025/NĐ-CP, 47/2024/QH15, 178/2025/NĐ-CP, 93/2025/QH15, 54/2026/NĐ-CP
+da_xem: 90/2025/QH15, 136/2026/NĐ-CP, 43/2024/QH15, 56/2026/QH16, 261/2025/NĐ-CP, 47/2024/QH15, 178/2025/NĐ-CP, 93/2025/QH15, 54/2026/NĐ-CP, 113/2025/QH15
 moc: 01/07/2027 | Luật Nhà ở 56/2026/QH16 thay Luật Nhà ở 2023
-kiem_ngay: 23/12/2026
+kiem_ngay: 31/12/2026
 trang_thai: da-duyet
 ---
 
@@ -25,7 +26,7 @@ Bảng áp dụng cho người thu nhập thấp ở đô thị, công nhân, ng
 
 **Điều kiện nhà ở:** tại tỉnh, thành phố có dự án, chưa có nhà đứng tên mình hoặc vợ, chồng; hoặc đã có nhưng bình quân **dưới 15 m² sàn mỗi người**. Chưa từng mua nhà ở xã hội tại đó.
 
-Căn cứ: [Điều 76](congbao-40856#dieu-76), [Điều 77](congbao-40856#dieu-77), [Điều 78](congbao-40856#dieu-78) Luật Nhà ở 2023; [Điều 29](congbao-42431#dieu-29), [Điều 30](congbao-42431#dieu-30) Nghị định 100/2024/NĐ-CP, sửa bởi [Điều 1](congbao-469355#dieu-1) Nghị định 136/2026/NĐ-CP.
+Căn cứ: [Điều 76](congbao-40856#dieu-76), [Điều 77](congbao-40856#dieu-77), [Điều 78](congbao-40856#dieu-78) Luật Nhà ở 2023, sửa bởi [Điều 29](congbao-468675#dieu-29) Luật Dân số 113/2025/QH15; [Điều 29](congbao-42431#dieu-29), [Điều 30](congbao-42431#dieu-30) Nghị định 100/2024/NĐ-CP, sửa bởi [Điều 1](congbao-469355#dieu-1) Nghị định 136/2026/NĐ-CP.
 
 +++
 
@@ -36,6 +37,7 @@ Căn cứ: [Điều 76](congbao-40856#dieu-76), [Điều 77](congbao-40856#dieu-
 - Công nhân, người lao động ở doanh nghiệp, hợp tác xã.
 - Cán bộ, công chức, viên chức; người thuộc lực lượng vũ trang, cơ yếu.
 - Người đã trả nhà công vụ; người bị thu hồi đất, giải tỏa nhà mà chưa được bồi thường bằng nhà ở, đất ở.
+- Người có từ 2 con đẻ trở lên, từ 01/07/2026 ([Điều 29](congbao-468675#dieu-29) Luật Dân số).
 
 Hộ nghèo, cận nghèo ở nông thôn được mua nếu tỉnh có quy định. Học sinh, sinh viên chỉ được thuê.
 
