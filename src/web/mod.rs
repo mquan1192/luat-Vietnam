@@ -1547,8 +1547,8 @@ fonts!(
 );
 
 /// Bộ icon: favicon, icon màn hình chính iOS, icon cài ứng dụng (PWA).
-/// Sinh bằng `cong-cu logo` (SVG) và `cong-cu icon` (PNG, ICO), xem cong-cu/kho.
-const ICONS: &[(&str, &str, &[u8])] = &[
+/// Chép từ bộ logo chung bằng `cong-cu logo`, xem cong-cu/kho.
+pub(crate) const ICONS: &[(&str, &str, &[u8])] = &[
     (
         "favicon.ico",
         "image/x-icon",
@@ -1618,8 +1618,9 @@ async fn favicon() -> Response {
 /// Khai báo ứng dụng web: tên, màu, icon; đường dẫn theo LUAT_BASE.
 async fn manifest(State(app): St) -> Response {
     let b = &app.base;
+    let v = html::asset_v();
     let body = format!(
-        r##"{{"name":"QLaw · Tra cứu luật Việt Nam","short_name":"QLaw","lang":"vi","start_url":"{b}/","scope":"{b}/","display":"standalone","background_color":"#F7F4F0","theme_color":"#7C0B13","icons":[{{"src":"{b}/static/icons/icon-192.png","sizes":"192x192","type":"image/png"}},{{"src":"{b}/static/icons/icon-512.png","sizes":"512x512","type":"image/png"}},{{"src":"{b}/static/icons/icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}}]}}"##
+        r##"{{"name":"QLaw · Tra cứu luật Việt Nam","short_name":"QLaw","lang":"vi","start_url":"{b}/","scope":"{b}/","display":"standalone","background_color":"#F7F4F0","theme_color":"#7C0B13","icons":[{{"src":"{b}/static/icons/icon-192.png?v={v}","sizes":"192x192","type":"image/png"}},{{"src":"{b}/static/icons/icon-512.png?v={v}","sizes":"512x512","type":"image/png"}},{{"src":"{b}/static/icons/icon-maskable-512.png?v={v}","sizes":"512x512","type":"image/png","purpose":"maskable"}}]}}"##
     );
     (
         [

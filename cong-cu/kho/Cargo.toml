@@ -14,7 +14,6 @@ image = { version = "0.25.10", default-features = false, features = ["gif", "jpe
 indexmap = { version = "2.15.0", features = ["serde"] }
 regex = "1"
 reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls-native-roots"] }
-resvg = { version = "0.51.0", default-features = false, features = ["raster-images"] }
 roxmltree = "0.21.3"
 serde = { version = "1", features = ["derive"] }
 # preserve_order: sua-dau ghi lại JSON của kho, giữ nguyên thứ tự khóa.
