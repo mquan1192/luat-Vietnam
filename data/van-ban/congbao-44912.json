@@ -3065,9 +3065,39 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "34/2024/NĐ-CP",
+      "id": "congbao-41626"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "55/2024/QH15",
       "id": "congbao-43594"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "161/2024/NĐ-CP",
+      "id": "congbao-43641"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "175/2024/NĐ-CP",
+      "id": "congbao-43738"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "65/2018/NĐ-CP",
+      "id": "congbao-26471"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "67/2023/NĐ-CP",
+      "id": "congbao-40096"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "78/2021/NĐ-CP",
+      "id": "congbao-34128"
     },
     {
       "loai": "thay_the",
@@ -3091,6 +3121,21 @@
     }
   ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "16/2026/NĐ-CP",
+      "id": "congbao-468792"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "452/2026/NĐ-CP",
+      "id": "vanban-220833"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "217/2026/NĐ-CP",
+      "id": "congbao-469819"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "347/2026/NĐ-CP",

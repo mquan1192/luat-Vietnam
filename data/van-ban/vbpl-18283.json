@@ -167,6 +167,13 @@
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo",
     "Giáo dục, khoa học, thông tin"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "10/2002/NĐ-CP",
+      "id": "vanban-10224"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",

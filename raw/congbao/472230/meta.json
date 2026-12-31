@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "472230",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-447-2026-nd-cp-472230.htm",
+  "fetched_at": "2026-12-31T00:14:20.206726107Z",
+  "page_sha256": "85da64134ce539ac99de2549c2a1831e020e8529f850b7e880a4d6c162f90e68",
+  "attrs": {
+    "Công báo": "670",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "18/12/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "447/2026/NĐ-CP",
+    "Trích yếu": "Về quản lý cán cân thanh toán quốc tế và trạng thái đầu tư quốc tế của Việt Nam"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/670-47707.htm",
+  "cong_bao_title": "Công báo số 670 ngày 2026-12-30",
+  "files": [
+    {
+      "name": "2026_670_447/2026/NĐ-CP.docx",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/30/472230-1798511497_1798594580_signed.docx?download=1",
+      "path": "raw/congbao/472230/2026_670_447-2026-NĐ-CP.docx",
+      "sha256": "a17110f9a7d2c1880e457284230439062d9ca97591b01ff2ef1d97571dc1afd7",
+      "bytes": 167776,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document; charset=utf-8"
+    },
+    {
+      "name": "2026_670_447/2026/NĐ-CP.pdf",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/30/472230-1798511497_v1_1798594592_signed.pdf?download=1"
+    }
+  ]
+}

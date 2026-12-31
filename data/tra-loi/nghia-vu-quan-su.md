@@ -7,7 +7,7 @@ can_cu: congbao-15264 12,16,21,30,31,41 | 8654c6d33dfe
 can_cu: congbao-45533 4 | 3db4ccdd752c
 can_cu: vanban-195396 4 | cedfde75a445
 can_cu: vanban-214707 1 | d76d81b3af05
-da_xem: 122/2006/NĐ-CP, 190-CP, 190/CP, 43/2005/QH11, 68/2025/TT-BQP
+da_xem: 122/2006/NĐ-CP, 190-CP, 190/CP, 43/2005/QH11, 68/2025/TT-BQP, 48/2019/QH14, 98/2025/QH15, 14/2026/QH16, 173/2026/TT-BQP
 kiem_ngay: 23/12/2026
 trang_thai: da-duyet
 ---

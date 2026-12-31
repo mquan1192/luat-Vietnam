@@ -603,6 +603,27 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "03/2007/QH12",
+      "id": "vanban-51257"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "13/2003/QH11",
+      "id": "vanban-32479"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "15/1999/QH10"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "54/2005/QH11",
+      "id": "vanban-29475"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "thay_the",

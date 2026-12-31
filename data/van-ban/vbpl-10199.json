@@ -316,6 +316,12 @@
   "linh_vuc": [
     "Doanh nghiệp, đầu tư, thương mại"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "366-HĐBT"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",

@@ -311,6 +311,68 @@
     "Tài nguyên, môi trường, nông nghiệp",
     "Doanh nghiệp, đầu tư, thương mại"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "03/2019/NĐ-CP",
+      "id": "congbao-28056"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "136/2021/NĐ-CP",
+      "id": "congbao-36436"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "158/2016/NĐ-CP",
+      "id": "congbao-21428"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "160/2013/NĐ-CP",
+      "id": "congbao-9062"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "22/2012/NĐ-CP",
+      "id": "congbao-9553"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "27/2019/NĐ-CP",
+      "id": "congbao-28662"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "38/2016/NĐ-CP",
+      "id": "congbao-19793"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "43/2015/NĐ-CP",
+      "id": "congbao-11362"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "59/2017/NĐ-CP",
+      "id": "congbao-23812"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "60/2016/NĐ-CP",
+      "id": "congbao-20018"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "67/2019/NĐ-CP",
+      "id": "congbao-29380"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "73/2017/NĐ-CP",
+      "id": "congbao-24031"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "het_mot_phan",

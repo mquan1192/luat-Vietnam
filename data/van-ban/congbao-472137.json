@@ -879,5 +879,27 @@
       ]
     }
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "122/2025/QH15",
+      "id": "congbao-468683"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "148/2025/QH15",
+      "id": "congbao-468708"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "20/2023/QH15",
+      "id": "congbao-39848"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "26/2023/QH15",
+      "id": "congbao-40850"
+    }
+  ],
   "tinh_trang": "chua_co_hieu_luc"
 }

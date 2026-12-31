@@ -19,7 +19,7 @@
   "files": [
     {
       "name": "2026_568_2029/QĐ-TTg.docx",
-      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwRPSyINSkwsCUbtojXaMC4c2TMV3Qhik8AXV18uO8-EpPYgISGg8z_2Siou2snZHzQAArWyyGbchnAkhio5M5LA~~&file_name=2026_568_2029%2fQ%c4%90-TTg.docx",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/11/3/470859-1793355293_1793667965_signed.docx?download=1",
       "path": "raw/congbao/470859/2026_568_2029-QĐ-TTg.docx",
       "sha256": "aa36e384c0c0d922867a5254885366fa1f5f3091cafc91f4b0091d9ad735d061",
       "bytes": 3903485,
@@ -27,7 +27,11 @@
     },
     {
       "name": "2026_568_2029/QĐ-TTg.pdf",
-      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwRPSyINSkwsCUbtojXaMC4b3U95hlFNnR58xeEFAOma6wa6jGdfDyCnoZ35ayCYXph0CJkaDuECiahfUWzBNX5A~~&file_name=2026_568_2029%2fQ%c4%90-TTg.pdf"
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/11/3/470859-1793355293_v1_1793667977_signed.pdf?download=1",
+      "path": "raw/congbao/470859/2026_568_2029-QĐ-TTg.pdf",
+      "sha256": "9ea7f795c4993d7f7f35c9eedcc8ea77c3e38ab4155077305d26409c1d02a796",
+      "bytes": 2943290,
+      "content_type": "application/pdf; charset=utf-8"
     }
   ]
 }

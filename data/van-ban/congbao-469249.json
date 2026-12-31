@@ -83,5 +83,17 @@
     "Bộ máy nhà nước, cán bộ, công chức",
     "Giáo dục, khoa học, thông tin"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "32/2025/NĐ-CP",
+      "id": "congbao-44339"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "38/2025/NĐ-CP",
+      "id": "congbao-44407"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

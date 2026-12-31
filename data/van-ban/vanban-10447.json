@@ -472,6 +472,18 @@
     "Dân sự, gia đình, tư pháp",
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
   ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "19/2011/NĐ-CP",
+      "id": "congbao-4925"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "06/2012/NĐ-CP",
+      "id": "congbao-3985"
+    }
+  ],
   "tinh_trang": "het_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "het",

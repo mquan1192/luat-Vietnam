@@ -1129,12 +1129,12 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "SAI SỂT CHUYẤN MỄN KỸ THUẬT, GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO VÀ TRANH CHẤP TRONG KHÁM BỆNH, CHỮA BỆNH"
+      "tieu_de": "SAI SÓT CHUYÊN MÔN KỸ THUẬT, GIẢI QUYẾT KHIẾU NẠI, TỐ CÁO VÀ TRANH CHẤP TRONG KHÁM BỆNH, CHỮA BỆNH"
     },
     {
       "kind": "muc",
       "so": "1",
-      "tieu_de": "SAI SỂT CHUYẤN MỄN KỸ THUẬT TRONG KHÁM BỆNH, CHỮA BỆNH",
+      "tieu_de": "SAI SÓT CHUYÊN MÔN KỸ THUẬT TRONG KHÁM BỆNH, CHỮA BỆNH",
       "vi_tri": "Chương VII"
     },
     {
@@ -1414,6 +1414,11 @@
       "loai": "huong_dan",
       "so_ky_hieu": "87/2011/NĐ-CP",
       "id": "congbao-6758"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "21/2017/QH14",
+      "id": "congbao-25327"
     },
     {
       "loai": "thay_the",

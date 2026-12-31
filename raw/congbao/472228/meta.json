@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "472228",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-231-2026-tt-bqp-472228.htm",
+  "fetched_at": "2026-12-31T00:14:45.615797889Z",
+  "page_sha256": "d0396937999046bf55a1c076cddb15bc89ae5a8246fdf3b46bc0c3edcf4abca0",
+  "attrs": {
+    "Công báo": "670",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/12/2026",
+    "Ngày hiệu lực": "18/12/2026",
+    "Người ký": "Đại tướng Nguyễn Tân Cương",
+    "Số, ký hiệu": "231/2026/TT-BQP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của 08 Thông tư của Bộ trưởng Bộ Quốc phòng về dân quân tự vệ, khám sức khỏe, phòng không nhân dân, khu vực phòng thủ và xử lý kỷ luật trong Quân đội nhân dân Việt Nam"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/670-47707.htm",
+  "cong_bao_title": "Công báo số 670 ngày 2026-12-30",
+  "files": [
+    {
+      "name": "2026_670_231/2026/TT-BQP.docx",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/30/472228-1798511489_1798594605_signed.docx?download=1",
+      "path": "raw/congbao/472228/2026_670_231-2026-TT-BQP.docx",
+      "sha256": "e6912536ea61406d4bb5e032b2575c5570637ac442846af3bb00cccd8cdcd462",
+      "bytes": 72005,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document; charset=utf-8"
+    },
+    {
+      "name": "2026_670_231/2026/TT-BQP.pdf",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/30/472228-1798511489_v1_1798594616_signed.pdf?download=1"
+    }
+  ]
+}

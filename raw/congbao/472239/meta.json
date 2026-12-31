@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "472239",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-2559-qd-ttg-472239.htm",
+  "fetched_at": "2026-12-31T00:14:31.611235291Z",
+  "page_sha256": "74d08d122c5920b04401aca48f69f8bd94f6ed4b2944e35097092fa349e65d92",
+  "attrs": {
+    "Công báo": "671",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "21/12/2026",
+    "Ngày hiệu lực": "21/12/2026",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "2559/QĐ-TTg",
+    "Trích yếu": "Ban hành Kế hoạch triển khai thi hành Luật sửa đổi, bổ sung một số điều của Bộ luật Lao động, Luật Lưu trữ, Luật Bình đẳng giới, Luật Hoạt động chữ thập đỏ và Luật Việc làm số 52/2026/QH16"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/671-47708.htm",
+  "cong_bao_title": "Công báo số 671 ngày 2026-12-30",
+  "files": [
+    {
+      "name": "2026_671_2559/QĐ-TTg.docx",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/30/472239-1798429455_1798594705_signed.docx?download=1",
+      "path": "raw/congbao/472239/2026_671_2559-QĐ-TTg.docx",
+      "sha256": "357488235e277b354905c2f0472ba2024c55cf2bb1722e91ea7c72666bd8718d",
+      "bytes": 65334,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document; charset=utf-8"
+    },
+    {
+      "name": "2026_671_2559/QĐ-TTg.pdf",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/30/472239-1798429455_v1_1798594716_signed.pdf?download=1"
+    }
+  ]
+}

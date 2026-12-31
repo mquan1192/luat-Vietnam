@@ -843,6 +843,11 @@
     },
     {
       "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "356/2026/NĐ-CP",
+      "id": "congbao-470466"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "409/2026/NĐ-CP",
       "id": "congbao-470961"
     },
@@ -850,6 +855,11 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "413/2026/NĐ-CP",
       "id": "congbao-470967"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "18/2026/NĐ-CP",
+      "id": "congbao-468765"
     }
   ],
   "tinh_trang": "con_hieu_luc",

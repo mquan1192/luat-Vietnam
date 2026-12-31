@@ -280,6 +280,11 @@
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
   "quan_he": [
     {
+      "loai": "huong_dan",
+      "so_ky_hieu": "Không số",
+      "id": "vbpl-10261"
+    },
+    {
       "loai": "thay_the",
       "so_ky_hieu": "176/CP",
       "id": "vanban-2280"

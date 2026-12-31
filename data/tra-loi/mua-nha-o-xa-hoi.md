@@ -7,7 +7,7 @@ can_cu: congbao-40856 76,77,78,89 | 80dd8746f460
 can_cu: congbao-42431 29,30 | 4beb464aafb7
 can_cu: congbao-46375 1 | 242bebee633f
 can_cu: congbao-469355 1 | 193a41fbea16
-da_xem: 90/2025/QH15, 136/2026/NĐ-CP, 43/2024/QH15, 56/2026/QH16, 261/2025/NĐ-CP
+da_xem: 90/2025/QH15, 136/2026/NĐ-CP, 43/2024/QH15, 56/2026/QH16, 261/2025/NĐ-CP, 47/2024/QH15, 178/2025/NĐ-CP, 93/2025/QH15, 54/2026/NĐ-CP
 moc: 01/07/2027 | Luật Nhà ở 56/2026/QH16 thay Luật Nhà ở 2023
 kiem_ngay: 23/12/2026
 trang_thai: da-duyet

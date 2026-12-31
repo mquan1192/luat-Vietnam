@@ -90,6 +90,53 @@
     "Bộ máy nhà nước, cán bộ, công chức",
     "Hình sự, an ninh, quốc phòng"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "32/2013/NĐ-CP",
+      "id": "congbao-4487"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "114/2011/NĐ-CP",
+      "id": "congbao-13982"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "163-HĐBT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "17/2007/NĐ-CP",
+      "id": "vanban-20275"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "18/2007/NĐ-CP",
+      "id": "vanban-20455"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "191-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "38/2007/NĐ-CP",
+      "id": "vanban-21075"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "54-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "58-HĐBT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "63/2002/NĐ-CP"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",

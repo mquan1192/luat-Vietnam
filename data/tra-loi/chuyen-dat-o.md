@@ -6,7 +6,7 @@ tru: phạt|trái phép|dự án|rừng
 can_cu: congbao-41329 116,121 | 2e37c16fc4ed
 can_cu: vbpl-186273 10 | c9179a305ddd
 can_cu: congbao-468912 6 | f637131fa178
-da_xem: 146/2025/QH15, 12/2024/NĐ-CP, 226/2025/NĐ-CP, 229/NQ-CP, 43/2024/QH15, 47/2026/QH16
+da_xem: 146/2025/QH15, 12/2024/NĐ-CP, 226/2025/NĐ-CP, 229/NQ-CP, 43/2024/QH15, 47/2026/QH16, 47/2024/QH15, 58/2024/QH15, 130/2025/QH15, 147/2025/QH15, 84/2025/QH15, 93/2025/QH15, 95/2025/QH15
 moc: 01/07/2027 | Luật Đất đai 47/2026/QH16 thay Luật Đất đai 2024 và Nghị quyết 254/2025/QH15
 kiem_ngay: 23/12/2026
 trang_thai: da-duyet

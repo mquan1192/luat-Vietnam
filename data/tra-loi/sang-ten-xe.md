@@ -12,7 +12,7 @@ can_cu: congbao-36658 8 | 6f56d810366d
 can_cu: congbao-45318 1 | 23116ddb2056
 can_cu: congbao-468559 4,5 | c075bc820988
 can_cu: congbao-43733 32,47 | f5a4beb8a02b
-da_xem: 236/2026/NĐ-CP, 241/2026/NĐ-CP, 51/2025/TT-BCA, 76/2025/TT-BCA, 175/2025/NĐ-CP, 202/2026/NĐ-CP, 51/2025/NĐ-CP, 238/2026/NĐ-CP
+da_xem: 236/2026/NĐ-CP, 241/2026/NĐ-CP, 51/2025/TT-BCA, 76/2025/TT-BCA, 175/2025/NĐ-CP, 202/2026/NĐ-CP, 51/2025/NĐ-CP, 238/2026/NĐ-CP, 118/2025/QH15, 13/2025/TT-BCA, 37/2026/TT-BCA, 62/2026/TT-BCA
 kiem_ngay: 23/12/2026
 trang_thai: da-duyet
 ---

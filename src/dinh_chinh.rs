@@ -11,6 +11,7 @@ use chrono::NaiveDate;
 use std::collections::HashMap;
 use std::path::Path;
 
+const NHAM: &str = "File của nguồn chứa nhầm nội dung của văn bản khác nên không hiện ở đây; đối chiếu bản gốc tại nguồn.";
 const FILE: &str = "data/dinh-chinh.tsv";
 
 #[derive(Debug, Clone, PartialEq)]
@@ -27,6 +28,10 @@ enum Sua {
     NguoiKy(String),
     /// Tình trạng hiệu lực (mã như `VanBan::tinh_trang`) khi kho không tự suy ra được.
     TinhTrang(String),
+    /// Trích yếu đúng.
+    TrichYeu(String),
+    /// File của nguồn chứa chữ của văn bản khác: giữ thuộc tính, bỏ nội dung.
+    NhamNoiDung,
     /// Văn bản hợp nhất này hợp nhất từ văn bản có mã ghi ở đây.
     HopNhatTu(String),
 }
@@ -56,7 +61,7 @@ impl Bang {
                     // "-": văn bản không có số ký hiệu.
                     Sua::So(if *gt == "-" { "" } else { gt }.into())
                 }
-                [_, "loai", gt @ ("Luật" | "Pháp lệnh" | "Nghị quyết" | "Nghị định"), ly_do]
+                [_, "loai", gt @ ("Luật" | "Pháp lệnh" | "Nghị quyết" | "Nghị định" | "Thông tư"), ly_do]
                     if !ly_do.is_empty() =>
                 {
                     Sua::Loai((*gt).into())
@@ -72,6 +77,10 @@ impl Bang {
                 [_, "nguoi-ky", gt, ly_do] if !gt.is_empty() && !ly_do.is_empty() => {
                     Sua::NguoiKy((*gt).into())
                 }
+                [_, "trich-yeu", gt, ly_do] if !gt.is_empty() && !ly_do.is_empty() => {
+                    Sua::TrichYeu((*gt).into())
+                }
+                [_, "nham-noi-dung", _, ly_do] if !ly_do.is_empty() => Sua::NhamNoiDung,
                 [_, "hop-nhat-tu", gt, ly_do] if !gt.is_empty() && !ly_do.is_empty() => {
                     Sua::HopNhatTu((*gt).into())
                 }
@@ -81,7 +90,7 @@ impl Bang {
                     Sua::TinhTrang((*gt).into())
                 }
                 _ => bail!(
-                    "{FILE} dòng {}: cần 4 cột mã, việc (so, loai, bo, bo-file, ngay-ban-hanh, nguoi-ky, tinh-trang, hop-nhat-tu), giá trị, lý do",
+                    "{FILE} dòng {}: cần 4 cột mã, việc (so, loai, bo, bo-file, ngay-ban-hanh, nguoi-ky, tinh-trang, trich-yeu, nham-noi-dung, hop-nhat-tu), giá trị, lý do",
                     i + 1
                 ),
             };
@@ -117,7 +126,10 @@ impl Bang {
                         Sua::NguoiKy(t) => {
                             m.attrs.insert("Người ký".into(), t.clone());
                         }
-                        Sua::TinhTrang(_) | Sua::HopNhatTu(_) => {}
+                        Sua::TrichYeu(t) => {
+                            m.attrs.insert("Trích yếu".into(), t.clone());
+                        }
+                        Sua::TinhTrang(_) | Sua::HopNhatTu(_) | Sua::NhamNoiDung => {}
                     }
                 }
                 Some(m)
@@ -141,12 +153,18 @@ impl Bang {
         })
     }
 
-    /// Ngày ban hành, người ký đã đính chính, áp vào bản trích sẵn.
+    /// Ngày ban hành, người ký, trích yếu đã đính chính và nội dung nhầm, áp vào cả bản trích sẵn.
     pub fn sua_thuoc_tinh(&self, d: &mut VanBan) {
         for s in self.0.get(&d.id).into_iter().flatten() {
             match s {
                 Sua::NgayBanHanh(n) => d.ngay_ban_hanh = Some(*n),
                 Sua::NguoiKy(t) => d.nguoi_ky = t.clone(),
+                Sua::TrichYeu(t) => d.trich_yeu = t.clone(),
+                Sua::NhamNoiDung => {
+                    d.cau_truc.clear();
+                    d.so_dieu = 0;
+                    d.ghi_chu = Some(NHAM.into());
+                }
                 _ => {}
             }
         }
@@ -197,6 +215,9 @@ mod tests {
         assert!(Bang::tu_tsv("vanban-1\tngay-ban-hanh\t18/01/2024\tnguồn sai\n").is_ok());
         assert!(Bang::tu_tsv("vanban-1\tngay-ban-hanh\t2024-01-18\tnguồn sai\n").is_err());
         assert!(Bang::tu_tsv("vanban-1\ttinh-trang\thet\tnguồn sai\n").is_err());
+        assert!(Bang::tu_tsv("vbpl-1\tnham-noi-dung\t\tchữ của văn bản khác\n").is_ok());
+        assert!(Bang::tu_tsv("vbpl-1\tnham-noi-dung\t\t\n").is_err());
+        assert!(Bang::tu_tsv("vbpl-1\ttrich-yeu\t\tnguồn sai\n").is_err());
         let b = Bang::tu_tsv("congbao-3\tloai\tPháp lệnh\tnguồn xếp nhầm\n").unwrap();
         assert_eq!(b.loai("congbao-3"), Some("Pháp lệnh"));
         assert_eq!(b.loai("congbao-4"), None);

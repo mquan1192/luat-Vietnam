@@ -140,6 +140,9 @@ pub fn run(
         }
         let so = m.attrs.get("Số, ký hiệu").cloned().unwrap_or_default();
         let (mut ok, mut doi_meta) = (true, false);
+        if m.source == crate::congbao::SOURCE {
+            crate::congbao::dia_chi_moi(f, &mut m);
+        }
         for i in want {
             let (name, url) = (m.files[i].name.clone(), m.files[i].url.clone());
             let r = match f.get(&url) {

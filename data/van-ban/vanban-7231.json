@@ -23,7 +23,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/luat/16-1999-qh10.md",
-  "so_dieu": 50,
+  "so_dieu": 51,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -256,8 +256,15 @@
       "kind": "chuong",
       "so": "II",
       "noi_dung": [
-        "Quân hàm, chức vụ sĩ quan",
-        "Điều15. Cấp bậc quân hàm cao nhất đối với chức vụ của sĩ quan",
+        "Quân hàm, chức vụ sĩ quan"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "15",
+      "tieu_de": "Cấp bậc quân hàm cao nhất đối với chức vụ của sĩ quan",
+      "vi_tri": "Chương II",
+      "noi_dung": [
         "1. Cấp bậc quân hàm cao nhất đối với chức vụ cơ bản của sĩ quan được quy định như sau:",
         "Trung đội trưởng Thượng uý;",
         "Đại đội trưởng Đại uý;",
@@ -779,8 +786,18 @@
     },
     {
       "loai": "sua_doi",
+      "so_ky_hieu": "14/2026/QH16",
+      "id": "congbao-470449"
+    },
+    {
+      "loai": "sua_doi",
       "so_ky_hieu": "19/2008/QH12",
       "id": "vanban-73977"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "48/2019/QH14",
+      "id": "congbao-30243"
     },
     {
       "loai": "sua_doi",
@@ -791,6 +808,11 @@
       "loai": "sua_doi",
       "so_ky_hieu": "72/2014/QH13",
       "id": "congbao-15720"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "98/2025/QH15",
+      "id": "congbao-45533"
     }
   ],
   "tinh_trang": "con_hieu_luc",

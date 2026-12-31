@@ -427,6 +427,13 @@
   "linh_vuc": [
     "Hình sự, an ninh, quốc phòng"
   ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "16/2011/UBTVQH12",
+      "id": "congbao-3731"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
@@ -442,6 +449,11 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "79/2018/NĐ-CP",
       "id": "congbao-26564"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "77/2016/NĐ-CP",
+      "id": "congbao-20305"
     }
   ],
   "tinh_trang": "het_hieu_luc",

@@ -223,6 +223,11 @@
   ],
   "bi_tac_dong": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "96/2023/QH15",
+      "id": "congbao-39762"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "33/2021/NĐ-CP",
       "id": "congbao-33537"
@@ -231,6 +236,11 @@
       "loai": "huong_dan",
       "so_ky_hieu": "33/2021/NĐ-CP",
       "id": "vbpl-147119"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "72/2025/QH15",
+      "id": "congbao-45148"
     }
   ],
   "tinh_trang": "het_hieu_luc",

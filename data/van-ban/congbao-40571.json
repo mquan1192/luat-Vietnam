@@ -17,11 +17,15 @@
     "files": [
       {
         "name": "2023_1285 + 1286_104-2023-QH15.pdf",
-        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbxONvm8TtbRz3m456vZb-TGjni7ZWNtgeYp0i1QM20JeLFldNpFgFzv8pnHjQ4nb3shy3maup8_-pioc4quXCQ~~&file_name=2023_1285+%2b+1286_104-2023-QH15.pdf"
+        "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/11/40571/47342-1-20231285-1286104-2023-qh15.pdf?download=1",
+        "path": "raw/congbao/40571/2023_1285---1286_104-2023-QH15.pdf",
+        "sha256": "0f0f9c0e5caca6f3c9e3dc40eb48738f58fba53d15481792d2b77c51e91bb345",
+        "bytes": 8686718,
+        "content_type": "application/pdf; charset=utf-8"
       },
       {
         "name": "2023_1285 + 1286_104-2023-QH15.doc",
-        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbxONvm8TtbRz3m456vZb-S-6Z-fLwhsDWrXvMM4nNuWk-LGHevdAnCntugsz2H5m4qPdBSakd-A4nCKf_bcB0Q~~&file_name=2023_1285+%2b+1286_104-2023-QH15.doc",
+        "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/11/40571/47343-1-20231285-1286104-2023-qh15.doc?download=1",
         "path": "raw/congbao/40571/2023_1285---1286_104-2023-QH15.doc",
         "sha256": "0567988fe004d8a11d40ca82a0292cb488657f246734d8298a3888f57a7af4ad",
         "bytes": 7372800,
@@ -30,19 +34,157 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-quyet/104-2023-qh15.md",
-  "so_dieu": 0,
+  "so_dieu": 5,
   "cau_truc": [
     {
       "kind": "mo_dau",
       "noi_dung": [
-        "VĂN BẢN QUY PHẠM PHÁP LUẬT",
-        "QUỐC HỘI",
+        "VAN BAN QUY PHẠM PHÁP LUẬT QUỐC HỘI QUÓC HỌI CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Nghị quyết số: 104/2023/QH15 Độc lập - Tự do - Hạnh phúc NGHỊ QUYẾT Về dự toán ngân sách nhà nước năm 2024 QUÓC HỌI Căn cứ Hiến pháp rrưước Cộng hòa xã hội chủ nghĩa Việt Nam, Căn cứ Luật Ngân sách nhà nước số 83/2015/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 59/2020/QH14;",
+        "Trên cơ sở xem xét Báo cáo số 42/BC-CP ngày 21 tháng 10 n„ăm 2023 của Chính phủ; Báo cáo thẩm tra số 95/BC-UBTCNSI5-m ngày 22 tháng 10 năm 2023 của Ủy ban Tài chính, Ngân sách; Báo cáo tiếp thu, giải trình số 681/BC- UBTVOH15 ngày 09 tháng 11 năm 2023 của Ủy ban Thường vụ Quốc hội và ý kiến đại biểu Quốc hội,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Thông qua dự toán ngân sách nhà nước năm 2024",
+      "noi_dung": [
+        "1. Số thu ngân sách nhà nước là 1.700.988 tỷ đồng (một triệu, bảy trăm nghìn, chín trăm tám mươi tám tỷ đồng).",
+        "2. Thu chuyển nguồn cải cách tiền lương của ngân sách địa phương đến hết năm 2023 còn dư chuyển sang bố trí dự toán năm 2024 của một số địa phương là 19.040 tỷ đồng (mười chín nghìn, không trăm bốn mươi tỷ đồng) để thực hiện mức lương cơ sở 1,8 triệu đồng/tháng.",
+        "3. Tổng số chi ngân sách nhà nước là 2.119.428 tỷ đồng (hai triệu, một trăm mười chín nghìn, bến trăm hai mươi tám tỷ đồng).",
+        "4. Mức bội chi ngân sách nhà nước là 399.400 tỷ đồng (ba trăm chín mươi chín nghìn, bốn trăm tỷ đồng), tương đương 3,6% tổng sản phẩm trong nước (GDP), gồm:",
+        "Bội chi ngân sách trung ương là 372.900 tỷ đồng (ba trăm bảy mươi hai nghìn, chín trăm tỷ đồng), tương đương 3,43%GDP;",
+        "Bội chi ngân sách địa phương là 26.500 tỷ đồng (hai mươi sáu nghìn, năm trăm tỷ đồng), tương đương 0,23%GDP.",
+        "5. Tổng mức vay của ngân sách nhà nước là 690.553 tỷ đồng (sáu trăm chín mươi nghìn, năm trăm năm mươi ba tỷ đồng).",
+        "(Kèm theo các phụ lục số 1, II, LII và TW) ị 4 CÔNG BÁO/Số 1285 + 1286/Ngày 06-12-2023"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Về điều hành ngân sách nhà nước năm 2023",
+      "noi_dung": [
+        "1. Cho phép sử dụng 145,9 tỷ đồng nguồn thu hồi kinh phí đã tạm cấp trong năm 2022 cho một số địa phương thực hiện chính sách hỗ trợ tiền thuê nhà cho người lao động còn dư, chuyển nguồn để bổ sung cho các địa phương còn thiếu nguồn thực hiện chính sách và quyết toán niên độ ngân sách năm 2023.",
+        "2. Cho phép chuyển nguồn toàn bộ 13.796 tỷ đồng nguồn tăng thu, cắt giảm, tiết kiệm chi ngân sách trung ương năm 2021 để bố trí dự toán, kế hoạch đầu tư công hằng năm trong các năm 2023, 2024, 2025 cho Bộ Giao thông vận tải và 08 địa phương để triển khai thực hiện 03 dự án quan trọng quốc gia theo Nghị quyết số 58/2022/QH15, Nghị quyết số 59/2022/QH15 và Nghị quyết số 60/2022/QH15.",
+        "3. Cho phép chuyển nguồn dự toán ngân sách nhà nước thực hiện 03 Chương trình mục tiêu quốc gia năm 2023 (bao gồm vốn đầu tư phát triển, kinh phí thường xuyên của ngân sách trung ương và ngân sách địa phương) sang năm 2024 tiếp tục thực hiện.",
+        "4. Giao Chính phủ rà soát, phân bổ chỉ tiết từng nhiệm vụ chỉ cụ thể cho từng Bộ, cơ quan trung ương, địa phương theo Tờ trình số 586/TTr-CP ngày 20 tháng 10 năm 2023 của Chính phủ; chịu trách nhiệm về tính chính xác của số liệu, sự cần thiết, tính đầy đủ, hợp lệ, tuân thủ tiêu chuẩn, định mức, chế độ chỉ và các điều kiện bổ sung, giao dự toán và giải ngân theo quy định của Luật Ngân sách nhà nước và quy định của pháp luật liên quan. Đối với số vốn còn lại chưa phân bổ, căn cứ quy định tại Nghị quyết số 70/2022/QH15, Chính phủ khẩn trương rà soát, báo cáo Quốc hội hoặc Ủy ban Thường vụ Quốc hội xem xét, quyết định.",
+        "Quá thời hạn theo quy định của pháp luật, thực hiện hủy dự toán.",
+        "5. Chính phủ xem xét, quyết định bố trí từ nguồn dự phòng ngân sách trung ương năm 2023 bảo đảm đúng quy định của pháp luật để tiếp tục thực hiện, sớm hoàn thành và đưa vào sử dụng Dự án kè sông Nậm Mộ, đoạn qua khối 4, khối 5 thị trấn Mường Xén, huyện Kỳ Sơn, tỉnh Nghệ An theo Báo cáo số 569/BC-CP ngày 19 tháng 10 năm 2023 của Chính phủ."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Về thực hiện chính sách tiền lương",
+      "noi_dung": [
+        "1. Từ ngày 01 tháng 7 năm 2024, thực hiện cải cách tổng thể chính sách tiền lương theo Nghị quyết số 27-NQ/TW ngày 21 tháng 5 năm 2018 của Hội nghị lần thứ bảy Ban Chấp hành Trung ương khóa XII (Nguồn kinh phí thực hiện cải cách tiền lương bảo đảm từ nguồn cải cách tiền lương tích lũy của ngân sách trung ương, ngân sách địa phương và một phần bố trí trong dự toán chi cân đối ngân sách nhà nước); điều chỉnh lương hưu, trợ cấp bảo hiểm xã hội, trợ cấp hằng tháng, trợ cấp ưu đãi người có công và một số chính sách an sinh xã hội đang gắn với lương cơ SỞ.",
+        "2. Đối với các cơ quan, đơn vị hành chính nhà nước ở Trung ương đang thực hiện cơ chế quản lý tài chính, thu nhập đặc thù: .",
+        "a) Từ ngày 01 tháng 01 năm 2024 đến hết ngày 30 tháng 6 năm 2024: Mức tiền lương và thu nhập tăng thêm hằng tháng tính theo mức lương cơ sở 1,8 triệu đồng/tháng theo cơ chế đặc thù bảo đảm không vượt quá mức tiền lương và thu nhập tăng thêm được hưởng tháng 12/2023 (không bao gồm phần tiền lương và thu nhập tăng thêm do điều chỉnh hệ số tiền lương ngạch, bậc khi nâng ngạch, nâng bậc năm 2024). Trường hợp tính theo nguyên tắc trên, nếu mức tiền lương và thu nhập tăng thêm năm 2024 theo cơ chế đặc thù thấp hơn mức tiền lương theo quy định chung thì chỉ thực hiện chế độ tiền lương theo quy định chung để bảo đảm quyền lợi cho người lao động.",
+        "b) Từ ngày 01 tháng 7 năm 2024: Bãi bỏ tất cả các cơ chế quản lý tài chính, thu nhập đặc thù của các cơ quan, đơn vị hành chính nhà nước; áp dụng chế độ tiền lương, phụ cấp, thu nhập thống nhất. Không tiếp tục áp dụng cơ chế đặc thù hiện hành đối với phần kinh phí thường xuyên theo cơ chế quản lý tài chính đặc thù (chi hoạt động, tăng cường năng lực, hiện đại hóa, đảm bảo hoạt động chuyên môn,...) của các cơ quan, đơn vị hành chính nhà nước. Giao Chính phủ tổ chức thực hiện và báo cáo Quốc hội tại kỳ họp thứ 8.",
+        "3. Các Bộ, cơ quan trung ương, địa phương tiếp tục thực hiện các giải pháp tạo nguồn cải cách chính sách tiền lương theo quy định. Cho phép tiếp tục loại trừ một số khoản thu khi tính số tăng thu ngân sách địa phương dành để cải cách tiền lương như quy định tại khoản 2 Điều 3 của Nghị quyết số 34/2021/QH15 ngày 13 tháng 11 năm 2021 của Quốc hội."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "tieu_de": "Giao Chính phủ",
+      "noi_dung": [
+        "1. Tập trung điều hành chính sách tài khóa chủ động, hợp lý, linh hoạt, hiệu quả; phối hợp đồng bộ, chặt chẽ, nhịp nhàng với chính sách tiền tệ và các chính sách khác; kịp thời ứng phó với biến động phức tạp của tình hình trong nước và ngoài nước, giữ vững ổn định kinh tế vĩ mô, kiểm soát lạm phát, thúc đẩy tăng trưởng, bảo đảm các cân đối lớn của nền kinh tế; nghiên cứu có giải pháp báo cáo Quốc hội sửa đổi, bổ sung quy định pháp luật về thuế để khắc phục đà suy giảm các chỉ tiêu về tỷ lệ huy động vào ngân sách nhà nước trên GDP và tỷ lệ huy động từ thuế, phí vào ngân sách nhà nước.",
+        "2. Sớm trình Quốc hội các dự án sửa đổi, bổ sung các luật về thuế, để tăng cường quản lý thu, cơ cấu lại nguồn thu bảo đảm tính bền vững; nâng cao hiệu quả công tác quản lý thu, mở rộng cơ sở thu; thực hiện quyết liệt, hiệu quả các giải pháp chống thất thu, chuyển giá trốn thuế; gian lận thương mại, đặc biệt trong các hoạt động thương mại dựa trên nền tảng số; đôn đốc thu hồi các khoản nợ đọng thuế, giảm tỷ lệ nợ đọng thuế; tiếp tục triển khai thực hiện cải cách thủ tục hành chính về thuế, đẩy mạnh điện tử hóa quản lý thuế; thực hiện nghiêm quy định về đấu giá khi thực hiện chuyển nhượng, cho thuê tài sản công, giao đất, cho thuê đất theo quy định của pháp luật.",
+        "6 CÔNG BÁO/Số 1285 + 1286/Ngày 06-12-2023 Có giải pháp đẩy nhanh tiến độ thực hiện cổ phần hóa, thoái vốn nhà nước tại doanh nghiệp, bảo đảm hiệu quả, chặt chẽ, tránh gây thất thoát vốn và tài sản nhà nước tại doanh nghiệp. Nghiên cứu, hoàn thiện các quy định của pháp luật về tài chính trong lĩnh vực đất đai theo tinh thần Nghị quyết số 18-NQ/TW ngày 16 tháng 6 năm 2022 của Hội nghị lần thứ năm Ban chấp hành Trung ương Khóa XII, bảo đảm hài hòa lợi ích giữa Nhà nước, người sử dụng đất và nhà đầu tư; có cơ chế điều tiết hợp lý, hiệu quả nguồn thu từ tiền sử dụng đất, tiền thuê đất giữa ngân sách trung ương và ngân sách địa phương: có giải pháp củng cố, tăng cường vai trò chủ đạo của ngân sách trung ương.",
+        "3. Siết chặt kỷ luật, kỷ cương, tăng cường trách nhiệm người đứng đầu trong quản lý, sử dụng tài chính, ngân sách; điều hành chỉ ngân sách nhà nước theo dự toán, bảo đảm chặt chẽ, tiết kiệm, hiệu quả; triệt để tiết kiệm các khoản chỉ thường xuyên, các khoản chi chưa thực sự cần thiết để bảo đảm nguồn lực cho phòng, chống thiên tai, dịch bệnh, bổ sung vốn đầu tư phát triển và hỗ trợ phục hồi kinh tế; phấn đấu tăng cao hơn nữa tỉ lệ chi đầu tư phát triển; chỉ ban hành chính sách làm tăng chi ngân sách khi thực sự cần thiết và có nguồn bảo đảm; phân bổ và glao dự toán đúng thời hạn theo quy định của Luật Ngân sách nhà nước; nâng cao chất lượng công tác chuẩn bị đầu tư, khắc phục hạn chế trong chậm triển khai thực hiện dự án đầu tư công, chậm giải ngân vốn đầu tư công; kiên quyết điều chuyển vốn của các dự án chậm tiến độ sang các dự án có khả năng thực hiện và giải ngân nhưng thiếu vốn, hạn chế tối đa việc chuyển nguồn.",
+        "Có giải pháp hiệu quả nhằm nâng cao chất lượng đề xuất, công tác chuẩn bị, phê duyệt dự án ODA, xây dựng kế hoạch triển khai cụ thể cho từng giai đoạn thực hiện. Xem xét trách nhiệm trong xây dựng dự toán không sát thực tế, tổ chức thực hiện thiếu hiệu quả dẫn đến giải ngân vốn đầu tư công thấp. Nghiên cứu, có chế tài xử lý đối với các trường hợp trả lại kế hoạch vốn hằng năm do nguyên nhân chủ quan.",
+        "4. Tiếp tục chỉ đạo các Bộ, cơ quan trung ương, địa phương thực hiện tinh giản biên chế, sắp xếp tô chức bộ máy hành chính tinh gọn, hoạt động hiệu lực, hiệu quả; đổi mới cơ chế quản lý, cơ chế tài chính, tổ chức lại hệ thống các đơn vị sự nghiệp công lập, giảm hỗ trợ trực tiếp từ ngân sách nhà nước cho các đơn vị sự nghiệp công lập.",
+        "5. Chỉ đạo triệt để thực hành tiết kiệm, chống lãng phí; tăng cường thanh tra, kiểm tra, xử lý trách nhiệm của các tổ chức, cá nhân trong việc chấp hành các quy định về thực hành tiết kiệm, chống lãng phí, bảo đảm hiệu quả sử dụng ngân sách nhà nước. Chú trọng tổ chức thực hiện các quy định tại Nghị quyết số 74/2022/QH15 ngày 15 tháng 11 năm 2022 của Quốc hội về đẩy mạnh thực hiện chính sách pháp luật về thực hành tiết kiệm, chống lãng phí.",
+        "6. Kiểm soát chặt chẽ bội chỉ ngân sách nhà nước, bội chi ngân sách địa phương và mức vay nợ của ngân sách địa phương, tỷ lệ nghĩa vụ trả nợ của Chính phủ. Tăng cường kiểm tra, thanh tra việc vay, sử dụng vốn vay và trả nợ, nhất là đối với các hiệp định vay mới, vay nước ngoài, vay có bảo lãnh của Chính phủ;",
+        "đánh giá, dự báo rủi ro về khả năng vay, khả năng trả nợ để có phương án quản lý, điều hành hiệu quả ngân sách nhà nước; chủ động thực hiện các giải pháp cơ cấu lại nợ công theo quy định của Luật Quản lý nợ công: bảo đảm tiết kiệm, hiệu quả khi mua lại, hoán đổi, thanh toán trái phiếu Chính phủ; điều hành kinh phí chỉ trả chỉ phí phát hành, mua lại, hoán đổi, thanh toán trái phiếu Chính phủ trong phạm vi dự toán chỉ trả nợ lãi của ngân sách trung ương năm 2024 được Quốc hội quyết định.",
+        "7. Trình cấp có thẩm quyền chỉ đạo, hướng dẫn chỉ tiết theo thẩm quyền việc thực hiện khoản 1, khoản 2 Điều 3 của Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "Giám sát và kiểm toán việc thực hiện Nghị quyết",
+      "noi_dung": [
+        "1. Ủy ban Thường vụ Quốc hội, Ủy ban Tài chính, Ngân sách, Hội đồng Dân tộc và các Ủy ban khác của Quốc hội, các Đoàn đại biểu Quốc hội, đại biểu Quốc hội, Mặt trận Tổ quốc Việt Nam và các tổ chức thành viên, trong phạm vi nhiệm vụ, quyền hạn của mình, giám sát việc thực hiện Nghị quyết này.",
+        "2. Kiểm toán nhà nước, trong phạm vi nhiệm vụ, quyền hạn của mình, tiến hành kiểm toán việc thực hiện Nghị quyết này bảo đảm đúng quy định của pháp luậ Nghị quyết này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khoá XE, kỳ họp thứ 6 thông qua ngày 10 tháng 11 năm 2023."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
         "CHỦ TỊCH QUỐC HỘI",
-        "Vương Đình Huệ"
+        "Vương Đình Huệ lộ CỔNG BAẢO/Số 1285 + 1286/Ngày 06-12-2023"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "I",
+      "tieu_de": "CÂN ĐỐI NGÂN SÁCH NHÀ NƯỚC NĂM 2024 (Kèm theo Nghị quyết số|0{2023/QH15 ngày jqyháng Á{năm 2023 của Quốc hội) Đơn vị: Tỷ đồng DỰ TOÁN NỘI DUNG NĂM 2024 NET Ban TỔNG THU CÂN ĐÓINGÂNSÁCHNHÀNUƯỚC . 1.700.988 r = 1444403 | 2 |Thutrdầuthô , 46.000 Thu cân đối từ hoạt động xuất khẩu, nhập khẩu 204.000 mw THU CHUYÉN NGUÒN CẢI CÁCH TIỀN LƯƠNG 19.040 TỔNG CHI NGÂN SÁCH NHÀ NƯỚC . Œ 2119.428 Chỉ đầu tư phát triển 677.349 Chỉ dự trữ quốc gia 1.160 | 3 |ChirảngHú 111714 =———— 220 5 |Chỉ thường xuyên Œ) 1.175.720 6 _ |Dành nguồn xử lý bù mặt bằng chỉ cân đối NSĐP năm 2024 19.271 | ? |[EwMsmgagdvetmadim — — | _—— mm | 8 |DựphòngNSNN 57.866 mm Chỉ cải cách tiền lương và điều chỉnh lương hưu, một số chế độ trợ cắp, phụ cấp, chính sách an : ờ 74.048 sinh xã hội mm BỘI CHI NSNN 399.400 __ |swarseps | 1 |BộichiNSTW 372.900 Bội chỉ NSĐP 26.500 mm CHIIRÁNG Góc _—— mu | 1 |ChiränggốecNSTW 287.034 | | tnguằnvayđể máng gốc 287.034 | - Từ nguồn bội thu, tăng thu, tiết kiệm chỉ, kết dự nu Chỉ trả nợ gốc NSĐP 4.119 | - Từ nguồn vay để tảng gốc 3.795 ma - Từ nguồn bội thu, tăng thu, tiết kiệm chỉ, kết dự ma ÔNG MỨC VAY CỦA NSNN - 690.553 | 1 ÌVay để bù đếp bội chỉ 399.724 Vay để trả nợ gốc = Ghi chú: - (1) Nếu loại trừ chỉ từ nguồn thu chuyển nguồn cải cách tiền lương còn dư của NSĐP năm 2023 sang năm 2024 thì dự toán chỉ cân đối NGNN năm 2024 khoảng 2.100,4 nghìn tỷ đồng. Chưa bao gầm số dự kiến sử dụng từ nguồn cái cách tiền lương tích lũy của NSTW để thực hiện cải cách tiên lương từ ngày 01/7/2024.",
+      "noi_dung": [
+        "(2) Tính theo mức lương cơ sở 1,49 triệu đẳng/ tháng.",
+        "(3) Kinh phí đảm bảo mức lương cơ sở 1,8 triệu đồng/ tháng cả năm 2024 và thực hiện cải cách tiền lương theo Nghị quyết số 27-NQ/TT từ 01/7/2024 (4ã bao gầm 19.040 tỷ đồng thu chuyển nguân cải cách tiền lương còn dư của NSĐP năm 2023 sang năm 2024 để thực hiện cải cách tiền lương theo quy định hiện hành; chưa bao gẫm khoảng 30 nghìn tỷ đẳng dự kiến sử dụng từ nguân cởi cách tiền lương tích ly của NSTI để thực hiện cải cách tiền lương từ ngày 01/7/2024).",
+        "CÔNG BÁO/Só 1285 + 1286/Ngày 06-12-2023 9"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "LÍ DỰ TOÁN THU NGÂN SÁCH NHÀ NƯỚC THEO LĨNH VỰC NĂM 2024 (Kèm theo Nghị quyết sỗjwy/2023/QHI 5 ngàyjgháng yăm 2023 của Quốc hội) Đơn vị: Tỷ đồng",
+      "noi_dung": [
+        "STT NỘI DUNG THU A B 1 TỔNG THU NSNN 1.700.988",
+        "I [Thu nội địa 1.444.413 I [Thu từ khu vực doanh nghiệp nhà nước 178.349 2_ |Thu từ khu vực doanh nghiệp có vốn đầu tư nước ngoài 232.781 3 |Thu từ khu vực kinh tế ngoài quốc doanh 324.747",
+        "4. |Thuế thu nhập cá nhân 159.124 5_ |Thuế bảo vệ môi trường 37.101 6 |Các loại phí, lệ phí 77.612 Trong đó: Lệ phí trước bạ 33.923 7 |Các khoản thu về nhà, đất _ 257.295",
+        "- Thuế sử dụng đất nông nghiệp 3",
+        "- Thuế sử dụng đốt phi nông nghiệp 2.817",
+        "- Thu tiền cho thuê đất, thuê ruặt nước 2đ. 936",
+        "- Thu tiền sử dụng đốt 226.833",
+        "- Thu tiền cho thuê và tiên bđn nhà ở thuộc sở hữu nhà nước 706 8 |Thu từ hoạt động xổ số kiến thiết 42.990 ẹ |Thu tiền cấp quyền khai thác khoáng sản; tài nguyên nước, sử Jun dụng khu vực biên 10 |Thu khác ngân sách). 39.176 11 |Thu từ quỹ đất công ích và thu hoa lợi công sản khác ' 1.064 ¡2 |Thu hồi vốn, thu cổ tức, lợi nhuận, lợi nhuận sau thuế, chênh No SG lệch thu, chỉ của Ngân hàng Nhà nước II |Thu từ dầu thô 46.000 IH |Thu cân đối từ hoạt động xuất nhập khẩu 204.000 1 |Tổng số thu từ hoạt động xuất nhập khẩu 375.000",
+        "- Thuế giá trị gia tăng thu từ hàng hóa nhập khẩu 279.400",
+        "- Thuế xuất khẩu: 8.200",
+        "- Thuế nhập khẩu 47.500",
+        "- Thuế tiêu thụ đặc biệt thu từ hàng hóa nhập khẩu - 38.000",
+        "- Thuế bảo vệ môi trường thu từ hàng hóa nhập khẩu : 1.200",
+        "- Thu khác 700 2_ |Hoàn thuế giá trị gia tăng : -171.000 IV |Thu viện trợ 6.575 ;kZ Ghỉ chú:",
+        "(1) Đã bao gồm thu từ nhà cung cấp ở nước ngoài không có cơ sở thường trú tại Việt Nam.",
+        "10 CÔNG BÁO/Số 1285 + 1286/Ngày 06-12-2023"
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "tieu_de": "HI CÂN ĐỐI NGUỒN THU, CHI DỰ TOÁN NGÂN SÁCH TRUNG ƯƠNG VÀ NGÂN SÁCH ĐỊA PHƯƠNG NĂM 2024 (Kèm theo Nghị quyết s@(0/2023/QH15 ngàyAo tháng J4 năm 2023 của Quốc hội) Đơn vị: Tỷ đồng",
+      "noi_dung": [
+        "DỰ TOÁN NĂM STT NỘI DUNG 2024 A B 1 A NGÂN SÁCH TRUNG ƯƠNG",
+        "I |Thu NSTW hưởng theo phân cấp 852.682 1 |Thu thuế, phí và các khoản thu khác 846.107 2_ |Thu từnguồn viện trợ 6.575 I |Tổng ch NSTW 1.225.582 1 |Chỉ NSTW theo phân cấp (không kể bổ sung cho NSĐP) 799.316 2_ |Chỉ bổ sung cho NSĐP 426.266",
+        "- Chỉ bố sung cân đối 243.008",
+        "- Chỉ bổ Sung có mục tiêu | | 149.055",
+        "- Chỉ bổ sung đảm bảo tiền lương cơ sở 1,8 triệu đồng/ tháng cả năm 2024 14.932",
+        "- Chỉ bù mặt bằng chỉ cân đối NSĐP 19.271 II |Bội chỉ NSTW 372.900 B NGÂN SÁCH ĐỊA PHƯƠNG I |Tông thuNSĐP 1.293.611 1 |Thu NSĐP hưởng theo phân cấp 848.305 2_ |Thu bổ sungtừNSTW 426.266",
+        "- Thu bổ sung cân đối | 243.008",
+        "- Thu bổ Sung có mục tiêu 149.055",
+        "- Bổ sung đảm bảo tiền lương cơ sở 1,8 triệu đồng/ thẳng cả năm 2024 14.932",
+        "- Bù mặt bằng chỉ cân đối NSĐP 19.271 3 |Thu chuyển nguồn cải cách tiền lương _ | 19.040{:",
+        "II |Tổng chi NSĐP 1.320.111 1 |Chỉ cân đối NSĐP theo phân cấp (không kể bổ sung có mục tiêu từ NSTW) 4) 1.136.853 2 Chỉ từ nguồn bổ sung có mục tiêu của NSTW, bổ sung đảm bảo tiền lương cơ sở 1,8 183.258 triệu đồng/tháng cả năm 2024 và bù mặt bằng chỉ cân đối NSĐP năm 2024 II |Bội chỉ NSĐP ® 26.500 1 |Bội chỉ của các địa phương có bội chỉ NSĐP 26.824 2 |Bội thu của các địa phương có bội thu NSĐP 324.",
+        "Ghi chú:",
+        "(1) Đã bao gồm 19.040 tỷ đồng kiến nghị huy động thu chuyển nguồn cải cách tiền lương còn dự năm 2023 sang bố trí dự toán chỉ NSĐP năm 2024 của một số địa phương.",
+        "(2) Chênh lệch giữa số bội chỉ của các địa phương có bội chỉ NSĐP và số bội thu của các địa phương có bội thu NSĐP."
+      ]
+    },
+    {
+      "kind": "phu_luc",
+      "so": "IV",
+      "tieu_de": "DỰ TOÁN CHI NGÂN SÁCH NHÀ NƯỚC, CHI NGÂN SÁCH TRƯNG ƯƠNG VÀ CHI NGÂN SÁCH ĐỊA PHƯƠNG THEO CƠ CẤU CHI NĂM 2024 (Kèm theo Nghị quyết sól02023/QH15 ngàyjptháng J4 năm 2023 của Quốc hội) Đơn vị: Tỷ đồng số TT NỘI DUNG NSNN [mơ [ MT LAI, B | I1 | 2 | 3",
+      "noi_dung": [
+        "00) 2) @)",
+        "H Chi đầu tư phát triển 677.349 245.000 | azz0 Im Chỉ trả nợ lãi 111.714 108.840 2.874 | v |cm thường xuyên ® 1.259.631 553.257 06.374 [hàn cà - Chỉ giáo dục - đào tạo và dạy nghề 306. 128 24.568 281.560 M - Chỉ khoa học và công nghệ 10.912 7.480 3.432 l Dự phòng NSNN : 57.866 34.934 | mạn 'vm |cm cải cách tiền lương 9.408 2.980 6.428 Ghi chú:",
+        "(1) Nếu loại trừ chỉ từ nguồn thu chuyển nguồn cải cách tiền lương còn dự của NSĐP năm 2023 sang năm 2024 thì dự toán chỉ cân đối NSNN năm 2024 khoảng 2. 100,4 nghìn tỷ đồng. Chưa bao gồm khoảng 30 nghìn tỷ đồng dự kiến sử dụng từ nguồn cải cách tiền lương tích lũy của NSTW để thực hiện cải cách tiền lương từ ngày 01/7/2024.",
+        "(2) Chưa bao gồm khoảng 30 nghìn tỷ đồng dự kiến sử dụng từ nguồn cải cách tiền lương tích lữy của NSTW đ thực hiện cải cách tiền lương từ ngày 01/7/2024.",
+        "(3) Đã bao gồm 19.040 tỷ đồng kiến nghị huy động thu chuyển nguồn cải cách tiền lương còn dự năm 2023 sang bố trí dự toán chỉ NSĐP năm 2024 của một số địa phương.",
+        "(4) Đã bao gầm kảnh phí đảm bảo thực hiện mức lương cơ sở 1,8 triệu đồng/ tháng cả năm 2024. Đã bao gồm bổ sung hỗ trợ để đảm bảo mặt bằng dự toán chỉ cân đối NSĐP 19.271 tỷ đồng."
       ]
     }
   ],
-  "ghi_chu": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.",
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Độ tin cậy máy báo: 93%. Đối chiếu bản PDF gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],

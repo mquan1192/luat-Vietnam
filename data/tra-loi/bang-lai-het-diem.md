@@ -8,7 +8,7 @@ can_cu: congbao-42555 58 | 30e4c4ec7dd4
 can_cu: congbao-43733 18,51 | fb97248d701e
 can_cu: congbao-43251 3,4,6 | 425949e3d116
 can_cu: congbao-470053 1,2,6 | 97ca1f8b40ab
-da_xem: 236/2026/NĐ-CP, 241/2026/NĐ-CP, 238/2026/NĐ-CP, 105/2026/TT-BCA
+da_xem: 236/2026/NĐ-CP, 241/2026/NĐ-CP, 238/2026/NĐ-CP, 105/2026/TT-BCA, 118/2025/QH15, 13/2025/TT-BCA
 moc: 01/07/2027 | Đề kiểm tra phục hồi điểm theo Thông tư 105/2026/TT-BCA thay cấu trúc đề cũ
 kiem_ngay: 23/12/2026
 trang_thai: da-duyet

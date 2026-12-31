@@ -1064,6 +1064,18 @@
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
   ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "57/2010/NĐ-CP",
+      "id": "vanban-94838"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "08/2025/UBTVQH15",
+      "id": "vanban-214599"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",

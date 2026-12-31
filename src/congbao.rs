@@ -143,6 +143,22 @@ pub fn parse_detail(html: &str) -> Detail {
     d
 }
 
+/// Đọc lại trang văn bản để lấy địa chỉ hiện dùng của các file: nguồn có lúc đổi chỗ chứa file, địa chỉ
+/// ghi lần trước không còn dùng được. Đọc không được thì giữ địa chỉ cũ. Chỉ sửa `m`, không ghi ra đĩa.
+pub fn dia_chi_moi(f: &mut Fetcher, m: &mut RawMeta) {
+    match f.get(&m.url) {
+        Ok(p) => {
+            let d = parse_detail(&String::from_utf8_lossy(&p.body));
+            for x in &mut m.files {
+                if let Some((_, u)) = d.downloads.iter().find(|(n, _)| *n == x.name) {
+                    x.url.clone_from(u);
+                }
+            }
+        }
+        Err(e) => eprintln!("  ! {} không đọc lại được trang: {e:#}", m.id),
+    }
+}
+
 /// Tải bổ sung file gốc còn thiếu: văn bản chưa có file nào trên máy (thu trước khi có quy tắc tải
 /// PDF), hoặc văn bản bị chia nhiều số Công báo mà mới có phần đầu. Có bản Word thì bổ sung các
 /// phần Word, không thì các phần PDF. `nam`: chỉ văn bản ban hành năm này; `ma`: chỉ đúng mã này.
@@ -182,20 +198,7 @@ pub fn backfill_pdf(
         if want.is_empty() {
             continue;
         }
-        // Nguồn có lúc đổi chỗ chứa file, địa chỉ ghi lần trước không còn dùng được: đọc lại trang
-        // để lấy địa chỉ mới của file cùng tên. Đọc không được thì thử địa chỉ cũ.
-        match f.get(&m.url) {
-            Ok(p) => {
-                let d = parse_detail(&String::from_utf8_lossy(&p.body));
-                for &i in &want {
-                    let x = &mut m.files[i];
-                    if let Some((_, u)) = d.downloads.iter().find(|(n, _)| *n == x.name) {
-                        x.url.clone_from(u);
-                    }
-                }
-            }
-            Err(e) => eprintln!("  ! {} không đọc lại được trang: {e:#}", m.id),
-        }
+        dia_chi_moi(f, &mut m);
         for i in want {
             let (name, furl) = (m.files[i].name.clone(), m.files[i].url.clone());
             match f.get(&furl) {

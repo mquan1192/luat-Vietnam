@@ -1670,9 +1670,19 @@
   ],
   "bi_tac_dong": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "155/2018/NĐ-CP",
+      "id": "congbao-27636"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "129/2024/NĐ-CP",
       "id": "congbao-42892"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "155/2018/NĐ-CP",
+      "id": "congbao-27636"
     }
   ],
   "tinh_trang": "con_hieu_luc",

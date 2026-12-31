@@ -7,7 +7,7 @@ can_cu: congbao-18397 149,157,429 | 79d02387d0b6
 can_cu: congbao-18411 35,39,189,190,191,195,203 | 77e67c6448ab
 can_cu: congbao-45520 1 | 3f9721d9a7d1
 can_cu: vbpl-126526 6,7,12,26 | 6a99bc438b7e
-da_xem: 85/2025/QH15
+da_xem: 85/2025/QH15, 45/2019/QH14, 13/2022/QH15, 19/2023/QH15, 34/2024/QH15, 46/2024/QH15, 142/2025/QH15
 kiem_ngay: 23/12/2026
 trang_thai: da-duyet
 ---

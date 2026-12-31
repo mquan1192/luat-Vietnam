@@ -6,6 +6,7 @@ khop: hàng thừa kế|thừa kế theo pháp luật|thừa kế thế vị|kh�
 tru: thuế|án phí|lệ phí|khai nhận|sang tên|di chúc viết tay|viết di chúc|lập di chúc
 can_cu: congbao-18397 613,623,650,651,652 | 4ebd82845c7b
 can_cu: congbao-6127 66 | 945d11773c10
+da_xem: 81/2025/QH15
 kiem_ngay: 23/12/2026
 trang_thai: da-duyet
 ---

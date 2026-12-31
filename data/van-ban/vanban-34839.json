@@ -23,7 +23,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/126-2007-nd-cp.md",
-  "so_dieu": 16,
+  "so_dieu": 17,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -212,8 +212,14 @@
         "2. Phối hợp chỉ đạo giải quyết các vấn đề liên quan đến người lao động do doanh nghiệp thuộc phạm vi quản lý đưa đi làm việc ở nước ngoài trong trường hợp doanh nghiệp bị giải thể hoặc phá sản.",
         "3. Hỗ trợ doanh nghiệp, tổ chức sự nghiệp thuộc phạm vi quản lý giải quyết các vấn đề phát sinh liên quan đến quyền lợi của người lao động đi làm việc ở nước ngoài.",
         "4. Giải quyết khiếu nại, tố cáo liên quan đến hoạt động đưa người lao động đi làm việc ở nước ngoài theo quy định của pháp luật.",
-        "5. Phối hợp với Bộ Lao động - Thương binh và Xã hội quản lý người lao động làm các ngành nghề đặc thù thuộc lĩnh vực do Bộ, ngành Trung ương quản lý.",
-        "Điều Điều16. Hiệu lực thi hành",
+        "5. Phối hợp với Bộ Lao động - Thương binh và Xã hội quản lý người lao động làm các ngành nghề đặc thù thuộc lĩnh vực do Bộ, ngành Trung ương quản lý."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "16",
+      "tieu_de": "Hiệu lực thi hành",
+      "noi_dung": [
         "Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo.",
         "Bãi bỏ Nghị định số 81/2003/NĐ-CP ngày 17 tháng 7 năm 2003 của Chính phủ quy định chi tiết và hướng dẫn thi hành Bộ luật Lao động về người lao động Việt Nam làm việc ở nước ngoài."
       ]
@@ -284,6 +290,11 @@
       "loai": "huong_dan",
       "so_ky_hieu": "69/2020/QH14",
       "id": "congbao-32699"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "81/2003/NĐ-CP",
+      "id": "vanban-12085"
     }
   ],
   "bi_tac_dong": [

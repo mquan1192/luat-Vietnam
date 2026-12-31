@@ -5,7 +5,7 @@ khop: đặt cọc|tiền cọc|bỏ cọc|mất cọc|bẻ cọc|phạt cọc|�
 tru: thuê nhà|thuê trọ|phòng trọ|tiền thuê|đấu giá|đấu thầu|hóa đơn
 can_cu: congbao-18397 328 | f9e9d21f66dd
 can_cu: congbao-40868 23 | 5dccb1d2ee11
-da_xem: 43/2024/QH15, 48/2026/QH16
+da_xem: 43/2024/QH15, 48/2026/QH16, 47/2024/QH15
 moc: 01/07/2027 | Luật Kinh doanh bất động sản 48/2026/QH16 thay Luật 2023, kiểm lại mức cọc tối đa 5%
 kiem_ngay: 23/12/2026
 trang_thai: da-duyet

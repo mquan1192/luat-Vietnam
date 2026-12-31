@@ -23,7 +23,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/64-2001-nd-cp.md",
-  "so_dieu": 28,
+  "so_dieu": 29,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -269,8 +269,15 @@
       "tieu_de": "Thực hiện lệnh thanh toán",
       "vi_tri": "Chương III",
       "noi_dung": [
-        "Tổ chức cung ứng dịch vụ thanh toán có nghĩa vụ thực hiện đầy đủ, kịp thời lệnh thanh toán của người sử dụng dịch vụ thanh toán phù hợp với quy định hoặc thoả thuận của tổ chức cung ứng dịch vụ thanh toán đối với người sử dụng dịch vụ thanh toán nhưng không trái pháp luật.",
-        "Điều17. Phí dịch vụ thanh toán",
+        "Tổ chức cung ứng dịch vụ thanh toán có nghĩa vụ thực hiện đầy đủ, kịp thời lệnh thanh toán của người sử dụng dịch vụ thanh toán phù hợp với quy định hoặc thoả thuận của tổ chức cung ứng dịch vụ thanh toán đối với người sử dụng dịch vụ thanh toán nhưng không trái pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "17",
+      "tieu_de": "Phí dịch vụ thanh toán",
+      "vi_tri": "Chương III",
+      "noi_dung": [
         "Tổ chức cung ứng dịch vụ thanh toán được quyền thu phí của người sử dụng dịch vụ thanh toán. Mức phí dịch vụ thanh toán do tổ chức cung ứng dịch vụ thanh toán quy định và niêm yết công khai."
       ]
     },

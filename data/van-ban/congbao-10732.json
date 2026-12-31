@@ -832,6 +832,23 @@
       "id": "vbpl-14114"
     }
   ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "08/2022/NĐ-CP",
+      "id": "congbao-36666"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "85/2024/NĐ-CP",
+      "id": "congbao-42318"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "98/2019/NĐ-CP",
+      "id": "congbao-30361"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "het_mot_phan",

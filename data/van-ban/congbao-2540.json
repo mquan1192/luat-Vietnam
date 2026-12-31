@@ -26,7 +26,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/53-2013-nd-cp.md",
-  "so_dieu": 28,
+  "so_dieu": 34,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -131,7 +131,13 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "TỔ CHỨC, QUẢN TRỊ, ĐIỀU HÀNH CỦA CÔNG TY QUẢN LÝ TÀI SẢN Điều 9. Vốn điều lệ Vốn điều lệ của Công ty Quản lý tài sản là 500 tỷ đồng Việt Nam."
+      "tieu_de": "TỔ CHỨC, QUẢN TRỊ, ĐIỀU HÀNH CỦA CÔNG TY QUẢN LÝ TÀI SẢN"
+    },
+    {
+      "kind": "dieu",
+      "so": "9",
+      "tieu_de": "Vốn điều lệ Vốn điều lệ của Công ty Quản lý tài sản là 500 tỷ đồng Việt Nam.",
+      "vi_tri": "Chương II"
     },
     {
       "kind": "dieu",
@@ -160,7 +166,13 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "NỘI DUNG HOẠT ĐỘNG CỦA CÔNG TY QUẢN LÝ TÀI SẢN Điều 12. Hoạt động của Công ty Quản lý tài sản",
+      "tieu_de": "NỘI DUNG HOẠT ĐỘNG CỦA CÔNG TY QUẢN LÝ TÀI SẢN"
+    },
+    {
+      "kind": "dieu",
+      "so": "12",
+      "tieu_de": "Hoạt động của Công ty Quản lý tài sản",
+      "vi_tri": "Chương III",
       "noi_dung": [
         "1. Công ty Quản lý tài sản được thực hiện các hoạt động sau đây:",
         "a) Mua nợ xấu của các tổ chức tín dụng;",
@@ -295,7 +307,13 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "TRÁI PHIẾU ĐẶC BIỆT CỦA CÔNG TY QUẢN LÝ TÀI SẢN Điều 20. Trái phiếu đặc biệt",
+      "tieu_de": "TRÁI PHIẾU ĐẶC BIỆT CỦA CÔNG TY QUẢN LÝ TÀI SẢN"
+    },
+    {
+      "kind": "dieu",
+      "so": "20",
+      "tieu_de": "Trái phiếu đặc biệt",
+      "vi_tri": "Chương IV",
       "noi_dung": [
         "1. Trái phiếu đặc biệt do Công ty Quản lý tài sản phát hành để mua lại các khoản nợ xấu của tổ chức tín dụng và có các đặc điểm sau đây:",
         "a) Trái phiếu đặc biệt được phát hành dưới hình thức chứng chỉ, bút toán ghi sổ hoặc dữ liệu điện tử;",
@@ -344,7 +362,13 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "TÀI CHÍNH, KẾ TOÁN VÀ CHẾ ĐỘ BÁO CÁO Điều 23. Cơ chế tài chính và chế độ kế toán của Công ty Quản lý tài sản",
+      "tieu_de": "TÀI CHÍNH, KẾ TOÁN VÀ CHẾ ĐỘ BÁO CÁO"
+    },
+    {
+      "kind": "dieu",
+      "so": "23",
+      "tieu_de": "Cơ chế tài chính và chế độ kế toán của Công ty Quản lý tài sản",
+      "vi_tri": "Chương V",
       "noi_dung": [
         "1. Doanh thu của Công ty Quản lý tài sản, trong đó bao gồm:",
         "a) Tiền thu được do đòi nợ, khách hàng trả;",
@@ -404,7 +428,13 @@
     {
       "kind": "chuong",
       "so": "VI",
-      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN QUẢN LÝ NHÀ NƯỚC VÀ CÁC BÊN CÓ LIÊN QUAN Điều 25. Trách nhiệm của Ngân hàng Nhà nước",
+      "tieu_de": "TRÁCH NHIỆM CỦA CƠ QUAN QUẢN LÝ NHÀ NƯỚC VÀ CÁC BÊN CÓ LIÊN QUAN"
+    },
+    {
+      "kind": "dieu",
+      "so": "25",
+      "tieu_de": "Trách nhiệm của Ngân hàng Nhà nước",
+      "vi_tri": "Chương VI",
       "noi_dung": [
         "1. Ban hành Quyết định thành lập Công ty Quản lý tài sản.",
         "2. Phê duyệt Điều lệ và nội dung sửa đổi, bổ sung Điều lệ của Công ty Quản lý tài sản.",
@@ -518,7 +548,15 @@
     {
       "kind": "chuong",
       "so": "VII",
-      "tieu_de": "ĐIỀU KHOẢN THI HÀNH Điều 34. Hiệu lực thi hành Nghị định này có hiệu lực thi hành kể từ ngày 09 tháng 7 năm 2013."
+      "tieu_de": "ĐIỀU KHOẢN THI HÀNH"
+    },
+    {
+      "kind": "dieu",
+      "so": "34",
+      "vi_tri": "Chương VII",
+      "noi_dung": [
+        "Hiệu lực thi hành Nghị định này có hiệu lực thi hành kể từ ngày 09 tháng 7 năm 2013."
+      ]
     },
     {
       "kind": "dieu",

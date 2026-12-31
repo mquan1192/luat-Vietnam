@@ -912,12 +912,28 @@
     },
     {
       "loai": "thay_the",
+      "so_ky_hieu": "01/2016/QĐ-TTg"
+    },
+    {
+      "loai": "thay_the",
       "so_ky_hieu": "160/2018/NĐ-CP",
       "id": "congbao-27726"
     },
     {
       "loai": "thay_the",
       "so_ky_hieu": "37/2019/QĐ-TT"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "200/2025/NĐ-CP",
+      "id": "congbao-45545"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "53/2026/NĐ-CP",
+      "id": "congbao-468927"
     }
   ],
   "tinh_trang": "con_hieu_luc",

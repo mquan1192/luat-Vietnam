@@ -4,7 +4,7 @@ tieu_de: Đất không có giấy tờ có làm sổ đỏ được không
 khop: không giấy tờ|không có giấy tờ|chưa có sổ|chưa có sổ đỏ|không có sổ đỏ|giấy tay|giấy viết tay|đất khai hoang|làm sổ đỏ lần đầu|cấp sổ đỏ lần đầu|cấp sổ đỏ + đất|sổ đỏ|làm sổ|có được
 tru: xe|vay tiền|vay|di chúc|tranh chấp|phạt|đặt cọc|bồi thường|chung cư
 can_cu: congbao-41329 137,138,139 | 44ca6f02fff3
-da_xem: 146/2025/QH15, 12/2024/NĐ-CP, 226/2025/NĐ-CP, 229/NQ-CP, 43/2024/QH15, 47/2026/QH16
+da_xem: 146/2025/QH15, 12/2024/NĐ-CP, 226/2025/NĐ-CP, 229/NQ-CP, 43/2024/QH15, 47/2026/QH16, 47/2024/QH15, 58/2024/QH15, 130/2025/QH15, 147/2025/QH15, 84/2025/QH15, 93/2025/QH15, 95/2025/QH15
 moc: 01/07/2027 | Luật Đất đai 47/2026/QH16 thay Luật Đất đai 2024
 kiem_ngay: 23/12/2026
 trang_thai: da-duyet

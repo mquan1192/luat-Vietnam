@@ -42,6 +42,51 @@ pub fn is_scanned(pdf: &Path) -> Result<bool> {
     Ok(chars < 150 * n)
 }
 
+/// Chữ cái ngoài bảng chữ Việt mà vẫn hay gặp trong văn bản (đơn vị đo, ký hiệu, chữ Hy Lạp) thì
+/// không tính là lạ; phần còn lại là dấu hiệu phông nhúng thiếu bảng mã.
+fn chu_viet(c: char) -> bool {
+    "àáảãạăằắẳẵặâầấẩẫậèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵđ".contains(c)
+}
+
+/// Lớp chữ có sẵn đọc không ra tiếng Việt. Hai kiểu: bản scan kèm lớp chữ do máy quét nhận dạng bằng
+/// bộ tiếng Anh ("Dieu 1. Pham vi dieu chinh", mất hết dấu), và phông nhúng thiếu bảng mã (chữ thành
+/// ký hiệu lạ). `co_anh`: trang có ảnh chụp cả trang.
+fn lop_chu_hong(t: &str, co_anh: bool) -> bool {
+    let t = crate::build::nfc(t).to_lowercase();
+    let (mut tu, mut co_dau) = (0usize, 0usize);
+    for w in t
+        .split(|c: char| !c.is_alphabetic())
+        .filter(|w| !w.is_empty())
+    {
+        tu += 1;
+        co_dau += usize::from(w.chars().any(chu_viet));
+    }
+    // Phông thiếu bảng mã còn ra toàn dấu "!\"#$%&'": văn bản bình thường gần như không có.
+    let in_duoc = t.chars().filter(|c| !c.is_whitespace()).count();
+    let dau = t.chars().filter(|c| "!\"#$&'<>?@".contains(*c)).count();
+    if in_duoc >= 200 && dau * 20 > in_duoc {
+        return true;
+    }
+    if tu < 40 {
+        return false;
+    }
+    let chu = so_chu(&t);
+    let la = t
+        .chars()
+        .filter(|&c| {
+            matches!(c, '\u{1}'..='\u{8}' | '\u{e}'..='\u{1f}' | '\u{80}'..='\u{9f}' | '\u{e000}'..='\u{f8ff}')
+                || c.is_alphabetic()
+                    && !c.is_ascii()
+                    && !chu_viet(c)
+                    && !('\u{370}'..='\u{3ff}').contains(&c)
+        })
+        .count();
+    // Trang tiếng Việt bình thường có khoảng 85% số từ mang dấu, bảng số liệu cũng trên 40%. Máy quét
+    // dùng bộ tiếng Pháp thì lẫn "ç", "ñ", "ü".
+    let mat_dau = co_dau * 100 < tu * 15 || co_dau * 100 < tu * 45 && la * 200 > chu;
+    co_anh && mat_dau || la * 100 > chu * 8
+}
+
 /// Trang có ít chữ hơn mức này mà chứa ảnh lớn thì coi là trang scan.
 const IT_CHU: usize = 80;
 /// Dưới mức tin cậy này (0–100) thì nhận dạng lại bằng cách khác, giữ kết quả tốt hơn.
@@ -149,25 +194,81 @@ fn trang_co_anh(pdf: &Path) -> Vec<usize> {
         .collect()
 }
 
+/// Bỏ dòng chữ ký số và đầu trang Công báo: trang ảnh chụp vẫn có các dòng này ở lớp chữ.
+fn bo_khung(t: &str) -> String {
+    const KHUNG: &[&str] = &[
+        "Người ký:",
+        "Ký bởi:",
+        "Email:",
+        "Cơ quan:",
+        "Thời gian ký:",
+    ];
+    t.lines()
+        .filter(|l| {
+            !l.contains("CÔNG BÁO/Số") && !KHUNG.iter().any(|k| l.trim_start().starts_with(k))
+        })
+        .collect::<Vec<_>>()
+        .join("\n")
+}
+
 /// Trang (từ 1) cần nhận dạng. File scan: mọi trang. File có lớp chữ: trang trống chữ mà có ảnh
-/// lớn, và trang có lớp chữ chỉ là dấu chìm.
+/// lớn, trang có lớp chữ chỉ là dấu chìm, và trang có lớp chữ đọc không ra tiếng Việt.
 fn trang_can(pdf: &Path) -> Result<Vec<usize>> {
     if is_scanned(pdf)? {
         return Ok((1..=pages(pdf)?).collect());
     }
     let chu = chu_tung_trang(pdf)?;
-    let can = |t: &str| so_chu(t) < IT_CHU || chi_co_dau_chim(t);
-    if !chu.iter().any(|t| can(t)) {
+    let hong = trang_hong(pdf, &chu);
+    let can = |t: &str| so_chu(&bo_khung(t)) < IT_CHU || chi_co_dau_chim(t);
+    if hong.is_empty() && !chu.iter().any(|t| can(t)) {
         return Ok(vec![]);
     }
     let anh = trang_co_anh(pdf);
     Ok(chu
         .iter()
         .enumerate()
+        .map(|(i, t)| (i + 1, t))
         // Bản scan có dấu chìm hay cắt ảnh thành dải hẹp, không tính cỡ ảnh.
-        .filter(|(i, t)| chi_co_dau_chim(t) || (can(t) && anh.contains(&(i + 1))))
-        .map(|(i, _)| i + 1)
+        .filter(|(i, t)| chi_co_dau_chim(t) || hong.contains(i) || (can(t) && anh.contains(i)))
+        .map(|(i, _)| i)
         .collect())
+}
+
+/// Các trang (từ 1) có lớp chữ hỏng (xem `lop_chu_hong`). Điều ước có nhiều bản tiếng nước ngoài và
+/// file gõ phông TCVN3 được đổi mã lúc dựng: không xét.
+fn trang_hong(pdf: &Path, chu: &[String]) -> Vec<usize> {
+    let dieu_uoc = pdf
+        .components()
+        .any(|c| c.as_os_str() == crate::dieu_uoc::SOURCE);
+    if dieu_uoc || !chu.iter().any(|t| lop_chu_hong(t, true)) {
+        return vec![];
+    }
+    // Chữ TCVN3 có ký tự ngoài ASCII ở hầu hết các từ; lớp chữ hỏng chỉ lẫn vài ký tự như vậy.
+    let ngoai = chu
+        .iter()
+        .flat_map(|t| t.chars())
+        .filter(|c| !c.is_ascii())
+        .count();
+    if ngoai * 100 > chu.iter().map(|t| so_chu(t)).sum::<usize>() * 8
+        && crate::tcvn3::is_tcvn3(chu.iter().map(String::as_str))
+    {
+        return vec![];
+    }
+    let anh = trang_co_anh(pdf);
+    let hong: Vec<usize> = (1..=chu.len())
+        .filter(|i| lop_chu_hong(&chu[i - 1], anh.contains(i)))
+        .collect();
+    // Quá nửa số trang hỏng thì các trang còn lại cũng cùng một lớp chữ, chỉ là chưa tới ngưỡng.
+    if hong.len() * 2 > chu.len() {
+        return (1..=chu.len()).collect();
+    }
+    hong
+}
+
+/// Quá nửa số trang có lớp chữ hỏng: không dùng lớp chữ đó làm toàn văn.
+pub fn hong_lop_chu(pdf: &Path) -> Result<bool> {
+    let chu = chu_tung_trang(pdf)?;
+    Ok(trang_hong(pdf, &chu).len() * 2 > chu.len())
 }
 
 /// Độ tin cậy trung bình trong bảng TSV của tesseract, tính theo độ dài chữ.
@@ -381,12 +482,14 @@ pub fn run(store: &Store, dpi: u32, limit: Option<usize>, nguon: Option<&str>) -
         if nguon.is_some_and(|x| x != m.source) {
             continue;
         }
-        // Văn bản đã có bản Word thì không cần OCR.
-        if m.files.iter().any(|f| {
-            let l = f.name.to_lowercase();
-            (l.ends_with(".docx") || l.ends_with(".doc") || l.ends_with(".rtf"))
-                && f.path.as_ref().is_some_and(|p| store.root.join(p).exists())
-        }) {
+        // Văn bản đã có bản Word thì không cần OCR, trừ khi bản Word chỉ có trang bìa.
+        if !crate::build::chi_co_bia(store, &m)
+            && m.files.iter().any(|f| {
+                let l = f.name.to_lowercase();
+                (l.ends_with(".docx") || l.ends_with(".doc") || l.ends_with(".rtf"))
+                    && f.path.as_ref().is_some_and(|p| store.root.join(p).exists())
+            })
+        {
             continue;
         }
         let ca_file = m.attrs.contains_key(crate::dieu_uoc::NHAN_DANG_LAI);
@@ -487,6 +590,38 @@ pub fn clean(text: &str) -> String {
 
 #[cfg(test)]
 mod tests {
+    #[test]
+    fn khung_cong_bao_khong_tinh_la_chu() {
+        let t = "   Người ký: CỔNG THÔNG TIN ĐIỆN TỬ CHÍNH PHỦ\n   Email: a@chinhphu.vn\n87   CÔNG BÁO/Số 1589 + 1590/Ngày 18-11-2025\n  CHỦ TỊCH\n";
+        assert_eq!(super::bo_khung(t).trim(), "CHỦ TỊCH");
+    }
+
+    #[test]
+    fn lop_chu_doc_khong_ra() {
+        let ky_hieu = "012356789 82 !\"#$%&'()*+,-./0123456 $78#$%&' ".repeat(8);
+        assert!(super::lop_chu_hong(&ky_hieu, false));
+        // Lớp chữ của máy quét, nhận dạng bằng bộ tiếng Anh (Nghị quyết 265/2025/QH15).
+        let mat_dau =
+            "Dieu 1. Pham vi dieu chinh. Nghi quyet nay quy dinh ve chirc nang ".repeat(5);
+        assert!(super::lop_chu_hong(&mat_dau, true));
+        // Không có ảnh chụp trang thì là chữ thật, vd. phụ lục tiếng Anh.
+        assert!(!super::lop_chu_hong(&mat_dau, false));
+        let that = "Điều 1. Phạm vi điều chỉnh. Nghị quyết này quy định về chức năng ".repeat(5);
+        assert!(!super::lop_chu_hong(&that, true));
+        // Bộ tiếng Pháp (Thông tư 02/2026/TT-TTCP).
+        let phap = "Diu 1. Phm vi diu chinh. Thông tu nay quy djnh Khung tiêu chi dánh giá hiu qua thirc hin trách nhim giài trInh, d duçic si'ra dOi, tir ngtr ".repeat(3);
+        assert!(super::lop_chu_hong(&phap, true) && !super::lop_chu_hong(&phap, false));
+        // Phông thiếu bảng mã (Thông tư 03/2011/TT-VPCP).
+        assert!(super::lop_chu_hong(
+            &"chӳ kiӇu ÿӭng sӕ cӥa thӇ ".repeat(10),
+            false
+        ));
+        assert!(!super::lop_chu_hong(
+            &"độ nhớt η và hệ số λ của dầu ".repeat(10),
+            false
+        ));
+    }
+
     #[test]
     fn dau_chim() {
         let chim = "Vụ Lu ậ tp há Bộ p và Ng Điề oạ u ư ig iao ớc q uố ct ế ".repeat(3);

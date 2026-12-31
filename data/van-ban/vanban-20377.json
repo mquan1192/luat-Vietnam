@@ -298,7 +298,14 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],
-  "tinh_trang": "con_hieu_luc",
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "151/2020/NĐ-CP",
+      "id": "congbao-32847"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",
     "ngay_chup": "2026-08-08",

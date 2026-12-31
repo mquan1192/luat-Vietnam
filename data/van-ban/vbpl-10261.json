@@ -117,5 +117,17 @@
     }
   ],
   "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "56/2013/NĐ-CP",
+      "id": "congbao-5468"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "05/2012/UBTVQH13",
+      "id": "congbao-5466"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

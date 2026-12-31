@@ -1228,7 +1228,54 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "22/2012/QH13",
+      "id": "congbao-3559"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "40/2009/QH12",
+      "id": "vanban-92348"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "41/2009/QH12",
+      "id": "vanban-92518"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "44/2013/QH13",
+      "id": "congbao-3692"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "67/2006/QH11",
+      "id": "vanban-29137"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "74/2014/QH13",
+      "id": "congbao-6256"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "77/2015/QH13",
+      "id": "congbao-15267"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "79/2015/QH13",
+      "id": "congbao-15261"
+    }
+  ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "16/2023/QH15",
+      "id": "congbao-39825"
+    },
     {
       "loai": "huong_dan",
       "so_ky_hieu": "22/2025/NĐ-CP",
@@ -1246,8 +1293,38 @@
     },
     {
       "loai": "sua_doi",
+      "so_ky_hieu": "15/2023/QH15",
+      "id": "congbao-38900"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "28/2023/QH15",
+      "id": "congbao-40862"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "31/2024/QH15",
+      "id": "congbao-41329"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "35/2024/QH15",
+      "id": "congbao-42568"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "38/2024/QH15",
+      "id": "congbao-42563"
+    },
+    {
+      "loai": "sua_doi",
       "so_ky_hieu": "57/2024/QH15",
       "id": "congbao-43569"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "95/2025/QH15",
+      "id": "congbao-45582"
     },
     {
       "loai": "thay_the",

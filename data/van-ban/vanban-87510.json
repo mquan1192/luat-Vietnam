@@ -109,5 +109,12 @@
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin",
     "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "142/2004/NĐ-CP",
+      "id": "vanban-13075"
+    }
   ]
 }

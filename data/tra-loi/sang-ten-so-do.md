@@ -7,7 +7,7 @@ tru: xe|thuế|phí|đặt cọc|tranh chấp|phạt|bao nhiêu tiền|chi phí|
 can_cu: congbao-41329 27,45,133 | bd3d7ff94c2c
 can_cu: congbao-45191 18 | 25b1b8ae4d5e
 can_cu: congbao-468908 14,15 | d24b4204c520
-da_xem: 146/2025/QH15, 12/2024/NĐ-CP, 226/2025/NĐ-CP, 229/NQ-CP, 43/2024/QH15, 47/2026/QH16, 33/2026/NĐ-CP, 49/2026/NĐ-CP
+da_xem: 146/2025/QH15, 12/2024/NĐ-CP, 226/2025/NĐ-CP, 229/NQ-CP, 43/2024/QH15, 47/2026/QH16, 33/2026/NĐ-CP, 49/2026/NĐ-CP, 47/2024/QH15, 58/2024/QH15, 130/2025/QH15, 147/2025/QH15, 84/2025/QH15, 93/2025/QH15, 95/2025/QH15
 moc: 01/03/2027 | Nghị định 151/2025 và phần thẩm quyền của Nghị định 49/2026 hết thời hạn áp dụng
 moc: 01/07/2027 | Luật Đất đai 47/2026/QH16 thay Luật Đất đai 2024
 kiem_ngay: 23/12/2026

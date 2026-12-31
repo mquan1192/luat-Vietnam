@@ -599,6 +599,18 @@
     "Doanh nghiệp, đầu tư, thương mại",
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
   ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "142/2018/NĐ-CP",
+      "id": "congbao-27433"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "31/2024/NĐ-CP",
+      "id": "congbao-41516"
+    }
+  ],
   "tinh_trang": "het_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "het",

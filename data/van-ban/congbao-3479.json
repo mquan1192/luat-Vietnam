@@ -87,6 +87,13 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "30/2001/QH10",
+      "id": "vanban-10440"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "huong_dan",

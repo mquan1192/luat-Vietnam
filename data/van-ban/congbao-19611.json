@@ -26,7 +26,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/luat/102-2016-qh13.md",
-  "so_dieu": 104,
+  "so_dieu": 105,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -969,7 +969,7 @@
     {
       "kind": "chuong",
       "so": "V",
-      "tieu_de": "TRẺ EM THAM GIA VÀO CÁC VÁN ĐÈ VÌ TRẺ EM"
+      "tieu_de": "TRẺ EM THAM GIA VÀO CÁC VÁN ĐÈ VÈ TRẺ EM"
     },
     {
       "kind": "dieu",
@@ -1349,8 +1349,15 @@
       "noi_dung": [
         "1. Cha, mẹ, người giám hộ của trẻ em và các thành viên trong gia đình có trách nhiệm bảo vệ quyền, lợi ích hợp pháp của trẻ em; đại diện cho trẻ em trong các giao dịch dân sự theo quy định của pháp luật; chịu trách nhiệm trong trường hợp đê trẻ em thực hiện giao dịch dân sự trái pháp luật.",
         "2. Cha, mẹ, người giám hộ của trẻ em phải giữ gìn, quản lý tài sản của trẻ em và giao lại cho trẻ em theo quy định của pháp luật.",
-        "3. Trường hợp trẻ em gây thiệt hại cho người khác thì cha, mẹ, người giám hộ của trẻ em phải bồi thường thiệt hại do hành vi của trẻ em đó gây ra theo quy định của pháp luật.",
-        "Ộ Điều 102. Quản lý trẻ em và giáo dục để trẻ em thực hiện được quyền và bôn phận của trẻ em",
+        "3. Trường hợp trẻ em gây thiệt hại cho người khác thì cha, mẹ, người giám hộ của trẻ em phải bồi thường thiệt hại do hành vi của trẻ em đó gây ra theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "102",
+      "tieu_de": "Quản lý trẻ em và giáo dục để trẻ em thực hiện được quyền và bôn phận của trẻ em",
+      "vi_tri": "Chương VI > Mục 2",
+      "noi_dung": [
         "1. Cha, mẹ, giáo viên, người chăm sóc trẻ em và các thành viên trong gia đình có trách nhiệm trong việc quản lý, giáo dục và giúp đỡ đề trẻ em hiều và thực hiện được quyên và bôn phận của trẻ em theo quy định tại Chương II của Luật này.",
         "2. Cha, mẹ, giáo viên, người chăm sóc trẻ em và các thành viên trong gia đình phối hợp chặt chẽ trong việc quản lý, giáo dục và giúp đỡ đê trẻ em hiêu, nhận thức đây đủ và thực hiện được quyên và bôn phận của trẻ em theo quy định tại Chương II của Luật này."
       ]
@@ -1405,7 +1412,7 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Độ tin cậy máy báo: 95%. Đối chiếu bản PDF gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Lao động, việc làm, an sinh xã hội"
   ],
@@ -1423,8 +1430,23 @@
     },
     {
       "loai": "sua_doi",
+      "so_ky_hieu": "28/2018/QH14",
+      "id": "congbao-26903"
+    },
+    {
+      "loai": "sua_doi",
       "so_ky_hieu": "54/2026/QH16",
       "id": "vanban-220667"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "59/2024/QH15",
+      "id": "congbao-43598"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "81/2025/QH15",
+      "id": "vanban-214577"
     }
   ],
   "tinh_trang": "con_hieu_luc",

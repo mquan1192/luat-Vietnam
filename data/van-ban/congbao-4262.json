@@ -972,6 +972,28 @@
       "id": "vanban-13659"
     }
   ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "195/2013/NĐ-CP",
+      "id": "congbao-4253"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "112/2025/QH15",
+      "id": "congbao-468674"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "17/2026/QH16",
+      "id": "congbao-470452"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "35/2018/QH14",
+      "id": "congbao-27813"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "het_mot_phan",

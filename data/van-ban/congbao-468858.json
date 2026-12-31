@@ -30,7 +30,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/41-2026-nd-cp.md",
-  "so_dieu": 56,
+  "so_dieu": 57,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -147,8 +147,15 @@
         "b) Tổ chức thẩm định, quyết định hỗ trợ, kiểm tra, giám sát, nghiệm thu kết quả chương trình, dự án, hoạt động phi dự án do Quỹ hỗ trợ;",
         "c) Thực hiện quy định về tài chính, kế toán theo quy định của Luật Ngân sách nhà nước, Luật Kế toán và pháp luật có liên quan;",
         "d) Chấp hành việc thanh tra, kiểm tra, kiểm toán của cơ quan nhà nước có thẩm quyền theo quy định của pháp luật;",
-        "đ) Thực hiện nhiệm vụ khác do cơ quan nhà nước có thẩm quyền quy định.",
-        "Điểu 6. Cơ cấu tổ chức của Quỹ bảo vệ và phát triển nguồn lợi thủy sản",
+        "đ) Thực hiện nhiệm vụ khác do cơ quan nhà nước có thẩm quyền quy định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "6",
+      "tieu_de": "Cơ cấu tổ chức của Quỹ bảo vệ và phát triển nguồn lợi thủy sản",
+      "vi_tri": "Chương II",
+      "noi_dung": [
         "1. Tên gọi của Quỹ bảo vệ và phát triển nguồn lợi thủy sản được quy định như sau:",
         "a) Quỹ ở trung ương là Quỹ bảo vệ và phát triển nguồn lợi thủy sản Việt Nam (sau đây gọi là Quỹ trung ương);",
         "b) Quỹ cấp tỉnh là “Quỹ bảo vệ và phát triển nguồn lợi thủy sản tỉnh [tên tỉnh, thành phố]” (sau đây gọi là Quỹ cấp tỉnh).",
@@ -4501,8 +4508,8 @@
     },
     {
       "loai": "huong_dan",
-      "so_ky_hieu": "17/2003/QH11",
-      "id": "vanban-80047"
+      "so_ky_hieu": "18/2017/QH14",
+      "id": "congbao-25319"
     },
     {
       "loai": "thay_the",

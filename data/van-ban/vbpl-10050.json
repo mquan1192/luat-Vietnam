@@ -1,6 +1,6 @@
 {
   "id": "vbpl-10050",
-  "so_ky_hieu": "07-BNV(12)",
+  "so_ky_hieu": "07-BNV",
   "loai": "Chỉ thị",
   "co_quan": "Bộ Nội vụ",
   "ngay_ban_hanh": "1994-04-19",
@@ -23,7 +23,7 @@
       }
     ]
   },
-  "kb_path": "kb/luat/van-ban/chi-thi/07-bnv-12-1994.md",
+  "kb_path": "kb/luat/van-ban/chi-thi/07-bnv-1994.md",
   "so_dieu": 0,
   "cau_truc": [
     {
@@ -66,10 +66,5 @@
     }
   ],
   "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
-  "tinh_trang": "con_hieu_luc",
-  "hieu_luc_vbpl": {
-    "ma": "con",
-    "ngay_chup": "2026-08-08",
-    "vbpl": "10050"
-  }
+  "tinh_trang": "con_hieu_luc"
 }

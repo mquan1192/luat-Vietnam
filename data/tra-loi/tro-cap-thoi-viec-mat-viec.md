@@ -6,7 +6,7 @@ khop: nghỉ việc|thôi việc|mất việc + trợ cấp|được bao nhiêu 
 tru: thất nghiệp|công chức|viên chức|cán bộ
 can_cu: congbao-30232 34,46,47 | 9dea98d393e5
 can_cu: congbao-32732 8 | d3829df85c72
-da_xem: 52/2026/QH16
+da_xem: 52/2026/QH16, 35/2022/NĐ-CP, 10/2024/NĐ-CP, 124/2025/QH15, 71/2025/QH15
 kiem_ngay: 22/12/2026
 trang_thai: da-duyet
 ---

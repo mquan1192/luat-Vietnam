@@ -2124,6 +2124,11 @@
   ],
   "bi_tac_dong": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "112/2025/QH15",
+      "id": "congbao-468674"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "163/2025/NĐ-CP",
       "id": "congbao-45343"
@@ -2137,6 +2142,16 @@
       "loai": "huong_dan",
       "so_ky_hieu": "88/2023/NĐ-CP",
       "id": "congbao-40616"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "143/2025/QH15",
+      "id": "congbao-468703"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "28/2018/QH14",
+      "id": "congbao-26903"
     },
     {
       "loai": "sua_doi",

@@ -1,6 +1,6 @@
 {
   "id": "vbpl-1224",
-  "so_ky_hieu": "Số hiệu:17/LCT",
+  "so_ky_hieu": "17/LCT",
   "loai": "Pháp lệnh",
   "co_quan": "Uỷ ban Thường vụ Quốc hội",
   "ngay_ban_hanh": "1970-01-15",
@@ -23,7 +23,7 @@
       }
     ]
   },
-  "kb_path": "kb/luat/van-ban/phap-lenh/so-hieu-17-lct-1970.md",
+  "kb_path": "kb/luat/van-ban/phap-lenh/17-lct-1970.md",
   "so_dieu": 9,
   "cau_truc": [
     {
@@ -128,10 +128,5 @@
   "linh_vuc": [
     "Lao động, việc làm, an sinh xã hội"
   ],
-  "tinh_trang": "con_hieu_luc",
-  "hieu_luc_vbpl": {
-    "ma": "con",
-    "ngay_chup": "2026-08-08",
-    "vbpl": "1224"
-  }
+  "tinh_trang": "con_hieu_luc"
 }

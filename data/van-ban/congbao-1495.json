@@ -751,6 +751,23 @@
   "linh_vuc": [
     "Tài nguyên, môi trường, nông nghiệp"
   ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "45/2026/QH16",
+      "id": "vanban-220658"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "65/2025/QH15",
+      "id": "congbao-44590"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "72/2025/QH15",
+      "id": "congbao-45148"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "het_mot_phan",

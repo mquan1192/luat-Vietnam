@@ -1,0 +1,59 @@
+{
+  "source": "vanban",
+  "id": "220947",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220947&classid=1",
+  "fetched_at": "2026-12-31T00:16:34.093046969Z",
+  "page_sha256": "66d467c02f5ada9e38f3a051fcf6dcbedc77a89474d8b6daced210e12ae54b2a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Nguyễn Mạnh Khương",
+    "Số, ký hiệu": "36/2026/TT-BNV",
+    "Trích yếu": "Ban hành các quy trình kiểm định kỹ thuật an toàn lao động đối với Nồi hơi và thiết bị chịu áp lực thuộc trách nhiệm quản lý nhà nước của Bộ Nội vụ"
+  },
+  "files": [
+    {
+      "name": "36-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/36-bnv.signed.pdf",
+      "path": "raw/vanban/220947/36-bnv.signed.pdf",
+      "sha256": "aa61c5c8f3d4704a5c425244a8ab641b3b7030dcca00e7e7e93e855d9d14915c",
+      "bytes": 912065,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "36-bnv-pl1.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/36-bnv-pl1.pdf",
+      "path": "raw/vanban/220947/36-bnv-pl1.pdf",
+      "sha256": "ae825f1dfd547606b2ee0b083b72d4e366b9ed94075ce3621adf7e8a454929ee",
+      "bytes": 832472,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "36-bnv-pl2.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/36-bnv-pl2.pdf",
+      "path": "raw/vanban/220947/36-bnv-pl2.pdf",
+      "sha256": "ac38bb9bd9971b82b98d8411488ce8767e32274dcca069e8684ef66223058da9",
+      "bytes": 832414,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "36-bnv-pl3.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/36-bnv-pl3.pdf",
+      "path": "raw/vanban/220947/36-bnv-pl3.pdf",
+      "sha256": "c061970700e72d4bc310488759e7a0db4a1317140ab660ddaa7d0fa11c70683c",
+      "bytes": 830992,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "36-bnv-pl4.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/36-bnv-pl4.pdf",
+      "path": "raw/vanban/220947/36-bnv-pl4.pdf",
+      "sha256": "4134f9f1349668cdde21b3b2d2895dca18d910cfdbd7b2a565f8750f9c98d0a4",
+      "bytes": 834763,
+      "content_type": "application/pdf"
+    }
+  ]
+}

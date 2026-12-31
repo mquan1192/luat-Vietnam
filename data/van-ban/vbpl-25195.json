@@ -87,6 +87,11 @@
   "ghi_chu": "Nội dung lấy từ bản sao công khai của CSDL quốc gia về pháp luật (vbpl.vn), không phải bản gốc đăng Công báo; có thể thiếu phụ lục đính kèm. Đối chiếu bản gốc trước khi trích dẫn.",
   "quan_he": [
     {
+      "loai": "huong_dan",
+      "so_ky_hieu": "34/2007/PL-UBTVQH11",
+      "id": "vbpl-14102"
+    },
+    {
       "loai": "thay_the",
       "so_ky_hieu": "01/2005/TTLT-BTTUBTWMTTQVN-BNV"
     },

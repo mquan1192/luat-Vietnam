@@ -3360,6 +3360,11 @@
     },
     {
       "loai": "huong_dan",
+      "so_ky_hieu": "85/2011/NĐ-CP",
+      "id": "congbao-2298"
+    },
+    {
+      "loai": "huong_dan",
       "so_ky_hieu": "88/2010/NĐ-CP",
       "id": "congbao-2036"
     },
@@ -3367,6 +3372,11 @@
       "loai": "sua_doi",
       "so_ky_hieu": "07/2022/QH15",
       "id": "congbao-37504"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "11/2026/QH16",
+      "id": "congbao-470446"
     },
     {
       "loai": "sua_doi",
@@ -3387,6 +3397,11 @@
       "loai": "sua_doi",
       "so_ky_hieu": "61/2026/QH16",
       "id": "congbao-472155"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "93/2025/QH15",
+      "id": "congbao-45589"
     }
   ]
 }

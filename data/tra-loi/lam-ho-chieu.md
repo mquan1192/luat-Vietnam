@@ -7,7 +7,7 @@ can_cu: congbao-30239 7,15,28 | bf8d995edecd
 can_cu: congbao-39857 1 | 8c4e0933c1e2
 can_cu: congbao-468680 3 | 7be1ffab53d6
 can_cu: congbao-469231 4 | 725eb77f31db
-da_xem: 23/2023/QH15, 81/2026/TT-BTC, Luật số: 118/2025/QH15
+da_xem: 23/2023/QH15, 81/2026/TT-BTC, 118/2025/QH15, 113/2025/QH15, 08/2026/QH16
 kiem_ngay: 23/12/2026
 trang_thai: da-duyet
 ---

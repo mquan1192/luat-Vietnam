@@ -1217,6 +1217,11 @@
   ],
   "quan_he": [
     {
+      "loai": "sua_doi",
+      "so_ky_hieu": "92/2015/QH13",
+      "id": "congbao-18411"
+    },
+    {
       "loai": "thay_the",
       "so_ky_hieu": "53/2014/QH13",
       "id": "congbao-8751"
@@ -1237,6 +1242,11 @@
       "loai": "sua_doi",
       "so_ky_hieu": "04/2026/QH16",
       "id": "congbao-469531"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "47/2026/QH16",
+      "id": "vanban-220660"
     }
   ],
   "tinh_trang": "con_hieu_luc",

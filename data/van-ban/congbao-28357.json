@@ -156,6 +156,38 @@
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo",
     "Dân sự, gia đình, tư pháp"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "01/2012/NĐ-CP",
+      "id": "congbao-14023"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "113/2013/NĐ-CP",
+      "id": "congbao-4725"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "133/2018/NĐ-CP",
+      "id": "congbao-27401"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "181/2013/NĐ-CP",
+      "id": "congbao-9928"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "62/2014/NĐ-CP",
+      "id": "congbao-4401"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "89/2014/NĐ-CP",
+      "id": "congbao-4400"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",

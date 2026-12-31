@@ -5,7 +5,7 @@ khop: nghỉ ốm|ốm đau|bị ốm|bị bệnh|nằm viện|con ốm|con bị
 khop: chế độ ốm đau|tiền ốm đau|trợ cấp ốm đau|nghỉ ốm|nghỉ chăm con ốm|nghỉ việc chăm con
 tru: thai sản|tai nạn lao động|bảo hiểm y tế|bhyt|viện phí|trái tuyến|đuổi việc|sa thải
 can_cu: congbao-42576 42,43,44,45 | 4571a567723d
-da_xem: 53/2026/QH16
+da_xem: 53/2026/QH16, 142/2025/QH15, 73/2025/QH15
 moc: 01/03/2027 | Luật 53/2026/QH16 bỏ điều về hồ sơ, thủ tục; số ngày và mức hưởng trong thẻ không đổi | da-ghi
 kiem_ngay: 23/12/2026
 trang_thai: da-duyet

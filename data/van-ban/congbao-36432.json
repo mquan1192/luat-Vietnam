@@ -768,6 +768,28 @@
   "linh_vuc": [
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "131/2013/NĐ-CP",
+      "id": "congbao-8820"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "38/2021/NĐ-CP",
+      "id": "congbao-33559"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "45/2019/NĐ-CP",
+      "id": "congbao-29007"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "46/2019/NĐ-CP",
+      "id": "congbao-29021"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",

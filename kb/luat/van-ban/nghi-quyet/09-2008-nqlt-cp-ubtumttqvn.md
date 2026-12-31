@@ -22,6 +22,12 @@ fetched_at: 2026-12-20T00:08:58.923491297+00:00
 | Lĩnh vực (tự phân loại) | chưa phân loại |
 | Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Hướng dẫn, quy định chi tiết: 34/2007/PL-UBTVQH11
+
 ## Nguồn
 
 - Nguồn: Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)

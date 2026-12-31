@@ -11618,6 +11618,25 @@
     "Doanh nghiệp, đầu tư, thương mại",
     "Đất đai, xây dựng, giao thông"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "34/2024/NĐ-CP",
+      "id": "congbao-41626"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "105/2025/NĐ-CP",
+      "id": "congbao-44912"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "452/2026/NĐ-CP",
+      "id": "vanban-220833"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "het_mot_phan",

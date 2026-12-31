@@ -23,7 +23,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/56-2002-nd-cp.md",
-  "so_dieu": 30,
+  "so_dieu": 31,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -200,8 +200,15 @@
       "so": "16",
       "vi_tri": "Chương II",
       "noi_dung": [
-        "Khi hết thời hạn quy định, Tổ công tác phối hợp với tổ trưởng tổ dân cư và gia đình hay người giám hộ đánh giá kết quả cai nghiện của người nghiện ma tuý, nếu đã hết nghiện thì Chủ tịch ủy ban nhân dân cấp xã cấp giấy chứng nhận đã cai nghiện ma tuý và đưa vào danh sách quản lý, chăm sóc, phục hồi tại cộng đồng.",
-        "ưĐiều 17. Người nghiện ma tuý có trách nhiệm :",
+        "Khi hết thời hạn quy định, Tổ công tác phối hợp với tổ trưởng tổ dân cư và gia đình hay người giám hộ đánh giá kết quả cai nghiện của người nghiện ma tuý, nếu đã hết nghiện thì Chủ tịch ủy ban nhân dân cấp xã cấp giấy chứng nhận đã cai nghiện ma tuý và đưa vào danh sách quản lý, chăm sóc, phục hồi tại cộng đồng."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "17",
+      "tieu_de": "Người nghiện ma tuý có trách nhiệm :",
+      "vi_tri": "Chương II",
+      "noi_dung": [
         "1. Tự khai báo về tình trạng nghiện ma tuý của mình.",
         "2. Cam kết thực hiện cai nghiện tại gia đình và cộng đồng.",
         "3. Thực hiện nghiêm chỉnh pháp luật của Nhà nước và các quy định về chuyên môn, kế hoạch cai nghiện.",

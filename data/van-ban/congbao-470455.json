@@ -370,5 +370,52 @@
     "Tài nguyên, môi trường, nông nghiệp",
     "Doanh nghiệp, đầu tư, thương mại"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "08/2017/QH14",
+      "id": "congbao-24250"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "18/2017/QH14",
+      "id": "congbao-25319"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "28/2023/QH15",
+      "id": "congbao-40862"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "31/2018/QH14",
+      "id": "congbao-27793"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "32/2018/QH14",
+      "id": "congbao-27796"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "41/2013/QH13",
+      "id": "congbao-6211"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "54/2024/QH15",
+      "id": "congbao-43591"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "79/2015/QH13",
+      "id": "congbao-15261"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "90/2015/QH13",
+      "id": "congbao-18403"
+    }
+  ],
   "tinh_trang": "chua_co_hieu_luc"
 }

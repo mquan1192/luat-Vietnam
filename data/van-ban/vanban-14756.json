@@ -1692,6 +1692,11 @@
   ],
   "bi_tac_dong": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "97/2015/QH13",
+      "id": "congbao-18431"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "07/2013/NĐ-CP",
       "id": "congbao-1105"
@@ -1715,6 +1720,11 @@
       "loai": "sua_doi",
       "so_ky_hieu": "44/2009/QH12",
       "id": "vanban-92515"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "74/2014/QH13",
+      "id": "congbao-6256"
     },
     {
       "loai": "thay_the",

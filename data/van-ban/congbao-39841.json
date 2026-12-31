@@ -941,11 +941,63 @@
   "linh_vuc": [
     "Dân sự, gia đình, tư pháp"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "06/2007/QH12",
+      "id": "vanban-51260"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "18/2008/QH12",
+      "id": "vanban-70857"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "22/2018/QH14",
+      "id": "congbao-26886"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "33/2013/QH13",
+      "id": "congbao-6396"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "66/2006/QH11",
+      "id": "vanban-30056"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "72/2020/QH14",
+      "id": "congbao-32703"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "82/2015/QH13",
+      "id": "congbao-15274"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "huong_dan",
       "so_ky_hieu": "200/2025/NĐ-CP",
       "id": "congbao-45545"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "14/2026/QH16",
+      "id": "congbao-470449"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "145/2025/QH15",
+      "id": "congbao-468705"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "98/2025/QH15",
+      "id": "congbao-45533"
     }
   ],
   "tinh_trang": "con_hieu_luc",

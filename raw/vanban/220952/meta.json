@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220952",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220952&classid=1",
+  "fetched_at": "2026-12-31T00:16:59.713686205Z",
+  "page_sha256": "2e5496b5b63ee25be11d4af314c4d1f67f3432f895d9fd42619f34ad7fe44276",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "24/12/2026",
+    "Ngày hiệu lực": "09/02/2027",
+    "Người ký": "Lê Tấn Cận",
+    "Số, ký hiệu": "185/2026/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung Thông tư số 34/2024/TT-BTC ngày 16/5/2024 quy định về thi, cấp, quản lý, thu hồi thẻ thẩm định viên về giá, Thông tư số 39/2024/TT-BTC ngày 16/5/2024 quy định về đào tạo, bồi dưỡng, cập nhật kiến thức và cấp chứng chỉ nghiệp vụ thẩm định giá và Thông tư số 38/2024/TT-BTC ngày 16/5/2024 quy định về đánh giá hoạt động doanh nghiệp thẩm định giá; trích lập dự phòng rủi ro nghề nghiệp, chế độ báo cáo về hoạt động thẩm định giá của doanh nghiệp thẩm định giá và chi phí phục vụ cho việc thẩm định giá của hội đồng thẩm định giá"
+  },
+  "files": [
+    {
+      "name": "185-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/185-btc.signed.pdf",
+      "path": "raw/vanban/220952/185-btc.signed.pdf",
+      "sha256": "e7ea8ccc87392078fe8cfde1894130bdec8be082d4f103bf1e88bbbf3aec93ac",
+      "bytes": 13929268,
+      "content_type": "application/pdf"
+    }
+  ]
+}

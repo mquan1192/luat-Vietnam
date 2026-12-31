@@ -93,5 +93,11 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Độ tin cậy máy báo: 94%. Đối chiếu bản PDF gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "01/2021/QĐDS-PT"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

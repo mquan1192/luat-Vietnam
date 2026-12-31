@@ -219,6 +219,13 @@
     "Bộ máy nhà nước, cán bộ, công chức",
     "Tài chính, thuế, ngân hàng"
   ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "35/2001/PL-UBTVQH10",
+      "id": "vbpl-23262"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "thay_the",

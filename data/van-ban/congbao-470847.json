@@ -1041,5 +1041,42 @@
     "Hình sự, an ninh, quốc phòng",
     "Doanh nghiệp, đầu tư, thương mại"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "137/2020/NĐ-CP",
+      "id": "congbao-32573"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "149/2024/NĐ-CP",
+      "id": "congbao-43208"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "356/2025/NĐ-CP",
+      "id": "congbao-468371"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "69/2024/NĐ-CP",
+      "id": "congbao-42118"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "70/2024/NĐ-CP",
+      "id": "congbao-42136"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "96/2016/NĐ-CP",
+      "id": "congbao-20633"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "99/2016/NĐ-CP",
+      "id": "congbao-20431"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

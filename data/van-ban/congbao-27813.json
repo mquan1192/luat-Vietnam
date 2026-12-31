@@ -1363,6 +1363,160 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "13/2012/QH13",
+      "id": "congbao-2305"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "04/2011/QH13",
+      "id": "congbao-7028"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "06/2017/QH14",
+      "id": "congbao-24236"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "08/2017/QH14",
+      "id": "congbao-24250"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "103/2016/QH13",
+      "id": "congbao-19612"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "16/2012/QH13",
+      "id": "congbao-3433"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "17/2012/QH13",
+      "id": "congbao-4797"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "18/2008/QH12",
+      "id": "vanban-70857"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "19/2012/QH13",
+      "id": "congbao-4262"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "20/2008/QH12",
+      "id": "vanban-81137"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "23/2004/QH11",
+      "id": "vanban-29696"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "23/2008/QH12",
+      "id": "vanban-81140"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "30/2009/QH12",
+      "id": "vanban-91026"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "30/2013/QH13",
+      "id": "congbao-2524"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "41/2013/QH13",
+      "id": "congbao-6211"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "44/2013/QH13",
+      "id": "congbao-3692"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "45/2013/QH13",
+      "id": "congbao-5391"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "50/2014/QH13",
+      "id": "congbao-6862"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "54/2014/QH13",
+      "id": "congbao-4248"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "55/2014/QH13",
+      "id": "congbao-4894"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "60/2010/QH12",
+      "id": "congbao-1848"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "62/2006/QH11",
+      "id": "vanban-29655"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "68/2006/QH11",
+      "id": "vanban-30035"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "69/2014/QH13",
+      "id": "congbao-11468"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "70/2006/QH11",
+      "id": "vanban-80082"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "82/2015/QH13",
+      "id": "congbao-15274"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "86/2015/QH13",
+      "id": "congbao-18386"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "90/2015/QH13",
+      "id": "congbao-18403"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "95/2015/QH13",
+      "id": "congbao-18438"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "28/2023/QH15",
+      "id": "congbao-40862"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "het_mot_phan",

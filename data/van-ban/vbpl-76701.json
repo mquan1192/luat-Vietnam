@@ -207,6 +207,21 @@
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài nguyên, môi trường, nông nghiệp"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "108/2008/NĐ-CP",
+      "id": "vanban-79077"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "11039/2014/QĐ-BCT"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "32/2009/TT-BCT"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",

@@ -5,7 +5,7 @@ khop: bảo hiểm xã hội một lần|bhxh một lần|bảo hiểm xã hội
 tru: nhân thọ|thất nghiệp|quân nhân|công an|người nước ngoài|phạt
 can_cu: congbao-42576 70 | ab386ef013cd
 can_cu: congbao-45240 14 | 3185c901b17a
-da_xem: 53/2026/QH16, 424/2026/NĐ-CP
+da_xem: 53/2026/QH16, 424/2026/NĐ-CP, 142/2025/QH15, 73/2025/QH15
 kiem_ngay: 23/12/2026
 trang_thai: da-duyet
 ---

@@ -1522,6 +1522,17 @@
     {
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "339/QĐ-TT"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "339/QĐ-TTg"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "92/2023/NĐ-CP",
+      "id": "congbao-40752"
     }
   ],
   "tinh_trang": "het_hieu_luc",

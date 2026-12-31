@@ -1,5 +1,5 @@
 # Đính chính chỗ nguồn ghi sai, áp lúc `luat build` (src/dinh_chinh.rs).
-# mã văn bản<TAB>việc (so, loai, bo, bo-file, ngay-ban-hanh dd/mm/yyyy, nguoi-ky, tinh-trang, hop-nhat-tu)<TAB>giá trị<TAB>lý do
+# mã văn bản<TAB>việc (so, loai, bo, bo-file, ngay-ban-hanh dd/mm/yyyy, nguoi-ky, tinh-trang, trich-yeu, nham-noi-dung, hop-nhat-tu)<TAB>giá trị<TAB>lý do
 vanban-84687	so	27/2009/NĐ-CP	Nguồn gõ nhầm năm; văn bản ký 19/03/2009, đầu văn bản ghi 27/2009/NĐ-CP
 vanban-84587	so	26/2009/NĐ-CP	Nguồn gõ nhầm năm; văn bản ký 16/03/2009, đầu văn bản ghi 26/2009/NĐ-CP
 vanban-15100	so	03/2006/NĐ-CP	Nguồn gõ nhầm năm; văn bản ký 06/01/2006, đầu văn bản ghi 03/2006/NĐ-CP
@@ -27,3 +27,61 @@ congbao-46333	bo-file	2026_21_	File đính kèm nhầm: bản thử của Công 
 congbao-46332	bo-file	2026_21_	File đính kèm nhầm: bản thử của Công báo, nội dung không phải 86/2025/TT-BCA; bản đúng là file năm 2025
 congbao-46272	bo		File của Công báo là bản thử, nội dung không phải 34/2025/QĐ-TTg; bản đúng là vanban-215367
 congbao-472136	so	42/2026/QH16	Công báo gõ nhầm năm (42/1016/QH16); Quốc hội thông qua ngày 20/11/2026
+congbao-9741	so	17/2011/TT-BCT	Công báo gõ nhầm số 15/2011/TT-BCT; đầu văn bản ghi 17/2011/TT-BCT
+congbao-11927	so	39/2014/QĐ-TTg	Công báo gõ nhầm số 36/2014/QĐ-TTg; đầu văn bản ghi 39/2014/QĐ-TTg
+congbao-45606	so	53/2025/TT-BCA	Công báo gõ nhầm số 55/2021/TT-BCA; đầu văn bản ghi 53/2025/TT-BCA
+vbpl-110858	so	154/2013/TT-BTC	vbpl.vn gõ nhầm số 254/2013/TT-BTC; đầu văn bản ghi 154/2013/TT-BTC
+vbpl-110863	so	55/2014/TTLT-BTC-BGTVT	vbpl.vn gõ nhầm số 35/2014/TTLT-BTC-BGTVT; đầu văn bản ghi 55/2014/TTLT-BTC-BGTVT
+vbpl-110864	so	71/2014/TTLT-BTC-BNV	vbpl.vn gõ nhầm số 72/2014/TTLT-BTC-BNV; đầu văn bản ghi 71/2014/TTLT-BTC-BNV
+vbpl-110865	so	12/2014/TTLT-BTC-BNNPTNT	vbpl.vn gõ nhầm số 22/2014/TTLT-BTC-BNNPTNT; đầu văn bản ghi 12/2014/TTLT-BTC-BNNPTNT
+vbpl-114304	so	199/2014/TT-BQP	vbpl.vn gõ nhầm số 19/2014/TT-BQP; đầu văn bản ghi 199/2014/TT-BQP
+congbao-45606	trich-yeu	Sửa đổi, bổ sung một số điều của Thông tư số 55/2021/TT-BCA ngày 15 tháng 5 năm 2021 của Bộ trưởng Bộ Công an quy định chi tiết một số điều và biện pháp thi hành Luật Cư trú được sửa đổi, bổ sung bởi Thông tư số 66/2023/TT-BCA ngày 17 tháng 11 năm 2023; Thông tư số 56/2021/TT-BCA ngày 15 tháng 5 năm 2021 của Bộ trưởng Bộ Công an quy định về biểu mẫu trong đăng ký, quản lý cư trú được sửa đổi, bổ sung bởi Thông tư số 66/2023/TT-BCA ngày 17 tháng 11 năm 2023; Thông tư số 17/2024/TT-BCA ngày 15 tháng 5 năm 2024 của Bộ trưởng Bộ Công an quy định chi tiết một số điều và biện pháp thi hành Luật Căn cước	Công báo ghi thiếu phần đầu trích yếu; lấy theo tên ở đầu văn bản
+congbao-21148	trich-yeu	quy định cơ chế tự chủ của đơn vị sự nghiệp công lập trong lĩnh vực sự nghiệp kinh tế và sự nghiệp khác	Nguồn ghi trích yếu của văn bản khác; lấy lại theo tên ở đầu văn bản
+congbao-468952	trich-yeu	Quy định chế độ làm việc đối với giáo viên cơ sở giáo dục thường xuyên	Nguồn ghi trích yếu của văn bản khác; lấy lại theo tên ở đầu văn bản
+congbao-15117	trich-yeu	về việc đính chính Thông tư số 43/2011/TT-BYT ngày 05/12/2011	Nguồn ghi trích yếu của văn bản khác; lấy lại theo tên ở đầu văn bản
+vbpl-44051	trich-yeu	Hướng dẫn thực hiện một số điều tại Quyết định số 62/2013/QĐ-TTg ngày 25/10/2013 của Thủ tướng Chính phủ về chính sách khuyến khích phát triển hợp tác, liên kết sản xuất gắn với tiêu thụ nông sản, xây dựng cánh đồng lớn	Nguồn ghi trích yếu của văn bản khác; lấy lại theo tên ở đầu văn bản
+vbpl-44014	trich-yeu	Quy định về xét tặng giải thưởng Bông lúa vàng Việt Nam	Nguồn ghi trích yếu của văn bản khác; lấy lại theo tên ở đầu văn bản
+vbpl-44060	trich-yeu	Ban hành Quy chuẩn kỹ thuật Quốc gia về Kiểm dịch và Bảo vệ thực vật	Nguồn ghi trích yếu của văn bản khác; lấy lại theo tên ở đầu văn bản
+vbpl-44136	trich-yeu	Hướng dẫn các loại thiên tai, dịch bệnh nguy hiểm được hỗ trợ theo Quyết định số 142/2009/QĐ-TTg ngày 31/12/2009 và Quyết định số 49/2012/QĐ-TTg ngày 08/11/2012 của Thủ tướng Chính phủ	Nguồn ghi trích yếu của văn bản khác; lấy lại theo tên ở đầu văn bản
+vbpl-108232	trich-yeu	Sửa đổi, bổ sung Thông tư số 45 TC/TCT ngày 1 tháng 8 năm 1996 hướng dẫn thực hiện Nghị định số 22/CP ngày 17 tháng 4 năm 1996 của Chính phủ về việc xử phạt vi phạm hành chính trong lĩnh vực thuế	Nguồn ghi trích yếu của văn bản khác; lấy lại theo tên ở đầu văn bản
+vbpl-22546	trich-yeu	Hướng dẫn xử lý tài chính và hạch toán đối với doanh nghiệp Nhà nước Việt Nam có vốn góp thành lập doanh nghiệp liên doanh theo Luật đầu tư nước ngoài tại Việt Nam khi doanh nghiệp liên doanh chấm dứt hoạt động	vbpl.vn ghi trích yếu bằng tiếng Anh; lấy theo tên ở đầu văn bản
+vbpl-21988	trich-yeu	Hướng dẫn về thuế xuất khẩu, thuế nhập khẩu và thuế giá trị gia tăng đối với hàng hóa bán cho thương nhân nước ngoài nhưng giao hàng cho doanh nghiệp khác tại Việt Nam theo chỉ định của thương nhân nước ngoài để làm nguyên liệu sản xuất, gia công hàng xuất khẩu	vbpl.vn ghi trích yếu bằng tiếng Anh; lấy theo tên ở đầu văn bản
+vbpl-107874	trich-yeu	Hướng dẫn quản lý việc rút vốn đối với nguồn hỗ trợ phát triển chính thức (ODA)	vbpl.vn ghi trích yếu bằng tiếng Anh; lấy theo tên ở đầu văn bản
+vbpl-22526	trich-yeu	Hướng dẫn thực hiện Quyết định số 172/2001/QĐ-TTg ngày 5/11/2001 của Thủ tướng Chính phủ về việc xử lý giãn nợ, khoanh nợ, xoá nợ thuế và các khoản phải nộp Ngân sách Nhà nước đối với những doanh nghiệp, cơ sở SXKD có khó khăn do nguyên nhân khách quan	vbpl.vn ghi trích yếu bằng tiếng Anh; lấy theo tên ở đầu văn bản
+vbpl-19268	trich-yeu	Hướng dẫn bổ sung Thông tư số 98/2002/TT-BTC ngày 24/10/2002 của Bộ Tài chính hướng dẫn thực hiện việc miễn, giảm thuế cho các đối tượng được hưởng ưu đãi đầu tư	vbpl.vn ghi trích yếu bằng tiếng Anh; lấy theo tên ở đầu văn bản
+vbpl-22302	trich-yeu	Hướng dẫn về thuế giá trị gia tăng đối với hoạt động xử lý tài sản bảo đảm tiền vay để thu hồi nợ của các tổ chức tín dụng	vbpl.vn ghi trích yếu bằng tiếng Anh; lấy theo tên ở đầu văn bản
+vbpl-22737	trich-yeu	Hướng dẫn thực hiện áp dụng giá tính thuế nhập khẩu theo hợp đồng mua bán ngoại thương	vbpl.vn ghi trích yếu bằng tiếng Anh; lấy theo tên ở đầu văn bản
+vbpl-22544	trich-yeu	Hướng dẫn thực hiện nghĩa vụ thuế đối với các hoạt động cho thuê tài chính	vbpl.vn ghi trích yếu bằng tiếng Anh; lấy theo tên ở đầu văn bản
+vbpl-22419	trich-yeu	Sửa đổi, bổ sung Thông tư liên tịch số 92/TTLT-BTC-BCN-TCHQ ngày 20/11/2001 của Liên Bộ Tài chính - Bộ Công nghiệp - Tổng cục Hải quan hướng dẫn thực hiện chính sách ưu đãi thuế đối với sản xuất xe hai bánh gắn máy và động cơ xe hai bánh gắn máy	vbpl.vn ghi trích yếu bằng tiếng Anh; lấy theo tên ở đầu văn bản
+vbpl-22546	loai	Thông tư	vbpl.vn xếp nhầm vào Chỉ thị; đầu văn bản ghi "Thông tư", số 22/2002/TT-BTC
+vbpl-108215	nham-noi-dung		Bản sao ghi 83/TTLB nhưng chữ là của 31/TTLB
+vbpl-10575	nham-noi-dung		Bản sao ghi 31/LĐTBXH-TT nhưng chữ là của 32/LĐTBXH-TT
+vbpl-22947	nham-noi-dung		Bản sao ghi 28/2001/CT-TTg nhưng chữ là của 27/2001/CT-TTg
+vbpl-21669	nham-noi-dung		Bản sao ghi 03/2003/CT-TTg nhưng chữ là của 01/2003/CT-TTg
+vbpl-75391	nham-noi-dung		Bản sao ghi 41-TC/NN nhưng chữ là của 39-LT/TT
+vbpl-80491	nham-noi-dung		Bản sao ghi 34/2002/CT-BVHTT nhưng chữ là của 34/2002/QĐ-BVHTT
+vbpl-147587	nham-noi-dung		Bản sao ghi 02/2020/NQ-HĐTP nhưng chữ là của 02/2020/TT-TANDTC
+vbpl-10644	nham-noi-dung		Bản sao ghi 525/TTg nhưng chữ là của một nghị định về tổ chức Bộ Ngoại giao
+vbpl-2546	nham-noi-dung		Bản sao ghi 1/TT-LB nhưng chữ là của 23/HĐBT
+vbpl-9095	nham-noi-dung		Bản sao ghi 619-TTg nhưng chữ là của 611-TTg
+vbpl-109286	nham-noi-dung		Bản sao ghi 38 TC/NT nhưng chữ là của 36-TC/TQD
+vbpl-6560	nham-noi-dung		Bản sao ghi 1442/1999/TTLT/TCĐC-BTC nhưng chữ là của thông tư về chi chương trình quốc gia về thể thao
+vbpl-149143	nham-noi-dung		Bản sao ghi 37/2021/TT-BQP nhưng chữ là của 09/2021/TT-BQP
+vbpl-185999	nham-noi-dung		Bản sao ghi 22/2025/TT-BVHTTDL nhưng chữ là của 23/2025/TT-BVHTTDL
+vanban-14491	bo		Nguồn ghi 53/2002/QĐ-CP nhưng là Nghị định 53/2005/NĐ-CP (đã có ở vanban-14679)
+vanban-27495	bo		Nguồn ghi thiếu năm (85/NĐ-CP); là 85/2007/NĐ-CP, đã có ở vanban-75058
+congbao-16291	bo		Công báo gõ nhầm 03/2012/TBNV; là 03/2012/TT-BNV, đã có ở congbao-16278
+congbao-46092	bo		Công báo đăng hai lần 49/2014/TT-BCT, đã có ở congbao-2931
+congbao-23741	bo		Công báo đăng hai lần 33/2017/TT-BTC, đã có ở congbao-23604
+vanban-3328	bo		Cùng một luật với vanban-3261 (Luật Ban hành văn bản quy phạm pháp luật năm 1996), trang nguồn liệt kê hai lần
+vanban-3329	bo		Cùng một luật với vanban-3164 (Luật Hợp tác xã năm 1996), trang nguồn liệt kê hai lần
+vanban-1801	bo		Cùng một luật với vanban-1789 (Luật sửa đổi Luật Đầu tư nước ngoài tại Việt Nam)
+vbpl-180008	bo		Bản sao ghi 44/2017/TT-BYT nhưng nội dung là 43/2017/TT-BYT (đã có ở vbpl-141196)
+congbao-43794	bo-file	.doc	File .doc của Công báo chứa nhầm 01/2025/TT-BKHĐT; bản PDF đúng số hiệu
+congbao-36476	bo-file	.doc	File .doc của Công báo chứa nhầm 20/2021/TT-BLĐTBXH; bản PDF đúng số hiệu
+congbao-32595	bo-file	.doc	File .doc của Công báo chứa nhầm 140/2020/NĐ-CP; bản PDF đúng số hiệu
+congbao-34914	bo-file	.doc	File .doc của Công báo chứa nhầm 27/2021/TT-BGTVT; bản PDF đúng số hiệu
+congbao-38498	bo-file	.doc	File .doc của Công báo chứa nhầm 79/2022/TT-BTC; bản PDF đúng số hiệu
+congbao-42108	bo-file	.doc	File .doc của Công báo chứa nhầm 07/2024/QĐ-TTg; bản PDF đúng số hiệu
+congbao-36910	bo-file	.doc	File .doc của Công báo chứa nhầm 320/QĐ-TTg; bản PDF đúng số hiệu
+congbao-468582	nham-noi-dung		Cả bản Word và PDF của Công báo đều là 67/2025/TT-BCT
