@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220949",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220949&classid=1",
+  "fetched_at": "2026-12-31T00:16:55.674095393Z",
+  "page_sha256": "f01cfa3a9a89d2a0eb3cbf44567dd18493c49674f16d8ac210f9fd420018b9d0",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Phạm Thanh Hà",
+    "Số, ký hiệu": "63/2026/TT-NHNN",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 01/2015/TT-NHNN quy định hoạt động kinh doanh, cung ứng sản phẩm phái sinh lãi suất của ngân hàng thương mại, chi nhánh ngân hàng nước ngoài và Thông tư số 40/2016/TT-NHNN quy định hoạt động cung ứng sản phẩm phái sinh giá cả hàng hóa của ngân hàng thương mại do thay đổi cơ cấu, tổ chức bộ máy"
+  },
+  "files": [
+    {
+      "name": "63-nhnn.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/63-nhnn.signed.pdf",
+      "path": "raw/vanban/220949/63-nhnn.signed.pdf",
+      "sha256": "3361482dfca1be15c91edd1998595e16eb258c199c1feaa84a95f5eb5992a71f",
+      "bytes": 832953,
+      "content_type": "application/pdf"
+    }
+  ]
+}

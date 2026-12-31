@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220939",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220939&classid=1",
+  "fetched_at": "2026-12-31T00:16:00.591417004Z",
+  "page_sha256": "350bf81f61946f765345c518b5bf8a142b9c0cda815797021b62141250e87e13",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "461/2026/NĐ-CР",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 87/2009/NĐ-CP ngày 19 tháng 10 năm 2009 của Chính phủ về vận tải đa phương thức (được sửa đổi, bổ sung bởi Nghị định số 144/2018/NĐ-CP ngày 16 tháng 10 năm 2018 của Chính phủ và Nghị định số 14/2026/NĐ-CP ngày 13 tháng 01 năm 2026 của Chính phủ)"
+  },
+  "files": [
+    {
+      "name": "461_2026_ndcp_29122026_1-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/461_2026_ndcp_29122026_1-signed.signed.pdf",
+      "path": "raw/vanban/220939/461_2026_ndcp_29122026_1-signed.signed.pdf",
+      "sha256": "bea53ef81ca5f97a467392861b49d54a5df3869665a86d37a5a6639f02499be7",
+      "bytes": 301157,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -134,6 +134,18 @@
       "id": "congbao-12824"
     }
   ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "461/2026/NĐ-CP",
+      "id": "vanban-220939"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "461/2026/NĐ-CP",
+      "id": "vanban-220939"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",

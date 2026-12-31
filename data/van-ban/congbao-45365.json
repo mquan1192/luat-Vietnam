@@ -577,9 +577,19 @@
   ],
   "bi_tac_dong": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "459/2026/NĐ-CP",
+      "id": "vanban-220964"
+    },
+    {
       "loai": "sua_doi",
       "so_ky_hieu": "251/2025/NĐ-CP",
       "id": "congbao-46271"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "459/2026/NĐ-CP",
+      "id": "vanban-220964"
     }
   ],
   "tinh_trang": "con_hieu_luc",

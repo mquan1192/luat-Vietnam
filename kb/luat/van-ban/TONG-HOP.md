@@ -2,11 +2,11 @@
 
 _Trang sinh tự động bởi `luat build`; không sửa tay._
 
-**Dữ liệu tổng hợp đến ngày 30/12/2026.**
+**Dữ liệu tổng hợp đến ngày 31/12/2026.**
 
-Nghĩa là: các loại văn bản liệt kê dưới đây đã được đối chiếu với nguồn lúc 30/12/2026 07:02 (giờ VN); văn bản đăng sau thời điểm này chưa có trong kho.
+Nghĩa là: các loại văn bản liệt kê dưới đây đã được đối chiếu với nguồn lúc 31/12/2026 07:14 (giờ VN); văn bản đăng sau thời điểm này chưa có trong kho.
 
-- Văn bản ban hành gần nhất trong kho: 28/12/2026
+- Văn bản ban hành gần nhất trong kho: 29/12/2026
 - Văn bản ban hành sớm nhất trong kho: 01/10/1945
 - Tổng số văn bản: 10.057
 - Tổng số điều đã tách: 214.952
@@ -29,13 +29,13 @@ Nghĩa là: các loại văn bản liệt kê dưới đây đã được đối
 | congbao | Thông tư liên tịch | 30/12/2026 07:05 (giờ VN) | 30/12/2026 07:05 (giờ VN) | 0 |
 | congbao | Văn bản hợp nhất (chỉ `vbhn-vpqh`) | 30/12/2026 07:05 (giờ VN) | 30/12/2026 07:05 (giờ VN) | 612 |
 | dieu-uoc | Điều ước quốc tế | chưa đủ | 27/12/2026 05:40 (giờ VN) | 0 |
-| vanban | Chính phủ | chưa đủ | 30/12/2026 07:06 (giờ VN) | 0 |
-| vanban | Chính phủ | 30/12/2026 07:07 (giờ VN) | 20/12/2026 06:57 (giờ VN) | 0 |
-| vanban | Hội đồng Chính phủ | 30/12/2026 07:07 (giờ VN) | 14/12/2026 02:40 (giờ VN) | 0 |
-| vanban | Mọi cơ quan trung ương | chưa đủ | 30/12/2026 07:07 (giờ VN) | 0 |
-| vanban | Quốc hội | 30/12/2026 07:07 (giờ VN) | 30/12/2026 07:06 (giờ VN) | 0 |
-| vanban | Thủ tướng Chính phủ | chưa đủ | 30/12/2026 07:07 (giờ VN) | 0 |
-| vanban | Ủy ban Thường vụ Quốc hội | chưa đủ | 30/12/2026 07:06 (giờ VN) | 0 |
+| vanban | Chính phủ | chưa đủ | 31/12/2026 07:15 (giờ VN) | 0 |
+| vanban | Chính phủ | 31/12/2026 07:16 (giờ VN) | 20/12/2026 06:57 (giờ VN) | 0 |
+| vanban | Hội đồng Chính phủ | 31/12/2026 07:16 (giờ VN) | 14/12/2026 02:40 (giờ VN) | 0 |
+| vanban | Mọi cơ quan trung ương | chưa đủ | 31/12/2026 07:16 (giờ VN) | 0 |
+| vanban | Quốc hội | 31/12/2026 07:16 (giờ VN) | 31/12/2026 07:15 (giờ VN) | 0 |
+| vanban | Thủ tướng Chính phủ | chưa đủ | 31/12/2026 07:16 (giờ VN) | 0 |
+| vanban | Ủy ban Thường vụ Quốc hội | chưa đủ | 31/12/2026 07:15 (giờ VN) | 0 |
 
 ## Nguồn dữ liệu
 

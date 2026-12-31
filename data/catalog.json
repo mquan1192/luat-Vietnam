@@ -3,6 +3,24 @@
   "so_van_ban": 10057,
   "van_ban": [
     {
+      "id": "vanban-220939",
+      "so_ky_hieu": "461/2026/NĐ-CP",
+      "loai": "Nghị định",
+      "co_quan": "Chính phủ",
+      "ngay_ban_hanh": "2026-12-29",
+      "ngay_hieu_luc": "2027-02-15",
+      "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 87/2009/NĐ-CP ngày 19 tháng 10 năm 2009 của Chính phủ về vận tải đa phương thức (được sửa đổi, bổ sung bởi Nghị định số 144/2018/NĐ-CP ngày 16 tháng 10 năm 2018 của Chính phủ và Nghị định số 14/2026/NĐ-CP ngày 13 tháng 01 năm 2026 của Chính phủ)",
+      "so_dieu": 8,
+      "kb_path": "kb/luat/van-ban/nghi-dinh/461-2026-nd-cp.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220939&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức",
+        "Đất đai, xây dựng, giao thông"
+      ],
+      "tinh_trang": "chua_co_hieu_luc"
+    },
+    {
       "id": "vanban-220917",
       "so_ky_hieu": "458/2026/NĐ-CP",
       "loai": "Nghị định",
@@ -19,6 +37,23 @@
         "Giáo dục, khoa học, thông tin"
       ],
       "tinh_trang": "chua_co_hieu_luc"
+    },
+    {
+      "id": "vanban-220964",
+      "so_ky_hieu": "459/2026/NĐ-CP",
+      "loai": "Nghị định",
+      "co_quan": "Chính phủ",
+      "ngay_ban_hanh": "2026-12-28",
+      "ngay_hieu_luc": "2026-12-28",
+      "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 172/2025/NĐ-CP ngày 30 tháng 6 năm 2025 của Chính phủ quy định về xử lý kỷ luật cán bộ, công chức, được sửa đổi, bổ sung bởi Nghị định số 251/2025/NĐ-CP ngày 23 tháng 9 năm 2025 của Chính phủ",
+      "so_dieu": 11,
+      "kb_path": "kb/luat/van-ban/nghi-dinh/459-2026-nd-cp.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220964&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức"
+      ],
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "vanban-220916",
@@ -277,17 +312,17 @@
       "tinh_trang": "chua_co_hieu_luc"
     },
     {
-      "id": "vanban-220730",
+      "id": "congbao-472230",
       "so_ky_hieu": "447/2026/NĐ-CP",
       "loai": "Nghị định",
-      "co_quan": "Chính phủ",
+      "co_quan": "CHÍNH PHỦ",
       "ngay_ban_hanh": "2026-12-18",
       "ngay_hieu_luc": "2027-01-01",
       "trich_yeu": "Về quản lý cán cân thanh toán quốc tế và trạng thái đầu tư quốc tế của Việt Nam",
       "so_dieu": 23,
       "kb_path": "kb/luat/van-ban/nghi-dinh/447-2026-nd-cp.md",
-      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220730&classid=1",
-      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-447-2026-nd-cp-472230.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "linh_vuc": [
         "Doanh nghiệp, đầu tư, thương mại"
       ],
@@ -312,17 +347,17 @@
       "tinh_trang": "chua_co_hieu_luc"
     },
     {
-      "id": "vanban-220768",
+      "id": "congbao-472233",
       "so_ky_hieu": "444/2026/NĐ-CP",
       "loai": "Nghị định",
-      "co_quan": "Chính phủ",
+      "co_quan": "CHÍNH PHỦ",
       "ngay_ban_hanh": "2026-12-17",
       "ngay_hieu_luc": "2027-02-01",
       "trich_yeu": "Quy định xử phạt vi phạm hành chính trong hoạt động thương mại, sản xuất, buôn bán hàng giả, hàng cấm và bảo vệ quyền lợi người tiêu dùng",
       "so_dieu": 92,
       "kb_path": "kb/luat/van-ban/nghi-dinh/444-2026-nd-cp.md",
-      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220768&classid=1",
-      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-444-2026-nd-cp-472233.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "linh_vuc": [
         "Doanh nghiệp, đầu tư, thương mại"
       ],
@@ -1972,7 +2007,7 @@
       "linh_vuc": [
         "Bộ máy nhà nước, cán bộ, công chức"
       ],
-      "tinh_trang": "chua_co_hieu_luc"
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "vanban-220520",
@@ -7220,7 +7255,7 @@
         "Tài chính, thuế, ngân hàng",
         "Doanh nghiệp, đầu tư, thương mại"
       ],
-      "tinh_trang": "con_hieu_luc"
+      "tinh_trang": "het_hieu_luc"
     },
     {
       "id": "vanban-218806",
