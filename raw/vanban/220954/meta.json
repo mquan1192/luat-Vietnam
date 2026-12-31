@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220954",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220954&classid=1",
+  "fetched_at": "2026-12-31T00:16:40.188067286Z",
+  "page_sha256": "07f8c06a89598bd4eafeeadf5345975485386f702fde5cff57c8bc84c5a181c8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/12/2026",
+    "Ngày hiệu lực": "07/02/2027",
+    "Người ký": "Nguyễn Đức Chi",
+    "Số, ký hiệu": "192/2026/TT-BTC",
+    "Trích yếu": "Quy định thủ tục thu, nộp, bảo lãnh tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt đối với hàng hóa xuất khẩu, nhập khẩu, quá cảnh và phương tiện vận tải xuất cảnh, nhập cảnh, quá cảnh"
+  },
+  "files": [
+    {
+      "name": "192-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/192-btc.signed.pdf",
+      "path": "raw/vanban/220954/192-btc.signed.pdf",
+      "sha256": "08bdb5d8f379b973bd26e99bcaefd012dbb31fdfb74c8e85770ab636db0216ef",
+      "bytes": 17092028,
+      "content_type": "application/pdf"
+    }
+  ]
+}

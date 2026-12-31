@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220953",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220953&classid=1",
+  "fetched_at": "2026-12-31T00:16:43.853981825Z",
+  "page_sha256": "a9085032d1cfa9bfa0f421116de5783a675dc9ddb3a80e89172995e5ac6b4dd6",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/12/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Tạ Anh Tuấn",
+    "Số, ký hiệu": "190/2026/TT-BTC",
+    "Trích yếu": "Quy định về đình chỉ, hủy bỏ tư cách được chấp thuận, báo cáo minh bạch và trách nhiệm của các đơn vị thuộc Bộ Tài chính thực hiện việc tiếp nhận hồ sơ, xem xét, chấp thuận kiểm toán viên hành nghề, tổ chức kiểm toán được thực hiện kiểm toán báo cáo tài chính của đơn vị có lợi ích công chúng"
+  },
+  "files": [
+    {
+      "name": "190-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/190-btc.signed.pdf",
+      "path": "raw/vanban/220953/190-btc.signed.pdf",
+      "sha256": "9cf891b3f2c57a7f1603e79757b485908baee0a55be374c7cf94419e177f6e45",
+      "bytes": 2019874,
+      "content_type": "application/pdf"
+    }
+  ]
+}
