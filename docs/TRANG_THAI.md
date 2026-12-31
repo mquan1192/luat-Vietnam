@@ -52,7 +52,7 @@ Trang này ghi tính năng nào nằm ở bản phát hành nào, và các số 
 - Dữ liệu đến 31/12/2026.
 - `qid-client` 0.2.3: trang vẫn mở được khi nơi đăng nhập QHome dừng. Đăng nhập vẫn tắt.
 - Workflow `canh-bao` build lại được (thiếu thư mục `vendor/` từ PR 102). Workflow `cap-nhat` có ô `sua_goi` để đưa phần sửa vào gói Thông tư, Quyết định, xem [VAN_HANH.md](VAN_HANH.md).
-- Đo lại máy tìm trên kho 27.327 văn bản, bộ câu như bảng "Số đo máy tìm": @@DO@@
+- Đo lại máy tìm trên kho 27.327 văn bản, bộ câu như bảng "Số đo máy tìm": văn bản đúng trong 3 kết quả đầu 108/115 câu, điều đúng trong 3 điều đầu 84/115, câu không dấu 99/111 và 71/111; khối "AI chọn" có điều đúng 104/115 câu, đứng đầu 87. Bộ 95 câu đời thường: văn bản đúng 74 câu, điều đúng 42 câu. Chênh nhiều nhất một câu so với v0.1.13 nên bảng số đo, README và trang Về QLaw giữ số cũ.
 
 ## Mới ở v0.1.20
 
