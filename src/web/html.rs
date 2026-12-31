@@ -144,7 +144,7 @@ const DAU_TRANG: &str = include_str!("dau-trang.svg");
 /// Ấn vuông "Đã đối chiếu nguồn". Cố ý không dùng dấu tròn để không giống con dấu cơ quan nhà nước.
 const STAMP: &str = r#"<svg class="stamp" viewBox="0 0 100 100" role="img" aria-label="Đã đối chiếu nguồn: nội dung trích thẳng từ bản gốc có mã SHA-256"><defs><filter id="muc" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="1.6"/></filter></defs><g filter="url(#muc)" fill="currentColor" font-family="Source Serif 4,Georgia,serif" font-weight="800" text-anchor="middle"><rect x="4" y="4" width="92" height="92" rx="7" fill="none" stroke="currentColor" stroke-width="5"/><rect x="12" y="12" width="76" height="76" rx="3" fill="none" stroke="currentColor" stroke-width="1.2"/><text x="50" y="36" font-size="16">ĐÃ</text><text x="50" y="57" font-size="16">ĐỐI CHIẾU</text><text x="50" y="78" font-size="16">NGUỒN</text></g></svg>"#;
 
-/// Mã phiên bản của CSS và JS nhúng, gắn vào URL để trình duyệt lấy bản mới sau mỗi lần triển khai.
+/// Mã phiên bản của CSS, JS và icon nhúng, gắn vào URL để trình duyệt lấy bản mới sau mỗi lần triển khai.
 pub fn asset_v() -> &'static str {
     static V: std::sync::OnceLock<String> = std::sync::OnceLock::new();
     V.get_or_init(|| {
@@ -153,6 +153,7 @@ pub fn asset_v() -> &'static str {
             .bytes()
             .chain(super::APP_JS.bytes())
             .chain(super::LOGO_SVG.bytes())
+            .chain(super::ICONS.iter().flat_map(|(_, _, b)| b.iter().copied()))
             .chain(super::da_ngu::moi_file())
         {
             h = (h ^ b as u64).wrapping_mul(0x100000001b3);
@@ -230,7 +231,11 @@ fn seo_head(app: &App, p: &Page) -> String {
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">"#,
         t = esc(p.title),
-        img = esc(&format!("{}/static/og.png", app.site_origin()))
+        img = esc(&format!(
+            "{}/static/og.png?v={}",
+            app.site_origin(),
+            asset_v()
+        ))
     );
     h
 }

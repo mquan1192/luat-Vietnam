@@ -138,6 +138,8 @@ h2.sec{margin:44px 0 0;padding-bottom:12px;border-bottom:2px solid var(--ink);fo
 .map .cm{overflow:visible;filter:drop-shadow(0 10px 14px rgb(0 0 0/.35))}
 .cm .cmb,.cm .cml,.cm .cmr{transform-box:view-box}
 .cm .cmb{transform-origin:100px 52px}.cm .cml{transform-origin:38px 52px}.cm .cmr{transform-origin:162px 52px}
+/* Logo đầu trang vẽ quanh tâm (0,0) của nhóm cán cân */
+.brand .cmb{transform-origin:0 -22px}.brand .cml{transform-origin:-29px -20px}.brand .cmr{transform-origin:29px -20px}
 .hero .wrap{padding-block:clamp(40px,5vw,88px)}
 .hero h1{margin:0 0 14px;max-width:16ch;font-size:clamp(34px,5.6vw,62px);line-height:1.15;letter-spacing:-.022em}
 .hero h1 span{display:block}

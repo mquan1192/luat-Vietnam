@@ -10,7 +10,6 @@ mod anh_bang;
 mod bien_bao;
 mod chung;
 mod do_tim;
-mod icon;
 mod logo;
 mod sua_dau;
 
@@ -58,10 +57,11 @@ enum Cmd {
         #[arg(required = true)]
         thu_muc: Vec<PathBuf>,
     },
-    /// Sinh các file SVG của logo QLaw vào src/web/ và cong-cu/kho/icon/.
-    Logo,
-    /// Vẽ PNG và favicon.ico từ SVG do lệnh `logo` sinh, kèm ảnh xem trước.
-    Icon,
+    /// Chép bộ icon QLaw từ bộ logo chung vào src/web/, dựng logo đầu trang, ghép ảnh chia sẻ.
+    Logo {
+        /// Thư mục logo/qlaw của bản clone qhome-network.
+        bo: PathBuf,
+    },
     /// Chấm trang /tim ở cấp văn bản và cấp điều.
     DoTim {
         /// Địa chỉ luat-web.
@@ -104,8 +104,7 @@ fn main() -> Result<()> {
             do_thu,
             thu_muc,
         } => sua_dau::chay(&thu_muc, ghi, do_thu),
-        Cmd::Logo => logo::chay(&cli.root),
-        Cmd::Icon => icon::chay(&cli.root),
+        Cmd::Logo { bo } => logo::chay(&cli.root, &bo),
         Cmd::DoTim { web, nhan, bo, ra } => do_tim::tim(&web, &nhan, &bo, ra.as_deref()),
         Cmd::DoAi {
             web,
