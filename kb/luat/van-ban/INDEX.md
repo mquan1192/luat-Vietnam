@@ -13,7 +13,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Lệnh](#lenh) | 1 |
 | [Nghị quyết](#nghi-quyet) | 2786 |
 | [Nghị quyết liên tịch](#nghi-quyet-lien-tich) | 25 |
-| [Nghị định](#nghi-dinh) | 4706 |
+| [Nghị định](#nghi-dinh) | 4708 |
 | [Pháp lệnh](#phap-lenh) | 58 |
 | [Quyết định](#quyet-dinh) | 3 |
 | [Thông báo](#thong-bao) | 7 |

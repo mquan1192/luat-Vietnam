@@ -8,8 +8,8 @@ Nghĩa là: các loại văn bản liệt kê dưới đây đã được đối
 
 - Văn bản ban hành gần nhất trong kho: 29/12/2026
 - Văn bản ban hành sớm nhất trong kho: 01/10/1945
-- Tổng số văn bản: 10.057
-- Tổng số điều đã tách: 214.952
+- Tổng số văn bản: 10.059
+- Tổng số điều đã tách: 214.971
 - Văn bản chưa có toàn văn (chỉ có thuộc tính + nguồn): 73
 
 ## Trạng thái theo nguồn và loại
@@ -17,17 +17,17 @@ Nghĩa là: các loại văn bản liệt kê dưới đây đã được đối
 | Nguồn | Loại | Đã thu đủ tới | Lần chạy gần nhất | Số văn bản |
 |---|---|---|---|---|
 | anle | Án lệ | chưa đủ | 27/12/2026 05:37 (giờ VN) | 90 |
-| congbao | Chỉ thị | 30/12/2026 07:04 (giờ VN) | 30/12/2026 07:04 (giờ VN) | 997 |
-| congbao | Hiến pháp | 30/12/2026 07:02 (giờ VN) | 30/12/2026 07:02 (giờ VN) | 2 |
-| congbao | Luật | 30/12/2026 07:02 (giờ VN) | 30/12/2026 07:02 (giờ VN) | 617 |
-| congbao | Nghị định | 30/12/2026 07:02 (giờ VN) | 30/12/2026 07:02 (giờ VN) | 4706 |
-| congbao | Nghị quyết | 30/12/2026 07:02 (giờ VN) | 30/12/2026 07:02 (giờ VN) | 2786 |
-| congbao | Nghị quyết liên tịch | 30/12/2026 07:02 (giờ VN) | 30/12/2026 07:02 (giờ VN) | 25 |
-| congbao | Pháp lệnh | 30/12/2026 07:02 (giờ VN) | 30/12/2026 07:02 (giờ VN) | 58 |
-| congbao | Quyết định | chưa đủ | 30/12/2026 07:03 (giờ VN) | 3 |
-| congbao | Thông tư | 30/12/2026 07:04 (giờ VN) | 30/12/2026 07:04 (giờ VN) | 9 |
-| congbao | Thông tư liên tịch | 30/12/2026 07:05 (giờ VN) | 30/12/2026 07:05 (giờ VN) | 0 |
-| congbao | Văn bản hợp nhất (chỉ `vbhn-vpqh`) | 30/12/2026 07:05 (giờ VN) | 30/12/2026 07:05 (giờ VN) | 612 |
+| congbao | Chỉ thị | 31/12/2026 07:14 (giờ VN) | 31/12/2026 07:14 (giờ VN) | 997 |
+| congbao | Hiến pháp | 31/12/2026 07:14 (giờ VN) | 31/12/2026 07:14 (giờ VN) | 2 |
+| congbao | Luật | 31/12/2026 07:14 (giờ VN) | 31/12/2026 07:14 (giờ VN) | 617 |
+| congbao | Nghị định | 31/12/2026 07:14 (giờ VN) | 31/12/2026 07:14 (giờ VN) | 4708 |
+| congbao | Nghị quyết | 31/12/2026 07:14 (giờ VN) | 31/12/2026 07:14 (giờ VN) | 2786 |
+| congbao | Nghị quyết liên tịch | 31/12/2026 07:14 (giờ VN) | 31/12/2026 07:14 (giờ VN) | 25 |
+| congbao | Pháp lệnh | 31/12/2026 07:14 (giờ VN) | 31/12/2026 07:14 (giờ VN) | 58 |
+| congbao | Quyết định | chưa đủ | 31/12/2026 07:14 (giờ VN) | 3 |
+| congbao | Thông tư | 31/12/2026 07:14 (giờ VN) | 31/12/2026 07:14 (giờ VN) | 9 |
+| congbao | Thông tư liên tịch | 31/12/2026 07:14 (giờ VN) | 31/12/2026 07:14 (giờ VN) | 0 |
+| congbao | Văn bản hợp nhất (chỉ `vbhn-vpqh`) | 31/12/2026 07:14 (giờ VN) | 31/12/2026 07:14 (giờ VN) | 612 |
 | dieu-uoc | Điều ước quốc tế | chưa đủ | 27/12/2026 05:40 (giờ VN) | 0 |
 | vanban | Chính phủ | chưa đủ | 31/12/2026 07:15 (giờ VN) | 0 |
 | vanban | Chính phủ | 31/12/2026 07:16 (giờ VN) | 20/12/2026 06:57 (giờ VN) | 0 |
