@@ -10,7 +10,7 @@
 
 <img src="docs/anh/demo.webp" width="270" alt="Ảnh động trên điện thoại: gõ câu hỏi nghỉ thai sản được mấy tháng, xem câu trả lời kèm căn cứ, mở văn bản tới đúng điều" />
 
-<sub>Trang thật trên khung điện thoại, quay ngày 22/12/2026.</sub>
+<sub>Trang thật trên khung điện thoại, quay ngày 31/12/2026.</sub>
 
 </div>
 
@@ -56,12 +56,12 @@ flowchart LR
 
 Tính năng gộp vào `main` rồi gom lại thành bản phát hành, nên trang đang mở có thể chậm hơn repo.
 
-| Mục | Hiện tại (đo ngày 30/12/2026) |
+| Mục | Hiện tại (đo ngày 31/12/2026) |
 |---|---|
 | Giai đoạn | Đang chạy |
-| Bản phát hành v0.1.20 | 27.666 văn bản, 386.453 điều, dữ liệu đến 30/12/2026 |
+| Bản phát hành v0.1.21 | 27.327 văn bản, 386.734 điều, dữ liệu đến 31/12/2026. Ít văn bản hơn v0.1.20 vì đã gỡ 351 bản trùng |
+| Mới ở v0.1.21 | Rà lại kho: thêm 6.478 quan hệ sửa đổi, 580 văn bản đổi tình trạng hiệu lực, 139 văn bản có thêm chữ. Trên Safari, mở thẳng một điều trong luật dài đã tới đúng chỗ; nút Quay lại về đúng điều đang đọc |
 | Mới ở v0.1.20 | Trang không giật khi tải, tìm tên luật có dòng mở thẳng văn bản, trang Trả lời nhanh gập theo lĩnh vực, đọc văn bản trên điện thoại gọn hơn. Sửa quan hệ giữa nghị định và luật bị ghi nhầm. Có toàn văn Luật Ngân sách nhà nước 59/2026/QH16. Đăng nhập và sổ ghi theo tài khoản đã có trong bản này nhưng mặc định tắt |
-| Mới ở v0.1.18 | Trang chủ gọn với ô tìm to và hai menu Văn bản, Tính toán; thuế thu nhập cá nhân có bốn cách nhập, thuế hộ kinh doanh tính được cho năm 2027; bố cục cho màn thấp và nút Chữ to. Thêm ba luật mới, trong đó có Luật 33/2026/QH16 sửa ba luật thuế. Máy tìm giữ như v0.1.13 |
 | Chưa đủ | Điều ước quốc tế: 838 văn bản đọc được toàn văn, khoảng 1.080 văn bản mới có thông tin và liên kết nguồn |
 
 Từng tính năng nằm ở bản nào và cách đếm: [`docs/TRANG_THAI.md`](docs/TRANG_THAI.md).
@@ -79,7 +79,7 @@ Từng tính năng nằm ở bản nào và cách đếm: [`docs/TRANG_THAI.md`]
 </tr>
 </table>
 
-<sub>Chụp ngày 30/12/2026 trên máy thử không bật AI, nên không có khối "AI chọn".</sub>
+<sub>Chụp ngày 31/12/2026 trên máy thử không bật AI, nên không có khối "AI chọn".</sub>
 
 ## 🚀 Chạy thử
 

@@ -2097,7 +2097,7 @@ checksum = "4050469837a6ff301cd14c1f8f24f88549e6d548f24f64e2148eb0f72cebc51f"
 
 [[package]]
 name = "luat"
-version = "0.1.20"
+version = "0.1.21"
 dependencies = [
  "anyhow",
  "axum",
@@ -2845,7 +2845,7 @@ checksum = "9d5207175643fe365c695fd1305b42d6092df342c55a9e9468fed7f65b6ad54f"
 
 [[package]]
 name = "qid-client"
-version = "0.2.0"
+version = "0.2.3"
 dependencies = [
  "axum",
  "openidconnect",

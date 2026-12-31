@@ -17,6 +17,10 @@ on:
         type: choice
         default: ngay
         options: [ngay, tuan, an-le, dieu-uoc, vbpl, ocr]
+      sua_goi:
+        description: "Chỉ áp phần sửa deploy/goi-sua.tar.gz vào gói Thông tư, Quyết định, không thu văn bản"
+        type: boolean
+        default: false
 permissions:
   contents: write
   pull-requests: write
@@ -139,10 +143,22 @@ jobs:
             exit 1
           fi
           echo "Gói nền: $co văn bản"
+      # Văn bản trong gói đã đọc lại ở máy khác (chữ hỏng, thiếu phần): chép đè bản trích rồi dựng lại.
+      # Cách tạo file và mã kiểm: docs/VAN_HANH.md, mục "Sửa gói Thông tư, Quyết định".
+      - name: Áp phần sửa gói
+        if: inputs.sua_goi
+        run: |
+          (cd deploy && sha256sum -c goi-sua.tar.gz.sha256)
+          tar -C goi -xzf deploy/goi-sua.tar.gz
+          ./target/release/luat build
+          echo "RC_THU=0" >> "$GITHUB_ENV"
+          jq -r '"Gói sau khi sửa: \(.so_van_ban) văn bản"' goi/data/catalog.json | tee -a "$GITHUB_STEP_SUMMARY"
       # Văn bản vbpl nằm trong gói mà gói nền chưa có bản trích: lấy lại nội dung trước khi dựng.
       - name: Bù nội dung gói từ bản sao vbpl.vn
+        if: ${{ !inputs.sua_goi }}
         run: ./target/release/luat vbpl --bu-goc
       - name: Thu thập, nhận dạng chữ, dựng kho
+        if: ${{ !inputs.sua_goi }}
         env:
           LUAT_DOT: ${{ inputs.dot || 'tu-dong' }}
           LUAT_KHONG_GIT: "1"
@@ -204,7 +220,7 @@ jobs:
           } >> "$GITHUB_ENV"
           echo "Thêm $so văn bản mới trên nhánh \`$NHANH\`." >> "$GITHUB_STEP_SUMMARY"
       - name: Đưa gói lên bản phát hành du-lieu
-        if: env.DOI == '1'
+        if: env.DOI == '1' || (inputs.sua_goi && env.CHAY_THU == '')
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

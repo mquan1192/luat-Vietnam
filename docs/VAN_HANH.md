@@ -21,6 +21,15 @@ File chạy (`luat`, `luat-web`) do GitHub Actions build, máy nhà chỉ tải 
 - Tiết kiệm phút Actions: `release` chỉ chạy theo tag, `ci` chỉ chạy khi có pull request, `cap-nhat` mỗi ngày một lần. Repo public nên Actions hiện không tính phút; nếu sau này chuyển private và hết phút free thì build ở máy nhà như cũ, `deploy/luat-cap-nhat.sh` tự dùng `cargo` khi không thấy `/opt/qlaw/current/luat`.
 - Triển khai: `deploy/luat-web.service` (systemd, giới hạn 1.536 MB). File chạy build sẵn: xem mục "Phát hành và cài trên máy nhà". Bản gốc trên Cloudflare R2: `deploy/r2-dong-bo.sh`, rồi đặt `LUAT_GOC_BASE`.
 
+## Sửa gói Thông tư, Quyết định
+
+Gói Thông tư, Quyết định không nằm trong git. Khi đã đọc lại vài văn bản trong gói ở máy khác (chữ hỏng, thiếu phần), đưa phần sửa vào gói bằng workflow `cap-nhat`:
+
+1. Lấy gói đang ở bản phát hành `du-lieu` làm nền, sửa, chạy `luat build`.
+2. Nén riêng những bản trích `data/van-ban/*.json` mà `luat build` không tự suy ra được từ gói nền thành `deploy/goi-sua.tar.gz`, đường dẫn tính từ `goi/`. Ghi mã vào `deploy/goi-sua.tar.gz.sha256`, merge vào `main`.
+3. Chạy workflow `cap-nhat` trên `main` với ô `sua_goi`. Lượt này không thu văn bản: chép đè phần sửa lên gói nền, dựng lại, chạy `luat kiem-tra`, rồi đưa gói lên bản `du-lieu`. Chạy từ nhánh khác là chạy thử, không đưa gói lên.
+4. Gói đã lên bản `du-lieu` thì xóa hai file `goi-sua` ở PR sau. Áp lại lần nữa sẽ đưa các văn bản đó về nội dung cũ.
+
 ## Đăng nhập và sổ ghi theo tài khoản
 
 Trang nối vào nơi đăng nhập chung `id.qhome.cloud` bằng thư viện `qid-client` ở `vendor/`. Muốn cập nhật thư viện thì chạy `tools/chep-client.sh <repo này>` trong repo `qid`, không sửa tay.
