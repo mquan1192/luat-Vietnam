@@ -7,8 +7,9 @@ can_cu: congbao-40850 19,21,24,26,27,46 | 1879bce4bd62
 can_cu: congbao-468680 5 | 1fbd5b5f2f9c
 can_cu: congbao-42136 21 | 9a0ef3a58d41
 can_cu: congbao-43012 4,5 | a516a26d5caf
-da_xem: 58/2026/NĐ-CP, 118/2025/QH15, 392/2026/NĐ-CP, 43/2026/QH16
-kiem_ngay: 23/12/2026
+can_cu: congbao-45423 1 | 6744d95d5cc6
+da_xem: 58/2026/NĐ-CP, 118/2025/QH15, 392/2026/NĐ-CP, 43/2026/QH16, 71/2025/TT-BTC, 155/2025/TT-BTC
+kiem_ngay: 31/12/2026
 trang_thai: da-duyet
 ---
 
@@ -33,4 +34,4 @@ Căn cứ: [Điều 21](congbao-40850#dieu-21), [Điều 24](congbao-40850#dieu-
 
 **Mất hoặc hỏng thẻ:** xin cấp lại được trên cổng dịch vụ công hoặc VNeID, cơ quan công an dùng ảnh và vân tay đã thu lần gần nhất ([Điều 5](congbao-468680#dieu-5) Luật 118/2025/QH15).
 
-**Không phải nộp lệ phí** ([Điều 5](congbao-43012#dieu-5) Thông tư 73/2024/TT-BTC): trẻ em, người cao tuổi, người khuyết tật, người có công, hộ nghèo, đồng bào dân tộc thiểu số ở xã đặc biệt khó khăn, người ở xã biên giới, huyện đảo.
+**Không phải nộp lệ phí** ([Điều 5](congbao-43012#dieu-5) Thông tư 73/2024/TT-BTC, sửa bởi [Điều 1](congbao-45423#dieu-1) Thông tư 71/2025/TT-BTC): trẻ em, người cao tuổi, người khuyết tật, người có công, hộ nghèo, đồng bào dân tộc thiểu số ở xã đặc biệt khó khăn, người ở xã biên giới, đặc khu.
