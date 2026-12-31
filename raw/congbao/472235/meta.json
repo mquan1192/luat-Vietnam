@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "472235",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-2499-qd-ttg-472235.htm",
+  "fetched_at": "2026-12-31T00:14:37.600699748Z",
+  "page_sha256": "c52dccbcda7ec1c609e8c83595864f1564b06a911e4ab743d172a4d4593b87a9",
+  "attrs": {
+    "Công báo": "671",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "19/12/2026",
+    "Ngày hiệu lực": "19/12/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "2499/QĐ-TTg",
+    "Trích yếu": "Về việc chuyển giao Khu Di tích Chủ tịch Hồ Chí Minh tại Phủ Chủ tịch"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/671-47708.htm",
+  "cong_bao_title": "Công báo số 671 ngày 2026-12-30",
+  "files": [
+    {
+      "name": "2026_671_2499/QĐ-TTg.docx",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/30/472235-1798429439_1798594681_signed.docx?download=1",
+      "path": "raw/congbao/472235/2026_671_2499-QĐ-TTg.docx",
+      "sha256": "2eb0f80e2a79c47d7a8192ca7ec829caf9c9b1cfbdb39e7d6c30132ada1f706b",
+      "bytes": 56212,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document; charset=utf-8"
+    },
+    {
+      "name": "2026_671_2499/QĐ-TTg.pdf",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/30/472235-1798429439_v1_1798594692_signed.pdf?download=1"
+    }
+  ]
+}

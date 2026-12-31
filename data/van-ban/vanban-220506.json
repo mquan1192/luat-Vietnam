@@ -130,5 +130,119 @@
     "Giáo dục, khoa học, thông tin",
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "01/2024/TT-BTTTT"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "07/2017/TT-BTTTT"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "23/2016/TT-BTTTT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "01/2008/TT-BKHCN"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "02/2013/TT-BKHCN"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "02/2018/TT-BKHCN"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "03/2023/TT-BKHCN"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "04/2009/TT-BKHCN"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "04/2012/TT-BKHCN"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "04/2016/TT-BTTTT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "06/2008/TTLT-BKHCN-BTC-BNV"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "06/2013/TTLT-BKHCN-BCT-BCA-BGTVT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "07/2021/TT-BKHCN"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "07/2022/TT-BKHCN"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "09/2009/TT-BKHCN"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "09/2023/TT-BTTTT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "10/2004/TT-BKHCN"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "12/2022/TT-BKHCN"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "12/2024/TT-BTTTT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "13/2019/TT-BTTTT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "16/2023/TT-BKHCN"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "17/2012/TTLT-BKHCN-BTC-BNV"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "19/2022/TT-BKHCN"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "20/2011/TT-BKHCN"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "22/2017/TT-BTTTT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "23/2009/TT-BKHCN"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "26/2021/TT-BTTTT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "28/2014/TT-BTTTT"
+    }
+  ],
   "tinh_trang": "chua_co_hieu_luc"
 }

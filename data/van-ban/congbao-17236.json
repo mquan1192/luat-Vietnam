@@ -743,12 +743,22 @@
   ],
   "quan_he": [
     {
+      "loai": "sua_doi",
+      "so_ky_hieu": "138/2013/NĐ-CP",
+      "id": "congbao-8051"
+    },
+    {
       "loai": "thay_the",
       "so_ky_hieu": "148/2013/NĐ-CP",
       "id": "congbao-9239"
     }
   ],
   "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "15/2019/NĐ-CP",
+      "id": "congbao-28480"
+    },
     {
       "loai": "thay_the",
       "so_ky_hieu": "88/2022/NĐ-CP",

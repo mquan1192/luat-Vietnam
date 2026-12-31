@@ -144,6 +144,48 @@
   "linh_vuc": [
     "Giáo dục, khoa học, thông tin"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "107/2013/NĐ-CP",
+      "id": "congbao-8382"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "109/2013/NĐ-CP",
+      "id": "congbao-1009"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "138/2013/NĐ-CP",
+      "id": "congbao-8051"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "147/2013/NĐ-CP",
+      "id": "congbao-1704"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "148/2013/NĐ-CP",
+      "id": "congbao-9239"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "173/2013/NĐ-CP",
+      "id": "congbao-9910"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "176/2013/NĐ-CP",
+      "id": "congbao-6310"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "79/2013/NĐ-CP",
+      "id": "congbao-6974"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",

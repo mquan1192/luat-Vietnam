@@ -2089,6 +2089,11 @@
   ],
   "quan_he": [
     {
+      "loai": "sua_doi",
+      "so_ky_hieu": "30/2009/QH12",
+      "id": "vanban-91026"
+    },
+    {
       "loai": "thay_the",
       "so_ky_hieu": "11/2003/QH11",
       "id": "vanban-79677"
@@ -2097,8 +2102,33 @@
   "bi_tac_dong": [
     {
       "loai": "sua_doi",
+      "so_ky_hieu": "21/2017/QH14",
+      "id": "congbao-25327"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "31/2024/QH15",
+      "id": "congbao-41329"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "34/2024/QH15",
+      "id": "congbao-42553"
+    },
+    {
+      "loai": "sua_doi",
       "so_ky_hieu": "47/2019/QH14",
       "id": "congbao-30237"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "47/2024/QH15",
+      "id": "congbao-43579"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "58/2024/QH15",
+      "id": "congbao-43571"
     },
     {
       "loai": "thay_the",

@@ -4,7 +4,7 @@ tieu_de: Tiền thưởng, thưởng Tết: luật không quy định công th�
 khop: tiền thưởng|thưởng tết|lương tháng 13|thưởng cuối năm|tính thưởng + tính|công thức|bao nhiêu|mức|bắt buộc|có phải|quy định
 tru: khen thưởng|thi đua|trúng thưởng|công chức|viên chức|cán bộ|vũ trang|huân chương|danh hiệu
 can_cu: congbao-30232 104 | 27ea5fda5297
-da_xem: 52/2026/QH16
+da_xem: 52/2026/QH16, 124/2025/QH15, 71/2025/QH15
 kiem_ngay: 22/12/2026
 trang_thai: da-duyet
 ---

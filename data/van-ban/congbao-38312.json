@@ -82,6 +82,12 @@
     "Hình sự, an ninh, quốc phòng",
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "49/2012/NĐ-CP"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",

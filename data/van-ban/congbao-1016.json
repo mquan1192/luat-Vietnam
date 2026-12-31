@@ -961,8 +961,18 @@
   "bi_tac_dong": [
     {
       "loai": "sua_doi",
+      "so_ky_hieu": "08/2018/NĐ-CP",
+      "id": "congbao-25546"
+    },
+    {
+      "loai": "sua_doi",
       "so_ky_hieu": "106/2017/NĐ-CP",
       "id": "congbao-24749"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "17/2020/NĐ-CP",
+      "id": "congbao-30717"
     }
   ],
   "tinh_trang": "con_hieu_luc",

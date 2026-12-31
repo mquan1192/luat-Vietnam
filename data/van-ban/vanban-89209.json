@@ -1565,7 +1565,14 @@
       "so_ky_hieu": "49/2000/NĐ-CP"
     }
   ],
-  "tinh_trang": "con_hieu_luc",
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "42/2018/NĐ-CP",
+      "id": "congbao-26154"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "het_mot_phan",
     "ngay_chup": "2026-08-08",

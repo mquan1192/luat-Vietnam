@@ -19,7 +19,7 @@
   "files": [
     {
       "name": "2026_473_1975/QĐ-BYT.docx",
-      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwvmrZakMYxvttX1mzwTOg8sYNJFE9XSGcBG_UgIGsY2gqBFmmVh3ZavgzdYlP15nH6Wt8nyrzHFpMLauuEQ2-2g~~&file_name=2026_473_1975%2fQ%c4%90-BYT.docx",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/8/18/470236-1786694845_1787016052_signed.docx?download=1",
       "path": "raw/congbao/470236/2026_473_1975-QĐ-BYT.docx",
       "sha256": "7ff1c31cb3c483122ee1f73d7be99fd03109d1ff175dfbf02d94a233a6a090a3",
       "bytes": 654572,
@@ -27,7 +27,11 @@
     },
     {
       "name": "2026_473_1975/QĐ-BYT.pdf",
-      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwvmrZakMYxvttX1mzwTOg8iDr0HGkiHbApTSOntCRqLMxoHujMZ5W4jMVfcP5E-HnWarMCcGURExkWAgzHM1uyA~~&file_name=2026_473_1975%2fQ%c4%90-BYT.pdf"
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/8/18/470236-1786694845_v1_1787016064_signed.pdf?download=1",
+      "path": "raw/congbao/470236/2026_473_1975-QĐ-BYT.pdf",
+      "sha256": "c15d41f4ab39ca9e99667257d3bf074b7bab22547731d2dcadcdd2c8918a7c49",
+      "bytes": 779768,
+      "content_type": "application/pdf; charset=utf-8"
     }
   ]
 }

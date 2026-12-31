@@ -30,6 +30,7 @@ tinh_trang: con_hieu_luc
 
 Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
 
+- Hướng dẫn, quy định chi tiết: 34/2007/PL-UBTVQH11
 - Làm hết hiệu lực: 01/2005/TTLT-BTTUBTWMTTQVN-BNV (kho chưa có)
 - Làm hết hiệu lực: 06/TT (kho chưa có)
 - Làm hết hiệu lực: 13/2002/QĐ-BNV (kho chưa có)

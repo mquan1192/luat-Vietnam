@@ -223,9 +223,14 @@
       "loai": "sua_doi",
       "so_ky_hieu": "170/2007/NĐ-CP",
       "id": "vanban-47341"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "356/2026/NĐ-CP",
+      "id": "congbao-470466"
     }
   ],
-  "tinh_trang": "con_hieu_luc",
+  "tinh_trang": "het_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",
     "ngay_chup": "2026-08-08",

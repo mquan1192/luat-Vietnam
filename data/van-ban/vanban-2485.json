@@ -23,7 +23,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/389-ttg-1959.md",
-  "so_dieu": 14,
+  "so_dieu": 15,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -143,8 +143,15 @@
       "so": "9",
       "vi_tri": "Chương IV",
       "noi_dung": [
-        "Người được cấp hộ chiếu phổ thông phải nộp một số tiền làm thủ tục phí. Thủ tục phí và cách thức thu thủ tục phí do Bộ Ngoại giao, Bộ Công an và Bộ Tài chính ấn định.",
-        "Điêu 10: Ngưòi có hộ chiếu phải mang hộ chiếu theo mình, không được cho mượn hoặc nhờ người khác giữ hộ."
+        "Người được cấp hộ chiếu phổ thông phải nộp một số tiền làm thủ tục phí. Thủ tục phí và cách thức thu thủ tục phí do Bộ Ngoại giao, Bộ Công an và Bộ Tài chính ấn định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "10",
+      "vi_tri": "Chương IV",
+      "noi_dung": [
+        "Ngưòi có hộ chiếu phải mang hộ chiếu theo mình, không được cho mượn hoặc nhờ người khác giữ hộ."
       ]
     },
     {

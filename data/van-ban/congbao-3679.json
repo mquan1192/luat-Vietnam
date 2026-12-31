@@ -127,9 +127,28 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "20/2006/NĐ-CP",
+      "id": "vanban-15159"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "36/2005/QH11",
       "id": "vanban-14765"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "158/2006/NĐ-CP",
+      "id": "vanban-19097"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "35/2006/NĐ-CP",
+      "id": "vanban-15195"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "72/2006/NĐ-CP"
     }
   ],
   "bi_tac_dong": [

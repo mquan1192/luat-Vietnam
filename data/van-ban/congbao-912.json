@@ -1642,6 +1642,12 @@
     "Doanh nghiệp, đầu tư, thương mại",
     "Tài nguyên, môi trường, nông nghiệp"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "418/QĐ-TTg"
+    }
+  ],
   "tinh_trang": "het_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "het",

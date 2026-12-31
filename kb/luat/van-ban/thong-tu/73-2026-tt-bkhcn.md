@@ -25,6 +25,39 @@ tinh_trang: chua_co_hieu_luc
 | Lĩnh vực (tự phân loại) | Giáo dục, khoa học, thông tin; Bộ máy nhà nước, cán bộ, công chức |
 | Tình trạng (theo dữ liệu trong kho) | Chưa có hiệu lực |
 
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Bãi bỏ một phần: 01/2024/TT-BTTTT (kho chưa có)
+- Bãi bỏ một phần: 07/2017/TT-BTTTT (kho chưa có)
+- Bãi bỏ một phần: 23/2016/TT-BTTTT (kho chưa có)
+- Làm hết hiệu lực: 01/2008/TT-BKHCN (kho chưa có)
+- Làm hết hiệu lực: 02/2013/TT-BKHCN (kho chưa có)
+- Làm hết hiệu lực: 02/2018/TT-BKHCN (kho chưa có)
+- Làm hết hiệu lực: 03/2023/TT-BKHCN (kho chưa có)
+- Làm hết hiệu lực: 04/2009/TT-BKHCN (kho chưa có)
+- Làm hết hiệu lực: 04/2012/TT-BKHCN (kho chưa có)
+- Làm hết hiệu lực: 04/2016/TT-BTTTT (kho chưa có)
+- Làm hết hiệu lực: 06/2008/TTLT-BKHCN-BTC-BNV (kho chưa có)
+- Làm hết hiệu lực: 06/2013/TTLT-BKHCN-BCT-BCA-BGTVT (kho chưa có)
+- Làm hết hiệu lực: 07/2021/TT-BKHCN (kho chưa có)
+- Làm hết hiệu lực: 07/2022/TT-BKHCN (kho chưa có)
+- Làm hết hiệu lực: 09/2009/TT-BKHCN (kho chưa có)
+- Làm hết hiệu lực: 09/2023/TT-BTTTT (kho chưa có)
+- Làm hết hiệu lực: 10/2004/TT-BKHCN (kho chưa có)
+- Làm hết hiệu lực: 12/2022/TT-BKHCN (kho chưa có)
+- Làm hết hiệu lực: 12/2024/TT-BTTTT (kho chưa có)
+- Làm hết hiệu lực: 13/2019/TT-BTTTT (kho chưa có)
+- Làm hết hiệu lực: 16/2023/TT-BKHCN (kho chưa có)
+- Làm hết hiệu lực: 17/2012/TTLT-BKHCN-BTC-BNV (kho chưa có)
+- Làm hết hiệu lực: 19/2022/TT-BKHCN (kho chưa có)
+- Làm hết hiệu lực: 20/2011/TT-BKHCN (kho chưa có)
+- Làm hết hiệu lực: 22/2017/TT-BTTTT (kho chưa có)
+- Làm hết hiệu lực: 23/2009/TT-BKHCN (kho chưa có)
+- Làm hết hiệu lực: 26/2021/TT-BTTTT (kho chưa có)
+- Làm hết hiệu lực: 28/2014/TT-BTTTT (kho chưa có)
+
 ## Nguồn
 
 - Nguồn: Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)

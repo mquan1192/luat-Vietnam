@@ -841,11 +841,28 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "66/2006/QH11",
+      "id": "vanban-30056"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "huong_dan",
       "so_ky_hieu": "198/2025/NĐ-CP",
       "id": "congbao-45498"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "14/2026/QH16",
+      "id": "congbao-470449"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "98/2025/QH15",
+      "id": "congbao-45533"
     }
   ],
   "tinh_trang": "con_hieu_luc",

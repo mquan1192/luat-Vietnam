@@ -209,9 +209,14 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "221/2013/NĐ-CP",
       "id": "congbao-2658"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "356/2026/NĐ-CP",
+      "id": "congbao-470466"
     }
   ],
-  "tinh_trang": "con_hieu_luc",
+  "tinh_trang": "het_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "het_mot_phan",
     "ngay_chup": "2026-08-08",

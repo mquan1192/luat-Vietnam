@@ -8,7 +8,7 @@ tru: trừ điểm|hết điểm|nồng độ cồn|tốc độ|đổi bằng|c�
 can_cu: congbao-42555 34,57,59,89 | 493c41f171f0
 can_cu: congbao-43733 18,32 | 7ef22c377ab1
 can_cu: congbao-469913 6 | 64862a91126f
-da_xem: 236/2026/NĐ-CP, 241/2026/NĐ-CP, 238/2026/NĐ-CP
+da_xem: 236/2026/NĐ-CP, 241/2026/NĐ-CP, 238/2026/NĐ-CP, 118/2025/QH15
 kiem_ngay: 23/12/2026
 trang_thai: da-duyet
 ---

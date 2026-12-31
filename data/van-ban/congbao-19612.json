@@ -26,7 +26,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/luat/103-2016-qh13.md",
-  "so_dieu": 60,
+  "so_dieu": 61,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -230,8 +230,15 @@
       "vi_tri": "Chương II",
       "noi_dung": [
         "1. Dăng, phát kiến nghị, phê bình, tin, bài, ảnh và tác phẩm báo chí khác của công dân phù hợp với tôn chỉ, mục đích và không có nội dung quy định tại các khoản I1, 2, 3, 4, 5, 6, 7, 8, 9 và 10 Điều 9 của Luật này; trong trường hợp không đăng, phát phải trả lời và nêu rõ lý do khi có yêu cầu.",
-        "2. Trả lời hoặc yêu cầu tổ chức, người có thẩm quyền trả lời bằng văn bản hoặc trả lời trên báo chí về kiến nghị, khiếu nại, tố cáo của công dân gửi đến.",
-        "Ộ Điều 13. Trách nhiệm của Nhà nước đối với quyền tự do báo chí, quyền tự do ngôn luận trên báo chí của công dần",
+        "2. Trả lời hoặc yêu cầu tổ chức, người có thẩm quyền trả lời bằng văn bản hoặc trả lời trên báo chí về kiến nghị, khiếu nại, tố cáo của công dân gửi đến."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "13",
+      "tieu_de": "Trách nhiệm của Nhà nước đối với quyền tự do báo chí, quyền tự do ngôn luận trên báo chí của công dần",
+      "vi_tri": "Chương II",
+      "noi_dung": [
         "1. Nhà nước tạo điều kiện thuận lợi để công dân thực hiện quyền tự do báo chí, quyền tự do ngôn luận trên báo chí và để báo chí phát huy đúng vai trò của mình.",
         "2. Báo chí, nhà báo hoạt động trong khuôn khổ pháp luật và được Nhà nước bảo hộ. Không ai được lạm dụng quyền tự do báo chí, quyền tự do ngôn luận trên báo chí đê xâm phạm lợi ích của Nhà nước, quyên và lợi ích hợp pháp của tô chức và công dân.",
         "3. Báo chí không bị kiểm duyệt trước khi in, truyền dẫn và phát sóng."
@@ -1116,6 +1123,16 @@
       "loai": "huong_dan",
       "so_ky_hieu": "51/2002/NĐ-CP",
       "id": "vanban-10533"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "35/2018/QH14",
+      "id": "congbao-27813"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "93/2025/QH15",
+      "id": "congbao-45589"
     },
     {
       "loai": "thay_the",

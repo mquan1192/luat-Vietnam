@@ -7,7 +7,7 @@ tru: công chức|viên chức|cán bộ|giáo viên|dạy thêm|xử phạt|m�
 can_cu: congbao-30232 98,106,107 | 47ef522c601c
 can_cu: congbao-32732 55,56,57 | 54c3950eb24b
 can_cu: congbao-469959 26 | 7a595882f655
-da_xem: 52/2026/QH16
+da_xem: 52/2026/QH16, 35/2022/NĐ-CP, 10/2024/NĐ-CP, 124/2025/QH15, 71/2025/QH15
 kiem_ngay: 23/12/2026
 ---
 

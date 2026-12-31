@@ -156,9 +156,14 @@
       "loai": "sua_doi",
       "so_ky_hieu": "74/2014/NĐ-CP",
       "id": "congbao-6130"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "05/2020/NĐ-CP",
+      "id": "congbao-30382"
     }
   ],
-  "tinh_trang": "con_hieu_luc",
+  "tinh_trang": "het_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "het",
     "het_tu": "2013-12-31",

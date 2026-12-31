@@ -160,6 +160,8 @@ fn leading_int(s: &str) -> Option<u32> {
 fn plausible_next(last: Option<u32>, so: &str) -> bool {
     match (last, leading_int(so)) {
         (None, _) => true,
+        // "Điều 4b" chỉ có thể đứng sau Điều 4, hoặc sau Điều 3 khi Điều 4 đã bị bãi bỏ.
+        (Some(l), Some(n)) if !so.chars().all(|c| c.is_ascii_digit()) => n >= l && n <= l + 1,
         (Some(l), Some(n)) => n >= l && n <= l + 3,
         _ => false,
     }
@@ -476,10 +478,261 @@ fn sua_so_dieu_ocr(nodes: &mut [Node]) {
     }
 }
 
+/// "Điều 4b" đứng ngay sau Điều 1 là chữ trích trong lệnh "bổ sung Điều 4b", bị nhận nhầm thành điều:
+/// trả về làm nội dung của điều trước.
+fn gop_dieu_trich(nodes: &mut Vec<Node>) -> bool {
+    let mut last: Option<u32> = None;
+    let mut co = false;
+    let mut i = 0;
+    while i < nodes.len() {
+        let n = &nodes[i];
+        if n.kind != Kind::Dieu {
+            i += 1;
+            continue;
+        }
+        let so = leading_int(&n.so);
+        let co_chu = !n.so.chars().all(|c| c.is_ascii_digit());
+        if co_chu && last.is_some() && !plausible_next(last, &n.so) && so > last {
+            if nodes[i - 1].kind == Kind::Dieu {
+                let n = nodes.remove(i);
+                let truoc = &mut nodes[i - 1].noi_dung;
+                truoc.push(
+                    format!("Điều {}. {}", n.so, n.tieu_de)
+                        .trim_end()
+                        .to_string(),
+                );
+                truoc.extend(n.noi_dung);
+                co = true;
+                continue;
+            }
+        } else if so.is_some() {
+            last = so;
+        }
+        i += 1;
+    }
+    co
+}
+
+/// Chữ đứng trước "Điều N." trong cùng dòng có phải rác OCR, hết câu, hay tiêu đề chương in hoa không.
+/// Trả về phần cần giữ lại; None khi "Điều N" là viện dẫn giữa câu.
+fn chu_truoc_dieu(s: &str) -> Option<&str> {
+    let mut t = s.trim_end();
+    // Bỏ các mẩu rác ngắn ở cuối: "ị", "Ộ", "- |", ". x".
+    loop {
+        let cuoi = t.rsplit(char::is_whitespace).next().unwrap_or("");
+        let chu = cuoi.chars().filter(|c| c.is_alphanumeric()).count();
+        if t.is_empty() || cuoi.ends_with(['.', ';', ':', '”']) && chu > 0 {
+            break;
+        }
+        if chu <= 1 || cuoi.chars().all(|c| c == 'ư') || cuoi == "Điều" {
+            t = t[..t.len() - cuoi.len()].trim_end();
+        } else {
+            break;
+        }
+    }
+    // Sau câu cuối chỉ còn tiêu đề chương, mục in hoa hoặc mẩu rác viết hoa.
+    let duoi = t.rfind(['.', ';']).map_or(t, |i| &t[i + 1..]);
+    let hoa = !duoi.chars().any(char::is_lowercase)
+        || duoi
+            .trim_start_matches(|c: char| !c.is_alphabetic())
+            .starts_with("Mục ")
+            && is_upper_title(duoi.split_once("Mục ").map_or("", |x| x.1));
+    let giu = t.ends_with('”') || hoa;
+    giu.then_some(t)
+}
+
+/// Điều N còn thiếu nằm lẫn trong các đoạn này: (đoạn, dòng hoặc None nếu ở tiêu đề, chữ trước, chữ sau).
+fn tim_dieu_lan(nodes: &[Node], so: u32) -> Option<(usize, Option<usize>, String, String)> {
+    static R: OnceLock<Regex> = OnceLock::new();
+    let r = R.get_or_init(|| {
+        Regex::new(r"[ĐÐD][iìí][êeềếểễ]u\s*(\d{1,3})(\s*[.,:]\s*|\s*[-–]\s+|\s+|$)").unwrap()
+    });
+    // Trong điều sửa đổi, "Điều N" thường là chữ trích của văn bản khác.
+    static SUA: OnceLock<Regex> = OnceLock::new();
+    let sua = SUA.get_or_init(|| {
+        Regex::new(r"(?i)(?:sửa đổi|bổ sung|thay thế|thay cụm)[^.]*(?:như sau|sau đây)?\s*:")
+            .unwrap()
+    });
+    // Tên thường gặp của điều kế tiếp trong văn bản sửa đổi.
+    static LENH: OnceLock<Regex> = OnceLock::new();
+    let lenh = LENH.get_or_init(|| {
+        Regex::new(r"^(?:Sửa đổi|Bổ sung|Bãi bỏ|Thay thế|Thay cụm|Hiệu lực|Điều khoản (?:thi hành|chuyển tiếp)|Quy định chuyển tiếp|Trách nhiệm (?:thi hành|tổ chức)|Tổ chức thực hiện)").unwrap()
+    });
+    let mut thay = None;
+    for (i, n) in nodes.iter().enumerate() {
+        let dong = std::iter::once((None, &n.tieu_de))
+            .chain(n.noi_dung.iter().enumerate().map(|(k, l)| (Some(k), l)));
+        let mut la_sua = false;
+        for (k, l) in dong {
+            let da_sua = la_sua;
+            la_sua |= sua.is_match(l) || n.kind == Kind::Dieu && k.is_none() && lenh.is_match(l);
+            if l.starts_with('|') || l.starts_with('“') || k.is_none() && n.kind == Kind::Dieu {
+                continue;
+            }
+            for c in r.captures_iter(l) {
+                if c[1].parse() != Ok(so) {
+                    continue;
+                }
+                let m = c.get(0).unwrap();
+                let (truoc, sau) = (&l[..m.start()], l[m.end()..].trim());
+                let Some(truoc) = chu_truoc_dieu(truoc) else {
+                    continue;
+                };
+                let co_cham = !c[2].trim().is_empty();
+                let hoa = sau.chars().next().is_none_or(char::is_uppercase);
+                // Không có dấu chấm thì phải đứng riêng một dòng, hoặc trông như tiêu đề.
+                let duoc = if co_cham {
+                    hoa || k.is_some() && truoc.is_empty() && !sau.is_empty() && c[2].trim() != ","
+                } else {
+                    truoc.is_empty()
+                        && (sau.is_empty()
+                            || them_cham(&format!("Điều {so} {sau}"), Some(so - 1)).is_some())
+                };
+                let ten = if sau.is_empty() {
+                    n.noi_dung
+                        .get(k.map_or(0, |k| k + 1))
+                        .map_or("", String::as_str)
+                } else {
+                    sau
+                };
+                if !duoc || da_sua && !(truoc.is_empty() && lenh.is_match(ten)) {
+                    continue;
+                }
+                if thay.is_some() {
+                    return None; // hai chỗ cùng khớp: không đoán
+                }
+                thay = Some((i, k, truoc.to_string(), sau.to_string()));
+            }
+        }
+    }
+    thay
+}
+
+/// Vị trí của một điều nằm trong đoạn này.
+fn vi_tri_trong(n: &Node) -> String {
+    if n.kind == Kind::Dieu {
+        return n.vi_tri.clone();
+    }
+    let ten = n.heading();
+    let ten = ten.split(". ").next().unwrap_or_default();
+    [n.vi_tri.as_str(), ten]
+        .into_iter()
+        .filter(|x| !x.is_empty())
+        .collect::<Vec<_>>()
+        .join(" > ")
+}
+
+/// Nguồn in tên điều đầu chương mà quên "Điều N." (Điều 5 của 111/VBHN-VPQH: "Căn cứ và phương pháp
+/// tính thuế"): chữ nằm ngay dưới tiêu đề chương, giữa hai điều hụt đúng một số.
+fn mo_dieu_thieu_so(nodes: &mut Vec<Node>, vung: std::ops::Range<usize>, so: u32) -> bool {
+    let mut co_chu = vung.filter(|&k| !nodes[k].noi_dung.is_empty());
+    let (Some(k), None) = (co_chu.next(), co_chu.next()) else {
+        return false;
+    };
+    let n = &mut nodes[k];
+    let ten = &n.noi_dung[0];
+    if !matches!(n.kind, Kind::Chuong | Kind::Muc)
+        || n.noi_dung.len() < 2
+        || ten.starts_with('|')
+        || ten.chars().count() > 200
+        || !looks_like_title(ten)
+        || !ten.starts_with(char::is_uppercase)
+        || is_upper_title(ten)
+    {
+        return false;
+    }
+    let mut moi = Node::new(Kind::Dieu, &so.to_string(), "", &vi_tri_trong(n));
+    moi.noi_dung = std::mem::take(&mut n.noi_dung);
+    moi.tieu_de = moi.noi_dung.remove(0);
+    nodes.insert(k + 1, moi);
+    true
+}
+
+/// Giữa hai điều liền nhau hụt số: điều thiếu thường vẫn còn chữ, chỉ là đầu dòng dính rác nhận dạng,
+/// dấu phẩy thay dấu chấm, hoặc dính vào tiêu đề chương. Tách ra khi tìm thấy đúng một chỗ.
+pub fn va_khoang(nodes: &mut Vec<Node>) -> bool {
+    let mut co = false;
+    let mut i = 0;
+    while i < nodes.len() {
+        let so_cua = |n: &Node| {
+            (n.kind == Kind::Dieu)
+                .then(|| n.so.parse::<u32>().ok())
+                .flatten()
+        };
+        let Some(a) = so_cua(&nodes[i]) else {
+            i += 1;
+            continue;
+        };
+        let ke = (i + 1..nodes.len())
+            .take_while(|&j| !matches!(nodes[j].kind, Kind::Cuoi | Kind::PhuLuc))
+            .find(|&j| nodes[j].kind == Kind::Dieu);
+        let b = ke.and_then(|j| so_cua(&nodes[j]));
+        let (Some(j), Some(b)) = (ke, b) else {
+            i += 1;
+            continue;
+        };
+        if b <= a + 1 || b > a + 6 {
+            i += 1;
+            continue;
+        }
+        let tim = (a + 1..b).find_map(|n| tim_dieu_lan(&nodes[i..j], n).map(|x| (n, x)));
+        let Some((so, (k, dong, truoc, sau))) = tim else {
+            if b == a + 2 && mo_dieu_thieu_so(nodes, i + 1..j, a + 1) {
+                co = true;
+            } else {
+                i += 1;
+            }
+            continue;
+        };
+        let k = i + k;
+        let chu = &mut nodes[k];
+        let vi_tri = vi_tri_trong(chu);
+        let mut con = match dong {
+            Some(d) => {
+                let con = chu.noi_dung.split_off(d + 1);
+                chu.noi_dung.pop();
+                if !truoc.is_empty() {
+                    chu.noi_dung.push(truoc);
+                }
+                con
+            }
+            None => {
+                chu.tieu_de = truoc;
+                std::mem::take(&mut chu.noi_dung)
+            }
+        };
+        let cau = sau.ends_with(['.', ':', ';']) && sau.chars().count() > 80
+            || sau.ends_with("./.")
+            || sau.chars().count() > 250;
+        let mut moi = Node::new(Kind::Dieu, &so.to_string(), "", &vi_tri);
+        if cau {
+            con.insert(0, sau);
+        } else if sau.is_empty()
+            && con
+                .first()
+                .is_some_and(|l| looks_like_title(l) && !l.starts_with('|'))
+        {
+            moi.tieu_de = con.remove(0);
+        } else {
+            moi.tieu_de = sau;
+        }
+        moi.noi_dung = con;
+        nodes.insert(k + 1, moi);
+        co = true;
+        // Xét lại từ điều trước: có thể còn hụt số khác.
+    }
+    co
+}
+
 /// Bản đã trích lúc trước còn điều nằm lẫn trong điều khác (thường do một ngoặc kép không đóng làm
 /// cả phần sau bị coi là đoạn trích): ghép lại thành dòng rồi tách lại phần trước chữ ký.
 /// Chỉ nhận khi số điều tăng và mọi điều cũ vẫn còn nguyên thứ tự; trả về true khi có đổi.
 pub fn tach_sot(nodes: &mut Vec<Node>) -> bool {
+    let co = gop_dieu_trich(nodes);
+    tach_sot_dong(nodes) | co
+}
+
+fn tach_sot_dong(nodes: &mut Vec<Node>) -> bool {
     sua_so_dieu_ocr(nodes);
     let het = nodes
         .iter()
@@ -816,6 +1069,114 @@ mod tests {
         let mut n = Node::new(Kind::Dieu, so, ten, "");
         n.noi_dung = dong.iter().map(|x| x.to_string()).collect();
         n
+    }
+
+    fn nut(kind: Kind, so: &str, ten: &str, dong: &[&str]) -> Node {
+        let mut n = Node::new(kind, so, ten, "");
+        n.noi_dung = dong.iter().map(|x| x.to_string()).collect();
+        n
+    }
+
+    #[test]
+    fn va_dieu_dinh_lan() {
+        let so = |v: &[Node]| -> Vec<String> { v.iter().map(|n| n.so.clone()).collect() };
+        // Dấu phẩy thay dấu chấm, rác nhận dạng đầu dòng, chữ "Điểu", tiêu đề ở dòng sau.
+        for dong in [
+            "Điều 2, Nhiệm vụ",
+            "\"¬ Điều 2. Nhiệm vụ",
+            "ưĐiều 2. Nhiệm vụ",
+            "Điểu 2. Nhiệm vụ",
+            "a) Hết ý. ị Điều 2. Nhiệm vụ",
+        ] {
+            let mut v = vec![
+                nut(Kind::Dieu, "1", "Phạm vi", &["1. Một.", dong, "1. Hai."]),
+                nut(Kind::Dieu, "3", "Hiệu lực", &["Ba."]),
+            ];
+            assert!(va_khoang(&mut v), "{dong}");
+            assert_eq!(so(&v), ["1", "2", "3"], "{dong}");
+            assert_eq!(
+                (v[1].tieu_de.as_str(), v[1].noi_dung.len()),
+                ("Nhiệm vụ", 1)
+            );
+            assert!(!va_khoang(&mut v));
+        }
+        // Dính vào tiêu đề chương.
+        let mut v = vec![
+            nut(Kind::Dieu, "8", "Tên", &["Chữ."]),
+            nut(
+                Kind::Chuong,
+                "II",
+                "TỔ CHỨC Điều 9. Vốn điều lệ",
+                &["Vốn là 500 tỷ đồng."],
+            ),
+            nut(Kind::Dieu, "10", "Tên", &["Chữ."]),
+        ];
+        assert!(va_khoang(&mut v));
+        assert_eq!((v[1].tieu_de.as_str(), v[2].so.as_str()), ("TỔ CHỨC", "9"));
+        assert_eq!(v[2].vi_tri, "Chương II");
+        // Nguồn quên in "Điều 5." ở đầu chương.
+        let mut v = vec![
+            nut(Kind::Dieu, "4", "Người nộp thuế", &["Chữ."]),
+            nut(
+                Kind::Chuong,
+                "II",
+                "CĂN CỨ TÍNH THUẾ",
+                &["Căn cứ và phương pháp tính thuế", "1. Căn cứ:"],
+            ),
+            nut(Kind::Dieu, "6", "Giá tính thuế", &["Chữ."]),
+        ];
+        assert!(va_khoang(&mut v));
+        assert_eq!(
+            (v[2].so.as_str(), v[2].tieu_de.as_str()),
+            ("5", "Căn cứ và phương pháp tính thuế")
+        );
+        // Điều kế tiếp của văn bản sửa đổi, tên ở dòng dưới.
+        let mut v = vec![
+            nut(
+                Kind::Dieu,
+                "1",
+                "Sửa đổi Thông tư A",
+                &[
+                    "1. Sửa đổi Điều 5 như sau:",
+                    "“Điều 5. Mới”",
+                    "Điều 2",
+                    "Sửa đổi Thông tư B",
+                    "Chữ.",
+                ],
+            ),
+            nut(Kind::Dieu, "3", "Hiệu lực thi hành", &["Ba."]),
+        ];
+        assert!(va_khoang(&mut v));
+        assert_eq!(v[1].tieu_de, "Sửa đổi Thông tư B");
+        // Viện dẫn giữa câu, chữ trích trong lệnh sửa đổi: để yên.
+        for dong in [
+            &["Thực hiện theo Điều 2. Trường hợp khác thì báo cáo."][..],
+            &["Sửa đổi Điều 2 như sau:", "Điều 2. Nhiệm vụ"][..],
+            &["Việc này được nêu tại Điều 2. Nhiệm vụ khác giữ nguyên."][..],
+            &["Điều 2 Luật Đất đai quy định việc này"][..],
+        ] {
+            let mut v = vec![
+                nut(Kind::Dieu, "1", "Tên", dong),
+                nut(Kind::Dieu, "3", "Tên", &["Chữ."]),
+            ];
+            assert!(!va_khoang(&mut v), "{dong:?}");
+        }
+    }
+
+    #[test]
+    fn dieu_trich_khong_thanh_dieu() {
+        let mut v = vec![
+            nut(Kind::Dieu, "1", "Sửa đổi", &["5. Bổ sung Điều 4b như sau:"]),
+            nut(
+                Kind::Dieu,
+                "4b",
+                "Tên mới",
+                &["Chữ.", "Điều 2. Hiệu lực thi hành", "Chữ."],
+            ),
+        ];
+        assert!(tach_sot(&mut v));
+        assert_eq!(v.len(), 2);
+        assert_eq!(v[1].so, "2");
     }
 
     #[test]

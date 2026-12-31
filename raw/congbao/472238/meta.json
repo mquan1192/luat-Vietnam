@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "472238",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-2558-qd-ttg-472238.htm",
+  "fetched_at": "2026-12-31T00:14:33.600817620Z",
+  "page_sha256": "2c5c6614ba4e8199a1e601a5fe99f087c4490576dc3f04c6db28b4949c1fa7e9",
+  "attrs": {
+    "Công báo": "671",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "21/12/2026",
+    "Ngày hiệu lực": "21/12/2026",
+    "Người ký": "Lê Tiến Châu",
+    "Số, ký hiệu": "2558/QĐ-TTg",
+    "Trích yếu": "Ban hành Kế hoạch triển khai thi hành Luật Nuôi con nuôi"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/671-47708.htm",
+  "cong_bao_title": "Công báo số 671 ngày 2026-12-30",
+  "files": [
+    {
+      "name": "2026_671_2558/QĐ-TTg.docx",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/30/472238-1798429447_1798594694_signed.docx?download=1",
+      "path": "raw/congbao/472238/2026_671_2558-QĐ-TTg.docx",
+      "sha256": "bbc41fb27fd5ff2c417430042079c2ee5965ea92f01e09cd08789ddc7d8354c7",
+      "bytes": 63136,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document; charset=utf-8"
+    },
+    {
+      "name": "2026_671_2558/QĐ-TTg.pdf",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/30/472238-1798429447_v1_1798594704_signed.pdf?download=1"
+    }
+  ]
+}

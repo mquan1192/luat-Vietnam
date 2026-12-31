@@ -24,6 +24,13 @@ tinh_trang: con_hieu_luc
 | Lĩnh vực (tự phân loại) | chưa phân loại |
 | Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
+## Văn bản liên quan
+
+Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.
+
+- Được hướng dẫn bởi: 56/2013/NĐ-CP
+- Được sửa đổi, bổ sung bởi: 05/2012/UBTVQH13
+
 ## Nguồn
 
 - Nguồn: CSDL quốc gia về pháp luật (vbpl.vn), qua bản sao công khai trên Hugging Face

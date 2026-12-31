@@ -1092,6 +1092,138 @@
     "Bộ máy nhà nước, cán bộ, công chức",
     "Hình sự, an ninh, quốc phòng"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "05/2003/NĐ-CP",
+      "id": "vanban-11467"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "09/2023/NĐ-CP",
+      "id": "congbao-39099"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "105/2015/NĐ-CP",
+      "id": "congbao-17867"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "116/2021/NĐ-CP",
+      "id": "congbao-36404"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "118/2024/NĐ-CP",
+      "id": "congbao-42840"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "121/2017/NĐ-CP",
+      "id": "congbao-25007"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "135/2021/NĐ-CP",
+      "id": "vbpl-154993"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "142/2024/NĐ-CP",
+      "id": "congbao-43071"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "151/2024/NĐ-CP",
+      "id": "congbao-43411"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "16/2006/NĐ-CP",
+      "id": "vanban-15134"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "19/2018/NĐ-CP",
+      "id": "congbao-25871"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "26/2020/NĐ-CP",
+      "id": "congbao-30833"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "40/2024/NĐ-CP",
+      "id": "congbao-41733"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "42/2021/NĐ-CP",
+      "id": "congbao-33562"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "43/2020/NĐ-CP",
+      "id": "congbao-31107"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "49/2019/NĐ-CP",
+      "id": "congbao-29080"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "49/2020/NĐ-CP",
+      "id": "congbao-31269"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "52/2019/NĐ-CP",
+      "id": "congbao-29110"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "55/2020/NĐ-CP",
+      "id": "congbao-31400"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "59/2020/NĐ-CP",
+      "id": "congbao-31424"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "67/2024/NĐ-CP",
+      "id": "congbao-42117"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "70/2019/NĐ-CP",
+      "id": "congbao-29579"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "76/2020/NĐ-CP",
+      "id": "congbao-31602"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "77/2020/NĐ-CP",
+      "id": "congbao-31583"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "92/2015/NĐ-CP",
+      "id": "congbao-17797"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "93/2022/NĐ-CP",
+      "id": "congbao-38161"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",

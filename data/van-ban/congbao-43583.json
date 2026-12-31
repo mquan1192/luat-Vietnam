@@ -965,12 +965,22 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
   "quan_he": [
     {
+      "loai": "sua_doi",
+      "so_ky_hieu": "11/2017/QH14",
+      "id": "congbao-24282"
+    },
+    {
       "loai": "thay_the",
       "so_ky_hieu": "66/2011/QH12",
       "id": "congbao-1309"
     }
   ],
   "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "05/2026/QH16",
+      "id": "congbao-469532"
+    },
     {
       "loai": "huong_dan",
       "so_ky_hieu": "162/2025/NĐ-CP",
@@ -980,6 +990,11 @@
       "loai": "huong_dan",
       "so_ky_hieu": "445/2026/NĐ-CP",
       "id": "vanban-220731"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "86/2025/QH15",
+      "id": "congbao-45528"
     }
   ],
   "tinh_trang": "con_hieu_luc",

@@ -1,6 +1,6 @@
 {
   "id": "vbpl-87381",
-  "so_ky_hieu": "10/NQ-CP (1)",
+  "so_ky_hieu": "10/NQ-CP",
   "loai": "Nghị quyết",
   "co_quan": "Chính phủ",
   "ngay_ban_hanh": "2010-02-23",
@@ -23,7 +23,7 @@
       }
     ]
   },
-  "kb_path": "kb/luat/van-ban/nghi-quyet/10-nq-cp-1-2010.md",
+  "kb_path": "kb/luat/van-ban/nghi-quyet/10-nq-cp-2010.md",
   "so_dieu": 3,
   "cau_truc": [
     {
@@ -112,10 +112,5 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
-  "tinh_trang": "con_hieu_luc",
-  "hieu_luc_vbpl": {
-    "ma": "con",
-    "ngay_chup": "2026-08-08",
-    "vbpl": "87381"
-  }
+  "tinh_trang": "con_hieu_luc"
 }

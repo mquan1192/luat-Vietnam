@@ -7,6 +7,7 @@ khop: trước khi cưới|trước khi kết hôn|trước hôn nhân + tài s�
 tru: thừa kế|di chúc|án phí|thuế|nhà ở xã hội
 can_cu: congbao-6127 33,43,59,62 | 4d75f0ddf086
 can_cu: vbpl-126526 27 | b05b76485789
+da_xem: 81/2025/QH15
 kiem_ngay: 23/12/2026
 trang_thai: da-duyet
 ---

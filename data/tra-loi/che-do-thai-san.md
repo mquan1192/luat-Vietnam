@@ -10,7 +10,7 @@ can_cu: congbao-468675 14 | ad95f355dcb8
 can_cu: congbao-469560 2 | 42d44e39fa8c
 can_cu: congbao-45240 5 | 8511d7488298
 can_cu: congbao-469550 3 | 0a54dac95368
-da_xem: 53/2026/QH16, 52/2026/QH16, 424/2026/NĐ-CP
+da_xem: 53/2026/QH16, 52/2026/QH16, 424/2026/NĐ-CP, 124/2025/QH15, 142/2025/QH15, 71/2025/QH15, 73/2025/QH15
 kiem_ngay: 23/12/2026
 trang_thai: da-duyet
 ---

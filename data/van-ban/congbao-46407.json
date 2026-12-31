@@ -942,6 +942,16 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "23/2014/NĐ-CP",
+      "id": "congbao-9097"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "88/2025/NĐ-CP",
+      "id": "congbao-44730"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "93/2025/QH15",
       "id": "congbao-45589"
@@ -949,6 +959,10 @@
     {
       "loai": "thay_the",
       "so_ky_hieu": "37/2014/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "37/2014/QĐ-TTg"
     },
     {
       "loai": "thay_the",

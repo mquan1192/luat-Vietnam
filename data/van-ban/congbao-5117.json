@@ -261,6 +261,18 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "49/NQ-CP",
+      "id": "congbao-24007"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "76/NQ-CP",
+      "id": "congbao-5856"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",

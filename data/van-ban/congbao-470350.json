@@ -233,5 +233,22 @@
     "Bộ máy nhà nước, cán bộ, công chức",
     "Hình sự, an ninh, quốc phòng"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "151/2016/NĐ-CP",
+      "id": "congbao-22374"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "19/2022/NĐ-CP",
+      "id": "vbpl-152938"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "21/2009/NĐ-CP",
+      "id": "vanban-83722"
+    }
+  ],
   "tinh_trang": "con_hieu_luc"
 }

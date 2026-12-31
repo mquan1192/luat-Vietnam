@@ -2828,9 +2828,19 @@
   ],
   "quan_he": [
     {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "367/2025/NĐ-CP",
+      "id": "congbao-468591"
+    },
+    {
       "loai": "huong_dan",
       "so_ky_hieu": "148/2025/QH15",
       "id": "congbao-468708"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "85/2025/NĐ-CP",
+      "id": "congbao-44736"
     }
   ],
   "tinh_trang": "con_hieu_luc"

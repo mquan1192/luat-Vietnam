@@ -4,7 +4,7 @@ tieu_de: Thời gian thử việc tối đa và lương thử việc
 khop: thử việc
 tru: phạt|công chức|viên chức|tập sự|trợ cấp
 can_cu: congbao-30232 24,25,26,27 | 50c21a4bfe5a
-da_xem: 52/2026/QH16
+da_xem: 52/2026/QH16, 124/2025/QH15, 71/2025/QH15
 kiem_ngay: 22/12/2026
 trang_thai: da-duyet
 ---

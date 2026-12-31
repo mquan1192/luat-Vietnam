@@ -7,7 +7,7 @@ tru: giá trị gia tăng|gtgt|vat|doanh nghiệp|hợp đồng xây dựng|côn
 can_cu: congbao-469959 50,51 | 0c79b5ba079e
 can_cu: congbao-469958 3,10,29,32 | 3f2a0b8f2bea
 can_cu: congbao-468670 16 | c860c80d2c23
-da_xem: 373/2025/NĐ-CP
+da_xem: 373/2025/NĐ-CP, 15/2026/QH16
 moc: 05/05/2027 | Hết hạn quyết toán thuế của năm 2026, cập nhật hạn cho năm sau
 kiem_ngay: 23/12/2026
 trang_thai: da-duyet

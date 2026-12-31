@@ -8,7 +8,7 @@ can_cu: congbao-18397 132,155,156,157,429,588,623 | 2cce84f53e5c
 can_cu: congbao-30232 190 | 4cee13a65c43
 can_cu: congbao-18405 116 | e2618cc281dd
 can_cu: congbao-1007 9 | 225b0ddcc243
-da_xem: 52/2026/QH16, 85/2025/QH15, 136/2025/QH15, 155/2026/NĐ-CP
+da_xem: 52/2026/QH16, 85/2025/QH15, 136/2025/QH15, 155/2026/NĐ-CP, 55/2019/QH14, 34/2024/QH15, 102/2025/QH15, 124/2025/QH15, 71/2025/QH15, 84/2025/QH15
 kiem_ngay: 23/12/2026
 trang_thai: da-duyet
 ---

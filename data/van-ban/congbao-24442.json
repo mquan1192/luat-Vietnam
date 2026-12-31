@@ -242,6 +242,21 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "55/2011/NĐ-CP",
       "id": "congbao-4468"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "123/2016/NĐ-CP",
+      "id": "congbao-20827"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "20/2008/NĐ-CP",
+      "id": "vanban-58637"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "63/2010/NĐ-CP",
+      "id": "vanban-95074"
     }
   ],
   "bi_tac_dong": [
@@ -249,6 +264,11 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "303/2025/NĐ-CP",
       "id": "congbao-46638"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "118/2025/NĐ-CP",
+      "id": "congbao-45037"
     },
     {
       "loai": "thay_the",

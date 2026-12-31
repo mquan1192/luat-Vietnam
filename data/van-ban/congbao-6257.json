@@ -156,6 +156,13 @@
     "Giáo dục, khoa học, thông tin",
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
   ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "15/2019/NĐ-CP",
+      "id": "congbao-28480"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",

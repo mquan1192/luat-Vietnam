@@ -23,7 +23,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/20-cp-1996.md",
-  "so_dieu": 44,
+  "so_dieu": 45,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -323,9 +323,14 @@
     {
       "kind": "chuong",
       "so": "IV",
-      "tieu_de": "CHẾ ĐỘ ĐỐI VỚI NGƯỜI ĐƯỢC ĐƯA VÀO CƠ SỞ CHỮA BỆNH",
+      "tieu_de": "CHẾ ĐỘ ĐỐI VỚI NGƯỜI ĐƯỢC ĐƯA VÀO CƠ SỞ CHỮA BỆNH"
+    },
+    {
+      "kind": "dieu",
+      "so": "27",
+      "vi_tri": "Chương IV",
       "noi_dung": [
-        "Điều27. Người được đưa vào Cơ sở chữa bệnh phải chấp hành nghiêm chỉnh pháp luật của Nhà nước và nội quy của Cơ sở, chịu sự quản lý, giáo dục của Cơ sở, tuân theo chế độ điều trị, chữa bệnh và lao động do Cơ sở chữa bệnh quy định."
+        "Người được đưa vào Cơ sở chữa bệnh phải chấp hành nghiêm chỉnh pháp luật của Nhà nước và nội quy của Cơ sở, chịu sự quản lý, giáo dục của Cơ sở, tuân theo chế độ điều trị, chữa bệnh và lao động do Cơ sở chữa bệnh quy định."
       ]
     },
     {

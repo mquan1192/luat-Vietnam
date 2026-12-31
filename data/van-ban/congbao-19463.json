@@ -867,6 +867,18 @@
       "id": "vanban-34296"
     }
   ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "100/2018/NĐ-CP",
+      "id": "congbao-26977"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "95/2019/NĐ-CP",
+      "id": "congbao-30221"
+    }
+  ],
   "tinh_trang": "het_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "het",

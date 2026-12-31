@@ -907,12 +907,27 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "quan_he": [
     {
+      "loai": "sua_doi",
+      "so_ky_hieu": "107/2021/NĐ-CP",
+      "id": "congbao-34938"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "45/2020/NĐ-CP",
+      "id": "congbao-31111"
+    },
+    {
       "loai": "thay_the",
       "so_ky_hieu": "59/2022/NĐ-CP",
       "id": "congbao-37787"
     }
   ],
   "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "169/2025/NĐ-CP",
+      "id": "congbao-45359"
+    },
     {
       "loai": "sua_doi",
       "so_ky_hieu": "310/2026/NĐ-CP",
@@ -922,6 +937,11 @@
       "loai": "sua_doi",
       "so_ky_hieu": "320/2026/NĐ-CP",
       "id": "congbao-470285"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "392/2026/NĐ-CP",
+      "id": "congbao-470847"
     }
   ],
   "tinh_trang": "con_hieu_luc",

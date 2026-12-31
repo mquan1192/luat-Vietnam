@@ -771,9 +771,14 @@
       "loai": "sua_doi",
       "so_ky_hieu": "04/2008/NĐ-CP",
       "id": "vanban-56558"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "05/2020/NĐ-CP",
+      "id": "congbao-30382"
     }
   ],
-  "tinh_trang": "con_hieu_luc",
+  "tinh_trang": "het_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",
     "ngay_chup": "2026-08-08",

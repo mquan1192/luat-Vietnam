@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220957",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220957&classid=1",
+  "fetched_at": "2026-12-31T00:16:52.406860508Z",
+  "page_sha256": "a749a40ada74bac7c046bd476fe8fd76f9d63f4ae114640689d13020f5dd7f26",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Nguyễn Đức Chi",
+    "Số, ký hiệu": "186/2026/TT-BTC",
+    "Trích yếu": "Hướng dẫn hoạt động kinh doanh xổ số tự chọn số điện toán và xổ số kỹ thuật số biết kết quả ngay"
+  },
+  "files": [
+    {
+      "name": "186-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/186-btc.signed.pdf",
+      "path": "raw/vanban/220957/186-btc.signed.pdf",
+      "sha256": "1a3e441ac3127cad2d868d41171b3576e5fe0935333d1ff172435b20b95f0096",
+      "bytes": 14635018,
+      "content_type": "application/pdf"
+    }
+  ]
+}

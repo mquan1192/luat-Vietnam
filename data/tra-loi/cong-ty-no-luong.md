@@ -6,7 +6,7 @@ khop: lương + trễ|chậm + bao lâu|bao nhiêu ngày|đền bù|bồi thư�
 tru: bảo hiểm|lương hưu|công chức|viên chức
 can_cu: congbao-30232 35,94,97,187,188,190 | 1f1d499836fb
 can_cu: congbao-470103 7,23 | ff436bd9f4d5
-da_xem: 52/2026/QH16
+da_xem: 52/2026/QH16, 124/2025/QH15, 71/2025/QH15
 kiem_ngay: 23/12/2026
 trang_thai: da-duyet
 ---

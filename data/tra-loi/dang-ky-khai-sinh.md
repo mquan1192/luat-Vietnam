@@ -10,7 +10,7 @@ can_cu: congbao-45062 5 | 89e4e46b54c5
 can_cu: congbao-42050 6,7,8 | 3b6f0b19e2d9
 can_cu: congbao-470197 4,5,6 | 01e921325968
 can_cu: congbao-469530 8,15 | ba67ba97b40f
-da_xem: 03/2026/QH16, 87/2020/NĐ-CP, 191/2025/NĐ-CP, 280/2025/NĐ-CP, 301/2026/NĐ-CP
+da_xem: 03/2026/QH16, 87/2020/NĐ-CP, 191/2025/NĐ-CP, 280/2025/NĐ-CP, 301/2026/NĐ-CP, 104/2022/NĐ-CP, 07/2025/NĐ-CP, 18/2026/NĐ-CP
 moc: 01/03/2027 | Luật Hộ tịch 03/2026/QH16 thay Luật Hộ tịch 2014, kiểm lại hồ sơ theo nghị định hướng dẫn
 kiem_ngay: 30/12/2026
 trang_thai: da-duyet

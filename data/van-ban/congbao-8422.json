@@ -199,6 +199,33 @@
   "linh_vuc": [
     "Dân sự, gia đình, tư pháp"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "07/2007/NĐ-CP",
+      "id": "vanban-19835"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "131/2008/NĐ-CP",
+      "id": "vanban-82468"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "28/2007/NĐ-CP",
+      "id": "vanban-20755"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "77/2008/NĐ-CP",
+      "id": "vanban-71720"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "83/2010/NĐ-CP",
+      "id": "congbao-1416"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",

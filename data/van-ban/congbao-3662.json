@@ -288,6 +288,23 @@
     "Hình sự, an ninh, quốc phòng",
     "Tài nguyên, môi trường, nông nghiệp"
   ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "105/2015/NĐ-CP",
+      "id": "congbao-17867"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "157/2024/NĐ-CP",
+      "id": "congbao-43509"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "09/2025/UBTVQH15",
+      "id": "congbao-468661"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",

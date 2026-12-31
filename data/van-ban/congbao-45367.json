@@ -221,6 +221,18 @@
     "Bộ máy nhà nước, cán bộ, công chức",
     "Đối ngoại, hội nhập"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "65/2021/NĐ-CP",
+      "id": "congbao-33972"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "64/2021/NĐ-CP",
+      "id": "congbao-33971"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",

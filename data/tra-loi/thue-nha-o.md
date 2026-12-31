@@ -5,7 +5,7 @@ khop: thuê nhà|thuê trọ|phòng trọ|thuê phòng|nhà trọ|chủ nhà|ch�
 tru: nộp thuế|phải đóng thuế|đóng thuế gì|đóng thuế bao nhiêu|chịu thuế|tính thuế|khai thuế|nhà ở xã hội|tạm trú|homestay|phạt|bẻ cọc|mua nhà|mua đất|bán nhà|bán đất
 can_cu: congbao-40856 163,164,170,172 | 8103621600c0
 can_cu: congbao-18397 328 | f9e9d21f66dd
-da_xem: 90/2025/QH15, 136/2026/NĐ-CP, 43/2024/QH15, 56/2026/QH16
+da_xem: 90/2025/QH15, 136/2026/NĐ-CP, 43/2024/QH15, 56/2026/QH16, 47/2024/QH15, 113/2025/QH15, 93/2025/QH15
 moc: 01/07/2027 | Luật Nhà ở 56/2026/QH16 thay Luật Nhà ở 2023
 kiem_ngay: 23/12/2026
 trang_thai: da-duyet

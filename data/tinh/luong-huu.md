@@ -9,7 +9,7 @@ can_cu: congbao-45240 13 | b9a66e8d4276
 can_cu: congbao-32525 3,4,5 | 5eebc6476910
 can_cu: congbao-30232 169 | d4c06eea20c5
 can_cu: congbao-469550 3 | 0a54dac95368
-da_xem: 53/2026/QH16, 52/2026/QH16, 158/2025/NĐ-CP, 424/2026/NĐ-CP
+da_xem: 53/2026/QH16, 52/2026/QH16, 158/2025/NĐ-CP, 424/2026/NĐ-CP, 124/2025/QH15, 142/2025/QH15, 71/2025/QH15, 73/2025/QH15
 kiem_ngay: 22/12/2026
 ---
 

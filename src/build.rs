@@ -252,6 +252,98 @@ pub fn la_tinh(s: &str) -> std::borrow::Cow<'_, str> {
     )
 }
 
+/// Số hiệu bỏ phần nguồn gõ thừa: "Luật số: 118/2025/QH15", "Thông tư 44/2024/TT-BYT",
+/// "134/2010/ TT-BTC", "22/2023/NĐ-CP (1)", chữ "Ð" (eth) thay chữ "Đ".
+pub fn sach_so(so: &str) -> String {
+    use std::sync::LazyLock;
+    static DAU: LazyLock<regex::Regex> = LazyLock::new(|| {
+        regex::Regex::new(
+            r"(?i)^(?:(?:luật|thông tư|nghị định|nghị quyết|quyết định|chỉ thị)\s+)?(?:số(?:\s*hiệu)?\s*:?\s*)?(\d)",
+        )
+        .unwrap()
+    });
+    static DUOI: LazyLock<regex::Regex> =
+        LazyLock::new(|| regex::Regex::new(r"(?:\s+của Bộ\s.*|\s*\(\d[\d ]*\))$").unwrap());
+    static GACH: LazyLock<regex::Regex> = LazyLock::new(|| regex::Regex::new(r"\s*/\s*").unwrap());
+    let s = nfc(so).replace('Ð', "Đ");
+    let s = s.split_whitespace().collect::<Vec<_>>().join(" ");
+    let s = DAU.replace(&s, "$1");
+    let s = DUOI.replace(&s, "");
+    GACH.replace_all(&s, "/").into_owned()
+}
+
+/// Các bản của vbpl.vn trùng với một văn bản khác trong tập: cùng loại, cùng ngày ban hành, số hiệu chỉ
+/// khác dấu câu và trích yếu gần như nhau. Trong mỗi nhóm giữ bản nguồn khác có toàn văn, không có thì
+/// giữ bản vbpl.vn không thiếu phần, trích yếu không viết hoa hết, chữ dài hơn.
+fn ban_trung_vbpl(docs: &[VanBan]) -> std::collections::HashSet<String> {
+    let tu = |s: &str| -> std::collections::HashSet<String> {
+        s.to_lowercase()
+            .split(|c: char| !c.is_alphanumeric())
+            .filter(|w| !w.is_empty())
+            .map(str::to_string)
+            .collect()
+    };
+    let gan = |a: &VanBan, b: &VanBan| {
+        let (a, b) = (tu(&a.trich_yeu), tu(&b.trich_yeu));
+        a.intersection(&b).count() * 10 >= a.len().min(b.len()).max(1) * 7
+    };
+    let hang = |d: &VanBan, dai_nhat: usize| {
+        let dai = so_tu(&d.cau_truc);
+        (
+            !lacks_text(d),
+            !d.id.starts_with("vbpl-"),
+            dai * 4 >= dai_nhat * 3,
+            !toan_hoa(&d.trich_yeu),
+            dai,
+        )
+    };
+    let mut nhom: HashMap<(String, &str, NaiveDate), Vec<&VanBan>> = HashMap::new();
+    for d in docs {
+        let k: String = d
+            .so_ky_hieu
+            .to_lowercase()
+            .chars()
+            .filter(|c| c.is_alphanumeric())
+            .collect();
+        if let (true, Some(n)) = (k.contains(|c: char| c.is_ascii_digit()), d.ngay_ban_hanh) {
+            nhom.entry((k, d.loai.as_str(), n)).or_default().push(d);
+        }
+    }
+    let mut bo = std::collections::HashSet::new();
+    for mut v in nhom.into_values().filter(|v| v.len() > 1) {
+        let dai_nhat = v.iter().map(|d| so_tu(&d.cau_truc)).max().unwrap_or(0);
+        v.sort_by(|a, b| {
+            let (x, y) = (hang(a, dai_nhat), hang(b, dai_nhat));
+            y.cmp(&x).then(a.id.cmp(&b.id))
+        });
+        let giu = v[0];
+        bo.extend(
+            v[1..]
+                .iter()
+                .filter(|d| d.id.starts_with("vbpl-") && gan(giu, d))
+                .map(|d| d.id.clone()),
+        );
+    }
+    bo
+}
+
+fn toan_hoa(s: &str) -> bool {
+    let hoa = s.chars().filter(|c| c.is_uppercase()).count();
+    hoa * 2 > s.chars().filter(|c| c.is_alphabetic()).count()
+}
+
+/// Trích yếu viết hoa chuyển mã hỏng: "HƯớNG DẫN CHế Ðộ" (chữ có dấu thành chữ thường).
+fn hoa_lan_thuong(s: &str) -> bool {
+    s.split_whitespace()
+        .filter(|w| {
+            let c: Vec<char> = w.chars().filter(|c| c.is_alphabetic()).collect();
+            c.windows(3)
+                .any(|x| x[0].is_uppercase() && x[1].is_lowercase() && x[2].is_uppercase())
+        })
+        .count()
+        >= 2
+}
+
 /// Tên file KB theo số hiệu; số hiệu không có năm (vd. 44/VBHN-VPQH lặp lại mỗi năm) thêm năm
 /// ban hành cho khỏi trùng. `id` = "<nguồn>-<mã>", dùng khi không có số hiệu.
 fn so_slug(so: &str, id: &str, ban_hanh: Option<NaiveDate>) -> String {
@@ -326,17 +418,29 @@ fn finish(mut nodes: Vec<Node>, note: Option<String>) -> (Vec<Node>, Option<Stri
     structure::tach_cuoi(&mut nodes);
     // Trang bìa / lệnh công bố chỉ vài trăm chữ. Đếm chữ thay vì đếm đoạn: Chỉ thị, Nghị quyết
     // cá biệt không chia điều, chỉ có ít đoạn dài nhưng vẫn là toàn văn.
-    let words: usize = nodes
-        .iter()
-        .flat_map(|n| n.noi_dung.iter())
-        .map(|l| l.split_whitespace().count())
-        .sum();
-    let thin = !nodes.iter().any(|n| n.kind == Kind::Dieu) && words < 600;
+    let thin = !nodes.iter().any(|n| n.kind == Kind::Dieu) && so_tu(&nodes) < 600;
     if thin {
         (nodes, Some(NOTE_THIN.to_string()))
     } else {
         (nodes, note)
     }
+}
+
+fn so_tu(nodes: &[Node]) -> usize {
+    nodes
+        .iter()
+        .flat_map(|n| n.noi_dung.iter())
+        .map(|l| l.split_whitespace().count())
+        .sum()
+}
+
+/// Bản Word trên máy chỉ có trang bìa hoặc lệnh công bố, và nguồn còn bản PDF.
+pub fn chi_co_bia(store: &Store, m: &RawMeta) -> bool {
+    m.files
+        .iter()
+        .any(|f| f.name.to_lowercase().ends_with(".pdf"))
+        && extract_theo(store, m, false)
+            .is_ok_and(|x| x.1.is_some_and(|g| g.starts_with(NOTE_THIN)))
 }
 
 /// (năm, số) Công báo ở đầu tên file: "2019_1001 + 1002_54-2019-QH14.doc" → (2019, 1001).
@@ -348,7 +452,25 @@ fn so_cong_bao(ten: &str) -> Option<(u32, u32)> {
 }
 
 /// Trích nội dung theo thứ tự ưu tiên: .docx gốc > bản chuyển từ .doc (LibreOffice) > PDF (pdftotext).
+/// Bản Word chỉ có trang bìa mà bản PDF dài hơn hẳn thì lấy PDF.
 pub fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)> {
+    let word = extract_theo(store, m, false)?;
+    if !word.1.as_deref().is_some_and(|g| g.starts_with(NOTE_THIN)) {
+        return Ok(word);
+    }
+    let pdf = extract_theo(store, m, true)?;
+    Ok(if so_tu(&pdf.0) > so_tu(&word.0) * 3 / 2 {
+        pdf
+    } else {
+        word
+    })
+}
+
+fn extract_theo(
+    store: &Store,
+    m: &RawMeta,
+    uu_tien_pdf: bool,
+) -> Result<(Vec<Node>, Option<String>)> {
     let local = |f: &FileRef| {
         f.path
             .as_ref()
@@ -417,8 +539,8 @@ pub fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)
         let w = parts(e);
         !w.is_empty() && w.iter().any(|f| local(f).is_none())
     };
-    let skip_word =
-        pdf_complete && (word_incomplete(&[".docx"]) || word_incomplete(&[".doc", ".rtf"]));
+    let skip_word = pdf_complete
+        && (uu_tien_pdf || word_incomplete(&[".docx"]) || word_incomplete(&[".doc", ".rtf"]));
 
     let docx_parts = parts(&[".docx"]);
     let docx_local: Vec<_> = docx_parts.iter().filter_map(|f| local(f)).collect();
@@ -505,7 +627,9 @@ pub fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)
                         .map(docx::Block::Para),
                 );
                 doc_ocr.push(p.clone());
-            } else if crate::ocr::is_scanned(p).unwrap_or(false) {
+            } else if crate::ocr::is_scanned(p).unwrap_or(false)
+                || crate::ocr::hong_lop_chu(p).unwrap_or(false)
+            {
                 scanned_missing = true;
             } else {
                 match pdf_text(p) {
@@ -1102,6 +1226,22 @@ fn build_set(
     }
     for d in docs.iter_mut() {
         dinh_chinh.sua_thuoc_tinh(d);
+        let so = sach_so(&d.so_ky_hieu);
+        if so != d.so_ky_hieu && dinh_chinh.so(&d.id).is_none() {
+            d.so_ky_hieu = so;
+            let thu_muc = d.kb_path.rsplit_once('/').map_or("", |x| x.0).to_string();
+            d.kb_path = format!(
+                "{thu_muc}/{}.md",
+                so_slug(&d.so_ky_hieu, &d.id, d.ngay_ban_hanh)
+            );
+        }
+        if hoa_lan_thuong(&d.trich_yeu) {
+            d.trich_yeu = d
+                .trich_yeu
+                .replace('ð', "đ")
+                .to_uppercase()
+                .replace('Ð', "Đ");
+        }
         // Sửa xong chữ "Điêu 158" thì điều dính trong điều trước mới tách ra được; tách xong lại soát tiếp,
         // để lần dựng sau (đọc bản trích đã lưu) không ra khác lần này.
         for _ in 0..6 {
@@ -1112,6 +1252,10 @@ fn build_set(
                 structure::tach_cuoi(&mut d.cau_truc);
                 d.so_dieu = d.cau_truc.iter().filter(|n| n.kind == Kind::Dieu).count();
             }
+        }
+        let nguon = d.id.split('-').next().unwrap_or("");
+        if matches!(nguon, "congbao" | "vanban" | "vbpl") && structure::va_khoang(&mut d.cau_truc) {
+            d.so_dieu = d.cau_truc.iter().filter(|n| n.kind == Kind::Dieu).count();
         }
         crate::noi_cong_bao::go(&mut d.cau_truc);
         crate::quan_he::sua_ngay_hieu_luc(d);
@@ -1190,6 +1334,8 @@ fn build_set(
             || d.so_ky_hieu.is_empty()
             || luat_tot.get(&key(d)).is_some_and(|b| b.2 == d.id)
     });
+    let trung = ban_trung_vbpl(&docs);
+    docs.retain(|d| !trung.contains(&d.id));
     // Trùng số ký hiệu trong cùng loại: văn bản sau thêm hậu tố mã nguồn.
     docs.sort_by(|a, b| a.id.cmp(&b.id));
     let mut used: HashMap<String, usize> = HashMap::new();
@@ -1807,6 +1953,66 @@ mod tests {
         assert!(k("2019_999 + 1000_a.doc") < k("2019_1001 + 1002_a.doc"));
         assert_eq!(k("94_2016_NĐ-CP(15109).pdf"), None);
         assert_eq!(k("noi-dung.html"), None);
+    }
+
+    #[test]
+    fn so_hieu_go_thua() {
+        for (a, b) in [
+            ("Luật số: 118/2025/QH15", "118/2025/QH15"),
+            ("Thông tư 44/2024/TT-BYT", "44/2024/TT-BYT"),
+            ("Thông tư 28/2023/TT-BYT của Bộ Y tế", "28/2023/TT-BYT"),
+            ("Số hiệu:17/LCT", "17/LCT"),
+            ("134/2010/ TT-BTC", "134/2010/TT-BTC"),
+            ("22/2023/NĐ-CP (1)", "22/2023/NĐ-CP"),
+            ("07 TC/TT", "07 TC/TT"),
+            ("Không số", "Không số"),
+        ] {
+            assert_eq!(super::sach_so(a), b);
+        }
+        assert!(super::hoa_lan_thuong("HƯớNG DẫN CHế Độ THU"));
+        assert!(!super::hoa_lan_thuong("Hướng dẫn công tác của UBND, HĐND"));
+    }
+
+    #[test]
+    fn ban_vbpl_trung_so_ngay() {
+        let vb = |id: &str, so: &str, ty: &str, chu: &str| -> super::VanBan {
+            serde_json::from_value(serde_json::json!({
+                "id": id, "so_ky_hieu": so, "loai": "Thông tư", "co_quan": "Bộ Tài chính",
+                "ngay_ban_hanh": "1994-01-04", "trich_yeu": ty, "kb_path": "", "so_dieu": 0,
+                "cau_truc": [{"kind": "mo_dau", "noi_dung": [chu]}],
+                "nguon": {"ten": "", "url": "", "fetched_at": "2026-12-01T00:00:00Z",
+                          "page_sha256": "", "files": []}
+            }))
+            .unwrap()
+        };
+        let docs = [
+            vb(
+                "vbpl-1",
+                "01 TC/HCVX",
+                "Quy định chế độ quản lý tài chính",
+                "một hai ba bốn năm",
+            ),
+            vb(
+                "vbpl-2",
+                "01-TC-HCVX",
+                "QUY ĐỊNH CHẾ ĐỘ QUẢN LÝ TÀI CHÍNH",
+                "một hai ba bốn năm sáu",
+            ),
+            vb(
+                "vbpl-3",
+                "01 TC/HCVX",
+                "Hướng dẫn nộp thuế nông nghiệp",
+                "bốn năm",
+            ),
+            vb(
+                "vbpl-4",
+                "02 TC/HCVX",
+                "Quy định chế độ quản lý tài chính",
+                "sáu",
+            ),
+        ];
+        let bo: Vec<_> = super::ban_trung_vbpl(&docs).into_iter().collect();
+        assert_eq!(bo, ["vbpl-2"]);
     }
 
     #[test]

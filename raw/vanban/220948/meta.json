@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220948",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220948&classid=1",
+  "fetched_at": "2026-12-31T00:16:28.090529852Z",
+  "page_sha256": "e5aa086fd19e7c37b5e204649c2f9e4b6e0838d94e0eddac22128780ffdadc44",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/12/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Nguyễn Mạnh Khương",
+    "Số, ký hiệu": "37/2026/TT-BNV",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 10/2020/TT-BLĐTBXH ngày 12 tháng 11 năm 2020 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về nội dung của hợp đồng lao động, Hội đồng thương lượng tập thể và nghề, công việc có ảnh hưởng xấu tới chức năng sinh sản, nuôi con"
+  },
+  "files": [
+    {
+      "name": "37-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/37-bnv.signed.pdf",
+      "path": "raw/vanban/220948/37-bnv.signed.pdf",
+      "sha256": "ac39f7a6fa5d67f673e2015622a1ac58f54bd5cd28e09e282d388bdd1bf2a4e0",
+      "bytes": 844945,
+      "content_type": "application/pdf"
+    }
+  ]
+}

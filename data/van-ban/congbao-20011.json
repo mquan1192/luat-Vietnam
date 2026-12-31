@@ -280,6 +280,18 @@
     "Dân sự, gia đình, tư pháp",
     "Đất đai, xây dựng, giao thông"
   ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "14/2026/NĐ-CP",
+      "id": "congbao-468762"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "35/2023/NĐ-CP",
+      "id": "congbao-39622"
+    }
+  ],
   "tinh_trang": "het_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "het",

@@ -621,6 +621,18 @@
     "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo",
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "05/2011/NĐ-CP",
+      "id": "congbao-1864"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "41/2025/NĐ-CP",
+      "id": "congbao-44447"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",

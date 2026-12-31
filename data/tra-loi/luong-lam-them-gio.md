@@ -6,7 +6,7 @@ tru: phạt|công chức|viên chức|giáo viên|dạy thêm|quân nhân
 can_cu: congbao-30232 98,106,107,137 | a9e4525eedd8
 can_cu: congbao-32732 55,56,57,60 | ee565c56d136
 can_cu: congbao-36956 1,2 | 72aa5c61b2b7
-da_xem: 52/2026/QH16
+da_xem: 52/2026/QH16, 35/2022/NĐ-CP, 10/2024/NĐ-CP, 124/2025/QH15, 71/2025/QH15
 kiem_ngay: 23/12/2026
 trang_thai: da-duyet
 ---

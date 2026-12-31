@@ -17,11 +17,15 @@
     "files": [
       {
         "name": "2025_1557 + 1558_1874-NQ-UBTVQH15.pdf",
-        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR20nbiB-gev3GzDPsC31wgQwLFmzLk5_8000lUgx1Xk73QQBPUOfD2XqHHFpDt-FGUKZa7n1-BWATe8F77sZH7Q~~&file_name=2025_1557+%2b+1558_1874-NQ-UBTVQH15.pdf"
+        "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/10/46519/59592-1-20251557-15581874-nq-ubtvqh15.pdf?download=1",
+        "path": "raw/congbao/46519/2025_1557---1558_1874-NQ-UBTVQH15.pdf",
+        "sha256": "6e90723e6a09005d64312c15b363dbd4cde5e25417969cf2035994aef6b20131",
+        "bytes": 391931,
+        "content_type": "application/pdf; charset=utf-8"
       },
       {
         "name": "2025_1557 + 1558_1874-NQ-UBTVQH15.doc",
-        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR20nbiB-gev3GzDPsC31wgcE7DYD-SlvQHEPe2fcAQzsOaQRCQPWOCffjEDtBca6kJeeSbKQaibqAOPVpXaF2KQ~~&file_name=2025_1557+%2b+1558_1874-NQ-UBTVQH15.doc",
+        "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/10/46519/59593-1-20251557-15581874-nq-ubtvqh15.doc?download=1",
         "path": "raw/congbao/46519/2025_1557---1558_1874-NQ-UBTVQH15.doc",
         "sha256": "aac63883b440e687b85ded773caa2ae17bbcf05d834ded494728246a9bf8fea4",
         "bytes": 2850304,
@@ -30,18 +34,44 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-quyet/1874-nq-ubtvqh15-2025.md",
-  "so_dieu": 0,
+  "so_dieu": 2,
   "cau_truc": [
     {
       "kind": "mo_dau",
       "noi_dung": [
-        "VĂN BẢN KHÁC",
-        "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
-        "|  | TM. UỶ BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH Trần Thanh Mẫn |"
+        "VAN BAN KHAC ỦY BAN THƯỜNG VỤ QUỐC HỘI ỦY BAN THƯỜNG VỤ QUỐC HỘI ˆ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "—————————— Độc lập - Tự do - Hạnh phúc Số: 4#22/NQ-UBTVQHI5 Hà Nội, ngày. tháng 10 năm 2025 NGHỊ QUYẾT Phê chuẩn kết quả bầu Chủ tịch Hội đồng nhân dân tỉnh Khánh Hòa khóa VII, nhiệm kỳ 2021 - 2026 ỦY BAN THƯỜNG VỤ QUỐC HỘI Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 203/2025/QH15;",
+        "Căn cứ Luật Tổ chức Quốc hội số 57/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 65/2020/QH14 và Luật số 62/2025/QH15;",
+        "Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15, Xét đề nghị của Thường trực Hội đồng nhân dân tỉnh Khánh Hòa tại Tờ trình số 303/TTr-HĐND ngày 17/10/2025;",
+        "Xét đề nghị của Thường trực Ủy ban Công tác đại biểu tại Tờ trình số 1057/TTr-UBCTĐB15 ngày 21/10/2025,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Phê chuẩn kết quả bầu ông Lâm Đông, Phó Bí thư Tỉnh ủy, đại biểu Hội đồng nhân dân tỉnh khóa VII, nhiệm kỳ 2021-2026 giữ chức Chủ tịch",
+      "noi_dung": [
+        "Hội đồng nhân dân tỉnh Khánh Hòa, nhiệm kỳ 2021-2026 kể từ ngày 16 tháng 10 năm 2025."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Chủ nhiệm Ủy ban Công tác đại biểu, Thường trực Hội đồng nhân dân tỉnh Khánh Hòa và ông Lâm Đông theo trách nhiệm thi hành",
+      "noi_dung": [
+        "Nghị quyết này."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "TM. UỶ BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH",
+        "Trần Thanh Mẫn"
       ]
     }
   ],
-  "ghi_chu": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.",
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Độ tin cậy máy báo: 90%. Đối chiếu bản PDF gốc trước khi trích dẫn. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],

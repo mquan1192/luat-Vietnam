@@ -92,6 +92,58 @@
   "linh_vuc": [
     "Bộ máy nhà nước, cán bộ, công chức"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "08/2018/NĐ-CP",
+      "id": "congbao-25546"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "65/2017/NĐ-CP",
+      "id": "congbao-23872"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "04/2015/NĐ-CP",
+      "id": "congbao-5128"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "105/2006/NĐ-CP",
+      "id": "vanban-16035"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "119/2010/NĐ-CP",
+      "id": "congbao-2300"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "137/2013/NĐ-CP",
+      "id": "congbao-4707"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "27/2010/NĐ-CP",
+      "id": "vanban-93889"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "35/2005/NĐ-CP",
+      "id": "vanban-14426"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "35/2007/NĐ-CP",
+      "id": "vanban-21000"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "63/2020/NĐ-CP",
+      "id": "congbao-31476"
+    }
+  ],
   "tinh_trang": "con_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "con",

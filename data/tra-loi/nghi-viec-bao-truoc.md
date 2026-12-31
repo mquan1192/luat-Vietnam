@@ -5,7 +5,7 @@ khop: nghỉ việc|thôi việc|xin nghỉ|nghỉ làm|chấm dứt hợp đồ
 tru: ly hôn|trợ cấp|thử việc|công chức|viên chức|sa thải|thuê nhà|công ty cho|thai sản|bảo hiểm|giúp việc|nghỉ phép
 can_cu: congbao-30232 35,40,48 | 902a5c62fc6f
 can_cu: congbao-32732 7 | 7dae2857e0b6
-da_xem: 52/2026/QH16
+da_xem: 52/2026/QH16, 35/2022/NĐ-CP, 10/2024/NĐ-CP, 124/2025/QH15, 71/2025/QH15
 kiem_ngay: 23/12/2026
 trang_thai: da-duyet
 ---

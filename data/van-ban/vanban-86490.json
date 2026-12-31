@@ -424,6 +424,18 @@
       "id": "vanban-9775"
     }
   ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "12/2019/NĐ-CP",
+      "id": "congbao-28410"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "35/2023/NĐ-CP",
+      "id": "congbao-39622"
+    }
+  ],
   "tinh_trang": "het_hieu_luc",
   "hieu_luc_vbpl": {
     "ma": "het",

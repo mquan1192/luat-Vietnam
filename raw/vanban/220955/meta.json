@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220955",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220955&classid=1",
+  "fetched_at": "2026-12-31T00:16:22.586844005Z",
+  "page_sha256": "60a29c0b6555ff134599fe1ca8274634ec71f031723017da164fc5c0cf998cd8",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Nguyễn Đức Chi",
+    "Số, ký hiệu": "194/2026/TT-BTC",
+    "Trích yếu": "Hướng dẫn đánh giá hiệu quả hoạt động của hợp tác xã, liên hiệp hợp tác xã"
+  },
+  "files": [
+    {
+      "name": "194-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/194-btc.signed.pdf",
+      "path": "raw/vanban/220955/194-btc.signed.pdf",
+      "sha256": "659223e8a8a3e69c95d1430d67386aa750ad7cb2d670b95648fd24cfbc40dbba",
+      "bytes": 5917535,
+      "content_type": "application/pdf"
+    }
+  ]
+}

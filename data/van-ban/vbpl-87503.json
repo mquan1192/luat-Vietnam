@@ -1,6 +1,6 @@
 {
   "id": "vbpl-87503",
-  "so_ky_hieu": "10/NQ-CP (2)",
+  "so_ky_hieu": "10/NQ-CP",
   "loai": "Nghị quyết",
   "co_quan": "Chính phủ",
   "ngay_ban_hanh": "2013-01-09",
@@ -23,7 +23,7 @@
       }
     ]
   },
-  "kb_path": "kb/luat/van-ban/nghi-quyet/10-nq-cp-2-2013.md",
+  "kb_path": "kb/luat/van-ban/nghi-quyet/10-nq-cp-2013.md",
   "so_dieu": 4,
   "cau_truc": [
     {
@@ -213,10 +213,5 @@
   "linh_vuc": [
     "Đất đai, xây dựng, giao thông"
   ],
-  "tinh_trang": "con_hieu_luc",
-  "hieu_luc_vbpl": {
-    "ma": "con",
-    "ngay_chup": "2026-08-08",
-    "vbpl": "87503"
-  }
+  "tinh_trang": "con_hieu_luc"
 }

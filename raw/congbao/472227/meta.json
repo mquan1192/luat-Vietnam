@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "472227",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-60-2026-tt-nhnn-472227.htm",
+  "fetched_at": "2026-12-31T00:14:47.615846344Z",
+  "page_sha256": "a4186cef33e56e17276061695212de1f057a89a049f6061de2248e8617dc8c95",
+  "attrs": {
+    "Công báo": "670",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/12/2026",
+    "Ngày hiệu lực": "05/02/2027",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "60/2026/TT-NHNN",
+    "Trích yếu": "Quy định về điều kiện, hồ sơ, thủ tục chấp thuận việc tổ chức lại tổ chức tài chính vi mô"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/670-47707.htm",
+  "cong_bao_title": "Công báo số 670 ngày 2026-12-30",
+  "files": [
+    {
+      "name": "2026_670_60/2026/TT-NHNN.docx",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/30/472227-1798511482_1798594618_signed.docx?download=1",
+      "path": "raw/congbao/472227/2026_670_60-2026-TT-NHNN.docx",
+      "sha256": "ee03421fe77a5040f505e82c250fd2d9f179c412b88e843cd1680ad9d245aa3e",
+      "bytes": 126353,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document; charset=utf-8"
+    },
+    {
+      "name": "2026_670_60/2026/TT-NHNN.pdf",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/30/472227-1798511482_v1_1798594628_signed.pdf?download=1"
+    }
+  ]
+}

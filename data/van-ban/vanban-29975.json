@@ -1757,6 +1757,13 @@
   "linh_vuc": [
     "Tài chính, thuế, ngân hàng"
   ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "29/2001/QH10",
+      "id": "vanban-9623"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",
@@ -1784,11 +1791,6 @@
       "id": "vanban-75058"
     },
     {
-      "loai": "huong_dan",
-      "so_ky_hieu": "85/NĐ-CP",
-      "id": "vanban-27495"
-    },
-    {
       "loai": "sua_doi",
       "so_ky_hieu": "106/2016/QH13",
       "id": "congbao-19620"
@@ -1797,6 +1799,16 @@
       "loai": "sua_doi",
       "so_ky_hieu": "21/2012/QH13",
       "id": "congbao-952"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "54/2014/QH13",
+      "id": "congbao-4248"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "71/2014/QH13",
+      "id": "congbao-8160"
     },
     {
       "loai": "thay_the",

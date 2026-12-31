@@ -23,7 +23,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/nghi-dinh/50-2008-nd-cp.md",
-  "so_dieu": 30,
+  "so_dieu": 31,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -221,9 +221,14 @@
     {
       "kind": "chuong",
       "so": "III",
-      "tieu_de": "QUY ĐỊNH ĐỐI VỚI NGƯỜI, TÀU, THUYỀN",
+      "tieu_de": "QUY ĐỊNH ĐỐI VỚI NGƯỜI, TÀU, THUYỀN"
+    },
+    {
+      "kind": "dieu",
+      "so": "15",
+      "tieu_de": "Tàu, thuyền nhập cảnh, xuất cảnh, quá cảnh, chuyển cảng",
+      "vi_tri": "Chương III",
       "noi_dung": [
-        "Điều15. Tàu, thuyền nhập cảnh, xuất cảnh, quá cảnh, chuyển cảng",
         "Tàu, thuyền Việt Nam, nước ngoài nhập cảnh, xuất cảnh, quá cảnh và chuyển cảng phải được phép của cơ quan có thẩm quyền Việt Nam và qua đúng cửa khẩu, luồng hàng hải, tuyến quá cảnh đã được phép."
       ]
     },

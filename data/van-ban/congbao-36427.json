@@ -1096,6 +1096,28 @@
     "Giáo dục, khoa học, thông tin",
     "Doanh nghiệp, đầu tư, thương mại"
   ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "107/2013/NĐ-CP",
+      "id": "congbao-8382"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "119/2017/NĐ-CP",
+      "id": "congbao-24980"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "51/2019/NĐ-CP",
+      "id": "congbao-29107"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "99/2013/NĐ-CP",
+      "id": "congbao-7825"
+    }
+  ],
   "bi_tac_dong": [
     {
       "loai": "bai_bo_mot_phan",

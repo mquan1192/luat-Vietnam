@@ -5,7 +5,7 @@ khop: bị đuổi việc|đuổi việc|cho nghỉ việc|bị cho nghỉ|bị 
 khop: công ty|chủ|sếp + chấm dứt hợp đồng + trái luật|trái pháp luật|vô lý|không lý do|không báo trước|bồi thường
 tru: học sinh|đảng viên|công chức|viên chức|thử việc
 can_cu: congbao-30232 36,37,41,46,122,125,190 | e48acad56742
-da_xem: 52/2026/QH16
+da_xem: 52/2026/QH16, 124/2025/QH15, 71/2025/QH15
 moc: 01/03/2027 | Luật 52/2026/QH16 sửa Bộ luật Lao động, các điều dùng trong thẻ không đổi | da-ghi
 kiem_ngay: 23/12/2026
 trang_thai: da-duyet

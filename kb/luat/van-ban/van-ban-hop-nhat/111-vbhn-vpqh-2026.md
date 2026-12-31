@@ -35,7 +35,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
 - Trang văn bản: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-111-vbhn-vpqh-469594.htm> (tải lúc 13/12/2026 12:38 (giờ VN))
 - Đăng trên: [Công báo số 302 ngày 02/06/2026](https://congbao.chinhphu.vn/cong-bao/302-47221.htm)
 - Bản gốc `2026_302_111/VBHN-VPQH.docx`: lưu tại `raw/congbao/469594/2026_302_111-VBHN-VPQH.docx`, sha256 `9000aa87086ff5d4b9d6da6f31947e776fd095be1fb7fc94e9dc5beac2e77bdb`
-- Bản gốc `2026_302_111/VBHN-VPQH.pdf`: chưa lưu, tải tại nguồn
+- Bản gốc `2026_302_111/VBHN-VPQH.pdf`: lưu tại `raw/congbao/469594/2026_302_111-VBHN-VPQH.pdf`, sha256 `9e70e42292f18b36f29d1c7616b8f4cb0d4efc5cf70eb8d0247fa878673bc8fd`
 - Ghi chú: nội dung dưới đây trích tự động từ bản .docx của nguồn; khi cần căn cứ pháp lý, đối chiếu bản gốc.
 
 ## Mục lục
@@ -46,6 +46,7 @@ Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu
   - Điều 3. Đối tượng không chịu thuế
   - Điều 4. Người nộp thuế
 - **Chương II. CĂN CỨ TÍNH THUẾ**
+  - Điều 5. Căn cứ và phương pháp tính thuế
   - Điều 6. Giá tính thuế
   - Điều 7. Thời điểm xác định thuế tiêu thụ đặc biệt
   - Điều 8. Thuế suất và mức thuế tuyệt đối
@@ -168,7 +169,9 @@ _111/VBHN-VPQH · Chương I_
 
 ### Chương II. CĂN CỨ TÍNH THUẾ
 
-Căn cứ và phương pháp tính thuế
+##### Điều 5. Căn cứ và phương pháp tính thuế
+
+_111/VBHN-VPQH · Chương II_
 
 1. Căn cứ tính thuế:
 

@@ -6,7 +6,7 @@ khop: án phí + bao nhiêu|mức|tạm ứng
 tru: hình sự|xử phạt
 can_cu: vbpl-126526 6,7,12,17,26,27,29,32,34 | a79c291ac677
 can_cu: congbao-18411 146,147,195 | 4692e5413466
-da_xem: 85/2025/QH15
+da_xem: 85/2025/QH15, 45/2019/QH14, 13/2022/QH15, 19/2023/QH15, 34/2024/QH15, 46/2024/QH15, 142/2025/QH15
 kiem_ngay: 23/12/2026
 ---
 

@@ -844,6 +844,16 @@
   "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice. Một phần dấu tiếng Việt do máy khôi phục, đối chiếu bản gốc khi trích dẫn.",
   "quan_he": [
     {
+      "loai": "sua_doi",
+      "so_ky_hieu": "16/1999/QH10",
+      "id": "vanban-7231"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "78/2015/QH13",
+      "id": "congbao-15264"
+    },
+    {
       "loai": "thay_the",
       "so_ky_hieu": "43/2009/QH12",
       "id": "vanban-92339"
@@ -859,6 +869,16 @@
       "loai": "huong_dan",
       "so_ky_hieu": "72/2020/NĐ-CP",
       "id": "congbao-31579"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "14/2026/QH16",
+      "id": "congbao-470449"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "98/2025/QH15",
+      "id": "congbao-45533"
     }
   ],
   "tinh_trang": "con_hieu_luc",

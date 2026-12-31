@@ -6,7 +6,7 @@ khop: chạy + bao nhiêu km|tối đa bao nhiêu
 tru: phạt|mức phạt|xử phạt|lỗi|vượt quá tốc độ|chạy quá tốc độ|đường sắt|tàu|internet|mạng
 can_cu: congbao-43378 6,7,8,9 | 9dc8cc9647fb
 can_cu: congbao-42555 34 | fe3e44f5388e
-da_xem: 236/2026/NĐ-CP, 241/2026/NĐ-CP
+da_xem: 236/2026/NĐ-CP, 241/2026/NĐ-CP, 09/2025/TT-BXD, 118/2025/QH15
 kiem_ngay: 22/12/2026
 trang_thai: da-duyet
 ---

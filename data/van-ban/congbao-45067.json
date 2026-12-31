@@ -737,6 +737,16 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "74/2024/NĐ-CP",
       "id": "congbao-42170"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "112/2021/NĐ-CP",
+      "id": "congbao-34959"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "152/2020/NĐ-CP",
+      "id": "congbao-32864"
     }
   ],
   "bi_tac_dong": [
@@ -749,6 +759,11 @@
       "loai": "bai_bo_mot_phan",
       "so_ky_hieu": "219/2025/NĐ-CP",
       "id": "congbao-45798"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "293/2025/NĐ-CP",
+      "id": "congbao-46568"
     }
   ],
   "tinh_trang": "con_hieu_luc",

@@ -16,7 +16,7 @@
     "files": [
       {
         "name": "2026_302_111/VBHN-VPQH.docx",
-        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw8J4RMYNYcQr_IYUo4G3Vces7K27tX_f13sjCh9o526FrSUJZSoTJN5FJkkH4OE6I17lvtEvDcNA3QjmB1rm_sw~~&file_name=2026_302_111%2fVBHN-VPQH.docx",
+        "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/6/2/469594-1780306662_1780362419_signed.docx?download=1",
         "path": "raw/congbao/469594/2026_302_111-VBHN-VPQH.docx",
         "sha256": "9000aa87086ff5d4b9d6da6f31947e776fd095be1fb7fc94e9dc5beac2e77bdb",
         "bytes": 92635,
@@ -24,12 +24,16 @@
       },
       {
         "name": "2026_302_111/VBHN-VPQH.pdf",
-        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw8J4RMYNYcQr_IYUo4G3VcYdPeSYsG_HaTuKiOVSxyrDV1DJ70LcW9RlVxZY9dSByTWZ27_IqnzCBrXtTBOL5cA~~&file_name=2026_302_111%2fVBHN-VPQH.pdf"
+        "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/6/2/469594-1780306662_v1_1780362430_signed.pdf?download=1",
+        "path": "raw/congbao/469594/2026_302_111-VBHN-VPQH.pdf",
+        "sha256": "9e70e42292f18b36f29d1c7616b8f4cb0d4efc5cf70eb8d0247fa878673bc8fd",
+        "bytes": 766510,
+        "content_type": "application/pdf; charset=utf-8"
       }
     ]
   },
   "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/111-vbhn-vpqh-2026.md",
-  "so_dieu": 10,
+  "so_dieu": 11,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -120,9 +124,14 @@
     {
       "kind": "chuong",
       "so": "II",
-      "tieu_de": "CĂN CỨ TÍNH THUẾ",
+      "tieu_de": "CĂN CỨ TÍNH THUẾ"
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "tieu_de": "Căn cứ và phương pháp tính thuế",
+      "vi_tri": "Chương II",
       "noi_dung": [
-        "Căn cứ và phương pháp tính thuế",
         "1. Căn cứ tính thuế:",
         "a) Căn cứ tính thuế tiêu thụ đặc biệt áp dụng phương pháp tính thuế theo tỷ lệ phần trăm là giá tính thuế của hàng hóa, dịch vụ chịu thuế và thuế suất;",
         "b) Căn cứ tính thuế tiêu thụ đặc biệt áp dụng phương pháp tính thuế tuyệt đối là lượng hàng hóa chịu thuế và mức thuế tuyệt đối.",

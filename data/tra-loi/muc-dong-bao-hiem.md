@@ -12,7 +12,7 @@ can_cu: congbao-469550 3 | 0a54dac95368
 can_cu: congbao-46568 3 | 8972148d0038
 can_cu: congbao-470908 3,5 | 9939f3a47634
 can_cu: congbao-472055 3 | 3f5b0a2a1ca6
-da_xem: 53/2026/QH16, 52/2026/QH16, 424/2026/NĐ-CP, 399/2026/NĐ-CP
+da_xem: 53/2026/QH16, 52/2026/QH16, 424/2026/NĐ-CP, 399/2026/NĐ-CP, 142/2025/QH15, 158/2025/NĐ-CP, 73/2025/QH15
 moc: 01/01/2027 | Mức trần bảo hiểm thất nghiệp tăng theo lương tối thiểu mới | da-ghi
 moc: 01/02/2027 | Mức đóng tai nạn lao động còn 0,3% đến hết năm 2027 | da-ghi
 moc: 01/01/2028 | Mức đóng tai nạn lao động trở lại 0,5%
