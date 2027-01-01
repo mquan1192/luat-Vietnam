@@ -1,4 +1,5 @@
 // Menu sổ xuống của header: rê chuột là mở; chạm và bàn phím vẫn mở được.
+// Bản 2 (01/01/2027): chạm lại nút hoặc chạm ra ngoài thì đóng, cả trên Safari.
 // Khuôn: <div class="qh-m"><button aria-expanded="false" aria-controls="x">…</button><div class="qh-bang" id="x">…</div></div>
 // Chép nguyên file. Nạp bằng defer. Không có JavaScript thì CSS :focus-within vẫn mở được.
 (() => {
@@ -7,6 +8,8 @@
   const root = document.documentElement;
   const timers = new WeakMap();
   const pinned = new WeakSet();
+  // Lần nhấn gần nhất. Không dùng pointerType của click: WebKit ghi "mouse" cả khi chạm.
+  let press = null;
   const all = () => document.querySelectorAll('.qh-m.qh-mo');
   const isOpen = (m) => m.classList.contains('qh-mo');
   const button = (m) => m.querySelector(':scope > button');
@@ -38,12 +41,25 @@
     clearTimeout(timers.get(m));
     if (isOpen(m) && !pinned.has(m)) later(m, false, CLOSE_MS);
   });
+  const closeOutside = (target, from) => {
+    for (const m of all()) if (!m.contains(target) && !m.contains(from)) set(m, false);
+  };
+  document.addEventListener('pointerdown', (e) => {
+    press = { type: e.pointerType, target: e.target };
+  });
+  // Chạm vào chỗ trống trên WebKit không sinh click. Vuốt để cuộn thì ra pointercancel, không đóng.
+  document.addEventListener('pointerup', (e) => closeOutside(e.target, press && press.target));
+  // Kéo một liên kết trên WebKit: lần bấm kế không có pointerdown, nên xóa lần nhấn cũ ngay lúc kéo.
+  for (const type of ['pointercancel', 'dragstart']) document.addEventListener(type, () => { press = null; });
   document.addEventListener('click', (e) => {
+    const type = press && press.type;
+    const from = press && press.target;
+    press = null;
     const m = e.target.closest('.qh-m');
-    for (const other of all()) if (!other.contains(e.target)) set(other, false);
+    closeOutside(e.target, from);
     if (!m || !button(m).contains(e.target)) return;
     // Chuột: rê đã mở rồi, bấm thêm chỉ ghim lại. detail = 0 là bấm bằng bàn phím.
-    if (e.pointerType === 'mouse' && e.detail > 0) {
+    if (type === 'mouse' && e.detail > 0) {
       set(m, true);
       pinned.add(m);
     } else {
