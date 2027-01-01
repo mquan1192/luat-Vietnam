@@ -47,6 +47,7 @@ Trang này ghi tính năng nào nằm ở bản phát hành nào, và các số 
 ## Đã gộp, chờ bản sau v0.1.22
 
 - Đầu trang theo mẫu chung của các trang QHome: nút Đăng nhập hiện ở mọi cỡ màn (trước đây ẩn dưới 1500 px), người đã đăng nhập có nút tài khoản. Menu rê chuột là mở. A+ có ở mọi cỡ màn. Cửa sổ hẹp thì A+, sáng tối, ngôn ngữ gom vào Cài đặt. Sáng tối và chữ to dùng chung giữa các trang QHome.
+- `qid-client` 0.3.0: người đã đăng nhập ở trang QHome khác được nhận ra mà không thấy trang đăng nhập nháy qua. Cần `qid` v0.6.0 ở nơi đăng nhập; trước đó trang vẫn chạy như cũ.
 
 ## Mới ở v0.1.22
 

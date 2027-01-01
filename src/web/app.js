@@ -842,9 +842,17 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
     if (do_().length) toast(T('Còn ghi chú chưa lưu nên chưa đăng xuất.')); else f.submit();
   });
   $('#tkSo')?.addEventListener('click', () => { dongMenu(); soBtn.click(); });
-  /* qid.js không nạp được thì coi là khách: nút Đăng nhập vẫn phải hiện */
-  if (drawer && drawer.dataset.tk !== undefined) (window.qid || Promise.resolve({ signed_in: false })).then(async nguoi => {
+  /* qid.js báo người xem là ai qua `window.qid` và sự kiện `qid:change`. Lượt hỏi ngầm có thể mất vài giây mà trang
+     không tải lại, nên khách đổi thành người đã đăng nhập ngay trên trang đang đọc. */
+  let ai = null;
+  async function doiNguoi(nguoi) {
+    const moi = nguoi.signed_in ? nguoi.email : '', cu = ai;
+    if (moi === cu) return;
+    ai = moi;
+    /* Hết đăng nhập hoặc đổi người: tải lại để không sót sổ của người trước */
+    if (cu) { location.reload(); return; }
     nutTaiKhoan(nguoi);
+    $('.gvao', drawer)?.remove();
     if (!nguoi.signed_in) {
       const dn = $('#dnBtn');
       if (dn) $('footer', drawer).append(el('p', { className: 'gvao' }, el('a', { href: dn.href, textContent: T('Đăng nhập') }), ' ' + T('để mở được sổ này trên mọi máy.')));
@@ -853,10 +861,14 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
     const r = await goi('GET', '');
     if (!r || !r.ok) { toast(T('Chưa mở được sổ theo tài khoản. Tải lại trang để thử lại.')); return; }
     const ds = (await r.json()).muc;
+    /* Ghi chú chèn vào làm trang dài ra: giữ điều đang mở theo #, trừ khi người đọc đã cuộn đi chỗ khác */
+    const x = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    const y = x ? x.getBoundingClientRect().top : -1, dangXem = scrollY && y >= 0 && y < innerHeight;
     memo = []; tk = nguoi; nhan(ds); dauSo(); veHet();
-    if (location.hash) { const x = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (x && scrollY && $('.gtc')) x.scrollIntoView(); }
+    if (dangXem && $('.gtc')) x.scrollIntoView();
     let hoi = true; try { hoi = !localStorage.getItem(KEY_HOI); } catch (e) { hoi = false; }
-    if (hoi && load().length && !drawer.classList.contains('open')) soBtn.click();
+    const oGo = document.activeElement;
+    if (hoi && load().length && !drawer.classList.contains('open') && !(oGo && oGo.value)) soBtn.click();
     const lai = async () => {
       if (document.visibilityState !== 'visible') return;
       await Promise.all(memo.filter(m => m.sua).map(m => luu(m)));
@@ -867,7 +879,12 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
     });
     addEventListener('online', lai);
     addEventListener('beforeunload', e => { if (memo.some(m => m.sua && (m.hong || m.lech))) e.preventDefault(); });
-  });
+  }
+  if (drawer && drawer.dataset.tk !== undefined) {
+    document.addEventListener('qid:change', e => doiNguoi(e.detail));
+    /* Sự kiện có thể đã phát trước khi file này chạy. qid.js không nạp được thì coi là khách: vẫn phải có nút Đăng nhập */
+    (window.qid || Promise.resolve({ signed_in: false })).then(doiNguoi);
+  }
 
   function paintBtns() {
     for (const b of $$('button.so-add')) {

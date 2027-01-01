@@ -37,7 +37,7 @@
 | 🤖 **Chọn điều hợp nhất** | Kết quả nhanh hiện trước; mô hình lớn đọc 30 đến 40 điều rồi chọn 3, máy đông thì dùng mô hình nhỏ | Có điều đúng ở 104/115 câu, đứng đầu ở 86 câu | [`ai_chon.rs`](src/web/ai_chon.rs) |
 | 🚦 **Nhiều người hỏi AI cùng lúc** | AI chạy ở hàng chờ riêng, câu trùng chỉ tính một lần | 40 người cùng lúc: mở văn bản trung vị 7 ms (trước là 1.793 ms); đổi lại, khối AI chờ trung vị 28 giây | [`hang_cho.rs`](src/web/hang_cho.rs) |
 | 📜 **File cũ, nhiều định dạng** | Ghép văn bản đăng rải nhiều số Công báo, đổi phông TCVN3 sang Unicode, nhận dạng chữ bản scan | Mỗi lần dựng kho đều kiểm; CI không cho qua khi văn bản thiếu phần hoặc không tách được điều | [`kiem.rs`](src/kiem.rs) |
-| 🛡️ **Trang gọn và kín** | HTML dựng ở máy chủ, chữ nhúng sẵn, CSP chỉ cho tài nguyên cùng nguồn | Tắt JavaScript vẫn tìm, lọc và đọc được | [`mod.rs`](src/web/mod.rs) |
+| 🛡️ **Trang gọn và kín** | HTML dựng ở máy chủ, chữ nhúng sẵn, CSP chỉ cho tài nguyên cùng nguồn và khung đăng nhập QHome | Tắt JavaScript vẫn tìm, lọc và đọc được | [`mod.rs`](src/web/mod.rs) |
 
 <sub>Đo ngày 24/12/2026 trên bản v0.1.13, máy thử 4 nhân, kho 27.584 văn bản; riêng số 40 người cùng lúc đo trên kho 21.924 văn bản (<a href="https://github.com/mquan1192/luat-Vietnam/pull/27">PR 27</a>, <a href="https://github.com/mquan1192/luat-Vietnam/pull/40">PR 40</a>). Bộ câu hỏi và cách đo: <a href="tests/do-tim/README.md">tests/do-tim</a>; chi tiết: <a href="docs/TRANG_THAI.md">docs/TRANG_THAI.md</a>.</sub>
 

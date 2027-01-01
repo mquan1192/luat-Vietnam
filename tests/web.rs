@@ -694,6 +694,7 @@ fn header_bao_mat() {
         "script đầu trang phải được phép theo mã băm"
     );
     assert!(!csp.contains("script-src 'self' 'unsafe-inline'"));
+    assert!(csp.contains("frame-src 'self' https://id.qhome.cloud;"));
     assert_eq!(h["x-content-type-options"], "nosniff");
     assert_eq!(h["referrer-policy"], "strict-origin-when-cross-origin");
     assert_eq!(h["x-frame-options"], "SAMEORIGIN");
