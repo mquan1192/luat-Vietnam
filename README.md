@@ -63,7 +63,6 @@ Tính năng gộp vào `main` rồi gom lại thành bản phát hành, nên tra
 | Mới ở v0.1.23 | Đầu trang theo mẫu chung của các trang QHome: nút Đăng nhập và A+ có ở mọi cỡ màn, menu rê chuột là mở, sáng tối và chữ to nhớ chung giữa các trang. Đã đăng nhập ở trang QHome khác thì mở QLaw là được nhận ra, không thấy trang đăng nhập nháy qua |
 | Mới ở v0.1.22 | Icon chữ Q mới theo khuôn chung của các trang QHome: logo đầu trang, favicon, icon màn hình chính, logo động, ảnh chia sẻ |
 | Mới ở v0.1.21 | Rà lại kho: thêm 6.478 quan hệ sửa đổi, 580 văn bản đổi tình trạng hiệu lực, 139 văn bản có thêm chữ. Trên Safari, mở thẳng một điều trong luật dài đã tới đúng chỗ; nút Quay lại về đúng điều đang đọc |
-| Mới ở v0.1.20 | Trang không giật khi tải, tìm tên luật có dòng mở thẳng văn bản, trang Trả lời nhanh gập theo lĩnh vực, đọc văn bản trên điện thoại gọn hơn. Sửa quan hệ giữa nghị định và luật bị ghi nhầm. Có toàn văn Luật Ngân sách nhà nước 59/2026/QH16. Đăng nhập và sổ ghi theo tài khoản đã có trong bản này nhưng mặc định tắt |
 | Chưa đủ | Điều ước quốc tế: 838 văn bản đọc được toàn văn, khoảng 1.080 văn bản mới có thông tin và liên kết nguồn |
 
 Từng tính năng nằm ở bản nào và cách đếm: [`docs/TRANG_THAI.md`](docs/TRANG_THAI.md).
