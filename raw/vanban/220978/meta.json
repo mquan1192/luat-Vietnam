@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220978",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220978&classid=1",
+  "fetched_at": "2027-01-01T00:03:57.766807022Z",
+  "page_sha256": "b2897e8e28d9f24939f6f0a0493313a2f84e788d42455f624b77b889eb2d6352",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Cao Huy",
+    "Số, ký hiệu": "43/2026/TT-BNV",
+    "Trích yếu": "Quy định kỹ thuật và cấu trúc dữ liệu tài liệu lưu trữ trao đổi với Cơ sở dữ liệu tài liệu lưu trữ Phông Lưu trữ Nhà nước Việt Nam"
+  },
+  "files": [
+    {
+      "name": "43-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/43-bnv.signed.pdf",
+      "path": "raw/vanban/220978/43-bnv.signed.pdf",
+      "sha256": "b72eb343306851bac3019f9a45097e4dc069cb5004f4ce226fad77e6866a4354",
+      "bytes": 2124662,
+      "content_type": "application/pdf"
+    }
+  ]
+}

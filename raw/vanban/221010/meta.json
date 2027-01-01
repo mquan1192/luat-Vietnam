@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "221010",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=221010&classid=1",
+  "fetched_at": "2027-01-01T00:02:58.987004638Z",
+  "page_sha256": "18dabadad4f2c6c45de201f3b9a35bffc43bd14dc6a86c89febf34212579aca7",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/12/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "66.27/2026/NQ-CP",
+    "Trích yếu": "Về xử lý khó khăn, vướng mắc trong việc thực hiện nhiệm vụ, quyền hạn của chính quyền địa phương"
+  },
+  "files": [
+    {
+      "name": "66.27_2026_nq-cp_30122026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/66.27_2026_nq-cp_30122026-signed.signed.pdf",
+      "path": "raw/vanban/221010/66.27_2026_nq-cp_30122026-signed.signed.pdf",
+      "sha256": "7a69c0283aa98aa400859cf3f201b1bbb46e9eab1d1a2074b10a96004dad91a0",
+      "bytes": 1920809,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "472242",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-61-2026-tt-nhnn-472242.htm",
+  "fetched_at": "2027-01-01T00:01:40.722220806Z",
+  "page_sha256": "dfc3ffd2e304d32389aef24e7f50ed12e2c812d17b80fe5629907d34b56233a4",
+  "attrs": {
+    "Công báo": "672",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/12/2026",
+    "Ngày hiệu lực": "04/02/2027",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "61/2026/TT-NHNN",
+    "Trích yếu": "Sửa đổi, bổ sung một số Thông tư của Thống đốc Ngân hàng Nhà nước Việt Nam trong lĩnh vực thành lập và hoạt động ngân hàng do thay đổi cơ cấu, tổ chức bộ máy"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/672-47711.htm",
+  "cong_bao_title": "Công báo số 672 ngày 2026-12-31",
+  "files": [
+    {
+      "name": "2026_672_61/2026/TT-NHNN.docx",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/31/472242-1798617793_1798680335_signed.docx?download=1",
+      "path": "raw/congbao/472242/2026_672_61-2026-TT-NHNN.docx",
+      "sha256": "4e0ccb220fdd1d89388c2f0b2d7578c083b7a79b42a463e36aca9da4cb9e0de2",
+      "bytes": 65189,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document; charset=utf-8"
+    },
+    {
+      "name": "2026_672_61/2026/TT-NHNN.pdf",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/31/472242-1798617793_v1_1798680345_signed.pdf?download=1"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220977",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220977&classid=1",
+  "fetched_at": "2027-01-01T00:04:00.684983701Z",
+  "page_sha256": "273b0eb024d81182dc01cef93c79c1f41c0db1d979730258f3eadf854ffe6495",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/12/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Cao Huy",
+    "Số, ký hiệu": "42/2026/TT-BNV",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 05/2025/TT-BNV ngày 14 tháng 5 năm 2025 của Bộ trưởng Bộ Nội vụ quy định nghiệp vụ lưu trữ tài liệu lưu trữ số và Thông tư số 06/2025/TT-BNV ngày 15 tháng 5 năm 2025 của Bộ trưởng Bộ Nội vụ quy định chi tiết một số điều của Luật Lưu trữ"
+  },
+  "files": [
+    {
+      "name": "42-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/42-bnv.signed.pdf",
+      "path": "raw/vanban/220977/42-bnv.signed.pdf",
+      "sha256": "85d288202c117787e3d8505bd5c78e80cbb581a470d705c76bfb6f1952ca9b96",
+      "bytes": 735806,
+      "content_type": "application/pdf"
+    }
+  ]
+}

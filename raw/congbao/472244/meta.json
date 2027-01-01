@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "472244",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-449-2026-nd-cp-472244.htm",
+  "fetched_at": "2027-01-01T00:01:21.057604553Z",
+  "page_sha256": "a6de59e30c5669c988fce909a15a7640703fb7b965df05b00eb5aef07c42387c",
+  "attrs": {
+    "Công báo": "672",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "22/12/2026",
+    "Ngày hiệu lực": "01/07/2027",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "449/2026/NĐ-CP",
+    "Trích yếu": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý ngoại thương về xuất xứ hàng hóa"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/672-47711.htm",
+  "cong_bao_title": "Công báo số 672 ngày 2026-12-31",
+  "files": [
+    {
+      "name": "2026_672_449/2026/NĐ-CP.docx",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/31/472244-1798617800_1798680287_signed.docx?download=1",
+      "path": "raw/congbao/472244/2026_672_449-2026-NĐ-CP.docx",
+      "sha256": "6f4a8e95aba707c28b8214fa5c4ac9e1725eb6b766a6ea764a7d8dee47f0390e",
+      "bytes": 64731,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document; charset=utf-8"
+    },
+    {
+      "name": "2026_672_449/2026/NĐ-CP.pdf",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/31/472244-1798617800_v1_1798680298_signed.pdf?download=1"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "source": "vanban",
+  "id": "221005",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=221005&classid=1",
+  "fetched_at": "2027-01-01T00:04:07.905013765Z",
+  "page_sha256": "86339928a999fb4a634d2677153991cd75c5b7ca4b42de708ae3eb27d4be91b7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Nguyễn Mạnh Khương",
+    "Số, ký hiệu": "41/2026/TT-BNV",
+    "Trích yếu": "Ban hành các quy trình kiểm định kỹ thuật an toàn lao động đối với thiết bị trò chơi và hệ thống cáp treo chở người thuộc trách nhiệm quản lý nhà nước của Bộ Nội vụ"
+  },
+  "files": [
+    {
+      "name": "41-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/41-bnv.signed.pdf",
+      "path": "raw/vanban/221005/41-bnv.signed.pdf",
+      "sha256": "6968b417f348939563bd2f86528c04e4cb4dcee44356caad19c29911797e4425",
+      "bytes": 641057,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "ii.1.qtkdv.1_2026sanbieudiendidong.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/ii.1.qtkdv.1_2026sanbieudiendidong.pdf",
+      "path": "raw/vanban/221005/ii.1.qtkdv.1_2026sanbieudiendidong.pdf",
+      "sha256": "30bf54c9a052638e14cee1cf3ab35a7feca0f258c231b1f7504044ca6f3b6fa0",
+      "bytes": 891578,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "ii.2.qtkdv.2_2026tauluoncaotoc.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/ii.2.qtkdv.2_2026tauluoncaotoc.pdf",
+      "path": "raw/vanban/221005/ii.2.qtkdv.2_2026tauluoncaotoc.pdf",
+      "sha256": "1c6206e7b33dd2ae1dae9e04c02eab1b9f39f872ff9caf0310fd41bd13bb4a54",
+      "bytes": 921340,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "ii.3.qtkdv.3_2026mangtruot.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/ii.3.qtkdv.3_2026mangtruot.pdf",
+      "path": "raw/vanban/221005/ii.3.qtkdv.3_2026mangtruot.pdf",
+      "sha256": "b5a7a195705dead0580d21b597c8edc854489afbc139046bd42b6243e3b4aded",
+      "bytes": 916892,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "ii.4.qtkdv.4_2026duquay.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/ii.4.qtkdv.4_2026duquay.pdf",
+      "path": "raw/vanban/221005/ii.4.qtkdv.4_2026duquay.pdf",
+      "sha256": "19fcc5d9120d650834f2a8f049831a21d1e77c13f9250781d688418298594fcb",
+      "bytes": 916945,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "ii.5.qtkdv.5_2026hethongcaptreochonguoi.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/ii.5.qtkdv.5_2026hethongcaptreochonguoi.pdf",
+      "path": "raw/vanban/221005/ii.5.qtkdv.5_2026hethongcaptreochonguoi.pdf",
+      "sha256": "e28f8230aad9af8cdea27f7b1e8c501d83b55a2faa2519bfcfd4996a637a726c",
+      "bytes": 944394,
+      "content_type": "application/pdf"
+    }
+  ]
+}

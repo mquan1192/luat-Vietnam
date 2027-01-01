@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "221013",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=221013&classid=1",
+  "fetched_at": "2027-01-01T00:05:13.120650360Z",
+  "page_sha256": "74f42dd66df639832ba2289939a26b1b8b4c20790dd1de3fdacb6c073de6e33c",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/12/2026",
+    "Ngày hiệu lực": "01/10/2027",
+    "Người ký": "Đoàn Thái Sơn",
+    "Số, ký hiệu": "65/2026/TT-NHNN",
+    "Trích yếu": "Quy định về hệ thống kiểm soát nội bộ của tổ chức tín dụng phi ngân hàng"
+  },
+  "files": [
+    {
+      "name": "65-nhnn.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/65-nhnn.signed.pdf",
+      "path": "raw/vanban/221013/65-nhnn.signed.pdf",
+      "sha256": "94a67af02b2b4744971b3df96901a7c8640b598537f84e5b088e3665a17c6c93",
+      "bytes": 6082243,
+      "content_type": "application/pdf"
+    }
+  ]
+}

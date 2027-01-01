@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220958",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220958&classid=1",
+  "fetched_at": "2027-01-01T00:03:11.615969899Z",
+  "page_sha256": "02494a2ebe2d379a3087df1d966ebb562b1d17949a3ac1057dbbb19038314d85",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/12/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "463/2026/NĐ-CР",
+    "Trích yếu": "Quy định chi tiết về kinh doanh khí N2O để sử dụng cho mục đích y tế, công nghệ thực phẩm, kiểm nghiệm, nghiên cứu khoa học và mục đích khác"
+  },
+  "files": [
+    {
+      "name": "463_2026_ndcp_30122026_1-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/463_2026_ndcp_30122026_1-signed.signed.pdf",
+      "path": "raw/vanban/220958/463_2026_ndcp_30122026_1-signed.signed.pdf",
+      "sha256": "5ce286815552628ca745680d8572f4854fc8927007ad76dc3ab6e5be091d62bb",
+      "bytes": 758340,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "220983",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220983&classid=1",
+  "fetched_at": "2027-01-01T00:03:50.259269390Z",
+  "page_sha256": "a63cec19f39c1f81aec8a1286a41c9d92523665c58ffa94d1387be73668785f7",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Vũ Mạnh Hà",
+    "Số, ký hiệu": "69/2026/TT-BYT",
+    "Trích yếu": "Quy định về quản lý nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo thuộc phạm vi quản lý nhà nước của Bộ Y tế"
+  },
+  "files": [
+    {
+      "name": "69-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/69-byt.signed.pdf",
+      "path": "raw/vanban/220983/69-byt.signed.pdf",
+      "sha256": "4cbf022293cf3d464ac70e1949237803fa70bd7a32bd1754570b3c3fc0ccbc5a",
+      "bytes": 971364,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "69-byt-kem.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/69-byt-kem.pdf",
+      "path": "raw/vanban/220983/69-byt-kem.pdf",
+      "sha256": "ec84850b9f83fd632a241edab3df593409ad26103351c289aff4248daecaa268",
+      "bytes": 581491,
+      "content_type": "application/pdf"
+    }
+  ]
+}

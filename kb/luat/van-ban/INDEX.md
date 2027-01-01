@@ -11,9 +11,9 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Hướng dẫn](#huong-dan) | 1 |
 | [Luật](#luat) | 617 |
 | [Lệnh](#lenh) | 1 |
-| [Nghị quyết](#nghi-quyet) | 2786 |
+| [Nghị quyết](#nghi-quyet) | 2789 |
 | [Nghị quyết liên tịch](#nghi-quyet-lien-tich) | 25 |
-| [Nghị định](#nghi-dinh) | 4708 |
+| [Nghị định](#nghi-dinh) | 4713 |
 | [Pháp lệnh](#phap-lenh) | 58 |
 | [Quyết định](#quyet-dinh) | 3 |
 | [Thông báo](#thong-bao) | 7 |
@@ -1699,6 +1699,9 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 
 | Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |
 |---|---|---|---|---|
+| [54/2026/NQ-CP](nghi-quyet/54-2026-nq-cp.md) | 31/12/2026 | 01/01/2027 | Chính phủ | Về việc kéo dài thời hạn áp dụng thuế nhập khẩu ưu đãi, thuế bảo vệ môi trường đối với mặt hàng xăng, dầu, nguyên liệu sản xuất xăng, dầu và nhiên liệu bay |
+| [53/2026/NQ-CP](nghi-quyet/53-2026-nq-cp.md) | 30/12/2026 | 30/12/2026 | Chính phủ | Về giải pháp tháo gỡ khó khăn trong cấp phép nhập khẩu nguyên liệu làm thuốc để sản xuất bán thành phẩm thuốc xuất khẩu theo quy định tại điểm b khoản 3 Điều 60 Luật Dược |
+| [66.27/2026/NQ-CP](nghi-quyet/66-27-2026-nq-cp.md) | 30/12/2026 | 01/01/2027 | Chính phủ | Về xử lý khó khăn, vướng mắc trong việc thực hiện nhiệm vụ, quyền hạn của chính quyền địa phương |
 | [52/2026/NQ-CP](nghi-quyet/52-2026-nq-cp.md) | 27/12/2026 | 27/12/2026 | Chính phủ | Về việc kéo dài thời hạn hiệu lực Giấy phép kinh doanh xuất khẩu, nhập khẩu xăng dầu và Giấy xác nhận đủ điều kiện làm thương nhân đầu mối kinh doanh xăng dầu trong thời gian chuyển tiếp |
 | [51/2026/NQ-CP](nghi-quyet/51-2026-nq-cp.md) | 25/12/2026 | 25/12/2026 | Chính phủ | Về chính sách đặc thù trong thực hiện pháp luật quản lý thuế để tháo gỡ khó khăn cho người nộp thuế |
 | [50/2026/NQ-CP](nghi-quyet/50-2026-nq-cp.md) | 21/12/2026 | 21/12/2026 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị quyết số 26/2026/NQ-CP ngày 06 tháng 5 năm 2026 của Chính phủ về cơ chế, chính sách đặc thù nhằm tháo gỡ khó khăn trong tổ chức lấy mẫu, giám định và xác định danh tính hài cốt liệt sĩ còn thiếu thông tin bằng phương pháp giám định ADN |
@@ -4520,6 +4523,11 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 
 | Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |
 |---|---|---|---|---|
+| [463/2026/NĐ-CP](nghi-dinh/463-2026-nd-cp.md) | 30/12/2026 | 01/01/2027 | Chính phủ | Quy định chi tiết về kinh doanh khí N2O để sử dụng cho mục đích y tế, công nghệ thực phẩm, kiểm nghiệm, nghiên cứu khoa học và mục đích khác |
+| [464/2026/NĐ-CP](nghi-dinh/464-2026-nd-cp.md) | 30/12/2026 | 01/01/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 27/2016/NĐ-CP của Chính phủ quy định một số chế độ, chính sách đối với hạ sĩ quan, binh sĩ phục vụ tại ngũ, xuất ngũ và thân nhân của hạ sĩ quan, binh sĩ tại ngũ |
+| [465/2026/NĐ-CP](nghi-dinh/465-2026-nd-cp.md) | 30/12/2026 | 01/03/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 50/2014/NĐ-CP ngày 20 tháng 5 năm 2014 về quản lý dự trữ ngoại hối nhà nước |
+| [466/2026/NĐ-CP](nghi-dinh/466-2026-nd-cp.md) | 30/12/2026 | 15/02/2027 | Chính phủ | Quy định xử phạt vi phạm hành chính trong lĩnh vực giáo dục |
+| [468/2026/NĐ-CP](nghi-dinh/468-2026-nd-cp.md) | 30/12/2026 | 15/02/2027 | Chính phủ | Quy định cơ chế hoạt động, cơ chế quản lý tài chính đặc thù đối với Công ty trách nhiệm hữu hạn một thành viên - Tập đoàn Đường sắt Quốc gia Việt Nam |
 | [461/2026/NĐ-CP](nghi-dinh/461-2026-nd-cp.md) | 29/12/2026 | 15/02/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 87/2009/NĐ-CP ngày 19 tháng 10 năm 2009 của Chính phủ về vận tải đa phương thức (được sửa đổi, bổ sung bởi Nghị định số 144/2018/NĐ-CP ngày 16 tháng 10 năm 2018 của Chính phủ và Nghị định số 14/2026/NĐ-CP ngày 13 tháng 01 năm 2026 của Chính phủ) |
 | [458/2026/NĐ-CP](nghi-dinh/458-2026-nd-cp.md) | 28/12/2026 | 01/01/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 27/2026/NĐ-CP ngày 19 tháng 01 năm 2026 của Chính phủ quy định về Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức |
 | [459/2026/NĐ-CP](nghi-dinh/459-2026-nd-cp.md) | 28/12/2026 | 28/12/2026 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 172/2025/NĐ-CP ngày 30 tháng 6 năm 2025 của Chính phủ quy định về xử lý kỷ luật cán bộ, công chức, được sửa đổi, bổ sung bởi Nghị định số 251/2025/NĐ-CP ngày 23 tháng 9 năm 2025 của Chính phủ |
@@ -4530,13 +4538,13 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [456/2026/NĐ-CP](nghi-dinh/456-2026-nd-cp.md) | 25/12/2026 | 01/07/2027 | Chính phủ | Về đăng ký biện pháp bảo đảm |
 | [457/2026/NĐ-CP](nghi-dinh/457-2026-nd-cp.md) | 25/12/2026 | 01/03/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 181/2024/NĐ-CP ngày 31 tháng 12 năm 2024 của Chính phủ quy định chi tiết một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ về vật liệu nổ công nghiệp và tiền chất thuốc nổ |
 | [452/2026/NĐ-CP](nghi-dinh/452-2026-nd-cp.md) | 23/12/2026 | 15/02/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực đường bộ |
-| [449/2026/NĐ-CP](nghi-dinh/449-2026-nd-cp.md) | 22/12/2026 | 01/07/2027 | Chính phủ | Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý ngoại thương về xuất xứ hàng hóa |
-| [450/2026/NĐ-CP](nghi-dinh/450-2026-nd-cp.md) | 22/12/2026 | 01/03/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 23/2025/NĐ-CP, Nghị định số 332/2025/NĐ-CP và Nghị định số 101/2026/NĐ-CP để phân cấp, cắt giảm, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh thuộc phạm vi quản lý nhà nước của Bộ Khoa học và Công nghệ |
-| [451/2026/NĐ-CP](nghi-dinh/451-2026-nd-cp.md) | 22/12/2026 | 22/12/2026 | Chính phủ | Quy định về giải quyết khiếu nại trong lĩnh vực lao động, an toàn, vệ sinh lao động, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng |
+| [449/2026/NĐ-CP](nghi-dinh/449-2026-nd-cp.md) | 22/12/2026 | 01/07/2027 | CHÍNH PHỦ | Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý ngoại thương về xuất xứ hàng hóa |
+| [450/2026/NĐ-CP](nghi-dinh/450-2026-nd-cp.md) | 22/12/2026 | 01/03/2027 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 23/2025/NĐ-CP, Nghị định số 332/2025/NĐ-CP và Nghị định số 101/2026/NĐ-CP để phân cấp, cắt giảm, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh thuộc phạm vi quản lý nhà nước của Bộ Khoa học và Công nghệ |
+| [451/2026/NĐ-CP](nghi-dinh/451-2026-nd-cp.md) | 22/12/2026 | 22/12/2026 | CHÍNH PHỦ | Quy định về giải quyết khiếu nại trong lĩnh vực lao động, an toàn, vệ sinh lao động, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng |
 | [445/2026/NĐ-CP](nghi-dinh/445-2026-nd-cp.md) | 18/12/2026 | 01/02/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 110/2024/NĐ-CP ngày 30 tháng 8 năm 2024 của Chính phủ về công tác xã hội và Nghị định số 162/2025/NĐ-CP ngày 29 tháng 6 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Phòng, chống mua bán người |
 | [446/2026/NĐ-CP](nghi-dinh/446-2026-nd-cp.md) | 18/12/2026 | 01/03/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 141/2024/NĐ-CP ngày 28 tháng 10 năm 2024 của Chính phủ quy định chi tiết một số điều của Luật Phòng, chống nhiễm vi rút gây ra hội chứng suy giảm miễn dịch mắc phải ở người (HIV/AIDS) và Nghị định số 24/2020/NĐ-CP ngày 24 tháng 02 năm 2020 của Chính phủ quy định chi tiết một số điều của Luật Phòng, chống tác hại của rượu, bia |
 | [447/2026/NĐ-CP](nghi-dinh/447-2026-nd-cp.md) | 18/12/2026 | 01/01/2027 | CHÍNH PHỦ | Về quản lý cán cân thanh toán quốc tế và trạng thái đầu tư quốc tế của Việt Nam |
-| [448/2026/NĐ-CP](nghi-dinh/448-2026-nd-cp.md) | 18/12/2026 | 01/02/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 26/2023/NĐ-CP của Chính phủ về Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập khẩu ngoài hạn ngạch thuế quan, được sửa đổi, bổ sung bởi Nghị định số 21/2025/NĐ-CP, Nghị định số 199/2025/NĐ-CP và Nghị định số 201/2026/NĐ-CP |
+| [448/2026/NĐ-CP](nghi-dinh/448-2026-nd-cp.md) | 18/12/2026 | 01/02/2027 | CHÍNH PHỦ | Sửa đổi, bổ sung một số điều của Nghị định số 26/2023/NĐ-CP của Chính phủ về Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập khẩu ngoài hạn ngạch thuế quan, được sửa đổi, bổ sung bởi Nghị định số 21/2025/NĐ-CP, Nghị định số 199/2025/NĐ-CP và Nghị định số 201/2026/NĐ-CP |
 | [444/2026/NĐ-CP](nghi-dinh/444-2026-nd-cp.md) | 17/12/2026 | 01/02/2027 | CHÍNH PHỦ | Quy định xử phạt vi phạm hành chính trong hoạt động thương mại, sản xuất, buôn bán hàng giả, hàng cấm và bảo vệ quyền lợi người tiêu dùng |
 | [442/2026/NĐ-CP](nghi-dinh/442-2026-nd-cp.md) | 15/12/2026 | 30/01/2027 | Chính phủ | Quy định chức năng, nhiệm vụ và quyền hạn của đại học quốc gia |
 | [443/2026/NĐ-CP](nghi-dinh/443-2026-nd-cp.md) | 15/12/2026 | 01/02/2027 | Chính phủ | Sửa đổi, bổ sung một số điều của Nghị định số 105/2020/NĐ-CP ngày 08 tháng 9 năm 2020 của Chính phủ quy định chính sách phát triển giáo dục mầm non |

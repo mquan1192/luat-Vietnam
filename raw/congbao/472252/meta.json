@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "472252",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-450-2026-nd-cp-472252.htm",
+  "fetched_at": "2027-01-01T00:01:14.522323422Z",
+  "page_sha256": "3089d904a26561fbb69369f3f057bb6a8ba9e1d63c7dedf68ba4950a65a6259f",
+  "attrs": {
+    "Công báo": "672",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị định",
+    "Ngày ban hành": "22/12/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "450/2026/NĐ-CP",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 23/2025/NĐ-CP, Nghị định số 332/2025/NĐ-CP và Nghị định số 101/2026/NĐ-CP để phân cấp, cắt giảm, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh thuộc phạm vi quản lý nhà nước của Bộ Khoa học và Công nghệ"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/672-47711.htm",
+  "cong_bao_title": "Công báo số 672 ngày 2026-12-31",
+  "files": [
+    {
+      "name": "2026_672_450/2026/NĐ-CP.docx",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/31/472252-1798617831_1798680299_signed.docx?download=1",
+      "path": "raw/congbao/472252/2026_672_450-2026-NĐ-CP.docx",
+      "sha256": "fb127cd2e4576c1ba26141f532c0df919a16655a31b85a1be842ce2aa4532e24",
+      "bytes": 110447,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document; charset=utf-8"
+    },
+    {
+      "name": "2026_672_450/2026/NĐ-CP.pdf",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/31/472252-1798617831_v1_1798680310_signed.pdf?download=1"
+    }
+  ]
+}

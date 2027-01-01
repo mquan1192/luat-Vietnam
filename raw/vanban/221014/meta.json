@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "221014",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=221014&classid=1",
+  "fetched_at": "2027-01-01T00:03:54.465664375Z",
+  "page_sha256": "aa213a85c094aecbfe3d20dff07687520111773574ca2057dafd8395e98b54f9",
+  "attrs": {
+    "Cơ quan ban hành": "Ngân hàng Nhà nước Việt Nam",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/12/2026",
+    "Ngày hiệu lực": "14/02/2027",
+    "Người ký": "Phạm Tiến Dũng",
+    "Số, ký hiệu": "67/2026/TT-NHNN",
+    "Trích yếu": "Quy định về giao nhận, bảo quản, vận chuyển tiền mặt, tài sản quý, giấy tờ có giá"
+  },
+  "files": [
+    {
+      "name": "67-nhnn.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/67-nhnn.signed.pdf",
+      "path": "raw/vanban/221014/67-nhnn.signed.pdf",
+      "sha256": "442418643e7cacb95a837c406aa56243843a7ec4fd5c9e8a123f9b425fd1cc5c",
+      "bytes": 13735799,
+      "content_type": "application/pdf"
+    }
+  ]
+}

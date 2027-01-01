@@ -1,0 +1,59 @@
+{
+  "source": "vanban",
+  "id": "221003",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=221003&classid=1",
+  "fetched_at": "2027-01-01T00:04:21.512683117Z",
+  "page_sha256": "707d59e225ba7a5cc0c4116d21986dfb2daf9ff0be1d542e3118abba4c6d12e2",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Nguyễn Mạnh Khương",
+    "Số, ký hiệu": "39/2026/TT-BNV",
+    "Trích yếu": "Ban hành các quy trình kiểm định kỹ thuật an toàn lao động đối với thiết bị nâng các loại thuộc trách nhiệm quản lý nhà nước của Bộ Nội vụ"
+  },
+  "files": [
+    {
+      "name": "39-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/39-bnv.signed.pdf",
+      "path": "raw/vanban/221003/39-bnv.signed.pdf",
+      "sha256": "d41c6342e22d5a6173dfc64654c5a38c81d45fbb8ec94f7758f334ca163ccd10",
+      "bytes": 1088368,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "3.1.duthaoqtkdiii.1thietbinang.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/3.1.duthaoqtkdiii.1thietbinang.pdf",
+      "path": "raw/vanban/221003/3.1.duthaoqtkdiii.1thietbinang.pdf",
+      "sha256": "6cd4270939493cbb2e7590be97a0b78d37bb03d4280d4754454fed3b8696ed34",
+      "bytes": 1243170,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "3.2.duthaoqtkdiii.2xenanghang.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/3.2.duthaoqtkdiii.2xenanghang.pdf",
+      "path": "raw/vanban/221003/3.2.duthaoqtkdiii.2xenanghang.pdf",
+      "sha256": "eab309c9705f5909c7796022031f86539f5234ceef8bb2f7cd79e0389803ac61",
+      "bytes": 952409,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "3.3.duthaoqtkdiii.3thibinangnguoi.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/3.3.duthaoqtkdiii.3thibinangnguoi.pdf",
+      "path": "raw/vanban/221003/3.3.duthaoqtkdiii.3thibinangnguoi.pdf",
+      "sha256": "7ef5b0ecfb321071457128a5da7b36c594524f5f71a2650f420d88ab67b03062",
+      "bytes": 889922,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "3.4.duthaoqtkdiii.4santreonangnguoi.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/3.4.duthaoqtkdiii.4santreonangnguoi.pdf",
+      "path": "raw/vanban/221003/3.4.duthaoqtkdiii.4santreonangnguoi.pdf",
+      "sha256": "1422f15af64bbc7316d5421eb55ba9679fa41f5b9d16f8a2f499363578f3f89a",
+      "bytes": 954742,
+      "content_type": "application/pdf"
+    }
+  ]
+}

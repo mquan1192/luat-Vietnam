@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "472240",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-2568-qd-ttg-472240.htm",
+  "fetched_at": "2027-01-01T00:01:29.002029474Z",
+  "page_sha256": "25846113c0f565de57af5c32155ec12011f48929b7aff6e0e78da872edbb82b5",
+  "attrs": {
+    "Công báo": "674",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "22/12/2026",
+    "Ngày hiệu lực": "22/12/2026",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "2568/QĐ-TTg",
+    "Trích yếu": "Ban hành Kế hoạch triển khai thi hành Nghị quyết số 59/2026/QH16 của Quốc hội về một số cơ chế, chính sách đặc thù phát triển du lịch Việt Nam"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/674-47716.htm",
+  "cong_bao_title": "Công báo số 674 ngày 2026-12-31",
+  "files": [
+    {
+      "name": "2026_674_2568/QĐ-TTg.docx",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/31/472240-1798685980_1798686642_signed.docx?download=1",
+      "path": "raw/congbao/472240/2026_674_2568-QĐ-TTg.docx",
+      "sha256": "2d381434dca592a774607c6473856b20ba9a7fd20d388671b85b2c78e6a09c70",
+      "bytes": 10464710,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document; charset=utf-8"
+    },
+    {
+      "name": "2026_674_2568/QĐ-TTg.pdf",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/31/472240-1798685980_v1_1798686654_signed.pdf?download=1"
+    }
+  ]
+}

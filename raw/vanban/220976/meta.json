@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220976",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220976&classid=1",
+  "fetched_at": "2027-01-01T00:05:14.641001508Z",
+  "page_sha256": "e515462f6356c4344405bc259bcc49f14f76739f9259e4df9645292c9cafa389",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tư pháp",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Hoàng Thanh Tùng",
+    "Số, ký hiệu": "24/2026/TT-BTP",
+    "Trích yếu": "Hướng dẫn thi hành một số điều của Nghị định số 23/2015/NĐ-CP ngày 16 tháng 02 năm 2015 của Chính phủ về cấp bản sao từ sổ gốc, chứng thực bản sao từ bản chính, chứng thực chữ ký và chứng thực giao dịch được sửa đổi, bổ sung bởi Nghị định số 280/2025/NĐ-CP và Nghị định số 18/2026/NĐ-CP"
+  },
+  "files": [
+    {
+      "name": "24-btp.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/24-btp.signed.pdf",
+      "path": "raw/vanban/220976/24-btp.signed.pdf",
+      "sha256": "932369c5008fbeaf1086830fca9cde8c7aec9fc5af9232fa6e6c7789a7416d69",
+      "bytes": 654428,
+      "content_type": "application/pdf"
+    }
+  ]
+}

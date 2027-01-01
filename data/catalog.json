@@ -1,7 +1,147 @@
 {
-  "tong_hop_den": "2026-12-31T00:14:10.081930809Z",
-  "so_van_ban": 10059,
+  "tong_hop_den": "2027-01-01T00:01:07.154737660Z",
+  "so_van_ban": 10067,
   "van_ban": [
+    {
+      "id": "vanban-221009",
+      "so_ky_hieu": "54/2026/NQ-CP",
+      "loai": "Nghị quyết",
+      "co_quan": "Chính phủ",
+      "ngay_ban_hanh": "2026-12-31",
+      "ngay_hieu_luc": "2027-01-01",
+      "trich_yeu": "Về việc kéo dài thời hạn áp dụng thuế nhập khẩu ưu đãi, thuế bảo vệ môi trường đối với mặt hàng xăng, dầu, nguyên liệu sản xuất xăng, dầu và nhiên liệu bay",
+      "so_dieu": 2,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/54-2026-nq-cp.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=221009&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Doanh nghiệp, đầu tư, thương mại",
+        "Tài chính, thuế, ngân hàng"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "vanban-220958",
+      "so_ky_hieu": "463/2026/NĐ-CP",
+      "loai": "Nghị định",
+      "co_quan": "Chính phủ",
+      "ngay_ban_hanh": "2026-12-30",
+      "ngay_hieu_luc": "2027-01-01",
+      "trich_yeu": "Quy định chi tiết về kinh doanh khí N2O để sử dụng cho mục đích y tế, công nghệ thực phẩm, kiểm nghiệm, nghiên cứu khoa học và mục đích khác",
+      "so_dieu": 7,
+      "kb_path": "kb/luat/van-ban/nghi-dinh/463-2026-nd-cp.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220958&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Giáo dục, khoa học, thông tin",
+        "Doanh nghiệp, đầu tư, thương mại"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "vanban-220968",
+      "so_ky_hieu": "464/2026/NĐ-CP",
+      "loai": "Nghị định",
+      "co_quan": "Chính phủ",
+      "ngay_ban_hanh": "2026-12-30",
+      "ngay_hieu_luc": "2027-01-01",
+      "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 27/2016/NĐ-CP của Chính phủ quy định một số chế độ, chính sách đối với hạ sĩ quan, binh sĩ phục vụ tại ngũ, xuất ngũ và thân nhân của hạ sĩ quan, binh sĩ tại ngũ",
+      "so_dieu": 7,
+      "kb_path": "kb/luat/van-ban/nghi-dinh/464-2026-nd-cp.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220968&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "vanban-221022",
+      "so_ky_hieu": "465/2026/NĐ-CP",
+      "loai": "Nghị định",
+      "co_quan": "Chính phủ",
+      "ngay_ban_hanh": "2026-12-30",
+      "ngay_hieu_luc": "2027-03-01",
+      "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 50/2014/NĐ-CP ngày 20 tháng 5 năm 2014 về quản lý dự trữ ngoại hối nhà nước",
+      "so_dieu": 13,
+      "kb_path": "kb/luat/van-ban/nghi-dinh/465-2026-nd-cp.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=221022&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Tài chính, thuế, ngân hàng"
+      ],
+      "tinh_trang": "chua_co_hieu_luc"
+    },
+    {
+      "id": "vanban-221012",
+      "so_ky_hieu": "466/2026/NĐ-CP",
+      "loai": "Nghị định",
+      "co_quan": "Chính phủ",
+      "ngay_ban_hanh": "2026-12-30",
+      "ngay_hieu_luc": "2027-02-15",
+      "trich_yeu": "Quy định xử phạt vi phạm hành chính trong lĩnh vực giáo dục",
+      "so_dieu": 87,
+      "kb_path": "kb/luat/van-ban/nghi-dinh/466-2026-nd-cp.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=221012&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Giáo dục, khoa học, thông tin"
+      ],
+      "tinh_trang": "chua_co_hieu_luc"
+    },
+    {
+      "id": "vanban-221021",
+      "so_ky_hieu": "468/2026/NĐ-CP",
+      "loai": "Nghị định",
+      "co_quan": "Chính phủ",
+      "ngay_ban_hanh": "2026-12-30",
+      "ngay_hieu_luc": "2027-02-15",
+      "trich_yeu": "Quy định cơ chế hoạt động, cơ chế quản lý tài chính đặc thù đối với Công ty trách nhiệm hữu hạn một thành viên - Tập đoàn Đường sắt Quốc gia Việt Nam",
+      "so_dieu": 8,
+      "kb_path": "kb/luat/van-ban/nghi-dinh/468-2026-nd-cp.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=221021&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Tài chính, thuế, ngân hàng",
+        "Đất đai, xây dựng, giao thông"
+      ],
+      "tinh_trang": "chua_co_hieu_luc"
+    },
+    {
+      "id": "vanban-220971",
+      "so_ky_hieu": "53/2026/NQ-CP",
+      "loai": "Nghị quyết",
+      "co_quan": "Chính phủ",
+      "ngay_ban_hanh": "2026-12-30",
+      "ngay_hieu_luc": "2026-12-30",
+      "trich_yeu": "Về giải pháp tháo gỡ khó khăn trong cấp phép nhập khẩu nguyên liệu làm thuốc để sản xuất bán thành phẩm thuốc xuất khẩu theo quy định tại điểm b khoản 3 Điều 60 Luật Dược",
+      "so_dieu": 3,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/53-2026-nq-cp.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220971&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Doanh nghiệp, đầu tư, thương mại",
+        "Y tế, dược, thực phẩm"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
+    {
+      "id": "vanban-221010",
+      "so_ky_hieu": "66.27/2026/NQ-CP",
+      "loai": "Nghị quyết",
+      "co_quan": "Chính phủ",
+      "ngay_ban_hanh": "2026-12-30",
+      "ngay_hieu_luc": "2027-01-01",
+      "trich_yeu": "Về xử lý khó khăn, vướng mắc trong việc thực hiện nhiệm vụ, quyền hạn của chính quyền địa phương",
+      "so_dieu": 6,
+      "kb_path": "kb/luat/van-ban/nghi-quyet/66-27-2026-nq-cp.md",
+      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=221010&classid=1",
+      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "linh_vuc": [
+        "Bộ máy nhà nước, cán bộ, công chức"
+      ],
+      "tinh_trang": "con_hieu_luc"
+    },
     {
       "id": "vanban-220939",
       "so_ky_hieu": "461/2026/NĐ-CP",
@@ -36,7 +176,7 @@
         "Bộ máy nhà nước, cán bộ, công chức",
         "Giáo dục, khoa học, thông tin"
       ],
-      "tinh_trang": "chua_co_hieu_luc"
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "vanban-220964",
@@ -70,7 +210,7 @@
       "linh_vuc": [
         "Tài chính, thuế, ngân hàng"
       ],
-      "tinh_trang": "chua_co_hieu_luc"
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "vanban-220933",
@@ -139,7 +279,7 @@
       "linh_vuc": [
         "Tài chính, thuế, ngân hàng"
       ],
-      "tinh_trang": "chua_co_hieu_luc"
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "vanban-220919",
@@ -208,34 +348,34 @@
       "tinh_trang": "chua_co_hieu_luc"
     },
     {
-      "id": "vanban-220819",
+      "id": "congbao-472244",
       "so_ky_hieu": "449/2026/NĐ-CP",
       "loai": "Nghị định",
-      "co_quan": "Chính phủ",
+      "co_quan": "CHÍNH PHỦ",
       "ngay_ban_hanh": "2026-12-22",
       "ngay_hieu_luc": "2027-07-01",
       "trich_yeu": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý ngoại thương về xuất xứ hàng hóa",
       "so_dieu": 27,
       "kb_path": "kb/luat/van-ban/nghi-dinh/449-2026-nd-cp.md",
-      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220819&classid=1",
-      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-449-2026-nd-cp-472244.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "linh_vuc": [
         "Doanh nghiệp, đầu tư, thương mại"
       ],
       "tinh_trang": "chua_co_hieu_luc"
     },
     {
-      "id": "vanban-220798",
+      "id": "congbao-472252",
       "so_ky_hieu": "450/2026/NĐ-CP",
       "loai": "Nghị định",
-      "co_quan": "Chính phủ",
+      "co_quan": "CHÍNH PHỦ",
       "ngay_ban_hanh": "2026-12-22",
       "ngay_hieu_luc": "2027-03-01",
       "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 23/2025/NĐ-CP, Nghị định số 332/2025/NĐ-CP và Nghị định số 101/2026/NĐ-CP để phân cấp, cắt giảm, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh thuộc phạm vi quản lý nhà nước của Bộ Khoa học và Công nghệ",
       "so_dieu": 23,
       "kb_path": "kb/luat/van-ban/nghi-dinh/450-2026-nd-cp.md",
-      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220798&classid=1",
-      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-450-2026-nd-cp-472252.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "linh_vuc": [
         "Giáo dục, khoa học, thông tin",
         "Doanh nghiệp, đầu tư, thương mại"
@@ -243,17 +383,17 @@
       "tinh_trang": "chua_co_hieu_luc"
     },
     {
-      "id": "vanban-220795",
+      "id": "congbao-472245",
       "so_ky_hieu": "451/2026/NĐ-CP",
       "loai": "Nghị định",
-      "co_quan": "Chính phủ",
+      "co_quan": "CHÍNH PHỦ",
       "ngay_ban_hanh": "2026-12-22",
       "ngay_hieu_luc": "2026-12-22",
       "trich_yeu": "Quy định về giải quyết khiếu nại trong lĩnh vực lao động, an toàn, vệ sinh lao động, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng",
       "so_dieu": 38,
       "kb_path": "kb/luat/van-ban/nghi-dinh/451-2026-nd-cp.md",
-      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220795&classid=1",
-      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-451-2026-nd-cp-472245.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "linh_vuc": [
         "Lao động, việc làm, an sinh xã hội"
       ],
@@ -326,20 +466,20 @@
       "linh_vuc": [
         "Doanh nghiệp, đầu tư, thương mại"
       ],
-      "tinh_trang": "chua_co_hieu_luc"
+      "tinh_trang": "con_hieu_luc"
     },
     {
-      "id": "vanban-220805",
+      "id": "congbao-472241",
       "so_ky_hieu": "448/2026/NĐ-CP",
       "loai": "Nghị định",
-      "co_quan": "Chính phủ",
+      "co_quan": "CHÍNH PHỦ",
       "ngay_ban_hanh": "2026-12-18",
       "ngay_hieu_luc": "2027-02-01",
       "trich_yeu": "Sửa đổi, bổ sung một số điều của Nghị định số 26/2023/NĐ-CP của Chính phủ về Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập khẩu ngoài hạn ngạch thuế quan, được sửa đổi, bổ sung bởi Nghị định số 21/2025/NĐ-CP, Nghị định số 199/2025/NĐ-CP và Nghị định số 201/2026/NĐ-CP",
       "so_dieu": 6,
       "kb_path": "kb/luat/van-ban/nghi-dinh/448-2026-nd-cp.md",
-      "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220805&classid=1",
-      "nguon_ten": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+      "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-448-2026-nd-cp-472241.htm",
+      "nguon_ten": "Công báo (congbao.chinhphu.vn)",
       "linh_vuc": [
         "Doanh nghiệp, đầu tư, thương mại",
         "Bộ máy nhà nước, cán bộ, công chức"
@@ -466,7 +606,7 @@
       "linh_vuc": [
         "Bộ máy nhà nước, cán bộ, công chức"
       ],
-      "tinh_trang": "chua_co_hieu_luc"
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "congbao-472157",
@@ -1266,7 +1406,7 @@
       "linh_vuc": [
         "Tài chính, thuế, ngân hàng"
       ],
-      "tinh_trang": "chua_co_hieu_luc"
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "vanban-220451",
@@ -1283,7 +1423,7 @@
       "linh_vuc": [
         "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
       ],
-      "tinh_trang": "chua_co_hieu_luc"
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "congbao-472154",
@@ -1383,7 +1523,7 @@
       "linh_vuc": [
         "Bộ máy nhà nước, cán bộ, công chức"
       ],
-      "tinh_trang": "chua_co_hieu_luc"
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "vanban-220517",
@@ -1517,7 +1657,7 @@
         "Doanh nghiệp, đầu tư, thương mại",
         "Tài chính, thuế, ngân hàng"
       ],
-      "tinh_trang": "chua_co_hieu_luc"
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "congbao-472130",
@@ -1802,7 +1942,7 @@
       "linh_vuc": [
         "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
       ],
-      "tinh_trang": "chua_co_hieu_luc"
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "congbao-470967",
@@ -1820,7 +1960,7 @@
         "Bộ máy nhà nước, cán bộ, công chức",
         "Dân sự, gia đình, tư pháp"
       ],
-      "tinh_trang": "chua_co_hieu_luc"
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "congbao-471966",
@@ -1990,7 +2130,7 @@
       "linh_vuc": [
         "Dân sự, gia đình, tư pháp"
       ],
-      "tinh_trang": "chua_co_hieu_luc"
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "congbao-470962",
@@ -2042,7 +2182,7 @@
       "linh_vuc": [
         "Bộ máy nhà nước, cán bộ, công chức"
       ],
-      "tinh_trang": "chua_co_hieu_luc"
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "congbao-470959",
@@ -2275,7 +2415,7 @@
         "Hình sự, an ninh, quốc phòng",
         "Giáo dục, khoa học, thông tin"
       ],
-      "tinh_trang": "chua_co_hieu_luc"
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "congbao-470908",
@@ -2292,7 +2432,7 @@
       "linh_vuc": [
         "Lao động, việc làm, an sinh xã hội"
       ],
-      "tinh_trang": "chua_co_hieu_luc"
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "congbao-470901",
@@ -2617,7 +2757,7 @@
       "linh_vuc": [
         "Doanh nghiệp, đầu tư, thương mại"
       ],
-      "tinh_trang": "chua_co_hieu_luc"
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "congbao-470800",
@@ -2971,7 +3111,7 @@
         "Tài chính, thuế, ngân hàng",
         "Doanh nghiệp, đầu tư, thương mại"
       ],
-      "tinh_trang": "con_hieu_luc"
+      "tinh_trang": "het_hieu_luc"
     },
     {
       "id": "congbao-470657",
@@ -3098,7 +3238,7 @@
       "kb_path": "kb/luat/van-ban/nghi-dinh/372-2026-nd-cp.md",
       "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-372-2026-nd-cp-470605.htm",
       "nguon_ten": "Công báo (congbao.chinhphu.vn)",
-      "tinh_trang": "chua_co_hieu_luc"
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "congbao-470651",
@@ -4571,7 +4711,7 @@
         "Tài nguyên, môi trường, nông nghiệp",
         "Doanh nghiệp, đầu tư, thương mại"
       ],
-      "tinh_trang": "chua_co_hieu_luc"
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "congbao-470456",
@@ -4639,7 +4779,7 @@
       "linh_vuc": [
         "Dân sự, gia đình, tư pháp"
       ],
-      "tinh_trang": "chua_co_hieu_luc"
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "vanban-219427",
@@ -6631,7 +6771,7 @@
       "linh_vuc": [
         "Lao động, việc làm, an sinh xã hội"
       ],
-      "tinh_trang": "chua_co_hieu_luc"
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "vanban-219035",
@@ -10111,7 +10251,7 @@
       "linh_vuc": [
         "Dân sự, gia đình, tư pháp"
       ],
-      "tinh_trang": "chua_co_hieu_luc"
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "congbao-469532",
@@ -10128,7 +10268,7 @@
       "linh_vuc": [
         "Dân sự, gia đình, tư pháp"
       ],
-      "tinh_trang": "chua_co_hieu_luc"
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "congbao-469533",
@@ -10162,7 +10302,7 @@
       "linh_vuc": [
         "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
       ],
-      "tinh_trang": "chua_co_hieu_luc"
+      "tinh_trang": "con_hieu_luc"
     },
     {
       "id": "congbao-469535",
@@ -11810,7 +11950,7 @@
       "linh_vuc": [
         "Tài chính, thuế, ngân hàng"
       ],
-      "tinh_trang": "con_hieu_luc"
+      "tinh_trang": "het_hieu_luc"
     },
     {
       "id": "congbao-469208",
@@ -13631,7 +13771,7 @@
         "Doanh nghiệp, đầu tư, thương mại",
         "Bộ máy nhà nước, cán bộ, công chức"
       ],
-      "tinh_trang": "con_hieu_luc"
+      "tinh_trang": "het_hieu_luc"
     },
     {
       "id": "congbao-468963",
@@ -18416,7 +18556,7 @@
       "linh_vuc": [
         "Lao động, việc làm, an sinh xã hội"
       ],
-      "tinh_trang": "con_hieu_luc"
+      "tinh_trang": "het_hieu_luc"
     },
     {
       "id": "congbao-46584",
@@ -22266,7 +22406,7 @@
       "linh_vuc": [
         "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
       ],
-      "tinh_trang": "con_hieu_luc"
+      "tinh_trang": "het_hieu_luc"
     },
     {
       "id": "congbao-45876",
@@ -23694,7 +23834,7 @@
         "Tài chính, thuế, ngân hàng",
         "Bộ máy nhà nước, cán bộ, công chức"
       ],
-      "tinh_trang": "con_hieu_luc"
+      "tinh_trang": "het_hieu_luc"
     },
     {
       "id": "congbao-45318",
@@ -24654,7 +24794,7 @@
       "linh_vuc": [
         "Tài chính, thuế, ngân hàng"
       ],
-      "tinh_trang": "con_hieu_luc"
+      "tinh_trang": "het_hieu_luc"
     },
     {
       "id": "congbao-45389",
@@ -25673,7 +25813,7 @@
       "linh_vuc": [
         "Tài chính, thuế, ngân hàng"
       ],
-      "tinh_trang": "con_hieu_luc"
+      "tinh_trang": "het_hieu_luc"
     },
     {
       "id": "congbao-45505",
@@ -40558,7 +40698,7 @@
       "linh_vuc": [
         "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
       ],
-      "tinh_trang": "con_hieu_luc"
+      "tinh_trang": "het_hieu_luc"
     },
     {
       "id": "congbao-40913",
@@ -65859,7 +65999,7 @@
       "linh_vuc": [
         "Dân sự, gia đình, tư pháp"
       ],
-      "tinh_trang": "con_hieu_luc"
+      "tinh_trang": "het_hieu_luc"
     },
     {
       "id": "congbao-30168",
@@ -77724,7 +77864,7 @@
       "linh_vuc": [
         "Dân sự, gia đình, tư pháp"
       ],
-      "tinh_trang": "con_hieu_luc"
+      "tinh_trang": "het_hieu_luc"
     },
     {
       "id": "congbao-25301",
@@ -83057,7 +83197,7 @@
       "linh_vuc": [
         "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
       ],
-      "tinh_trang": "con_hieu_luc"
+      "tinh_trang": "het_hieu_luc"
     },
     {
       "id": "congbao-21416",
@@ -97095,7 +97235,7 @@
       "kb_path": "kb/luat/van-ban/nghi-dinh/16-2014-nd-cp.md",
       "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-16-2014-nd-cp-6814.htm",
       "nguon_ten": "Công báo (congbao.chinhphu.vn)",
-      "tinh_trang": "con_hieu_luc"
+      "tinh_trang": "het_hieu_luc"
     },
     {
       "id": "congbao-6628",

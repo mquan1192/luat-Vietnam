@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220987",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220987&classid=1",
+  "fetched_at": "2027-01-01T00:05:29.320593217Z",
+  "page_sha256": "3475d1e3208a67aaf22dae2b89ed9db591a0ecdaef1f1ae2e84d244c19d3e74e",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "18/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Đoàn Trung Kiên",
+    "Số, ký hiệu": "110/2026/TT-BGDĐT",
+    "Trích yếu": "Hướng dẫn quy trình xây dựng, thẩm định, quyết định định mức kinh tế - kỹ thuật và phương pháp định giá dịch vụ trong lĩnh vực giáo dục, đào tạo"
+  },
+  "files": [
+    {
+      "name": "110-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/110-bgddt.signed.pdf",
+      "path": "raw/vanban/220987/110-bgddt.signed.pdf",
+      "sha256": "bfa0e5152e7f1885d8dbc974823468e4eb3f218ea2291008336007e0332ca25a",
+      "bytes": 14788958,
+      "content_type": "application/pdf"
+    }
+  ]
+}

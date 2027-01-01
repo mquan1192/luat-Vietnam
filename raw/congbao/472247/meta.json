@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "472247",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-85-2026-tt-bnnmt-472247.htm",
+  "fetched_at": "2027-01-01T00:01:42.727392801Z",
+  "page_sha256": "ca493e21b29b16cd0284cbbcfb28cd9ebc18c2b593adfccab26ce70b6a6e046c",
+  "attrs": {
+    "Công báo": "672",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/12/2026",
+    "Ngày hiệu lực": "03/02/2027",
+    "Người ký": "NGUYỄN HOÀNG HIỆP",
+    "Số, ký hiệu": "85/2026/TT-BNNMT",
+    "Trích yếu": "Hướng dẫn chức năng, nhiệm vụ, quyền hạn của cơ quan chuyên môn về Nông nghiệp và Môi trường thuộc Ủy ban nhân dân cấp tỉnh, cấp xã"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/672-47711.htm",
+  "cong_bao_title": "Công báo số 672 ngày 2026-12-31",
+  "files": [
+    {
+      "name": "2026_672_85/2026/TT-BNNMT.docx",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/31/472247-1798617824_1798680323_signed.docx?download=1",
+      "path": "raw/congbao/472247/2026_672_85-2026-TT-BNNMT.docx",
+      "sha256": "da36c7a030912882c2ab03ee63e087dec5838c60a86c94883cfff8d7606183d6",
+      "bytes": 97765,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document; charset=utf-8"
+    },
+    {
+      "name": "2026_672_85/2026/TT-BNNMT.pdf",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/31/472247-1798617824_v1_1798680333_signed.pdf?download=1"
+    }
+  ]
+}

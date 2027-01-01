@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "221009",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=221009&classid=1",
+  "fetched_at": "2027-01-01T00:02:56.690783717Z",
+  "page_sha256": "dd50b618ce483c720546554a82225d19fc5a3eb53123ab4b2631ff70aa0f9ddf",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "31/12/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "54/2026/NQ-CP",
+    "Trích yếu": "Về việc kéo dài thời hạn áp dụng thuế nhập khẩu ưu đãi, thuế bảo vệ môi trường đối với mặt hàng xăng, dầu, nguyên liệu sản xuất xăng, dầu và nhiên liệu bay"
+  },
+  "files": [
+    {
+      "name": "54_2026_nq-cp_31122026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/54_2026_nq-cp_31122026-signed.signed.pdf",
+      "path": "raw/vanban/221009/54_2026_nq-cp_31122026-signed.signed.pdf",
+      "sha256": "45ed1e9e04f5e2cbc04e5c7539843be73f6bbafce96748fbffc719331efb619b",
+      "bytes": 982622,
+      "content_type": "application/pdf"
+    }
+  ]
+}

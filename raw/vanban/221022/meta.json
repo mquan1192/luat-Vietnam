@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "221022",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=221022&classid=1",
+  "fetched_at": "2027-01-01T00:03:07.624742151Z",
+  "page_sha256": "f50d56c4a28ecdc4b468be30987e280c99ebd344310a6837e0ac973debcabe44",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/12/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "465/2026/NĐ-CР",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 50/2014/NĐ-CP ngày 20 tháng 5 năm 2014 về quản lý dự trữ ngoại hối nhà nước"
+  },
+  "files": [
+    {
+      "name": "465_2026_ndcp_30122026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/465_2026_ndcp_30122026-signed.signed.pdf",
+      "path": "raw/vanban/221022/465_2026_ndcp_30122026-signed.signed.pdf",
+      "sha256": "d84b9dc8590de1f9cdb1a675f156b25fb4cc289f60a2c521e7866259ffaa6e69",
+      "bytes": 2543828,
+      "content_type": "application/pdf"
+    }
+  ]
+}
