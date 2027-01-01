@@ -1522,7 +1522,8 @@ pub(crate) const STYLE_CSS: &str = concat!(
     include_str!("nhat.css"),
     include_str!("ve.css")
 );
-pub(crate) const APP_JS: &str = include_str!("app.js");
+/// `menu.js` chép nguyên từ hợp đồng header chung của QHome, không sửa ở đây.
+pub(crate) const APP_JS: &str = concat!(include_str!("qhome/menu.js"), include_str!("app.js"));
 /// Logo động (SVG tự chạy khi nhúng bằng thẻ ảnh); trang nhà cũng lấy file này cho thẻ dẫn.
 /// Phát ở /static/logo.svg, không kèm mã phiên bản nên chỉ cache 1 ngày (không dùng CACHE_LONG).
 pub(crate) const LOGO_SVG: &str = include_str!("logo.svg");
@@ -2116,6 +2117,7 @@ async fn not_found(State(app): St) -> Response {
 
 /// Chính sách nội dung: chỉ tải tài nguyên cùng nguồn. Script đầu trang (đặt sáng / tối trước khi vẽ)
 /// được phép theo mã băm SHA-256 của chính nó; thuộc tính `style="--h:…"` cần 'unsafe-inline' cho style.
+/// `frame-src` mở cho khung ẩn mà `qid.js` dùng để hỏi nơi đăng nhập chung.
 pub fn csp() -> &'static str {
     static CSP: std::sync::OnceLock<String> = std::sync::OnceLock::new();
     CSP.get_or_init(|| {
@@ -2124,7 +2126,8 @@ pub fn csp() -> &'static str {
         format!(
             "default-src 'self'; script-src 'self' 'sha256-{h}'; style-src 'self' 'unsafe-inline'; \
              img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; \
-             base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
+             base-uri 'self'; form-action 'self'; frame-src 'self' https://id.qhome.cloud; \
+             frame-ancestors 'self'"
         )
     })
 }

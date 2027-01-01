@@ -1,7 +1,7 @@
 ---
 type: topic
 owner: chủ dự án
-verified: 2026-12-30
+verified: 2027-01-01
 ---
 # Giao diện: quy ước và bẫy
 
@@ -11,9 +11,10 @@ Mô tả từng phần của trang: `docs/WEB.md`, mục Giao diện. Trang này
 
 - Bảng màu đỏ son và vàng, kính nhẹ; không thích mảng đỏ vàng chói. Nền tối là than ấm. User (chat, 2026-12-25)
 - Không dùng vạch màu ở viền trái của khung. Chỉ giữ ở phần so điều cũ, mới và ở gợi ý đang chọn. User (chat, 2026-12-25)
-- Sáng tối ở nấc Auto theo giờ mặt trời, không theo máy. User (chat, 2026-12-25)
+- Sáng tối ở nấc tự động theo giờ mặt trời, không theo máy. User (chat, 2026-12-25)
 - Thứ tự trang kết quả: cách tìm, Trả lời nhanh, AI chọn, Điều gần nghĩa nhất, Danh sách. User (chat, 2026-12-25)
 - Màn 1920 x 1080 phóng 150% có khối CSS riêng ở cuối phần chính của `style.css`; sửa đầu trang phải xem lại màn này. User (chat, 2026-12-26)
+- Đầu trang theo `contracts/header.md` của repo `qhome-network`; không tự đổi thứ tự nút, cách mở menu, hai file trong `src/web/qhome/`. User (chat ở QHome-Network, 2027-01-01)
 - Bản đồ phải hiện đủ Hoàng Sa, Trường Sa.
 
 ## Quy ước
@@ -31,6 +32,8 @@ Mô tả từng phần của trang: `docs/WEB.md`, mục Giao diện. Trang này
 
 ## Bẫy khi sửa
 
+- Thêm mục menu hoặc nút ở đầu trang: đo lại các mốc 1420, 1200, 760 px bằng cả ba ngôn ngữ, lúc là khách. Đọc số đo ngay sau khi đổi cỡ cửa sổ bằng Playwright có thể sai, chờ khoảng nửa giây.
+- Chữ to dùng `zoom:1.15` cho `main`: CSS mới có `vh`, `vw` hoặc `--topH` trong `main` phải xem lại lúc bật A+.
 - Phông: `QLaw Sans`, `QLaw Serif` là phông có sẵn trên máy đã co giãn cho khớp phông nhúng. Đổi phông nhúng thì đo lại `size-adjust`, nếu không trang giật khi tải.
 - Nút do `app.js` bật được giữ chỗ bằng lớp `cho-js`, đặt ở `HEAD_JS`. Thêm nút như vậy phải thêm vào danh sách giữ chỗ ở đầu `style.css`.
 - Tên lớp ngắn (`.ct`, `.kd`, `.mo`) đã dùng; tìm trong `style.css` trước khi đặt tên mới. `.stt-*`, `.lv*`, `.jr.c*` do mã ghép tên, đừng xóa vì tưởng thừa.

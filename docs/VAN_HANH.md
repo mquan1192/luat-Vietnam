@@ -42,6 +42,7 @@ Chưa có cấu hình thì phần tài khoản tắt và trang chạy như trư�
 | `QID_CLIENT_SECRET` | Khóa của client `qlaw` do nơi đăng nhập sinh, chép thẳng trên máy |
 | `QID_REDIRECT_URL` | `https://law.qhome.cloud/auth/callback` |
 | `QID_IDP_HINT` | Tùy chọn: mã nhà cung cấp Google, để đi thẳng tới Google |
+| `QID_SILENT` | Tùy chọn: `off` để tắt việc hỏi đăng nhập trong khung ẩn khi phần này trục trặc; khi đó trang đăng nhập có thể nháy qua |
 
 - `LUAT_NUT_DANG_NHAP=1` hiện nút Đăng nhập cho khách. Mặc định tắt, chờ QHome mở đăng ký. Khi còn tắt, mở `https://law.qhome.cloud/auth/login` để đăng nhập; người đã đăng nhập ở trang QHome khác thì được nhận ra ngay.
 - Log lúc khởi động ghi "Tài khoản: bật" hoặc "Tài khoản: tắt" kèm lý do. Phần tài khoản chỉ chạy khi trang ở gốc tên miền (`LUAT_BASE` trống).

@@ -22,6 +22,8 @@ use std::sync::{Arc, OnceLock};
 /// Chỗ `layout` chừa cho nút chọn ngôn ngữ và cho thẻ hreflang; lớp này điền vì chỉ nó biết địa chỉ
 /// đang mở.
 pub const CHO_NUT: &str = "<!--nn:nut-->";
+/// Chỗ cho các ngôn ngữ trong bảng Cài đặt (cửa sổ hẹp).
+pub const CHO_NN: &str = "<!--nn:cai-->";
 pub const CHO_DAU: &str = "<!--nn:dau-->";
 pub const CHO_JS: &str = "<!--nn:js-->";
 
@@ -1206,11 +1208,15 @@ fn nut(nn: Nn, base: &str, duong: &str) -> String {
     };
     // Tên cho trình đọc màn hình bắt đầu bằng đúng chữ đang hiện trên nút ("VI").
     let ma = nn.ma().to_uppercase();
-    let mut s = format!(
-        r#"<details class="nn" translate="no"><summary aria-label="{ma}, {nhan}: {}" title="{nhan}">{}<span>{ma}</span></summary><div>"#,
-        nn.ten(),
-        html::ICON_DIA_CAU,
-    );
+    let lk = cac_ngon_ngu(nn, base, duong);
+    format!(
+        r#"<div class="qh-m nn qh-rong" translate="no"><button type="button" translate="no" aria-expanded="false" aria-controls="m-nn" aria-label="{ma}, {nhan}: {}">{ma}</button><div class="qh-bang" id="m-nn">{lk}</div></div>"#,
+        nn.ten()
+    )
+}
+
+fn cac_ngon_ngu(nn: Nn, base: &str, duong: &str) -> String {
+    let mut s = String::new();
     for x in Nn::HET {
         let _ = write!(
             s,
@@ -1227,7 +1233,6 @@ fn nut(nn: Nn, base: &str, duong: &str) -> String {
             x.ten()
         );
     }
-    s.push_str("</div></details>");
     s
 }
 
@@ -1254,6 +1259,11 @@ fn co_ban_rieng(app: &App, duong: &str) -> bool {
 fn hoan_tat(app: &App, nn: Nn, duong: &str, mut s: String) -> String {
     if let Some(p) = s.find(CHO_NUT) {
         s.replace_range(p..p + CHO_NUT.len(), &nut(nn, &app.base, duong));
+    }
+    if let Some(p) = s.find(CHO_NN) {
+        let lk = cac_ngon_ngu(nn, &app.base, duong);
+        let muc = format!(r#"<div class="cai-nn" translate="no">{lk}</div>"#);
+        s.replace_range(p..p + CHO_NN.len(), &muc);
     }
     if let Some(p) = s.rfind(CHO_JS) {
         // Từ điển của app.js phải chạy trước app.js.
