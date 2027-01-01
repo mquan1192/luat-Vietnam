@@ -3054,7 +3054,10 @@ fn giao_dien_en_ja() {
     };
     assert!(cho("dich-ja.js") < cho("app.js"));
     assert!(ja.find("</aside>").is_some_and(|p| p < cho("dich-ja.js")));
-    assert!(!ja.contains(" defer"));
+    assert!(ja
+        .split("<script")
+        .skip(1)
+        .all(|x| !x[..x.find('>').unwrap()].contains("defer")));
     let js = doc("/luat/static/dich-ja.js");
     assert!(js.starts_with("window.QLAW_DICH={"));
     // Gõ đúng số hiệu ở bản tiếng Anh vẫn mở bản tiếng Anh.
@@ -3765,7 +3768,7 @@ fn tai_khoan_tat_bat() {
 
     let tat = phuc_vu(None);
     let html = doc(format!("{tat}{trang}"));
-    for dau in ["qid.js", "dnBtn", "data-tk"] {
+    for dau in ["qid.js", "dnBtn", "tkM", "soDrawer\" data-tk"] {
         assert!(!html.contains(dau), "{dau}");
     }
     let r = c.get(format!("{tat}/api/so-ghi")).send().unwrap();
@@ -3774,8 +3777,17 @@ fn tai_khoan_tat_bat() {
     // Nút đăng nhập chỉ hiện khi được bật riêng.
     let bat = phuc_vu(Some(false));
     let html = doc(format!("{bat}{trang}"));
-    assert!(html.contains("/auth/qid.js") && html.contains("data-tk") && !html.contains("dnBtn"));
-    assert!(doc(format!("{}{trang}", phuc_vu(Some(true)))).contains("dnBtn"));
+    assert!(html.contains("/auth/qid.js") && html.contains("tkM") && !html.contains("dnBtn"));
+    let html = doc(format!("{}{trang}", phuc_vu(Some(true))));
+    // Hợp đồng header chung: nút tài khoản ngoài cùng, chỉ một chỗ đăng xuất, A+ và sáng tối có cả bản trong Cài đặt.
+    let dau = &html[html.find("<header").unwrap()..html.find("</header>").unwrap()];
+    let cho = |x: &str| dau.find(x).unwrap_or_else(|| panic!("thiếu {x}"));
+    assert!(cho("helpBtn") < cho("data-chu-to") && cho("data-chu-to") < cho("modebtn"));
+    assert!(cho("modebtn") < cho("m-nn") && cho("m-nn") < cho("m-cd"));
+    assert!(cho("m-cd") < cho("dnBtn") && cho("dnBtn") < cho("tkM"));
+    assert_eq!(html.matches("/auth/logout").count(), 1);
+    assert_eq!(dau.matches("data-chu-to").count(), 2);
+    assert_eq!(dau.matches("role=\"radiogroup\"").count(), 2);
 
     let api = format!("{bat}/api/so-ghi");
     for r in [

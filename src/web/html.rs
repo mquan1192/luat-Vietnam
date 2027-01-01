@@ -38,12 +38,67 @@ pub fn qs(s: &str) -> String {
 /// Ở chế độ tự động, trang sáng từ lúc mặt trời mọc tới lúc lặn ở TP.HCM (`qlawTroi`), không theo cài đặt
 /// sáng tối của máy: cùng công thức, tọa độ và cách làm với Khảo Huyền Kinh (web/giao-dien/boot.js).
 /// Trình duyệt hoặc Dark Reader ép nền tối cũng không đổi được kết quả: ban ngày trang vẫn sáng.
+/// Đứng trước là `qhomeUi` chép nguyên từ hợp đồng header chung: cookie `qhome_ui` giữ sáng tối và chữ to cho mọi
+/// trang QHome, chưa có thì dùng lựa chọn cũ của riêng trang này. `data-tk` chỉ để giữ đúng chỗ cho nút tài khoản.
 /// `chan()` tắt tấm phủ của Dark Reader ở kiểu Filter và Static, hai kiểu này không đọc `darkreader-lock`.
-pub(crate) const HEAD_JS: &str = r#"(function(){var d=document.documentElement,m='auto';try{m=localStorage.getItem('luat-mode')||'auto'}catch(e){}if(!/^(auto|light|dark)$/.test(m))m='auto';window.qlawTroi=function(t){var R=Math.PI/180,P=2*Math.PI,s=Math.sin,lw=-106.7009*R,phi=10.7769*R,n=Math.round(t/864e5-10957.5-9e-4-lw/P);for(var k=n-1;k<n+2;k++){var j=9e-4+lw/P+k,m=R*(357.5291+.98560028*j),l=m+R*(1.9148*s(m)+.02*s(2*m)+3e-4*s(3*m)+102.9372)+Math.PI,D=Math.asin(s(l)*s(R*23.4397)),w=Math.acos((s(-.833*R)-s(phi)*s(D))/(Math.cos(phi)*Math.cos(D)))/P,g=(j+.0053*s(m)-.0069*s(2*l)+10957.5)*864e5;if(t>=g-w*864e5&&t<g+w*864e5)return true}return false};function dat(){d.dataset.mode=m==='auto'?(qlawTroi(Date.now())?'light':'dark'):m}d.dataset.pref=m;dat();function chan(){var s=document.getElementById('dark-reader-style');if(s&&s.media!=='not all')s.media='not all'}chan();new MutationObserver(chan).observe(document.head,{childList:true});try{var c=localStorage.getItem('luat-co');if(/^[1-5]$/.test(c))d.dataset.co=c;if(localStorage.getItem('luat-chu-to')==='1')d.dataset.chuTo=1;if(localStorage.getItem('luat-kinh')==='dac')d.setAttribute('data-lg-solid','')}catch(e){}d.classList.add('cho-js');addEventListener('load',function(){if(!d.classList.contains('js'))d.classList.remove('cho-js')})})()"#;
+pub(crate) const HEAD_JS: &str = concat!(
+    include_str!("qhome/qhome-ui.js"),
+    r#"(function(){var d=document.documentElement,u=qhomeUi.read(),m='auto';try{m=localStorage.getItem('luat-mode')||'auto'}catch(e){}if(u)m=u.theme;if(!/^(auto|light|dark)$/.test(m))m='auto';window.qlawTroi=function(t){var R=Math.PI/180,P=2*Math.PI,s=Math.sin,lw=-106.7009*R,phi=10.7769*R,n=Math.round(t/864e5-10957.5-9e-4-lw/P);for(var k=n-1;k<n+2;k++){var j=9e-4+lw/P+k,m=R*(357.5291+.98560028*j),l=m+R*(1.9148*s(m)+.02*s(2*m)+3e-4*s(3*m)+102.9372)+Math.PI,D=Math.asin(s(l)*s(R*23.4397)),w=Math.acos((s(-.833*R)-s(phi)*s(D))/(Math.cos(phi)*Math.cos(D)))/P,g=(j+.0053*s(m)-.0069*s(2*l)+10957.5)*864e5;if(t>=g-w*864e5&&t<g+w*864e5)return true}return false};function dat(){d.dataset.mode=m==='auto'?(qlawTroi(Date.now())?'light':'dark'):m}d.dataset.pref=m;dat();if(u&&u.big)d.dataset.chuTo=1;function chan(){var s=document.getElementById('dark-reader-style');if(s&&s.media!=='not all')s.media='not all'}chan();new MutationObserver(chan).observe(document.head,{childList:true});try{var c=localStorage.getItem('luat-co');if(/^[1-5]$/.test(c))d.dataset.co=c;if(!u&&localStorage.getItem('luat-chu-to')==='1')d.dataset.chuTo=1;if(localStorage.getItem('luat-tk'))d.dataset.tk='';if(localStorage.getItem('luat-kinh')==='dac')d.setAttribute('data-lg-solid','')}catch(e){}d.classList.add('cho-js');addEventListener('load',function(){if(!d.classList.contains('js'))d.classList.remove('cho-js')})})()"#
+);
 
-/// Công tắc ba nấc ở đầu trang: tự đổi theo mặt trời, luôn sáng, luôn tối. Là nhóm ô chọn nên phím mũi
-/// tên và trình đọc màn hình dùng được ngay; app.js hiện ra và đánh dấu nấc đang chọn.
-const CONG_TAC_MAU: &str = r#"<div class="modebtn" id="modeBtn" role="radiogroup" aria-label="Giao diện sáng, tối" hidden><label title="Tự đổi theo mặt trời mọc, lặn"><input type="radio" name="giao-dien" value="auto" aria-label="Tự đổi theo mặt trời mọc, lặn"><span>Auto</span></label><label title="Luôn sáng"><input type="radio" name="giao-dien" value="light" aria-label="Luôn sáng"><svg class="mt" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6" fill="currentColor"/><path d="M12 2.2v2.6M12 19.2v2.6M2.2 12h2.6M19.2 12h2.6M5.1 5.1l1.8 1.8M17.1 17.1l1.8 1.8M18.9 5.1l-1.8 1.8M6.9 17.1l-1.8 1.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></label><label title="Luôn tối"><input type="radio" name="giao-dien" value="dark" aria-label="Luôn tối"><svg class="mg" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 14.6A9 9 0 0 1 9.4 3.4a9 9 0 1 0 11.2 11.2z" fill="currentColor"/></svg></label></div>"#;
+/// Công tắc ba nấc: tự đổi theo mặt trời, luôn sáng, luôn tối; cùng thứ tự và cùng ba hình ở mọi trang QHome.
+/// Là nhóm ô chọn nên phím mũi tên và trình đọc màn hình dùng được ngay; app.js đánh dấu nấc đang chọn.
+/// Có hai bản trên trang (bày sẵn và trong Cài đặt) nên `ten` phải khác nhau.
+fn cong_tac_mau(ten: &str, lop: &str) -> String {
+    let nac = |v: &str, nhan: &str, hinh: &str| {
+        format!(
+            r#"<label title="{nhan}"><input type="radio" name="{ten}" value="{v}" aria-label="{nhan}">{hinh}</label>"#
+        )
+    };
+    format!(
+        r#"<div class="modebtn can-js{lop}" role="radiogroup" aria-label="Giao diện sáng, tối">{}{}{}</div>"#,
+        nac(
+            "auto",
+            "Tự đổi theo mặt trời mọc, lặn",
+            r#"<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg>"#
+        ),
+        nac(
+            "light",
+            "Luôn sáng",
+            r#"<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6" fill="currentColor"/><path d="M12 2.2v2.6M12 19.2v2.6M2.2 12h2.6M19.2 12h2.6M5.1 5.1l1.8 1.8M17.1 17.1l1.8 1.8M18.9 5.1l-1.8 1.8M6.9 17.1l-1.8 1.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>"#
+        ),
+        nac(
+            "dark",
+            "Luôn tối",
+            r#"<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 14.6A9 9 0 0 1 9.4 3.4a9 9 0 1 0 11.2 11.2z" fill="currentColor"/></svg>"#
+        ),
+    )
+}
+
+/// Nút bật tắt chữ to, cũng có hai bản trên trang.
+fn nut_chu_to(lop: &str) -> String {
+    format!(
+        r#"<button class="chuto can-js{lop}" type="button" data-chu-to aria-pressed="false" aria-label="A+, Chữ to" title="Chữ to">A+</button>"#
+    )
+}
+
+/// Nút tài khoản, luôn đứng ngoài cùng. HTML giống nhau cho mọi người: app.js hỏi `/api/me` rồi hiện đúng một trong
+/// hai, khách thấy "Đăng nhập", người đã đăng nhập thấy chữ cái đầu của tên.
+fn nut_tai_khoan(app: &App) -> String {
+    let Some(tk) = &app.tai_khoan else {
+        return String::new();
+    };
+    let khach = if tk.nut_dang_nhap {
+        format!(
+            r#"<a class="dnbtn" id="dnBtn" href="/auth/login" rel="nofollow" aria-label="Đăng nhập" hidden><span>Đăng nhập</span>{ICON_NGUOI}</a>"#
+        )
+    } else {
+        String::new()
+    };
+    format!(
+        r#"{khach}<div class="qh-m tk" id="tkM" hidden><button type="button" class="tkbtn" aria-expanded="false" aria-controls="m-tk" aria-label="Tài khoản"></button><div class="qh-bang" id="m-tk"><p translate="no"><b></b><small></small></p><button type="button" id="tkSo">Sổ của tôi</button><form method="post" action="/auth/logout"><button>Đăng xuất</button></form></div></div>"#
+    )
+}
 pub(crate) const ICON_WARN: &str = r#"<svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 2 16.5 15.5h-15z" stroke-linejoin="round"/><path d="M9 7.2v4M9 13.2v.4" stroke-linecap="round"/></svg>"#;
 const ICON_COPY: &str = r#"<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path pathLength="1" d="M4.5 4.5v-3h8v8h-3M1.5 4.5h8v8h-8z"/></svg>"#;
 /// Biểu tượng nét mảnh 24 x 24, dùng màu chữ hiện tại.
@@ -59,6 +114,14 @@ macro_rules! ic {
     };
 }
 /// Cán cân: đòn cân và hai đĩa là nhóm riêng để nghiêng rồi tự cân bằng lại.
+const ICON_NGUOI: &str = ic!(
+    "nguoi",
+    r#"<circle cx="12" cy="8" r="4"/><path d="M4 20c1-4 4-6 8-6s7 2 8 6"/>"#
+);
+const ICON_CAI: &str = ic!(
+    "caidat",
+    r#"<path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/>"#
+);
 pub(crate) const ICON_CAN: &str = ic!(
     "can",
     r#"<path d="M12 5v15M8 20h8"/><circle cx="12" cy="4" r="1"/><g class="beam"><path d="M5 7h14"/><g class="pan l"><path d="M5 7 2.5 13h5zM2.5 13a2.5 2.5 0 0 0 5 0"/></g><g class="pan r"><path d="M19 7l-2.5 6h5zM16.5 13a2.5 2.5 0 0 0 5 0"/></g></g>"#
@@ -241,7 +304,8 @@ fn seo_head(app: &App, p: &Page) -> String {
 }
 
 /// Hai menu thả trên thanh đầu trang: các lối xem văn bản và các công cụ tính.
-/// Dùng `<details>` nên tắt JavaScript vẫn mở được; app.js đóng lại khi bấm ra ngoài hoặc bấm Esc.
+/// Rê chuột là mở, chạm và bàn phím cũng mở được: `qhome/menu.js`, chép nguyên từ hợp đồng header chung
+/// (`contracts/header.md` của repo qhome-network). Tắt JavaScript thì CSS `:focus-within` mở.
 fn menu(app: &App, cur: &str) -> String {
     let b = &app.base;
     let today = today_vn();
@@ -253,7 +317,7 @@ fn menu(app: &App, cur: &str) -> String {
         .count();
     let on = |co: bool| if co { r#" aria-current="true""# } else { "" };
     let mut s = format!(
-        r#"<details class="mnu" name="mnu"><summary{}>{ICON_COT}Văn bản</summary><div class="mnu-p">"#,
+        r#"<div class="qh-m mnu"><button type="button" aria-expanded="false" aria-controls="m-vb"{}>{ICON_COT}Văn bản</button><div class="qh-bang mnu-p" id="m-vb">"#,
         on(matches!(cur, "danh-muc" | "tong-hop" | "dieu-hanh"))
     );
     let dem = |n: usize| {
@@ -264,6 +328,7 @@ fn menu(app: &App, cur: &str) -> String {
         }
     };
     for (duong, ten, phu) in [
+        ("/tong-hop", "Tổng hợp", String::new()),
         ("/tong-hop#vb-moi", "Mới 3 tháng qua", dem(n_moi)),
         ("/tong-hop#sap", "Sắp có hiệu lực", dem(n_sap)),
         ("/tong-hop#linh-vuc", "Theo lĩnh vực", String::new()),
@@ -276,7 +341,7 @@ fn menu(app: &App, cur: &str) -> String {
     }
     let _ = write!(
         s,
-        r#"<a class="het" href="{b}/danh-muc"{}><span>Toàn bộ danh mục</span>{}</a></div></details>"#,
+        r#"<a class="het" href="{b}/danh-muc"{}><span>Toàn bộ danh mục</span>{}</a></div></div>"#,
         if cur == "danh-muc" {
             r#" aria-current="page""#
         } else {
@@ -286,9 +351,10 @@ fn menu(app: &App, cur: &str) -> String {
     );
     let _ = write!(
         s,
-        r#"<details class="mnu" name="mnu"><summary{}>{}Tính toán</summary><div class="mnu-p doi">"#,
+        r#"<div class="qh-m mnu"><button type="button" aria-expanded="false" aria-controls="m-tt"{}>{}Tính toán</button><div class="qh-bang mnu-p doi" id="m-tt"><a href="{b}{}">Mọi công cụ tính</a>"#,
         on(matches!(cur, "tinh" | "tra-bang")),
-        ICON_TINH
+        ICON_TINH,
+        super::tinh::DUONG
     );
     for (duong, ten) in super::tinh::loi_vao() {
         let _ = write!(s, r#"<a href="{b}{duong}">{ten}</a>"#);
@@ -300,7 +366,7 @@ fn menu(app: &App, cur: &str) -> String {
             super::tra_bang::DUONG
         );
     }
-    s.push_str("</div></details>");
+    s.push_str("</div></div>");
     s
 }
 
@@ -365,11 +431,11 @@ pub fn layout(app: &App, p: Page) -> String {
 <a class="brand" href="{b}/">{DAU_TRANG}{SITE}</a>
 <nav aria-label="Chính"><a href="{b}/"{c0}>{ICON_TIM}Tìm kiếm</a>{menu}{gt}<a href="{b}/quoc-te"{qt}>{ICON_DIA_CAU}Quốc tế</a></nav>
 {search}
-<button class="sobtn" id="soBtn" type="button" hidden aria-haspopup="dialog" aria-controls="soDrawer">{ICON_SOGHI}<span>Sổ ghi</span><b class="num" id="soN">0</b></button>
-{tk_nut}<button class="chuto" id="chuTo" type="button" aria-pressed="false" aria-label="Chữ to" title="Chữ to" hidden>Aa</button>
+<div class="qh-cum"><button class="sobtn" id="soBtn" type="button" hidden aria-haspopup="dialog" aria-controls="soDrawer">{ICON_SOGHI}<span>Sổ ghi</span><b class="num" id="soN">0</b></button>
 <a class="helpbtn" id="helpBtn" href="{b}/huong-dan" aria-label="Hướng dẫn sử dụng" title="Hướng dẫn sử dụng">?</a>
-{cho_nut}
-{CONG_TAC_MAU}
+{to_rong}{mau_rong}{cho_nut}
+<div class="qh-m qh-hep cai"><button type="button" aria-expanded="false" aria-controls="m-cd" aria-label="Cài đặt">{ICON_CAI}</button><div class="qh-bang" id="m-cd"><div class="cai-d can-js"><span>Chữ to</span>{to_hep}</div><div class="cai-d can-js"><span>Sáng, tối</span>{mau_hep}</div>{cho_nn}</div></div>
+{tk_nut}</div>
 </div></header>
 <main id="noi-dung" tabindex="-1">{hero}<div class="wrap page">{body}</div></main>
 <footer><div class="wrap"><span class="fmark">{ICON_CAN}</span><div><p>Dữ liệu tổng hợp đến ngày {asof}. Nguồn và bản gốc của từng văn bản ghi ở Phiếu nguồn trên trang văn bản đó.</p><p>Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Nội dung trích tự động; khi cần căn cứ pháp lý, hãy đối chiếu bản gốc. <a href="{b}{ve}">Về QLaw</a> <a href="{b}/huong-dan">Hướng dẫn sử dụng</a><a class="gh" href="{REPO}" rel="noopener" title="Mã nguồn trên GitHub">{ICON_GH}<span>Mã nguồn</span></a><span class="ver">Phiên bản {ban}</span></p></div></div></footer>
@@ -397,11 +463,11 @@ pub fn layout(app: &App, p: Page) -> String {
         } else {
             ""
         },
-        tk_nut = if app.tai_khoan.as_ref().is_some_and(|t| t.nut_dang_nhap) {
-            "<a class=\"dnbtn\" id=\"dnBtn\" hidden>Đăng nhập</a>\n"
-        } else {
-            ""
-        },
+        tk_nut = nut_tai_khoan(app),
+        to_rong = nut_chu_to(" qh-rong"),
+        to_hep = nut_chu_to(""),
+        mau_rong = cong_tac_mau("giao-dien", " qh-rong"),
+        mau_hep = cong_tac_mau("giao-dien-2", ""),
         tk_dau = if app.tai_khoan.is_some() {
             " data-tk"
         } else {
@@ -415,6 +481,7 @@ pub fn layout(app: &App, p: Page) -> String {
         ve = super::ve::DUONG,
         cho_dau = super::da_ngu::CHO_DAU,
         cho_nut = super::da_ngu::CHO_NUT,
+        cho_nn = super::da_ngu::CHO_NN,
         title = esc(p.title),
         seo = seo_head(app, &p),
         v = asset_v(),
@@ -4393,7 +4460,7 @@ pub fn huong_dan(app: &App) -> String {
         r#"<section class="hd-s"><h2><b class="num">+</b>Công cụ tính</h2><div><p>Trang <a href="{b}{}">Công cụ tính</a> tính lương hưu, thuế, tiền làm thêm giờ, trợ cấp thất nghiệp, thôi việc, thai sản, thuế phí nhà đất và án phí từ số anh chị nhập. Mỗi bước ghi kết quả, cách tính và điều luật để mở ra đối chiếu. Số tiền ghi như 15.000.000 hoặc 15,5 triệu đều được. Khi điều luật làm căn cứ thay đổi mà công thức chưa được soát lại, trang hiện cảnh báo.</p></div></section>"#,
         super::tinh::DUONG
     );
-    s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>Giao diện sáng, tối</h2><div><p>Công tắc ở đầu trang có ba nấc. Auto: trang tự sáng khi mặt trời mọc và tối khi mặt trời lặn, tính theo TP.HCM. Hình mặt trời: luôn sáng. Hình mặt trăng: luôn tối.</p></div></section>"#);
+    s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>Giao diện sáng, tối</h2><div><p>Công tắc ở đầu trang có ba nấc. Hình tròn nửa sáng nửa tối: trang tự sáng khi mặt trời mọc và tối khi mặt trời lặn, tính theo TP.HCM. Hình mặt trời: luôn sáng. Hình mặt trăng: luôn tối. Nút A+ cho chữ to hơn. Cửa sổ hẹp thì các nút này nằm trong Cài đặt.</p></div></section>"#);
     s.push_str(r#"<section class="hd-s"><h2><b class="num">+</b>Sơ đồ quan hệ</h2><div><p>Tìm đúng tên một văn bản (ví dụ "luật bảo hiểm xã hội") thì trang kết quả có thêm sơ đồ: bên trái là văn bản mà nó thay thế, sửa đổi hoặc hướng dẫn, bên phải là văn bản ra sau tác động tới nó. Viền nét đứt là văn bản đã hết hiệu lực; bấm vào ô để mở văn bản. Ở trang văn bản, sơ đồ nằm trong mục "Sơ đồ quan hệ" thu gọn đầu trang. Quan hệ do máy tự nhận từ điều khoản thi hành, nên có thể thiếu.</p></div></section>"#);
     let _ = write!(
         s,

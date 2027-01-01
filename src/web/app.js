@@ -11,16 +11,19 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
   const still = matchMedia('(prefers-reduced-motion: reduce)');
   d.classList.add('js');
 
-  /* Sáng tối, công tắc ba nấc: auto (sáng từ lúc mặt trời mọc tới lúc lặn, qlawTroi ở đầu trang; trình
-     duyệt hoặc Dark Reader ép nền tối cũng không đổi), luôn sáng, luôn tối. */
+  /* Sáng tối và chữ to. Lựa chọn nằm ở cookie `qhome_ui`, chung cho mọi trang QHome (qhome/qhome-ui.js); vẫn ghi
+     thêm localStorage để khi trình duyệt chặn cookie thì trang này còn nhớ. Chỉ ghi khi người dùng bấm.
+     Nấc auto: sáng từ lúc mặt trời mọc tới lúc lặn, qlawTroi ở đầu trang; trình duyệt hoặc Dark Reader ép nền
+     tối cũng không đổi. Nút có hai bản: bày sẵn và trong Cài đặt. */
   const tuDong = () => (window.qlawTroi(Date.now()) ? 'light' : 'dark');
   const CHON = ['auto', 'light', 'dark'];
   let pref = CHON.includes(d.dataset.pref) ? d.dataset.pref : 'auto';
-  const btn = $('#modeBtn');
+  const chuTo = () => d.dataset.chuTo === '1';
   function apply(anim) {
     const m = pref === 'auto' ? tuDong() : pref;
     const set = () => { d.dataset.mode = m; d.dataset.pref = pref; };
-    if (btn) $(`input[value=${pref}]`, btn).checked = true;
+    for (const x of $$(`.modebtn input[value=${pref}]`)) x.checked = true;
+    for (const x of $$('button[data-chu-to]')) x.setAttribute('aria-pressed', chuTo());
     if (anim && m !== d.dataset.mode && document.startViewTransition && !still.matches) {
       d.classList.add('wipe');
       const vt = document.startViewTransition(set);
@@ -28,17 +31,26 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
       vt.finished.catch(() => {}).finally(() => d.classList.remove('wipe'));
     } else set();
   }
-  if (btn) {
-    btn.hidden = false;
-    btn.addEventListener('change', e => {
-      pref = e.target.value;
-      try { localStorage.setItem('luat-mode', pref); } catch (e) { /* không lưu được thì vẫn đổi trong phiên */ }
-      apply(true);
-    });
-  }
+  const datTo = bat => { if (bat) d.dataset.chuTo = '1'; else delete d.dataset.chuTo; };
+  const ghi = () => {
+    window.qhomeUi.write({ theme: pref, big: chuTo() });
+    try {
+      localStorage.setItem('luat-mode', pref);
+      if (chuTo()) localStorage.setItem('luat-chu-to', '1'); else localStorage.removeItem('luat-chu-to');
+    } catch (e) { /* không lưu được thì vẫn đổi trong phiên */ }
+  };
+  for (const b of $$('.modebtn')) b.addEventListener('change', e => { pref = e.target.value; ghi(); apply(true); });
+  for (const b of $$('button[data-chu-to]')) b.addEventListener('click', () => { datTo(!chuTo()); ghi(); apply(false); });
   apply(false);
   setInterval(() => { if (pref === 'auto') apply(true); }, 60000);
-  addEventListener('storage', e => { if (e.key === 'luat-mode' && CHON.includes(e.newValue)) { pref = e.newValue; apply(false); } });
+  /* Đổi ở trang QHome khác hoặc ở thẻ khác: quay lại thẻ này thì theo */
+  const doc = () => {
+    const u = window.qhomeUi.read();
+    if (document.visibilityState !== 'visible' || !u || (u.theme === pref && u.big === chuTo())) return;
+    pref = u.theme; datTo(u.big); apply(false);
+  };
+  document.addEventListener('visibilitychange', doc);
+  addEventListener('pageshow', doc);
 
   /* Chiều cao thanh đầu trang, để mục lục dính và điểm nhảy không bị che */
   const top = $('.top');
@@ -46,6 +58,11 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
   if (top && 'ResizeObserver' in window) {
     new ResizeObserver(() => d.style.setProperty('--topH', top.offsetHeight + 'px')).observe(top);
   }
+
+  /* Menu đầu trang do qhome/menu.js lo. Bấm một liên kết trong menu thì đóng menu: nhiều liên kết trỏ tới mục ngay
+     trên trang đang mở, không đóng thì bảng che mất chỗ vừa nhảy tới. menu.js đóng mọi menu khi nhận phím Esc. */
+  const dongMenu = () => document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }));
+  document.addEventListener('click', e => { if (e.target.closest('.top .qh-bang a') && !e.ctrlKey && !e.metaKey && !e.shiftKey) dongMenu(); });
 
   /* Hiện dần khi cuộn tới: vạch vàng dưới tiêu đề mục, thẻ số liệu, nhãn loại văn bản */
   const rv = $$('h2.sec,.facts,.chips,.ve-do');
@@ -791,32 +808,48 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
       b.setAttribute('aria-pressed', false); h.append(b);
     }
     $('#soList').before(h);
-    const thoat = el('form', { method: 'post', action: '/auth/logout' }, el('button', { className: 'pill', textContent: T('Đăng xuất') }));
-    thoat.addEventListener('submit', async e => {
-      const do_ = () => memo.filter(m => m.sua || m.dang);
-      if (!do_().length) return;
-      e.preventDefault();
-      await Promise.all(do_().map(m => luu(m)));
-      if (do_().length) toast(T('Còn ghi chú chưa lưu nên chưa đăng xuất.')); else thoat.submit();
-    });
     const tai = el('a', { className: 'pill', href: '/api/so-ghi/tai-ve', textContent: T('Tải dữ liệu về') }); tai.setAttribute('download', '');
     $('footer', drawer).append(el('details', { className: 'gtk' }, el('summary', { textContent: T('Tài khoản {1}', tk.email) }),
-      el('div', { className: 'row' }, tai, thoat),
+      el('div', { className: 'row' }, tai),
       el('p', { textContent: T('Sổ này nằm trên máy chủ của QLaw; người vận hành trang đọc được. Xóa hết thì mất ngay khỏi sổ, bản chép hằng ngày tự xóa sau 7 ngày.') })));
     $('h2', drawer).textContent = T('Sổ của tôi');
     $('span', soBtn).textContent = T('Sổ của tôi');
   }
-  if (drawer && drawer.dataset.tk !== undefined && window.qid) window.qid.then(async nguoi => {
+  /* Nút ngoài cùng của đầu trang: khách thấy Đăng nhập, người đã đăng nhập thấy chữ cái đầu của tên.
+     `luat-tk` chỉ nhớ "lần trước có đăng nhập" để lần mở sau giữ đúng chỗ cho nút, không chứa tên hay email. */
+  function nutTaiKhoan(nguoi) {
+    const dn = $('#dnBtn'), m = $('#tkM'), vao = !!nguoi.signed_in;
+    try { if (vao) localStorage.setItem('luat-tk', '1'); else localStorage.removeItem('luat-tk'); } catch (e) { /* chế độ riêng tư */ }
+    if (vao) d.dataset.tk = ''; else delete d.dataset.tk;
+    if (dn) {
+      dn.hidden = vao;
+      dn.href = '/auth/login?next=' + encodeURIComponent(location.pathname + location.search + location.hash);
+    }
+    m.hidden = !vao;
+    if (!vao) return;
+    const ten = (nguoi.name || '').trim() || nguoi.email, b = $('.tkbtn', m);
+    b.textContent = [...ten][0].toUpperCase();
+    b.setAttribute('aria-label', T('Tài khoản {1}', ten));
+    $('p b', m).textContent = ten;
+    $('p small', m).textContent = ten === nguoi.email ? '' : nguoi.email;
+  }
+  /* Đăng xuất: lưu nốt ghi chú đang viết dở trước khi đi */
+  $('#tkM form')?.addEventListener('submit', async e => {
+    const f = e.currentTarget, do_ = () => memo.filter(m => m.sua || m.dang);
+    if (!tk || !do_().length) return;
+    e.preventDefault();
+    await Promise.all(do_().map(m => luu(m)));
+    if (do_().length) toast(T('Còn ghi chú chưa lưu nên chưa đăng xuất.')); else f.submit();
+  });
+  $('#tkSo')?.addEventListener('click', () => { dongMenu(); soBtn.click(); });
+  /* qid.js không nạp được thì coi là khách: nút Đăng nhập vẫn phải hiện */
+  if (drawer && drawer.dataset.tk !== undefined) (window.qid || Promise.resolve({ signed_in: false })).then(async nguoi => {
+    nutTaiKhoan(nguoi);
     if (!nguoi.signed_in) {
       const dn = $('#dnBtn');
-      if (dn) {
-        dn.href = '/auth/login?next=' + encodeURIComponent(location.pathname + location.search + location.hash); dn.hidden = false;
-        /* Màn hẹp không đủ chỗ ở đầu trang (style.css ẩn nút đó) nên trong ngăn sổ cũng có */
-        $('footer', drawer).append(el('p', { className: 'gvao' }, el('a', { href: dn.href, textContent: T('Đăng nhập') }), ' ' + T('để mở được sổ này trên mọi máy.')));
-      }
+      if (dn) $('footer', drawer).append(el('p', { className: 'gvao' }, el('a', { href: dn.href, textContent: T('Đăng nhập') }), ' ' + T('để mở được sổ này trên mọi máy.')));
       return;
     }
-    $('#dnBtn')?.remove();
     const r = await goi('GET', '');
     if (!r || !r.ok) { toast(T('Chưa mở được sổ theo tài khoản. Tải lại trang để thử lại.')); return; }
     const ds = (await r.json()).muc;
@@ -926,19 +959,6 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
     }
     addEventListener('storage', e => { if (e.key === KEY && !tk) { memo = load(); paintBtns(); paint(); } });
     paintBtns(); paint();
-  }
-})();
-
-/* ---------- Menu thả ở thanh đầu trang: bấm ra ngoài hoặc Esc thì đóng, mỗi lúc chỉ mở một menu ---------- */
-(() => {
-  const mn = [...document.querySelectorAll('.mnu')];
-  const dong = tru => { for (const d of mn) if (d !== tru) d.open = false; };
-  document.addEventListener('click', e => dong(e.target.closest('.mnu-p a') ? null : e.target.closest('.mnu')));
-  for (const d of mn) {
-    d.addEventListener('keydown', e => {
-      if (e.key === 'Escape' && d.open) { d.open = false; d.querySelector('summary').focus(); }
-    });
-    d.addEventListener('focusout', e => { if (e.relatedTarget && !d.contains(e.relatedTarget)) d.open = false; });
   }
 })();
 
@@ -1224,19 +1244,6 @@ const LOC = { en: 'en-GB', ja: 'ja-JP' }[document.documentElement.lang] || 'vi-V
       d.toggleAttribute('data-lg-solid', kinh.checked);
       try { if (kinh.checked) localStorage.setItem('luat-kinh', 'dac'); else localStorage.removeItem('luat-kinh'); } catch (e) { /* chế độ riêng tư */ }
     });
-  }
-
-  /* Nút "Chữ to" (Aa): chỉ hiện ở màn 1920 x 1080 phóng 150%, CSS quyết định; mặc định tắt, nhớ theo từng máy */
-  const chuTo = $('#chuTo');
-  if (chuTo) {
-    const ve = () => chuTo.setAttribute('aria-pressed', d.dataset.chuTo === '1');
-    chuTo.addEventListener('click', () => {
-      const bat = d.dataset.chuTo !== '1';
-      if (bat) d.dataset.chuTo = '1'; else delete d.dataset.chuTo;
-      try { if (bat) localStorage.setItem('luat-chu-to', '1'); else localStorage.removeItem('luat-chu-to'); } catch (e) { /* chế độ riêng tư */ }
-      ve();
-    });
-    ve();
   }
 
   /* Thanh tác vụ nổi ở đáy màn hẹp (≤760px, CSS quyết định hiện): Tìm · Lọc hoặc Mục lục · Sổ ghi · Đầu trang */

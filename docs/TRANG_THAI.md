@@ -44,6 +44,10 @@ Trang này ghi tính năng nào nằm ở bản phát hành nào, và các số 
 | Đăng nhập chung QHome, sổ ghi và cờ theo tài khoản (mặc định tắt) | | | | | | | | | | ✅ | ✅ | ✅ |
 | Mở thẳng một điều đúng chỗ trên Safari, nút Quay lại về đúng điều đang đọc | | | | | | | | | | | ✅ | ✅ |
 
+## Đã gộp, chờ bản sau v0.1.22
+
+- Đầu trang theo mẫu chung của các trang QHome: nút Đăng nhập hiện ở mọi cỡ màn (trước đây ẩn dưới 1500 px), người đã đăng nhập có nút tài khoản. Menu rê chuột là mở. A+ có ở mọi cỡ màn. Cửa sổ hẹp thì A+, sáng tối, ngôn ngữ gom vào Cài đặt. Sáng tối và chữ to dùng chung giữa các trang QHome.
+
 ## Mới ở v0.1.22
 
 Bản này chỉ đổi icon. Dữ liệu và máy tìm giữ như v0.1.21 nên không đo lại độ đúng.

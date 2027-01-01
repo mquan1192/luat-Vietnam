@@ -1522,7 +1522,8 @@ pub(crate) const STYLE_CSS: &str = concat!(
     include_str!("nhat.css"),
     include_str!("ve.css")
 );
-pub(crate) const APP_JS: &str = include_str!("app.js");
+/// `menu.js` chép nguyên từ hợp đồng header chung của QHome, không sửa ở đây.
+pub(crate) const APP_JS: &str = concat!(include_str!("qhome/menu.js"), include_str!("app.js"));
 /// Logo động (SVG tự chạy khi nhúng bằng thẻ ảnh); trang nhà cũng lấy file này cho thẻ dẫn.
 /// Phát ở /static/logo.svg, không kèm mã phiên bản nên chỉ cache 1 ngày (không dùng CACHE_LONG).
 pub(crate) const LOGO_SVG: &str = include_str!("logo.svg");

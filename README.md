@@ -25,7 +25,7 @@
 | 🎯 **Tới thẳng chỗ cần đọc** | Gõ `Điều 5 Luật Đất đai` hay số hiệu `31/2024/QH15` là mở đúng văn bản, nhảy tới điều. |
 | 📖 **Đọc dễ** | Khoản, điểm tách dòng; chỗ dẫn chiếu bấm được; có mục lục, Đọc nhanh, ô tìm trong văn bản (phím `/`) và nút chỉnh cỡ chữ. |
 | 🧾 **Rõ nguồn gốc** | Mỗi văn bản có Phiếu nguồn: lấy từ đâu, số Công báo, mã SHA-256 của file gốc, ngày tải. Chép một điều là có sẵn dòng trích dẫn. |
-| 🗂️ **Sổ ghi cho AI** | Gom các điều cần dùng, thêm ghi chú, xuất Markdown hoặc prompt "chỉ dựa vào các điều này". Khi bật đăng nhập QHome (đang tắt), cùng một sổ mở được trên mọi máy. |
+| 🗂️ **Sổ ghi cho AI** | Gom các điều cần dùng, thêm ghi chú, xuất Markdown hoặc prompt "chỉ dựa vào các điều này". Đăng nhập QHome thì cùng một sổ mở được trên mọi máy. |
 | 🏷️ **Lọc và theo dõi** | Lọc theo loại, năm, lĩnh vực, tình trạng hiệu lực; xem văn bản sắp có hiệu lực và dòng thời gian ban hành. |
 
 ## 🧠 Kỹ thuật nổi bật
