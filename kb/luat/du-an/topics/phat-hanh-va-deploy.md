@@ -7,8 +7,8 @@ verified: 2026-12-31
 
 ## Hiện trạng
 
-- Bản phát hành mới nhất: v0.1.22 (01/01/2027). Trang công khai: `law.qhome.cloud` (tên cũ `qlaw.qhome.cloud` chuyển hướng sang). `docs/TRANG_THAI.md`
-- v0.1.18 gồm PR 91 (trang chủ), PR 90 (trang tính), PR 92 (bố cục màn 150%) và PR 89 (dữ liệu 26/12/2026); đã cài ngày 26/12/2026. v0.1.19 (icon nền đỏ son, dữ liệu 29/12/2026) đã cài ngày 29/12/2026. v0.1.20 gồm PR 103 (sửa theo audit) và PR 102 (đăng nhập, sổ ghi theo tài khoản, mặc định tắt), không cài riêng. v0.1.21 gồm thêm PR 105 (thẻ trả lời), PR 106 (Safari, Firefox), PR 107 (rà kho văn bản); đã cài ngày 31/12/2026, đăng nhập bật ngày 01/01/2027. v0.1.22 chỉ đổi icon sang khuôn chữ Q; chờ cài (OPEN-004). `docs/TRANG_THAI.md`
+- Bản phát hành mới nhất: v0.1.23 (01/01/2027). Trang công khai: `law.qhome.cloud` (tên cũ `qlaw.qhome.cloud` chuyển hướng sang). `docs/TRANG_THAI.md`
+- v0.1.18 gồm PR 91 (trang chủ), PR 90 (trang tính), PR 92 (bố cục màn 150%) và PR 89 (dữ liệu 26/12/2026); đã cài ngày 26/12/2026. v0.1.19 (icon nền đỏ son, dữ liệu 29/12/2026) đã cài ngày 29/12/2026. v0.1.20 gồm PR 103 (sửa theo audit) và PR 102 (đăng nhập, sổ ghi theo tài khoản, mặc định tắt), không cài riêng. v0.1.21 gồm thêm PR 105 (thẻ trả lời), PR 106 (Safari, Firefox), PR 107 (rà kho văn bản); đã cài ngày 31/12/2026, đăng nhập bật ngày 01/01/2027. v0.1.22 chỉ đổi icon sang khuôn chữ Q; đã cài ngày 01/01/2027. v0.1.23 gồm PR 114 (đầu trang chung, `qid-client` 0.3.0); chờ cài (OPEN-004). `docs/TRANG_THAI.md`
 
 ## Cách làm
 

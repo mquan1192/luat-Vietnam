@@ -9,6 +9,7 @@ Trang viết tay, ghi điều mã nguồn không tự nói ra. Sửa qua PR; `lu
 
 ## Quyết định (mới nhất ở trên)
 
+- 2027-01-01 · User (chat, 2027-01-01) · Merge PR 114 (đầu trang chung), phát hành v0.1.23 rồi đưa vào hàng chờ deploy, cài chung đợt header của các trang QHome → `topics/phat-hanh-va-deploy.md`
 - 2027-01-01 · User (chat ở project QHome-Network, 2027-01-01) · Đầu trang theo mẫu chung của các trang QHome: đủ chỗ thì bày sẵn nút, hẹp thì gom vào Cài đặt; menu rê chuột là mở; nút tài khoản hiện ở mọi cỡ màn → `docs/WEB.md`, `topics/giao-dien.md`
 - 2027-01-01 · User (chat ở project QHome-Network, 2027-01-01) · Icon QLaw đổi sang khuôn chữ Q chung (nền đỏ rượu, cán cân trắng, hai đĩa vàng), cả logo động; phát hành v0.1.22 rồi đưa vào hàng chờ deploy. Nét vẽ gốc ở `qhome-network` `logo/qlaw/`, không vẽ lại ở repo này → `docs/WEB.md`
 - 2026-12-31 · User (chat, 2026-12-31) · Gom PR 105, 106, 107 thành v0.1.21, kiểm đạt hết thì đưa vào hàng chờ deploy; đăng nhập vẫn tắt → `topics/phat-hanh-va-deploy.md`
@@ -42,7 +43,7 @@ Trang viết tay, ghi điều mã nguồn không tự nói ra. Sửa qua PR; `lu
 
 ## Điểm còn mở
 
-- **OPEN-004** · Trạng thái: mở · Ảnh hưởng: bản phát hành · Nguồn: `docs/TRANG_THAI.md` · v0.1.22 (icon chữ Q) đã cài ngày 01/01/2027. Đầu trang mới chờ gom vào bản sau; đăng nhập và nút Đăng nhập đã bật ngày 01/01/2027, bản sau giữ nguyên cấu hình này.
+- **OPEN-004** · Trạng thái: mở · Ảnh hưởng: bản phát hành · Nguồn: `docs/TRANG_THAI.md` · v0.1.22 (icon chữ Q) đã cài ngày 01/01/2027. v0.1.23 (đầu trang chung, bỏ nháy đăng nhập) chờ cài; đăng nhập và nút Đăng nhập đã bật ngày 01/01/2027, bản sau giữ nguyên cấu hình này.
 - **OPEN-005** · Trạng thái: mở · Ảnh hưởng: dữ liệu · Nguồn: `docs/TRANG_THAI.md` · 77 văn bản hợp nhất chưa tìm được văn bản gốc; vài điều ước nhận dạng chữ còn kém.
 - **OPEN-006** · Trạng thái: mở · Ảnh hưởng: khối "AI chọn" · Nguồn: báo cáo cài v0.1.12 và v0.1.13, 24/12/2026 · Trên máy chủ thật mỗi bản mới đo một câu: lần đầu 7,8 giây (v0.1.12) và 10,4 giây (v0.1.13, câu khác), hỏi lại 0,01 giây; chưa đo cả bộ câu.
 - **OPEN-008** · Trạng thái: mở · Ảnh hưởng: câu hỏi gắn sẵn · Nguồn: `docs/TRANG_THAI.md` · 1.414 câu do máy soạn (23/12/2026) và 3.135 câu soạn thêm cho 85 văn bản (24/12/2026) đã qua máy kiểm, chưa có người duyệt từng câu; bộ đo 95 câu đời thường không còn kín hẳn, cần bộ câu mới để có số sạch.

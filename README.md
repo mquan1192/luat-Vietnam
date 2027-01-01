@@ -10,7 +10,7 @@
 
 <img src="docs/anh/demo.webp" width="270" alt="Ảnh động trên điện thoại: gõ câu hỏi nghỉ thai sản được mấy tháng, xem câu trả lời kèm căn cứ, mở văn bản tới đúng điều" />
 
-<sub>Trang thật trên khung điện thoại, quay ngày 31/12/2026.</sub>
+<sub>Trang chạy trên máy thử, khung điện thoại, quay ngày 01/01/2027.</sub>
 
 </div>
 
@@ -56,10 +56,11 @@ flowchart LR
 
 Tính năng gộp vào `main` rồi gom lại thành bản phát hành, nên trang đang mở có thể chậm hơn repo.
 
-| Mục | Hiện tại (đo ngày 31/12/2026) |
+| Mục | Hiện tại (đo ngày 01/01/2027) |
 |---|---|
 | Giai đoạn | Đang chạy |
-| Bản phát hành v0.1.22 | 27.327 văn bản, 386.734 điều, dữ liệu đến 31/12/2026. Ít văn bản hơn v0.1.20 vì đã gỡ 351 bản trùng |
+| Bản phát hành v0.1.23 | 27.355 văn bản, 387.157 điều, dữ liệu đến 31/12/2026 |
+| Mới ở v0.1.23 | Đầu trang theo mẫu chung của các trang QHome: nút Đăng nhập và A+ có ở mọi cỡ màn, menu rê chuột là mở, sáng tối và chữ to nhớ chung giữa các trang. Đã đăng nhập ở trang QHome khác thì mở QLaw là được nhận ra, không thấy trang đăng nhập nháy qua |
 | Mới ở v0.1.22 | Icon chữ Q mới theo khuôn chung của các trang QHome: logo đầu trang, favicon, icon màn hình chính, logo động, ảnh chia sẻ |
 | Mới ở v0.1.21 | Rà lại kho: thêm 6.478 quan hệ sửa đổi, 580 văn bản đổi tình trạng hiệu lực, 139 văn bản có thêm chữ. Trên Safari, mở thẳng một điều trong luật dài đã tới đúng chỗ; nút Quay lại về đúng điều đang đọc |
 | Mới ở v0.1.20 | Trang không giật khi tải, tìm tên luật có dòng mở thẳng văn bản, trang Trả lời nhanh gập theo lĩnh vực, đọc văn bản trên điện thoại gọn hơn. Sửa quan hệ giữa nghị định và luật bị ghi nhầm. Có toàn văn Luật Ngân sách nhà nước 59/2026/QH16. Đăng nhập và sổ ghi theo tài khoản đã có trong bản này nhưng mặc định tắt |
