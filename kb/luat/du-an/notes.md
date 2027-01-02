@@ -9,6 +9,7 @@ Trang viết tay, ghi điều mã nguồn không tự nói ra. Sửa qua PR; `lu
 
 ## Quyết định (mới nhất ở trên)
 
+- 2027-01-02 · User (thẻ quyết định, 2027-01-02) · Mỗi thứ Hai và thứ Năm Claude soát thẻ trả lời theo văn bản mới. Chữ trên thẻ không đổi, chỉ xác nhận lại căn cứ (`can_cu`, `da_xem`, `moc`, `kiem_ngay`) thì tự đưa lên; đổi chữ, đổi số hay thêm thẻ thì chờ chủ dự án duyệt → `docs/WEB.md`
 - 2027-01-01 · User (chat, 2027-01-01) · Merge PR 114 (đầu trang chung), phát hành v0.1.23 rồi đưa vào hàng chờ deploy, cài chung đợt header của các trang QHome → `topics/phat-hanh-va-deploy.md`
 - 2027-01-01 · User (chat ở project QHome-Network, 2027-01-01) · Đầu trang theo mẫu chung của các trang QHome: đủ chỗ thì bày sẵn nút, hẹp thì gom vào Cài đặt; menu rê chuột là mở; nút tài khoản hiện ở mọi cỡ màn → `docs/WEB.md`, `topics/giao-dien.md`
 - 2027-01-01 · User (chat ở project QHome-Network, 2027-01-01) · Icon QLaw đổi sang khuôn chữ Q chung (nền đỏ rượu, cán cân trắng, hai đĩa vàng), cả logo động; phát hành v0.1.22 rồi đưa vào hàng chờ deploy. Nét vẽ gốc ở `qhome-network` `logo/qlaw/`, không vẽ lại ở repo này → `docs/WEB.md`

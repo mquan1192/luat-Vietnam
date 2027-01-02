@@ -22,10 +22,11 @@ fi
 #   tuan    như "ngay", thêm nguồn đổi chậm và việc bù: án lệ, điều ước quốc tế, tình trạng hiệu lực và
 #           văn bản thiếu từ bản sao vbpl.vn, tra lại văn bản chưa có toàn văn, OCR phần tồn
 #   an-le | dieu-uoc | vbpl | ocr    chỉ chạy một việc
-#   tu-dong "tuan" vào Chủ nhật (giờ Việt Nam), các ngày khác "ngay"
+#   tu-dong "tuan" vào Chủ nhật (giờ Việt Nam, tính từ 21 giờ tối thứ Bảy), các ngày khác "ngay"
 DOT="${LUAT_DOT:-ngay}"
 if [ "$DOT" = tu-dong ]; then
-  if [ "$(TZ=Asia/Ho_Chi_Minh date +%u)" = 7 ]; then DOT=tuan; else DOT=ngay; fi
+  # Cộng 3 giờ: lượt đặt lịch 21:47 tính cho ngày hôm sau, dù GitHub chạy đúng giờ hay trễ qua nửa đêm.
+  if [ "$(TZ=Asia/Ho_Chi_Minh date -d '3 hours' +%u)" = 7 ]; then DOT=tuan; else DOT=ngay; fi
 fi
 case "$DOT" in
   ngay | tuan | an-le | dieu-uoc | vbpl | ocr) echo "Đợt chạy: $DOT" ;;

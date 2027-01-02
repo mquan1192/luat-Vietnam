@@ -3217,8 +3217,11 @@ fn cong_cu_tinh_theo_van_ban_trong_repo() {
     let repo = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
     let root = fixture("tinh");
     fs::create_dir_all(root.join("data/tinh")).unwrap();
+    // Nghị định giảm thuế giá trị gia tăng đã hết hiệu lực, chỉ còn dùng khi tính cho năm 2026 nên
+    // không ghi trong can_cu.
+    const HET_HAN: &str = "congbao-45374";
     // Nghị định lương tối thiểu không ghi trong can_cu vì trang tự tìm bản đang áp dụng.
-    let mut ma = BTreeSet::from(["congbao-46568".to_string(), "congbao-470908".to_string()]);
+    let mut ma = BTreeSet::from(["congbao-46568", "congbao-470908", HET_HAN].map(String::from));
     let mut can_cu: HashMap<String, BTreeSet<(String, String)>> = HashMap::new();
     for khoa in tinh::cac_trang()
         .iter()
@@ -3260,7 +3263,12 @@ fn cong_cu_tinh_theo_van_ban_trong_repo() {
         .unwrap()
         .retain(|v| v["id"].as_str().is_some_and(|x| ma.contains(x)));
     fs::write(root.join("data/catalog.json"), cat.to_string()).unwrap();
-    let app = load_app(&root);
+    let mut app = load_app(&root);
+    // Ở đây chỉ thử cách tính. Căn cứ còn đúng hay không đổi theo dữ liệu từng ngày, có ca riêng:
+    // `can_cu_cong_cu_tinh_con_dung`.
+    for t in &mut app.tinh {
+        t.can_soat.clear();
+    }
 
     let nay = chrono::NaiveDate::from_ymd_opt(2026, 12, 22).unwrap();
     // (công cụ, số nhập, các chữ phải có)
@@ -3554,7 +3562,7 @@ fn cong_cu_tinh_theo_van_ban_trong_repo() {
             };
             let so = neo.trim_start_matches("dieu-").split('-').next().unwrap();
             assert!(
-                can_cu[khoa].contains(&(id.into(), so.into())),
+                id == HET_HAN || can_cu[khoa].contains(&(id.into(), so.into())),
                 "{khoa}: dẫn {id}#{neo} nhưng không có trong data/tinh/{khoa}.md"
             );
             dan.insert((id.into(), neo.into()));
@@ -3586,6 +3594,24 @@ fn cong_cu_tinh_theo_van_ban_trong_repo() {
     let h = tinh::trang(&load_app(&root), "thoi-viec", &HashMap::new(), nay).unwrap();
     assert!(h.contains("có thể đã đổi"));
     let _ = fs::remove_dir_all(&root);
+}
+
+/// Căn cứ của công cụ tính còn hiệu lực, chưa đổi chữ, không bị văn bản lạ sửa. Đỏ nghĩa là phải đọc
+/// lại luật rồi sửa `data/tinh`. Workflow `cap-nhat` bỏ qua ca này trước khi tự gộp: dữ liệu mới vẫn
+/// phải lên trang để công cụ hiện cảnh báo, và việc soát đã có issue "Thẻ trả lời cần soát" nhắc.
+#[test]
+fn can_cu_cong_cu_tinh_con_dung() {
+    use luat::web::tra_loi;
+    let repo = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    let ds = tra_loi::nap(repo, tra_loi::THU_MUC_TINH);
+    assert!(!ds.is_empty());
+    let sai: Vec<String> = ds
+        .iter()
+        .flat_map(|t| t.can_soat.iter().map(move |l| format!("{}: {l}", t.id)))
+        // Văn bản chỉ có trong gói dữ liệu, không nằm trong git.
+        .filter(|l| !l.contains(": kho không có văn bản "))
+        .collect();
+    assert!(sai.is_empty(), "{}", sai.join("\n"));
 }
 
 /// Lương, thu nhập gửi trong thân POST: không có trong địa chỉ trang, không vào bộ đệm.

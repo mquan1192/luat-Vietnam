@@ -16,8 +16,8 @@ verified: 2026-12-30
 
 ## Cách chạy
 
-- `cap-nhat` chạy hằng đêm (lịch 18:47 UTC, GitHub hay trễ), Chủ nhật chạy đợt tuần; kết quả vào một PR dữ liệu. Chạy tay trên nhánh khác main là chạy thử, không lưu. `.github/workflows/cap-nhat.yml`
-- Tự gộp PR dữ liệu chỉ khi biến `LUAT_TU_GOP` là 1; workflow ghi mặc định tắt. `.github/workflows/cap-nhat.yml`
+- `cap-nhat` chạy hằng đêm (lịch 14:47 UTC, GitHub hay trễ), Chủ nhật chạy đợt tuần; kết quả vào một PR dữ liệu. Chạy tay trên nhánh khác main là chạy thử, không lưu. `.github/workflows/cap-nhat.yml`
+- Tự gộp PR dữ liệu chỉ khi biến `LUAT_TU_GOP` là 1; workflow ghi mặc định tắt. Trước khi gộp, workflow chạy `cargo test` trên dữ liệu mới; hỏng thì PR để mở. `.github/workflows/cap-nhat.yml`
 - Gói Thông tư, Quyết định nằm ở bản phát hành `du-lieu`, là nền cho lượt thu sau. `.github/workflows/cap-nhat.yml`
 - Công cụ chạy khi cần nằm trong `cong-cu/` (Rust). `cong-cu/README.md`
 
