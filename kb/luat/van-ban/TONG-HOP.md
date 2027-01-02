@@ -2,9 +2,9 @@
 
 _Trang sinh tự động bởi `luat build`; không sửa tay._
 
-**Dữ liệu tổng hợp đến ngày 01/01/2027.**
+**Dữ liệu tổng hợp đến ngày 02/01/2027.**
 
-Nghĩa là: các loại văn bản liệt kê dưới đây đã được đối chiếu với nguồn lúc 01/01/2027 07:01 (giờ VN); văn bản đăng sau thời điểm này chưa có trong kho.
+Nghĩa là: các loại văn bản liệt kê dưới đây đã được đối chiếu với nguồn lúc 02/01/2027 07:22 (giờ VN); văn bản đăng sau thời điểm này chưa có trong kho.
 
 - Văn bản ban hành gần nhất trong kho: 31/12/2026
 - Văn bản ban hành sớm nhất trong kho: 01/10/1945
@@ -17,25 +17,25 @@ Nghĩa là: các loại văn bản liệt kê dưới đây đã được đối
 | Nguồn | Loại | Đã thu đủ tới | Lần chạy gần nhất | Số văn bản |
 |---|---|---|---|---|
 | anle | Án lệ | chưa đủ | 27/12/2026 05:37 (giờ VN) | 90 |
-| congbao | Chỉ thị | 01/01/2027 07:01 (giờ VN) | 01/01/2027 07:01 (giờ VN) | 997 |
-| congbao | Hiến pháp | 01/01/2027 07:01 (giờ VN) | 01/01/2027 07:01 (giờ VN) | 2 |
-| congbao | Luật | 01/01/2027 07:01 (giờ VN) | 01/01/2027 07:01 (giờ VN) | 617 |
-| congbao | Nghị định | 01/01/2027 07:01 (giờ VN) | 01/01/2027 07:01 (giờ VN) | 4713 |
-| congbao | Nghị quyết | 01/01/2027 07:01 (giờ VN) | 01/01/2027 07:01 (giờ VN) | 2789 |
-| congbao | Nghị quyết liên tịch | 01/01/2027 07:01 (giờ VN) | 01/01/2027 07:01 (giờ VN) | 25 |
-| congbao | Pháp lệnh | 01/01/2027 07:01 (giờ VN) | 01/01/2027 07:01 (giờ VN) | 58 |
-| congbao | Quyết định | chưa đủ | 01/01/2027 07:01 (giờ VN) | 3 |
-| congbao | Thông tư | 01/01/2027 07:01 (giờ VN) | 01/01/2027 07:01 (giờ VN) | 9 |
-| congbao | Thông tư liên tịch | 01/01/2027 07:01 (giờ VN) | 01/01/2027 07:01 (giờ VN) | 0 |
-| congbao | Văn bản hợp nhất (chỉ `vbhn-vpqh`) | 01/01/2027 07:01 (giờ VN) | 01/01/2027 07:01 (giờ VN) | 612 |
+| congbao | Chỉ thị | 02/01/2027 07:22 (giờ VN) | 02/01/2027 07:22 (giờ VN) | 997 |
+| congbao | Hiến pháp | 02/01/2027 07:22 (giờ VN) | 02/01/2027 07:22 (giờ VN) | 2 |
+| congbao | Luật | 02/01/2027 07:22 (giờ VN) | 02/01/2027 07:22 (giờ VN) | 617 |
+| congbao | Nghị định | 02/01/2027 07:22 (giờ VN) | 02/01/2027 07:22 (giờ VN) | 4713 |
+| congbao | Nghị quyết | 02/01/2027 07:22 (giờ VN) | 02/01/2027 07:22 (giờ VN) | 2789 |
+| congbao | Nghị quyết liên tịch | 02/01/2027 07:22 (giờ VN) | 02/01/2027 07:22 (giờ VN) | 25 |
+| congbao | Pháp lệnh | 02/01/2027 07:22 (giờ VN) | 02/01/2027 07:22 (giờ VN) | 58 |
+| congbao | Quyết định | chưa đủ | 02/01/2027 07:22 (giờ VN) | 3 |
+| congbao | Thông tư | 02/01/2027 07:22 (giờ VN) | 02/01/2027 07:22 (giờ VN) | 9 |
+| congbao | Thông tư liên tịch | 02/01/2027 07:22 (giờ VN) | 02/01/2027 07:22 (giờ VN) | 0 |
+| congbao | Văn bản hợp nhất (chỉ `vbhn-vpqh`) | 02/01/2027 07:22 (giờ VN) | 02/01/2027 07:22 (giờ VN) | 612 |
 | dieu-uoc | Điều ước quốc tế | chưa đủ | 27/12/2026 05:40 (giờ VN) | 0 |
-| vanban | Chính phủ | chưa đủ | 01/01/2027 07:02 (giờ VN) | 0 |
-| vanban | Chính phủ | 01/01/2027 07:03 (giờ VN) | 20/12/2026 06:57 (giờ VN) | 0 |
-| vanban | Hội đồng Chính phủ | 01/01/2027 07:03 (giờ VN) | 14/12/2026 02:40 (giờ VN) | 0 |
-| vanban | Mọi cơ quan trung ương | chưa đủ | 01/01/2027 07:03 (giờ VN) | 0 |
-| vanban | Quốc hội | 01/01/2027 07:03 (giờ VN) | 01/01/2027 07:02 (giờ VN) | 0 |
-| vanban | Thủ tướng Chính phủ | chưa đủ | 01/01/2027 07:03 (giờ VN) | 0 |
-| vanban | Ủy ban Thường vụ Quốc hội | chưa đủ | 01/01/2027 07:02 (giờ VN) | 0 |
+| vanban | Chính phủ | chưa đủ | 02/01/2027 07:23 (giờ VN) | 0 |
+| vanban | Chính phủ | 02/01/2027 07:23 (giờ VN) | 20/12/2026 06:57 (giờ VN) | 0 |
+| vanban | Hội đồng Chính phủ | 02/01/2027 07:23 (giờ VN) | 14/12/2026 02:40 (giờ VN) | 0 |
+| vanban | Mọi cơ quan trung ương | chưa đủ | 02/01/2027 07:23 (giờ VN) | 0 |
+| vanban | Quốc hội | 02/01/2027 07:23 (giờ VN) | 02/01/2027 07:23 (giờ VN) | 0 |
+| vanban | Thủ tướng Chính phủ | chưa đủ | 02/01/2027 07:23 (giờ VN) | 0 |
+| vanban | Ủy ban Thường vụ Quốc hội | chưa đủ | 02/01/2027 07:23 (giờ VN) | 0 |
 
 ## Nguồn dữ liệu
 
