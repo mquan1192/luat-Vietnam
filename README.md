@@ -10,7 +10,7 @@
 
 <img src="docs/anh/demo.webp" width="270" alt="Ảnh động trên điện thoại: gõ câu hỏi nghỉ thai sản được mấy tháng, xem câu trả lời kèm căn cứ, mở văn bản tới đúng điều" />
 
-<sub>Trang thật trên khung điện thoại, quay ngày 31/12/2026.</sub>
+<sub>Trang chạy trên máy thử, khung điện thoại, quay ngày 01/01/2027.</sub>
 
 </div>
 
@@ -25,7 +25,7 @@
 | 🎯 **Tới thẳng chỗ cần đọc** | Gõ `Điều 5 Luật Đất đai` hay số hiệu `31/2024/QH15` là mở đúng văn bản, nhảy tới điều. |
 | 📖 **Đọc dễ** | Khoản, điểm tách dòng; chỗ dẫn chiếu bấm được; có mục lục, Đọc nhanh, ô tìm trong văn bản (phím `/`) và nút chỉnh cỡ chữ. |
 | 🧾 **Rõ nguồn gốc** | Mỗi văn bản có Phiếu nguồn: lấy từ đâu, số Công báo, mã SHA-256 của file gốc, ngày tải. Chép một điều là có sẵn dòng trích dẫn. |
-| 🗂️ **Sổ ghi cho AI** | Gom các điều cần dùng, thêm ghi chú, xuất Markdown hoặc prompt "chỉ dựa vào các điều này". Khi bật đăng nhập QHome (đang tắt), cùng một sổ mở được trên mọi máy. |
+| 🗂️ **Sổ ghi cho AI** | Gom các điều cần dùng, thêm ghi chú, xuất Markdown hoặc prompt "chỉ dựa vào các điều này". Đăng nhập QHome thì cùng một sổ mở được trên mọi máy. |
 | 🏷️ **Lọc và theo dõi** | Lọc theo loại, năm, lĩnh vực, tình trạng hiệu lực; xem văn bản sắp có hiệu lực và dòng thời gian ban hành. |
 
 ## 🧠 Kỹ thuật nổi bật
@@ -37,7 +37,7 @@
 | 🤖 **Chọn điều hợp nhất** | Kết quả nhanh hiện trước; mô hình lớn đọc 30 đến 40 điều rồi chọn 3, máy đông thì dùng mô hình nhỏ | Có điều đúng ở 104/115 câu, đứng đầu ở 86 câu | [`ai_chon.rs`](src/web/ai_chon.rs) |
 | 🚦 **Nhiều người hỏi AI cùng lúc** | AI chạy ở hàng chờ riêng, câu trùng chỉ tính một lần | 40 người cùng lúc: mở văn bản trung vị 7 ms (trước là 1.793 ms); đổi lại, khối AI chờ trung vị 28 giây | [`hang_cho.rs`](src/web/hang_cho.rs) |
 | 📜 **File cũ, nhiều định dạng** | Ghép văn bản đăng rải nhiều số Công báo, đổi phông TCVN3 sang Unicode, nhận dạng chữ bản scan | Mỗi lần dựng kho đều kiểm; CI không cho qua khi văn bản thiếu phần hoặc không tách được điều | [`kiem.rs`](src/kiem.rs) |
-| 🛡️ **Trang gọn và kín** | HTML dựng ở máy chủ, chữ nhúng sẵn, CSP chỉ cho tài nguyên cùng nguồn | Tắt JavaScript vẫn tìm, lọc và đọc được | [`mod.rs`](src/web/mod.rs) |
+| 🛡️ **Trang gọn và kín** | HTML dựng ở máy chủ, chữ nhúng sẵn, CSP chỉ cho tài nguyên cùng nguồn và khung đăng nhập QHome | Tắt JavaScript vẫn tìm, lọc và đọc được | [`mod.rs`](src/web/mod.rs) |
 
 <sub>Đo ngày 24/12/2026 trên bản v0.1.13, máy thử 4 nhân, kho 27.584 văn bản; riêng số 40 người cùng lúc đo trên kho 21.924 văn bản (<a href="https://github.com/mquan1192/luat-Vietnam/pull/27">PR 27</a>, <a href="https://github.com/mquan1192/luat-Vietnam/pull/40">PR 40</a>). Bộ câu hỏi và cách đo: <a href="tests/do-tim/README.md">tests/do-tim</a>; chi tiết: <a href="docs/TRANG_THAI.md">docs/TRANG_THAI.md</a>.</sub>
 
@@ -56,13 +56,13 @@ flowchart LR
 
 Tính năng gộp vào `main` rồi gom lại thành bản phát hành, nên trang đang mở có thể chậm hơn repo.
 
-| Mục | Hiện tại (đo ngày 31/12/2026) |
+| Mục | Hiện tại (đo ngày 01/01/2027) |
 |---|---|
 | Giai đoạn | Đang chạy |
-| Bản phát hành v0.1.22 | 27.327 văn bản, 386.734 điều, dữ liệu đến 31/12/2026. Ít văn bản hơn v0.1.20 vì đã gỡ 351 bản trùng |
+| Bản phát hành v0.1.23 | 27.355 văn bản, 387.157 điều, dữ liệu đến 31/12/2026 |
+| Mới ở v0.1.23 | Đầu trang theo mẫu chung của các trang QHome: nút Đăng nhập và A+ có ở mọi cỡ màn, menu rê chuột là mở, sáng tối và chữ to nhớ chung giữa các trang. Đã đăng nhập ở trang QHome khác thì mở QLaw là được nhận ra, không thấy trang đăng nhập nháy qua |
 | Mới ở v0.1.22 | Icon chữ Q mới theo khuôn chung của các trang QHome: logo đầu trang, favicon, icon màn hình chính, logo động, ảnh chia sẻ |
 | Mới ở v0.1.21 | Rà lại kho: thêm 6.478 quan hệ sửa đổi, 580 văn bản đổi tình trạng hiệu lực, 139 văn bản có thêm chữ. Trên Safari, mở thẳng một điều trong luật dài đã tới đúng chỗ; nút Quay lại về đúng điều đang đọc |
-| Mới ở v0.1.20 | Trang không giật khi tải, tìm tên luật có dòng mở thẳng văn bản, trang Trả lời nhanh gập theo lĩnh vực, đọc văn bản trên điện thoại gọn hơn. Sửa quan hệ giữa nghị định và luật bị ghi nhầm. Có toàn văn Luật Ngân sách nhà nước 59/2026/QH16. Đăng nhập và sổ ghi theo tài khoản đã có trong bản này nhưng mặc định tắt |
 | Chưa đủ | Điều ước quốc tế: 838 văn bản đọc được toàn văn, khoảng 1.080 văn bản mới có thông tin và liên kết nguồn |
 
 Từng tính năng nằm ở bản nào và cách đếm: [`docs/TRANG_THAI.md`](docs/TRANG_THAI.md).
