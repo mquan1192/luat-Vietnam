@@ -8,18 +8,16 @@ can_cu: congbao-469047 3,4,8,10 | f5d19dc4f0ff
 can_cu: congbao-469455 1 | 8511008199bc
 can_cu: congbao-43576 12 | 12c01a2be236
 can_cu: congbao-470896 2 | 895c8d4c3485
-can_cu: congbao-45374 1,2 | b3d5fa9b30b1
 can_cu: congbao-472129 3,4 | 878d231df20e
 da_xem: 09/2026/QH16, 141/2026/NĐ-CP, 441/2026/NĐ-CP, 144/2026/NĐ-CP, 149/2025/QH15, 359/2025/NĐ-CP, 421/2026/NĐ-CP, 90/2025/QH15, 33/2026/QH16
-moc: 01/01/2027 | Hết hạn giảm 20% tỷ lệ tính thuế giá trị gia tăng | da-ghi
 moc: 01/01/2028 | Hết kỳ giảm 30% thuế thu nhập cá nhân từ kinh doanh
-kiem_ngay: 26/12/2026
+kiem_ngay: 02/01/2027
 trang_thai: da-duyet
 ---
 
 **Doanh thu cả năm từ 1 tỷ đồng trở xuống: không phải nộp** thuế giá trị gia tăng và thuế thu nhập cá nhân.
 
-Doanh thu trên 1 tỷ đến 3 tỷ đồng một năm (từ năm 2027: đến **10 tỷ đồng**), được tính theo doanh thu:
+Doanh thu trên 1 tỷ đến **10 tỷ đồng** một năm (năm 2026: đến 3 tỷ đồng), được tính theo doanh thu:
 
 | Ngành | Thuế giá trị gia tăng, trên toàn bộ doanh thu | Thuế thu nhập cá nhân, trên phần vượt 1 tỷ |
 |---|---|---|
@@ -39,7 +37,7 @@ Căn cứ: [Điều 7](congbao-468671#dieu-7) Luật Thuế thu nhập cá nhân
 - Thuế giá trị gia tăng: 2 tỷ × 1% = 20.000.000 đồng.
 - Thuế thu nhập cá nhân: (2 tỷ − 1 tỷ) × 0,5% = 5.000.000 đồng, giảm 30% còn 3.500.000 đồng.
 
-Với hàng hóa, dịch vụ thuộc nhóm được giảm, tỷ lệ thuế giá trị gia tăng còn giảm thêm 20% khi xuất hóa đơn, đến hết 31/12/2026 ([Điều 1](congbao-45374#dieu-1), [Điều 2](congbao-45374#dieu-2) Nghị định 174/2025/NĐ-CP).
+Từ 01/01/2027 không còn được giảm 20% tỷ lệ thuế giá trị gia tăng. Khi khai cho doanh thu đến hết 31/12/2026, hàng hóa, dịch vụ thuộc nhóm được giảm và có xuất hóa đơn vẫn tính mức giảm này theo Nghị định 174/2025/NĐ-CP (đã hết hiệu lực).
 
 **Tính thuế thu nhập cá nhân theo lãi** = (Doanh thu − Chi phí) × Thuế suất ([Điều 7](congbao-468671#dieu-7)):
 

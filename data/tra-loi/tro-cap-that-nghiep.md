@@ -4,11 +4,9 @@ tieu_de: Cách tính trợ cấp thất nghiệp
 khop: trợ cấp thất nghiệp|bảo hiểm thất nghiệp|bhtn + tính|bao nhiêu|mức|điều kiện|công thức|mấy tháng|hưởng|nhận
 tru: mức đóng|tỷ lệ đóng|đóng bao nhiêu
 can_cu: congbao-45562 38,39 | 548559308c4a
-can_cu: congbao-46568 3 | 8972148d0038
 can_cu: congbao-470908 3,5 | 9939f3a47634
 da_xem: 52/2026/QH16, 399/2026/NĐ-CP
-moc: 01/01/2027 | Mức tối đa tăng theo lương tối thiểu mới | da-ghi
-kiem_ngay: 23/12/2026
+kiem_ngay: 02/01/2027
 trang_thai: da-duyet
 ---
 
@@ -30,7 +28,7 @@ Căn cứ: [Điều 38](congbao-45562#dieu-38), [Điều 39](congbao-45562#dieu-
 
 **Ví dụ:** đóng 60 tháng, bình quân 6 tháng cuối là 10.000.000 đồng. Mức hưởng 6.000.000 đồng/tháng, trong 3 + 2 = 5 tháng, tổng 30.000.000 đồng.
 
-**Mức tối đa mỗi tháng**, theo lương tối thiểu vùng của tháng đóng cuối cùng ([Điều 3](congbao-46568#dieu-3) Nghị định 293/2025/NĐ-CP; [Điều 3](congbao-470908#dieu-3), [Điều 5](congbao-470908#dieu-5) Nghị định 399/2026/NĐ-CP)
+**Mức tối đa mỗi tháng**, theo lương tối thiểu vùng của tháng đóng cuối cùng (từ 01/2027: [Điều 3](congbao-470908#dieu-3), [Điều 5](congbao-470908#dieu-5) Nghị định 399/2026/NĐ-CP; đến hết 12/2026: Nghị định 293/2025/NĐ-CP, đã hết hiệu lực)
 
 | Vùng | Tháng đóng cuối đến hết 12/2026 | Tháng đóng cuối từ 01/2027 |
 |---|---|---|

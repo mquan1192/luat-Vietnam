@@ -8,8 +8,9 @@ name: cap-nhat
 # chọn đợt. Bảng nguồn: docs/NGUON.md.
 on:
   schedule:
-    # 18:47 UTC = 01:47 giờ Việt Nam. GitHub hay trễ vài giờ, nhất là vào đầu giờ và phút 30.
-    - cron: "47 18 * * *"
+    # 14:47 UTC = 21:47 giờ Việt Nam. GitHub hay trễ 4 đến 7 giờ; đặt sớm để xong trước 05:30, giờ
+    # máy nhà kéo dữ liệu về.
+    - cron: "47 14 * * *"
   workflow_dispatch:
     inputs:
       dot:
@@ -245,6 +246,16 @@ jobs:
               --body "Văn bản mới do workflow cap-nhat thu từ Công báo và vanban.chinhphu.vn. PR này cộng dồn các ngày sau cho tới khi merge. Workflow đã chạy \`luat build\` và \`luat kiem-tra\`; CI không tự chạy trên PR do Actions mở." \
               || echo "::warning::Chưa mở được PR tự động. Mở tay: https://github.com/${GITHUB_REPOSITORY}/compare/main...${NHANH}"
           fi
+      # CI không chạy trên PR do Actions mở, nên thử ở đây trước khi tự gộp. Hỏng thì lượt này báo đỏ
+      # (canh-bao gửi tin), PR để mở chờ người xem; dữ liệu đã lưu ở nhánh. Bỏ qua ca soát căn cứ của
+      # công cụ tính: luật đổi thì trang tự cảnh báo, không được vì thế mà giữ văn bản mới lại.
+      - name: Chạy test trên dữ liệu mới
+        if: env.DOI == '1' && env.RC_THU == '0' && vars.LUAT_TU_GOP == '1'
+        run: |
+          cargo test --locked -- --skip can_cu_cong_cu_tinh_con_dung || {
+            echo "::error::Test hỏng trên dữ liệu mới, không tự gộp. PR dữ liệu vẫn mở, cần người xem."
+            exit 1
+          }
       # Mặc định tắt. Bật: Settings, Secrets and variables, Actions, Variables, đặt LUAT_TU_GOP = 1.
       # Chỉ gộp khi thu thập không lỗi, thay đổi chỉ nằm ở phần dữ liệu và kho không hụt văn bản.
       - name: Tự gộp PR dữ liệu

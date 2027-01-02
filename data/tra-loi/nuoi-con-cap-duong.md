@@ -6,11 +6,9 @@ khop: cấp dưỡng|trợ cấp nuôi con|tiền nuôi con
 tru: con nuôi|thai sản|tai nạn|bồi thường|hình sự|bảo hiểm
 can_cu: congbao-6127 81,82,84,110,116,117 | e8aebf2a2bfd
 can_cu: congbao-41972 6,7 | 1b4262d441b4
-can_cu: congbao-46568 3 | 8972148d0038
 can_cu: congbao-470908 3 | 23bab3b50d8f
 da_xem: 399/2026/NĐ-CP, 81/2025/QH15
-moc: 01/01/2027 | Lương tối thiểu vùng mới, mức cấp dưỡng tối thiểu tăng theo | da-ghi
-kiem_ngay: 23/12/2026
+kiem_ngay: 02/01/2027
 trang_thai: da-duyet
 ---
 
@@ -23,14 +21,14 @@ trang_thai: da-duyet
 
 **Cấp dưỡng:** người không trực tiếp nuôi con phải cấp dưỡng, mức do hai bên thỏa thuận. Nếu Tòa án quyết định thì **không thấp hơn một nửa lương tối thiểu vùng** cho mỗi con mỗi tháng, theo nơi người cấp dưỡng cư trú.
 
-| Vùng | Mức thấp nhất mỗi con, đến 31/12/2026 | Từ 01/01/2027 |
-|---|---|---|
-| Vùng I | 2.655.000 đồng | **2.850.000 đồng** |
-| Vùng II | 2.365.000 đồng | **2.540.000 đồng** |
-| Vùng III | 2.070.000 đồng | **2.225.000 đồng** |
-| Vùng IV | 1.850.000 đồng | **2.020.000 đồng** |
+| Vùng | Mức thấp nhất mỗi con mỗi tháng, từ 01/01/2027 |
+|---|---|
+| Vùng I | **2.850.000 đồng** |
+| Vùng II | **2.540.000 đồng** |
+| Vùng III | **2.225.000 đồng** |
+| Vùng IV | **2.020.000 đồng** |
 
-Căn cứ: [Điều 81](congbao-6127#dieu-81), [Điều 82](congbao-6127#dieu-82), [Điều 116](congbao-6127#dieu-116) Luật Hôn nhân và gia đình 2014; [Điều 7](congbao-41972#dieu-7) Nghị quyết 01/2024/NQ-HĐTP; lương tối thiểu theo [Điều 3](congbao-46568#dieu-3) Nghị định 293/2025/NĐ-CP và [Điều 3](congbao-470908#dieu-3) Nghị định 399/2026/NĐ-CP.
+Căn cứ: [Điều 81](congbao-6127#dieu-81), [Điều 82](congbao-6127#dieu-82), [Điều 116](congbao-6127#dieu-116) Luật Hôn nhân và gia đình 2014; [Điều 7](congbao-41972#dieu-7) Nghị quyết 01/2024/NQ-HĐTP; lương tối thiểu theo [Điều 3](congbao-470908#dieu-3) Nghị định 399/2026/NĐ-CP.
 
 +++
 
