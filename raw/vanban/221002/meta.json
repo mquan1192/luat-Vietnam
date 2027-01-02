@@ -1,0 +1,67 @@
+{
+  "source": "vanban",
+  "id": "221002",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=221002&classid=1",
+  "fetched_at": "2027-01-01T00:04:29.582705012Z",
+  "page_sha256": "dab870aa83f2623581bb148ae82b7dc4e87ce9fc3476709a5efa47419aa1fc4a",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Nguyễn Mạnh Khương",
+    "Số, ký hiệu": "38/2026/TT-BNV",
+    "Trích yếu": "Ban hành các quy trình kiểm định kỹ thuật an toàn lao động đối với Hệ thống các thiết bị chịu áp lực thuộc trách nhiệm quản lý nhà nước của Bộ Nội vụ"
+  },
+  "files": [
+    {
+      "name": "38-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/38-bnv.signed.pdf",
+      "path": "raw/vanban/221002/38-bnv.signed.pdf",
+      "sha256": "f03f21ad67446ac1a52d77281c450603dc9ad32062a752013bc01bf16ce86ea4",
+      "bytes": 902696,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "1.1.quytrinhkiemdinhkythuatantoanhethongdieuchenapkhinen_khihoalong_khihoatan.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/1.1.quytrinhkiemdinhkythuatantoanhethongdieuchenapkhinen_khihoalong_khihoatan.pdf",
+      "path": "raw/vanban/221002/1.1.quytrinhkiemdinhkythuatantoanhethongdieuchenapkhinen_khihoalong_khihoatan.pdf",
+      "sha256": "79638493af326969e2efed00aed8cdb5883a3cef143d742445f0c95de8e1eda3",
+      "bytes": 695975,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "1.2.quytrinhkiemdinhkythuatantoanhethongduongongdanhoinuoc_nuocnong.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/1.2.quytrinhkiemdinhkythuatantoanhethongduongongdanhoinuoc_nuocnong.pdf",
+      "path": "raw/vanban/221002/1.2.quytrinhkiemdinhkythuatantoanhethongduongongdanhoinuoc_nuocnong.pdf",
+      "sha256": "ed9d9afe2cccaddd99ba79d6be9fefd14928f96a7518efb0086631f03eb60b3d",
+      "bytes": 586987,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "1.3.quytrinhkiemdinhkythuatantoanhethongduongongdankhiyte.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/1.3.quytrinhkiemdinhkythuatantoanhethongduongongdankhiyte.pdf",
+      "path": "raw/vanban/221002/1.3.quytrinhkiemdinhkythuatantoanhethongduongongdankhiyte.pdf",
+      "sha256": "8bea3a7a34fbbcd518770bbdd2c6ca0c1708843d0a2ed0dac171a3214f3c2021",
+      "bytes": 603131,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "1.4.quytrinhkiemdinhkythuatantoanhethonglanh.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/1.4.quytrinhkiemdinhkythuatantoanhethonglanh.pdf",
+      "path": "raw/vanban/221002/1.4.quytrinhkiemdinhkythuatantoanhethonglanh.pdf",
+      "sha256": "45b6839d67f6f379dc6a1f9b1714b53e5892feaa533f8a00222f258993a7eec4",
+      "bytes": 630060,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "1.5.quytrinhkiemdinhkythuatantoanhethongduongongbangkimloaidankhinen_khihoalong_khihoatan.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/1.5.quytrinhkiemdinhkythuatantoanhethongduongongbangkimloaidankhinen_khihoalong_khihoatan.pdf",
+      "path": "raw/vanban/221002/1.5.quytrinhkiemdinhkythuatantoanhethongduongongbangkimloaidankhinen_khihoalong_khihoatan.pdf",
+      "sha256": "b726e6e48d176f611ccc667e58aca54f7e0082cfa94fbe5a0780976c2257bac6",
+      "bytes": 685595,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220986",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220986&classid=1",
+  "fetched_at": "2027-01-01T00:03:44.029918972Z",
+  "page_sha256": "3272b97fbe86e01681f1dff1aff7bd5a77ae9e44af5ce71d93caa33b5896b0ad",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/12/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Nguyễn Thị Loan",
+    "Số, ký hiệu": "94/2026/TT-BNNMT",
+    "Trích yếu": "Bãi bỏ toàn bộ hoặc một phần một số văn bản quy phạm pháp luật thuộc thẩm quyền ban hành của Bộ trưởng Bộ Nông nghiệp và Môi trường liên quan đến vị trí việc làm"
+  },
+  "files": [
+    {
+      "name": "94-bnnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/94-bnnmt.signed.pdf",
+      "path": "raw/vanban/220986/94-bnnmt.signed.pdf",
+      "sha256": "be6cc4bdd8e74f1cce10fd1ff2294fe34237a2757c12a937355311e8b46559cf",
+      "bytes": 1299224,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220968",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220968&classid=1",
+  "fetched_at": "2027-01-01T00:03:09.473833705Z",
+  "page_sha256": "153e4f96e5c6c9d9f3ad8cc725dddd83ee10afc19c60175aea4819a6c4793864",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/12/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "464/2026/NĐ-CР",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Nghị định số 27/2016/NĐ-CP của Chính phủ quy định một số chế độ, chính sách đối với hạ sĩ quan, binh sĩ phục vụ tại ngũ, xuất ngũ và thân nhân của hạ sĩ quan, binh sĩ tại ngũ"
+  },
+  "files": [
+    {
+      "name": "464_2026_ndcp_30122026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/464_2026_ndcp_30122026-signed.signed.pdf",
+      "path": "raw/vanban/220968/464_2026_ndcp_30122026-signed.signed.pdf",
+      "sha256": "71fb84c9f1e12968d3dc6c073ccc55ff762445997e9b19d382745d60be487e81",
+      "bytes": 3167185,
+      "content_type": "application/pdf"
+    }
+  ]
+}

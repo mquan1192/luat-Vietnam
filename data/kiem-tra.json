@@ -1,7 +1,7 @@
 {
-  "so_van_ban": 10059,
+  "so_van_ban": 10067,
   "so_loi": 0,
-  "so_canh_bao": 164,
+  "so_canh_bao": 165,
   "van_de": [
     {
       "id": "vbpl-10644",
@@ -391,6 +391,14 @@
       "id": "vanban-220523",
       "so_ky_hieu": "57/2026/QH16",
       "kb_path": "kb/luat/van-ban/nghi-quyet/57-2026-qh16.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 2"
+    },
+    {
+      "id": "vanban-221009",
+      "so_ky_hieu": "54/2026/NQ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/54-2026-nq-cp.md",
       "muc": "khong_bat_dau_dieu_1",
       "loi": false,
       "chi_tiet": "điều đầu tiên là Điều 2"

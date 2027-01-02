@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "221018",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=221018&classid=1",
+  "fetched_at": "2027-01-01T00:03:41.825217765Z",
+  "page_sha256": "811c299ed490ae8a6431547ce091a685d3edda6edc424a4fa6236f10c2df1baf",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Nguyễn Thị Bích Ngọc",
+    "Số, ký hiệu": "203/2026/TT-BTC",
+    "Trích yếu": "Quy định việc thu, nộp khoản đóng góp bắt buộc và nội dung chi, mức chi đối với Quỹ phòng bệnh"
+  },
+  "files": [
+    {
+      "name": "203-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/203-btc.signed.pdf",
+      "path": "raw/vanban/221018/203-btc.signed.pdf",
+      "sha256": "744b75442122ba4e1544e073f02db6c7d15d75e3ab400f571e0a99aee5c3d986",
+      "bytes": 8560905,
+      "content_type": "application/pdf"
+    }
+  ]
+}

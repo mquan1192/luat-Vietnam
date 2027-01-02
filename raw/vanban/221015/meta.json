@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "221015",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=221015&classid=1",
+  "fetched_at": "2027-01-01T00:05:16.573695255Z",
+  "page_sha256": "312a13938a86d254556610411c27b874f4841699a1bc5aa02085af2e32dc331f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Xây dựng",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "28/12/2026",
+    "Ngày hiệu lực": "01/03/2027",
+    "Người ký": "Nguyễn Văn Sinh",
+    "Số, ký hiệu": "98/2026/TT-BXD",
+    "Trích yếu": "Bãi bỏ một số văn bản quy phạm pháp luật thuộc thẩm quyền của Bộ trưởng Bộ Xây dựng ban hành, liên tịch ban hành"
+  },
+  "files": [
+    {
+      "name": "98-bxd.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/98-bxd.signed.pdf",
+      "path": "raw/vanban/221015/98-bxd.signed.pdf",
+      "sha256": "2e238eb72ca8e824fe89c708d6ef8df32edb31c155c4694fe209f53f8c4e9050",
+      "bytes": 474104,
+      "content_type": "application/pdf"
+    }
+  ]
+}

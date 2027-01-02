@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "221021",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=221021&classid=1",
+  "fetched_at": "2027-01-01T00:03:01.244327143Z",
+  "page_sha256": "24a49983bd58bad095e324bf8262d77fe3748aeeade604f7429d70b88a32cc9a",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị định",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "468/2026/NĐ-CР",
+    "Trích yếu": "Quy định cơ chế hoạt động, cơ chế quản lý tài chính đặc thù đối với Công ty trách nhiệm hữu hạn một thành viên - Tập đoàn Đường sắt Quốc gia Việt Nam"
+  },
+  "files": [
+    {
+      "name": "468_2026_ndcp_30122026-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/468_2026_ndcp_30122026-signed.signed.pdf",
+      "path": "raw/vanban/221021/468_2026_ndcp_30122026-signed.signed.pdf",
+      "sha256": "5b7f9707c0ca5df0362be431c58cdb5d24b4bfa7b05e0153bc251db535785c96",
+      "bytes": 2111899,
+      "content_type": "application/pdf"
+    }
+  ]
+}

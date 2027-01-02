@@ -1,0 +1,59 @@
+{
+  "source": "vanban",
+  "id": "221004",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=221004&classid=1",
+  "fetched_at": "2027-01-01T00:04:14.460151684Z",
+  "page_sha256": "2d6b6b5a63eaa6cdc8625f0509edb5c3c12cd42359666e07d2a13f9080c61b87",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nội vụ",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Nguyễn Mạnh Khương",
+    "Số, ký hiệu": "40/2026/TT-BNV",
+    "Trích yếu": "Ban hành các quy trình kiểm định kỹ thuật an toàn lao động đối với thang máy, thang cuốn, băng tải chở người, máy vận thăng thuộc trách nhiệm quản lý nhà nước của Bộ Nội vụ"
+  },
+  "files": [
+    {
+      "name": "40-bnv.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/40-bnv.signed.pdf",
+      "path": "raw/vanban/221004/40-bnv.signed.pdf",
+      "sha256": "72872bc6284dc5afc53836e2e463107da8a4160479399a755203d5f4621c5593",
+      "bytes": 644923,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "ii.1.qtkdiv.1_2026thangmaychonguoi.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/ii.1.qtkdiv.1_2026thangmaychonguoi.pdf",
+      "path": "raw/vanban/221004/ii.1.qtkdiv.1_2026thangmaychonguoi.pdf",
+      "sha256": "fcb0f4b6441d6f8b2a139c309875347d8765691cb6695472a75e6dadf82eb86d",
+      "bytes": 1028414,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "ii.2.qtkdiv.2_2026thangmaychohang.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/ii.2.qtkdiv.2_2026thangmaychohang.pdf",
+      "path": "raw/vanban/221004/ii.2.qtkdiv.2_2026thangmaychohang.pdf",
+      "sha256": "a6f70bd9f0e9461b1a65902b784d99442aee9fc0d6a3d1bd32ba09631651b32b",
+      "bytes": 897033,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "ii.3.qtkdiv.3_2026thangcuon_bangtaichonguoi.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/ii.3.qtkdiv.3_2026thangcuon_bangtaichonguoi.pdf",
+      "path": "raw/vanban/221004/ii.3.qtkdiv.3_2026thangcuon_bangtaichonguoi.pdf",
+      "sha256": "6b92d04ac1171b371a17b59744a840ebdb5cfea36c42f0607a305560d6d8e002",
+      "bytes": 1115886,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "ii.4.qtkdiv.4_2026vanthangnangnguoi.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/ii.4.qtkdiv.4_2026vanthangnangnguoi.pdf",
+      "path": "raw/vanban/221004/ii.4.qtkdiv.4_2026vanthangnangnguoi.pdf",
+      "sha256": "313334c0d4b47042b15c191a1fab65797358f4c1eb9f9102b46ba5651500fbe6",
+      "bytes": 977474,
+      "content_type": "application/pdf"
+    }
+  ]
+}

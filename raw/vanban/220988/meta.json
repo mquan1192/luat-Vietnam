@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220988",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220988&classid=1",
+  "fetched_at": "2027-01-01T00:04:51.456995190Z",
+  "page_sha256": "cf0952ec57e18bba786cdfbb744d330ab8f6c3c54ffe5b2659a1ea9698908716",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Phạm Quang Hưng",
+    "Số, ký hiệu": "119/2026/TT-BGDĐT",
+    "Trích yếu": "Quy định về nhóm nghiên cứu tiềm năng, nhóm nghiên cứu mạnh trong cơ sở giáo dục đại học"
+  },
+  "files": [
+    {
+      "name": "119-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/119-bgddt.signed.pdf",
+      "path": "raw/vanban/220988/119-bgddt.signed.pdf",
+      "sha256": "ae95f0b01f6a9344922b47edfd1f865d60b27c47a1b8eaf2283fa3fb52a1e4f1",
+      "bytes": 13632225,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "472246",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-2570-qd-ttg-472246.htm",
+  "fetched_at": "2027-01-01T00:01:27.002181414Z",
+  "page_sha256": "6441f7bf8fee828b1374fc94112b765ecb09d509c61efb4be6ba94c38d8bb6ce",
+  "attrs": {
+    "Công báo": "672",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "23/12/2026",
+    "Ngày hiệu lực": "23/12/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "2570/QĐ-TTg",
+    "Trích yếu": "Ban hành Kế hoạch triển khai thi hành Luật sửa đổi, bổ sung một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ, Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/672-47711.htm",
+  "cong_bao_title": "Công báo số 672 ngày 2026-12-31",
+  "files": [
+    {
+      "name": "2026_672_2570/QĐ-TTg.docx",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/31/472246-1798617816_1798680347_signed.docx?download=1",
+      "path": "raw/congbao/472246/2026_672_2570-QĐ-TTg.docx",
+      "sha256": "3c98e39d063178f7dab96b430fa472987423e06633cd3e0ac8304a7f0cf0454b",
+      "bytes": 68689,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document; charset=utf-8"
+    },
+    {
+      "name": "2026_672_2570/QĐ-TTg.pdf",
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/31/472246-1798617816_v1_1798680358_signed.pdf?download=1"
+    }
+  ]
+}

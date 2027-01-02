@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220990",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220990&classid=1",
+  "fetched_at": "2027-01-01T00:04:40.534815330Z",
+  "page_sha256": "c85b8f125f3a2ec95039e003c1da7a74a365af8ecec9b2f627c54fccf3c75219",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Lê Quân",
+    "Số, ký hiệu": "121/2026/TT-BGDĐT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 38/2026/TT-BGDĐT ngày 29 tháng 4 năm 2026 của Bộ trưởng Bộ Giáo dục và Đào tạo ban hành chuẩn cơ sở giáo dục nghề nghiệp"
+  },
+  "files": [
+    {
+      "name": "121-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/121-bgddt.signed.pdf",
+      "path": "raw/vanban/220990/121-bgddt.signed.pdf",
+      "sha256": "ac64b7b175f4115c650bc161753a0917510f17c426699f04f9f1054d20346cd3",
+      "bytes": 2106858,
+      "content_type": "application/pdf"
+    }
+  ]
+}

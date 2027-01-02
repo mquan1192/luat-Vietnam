@@ -2,7 +2,7 @@
 
 Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 
-Đã kiểm 10.059 văn bản: **0 lỗi**, 164 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
+Đã kiểm 10.067 văn bản: **0 lỗi**, 165 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
 
 | Mục | Mức | Số văn bản |
 |---|---|---|
@@ -10,7 +10,7 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 | Còn dòng "Xem tiếp Công báo": nội dung chưa ghép đủ | Lỗi | 0 |
 | Có nội dung nhưng không tách được điều | Lỗi | 0 |
 | Số điều nhảy cóc | Cảnh báo | 32 |
-| Không bắt đầu từ Điều 1 | Cảnh báo | 48 |
+| Không bắt đầu từ Điều 1 | Cảnh báo | 49 |
 | Không thấy câu kết "... thông qua" | Cảnh báo | 11 |
 | File nguồn chỉ có trang bìa / lệnh công bố | Cảnh báo | 67 |
 | Chưa có toàn văn | Cảnh báo | 6 |
@@ -95,6 +95,7 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [256/2025/QH15](../kb/luat/van-ban/nghi-quyet/256-2025-qh15.md) (vanban-216741): điều đầu tiên là Điều 2
 - [53/2026/QH16](../kb/luat/van-ban/nghi-quyet/53-2026-qh16.md) (vanban-220462): điều đầu tiên là Điều 2
 - [57/2026/QH16](../kb/luat/van-ban/nghi-quyet/57-2026-qh16.md) (vanban-220523): điều đầu tiên là Điều 2
+- [54/2026/NQ-CP](../kb/luat/van-ban/nghi-quyet/54-2026-nq-cp.md) (vanban-221009): điều đầu tiên là Điều 2
 - [10/CP](../kb/luat/van-ban/nghi-dinh/10-cp-1996.md) (vanban-3135): điều đầu tiên là Điều 7
 - [55/CP](../kb/luat/van-ban/nghi-dinh/55-cp-1996.md) (vanban-6875): điều đầu tiên là Điều 2
 - [12/2001/NĐ-CP](../kb/luat/van-ban/nghi-dinh/12-2001-nd-cp.md) (vanban-8771): điều đầu tiên là Điều 2

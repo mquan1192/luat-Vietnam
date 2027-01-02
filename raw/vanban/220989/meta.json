@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220989",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220989&classid=1",
+  "fetched_at": "2027-01-01T00:04:45.688650668Z",
+  "page_sha256": "f1ca1d402b3d4b3997b39aefd9656fd53ee62f6515501f1e43163fbfc7e8b73b",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Phạm Ngọc Thưởng",
+    "Số, ký hiệu": "120/2026/TT-BGDĐT",
+    "Trích yếu": "Quy định Hội giảng nhà giáo giáo dục nghề nghiệp"
+  },
+  "files": [
+    {
+      "name": "120-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/120-bgddt.signed.pdf",
+      "path": "raw/vanban/220989/120-bgddt.signed.pdf",
+      "sha256": "2d0ae8e56d7b30bc12a450863d86d9223352f6078e5e5419961ea6a2b0f4865f",
+      "bytes": 8091045,
+      "content_type": "application/pdf"
+    }
+  ]
+}

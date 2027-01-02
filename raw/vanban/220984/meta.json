@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220984",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220984&classid=1",
+  "fetched_at": "2027-01-01T00:03:47.354294886Z",
+  "page_sha256": "3c6d623486881bcfadbfddbf95a73c92b28c2e4af392deb3667f0ecb30198cef",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Y tế",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Đỗ Xuân Tuyên",
+    "Số, ký hiệu": "70/2026/TT-BYT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 39/2025/TT-BYT ngày 20 tháng 9 năm 2025 của Bộ trưởng Bộ Y tế quy định việc phân cấp thực hiện một số nhiệm vụ và giải quyết một số thủ tục hành chính trong lĩnh vực dược thuộc thẩm quyền của Bộ Y tế"
+  },
+  "files": [
+    {
+      "name": "70-byt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/70-byt.signed.pdf",
+      "path": "raw/vanban/220984/70-byt.signed.pdf",
+      "sha256": "79e8b42351fc56a86841a5123e4a506e73e8f54f3a91e6fe119c431970445954",
+      "bytes": 809764,
+      "content_type": "application/pdf"
+    }
+  ]
+}

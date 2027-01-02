@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220967",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220967&classid=1",
+  "fetched_at": "2027-01-01T00:05:19.005979053Z",
+  "page_sha256": "889d240a7f959e0d87a68fd5c5680f3ac4655e732e8e08c6240e950842d02164",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "25/12/2026",
+    "Ngày hiệu lực": "08/02/2027",
+    "Người ký": "Nguyễn Đức Chi",
+    "Số, ký hiệu": "188/2026/TT-BTC",
+    "Trích yếu": "Hướng dẫn công bố thông tin trên thị trường chứng khoán"
+  },
+  "files": [
+    {
+      "name": "188-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/188-btc.signed.pdf",
+      "path": "raw/vanban/220967/188-btc.signed.pdf",
+      "sha256": "283ef5dd28cb15e8d9b3386ad0e48c2095e78cff663e7962a3c23f876404f8e6",
+      "bytes": 4674823,
+      "content_type": "application/pdf"
+    }
+  ]
+}

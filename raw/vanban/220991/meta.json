@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220991",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220991&classid=1",
+  "fetched_at": "2027-01-01T00:04:38.510016929Z",
+  "page_sha256": "49ffe4525794ecd9e193f8c39c3192a526ae6291104c0eed1b7db1fe8d16eeb1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Giáo dục và Đào tạo",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Phạm Ngọc Thưởng",
+    "Số, ký hiệu": "122/2026/TT-BGDĐT",
+    "Trích yếu": "Ban hành Quy định về quy trình chuyển đổi và tiêu chí đối với sách chữ nổi Braille của sách giáo khoa dành cho học sinh khuyết tật nhìn"
+  },
+  "files": [
+    {
+      "name": "122-bgddt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/122-bgddt.signed.pdf",
+      "path": "raw/vanban/220991/122-bgddt.signed.pdf",
+      "sha256": "5d27c23eb6e474623fd88fc31304c1befcf31d0e20536a883439daf52d047da6",
+      "bytes": 8998265,
+      "content_type": "application/pdf"
+    }
+  ]
+}

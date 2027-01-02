@@ -1,0 +1,35 @@
+{
+  "source": "vanban",
+  "id": "220971",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220971&classid=1",
+  "fetched_at": "2027-01-01T00:03:15.643726704Z",
+  "page_sha256": "11ee16ee38cf6b2d8f845c1b06c7dc8db476115a01e5b35010fce9597340d928",
+  "attrs": {
+    "Cơ quan ban hành": "Chính phủ",
+    "Loại văn bản": "Nghị quyết",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/12/2026",
+    "Ngày hiệu lực": "30/12/2026",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "53/2026/NQ-CP",
+    "Trích yếu": "Về giải pháp tháo gỡ khó khăn trong cấp phép nhập khẩu nguyên liệu làm thuốc để sản xuất bán thành phẩm thuốc xuất khẩu theo quy định tại điểm b khoản 3 Điều 60 Luật Dược"
+  },
+  "files": [
+    {
+      "name": "53_2026_nq-cp_30122026_2-signed.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/53_2026_nq-cp_30122026_2-signed.signed.pdf",
+      "path": "raw/vanban/220971/53_2026_nq-cp_30122026_2-signed.signed.pdf",
+      "sha256": "de702b3cec408a72250779194671d49bf4a395bef0217481d2f193fcfd5cc4d1",
+      "bytes": 284708,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "53_2026_nq-cp_30122026_3-signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/53_2026_nq-cp_30122026_3-signed.pdf",
+      "path": "raw/vanban/220971/53_2026_nq-cp_30122026_3-signed.pdf",
+      "sha256": "751f6e55acb6df863d0e0620226e1608c0415367bccc1273bf816e5fabccad72",
+      "bytes": 181593,
+      "content_type": "application/pdf"
+    }
+  ]
+}

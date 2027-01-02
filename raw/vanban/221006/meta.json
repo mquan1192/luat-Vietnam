@@ -1,0 +1,75 @@
+{
+  "source": "vanban",
+  "id": "221006",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=221006&classid=1",
+  "fetched_at": "2027-01-01T00:05:09.650090393Z",
+  "page_sha256": "184c1fdb6c9c8dcb67d1f739f9609f1188dba727d5d2601e23573e893cd0b980",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Nông nghiệp và Môi trường",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/12/2026",
+    "Ngày hiệu lực": "15/02/2027",
+    "Người ký": "Đặng Ngọc Điệp",
+    "Số, ký hiệu": "92/2026/TT-BNNMT",
+    "Trích yếu": "Quy định chế độ báo cáo thống kê ngành nông nghiệp và môi trường"
+  },
+  "files": [
+    {
+      "name": "92-bnnmt.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/92-bnnmt.signed.pdf",
+      "path": "raw/vanban/221006/92-bnnmt.signed.pdf",
+      "sha256": "7fdde2994a9c3c1938c10f1d72a1a5e03bc20ff01690e2be1a5cfc1cdf7a2e7c",
+      "bytes": 1821255,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "1.1.pli-danhmucbieumaubaocao_261225200333_30122026094412_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/1.1.pli-danhmucbieumaubaocao_261225200333_30122026094412_signed.pdf",
+      "path": "raw/vanban/221006/1.1.pli-danhmucbieumaubaocao_261225200333_30122026094412_signed.pdf",
+      "sha256": "141a058c649133f2e2568b7acdedac8a2f8a48d730c3f6f26f39346693a9136c",
+      "bytes": 1435408,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "1.2.plii-trangbiaphulucii_261222153623_30122026094357_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/1.2.plii-trangbiaphulucii_261222153623_30122026094357_signed.pdf",
+      "path": "raw/vanban/221006/1.2.plii-trangbiaphulucii_261222153623_30122026094357_signed.pdf",
+      "sha256": "c9839ddfd132d481adc0b68a4fb64b74e120b6641182f99153a38e9da1cec00a",
+      "bytes": 877927,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "1.2a.plii-a-bieumaudonvithuocbo_261225203731_30122026094429_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/1.2a.plii-a-bieumaudonvithuocbo_261225203731_30122026094429_signed.pdf",
+      "path": "raw/vanban/221006/1.2a.plii-a-bieumaudonvithuocbo_261225203731_30122026094429_signed.pdf",
+      "sha256": "ff7f30381c16238427bf978009593b8dc17f1a9e1b074513962baccb09975a30",
+      "bytes": 9438042,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "1.2b.plii-b-bieumausonnmt_261229081355_30122026094446_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/1.2b.plii-b-bieumausonnmt_261229081355_30122026094446_signed.pdf",
+      "path": "raw/vanban/221006/1.2b.plii-b-bieumausonnmt_261229081355_30122026094446_signed.pdf",
+      "sha256": "abdc42a8f2763cd08f673fdf8ef34b71f1337d225603ec12e23aa9e41ac35e95",
+      "bytes": 5667193,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "1.2c.plii-c-bieumaucapxa_261229081422_30122026094455_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/1.2c.plii-c-bieumaucapxa_261229081422_30122026094455_signed.pdf",
+      "path": "raw/vanban/221006/1.2c.plii-c-bieumaucapxa_261229081422_30122026094455_signed.pdf",
+      "sha256": "776943b97a459f5456731eb1aea88523984b388eea4c23cb2d716648f3f9da01",
+      "bytes": 2125600,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "1.3.muclucthongtuplivaplii-ttcdbc_261225200259_30122026094405_signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/1.3.muclucthongtuplivaplii-ttcdbc_261225200259_30122026094405_signed.pdf",
+      "path": "raw/vanban/221006/1.3.muclucthongtuplivaplii-ttcdbc_261225200259_30122026094405_signed.pdf",
+      "sha256": "a5944ba1ad3d5236c86bd0f45aa694b46e8042c91c8b6fc4a2299ae294f10cbb",
+      "bytes": 865210,
+      "content_type": "application/pdf"
+    }
+  ]
+}

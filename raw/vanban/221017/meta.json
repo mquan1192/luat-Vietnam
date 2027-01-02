@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "221017",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=221017&classid=1",
+  "fetched_at": "2027-01-01T00:04:35.118764272Z",
+  "page_sha256": "60e1b7c9d71a4d00a669dab267b8b55a05aa73560a6520ee2aeb4141ae9d261f",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/12/2026",
+    "Ngày hiệu lực": "15/01/2027",
+    "Người ký": "Nguyễn Đức Chi",
+    "Số, ký hiệu": "195/2026/TT-BTC",
+    "Trích yếu": "Hướng dẫn một số điều quy định tại Nghị định số 428/2026/NĐ-CP của Chính phủ về kinh doanh casino"
+  },
+  "files": [
+    {
+      "name": "195-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/195-btc.signed.pdf",
+      "path": "raw/vanban/221017/195-btc.signed.pdf",
+      "sha256": "c80ff26bf4860615b7cb2d49e9fb6131eb13412b76058dd9770c7c302eb93722",
+      "bytes": 6809872,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220992",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220992&classid=1",
+  "fetched_at": "2027-01-01T00:04:32.941268054Z",
+  "page_sha256": "8f72e41e5201beeedaadb988cfd26b7ef511a51926a84bb48a120ee75355a761",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Tài chính",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "29/12/2026",
+    "Ngày hiệu lực": "01/01/2027",
+    "Người ký": "Nguyễn Thị Bích Ngọc",
+    "Số, ký hiệu": "197/2026/TT-BTC",
+    "Trích yếu": "Hướng dẫn mức chi tổ chức thực hiện công tác thi đua, khen thưởng tại điểm b, c khoản 2 Điều 50 Nghị định số 368/2026/NĐ-CP quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thi đua, khen thưởng"
+  },
+  "files": [
+    {
+      "name": "197-btc.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/197-btc.signed.pdf",
+      "path": "raw/vanban/220992/197-btc.signed.pdf",
+      "sha256": "a7fd83b8ecf2d2f7b3c76b8ae2cb0246b10ecc222e7733fbe6ba0855bbec07bf",
+      "bytes": 2029233,
+      "content_type": "application/pdf"
+    }
+  ]
+}

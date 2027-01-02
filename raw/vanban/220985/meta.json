@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "220985",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220985&classid=1",
+  "fetched_at": "2027-01-01T00:03:45.232399525Z",
+  "page_sha256": "906625bf47c7c83312ef7551108aa90404e0048545493356165957236143b5f1",
+  "attrs": {
+    "Cơ quan ban hành": "Bộ Công thương",
+    "Loại văn bản": "Thông tư",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "30/12/2026",
+    "Ngày hiệu lực": "01/07/2027",
+    "Người ký": "Nguyễn Việt Sơn",
+    "Số, ký hiệu": "88/2026/TT-BCT",
+    "Trích yếu": "Ban hành Quy chuẩn kỹ thuật quốc gia về trang thiết bị, phụ trợ và phương tiện sử dụng trong pha chế, tồn trữ và vận chuyển etanol nhiên liệu, xăng E10 tại kho xăng dầu"
+  },
+  "files": [
+    {
+      "name": "88-bct.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/88-bct.signed.pdf",
+      "path": "raw/vanban/220985/88-bct.signed.pdf",
+      "sha256": "ff1729ea80000ee285bbc677987da32e74f5fb028be0eff58ee4a6d5f65a3fd0",
+      "bytes": 1323859,
+      "content_type": "application/pdf"
+    }
+  ]
+}
